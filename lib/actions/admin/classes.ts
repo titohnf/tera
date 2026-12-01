@@ -415,6 +415,13 @@ export async function updateClass(classId: string, prevState: ActionState, formD
   // Re-generate sessions across the full new date range (including dates in
   // the past), dropping as many per date as were preserved there so we don't
   // double-book it.
+  //
+  // Sesi untuk tanggal yang sudah lewat sengaja ikut dibuat (kelas bisa saja
+  // sudah berjalan sebelum admin mengaturnya), tetapi tanggalnya dicatat dan
+  // diberitahukan di halaman kelas. Tanpa itu, menyimpan ulang kelas bisa
+  // menumbuhkan sesi di bulan yang slip gajinya sudah terkirim tanpa ada yang
+  // tahu (kasus 13 Nov 2026: 25 Sep dan 16 Okt).
+  let sesiLampau: string[] = []
   if (startDate! <= endDate!) {
     const holidayDates = await fetchHolidayDates(ctx.admin, startDate!, endDate!)
     const sisaPerTanggal = new Map(preservedPerDate)
@@ -428,13 +435,21 @@ export async function updateClass(classId: string, prevState: ActionState, formD
       })
     if (newSessions.length > 0) {
       await ctx.admin.from('sessions').insert(newSessions)
+      sesiLampau = newSessions
+        .filter(s => sudahLewat(s.scheduled_at))
+        .map(s => localDateKey(s.scheduled_at))
+        .sort()
     }
   }
 
   await syncPrivateClassDraftInvoices(classId, ctx.admin)
 
   revalidatePath(`/admin/classes/${classId}`)
-  redirect(`/admin/classes/${classId}`)
+  redirect(
+    sesiLampau.length > 0
+      ? `/admin/classes/${classId}?sesiLampau=${sesiLampau.join(',')}`
+      : `/admin/classes/${classId}`,
+  )
 }
 
 export async function deleteClass(classId: string): Promise<ActionState> {

@@ -16,12 +16,17 @@ export default async function ClassDetailPage({
   searchParams,
 }: {
   params: Promise<{ classId: string }>
-  searchParams: Promise<{ sesiDilewati?: string }>
+  searchParams: Promise<{ sesiDilewati?: string; sesiLampau?: string }>
 }) {
   const { classId } = await params
   // Dikirim oleh createSession saat pola pengulangan melewati hari libur atau
   // tanggal yang sudah punya sesi — lihat lib/actions/admin/sessions.ts.
   const sesiDilewati = Number((await searchParams).sesiDilewati ?? 0)
+  // Dikirim oleh updateClass: tanggal-tanggal lampau yang baru dibuatkan sesinya
+  // saat kelas disimpan (format YYYY-MM-DD, dipisah koma).
+  const sesiLampau = ((await searchParams).sesiLampau ?? '')
+    .split(',')
+    .filter(t => /^\d{4}-\d{2}-\d{2}$/.test(t))
   const admin = createAdminClient()
 
   const [
@@ -344,6 +349,26 @@ export default async function ClassDetailPage({
       }))}
       actions={actions}
     >
+      {sesiLampau.length > 0 && (
+        <div className="flex items-start gap-2.5 bg-amber-50 border border-amber-100 rounded-xl px-4 py-3 mb-5">
+          <svg className="w-4 h-4 text-amber-500 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z" />
+          </svg>
+          <p className="text-sm text-amber-800">
+            Menyimpan kelas ini membuat {sesiLampau.length === 1 ? '1 sesi' : `${sesiLampau.length} sesi`} untuk
+            tanggal yang sudah lewat:{' '}
+            <strong>
+              {sesiLampau
+                .map(t => new Date(`${t}T12:00:00+07:00`).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' }))
+                .join(', ')}
+            </strong>
+            . Kalau pertemuan itu memang berlangsung, tutor perlu mengisi jurnalnya. Kalau tidak
+            berlangsung, batalkan sesinya dari daftar di bawah supaya tidak muncul sebagai jurnal
+            belum lengkap di Review Gaji.
+          </p>
+        </div>
+      )}
+
       {sesiDilewati > 0 && (
         <div className="flex items-start gap-2.5 bg-blue-50 border border-blue-100 rounded-xl px-4 py-3 mb-5">
           <svg className="w-4 h-4 text-blue-500 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
