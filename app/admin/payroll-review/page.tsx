@@ -69,28 +69,35 @@ export default async function PayrollReviewPage({
     reviewStatus: s.status === 'completed' && !belumLengkap.has(s.id) ? s.payroll_status : 'incomplete',
   }))
 
-  // Dua sesi di kelas dan tanggal yang sama hampir selalu berarti satu
+  // Dua sesi di kelas, tanggal, DAN tutor yang sama hampir selalu berarti satu
   // pertemuan tercatat dua kali — biasanya karena jadwal kelas disunting dan
   // sesi lama ikut terbawa. Kalau tidak ditandai di sini, keduanya disetujui
   // berurutan tanpa disadari dan tutornya dibayar dua kali untuk satu
   // pertemuan. Bukan larangan: kelas memang boleh bertemu dua kali sehari,
   // jadi yang diberikan cuma peringatan yang minta admin melihat sekali lagi.
   //
+  // Tutor ikut jadi kunci karena yang dibayar dua kali adalah tutornya. Kelas
+  // privat dengan beberapa mapel dan beberapa tutor (mis. Matematika oleh satu
+  // tutor dan Kimia oleh tutor lain di hari yang sama) bukan dobel, dan
+  // sebelumnya ikut ditandai.
+  //
   // Dihitung dari seluruh sesi bulan itu, bukan hanya yang lolos filter
   // status: kembarannya sering sudah disetujui saat yang ini masih pending.
   const dateKey = (iso: string) =>
     new Date(iso).toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' })
+  const slotKey = (s: (typeof allSessions)[number]) =>
+    `${s.classes?.id}|${dateKey(s.scheduled_at)}|${s.profiles?.id ?? s.tutor_id ?? ''}`
   const sameSlot = new Map<string, typeof allSessions>()
   for (const s of allSessions) {
     if (!s.classes?.id) continue
-    const key = `${s.classes.id}|${dateKey(s.scheduled_at)}`
+    const key = slotKey(s)
     const bucket = sameSlot.get(key)
     if (bucket) bucket.push(s)
     else sameSlot.set(key, [s])
   }
   const kembaranDari = (s: (typeof allSessions)[number]) => {
     if (!s.classes?.id) return []
-    const bucket = sameSlot.get(`${s.classes.id}|${dateKey(s.scheduled_at)}`) ?? []
+    const bucket = sameSlot.get(slotKey(s)) ?? []
     return bucket
       .filter(other => other.id !== s.id)
       .map(other => ({
