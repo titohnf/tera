@@ -36,6 +36,10 @@ export default function GeneratePayslipForm({ tutors, monthOptions, defaultMonth
     startTransition(async () => {
       try {
         const result = await generatePayslip(tutorId, month)
+        if ('error' in result) {
+          setError(result.error)
+          return
+        }
         router.push(`/admin/payslips/${result.id}`)
       } catch (err) {
         setError(err instanceof Error ? err.message : 'Terjadi kesalahan')
