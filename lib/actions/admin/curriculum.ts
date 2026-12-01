@@ -1,5 +1,6 @@
 'use server'
 
+import { ambilTautanLainSesi, galatSimpanPembahasan } from '@/lib/tautan-sesi'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { getUser } from '@/lib/supabase/get-user'
 import { revalidatePath } from 'next/cache'
@@ -342,6 +343,16 @@ export async function saveSessionCpUrls(
 ): Promise<{ error?: string }> {
   const ctx = await verifyAdmin()
   if (!ctx) return { error: 'Tidak diizinkan' }
+
+  // Aturan yang sama dengan sisi tutor (lib/tautan-sesi.ts).
+  const { data: lama } = await ctx.admin.from('sessions').select('cp_pembahasan_urls').eq('id', sessionId).single()
+  const galat = galatSimpanPembahasan(
+    cpPembahasanUrls,
+    (lama?.cp_pembahasan_urls ?? null) as Record<string, string> | null,
+    cpUrls,
+    await ambilTautanLainSesi(ctx.admin, sessionId),
+  )
+  if (galat) return { error: galat }
 
   const { error } = await ctx.admin
     .from('sessions')

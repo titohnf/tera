@@ -1,5 +1,6 @@
 'use server'
 
+import { ambilTautanLainSesi, galatSimpanPembahasan } from '@/lib/tautan-sesi'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { getUser } from '@/lib/supabase/get-user'
 import { revalidatePath } from 'next/cache'
@@ -85,6 +86,17 @@ export async function saveSessionCpUrlsTutor(
   const admin = createAdminClient()
 
   if (!(await isSessionTutor(admin, sessionId, user.id))) return { error: 'Sesi tidak ditemukan' }
+
+  // Tolak pembahasan yang sama dengan soal, Materi, atau asesmen sesi ini, dan
+  // yang bukan tautan sungguhan — sebelum tersimpan, supaya tutor tahu seketika.
+  const { data: lama } = await admin.from('sessions').select('cp_pembahasan_urls').eq('id', sessionId).single()
+  const galat = galatSimpanPembahasan(
+    cpPembahasanUrls,
+    (lama?.cp_pembahasan_urls ?? null) as Record<string, string> | null,
+    cpUrls,
+    await ambilTautanLainSesi(admin, sessionId),
+  )
+  if (galat) return { error: galat }
 
   const { error } = await admin
     .from('sessions')

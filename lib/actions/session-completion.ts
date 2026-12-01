@@ -1,5 +1,6 @@
 'use server'
 
+import { ambilTautanLainSesi, pembahasanSah } from '@/lib/tautan-sesi'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { getUser } from '@/lib/supabase/get-user'
 import { rosterForSession } from '@/lib/enrollment'
@@ -208,11 +209,14 @@ export async function getSessionCompletionStatus(sessionId: string): Promise<Com
   if (customOutcomes.some(t => t?.trim())) kunciTopik.add(CUSTOM_TOPIC_KEY)
 
   const pembahasanRequired = kunciTopik.size
+  // Pembahasan yang sama dengan soalnya, dengan Materi/asesmen sesi ini (tempat
+  // tutor melampirkan Bank Soal), atau yang bukan tautan sungguhan (`tes.com`)
+  // bukan pembahasan. Dibandingkan lewat ID berkas, bukan teks URL — lihat
+  // `lib/tautan-sesi.ts`.
+  const tautanLain = await ambilTautanLainSesi(admin, sessionId)
   const pembahasanCount = [...kunciTopik]
     .filter(key => adaTautan(cpUrls[key]) && adaTautan(cpPembahasanUrls[key])
-      // Link yang sama persis dengan soalnya berarti tutor menempelkan soal ke
-      // kolom pembahasan — bukan pembahasan.
-      && cpUrls[key].trim() !== cpPembahasanUrls[key].trim()).length
+      && pembahasanSah(cpPembahasanUrls[key], cpUrls[key], tautanLain)).length
 
   const pembahasanWajib = new Date(session.scheduled_at) >= PEMBAHASAN_WAJIB_SEJAK
   // Tanpa topik, 0 dari 0 bukan "lengkap": belum ada yang bisa ditagih. Butir
