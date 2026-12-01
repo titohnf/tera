@@ -336,10 +336,16 @@ export async function deleteTopic(ctx_: TopicContext): Promise<ActionState> {
   return null
 }
 
+/**
+ * `cpPembahasanUrls` yang tidak dikirim berarti pembahasan TIDAK diubah.
+ * Dulu bawaannya `{}` sehingga pemanggil yang hanya mengirim tautan soal
+ * (editor ringkas di AdminSessionTabs) diam-diam menghapus semua pembahasan
+ * sesi itu.
+ */
 export async function saveSessionCpUrls(
   sessionId: string,
   cpUrls: Record<string, string>,
-  cpPembahasanUrls: Record<string, string> = {},
+  cpPembahasanUrls?: Record<string, string>,
 ): Promise<{ error?: string }> {
   const ctx = await verifyAdmin()
   if (!ctx) return { error: 'Tidak diizinkan' }
@@ -347,7 +353,7 @@ export async function saveSessionCpUrls(
   // Aturan yang sama dengan sisi tutor (lib/tautan-sesi.ts).
   const { data: lama } = await ctx.admin.from('sessions').select('cp_pembahasan_urls').eq('id', sessionId).single()
   const galat = galatSimpanPembahasan(
-    cpPembahasanUrls,
+    cpPembahasanUrls ?? {},
     (lama?.cp_pembahasan_urls ?? null) as Record<string, string> | null,
     cpUrls,
     await ambilTautanLainSesi(ctx.admin, sessionId),
@@ -356,7 +362,9 @@ export async function saveSessionCpUrls(
 
   const { error } = await ctx.admin
     .from('sessions')
-    .update({ cp_urls: cpUrls, cp_pembahasan_urls: cpPembahasanUrls })
+    .update(cpPembahasanUrls === undefined
+      ? { cp_urls: cpUrls }
+      : { cp_urls: cpUrls, cp_pembahasan_urls: cpPembahasanUrls })
     .eq('id', sessionId)
 
   if (error) return { error: error.message }

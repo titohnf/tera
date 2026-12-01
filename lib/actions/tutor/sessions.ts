@@ -78,7 +78,7 @@ export async function saveCustomTopicTutor(
 export async function saveSessionCpUrlsTutor(
   sessionId: string,
   cpUrls: Record<string, string>,
-  cpPembahasanUrls: Record<string, string> = {},
+  cpPembahasanUrls?: Record<string, string>,
 ): Promise<{ error?: string }> {
   const user = await getUser()
   if (!user) return { error: 'Tidak terautentikasi' }
@@ -91,7 +91,7 @@ export async function saveSessionCpUrlsTutor(
   // yang bukan tautan sungguhan — sebelum tersimpan, supaya tutor tahu seketika.
   const { data: lama } = await admin.from('sessions').select('cp_pembahasan_urls').eq('id', sessionId).single()
   const galat = galatSimpanPembahasan(
-    cpPembahasanUrls,
+    cpPembahasanUrls ?? {},
     (lama?.cp_pembahasan_urls ?? null) as Record<string, string> | null,
     cpUrls,
     await ambilTautanLainSesi(admin, sessionId),
@@ -100,7 +100,9 @@ export async function saveSessionCpUrlsTutor(
 
   const { error } = await admin
     .from('sessions')
-    .update({ cp_urls: cpUrls, cp_pembahasan_urls: cpPembahasanUrls, updated_at: new Date().toISOString() })
+    .update(cpPembahasanUrls === undefined
+      ? { cp_urls: cpUrls, updated_at: new Date().toISOString() }
+      : { cp_urls: cpUrls, cp_pembahasan_urls: cpPembahasanUrls, updated_at: new Date().toISOString() })
     .eq('id', sessionId)
 
   if (error) return { error: error.message }
