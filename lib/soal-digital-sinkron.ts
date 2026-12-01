@@ -1,3 +1,4 @@
+import { semuaHalaman } from '@/lib/curriculum-topics-semua'
 import type { drive_v3 } from '@googleapis/drive'
 import type { forms_v1 } from '@googleapis/forms'
 import { bacaKode, bangunIndeks, normalisasi, type GrupTopik } from '@/lib/materi-pemetaan'
@@ -402,9 +403,11 @@ export async function sinkronkanSoalDigital(opsi: {
   const { db, drive, forms, peta, tulis } = opsi
   const batas = opsi.batas ?? 40
 
-  const { data: grupData, error: eGrup } = await db
+  const { data: grupData, error: eGrup } = await semuaHalaman((dari, sampai) => db
     .from('curriculum_topic_groups')
     .select('id, curriculum, subject_id, grade_level, semester, theme, topic, subjects(name)')
+    .order('id')
+    .range(dari, sampai))
   if (eGrup) throw new Error(`Gagal membaca grup topik: ${eGrup.message}`)
   const indeks = bangunIndeks((grupData ?? []) as GrupTopik[], [])
   const grupById = new Map(((grupData ?? []) as GrupTopik[]).map(g => [g.id, g]))

@@ -1,3 +1,4 @@
+import { semuaHalaman } from '@/lib/curriculum-topics-semua'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import Link from 'next/link'
 import {
@@ -85,7 +86,8 @@ export default async function AnalyticsPage() {
     admin.from('invoices').select(OUTSTANDING_SELECT).neq('status', 'paid') as unknown as Promise<{
       data: InvoiceWithPayments[] | null
     }>,
-    admin.from('assessment_results').select('score, assessments!inner(max_score)') as unknown as Promise<{
+    // Dibaca per halaman: tabel ini bisa melewati batas 1000 baris PostgREST, dan rata-rata dari sebagian baris menyesatkan.
+    semuaHalaman((dari, sampai) => admin.from('assessment_results').select('score, assessments!inner(max_score)').order('id').range(dari, sampai)) as unknown as Promise<{
       data: { score: number | null; assessments: { max_score: number } | null }[] | null
     }>,
     admin.from('sessions').select('tutor_id').eq('status', 'completed').gte('scheduled_at', firstOfMonth).not('tutor_id', 'is', null),

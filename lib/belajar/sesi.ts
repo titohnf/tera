@@ -1,3 +1,4 @@
+import { semuaHalaman } from '@/lib/curriculum-topics-semua'
 import { createClient } from '@/lib/supabase/server'
 import { bersihkanPembahasan } from '@/lib/tryout/bersihkan-pembahasan'
 import { getUserCepat } from '@/lib/supabase/get-user'
@@ -483,7 +484,8 @@ export async function mapelLatihan(
     // Paket per topik (203) dan SEMUA topik kurikulum: dua hal yang berbeda.
     // Topik tanpa paket tetap dihitung — justru itu yang ingin dilihat tutor.
     supabase.rpc('practice_paket_per_topik', { p_access_code: TANPA_KODE, p_learner_id: learnerId }),
-    supabase.from('curriculum_topic_groups').select('subject_id, grade_level').neq('grade_level', SEMUA_KELAS).limit(5000),
+    // Per halaman: `.limit(5000)` tidak menembus batas 1000 baris PostgREST.
+    semuaHalaman((dari, sampai) => supabase.from('curriculum_topic_groups').select('subject_id, grade_level').neq('grade_level', SEMUA_KELAS).order('id').range(dari, sampai)),
   ])
 
   const kelasIni = new Set(

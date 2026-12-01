@@ -2,6 +2,7 @@ import { createAdminClient } from '@/lib/supabase/server-admin'
 import { createCurriculumResource, deleteCurriculumResource } from '@/lib/actions/admin/curriculum-resources'
 import { extractDriveFileId } from '@/lib/curriculum-resource-links'
 import MateriLatihanSoalClient from '@/components/admin/materi-latihan-soal/MateriLatihanSoalClient'
+import { semuaHalaman } from '@/lib/curriculum-topics-semua'
 import { nomorKurikulum, formatNomor } from '@/lib/curriculum-numbering'
 import StatusMateriPanel from '@/components/admin/materi-latihan-soal/StatusMateriPanel'
 import SinkronSoalPanel, { type RingkasanSoal } from '@/components/admin/materi-latihan-soal/SinkronSoalPanel'
@@ -320,13 +321,16 @@ export default async function MateriLatihanSoalPage() {
   const soraUrl = process.env.NEXT_PUBLIC_SORA_URL?.replace(/\/$/, '') ?? null
 
   const [{ data: topics }, { data: subjects }, { data: resources }, { data: materialRows }, { data: assessmentRows }, { data: sessionCpUrlRows }, { data: bankTagRows }, { data: duplicationRows }] = await Promise.all([
-    admin
+    semuaHalaman((dari, sampai) => admin
       .from('curriculum_topics')
       .select('id, group_id, curriculum, subject_id, grade_level, semester, theme, topic, learning_outcomes, sort_order, created_at, subjects(name)')
       .order('subject_id')
       .order('grade_level')
       .order('semester')
-      .order('sort_order') as unknown as Promise<{
+      .order('sort_order')
+      .order('created_at')
+      .order('id')
+      .range(dari, sampai)) as unknown as Promise<{
         data: {
           id: string
           group_id: string | null

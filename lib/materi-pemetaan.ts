@@ -202,6 +202,25 @@ import type { drive_v3 } from '@googleapis/drive'
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type Db = { from: (tabel: string) => any }
 
+// Dibaca per halaman: PostgREST memotong hasil di 1000 baris tanpa kabar, dan
+// grup topik sudah mendekati batas itu. Ditulis di sini (bukan diimpor) karena
+// skrip CLI menjalankan berkas ini langsung lewat Node, tanpa alias `@/`.
+async function semuaGrupTopik(db: Db): Promise<{ data: unknown[]; error: { message: string } | null }> {
+  const hasil: unknown[] = []
+  for (let dari = 0; ; dari += 1000) {
+    const { data, error } = await db
+      .from('curriculum_topic_groups')
+      .select('id, curriculum, subject_id, grade_level, semester, theme, topic, subjects(name)')
+      .order('id')
+      .range(dari, dari + 999)
+    if (error) return { data: hasil, error }
+    const halaman = (data ?? []) as unknown[]
+    hasil.push(...halaman)
+    if (halaman.length < 1000) break
+  }
+  return { data: hasil, error: null }
+}
+
 /** Folder bimbel di Drive — sama dengan scripts/rapikan-materi-drive.mjs. */
 export const AKAR_BIMBEL = '1uYbssLlmPq1oaKKdTqWJBuSd63SRXs4v'
 
@@ -400,9 +419,7 @@ export async function sinkronkanMateri(opsi: {
   tulis: boolean
 }): Promise<HasilSinkron> {
   const { db, drive, peta, tulis } = opsi
-  const { data: grupData, error: eGrup } = await db
-    .from('curriculum_topic_groups')
-    .select('id, curriculum, subject_id, grade_level, semester, theme, topic, subjects(name)')
+  const { data: grupData, error: eGrup } = await semuaGrupTopik(db)
   if (eGrup) throw new Error(`Gagal membaca grup topik: ${eGrup.message}`)
   const grup = (grupData ?? []) as GrupTopik[]
   const indeks = bangunIndeks(grup, peta)

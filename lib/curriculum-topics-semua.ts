@@ -41,3 +41,28 @@ export async function semuaTopikKurikulum(
   }
   return { data: hasil }
 }
+
+/**
+ * Membaca SEMUA baris sebuah kueri yang tidak difilter mapel, halaman demi
+ * halaman. `buat(dari, sampai)` harus memanggil `.range(dari, sampai)` dan
+ * memakai urutan yang tidak punya seri (akhiri dengan `.order('id')`), kalau
+ * tidak halaman-halamannya bisa tumpang tindih atau melewatkan baris.
+ *
+ * Tanpa ini PostgREST diam-diam memotong di 1000 baris. Tabel
+ * `curriculum_topics` sudah lebih dari itu (1068 per 1 Des 2026), dan karena
+ * diurutkan menurut `subject_id`, mapel yang terpotong hilang seluruhnya dari
+ * halaman admin (Kimia Kelas 10 dulu begitu).
+ */
+export async function semuaHalaman(
+  buat: (dari: number, sampai: number) => PromiseLike<{ data: unknown[] | null; error?: { message: string } | null }>,
+): Promise<{ data: unknown[]; error: { message: string } | null }> {
+  const hasil: unknown[] = []
+  for (let dari = 0; ; dari += UKURAN_HALAMAN) {
+    const { data, error } = await buat(dari, dari + UKURAN_HALAMAN - 1)
+    if (error) return { data: hasil, error }
+    const halaman = data ?? []
+    hasil.push(...halaman)
+    if (halaman.length < UKURAN_HALAMAN) break
+  }
+  return { data: hasil, error: null }
+}

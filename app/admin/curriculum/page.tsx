@@ -1,12 +1,13 @@
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { createCurriculumTopic, createCurriculumThemes, createCurriculumTopics, createCurriculumCPs, updateCurriculumTopic, deleteCurriculumTopic, renameTheme, deleteTheme, moveTheme, renameTopic, deleteTopic } from '@/lib/actions/admin/curriculum'
+import { semuaHalaman } from '@/lib/curriculum-topics-semua'
 import CurriculumClient from '@/components/admin/curriculum/CurriculumClient'
 
 export default async function CurriculumPage() {
   const admin = createAdminClient()
 
   const [{ data: topics }, { data: subjects }] = await Promise.all([
-    admin
+    semuaHalaman((dari, sampai) => admin
       .from('curriculum_topics')
       .select('id, curriculum, subject_id, grade_level, semester, theme, topic, learning_outcomes, sort_order, created_at, subjects(name)')
       .order('subject_id')
@@ -15,7 +16,8 @@ export default async function CurriculumPage() {
       .order('sort_order')
       // Pemutus seri yang sama dengan `nomorKurikulum`: urutan baris yang tampil dan nomornya tidak boleh berbeda.
       .order('created_at')
-      .order('id') as unknown as Promise<{
+      .order('id')
+      .range(dari, sampai)) as unknown as Promise<{
         data: {
           id: string
           curriculum: string

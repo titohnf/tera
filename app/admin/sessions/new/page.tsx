@@ -1,6 +1,7 @@
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { createSession } from '@/lib/actions/admin/sessions'
 import SessionForm from '@/components/admin/sessions/SessionForm'
+import { semuaHalaman } from '@/lib/curriculum-topics-semua'
 import Link from 'next/link'
 
 export default async function NewSessionPage() {
@@ -21,10 +22,11 @@ export default async function NewSessionPage() {
       .from('subjects')
       .select('id, name')
       .order('name') as unknown as { data: { id: string; name: string }[] | null },
-    admin
+    semuaHalaman((dari, sampai) => admin
       .from('curriculum_topics')
       .select('id, subject_id, grade_level, semester, theme, topic')
-      .order('grade_level').order('semester').order('sort_order') as unknown as {
+      .order('grade_level').order('semester').order('sort_order').order('id')
+      .range(dari, sampai)) as unknown as {
         data: { id: string; subject_id: string; grade_level: string; semester: number; theme: string | null; topic: string | null }[] | null
       },
   ])

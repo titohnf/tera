@@ -1,3 +1,4 @@
+import { semuaHalaman } from '@/lib/curriculum-topics-semua'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { createClient } from '@/lib/supabase/server'
 import { coversSession } from '@/lib/enrollment'
@@ -503,9 +504,11 @@ export function terapkanKesetaraan(
  */
 export async function petaMapelGrup(): Promise<Map<string, string>> {
   const supabase = await createClient()
-  const { data } = await supabase
+  const { data } = await semuaHalaman((dari, sampai) => supabase
     .from('curriculum_topic_groups')
     .select('id, subject_id, subjects(name)')
+    .order('id')
+    .range(dari, sampai))
 
   type GrupRow = { id: string; subject_id: string | null; subjects: { name: string } | null }
   return new Map(
