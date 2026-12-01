@@ -3,6 +3,17 @@
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { getUser } from '@/lib/supabase/get-user'
 import { revalidatePath } from 'next/cache'
+import { syncPrivateClassDraftInvoices } from './invoices'
+
+/**
+ * Pembatalan dan jadwal ulang mengubah jumlah pertemuan, jadi invoice draf
+ * kelas privatnya dihitung ulang (yang sudah terkirim dibiarkan).
+ */
+async function segarkanInvoiceDrafSesi(admin: ReturnType<typeof createAdminClient>, sessionId: string) {
+  const { data } = await admin.from('sessions').select('class_id').eq('id', sessionId).single()
+  if (data?.class_id) await syncPrivateClassDraftInvoices(data.class_id, admin)
+}
+
 
 async function verifyAdmin() {
   const user = await getUser()
@@ -31,8 +42,10 @@ export async function approveSessionChangeRequest(requestId: string): Promise<{ 
 
   if (request.request_type === 'cancel') {
     await admin.from('sessions').update({ status: 'cancelled' }).eq('id', request.session_id)
+    await segarkanInvoiceDrafSesi(admin, request.session_id)
   } else if (request.request_type === 'reschedule') {
     await admin.from('sessions').update({ scheduled_at: request.new_scheduled_at }).eq('id', request.session_id)
+    await segarkanInvoiceDrafSesi(admin, request.session_id)
   } else if (request.request_type === 'change_tutor') {
     await admin.from('sessions').update({ tutor_id: request.new_tutor_id }).eq('id', request.session_id)
   } else if (request.request_type === 'change_subject') {

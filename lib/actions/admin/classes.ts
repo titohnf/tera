@@ -676,6 +676,7 @@ export async function completeClass(classId: string): Promise<void> {
     .update({ status: 'cancelled' })
     .eq('class_id', classId)
     .in('status', ['scheduled', 'ongoing'])
+  await syncPrivateClassDraftInvoices(classId, ctx.admin)
 
   await ctx.admin
     .from('classes')

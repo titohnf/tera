@@ -4,6 +4,7 @@ import { createAdminClient } from '@/lib/supabase/server-admin'
 import { getUser } from '@/lib/supabase/get-user'
 import { revalidatePath } from 'next/cache'
 import { HOLIDAY_KINDS, type HolidayKind, type ClashingSession } from '@/lib/holidays'
+import { syncPrivateClassDraftInvoices } from './invoices'
 
 async function verifyAdmin() {
   const user = await getUser()
@@ -164,6 +165,12 @@ export async function cancelSessionsOnHoliday(
   const ids = (clashing ?? []).map(s => s.id)
   if (ids.length === 0) return { cancelled: 0 }
 
+  // Kelas-kelas yang sesinya akan dibatalkan: invoice draf privatnya dihitung ulang sesudahnya.
+  const { data: kelasTerdampak } = await ctx.admin
+    .from('sessions')
+    .select('class_id')
+    .in('id', ids) as { data: { class_id: string }[] | null }
+
   const label = HOLIDAY_KINDS.find(k => k.value === holiday.kind)?.label ?? 'Libur'
   const { error } = await ctx.admin
     .from('sessions')
@@ -175,6 +182,10 @@ export async function cancelSessionsOnHoliday(
     .in('id', ids)
 
   if (error) return { error: error.message }
+
+  for (const classId of new Set((kelasTerdampak ?? []).map(k => k.class_id))) {
+    await syncPrivateClassDraftInvoices(classId, ctx.admin)
+  }
 
   revalidateAll()
   return { cancelled: ids.length }

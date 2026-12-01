@@ -216,6 +216,8 @@ export async function updateSessionStatus(
   const ctx = await verifyAdmin()
   if (!ctx) return { error: 'Tidak diizinkan' }
 
+  const { data: awal } = await ctx.admin.from('sessions').select('class_id').eq('id', sessionId).single()
+
   // Alasan hanya melekat pada status 'cancelled'. Kalau sesi dikembalikan ke
   // terjadwal atau ditandai selesai, alasan lama harus ikut hilang — kalau
   // tidak, sesi yang berjalan normal tetap membawa keterangan "siswa sakit"
@@ -230,6 +232,11 @@ export async function updateSessionStatus(
     .eq('id', sessionId)
 
   if (error) return { error: error.message }
+
+  // Penghitung invoice mengabaikan sesi batal, jadi membatalkan (atau
+  // membatalkan pembatalan) mengubah jumlah pertemuan. Invoice draf kelas
+  // privat harus ikut dihitung ulang; yang sudah terkirim sengaja dibiarkan.
+  if (awal?.class_id) await syncPrivateClassDraftInvoices(awal.class_id, ctx.admin)
 
   // When session completes, create payment record (fallback if edge function not deployed)
   if (newStatus === 'completed') {
@@ -288,7 +295,7 @@ export async function rescheduleSession(sessionId: string, prevState: ActionStat
   const scheduledAt = wibToUtcDate(date, time).toISOString()
   if (new Date(scheduledAt) < new Date()) return { error: 'Jadwal baru harus di masa depan.' }
 
-  const { data: session } = await ctx.admin.from('sessions').select('status').eq('id', sessionId).single()
+  const { data: session } = await ctx.admin.from('sessions').select('status, class_id').eq('id', sessionId).single()
   if (!session) return { error: 'Sesi tidak ditemukan.' }
   if (session.status === 'completed') return { error: 'Sesi yang sudah selesai tidak dapat dijadwalkan ulang.' }
 
@@ -302,6 +309,9 @@ export async function rescheduleSession(sessionId: string, prevState: ActionStat
     .eq('id', sessionId)
 
   if (error) return { error: error.message }
+  // Memindah sesi ke bulan lain mengubah hitungan per bulan di invoice draf, dan
+  // sesi yang dulu batal lalu dijadwalkan ulang kembali ikut dihitung.
+  await syncPrivateClassDraftInvoices(session.class_id, ctx.admin)
   revalidatePath(`/admin/sessions/${sessionId}`)
   revalidatePath('/admin/sessions')
   return null
