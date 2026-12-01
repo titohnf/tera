@@ -6,7 +6,9 @@ import { lineItemQty, type LineItem } from '@/lib/invoice-qty'
  * dan tutor (gaji).
  *
  *   A  kalender  — sesi non-batal milik kelas (dan siswanya)
- *   B  dibayar   — sesi selesai yang sudah DISETUJUI di Review Gaji
+ *   B  disetujui — sesi selesai yang sudah DISETUJUI di Review Gaji. Slip gaji
+ *                  menghitung semua sesi yang sudah lewat tanpa menunggu
+ *                  persetujuan, jadi B adalah ukuran kelayakan bayar, bukan isi slip
  *   C  ditagih   — pertemuan tertagih di invoice yang sudah terbit (privat)
  *
  * Halaman Invoice sudah membandingkan C dengan A, dan Review Gaji menilai
@@ -183,7 +185,7 @@ export function hitungSinkron(input: {
         const sudahDibayar = Math.max(0, B - C)
         catatan.push(
           `Kurang tagih ${selisih} pertemuan` +
-            (sudahDibayar > 0 ? ` — ${sudahDibayar} di antaranya sudah dibayar ke tutor.` : '.'),
+            (sudahDibayar > 0 ? ` — ${sudahDibayar} di antaranya sudah disetujui untuk gaji tutor.` : '.'),
         )
       } else {
         catatan.push(`Lebih tagih ${C - A} pertemuan (tertagih ${C}, di kalender ${A}).`)
@@ -194,7 +196,7 @@ export function hitungSinkron(input: {
     if (tertahan.jurnalBelumLengkap) bagian.push(`${tertahan.jurnalBelumLengkap} jurnal belum lengkap`)
     if (tertahan.menungguReview) bagian.push(`${tertahan.menungguReview} menunggu review`)
     if (tertahan.ditolak) bagian.push(`${tertahan.ditolak} ditolak`)
-    if (bagian.length) catatan.push(`Gaji tertahan: ${bagian.join(', ')}.`)
+    if (bagian.length) catatan.push(`Belum disetujui untuk gaji: ${bagian.join(', ')}.`)
 
     if (slipTertinggal) catatan.push(`${slipTertinggal} sesi disetujui belum masuk slip yang sudah terkirim.`)
 

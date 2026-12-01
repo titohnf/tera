@@ -14,8 +14,8 @@ import {
 
 /**
  * Sinkron Sesi — satu halaman yang menyandingkan tiga hal per kelas:
- * pertemuan di kalender (sistem), yang sudah dibayar ke tutor (gaji), dan yang
- * sudah ditagih ke orang tua (invoice).
+ * pertemuan di kalender (sistem), yang sudah disetujui untuk gaji tutor (Review Gaji),
+ * dan yang sudah ditagih ke orang tua (invoice).
  *
  * Halaman Invoice tetap menjadi tempat orang tua dan sistem bertemu, dan Review
  * Gaji tempat tutor dan sistem bertemu. Halaman ini hanya merangkum
@@ -99,8 +99,8 @@ export default async function SinkronSesiPage({
         <div>
           <h1 className="text-xl font-semibold text-gray-900">Sinkron Sesi</h1>
           <p className="text-sm text-gray-500 mt-0.5">
-            Pertemuan di kalender, yang sudah dibayar ke tutor, dan yang sudah ditagih ke orang tua,
-            per kelas, sampai {labelBulanIni}.
+            Pertemuan di kalender, yang sudah disetujui untuk gaji tutor, dan yang sudah ditagih ke
+            orang tua, per kelas, sampai {labelBulanIni}.
           </p>
         </div>
         <form method="get" className="flex items-center gap-2">
@@ -136,9 +136,9 @@ export default async function SinkronSesiPage({
           tooltip="Kelas yang angkanya berbeda atau gajinya masih tertahan. Bahan tinjauan akhir bulan, bukan kesalahan otomatis."
         />
         <MetricCard
-          label="Sesi Gaji Tertahan"
+          label="Sesi Belum Disetujui"
           value={sesiTertahan}
-          sub="sudah lewat, belum disetujui"
+          sub="waktunya sudah lewat"
           tooltip="Sesi yang waktunya sudah lewat tetapi belum disetujui: jurnal belum lengkap, menunggu review, atau ditolak."
         />
       </div>
@@ -161,7 +161,7 @@ export default async function SinkronSesiPage({
               <tr className="text-left text-xs font-semibold text-gray-500 uppercase tracking-wide border-b border-slate-100">
                 <th className="px-5 py-3">Kelas</th>
                 <th className="px-3 py-3 text-right">Kalender</th>
-                <th className="px-3 py-3 text-right">Dibayar ke tutor</th>
+                <th className="px-3 py-3 text-right">Disetujui</th>
                 <th className="px-3 py-3 text-right">Ditagih</th>
                 <th className="px-5 py-3">Catatan</th>
               </tr>
@@ -213,8 +213,9 @@ export default async function SinkronSesiPage({
       </div>
 
       <p className="text-xs text-gray-500 mt-4 leading-relaxed">
-        <strong>Kalender</strong>: sesi tidak dibatalkan. <strong>Dibayar ke tutor</strong>: sesi selesai yang
-        sudah disetujui di Review Gaji. <strong>Ditagih</strong>: pertemuan di invoice yang sudah terbit
+        <strong>Kalender</strong>: sesi tidak dibatalkan. <strong>Disetujui</strong>: sesi selesai yang sudah
+        disetujui di Review Gaji. Slip gaji sendiri menghitung semua sesi yang sudah lewat, disetujui atau tidak,
+        jadi angka ini menunjukkan seberapa layak slipnya dibayar, bukan isi slipnya. <strong>Ditagih</strong>: pertemuan di invoice yang sudah terbit
         (kelas privat; invoice draft tidak dihitung karena otomatis mengikuti jadwal). Selisih di sini adalah
         bahan tinjauan akhir bulan: tidak ada yang dikoreksi atau diblokir otomatis.
       </p>
