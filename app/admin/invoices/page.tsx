@@ -5,6 +5,8 @@ import InvoiceEnrollmentTable from '@/components/admin/invoices/InvoiceEnrollmen
 import { coversMonth, coversSession } from '@/lib/enrollment'
 import { labelBulan } from '@/lib/waktu'
 import { invoiceCoverageMonths } from '@/lib/invoice-line-items'
+import { lineItemQty, type LineItem } from '@/lib/invoice-qty'
+import { semuaHalaman } from '@/lib/curriculum-topics-semua'
 
 type EnrollmentRow = {
   student_id: string
@@ -15,8 +17,6 @@ type EnrollmentRow = {
   profiles: { full_name: string } | null
   classes: { name: string; class_type: string | null; semester: number | null; academic_year: string | null } | null
 }
-
-type LineItem = { unit?: string; months?: number; period?: string; is_deduction?: boolean; koreksi_sesi?: boolean; tambahan?: boolean }
 
 type InvoiceRow = {
   id: string
@@ -42,27 +42,6 @@ type InvoiceRow = {
  */
 type SessionGap = { billed: number; actual: number }
 
-/**
- * Jumlah pertemuan yang DITAGIHKAN di sebuah invoice.
- *
- * Baris potongan pada umumnya tidak ikut dikurangkan meski satuannya
- * "pertemuan". Yang ditemui di data — "Kompensasi Kelas Tidak Terlaksana
- * (Bulan Juni)" dan "Sisa pertemuan bulan sebelumnya" — adalah kompensasi UANG
- * untuk sesi di luar kalender kelas; jumlah pertemuan yang ditagih bulan itu
- * tidak berubah karenanya. Mengurangkannya membuat siswa yang justru sudah
- * diberi kompensasi tampak kurang ditagih.
- *
- * Kecualinya potongan bertanda `koreksi_sesi`: "Kelebihan bayar Agustus"
- * membatalkan satu pertemuan yang terlanjur ditagih di kalender yang sama,
- * pasangan dari "Kekurangan bayar" (+) yang sudah ikut terhitung. Tanpa tanda
- * ini, kelebihan tagih yang sudah dikompensasi terus tampil sebagai selisih.
- * Tandanya dipasang admin di form invoice, bukan ditebak dari keterangannya.
- */
-function lineItemQty(items: LineItem[] | null): number {
-  return (items ?? [])
-    .filter(i => i.unit === 'pertemuan' && (!i.is_deduction || i.koreksi_sesi))
-    .reduce((sum, i) => sum + (i.is_deduction ? -1 : 1) * (Number(i.months) || 0), 0)
-}
 
 function formatRupiah(n: number) {
   return new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 }).format(n)
@@ -134,12 +113,15 @@ export default async function InvoicesPage({
       .map(e => e.class_id),
   )]
   const { data: sessionRows } = relevantClassIds.length > 0
-    ? await admin
+    // Per halaman: `.limit(5000)` tidak menembus batas 1000 baris PostgREST, dan
+    // sesi yang terpotong membuat label kurang/lebih tagih salah diam-diam.
+    ? await semuaHalaman((dari, sampai) => admin
         .from('sessions')
         .select('class_id, scheduled_at, status')
         .in('class_id', relevantClassIds)
         .neq('status', 'cancelled')
-        .limit(5000) as unknown as { data: { class_id: string; scheduled_at: string; status: string }[] | null }
+        .order('id')
+        .range(dari, sampai)) as unknown as { data: { class_id: string; scheduled_at: string; status: string }[] | null }
     : { data: [] }
 
   const sessionsByClass = new Map<string, string[]>()

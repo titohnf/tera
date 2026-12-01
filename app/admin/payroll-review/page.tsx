@@ -162,6 +162,12 @@ export default async function PayrollReviewPage({
         <div className="flex items-center gap-2">
           <PayrollReviewFilters monthOptions={monthOptions} month={selectedMonth} status={selectedStatus} />
           <Link
+            href={`/admin/sinkron-sesi?bulan=${selectedMonth}`}
+            className="px-3 py-2 text-sm text-gray-600 hover:text-blue-600 whitespace-nowrap"
+          >
+            Cek sinkron dengan invoice
+          </Link>
+          <Link
             href={`/admin/payslips?month=${selectedMonth}`}
             className="px-4 py-2 bg-blue-600 text-white text-sm font-medium rounded-lg hover:bg-blue-700 transition-colors whitespace-nowrap"
           >

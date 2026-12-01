@@ -6,6 +6,7 @@ import { usePathname, useSearchParams } from 'next/navigation'
 import {
   AcademicCapIcon,
   ArrowTrendingUpIcon,
+  ArrowsRightLeftIcon,
   BanknotesIcon,
   BookOpenIcon,
   BookmarkSquareIcon,
@@ -155,6 +156,11 @@ const nav: NavEntry[] = [
         href: '/admin/invoices',
         label: 'Invoice',
         icon: <DocumentTextIcon className="w-5 h-5" />,
+      },
+      {
+        href: '/admin/sinkron-sesi',
+        label: 'Sinkron Sesi',
+        icon: <ArrowsRightLeftIcon className="w-5 h-5" />,
       },
     ],
   },
