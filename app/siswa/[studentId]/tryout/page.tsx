@@ -6,6 +6,7 @@ import type { HasilTryOut } from '@/components/tryout/HasilPeserta'
 import { muatNilaiAnak } from '@/lib/tryout/hasil-anak'
 import { jenjangAnak } from '@/lib/tryout/jenjang-anak'
 import { kodeAnak } from '@/lib/tryout/kode-anak'
+import { jadwalSudahDikirim } from '@/lib/tryout/jadwal'
 
 export const metadata = { title: 'Try Out' }
 export const dynamic = 'force-dynamic'
@@ -50,6 +51,7 @@ export default async function TryOutSiswaPage({ params }: { params: Promise<{ st
         kode={kode?.kode}
         lewatiJadwal={penguji}
         nilai={await muatNilaiAnak(studentId)}
+        selesaiJadwal={await jadwalSudahDikirim(kode?.learnerId)}
       />
     </div>
   )

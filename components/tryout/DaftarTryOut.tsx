@@ -3,7 +3,8 @@ import { TRYOUT_PATH } from '@/lib/tryout/alamat'
 import type { HasilTryOut } from '@/components/tryout/HasilPeserta'
 import DaftarBerjadwal, { type ItemBerjadwal } from '@/components/tryout/DaftarBerjadwal'
 import { judulDenganSeri, nomorSeri } from '@/lib/tryout/judul'
-import { infoPaket, type InfoPaket } from '@/lib/tryout/paket'
+import { akhirHariWib, infoPaket, type InfoPaket } from '@/lib/tryout/paket'
+import { entriJadwalAktif } from '@/lib/tryout/jadwal'
 
 export interface PaketTersedia extends InfoPaket {
   id: string
@@ -11,6 +12,9 @@ export interface PaketTersedia extends InfoPaket {
   kode: string
   /** Jumlah soal; null bila tidak terbaca. */
   jumlahSoal: number | null
+  /** Bila paket ini berada di sebuah jadwal aktif: baris paket-di-jadwal dan nama jadwalnya (jam buka/tutup di atas sudah dari jadwal itu). */
+  jadwalPaketId?: string
+  jadwalNama?: string
 }
 
 /** Try out yang sudah terbit. Dibaca dengan klien biasa; kebijakan "Public reads published quizzes" yang berlaku. */
@@ -33,7 +37,17 @@ export async function paketTryOutTerbit(supabase: { from: (t: string) => any }):
     }),
   )
 
-  return terbit.map((q) => ({ id: q.id, judul: q.title, kode: q.share_code as string, jumlahSoal: jumlah.get(q.id) ?? null, ...infoPaket(q.title, q.settings) }))
+  // Paket yang ada di jadwal aktif tampil sekali per jadwal, dengan jam dari jadwal itu. Paket yang tidak ada
+  // di jadwal mana pun tampil seperti dulu (jam dari pengaturan paket).
+  const jadwal = await entriJadwalAktif()
+  const perPaket = new Map<string, typeof jadwal>()
+  for (const e of jadwal) perPaket.set(e.quizId, [...(perPaket.get(e.quizId) ?? []), e])
+  return terbit.flatMap((q) => {
+    const dasar = { id: q.id, judul: q.title, kode: q.share_code as string, jumlahSoal: jumlah.get(q.id) ?? null, ...infoPaket(q.title, q.settings) }
+    const entri = perPaket.get(q.id)
+    if (!entri?.length) return [dasar]
+    return entri.map((e) => ({ ...dasar, jadwalPaketId: e.jadwalPaketId, jadwalNama: e.jadwalNama, bukaPada: e.bukaPada, tutupPada: e.tutupPada ?? (e.bukaPada ? akhirHariWib(e.bukaPada) : null) }))
+  })
 }
 
 /**
@@ -50,6 +64,7 @@ export default function DaftarTryOut({
   kode,
   lewatiJadwal = false,
   nilai,
+  selesaiJadwal = [],
 }: {
   paket: PaketTersedia[]
   hasil: HasilTryOut | null
@@ -61,6 +76,8 @@ export default function DaftarTryOut({
   lewatiJadwal?: boolean
   /** Skor akhir tiap try out yang sudah dikerjakan dan dibuka hasilnya (kunci: id try out). */
   nilai?: Record<string, number | null>
+  /** Id paket-di-jadwal yang sudah dikirim orang ini: paket yang sama di jadwal lain tetap "belum dikerjakan". */
+  selesaiJadwal?: string[]
 }) {
   const selesaiBuka = new Set((hasil?.paket ?? []).map((p) => p.quiz_id))
   const selesaiTunggu = new Set((hasil?.menunggu ?? []).map((m) => m.quiz_id).filter(Boolean) as string[])
@@ -70,11 +87,15 @@ export default function DaftarTryOut({
   const awal = (p: PaketTersedia) => `${TRYOUT_PATH}/q/${p.kode}${kode ? `?kode=${encodeURIComponent(kode)}` : '?akun=1'}`
 
   // `paket` terurut dari yang terbaru dibuat; seri (Try Out I, II, ...) dihitung dari jam buka, lalu waktu dibuat.
-  const seri = nomorSeri(paket.map((p, i) => ({ id: p.id, jenjang: p.jenjang, mapel: p.mapel, bukaPada: p.bukaPada, dibuat: paket.length - 1 - i })))
+  const kunciDari = (p: PaketTersedia) => p.jadwalPaketId ?? p.id
+  const seri = nomorSeri(paket.map((p, i) => ({ id: kunciDari(p), jenjang: p.jenjang, mapel: p.mapel, bukaPada: p.bukaPada, dibuat: paket.length - 1 - i })))
 
+  const dikirimDiJadwal = new Set(selesaiJadwal)
   const item: ItemBerjadwal[] = paket.map((p) => ({
     id: p.id,
-    judul: judulDenganSeri(p.judul, seri.get(p.id) ?? 1),
+    kunci: kunciDari(p),
+    jadwalNama: p.jadwalNama,
+    judul: judulDenganSeri(p.judul, seri.get(kunciDari(p)) ?? 1),
     jenjang: p.jenjang,
     kelas: p.kelas,
     mapel: p.mapel,
@@ -82,10 +103,13 @@ export default function DaftarTryOut({
     jumlahSoal: p.jumlahSoal,
     bukaPada: p.bukaPada,
     tutupPada: p.tutupPada,
-    keadaan: selesaiBuka.has(p.id) ? 'selesai' : selesaiTunggu.has(p.id) || judulTunggu.has(p.judul) ? 'menunggu' : 'belum',
+    // Paket di jadwal: sudah dikerjakan hanya bila dikirim DI JADWAL ITU; hasilnya (terbaru) ditentukan seperti biasa.
+    keadaan: p.jadwalPaketId && !dikirimDiJadwal.has(p.jadwalPaketId)
+      ? 'belum'
+      : selesaiBuka.has(p.id) ? 'selesai' : selesaiTunggu.has(p.id) || judulTunggu.has(p.judul) ? 'menunggu' : 'belum',
     hrefMulai: awal(p),
     hrefHasil: hrefHasil(p.id),
-    nilai: selesaiBuka.has(p.id) ? (nilai?.[p.id] ?? null) : null,
+    nilai: selesaiBuka.has(p.id) && !(p.jadwalPaketId && !dikirimDiJadwal.has(p.jadwalPaketId)) ? (nilai?.[p.id] ?? null) : null,
   }))
 
   return paket.length === 0 ? (

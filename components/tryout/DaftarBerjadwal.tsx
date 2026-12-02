@@ -11,6 +11,10 @@ import { hariWib, jamWib, tanggalWib, urutJenjang, urutMapel } from '@/lib/tryou
 
 export interface ItemBerjadwal {
   id: string
+  /** Kunci unik kartu; berbeda dari `id` bila paket yang sama tampil di beberapa jadwal. */
+  kunci?: string
+  /** Nama jadwal try out tempat paket ini berada, bila ada. */
+  jadwalNama?: string
   judul: string
   jenjang: string
   kelas: string | null
@@ -147,7 +151,7 @@ export default function DaftarBerjadwal({
           {isi.map((p) => {
             const st = status(p)
             return (
-              <div key={p.id} id={`hasil-${p.id}`} className="scroll-mt-4 overflow-hidden rounded-xl bg-white shadow-sm ring-1 ring-gray-900/5">
+              <div key={p.kunci ?? p.id} id={`hasil-${p.kunci ?? p.id}`} className="scroll-mt-4 overflow-hidden rounded-xl bg-white shadow-sm ring-1 ring-gray-900/5">
                 <div className="flex flex-wrap items-stretch">
                   <div className={`flex w-28 shrink-0 flex-col items-center justify-center gap-1 px-2 py-4 text-center sm:w-36 ${WARNA[golonganMapel(p.mapel)]}`} aria-hidden>
                     <Ikon3D nama={IKON_GOLONGAN[golonganMapel(p.mapel)]} ukuran={48} />
@@ -162,6 +166,7 @@ export default function DaftarBerjadwal({
                         {p.jenjang}
                         {p.kelas ? ` · Kelas ${p.kelas}` : ''} · TA {tahunAjaran(p.bukaPada ?? sekarangServer)}
                       </Kapsul>
+                      {p.jadwalNama && <Kapsul>{p.jadwalNama}</Kapsul>}
                       {(p.menit || p.jumlahSoal) && (
                         <Kapsul>{[p.menit ? `${p.menit} menit` : null, p.jumlahSoal ? `${p.jumlahSoal} soal` : null].filter(Boolean).join(' · ')}</Kapsul>
                       )}

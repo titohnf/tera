@@ -1,4 +1,5 @@
 import { jenjangPeserta } from '@/lib/tryout/jenjang-anak'
+import { jadwalSudahDikirim, learnerDariKode } from '@/lib/tryout/jadwal'
 import { alihkanKeTampilanSiswa, umumContext } from '@/lib/umum'
 import { createClient } from '@/lib/supabase/server'
 import { nilaiDariHasil } from '@/lib/tryout/nilai-hasil'
@@ -12,6 +13,7 @@ export default async function TryOutUmum() {
   const { kode, studentId } = await umumContext()
   await alihkanKeTampilanSiswa(studentId, (id) => `/siswa/${id}/tryout`)
   const supabase = await createClient()
+  const selesaiJadwal = await jadwalSudahDikirim(await learnerDariKode(kode))
   const [semuaPaket, { data }, { data: penguji }, jenjang] = await Promise.all([paketTryOutTerbit(supabase), supabase.rpc('hasil_peserta_tryout', { p_kode: kode }), supabase.rpc('peserta_penguji', { p_kode: kode }), jenjangPeserta(kode)])
   // Hanya try out yang ditujukan untuk jenjang peserta; jenjang yang belum diisi menampilkan semuanya.
   const paket = semuaPaket.filter((p) => !jenjang || p.jenjang === jenjang || p.jenjang === 'Lainnya')
@@ -25,6 +27,7 @@ export default async function TryOutUmum() {
         hrefHasil={(id) => `/umum/tryout/${id}`}
         kode={kode}
         lewatiJadwal={penguji === true}
+        selesaiJadwal={selesaiJadwal}
       />
     </div>
   )

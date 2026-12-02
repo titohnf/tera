@@ -1,7 +1,8 @@
 import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { jenjangAnak } from '@/lib/tryout/jenjang-anak'
-import { hariWib, infoPaket, jamWib, tanggalWib } from '@/lib/tryout/paket'
+import { akhirHariWib, hariWib, infoPaket, jamWib, tanggalWib } from '@/lib/tryout/paket'
+import { entriJadwalAktif, jadwalSudahDikirim } from '@/lib/tryout/jadwal'
 
 export interface TryOutTerdekat {
   /** Penanda singkat di samping nama kartu: "Hari ini", "Sedang dibuka", atau tanggalnya. */
@@ -46,9 +47,21 @@ export async function tryOutTerdekat(studentId: string): Promise<TryOutTerdekat 
     }
 
     const sekarang = Date.now()
+    const entri = await entriJadwalAktif()
+    const dikirimJadwal = new Set(await jadwalSudahDikirim(learnerId))
+    const perPaket = new Map<string, typeof entri>()
+    for (const e of entri) perPaket.set(e.quizId, [...(perPaket.get(e.quizId) ?? []), e])
+    // Paket di jadwal aktif dihitung per jadwal (dikirim di jadwal lain tidak menutupnya); paket tanpa jadwal seperti dulu.
     const kandidat = ((kuis ?? []) as { id: string; title: string; share_code: string | null; settings: Record<string, unknown> | null }[])
-      .filter((q) => q.share_code && !selesai.has(q.id))
-      .map((q) => infoPaket(q.title, q.settings))
+      .filter((q) => q.share_code)
+      .flatMap((q) => {
+        const dasar = infoPaket(q.title, q.settings)
+        const di = perPaket.get(q.id)
+        if (!di?.length) return selesai.has(q.id) ? [] : [dasar]
+        return di
+          .filter((e) => !dikirimJadwal.has(e.jadwalPaketId))
+          .map((e) => ({ ...dasar, bukaPada: e.bukaPada, tutupPada: e.tutupPada ?? (e.bukaPada ? akhirHariWib(e.bukaPada) : null) }))
+      })
       .filter((p) => (!jenjang || p.jenjang === jenjang || p.jenjang === 'Lainnya') && p.bukaPada)
       .filter((p) => !p.tutupPada || new Date(p.tutupPada).getTime() > sekarang)
       .sort((a, b) => new Date(a.bukaPada as string).getTime() - new Date(b.bukaPada as string).getTime())
