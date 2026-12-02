@@ -29,6 +29,20 @@ function keIso(v: FormDataEntryValue | null): string | null | undefined {
   return Number.isNaN(d.getTime()) ? undefined : d.toISOString()
 }
 
+/**
+ * Keadaan awal sebuah paket yang baru masuk jadwal: DITUTUP sampai admin mengisi jamnya.
+ *
+ * Paket tanpa jam buka dianggap terbuka (itu fitur: "kosongkan jam buka agar terbuka tanpa menunggu"),
+ * sehingga paket yang baru ditambahkan ke jadwal aktif langsung bisa dimulai peserta sebelum admin
+ * sempat mengisi jam. Maka ia dimasukkan dengan jam tutup = saat ini, tanpa jam buka. Penanda "belum
+ * dijadwalkan" dikenali dari jam tutup yang sama dengan waktu dibuat (lihat `belumDijadwalkan`).
+ * Menyimpan jam di halaman jadwal menimpa keduanya.
+ */
+function paketBelumDijadwalkan(): { opens_at: null; closes_at: string; created_at: string } {
+  const sekarang = new Date().toISOString()
+  return { opens_at: null, closes_at: sekarang, created_at: sekarang }
+}
+
 function segarkan(id?: string) {
   revalidatePath('/admin/jadwal-tryout')
   if (id) revalidatePath(`/admin/jadwal-tryout/${id}`)
@@ -45,7 +59,7 @@ export async function buatJadwal(formData: FormData): Promise<void> {
   const ctx = await verifyAdmin()
   if (!ctx) return
   const nama = String(formData.get('nama') ?? '').trim().replace(/\s+/g, ' ')
-  if (!nama) return
+  if (!nama) redirect('/admin/jadwal-tryout?galat=nama')
   const catatan = String(formData.get('catatan') ?? '').trim() || null
   const salinDari = String(formData.get('salin_dari') ?? '').trim()
   const tanggal = String(formData.get('tanggal') ?? '').trim() // yyyy-mm-dd
@@ -55,7 +69,7 @@ export async function buatJadwal(formData: FormData): Promise<void> {
     .insert({ nama, catatan, created_by: ctx.user.id })
     .select('id')
     .single()
-  if (error || !baru) return
+  if (error || !baru) redirect('/admin/jadwal-tryout?galat=simpan')
   const id = (baru as { id: string }).id
 
   if (salinDari) {
@@ -79,8 +93,14 @@ export async function buatJadwal(formData: FormData): Promise<void> {
           jadwal_id: id,
           quiz_id: b.quiz_id,
           urutan: b.urutan,
-          opens_at: pakai && b.opens_at ? new Date(new Date(b.opens_at).getTime() + geser).toISOString() : null,
-          closes_at: pakai && b.closes_at ? new Date(new Date(b.closes_at).getTime() + geser).toISOString() : null,
+          // Tanpa tanggal baru jamnya tidak ikut disalin: paket ditutup dulu sampai admin mengisi jam,
+          // bukan terbuka tanpa jam (lihat `paketBelumDijadwalkan`).
+          ...(pakai && b.opens_at
+            ? {
+                opens_at: new Date(new Date(b.opens_at).getTime() + geser).toISOString(),
+                closes_at: b.closes_at ? new Date(new Date(b.closes_at).getTime() + geser).toISOString() : null,
+              }
+            : paketBelumDijadwalkan()),
         })),
       )
     }
@@ -124,14 +144,16 @@ export async function tambahPaketKeJadwal(formData: FormData): Promise<void> {
   const jadwalId = String(formData.get('jadwal_id') ?? '')
   const quizIds = formData.getAll('quiz_id').map(String).filter(Boolean)
   if (!jadwalId || quizIds.length === 0) return
-  // Hanya paket try out yang sudah terbit.
-  const { data: sah } = await ctx.admin.from('quizzes').select('id').in('id', quizIds).eq('kind', 'tryout').eq('status', 'published')
+  // Paket try out yang sudah terbit atau masih draf: draf boleh dijadwalkan lebih dulu. Peserta tidak
+  // pernah melihat atau memulai paket draf (daftar dan mulai_percobaan_peserta hanya melayani yang
+  // terbit), jadi jadwalnya baru berlaku begitu paketnya diterbitkan.
+  const { data: sah } = await ctx.admin.from('quizzes').select('id').in('id', quizIds).eq('kind', 'tryout').in('status', ['published', 'draft'])
   const valid = ((sah ?? []) as { id: string }[]).map((q) => q.id)
   if (valid.length === 0) return
   const { data: ada } = await ctx.admin.from('jadwal_tryout_paket').select('quiz_id, urutan').eq('jadwal_id', jadwalId)
   const sudah = new Set(((ada ?? []) as { quiz_id: string }[]).map((a) => a.quiz_id))
   let urutan = Math.max(-1, ...((ada ?? []) as { urutan: number }[]).map((a) => a.urutan)) + 1
-  const baru = valid.filter((q) => !sudah.has(q)).map((quiz_id) => ({ jadwal_id: jadwalId, quiz_id, urutan: urutan++ }))
+  const baru = valid.filter((q) => !sudah.has(q)).map((quiz_id) => ({ jadwal_id: jadwalId, quiz_id, urutan: urutan++, ...paketBelumDijadwalkan() }))
   if (baru.length) await ctx.admin.from('jadwal_tryout_paket').insert(baru)
   segarkan(jadwalId)
 }

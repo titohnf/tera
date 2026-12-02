@@ -39,6 +39,16 @@ export function infoPaket(judul: string, settings: Settings): InfoPaket {
   }
 }
 
+/**
+ * Paket yang baru masuk jadwal dan jamnya belum diisi: tanpa jam buka, jam tutupnya sama dengan waktu
+ * ia dimasukkan (lihat paketBelumDijadwalkan di lib/actions/admin/jadwal-tryout.ts). Ia tertutup
+ * sampai admin menyimpan jam.
+ */
+export function belumDijadwalkan(p: { opens_at: string | null; closes_at: string | null; created_at: string }): boolean {
+  if (p.opens_at || !p.closes_at) return false
+  return Math.abs(new Date(p.closes_at).getTime() - new Date(p.created_at).getTime()) < 1000
+}
+
 export function urutJenjang(j: string): number {
   const i = (URUTAN_JENJANG as readonly string[]).indexOf(j)
   return i === -1 ? 99 : i

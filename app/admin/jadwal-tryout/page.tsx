@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { buatJadwal } from '@/lib/actions/admin/jadwal-tryout'
-import { hariWib, jamWib } from '@/lib/tryout/paket'
+import { belumDijadwalkan, hariWib, jamWib } from '@/lib/tryout/paket'
 
 export const metadata = { title: 'Jadwal Try Out' }
 export const dynamic = 'force-dynamic'
@@ -12,7 +12,7 @@ interface BarisJadwal {
   catatan: string | null
   status: 'aktif' | 'arsip'
   created_at: string
-  jadwal_tryout_paket: { id: string; opens_at: string | null; closes_at: string | null }[]
+  jadwal_tryout_paket: { id: string; opens_at: string | null; closes_at: string | null; created_at: string }[]
 }
 
 /**
@@ -20,11 +20,12 @@ interface BarisJadwal {
  * tiap paket dengan jam buka/tutup sendiri. Paket yang sama bisa dipakai lagi di jadwal berikutnya.
  * Isi dan jam diatur di halaman jadwalnya. Jam diisi dalam WIB.
  */
-export default async function JadwalTryOutPage() {
+export default async function JadwalTryOutPage({ searchParams }: { searchParams: Promise<{ galat?: string }> }) {
+  const { galat } = await searchParams
   const admin = createAdminClient()
   const { data, error } = await admin
     .from('jadwal_tryout')
-    .select('id, nama, catatan, status, created_at, jadwal_tryout_paket(id, opens_at, closes_at)')
+    .select('id, nama, catatan, status, created_at, jadwal_tryout_paket(id, opens_at, closes_at, created_at)')
     .order('created_at', { ascending: false })
 
   if (error) {
@@ -45,8 +46,9 @@ export default async function JadwalTryOutPage() {
   const arsip = jadwal.filter((j) => j.status === 'arsip')
 
   function rentang(j: BarisJadwal): string {
-    const buka = j.jadwal_tryout_paket.map((p) => p.opens_at).filter((x): x is string => !!x).sort()
-    const tutup = j.jadwal_tryout_paket.map((p) => p.closes_at).filter((x): x is string => !!x).sort()
+    const terjadwal = j.jadwal_tryout_paket.filter((p) => !belumDijadwalkan(p))
+    const buka = terjadwal.map((p) => p.opens_at).filter((x): x is string => !!x).sort()
+    const tutup = terjadwal.map((p) => p.closes_at).filter((x): x is string => !!x).sort()
     if (buka.length === 0) return 'Jam belum diatur'
     const awal = buka[0]
     const akhir = tutup.length ? tutup[tutup.length - 1] : buka[buka.length - 1]
@@ -54,9 +56,12 @@ export default async function JadwalTryOutPage() {
     return `${hariWib(awal)}, ${jamWib(awal)}${mulai} WIB`
   }
   function keadaan(j: BarisJadwal): { teks: string; kelas: string } {
-    const buka = j.jadwal_tryout_paket.map((p) => (p.opens_at ? new Date(p.opens_at).getTime() : null))
-    const tutup = j.jadwal_tryout_paket.map((p) => (p.closes_at ? new Date(p.closes_at).getTime() : null))
     if (j.jadwal_tryout_paket.length === 0) return { teks: 'Kosong', kelas: 'bg-slate-100 text-slate-600' }
+    // Paket yang jamnya belum diisi tertutup sementara; jangan dihitung sebagai "selesai".
+    const terjadwal = j.jadwal_tryout_paket.filter((p) => !belumDijadwalkan(p))
+    if (terjadwal.length === 0) return { teks: 'Jam belum diatur', kelas: 'bg-amber-100 text-amber-800' }
+    const buka = terjadwal.map((p) => (p.opens_at ? new Date(p.opens_at).getTime() : null))
+    const tutup = terjadwal.map((p) => (p.closes_at ? new Date(p.closes_at).getTime() : null))
     if (tutup.every((t) => t !== null && t < sekarang)) return { teks: 'Selesai', kelas: 'bg-slate-100 text-slate-600' }
     if (buka.some((b) => b === null || b <= sekarang)) return { teks: 'Berjalan', kelas: 'bg-green-100 text-green-700' }
     return { teks: 'Akan datang', kelas: 'bg-blue-100 text-blue-700' }
@@ -85,6 +90,12 @@ export default async function JadwalTryOutPage() {
           dipakai lagi di jadwal berikutnya; hasil murid tersimpan per jadwal. Paket yang belum dimasukkan ke jadwal tetap memakai jam lama.
         </p>
       </div>
+
+      {galat && (
+        <p className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
+          {galat === 'nama' ? 'Jadwal belum dibuat: nama jadwal wajib diisi.' : 'Jadwal belum dibuat: gagal menyimpan ke database. Coba lagi.'}
+        </p>
+      )}
 
       <form action={buatJadwal} className="space-y-3 rounded-2xl border border-slate-200 bg-white p-5">
         <p className="text-sm font-medium text-gray-900">Buat jadwal baru</p>

@@ -10,13 +10,13 @@ import {
 } from '@/lib/actions/admin/jadwal-tryout'
 import { aturHasilDibuka } from '@/lib/actions/admin/peserta-tryout'
 import { TRYOUT_PATH } from '@/lib/tryout/alamat'
-import { hariWib, infoPaket, jamWib, keInputWib, urutJenjang, urutMapel } from '@/lib/tryout/paket'
+import { belumDijadwalkan, hariWib, infoPaket, jamWib, keInputWib, urutJenjang, urutMapel } from '@/lib/tryout/paket'
 
 export const metadata = { title: 'Jadwal Try Out' }
 export const dynamic = 'force-dynamic'
 
-interface Kuis { id: string; title: string; settings: Record<string, unknown> | null }
-interface BarisPaket { id: string; quiz_id: string; urutan: number; opens_at: string | null; closes_at: string | null; hasil_dibuka: boolean }
+interface Kuis { id: string; title: string; status: string; settings: Record<string, unknown> | null }
+interface BarisPaket { id: string; quiz_id: string; urutan: number; opens_at: string | null; closes_at: string | null; created_at: string; hasil_dibuka: boolean }
 
 export default async function DetailJadwalTryOutPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params
@@ -26,8 +26,8 @@ export default async function DetailJadwalTryOutPage({ params }: { params: Promi
   const jadwal = j as { id: string; nama: string; catatan: string | null; status: 'aktif' | 'arsip' }
 
   const [{ data: pk }, { data: semua }, { data: dipakai }] = await Promise.all([
-    admin.from('jadwal_tryout_paket').select('id, quiz_id, urutan, opens_at, closes_at, hasil_dibuka').eq('jadwal_id', id),
-    admin.from('quizzes').select('id, title, settings').eq('kind', 'tryout').eq('status', 'published'),
+    admin.from('jadwal_tryout_paket').select('id, quiz_id, urutan, opens_at, closes_at, created_at, hasil_dibuka').eq('jadwal_id', id),
+    admin.from('quizzes').select('id, title, status, settings').eq('kind', 'tryout').in('status', ['published', 'draft']),
     admin.from('jadwal_tryout_paket').select('quiz_id').neq('jadwal_id', id),
   ])
   const paket = ((pk ?? []) as BarisPaket[]).slice()
@@ -68,6 +68,7 @@ export default async function DetailJadwalTryOutPage({ params }: { params: Promi
 
   const sekarang = Date.now()
   const status = (p: BarisPaket) => {
+    if (belumDijadwalkan(p)) return { teks: 'Jam belum diatur · tertutup', kelas: 'bg-amber-100 text-amber-800' }
     const b = p.opens_at ? new Date(p.opens_at).getTime() : null
     const t = p.closes_at ? new Date(p.closes_at).getTime() : null
     if (t !== null && t < sekarang) return { teks: 'Sudah ditutup', kelas: 'bg-slate-100 text-slate-600' }
@@ -124,10 +125,15 @@ export default async function DetailJadwalTryOutPage({ params }: { params: Promi
                     </p>
                     <p className="mt-0.5 text-xs text-gray-500">
                       {judul}
+                      {kuis.get(p.quiz_id)?.status === 'draft' ? ' (draf: belum terbit, peserta belum melihatnya)' : ''}
                       {info?.menit ? ` · ${info.menit} menit` : ''}
                       {' · '}
-                      {p.opens_at ? `dibuka ${hariWib(p.opens_at)} pukul ${jamWib(p.opens_at)} WIB` : 'tanpa jam buka'}
-                      {p.closes_at ? `, ditutup pukul ${jamWib(p.closes_at)} WIB` : ''}
+                      {belumDijadwalkan(p)
+                        ? 'isi jam di bawah supaya paket dibuka (kosongkan keduanya = terbuka tanpa menunggu)'
+                        : <>
+                            {p.opens_at ? `dibuka ${hariWib(p.opens_at)} pukul ${jamWib(p.opens_at)} WIB` : 'tanpa jam buka'}
+                            {p.closes_at ? `, ditutup pukul ${jamWib(p.closes_at)} WIB` : ''}
+                          </>}
                       {' · '}
                       {mulaiN} mulai, {selesaiN} selesai
                     </p>
@@ -144,7 +150,7 @@ export default async function DetailJadwalTryOutPage({ params }: { params: Promi
                   </label>
                   <label className="flex flex-col gap-1 text-xs text-gray-600">
                     Ditutup
-                    <input type="datetime-local" name="closes_at" defaultValue={keInputWib(p.closes_at)} className="rounded-lg border border-slate-300 px-3 py-2 text-sm text-gray-900" />
+                    <input type="datetime-local" name="closes_at" defaultValue={belumDijadwalkan(p) ? '' : keInputWib(p.closes_at)} className="rounded-lg border border-slate-300 px-3 py-2 text-sm text-gray-900" />
                   </label>
                   <button type="submit" className="rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700">Simpan jam</button>
                 </form>
@@ -177,7 +183,7 @@ export default async function DetailJadwalTryOutPage({ params }: { params: Promi
       <section className="space-y-3">
         <h2 className="text-base font-semibold text-gray-900">Tambah paket</h2>
         {tersedia.length === 0 ? (
-          <p className="rounded-2xl border border-slate-200 bg-white p-6 text-sm text-gray-500">Semua paket try out yang terbit sudah masuk jadwal ini (atau belum ada yang terbit).</p>
+          <p className="rounded-2xl border border-slate-200 bg-white p-6 text-sm text-gray-500">Semua paket try out sudah masuk jadwal ini (atau belum ada paketnya).</p>
         ) : (
           <form action={tambahPaketKeJadwal} className="space-y-4 rounded-2xl border border-slate-200 bg-white p-5">
             <input type="hidden" name="jadwal_id" value={jadwal.id} />
@@ -191,7 +197,7 @@ export default async function DetailJadwalTryOutPage({ params }: { params: Promi
                       <span>
                         <span className="text-gray-900">{t.mapel}{t.kelas ? ` · Kelas ${t.kelas}` : ''}</span>
                         <span className="block text-xs text-gray-500">
-                          {t.k.title}{t.menit ? ` · ${t.menit} menit` : ''}
+                          {t.k.title}{t.k.status === 'draft' ? ' · draf' : ''}{t.menit ? ` · ${t.menit} menit` : ''}
                           {pakaiDiLain.get(t.k.id) ? ` · dipakai di ${pakaiDiLain.get(t.k.id)} jadwal lain` : ''}
                         </span>
                       </span>
@@ -200,7 +206,7 @@ export default async function DetailJadwalTryOutPage({ params }: { params: Promi
                 </div>
               </fieldset>
             ))}
-            <p className="text-xs text-gray-400">Hanya paket yang sudah terbit yang muncul. Jam diatur setelah paket masuk.</p>
+            <p className="text-xs text-gray-400">Paket draf boleh dijadwalkan lebih dulu, tapi baru terlihat peserta setelah diterbitkan. Paket yang baru masuk tertutup sampai jamnya diisi.</p>
             <button type="submit" className="rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700">Masukkan yang dipilih</button>
           </form>
         )}
