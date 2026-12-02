@@ -50,6 +50,7 @@ import { HTML_D18 } from './d18'
 import { HTML_D19 } from './d19'
 import { HTML_EF01 } from './ef01'
 import { HTML_EF02 } from './ef02'
+import { HTML_EF03 } from './ef03'
 
 /**
  * Daftar materi interaktif, dikunci dengan kode topik Misi (`topik.id`, mis.
@@ -379,6 +380,12 @@ const DAFTAR: MateriInteraktif[] = [
     judul: 'Fungsi Invers dan Komposisi',
     ringkas: 'Komposisi f(g(x)), fungsi invers, dan syarat satu-satu',
     html: HTML_EF02,
+  },
+  {
+    kode: 'EF-03',
+    judul: 'Transformasi Fungsi',
+    ringkas: 'Geser, cermin, dan dilatasi grafik fungsi',
+    html: HTML_EF03,
   },
 ]
 
