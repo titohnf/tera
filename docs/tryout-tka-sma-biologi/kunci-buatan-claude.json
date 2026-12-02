@@ -1,0 +1,242 @@
+{
+ "catatan": "Kunci dikerjakan Claude; situs tidak menampilkan kunci.",
+ "kunci": {
+  "1": {
+   "indikator": 1,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Perdagangan cula yang mengancam keberlangsungan spesies Badak Jawa.",
+    "Deforestasi dan konversi lahan yang mengurangi ruang jelajah Badak Jawa.",
+    "Minimnya variasi genetik membuat badak menjadi sulit beradaptasi dengan lingkungan sekitar."
+   ],
+   "alasan": "Faktor penurunan populasi: perburuan/perdagangan cula (A), hilangnya habitat akibat pembangunan (B), dan keragaman genetik rendah (E). C dan D tidak disebut dalam teks.",
+   "periksa": false
+  },
+  "2": {
+   "indikator": 23,
+   "jenis": "mcq_single",
+   "jawaban": "menggantikan tanaman endemik melalui dominasi ruang dan senyawa alelopatik, sehingga menurunkan keberagaman flora dan fauna",
+   "alasan": "Lantana mendominasi padang savana, menggantikan rumput asli, dan menurunkan serangga penyerbuk: keragaman flora dan fauna turun.",
+   "periksa": false
+  },
+  "3": {
+   "indikator": 2,
+   "jenis": "mcq_single",
+   "jawaban": "menghasilkan senyawa yang menghambat sinyal saraf dan kontraksi otot sehingga penglihatan terganggu dan otot melemah",
+   "alasan": "Clostridium botulinum menghasilkan toksin botulinum yang menghambat pelepasan asetilkolin sehingga sinyal saraf dan kontraksi otot terganggu (penglihatan kabur, otot lemah).",
+   "periksa": false
+  },
+  "4": {
+   "indikator": 3,
+   "jenis": "mcq_single",
+   "jawaban": "memanfaatkan tubuh inangnya sebagai sumber nutrisi",
+   "alasan": "Lintah adalah parasit yang memanfaatkan tubuh inang sebagai sumber nutrisi (darah).",
+   "periksa": false
+  },
+  "5": {
+   "indikator": 22,
+   "jenis": "mcq_single",
+   "jawaban": "meningkatnya produksi biomassa pada jenis tumbuhan tertentu yang toleran terhadap peningkatan CO₂",
+   "alasan": "Kenaikan CO2 meningkatkan produksi biomassa pada tumbuhan yang toleran; komposisi semak berubah karena tidak semua jenis beradaptasi.",
+   "periksa": false
+  },
+  "6": {
+   "indikator": 4,
+   "jenis": "mcq_single",
+   "jawaban": "Produksi ATP melalui penambahan gugus fosfat ke molekul gula.",
+   "alasan": "Tahap A adalah glikolisis (glukosa menjadi asam piruvat) yang menambahkan gugus fosfat ke gula dan menghasilkan ATP. Pilihan B salah karena glikolisis tidak menambahkan oksigen. PERIKSA: pilihan E hanya menyebut sebagian peristiwa glikolisis.",
+   "periksa": true
+  },
+  "7": {
+   "indikator": 5,
+   "jenis": "mcq_single",
+   "jawaban": "pH lingkungan tempat enzim protease bekerja",
+   "alasan": "Tabung B (HCl, asam) paling bening, tabung C (NaOH) keruh: faktor yang dibandingkan adalah pH.",
+   "periksa": false
+  },
+  "8": {
+   "indikator": 6,
+   "jenis": "mcq_single",
+   "jawaban": "intensitas cahaya pada permukaan daun",
+   "alasan": "Bagian daun yang terkena cahaya mengandung amilum, bagian tertutup foil tidak: cahaya memengaruhi fotosintesis.",
+   "periksa": false
+  },
+  "9": {
+   "indikator": 24,
+   "jenis": "mcq_single",
+   "jawaban": "penurunan pembentukan ATP karena terganggunya produksi asetil-KoA",
+   "alasan": "Hambatan piruvat dehidrogenase mengurangi asetil-KoA sehingga siklus Krebs terganggu dan ATP turun.",
+   "periksa": false
+  },
+  "10": {
+   "indikator": 7,
+   "jenis": "mcq_single",
+   "jawaban": "gangguan napas saat tidur menyebabkan kurangnya oksigen meningkatkan risiko detak jantung tidak teratur",
+   "alasan": "Henti napas saat tidur (OSA) menurunkan oksigen darah dan meningkatkan risiko aritmia.",
+   "periksa": false
+  },
+  "11": {
+   "indikator": 25,
+   "jenis": "mcq_single",
+   "jawaban": "infeksi saluran pencernaan dapat memicu gangguan metabolisme yang berdampak pada peningkatan kerja sistem pernapasan",
+   "alasan": "Infeksi pencernaan menyebabkan gangguan metabolisme (dehidrasi, ketidakseimbangan ion) sehingga kerja pernapasan meningkat meski paru normal.",
+   "periksa": false
+  },
+  "12": {
+   "indikator": 8,
+   "jenis": "mcq_single",
+   "jawaban": "berbentuk tidak beraturan dan diproduksi di sumsum tulang",
+   "alasan": "B adalah leukosit dan C adalah trombosit; keduanya berbentuk tidak beraturan dan dibentuk di sumsum tulang.",
+   "periksa": false
+  },
+  "13": {
+   "indikator": 9,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Salah",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "Trombokinase mengaktifkan protrombin menjadi trombin; bila berkurang pembekuan lambat (pernyataan 2 Benar). Vitamin K tidak diubah menjadi fibrin (1 Salah), dan pembekuan tidak dipercepat (3 Salah).",
+   "periksa": false
+  },
+  "14": {
+   "indikator": 10,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Sesuai",
+    "Tidak Sesuai",
+    "Sesuai"
+   ],
+   "alasan": "Data lab: LDL 195 dan tekanan darah 190/120. Makanan lemak jenuh menaikkan LDL (1 Sesuai); stres dan kurang tidur kronis memengaruhi tekanan darah (3 Sesuai). Yoga hanya \"terkadang\", jadi bukan kebiasaan yang menjelaskan keluhan (2 Tidak Sesuai). PERIKSA: pernyataan 2 bergantung penafsiran.",
+   "periksa": true
+  },
+  "15": {
+   "indikator": 11,
+   "jenis": "mcq_single",
+   "jawaban": "Dehidrasi membuat proses berkeringat terhenti, sehingga panas tidak dapat dikeluarkan secara efektif.",
+   "alasan": "Heat stroke: dehidrasi menghentikan keringat sehingga pembuangan panas gagal.",
+   "periksa": false
+  },
+  "16": {
+   "indikator": 26,
+   "jenis": "mcq_single",
+   "jawaban": "Membuang air dan zat sisa tubuh melalui pengeluaran keringat.",
+   "alasan": "Label X menunjuk kelenjar keringat (gulungan di dermis) yang membuang air dan zat sisa lewat keringat.",
+   "periksa": false
+  },
+  "17": {
+   "indikator": 27,
+   "jenis": "mcq_single",
+   "jawaban": "Sering menahan urine dapat memicu penumpukan yang mendukung pertumbuhan bakteri.",
+   "alasan": "Menahan urine membuat urine tertahan di kandung kemih sehingga bakteri E. coli berkembang dan memicu infeksi saluran kemih.",
+   "periksa": false
+  },
+  "18": {
+   "indikator": 12,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Salah",
+    "Benar"
+   ],
+   "alasan": "Alzheimer merusak hippocampus dan area terkait memori spasial (1 Benar); plak amiloid menghalangi komunikasi antarsel saraf sehingga memori dan bahasa menurun (3 Benar). Protein abnormal tidak berpusat di hipotalamus (2 Salah).",
+   "periksa": false
+  },
+  "19": {
+   "indikator": 14,
+   "jenis": "mcq_single",
+   "jawaban": "Otot polos pembuluh darah menyempit sehingga aliran darah ke organ tertentu meningkat dan tekanan darah bertambah cepat.",
+   "alasan": "Adrenalin menyempitkan pembuluh darah tertentu sehingga tekanan darah naik. PERIKSA: pilihan lain keliru (adrenalin melebarkan saluran napas dan menguatkan jantung), tetapi rumusan A juga tidak sepenuhnya lengkap.",
+   "periksa": true
+  },
+  "20": {
+   "indikator": 28,
+   "jenis": "mcq_single",
+   "jawaban": "melatonin",
+   "alasan": "Cahaya gawai pada malam hari menekan melatonin yang mengatur tidur.",
+   "periksa": false
+  },
+  "21": {
+   "indikator": 29,
+   "jenis": "mcq_single",
+   "jawaban": "mengatur seluruh aktivitas sel saraf termasuk sintesis protein",
+   "alasan": "Bagian bulat di tengah badan sel adalah nukleus yang mengatur aktivitas sel termasuk sintesis protein.",
+   "periksa": false
+  },
+  "22": {
+   "indikator": 13,
+   "jenis": "mcq_single",
+   "jawaban": "Sel T sitotoksik merusak sel beta pankreas yang menghasilkan insulin.",
+   "alasan": "Diabetes tipe 1: sel T sitotoksik merusak sel beta pankreas penghasil insulin.",
+   "periksa": false
+  },
+  "23": {
+   "indikator": 30,
+   "jenis": "mcq_single",
+   "jawaban": "spesifik, karena melibatkan antibodi yang mengenali antigen secara khas",
+   "alasan": "Alergi melibatkan IgE terhadap alergen tertentu: respons imun spesifik.",
+   "periksa": false
+  },
+  "24": {
+   "indikator": 15,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Menerapkan pola makan sehat dan rutin berolahraga agar hormon menjadi seimbang.",
+    "Mendapatkan suntikan hormon FSH/LH dibawah observasi dokter untuk merangsang ovulasi.",
+    "Mengikuti program bayi tabung dengan sperma Dono agar peluang mendapat keturunan lebih besar."
+   ],
+   "alasan": "PCOS ditangani dengan gaya hidup sehat (C), stimulasi ovulasi dengan hormon FSH/LH (D), dan bayi tabung (E). A dan B salah.",
+   "periksa": false
+  },
+  "25": {
+   "indikator": 16,
+   "jenis": "mcq_single",
+   "jawaban": "Janin kekurangan oksigen yang dibawa hemoglobin sehingga perkembangan otak dan organ kurang optimal.",
+   "alasan": "Hemoglobin rendah membuat janin kekurangan oksigen sehingga perkembangan otak dan organ terganggu.",
+   "periksa": false
+  },
+  "26": {
+   "indikator": 17,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "Nasi biru kehitaman (amilum), pisang berwarna ungu muda (amilum lebih sedikit), tahu tidak berubah. Pertanyaan 1 dan 2 dapat dikembangkan dari hasil; lugol tidak menguji protein sehingga 3 Salah. PERIKSA.",
+   "periksa": true
+  },
+  "27": {
+   "indikator": 18,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Apakah jumlah cairan yang diminum memengaruhi volume urine setelah berolahraga?",
+    "Bagaimana kaitan antara banyaknya keringat dengan jumlah urine yang keluar?"
+   ],
+   "alasan": "Praktikum membandingkan urine istirahat (sedikit, pekat) dan setelah olahraga plus minum banyak (banyak, lebih bening): pertanyaan yang tepat tentang pengaruh cairan yang diminum (B) dan hubungan keringat dengan urine (C). D bertentangan dengan gambar (sampel B justru lebih encer). PERIKSA.",
+   "periksa": true
+  },
+  "28": {
+   "indikator": 19,
+   "jenis": "mcq_single",
+   "jawaban": "menentukan lokasi pengamatan yang konsisten dan mencatat suhu di tiap lokasi secara berkala",
+   "alasan": "Langkah pertama pengumpulan data: menentukan lokasi pengamatan yang konsisten dan mencatat suhu di tiap lokasi.",
+   "periksa": false
+  },
+  "29": {
+   "indikator": 20,
+   "jenis": "mcq_single",
+   "jawaban": "Terdapat data yang tidak konsisten pada perlakuan.",
+   "alasan": "Data tidak konsisten antarulangan: B2 = 5,5 dan D2 = 1,5 menyimpang dari ulangan lain, sehingga hubungan konsentrasi dan zona bening kurang jelas.",
+   "periksa": false
+  },
+  "30": {
+   "indikator": 21,
+   "jenis": "mcq_single",
+   "jawaban": "data mendukung karena pertumbuhan tanaman tercepat dan tertinggi terjadi pada media tanah dibandingkan dua media lainnya",
+   "alasan": "Tanaman di media tanah paling tinggi (3,7 cm), pasir 2 cm, tanah liat mati: data mendukung hipotesis.",
+   "periksa": false
+  }
+ }
+}

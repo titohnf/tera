@@ -1,0 +1,602 @@
+{
+ "1": {
+  "elemen": {
+   "nama": "Keanekaragaman Hayati",
+   "nasional": 41.92
+  },
+  "subelemen": {
+   "nama": "Klasifikasi dan Keanekaragaman Makhluk Hidup",
+   "nasional": 40.53
+  },
+  "kompetensi": {
+   "nama": "Menganalisis prinsip klasifikasi dan permasalahan keanekaragaman hayati.",
+   "nasional": 40.53
+  },
+  "indikator": {
+   "nama": "Menjelaskan faktor penyebab penurunan populasi spesies endemik Indonesia.",
+   "nomor": 1,
+   "nasional": 38.16
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "2": {
+  "elemen": {
+   "nama": "Keanekaragaman Hayati",
+   "nasional": 41.92
+  },
+  "subelemen": {
+   "nama": "Klasifikasi dan Keanekaragaman Makhluk Hidup",
+   "nasional": 40.53
+  },
+  "kompetensi": {
+   "nama": "Menganalisis prinsip klasifikasi dan permasalahan keanekaragaman hayati.",
+   "nasional": 40.53
+  },
+  "indikator": {
+   "nama": "Menganalisis dampak pengenalan spesies asing terhadap keanekaragaman hayati lokal.",
+   "nomor": 23,
+   "nasional": 42.9
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "3": {
+  "elemen": {
+   "nama": "Keanekaragaman Hayati",
+   "nasional": 41.92
+  },
+  "subelemen": {
+   "nama": "Bakteri (Struktur Bakteri Gram Positif dan Negatif; Peranan Bakteri Bagi Manusia)",
+   "nasional": 30.14
+  },
+  "kompetensi": {
+   "nama": "Menganalisis struktur bakteri dan peranannya terhadap manusia.",
+   "nasional": 30.14
+  },
+  "indikator": {
+   "nama": "Menjelaskan mekanisme peran bakteri yang menguntungkan/merugikan manusia.",
+   "nomor": 2,
+   "nasional": 30.14
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "4": {
+  "elemen": {
+   "nama": "Keanekaragaman Hayati",
+   "nasional": 41.92
+  },
+  "subelemen": {
+   "nama": "Ekosistem (Komponen Ekosistem dan Interaksi Antar Komponen; Pelestarian Ekosistem)",
+   "nasional": 49.19
+  },
+  "kompetensi": {
+   "nama": "Menganalisis komponen-komponen ekosistem, interaksi antar komponen, dan solusi atas permasalahannya.",
+   "nasional": 49.19
+  },
+  "indikator": {
+   "nama": "Menentukan bentuk interaksi antarorganisme dalam suatu ekosistem.",
+   "nomor": 3,
+   "nasional": 37.16
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "5": {
+  "elemen": {
+   "nama": "Keanekaragaman Hayati",
+   "nasional": 41.92
+  },
+  "subelemen": {
+   "nama": "Ekosistem (Komponen Ekosistem dan Interaksi Antar Komponen; Pelestarian Ekosistem)",
+   "nasional": 49.19
+  },
+  "kompetensi": {
+   "nama": "Menganalisis komponen-komponen ekosistem, interaksi antar komponen, dan solusi atas permasalahannya.",
+   "nasional": 49.19
+  },
+  "indikator": {
+   "nama": "Menentukan dampak perubahan kondisi abiotik terhadap komponen biotik dalam suatu ekosistem.",
+   "nomor": 22,
+   "nasional": 61.23
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "6": {
+  "elemen": {
+   "nama": "Sel",
+   "nasional": 36.21
+  },
+  "subelemen": {
+   "nama": "Metabolisme Sel",
+   "nasional": 36.21
+  },
+  "kompetensi": {
+   "nama": "Menganalisis proses metabolisme dan peran enzim.",
+   "nasional": 36.21
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi tahapan respirasi seluler yang sesuai berdasarkan rangkaian prosesnya.",
+   "nomor": 4,
+   "nasional": 31.72
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "7": {
+  "elemen": {
+   "nama": "Sel",
+   "nasional": 36.21
+  },
+  "subelemen": {
+   "nama": "Metabolisme Sel",
+   "nasional": 36.21
+  },
+  "kompetensi": {
+   "nama": "Menganalisis proses metabolisme dan peran enzim.",
+   "nasional": 36.21
+  },
+  "indikator": {
+   "nama": "Menginterpretasi faktor-faktor yang memengaruhi kerja enzim dalam suatu percobaan sederhana.",
+   "nomor": 5,
+   "nasional": 42.15
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "8": {
+  "elemen": {
+   "nama": "Sel",
+   "nasional": 36.21
+  },
+  "subelemen": {
+   "nama": "Metabolisme Sel",
+   "nasional": 36.21
+  },
+  "kompetensi": {
+   "nama": "Menganalisis proses metabolisme dan peran enzim.",
+   "nasional": 36.21
+  },
+  "indikator": {
+   "nama": "Menjelaskan faktor-faktor yang memengaruhi fotosintesis dalam konteks percobaan.",
+   "nomor": 6,
+   "nasional": 36.92
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "9": {
+  "elemen": {
+   "nama": "Sel",
+   "nasional": 36.21
+  },
+  "subelemen": {
+   "nama": "Metabolisme Sel",
+   "nasional": 36.21
+  },
+  "kompetensi": {
+   "nama": "Menganalisis proses metabolisme dan peran enzim.",
+   "nasional": 36.21
+  },
+  "indikator": {
+   "nama": "Menganalisis perubahan proses metabolisme akibat pengaruh senyawa aktivator atau inhibitor tertentu dalam tubuh.",
+   "nomor": 24,
+   "nasional": 34.06
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "10": {
+  "elemen": {
+   "nama": "Proses-Proses Pada Makhluk Hidup",
+   "nasional": 42.27
+  },
+  "subelemen": {
+   "nama": "Transport dan Pertukaran Zat Pada Manusia (Sistem Sirkulasi; Sistem Respirasi; Sistem Ekskresi)",
+   "nasional": 47.81
+  },
+  "kompetensi": {
+   "nama": "Menganalisis keterkaitan struktur organ pada sistem respirasi dan fungsinya.",
+   "nasional": 42.83
+  },
+  "indikator": {
+   "nama": "Menjelaskan hubungan antara gejala klinis dengan gangguan sistem pernapasan manusia.",
+   "nomor": 7,
+   "nasional": 43.78
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "11": {
+  "elemen": {
+   "nama": "Proses-Proses Pada Makhluk Hidup",
+   "nasional": 42.27
+  },
+  "subelemen": {
+   "nama": "Transport dan Pertukaran Zat Pada Manusia (Sistem Sirkulasi; Sistem Respirasi; Sistem Ekskresi)",
+   "nasional": 47.81
+  },
+  "kompetensi": {
+   "nama": "Menganalisis keterkaitan struktur organ pada sistem respirasi dan fungsinya.",
+   "nasional": 42.83
+  },
+  "indikator": {
+   "nama": "Menarik kesimpulan tentang respon anatomi dan/atau fisiologi organ respirasi terhadap kondisi lingkungan tertentu.",
+   "nomor": 25,
+   "nasional": 41.88
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "12": {
+  "elemen": {
+   "nama": "Proses-Proses Pada Makhluk Hidup",
+   "nasional": 42.27
+  },
+  "subelemen": {
+   "nama": "Transport dan Pertukaran Zat Pada Manusia (Sistem Sirkulasi; Sistem Respirasi; Sistem Ekskresi)",
+   "nasional": 47.81
+  },
+  "kompetensi": {
+   "nama": "Menganalisis keterkaitan struktur organ pada sistem sirkulasi dan fungsinya.",
+   "nasional": 54.94
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi perbedaan/persamaan komponen darah pada sistem peredaran darah berdasarkan struktur dan fungsinya.",
+   "nomor": 8,
+   "nasional": 39.53
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "13": {
+  "elemen": {
+   "nama": "Proses-Proses Pada Makhluk Hidup",
+   "nasional": 42.27
+  },
+  "subelemen": {
+   "nama": "Transport dan Pertukaran Zat Pada Manusia (Sistem Sirkulasi; Sistem Respirasi; Sistem Ekskresi)",
+   "nasional": 47.81
+  },
+  "kompetensi": {
+   "nama": "Menganalisis keterkaitan struktur organ pada sistem sirkulasi dan fungsinya.",
+   "nasional": 54.94
+  },
+  "indikator": {
+   "nama": "Menentukan respon tubuh yang tepat terhadap kerusakan jaringan darah berdasarkan mekanisme pembekuan darah.",
+   "nomor": 9,
+   "nasional": 53.5
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "14": {
+  "elemen": {
+   "nama": "Proses-Proses Pada Makhluk Hidup",
+   "nasional": 42.27
+  },
+  "subelemen": {
+   "nama": "Transport dan Pertukaran Zat Pada Manusia (Sistem Sirkulasi; Sistem Respirasi; Sistem Ekskresi)",
+   "nasional": 47.81
+  },
+  "kompetensi": {
+   "nama": "Menganalisis keterkaitan struktur organ pada sistem sirkulasi dan fungsinya.",
+   "nasional": 54.94
+  },
+  "indikator": {
+   "nama": "Memprediksi aktivitasi/kebiasaan yang berpotensi menyebabkan gangguan/penyakit pada sistem peredaran darah berdasarkan data hasil pemeriksaan medis.",
+   "nomor": 10,
+   "nasional": 71.79
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "15": {
+  "elemen": {
+   "nama": "Proses-Proses Pada Makhluk Hidup",
+   "nasional": 42.27
+  },
+  "subelemen": {
+   "nama": "Transport dan Pertukaran Zat Pada Manusia (Sistem Sirkulasi; Sistem Respirasi; Sistem Ekskresi)",
+   "nasional": 47.81
+  },
+  "kompetensi": {
+   "nama": "Menganalisis keterkaitan struktur organ pada sistem ekskresi dan fungsinya.",
+   "nasional": 43.98
+  },
+  "indikator": {
+   "nama": "Menganalisis kerja sistem ekskresi dalam mempertahankan homeostasis berdasarkan perilaku individu/kondisi lingkungan.",
+   "nomor": 11,
+   "nasional": 45.99
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "16": {
+  "elemen": {
+   "nama": "Proses-Proses Pada Makhluk Hidup",
+   "nasional": 42.27
+  },
+  "subelemen": {
+   "nama": "Transport dan Pertukaran Zat Pada Manusia (Sistem Sirkulasi; Sistem Respirasi; Sistem Ekskresi)",
+   "nasional": 47.81
+  },
+  "kompetensi": {
+   "nama": "Menganalisis keterkaitan struktur organ pada sistem ekskresi dan fungsinya.",
+   "nasional": 43.98
+  },
+  "indikator": {
+   "nama": "Menjelaskan fungsi dari bagian organ sistem ekskresi.",
+   "nomor": 26,
+   "nasional": 37.68
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "17": {
+  "elemen": {
+   "nama": "Proses-Proses Pada Makhluk Hidup",
+   "nasional": 42.27
+  },
+  "subelemen": {
+   "nama": "Transport dan Pertukaran Zat Pada Manusia (Sistem Sirkulasi; Sistem Respirasi; Sistem Ekskresi)",
+   "nasional": 47.81
+  },
+  "kompetensi": {
+   "nama": "Menganalisis keterkaitan struktur organ pada sistem ekskresi dan fungsinya.",
+   "nasional": 43.98
+  },
+  "indikator": {
+   "nama": "Menganalisis hubungan gangguan organ sistem ekskresi dengan bioproses dan pola hidup yang memengaruhinya.",
+   "nomor": 27,
+   "nasional": 48.28
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "18": {
+  "elemen": {
+   "nama": "Proses-Proses Pada Makhluk Hidup",
+   "nasional": 42.27
+  },
+  "subelemen": {
+   "nama": "Sistem Koordinasi",
+   "nasional": 41.79
+  },
+  "kompetensi": {
+   "nama": "Menganalisis sistem koordinasi dalam tubuh manusia",
+   "nasional": 41.79
+  },
+  "indikator": {
+   "nama": "Menganalisis perubahan proses pada sistem saraf akibat gangguan yang terjadi.",
+   "nomor": 12,
+   "nasional": 61.05
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "19": {
+  "elemen": {
+   "nama": "Proses-Proses Pada Makhluk Hidup",
+   "nasional": 42.27
+  },
+  "subelemen": {
+   "nama": "Sistem Koordinasi",
+   "nasional": 41.79
+  },
+  "kompetensi": {
+   "nama": "Menganalisis sistem koordinasi dalam tubuh manusia",
+   "nasional": 41.79
+  },
+  "indikator": {
+   "nama": "Menganalisis keterkaitan gejala perubahan kondisi tubuh dengan gangguan hormon yang terjadi.",
+   "nomor": 14,
+   "nasional": 26.62
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "20": {
+  "elemen": {
+   "nama": "Proses-Proses Pada Makhluk Hidup",
+   "nasional": 42.27
+  },
+  "subelemen": {
+   "nama": "Sistem Koordinasi",
+   "nasional": 41.79
+  },
+  "kompetensi": {
+   "nama": "Menganalisis sistem koordinasi dalam tubuh manusia",
+   "nasional": 41.79
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi jenis hormon yang berperan dalam perubahan kondisi tubuh yang terjadi.",
+   "nomor": 28,
+   "nasional": 41.03
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "21": {
+  "elemen": {
+   "nama": "Proses-Proses Pada Makhluk Hidup",
+   "nasional": 42.27
+  },
+  "subelemen": {
+   "nama": "Sistem Koordinasi",
+   "nasional": 41.79
+  },
+  "kompetensi": {
+   "nama": "Menganalisis sistem koordinasi dalam tubuh manusia",
+   "nasional": 41.79
+  },
+  "indikator": {
+   "nama": "Menentukan bagian neuron berdasarkan fungsinya.",
+   "nomor": 29,
+   "nasional": 38.45
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "22": {
+  "elemen": {
+   "nama": "Proses-Proses Pada Makhluk Hidup",
+   "nasional": 42.27
+  },
+  "subelemen": {
+   "nama": "Sistem Imun",
+   "nasional": 30.94
+  },
+  "kompetensi": {
+   "nama": "Menganalisis peran sistem imun terhadap kekebalan tubuh.",
+   "nasional": 30.94
+  },
+  "indikator": {
+   "nama": "Menganalisis keterkaitan bagian tubuh yang diserang sistem imun dengan dampak fisiologis yang ditimbulkannya.",
+   "nomor": 13,
+   "nasional": 25.98
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "23": {
+  "elemen": {
+   "nama": "Proses-Proses Pada Makhluk Hidup",
+   "nasional": 42.27
+  },
+  "subelemen": {
+   "nama": "Sistem Imun",
+   "nasional": 30.94
+  },
+  "kompetensi": {
+   "nama": "Menganalisis peran sistem imun terhadap kekebalan tubuh.",
+   "nasional": 30.94
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi jenis kekebalan tubuh (spesifik atau nonspesifik) pada sistem imun.",
+   "nomor": 30,
+   "nasional": 35.91
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "24": {
+  "elemen": {
+   "nama": "Proses-Proses Pada Makhluk Hidup",
+   "nasional": 42.27
+  },
+  "subelemen": {
+   "nama": "Sistem Reproduksi (Sistem Reproduksi Pria; Sistem Reproduksi Wanita)",
+   "nasional": 32.41
+  },
+  "kompetensi": {
+   "nama": "Menganalisis keterkaitan struktur organ pada sistem reproduksi dan fungsinya.",
+   "nasional": 32.41
+  },
+  "indikator": {
+   "nama": "Menganalisis solusi yang sesuai terhadap gangguan dalam rencana kehamilan.",
+   "nomor": 15,
+   "nasional": 22.0
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "25": {
+  "elemen": {
+   "nama": "Proses-Proses Pada Makhluk Hidup",
+   "nasional": 42.27
+  },
+  "subelemen": {
+   "nama": "Sistem Reproduksi (Sistem Reproduksi Pria; Sistem Reproduksi Wanita)",
+   "nasional": 32.41
+  },
+  "kompetensi": {
+   "nama": "Menganalisis keterkaitan struktur organ pada sistem reproduksi dan fungsinya.",
+   "nasional": 32.41
+  },
+  "indikator": {
+   "nama": "Menganalisis dampak kehamilan berisiko terhadap kesehatan reproduksi.",
+   "nomor": 16,
+   "nasional": 42.81
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "26": {
+  "elemen": {
+   "nama": "Keterampilan Proses",
+   "nasional": 45.11
+  },
+  "subelemen": {
+   "nama": "Mempertanyakan dan Memprediksi",
+   "nasional": 48.21
+  },
+  "kompetensi": {
+   "nama": "Merumuskan pertanyaan yang dapat diselidiki secara ilmiah.",
+   "nasional": 48.21
+  },
+  "indikator": {
+   "nama": "Menentukan pertanyaan ilmiah yang relevan dari suatu percobaan sederhana.",
+   "nomor": 17,
+   "nasional": 70.93
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "27": {
+  "elemen": {
+   "nama": "Keterampilan Proses",
+   "nasional": 45.11
+  },
+  "subelemen": {
+   "nama": "Mempertanyakan dan Memprediksi",
+   "nasional": 48.21
+  },
+  "kompetensi": {
+   "nama": "Merumuskan pertanyaan yang dapat diselidiki secara ilmiah.",
+   "nasional": 48.21
+  },
+  "indikator": {
+   "nama": "Merumuskan pertanyaan ilmiah kompleks yang mengintegrasikan berbagai konsep dan sistem biologi berdasarkan konteks praktikum.",
+   "nomor": 18,
+   "nasional": 25.5
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "28": {
+  "elemen": {
+   "nama": "Keterampilan Proses",
+   "nasional": 45.11
+  },
+  "subelemen": {
+   "nama": "Merencanakan dan Melakukan Penyelidikan",
+   "nasional": 42.87
+  },
+  "kompetensi": {
+   "nama": "Merancang penyelidikan ilmiah.",
+   "nasional": 42.87
+  },
+  "indikator": {
+   "nama": "Menentukan metode pengumpulan data yang tepat dalam penyelidikan biologi berdasarkan kegiatan observasi.",
+   "nomor": 19,
+   "nasional": 42.87
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "29": {
+  "elemen": {
+   "nama": "Keterampilan Proses",
+   "nasional": 45.11
+  },
+  "subelemen": {
+   "nama": "Memproses, Menganalisis Data dan Informasi",
+   "nasional": 43.12
+  },
+  "kompetensi": {
+   "nama": "Mengolah data dan menyimpulkan hasil penyelidikan.",
+   "nasional": 43.12
+  },
+  "indikator": {
+   "nama": "Mengevaluasi kualitas data hasil penelitian berdasarkan data dari beberapa eksperimen.",
+   "nomor": 20,
+   "nasional": 32.08
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ },
+ "30": {
+  "elemen": {
+   "nama": "Keterampilan Proses",
+   "nasional": 45.11
+  },
+  "subelemen": {
+   "nama": "Memproses, Menganalisis Data dan Informasi",
+   "nasional": 43.12
+  },
+  "kompetensi": {
+   "nama": "Mengolah data dan menyimpulkan hasil penyelidikan.",
+   "nasional": 43.12
+  },
+  "indikator": {
+   "nama": "Menghubungkan hasil analisis data eksperimen dengan hipotesis awal.",
+   "nomor": 21,
+   "nasional": 54.17
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Biologi 2025/2026 (nasional)"
+ }
+}
