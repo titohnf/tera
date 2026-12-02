@@ -64,6 +64,7 @@ import { HTML_EF13 } from './ef13'
 import { HTML_EF14 } from './ef14'
 import { HTML_EF15 } from './ef15'
 import { HTML_EF16 } from './ef16'
+import { HTML_EF17 } from './ef17'
 
 /**
  * Daftar materi interaktif, dikunci dengan kode topik Misi (`topik.id`, mis.
@@ -477,6 +478,12 @@ const DAFTAR: MateriInteraktif[] = [
     judul: 'Kejadian Majemuk',
     ringkas: 'Saling lepas, saling bebas, atau, dan, tanpa pengembalian, dan tabel silang',
     html: HTML_EF16,
+  },
+  {
+    kode: 'EF-17',
+    judul: 'Pra-Kalkulus',
+    ringkas: 'Trigonometri lanjutan, limit, turunan, vektor, dan matriks',
+    html: HTML_EF17,
   },
 ]
 
