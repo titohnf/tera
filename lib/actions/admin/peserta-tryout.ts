@@ -83,6 +83,14 @@ export async function aturHasilDibuka(formData: FormData): Promise<void> {
   const quizId = String(formData.get('quiz_id') ?? '')
   const buka = String(formData.get('buka') ?? '') === '1'
   if (!quizId) return
+  // Bila sebuah jadwal dipilih (migrasi 239), yang diubah bendera jadwal itu, bukan bendera paket.
+  const jadwalPaketId = String(formData.get('jadwal_paket_id') ?? '')
+  if (jadwalPaketId) {
+    await ctx.admin.from('jadwal_tryout_paket').update({ hasil_dibuka: buka }).eq('id', jadwalPaketId).eq('quiz_id', quizId)
+    revalidatePath('/admin/hasil-tryout')
+    revalidatePath('/admin/jadwal-tryout')
+    return
+  }
   const { data: kuis } = await ctx.admin.from('quizzes').select('settings, kind').eq('id', quizId).maybeSingle()
   if (!kuis || (kuis as { kind: string }).kind !== 'tryout') return
   const settings = ((kuis as { settings: Record<string, unknown> | null }).settings ?? {}) as Record<string, unknown>

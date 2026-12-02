@@ -56,6 +56,8 @@ export interface MasukanTryOut {
   urut: string
   dikirim: string
   attemptId: string
+  /** Jadwal tempat percobaan ini dikerjakan (migrasi 238), bila ada. */
+  jadwalPaketId?: string | null
   nilai: number | null
   soal: SoalAnalisis[]
   skor: SkorAnalisis[]

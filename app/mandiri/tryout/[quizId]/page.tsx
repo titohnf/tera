@@ -7,10 +7,11 @@ export const metadata = { title: 'Detail dan Pembahasan Try Out' }
 export const dynamic = 'force-dynamic'
 
 /** Akun mandiri (langganan): soal berurutan nomor dengan jawaban, kunci, dan pembahasan. */
-export default async function PembahasanTryOutMandiri({ params }: { params: Promise<{ quizId: string }> }) {
+export default async function PembahasanTryOutMandiri({ params, searchParams }: { params: Promise<{ quizId: string }>; searchParams: Promise<{ j?: string }> }) {
   const { quizId } = await params
+  const { j } = await searchParams
   const { user } = await mandiriContext()
-  const d = await muatDetailAkun(user.id, quizId)
+  const d = await muatDetailAkun(user.id, quizId, j)
   if (!d) notFound()
   return (
     <div className="space-y-4">

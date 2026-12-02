@@ -25,6 +25,8 @@ export interface RingkasTryOut {
   dibuat: string
   /** Percobaan yang sudah dikirim. */
   jumlahSelesai: number
+  /** Percobaan per jadwal (migrasi 238). `id` = 'tanpa' untuk percobaan yang tidak terikat jadwal. Hanya yang punya percobaan. */
+  jadwal: { id: string; nama: string; jumlahSelesai: number }[]
 }
 
 export interface PercobaanTryOut {
@@ -50,6 +52,9 @@ export interface TeksSoal {
 export interface DataTryOut {
   id: string
   judul: string
+  /** Jadwal yang dianalisis (bila dipilih): id paket-di-jadwal dan nama jadwalnya; 'tanpa' = percobaan tanpa jadwal. */
+  jadwalPaketId: string | null
+  jadwalNama: string | null
   /** Target siswa, mapel, durasi, dan jadwal try out ini. */
   info: InfoPaket
   hasilDibuka: boolean
@@ -92,16 +97,43 @@ export async function daftarTryOut(): Promise<RingkasTryOut[]> {
     .order('created_at', { ascending: false })
   const daftar = (kuis ?? []) as { id: string; title: string; created_at: string }[]
   if (daftar.length === 0) return []
-  const percobaan = await baca<{ quiz_id: string }>((a, b) =>
-    admin.from('attempts').select('quiz_id').in('quiz_id', daftar.map((k) => k.id)).not('submitted_at', 'is', null).order('id').range(a, b),
+  const percobaan = await baca<{ quiz_id: string; jadwal_paket_id: string | null }>((a, b) =>
+    admin.from('attempts').select('quiz_id, jadwal_paket_id').in('quiz_id', daftar.map((k) => k.id)).not('submitted_at', 'is', null).order('id').range(a, b),
   )
   const hitung = new Map<string, number>()
-  for (const p of percobaan) hitung.set(p.quiz_id, (hitung.get(p.quiz_id) ?? 0) + 1)
-  return daftar.map((k) => ({ id: k.id, judul: k.title, dibuat: k.created_at, jumlahSelesai: hitung.get(k.id) ?? 0 }))
+  const perJadwal = new Map<string, Map<string, number>>() // quiz → (jadwal_paket_id | 'tanpa') → jumlah
+  for (const p of percobaan) {
+    hitung.set(p.quiz_id, (hitung.get(p.quiz_id) ?? 0) + 1)
+    const m = perJadwal.get(p.quiz_id) ?? new Map<string, number>()
+    const k = p.jadwal_paket_id ?? 'tanpa'
+    m.set(k, (m.get(k) ?? 0) + 1)
+    perJadwal.set(p.quiz_id, m)
+  }
+  const idJadwal = [...new Set([...perJadwal.values()].flatMap((m) => [...m.keys()]).filter((k) => k !== 'tanpa'))]
+  const nama = new Map<string, string>()
+  if (idJadwal.length) {
+    const { data: jp } = await admin.from('jadwal_tryout_paket').select('id, jadwal_tryout(nama)').in('id', idJadwal)
+    for (const r of (jp ?? []) as unknown as { id: string; jadwal_tryout: { nama: string } | null }[]) nama.set(r.id, r.jadwal_tryout?.nama ?? 'Jadwal')
+  }
+  return daftar.map((k) => ({
+    id: k.id,
+    judul: k.title,
+    dibuat: k.created_at,
+    jumlahSelesai: hitung.get(k.id) ?? 0,
+    jadwal: [...(perJadwal.get(k.id) ?? new Map<string, number>())].map(([id, n]) => ({ id, nama: id === 'tanpa' ? 'Tanpa jadwal' : (nama.get(id) ?? 'Jadwal'), jumlahSelesai: n })),
+  }))
 }
 
 /** Seluruh data satu try out, atau null bila bukan try out yang terbit. */
-export async function muatTryOut(quizId: string, opsi: { denganTeks?: boolean; attemptId?: string } = {}): Promise<DataTryOut | null> {
+export async function muatTryOut(
+  quizId: string,
+  opsi: {
+    denganTeks?: boolean
+    attemptId?: string
+    /** Batasi ke satu jadwal: id paket-di-jadwal, atau 'tanpa' untuk percobaan yang tidak terikat jadwal. Kosong = semua percobaan paket ini. */
+    jadwal?: string
+  } = {},
+): Promise<DataTryOut | null> {
   const admin = createAdminClient()
   const { data: kuis } = await admin.from('quizzes').select('id, title, kind, created_at, settings').eq('id', quizId).maybeSingle()
   if (!kuis || (kuis as { kind: string }).kind !== 'tryout') return null
@@ -138,21 +170,35 @@ export async function muatTryOut(quizId: string, opsi: { denganTeks?: boolean; a
     kompetensi: s.kompetensi ?? null,
   }))
 
+  // Jadwal yang dianalisis: namanya dan bendera "hasil dibuka" miliknya (bukan milik paket).
+  let jadwalNama: string | null = null
+  let hasilDibukaJadwal: boolean | null = null
+  let bukaJadwal: string | null = null
+  if (opsi.jadwal && opsi.jadwal !== 'tanpa') {
+    const { data: jp } = await admin.from('jadwal_tryout_paket').select('hasil_dibuka, quiz_id, opens_at, jadwal_tryout(nama)').eq('id', opsi.jadwal).maybeSingle()
+    const baris = jp as unknown as { hasil_dibuka: boolean; quiz_id: string; opens_at: string | null; jadwal_tryout: { nama: string } | null } | null
+    if (!baris || baris.quiz_id !== quizId) return null
+    jadwalNama = baris.jadwal_tryout?.nama ?? null
+    hasilDibukaJadwal = baris.hasil_dibuka === true
+    bukaJadwal = baris.opens_at
+  }
+
   const percobaanMentah = await baca<{
     id: string
     guest_name: string
     learner_id: string | null
     submitted_at: string
     total_score: number | null
-  }>((a, b) =>
-    admin
+  }>((a, b) => {
+    let k = admin
       .from('attempts')
       .select('id, guest_name, learner_id, submitted_at, total_score')
       .eq('quiz_id', quizId)
       .not('submitted_at', 'is', null)
-      .order('submitted_at')
-      .range(a, b),
-  )
+    if (opsi.jadwal === 'tanpa') k = k.is('jadwal_paket_id', null)
+    else if (opsi.jadwal) k = k.eq('jadwal_paket_id', opsi.jadwal)
+    return k.order('submitted_at').range(a, b)
+  })
 
   // learner → siswa Tera (profil).
   const learnerIds = [...new Set(percobaanMentah.map((p) => p.learner_id).filter((x): x is string => !!x))]
@@ -173,11 +219,13 @@ export async function muatTryOut(quizId: string, opsi: { denganTeks?: boolean; a
   return {
     id: quizId,
     judul: (kuis as { title: string }).title,
+    jadwalPaketId: opsi.jadwal ?? null,
+    jadwalNama,
     info: infoPaket((kuis as { title: string }).title, (kuis as { settings: Record<string, unknown> | null }).settings),
-    hasilDibuka: (kuis as { settings: { hasil_dibuka?: boolean } | null }).settings?.hasil_dibuka === true,
+    hasilDibuka: hasilDibukaJadwal ?? (kuis as { settings: { hasil_dibuka?: boolean } | null }).settings?.hasil_dibuka === true,
     jenjang: (kuis as { settings: { jenjang?: string } | null }).settings?.jenjang ?? null,
     mapel: (kuis as { settings: { mapel?: string } | null }).settings?.mapel ?? null,
-    urut: (kuis as { settings: { opens_at?: string } | null }).settings?.opens_at ?? (kuis as { created_at: string }).created_at,
+    urut: bukaJadwal ?? (kuis as { settings: { opens_at?: string } | null }).settings?.opens_at ?? (kuis as { created_at: string }).created_at,
     bobotTotal: soal.reduce((n, s) => n + s.bobot, 0),
     soal,
     teks,
@@ -194,24 +242,35 @@ export async function muatTryOut(quizId: string, opsi: { denganTeks?: boolean; a
   }
 }
 
-/** Try out yang sudah dikerjakan seorang siswa (lewat learner-nya), terbaru dulu. */
-export async function tryOutSiswa(learnerId: string): Promise<{ quizId: string; attemptId: string; dikirim: string }[]> {
+/**
+ * Try out yang sudah dikerjakan seorang siswa (lewat learner-nya), terbaru dulu. `jadwalPaketId` terisi bila
+ * percobaan itu dikerjakan di sebuah jadwal.
+ */
+export async function tryOutSiswa(learnerId: string): Promise<{ quizId: string; attemptId: string; dikirim: string; jadwalPaketId: string | null }[]> {
   const admin = createAdminClient()
   const { data } = await admin
     .from('attempts')
-    .select('id, quiz_id, submitted_at, quizzes!inner(kind, status, settings)')
+    .select('id, quiz_id, submitted_at, jadwal_paket_id, quizzes!inner(kind, status, settings), jadwal_tryout_paket(hasil_dibuka)')
     .eq('learner_id', learnerId)
     .not('submitted_at', 'is', null)
     .eq('quizzes.kind', 'tryout')
     .order('submitted_at', { ascending: false })
-  // Hanya try out yang hasilnya sudah DIBUKA admin (`settings.hasil_dibuka`):
-  // keluarga tidak boleh melihat hasil sebelum sesi try out berakhir, sama
-  // seperti peserta berkode di halaman Hasil.
-  return ((data ?? []) as unknown as { id: string; quiz_id: string; submitted_at: string; quizzes: { settings: { hasil_dibuka?: boolean } | null } }[])
-    .filter((r) => r.quizzes?.settings?.hasil_dibuka === true)
+  // Hanya try out yang hasilnya sudah DIBUKA admin: keluarga tidak boleh melihat hasil sebelum sesi try out
+  // berakhir, sama seperti peserta berkode di halaman Hasil. Percobaan di sebuah jadwal mengikuti bendera
+  // jadwal itu (`jadwal_tryout_paket.hasil_dibuka`); percobaan tanpa jadwal mengikuti bendera paket (`settings.hasil_dibuka`).
+  return ((data ?? []) as unknown as {
+    id: string
+    quiz_id: string
+    submitted_at: string
+    jadwal_paket_id: string | null
+    quizzes: { settings: { hasil_dibuka?: boolean } | null }
+    jadwal_tryout_paket: { hasil_dibuka: boolean } | null
+  }[])
+    .filter((r) => (r.jadwal_paket_id ? r.jadwal_tryout_paket?.hasil_dibuka === true : r.quizzes?.settings?.hasil_dibuka === true))
     .map((r) => ({
-    quizId: r.quiz_id,
-    attemptId: r.id,
-    dikirim: r.submitted_at,
-  }))
+      quizId: r.quiz_id,
+      attemptId: r.id,
+      dikirim: r.submitted_at,
+      jadwalPaketId: r.jadwal_paket_id,
+    }))
 }

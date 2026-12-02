@@ -12,6 +12,9 @@ export interface SoalHasil {
 }
 export interface PaketHasil {
   quiz_id: string
+  /** Jadwal tempat percobaan ini dikerjakan (migrasi 238/239), bila ada. */
+  jadwal_paket_id?: string | null
+  jadwal_nama?: string | null
   judul: string
   dikirim: string
   skor: number | null
@@ -21,7 +24,7 @@ export interface PaketHasil {
 export interface HasilTryOut {
   nama: string | null
   paket: PaketHasil[]
-  menunggu: { judul: string; quiz_id?: string }[]
+  menunggu: { judul: string; quiz_id?: string; jadwal_paket_id?: string | null }[]
 }
 
 const f = (n: number, d = 0) => n.toLocaleString('id-ID', { minimumFractionDigits: d, maximumFractionDigits: d })

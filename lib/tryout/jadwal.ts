@@ -35,18 +35,29 @@ export async function entriJadwalAktif(): Promise<EntriJadwal[]> {
   }
 }
 
-/** Id paket-di-jadwal yang sudah DIKIRIM seorang learner. Kosong bila learner tidak diketahui. */
-export async function jadwalSudahDikirim(learnerId: string | null | undefined): Promise<string[]> {
+export interface JadwalDikirim {
+  /** Id paket-di-jadwal. */
+  id: string
+  /** Hasilnya sudah dibuka admin untuk jadwal itu (bendera jadwal, migrasi 239). */
+  hasilDibuka: boolean
+}
+
+/** Paket-di-jadwal yang sudah DIKIRIM seorang learner. Kosong bila learner tidak diketahui. */
+export async function jadwalSudahDikirim(learnerId: string | null | undefined): Promise<JadwalDikirim[]> {
   if (!learnerId) return []
   try {
     const { data, error } = await createAdminClient()
       .from('attempts')
-      .select('jadwal_paket_id')
+      .select('jadwal_paket_id, jadwal_tryout_paket(hasil_dibuka)')
       .eq('learner_id', learnerId)
       .not('jadwal_paket_id', 'is', null)
       .not('submitted_at', 'is', null)
     if (error) return []
-    return [...new Set(((data ?? []) as { jadwal_paket_id: string }[]).map((r) => r.jadwal_paket_id))]
+    const peta = new Map<string, boolean>()
+    for (const r of (data ?? []) as unknown as { jadwal_paket_id: string; jadwal_tryout_paket: { hasil_dibuka: boolean } | null }[]) {
+      peta.set(r.jadwal_paket_id, peta.get(r.jadwal_paket_id) === true || r.jadwal_tryout_paket?.hasil_dibuka === true)
+    }
+    return [...peta].map(([id, hasilDibuka]) => ({ id, hasilDibuka }))
   } catch {
     return []
   }

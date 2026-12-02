@@ -21,7 +21,7 @@ export default async function TryOutMandiri() {
         hasil={(data as HasilTryOut | null) ?? null}
         nilai={nilaiDariHasil((data as HasilTryOut | null) ?? null)}
         petunjukMasuk="Tekan Mulai, periksa datamu, lalu kerjakan."
-        hrefHasil={(id) => `/mandiri/tryout/${id}`}
+        hrefHasil={(id, j) => `/mandiri/tryout/${id}${j ? `?j=${j}` : ''}`}
         lewatiJadwal={penguji === true}
         selesaiJadwal={selesaiJadwal}
       />

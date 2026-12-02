@@ -34,9 +34,9 @@ const fmt = (n: number) => n.toLocaleString('id-ID', { minimumFractionDigits: 1,
 export default async function HasilTryOutAdminPage({
   searchParams,
 }: {
-  searchParams: Promise<{ quiz?: string; attempt?: string }>
+  searchParams: Promise<{ quiz?: string; attempt?: string; jadwal?: string }>
 }) {
-  const { quiz, attempt } = await searchParams
+  const { quiz, attempt, jadwal } = await searchParams
 
   if (!quiz) {
     const daftar = await daftarTryOut()
@@ -65,6 +65,9 @@ export default async function HasilTryOutAdminPage({
               >
                 <p className="font-medium text-gray-900">{t.judul}</p>
                 <p className="mt-1 text-sm text-gray-500">{t.jumlahSelesai} peserta sudah mengirim jawaban</p>
+                {t.jadwal.length > 1 || (t.jadwal.length === 1 && t.jadwal[0].id !== 'tanpa') ? (
+                  <p className="mt-1 text-xs text-gray-400">{t.jadwal.map((j) => `${j.nama}: ${j.jumlahSelesai}`).join(' · ')}</p>
+                ) : null}
               </Link>
             ))}
           </div>
@@ -73,7 +76,9 @@ export default async function HasilTryOutAdminPage({
     )
   }
 
-  const data = await muatTryOut(quiz)
+  const data = await muatTryOut(quiz, { jadwal })
+  const ringkasan = (await daftarTryOut()).find((t) => t.id === quiz)
+  const qs = (j?: string, a?: string) => `/admin/hasil-tryout?quiz=${quiz}${j ? `&jadwal=${j}` : ''}${a ? `&attempt=${a}` : ''}`
   if (!data) {
     return (
       <div className="space-y-4">
@@ -103,7 +108,9 @@ export default async function HasilTryOutAdminPage({
 
   const admin = createAdminClient()
   const { data: kuisPengaturan } = await admin.from('quizzes').select('settings').eq('id', data.id).maybeSingle()
-  const hasilDibuka = ((kuisPengaturan as { settings: Record<string, unknown> | null } | null)?.settings ?? {}).hasil_dibuka === true
+  // Bendera "hasil dibuka": milik jadwal bila satu jadwal dipilih, milik paket (percobaan tanpa jadwal) selain itu.
+  const memilihJadwal = Boolean(jadwal && jadwal !== 'tanpa')
+  const hasilDibuka = memilihJadwal ? data.hasilDibuka : ((kuisPengaturan as { settings: Record<string, unknown> | null } | null)?.settings ?? {}).hasil_dibuka === true
   const { data: siswaMentah } = await admin
     .from('profiles')
     .select('id, full_name, grade')
@@ -137,12 +144,26 @@ export default async function HasilTryOutAdminPage({
       <Link href="/admin/hasil-tryout" className="text-sm text-gray-500 underline">← Semua try out</Link>
 
       <div>
-        <h1 className="text-xl font-semibold text-gray-900">{data.judul}</h1>
+        <h1 className="text-xl font-semibold text-gray-900">{data.judul}{data.jadwalNama ? <span className="text-gray-500"> · {data.jadwalNama}</span> : null}</h1>
         <p className="mt-1 text-sm text-gray-500">
           {ids.length} peserta sudah mengirim jawaban
           {rataNilai !== null && <> · rata-rata nilai <b>{fmt(rataNilai)}</b> dari 100</>}
         </p>
       </div>
+
+      {ringkasan && ringkasan.jadwal.length > 0 && (
+        <div className="flex flex-wrap items-center gap-2 text-sm" role="group" aria-label="Pilih jadwal">
+          <span className="text-gray-500">Jadwal:</span>
+          {[{ id: undefined as string | undefined, nama: 'Semua', jumlahSelesai: ringkasan.jumlahSelesai }, ...ringkasan.jadwal].map((j) => {
+            const aktif = (jadwal ?? undefined) === j.id
+            return (
+              <Link key={j.id ?? 'semua'} href={qs(j.id)} className={`rounded-full px-3 py-1 font-medium ${aktif ? 'bg-blue-600 text-white' : 'border border-slate-300 bg-white text-gray-700 hover:bg-slate-50'}`}>
+                {j.nama} <span className={aktif ? 'text-blue-100' : 'text-gray-400'}>{j.jumlahSelesai}</span>
+              </Link>
+            )
+          })}
+        </div>
+      )}
 
       <p className="text-sm">
         <a href={`${TRYOUT_PATH}/dashboard/quizzes/${data.id}/live`} target="_blank" rel="noopener noreferrer" className="font-medium text-blue-700 hover:underline">
@@ -152,9 +173,10 @@ export default async function HasilTryOutAdminPage({
 
       <form action={aturHasilDibuka} className="flex flex-wrap items-center gap-3 rounded-2xl border border-slate-200 bg-white p-4">
         <input type="hidden" name="quiz_id" value={data.id} />
+        {memilihJadwal && <input type="hidden" name="jadwal_paket_id" value={jadwal} />}
         <input type="hidden" name="buka" value={hasilDibuka ? '0' : '1'} />
         <p className="min-w-60 flex-1 text-sm text-gray-700">
-          Hasil untuk peserta berkode (halaman Hasil di Sora): <b>{hasilDibuka ? 'sudah dibuka' : 'belum dibuka'}</b>.{' '}
+          Hasil untuk peserta {memilihJadwal ? <>di jadwal <b>{data.jadwalNama}</b></> : 'berkode (halaman Hasil di Sora)'}: <b>{hasilDibuka ? 'sudah dibuka' : 'belum dibuka'}</b>.{' '}
           {hasilDibuka
             ? 'Peserta bisa melihat nilai dan capaian dengan kodenya.'
             : 'Buka setelah semua sesi try out selesai, supaya sesi pertama tidak membocorkan ke sesi berikutnya.'}
@@ -190,7 +212,7 @@ export default async function HasilTryOutAdminPage({
                     {percobaanDipilih.studentId && <> · siswa Tera: {namaSiswa.get(percobaanDipilih.studentId)}</>}
                   </p>
                 </div>
-                <Link href={`/admin/hasil-tryout?quiz=${data.id}`} className="shrink-0 text-sm text-gray-500 underline">Tutup</Link>
+                <Link href={qs(jadwal)} className="shrink-0 text-sm text-gray-500 underline">Tutup</Link>
               </div>
               <div className="mt-3">
                 <PohonKompetensi pohon={pohonDipilih} labelPembanding="Rata-rata kelas" />
@@ -279,7 +301,7 @@ export default async function HasilTryOutAdminPage({
                   <div key={p.id} className="space-y-2 px-5 py-3">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <div className="min-w-0">
-                        <Link href={`/admin/hasil-tryout?quiz=${data.id}&attempt=${p.id}`} className="font-medium text-blue-700 hover:underline">
+                        <Link href={qs(jadwal, p.id)} className="font-medium text-blue-700 hover:underline">
                           {p.nama}
                         </Link>
                         <p className="text-xs text-gray-500">

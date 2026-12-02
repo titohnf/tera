@@ -30,6 +30,7 @@ export default async function TryOutSiswaPage({ params }: { params: Promise<{ st
       .select('quiz_id, quizzes!inner(kind, settings)')
       .eq('learner_id', kode.learnerId)
       .not('submitted_at', 'is', null)
+      .is('jadwal_paket_id', null)
       .eq('quizzes.kind', 'tryout')
     for (const r of (data ?? []) as unknown as { quiz_id: string; quizzes: { settings: { hasil_dibuka?: boolean } | null } }[]) {
       selesai.set(r.quiz_id, selesai.get(r.quiz_id) === true || r.quizzes?.settings?.hasil_dibuka === true)
@@ -47,7 +48,7 @@ export default async function TryOutSiswaPage({ params }: { params: Promise<{ st
         paket={paket}
         hasil={hasil}
         petunjukMasuk="Tekan Mulai, periksa datamu, lalu kerjakan."
-        hrefHasil={(id) => `/siswa/${studentId}/tryout/${id}`}
+        hrefHasil={(id, j) => `/siswa/${studentId}/tryout/${id}${j ? `?j=${j}` : ''}`}
         kode={kode?.kode}
         lewatiJadwal={penguji}
         nilai={await muatNilaiAnak(studentId)}

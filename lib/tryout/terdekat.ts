@@ -48,7 +48,7 @@ export async function tryOutTerdekat(studentId: string): Promise<TryOutTerdekat 
 
     const sekarang = Date.now()
     const entri = await entriJadwalAktif()
-    const dikirimJadwal = new Set(await jadwalSudahDikirim(learnerId))
+    const dikirimJadwal = new Set((await jadwalSudahDikirim(learnerId)).map((d) => d.id))
     const perPaket = new Map<string, typeof entri>()
     for (const e of entri) perPaket.set(e.quizId, [...(perPaket.get(e.quizId) ?? []), e])
     // Paket di jadwal aktif dihitung per jadwal (dikirim di jadwal lain tidak menutupnya); paket tanpa jadwal seperti dulu.

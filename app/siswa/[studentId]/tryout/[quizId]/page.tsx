@@ -7,10 +7,11 @@ export const metadata = { title: 'Detail dan Pembahasan Try Out' }
 export const dynamic = 'force-dynamic'
 
 /** Untuk siswa yang masuk dengan kode: soal berurutan nomor dengan jawaban, kunci, dan pembahasan. */
-export default async function DetailTryOutSiswa({ params }: { params: Promise<{ studentId: string; quizId: string }> }) {
+export default async function DetailTryOutSiswa({ params, searchParams }: { params: Promise<{ studentId: string; quizId: string }>; searchParams: Promise<{ j?: string }> }) {
   const { studentId, quizId } = await params
+  const { j } = await searchParams
   await anakOrRedirect(studentId)
-  const d = await muatDetailAnak(studentId, quizId)
+  const d = await muatDetailAnak(studentId, quizId, j)
   if (!d) notFound()
   return (
     <div className="space-y-4">

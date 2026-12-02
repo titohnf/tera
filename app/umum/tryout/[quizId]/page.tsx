@@ -7,11 +7,12 @@ export const metadata = { title: 'Detail dan Pembahasan Try Out' }
 export const dynamic = 'force-dynamic'
 
 /** Peserta umum (masuk dengan kode): soal berurutan nomor dengan jawaban, kunci, dan pembahasan. */
-export default async function PembahasanTryOutUmum({ params }: { params: Promise<{ quizId: string }> }) {
+export default async function PembahasanTryOutUmum({ params, searchParams }: { params: Promise<{ quizId: string }>; searchParams: Promise<{ j?: string }> }) {
   const { quizId } = await params
+  const { j } = await searchParams
   const { kode, studentId } = await umumContext()
-  await alihkanKeTampilanSiswa(studentId, (id) => `/siswa/${id}/tryout/${quizId}`)
-  const d = await muatDetailPesertaKode(kode, quizId)
+  await alihkanKeTampilanSiswa(studentId, (id) => `/siswa/${id}/tryout/${quizId}${j ? `?j=${j}` : ''}`)
+  const d = await muatDetailPesertaKode(kode, quizId, j)
   if (!d) notFound()
   return (
     <div className="space-y-4">

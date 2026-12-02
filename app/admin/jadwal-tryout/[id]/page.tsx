@@ -8,6 +8,7 @@ import {
   tambahPaketKeJadwal,
   ubahJadwal,
 } from '@/lib/actions/admin/jadwal-tryout'
+import { aturHasilDibuka } from '@/lib/actions/admin/peserta-tryout'
 import { TRYOUT_PATH } from '@/lib/tryout/alamat'
 import { hariWib, infoPaket, jamWib, keInputWib, urutJenjang, urutMapel } from '@/lib/tryout/paket'
 
@@ -15,7 +16,7 @@ export const metadata = { title: 'Jadwal Try Out' }
 export const dynamic = 'force-dynamic'
 
 interface Kuis { id: string; title: string; settings: Record<string, unknown> | null }
-interface BarisPaket { id: string; quiz_id: string; urutan: number; opens_at: string | null; closes_at: string | null }
+interface BarisPaket { id: string; quiz_id: string; urutan: number; opens_at: string | null; closes_at: string | null; hasil_dibuka: boolean }
 
 export default async function DetailJadwalTryOutPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params
@@ -25,7 +26,7 @@ export default async function DetailJadwalTryOutPage({ params }: { params: Promi
   const jadwal = j as { id: string; nama: string; catatan: string | null; status: 'aktif' | 'arsip' }
 
   const [{ data: pk }, { data: semua }, { data: dipakai }] = await Promise.all([
-    admin.from('jadwal_tryout_paket').select('id, quiz_id, urutan, opens_at, closes_at').eq('jadwal_id', id),
+    admin.from('jadwal_tryout_paket').select('id, quiz_id, urutan, opens_at, closes_at, hasil_dibuka').eq('jadwal_id', id),
     admin.from('quizzes').select('id, title, settings').eq('kind', 'tryout').eq('status', 'published'),
     admin.from('jadwal_tryout_paket').select('quiz_id').neq('jadwal_id', id),
   ])
@@ -80,7 +81,7 @@ export default async function DetailJadwalTryOutPage({ params }: { params: Promi
         <Link href="/admin/jadwal-tryout" className="text-sm text-blue-600 hover:underline">← Semua jadwal</Link>
         <h1 className="mt-1 text-xl font-semibold text-gray-900">{jadwal.nama}</h1>
         <p className="mt-1 text-sm text-gray-500">
-          Jam diisi dalam WIB; kosongkan jam buka agar paket terbuka tanpa menunggu. Jam tutup kosong = 23.59 WIB di hari jam buka.
+          Jam diisi dalam WIB; kosongkan jam buka agar paket terbuka tanpa menunggu. Jam tutup kosong = 23.59 WIB di hari jam buka. Hasil murid baru terlihat setelah dibuka di sini; buka setelah semua sesi selesai supaya pembahasan tidak bocor.
         </p>
       </div>
 
@@ -147,6 +148,20 @@ export default async function DetailJadwalTryOutPage({ params }: { params: Promi
                   </label>
                   <button type="submit" className="rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700">Simpan jam</button>
                 </form>
+                <div className="mt-3 flex flex-wrap items-center gap-3 border-t border-slate-100 pt-3">
+                  <form action={aturHasilDibuka} className="flex items-center gap-2">
+                    <input type="hidden" name="quiz_id" value={p.quiz_id} />
+                    <input type="hidden" name="jadwal_paket_id" value={p.id} />
+                    <input type="hidden" name="buka" value={p.hasil_dibuka ? '0' : '1'} />
+                    <span className="text-xs text-gray-600">
+                      Hasil untuk murid: <b>{p.hasil_dibuka ? 'sudah dibuka' : 'belum dibuka'}</b>
+                    </span>
+                    <button type="submit" className="rounded-lg border border-slate-300 px-2.5 py-1 text-xs font-medium text-gray-700 hover:bg-slate-50">
+                      {p.hasil_dibuka ? 'Tutup hasil' : 'Buka hasil'}
+                    </button>
+                  </form>
+                  <Link href={`/admin/hasil-tryout?quiz=${p.quiz_id}&jadwal=${p.id}`} className="text-xs font-medium text-blue-700 hover:underline">Lihat analisis jadwal ini →</Link>
+                </div>
                 <form action={keluarkanPaketDariJadwal} className="mt-2">
                   <input type="hidden" name="id" value={p.id} />
                   <button type="submit" disabled={mulaiN > 0} title={mulaiN > 0 ? 'Sudah ada murid yang mengerjakan di jadwal ini' : undefined} className="text-xs text-red-600 hover:underline disabled:cursor-not-allowed disabled:text-slate-400 disabled:no-underline">

@@ -4,7 +4,7 @@ import type { HasilTryOut } from '@/components/tryout/HasilPeserta'
 import DaftarBerjadwal, { type ItemBerjadwal } from '@/components/tryout/DaftarBerjadwal'
 import { judulDenganSeri, nomorSeri } from '@/lib/tryout/judul'
 import { akhirHariWib, infoPaket, type InfoPaket } from '@/lib/tryout/paket'
-import { entriJadwalAktif } from '@/lib/tryout/jadwal'
+import { entriJadwalAktif, type JadwalDikirim } from '@/lib/tryout/jadwal'
 
 export interface PaketTersedia extends InfoPaket {
   id: string
@@ -70,14 +70,14 @@ export default function DaftarTryOut({
   hasil: HasilTryOut | null
   petunjukMasuk: string
   /** Halaman hasil satu try out (di Tera, tanpa kode atau login lagi). */
-  hrefHasil: (quizId: string) => string
+  hrefHasil: (quizId: string, jadwalPaketId?: string) => string
   kode?: string
   /** Akun penguji: tombol Mulai tidak menunggu jadwal. */
   lewatiJadwal?: boolean
   /** Skor akhir tiap try out yang sudah dikerjakan dan dibuka hasilnya (kunci: id try out). */
   nilai?: Record<string, number | null>
-  /** Id paket-di-jadwal yang sudah dikirim orang ini: paket yang sama di jadwal lain tetap "belum dikerjakan". */
-  selesaiJadwal?: string[]
+  /** Paket-di-jadwal yang sudah dikirim orang ini: paket yang sama di jadwal lain tetap "belum dikerjakan". */
+  selesaiJadwal?: JadwalDikirim[]
 }) {
   const selesaiBuka = new Set((hasil?.paket ?? []).map((p) => p.quiz_id))
   const selesaiTunggu = new Set((hasil?.menunggu ?? []).map((m) => m.quiz_id).filter(Boolean) as string[])
@@ -90,7 +90,7 @@ export default function DaftarTryOut({
   const kunciDari = (p: PaketTersedia) => p.jadwalPaketId ?? p.id
   const seri = nomorSeri(paket.map((p, i) => ({ id: kunciDari(p), jenjang: p.jenjang, mapel: p.mapel, bukaPada: p.bukaPada, dibuat: paket.length - 1 - i })))
 
-  const dikirimDiJadwal = new Set(selesaiJadwal)
+  const dikirimDiJadwal = new Map(selesaiJadwal.map((d) => [d.id, d.hasilDibuka]))
   const item: ItemBerjadwal[] = paket.map((p) => ({
     id: p.id,
     kunci: kunciDari(p),
@@ -103,13 +103,14 @@ export default function DaftarTryOut({
     jumlahSoal: p.jumlahSoal,
     bukaPada: p.bukaPada,
     tutupPada: p.tutupPada,
-    // Paket di jadwal: sudah dikerjakan hanya bila dikirim DI JADWAL ITU; hasilnya (terbaru) ditentukan seperti biasa.
-    keadaan: p.jadwalPaketId && !dikirimDiJadwal.has(p.jadwalPaketId)
-      ? 'belum'
+    // Paket di jadwal: keadaannya mengikuti percobaan DI JADWAL ITU (dan bendera hasil milik jadwal itu).
+    // Paket tanpa jadwal: seperti dulu, menurut hasil per paket.
+    keadaan: p.jadwalPaketId
+      ? !dikirimDiJadwal.has(p.jadwalPaketId) ? 'belum' : dikirimDiJadwal.get(p.jadwalPaketId) ? 'selesai' : 'menunggu'
       : selesaiBuka.has(p.id) ? 'selesai' : selesaiTunggu.has(p.id) || judulTunggu.has(p.judul) ? 'menunggu' : 'belum',
     hrefMulai: awal(p),
-    hrefHasil: hrefHasil(p.id),
-    nilai: selesaiBuka.has(p.id) && !(p.jadwalPaketId && !dikirimDiJadwal.has(p.jadwalPaketId)) ? (nilai?.[p.id] ?? null) : null,
+    hrefHasil: hrefHasil(p.id, p.jadwalPaketId),
+    nilai: p.jadwalPaketId ? (dikirimDiJadwal.get(p.jadwalPaketId) ? (nilai?.[`jp:${p.jadwalPaketId}`] ?? null) : null) : selesaiBuka.has(p.id) ? (nilai?.[p.id] ?? null) : null,
   }))
 
   return paket.length === 0 ? (

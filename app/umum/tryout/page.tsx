@@ -24,7 +24,7 @@ export default async function TryOutUmum() {
         hasil={(data as HasilTryOut | null) ?? null}
         nilai={nilaiDariHasil((data as HasilTryOut | null) ?? null)}
         petunjukMasuk="Tekan Mulai, periksa datamu, lalu kerjakan."
-        hrefHasil={(id) => `/umum/tryout/${id}`}
+        hrefHasil={(id, j) => `/umum/tryout/${id}${j ? `?j=${j}` : ''}`}
         kode={kode}
         lewatiJadwal={penguji === true}
         selesaiJadwal={selesaiJadwal}
