@@ -269,6 +269,19 @@ export const lingkaran = (
 ): Gambar => ({ k: 'lingkaran', jenis, ...o })
 
 /**
+ * diagram himpunan bilangan bersarang: Asli di dalam Cacah di dalam Bulat di dalam Rasional, dan Irasional terpisah, semuanya di dalam Real.
+ * titik: bilangan yang ditaruh di himpunan terkecilnya {l (teks), h: 'asli' | 'cacah' | 'bulat' | 'rasional' | 'irasional'};
+ * sorot: himpunan yang diwarnai (boleh beberapa, mis. ['rasional'] mewarnai juga seluruh isinya karena ikut tercakup).
+ */
+export const himpBil = (
+  o: { titik?: { l: string; h: 'asli' | 'cacah' | 'bulat' | 'rasional' | 'irasional' }[]; sorot?: ('asli' | 'cacah' | 'bulat' | 'rasional' | 'irasional' | 'real')[] } = {},
+): Gambar => ({ k: 'himpbil', ...o })
+/**
+ * diagram Venn dua himpunan. a dan b: anggota (angka atau teks); nama: nama himpunan; sorot: 'irisan', 'gabungan', 'a', atau 'b'.
+ */
+export const venn = (a: (string | number)[], b: (string | number)[], o: { nama?: [string, string]; sorot?: 'irisan' | 'gabungan' | 'a' | 'b' } = {}): Gambar => ({ k: 'venn', a, b, ...o })
+
+/**
  * diagram titik sebaran data, satu baris per kelompok {l (nama), d (data), w (warna)}, di atas garis bilangan lo sampai hi.
  * jk: garis jangkauan dengan tulisannya; kotak: kotak kuartil (Q1, median, Q3) dan sungut; rata: tanda rata-rata (segitiga).
  */
@@ -1868,6 +1881,63 @@ GBR.lingkaran=function(g){
     tks(s,p[0]+dx/dl*14,p[1]+dy/dl*14+5,N[k],{s:15});
     if(L[N[k]])tks(s,p[0]-dx/dl*30,p[1]-dy/dl*30+5,L[N[k]],{s:14,c:PL.merah});
   });
+  return s;
+};
+
+/* himpunan bilangan bersarang */
+GBR.himpbil=function(g){
+  var s=kanvas(320,244,420),so=g.sorot||[],cx=118,cy=134;
+  function ada(n){return so.indexOf(n)>=0}
+  /* satu himpunan dianggap menyala bila disorot atau bila himpunan pembungkusnya disorot (mis. real menyalakan semuanya) */
+  var urut=['asli','cacah','bulat','rasional'];
+  function nyala(n){
+    if(ada('real'))return true;
+    if(ada(n))return true;
+    if(n==='irasional')return false;
+    return urut.indexOf(n)>=0&&urut.slice(urut.indexOf(n)+1).some(ada);
+  }
+  var rr=sg('rect',{x:4,y:4,width:312,height:236,rx:16,fill:ada('real')?PL.biru:'none','fill-opacity':.22,stroke:'currentColor','stroke-width':2.6},s);
+  tks(s,300,22,'Real',{a:'end',s:13,c:PL.biru});
+  var E=[['rasional',118,128,106,92,PL.hijau],['bulat',118,134,80,66,PL.kuning],['cacah',118,134,54,44,PL.oranye],['asli',118,134,28,24,PL.merah]],N={asli:'Asli',cacah:'Cacah',bulat:'Bulat',rasional:'Rasional'};
+  E.forEach(function(e){
+    sg('ellipse',{cx:e[1],cy:e[2],rx:e[3],ry:e[4],fill:e[5],'fill-opacity':nyala(e[0])?.5:.14,stroke:'currentColor','stroke-width':2.2},s);
+  });
+  sg('ellipse',{cx:268,cy:128,rx:44,ry:78,fill:PL.ungu,'fill-opacity':nyala('irasional')?.5:.14,stroke:'currentColor','stroke-width':2.2},s);
+  tks(s,118,128-92+14,'Rasional',{s:11});tks(s,118,134-66+13,'Bulat',{s:11});tks(s,118,134-44+13,'Cacah',{s:11});tks(s,118,134-24+12,'Asli',{s:11});
+  tks(s,268,128-78+34,'Irasional',{s:11});
+  var slot={
+    asli:[[118,140],[100,140],[136,140],[118,158]],
+    cacah:[[74,140],[162,140],[118,172],[100,176]],
+    bulat:[[48,140],[188,140],[118,190],[70,176]],
+    rasional:[[118,212],[26,140],[212,140],[60,200]],
+    irasional:[[268,120],[268,148],[268,176],[268,204]]
+  },used={};
+  (g.titik||[]).forEach(function(t){
+    var k=used[t.h]||0;used[t.h]=k+1;var p=(slot[t.h]||[])[k%4]||[160,120];
+    tks(s,p[0],p[1],t.l,{s:t.l.length>4?10:12});
+  });
+  return s;
+};
+
+/* diagram Venn dua himpunan */
+GBR.venn=function(g){
+  var s=kanvas(320,230,420),r=78,cxa=118,cxb=202,cy=118,so=g.sorot,nm=g.nama||['A','B'];
+  var cid='vn'+Math.floor(Math.random()*1e6);
+  var defs=sg('defs',{},s),cp=sg('clipPath',{id:cid},defs);sg('circle',{cx:cxb,cy:cy,r:r},cp);
+  sg('circle',{cx:cxa,cy:cy,r:r,fill:PL.biru,'fill-opacity':so==='gabungan'||so==='a'?.45:.14},s);
+  sg('circle',{cx:cxb,cy:cy,r:r,fill:PL.merah,'fill-opacity':so==='gabungan'||so==='b'?.45:.14},s);
+  if(so==='irisan')sg('circle',{cx:cxa,cy:cy,r:r,fill:PL.hijau,'fill-opacity':.55,'clip-path':'url(#'+cid+')'},s);
+  sg('circle',{cx:cxa,cy:cy,r:r,fill:'none',stroke:'currentColor','stroke-width':2.4},s);
+  sg('circle',{cx:cxb,cy:cy,r:r,fill:'none',stroke:'currentColor','stroke-width':2.4},s);
+  tks(s,cxa-34,cy-r-6,nm[0],{s:14,c:PL.biru});tks(s,cxb+34,cy-r-6,nm[1],{s:14,c:PL.merah});
+  var inB=function(x){return g.b.indexOf(x)>=0},inA=function(x){return g.a.indexOf(x)>=0};
+  var ha=g.a.filter(function(x){return !inB(x)}),hb=g.b.filter(function(x){return !inA(x)}),hi=g.a.filter(inB);
+  function taruh(L,x,y){
+    var n=L.length,kol=n>4?2:1,per=Math.ceil(n/kol);
+    L.forEach(function(v,i){var c=Math.floor(i/per),rw=i%per;tks(s,x+(kol===2?(c?14:-14):0),y-(per-1)*9+rw*18+5,String(v),{s:13})});
+  }
+  taruh(ha,cxa-40,cy);taruh(hb,cxb+40,cy);
+  if(hi.length)taruh(hi,160,cy);else if(so==='irisan')tks(s,160,cy+5,'\u2205',{s:20});
   return s;
 };
 

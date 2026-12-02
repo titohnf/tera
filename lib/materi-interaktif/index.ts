@@ -52,6 +52,7 @@ import { HTML_EF01 } from './ef01'
 import { HTML_EF02 } from './ef02'
 import { HTML_EF03 } from './ef03'
 import { HTML_EF04 } from './ef04'
+import { HTML_EF05 } from './ef05'
 
 /**
  * Daftar materi interaktif, dikunci dengan kode topik Misi (`topik.id`, mis.
@@ -393,6 +394,12 @@ const DAFTAR: MateriInteraktif[] = [
     judul: 'Trigonometri dan Teorema Lingkaran',
     ringkas: 'sin, cos, tan, sudut pusat dan keliling, Thales, segiempat tali busur',
     html: HTML_EF04,
+  },
+  {
+    kode: 'EF-05',
+    judul: 'Himpunan Bilangan',
+    ringkas: 'Asli sampai real, irisan dan gabungan, serta sifat rasional dan irasional',
+    html: HTML_EF05,
   },
 ]
 
