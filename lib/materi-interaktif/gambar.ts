@@ -249,6 +249,26 @@ export const dadu = (sorot: number[] = []): Gambar => ({ k: 'dadu', sorot })
 export const rantai = (item: { t: string; f?: boolean; w?: string }[]): Gambar => ({ k: 'rantai', item })
 
 /**
+ * segitiga siku-siku untuk trigonometri. dep dan sam: panjang sisi depan dan samping (menentukan bentuk), mir: sisi miring.
+ * pada: 'bawah' (sudut yang dihitung di kiri bawah, default) atau 'atas' (sudut di puncak; sisi depan = alas).
+ * lab: teks sisi {dep, sam, mir} (default angka), ang: nama sudut yang dihitung (default 'A');
+ * sorot: peran sisi yang ditebalkan: 'dep' (merah), 'sam' (biru), 'mir' (hijau).
+ */
+export const trig = (
+  dep: number, sam: number, mir: number,
+  o: { pada?: 'bawah' | 'atas'; lab?: { dep?: string; sam?: string; mir?: string }; ang?: string; sorot?: ('dep' | 'sam' | 'mir')[] } = {},
+): Gambar => ({ k: 'trig', dep, sam, mir, ...o })
+/**
+ * lingkaran dengan sudut. jenis: 'pusat' (sudut pusat m derajat dan sudut keliling pada busur yang sama; lab: p, k),
+ * 'thales' (segitiga dengan AB diameter dan sudut siku-siku di C; lab: ab, ac, bc), 'tali' (segiempat tali busur ABCD; lab: A, B, C, D).
+ * nama: nama titik (pusat/thales: [A, B, C], tali: [A, B, C, D]).
+ */
+export const lingkaran = (
+  jenis: 'pusat' | 'thales' | 'tali',
+  o: { m?: number; nama?: string[]; lab?: Record<string, string> } = {},
+): Gambar => ({ k: 'lingkaran', jenis, ...o })
+
+/**
  * diagram titik sebaran data, satu baris per kelompok {l (nama), d (data), w (warna)}, di atas garis bilangan lo sampai hi.
  * jk: garis jangkauan dengan tulisannya; kotak: kotak kuartil (Q1, median, Q3) dan sungut; rata: tanda rata-rata (segitiga).
  */
@@ -1775,6 +1795,78 @@ GBR.rantai=function(g){
       tks(s,x+w[k]/2,cy+6,e.t,{s:e.t.length>5?13:17});
     }
     x+=w[k]+gap;
+  });
+  return s;
+};
+
+/* segitiga siku-siku untuk trigonometri */
+GBR.trig=function(g){
+  var s=kanvas(320,220,420),atas=g.pada==='atas',m=Math.max(g.dep,g.sam),L=g.lab||{};
+  var bw=atas?g.dep:g.sam,vh=atas?g.sam:g.dep,W=Math.max(70,bw/m*200),H=Math.max(60,vh/m*140);
+  var xr=50+W+((200-W)/2),xl=xr-W,yb=190,yt=yb-H;
+  var cd='#d94f3d',cs='#4a7bd0',cm='#2e9a63',so=g.sorot||[];
+  function sisi(x1,y1,x2,y2,peran){
+    var on=so.indexOf(peran)>=0,c=on?({dep:cd,sam:cs,mir:cm})[peran]:'currentColor';
+    var e=sg('line',{x1:x1,y1:y1,x2:x2,y2:y2,stroke:c,'stroke-width':on?5:2.6,'stroke-linecap':'round'},s);return e;
+  }
+  /* peran sisi: alas, tegak, miring */
+  var pA=atas?'dep':'sam',pV=atas?'sam':'dep';
+  sg('polygon',{points:xl+','+yb+' '+xr+','+yb+' '+xr+','+yt,fill:PL.roti,'fill-opacity':.3},s);
+  sisi(xl,yb,xr,yb,pA);sisi(xr,yb,xr,yt,pV);sisi(xl,yb,xr,yt,'mir');
+  garisan(sg('path',{d:'M'+(xr-14)+' '+yb+' L'+(xr-14)+' '+(yb-14)+' L'+xr+' '+(yb-14),fill:'none'},s),1.8);
+  var vx=atas?xr:xl,vy=atas?yt:yb;
+  /* busur sudut yang dihitung */
+  if(!atas){
+    var ang=Math.atan2(yb-yt,xr-xl),r=34;
+    sg('path',{d:'M'+(xl+r)+' '+yb+' A'+r+' '+r+' 0 0 0 '+(xl+r*Math.cos(ang))+' '+(yb-r*Math.sin(ang)),fill:'none',stroke:'currentColor','stroke-width':2},s);
+    tks(s,xl-8,yb-6,g.ang||'A',{a:'end',s:15,c:PL.ungu});
+  }else{
+    var a2=Math.atan2(yb-yt,xr-xl),r2=34;
+    sg('path',{d:'M'+xr+' '+(yt+r2)+' A'+r2+' '+r2+' 0 0 1 '+(xr-r2*Math.cos(a2))+' '+(yt+r2*Math.sin(a2)),fill:'none',stroke:'currentColor','stroke-width':2},s);
+    tks(s,xr,yt-10,g.ang||'A',{s:15,c:PL.ungu});
+  }
+  var lm=L.mir!==undefined?L.mir:String(g.mir),la=L[pA]!==undefined?L[pA]:String(pA==='dep'?g.dep:g.sam),lv=L[pV]!==undefined?L[pV]:String(pV==='dep'?g.dep:g.sam);
+  tks(s,(xl+xr)/2,yb+20,la,{s:15,c:so.indexOf(pA)>=0?(pA==='dep'?cd:cs):'currentColor'});
+  tks(s,xr+10,(yb+yt)/2+5,lv,{a:'start',s:15,c:so.indexOf(pV)>=0?(pV==='dep'?cd:cs):'currentColor'});
+  tks(s,(xl+xr)/2-14,(yb+yt)/2-8,lm,{a:'end',s:15,c:so.indexOf('mir')>=0?cm:'currentColor'});
+  return s;
+};
+
+/* lingkaran: sudut pusat dan keliling, Thales, segiempat tali busur */
+GBR.lingkaran=function(g){
+  var s=kanvas(320,240,400),cx=160,cy=118,R=88,rd=Math.PI/180,L=g.lab||{},N=g.nama||(g.jenis==='tali'?['A','B','C','D']:['A','B','C']);
+  function P(phi){return [cx+R*Math.cos(phi*rd),cy-R*Math.sin(phi*rd)]}
+  function seg(a,b,w,c){return sg('line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],stroke:c||'currentColor','stroke-width':w||2.4,'stroke-linecap':'round'},s)}
+  function dot(p,nm,dx,dy){sg('circle',{cx:p[0],cy:p[1],r:4,fill:'currentColor'},s);tks(s,p[0]+dx,p[1]+dy,nm,{s:15})}
+  sg('circle',{cx:cx,cy:cy,r:R,fill:PL.roti,'fill-opacity':.25,stroke:'currentColor','stroke-width':2.6},s);
+  if(g.jenis==='pusat'){
+    var m=g.m||80,A=P(-90-m/2),B=P(-90+m/2),C=P(90),O=[cx,cy];
+    seg(C,A,2.6,PL.biru);seg(C,B,2.6,PL.biru);seg(O,A,2.6,PL.merah);seg(O,B,2.6,PL.merah);
+    sg('path',{d:'M'+A[0]+' '+A[1]+' A'+R+' '+R+' 0 0 0 '+B[0]+' '+B[1],fill:'none',stroke:PL.ungu,'stroke-width':6,'stroke-linecap':'round'},s);
+    dot(A,N[0],-14,18);dot(B,N[1],14,18);dot(C,N[2],0,-10);sg('circle',{cx:cx,cy:cy,r:3.5,fill:'currentColor'},s);tks(s,cx+10,cy-6,'O',{s:14,a:'start'});
+    if(L.p)tks(s,cx,cy+36,L.p,{s:15,c:PL.merah});
+    if(L.k)tks(s,cx,cy-R+36,L.k,{s:15,c:PL.biru});
+    return s;
+  }
+  if(g.jenis==='thales'){
+    var A2=[cx-R,cy],B2=[cx+R,cy],C2=P(g.phi||58);
+    seg(A2,B2,2.6);seg(A2,C2,2.6,PL.biru);seg(B2,C2,2.6,PL.merah);
+    var ux=(A2[0]-C2[0]),uy=(A2[1]-C2[1]),ul=Math.sqrt(ux*ux+uy*uy),vx=(B2[0]-C2[0]),vy=(B2[1]-C2[1]),vl=Math.sqrt(vx*vx+vy*vy),q=13;
+    ux=ux/ul*q;uy=uy/ul*q;vx=vx/vl*q;vy=vy/vl*q;
+    sg('path',{d:'M'+(C2[0]+ux)+' '+(C2[1]+uy)+' L'+(C2[0]+ux+vx)+' '+(C2[1]+uy+vy)+' L'+(C2[0]+vx)+' '+(C2[1]+vy),fill:'none',stroke:'currentColor','stroke-width':1.8},s);
+    dot(A2,N[0],-14,18);dot(B2,N[1],14,18);dot(C2,N[2],0,-10);
+    if(L.ab)tks(s,cx,cy+22,L.ab,{s:15});
+    if(L.ac)tks(s,(A2[0]+C2[0])/2-10,(A2[1]+C2[1])/2-8,L.ac,{a:'end',s:15,c:PL.biru});
+    if(L.bc)tks(s,(B2[0]+C2[0])/2+10,(B2[1]+C2[1])/2-8,L.bc,{a:'start',s:15,c:PL.merah});
+    return s;
+  }
+  var ph=[215,325,40,140],Q=ph.map(P);
+  for(var i=0;i<4;i++)seg(Q[i],Q[(i+1)%4],2.6,PL.biru);
+  Q.forEach(function(p,k){
+    var dx=p[0]-cx,dy=p[1]-cy,dl=Math.sqrt(dx*dx+dy*dy);
+    sg('circle',{cx:p[0],cy:p[1],r:4,fill:'currentColor'},s);
+    tks(s,p[0]+dx/dl*14,p[1]+dy/dl*14+5,N[k],{s:15});
+    if(L[N[k]])tks(s,p[0]-dx/dl*30,p[1]-dy/dl*30+5,L[N[k]],{s:14,c:PL.merah});
   });
   return s;
 };

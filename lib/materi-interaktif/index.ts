@@ -51,6 +51,7 @@ import { HTML_D19 } from './d19'
 import { HTML_EF01 } from './ef01'
 import { HTML_EF02 } from './ef02'
 import { HTML_EF03 } from './ef03'
+import { HTML_EF04 } from './ef04'
 
 /**
  * Daftar materi interaktif, dikunci dengan kode topik Misi (`topik.id`, mis.
@@ -386,6 +387,12 @@ const DAFTAR: MateriInteraktif[] = [
     judul: 'Transformasi Fungsi',
     ringkas: 'Geser, cermin, dan dilatasi grafik fungsi',
     html: HTML_EF03,
+  },
+  {
+    kode: 'EF-04',
+    judul: 'Trigonometri dan Teorema Lingkaran',
+    ringkas: 'sin, cos, tan, sudut pusat dan keliling, Thales, segiempat tali busur',
+    html: HTML_EF04,
   },
 ]
 
