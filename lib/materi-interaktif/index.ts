@@ -58,6 +58,7 @@ import { HTML_EF07 } from './ef07'
 import { HTML_EF08 } from './ef08'
 import { HTML_EF09 } from './ef09'
 import { HTML_EF10 } from './ef10'
+import { HTML_EF11 } from './ef11'
 
 /**
  * Daftar materi interaktif, dikunci dengan kode topik Misi (`topik.id`, mis.
@@ -435,6 +436,12 @@ const DAFTAR: MateriInteraktif[] = [
     judul: 'Garis, Bidang, dan Kesebangunan Ruang',
     ringkas: 'Kedudukan garis dan bidang, diagonal ruang, dan rasio k, k^2, k^3',
     html: HTML_EF10,
+  },
+  {
+    kode: 'EF-11',
+    judul: 'Komposisi Transformasi Geometri',
+    ringkas: 'Urutan transformasi, yang selalu komutatif, dan dua refleksi menjadi rotasi',
+    html: HTML_EF11,
   },
 ]
 

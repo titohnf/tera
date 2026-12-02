@@ -1578,7 +1578,7 @@ GBR.kartesius=function(g){
   for(i=-r;i<=r;i++){
     var l1=sg('line',{x1:X(i),y1:Y(-r),x2:X(i),y2:Y(r),'stroke-width':1},s);l1.style.stroke='var(--line)';
     var l2=sg('line',{x1:X(-r),y1:Y(i),x2:X(r),y2:Y(i),'stroke-width':1},s);l2.style.stroke='var(--line)';
-    if(i!==0&&(r<=6||i%2===0)){tks(s,X(i),Y(0)+14,String(i).replace('-','\u2212'),{s:10,c:'#6b6878'});tks(s,X(0)-6,Y(i)+4,String(i).replace('-','\u2212'),{a:'end',s:10,c:'#6b6878'})}
+    if(i!==0&&i%(r<=6?1:(r<=12?2:4))===0){tks(s,X(i),Y(0)+14,String(i).replace('-','\u2212'),{s:10,c:'#6b6878'});tks(s,X(0)-6,Y(i)+4,String(i).replace('-','\u2212'),{a:'end',s:10,c:'#6b6878'})}
   }
   garisan(sg('line',{x1:X(-r)-6,y1:Y(0),x2:X(r)+8,y2:Y(0)},s),2.4);garisan(sg('line',{x1:X(0),y1:Y(-r)+6,x2:X(0),y2:Y(r)-8},s),2.4);
   sg('polygon',{points:[X(r)+10,Y(0),X(r)+2,Y(0)-4,X(r)+2,Y(0)+4].join(' '),fill:'currentColor'},s);
