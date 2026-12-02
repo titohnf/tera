@@ -55,6 +55,7 @@ import { HTML_EF04 } from './ef04'
 import { HTML_EF05 } from './ef05'
 import { HTML_EF06 } from './ef06'
 import { HTML_EF07 } from './ef07'
+import { HTML_EF08 } from './ef08'
 
 /**
  * Daftar materi interaktif, dikunci dengan kode topik Misi (`topik.id`, mis.
@@ -414,6 +415,12 @@ const DAFTAR: MateriInteraktif[] = [
     judul: 'Sistem Persamaan dan Pertidaksamaan',
     ringkas: 'Eliminasi, banyak penyelesaian, daerah pertidaksamaan, dan SPLTV',
     html: HTML_EF07,
+  },
+  {
+    kode: 'EF-08',
+    judul: 'Barisan dan Deret Aritmatika',
+    ringkas: 'Suku ke-n, jumlah n suku, sisipan, suku tengah, dan transformasi barisan',
+    html: HTML_EF08,
   },
 ]
 

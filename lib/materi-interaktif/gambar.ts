@@ -298,6 +298,16 @@ export const daerah = (
 ): Gambar => ({ k: 'daerah', r, ...o })
 
 /**
+ * barisan aritmatika sebagai batang: a suku pertama, b beda, n banyak suku (sampai 12). sorot: nomor suku yang diwarnai merah;
+ * tengah: suku tengah (n ganjil) diwarnai hijau; pasang: pasangan suku simetris (U1 dengan Un, U2 dengan U(n-1), ...) diberi warna sama;
+ * nilai: false menyembunyikan angka di atas batang.
+ */
+export const barisanAr = (
+  a: number, b: number, n: number,
+  o: { sorot?: number[]; tengah?: boolean; pasang?: boolean; nilai?: boolean } = {},
+): Gambar => ({ k: 'barisanar', a, b, n, ...o })
+
+/**
  * diagram titik sebaran data, satu baris per kelompok {l (nama), d (data), w (warna)}, di atas garis bilangan lo sampai hi.
  * jk: garis jangkauan dengan tulisannya; kotak: kotak kuartil (Q1, median, Q3) dan sungut; rata: tanda rata-rata (segitiga).
  */
@@ -2006,6 +2016,24 @@ GBR.daerah=function(g){
     sg('circle',{cx:X(t.x),cy:Y(t.y),r:5.5,fill:PL[t.w||'merah'],stroke:'currentColor','stroke-width':2},s);
     if(t.l)tks(s,X(t.x)+8,Y(t.y)-8,t.l,{a:'start',s:12});
   });
+  return s;
+};
+
+/* barisan aritmatika sebagai batang */
+GBR.barisanar=function(g){
+  var n=g.n,a=g.a,b=g.b,v=[],i,mx=1,so=g.sorot||[],mn=0;
+  for(i=0;i<n;i++){v.push(a+i*b);mx=Math.max(mx,a+i*b);mn=Math.min(mn,a+i*b)}
+  var s=kanvas(320,210,420),x0=14,x1=306,bw=(x1-x0)/n,yb=168,H=118,kal=H/Math.max(mx,1),war=[PL.biru,PL.merah,PL.kuning,PL.ungu,PL.oranye,PL.hijau];
+  garisan(sg('line',{x1:x0-4,y1:yb,x2:x1+4,y2:yb},s),2.4);
+  for(i=0;i<n;i++){
+    var h=Math.max(2,v[i]*kal),x=x0+i*bw+bw*0.12,w=bw*0.76,c=PL.roti,fo=.8;
+    if(g.pasang){var pr=Math.min(i,n-1-i);c=PL[['biru','merah','kuning','ungu','oranye','hijau'][pr%6]];fo=.75}
+    if(g.tengah&&n%2===1&&i===(n-1)/2){c=PL.hijau;fo=.95}
+    if(so.indexOf(i+1)>=0){c=PL.merah;fo=.95}
+    sg('rect',{x:x,y:yb-h,width:w,height:h,rx:3,fill:c,'fill-opacity':fo,stroke:'currentColor','stroke-width':1.8},s);
+    if(g.nilai!==false)tks(s,x+w/2,yb-h-5,String(v[i]),{s:n>9?9:(n>7?11:13)});
+    tks(s,x+w/2,yb+17,(n>9?'':'U')+(i+1),{s:n>9?9:11,c:'#6b6878'});
+  }
   return s;
 };
 
