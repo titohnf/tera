@@ -57,6 +57,7 @@ import { HTML_EF06 } from './ef06'
 import { HTML_EF07 } from './ef07'
 import { HTML_EF08 } from './ef08'
 import { HTML_EF09 } from './ef09'
+import { HTML_EF10 } from './ef10'
 
 /**
  * Daftar materi interaktif, dikunci dengan kode topik Misi (`topik.id`, mis.
@@ -428,6 +429,12 @@ const DAFTAR: MateriInteraktif[] = [
     judul: 'Barisan dan Deret Geometri',
     ringkas: 'Rasio, suku ke-n, jumlah n suku, dan jumlah tak hingga',
     html: HTML_EF09,
+  },
+  {
+    kode: 'EF-10',
+    judul: 'Garis, Bidang, dan Kesebangunan Ruang',
+    ringkas: 'Kedudukan garis dan bidang, diagonal ruang, dan rasio k, k^2, k^3',
+    html: HTML_EF10,
   },
 ]
 

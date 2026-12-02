@@ -319,6 +319,16 @@ export const barisanGeo = (
 ): Gambar => ({ k: 'barisangeo', a, r, n, ...o })
 
 /**
+ * balok atau kubus ABCD.EFGH (alas ABCD di bawah, atas EFGH; A kiri depan, B kanan depan, C kanan belakang, D kiri belakang).
+ * p, l, t: panjang AB, lebar BC, tinggi AE (menentukan bentuk; kubus bila sama). seg: ruas yang digambar tebal berwarna
+ * {v: 'AB' atau 'AG' dst, w: warna, label: teks di tengah ruas}; bid: bidang yang diarsir {v: 'BCGF' dst, w};
+ * titik: nama titik yang diberi bulatan. Rusuk yang terhalang (AD, DC, DH) digambar putus-putus.
+ */
+export const ruang = (
+  o: { p?: number; l?: number; t?: number; seg?: { v: string; w?: string; label?: string }[]; bid?: { v: string; w?: string }[]; titik?: string[] } = {},
+): Gambar => ({ k: 'ruang', ...o })
+
+/**
  * diagram titik sebaran data, satu baris per kelompok {l (nama), d (data), w (warna)}, di atas garis bilangan lo sampai hi.
  * jk: garis jangkauan dengan tulisannya; kotak: kotak kuartil (Q1, median, Q3) dan sungut; rata: tanda rata-rata (segitiga).
  */
@@ -2071,6 +2081,36 @@ GBR.barisangeo=function(g){
     var e=sg('line',{x1:x0-4,y1:Y(inf),x2:x1+4,y2:Y(inf),stroke:PL.hijau,'stroke-width':2.6},s);e.setAttribute('stroke-dasharray','7 5');
     tks(s,x1,Y(inf)-5,'S\u221e = '+fn(inf),{a:'end',s:12,c:PL.hijau});
   }
+  return s;
+};
+
+/* balok/kubus ABCD.EFGH dengan proyeksi miring */
+GBR.ruang=function(g){
+  var p=g.p||1,l=g.l||1,t=g.t||1,m=Math.max(p,l*0.8,t),s=kanvas(320,230,420);
+  var W=150*p/m+20,Dp=70*l/m+10,H=110*t/m+10,x0=40,yb=205,dx=Dp*0.7,dy=Dp*0.5;
+  function P(x,y,z){return [x0+x*W+y*dx,yb-z*H-y*dy]}
+  var V={A:P(0,0,0),B:P(1,0,0),C:P(1,1,0),D:P(0,1,0),E:P(0,0,1),F:P(1,0,1),G:P(1,1,1),H:P(0,1,1)};
+  var E=['AB','BC','CD','DA','EF','FG','GH','HE','AE','BF','CG','DH'],tersembunyi={DA:1,CD:1,DH:1},i;
+  (g.bid||[]).forEach(function(b){
+    var pts=b.v.split('').map(function(c){return V[c][0]+','+V[c][1]}).join(' ');
+    sg('polygon',{points:pts,fill:PL[b.w||'hijau'],'fill-opacity':.38,stroke:'none'},s);
+  });
+  E.forEach(function(e){
+    var a=V[e[0]],b=V[e[1]],ln=sg('line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],stroke:'currentColor','stroke-width':2.2,'stroke-linecap':'round'},s);
+    if(tersembunyi[e])ln.setAttribute('stroke-dasharray','5 4');
+  });
+  (g.seg||[]).forEach(function(q,k){
+    var a=V[q.v[0]],b=V[q.v[1]],c=PL[q.w||['merah','biru','ungu','oranye'][k%4]];
+    sg('line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],stroke:c,'stroke-width':5,'stroke-linecap':'round'},s);
+    if(q.label)tks(s,(a[0]+b[0])/2+10,(a[1]+b[1])/2-6,q.label,{a:'start',s:13,c:c});
+  });
+  var T=g.titik||'ABCDEFGH'.split('');
+  Object.keys(V).forEach(function(c){
+    var q=V[c],dxn=(c==='A'||c==='E'||c==='D'||c==='H')?-12:12,dyn=(c==='A'||c==='B'||c==='C'||c==='D')?16:-8;
+    if(c==='D'||c==='C')dyn=-6;
+    tks(s,q[0]+dxn,q[1]+dyn,c,{s:14});
+    if(T.indexOf(c)>=0)sg('circle',{cx:q[0],cy:q[1],r:3.4,fill:'currentColor'},s);
+  });
   return s;
 };
 
