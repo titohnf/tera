@@ -63,6 +63,7 @@ import { HTML_EF12 } from './ef12'
 import { HTML_EF13 } from './ef13'
 import { HTML_EF14 } from './ef14'
 import { HTML_EF15 } from './ef15'
+import { HTML_EF16 } from './ef16'
 
 /**
  * Daftar materi interaktif, dikunci dengan kode topik Misi (`topik.id`, mis.
@@ -470,6 +471,12 @@ const DAFTAR: MateriInteraktif[] = [
     judul: 'Peluang Kejadian Tunggal',
     ringkas: 'Ruang sampel, komplemen, kejadian atau, frekuensi relatif, harapan, dan odds',
     html: HTML_EF15,
+  },
+  {
+    kode: 'EF-16',
+    judul: 'Kejadian Majemuk',
+    ringkas: 'Saling lepas, saling bebas, atau, dan, tanpa pengembalian, dan tabel silang',
+    html: HTML_EF16,
   },
 ]
 
