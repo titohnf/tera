@@ -62,6 +62,7 @@ import { HTML_EF11 } from './ef11'
 import { HTML_EF12 } from './ef12'
 import { HTML_EF13 } from './ef13'
 import { HTML_EF14 } from './ef14'
+import { HTML_EF15 } from './ef15'
 
 /**
  * Daftar materi interaktif, dikunci dengan kode topik Misi (`topik.id`, mis.
@@ -463,6 +464,12 @@ const DAFTAR: MateriInteraktif[] = [
     judul: 'Pusat dan Sebaran Data',
     ringkas: 'Mean, median, modus, ragam, simpangan baku, kuartil, dan data berkelompok',
     html: HTML_EF14,
+  },
+  {
+    kode: 'EF-15',
+    judul: 'Peluang Kejadian Tunggal',
+    ringkas: 'Ruang sampel, komplemen, kejadian atau, frekuensi relatif, harapan, dan odds',
+    html: HTML_EF15,
   },
 ]
 
