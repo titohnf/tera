@@ -1,0 +1,261 @@
+{
+ "catatan": "Kunci dikerjakan Claude; situs tidak menampilkan kunci.",
+ "kunci": {
+  "1": {
+   "indikator": 1,
+   "jenis": "mcq_single",
+   "jawaban": "Meningkatnya pembangunan gedung-gedung berbanding terbalik dengan ketersediaan tanah dan solusinya menetapkan zona perlindungan lahan.",
+   "alasan": "Alih fungsi lahan terjadi karena pembangunan gedung terus bertambah sementara tanah terbatas; solusi yang tepat adalah menetapkan zona perlindungan lahan pertanian.",
+   "periksa": false
+  },
+  "2": {
+   "indikator": 2,
+   "jenis": "mcq_single",
+   "jawaban": "Rp10.000.000,00.",
+   "alasan": "Biaya peluang = nilai alternatif terbaik berikutnya yang dikorbankan, yaitu gaji Rp10.000.000. PERIKSA: C (Rp12.000.000, jumlah kedua alternatif lain) berlaku bila biaya peluang diartikan jumlah semua alternatif yang dilepas.",
+   "periksa": true
+  },
+  "3": {
+   "indikator": 3,
+   "jenis": "mcq_single",
+   "jawaban": "Mencari alternatif bahan baku alami dari daerah lain dengan harga lebih kompetitif.",
+   "alasan": "Prinsip ekonomi: mencari bahan alami alternatif dengan harga lebih kompetitif menjaga kualitas dan biaya sekaligus.",
+   "periksa": false
+  },
+  "4": {
+   "indikator": 4,
+   "jenis": "mcq_single",
+   "jawaban": "harga naik dan jumlah barang turun",
+   "alasan": "Biaya produksi naik menggeser kurva penawaran ke kiri: harga naik, jumlah keseimbangan turun.",
+   "periksa": false
+  },
+  "5": {
+   "indikator": 5,
+   "jenis": "mcq_single",
+   "jawaban": "Tepung 3.250kg, Telur 1.820kg, dan Gula 5.700kg.",
+   "alasan": "Harga naik Rp3.000: tepung Rp18.000 -> Qs = -1250 + 0,25(18.000) = 3.250; telur Rp33.000 -> 500 + 0,04(33.000) = 1.820; gula Rp23.000 -> -1200 + 0,3(23.000) = 5.700.",
+   "periksa": false
+  },
+  "6": {
+   "indikator": 6,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Terjadi kenaikan harga barang sebesar Rp3,00.",
+    "Kuantitas barang mengalami penurunan sebanyak 60 unit.",
+    "Titik harga keseimbangan sebelum pajak yaitu Rp16,00 dan setelah pajak yaitu 19."
+   ],
+   "alasan": "Sebelum pajak: 500 - 20P = 5P + 100 -> P = 16, Q = 180. Pilihan C (harga naik Rp3), D (kuantitas turun 60), dan E (harga 16 menjadi 19) cocok bila pajaknya Rp15 per unit (P = 19, Q = 120). PERIKSA: soal menyebut pajak Rp25, yang menghasilkan P = 21 dan Q = 80 sehingga tidak ada pilihan yang tepat; kemungkinan salah ketik pada soal sumber.",
+   "periksa": true
+  },
+  "7": {
+   "indikator": 7,
+   "jenis": "mcq_single",
+   "jawaban": "kurva permintaan sepeda motor bergerak kebawah (D3)",
+   "alasan": "BBM dan sepeda motor komplementer: harga BBM naik menurunkan permintaan sepeda motor, kurva permintaan bergeser ke kiri/bawah (D3).",
+   "periksa": false
+  },
+  "8": {
+   "indikator": 8,
+   "jenis": "mcq_single",
+   "jawaban": "Rp1.190.000 miliar",
+   "alasan": "PNB = 1.200.000 + 80.000 = 1.280.000; PNN = 1.280.000 - 15.000 = 1.265.000; NI = 1.265.000 - 10.000 = 1.255.000; PI = 1.255.000 - 8.000 - 9.000 - 30.000 + 12.000 = 1.220.000; DI = 1.220.000 - 30.000 = 1.190.000.",
+   "periksa": false
+  },
+  "9": {
+   "indikator": 9,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Munculnya inovasi dan penggunaan teknologi terbaru dalam kegiatan ekonomi.",
+    "Peningkatan dan pemerataan akses pendidikan di seluruh wilayah.",
+    "Meningkatnya akses layanan perbankan terutama dalam penyaluran kredit usaha."
+   ],
+   "alasan": "Inovasi dan teknologi (A), pendidikan (B), dan akses kredit usaha (C) mendorong pertumbuhan. PERIKSA: E (stabilitas harga) juga bisa dianggap faktor pendukung; D (bantuan sosial) lebih terkait pemerataan.",
+   "periksa": true
+  },
+  "10": {
+   "indikator": 10,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "Dari data: pertumbuhan 3,70 (2021) menjadi 5,05 (2023) dengan Gini 0,384 menjadi 0,388 (pernyataan 1 Benar); Gini turun ke 0,379 di 2024 saat pertumbuhan stabil (pernyataan 2 Benar); pernyataan 3 Salah karena 2021-2022 Gini tidak turun. PERIKSA: pertumbuhan 2023 sedikit di bawah 2022, jadi pernyataan 1 bergantung penafsiran.",
+   "periksa": true
+  },
+  "11": {
+   "indikator": 11,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Nilai Indeks Pembangunan Manusia (IPM) kedua negara termasuk dalam kategori tinggi yang mencerminkan tingginya tingkat pendidikan, tingkat kesehatan, dan kesejahteraan penduduknya.",
+    "Tingkat kesejahateraan pada penduduk Negara Vietnam lebih tinggi dibandingkan penduduk Negara Indonesia.",
+    "Kapasitas produksi barang dan jasa kedua negara tersebut terbilang pesat sehingga mencerminkan terjadinya pembangunan ekonomi."
+   ],
+   "alasan": "IPM kedua negara 0,766 dan 0,750 (kategori tinggi) (A); IPM Vietnam lebih tinggi, jadi kesejahteraan Vietnam lebih tinggi (D); produksi pesat mencerminkan pembangunan ekonomi (E). B salah (Vietnam tumbuh 7,09% vs 5,03%). PERIKSA: C menyebut kesejahteraan Indonesia lebih tinggi (pendapatan per kapita memang lebih tinggi).",
+   "periksa": true
+  },
+  "12": {
+   "indikator": 12,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Salah",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "Mely lulusan baru mencari kerja pertama dan Bagas menolak upah rendah: friksional (pernyataan 2 Benar). Yoga tidak memenuhi kualifikasi (struktural) dan Andi PHK akibat turunnya permintaan (siklis), sehingga pernyataan 1 dan 3 Salah. PERIKSA: Bagas sering digolongkan pengangguran sukarela.",
+   "periksa": true
+  },
+  "13": {
+   "indikator": 13,
+   "jenis": "mcq_single",
+   "jawaban": "Menyediakan pelatihan keterampilan di bidang kewirausahaan industri melalui integrasi dalam sistem pendidikan.",
+   "alasan": "Masalah ketidaksesuaian keterampilan lulusan muda diatasi dengan pelatihan keterampilan dan kewirausahaan yang terintegrasi dalam pendidikan.",
+   "periksa": false
+  },
+  "14": {
+   "indikator": 14,
+   "jenis": "mcq_single",
+   "jawaban": "peningkatan permintaan barang yang lebih cepat dari pasokannya",
+   "alasan": "Permintaan meningkat menjelang Ramadan lebih cepat daripada pasokan (hasil panen turun): inflasi tarikan permintaan.",
+   "periksa": false
+  },
+  "15": {
+   "indikator": 15,
+   "jenis": "mcq_single",
+   "jawaban": "115%",
+   "alasan": "IHK agregatif sederhana = jumlah harga 2025 / jumlah harga 2024 x 100 = (45.000 + 26.000 + 25.000 + 19.000) / (40.000 + 24.000 + 22.000 + 14.000) x 100 = 115.000 / 100.000 x 100 = 115%.",
+   "periksa": false
+  },
+  "16": {
+   "indikator": 16,
+   "jenis": "mcq_single",
+   "jawaban": "Sektor kesehatan memberikan dampak terbesar karena mengalami kenaikan indeks harga tertinggi selama periode 2022–2025.",
+   "alasan": "Selama 2022-2025 sektor kesehatan naik paling tinggi (118) dibanding pariwisata (117) dan transportasi (116).",
+   "periksa": false
+  },
+  "17": {
+   "indikator": 17,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Mengatur suku bunga acuan untuk mengendalikan inflasi",
+    "Mengawasi kelancaran sistem pembayaran nasional",
+    "Menjaga stabilitas sistem keuangan nasional"
+   ],
+   "alasan": "Bank Indonesia menetapkan suku bunga acuan, mengawasi sistem pembayaran, dan menjaga stabilitas sistem keuangan. B dan D adalah fungsi bank umum.",
+   "periksa": false
+  },
+  "18": {
+   "indikator": 18,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Menaikkan suku bunga simpanan untuk mendorong peningkatan tabungan masyarakat di perbankan.",
+    "Menjual surat berharga untuk menarik dana masyarakat dan mendukung pembiayaan fiskal."
+   ],
+   "alasan": "Inflasi akibat konsumsi tinggi diatasi dengan kebijakan moneter kontraktif: menaikkan suku bunga simpanan (A) dan menjual surat berharga (B). C, D, E bersifat ekspansif.",
+   "periksa": false
+  },
+  "19": {
+   "indikator": 19,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Langkah yang diambil BI dapat memperluas ruang likuiditas perbankan sehingga memperkuat kemampuan pembiayaan terhadap konsumsi rumah tangga.",
+    "Kebijakan yang dilakukan BI berisiko gagal meningkatkan konsumsi jika tidak dibarengi dengan perbaikan sisi permintaan seperti kenaikan pendapatan riil Masyarakat.",
+    "Kebijakan yang dilakukan BI dapat menjadi sinyal ekspansi moneter, namun dampaknya terbatas bila perbankan memilih menahan kredit karena kehati-hatian terhadap risiko gagal bayar."
+   ],
+   "alasan": "Penurunan GWM memperluas likuiditas (A), tetapi efektivitasnya bergantung permintaan dan kehati-hatian bank (B, C). D keliru (tidak otomatis). PERIKSA: E bernada ganjil (\"dengan pengawasan alokasi kredit\") sehingga tidak dipilih.",
+   "periksa": true
+  },
+  "20": {
+   "indikator": 20,
+   "jenis": "mcq_single",
+   "jawaban": "perubahan preferensi konsumsi masyarakat menuju barang yang lebih sehat dan ramah lingkungan",
+   "alasan": "Pajak regulasi mengubah preferensi konsumen ke barang yang lebih sehat dan ramah lingkungan.",
+   "periksa": false
+  },
+  "21": {
+   "indikator": 21,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Pak Andi membayar pajak langsung, sedangkan Ibu Rani membayar pajak tidak langsung. Keduanya menerapkan prinsip kemudahan dalam pembayaran pajak.",
+    "Pajak yang dibayarkan keduanya menunjukkan penerapan fungsi budgeter karena uang pajak digunakan untuk membiayai pengeluaran negara."
+   ],
+   "alasan": "Pak Andi PPh (langsung), Ibu Rani PPN (tidak langsung) dan keduanya mudah dibayar (A); pajak membiayai pengeluaran negara: fungsi budgeter (B). D keliru (itu fungsi budgeter/alokasi), C dan E salah jenis pajak. PERIKSA: bagian \"prinsip kemudahan\" di A bergantung penafsiran.",
+   "periksa": true
+  },
+  "22": {
+   "indikator": 22,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "membentuk kerjasama dengan peternak sapi atau industri pengolahan kulit mentah untuk memastikan pasokan kulit, dan mencari investor dengan skema bagi hasil.",
+    "berinvestasi dalam riset dan pengembangan untuk menemukan bahan kulit sintetis berkualitas tinggi yang menyerupai kulit asli."
+   ],
+   "alasan": "Menjamin pasokan lewat kerja sama peternak/industri kulit dan investor bagi hasil (B), serta riset bahan pengganti berkualitas (D). A, C, E merugikan atau berisiko. PERIKSA: D bertentangan dengan identitas produk tradisional.",
+   "periksa": true
+  },
+  "23": {
+   "indikator": 23,
+   "jenis": "mcq_single",
+   "jawaban": "menyusun sistem pengelolaan arus kas yang terencana dan pemisahan dana untuk setiap proyek.",
+   "alasan": "Masalah: arus kas tak terencana dan dana proyek bercampur; solusinya sistem pengelolaan arus kas terencana dan pemisahan dana per proyek.",
+   "periksa": false
+  },
+  "24": {
+   "indikator": 24,
+   "jenis": "mcq_single",
+   "jawaban": "Rp3.050.000,00",
+   "alasan": "SHU Rp200.000.000: jasa usaha 50% = 100 juta / penjualan 250 juta x 2 juta = 800.000; jasa modal 30% = 60 juta / simpanan 80 juta x 1 juta = 750.000; jasa pengurus 15% = 30 juta / 20 = 1.500.000. Total 3.050.000.",
+   "periksa": false
+  },
+  "25": {
+   "indikator": 25,
+   "jenis": "mcq_single",
+   "jawaban": "Kerja sama regional untuk ASEAN, kerja sama bilateral untuk perjanjian Indonesia-Korea, dan kerja sama multilateral untuk organisasi perdagangan global.",
+   "alasan": "ASEAN: regional; perjanjian Indonesia-Korea Selatan: bilateral; organisasi perdagangan global (WTO): multilateral.",
+   "periksa": false
+  },
+  "26": {
+   "indikator": 26,
+   "jenis": "mcq_single",
+   "jawaban": "Memberikan subsidi dan insentif kepada industri lokal serta melakukan diversifikasi produk agar lebih kompetitif di pasar global.",
+   "alasan": "Defisit neraca dagang diatasi dengan subsidi dan insentif industri lokal serta diversifikasi produk agar berdaya saing.",
+   "periksa": false
+  },
+  "27": {
+   "indikator": 27,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Dapat menurunkan kepercayaan pembeli dan mencoreng reputasi produk perikanan Indonesia di pasar global.",
+    "Eksportir Indonesia harus meningkatkan sertifikasi perdagangan untuk menghindari diskriminasi tarif di masa mendatang.",
+    "Dapat memicu negara tujuan lain untuk melakukan penyelidikan serupa terhadap produk ekspor Indonesia."
+   ],
+   "alasan": "Tarif tambahan menurunkan kepercayaan pembeli (B), menuntut sertifikasi lebih baik (C), dan dapat memicu penyelidikan serupa negara lain (E). A dan D salah (bea masuk membuat harga lebih tinggi, daya saing turun).",
+   "periksa": false
+  },
+  "28": {
+   "indikator": 28,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Transaksi 1",
+    "Transaksi 3",
+    "Transaksi 4",
+    "Transaksi 5"
+   ],
+   "alasan": "Transaksi 1 menambah kas (aset), 3 menambah aset dan kewajiban, 4 menambah aset (modal), 5 menambah kewajiban. Transaksi 2 hanya memindahkan kas ke sewa dibayar di muka (total aset tetap). PERIKSA: arti \"aset maupun kewajiban\" bergantung penafsiran.",
+   "periksa": true
+  },
+  "29": {
+   "indikator": 29,
+   "jenis": "mcq_single",
+   "jawaban": "harta berkurang menjadi Rp29.450.000,00, utang berkurang menjadi Rp6.000.000,00, dan modal berkurang menjadi Rp23.450.000,00",
+   "alasan": "Awal: harta 31.500.000, utang 8.000.000, modal 23.500.000. Bayar utang 2.000.000 mengurangi kas dan utang; biaya bunga 50.000 mengurangi kas dan modal. Hasil: harta 29.450.000, utang 6.000.000, modal 23.450.000.",
+   "periksa": false
+  },
+  "30": {
+   "indikator": 30,
+   "jenis": "mcq_single",
+   "jawaban": "Rp125.200.000,00",
+   "alasan": "Laba = 93.000.000 + 300.000 - 17.950.000 - 3.050.000 = 72.300.000. Modal akhir = modal awal + laba - prive, sehingga modal awal = 195.000.000 - 72.300.000 + 2.500.000 = 125.200.000.",
+   "periksa": false
+  }
+ }
+}

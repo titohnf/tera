@@ -1,0 +1,602 @@
+{
+ "1": {
+  "elemen": {
+   "nama": "Konsep Dasar Ilmu Ekonomi",
+   "nasional": 40.69
+  },
+  "subelemen": {
+   "nama": "Konsep Dasar Ilmu Ekonomi (Kelangkaan, Biaya Peluang, dan Kegiatan Ekonomi)",
+   "nasional": 40.69
+  },
+  "kompetensi": {
+   "nama": "Menganalisis konsep dasar ilmu ekonomi mencakup kelangkaan, biaya peluang, dan kegiatan ekonomi",
+   "nasional": 40.69
+  },
+  "indikator": {
+   "nama": "Menentukan solusi permasalahan kelangkaan sumber daya ekonomi",
+   "nomor": 1,
+   "nasional": 45.25
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "2": {
+  "elemen": {
+   "nama": "Konsep Dasar Ilmu Ekonomi",
+   "nasional": 40.69
+  },
+  "subelemen": {
+   "nama": "Konsep Dasar Ilmu Ekonomi (Kelangkaan, Biaya Peluang, dan Kegiatan Ekonomi)",
+   "nasional": 40.69
+  },
+  "kompetensi": {
+   "nama": "Menganalisis konsep dasar ilmu ekonomi mencakup kelangkaan, biaya peluang, dan kegiatan ekonomi",
+   "nasional": 40.69
+  },
+  "indikator": {
+   "nama": "Menentukan biaya peluang berdasarkan kegiatan ekonomi.",
+   "nomor": 2,
+   "nasional": 21.27
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "3": {
+  "elemen": {
+   "nama": "Konsep Dasar Ilmu Ekonomi",
+   "nasional": 40.69
+  },
+  "subelemen": {
+   "nama": "Konsep Dasar Ilmu Ekonomi (Kelangkaan, Biaya Peluang, dan Kegiatan Ekonomi)",
+   "nasional": 40.69
+  },
+  "kompetensi": {
+   "nama": "Menganalisis konsep dasar ilmu ekonomi mencakup kelangkaan, biaya peluang, dan kegiatan ekonomi",
+   "nasional": 40.69
+  },
+  "indikator": {
+   "nama": "Menjelaskan cara memecahkan masalah yang dihadapi pelaku ekonomi",
+   "nomor": 3,
+   "nasional": 55.55
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "4": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Permintaan, Penawaran dan Keseimbangan Pasar",
+   "nasional": 24.08
+  },
+  "kompetensi": {
+   "nama": "Menganalisis permintaan, penawaran dan keseimbangan pasar",
+   "nasional": 24.08
+  },
+  "indikator": {
+   "nama": "Menjelaskan faktor yang memengaruhi perubahan harga pada keseimbangan pasar.",
+   "nomor": 4,
+   "nasional": 31.47
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "5": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Permintaan, Penawaran dan Keseimbangan Pasar",
+   "nasional": 24.08
+  },
+  "kompetensi": {
+   "nama": "Menganalisis permintaan, penawaran dan keseimbangan pasar",
+   "nasional": 24.08
+  },
+  "indikator": {
+   "nama": "Menerapkan konsep fungsi penawaran berdasarkan perubahan harga atau barang yang ditawarkan",
+   "nomor": 5,
+   "nasional": 24.45
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "6": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Permintaan, Penawaran dan Keseimbangan Pasar",
+   "nasional": 24.08
+  },
+  "kompetensi": {
+   "nama": "Menganalisis permintaan, penawaran dan keseimbangan pasar",
+   "nasional": 24.08
+  },
+  "indikator": {
+   "nama": "Menganalisis keseimbangan pasar sebelum dan setelah pajak.",
+   "nomor": 6,
+   "nasional": 10.75
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "7": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Permintaan, Penawaran dan Keseimbangan Pasar",
+   "nasional": 24.08
+  },
+  "kompetensi": {
+   "nama": "Menganalisis permintaan, penawaran dan keseimbangan pasar",
+   "nasional": 24.08
+  },
+  "indikator": {
+   "nama": "Mengintreprestasikan grafik permintaan berdasarkan perubahan harga atau barang yang diminta",
+   "nomor": 7,
+   "nasional": 29.66
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "8": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Pendapatan Nasional, Pertumbuhan Ekonomi dan Peran Ekonomi Digital Dalam Pembangunan Ekonomi",
+   "nasional": 32.77
+  },
+  "kompetensi": {
+   "nama": "Menganalisis konsep pendapatan nasional, pertumbuhan ekonomi dan peran ekonomi digital dalam pembangunan ekonomi",
+   "nasional": 32.77
+  },
+  "indikator": {
+   "nama": "Menentukan hasil perhitungan pendapatan nasional",
+   "nomor": 8,
+   "nasional": 21.09
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "9": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Pendapatan Nasional, Pertumbuhan Ekonomi dan Peran Ekonomi Digital Dalam Pembangunan Ekonomi",
+   "nasional": 32.77
+  },
+  "kompetensi": {
+   "nama": "Menganalisis konsep pendapatan nasional, pertumbuhan ekonomi dan peran ekonomi digital dalam pembangunan ekonomi",
+   "nasional": 32.77
+  },
+  "indikator": {
+   "nama": "Menentukan faktor yang memengaruhi pertumbuhan ekonomi",
+   "nomor": 9,
+   "nasional": 23.06
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "10": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Pendapatan Nasional, Pertumbuhan Ekonomi dan Peran Ekonomi Digital Dalam Pembangunan Ekonomi",
+   "nasional": 32.77
+  },
+  "kompetensi": {
+   "nama": "Menganalisis konsep pendapatan nasional, pertumbuhan ekonomi dan peran ekonomi digital dalam pembangunan ekonomi",
+   "nasional": 32.77
+  },
+  "indikator": {
+   "nama": "Menginterpretasi keterkaitan antara pertumbuhan ekonomi terhadap kesejahteraan masyarakat.",
+   "nomor": 10,
+   "nasional": 65.74
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "11": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Pendapatan Nasional, Pertumbuhan Ekonomi dan Peran Ekonomi Digital Dalam Pembangunan Ekonomi",
+   "nasional": 32.77
+  },
+  "kompetensi": {
+   "nama": "Menganalisis konsep pendapatan nasional, pertumbuhan ekonomi dan peran ekonomi digital dalam pembangunan ekonomi",
+   "nasional": 32.77
+  },
+  "indikator": {
+   "nama": "Menginterpretasikan kondisi pembangunan ekonomi berdasarkan data dua negara",
+   "nomor": 11,
+   "nasional": 21.18
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "12": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Ketenagakerjaan",
+   "nasional": 47.18
+  },
+  "kompetensi": {
+   "nama": "mengidentifikasi konsep ketenagakerjaan dan permasalahannya",
+   "nasional": 47.18
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi jenis pengangguran",
+   "nomor": 12,
+   "nasional": 48.37
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "13": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Ketenagakerjaan",
+   "nasional": 47.18
+  },
+  "kompetensi": {
+   "nama": "mengidentifikasi konsep ketenagakerjaan dan permasalahannya",
+   "nasional": 47.18
+  },
+  "indikator": {
+   "nama": "Menganalisis pemecahan masalah pengangguran",
+   "nomor": 13,
+   "nasional": 46.0
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "14": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Indeks Harga dan Inflasi",
+   "nasional": 33.75
+  },
+  "kompetensi": {
+   "nama": "Mengaplikasikan konsep indeks harga dan inflasi",
+   "nasional": 33.75
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi faktor penyebab inflasi.",
+   "nomor": 14,
+   "nasional": 43.71
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "15": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Indeks Harga dan Inflasi",
+   "nasional": 33.75
+  },
+  "kompetensi": {
+   "nama": "Mengaplikasikan konsep indeks harga dan inflasi",
+   "nasional": 33.75
+  },
+  "indikator": {
+   "nama": "Menghitung indeks harga konsumen (IHK) dengan metode agregat sederhana",
+   "nomor": 15,
+   "nasional": 34.28
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "16": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Indeks Harga dan Inflasi",
+   "nasional": 33.75
+  },
+  "kompetensi": {
+   "nama": "Mengaplikasikan konsep indeks harga dan inflasi",
+   "nasional": 33.75
+  },
+  "indikator": {
+   "nama": "Menganalisis yang berdampak terhadapl aju inflasi",
+   "nomor": 16,
+   "nasional": 23.27
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "17": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Bank Sentral dan Kebijakan Moneter",
+   "nasional": 16.16
+  },
+  "kompetensi": {
+   "nama": "Mengidentifikasi peran bank sentral dan menganalisis kebijakan moneter dalam kehidupan sehari-hari",
+   "nasional": 16.16
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi peran dan fungsi bank sentral",
+   "nomor": 17,
+   "nasional": 23.28
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "18": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Bank Sentral dan Kebijakan Moneter",
+   "nasional": 16.16
+  },
+  "kompetensi": {
+   "nama": "Mengidentifikasi peran bank sentral dan menganalisis kebijakan moneter dalam kehidupan sehari-hari",
+   "nasional": 16.16
+  },
+  "indikator": {
+   "nama": "Menentukan instrumen kebijakan moneter",
+   "nomor": 18,
+   "nasional": 10.97
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "19": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Bank Sentral dan Kebijakan Moneter",
+   "nasional": 16.16
+  },
+  "kompetensi": {
+   "nama": "Mengidentifikasi peran bank sentral dan menganalisis kebijakan moneter dalam kehidupan sehari-hari",
+   "nasional": 16.16
+  },
+  "indikator": {
+   "nama": "Mengevaluasi instrumen kebijakan moneter",
+   "nomor": 19,
+   "nasional": 14.23
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "20": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Kebijakan Fiskal dan Perpajakan",
+   "nasional": 23.13
+  },
+  "kompetensi": {
+   "nama": "Menerapkan konsep perpajakan dan menganalisis kebijakan fiskal dalam kehidupan sehari-hari",
+   "nasional": 23.13
+  },
+  "indikator": {
+   "nama": "Menentukan dampak dari penerapan fungsi pajak.",
+   "nomor": 20,
+   "nasional": 39.47
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "21": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Kebijakan Fiskal dan Perpajakan",
+   "nasional": 23.13
+  },
+  "kompetensi": {
+   "nama": "Menerapkan konsep perpajakan dan menganalisis kebijakan fiskal dalam kehidupan sehari-hari",
+   "nasional": 23.13
+  },
+  "indikator": {
+   "nama": "Menyimpulkan jenis/peran/fungsi/prinsip perpajakan.",
+   "nomor": 21,
+   "nasional": 6.79
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "22": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Manajemen Badan Usaha Dalam Perekonomian Indonesia (BUMN, BUMD, BUMS, dan Koperasi)",
+   "nasional": 29.51
+  },
+  "kompetensi": {
+   "nama": "Mendiskripsikan konsep manajemen badan usaha koperasi dalam perekonomian Indonesia",
+   "nasional": 29.51
+  },
+  "indikator": {
+   "nama": "Menjelaskan solusi yang tepat untuk mengatasi masalah badan usaha",
+   "nomor": 22,
+   "nasional": 21.09
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "23": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Manajemen Badan Usaha Dalam Perekonomian Indonesia (BUMN, BUMD, BUMS, dan Koperasi)",
+   "nasional": 29.51
+  },
+  "kompetensi": {
+   "nama": "Mendiskripsikan konsep manajemen badan usaha koperasi dalam perekonomian Indonesia",
+   "nasional": 29.51
+  },
+  "indikator": {
+   "nama": "Menganalisis pemecahan masalah manajemen badan usaha",
+   "nomor": 23,
+   "nasional": 50.25
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "24": {
+  "elemen": {
+   "nama": "Ekonomi Mikro dan Makro",
+   "nasional": 28.87
+  },
+  "subelemen": {
+   "nama": "Manajemen Badan Usaha Dalam Perekonomian Indonesia (BUMN, BUMD, BUMS, dan Koperasi)",
+   "nasional": 29.51
+  },
+  "kompetensi": {
+   "nama": "Mendiskripsikan konsep manajemen badan usaha koperasi dalam perekonomian Indonesia",
+   "nasional": 29.51
+  },
+  "indikator": {
+   "nama": "Menghitung Sisa Hasil Usaha (SHU) yang diperoleh anggota koperasi.",
+   "nomor": 24,
+   "nasional": 17.19
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "25": {
+  "elemen": {
+   "nama": "Ekonomi Internasional",
+   "nasional": 27.07
+  },
+  "subelemen": {
+   "nama": "Kerja Sama Ekonomi dan Perdagangan Internasional",
+   "nasional": 27.07
+  },
+  "kompetensi": {
+   "nama": "Menganalisis kerjasama ekonomi dan perdagangan internasional",
+   "nasional": 27.07
+  },
+  "indikator": {
+   "nama": "Menentukan jenis kerjasama internasional",
+   "nomor": 25,
+   "nasional": 28.54
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "26": {
+  "elemen": {
+   "nama": "Ekonomi Internasional",
+   "nasional": 27.07
+  },
+  "subelemen": {
+   "nama": "Kerja Sama Ekonomi dan Perdagangan Internasional",
+   "nasional": 27.07
+  },
+  "kompetensi": {
+   "nama": "Menganalisis kerjasama ekonomi dan perdagangan internasional",
+   "nasional": 27.07
+  },
+  "indikator": {
+   "nama": "Menganalisis kebijakan perdagangan internasional yang sesuai untuk mengatasi permasalahan tersebut.",
+   "nomor": 26,
+   "nasional": 38.02
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "27": {
+  "elemen": {
+   "nama": "Ekonomi Internasional",
+   "nasional": 27.07
+  },
+  "subelemen": {
+   "nama": "Kerja Sama Ekonomi dan Perdagangan Internasional",
+   "nasional": 27.07
+  },
+  "kompetensi": {
+   "nama": "Menganalisis kerjasama ekonomi dan perdagangan internasional",
+   "nasional": 27.07
+  },
+  "indikator": {
+   "nama": "Menganalisis dampak dari hambatan perdagangan terhadap daya saing ekspor.",
+   "nomor": 27,
+   "nasional": 14.66
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "28": {
+  "elemen": {
+   "nama": "Konsep Dasar Akuntansi",
+   "nasional": 25.12
+  },
+  "subelemen": {
+   "nama": "Persamaan Dasar Akuntansi dan Laporan Keuangan",
+   "nasional": 25.12
+  },
+  "kompetensi": {
+   "nama": "Menganalisis persamaan dasar akuntansi dan laporan keuangan",
+   "nasional": 25.12
+  },
+  "indikator": {
+   "nama": "Menentukan pengaruh perubahan transaksi pada persamaan dasar akuntansi.",
+   "nomor": 28,
+   "nasional": 7.66
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "29": {
+  "elemen": {
+   "nama": "Konsep Dasar Akuntansi",
+   "nasional": 25.12
+  },
+  "subelemen": {
+   "nama": "Persamaan Dasar Akuntansi dan Laporan Keuangan",
+   "nasional": 25.12
+  },
+  "kompetensi": {
+   "nama": "Menganalisis persamaan dasar akuntansi dan laporan keuangan",
+   "nasional": 25.12
+  },
+  "indikator": {
+   "nama": "Menentukan catatan perubahan transaksi pada persamaan dasar akuntansi.",
+   "nomor": 29,
+   "nasional": 33.39
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ },
+ "30": {
+  "elemen": {
+   "nama": "Konsep Dasar Akuntansi",
+   "nasional": 25.12
+  },
+  "subelemen": {
+   "nama": "Persamaan Dasar Akuntansi dan Laporan Keuangan",
+   "nasional": 25.12
+  },
+  "kompetensi": {
+   "nama": "Menganalisis persamaan dasar akuntansi dan laporan keuangan",
+   "nasional": 25.12
+  },
+  "indikator": {
+   "nama": "Menghitung modal awal atau modal akhir perusahaan jasa.",
+   "nomor": 30,
+   "nasional": 34.32
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Ekonomi 2025/2026 (nasional)"
+ }
+}
