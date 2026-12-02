@@ -1,0 +1,652 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try out TKA Sejarah SMA, 30 contoh soal resmi Pusat Asesmen Pendidikan (daya serap TKA 2025/2026, Sejarah SMA/SMK), urutan = urutan halaman daya serap. Kunci buatan Claude, perlu ditinjau guru Sejarah.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Pada tahun 1942, Jepang menduduki wilayah Indonesia. Pemerintah militer Jepang melakukan sejumlah kebijakan di berbagai bidang, di antaranya membubarkan organisasi politik yang ada. Untuk menarik simpati masyarakat, Jepang melakukan propaganda dan membentuk organisasi seperti PUTERA (Pusat Tenaga Rakyat), dan PETA (Pembela Tanah Air). Di sisi lain, ekonomi dan sosial masyarakat Indonesia saat itu mengalami tekanan berat akibat kerja paksa dan kekurangan pangan dalam rangka persiapan perang Jepang di Pasifik.\n\n[pertanyaan]\n\nBerdasarkan informasi di atas, manakah pernyataan yang sesuai dengan cara berpikir sejarah sinkronik?",
+   "options": {
+    "choices": [
+     "Dampak kebijakan Jepang terhadap perlawanan rakyat",
+     "Perubahan organisasi dari masa Belanda ke masa Jepang",
+     "Peristiwa dari masa pra-kemerdekaan hingga masa kemerdekaan",
+     "Perkembangan politik dari zaman penjajahan hingga kemerdekaan",
+     "Kondisi sosial, politik, dan ekonomi dalam satu masa pemerintahan"
+    ]
+   },
+   "correct_answer": "Kondisi sosial, politik, dan ekonomi dalam satu masa pemerintahan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sejarah sinkronik mengkaji berbagai aspek (sosial, politik, ekonomi) dalam satu masa; sejarah diakronik menelusuri perubahan dari waktu ke waktu. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Menurut pendapat Herodotus bahwa sejarah tidak berkembang ke arah depan dengan tujuan yang pasti, tetapi bergerak seperti garis lingkaran yang tinggi rendahnya diakibatkan oleh keadaan manusia.\n\n[pertanyaan]\n\nApakah fokus pengertian sejarah menurut pendapat tersebut?",
+   "options": {
+    "choices": [
+     "Hasil penafsiran subjektif dari para penulis masa lalu.",
+     "Kumpulan fakta masa lampau yang dikaji secara sistematis.",
+     "Bentuk ekspresi imajinatif dalam bentuk tulisan atau sastra.",
+     "Cerita turun-temurun yang dituturkan melalui narasi rakyat.",
+     "Peristiwa yang berlangsung dan berulang dalam kehidupan manusia."
+    ]
+   },
+   "correct_answer": "Peristiwa yang berlangsung dan berulang dalam kehidupan manusia.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Herodotus memandang sejarah bergerak seperti lingkaran: peristiwa berlangsung dan berulang dalam kehidupan manusia. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam meneliti peristiwa Konferensi Asia Afrika 1955, seorang siswa membaca naskah pidato asli Presiden Soekarno dan buku sejarah kontemporer yang membahas dampak konferensi tersebut. Naskah pidato ditulis pada saat acara berlangsung, sedangkan buku ditulis oleh sejarawan pada tahun 2015. Siswa tersebut membandingkan kedua sumber tersebut untuk memahami isi peristiwa dan sudut pandang masa kini.\n\n[pertanyaan]\n\nBagaimana perbedaan karakteristik antara dua bahan yang digunakan siswa tersebut?",
+   "options": {
+    "choices": [
+     "Keduanya memiliki bobot yang sama karena membahas topik yang identik dan ditulis oleh narasumber yang kompeten.",
+     "Buku memiliki kelebihan karena ditulis dengan jarak waktu yang cukup untuk menilai secara objektif peristiwa masa lalu.",
+     "Naskah pidato lebih akurat karena ditulis oleh tokoh penting, sedangkan buku hanya hasil telaah dari generasi selanjutnya.",
+     "Buku lebih mendalam karena menggabungkan banyak sudut pandang, sedangkan naskah hanya mewakili satu pendapat tokoh.",
+     "Naskah pidato pandangan langsung pelaku sejarah, sedangkan buku berisi retrospektif (interpretasi akurat peristiwa masa lalu) dari penulis."
+    ]
+   },
+   "correct_answer": "Naskah pidato pandangan langsung pelaku sejarah, sedangkan buku berisi retrospektif (interpretasi akurat peristiwa masa lalu) dari penulis.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Naskah pidato adalah sumber primer (pandangan langsung pelaku); buku tahun 2015 adalah sumber sekunder yang berisi tafsiran retrospektif. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Pada awal abad ke-17, Surabaya adalah kota pelabuhan yang makmur dengan jaringan perdagangan kuat. Namun, kota ini ditaklukkan oleh Kesultanan Mataram di bawah kepemimpinan Sultan Agung setelah pengepungan panjang dari tahun 1620 hingga 1625.\n\n[pertanyaan]\n\nBagaimanakah pengaruh konflik antara Mataram dengan Surabaya terhadap kehidupan ekonomi di Nusantara?\nKlik jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Mataram menjadi pusat baru perekonomian melalui perdangan dan pelayaran rempah dari Indonesia Timur.",
+     "Surabaya yang tidak lagi menjadi pelabuhan penting dan telah kehilangan dominasinya atas Jawa Timur.",
+     "Terjadi kemunduran perekonomian di pesisir akibat penghancuran kota-kota sekutu dari Surabaya oleh Mataram.",
+     "Menguatnya Kesultanan Makassar sebagai pusat perdagangan rempah-rempah di Nusantara dari Indonesia Timur.",
+     "Mataram menjadi pusat pelayaran dan perdagangan antarregional menggantikan Surabaya yang telah berhasil ditaklukkan."
+    ]
+   },
+   "correct_answer": [
+    "Surabaya yang tidak lagi menjadi pelabuhan penting dan telah kehilangan dominasinya atas Jawa Timur.",
+    "Terjadi kemunduran perekonomian di pesisir akibat penghancuran kota-kota sekutu dari Surabaya oleh Mataram.",
+    "Menguatnya Kesultanan Makassar sebagai pusat perdagangan rempah-rempah di Nusantara dari Indonesia Timur."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Mataram bercorak agraris dan pesisir mengalami kemunduran setelah penghancuran Surabaya (B, C); Makassar menguat sebagai pusat rempah Indonesia Timur (D). A dan E (Mataram menjadi pusat pelayaran) tidak sesuai sifat agraris Mataram. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sumpah Pemuda terjadi pada tanggal 28 Oktober 1928, merupakan momen yang penting dalam sejarah perjuangan kemerdekaan Indonesia. Peristiwa ini merupakan hasil dari Kongres Pemuda II yang diselenggarakan di Jakarta. Hal ini menjadi tonggak penting dalam menyatukan para pemuda dari berbagai latar belakang suku, dan bahasa sebagai satu identitas, bangsa Indonesia. Persatuan ini yang menjadi modal dalam berjuang menggapai kemerdekaan Indonesia.\n\n[pertanyaan]\n\nBerdasarkan informasi diatas, bagaimana perbandingan persatuan dan nasionalisme di masyarakat sebelum dan sesudah Sumpah Pemuda?",
+   "options": {
+    "choices": [
+     "Sebelum adanya Sumpah Pemuda, masyarakat berjuang untuk daerahnya masing-masing, sedangkan sesudahnya muncul perasaan sebagai sebuah bangsa yang satu",
+     "Sebelum adanya Sumpah Pemuda, masyarakat berjuang untuk kolonialisme, sedangkan sesudahnya masyarakat berjuang untuk kelompoknya masing-masing",
+     "Sebelum adanya Sumpah Pemuda, masyarakat berjuang untuk daerahnya masing-masing, sedangkan sesudahnya tidak ada perubahan dalam tujuan berjuang",
+     "Sebelum adanya Sumpah Pemuda, masyarakat telah berjuang bersama-sama sebagai sebuah bangsa, sedangkan sesudahnya tidak ada perbedaan yang signifikan",
+     "Sebelum adanya Sumpah Pemuda, muncul perasaan sebagai sebuah bangsa yang satu, sedangkan sesudahnya perasaan itu semakin kuat dan kokoh"
+    ]
+   },
+   "correct_answer": "Sebelum adanya Sumpah Pemuda, masyarakat berjuang untuk daerahnya masing-masing, sedangkan sesudahnya muncul perasaan sebagai sebuah bangsa yang satu",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sebelum Sumpah Pemuda perjuangan bersifat kedaerahan; sesudahnya tumbuh kesadaran sebagai satu bangsa. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Banten pada awalnya merupakan daerah kekuasaan Kerajaan Pajajaran, namun berhasil ditaklukkan Demak di bawah pimpinan Fatahillah. Peristiwa ini menjadi jalan bagi cepatnya perkembangan Islam di wilayah tersebut. Banten segera tumbuh menjadi pelabuhan penting di Selat Sunda setelah Malaka jatuh ke tangan Portugis pada tahun 1511.\n\n[pertanyaan]\n\nApa saja faktor yang mempengaruhi perkembangan ekonomi Kerajaan Banten sehingga menjadi pelabuhan penting pada periode tersebut?\nKlik jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Pedagang India dan Arab tidak berlabuh lagi di Malaka setelah dikuasai Portugis",
+     "Banten menjadi tujuan pedagang karena menghasilkan lada dan pala yang banyak",
+     "Pedagang dari wilayah bagian Timur Nusantara banyak yang datang ke Banten",
+     "Situasi Majapahit memburuk, sehingga Banten menjadi pusat baru",
+     "Banten merupakan pelabuhan khusus bagi para pedagang dari Eropa"
+    ]
+   },
+   "correct_answer": [
+    "Pedagang India dan Arab tidak berlabuh lagi di Malaka setelah dikuasai Portugis",
+    "Banten menjadi tujuan pedagang karena menghasilkan lada dan pala yang banyak",
+    "Pedagang dari wilayah bagian Timur Nusantara banyak yang datang ke Banten"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jatuhnya Malaka membuat pedagang India dan Arab berpindah ke Banten (A), lada menarik pedagang (B), dan pedagang dari timur datang (C). D dan E tidak sesuai teks. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Demak awalnya merupakan bagian dari wilayah kerajaan Majapahit. Setelah keruntuhan Majapahit, Raden Fatah mendirikan kerajaan Islam Demak. Perkembangan politik ini membuat Demak berperan penting dalam ekonomi.\n\n[pertanyaan]\n\nApa saja faktor yang membuat Demak memiliki peran penting dalam bidang ekonomi?\nKlik jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Demak terkenal sebagai penghasil beras yang mempunyai daerah pertanian luas.",
+     "Situasi politik dan ekonomi Banten sangat kacau sehingga Demak menjadi pusat baru.",
+     "Demak memiliki komoditas ekspor seperti beras, kain tenun, lilin, kayu jati, dan garam.",
+     "Demak tidak menerapkan pajak masuk bagi kapal-kapal yang singgah dan berdagang.",
+     "Demak menjadi pelabuhan penghubung antara wilayah timur dan barat Nusantara."
+    ]
+   },
+   "correct_answer": [
+    "Demak terkenal sebagai penghasil beras yang mempunyai daerah pertanian luas.",
+    "Demak memiliki komoditas ekspor seperti beras, kain tenun, lilin, kayu jati, dan garam.",
+    "Demak menjadi pelabuhan penghubung antara wilayah timur dan barat Nusantara."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Demak makmur dari pertanian beras (A), komoditas ekspor (C), dan letaknya sebagai penghubung timur-barat (E). B dan D tidak didukung teks. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Agama Islam masuk ke Nusantara melalui berbagai cara, salah satunya adalah melalui jalur perdagangan. Beberapa ahli berpendapat bahwa Islam dibawa oleh para pedagang dari Gujarat.\n\n[pertanyaan]\n\nApa bukti yang mendukung teori Gujarat tersebut?",
+   "options": {
+    "choices": [
+     "Makam Sunan Ampel di Surabaya.",
+     "Nisan Syekh Rukunuddin di Barus.",
+     "Nisan Syekh Jumadil Kubro di Troloyo.",
+     "Makam Fatimah Binti Maimun di Gresik.",
+     "Nisan Sultan Malik Al-Saleh di Samura Pasai."
+    ]
+   },
+   "correct_answer": "Nisan Sultan Malik Al-Saleh di Samura Pasai.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Batu nisan Sultan Malik al-Saleh di Samudra Pasai berasal dari Gujarat, bukti utama teori Gujarat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Walisongo, sebutan bagi kelompok yang berperan penting dalam penyebaran Islam di Pulau Jawa. Wali Songo memperkenalkan agama Islam melalui berbagai pendekatan kepada masyarakat. Wali Songo menggunakan berbagai pendekatan budaya untuk menyebarkan Islam di Jawa, seperti cerita pewayangan dengan tokoh Islam dan pertunjukan seni.\n\n[pertanyaan]\n\nManakah dari pernyataan berikut yang menunjukkan fakta yang tepat dan tidak tepat tentang jejak budaya Islam di Jawa?\nKlik pilihan Tepat atau Tidak Tepat untuk setiap pernyataan di bawah ini!",
+   "options": {
+    "statements": [
+     "Pembaharuan bentuk wayang yang sebelumnya berbentuk gambar manusia menjadi gambar dekoratif",
+     "Menggunakan tembang-tembang Jawa dalam menyampaikan tuntunan-tuntunan hidup",
+     "Pertunjukan tari Sanghyang saat melakukan upacara keagamaan tradisional"
+    ],
+    "answer_labels": [
+     "Tepat",
+     "Tidak Tepat"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Wayang diubah menjadi bentuk dekoratif dan tembang Jawa dipakai untuk dakwah (Tepat). Tari Sanghyang adalah tradisi Hindu-Bali, bukan jejak budaya Islam (Tidak Tepat). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Perang Tellumpoccoe terjadi pada 1582–1611 di Sulawesi Selatan sebagai konflik antara Kesultanan Gowa-Tallo dan aliansi kerajaan-kerajaan Bugis (Bone, Wajo, Soppeng).\n\n[pertanyaan]\n\nBagaimana dampak perang tersebut dalam kehidupan ekonomi di Nusantara?\nKlik jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Kemenangan Gowa-Tallo memperkuat kontrol atas jalur perdagangan rempah di Indonesia Timur",
+     "Perang tersebut memperkuat posisi kerajaan-kerajaan Bugis dalam perdagangan internasional",
+     "Gowa-Tallo menjadi penguasa perekonomian di jalur pelayaran sekitar Sulawesi Selatan",
+     "Perdagangan lokal di kawasan Sulawesi bagian selatan menjadi lebih bebas dan tidak terpusat",
+     "Pengaruh Bone di bidang ekonomi melemah setelah kekalahannya dengan kerajaan Gowa-Tallo"
+    ]
+   },
+   "correct_answer": [
+    "Kemenangan Gowa-Tallo memperkuat kontrol atas jalur perdagangan rempah di Indonesia Timur",
+    "Gowa-Tallo menjadi penguasa perekonomian di jalur pelayaran sekitar Sulawesi Selatan",
+    "Pengaruh Bone di bidang ekonomi melemah setelah kekalahannya dengan kerajaan Gowa-Tallo"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gowa-Tallo menang: menguasai jalur rempah Indonesia Timur dan pelayaran Sulawesi Selatan (A, C), dan pengaruh Bone melemah (E). B dan D berlawanan dengan hasil perang. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g001.png@@]\n\r\nCandi Borobudur dihiasi ribuan panel relief yang mengisahkan ajaran Buddha dan kehidupan sehari-hari masyarakat Jawa kuno. Gambar ini memperlihatkan Relief Karmawibhangga Panel nomor 65 di Candi Borobudur yang menggambarkan aktivitas masyarakat Jawa Kuno.\n\r\nSumber gambar:\nhttps://kebudayaan.kemdikbud.go.id/bkborobudur/wp-content/uploads/sites/12/2019/04/IMG_20190411_093937-e1554951877688.jpg\n\n[pertanyaan]\n\nApa penggambaran yang tepat dari Relief Karmawibhangga Panel nomor 65 tentang kehidupan sosial masyarakat?",
+   "options": {
+    "choices": [
+     "Masyarakat menjadikan anjing sebagai penjaga sawah dari serangan hama yang memakan padi.",
+     "Masyarakat belum mengenal metode penyimpanan padi, sehingga padi langsung dikonsumsi.",
+     "Padi menjadi satu-satunya tanaman yang sudah bisa dibudidayakan oleh masyarakat Mataram kuno.",
+     "Masyarakat menjadikan padi sebagai persembahan kepada Dewa, sehingga ditemukan pada relief candi.",
+     "Masyarakat Jawa Kuno sudah menghadapi hama tikus ketika membudidayakan padi di sawah."
+    ]
+   },
+   "correct_answer": "Masyarakat Jawa Kuno sudah menghadapi hama tikus ketika membudidayakan padi di sawah.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Relief Karmawibhangga panel 65 menggambarkan sawah padi yang diganggu tikus. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g002.png@@]\n\r\nPada bulan April 1595, Belanda memulai pelayaran menuju Nusantara di bawah pimpinan Cornelis de Houtman. Belanda menempuh rute Pantai Barat Afrika – Tanjung Harapan–Samudra Hindia–Selat Sunda–Banten. Belanda akhirnya sampai di Nusantara melalui Selat Sunda dan merapat di Banten pada tahun 1596.\n\n[pertanyaan]\n\nApa tujuan utama Bangsa Belanda datang ke Nusantara ?",
+   "options": {
+    "choices": [
+     "Membuktikan kegemilangan dunia Timur",
+     "Menunjukkan kehebatan Eropa di mata Asia",
+     "Menguasai bandar perdagangan di Malaka",
+     "Mencari sumber penghasil rempah-rempah",
+     "Melakukan eksplorasi untuk kepentingan Belanda"
+    ]
+   },
+   "correct_answer": "Mencari sumber penghasil rempah-rempah",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tujuan utama Belanda datang ke Nusantara adalah mencari sumber rempah-rempah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Bangsa Spanyol sebagai salah satu bangsa Eropa yang melakukan penjelajahan Samudera. Beberapa tokoh penjelajahan samudera dari negara ini di antaranya adalah Christophorus Columbus, Francisco Pizarro dan Magellan.\n\n[pertanyaan]\n\nManakah jalur pelayaran Bangsa Spanyol sehingga sampai di Nusantara?",
+   "options": {
+    "choices": [
+     "Eropa-Samudra Atlantik-Benua Amerika-Samudra Pasifik-Filipina-Malaka",
+     "Eropa-Samudra Atlantik-Benua Amerika-Samudera Pasifik-Filipina-Maluku",
+     "Eropa-Samudera Atlantik-Benua Amerika-Samudera Pasifik-Goa India-Malaka",
+     "Eropa-Pantai Barat Afrika-Tanjung Harapan- Pantai Timur Afrika-Kalikut India-Malaka",
+     "Eropa-Pantai Barat Afrika-Tanjung Harapan- Pantai Timur Afrika-Kalikut India-Maluku-Malaka"
+    ]
+   },
+   "correct_answer": "Eropa-Samudra Atlantik-Benua Amerika-Samudera Pasifik-Filipina-Maluku",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jalur Spanyol: Eropa, Atlantik, Amerika, Pasifik, Filipina, Maluku. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Kehidupan global semakin berkembang dengan maraknya penjelajahan samudra orang-orang Eropa ke dunia Timur. Begitu juga peristiwa di kawasan Laut Tengah pada tahun 1453 turut meramaikan kedatangan bangsa Eropa ke Nusantara.\n\n[pertanyaan]\n\nPeristiwa apa yang terjadi di Laut Tengah sehingga melatarbelakangi kedatangan bangsa Eropa ke Nusantara?",
+   "options": {
+    "choices": [
+     "Terjadi persaingan dagang sesama bangsa Eropa",
+     "Mencari sumber daya alam lain seperti logam mulia",
+     "Bangsa Eropa ingin memperluas wilayah kekuasaannya",
+     "Semangat dan dorongan untuk melanjutkan Perang Salib",
+     "Jatuhnya kekuasaan Konstantinopel ke tangan Turki Usmani"
+    ]
+   },
+   "correct_answer": "Jatuhnya kekuasaan Konstantinopel ke tangan Turki Usmani",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jatuhnya Konstantinopel ke Turki Usmani (1453) menutup jalur dagang lama dan mendorong bangsa Eropa mencari rempah langsung. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Gajah Mada, Mahapatih Majapahit, mengucapkan Sumpah Palapa untuk menyatukan Nusantara. Sumpah ini membawa Majapahit mencapai puncak kejayaannya sebagai kekuatan yang disegani. Sejarawan George Coedes menuliskan bahwa Gajah Mada merupakan tokoh penting dalam perluasan supremasi/kekuasaan tertinggi Majapahit pada masa Hayam Wuruk.\n\n[pertanyaan]\n\nBerdasarkan informasi di atas, manakah penafsiran yang paling tepat mengenai Sumpah Palapa bagi Majapahit?\nPilih tepat atau tidak tepat mengenai pentingnya Sumpah Palapa bagi Majapahit!",
+   "options": {
+    "statements": [
+     "Sumpah Palapa tujuan menyatukan nusantara.",
+     "Sumpah Palapa berfokus perluasan wilayah daratan.",
+     "Sumpah Palapa mencerminkan luhur cita-cita Majapahit."
+    ],
+    "answer_labels": [
+     "Tepat",
+     "Tidak Tepat"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sumpah Palapa bertujuan menyatukan Nusantara (Tepat); fokusnya wilayah kepulauan, bukan daratan (Tidak Tepat). PERIKSA: pernyataan 3 (\"mencerminkan luhur cita-cita\") bersifat penilaian. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g003.png@@]\n\r\nGambar ini menunjukkan ilustrasi pelaksanaan hukuman yang dikenal sebagai poenale sanctie yang banyak dilakukakan pada perkebunan kolonial di Sumatera Timur pada akhir abad ke-19. Praktik seperti ini diterapkan kepada pekerja perkebunan yang dianggap melanggar peraturan.\n\r\nSumber: Raden Roro Mei/Pusmendik, 2025\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, manakah di antara pernyataan berikut yang paling tepat menunjukkan pengaruh praktik poenale sanctie terhadap kehidupan pekerja pada masa kolonial?",
+   "options": {
+    "choices": [
+     "Membuat para pekerja kehilangan kemerdekaannya",
+     "Menurunkan produktivitas dan kesejahteraan para kuli perkebunan",
+     "Menciptakan kesenjangan baru antara para kuli dengan pegawai Eropa",
+     "Menjadi bentuk eksploitasi pekerja karena mereka tidak bisa istirahat atau libur",
+     "Menjadi bentuk penindasan yang menimbulkan ketakutan di kalangan pekerja perkebunan"
+    ]
+   },
+   "correct_answer": "Menjadi bentuk penindasan yang menimbulkan ketakutan di kalangan pekerja perkebunan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ilustrasi hukuman poenale sanctie menunjukkan penindasan yang menimbulkan ketakutan. PERIKSA: A, B, dan D juga dapat dipertahankan. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Persaingan Portugis dan Spanyol di Maluku diakhiri dengan perjanjian Saragosa 1529. Portugis tetap di Maluku, sementara Spanyol harus bergerak ke Filipina. Portugis semakin berkuasa dengan melakukan monopoli perdagangan di Maluku. Hal ini mengancam kedudukan raja-raja di Maluku.\n\n[pertanyaan]\n\nStrategi apa yang digunakan rakyat Maluku untuk melawan Portugis?\nPilihlah benar atau salah dari pernyataan tentang strategi perlawanan yang dilakukan rakyat Maluku dalam menghadapi Portugis!",
+   "options": {
+    "statements": [
+     "Menyeimbangkan pengaruh asing melalui kerjasama dengan penguasa wilayah Papua, Jawa, dan Sumatra",
+     "Melakukan perlawanan terbuka melalui serangan militer baik darat maupun laut pada Portugis",
+     "Melakukan hubungan diplomasi melalui perjanjian monopoli dengan Portugis"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Rakyat Maluku melawan terbuka secara militer di darat dan laut (Benar); perjanjian monopoli berarti tunduk, bukan strategi melawan (Salah). PERIKSA: pernyataan 1 (kerja sama dengan Papua, Jawa, Sumatra) tidak lazim dibahas buku teks. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Ki Hajar Dewantara dikenal sebagai tokoh pergerakan nasional yang gigih memperjuangkan kemerdekaan melalui jalur pendidikan, pers, dan diplomasi. Ia mendirikan Taman Siswa sebagai bentuk perlawanan terhadap diskriminasi pendidikan kolonial dan aktif menyuarakan pentingnya pendidikan nasional melalui tulisan-tulisan kritis di media. Gagasan dan nilai perjuangannya tetap relevan hingga masa kini.\n\n[pertanyaan]\n\nManakah pernyataan berikut yang mencerminkan ide Ki Hajar Dewantara dan masih relevan untuk kehidupan masa kini?\nKlik jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Pentingnya pendidikan sebagai alat membangun bangsa.",
+     "Menggunakan segala cara untuk mencapai tujuan yang diinginkan.",
+     "Mempertahankan semua tradisi yang diturunkan oleh generasi sebelumnya.",
+     "Mendorong penggunaan media sosial untuk menyebarkan informasi yang benar.",
+     "Menjaga persatuan dan semangat nasionalisme di tengah keberagaman Indonesia."
+    ]
+   },
+   "correct_answer": [
+    "Pentingnya pendidikan sebagai alat membangun bangsa.",
+    "Mendorong penggunaan media sosial untuk menyebarkan informasi yang benar.",
+    "Menjaga persatuan dan semangat nasionalisme di tengah keberagaman Indonesia."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gagasan pendidikan sebagai alat membangun bangsa (A), penyebaran informasi benar lewat media (D), dan persatuan di tengah keberagaman (E) relevan. B dan C bertentangan dengan gagasannya. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Mohammad Hatta dikenal sebagai tokoh nasionalis yang memperjuangkan kemerdekaan Indonesia melalui jalur diplomasi dan pendidikan. Ia juga menekankan pentingnya koperasi sebagai pilar ekonomi kerakyatan.\n\n[pertanyaan]\n\nJika Anda adalah seorang pemuda yang ingin menghidupkan semangat Mohammad Hatta di masa kini, manakah tindakan yang tepat yang mencerminkan semangat tersebut?\nklik jawaban benar! Jawaban benar lebih dari satu",
+   "options": {
+    "choices": [
+     "Mendirikan koperasi digital untuk memberdayakan UMKM lokal",
+     "Aktif berdiplomasi dan berdialog dalam organisasi internasional pemuda",
+     "Menggalang dana dari investor asing untuk dominasi pasar lokal",
+     "Menyebarkan nilai-nilai ekonomi kerakyatan dengan memahami literasi keuangan",
+     "Mendorong penguasaan pasar oleh korporasi besar agar efisien"
+    ]
+   },
+   "correct_answer": [
+    "Mendirikan koperasi digital untuk memberdayakan UMKM lokal",
+    "Aktif berdiplomasi dan berdialog dalam organisasi internasional pemuda",
+    "Menyebarkan nilai-nilai ekonomi kerakyatan dengan memahami literasi keuangan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Semangat Hatta: koperasi digital (A), diplomasi (B), ekonomi kerakyatan dan literasi keuangan (D). C dan E bertentangan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Ekonomi Kerakyatan digagas oleh Mohammad Hatta, yang bertujuan untuk membangun perekonomian rakyat melalui koperasi, dengan prinsip kebersamaan, kekuasaan milik rakyat, dan lebih mementingkan kepentingan umum. Namun, fakta saat ini jurang sosial melebar antara buruh dan pemilik modal. Pemerintah membuat proyek sosial ekonomi untuk menjembatani kesenjangan tersebut.\n\n[pertanyaan]\n\nManakah yang mencerminkan nilai-nilai dari semangat ekonomi Bung Hatta?\nPilih jawaban benar? jawaban benar lebih dari satu",
+   "options": {
+    "choices": [
+     "Pemberian progam investasi gratis untuk kalangan pengusaha makro",
+     "Deregulasi total yang mengabaikan perlindungan usaha mikro",
+     "Pengembangan koperasi pekerja di sektor informal",
+     "Pelatihan kewirausahaan berbasis komunitas lokal",
+     "Kolaborasi antara UMKM dan koperasi digital"
+    ]
+   },
+   "correct_answer": [
+    "Pengembangan koperasi pekerja di sektor informal",
+    "Pelatihan kewirausahaan berbasis komunitas lokal",
+    "Kolaborasi antara UMKM dan koperasi digital"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Nilai ekonomi kerakyatan: koperasi pekerja (C), kewirausahaan komunitas (D), kolaborasi UMKM-koperasi (E). A dan B bertentangan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perlawanan Aceh yang dipimpin oleh Teuku Abdul Jalil adalah salah satu bentuk perlawanan menghadapi pendudukan Jepang. Pasukan Jepang dikerahkan dari Bireun, Lhok Sukon, Lhokseumawe. Blang Kampong Teungah juga diserbu Jepang pada 13 November 1942. Teuku Abdul Djalil dan 19 orang pengikutnya meninggal.\n\n[pertanyaan]\n\nApakah yang menjadi alasan perlawanan Teuku Abdul Jalil terhadap Jepang di Aceh?",
+   "options": {
+    "choices": [
+     "Didirikannya guseikanbu (pusat militer).",
+     "Penerapan Seikerei (membungkuk kearah timur matahari).",
+     "Praktik Jugun Ianfu (perbudakan perempuan).",
+     "Dibentuknya Kumiai (Lembaga ekonomi).",
+     "Kewajiban Tencosetsu (hari raya ulang tahun kaisar)."
+    ]
+   },
+   "correct_answer": "Penerapan Seikerei (membungkuk kearah timur matahari).",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Perlawanan rakyat Aceh dipicu seikerei (membungkuk ke arah matahari terbit) yang bertentangan dengan keyakinan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perlawanan yang dipimpin oleh Kiai Zainal Mustafa meletus pada bulan Februari 1944. Dia seorang tokoh dari Singaparna, Tasik Malaya, Jawa Barat. Ia sangat menentang kebijakan-kebijakan Jepang.\n\n[pertanyaan]\n\nApakah yang mendorong perlawanan Kiai Zainal Mustafa kepada Jepang di Singaparna?",
+   "options": {
+    "choices": [
+     "Perlakuan militer Jepang yang menyebabkan penderitaan rakyat",
+     "Kewajiban rakyat untuk menanam jenis tanaman pangan tertentu",
+     "Rakyat wajib membayar pajak kepada Jepang dalam bentuk uang",
+     "Sistem sewa tanah yang mengakibatkan rakyat terjerat banyak hutang",
+     "Kelaparan akibat adanya kebijakan tanam paksa atau disebut Cultuur stelsel"
+    ]
+   },
+   "correct_answer": "Perlakuan militer Jepang yang menyebabkan penderitaan rakyat",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pilihan yang paling umum: penderitaan rakyat akibat tindakan militer Jepang. PERIKSA: sejarahnya terkait kewajiban seikerei dan penyerahan padi, tetapi tidak ada pilihan itu. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Jepang menjadi negara industri karena keberhasilan Restorasi Meiji/kebangkitan modernisasi. Kebutuhan akan modal pada kegiatan industri memicu Jepang melakukan ekspansi ke Indonesia.\n\n[pertanyaan]\n\nBagaimana karakteristik kebijakan Jepang pada masyarakat saat menjajah Indonesia?\nPilihlah Benar atau Salah pada pernyataan berikut !",
+   "options": {
+    "statements": [
+     "Mengutamakan kegiatan ekonomi untuk kepentingan militer",
+     "Jepang membagi wilayah Indonesia menjadi tiga pemerintahan militer",
+     "Lebih mementingkan peperangan dalam mengeksploitasi sumber daya alam"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ekonomi untuk kepentingan militer dan tiga pemerintahan militer sesuai fakta; pernyataan 3 menyalahartikan tujuan eksploitasi (bukan peperangan itu sendiri). PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Tritura merupakan respons mahasiswa terhadap situasi politik dan ekonomi Indonesia pasca peristiwa G30S 1965. Tergambar pada tabel berikut:\n\r\n[gambar: @@g004.png@@]\n\r\nSumber: Hapsari & Adil, 2023:169\n\n[pertanyaan]\n\nManakah yang termasuk dalam peristiwa penting terkait titik awal lahirnya Orde Baru?\nKlik pilihan Benar atau Salah untuk setiap pernyataan di bawah ini!",
+   "options": {
+    "statements": [
+     "Dikeluarkannya Surat Perintah Sebelas Maret oleh Presiden Soekarno.",
+     "Letjen Soeharto membubarkan Partai Komunis Indonesia (PKI).",
+     "Penetapan Dewan Jenderal oleh Presiden Soekarno."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Supersemar dan pembubaran PKI menjadi titik awal Orde Baru; \"Dewan Jenderal\" bukan penetapan Soekarno. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Supersemar atau Surat Perintah 11 Maret 1966 merupakan surat yang dikeluarkan oleh Presiden Sukarno dan memberikan wewenang luas kepada Letjen Soeharto untuk menjaga stabilitas negara dan menyelamatkan revolusi. Surat ini menjadi titik balik sejarah Indonesia karena memberi dasar legitimasi bagi Soeharto untuk mengambil langkah-langkah strategis selanjutnya.\n\n[pertanyaan]\n\nBagaimana akibat Supersemar sehingga mendorong lahirnya Orde Baru?\nPilih tepat atau tidak tepat setiap fakta kelahiran Orde Baru",
+   "options": {
+    "statements": [
+     "Soeharto leluasa menahan para menteri yang ada di kabinet karena dianggap terlibat dalam Gerakan 30 September1965",
+     "Supersemar secara langsung memberikan mandat kepada Soeharto sebagai Presiden Republik Indonesia",
+     "Soeharto menjadi leluasa untuk mengambil tidakan dalam melakukan pelarangan dan pembubaran terhadap PKI"
+    ],
+    "answer_labels": [
+     "Tepat",
+     "Tidak Tepat"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Supersemar memberi keleluasaan menahan menteri dan membubarkan PKI; Soeharto tidak langsung menjadi presiden (diangkat MPRS 1967-1968). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Tabel: Terkait dualisme kepemimpinan nasional pada awal Orde Baru\n\r\n[gambar: @@g005.png@@]\n\r\nPresiden Soeharto diharapkan segera melakukan pemilu pada tahun 1968. Namun karena berbagai pertimbangan politik dan keamanan, pemilu baru dapat diselenggarakan pada tahun 1971. Setelah pemilu tahun 1971, pemerintah melemparkan gagasan penyederhanaan partai politik. Banyaknya partai politik dianggap tidak memudahkan pembangunan, justru menambah permasalahan.\n\n[pertanyaan]\n\nApa saja langkah-langkah pemerintah dalam mengatasi masalah partai politik?\nKlik pada jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Menciptakan kekuatan politik sipil baru yaitu Sekretariat Bersama (Sekber) Golongan Karya",
+     "Empat partai berhaluan Islam bergabung dalam Partai Persatuan Pembangunan (PPP)",
+     "Lima partai non Islam, bergabung dalam Partai Demokrasi Indonesia (PDI)",
+     "Mendorong dibentuknya Badan Pengawas Pemilu tingkat nasional dan daerah",
+     "Calon presiden dan wakil presiden dari usulan sepuluh partai politik"
+    ]
+   },
+   "correct_answer": [
+    "Menciptakan kekuatan politik sipil baru yaitu Sekretariat Bersama (Sekber) Golongan Karya",
+    "Empat partai berhaluan Islam bergabung dalam Partai Persatuan Pembangunan (PPP)",
+    "Lima partai non Islam, bergabung dalam Partai Demokrasi Indonesia (PDI)"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sekber Golkar, penggabungan partai Islam menjadi PPP dan non-Islam menjadi PDI (penyederhanaan partai 1973). D dan E tidak termasuk. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Setelah berhasil memproklamsikan kemerdekaan Indonesia pada tanggal 17 Agustus 1945, Bangsa Indonesia harus berjuang mempertahankan kemerdekaan. Ancaman dari luar maupun dari dalam mengancam tegaknya kedaulatan Negara Republik Indonesia yang baru saja berdiri. Ancaman dari luar muncul dari Belanda yang tidak mau mengakui kedaulatan Indonesia.\n\n[pertanyaan]\n\nPerjuangan fisik apa saja yang dilakukan oleh rakyat Indonesia untuk mempertahankan kemerdekaan menghadapi Belanda yang ingin menguasai kembali Indonesia ?\nKlik pada semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Pertempuran 10 November 1945",
+     "Pertempuran 5 Hari di Semarang",
+     "Serangan Umum 1 Maret 1949",
+     "Pemberontakan Andi Azis",
+     "Pemberontakan Republik Maluku Selatan"
+    ]
+   },
+   "correct_answer": [
+    "Pertempuran 10 November 1945",
+    "Pertempuran 5 Hari di Semarang",
+    "Serangan Umum 1 Maret 1949"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Perjuangan fisik menghadapi Belanda: 10 November, Pertempuran 5 Hari Semarang, Serangan Umum 1 Maret. D dan E adalah pemberontakan dalam negeri. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Agresi Militer Belanda II dimulai pada tanggal 10 Desember 1948, ketika Belanda menyerbu Yogyakarta dan menawan Presiden serta Wakil Presiden. Sedangkan Syafruddin Prawiranegara membentuk Pemerintahan Darurat Republik Indonesia (PDRI) di Sumatera Barat saat situasi genting. Panglima Soedirman melanjutkan perjuangan melalui gerilya. Sementara itu, diplomasi Indonesia tetap berjalan di forum internasional.\n\r\nSumber:\nBuku Sejarah untuk SMA/MA Kelas XII (Kemdikbud, 2022)\n\n[pertanyaan]\n\nApa bentuk respons strategis bangsa Indonesia dalam mempertahankan kemerdekaan setelah Agresi Militer Belanda II?",
+   "options": {
+    "choices": [
+     "Mendirikan pemerintahan federal di luar Jawa untuk mendapatkan pengakuan Belanda.",
+     "Menawarkan pembentukan negara bersama di bawah pengawasan Dewan keamanan PBB.",
+     "Menyelamatkan struktur pemerintahan melalui PDRI, bergerilya, dan menekan Belanda dengan diplomasi.",
+     "Menjalin aliansi pertahanan dengan negara-negara boneka yang dibentuk oleh pemerintahan Belanda.",
+     "Mengalihkan pusat kekuasaan ke negara bagian yang belum diduduki dan menandatangani perjanjian lokal."
+    ]
+   },
+   "correct_answer": "Menyelamatkan struktur pemerintahan melalui PDRI, bergerilya, dan menekan Belanda dengan diplomasi.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Respons strategis: PDRI, gerilya Soedirman, dan diplomasi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Tabel: Kondisi Ekonomi Masa Demokrasi Liberal\n\r\n[gambar: @@g006.png@@]\n\r\nSumber Tabel: Kementerian Pendidikan dan Kebudayaan. 2015. Sejarah Indonesia Untuk SMA/MA Kelas XII. Jakarta: Kemendikbud, halaman 70-75\n\n[pertanyaan]\n\nBerdasarkan data tersebut, manakah dampak negatif akibat kebijakan pemerintah pada masa Demokrasi Parlementer?\nKlik sesuai atau tidak sesuai dari dari dampak negatif kebijakan pemerintah pada masa Demokrasi Parlementer!",
+   "options": {
+    "statements": [
+     "Kondisi perekonomian yang semakin memburuk akibat defisit anggaran akibat munculnya berbagai macam konflik",
+     "Rencana Sumitro merupakan program yang berkontribusi bagi seluruh lapisan masyarakat",
+     "Pemberian lisensi impor dari Program Gerakan Benteng tidak efektif membangkitkan jiwa wirausaha kaum pribumi"
+    ],
+    "answer_labels": [
+     "Sesuai",
+     "Tidak Sesuai"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tabel menunjukkan defisit anggaran naik, Rencana Sumitro tidak menguntungkan seluruh lapisan (Tidak Sesuai), dan Gerakan Benteng kurang efektif. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan kutipan berikut!\n“Pembangunan mercusuar dianggap sebagai cara menunjukkan keunggulan Indonesia di mata dunia, namun biaya besar yang dikeluarkan menyebabkan krisis ekonomi semakin parah.”\nSumber: Kahin, Nationalism and Revolution in Indonesia, 2010.\n\n[pertanyaan]\n\nBerdasarkan kutipan tersebut, apa kelemahan utama dari kebijakan Politik Mercusuar yang dilaksanakan oleh Presiden Soekarno?",
+   "options": {
+    "choices": [
+     "Proyek besar gagal menarik dukungan negara-negara Blok Timur",
+     "Dana pembangunan dialihkan untuk subsidi pangan dan stabilisasi harga",
+     "Citra internasional Indonesia menguat, tetapi perekonomian rakyat memburuk",
+     "Proyek pembangunan skala nasional berhasil menurunkan laju inflasi secara cepat",
+     "Pemerintah berhasil mengintegrasikan petani dan buruh dalam proyek-proyek mercusuar"
+    ]
+   },
+   "correct_answer": "Citra internasional Indonesia menguat, tetapi perekonomian rakyat memburuk",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kutipan: citra internasional naik tetapi biaya besar memperparah krisis ekonomi. [Kunci buatan Claude.]"
+  }
+ ]
+}

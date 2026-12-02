@@ -1,0 +1,279 @@
+{
+ "catatan": "Kunci dikerjakan Claude; situs tidak menampilkan kunci.",
+ "kunci": {
+  "1": {
+   "indikator": 1,
+   "jenis": "mcq_single",
+   "jawaban": "Kondisi sosial, politik, dan ekonomi dalam satu masa pemerintahan",
+   "alasan": "Sejarah sinkronik mengkaji berbagai aspek (sosial, politik, ekonomi) dalam satu masa; sejarah diakronik menelusuri perubahan dari waktu ke waktu.",
+   "periksa": false
+  },
+  "2": {
+   "indikator": 6,
+   "jenis": "mcq_single",
+   "jawaban": "Peristiwa yang berlangsung dan berulang dalam kehidupan manusia.",
+   "alasan": "Herodotus memandang sejarah bergerak seperti lingkaran: peristiwa berlangsung dan berulang dalam kehidupan manusia.",
+   "periksa": false
+  },
+  "3": {
+   "indikator": 8,
+   "jenis": "mcq_single",
+   "jawaban": "Naskah pidato pandangan langsung pelaku sejarah, sedangkan buku berisi retrospektif (interpretasi akurat peristiwa masa lalu) dari penulis.",
+   "alasan": "Naskah pidato adalah sumber primer (pandangan langsung pelaku); buku tahun 2015 adalah sumber sekunder yang berisi tafsiran retrospektif.",
+   "periksa": false
+  },
+  "4": {
+   "indikator": 13,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Surabaya yang tidak lagi menjadi pelabuhan penting dan telah kehilangan dominasinya atas Jawa Timur.",
+    "Terjadi kemunduran perekonomian di pesisir akibat penghancuran kota-kota sekutu dari Surabaya oleh Mataram.",
+    "Menguatnya Kesultanan Makassar sebagai pusat perdagangan rempah-rempah di Nusantara dari Indonesia Timur."
+   ],
+   "alasan": "Mataram bercorak agraris dan pesisir mengalami kemunduran setelah penghancuran Surabaya (B, C); Makassar menguat sebagai pusat rempah Indonesia Timur (D). A dan E (Mataram menjadi pusat pelayaran) tidak sesuai sifat agraris Mataram. PERIKSA.",
+   "periksa": true
+  },
+  "5": {
+   "indikator": 12,
+   "jenis": "mcq_single",
+   "jawaban": "Sebelum adanya Sumpah Pemuda, masyarakat berjuang untuk daerahnya masing-masing, sedangkan sesudahnya muncul perasaan sebagai sebuah bangsa yang satu",
+   "alasan": "Sebelum Sumpah Pemuda perjuangan bersifat kedaerahan; sesudahnya tumbuh kesadaran sebagai satu bangsa.",
+   "periksa": false
+  },
+  "6": {
+   "indikator": 2,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Pedagang India dan Arab tidak berlabuh lagi di Malaka setelah dikuasai Portugis",
+    "Banten menjadi tujuan pedagang karena menghasilkan lada dan pala yang banyak",
+    "Pedagang dari wilayah bagian Timur Nusantara banyak yang datang ke Banten"
+   ],
+   "alasan": "Jatuhnya Malaka membuat pedagang India dan Arab berpindah ke Banten (A), lada menarik pedagang (B), dan pedagang dari timur datang (C). D dan E tidak sesuai teks.",
+   "periksa": false
+  },
+  "7": {
+   "indikator": 7,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Demak terkenal sebagai penghasil beras yang mempunyai daerah pertanian luas.",
+    "Demak memiliki komoditas ekspor seperti beras, kain tenun, lilin, kayu jati, dan garam.",
+    "Demak menjadi pelabuhan penghubung antara wilayah timur dan barat Nusantara."
+   ],
+   "alasan": "Demak makmur dari pertanian beras (A), komoditas ekspor (C), dan letaknya sebagai penghubung timur-barat (E). B dan D tidak didukung teks.",
+   "periksa": false
+  },
+  "8": {
+   "indikator": 11,
+   "jenis": "mcq_single",
+   "jawaban": "Nisan Sultan Malik Al-Saleh di Samura Pasai.",
+   "alasan": "Batu nisan Sultan Malik al-Saleh di Samudra Pasai berasal dari Gujarat, bukti utama teori Gujarat.",
+   "periksa": false
+  },
+  "9": {
+   "indikator": 16,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Tepat",
+    "Tepat",
+    "Tidak Tepat"
+   ],
+   "alasan": "Wayang diubah menjadi bentuk dekoratif dan tembang Jawa dipakai untuk dakwah (Tepat). Tari Sanghyang adalah tradisi Hindu-Bali, bukan jejak budaya Islam (Tidak Tepat).",
+   "periksa": false
+  },
+  "10": {
+   "indikator": 18,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Kemenangan Gowa-Tallo memperkuat kontrol atas jalur perdagangan rempah di Indonesia Timur",
+    "Gowa-Tallo menjadi penguasa perekonomian di jalur pelayaran sekitar Sulawesi Selatan",
+    "Pengaruh Bone di bidang ekonomi melemah setelah kekalahannya dengan kerajaan Gowa-Tallo"
+   ],
+   "alasan": "Gowa-Tallo menang: menguasai jalur rempah Indonesia Timur dan pelayaran Sulawesi Selatan (A, C), dan pengaruh Bone melemah (E). B dan D berlawanan dengan hasil perang.",
+   "periksa": false
+  },
+  "11": {
+   "indikator": 10,
+   "jenis": "mcq_single",
+   "jawaban": "Masyarakat Jawa Kuno sudah menghadapi hama tikus ketika membudidayakan padi di sawah.",
+   "alasan": "Relief Karmawibhangga panel 65 menggambarkan sawah padi yang diganggu tikus.",
+   "periksa": false
+  },
+  "12": {
+   "indikator": 3,
+   "jenis": "mcq_single",
+   "jawaban": "Mencari sumber penghasil rempah-rempah",
+   "alasan": "Tujuan utama Belanda datang ke Nusantara adalah mencari sumber rempah-rempah.",
+   "periksa": false
+  },
+  "13": {
+   "indikator": 15,
+   "jenis": "mcq_single",
+   "jawaban": "Eropa-Samudra Atlantik-Benua Amerika-Samudera Pasifik-Filipina-Maluku",
+   "alasan": "Jalur Spanyol: Eropa, Atlantik, Amerika, Pasifik, Filipina, Maluku.",
+   "periksa": false
+  },
+  "14": {
+   "indikator": 19,
+   "jenis": "mcq_single",
+   "jawaban": "Jatuhnya kekuasaan Konstantinopel ke tangan Turki Usmani",
+   "alasan": "Jatuhnya Konstantinopel ke Turki Usmani (1453) menutup jalur dagang lama dan mendorong bangsa Eropa mencari rempah langsung.",
+   "periksa": false
+  },
+  "15": {
+   "indikator": 14,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Tepat",
+    "Tidak Tepat",
+    "Tepat"
+   ],
+   "alasan": "Sumpah Palapa bertujuan menyatukan Nusantara (Tepat); fokusnya wilayah kepulauan, bukan daratan (Tidak Tepat). PERIKSA: pernyataan 3 (\"mencerminkan luhur cita-cita\") bersifat penilaian.",
+   "periksa": true
+  },
+  "16": {
+   "indikator": 17,
+   "jenis": "mcq_single",
+   "jawaban": "Menjadi bentuk penindasan yang menimbulkan ketakutan di kalangan pekerja perkebunan",
+   "alasan": "Ilustrasi hukuman poenale sanctie menunjukkan penindasan yang menimbulkan ketakutan. PERIKSA: A, B, dan D juga dapat dipertahankan.",
+   "periksa": true
+  },
+  "17": {
+   "indikator": 21,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Salah",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "Rakyat Maluku melawan terbuka secara militer di darat dan laut (Benar); perjanjian monopoli berarti tunduk, bukan strategi melawan (Salah). PERIKSA: pernyataan 1 (kerja sama dengan Papua, Jawa, Sumatra) tidak lazim dibahas buku teks.",
+   "periksa": true
+  },
+  "18": {
+   "indikator": 4,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Pentingnya pendidikan sebagai alat membangun bangsa.",
+    "Mendorong penggunaan media sosial untuk menyebarkan informasi yang benar.",
+    "Menjaga persatuan dan semangat nasionalisme di tengah keberagaman Indonesia."
+   ],
+   "alasan": "Gagasan pendidikan sebagai alat membangun bangsa (A), penyebaran informasi benar lewat media (D), dan persatuan di tengah keberagaman (E) relevan. B dan C bertentangan dengan gagasannya.",
+   "periksa": false
+  },
+  "19": {
+   "indikator": 20,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Mendirikan koperasi digital untuk memberdayakan UMKM lokal",
+    "Aktif berdiplomasi dan berdialog dalam organisasi internasional pemuda",
+    "Menyebarkan nilai-nilai ekonomi kerakyatan dengan memahami literasi keuangan"
+   ],
+   "alasan": "Semangat Hatta: koperasi digital (A), diplomasi (B), ekonomi kerakyatan dan literasi keuangan (D). C dan E bertentangan.",
+   "periksa": false
+  },
+  "20": {
+   "indikator": 26,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Pengembangan koperasi pekerja di sektor informal",
+    "Pelatihan kewirausahaan berbasis komunitas lokal",
+    "Kolaborasi antara UMKM dan koperasi digital"
+   ],
+   "alasan": "Nilai ekonomi kerakyatan: koperasi pekerja (C), kewirausahaan komunitas (D), kolaborasi UMKM-koperasi (E). A dan B bertentangan.",
+   "periksa": false
+  },
+  "21": {
+   "indikator": 9,
+   "jenis": "mcq_single",
+   "jawaban": "Penerapan Seikerei (membungkuk kearah timur matahari).",
+   "alasan": "Perlawanan rakyat Aceh dipicu seikerei (membungkuk ke arah matahari terbit) yang bertentangan dengan keyakinan.",
+   "periksa": false
+  },
+  "22": {
+   "indikator": 22,
+   "jenis": "mcq_single",
+   "jawaban": "Perlakuan militer Jepang yang menyebabkan penderitaan rakyat",
+   "alasan": "Pilihan yang paling umum: penderitaan rakyat akibat tindakan militer Jepang. PERIKSA: sejarahnya terkait kewajiban seikerei dan penyerahan padi, tetapi tidak ada pilihan itu.",
+   "periksa": true
+  },
+  "23": {
+   "indikator": 24,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "Ekonomi untuk kepentingan militer dan tiga pemerintahan militer sesuai fakta; pernyataan 3 menyalahartikan tujuan eksploitasi (bukan peperangan itu sendiri). PERIKSA.",
+   "periksa": true
+  },
+  "24": {
+   "indikator": 5,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "Supersemar dan pembubaran PKI menjadi titik awal Orde Baru; \"Dewan Jenderal\" bukan penetapan Soekarno.",
+   "periksa": false
+  },
+  "25": {
+   "indikator": 28,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Tepat",
+    "Tidak Tepat",
+    "Tepat"
+   ],
+   "alasan": "Supersemar memberi keleluasaan menahan menteri dan membubarkan PKI; Soeharto tidak langsung menjadi presiden (diangkat MPRS 1967-1968).",
+   "periksa": false
+  },
+  "26": {
+   "indikator": 30,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Menciptakan kekuatan politik sipil baru yaitu Sekretariat Bersama (Sekber) Golongan Karya",
+    "Empat partai berhaluan Islam bergabung dalam Partai Persatuan Pembangunan (PPP)",
+    "Lima partai non Islam, bergabung dalam Partai Demokrasi Indonesia (PDI)"
+   ],
+   "alasan": "Sekber Golkar, penggabungan partai Islam menjadi PPP dan non-Islam menjadi PDI (penyederhanaan partai 1973). D dan E tidak termasuk.",
+   "periksa": false
+  },
+  "27": {
+   "indikator": 23,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Pertempuran 10 November 1945",
+    "Pertempuran 5 Hari di Semarang",
+    "Serangan Umum 1 Maret 1949"
+   ],
+   "alasan": "Perjuangan fisik menghadapi Belanda: 10 November, Pertempuran 5 Hari Semarang, Serangan Umum 1 Maret. D dan E adalah pemberontakan dalam negeri.",
+   "periksa": false
+  },
+  "28": {
+   "indikator": 27,
+   "jenis": "mcq_single",
+   "jawaban": "Menyelamatkan struktur pemerintahan melalui PDRI, bergerilya, dan menekan Belanda dengan diplomasi.",
+   "alasan": "Respons strategis: PDRI, gerilya Soedirman, dan diplomasi.",
+   "periksa": false
+  },
+  "29": {
+   "indikator": 25,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Sesuai",
+    "Tidak Sesuai",
+    "Sesuai"
+   ],
+   "alasan": "Tabel menunjukkan defisit anggaran naik, Rencana Sumitro tidak menguntungkan seluruh lapisan (Tidak Sesuai), dan Gerakan Benteng kurang efektif.",
+   "periksa": false
+  },
+  "30": {
+   "indikator": 29,
+   "jenis": "mcq_single",
+   "jawaban": "Citra internasional Indonesia menguat, tetapi perekonomian rakyat memburuk",
+   "alasan": "Kutipan: citra internasional naik tetapi biaya besar memperparah krisis ekonomi.",
+   "periksa": false
+  }
+ }
+}
