@@ -355,6 +355,12 @@ export const diagramGaris = (
 export const pencacahan = (jenis: 'kali' | 'tambah', a: number, b: number, lab: { la?: string; lb?: string; hasil?: string } = {}): Gambar => ({ k: 'pencacahan', jenis, a, b, lab })
 
 /**
+ * histogram data berkelompok: kelas = [{l (label interval), f (frekuensi)}], batang berimpit. sorot: nomor kelas (mulai 1) yang diwarnai merah;
+ * hi: batas atas sumbu frekuensi; nilai: false menyembunyikan frekuensi di atas batang.
+ */
+export const histogram = (kelas: { l: string; f: number }[], o: { sorot?: number; hi?: number; nilai?: boolean } = {}): Gambar => ({ k: 'histogram', kelas, ...o })
+
+/**
  * diagram titik sebaran data, satu baris per kelompok {l (nama), d (data), w (warna)}, di atas garis bilangan lo sampai hi.
  * jk: garis jangkauan dengan tulisannya; kotak: kotak kuartil (Q1, median, Q3) dan sungut; rata: tanda rata-rata (segitiga).
  */
@@ -2222,6 +2228,22 @@ GBR.pencacahan=function(g){
     tks(s,160,206,a+' + '+b+' = '+(a+b),{s:20});
   }
   if(L.hasil)tks(s,160,224,L.hasil,{s:11,c:'#6b6878'});
+  return s;
+};
+
+/* histogram data berkelompok */
+GBR.histogram=function(g){
+  var K=g.kelas,n=K.length,mx=g.hi||Math.max.apply(null,K.map(function(x){return x.f}))+2,s=kanvas(320,226,420),X0=44,X1=304,Y0=24,Y1=172,bw=(X1-X0)/n,i,st=mx<=10?2:(mx<=20?5:10),v;
+  function Y(f){return Y1-f/mx*(Y1-Y0)}
+  for(v=0;v<=mx;v+=st){var yy=Y(v),ln=sg('line',{x1:X0,y1:yy,x2:X1,y2:yy,'stroke-width':1},s);ln.style.stroke='var(--line)';tks(s,X0-6,yy+4,String(v),{a:'end',s:11,c:'#6b6878'})}
+  garisan(sg('line',{x1:X0,y1:Y0-4,x2:X0,y2:Y1},s),2.4);garisan(sg('line',{x1:X0,y1:Y1,x2:X1+4,y2:Y1},s),2.4);
+  for(i=0;i<n;i++){
+    var on=g.sorot===i+1,x=X0+i*bw;
+    sg('rect',{x:x,y:Y(K[i].f),width:bw,height:Math.max(1,Y1-Y(K[i].f)),fill:on?PL.merah:PL.biru,'fill-opacity':on?.8:.5,stroke:'currentColor','stroke-width':2},s);
+    if(g.nilai!==false)tks(s,x+bw/2,Y(K[i].f)-5,String(K[i].f),{s:12});
+    tks(s,x+bw/2,Y1+16,K[i].l,{s:n>5?9:11});
+  }
+  tks(s,X0-30,Y0-8,'frekuensi',{a:'start',s:10,c:'#6b6878'});
   return s;
 };
 

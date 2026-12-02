@@ -61,6 +61,7 @@ import { HTML_EF10 } from './ef10'
 import { HTML_EF11 } from './ef11'
 import { HTML_EF12 } from './ef12'
 import { HTML_EF13 } from './ef13'
+import { HTML_EF14 } from './ef14'
 
 /**
  * Daftar materi interaktif, dikunci dengan kode topik Misi (`topik.id`, mis.
@@ -456,6 +457,12 @@ const DAFTAR: MateriInteraktif[] = [
     judul: 'Diagram Garis dan Pencacahan',
     ringkas: 'Membaca diagram garis, skala sumbu, serta aturan penjumlahan dan perkalian',
     html: HTML_EF13,
+  },
+  {
+    kode: 'EF-14',
+    judul: 'Pusat dan Sebaran Data',
+    ringkas: 'Mean, median, modus, ragam, simpangan baku, kuartil, dan data berkelompok',
+    html: HTML_EF14,
   },
 ]
 
