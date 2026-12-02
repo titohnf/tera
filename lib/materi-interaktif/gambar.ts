@@ -243,6 +243,12 @@ export const roda = (bagian: { p: number; w: string; l?: string }[]): Gambar => 
 export const dadu = (sorot: number[] = []): Gambar => ({ k: 'dadu', sorot })
 
 /**
+ * rantai mesin fungsi: daftar selang-seling nilai dan fungsi, mis. [{t:'2'}, {t:'g', f:true}, {t:'6'}, {t:'f', f:true}, {t:'16'}].
+ * f: true menggambar kotak fungsi (kuning) di antara dua nilai; w: warna nilai (mis. 'hijau' untuk hasil).
+ */
+export const rantai = (item: { t: string; f?: boolean; w?: string }[]): Gambar => ({ k: 'rantai', item })
+
+/**
  * diagram titik sebaran data, satu baris per kelompok {l (nama), d (data), w (warna)}, di atas garis bilangan lo sampai hi.
  * jk: garis jangkauan dengan tulisannya; kotak: kotak kuartil (Q1, median, Q3) dan sungut; rata: tanda rata-rata (segitiga).
  */
@@ -1749,6 +1755,27 @@ GBR.dadu=function(g){
     if(!on)rc.style.fill='var(--card)';
     P[m].forEach(function(q){sg('circle',{cx:x+22+q[0]*11,cy:34+q[1]*11,r:3.6,fill:'currentColor'},s)});
   }
+  return s;
+};
+
+/* rantai mesin fungsi: nilai -> [fungsi] -> nilai ... */
+GBR.rantai=function(g){
+  var it=g.item,s=kanvas(320,96,420),i,w=it.map(function(x){return x.f?60:Math.max(46,10+x.t.length*10)}),tot=0,gap=14;
+  w.forEach(function(x){tot+=x});tot+=gap*(it.length-1);
+  var x0=Math.max(4,(320-tot)/2),x=x0;
+  it.forEach(function(e,k){
+    var cy=48;
+    if(k>0){garisan(sg('line',{x1:x-gap+1,y1:cy,x2:x-3,y2:cy},s),2.2);sg('polygon',{points:[x-1,cy,x-8,cy-5,x-8,cy+5].join(' '),fill:'currentColor'},s)}
+    if(e.f){
+      garisan(sg('rect',{x:x,y:cy-20,width:w[k],height:40,rx:9,fill:PL.kuning,'fill-opacity':.55},s),2.4);
+      tks(s,x+w[k]/2,cy+6,e.t,{s:e.t.length>4?13:17});
+    }else{
+      var r=sg('rect',{x:x,y:cy-19,width:w[k],height:38,rx:19,fill:e.w?PL[e.w]:'#fff','fill-opacity':e.w?.5:1,stroke:'currentColor','stroke-width':2.2},s);
+      if(!e.w)r.style.fill='var(--card)';
+      tks(s,x+w[k]/2,cy+6,e.t,{s:e.t.length>5?13:17});
+    }
+    x+=w[k]+gap;
+  });
   return s;
 };
 
