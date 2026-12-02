@@ -288,6 +288,16 @@ export const venn = (a: (string | number)[], b: (string | number)[], o: { nama?:
 export const akarBlok = (s: number, m: number, o: { lab?: { luas?: string; bawah?: string } } = {}): Gambar => ({ k: 'akarblok', s, m, ...o })
 
 /**
+ * bidang Kartesius dari -r sampai r dengan garis ax + by = c dan daerah penyelesaian pertidaksamaan.
+ * garis: {a, b, c, op ('=' (hanya garis), '<=', '<', '>=', '>'), w (warna garis)}; semua pertidaksamaan diarsir sebagai irisan
+ * (daerah penyelesaian sistem). Garis batas putus-putus untuk '<' dan '>'. titik: {x, y, l, w}.
+ */
+export const daerah = (
+  r: number,
+  o: { garis?: { a: number; b: number; c: number; op?: '=' | '<=' | '<' | '>=' | '>'; w?: string }[]; titik?: { x: number; y: number; l?: string; w?: string }[] } = {},
+): Gambar => ({ k: 'daerah', r, ...o })
+
+/**
  * diagram titik sebaran data, satu baris per kelompok {l (nama), d (data), w (warna)}, di atas garis bilangan lo sampai hi.
  * jk: garis jangkauan dengan tulisannya; kotak: kotak kuartil (Q1, median, Q3) dan sungut; rata: tanda rata-rata (segitiga).
  */
@@ -1960,6 +1970,42 @@ GBR.akarblok=function(g){
   sg('line',{x1:xs,y1:yb+2,x2:xs+W,y2:yb+2,stroke:PL.merah,'stroke-width':3,'stroke-linecap':'round'},s);
   tks(s,xs+W/2,yb+20,'sisi '+sd,{s:13,c:PL.merah});
   if(L.bawah)tks(s,160,yb+48,L.bawah,{s:14});
+  return s;
+};
+
+/* garis dan daerah penyelesaian pertidaksamaan, daerah dipotong poligon (tepat, tanpa kotak-kotak) */
+GBR.daerah=function(g){
+  var r=g.r||6,s=GBR.kartesius({r:r}),cx=160,cy=125,u=112/r,i,j;
+  function X(x){return cx+x*u}function Y(y){return cy-y*u}
+  var ek=['<=','<','>=','>'],gl=g.garis||[],ar=gl.filter(function(q){return ek.indexOf(q.op)>=0});
+  if(ar.length){
+    var poly=[[-r,-r],[r,-r],[r,r],[-r,r]];
+    ar.forEach(function(q){
+      var sgn=(q.op==='<='||q.op==='<')?1:-1,a=sgn*q.a,b=sgn*q.b,c=sgn*q.c,out=[],n=poly.length;
+      for(i=0;i<n;i++){
+        var P=poly[i],Q=poly[(i+1)%n],fp=a*P[0]+b*P[1]-c,fq=a*Q[0]+b*Q[1]-c;
+        if(fp<=0)out.push(P);
+        if((fp<0&&fq>0)||(fp>0&&fq<0)){var t=fp/(fp-fq);out.push([P[0]+t*(Q[0]-P[0]),P[1]+t*(Q[1]-P[1])])}
+      }
+      poly=out;
+    });
+    if(poly.length>2){
+      var pt=sg('polygon',{points:poly.map(function(p){return X(p[0])+','+Y(p[1])}).join(' '),fill:PL.hijau,'fill-opacity':.42},s);
+      s.insertBefore(pt,s.firstChild);
+    }
+  }
+  gl.forEach(function(q,k){
+    var P=[],e;
+    if(q.b!==0){[-r,r].forEach(function(x){var y=(q.c-q.a*x)/q.b;if(Math.abs(y)<=r+1e-9)P.push([x,y])})}
+    if(q.a!==0){[-r,r].forEach(function(y){var x=(q.c-q.b*y)/q.a;if(Math.abs(x)<=r+1e-9&&!P.some(function(z){return Math.abs(z[0]-x)<1e-6&&Math.abs(z[1]-y)<1e-6}))P.push([x,y])})}
+    if(P.length<2)return;
+    e=sg('line',{x1:X(P[0][0]),y1:Y(P[0][1]),x2:X(P[1][0]),y2:Y(P[1][1]),stroke:PL[q.w||['biru','merah','ungu','oranye'][k%4]],'stroke-width':3,'stroke-linecap':'round'},s);
+    if(q.op==='<'||q.op==='>')e.setAttribute('stroke-dasharray','7 5');
+  });
+  (g.titik||[]).forEach(function(t){
+    sg('circle',{cx:X(t.x),cy:Y(t.y),r:5.5,fill:PL[t.w||'merah'],stroke:'currentColor','stroke-width':2},s);
+    if(t.l)tks(s,X(t.x)+8,Y(t.y)-8,t.l,{a:'start',s:12});
+  });
   return s;
 };
 

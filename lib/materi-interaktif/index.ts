@@ -54,6 +54,7 @@ import { HTML_EF03 } from './ef03'
 import { HTML_EF04 } from './ef04'
 import { HTML_EF05 } from './ef05'
 import { HTML_EF06 } from './ef06'
+import { HTML_EF07 } from './ef07'
 
 /**
  * Daftar materi interaktif, dikunci dengan kode topik Misi (`topik.id`, mis.
@@ -407,6 +408,12 @@ const DAFTAR: MateriInteraktif[] = [
     judul: 'Bentuk Akar dan Pangkat',
     ringkas: 'Menyederhanakan akar, merasionalkan penyebut, dan pangkat pecahan',
     html: HTML_EF06,
+  },
+  {
+    kode: 'EF-07',
+    judul: 'Sistem Persamaan dan Pertidaksamaan',
+    ringkas: 'Eliminasi, banyak penyelesaian, daerah pertidaksamaan, dan SPLTV',
+    html: HTML_EF07,
   },
 ]
 
