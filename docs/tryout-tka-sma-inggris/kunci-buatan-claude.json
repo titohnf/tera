@@ -1,0 +1,236 @@
+{
+ "catatan": "Kunci dikerjakan Claude; situs tidak menampilkan kunci.",
+ "kunci": {
+  "1": {
+   "indikator": 1,
+   "jenis": "mcq_single",
+   "jawaban": "Beginning: A mouse accidentally disturbed a sleeping lion.Problem: The lion was caught in a hunter’s net.Solution: The mouse chewed through the net and set the lion free.Lesson: Even the smallest creature can be a great help.",
+   "alasan": "Ringkasan cerita: tikus mengganggu singa tidur, singa terperangkap jaring pemburu, tikus menggerogoti jaring, pesan: yang kecil pun dapat sangat membantu.",
+   "periksa": false
+  },
+  "2": {
+   "indikator": 6,
+   "jenis": "mcq_single",
+   "jawaban": "using Pomodoro Technique",
+   "alasan": "Infografik teknik no. 4: Pomodoro (belajar 25 menit, istirahat 5 menit) menjaga pikiran tetap segar dan fokus.",
+   "periksa": false
+  },
+  "3": {
+   "indikator": 11,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "The reef is located in the Pacific Ocean near Australia",
+    "The reef can help protect the coast from big waves",
+    "The reef is home to sea turtles and dolphins"
+   ],
+   "alasan": "Teks menyebut: terletak di Samudra Pasifik dekat Australia (B), melindungi pantai dari ombak besar (C), rumah penyu dan lumba-lumba (D). A dan E tidak ada di teks.",
+   "periksa": false
+  },
+  "4": {
+   "indikator": 21,
+   "jenis": "mcq_single",
+   "jawaban": "Hera is a strong lion king.Shero likes to pretend to be strong.The hyenas cause trouble near the river.Hera scares the hyenas, but Shero makes them laugh.Shero learns that making others happy is special.",
+   "alasan": "Urutan peristiwa: Hera raja kuat, Shero pura-pura kuat, hyena bikin onar di sungai, Hera menakuti hyena tetapi Shero membuat mereka tertawa, Shero belajar bahwa membuat orang lain bahagia itu istimewa.",
+   "periksa": false
+  },
+  "5": {
+   "indikator": 2,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Even the small and weak can help the strong",
+    "It’s always good to ask for help when we need it"
+   ],
+   "alasan": "Pesan cerita: yang kecil dan lemah dapat menolong yang kuat (B), dan tak apa meminta tolong saat butuh (C; teks: \"we all need help sometimes\"). A, D, E tidak sesuai.",
+   "periksa": false
+  },
+  "6": {
+   "indikator": 8,
+   "jenis": "mcq_single",
+   "jawaban": "Know your study style → Plan your study time → Practice and repeat → Take a break → Watch lessons videos",
+   "alasan": "Urutan infografik: kenali gaya belajar, jadwal, istirahat (Pomodoro), latihan dan ulang, video pelajaran (teknologi). PERIKSA: D memuat semua butir infografik tetapi urutan \"latihan\" dan \"istirahat\" terbalik; pilihan lain memuat butir yang tidak ada (long breaks, music, less gadgets).",
+   "periksa": true
+  },
+  "7": {
+   "indikator": 22,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Everyone has something special to give, even if they are not the leader",
+    "Being funny and making others smile is just as important as being strong",
+    "Working together is better when people use their different talents"
+   ],
+   "alasan": "Pelajaran: tiap orang punya kelebihan (A), lucu sama pentingnya dengan kuat (B), bekerja sama dengan bakat berbeda (D; Hera dan Shero memerintah bersama). PERIKSA: C dan E juga bisa dibenarkan.",
+   "periksa": true
+  },
+  "8": {
+   "indikator": 7,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Self Management",
+    "Time Management",
+    "Time Management"
+   ],
+   "alasan": "Infografik tidak memberi label kategori; menurut sifatnya: sabar dan gigih = Self Management; Pomodoro dan jadwal konsisten = Time Management. PERIKSA: penafsiran kategori.",
+   "periksa": true
+  },
+  "9": {
+   "indikator": 16,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Long-term financial goals",
+    "Short-term financial goals",
+    "Long-term financial goals"
+   ],
+   "alasan": "Kuliah dan memulai bisnis adalah tujuan jangka panjang; membeli ponsel baru adalah tujuan jangka pendek (teks).",
+   "periksa": false
+  },
+  "10": {
+   "indikator": 17,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Tracking daily expenses using a notebook or app",
+    "Setting financial goals for the short and long term",
+    "Dividing money into saving, spending, and emergency funds"
+   ],
+   "alasan": "Teks dan tabel: mencatat pengeluaran (A), menetapkan tujuan jangka pendek dan panjang (C), membagi uang untuk menabung, belanja, dan dana darurat (E, sesuai anggaran). B dan D merusak pengelolaan uang.",
+   "periksa": false
+  },
+  "11": {
+   "indikator": 3,
+   "jenis": "mcq_single",
+   "jawaban": "The mouse told the lion he might help him one day",
+   "alasan": "Singa melepas tikus karena tikus berjanji akan menolongnya suatu hari (dan singa sedang berbaik hati).",
+   "periksa": false
+  },
+  "12": {
+   "indikator": 9,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "To offer students guidance on how to learn more efficiently",
+    "To encourage students to use simple habits to improve their learning",
+    "To show students that they can manage their time and focus better"
+   ],
+   "alasan": "Tujuan penulis: memberi panduan belajar efisien (B), mendorong kebiasaan sederhana (C), menunjukkan siswa dapat mengelola waktu dan fokus (E). PERIKSA: C dan E tumpang tindih dengan B.",
+   "periksa": true
+  },
+  "13": {
+   "indikator": 12,
+   "jenis": "mcq_single",
+   "jawaban": "A calm place that looks beautiful and unique",
+   "alasan": "Frasa \"dunia yang berbeda di bawah laut\": tempat yang tenang, indah, dan unik.",
+   "periksa": false
+  },
+  "14": {
+   "indikator": 13,
+   "jenis": "mcq_single",
+   "jawaban": "The reef is a natural treasure that must be cared for",
+   "alasan": "Gagasan tersirat: terumbu karang adalah harta alam yang harus dijaga (indah dan penting).",
+   "periksa": false
+  },
+  "15": {
+   "indikator": 18,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Teenagers who are learning to manage their money",
+    "Students who want to plan for their financial future",
+    "High school readers who need to understand saving and budgeting"
+   ],
+   "alasan": "Sasaran pembaca: remaja yang belajar mengelola uang (A), siswa yang merencanakan masa depan keuangan (C), pembaca SMA (D). B dan E tidak sesuai. PERIKSA: B (orang tua) bisa dianggap sasaran sekunder.",
+   "periksa": true
+  },
+  "16": {
+   "indikator": 23,
+   "jenis": "mcq_single",
+   "jawaban": "Shero’s roar is funny, which the hyenas think he is joking",
+   "alasan": "Hyena tertawa karena raungan Shero terdengar lucu sehingga mereka mengira ia bercanda. C dan D salah; E terjadi kemudian (saat melompat bukit).",
+   "periksa": false
+  },
+  "17": {
+   "indikator": 4,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "The mouse spreads the lion's kindnes to other animals",
+    "The mouse becomes the lion’s loyal assistant"
+   ],
+   "alasan": "Prediksi dari bagian singa melepas tikus: tikus balas budi, menyebarkan kebaikan singa (D) atau menjadi pembantu setia (E). A, B, C bernada negatif dan tidak sesuai alur. PERIKSA: tebakan, pilihan lain dapat diperdebatkan.",
+   "periksa": true
+  },
+  "18": {
+   "indikator": 24,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Shero and Hera would both scare the hyenas away together",
+    "Shero would get respect from the other animals for his strength"
+   ],
+   "alasan": "Bila Shero kuat seperti Hera: keduanya menakuti hyena bersama (A) dan Shero dihormati karena kekuatannya (C). B dan E perebutan takhta (tidak sejalan dengan hubungan baik), D bergantung pada sifat lucu. PERIKSA: E juga mungkin.",
+   "periksa": true
+  },
+  "19": {
+   "indikator": 14,
+   "jenis": "mcq_single",
+   "jawaban": "Visitors can see the coral by diving or swimming",
+   "alasan": "Detail dari teks yang paling mendorong orang datang: melihat karang dengan menyelam atau berenang.",
+   "periksa": false
+  },
+  "20": {
+   "indikator": 19,
+   "jenis": "mcq_single",
+   "jawaban": "A table showing common monthly high school students expenses",
+   "alasan": "Informasi yang membuat teks lebih informatif tentang kebiasaan belanja siswa: tabel pengeluaran bulanan siswa SMA. PERIKSA: grafik tabungan (C) juga informatif tetapi membandingkan dengan orang dewasa.",
+   "periksa": true
+  },
+  "21": {
+   "indikator": 5,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "“He caught the mouse and questioned him for interrupting his nap.”",
+    "“The lion was amused at the mouse’s words and decided to spare his life.”",
+    "“The lion thanked the mouse immensely for his help.”"
+   ],
+   "alasan": "Bagian yang menggambarkan watak singa: menegur tikus yang mengganggu tidurnya (B), geli dan mengampuni (C), berterima kasih (E). A hanya kebiasaan, D tentang tikus.",
+   "periksa": false
+  },
+  "22": {
+   "indikator": 15,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "The reef helps protect the coast from big waves",
+    "It is home to sea turtles, dolphins, and colorful fish"
+   ],
+   "alasan": "Pendukung \"indah dan penting\": melindungi pantai dari ombak (A) dan rumah bagi penyu, lumba-lumba, dan ikan berwarna (B). C, D, E tidak ada atau tidak mendukung.",
+   "periksa": false
+  },
+  "23": {
+   "indikator": 25,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "makes the other animals smile by pretending to be a great king",
+    "tries to roar like Hera, but his voice is small and makes the hyenas laugh",
+    "tells the hyenas that he is as mighty as King Hera, even though no one believes him"
+   ],
+   "alasan": "Kelucuan Shero: berpura-pura raja agung hingga hewan tersenyum (B), mengaum kecil sehingga hyena tertawa (C), mengaku sehebat Hera padahal tak ada yang percaya (E). PERIKSA: D juga bisa dianggap lucu; A salah.",
+   "periksa": true
+  },
+  "24": {
+   "indikator": 10,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Use the Pomodoro Technique to structure your study and break time",
+    "Practice and repeat study material regularly to retain information",
+    "Create a quiet and comfortable study space to improve focus"
+   ],
+   "alasan": "Teknik yang dapat dipakai sendiri: Pomodoro (C), latihan dan ulang (D), ruang belajar tenang dan nyaman (E). A dan B tidak sesuai (\"hanya\" dan \"semua sesi\").",
+   "periksa": false
+  },
+  "25": {
+   "indikator": 20,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "45% of students save money regularly",
+    "Tracking expenses can help understand spending habits",
+    "Saving 10% of allowance is a good practice"
+   ],
+   "alasan": "Didukung data tabel/teks: 45% menabung rutin (A), mencatat pengeluaran membantu memahami kebiasaan (B), menabung 10% uang saku (D, kolom catatan). PERIKSA: B hanya dari teks, bukan tabel.",
+   "periksa": true
+  }
+ }
+}
