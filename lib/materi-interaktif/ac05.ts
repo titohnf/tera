@@ -16,7 +16,9 @@ import { DATA_AC05 } from './latihan/ac05'
  *
  * Stasiun: 1) pilih belahan yang SAMA BESAR (inti pecahan: bagian harus sama),
  * 2) warnai satu dari dua bagian = setengah, 3) warnai bagian dari empat
- * (1/4, 2/4 yang sama dengan 1/2, 3/4), 4) tantangan 4 soal. Bonus: belah
+ * (1/4, 2/4 yang sama dengan 1/2, 3/4), banding) mana yang lebih banyak
+ * (1/2 atau 1/4), menggabung 1/4 + 1/4, dan utuh yang berbeda ukuran,
+ * 4) tantangan 4 soal. Bonus: belah
  * bentuk pilihan sendiri. Pecahan ditulis bertumpuk (pembilang, garis,
  * penyebut) lewat elemen `.frak`.
  *
@@ -178,6 +180,16 @@ svg{color:var(--ink);display:block}
     <div class="cta"><button class="big main" id="s3next" disabled>Lanjut</button></div>
   </section>
 
+  <!-- banding: lebih banyak, gabung, utuh berbeda -->
+  <section class="screen" id="sb">
+    <p class="say" id="sbsay">Mana yang lebih banyak?</p>
+    <div class="dots" id="sbdots"></div>
+    <div class="vis" id="sbv" style="gap:16px;align-items:flex-end"></div>
+    <div class="opts" id="sbo" style="grid-template-columns:repeat(auto-fit,minmax(110px,1fr))"></div>
+    <div class="msg" id="sbmsg">Ketuk jawabanmu.</div>
+    <div class="cta"><button class="big main" id="sbnext" disabled>Lanjut</button></div>
+  </section>
+
   <!-- 4: tantangan -->
   <section class="screen" id="s4">
     <div class="sub" id="s4n"></div>
@@ -314,7 +326,7 @@ $('suara').onclick=function(){
 };
 
 /* ---- navigasi ---- */
-var urut=['intro','s1','s2','s3','s4','akhir'];
+var urut=['intro','s1','s2','s3','sb','s4','akhir'];
 var cur='intro';
 function show(id){
   clearTimers();
@@ -330,6 +342,7 @@ function show(id){
   if(id==='s1')mulaiS1();
   if(id==='s2')stasiun2.mulai();
   if(id==='s3')stasiun3.mulai();
+  if(id==='sb')mulaiSB();
   if(id==='s4')mulaiS4();
   if(id==='akhir')tampilAkhir();
   if(id==='bonus')mulaiBonus();
@@ -427,7 +440,49 @@ var stasiun3=stasiunWarna('s3',4,
   function(t){return 'Warnai '+t+' bagian.'},
   function(k){return k===1?'1 dari 4 bagian. Itu seperempat!':k===2?'2 dari 4 bagian sama besar dengan setengah!':'3 dari 4 bagian. Itu tiga perempat!'},
   function(k){return k===1?'Satu dari empat bagian. Itu seperempat.':k===2?'Dua dari empat bagian sama besar dengan setengah.':'Tiga dari empat bagian. Itu tiga perempat.'},
-  's4');
+  'sb');
+
+/* ---- stasiun banding: lebih banyak, menggabung, utuh berbeda ---- */
+function banPilih(){
+  var k=BENTUK[rnd(0,2)];
+  return [{id:'a',svg:bagi(k,2,'v',[0],null).svg,fr:[1,2]},{id:'b',svg:bagi(k,4,'v',[0],null).svg,fr:[1,4]}];
+}
+var banR=[
+  {q:'Mana yang lebih banyak?',opsi:banPilih,a:'a',p:'Dibagi 2, potongannya besar. 1/2 lebih banyak dari 1/4.'},
+  {q:'Mana yang lebih sedikit?',opsi:banPilih,a:'b',p:'Dibagi 4, potongannya kecil. 1/4 lebih sedikit dari 1/2.'},
+  {q:'1/4 dan 1/4 digabung jadi berapa?',vis:function(){var k=BENTUK[rnd(0,2)];return [bagi(k,4,'v',[0,1],null).svg]},opsi:function(){return [{id:'a',fr:[1,2]},{id:'b',fr:[1,4]},{id:'c',fr:[3,4]}]},a:'a',p:'1/4 dan 1/4 jadi 2/4. Itu sama dengan 1/2.'},
+  {q:'1/2 kue besar dan 1/2 kue kecil. Sama banyak?',vis:function(){var a=bagi('persegi',2,'v',[0],null).svg,b=bagi('persegi',2,'v',[0],null).svg;a.style.width='150px';a.style.height='150px';b.style.width='80px';b.style.height='80px';return [a,b]},opsi:function(){return [{id:'a',teks:'Sama'},{id:'b',teks:'Beda'}]},a:'b',p:'Kuenya beda ukuran, jadi setengahnya juga beda.'}
+];
+var banI=0;
+function mulaiSB(){banI=0;ronde_ban()}
+function ronde_ban(){
+  var d=banR[banI],o=$('sbo'),v=$('sbv'),terkunci=false;
+  titik('sbdots',banR.length,banI);
+  $('sbsay').textContent=d.q;setKata(d.q);
+  clear(v);if(d.vis)d.vis().forEach(function(x){v.appendChild(x)});
+  clear(o);
+  var daftarOpsi=d.opsi();o.style.gridTemplateColumns='repeat('+daftarOpsi.length+',1fr)';
+  shuffle(daftarOpsi).forEach(function(x){
+    var bt=el('button','opt');bt.setAttribute('data-id',x.id);bt.style.flexDirection='column';
+    if(x.svg)bt.appendChild(x.svg);
+    if(x.fr)bt.appendChild(fr(x.fr[0],x.fr[1],'sedang'));
+    if(x.teks)bt.appendChild(document.createTextNode(x.teks));
+    bt.onclick=function(){
+      if(terkunci)return;
+      var ok=x.id===d.a,m=$('sbmsg');
+      if(ok){
+        terkunci=true;bt.classList.add('right');
+        m.className='msg good';m.textContent=d.p;setKata(d.p);$('sbnext').disabled=false;
+      }else{
+        bt.classList.add('wrong');bt.disabled=true;
+        m.className='msg warn';m.textContent='Hampir! Lihat gambarnya, coba lagi.';setKata(m.textContent);
+      }
+    };
+    o.appendChild(bt);
+  });
+  $('sbmsg').className='msg';$('sbmsg').textContent='Ketuk jawabanmu.';$('sbnext').disabled=true;
+}
+$('sbnext').onclick=function(){if(banI<banR.length-1){banI++;ronde_ban()}else show('s4')};
 
 /* ---- tantangan: 4 soal, balasan langsung ---- */
 function opsiPecahan(){return [{id:'1/2',fr:[1,2]},{id:'1/4',fr:[1,4]},{id:'3/4',fr:[3,4]}]}
