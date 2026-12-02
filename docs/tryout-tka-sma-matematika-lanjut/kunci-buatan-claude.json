@@ -1,0 +1,219 @@
+{
+ "catatan": "Kunci dikerjakan Claude; situs tidak menampilkan kunci.",
+ "kunci": {
+  "1": {
+   "indikator": 1,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g006.png@@]",
+   "alasan": "F = diag(2, 1/2); invers = diag(1/2, 2).",
+   "periksa": false
+  },
+  "2": {
+   "indikator": 3,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g015.png@@]",
+   "alasan": "10x + 2y = 38 dan 10x + y = 34 (gajah, gamal); setara 5x + y = 19, 10x + y = 34. Invers [[5,1],[10,1]] = [[-1/5, 1/5],[2,-1]]; (x, y) = (3, 4). Opsi C memakai urutan 34,38 sehingga tidak cocok.",
+   "periksa": false
+  },
+  "3": {
+   "indikator": 4,
+   "jenis": "mcq_single",
+   "jawaban": "40 ml",
+   "alasan": "Kolom air: 100*50 + 120*40 + 80k = 13.000, sehingga k = 40. PERIKSA: kolom jahe dan gula merah pada gambar sumber tidak cocok dengan jumlah bahan (100*20 + 120*10 + 80*12 = 4.160, bukan 4.360); jawaban memakai kolom air.",
+   "periksa": true
+  },
+  "4": {
+   "indikator": 2,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Pendapatan paling besar diperoleh dari Hotel C.",
+    "Pendapatan yang diperoleh dari ketiga hotel tersebut lebih dari Rp20.000.000."
+   ],
+   "alasan": "Pendapatan (ribu): A = 7.350, B = 6.400, C = 7.550. C terbesar; total 21.300 > 20.000. Pilihan A, B, D salah.",
+   "periksa": false
+  },
+  "5": {
+   "indikator": 5,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "(-2,0)",
+    "(3,0)"
+   ],
+   "alasan": "x^3 + 3x^2 - 10x - 24 = (x-3)(x+2)(x+4); akar 3, -2, -4. Titik (-2,0) dan (3,0).",
+   "periksa": false
+  },
+  "6": {
+   "indikator": 8,
+   "jenis": "mcq_single",
+   "jawaban": "-1",
+   "alasan": "f = (x^2+x+1)(x^2+px+q) + 5x - 1: q-1 = -6 => q = -5; q+p+5 = 1 => p = 1; a = 2, b = -3; a+b = -1.",
+   "periksa": false
+  },
+  "7": {
+   "indikator": 6,
+   "jenis": "mcq_single",
+   "jawaban": "0,5T³ + 4T² + 200T",
+   "alasan": "10 drum: 10 * V(T) = 0,5T^3 + 4T^2 + 200T.",
+   "periksa": false
+  },
+  "8": {
+   "indikator": 7,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Tidak Mungkin",
+    "Mungkin",
+    "Mungkin"
+   ],
+   "alasan": "f(x) = 2000 menghasilkan x = 40 atau x = 60 (dan -30); f(30) = 20.000 > 2.000. PERIKSA: tafsir \"mungkin\" sebagai f(x) <= 2.000 memberi hasil yang sama untuk 40-60.",
+   "periksa": true
+  },
+  "9": {
+   "indikator": 9,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Salah",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "K(t) = 4 * 2^(t/4): tiap 4 tahun menjadi 2 kali (bukan 4 kali); K(0) = 4 ribu; K = 1.000 ribu pada t sekitar 32 tahun (> 20).",
+   "periksa": false
+  },
+  "10": {
+   "indikator": 10,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Danau C",
+    "Danau D",
+    "Danau E"
+   ],
+   "alasan": "Grafik 10, 70, 490: kali 7 tiap tahun. Setelah 3 tahun: L0 * 343. Danau C: 17.000/343 = 49,6; D: 51,0; E: 52,5 (> 49). A (43,7) dan B (48,1) kurang dari 49.",
+   "periksa": false
+  },
+  "11": {
+   "indikator": 11,
+   "jenis": "mcq_single",
+   "jawaban": "15 jam",
+   "alasan": "a = 12,3, b = 2 (maks 14,3 di t=0, min 10,3 di t=6). y = 12,3 saat cos = 0: t = 3, 9, 15. Ketiga kalinya: 15 jam.",
+   "periksa": false
+  },
+  "12": {
+   "indikator": 12,
+   "jenis": "mcq_single",
+   "jawaban": "-4 atau 3",
+   "alasan": "4m^2 + (m+3)^2 + m^2 = 81 => m^2 + m - 12 = 0 => m = 3 atau -4.",
+   "periksa": false
+  },
+  "13": {
+   "indikator": 13,
+   "jenis": "mcq_single",
+   "jawaban": "9",
+   "alasan": "D = (1,4), B = (6,0); trapesium sama kaki: C = (5,4); BC = (-1,4); a^2 + 2b = 1 + 8 = 9.",
+   "periksa": false
+  },
+  "14": {
+   "indikator": 14,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "BC",
+    "CD",
+    "DE"
+   ],
+   "alasan": "Jarak AE = akar(81+9+9) = 9,95 km dalam 13 menit (kecepatan konstan): BC (3 mnt) = 2,30; CD (2 mnt) = 1,53; DE (3 mnt) = 2,30 < 3,5; AB (5 mnt) = 3,83 dan CE (5 mnt) = 3,83 > 3,5. PERIKSA: memakai asumsi bahwa stasiun terletak sepanjang lintasan lurus.",
+   "periksa": true
+  },
+  "15": {
+   "indikator": 15,
+   "jenis": "mcq_single",
+   "jawaban": "x² + 6x + y² − 8y + 16 = 0",
+   "alasan": "Pusat lingkaran (-3, 4); hanya opsi A berpusat di (-3, 4) (jari-jari 3).",
+   "periksa": false
+  },
+  "16": {
+   "indikator": 16,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "(1, -5)",
+    "(3, -1)"
+   ],
+   "alasan": "Pusat (2,-3), jari-jari akar5; garis f gradien 2. Titik singgung untuk garis singgung tegak lurus f: pusat +/- akar5 * (1,2)/akar5 = (3,-1) dan (1,-5).",
+   "periksa": false
+  },
+  "17": {
+   "indikator": 17,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Setengah hitam dan biru.",
+    "Setengah hitam dan merah.",
+    "Biru dan merah."
+   ],
+   "alasan": "Hitam = pi(20^2 - 14^2) = 204 pi sekitar 641; biru = 1600 - 400 pi sekitar 343; merah (salib lebar 8 cm dalam lingkaran r = 14) sekitar 378; putih sekitar 238. Setengah hitam (320) + biru = 664 > 641 (A); setengah hitam + merah = 698 (B); biru + merah = 721 (E); biru + putih = 581 dan setengah hitam + putih = 558 kurang. PERIKSA: lebar salib 8 cm disimpulkan dari gambar (jari-jari 14 = 10 + 4).",
+   "periksa": true
+  },
+  "18": {
+   "indikator": 18,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Tidak Pas",
+    "Tidak Pas",
+    "Pas"
+   ],
+   "alasan": "Segmen merah 456 = (3,14 - 2) r^2 / 4 => r = 40 cm. Kerangka = lingkaran 251,2 + 4 sisi belah ketupat (4*40*1,4 = 224) + 2 diameter (160) = 635,2 cm = 6,35 m. 2 logam A (8 m, sisa 1,65 m): tidak pas; B (5 m): kurang; C (6,5 m, sisa 0,15 m): pas. PERIKSA: mengasumsikan kerangka memuat lingkaran, belah ketupat, dan dua diameter.",
+   "periksa": true
+  },
+  "19": {
+   "indikator": 19,
+   "jenis": "mcq_single",
+   "jawaban": "6",
+   "alasan": "Cermin y = x menukar x dan y; translasi (1,-1) mengganti x -> x-1, y -> y+1. Dari x + ay + (a-10) = 0 = x + 2y - 8: a = 2; dari bx + y + 7 - b = 0 sama dengan 2x - y - 9 (kali -1): b = -2. 2a - b = 6.",
+   "periksa": false
+  },
+  "20": {
+   "indikator": 20,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g079.png@@] dan skala dilatasi 2",
+   "alasan": "L3 berpusat di (-4,4), r = 4; L1 r = 2 sehingga skala dilatasi 2 dan pusat L2 = (-2,2). Translasi = (-2,2) - (-5,3) = (3,-1).",
+   "periksa": false
+  },
+  "21": {
+   "indikator": 21,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "(2, 0)",
+    "(5, 2)"
+   ],
+   "alasan": "Rotasi 90 derajat berlawanan arah jarum jam pada (2,0): (x,y) -> (2-y, x-2). Bayangan 3x+2y=6 adalah 2x - 3y - 4 = 0. Titik (2,0) dan (5,2) memenuhi.",
+   "periksa": false
+  },
+  "22": {
+   "indikator": 22,
+   "jenis": "mcq_single",
+   "jawaban": "−7/67",
+   "alasan": "Substitusi x = 3: pembilang 27 - 27 + 6 + 1 = 7, penyebut 5 + 9 - 81 = -67: -7/67.",
+   "periksa": false
+  },
+  "23": {
+   "indikator": 23,
+   "jenis": "mcq_single",
+   "jawaban": "Rp3.000.000,00",
+   "alasan": "Untuk p sangat besar, K(p) menuju 9/3 = 3 (juta rupiah).",
+   "periksa": false
+  },
+  "24": {
+   "indikator": 24,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "lim (θ→π/6) f(θ)/g(θ) = 1/(2π)",
+    "lim (θ→π/3) f(θ)/g(θ) = √3/(2π)"
+   ],
+   "alasan": "f/g = (1/2 r^2 sin t) / (1/2 pi r^2) = sin t / pi. Pada t = pi/6: 1/(2 pi); pi/3: akar3/(2 pi); pi/4, pi/2, 2pi/3 tidak sesuai.",
+   "periksa": false
+  },
+  "25": {
+   "indikator": 25,
+   "jenis": "mcq_single",
+   "jawaban": "3/2",
+   "alasan": "Dengan u = 6(x-3): (1 - cos u)/sin u sekitar u/2, dan x - 9/x = (x-3)(x+3)/x: limit = 3x/(x+3) = 9/6 = 3/2.",
+   "periksa": false
+  }
+ }
+}

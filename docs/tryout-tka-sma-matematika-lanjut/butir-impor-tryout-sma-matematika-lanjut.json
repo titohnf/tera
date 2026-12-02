@@ -1,0 +1,513 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try out TKA Matematika Lanjut SMA, 30 contoh soal resmi Pusat Asesmen Pendidikan (daya serap TKA 2025/2026, Matematika Lanjut SMA/SMK), urutan = urutan halaman daya serap. Kunci buatan Claude, perlu ditinjau guru Matematika.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan matriks berikut!\n\n[gambar: @@g001.png@@]\n\n[pertanyaan]\n\nInvers dari matrik F adalah ....",
+   "options": {
+    "choices": [
+     "[gambar: @@g002.png@@]",
+     "[gambar: @@g003.png@@]",
+     "[gambar: @@g004.png@@]",
+     "[gambar: @@g005.png@@]",
+     "[gambar: @@g006.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g006.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "F = diag(2, 1/2); invers = diag(1/2, 2). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pak Andi memiliki beberapa sapi dan kambing. Semua hewan ternaknya selalu diberikan pakan berupa campuran rumput gajah dan rumput gamal. Setiap hari, dia selalu menyediakan 38 kg rumput gajah dan 34 kg rumput gamal untuk seluruh kambing dan sapi miliknya (tanpa sisa). Berikut adalah kebutuhan pakan untuk setiap ekor ternak milik Pak Andi per hari.\n\n[gambar: @@g007.png@@]\n\n[pertanyaan]\n\nJika banyaknya sapi dan kambing yang dipelihara oleh Pak Andi berturut-turut adalah x dan y, maka [gambar: @@g010.png@@]",
+   "options": {
+    "choices": [
+     "[gambar: @@g011.png@@]",
+     "[gambar: @@g012.png@@]",
+     "[gambar: @@g013.png@@]",
+     "[gambar: @@g014.png@@]",
+     "[gambar: @@g015.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g015.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "10x + 2y = 38 dan 10x + y = 34 (gajah, gamal); setara 5x + y = 19, 10x + y = 34. Invers [[5,1],[10,1]] = [[-1/5, 1/5],[2,-1]]; (x, y) = (3, 4). Opsi C memakai urutan 34,38 sehingga tidak cocok. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah pabrik minuman tradisional memproduksi tiga jenis minuman yaitu wedang jahe (WJ), beras kencur (BK), dan kunir asem (KA).\nDalam proses produksinya, digunakan tiga bahan utama yaitu jahe (J) dalam gram, gula merah (GM) dalam gram, dan air ( A) dalam mililiter.\nSetiap botol minuman memerlukan bahan sebagai berikut:\n\n[gambar: @@g016.png@@]\n\nPada suatu hari pabrik tersebut menerima pesanan sebagai berikut:\n\n[gambar: @@g017.png@@]\n\nJumlah bahan baku yang digunakan dalam proses pembuatan setiap minuman adalah:\n\n[gambar: @@g018.png@@]\n\n[pertanyaan]\n\nBanyak air yang dibutuhkan untuk memproduksi satu botol kunir asem adalah ....",
+   "options": {
+    "choices": [
+     "30 ml",
+     "35 ml",
+     "40 ml",
+     "45 ml",
+     "50 ml"
+    ]
+   },
+   "correct_answer": "40 ml",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kolom air: 100*50 + 120*40 + 80k = 13.000, sehingga k = 40. PERIKSA: kolom jahe dan gula merah pada gambar sumber tidak cocok dengan jumlah bahan (100*20 + 120*10 + 80*12 = 4.160, bukan 4.360); jawaban memakai kolom air. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang pemilik Hotel mengelola 3 hotel yang berada pada kota yang berbeda. Hotel tersebut memiliki konsep dan tipe kamar yang sama yaitu Standard Room, Deluxe Room, dan Suite Room, dengan kapasitas dan harga per malam sebagai berikut.\n\n[gambar: @@g019.png@@]\n\n[pertanyaan]\n\nPemilik hotel akan melakukan perhitungan pendapatan yang diperoleh dari ketiga hotel tersebut. Bagaimana kondisi pendapatan ketiga hotel tersebut dalam 1 hari jika semua tipe kamar terisi penuh?\nPilih pada semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Pendapatan Hotel A dan Hotel C sama besar.",
+     "Pendapatan Hotel B lebih besar daripada Hotel A.",
+     "Pendapatan paling besar diperoleh dari Hotel C.",
+     "Masing-masing hotel memiliki selisih pendapatan yang sama besar.",
+     "Pendapatan yang diperoleh dari ketiga hotel tersebut lebih dari Rp20.000.000."
+    ]
+   },
+   "correct_answer": [
+    "Pendapatan paling besar diperoleh dari Hotel C.",
+    "Pendapatan yang diperoleh dari ketiga hotel tersebut lebih dari Rp20.000.000."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pendapatan (ribu): A = 7.350, B = 6.400, C = 7.550. C terbesar; total 21.300 > 20.000. Pilihan A, B, D salah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Di manakah koordinat titik perpotongan grafik fungsi f(x) = x³ + 3x² − 10x − 24 terhadap sumbu X?\nPilih pada semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "(-2,0)",
+     "(-1,0)",
+     "(3,0)",
+     "(4,0)",
+     "(5,0)"
+    ]
+   },
+   "correct_answer": [
+    "(-2,0)",
+    "(3,0)"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "x^3 + 3x^2 - 10x - 24 = (x-3)(x+2)(x+4); akar 3, -2, -4. Titik (-2,0) dan (3,0). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Diketahui suku banyak f(x) = x⁴ + ax³ + bx² + x − 6  apabila dibagi oleh x² + x + 1 menghasilkan sisa 5x − 1, Nilai dari a + b = …",
+   "options": {
+    "choices": [
+     "11",
+     "5",
+     "-1",
+     "-5",
+     "-7"
+    ]
+   },
+   "correct_answer": "-1",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "f = (x^2+x+1)(x^2+px+q) + 5x - 1: q-1 = -6 => q = -5; q+p+5 = 1 => p = 1; a = 2, b = -3; a+b = -1. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah drum bahan bakar logam mengalami penambahan kapasitas volume saat terkena panas, yang dapat dinyatakan dalam fungsi berikut:\n\nV(T) = 0,05T³ + 0,4T² + 20T\n\ndengan T adalah suhu dalam derajat celsius dan V(T) adalah penambahan volume dalam liter.\n\n[pertanyaan]\n\nApabila terdapat 10 drum dengan jenis dan ukuran yang sama, total penambahan volume dari drum-drum tersebut ketika terkena panas dengan suhu yang sama dapat dinyatakan dengan ....",
+   "options": {
+    "choices": [
+     "50T³ + 40T² + 200T",
+     "50T³ + 4T² + 200T",
+     "5T³ + 4T² + 200T",
+     "0,5T³ + 4T² + 200T",
+     "0,5T³ + 0,4T² + 200T"
+    ]
+   },
+   "correct_answer": "0,5T³ + 4T² + 200T",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "10 drum: 10 * V(T) = 0,5T^3 + 4T^2 + 200T. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Sebuah perusahaan menawarkan saham kepada pembeli. Perusahaan menyiapkan modal saham yang akan dijual dan dapat dinyatakan sebagai fungsi f(x) = x³ − 70x² − 600x + 74.000 dimana nilai f(x) dalam jutaan rupiah dan x menyatakan banyak saham dalam satuan unit saham.\n\n[pertanyaan]\n\nApabila modal saham yang dimiliki perusahaan tersebut adalah 2 milyar (2.000 juta), tentukan Mungkin atau Tidak Mungkin perusahaan dapat menjual sejumlah unit saham berikut!",
+   "options": {
+    "statements": [
+     "30 unit",
+     "40 unit",
+     "60 unit"
+    ],
+    "answer_labels": [
+     "Mungkin",
+     "Tidak Mungkin"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "f(x) = 2000 menghasilkan x = 40 atau x = 60 (dan -30); f(30) = 20.000 > 2.000. PERIKSA: tafsir \"mungkin\" sebagai f(x) <= 2.000 memberi hasil yang sama untuk 40-60. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Populasi kelinci di suatu pulau dimodelkan dengan fungsi eksponensial, yaitu: K(t) = 4 · 2^(t/4)\n\ndengan t menyatakan waktu dalam satuan tahun dan K(t) menyatakan populasi dalam ribu ekor.\n\n[pertanyaan]\n\nBagaimana interpretasi yang tepat mengenai model eksponensial populasi kelinci tersebut?",
+   "options": {
+    "statements": [
+     "Setiap 4 tahun populasi bertambah menjadi 4 kalinya.",
+     "Pada saat awal populasi kelinci berjumlah 4 ribu ekor.",
+     "Populasi mencapai 1 juta sebelum 20 tahun dari awal pengamatan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "K(t) = 4 * 2^(t/4): tiap 4 tahun menjadi 2 kali (bukan 4 kali); K(0) = 4 ribu; K = 1.000 ribu pada t sekitar 32 tahun (> 20). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang peneliti lingkungan melakukan pengamatan terhadap pertumbuhan tanaman eceng gondok di beberapa danau sekitar wilayah X. Pengamatan dilakukan selama 3 tahun dan hasil menunjukkan bahwa pertumbuhan eceng gondok dapat dimodelkan dengan fungsi berikut:\n\n[gambar: @@g039.png@@]\n\nSetelah 3 tahun pengamatan, peneliti mencatat banyak tanaman eceng gondok di beberapa wilayah perairan tersebut. Berikut data yang diperoleh:\n\n[gambar: @@g040.png@@]\n\n[pertanyaan]\n\nBerdasarkan data tersebut, wilayah perairan manakah dengan luas area yang tertutupi tanaman eceng gondok lebih dari 49 m^(2) pada awal pengamatan dilakukan?\nPilihlah setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Danau A",
+     "Danau B",
+     "Danau C",
+     "Danau D",
+     "Danau E"
+    ]
+   },
+   "correct_answer": [
+    "Danau C",
+    "Danau D",
+    "Danau E"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Grafik 10, 70, 490: kali 7 tiap tahun. Setelah 3 tahun: L0 * 343. Danau C: 17.000/343 = 49,6; D: 51,0; E: 52,5 (> 49). A (43,7) dan B (48,1) kurang dari 49. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Grafik berikut menyatakan perubahan kedalaman air laut di sebuah teluk.\n\n[gambar: @@g041.png@@]\n\nPada grafik tersebut, y menyatakan kedalaman air laut dalam meter, t dalam jam, serta a dan b adalah konstanta. Berkenaan dengan nilai t pada grafik, nilai t = 6 menyatakan 6 jam setelah pukul 00.00, aturan serupa untuk nilai t lainnya.\n\n[pertanyaan]\n\nWaktu saat kedalaman air laut mencapai 12,3 meter untuk ketiga kalinya setelah pukul 00.00 adalah ....",
+   "options": {
+    "choices": [
+     "3 jam",
+     "9 jam",
+     "10 jam",
+     "12 jam",
+     "15 jam"
+    ]
+   },
+   "correct_answer": "15 jam",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "a = 12,3, b = 2 (maks 14,3 di t=0, min 10,3 di t=6). y = 12,3 saat cos = 0: t = 3, 9, 15. Ketiga kalinya: 15 jam. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Diketahui vektor [gambar: @@g046.png@@]\n\n[pertanyaan]\n\nJika nilai vektor [gambar: @@g047.png@@] satuan panjang, maka nilai m yang memenuhi vektor [gambar: @@g048.png@@] adalah ...",
+   "options": {
+    "choices": [
+     "-4 atau -3",
+     "-4 atau 3",
+     "-3 atau 4",
+     "3 atau 4",
+     "4 atau 3"
+    ]
+   },
+   "correct_answer": "-4 atau 3",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "4m^2 + (m+3)^2 + m^2 = 81 => m^2 + m - 12 = 0 => m = 3 atau -4. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Diketahui trapesium sama kaki ABCD dengan AD = BC dan titik A(0,0).\nVektor-vektor posisi dari pembentuk trapesium adalah [gambar: @@g049.png@@] dan [gambar: @@g050.png@@] Nilai dari [gambar: @@g051.png@@]",
+   "options": {
+    "choices": [
+     "5",
+     "7",
+     "9",
+     "10",
+     "13"
+    ]
+   },
+   "correct_answer": "9",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "D = (1,4), B = (6,0); trapesium sama kaki: C = (5,4); BC = (-1,4); a^2 + 2b = 1 + 8 = 9. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sebuah kereta api sedang melaju dengan kecepatan konstan pada sebuah lintasan lurus dari stasiun A sampai stasiun E. Diketahui koordinat stasiun A dan E (dalam km) berturut-turut adalah (2, 3, 5) dan (11, 6, 8).\nPerhatikan gambar berikut yang menggambarkan waktu tempuh (dalam menit) kereta tersebut antar stasiun:\n\n[gambar: @@g052.png@@]\n\n[pertanyaan]\n\nManakah stasiun-stasiun yang jaraknya kurang dari 3,5 km?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "AB",
+     "BC",
+     "CD",
+     "DE",
+     "CE"
+    ]
+   },
+   "correct_answer": [
+    "BC",
+    "CD",
+    "DE"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jarak AE = akar(81+9+9) = 9,95 km dalam 13 menit (kecepatan konstan): BC (3 mnt) = 2,30; CD (2 mnt) = 1,53; DE (3 mnt) = 2,30 < 3,5; AB (5 mnt) = 3,83 dan CE (5 mnt) = 3,83 > 3,5. PERIKSA: memakai asumsi bahwa stasiun terletak sepanjang lintasan lurus. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhartikan gambar lingkaran berikut:\n\n[gambar: @@g053.png@@]\n\n[pertanyaan]\n\nDiameter lingkaran di atas adalah 4 satuan, persamaan lingkaran yang sepusat dengan lingkaran pada gambar di atas adalah ....",
+   "options": {
+    "choices": [
+     "x² + 6x + y² − 8y + 16 = 0",
+     "x² − 6x + y² − 8y + 21 = 0",
+     "x² + 6x + y² + 8y + 16 = 0",
+     "x² − 8x + y² − 6y + 16 = 0",
+     "x² + 8x + y² − 6y + 21 = 0"
+    ]
+   },
+   "correct_answer": "x² + 6x + y² − 8y + 16 = 0",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pusat lingkaran (-3, 4); hanya opsi A berpusat di (-3, 4) (jari-jari 3). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Perhatikan gambar berikut!\n\n [gambar: @@g059.png@@]\n\n[pertanyaan]\n\nTentukan semua koordinat titik singgung lingkaran dari garis-garis singgung lingkaran yang tegak lurus terhadap garis ƒ!.\nKlik pada setiap jawaban benar. Jawaban Benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "(3, 1)",
+     "(1, -5)",
+     "(-1, 5)",
+     "(3, -1)",
+     "(-3, -1)"
+    ]
+   },
+   "correct_answer": [
+    "(1, -5)",
+    "(3, -1)"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pusat (2,-3), jari-jari akar5; garis f gradien 2. Titik singgung untuk garis singgung tegak lurus f: pusat +/- akar5 * (1,2)/akar5 = (3,-1) dan (1,-5). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Suatu rumah makan terdapat gambar rambu lalu lintas. Gambarnya seperti gambar rambu lalu lintas balai pertolongan pertama namun tidak sama persis.\nBiasanya rambu lalu lintas itu berfungsi untuk memberikan informasi mengenai lokasi pelayanan kesehatan terdekat seperti balai kesehatan, puskesmas, atau tempat pertolongan pertama jika terjadi keadaan darurat atau kecelakaan.\nRumah makan ini mempunyai tanda rambu lalu lintas tersebut tujuannya jika perut pelanggan sedang kelaparan segera merapat ke rumah makan tersebut supaya mendapatkan pertolongan pertama.\nBerikut gambar rambu lalu lintas balai pertolongan pertama di rumah makan tersebut.\n\n[gambar: @@g060.png@@]\n\n[pertanyaan]\n\npemilik rumah makan ingin membuat rambu tersebut dalam jumlah banyak untuk cabang yang baru dan cat yang dibeli dalam ukuran yang sama.\nCat warna apakah yang lebih banyak digunakan dibanding cat warna hitam?\nKlik pada semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Setengah hitam dan biru.",
+     "Setengah hitam dan merah.",
+     "Setengah hitam dan putih.",
+     "Biru dan putih.",
+     "Biru dan merah."
+    ]
+   },
+   "correct_answer": [
+    "Setengah hitam dan biru.",
+    "Setengah hitam dan merah.",
+    "Biru dan merah."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hitam = pi(20^2 - 14^2) = 204 pi sekitar 641; biru = 1600 - 400 pi sekitar 343; merah (salib lebar 8 cm dalam lingkaran r = 14) sekitar 378; putih sekitar 238. Setengah hitam (320) + biru = 664 > 641 (A); setengah hitam + merah = 698 (B); biru + merah = 721 (E); biru + putih = 581 dan setengah hitam + putih = 558 kurang. PERIKSA: lebar salib 8 cm disimpulkan dari gambar (jari-jari 14 = 10 + 4). [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Pak Baskara akan membuat daun pintu dengan ornamen kaca patri berbentuk bulat di tengahnya. Berikut ini adalah detail dari daun pintu yang akan dibuat.\n\n[gambar: @@g061.png@@]\n\nKerangka ornamen terbuat dari logam. Berfungsi untuk menempelkan potongan-potongan kaca patri. Pak Baskara sedang memilih logam yang dapat digunakan untuk membuat kerangka ornamen kaca patri. Beliau ingin memilih yang pas. Maksud pas di sini adalah: cukup untuk membuat kerangka dan sisanya tidak lebih dari 1 m.\nBerikut ini adalah jenis logam dan panjangnya yang dapat dipilih Pak Baskara untuk membuat kerangka ornamen.\n\n[gambar: @@g062.png@@]\n\n[pertanyaan]\n\nTentukan apakah pilihan logam yang akan dibeli Pak Baskara berikut ini Pas atau Tidak Pas!\nKlik pada kolom yang sesuai!\n√2 ≈ 1,4",
+   "options": {
+    "statements": [
+     "Membeli 2 buah logam A",
+     "Membeli 1 buah logam B",
+     "Membeli 1 buah logam C"
+    ],
+    "answer_labels": [
+     "Pas",
+     "Tidak Pas"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Segmen merah 456 = (3,14 - 2) r^2 / 4 => r = 40 cm. Kerangka = lingkaran 251,2 + 4 sisi belah ketupat (4*40*1,4 = 224) + 2 diameter (160) = 635,2 cm = 6,35 m. 2 logam A (8 m, sisa 1,65 m): tidak pas; B (5 m): kurang; C (6,5 m, sisa 0,15 m): pas. PERIKSA: mengasumsikan kerangka memuat lingkaran, belah ketupat, dan dua diameter. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Apabila garis ax + y − 9 = 0 dan x + by + 6 = 0 dicerminkan terhadap garis y = x kemudian dilanjutkan translasi T = (1, −1) , menghasilkan bayangan dengan persamaan berturut-turut x + 2y − 8 = 0 dan 2x − y − 9 = 0.\n\n[pertanyaan]\n\nNilai dari 2a − b = …",
+   "options": {
+    "choices": [
+     "-6",
+     "-2",
+     "0",
+     "2",
+     "6"
+    ]
+   },
+   "correct_answer": "6",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Cermin y = x menukar x dan y; translasi (1,-1) mengganti x -> x-1, y -> y+1. Dari x + ay + (a-10) = 0 = x + 2y - 8: a = 2; dari bx + y + 7 - b = 0 sama dengan 2x - y - 9 (kali -1): b = -2. 2a - b = 6. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lingkaran [gambar: @@g071.png@@] memiliki pusat di (-5, 3) dan jari-jari 2. Lingkaran [gambar: @@g072.png@@] adalah bayangan dari [gambar: @@g072.png@@] setelah dilakukan translasi .[gambar: @@g073.png@@] Lingkaran [gambar: @@g072.png@@] dengan persamaan [gambar: @@g074.png@@] adalah bayangan dari [gambar: @@g072.png@@] setelah dilakukan dilatasi dengan pusat [gambar: @@g075.png@@] dengan faktor skala tertentu.\n\n[pertanyaan]\n\nPernyataan yang benar mengenai translasi [gambar: @@g076.png@@] dan faktor skala dilatasi yang dilakukan adalah ….",
+   "options": {
+    "choices": [
+     "[gambar: @@g077.png@@] dan skala dilatasi 8",
+     "[gambar: @@g078.png@@] dan skala dilatasi 4",
+     "[gambar: @@g079.png@@] dan skala dilatasi 2",
+     "[gambar: @@g080.png@@] dan skala dilatasi 2",
+     "[gambar: @@g081.png@@] dan skala dilatasi 8"
+    ]
+   },
+   "correct_answer": "[gambar: @@g079.png@@] dan skala dilatasi 2",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "L3 berpusat di (-4,4), r = 4; L1 r = 2 sehingga skala dilatasi 2 dan pusat L2 = (-2,2). Translasi = (-2,2) - (-5,3) = (3,-1). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Garis l merupakan bayangan garis 3x + 2y = 6 dirotasikan sejauh 90º berlawanan arah jarum jam dengan pusat rotasi (2,0).\n\n[pertanyaan]\n\nManakah koordinat titik yang terletak pada garis l?\n\nPilihlah semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "(-3, -2)",
+     "(-2, -1)",
+     "(1, 2)",
+     "(2, 0)",
+     "(5, 2)"
+    ]
+   },
+   "correct_answer": [
+    "(2, 0)",
+    "(5, 2)"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Rotasi 90 derajat berlawanan arah jarum jam pada (2,0): (x,y) -> (2-y, x-2). Bayangan 3x+2y=6 adalah 2x - 3y - 4 = 0. Titik (2,0) dan (5,2) memenuhi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Nilai dari lim (x→3) (x³ − 3x² + 2x + 1) / (5 + 3x − 9x²) = …",
+   "options": {
+    "choices": [
+     "−7/67",
+     "−6/67",
+     "6/76",
+     "7/67",
+     "7/76"
+    ]
+   },
+   "correct_answer": "−7/67",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Substitusi x = 3: pembilang 27 - 27 + 6 + 1 = 7, penyebut 5 + 9 - 81 = -67: -7/67. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Roni, penjual nasi goreng, menjual dagangannya sebanyak p porsi dan akan memperoleh keuntungan (dalam jutaan rupiah) yang dapat dinyatakan dengan fungsi\n\nK(p) = (9p² + 2p + 10) / (3p² + 3p + 2)\n\n[pertanyaan]\n\nKeuntungan yang akan diperoleh Roni, apabila dia menjual nasi goreng dengan porsi sangat banyak adalah ….",
+   "options": {
+    "choices": [
+     "Rp2.000.000,00",
+     "Rp3.000.000,00",
+     "Rp5.000.000,00",
+     "Rp9.000.000,00",
+     "Rp10.000.000,00"
+    ]
+   },
+   "correct_answer": "Rp3.000.000,00",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Untuk p sangat besar, K(p) menuju 9/3 = 3 (juta rupiah). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Diberikan segitiga pada setengah lingkaran seperti pada gambar berikut.\n\n[gambar: @@g093.png@@]\n\nKedua sisi segitiga sama dengan jari-jari setengah lingkaran dan titik O merupakan titik pusat lingkaran.\n\nLuas daerah segitiga dinyatakan dengan f(θ) dan luas daerah setengah lingkaran dinyatakan dengan g(θ) dimana nilai 0 < θ < π.\n\n[pertanyaan]\n\nSuatu limit fungsi dipetakan sebagai lim (θ→n) f(θ)/g(θ). Bagaimana nilai limit fungsi perbandingan luas tersebut?\n\nPilihlah semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "lim (θ→π/6) f(θ)/g(θ) = 1/(2π)",
+     "lim (θ→π/4) f(θ)/g(θ) = 2/π",
+     "lim (θ→π/3) f(θ)/g(θ) = √3/(2π)",
+     "lim (θ→π/2) f(θ)/g(θ) = π",
+     "lim (θ→2π/3) f(θ)/g(θ) = (√2/3)π"
+    ]
+   },
+   "correct_answer": [
+    "lim (θ→π/6) f(θ)/g(θ) = 1/(2π)",
+    "lim (θ→π/3) f(θ)/g(θ) = √3/(2π)"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "f/g = (1/2 r^2 sin t) / (1/2 pi r^2) = sin t / pi. Pada t = pi/6: 1/(2 pi); pi/3: akar3/(2 pi); pi/4, pi/2, 2pi/3 tidak sesuai. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Nilai lim (x→3) (1 − cos(6x − 18)) / ((x − 9/x) sin(6x − 18)) = …",
+   "options": {
+    "choices": [
+     "−3/2",
+     "−2/3",
+     "0",
+     "2/3",
+     "3/2"
+    ]
+   },
+   "correct_answer": "3/2",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dengan u = 6(x-3): (1 - cos u)/sin u sekitar u/2, dan x - 9/x = (x-3)(x+3)/x: limit = 3x/(x+3) = 9/6 = 3/2. [Kunci buatan Claude.]"
+  }
+ ]
+}

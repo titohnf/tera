@@ -1,0 +1,188 @@
+Hierarki Detail
+Total Peserta:
+Nasional (400.335)
+HIERARKI	NASIONAL
+(400.335)	CONTOH SOAL
+
+1.
+Aljabar
+	35.07%	
+
+Matriks
+	27.24%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait invers matriks
+	29.39%	
+
+•
+Menentukan invers matriks berordo 2x2 (1)
+	32.96%	Lihat Soal
+
+•
+Menentukan solusi dari persamaan linear dua variabel menggunakan konsep invers matriks (3)
+	14.29%	Lihat Soal
+
+•
+Menganalisis hasil operasi perkalian dua matriks (4)
+	40.93%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi aljabar pada matriks
+	20.79%	
+
+•
+Menginterpretasi solusi permasalahan kontekstual yang dihasilkan menggunakan operasi matriks (2)
+	20.79%	Lihat Soal
+
+
+Polinomial
+	35.06%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait pemfaktoran polinomial dan suku sisa
+	21.75%	
+
+•
+Menentukan nilai-nilai pembuat nol dari fungsi polinomial berorde tiga (5)
+	23.14%	Lihat Soal
+
+•
+Menentukan hasil operasi aljabar dua parameter yang merupakan komponen dari bentuk polinomial dengan disertai informasi pembagi dan sisa hasil bagi (8)
+	20.37%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi hitung polinomial
+	48.36%	
+
+•
+Menentukan hasil perkalian skalar dengan polinomial yang tepat dalam konteks permasalahan sehari-hari (6)
+	44.16%	Lihat Soal
+
+•
+Menentukan ukuran dimensi bangun ruang yang diketahui volumenya (7)
+	52.56%	Lihat Soal
+
+
+Fungsi
+	45.51%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait domain, kodomain, daerah hasil (range), dan grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, trigonometri
+	45.51%	
+
+•
+Menginterpretasikan model pertumbuhan bentuk eksponensial dalam konteks kehidupan sehari-hari (9)
+	57.95%	Lihat Soal
+
+•
+Menentukan beberapa nilai yang memenuhi persyaratan tertentu dari grafik fungsi eksponensial dalam konteks permasalahan sehari-hari (10)
+	30.60%	Lihat Soal
+
+•
+Menyimpulkan karakteristik dari suatu model fungsi trigonometri dalam konteks permasalahan sehari-hari (11)
+	47.98%	Lihat Soal
+
+
+2.
+Geometri dan Pengukuran
+	26.00%	
+
+Vektor
+	27.07%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait vektor pada bidang dan ruang
+	22.38%	
+
+•
+Menentukan vektor-vektor diagonal yang terdapat pada suatu ruang berbentuk balok (12)
+	22.38%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait panjang dan operasi vektor
+	29.42%	
+
+•
+Menentukan hasil operasi nilai-nilai parameter pembentuk vektor-vektor yang berelasi dalam bangun segiempat (13)
+	31.71%	Lihat Soal
+
+•
+Menganalisis lintasan yang panjang vektornya memenuhi kriteria tertentu menggunakan konsep perbandingan vektor (14)
+	27.14%	Lihat Soal
+
+
+Lingkaran
+	28.25%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait persamaan lingkaran dan persamaan garis singgung lingkaran
+	18.33%	
+
+•
+Mengidentifikasi persamaan-persamaan lingkaran yang sepusat (15)
+	26.92%	Lihat Soal
+
+•
+Menentukan koordinat titik singgung dari garis-garis singgung lingkaran yang tegak lurus terhadap suatu garis tertentu (16)
+	9.74%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait luas dan keliling daerah lingkaran atau bagian daerah lingkaran
+	38.17%	
+
+•
+Menganalisis hubungan luas area dari suatu objek (gabungan beberapa bangun datar) untuk menyelesaikan masalah (17)
+	22.51%	Lihat Soal
+
+•
+Menentukan kesesuaian ukuran-ukuran objek berdasarkan konsep lingkaran dalam konteks permasalahan sehari-hari (18)
+	53.82%	Lihat Soal
+
+
+Transformasi Geometri
+	21.93%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan transformasi geometri (translasi, refleksi, rotasi, dilatasi, serta komposisinya) dari bentuk geometris dan matriks transformasinya
+	21.93%	
+
+•
+Menentukan hasil operasi dari dua parameter yang merupakan komponen pembentuk dua garis lurus disertai dengan informasi bayangan hasil dua kali transformasi geometri. (19)
+	18.98%	Lihat Soal
+
+•
+Menentukan transformasi geometri yang terjadi pada sebuah lingkaran dengan disertakan informasi bayangan hasil transformasi (20)
+	35.13%	Lihat Soal
+
+•
+Menentukan titik-titik yang terletak pada suatu garis dengan disertakan informasi bayangan garis tersebut hasil transformasi rotasi (21)
+	11.68%	Lihat Soal
+
+
+3.
+Kalkulus
+	21.98%	
+
+Limit
+	21.98%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait limit fungsi aljabar
+	29.09%	
+
+•
+Menghitung nilai limit tentu fungsi aljabar dalam bentuk pecahan rasional (pangkat dua dan tiga) (22)
+	33.59%	Lihat Soal
+
+•
+Menentukan kecenderungan nilai tertentu menggunakan konsep limit tak tentu di ketakhinggaan dalam konteks kehidupan sehari-hari. (23)
+	24.58%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait limit fungsi trigonometri
+	14.86%	
+
+•
+Menentukan nilai limit dari rasio luas segitiga dengan luas setengah lingkaran untuk nilai parameter mendekati suatu sudut dalam pi. (24)
+	5.95%	Lihat Soal
+
+•
+Menentukan pasangan parameter pembentuk fungsi trigonometri yang memenuhi persamaan limit fungsi trigonometri tertentu (25)
+	23.78%	Lihat Soal
+
+
+Copyright © Pusat Asesmen Pendidikan 2025
+
+Hits:
+5.219.956
+Pengunjung:
+684.616

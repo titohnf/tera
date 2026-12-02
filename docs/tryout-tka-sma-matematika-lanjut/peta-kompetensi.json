@@ -1,0 +1,502 @@
+{
+ "1": {
+  "elemen": {
+   "nama": "Aljabar",
+   "nasional": 35.07
+  },
+  "subelemen": {
+   "nama": "Matriks",
+   "nasional": 27.24
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait invers matriks",
+   "nasional": 29.39
+  },
+  "indikator": {
+   "nama": "Menentukan invers matriks berordo 2x2",
+   "nomor": 1,
+   "nasional": 32.96
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "2": {
+  "elemen": {
+   "nama": "Aljabar",
+   "nasional": 35.07
+  },
+  "subelemen": {
+   "nama": "Matriks",
+   "nasional": 27.24
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait invers matriks",
+   "nasional": 29.39
+  },
+  "indikator": {
+   "nama": "Menentukan solusi dari persamaan linear dua variabel menggunakan konsep invers matriks",
+   "nomor": 3,
+   "nasional": 14.29
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "3": {
+  "elemen": {
+   "nama": "Aljabar",
+   "nasional": 35.07
+  },
+  "subelemen": {
+   "nama": "Matriks",
+   "nasional": 27.24
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait invers matriks",
+   "nasional": 29.39
+  },
+  "indikator": {
+   "nama": "Menganalisis hasil operasi perkalian dua matriks",
+   "nomor": 4,
+   "nasional": 40.93
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "4": {
+  "elemen": {
+   "nama": "Aljabar",
+   "nasional": 35.07
+  },
+  "subelemen": {
+   "nama": "Aljabar",
+   "nasional": 35.07
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi aljabar pada matriks",
+   "nasional": 20.79
+  },
+  "indikator": {
+   "nama": "Menginterpretasi solusi permasalahan kontekstual yang dihasilkan menggunakan operasi matriks",
+   "nomor": 2,
+   "nasional": 20.79
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "5": {
+  "elemen": {
+   "nama": "Aljabar",
+   "nasional": 35.07
+  },
+  "subelemen": {
+   "nama": "Polinomial",
+   "nasional": 35.06
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait pemfaktoran polinomial dan suku sisa",
+   "nasional": 21.75
+  },
+  "indikator": {
+   "nama": "Menentukan nilai-nilai pembuat nol dari fungsi polinomial berorde tiga",
+   "nomor": 5,
+   "nasional": 23.14
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "6": {
+  "elemen": {
+   "nama": "Aljabar",
+   "nasional": 35.07
+  },
+  "subelemen": {
+   "nama": "Polinomial",
+   "nasional": 35.06
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait pemfaktoran polinomial dan suku sisa",
+   "nasional": 21.75
+  },
+  "indikator": {
+   "nama": "Menentukan hasil operasi aljabar dua parameter yang merupakan komponen dari bentuk polinomial dengan disertai informasi pembagi dan sisa hasil bagi",
+   "nomor": 8,
+   "nasional": 20.37
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "7": {
+  "elemen": {
+   "nama": "Aljabar",
+   "nasional": 35.07
+  },
+  "subelemen": {
+   "nama": "Aljabar",
+   "nasional": 35.07
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi hitung polinomial",
+   "nasional": 48.36
+  },
+  "indikator": {
+   "nama": "Menentukan hasil perkalian skalar dengan polinomial yang tepat dalam konteks permasalahan sehari-hari",
+   "nomor": 6,
+   "nasional": 44.16
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "8": {
+  "elemen": {
+   "nama": "Aljabar",
+   "nasional": 35.07
+  },
+  "subelemen": {
+   "nama": "Aljabar",
+   "nasional": 35.07
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi hitung polinomial",
+   "nasional": 48.36
+  },
+  "indikator": {
+   "nama": "Menentukan ukuran dimensi bangun ruang yang diketahui volumenya",
+   "nomor": 7,
+   "nasional": 52.56
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "9": {
+  "elemen": {
+   "nama": "Aljabar",
+   "nasional": 35.07
+  },
+  "subelemen": {
+   "nama": "Fungsi",
+   "nasional": 45.51
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait domain, kodomain, daerah hasil (range), dan grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, trigonometri",
+   "nasional": 45.51
+  },
+  "indikator": {
+   "nama": "Menginterpretasikan model pertumbuhan bentuk eksponensial dalam konteks kehidupan sehari-hari",
+   "nomor": 9,
+   "nasional": 57.95
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "10": {
+  "elemen": {
+   "nama": "Aljabar",
+   "nasional": 35.07
+  },
+  "subelemen": {
+   "nama": "Fungsi",
+   "nasional": 45.51
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait domain, kodomain, daerah hasil (range), dan grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, trigonometri",
+   "nasional": 45.51
+  },
+  "indikator": {
+   "nama": "Menentukan beberapa nilai yang memenuhi persyaratan tertentu dari grafik fungsi eksponensial dalam konteks permasalahan sehari-hari",
+   "nomor": 10,
+   "nasional": 30.6
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "11": {
+  "elemen": {
+   "nama": "Aljabar",
+   "nasional": 35.07
+  },
+  "subelemen": {
+   "nama": "Fungsi",
+   "nasional": 45.51
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait domain, kodomain, daerah hasil (range), dan grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, trigonometri",
+   "nasional": 45.51
+  },
+  "indikator": {
+   "nama": "Menyimpulkan karakteristik dari suatu model fungsi trigonometri dalam konteks permasalahan sehari-hari",
+   "nomor": 11,
+   "nasional": 47.98
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "12": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 26.0
+  },
+  "subelemen": {
+   "nama": "Vektor",
+   "nasional": 27.07
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait vektor pada bidang dan ruang",
+   "nasional": 22.38
+  },
+  "indikator": {
+   "nama": "Menentukan vektor-vektor diagonal yang terdapat pada suatu ruang berbentuk balok",
+   "nomor": 12,
+   "nasional": 22.38
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "13": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 26.0
+  },
+  "subelemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 26.0
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait panjang dan operasi vektor",
+   "nasional": 29.42
+  },
+  "indikator": {
+   "nama": "Menentukan hasil operasi nilai-nilai parameter pembentuk vektor-vektor yang berelasi dalam bangun segiempat",
+   "nomor": 13,
+   "nasional": 31.71
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "14": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 26.0
+  },
+  "subelemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 26.0
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait panjang dan operasi vektor",
+   "nasional": 29.42
+  },
+  "indikator": {
+   "nama": "Menganalisis lintasan yang panjang vektornya memenuhi kriteria tertentu menggunakan konsep perbandingan vektor",
+   "nomor": 14,
+   "nasional": 27.14
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "15": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 26.0
+  },
+  "subelemen": {
+   "nama": "Lingkaran",
+   "nasional": 28.25
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait persamaan lingkaran dan persamaan garis singgung lingkaran",
+   "nasional": 18.33
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi persamaan-persamaan lingkaran yang sepusat",
+   "nomor": 15,
+   "nasional": 26.92
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "16": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 26.0
+  },
+  "subelemen": {
+   "nama": "Lingkaran",
+   "nasional": 28.25
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait persamaan lingkaran dan persamaan garis singgung lingkaran",
+   "nasional": 18.33
+  },
+  "indikator": {
+   "nama": "Menentukan koordinat titik singgung dari garis-garis singgung lingkaran yang tegak lurus terhadap suatu garis tertentu",
+   "nomor": 16,
+   "nasional": 9.74
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "17": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 26.0
+  },
+  "subelemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 26.0
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait luas dan keliling daerah lingkaran atau bagian daerah lingkaran",
+   "nasional": 38.17
+  },
+  "indikator": {
+   "nama": "Menganalisis hubungan luas area dari suatu objek (gabungan beberapa bangun datar) untuk menyelesaikan masalah",
+   "nomor": 17,
+   "nasional": 22.51
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "18": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 26.0
+  },
+  "subelemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 26.0
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait luas dan keliling daerah lingkaran atau bagian daerah lingkaran",
+   "nasional": 38.17
+  },
+  "indikator": {
+   "nama": "Menentukan kesesuaian ukuran-ukuran objek berdasarkan konsep lingkaran dalam konteks permasalahan sehari-hari",
+   "nomor": 18,
+   "nasional": 53.82
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "19": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 26.0
+  },
+  "subelemen": {
+   "nama": "Transformasi Geometri",
+   "nasional": 21.93
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan transformasi geometri (translasi, refleksi, rotasi, dilatasi, serta komposisinya) dari bentuk geometris dan matriks transformasinya",
+   "nasional": 21.93
+  },
+  "indikator": {
+   "nama": "Menentukan hasil operasi dari dua parameter yang merupakan komponen pembentuk dua garis lurus disertai dengan informasi bayangan hasil dua kali transformasi geometri.",
+   "nomor": 19,
+   "nasional": 18.98
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "20": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 26.0
+  },
+  "subelemen": {
+   "nama": "Transformasi Geometri",
+   "nasional": 21.93
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan transformasi geometri (translasi, refleksi, rotasi, dilatasi, serta komposisinya) dari bentuk geometris dan matriks transformasinya",
+   "nasional": 21.93
+  },
+  "indikator": {
+   "nama": "Menentukan transformasi geometri yang terjadi pada sebuah lingkaran dengan disertakan informasi bayangan hasil transformasi",
+   "nomor": 20,
+   "nasional": 35.13
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "21": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 26.0
+  },
+  "subelemen": {
+   "nama": "Transformasi Geometri",
+   "nasional": 21.93
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan transformasi geometri (translasi, refleksi, rotasi, dilatasi, serta komposisinya) dari bentuk geometris dan matriks transformasinya",
+   "nasional": 21.93
+  },
+  "indikator": {
+   "nama": "Menentukan titik-titik yang terletak pada suatu garis dengan disertakan informasi bayangan garis tersebut hasil transformasi rotasi",
+   "nomor": 21,
+   "nasional": 11.68
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "22": {
+  "elemen": {
+   "nama": "Kalkulus",
+   "nasional": 21.98
+  },
+  "subelemen": {
+   "nama": "Limit",
+   "nasional": 21.98
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait limit fungsi aljabar",
+   "nasional": 29.09
+  },
+  "indikator": {
+   "nama": "Menghitung nilai limit tentu fungsi aljabar dalam bentuk pecahan rasional (pangkat dua dan tiga)",
+   "nomor": 22,
+   "nasional": 33.59
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "23": {
+  "elemen": {
+   "nama": "Kalkulus",
+   "nasional": 21.98
+  },
+  "subelemen": {
+   "nama": "Limit",
+   "nasional": 21.98
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait limit fungsi aljabar",
+   "nasional": 29.09
+  },
+  "indikator": {
+   "nama": "Menentukan kecenderungan nilai tertentu menggunakan konsep limit tak tentu di ketakhinggaan dalam konteks kehidupan sehari-hari.",
+   "nomor": 23,
+   "nasional": 24.58
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "24": {
+  "elemen": {
+   "nama": "Kalkulus",
+   "nasional": 21.98
+  },
+  "subelemen": {
+   "nama": "Kalkulus",
+   "nasional": 21.98
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait limit fungsi trigonometri",
+   "nasional": 14.86
+  },
+  "indikator": {
+   "nama": "Menentukan nilai limit dari rasio luas segitiga dengan luas setengah lingkaran untuk nilai parameter mendekati suatu sudut dalam pi.",
+   "nomor": 24,
+   "nasional": 5.95
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ },
+ "25": {
+  "elemen": {
+   "nama": "Kalkulus",
+   "nasional": 21.98
+  },
+  "subelemen": {
+   "nama": "Kalkulus",
+   "nasional": 21.98
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait limit fungsi trigonometri",
+   "nasional": 14.86
+  },
+  "indikator": {
+   "nama": "Menentukan pasangan parameter pembentuk fungsi trigonometri yang memenuhi persamaan limit fungsi trigonometri tertentu",
+   "nomor": 25,
+   "nasional": 23.78
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika Lanjut 2025/2026 (nasional)"
+ }
+}
