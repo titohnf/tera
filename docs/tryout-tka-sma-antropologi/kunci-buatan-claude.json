@@ -1,0 +1,243 @@
+{
+ "catatan": "Kunci dikerjakan Claude; situs tidak menampilkan kunci.",
+ "kunci": {
+  "1": {
+   "indikator": 1,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Salah",
+    "Benar"
+   ],
+   "alasan": "Relativisme budaya: menjelaskan nilai tiap budaya dalam konteksnya (Benar), tidak membandingkan mana yang lebih baik (Salah), mengajak melihat nilai edukatif dan simbolik (Benar).",
+   "periksa": false
+  },
+  "2": {
+   "indikator": 4,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Sesuai",
+    "Sesuai",
+    "Tidak Sesuai"
+   ],
+   "alasan": "Bahasa gaul sebagai ekspresi budaya yang sah sesuai relativisme; menilai menyimpang tanpa konteks adalah etnosentrisme; relativisme tidak berarti membenarkan segala hal tanpa mempertimbangkan dampak.",
+   "periksa": false
+  },
+  "3": {
+   "indikator": 19,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "Pendekatan emik memahami makna dari sudut pandang pelaku: wawancara mendalam dan observasi partisipatif; membandingkan antar masyarakat adalah pendekatan etik/komparatif. PERIKSA: observasi partisipatif bisa dianggap etik oleh sebagian guru.",
+   "periksa": true
+  },
+  "4": {
+   "indikator": 24,
+   "jenis": "mcq_single",
+   "jawaban": "mengundang tokoh adat untuk mencari titik temu antara pembangunan dan pelestarian budaya lokal.",
+   "alasan": "Menghormati hak masyarakat adat: dialog dengan tokoh adat untuk titik temu pembangunan dan pelestarian budaya.",
+   "periksa": false
+  },
+  "5": {
+   "indikator": 3,
+   "jenis": "mcq_single",
+   "jawaban": "Hidup secara berpindah-pindah (nomaden), mengandalkan berburu dan meramu untuk bertahan hidup.",
+   "alasan": "Alat batu kasar, sisa buruan, tanpa tanaman budidaya atau tembikar: hidup nomaden dengan berburu dan meramu.",
+   "periksa": false
+  },
+  "6": {
+   "indikator": 23,
+   "jenis": "mcq_single",
+   "jawaban": "Bangunan memiliki desain bangunan besar dan terbuat dari batu.",
+   "alasan": "Zaman megalitikum: bangunan besar dari batu (menhir, dolmen, sarkofagus).",
+   "periksa": false
+  },
+  "7": {
+   "indikator": 17,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Tidak Sesuai",
+    "Sesuai",
+    "Sesuai"
+   ],
+   "alasan": "Koentjaraningrat tidak menolak teori Barat tetapi menyesuaikannya dengan konteks Indonesia; pernyataan 2 dan 3 sesuai bacaan.",
+   "periksa": false
+  },
+  "8": {
+   "indikator": 2,
+   "jenis": "mcq_single",
+   "jawaban": "Religi dan kepercayaan",
+   "alasan": "Perbedaan agama dan kepercayaan: keberagaman religi.",
+   "periksa": false
+  },
+  "9": {
+   "indikator": 10,
+   "jenis": "mcq_single",
+   "jawaban": "Kerjasama.",
+   "alasan": "Pedagang berbagai suku bersepakat membagi zona dan iuran bersama: kerja sama.",
+   "periksa": false
+  },
+  "10": {
+   "indikator": 12,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "Setiap kelompok diberi ruang (akomodatif) dan mempertahankan identitas masing-masing (otonom); tidak ada peleburan menjadi satu budaya dominan.",
+   "periksa": false
+  },
+  "11": {
+   "indikator": 16,
+   "jenis": "mcq_single",
+   "jawaban": "Kooperasi dan akomodasi.",
+   "alasan": "Warga saling membantu antaragama (kooperasi) dan sepakat mempertahankan nama lapangan (akomodasi).",
+   "periksa": false
+  },
+  "12": {
+   "indikator": 18,
+   "jenis": "mcq_single",
+   "jawaban": "Kooperasi dan akomodasi, karena ada kerja sama dalam festival dan kesepakatan saat terjadi perbedaan kepentingan.",
+   "alasan": "Kerja sama di festival dan kesepakatan undian terbuka untuk mengatasi perbedaan kepentingan: kooperasi dan akomodasi.",
+   "periksa": false
+  },
+  "13": {
+   "indikator": 27,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Mengadakan forum dialog lintas agama dan budaya secara berkala di sekolah.",
+    "Menyediakan fasilitas ibadah dan ruang perayaan yang setara bagi semua kelompok agama.",
+    "Menunjuk perwakilan dari tiap kelompok untuk merancang kegiatan inklusif di sekolah."
+   ],
+   "alasan": "Kebijakan inklusif: forum dialog (A), fasilitas ibadah setara (C), perwakilan tiap kelompok merancang kegiatan (D). B dan E diskriminatif.",
+   "periksa": false
+  },
+  "14": {
+   "indikator": 5,
+   "jenis": "mcq_single",
+   "jawaban": "keluarga besar jenazah leluhur",
+   "alasan": "Informan etnografi ritual ma'nene: keluarga besar pelaksana ritual. PERIKSA: pemangku adat juga lazim menjadi informan kunci, tetapi tidak ada di pilihan.",
+   "periksa": true
+  },
+  "15": {
+   "indikator": 6,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Pelaporan",
+    "Pengumpulan Data",
+    "Pengumpulan Data"
+   ],
+   "alasan": "Menelaah data untuk menemukan pola dan makna: analisis dan pelaporan (kolom kedua Pelaporan); tinggal bersama dan wawancara: pengumpulan data. PERIKSA: analisis data kadang digolongkan terpisah dari pelaporan.",
+   "periksa": true
+  },
+  "16": {
+   "indikator": 7,
+   "jenis": "mcq_single",
+   "jawaban": "Mengajukan izin resmi dan berkoordinasi dengan kepala desa untuk membangun kepercayaan dan mendukung kelancaran penelitian.",
+   "alasan": "Peneliti perlu izin resmi dan koordinasi dengan kepala desa untuk membangun kepercayaan.",
+   "periksa": false
+  },
+  "17": {
+   "indikator": 15,
+   "jenis": "mcq_single",
+   "jawaban": "Mengamati dan berpartisipasi dalam kegiatan masyarakat selama beberapa bulan.",
+   "alasan": "Metode etnografi: mengamati dan berpartisipasi dalam kegiatan masyarakat selama beberapa bulan.",
+   "periksa": false
+  },
+  "18": {
+   "indikator": 9,
+   "jenis": "mcq_single",
+   "jawaban": "Mengamati langsung perilaku pemudik di stasiun, jalan raya, dan kampung halaman.",
+   "alasan": "Memahami interaksi dan simbol budaya dalam etnografi: pengamatan langsung perilaku pemudik.",
+   "periksa": false
+  },
+  "19": {
+   "indikator": 8,
+   "jenis": "mcq_single",
+   "jawaban": "Pengetahuan budaya dimanfaatkan secara praktis untuk mengatasi masalah sosial-ekonomi dan melestarikan warisan budaya komunitas.",
+   "alasan": "Antropologi terapan: memanfaatkan pengetahuan budaya secara praktis untuk masalah sosial-ekonomi dan pelestarian.",
+   "periksa": false
+  },
+  "20": {
+   "indikator": 14,
+   "jenis": "mcq_single",
+   "jawaban": "Sistem kepercayaan, sistem pengetahuan, organisasi sosial, dan peralatan upacara",
+   "alasan": "Unsur budaya pada upacara pagerwesi: sistem kepercayaan, pengetahuan, organisasi sosial, dan peralatan upacara.",
+   "periksa": false
+  },
+  "21": {
+   "indikator": 20,
+   "jenis": "mcq_single",
+   "jawaban": "Menularkan nilai moral, bentuk karakter esensial Nias meskipun zaman berubah.",
+   "alasan": "Fahombo menularkan nilai moral dan karakter meski zaman berubah.",
+   "periksa": false
+  },
+  "22": {
+   "indikator": 26,
+   "jenis": "mcq_single",
+   "jawaban": "Pembagian ruang hutan dan pelarangan berburu hewan tertentu menunjukkan bahwa pengelolaan hutan dilakukan berdasarkan sistem kepercayaan dan nilai kolektif masyarakat.",
+   "alasan": "Pembagian ruang hutan dan larangan adat berlandaskan kepercayaan dan nilai kolektif: pengelolaan lingkungan berkelanjutan.",
+   "periksa": false
+  },
+  "23": {
+   "indikator": 22,
+   "jenis": "mcq_single",
+   "jawaban": "Antropologi sosial mengkaji ketegangan antargenerasi terkait hak dan peran sosial, sedangkan antropologi budaya menganalisis nilai budaya patriarki yang mendasari aturan pewarisan.",
+   "alasan": "Antropologi sosial mengkaji hubungan antargenerasi dan peran sosial; antropologi budaya mengkaji nilai budaya patriarki di balik aturan waris.",
+   "periksa": false
+  },
+  "24": {
+   "indikator": 11,
+   "jenis": "mcq_single",
+   "jawaban": "Mengadakan kegiatan rutin seperti diskusi kelompok dan pelatihan keterampilan secara langsung untuk memperkuat kebersamaan dan interaksi sosial pemuda.",
+   "alasan": "Mengurangi dampak negatif perubahan sosial: kegiatan tatap muka rutin yang memperkuat kebersamaan. PERIKSA: B, C, D juga masuk akal.",
+   "periksa": true
+  },
+  "25": {
+   "indikator": 21,
+   "jenis": "mcq_single",
+   "jawaban": "Menerapkan sistem pertanian hybrid yang menggabungkan kearifan lokal dengan penggunaan teknologi secara selektif.",
+   "alasan": "Pertanian hybrid menggabungkan kearifan lokal dengan teknologi selektif untuk memitigasi dampak.",
+   "periksa": false
+  },
+  "26": {
+   "indikator": 13,
+   "jenis": "mcq_single",
+   "jawaban": "Pergeseran minat dan makna hiburan yang bersifat global dan individual.",
+   "alasan": "Hiburan bergeser dari komunal-lokal ke global-individual.",
+   "periksa": false
+  },
+  "27": {
+   "indikator": 25,
+   "jenis": "mcq_single",
+   "jawaban": "Suku Biak dari pesisir dengan tradisi bahari yang kuat.",
+   "alasan": "Tradisi pelayaran dan laut: Suku Biak dari pesisir.",
+   "periksa": false
+  },
+  "28": {
+   "indikator": 28,
+   "jenis": "mcq_single",
+   "jawaban": "Merefleksikan hubungan simbolis antara manusia, alam, dan dunia spiritual dalam sistem kepercayaan lokal.",
+   "alasan": "Rambut gimbal: hubungan simbolis manusia, alam, dan dunia spiritual. PERIKSA: B (identitas budaya) juga bisa dibenarkan.",
+   "periksa": true
+  },
+  "29": {
+   "indikator": 29,
+   "jenis": "mcq_single",
+   "jawaban": "Menciptakan platform belajar gamelan daring yang interaktif dan memfasilitasi kolaborasi virtual antar seniman.",
+   "alasan": "Platform belajar gamelan daring yang interaktif menjawab minat muda, waktu terbatas, dan ruang latihan. PERIKSA: B atau A juga mungkin. Kartu kedua soal ini adalah soal no. 1 dan tidak dipakai.",
+   "periksa": true
+  },
+  "30": {
+   "indikator": 30,
+   "jenis": "mcq_single",
+   "jawaban": "Pantun Banjar kalah bersaing dengan hiburan modern yang instan, solusinya adalah adaptasi format ke platform digital.",
+   "alasan": "Pantun Banjar kalah bersaing dengan hiburan instan; solusi: adaptasi ke platform digital.",
+   "periksa": false
+  }
+ }
+}
