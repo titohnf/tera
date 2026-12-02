@@ -27,10 +27,12 @@ import { bacaKode, bangunIndeks, normalisasi, type GrupTopik } from '@/lib/mater
  *   - tidak ada yang ditulis ke Drive.
  *
  * ATURAN KHUSUS SOAL:
- *   - semuanya masuk sebagai `draf`; hanya `aktif` yang sampai ke anak. Kunci
- *     tiap butir diuji `nilai_jawaban_banyak()` di database sebelum ditulis;
+ *   - kuis Sora masuk sebagai `draft`, tetapi butir bank soal bertag topik langsung
+ *     `aktif` (keputusan pemilik 2 Des 2026: tak ada yang menahan di draf); hanya
+ *     `aktif` yang sampai ke anak. Kunci tiap butir diuji `nilai_jawaban_banyak()` di database sebelum ditulis;
  *   - form yang berubah di Drive dibuat ulang HANYA kalau semua hasil lamanya
- *     masih draf dan belum dipakai siapa pun. Kalau tidak, ditandai
+ *     masih draf/belum dipakai siapa pun. Kalau tidak (termasuk butir yang sudah aktif
+ *     dan isinya berubah), ditandai
  *     `perlu_tinjauan` dan tidak ada yang ditimpa;
  *   - form bergambar/video dilewati utuh (kalimat soalnya bergantung gambar).
  *
@@ -566,7 +568,7 @@ export async function sinkronkanSoalDigital(opsi: {
           const { data: masuk, error: eButir } = await db.from('question_bank_items').insert(
             baru.map((s, i) => ({
               created_by: penulis, type: s.type, prompt: s.prompt, options: s.options, correct_answer: s.correct_answer,
-              weight: 1, explanation: s.pembahasan, status_verifikasi: 'draf', sumber_pembuatan: 'manual',
+              weight: 1, explanation: s.pembahasan, status_verifikasi: 'aktif', sumber_pembuatan: 'manual',
               // Satu form = satu paket di Belajar (migrasi 203).
               paket_kunci: `form:${f.id}`,
               // Berselang 1 ms menurut nomor soal: satu INSERT memberi semua baris `created_at`
