@@ -1,0 +1,1211 @@
+[
+ {
+  "urutan": 1,
+  "nomor": 1,
+  "nasional": 48.79,
+  "indikator": "Menentukan sinonim dari kosakata yang ditandai dalam kalimat.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menentukan sinonim atau antonim kata dalam suatu kalimat",
+   "Indikator:": "Menentukan sinonim dari kosakata yang ditandai dalam kalimat. (1)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMALITA02SA-000000-0019",
+    "bentuk": "Pilihan Ganda",
+    "stem": ".يَسْمَعُ أَصْدِقَائِيْ فِيْ الْفَصْلِ شَرْحَ ٱلْمُعَلِّمِ الْآنَ\n\n.مُرَادِفُ الْكَلِمَةِ الَّتِي تَحْتَهَا خَطٌّ هُوَ ...",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "أُسْرَتِيْ",
+      "imgs": []
+     },
+     {
+      "teks": "أُسْتَاذِيْ",
+      "imgs": []
+     },
+     {
+      "teks": "أَصْحَابِيْ",
+      "imgs": []
+     },
+     {
+      "teks": "مَدْرَسَتِيْ",
+      "imgs": []
+     },
+     {
+      "teks": "إِخْوَتِي",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 2,
+  "nomor": 5,
+  "nasional": 51.63,
+  "indikator": "Menentukan sinonim dari kosakata yang ditandai dalam kalimat",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menentukan sinonim atau antonim kata dalam suatu kalimat",
+   "Indikator:": "Menentukan sinonim dari kosakata yang ditandai dalam kalimat (5)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMALITA02SA-000000-0066",
+    "bentuk": "Pilihan Ganda",
+    "stem": ".وَضَعَ أَحْمَدُ حَقِيْبَتَهُ عَلَى الطَّاوِلَةِ\n\n...مُرادِفُ الكَلِمَةِ الَّتِي تَحْتَهَا خَطٌّ هُوَ",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "كُرْسِيٌّ",
+      "imgs": []
+     },
+     {
+      "teks": "خِزَانَةٌ",
+      "imgs": []
+     },
+     {
+      "teks": "نَافِذَةٌ",
+      "imgs": []
+     },
+     {
+      "teks": "جِدَارٌ",
+      "imgs": []
+     },
+     {
+      "teks": "مَكْتَبٌ",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 3,
+  "nomor": 11,
+  "nasional": 39.14,
+  "indikator": "Menentukan antonim kata pada kosakata yang ditandai dalam teks",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menentukan sinonim atau antonim kata dalam suatu kalimat",
+   "Indikator:": "Menentukan antonim kata pada kosakata yang ditandai dalam teks (11)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMALITA02SA-250017-0692",
+    "bentuk": "Pilihan Ganda",
+    "stem": "المَكْتَبَةُ\n\r\n[IMG0]\n\r\nفِي مَدْرَسَتِي مَكْتَبَةٌ وَاسِعَةٌ. تَقَعُ الْمَكْتَبَةُ بَيْنَ غُرْفَةِ الْمُدَرِّسِيْنَ وَمَخْبَرَةِ الْعُلُومِ الطَّبِيعِيَّةِ. فِيهَا كُتُبٌ كَثِيرَةٌ مُتَنَوِّعَةٌ وَصُحُفٌ مِنَ الرُّفُوْفِ الَّتِي تُوْضَعُ عَلَيْهَا كُتُبٌ دِرَاسِيَّةٌ وَكُتُبٌ أُخْرَى تَحْتَوِيْ مَعْلُوْمَاتٍ نَافِعَةٍ .قَرِيْبَةٌ مِنَ الرُّفُوْفِ طَاوِلَاتٌ مُرَتَّبَةٌ بِكَرَاسِيْهَا تَسْهِيْلًا لِطَالِبٍ يُرِيْدُ أَنْ يَقْرَأَ فِيْهَا. هُنَاكَ خَزَائِنُ تُوْضَعُ فِيْهَا الْكُتُبُ المَوْسُوْعَةُ الْمُتَنَوِّعَةُ مَوْضُوْعُهَا\n\nمَا ضِدُّ ٱلْكَلِمَةِ الَّتِيْ تَحْتَهَا خَطٌّ فِي ٱلْجُمْلَةِ ؟",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/67266_9e8e12fe1694aaf83250d68cfb57b118.png"
+    ],
+    "opsi": [
+     {
+      "teks": "مُرَتَّبَةٌ",
+      "imgs": []
+     },
+     {
+      "teks": "مُتَنَوِّعَةٌ",
+      "imgs": []
+     },
+     {
+      "teks": "بَعِيْدَةٌ",
+      "imgs": []
+     },
+     {
+      "teks": "خَفِيْفَةٌ",
+      "imgs": []
+     },
+     {
+      "teks": "ثَقِيْلَةٌ",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 4,
+  "nomor": 2,
+  "nasional": 54.57,
+  "indikator": "Menentukan arti kosa kata (mufrodat) dari kosakata yang ditandai dalam kalimat.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menentukan arti kosakata (mufradat) dalam konteks kalimat tertentu",
+   "Indikator:": "Menentukan arti kosa kata (mufrodat) dari kosakata yang ditandai dalam kalimat. (2)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMALITA03SA-000000-0178",
+    "bentuk": "Pilihan Ganda",
+    "stem": ".تُحِبُّ عَائِشَةُ قِرَاءَةَ كُتُبِ التَّارِيْخِ وَالْمَجَلَّاتِ\n\nمَا مَعْنىَ الْكَلِمَة الَّتِي تَحْتَهَا خَطٌّ؟",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Memasak",
+      "imgs": []
+     },
+     {
+      "teks": "Membawa",
+      "imgs": []
+     },
+     {
+      "teks": "Menulis",
+      "imgs": []
+     },
+     {
+      "teks": "Melukis",
+      "imgs": []
+     },
+     {
+      "teks": "Membaca",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 5,
+  "nomor": 4,
+  "nasional": 50.14,
+  "indikator": "Menentukan arti kosa kata (mufrodat) dari kosakata yang ditandai dalam kalimat",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menentukan arti kosakata (mufradat) dalam konteks kalimat tertentu",
+   "Indikator:": "Menentukan arti kosa kata (mufrodat) dari kosakata yang ditandai dalam kalimat (4)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMALITA03SA-000000-0520",
+    "bentuk": "Pilihan Ganda",
+    "stem": ".فِيْ مَحَطَّةِ القِطَارِ، يَشْتَرِي الْمُـسَافِرُ تَذْكِرَةً لِرِحْلَتِهِ\n\nمَا مَعْنَى الْكَلِمَةِ التَِّى تَحْتَهَا خَطٌّ؟",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Menjual",
+      "imgs": []
+     },
+     {
+      "teks": "Membawa",
+      "imgs": []
+     },
+     {
+      "teks": "Membeli",
+      "imgs": []
+     },
+     {
+      "teks": "Meminta",
+      "imgs": []
+     },
+     {
+      "teks": "Berjalan",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 6,
+  "nomor": 7,
+  "nasional": 52.76,
+  "indikator": "Menentukan terjemahan frasa berupa tarkīb waṣfī (struktur ajektiva) yang tepat sesuai konteks kalimat",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menentukan arti kosakata (mufradat) dalam konteks kalimat tertentu",
+   "Indikator:": "Menentukan terjemahan frasa berupa tarkīb waṣfī (struktur ajektiva) yang tepat sesuai konteks kalimat (7)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMALITA03SA-000000-0149",
+    "bentuk": "Pilihan Ganda",
+    "stem": ".قَرَأَتْ البِنْتُ قِصَّةً حَزِيْنَةً فِي ٱلْمَدْرَسَةِ\n\nماَ مَعْنىَ \"قِصَّةً حَزِيْنَةً\"؟",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Cerita Yang Bahagia",
+      "imgs": []
+     },
+     {
+      "teks": "Cerita Yang Sedih",
+      "imgs": []
+     },
+     {
+      "teks": "Cerita Yang Pendek",
+      "imgs": []
+     },
+     {
+      "teks": "Cerita Yang lucu",
+      "imgs": []
+     },
+     {
+      "teks": "Cerita Yang Menarik",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 7,
+  "nomor": 3,
+  "nasional": 55.71,
+  "indikator": "Mengidentifikasi informasi tersurat dalam teks bacaan tentang makanan/minuman",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Mengidentifikasi dan menjelaskan informasi tersurat dalam teks",
+   "Indikator:": "Mengidentifikasi informasi tersurat dalam teks bacaan tentang makanan/minuman (3)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMALITA01SA-000000-0160",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": ".فِي الْفَطُوْرِ، نَشْرَبُ الشَّايَ وَنَأْكُلُ الْكَعْكَ وَالْفَاكِهَةَ. فِي الْغَدَاءِ، نَأْكُلُ الرُّزَّ وَالسَّمَكَ وَالسَّلَطَةَ وَنَشْرَبُ الْمَاءَ. فِي الْعَشَاءِ، نَأْكُلُ اللَّحْمَ وَنَشْرَبُ الْعَصِيْرَ\n\nمَاذَا نَأْكُلُ فِي الْغَدَاءِ ؟\n.اِخْتَرْ أَكْثَرَ مِنْ إِجَابَةٍ صَحِيحَةٍ\n\r\n(Jawaban benar lebih dari satu.)",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "السَّلَطَةَ",
+      "imgs": []
+     },
+     {
+      "teks": "السَّمَكَ",
+      "imgs": []
+     },
+     {
+      "teks": "الرُّزَّ",
+      "imgs": []
+     },
+     {
+      "teks": "اللَّحْمَ",
+      "imgs": []
+     },
+     {
+      "teks": "",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 8,
+  "nomor": 6,
+  "nasional": 58.26,
+  "indikator": "Mengidentifikasi informasi tersurat dari teks dialog sederhana tentang kehidupan keluarga",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Mengidentifikasi dan menjelaskan informasi tersurat dalam teks",
+   "Indikator:": "Mengidentifikasi informasi tersurat dari teks dialog sederhana tentang kehidupan keluarga (6)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMALITA01SA-000000-0290",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "زَيْنَبُ : هَلْ أُمُّكِ مُدَرِّسَةٌ ؟\n.مَرْيَمُ : نَعَمْ، أُمِّيْ تُعَلِّمُ الْطَالِبَةَ فِيْ ٱلْمَدْرَسَة مِنَ الاِثْنَيْنِ إِلَى الْجُمْعَةِ\nزَيْنَبُ : فِيْ أَيِّ صَفٍّ تُعَلِّمُ أُمُّكِ الْطَالِبَةَ ؟\n.مَرْيَمُ : تُعَلِّمُهَا فِيْ الْصَّفِّ الْحَادِيْ عَشَرَ\n\nمَاذَا تَفْعَلُ أُمُّ مَرْيَمَ؟\n!اِخْتَرِ الصَّحِيْحَ أَوِ ٱلْخَطَأَ لِكُلِّ عِبَارَةٍ\n\r\n(Klik pilihan Benar atau Salah pada setiap pernyataan!)",
+    "imgs": [],
+    "opsi": [],
+    "tabel": "| العِبَارَةُ | الصَحِيْحُ | الخَطَأُ |\n| أُمُّ مَرْيَمَ تُعَلِّمُ فِيْ الصَّفِّ الْحَادِيْ عَشَرَ |  |  |\n| أُمُّ مَرْيَمَ تَعْمَلُ فِي الْمَدْرَسَةِ كُلَّ يَوْمٍ |  |  |\n| أُمُّ مَرْيَمَ تُدَرِّسُ المُتَعَلِّمَاتِ فِي الْمَدْرَسَةِ |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 9,
+  "nomor": 8,
+  "nasional": 66.54,
+  "indikator": "Menjelaskan informasi tersurat tentang waktu atau jam yang disebutkan dalam percakapan tentang kehidupan sehari-hari",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Mengidentifikasi dan menjelaskan informasi tersurat dalam teks",
+   "Indikator:": "Menjelaskan informasi tersurat tentang waktu atau jam yang disebutkan dalam percakapan tentang kehidupan sehari-hari (8)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMALITA01SA-250010-0549",
+    "bentuk": "Pilihan Ganda",
+    "stem": "ذِهَابُ إِلَى الْمَكْتَبِ\n\r\n فَاطِمَةُ : مَرْحَبًا يَا سُعَادُ، لِمَاذَا أَنْتِ مُسْرِعَةٌ؟\n.سُعَادُ : لِأَنَّنِيْ تَأَخَّرْتُ، وَيُبْدَأُ الدَّرْسُ فِيْ السَّاعَةِ الثَّامِنَةِ\n فَاطِمَةُ : مَاذَا نَفْعَلُ بَعْدَ الدَّرْسِ؟\n.سُعَادُ : نَذْهَبُ إِلَى الْمَكْتَبَةِ لِنُكْمِلَ الْوَاجِبَ\n.فَاطِمَةُ : جَيِّدٌ، أَنَا أُحِبُّ الْمَكْتَبَةَ\n سُعَادُ : وَمَاذَا سَنَفْعَلُ بَعْدَ إِنْهَاءِ الْوَاجِبِ؟\n.فَاطِمَةُ : يُمْكِنُنَا أَنْ نَقْرَأَ كُتُبَ الْقِصَصِ قَلِيْلًا\n.سُعَادُ : هَذِهِ فِكْرَةٌ رَائِعَةٌ، أَنَا أُحِبُّ قِرَاءَةَ الْقِصَصِ مَعَكِ\n\nفِيْ أَيِّ سَاعَةٍ يُبْدَأُ الدَّرْسُ؟",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "فِيْ السَّاعَةِ السَّادِسَةِ",
+      "imgs": []
+     },
+     {
+      "teks": "فِيْ السَّاعَةِ السَّابِعَةِ",
+      "imgs": []
+     },
+     {
+      "teks": "فِيْ السَّاعَةِ الثَّامِنَةِ",
+      "imgs": []
+     },
+     {
+      "teks": "فِيْ السَّاعَةِ التَّاسِعَةِ",
+      "imgs": []
+     },
+     {
+      "teks": "فِيْ السَّاعَةِ العَاشِرَةِ",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 10,
+  "nomor": 9,
+  "nasional": 49.44,
+  "indikator": "Mengidentifikasi informasi tersurat tentang sebab-akibat dalam teks percakapan sederhana tentang kehidupan sehari-hari",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Mengidentifikasi dan menjelaskan informasi tersurat dalam teks",
+   "Indikator:": "Mengidentifikasi informasi tersurat tentang sebab-akibat dalam teks percakapan sederhana tentang kehidupan sehari-hari (9)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMALITA01SA-250010-0608",
+    "bentuk": "Pilihan Ganda",
+    "stem": "ذِهَابُ إِلَى الْمَكْتَبِ\n\r\n فَاطِمَةُ : مَرْحَبًا يَا سُعَادُ، لِمَاذَا أَنْتِ مُسْرِعَةٌ؟\n.سُعَادُ : لِأَنَّنِيْ تَأَخَّرْتُ، وَيُبْدَأُ الدَّرْسُ فِيْ السَّاعَةِ الثَّامِنَةِ\nفَاطِمَةُ : مَاذَا نَفْعَلُ بَعْدَ الدَّرْسِ؟\n.سُعَادُ : نَذْهَبُ إِلَى الْمَكْتَبَةِ لِنُكْمِلَ الْوَاجِبَ\n.فَاطِمَةُ : جَيِّدٌ، أَنَا أُحِبُّ الْمَكْتَبَةَ\nسُعَادُ : وَمَاذَا سَنَفْعَلُ بَعْدَ إِنْهَاءِ الْوَاجِبِ؟\n.فَاطِمَةُ : يُمْكِنُنَا أَنْ نَقْرَأَ كُتُبَ الْقِصَصِ قَلِيْلًا\n.سُعَادُ : هَذِهِ فِكْرَةٌ رَائِعَةٌ، أَنَا أُحِبُّ قِرَاءَةَ الْقِصَصِ مَعَكِ\n\nلِمَاذَا سُعَادُ مُسْرِعَةٌ؟",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "لِأَنَّهَا نَسِيَتْ كِتَابَهَا",
+      "imgs": []
+     },
+     {
+      "teks": "لِأَنَّهَا تَأَخَّرَتْ",
+      "imgs": []
+     },
+     {
+      "teks": "لِأَنَّهَا تَذْهَبُ إِلَى المَكْتَبَةِ",
+      "imgs": []
+     },
+     {
+      "teks": "لِأَنَّهَا تَأْكُلُ الفُطُورَ",
+      "imgs": []
+     },
+     {
+      "teks": "لِأَنَّهَا لا تُرِيدُ الدَّرْسَ",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 11,
+  "nomor": 10,
+  "nasional": 42.29,
+  "indikator": "Mengidentifikasi informasi tersurat dalam teks sederhana yang disertai dengan gambar",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Mengidentifikasi dan menjelaskan informasi tersurat dalam teks",
+   "Indikator:": "Mengidentifikasi informasi tersurat dalam teks sederhana yang disertai dengan gambar (10)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMALITA01SA-250017-0714",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "المَكْتَبَةُ\n\r\n[IMG0]\n\r\nفِي مَدْرَسَتِي مَكْتَبَةٌ وَاسِعَةٌ. تَقَعُ الْمَكْتَبَةُ بَيْنَ غُرْفَةِ الْمُدَرِّسِيْنَ وَمَخْبَرَةِ الْعُلُومِ الطَّبِيعِيَّةِ. فِيهَا كُتُبٌ كَثِيرَةٌ مُتَنَوِّعَةٌ وَصُحُفٌ مِنَ الرُّفُوْفِ الَّتِي تُوْضَعُ عَلَيْهَا كُتُبٌ دِرَاسِيَّةٌ وَكُتُبٌ أُخْرَى تَحْتَوِيْ مَعْلُوْمَاتٍ نَافِعَةٍ .قَرِيْبَةٌ مِنَ الرُّفُوْفِ طَاوِلَاتٌ مُرَتَّبَةٌ بِكَرَاسِيْهَا تَسْهِيْلًا لِطَالِبٍ يُرِيْدُ أَنْ يَقْرَأَ فِيْهَا. هُنَاكَ خَزَائِنُ تُوْضَعُ فِيْهَا الْكُتُبُ المَوْسُوْعَةُ الْمُتَنَوِّعَةُ مَوْضُوْعُهَا\n\nمَا الأَشْيَاءُ فِي اَلمكْتَبَةِ؟\nإِخْتَرْ أَكْثَرَ مِنْ إِجَابَةٍ صَحِيْحَةٍ.\n\r\n(Jawaban benar lebih dari satu.)",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/92863_9e8e12fe1694aaf83250d68cfb57b118.png"
+    ],
+    "opsi": [
+     {
+      "teks": "كُتُبٌ",
+      "imgs": []
+     },
+     {
+      "teks": "مِرْوَحَةٌ",
+      "imgs": []
+     },
+     {
+      "teks": "طَاوِلَاتٌ",
+      "imgs": []
+     },
+     {
+      "teks": "غُرْفَةٌ",
+      "imgs": []
+     },
+     {
+      "teks": "",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 12,
+  "nomor": 12,
+  "nasional": 62.38,
+  "indikator": "Menyusun kosakata acak menjadi kalimat tentang kehidupan keluarga berdasarkan kaidah bahasa Arab",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Menyusun kosakata acak menjadi kalimat yang tepat dalam konteks dialog atau teks sederhana",
+   "Indikator:": "Menyusun kosakata acak menjadi kalimat tentang kehidupan keluarga berdasarkan kaidah bahasa Arab (12)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMAREOA04SA-000000-0097",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": ".!رَتِّبْ هَذِهِ الْكَلِمَاتِ لِتَكُوْنَ جُمْلَةً مُفِيْدَةً\n\r\n(Susunlah kata-kata berikut menjadi kalimat yang benar!)\n\r\n.الغُرْفَةَ / يُنَظِّفُ / أَحْمَدُ / صَبَاحًا\n.!اِخْتَرِ الصَّحِيْحَ أَوِ الْخَطَأَ لِكُلِّ عِبَارَةٍ\n\r\n(Klik pilihan Benar atau Salah pada setiap pernyataan!)",
+    "imgs": [],
+    "opsi": [],
+    "tabel": "| العِبَارَةُ | الصَّحِيْحُ | الْخَطَأُ |\n| يُنَظِّفُ أَحْمَدُ الغُرْفَةَ صَبَاحًا |  |  |\n| أَحْمَدُ يُنَظِّفُ صَبَاحًا الغُرْفَةَ |  |  |\n| يُنَظِّفُ الغُرْفَةَ أَحْمَدُ صَبَاحًا |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 13,
+  "nomor": 13,
+  "nasional": 62.71,
+  "indikator": "Menyusun kosakata acak menjadi kalimat tentang wisata berdasarkan kaidah bahasa Arab.",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Menyusun kosakata acak menjadi kalimat yang tepat dalam konteks dialog atau teks sederhana",
+   "Indikator:": "Menyusun kosakata acak menjadi kalimat tentang wisata berdasarkan kaidah bahasa Arab. (13)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMAREOA04SA-000000-0200",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": ".!رَتِّبْ هَذِهِ الْكَلِمَاتِ لِتَكُوْنَ جُمْلَةً مُفِيْدَةً\n\r\n(Susunlah kata-kata berikut menjadi kalimat yang benar!)\n\r\n.الأَحَدِ / يَزُوْرُ / بَيْتَ / يَزِيْدُ / جَدِّهِ / يَوْمَ\n.!اِخْتَرِ الصَّحِيْحَ أَوِ الْخَطَأَ لِكُلِّ عِبَارَةٍ\n\r\n(Klik pilihan Benar atau Salah pada setiap pernyataan!)",
+    "imgs": [],
+    "opsi": [],
+    "tabel": "| العِبَارَةُ | الصَّحِيْحُ | الْخَطَأُ |\n| يَزِيْدُ يَزُوْرُ الأَحَدِ بَيْتَ يَوْمَ جَدِّهِ |  |  |\n| يَزُوْرُ يَزِيْدُ بَيْتَ يَوْمَ الأَحَدِ جَدِّهِ |  |  |\n| يَزُوْرُ يَزِيْدُ بَيْتَ جَدِّهِ يَوْمَ الأَحَدِ |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 14,
+  "nomor": 15,
+  "nasional": 52.64,
+  "indikator": "Menyusun kosakata acak menjadi kalimat tentang pelayanan umum berdasarkan kaidah bahasa Arab",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Menyusun kosakata acak menjadi kalimat yang tepat dalam konteks dialog atau teks sederhana",
+   "Indikator:": "Menyusun kosakata acak menjadi kalimat tentang pelayanan umum berdasarkan kaidah bahasa Arab (15)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMAREOA04SA-000000-0225",
+    "bentuk": "Pilihan Ganda",
+    "stem": "!رَتِّبْ هَذِهِ الْكَلِمَاتِ لِتَكُونَ جُمْلَةً مُفِيْدَةً\n\r\n(Susunlah kata-kata berikut menjadi kalimat yang benar!)\n\r\nيُنَظِّفُ /الحَدِيْقَةَ / كُلَّ / صَبَاحٍ / الْعَامِلُ",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "يُنَظِّفُ الْعَامِلُ الحَدِيْقَةَ كُلَّ صَبَاحٍ",
+      "imgs": []
+     },
+     {
+      "teks": "العَامِلُ كُلَّ يُنَظِّفُ صَبَاحٍ الحَدِيقَةَ",
+      "imgs": []
+     },
+     {
+      "teks": "العَامِلُ الحَدِيقَةَ كُلَّ يُنَظِّفُ صَبَاحٍ",
+      "imgs": []
+     },
+     {
+      "teks": "صَبَاحٍ العَامِلُ الحَدِيقَةَ كُلَّ يُنَظِّفُ",
+      "imgs": []
+     },
+     {
+      "teks": "كُلَّ صَبَاحٍ العَامِلُ الحَدِيقَةَ يُنَظِّفُ",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 15,
+  "nomor": 17,
+  "nasional": 64.05,
+  "indikator": "Menyusun kosakata acak menjadi kalimat tentang pekerjaan berdasarkan kaidah bahasa Arab",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Menyusun kosakata acak menjadi kalimat yang tepat dalam konteks dialog atau teks sederhana",
+   "Indikator:": "Menyusun kosakata acak menjadi kalimat tentang pekerjaan berdasarkan kaidah bahasa Arab (17)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMAREOA04SA-000000-0309",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "!رَتِّبْ هَذِهِ الْكَلِمَاتِ لِتَكُونَ جُمْلَةً مُفِيْدَةً\n\r\n(Susunlah kata-kata berikut menjadi kalimat yang benar!)\n\r\n.الْمُمَرِّضُ / يَفْحَصُ / وَيُسَاعِدُهُ / الطَّبِيْبُ / اَلْمَرِيْضَ\n!اِخْتَرِ الصَحِيْحُ أَوِ الْخَطَأَ لِكُلِّ عِبَارَةٍ\n\r\n(Klik pilihan Benar atau Salah pada setiap pernyataan!)",
+    "imgs": [],
+    "opsi": [],
+    "tabel": "| العِبَارَةُ | الصَحِيْحُ | الخَطَأُ |\n| الْمُمَرِّضُ يَفْحَصُ الطَّبِيْبُ وَيُسَاعِدُهُ الْمَرِيْضَ |  |  |\n| الطَّبِيْبُ يَفْحَصُ الْمَرِيْضَ وَيُسَاعِدُهُ الْمُمَرِّضُ |  |  |\n| يَفْحَصُ الطَّبِيْبُ الْمَرِيْضَ وَيُسَاعِدُهُ الْمُمَرِّضُ |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 16,
+  "nomor": 19,
+  "nasional": 55.82,
+  "indikator": "Menyusun kosakata acak menjadi kalimat tentang wisata berdasarkan kaidah bahasa Arab",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Menyusun kosakata acak menjadi kalimat yang tepat dalam konteks dialog atau teks sederhana",
+   "Indikator:": "Menyusun kosakata acak menjadi kalimat tentang wisata berdasarkan kaidah bahasa Arab (19)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMAREOA04SA-000000-0021",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "!رَتِّبْ هَذِهِ الْكَلِمَاتِ لِتَكُوْنَ جُمْلَةً مُفِيْدَةً\n\r\n(Susunlah kata-kata berikut menjadi kalimat yang benar!)\n\r\nحَدِيْقَةِ / الْحَيَوَانَاتِ / تَمَشَّى / مُحَمَّدٌ / إِلَى\n!اِخْتَرِ الصَّحِيْحَ أَوِ الْخَطَأَ لِكُلِّ عِبَارَةٍ\n\r\n(Klik pilihan Benar atau Salah pada setiap pernyataan!)",
+    "imgs": [],
+    "opsi": [],
+    "tabel": "| العِبَارَةُ | الصَّحِيْحُ | الْخَطَأُ |\n| تَمَشَّى الْحَيَوَانَاتِ إِلَى حَدِيْقَةِ مُحَمَّدٌ |  |  |\n| تَمَشَّى مُحَمَّدٌ إِلَى حَدِيْقَةِ الْحَيَوَانَاتِ |  |  |\n| مُحَمَّدٌ تَمَشَّى إِلَى حَدِيْقَةِ الْحَيَوَانَاتِ |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 17,
+  "nomor": 14,
+  "nasional": 45.53,
+  "indikator": "Mengurutkan kalimat acak menjadi sebuah teks sederhana yang runtut dan logis",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Mengurutkan kalimat acak menjadi teks sederhana",
+   "Indikator:": "Mengurutkan kalimat acak menjadi sebuah teks sederhana yang runtut dan logis (14)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMAREOA05SA-000000-0106",
+    "bentuk": "Pilihan Ganda",
+    "stem": "!رَتِّبِ الْجُمَلَ الْآتِيَةَ لِتُكَوِّنَ فَقْرَةً مُتَنَاسِقَةً\n\r\n(Susunlah kalimat berikut menjadi paragraf padu!)\n\r\n۱). هِيَ تَعْمَلُ فِي الْمُسْتَشْفَى الْعَامِّ\n۲). أُمِّيْ طَبِيْبَةٌ\n۳). لِأَنَّهَا مُوَظَّفَةٌ عَامَّةٌ فِيْهَا",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "٣-٢-١",
+      "imgs": []
+     },
+     {
+      "teks": "٢-٣-١",
+      "imgs": []
+     },
+     {
+      "teks": "٣-١-٢",
+      "imgs": []
+     },
+     {
+      "teks": "١-٣-٢",
+      "imgs": []
+     },
+     {
+      "teks": "١-٢-٣",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 18,
+  "nomor": 16,
+  "nasional": 56.6,
+  "indikator": "Mengurutkan kalimat acak menjadi teks sederhana tentang hobi yang runtut dan logis",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Mengurutkan kalimat acak menjadi teks sederhana",
+   "Indikator:": "Mengurutkan kalimat acak menjadi teks sederhana tentang hobi yang runtut dan logis (16)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMAREOA05SA-000000-0092",
+    "bentuk": "Pilihan Ganda",
+    "stem": "!رَتِّبِ الْجُمَلَ الْآتِيَةَ لِتُكَوِّنَ فَقْرَةً مُتَنَاسِقَةً\n\r\n(Susunlah kalimat berikut menjadi paragraf padu!)\n\r\n۱). لِأَنَّهَا تُعَلِّمُنِي التَّعَاوُنَ\n۲). أُحِبُّ لَعِبَ كُرَةِ الْقَدَمِ مَعَ أَصْدِقَائِي فِي الْمَلْعَبِ\n۳). وَأَلْعَبُ كُرَةَ الْقَدَمِ كُلَّ يَوْمِ جُمُعَةٍ بَعْدَ الدِّرَاسَةِ",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "١-٣-٢",
+      "imgs": []
+     },
+     {
+      "teks": "٢-١-٣",
+      "imgs": []
+     },
+     {
+      "teks": "٣-١-٢",
+      "imgs": []
+     },
+     {
+      "teks": "٣-٢-١",
+      "imgs": []
+     },
+     {
+      "teks": "١-٢- ٣",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 19,
+  "nomor": 18,
+  "nasional": 43.78,
+  "indikator": "Mengurutkan kalimat acak menjadi teks sederhana tentang pekerjaan yang runtut dan logis",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Mengurutkan kalimat acak menjadi teks sederhana",
+   "Indikator:": "Mengurutkan kalimat acak menjadi teks sederhana tentang pekerjaan yang runtut dan logis (18)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMAREOA05SA-000000-0075",
+    "bentuk": "Pilihan Ganda",
+    "stem": "!رَتِّبِ الْجُمَلَ الْآتِيَةَ لِتُكَوِّنَ فَقْرَةً مُتَنَاسِقَةً\n\r\n(Susunlah kalimat berikut menjadi paragraf padu!)\n\r\n۱). وَهُوَ يَبْنِي الْمَبَانِيَ وَالْجُسُوْرَ\n۲). لِمَصْلَحَةِ الْمُجْتَمَعِ الْعَامِّ\n۳). فَاضِلُ مُهَنْدِسٌ فِي الشِرْكَةِ",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "١-٣-٢",
+      "imgs": []
+     },
+     {
+      "teks": "٢-٣-١",
+      "imgs": []
+     },
+     {
+      "teks": "١-٢-٣",
+      "imgs": []
+     },
+     {
+      "teks": "٢-١-٣",
+      "imgs": []
+     },
+     {
+      "teks": "٣-٢-١",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 20,
+  "nomor": 20,
+  "nasional": 37.51,
+  "indikator": "Mengurutkan kalimat acak menjadi teks sederhana tentang pelayanan umum yang runtut dan logis",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Mengurutkan kalimat acak menjadi teks sederhana",
+   "Indikator:": "Mengurutkan kalimat acak menjadi teks sederhana tentang pelayanan umum yang runtut dan logis (20)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMAREOA05SA-000000-0334",
+    "bentuk": "Pilihan Ganda",
+    "stem": "!رَتِّبِ الْجُمَلَ الْآتِيَةَ لِتُكَوِّنَ فَقْرَةً مُتَنَاسِقَةً\n\r\n(Susunlah kalimat berikut menjadi paragraf padu!)\n\r\n۱). اِسْتَعَرْتُ كِتَابًا عَنْ الْعُلُوْمِ\n۲). قَرَأْتُ أسْمَاءَ الْكُتُبِ فِيْ الرَّفِّ\n۳). ذَهَبْتُ إِلَى الْمَكْتَبَةِ بَعْدَ الدِّرَاسَةِ",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "٢-٣-١",
+      "imgs": []
+     },
+     {
+      "teks": "٣-١-٢",
+      "imgs": []
+     },
+     {
+      "teks": "١-٣-٢",
+      "imgs": []
+     },
+     {
+      "teks": "٢-١-٣",
+      "imgs": []
+     },
+     {
+      "teks": "١-٢-٣",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 21,
+  "nomor": 21,
+  "nasional": 24.88,
+  "indikator": "Menentukan kata kerja (fi'il) yang sesuai dengan pelaku (fa'il) dalam kalimat",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan makna teks berdasarkan gramatika bahasa Arab (nahwu dan sharf)",
+   "Indikator:": "Menentukan kata kerja (fi'il) yang sesuai dengan pelaku (fa'il) dalam kalimat (21)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMAINFA08SA-000000-0582",
+    "bentuk": "Pilihan Ganda",
+    "stem": ".طَلَبَ الْمُدَرِّسُ اَحْمَدَ لِيُغْلِقَ الشُّبَّاكَ، فَقَالَ لَهُ الْمُدَرِّسُ : يَااَحْمَدُ، .... الشُّبَّاكَ",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "يُغْلِقُ",
+      "imgs": []
+     },
+     {
+      "teks": "تُغْلِقُ",
+      "imgs": []
+     },
+     {
+      "teks": "اِغْلِقْ",
+      "imgs": []
+     },
+     {
+      "teks": "يُغْلَقُ",
+      "imgs": []
+     },
+     {
+      "teks": "اَغْلِقُ",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 22,
+  "nomor": 24,
+  "nasional": 44.88,
+  "indikator": "Menyimpulkan maksud suatu ungkapan atau informasi tersirat dalam teks atau dialog sederhana",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan makna teks berdasarkan gramatika bahasa Arab (nahwu dan sharf)",
+   "Indikator:": "Menyimpulkan maksud suatu ungkapan atau informasi tersirat dalam teks atau dialog sederhana (24)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMAINFA06SA-000000-0491",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": ".اُسْرَةُ جَعْفَرَ اُسْرَةٌ سَعِيْدَةٌ. اَبُوْهُ السَّيِّدُ عَبْدُ العَزِيْزِ يَمْلِكُ الدُّكَانَ فِي السُّوْقِ. هُوَ يَبِيْعُ الْخُضْرَوَاتِ. وَاَمَّا اُمُّهُ السَّيِّدَةُ فَاطِمَةُ، فَهِيَ مُدَرِّسَةٌ، وَتَذْهَبُ إِلَى الدُّكَّانِ لِتُسَاعِدَ زَوْجَهَا فِي الْمَسَاءِ\n\nالعِبَارَةُ الُمنَاسِبَةُ لِلنَّصِّ السَّابِقِ هِيَ ....\n.إِخْتَرْ أَكْثَرَ مِنْ إِجَابةٍ صَحِيْحَةٍ\n\r\n(Jawaban benar lebih dari satu.)",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "السَّيِّدَةُ فَاطِمَةُ تُسَاعِدُ زَوْجَهَا فِي الْبَيْعِ",
+      "imgs": []
+     },
+     {
+      "teks": "السَّيِّدُ عَبْدُ عَزِيزٌ يَعْمَلُ فِي الْمَكْتَبِ",
+      "imgs": []
+     },
+     {
+      "teks": "تَطْبَخُ السَّيِّدَةُ فَاطِمَةُ الْخُضْرَوَاتَ",
+      "imgs": []
+     },
+     {
+      "teks": "يَمْلِكُ أَبُوْ جَعْفَرٍ الدُّكَانَ فِي السُّوْقِ",
+      "imgs": []
+     },
+     {
+      "teks": "",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 23,
+  "nomor": 22,
+  "nasional": 31.55,
+  "indikator": "Menyimpulkan maksud suatu ungkapan atau informasi tersirat dalam teks atau dialog sederhana.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan informasi atau makna tersirat dalam teks",
+   "Indikator:": "Menyimpulkan maksud suatu ungkapan atau informasi tersirat dalam teks atau dialog sederhana. (22)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMAINFA08SA-000000-0276",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "الأُمُّ : مَاذَا تَفْعَلُ قَبْلَ النَّوْمِ كُلَّ يَوْمٍ؟\n.فَاطِمَةُ : أَغْسِلُ أَسْنَانِي وَأَقْرَأُ الْقِصَّةَ\n\nمَا هِيَ عَادَاتُ فَاطِمَةِ قَبْلَ النَّوْمِ؟\n!اِخْتَرِ الصَّحِيْحَ أَوِ الْخَطَأَ لِكُلِّ عِبَارَةٍ\n\r\n(Klik pilihan Benar atau Salah pada setiap pernyataan!)",
+    "imgs": [],
+    "opsi": [],
+    "tabel": "| الجُمْلَةُ | الصَّحِيْحُ | الْخَطَأُ |\n| تَقْرَأُ الجَرِيْدَةَ |  |  |\n| تَغْسِلُ ٱلصُّحُوْن |  |  |\n| تَهْتَمُّ بِالنَّظَافَةِ |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 24,
+  "nomor": 23,
+  "nasional": 35.11,
+  "indikator": "Menyimpulkan informasi tersirat berdasarkan isi teks atau percakapan sederhana",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan informasi atau makna tersirat dalam teks",
+   "Indikator:": "Menyimpulkan informasi tersirat berdasarkan isi teks atau percakapan sederhana (23)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMAINFA06SA-000000-0500",
+    "bentuk": "Pilihan Ganda",
+    "stem": "التَّاجِرُ : مَرْحَبًا، أَيُّ خِدْمَةٍ ؟\n.الشَّارِيْ : اُرِيْدُ سَمَكًا وَ لَحْمًا وَ دَجَاجًا\nالتَّاجِرُ : تَفَضَّلُ، هَذَا السَّمَكُ وَ الَحْمُ وَ الدَّجَاجُ. وَ مَاذَا تُرِيْدُ أَيْضًا ؟\n.الشَّارِيْ : اُرِيْدُ سُكَّرًا وَ شَايًا وَ قَهْوَةً\nالتَّاجِرُ : تَفَضَّلُ، هَذَا السُّكَّرَ وَ الشَّايَا وَ القَهْوَةَ. وَ هَلْ تُرِيْدُ شَيْئًا اَخَرَ؟\n.الشَّارِيْ : لَا، شُكْرًا لَكَ\n\nكَمْ اَنْوَاعًا التِّي تَشْتَرِيْ الشَّارِيْ ؟",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "خَمْسَةُ اَنْواَعٍ",
+      "imgs": []
+     },
+     {
+      "teks": "سِتَّةُ اَنْوَاعٍ",
+      "imgs": []
+     },
+     {
+      "teks": "سَبْعَةُ اَنْوَاعٍ",
+      "imgs": []
+     },
+     {
+      "teks": "ثمَاَنِيَّةُ اَنْوَاعٍ",
+      "imgs": []
+     },
+     {
+      "teks": "تِسْعَةُ اَنْوَاعٍ",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 25,
+  "nomor": 25,
+  "nasional": 46.6,
+  "indikator": "Menyimpulkan topik atau informasi tersirat dalam teks atau dialog sederhana",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan informasi atau makna tersirat dalam teks",
+   "Indikator:": "Menyimpulkan topik atau informasi tersirat dalam teks atau dialog sederhana (25)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMAINFA07SA-000000-0079",
+    "bentuk": "Pilihan Ganda",
+    "stem": "سَارَةُ : مَاذَا تُرِيْدُ أَنْ تَصْبَحَ فِي الْمُسْتَقْبَلِ يَا مَرْيَمُ؟\n.مَرْيَمُ : أُرِيْدَ أَنْ أَكُوْنَ طَبِيْبَةً\n.سَارَةُ : فِكْرَةٌ رَائِعَةٌ! مِهْنَةُ الطِّبِّ مُهِمَّةٌ جِدًا\n.مَرْيَمُ : نَعَمْ، أَنَا أُحِبُّ مُسَاعَدَةَ النَّاسِ\n.سَارَةُ : وَأَنَا أُوَافِقُكِ تَمَامًا. الطَبِيْبُ يُسَاعِدُ الْمُجْتَمَعَ كَثِيْرًا\n.مَرْيَمُ : شُكْرًا يَا سَارَةُ\n.سَارَةُ : عَفْوًا\n\nمَا ٱلْمَوْضُوعُ ٱلْمُنَاسِبُ لِلْحِوَارِِ ٱلسَّابِقِ؟",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "دَوْرُ الطَّبِيْبِ فِيْ الْمُجْتَمَعِ",
+      "imgs": []
+     },
+     {
+      "teks": "حِوَارٌ عَنِ المُجْتَمَعِ",
+      "imgs": []
+     },
+     {
+      "teks": "فِكْرَةٌ عَنْ مُسَاعَدَةِ النَّاسِ",
+      "imgs": []
+     },
+     {
+      "teks": "مِهْنَةُ مَرْيَمِ فِيْ الْمُسْتَقْبَلِ",
+      "imgs": []
+     },
+     {
+      "teks": "مَرْيَمُ وَسَارَةُ فِيْ الْمَدْرَسَةِ",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 26,
+  "nomor": 26,
+  "nasional": 27.18,
+  "indikator": "Menyimpulkan informasi tersirat dalam teks atau dialog sederhana",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan informasi atau makna tersirat dalam teks",
+   "Indikator:": "Menyimpulkan informasi tersirat dalam teks atau dialog sederhana (26)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMAINFA06SA-000000-0543",
+    "bentuk": "Pilihan Ganda",
+    "stem": ".يُرِيْدُ خَالِدٌ وَ حَسَنٌ اَنْ يَاْكُلَ الطَّعَامَ وَ الشَّرَابَ، فَذَهَبَا اِلىَ السُّوْقِ\nبَائِعٌ : اَهْلًا وَسَهْلًا، أَيُّ خِدْمَةٍ ؟\n.خَالِدٌ : اَهْلاً بِكَ، نَحْن ُنُرِيْدُ اَنْ نَشْتَرِيَ الطَّعَامَ وَ الشَّرَابَ\nبَائِعٌ : مِنْ فَضْلِكَ، عِنْدَنَا المَطْعُوْمَاتُ مِنْهَا خُبْزٌ وَ رُزٌّ وَ مَكْرُوْنَةٌ وَعِنْدَنَا بَعْضَ الشَّرَابِ مِنْهَا مَاءٌ وَ عَصِيْرٌ وَ شَايٌ وَ قَهْوَةٌ. مَاذَا تُفَضِّلَانِ ؟\n.حَسَنٌ : اُفَضِّلُ الُخبْزَ وَ الشَّايَ\n.خَالِدٌ : اُفَضِّلُ الرُّزَّ وَ الْعَصِيْرَ\n\nكَمْ نَوْعًا مِنَ الْمَطْعُوْمَاتُ عِنْدَ البَائِعُ ؟",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "نَوْعَانِ",
+      "imgs": []
+     },
+     {
+      "teks": "ثَلَاثَةُ أَنْوَاعٍ",
+      "imgs": []
+     },
+     {
+      "teks": "أَرْبَعَةُ أَنْوَاعٍ",
+      "imgs": []
+     },
+     {
+      "teks": "خَمْسَةُ أَنْوَاعٍ",
+      "imgs": []
+     },
+     {
+      "teks": "سِتَّةُ اَنْوَاعٍ",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 27,
+  "nomor": 28,
+  "nasional": 26.56,
+  "indikator": "Menyimpulkan sikap atau nilai yang terkandung secara implisit dalam dialog sederhana yang disertai dengan gambar",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan informasi atau makna tersirat dalam teks",
+   "Indikator:": "Menyimpulkan sikap atau nilai yang terkandung secara implisit dalam dialog sederhana yang disertai dengan gambar (28)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMAINFA06SA-000000-0167",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "[IMG0]\n\r\n.الأُمُّ : هَيَّا نُنَظِّفُ السَّاحَةَ مَعًا\n.الِابْنُ : نَعَمْ يَا أُمِّيْ، سَأُسَاعِدُكِ فِيْ كَنَسِ الْأَوْرَاقِ\n.الأُمُّ : أَنْتَ وَلَدٌ مُجْتَهِدٌ، أَفْخَرُ بِكَ\n.الِابْنُ : هَذَا وَاجِبِيْ، وَأُحِبُّ أَنْ أُسَاعِدَكِ دَائِمًا\n\nمَاالْقِيْمَةُ الَّتِي نَتَعَلَّمُهَا مِنَ الْحِوَارِ السَّابِقِ؟\n.اِخْتَرْ أَكْثَرَ مِنْ إِجَابَةٍ صَحِيحَةٍ\n\r\n(Jawaban benar lebih dari satu.)",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/03185_59d06b15acaf1585394d2f787dcfd889.png"
+    ],
+    "opsi": [
+     {
+      "teks": "الْمُسَاعَدَةُ",
+      "imgs": []
+     },
+     {
+      "teks": "ٱلْأَمَانَةُ",
+      "imgs": []
+     },
+     {
+      "teks": "الصَّدَاقَةُ",
+      "imgs": []
+     },
+     {
+      "teks": "التَّعَاوُنُ",
+      "imgs": []
+     },
+     {
+      "teks": "",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 28,
+  "nomor": 29,
+  "nasional": 34.91,
+  "indikator": "Menentukan informasi tersirat yang terdapat pada dialog sederhana tentang lingkungan (al-biah)",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan informasi atau makna tersirat dalam teks",
+   "Indikator:": "Menentukan informasi tersirat yang terdapat pada dialog sederhana tentang lingkungan (al-biah) (29)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMAINFA06SA-000000-0328",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "مَالِكٌ : كَيْفَ نُحَافِظُ عَلَى نَظَافَةِ الْبِيئَةِ؟\nيَاسِرٌ: بِنَظَافَةِ الْمَدْرَسَةِ وَعَدَمِ رَمْيِ الْقُمَامَةِ\nمَالِكٌ : هَلْ تُوجَدُ أَشْجَارٌ فِي الْمَدْرَسَةِ؟\nيَاسِرٌ: نَعَمْ، وَهِيَ تُعْطِي الْهَوَاءَ النَّقِيَّ\nمَالِكٌ : لِمَاذَا يَجِبُ أَنْ نُحَافِظَ عَلَى النَّظَافَةِ؟\nيَاسِرٌ: لِأَنَّهَا تُسَاعِدُ عَلَى صِحَّتِنَا وَرَاحَتِنَا\n\nمَاذَا نَسْتَنْتِجُ مِنَ الْحِوَارِ السَابِقِ؟\n!اِخْتَرِ الصَّحِيحَ أَوِ الْخَطَأَ لِكُلِّ عِبَارَةٍ\n\r\n(Klik pilihan Benar atau Salah pada setiap pernyataan!)",
+    "imgs": [],
+    "opsi": [],
+    "tabel": "| العِبَارَةُ | الصَحِيْحُ | الخَطَأُ |\n| الْبِيْئَةُ النَّظِيْفَةُ تُسَاعِدُ عَلَى الصِّحَّةِ |  |  |\n| الشَّجَرُ فِيْ الْمَدْرَسَةِ يُقَدِّمُ هَوَاءً نَقِيًّا |  |  |\n| تَنْظِيْفُ الْمَدْرَسَةِ مَسْؤُولِيَّةُ الطُّلَّابِ |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 29,
+  "nomor": 30,
+  "nasional": 41.2,
+  "indikator": "Menentukan informasi tersirat yang terdapat pada dialog sederhana yang memuat ungkapan persetujuan atau larangan",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan informasi atau makna tersirat dalam teks",
+   "Indikator:": "Menentukan informasi tersirat yang terdapat pada dialog sederhana yang memuat ungkapan persetujuan atau larangan (30)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMAINFA06SA-000000-0078",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "أَحْمَدُ : يَا خَالِدُ، هَلْ تُرِيْدُ أَنْ نَذْهَبَ إِلَى الْجَبَلِ؟\nخَالِدٌ : لَا بَأْسَ، وَلَكِنَّ هَلْ الْجَبَلُ آمَنٌ الْآنَ؟\n.أَحْمَدُ : سَمِعْتُ أَنَّ هُنَاكَ تَحْذِيْرًا بِسَبَابِ الاِنْهِيَارَاتِ\nخَالِدٌ : لَا تَذْهَبْ! هَلْ تُرِيْدُ الذِّهَابَ إِلَى الشَاطِئِ؟\n.أَحْمَدُ : نَعَمْ، هَيّا نَذْهَبُ إلَى شَاطِئِ الْبَحْرِ\n\nلِمَاذَا اِخْتَارَ خَالِدٌ الذَّهَابَ إِلَى الشَّاطِئِ؟\n.إِخْتَرْ أَكْثَرَ مِنْ إِجَابَةٍ صَحِيْحَةٍ\n\r\n(Jawaban benar lebih dari satu.)",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "لِأَنَّ الشَّاطِئَ آمِنٌ",
+      "imgs": []
+     },
+     {
+      "teks": "لِأَنَّ يَوْمَهُ عُطْلَةٌ",
+      "imgs": []
+     },
+     {
+      "teks": "لِأَنَّ الْجَبَلَ خَطِيْرٌ",
+      "imgs": []
+     },
+     {
+      "teks": "لِأَنَّ الْجَبَلَ قَرِيْبٌ",
+      "imgs": []
+     },
+     {
+      "teks": "",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 30,
+  "nomor": 27,
+  "nasional": 22.13,
+  "indikator": "Menentukan topik yang tepat sesuai dengan isi teks sederhana",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menjelaskan topik atau ide pokok pada teks sederhana",
+   "Indikator:": "Menentukan topik yang tepat sesuai dengan isi teks sederhana (27)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25ARBSMAINFA07SA-000000-0121",
+    "bentuk": "Pilihan Ganda",
+    "stem": ".يَذْهَبُ مُحَمَّدٌ إِلَى الْمُسْتَشْفَى الْعَامِّ كُلَّ يَوْمٍ. يَعْمَلُ هُنَاكَ طَبِيْبًا. وَيَقْضِي يَوْمَهُ فِي مُعَالَجَةِ الْمَرْضَى. يُحِبُّ مُحَمَّدٌ عَمَلَهُ كَثِيْرًا لِأَنَّهُ يَسْعَدُ بِمُسَاعَدَةِ النَّاسِ\n\nماَ الفِكْرَةُ الرَّئِيْسَةُ فِي هَذَا النَّصِّ؟\n\r\n(Apa ide utama dalam teks tersebut?)",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "تَأْثِيرُ الكُتُبِ الطِّبِّيَّةِ",
+      "imgs": []
+     },
+     {
+      "teks": "كَيْفِيَّةُ عِلَاجِ المَرْضَى",
+      "imgs": []
+     },
+     {
+      "teks": "العَمَلُ فِي المُسْتَشْفَيَاتِ",
+      "imgs": []
+     },
+     {
+      "teks": "أَهَمِّيَّةُ الطَّبِيبِ",
+      "imgs": []
+     },
+     {
+      "teks": "حَيَاةُ الطَّبِيبِ اليَوْمِيَّةُ",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ }
+]

@@ -1,0 +1,1112 @@
+[
+ {
+  "urutan": 1,
+  "nomor": 1,
+  "nasional": 20.34,
+  "indikator": "Menentukan senyawa yang mengandung suatu unsur tertentu dengan kadar tertinggi.",
+  "hier": {
+   "Elemen:": "Kimia Dasar",
+   "Subelemen:": "Stoikiometri",
+   "Kompetensi:": "Menerapkan perhitungan kimia untuk menyelesaikan masalah.",
+   "Indikator:": "Menentukan senyawa yang mengandung suatu unsur tertentu dengan kadar tertinggi. (1)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKDSSTKK05SA-000000-0643",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Fosfor merupakan salah satu unsur penting yang banyak digunakan dalam berbagai produk kimia, baik di bidang pertanian, industri, maupun laboratorium. Senyawa-senyawa fosfor memiliki peranan yang beragam, misalnya sebagai bahan pupuk, bahan tambahan makanan, hingga bahan baku pembuatan zat kimia lainnya.\nBeberapa contoh senyawa yang mengandung fosfor beserta massa molekul relatifnya (Mr) dapat dilihat pada tabel berikut.\n\r\n[IMG0]\n\nSenyawa yang memiliki kandungan fosfor tertinggi adalah …. (diketahui Ar P = 31)",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/66660_1093b0402ffeab5afad46c4c2e825925.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Natrium dihidrogen fosfat",
+      "imgs": []
+     },
+     {
+      "teks": "Natrium hidrogen fosfat",
+      "imgs": []
+     },
+     {
+      "teks": "Natrium fosfat",
+      "imgs": []
+     },
+     {
+      "teks": "Fosfor triklorida",
+      "imgs": []
+     },
+     {
+      "teks": "Fosfor pentaklorida",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 2,
+  "nomor": 2,
+  "nasional": 21.8,
+  "indikator": "Menentukan persen massa salah satu unsur penyusun suatu senyawa.",
+  "hier": {
+   "Elemen:": "Kimia Dasar",
+   "Subelemen:": "Stoikiometri",
+   "Kompetensi:": "Menerapkan perhitungan kimia untuk menyelesaikan masalah.",
+   "Indikator:": "Menentukan persen massa salah satu unsur penyusun suatu senyawa. (2)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKDSSTKK05SA-000000-0554",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Alanin merupakan monomer salah satu asam amino esensial pembentuk protein. Protein sangat penting dalam tubuh karena berperan sebagai enzim, hormon, dan pembangun jaringan. Dalam industri farmasi dan makanan, alanin dapat diproduksi secara sintetik atau melalui fermentasi. Berikut merupakan struktur alanin:\n\r\n [IMG0]\n\nBerdasarkan struktur alanin, berapa persentase massa karbon dalam molekul alanin?\n(Diketahui Ar : C=12, H=1, N=14, O=16)",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/40319_69c9db5cbbb753da8ad88420b7b3af03.png"
+    ],
+    "opsi": [
+     {
+      "teks": "7,87 %",
+      "imgs": []
+     },
+     {
+      "teks": "15,73 %",
+      "imgs": []
+     },
+     {
+      "teks": "35,96 %",
+      "imgs": []
+     },
+     {
+      "teks": "40,45 %",
+      "imgs": []
+     },
+     {
+      "teks": "40,90 %",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 3,
+  "nomor": 3,
+  "nasional": 26.32,
+  "indikator": "Menentukan volume reaktan atau produk dari reaksi pembakaran hidrokarbon.",
+  "hier": {
+   "Elemen:": "Kimia Dasar",
+   "Subelemen:": "Stoikiometri",
+   "Kompetensi:": "Menerapkan perhitungan kimia untuk menyelesaikan masalah.",
+   "Indikator:": "Menentukan volume reaktan atau produk dari reaksi pembakaran hidrokarbon. (3)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKDSSTKK05SA-000000-0629",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Penggunaan gas etana dan propana sebagai bahan bakar alternatif semakin meningkat di kawasan industri. Meski pembakarannya berlangsung sempurna, gas rumah kaca berupa CO_(2) tetap dihasilkan yang berkontribusi terhadap pemanasan global.\nDalam suatu percobaan, campuran 10 liter etana (C_(2)H_(6)) dan propana (C_(3)H_(8)) dibakar sempurna menghasilkan gas karbon dioksida dan 36 L air. Reaksi pembakaran masing-masing gas sebagai berikut:\n\r\nC_(2)H_(6 )(g) + O_(2 )(g) → CO_(2 )(g) + H_(2)O (g) (belum setara)\nC_(3)H_(8 )(g) + O_(2 )(g) → CO_(2 )(g) + H_(2)O (g) (belum setara)\n\nBerapakah volume total gas CO_(2) yang dihasilkan dari pembakaran campuran tersebut jika semua gas diukur pada suhu dan tekanan yang sama?",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "8 L",
+      "imgs": []
+     },
+     {
+      "teks": "18 L",
+      "imgs": []
+     },
+     {
+      "teks": "20 L",
+      "imgs": []
+     },
+     {
+      "teks": "26 L",
+      "imgs": []
+     },
+     {
+      "teks": "44 L",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 4,
+  "nomor": 4,
+  "nasional": 20.19,
+  "indikator": "Menentukan jumlah molekul suatu gas pada kondisi tertentu sesuai parameter yang diberikan.",
+  "hier": {
+   "Elemen:": "Kimia Dasar",
+   "Subelemen:": "Stoikiometri",
+   "Kompetensi:": "Menerapkan perhitungan kimia untuk menyelesaikan masalah.",
+   "Indikator:": "Menentukan jumlah molekul suatu gas pada kondisi tertentu sesuai parameter yang diberikan. (4)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKDSSTKK05SA-000000-0630",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Sulfur dioksida (SO_(2)) merupakan polutan udara berbahaya yang dihasilkan dari pembakaran bahan bakar fosil dan aktivitas industri. Gas SO_(2) dapat menyebabkan hujan asam dan masalah pernapasan. Sebuah stasiun pemantau kualitas udara mengambil sampel udara di area industri sebanyak 6 liter pada suhu 25°C dan tekanan 1 atm. Hasil pengukuran menunjukkan konsentrasi sulfur dioksida di area industri sebanyak 0,0002% volume. Berapakah jumlah molekul SO_(2) yang terdeteksi dalam sampel?\n(Diketahui: Bilangan Avogadro: 6,02×10^(23) molekul/mol)",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "2,95 × 10^(17) molekul",
+      "imgs": []
+     },
+     {
+      "teks": "12,02 x 10^(17) molekul",
+      "imgs": []
+     },
+     {
+      "teks": "3,23 ×10^(18) molekul",
+      "imgs": []
+     },
+     {
+      "teks": "1,51 × 10^(23) molekul",
+      "imgs": []
+     },
+     {
+      "teks": "2,41 × 10^(24) molekul",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 5,
+  "nomor": 5,
+  "nasional": 28.43,
+  "indikator": "Menentukan massa produk yang dihasilkan dari suatu reaksi kimia berdasarkan prinsip pereaksi pembatas.",
+  "hier": {
+   "Elemen:": "Kimia Dasar",
+   "Subelemen:": "Stoikiometri",
+   "Kompetensi:": "Menerapkan perhitungan kimia untuk menyelesaikan masalah.",
+   "Indikator:": "Menentukan massa produk yang dihasilkan dari suatu reaksi kimia berdasarkan prinsip pereaksi pembatas. (5)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKDSSTKK05SA-000000-0638",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Tembaga (Cu) banyak dimanfaatkan dalam industri kelistrikan seperti pembuatan kabel, kumparan motor, dan komponen elektronik, karena memiliki konduktivitas listrik yang sangat tinggi. Salah satu cara mendapatkan tembaga murni adalah dengan mereduksi CuO menggunakan karbon. Reaksi berlangsung sebagai berikut:\n\r\n2CuO(s) + C(s) → 2Cu(s) + CO_(2)(g)\n\nDi laboratorium sekolah seorang murid mereaksikan 39,75 gram CuO dan 3,0 gram karbon, berapa gram tembaga murni (Cu) maksimum yang dapat diperoleh?\n(Diketahui: Ar: Cu = 63,5; O = 16; C = 12)",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "16 gram",
+      "imgs": []
+     },
+     {
+      "teks": "23,8 gram",
+      "imgs": []
+     },
+     {
+      "teks": "25,4 gram",
+      "imgs": []
+     },
+     {
+      "teks": "31,75 gram",
+      "imgs": []
+     },
+     {
+      "teks": "47,62 gram",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 6,
+  "nomor": 6,
+  "nasional": 56.96,
+  "indikator": "Menentukan komposisi campuran larutan untuk menghasilkan senyawa dengan jumlah tertentu sesuai parameter yang diberikan.",
+  "hier": {
+   "Elemen:": "Kimia Dasar",
+   "Subelemen:": "Stoikiometri",
+   "Kompetensi:": "Menerapkan perhitungan kimia untuk menyelesaikan masalah.",
+   "Indikator:": "Menentukan komposisi campuran larutan untuk menghasilkan senyawa dengan jumlah tertentu sesuai parameter yang diberikan. (6)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKDSSTKK05SA-000000-0328",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Kristal kalium klorida (KCl) merupakan garam penting yang memiliki banyak kegunaan, misalnya sebagai sumber suplemen kalium untuk mengatasi hipokalemia dan hipertensi, atau di bidang pertanian sebagai pupuk tanaman. Seorang peneliti bidang pertanian ingin membuat kristal kalium klorida (KCl) dari kalium hidroksida dan asam klorida. Persamaan reaksi yang terjadi:\n\r\nKOH(aq) + HCl(aq) → KCl(aq) + H_(2)O(l)\n\r\nTahapan reaksi mencakup reaksi netralisasi diikuti dengan pemisahan dan pemurnian produk dengan cara rekristalisasi.\nLarutan yang tersedia di laboratorium adalah sebagai berikut\n\r\n[IMG0]\n\r\n(Diketahui Ar K = 39, Cl = 35,5)\n\nSecara teori, manakah komposisi berikut yang jika direaksikan akan menghasilkan tepat 29,8 gram kristal KCl? Tentukan Benar atau Salah pada setiap pernyataan!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/04607_abb5b191455bea5ff8ba5879da74cfda.png"
+    ],
+    "opsi": [],
+    "tabel": "| Pernyataan | Benar | Salah |\n| 300 mL larutan dari botol B + 200 mL larutan dari botol C. |  |  |\n| 200 mL larutan dari botol B + 300 mL larutan dari botol D. |  |  |\n| 400 mL larutan dari botol A + 500 mL larutan dari botol C. |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 7,
+  "nomor": 7,
+  "nasional": 9.32,
+  "indikator": "Menentukan kegunaan senyawa hidrokarbon berdasarkan titik didih dan berat molekul.",
+  "hier": {
+   "Elemen:": "Kimia Organik",
+   "Subelemen:": "Struktur dan Sifat Hidrokarbon",
+   "Kompetensi:": "Menganalisis sifat fisik dan kimia senyawa organik berdasarkan strukturnya serta mampu mendeskripsikan manfaatnya dalam kehidupan sehari-hari.",
+   "Indikator:": "Menentukan kegunaan senyawa hidrokarbon berdasarkan titik didih dan berat molekul. (7)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKORSHKK06SA-000000-0097",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Minyak bumi merupakan campuran berbagai macam zat organik dengan komponen pokok senyawa hidrokarbon. Pemisahan minyak mentah dilakukan dalam kilang minyak melalui proses destilasi bertingkat berdasarkan perbedaan titik didih. Beberapa fraksi minyak bumi antara lain: senyawa P, senyawa Q , senyawa R , dan senyawa S memiliki kegunaan yang berbeda.\n\r\nBerikut disajikan grafik hubungan bobot molekul senyawa hidrokarbon P, Q, R, dan S dengan titik didihnya:\n\r\n[IMG0]\n\nBerdasarkan grafik, tentukan pasangan senyawa hidrokarbon dengan potensi pemanfaatannya yang benar! Pilih semua jawaban benar. Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/05748_56827b0f099f5b93f83567362a4219a1.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Senyawa Q dimanfaatkan sebagai bahan bakar kendaraan bermotor.",
+      "imgs": []
+     },
+     {
+      "teks": "Senyawa R dapat digunakan sebagai minyak pelumas.",
+      "imgs": []
+     },
+     {
+      "teks": "Senyawa P bermanfaat sebagai bahan bakar pesawat terbang.",
+      "imgs": []
+     },
+     {
+      "teks": "Senyawa S dapat digunakan sebagai bahan pembuatan lilin.",
+      "imgs": []
+     },
+     {
+      "teks": "Senyawa P dapat dimanfaatkan sebagai pelarut.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 8,
+  "nomor": 8,
+  "nasional": 58.1,
+  "indikator": "Menganalisis suatu senyawa organik berdasarkan data/informasi yang diberikan.",
+  "hier": {
+   "Elemen:": "Kimia Organik",
+   "Subelemen:": "Struktur dan Sifat Hidrokarbon",
+   "Kompetensi:": "Menganalisis sifat fisik dan kimia senyawa organik berdasarkan strukturnya serta mampu mendeskripsikan manfaatnya dalam kehidupan sehari-hari.",
+   "Indikator:": "Menganalisis suatu senyawa organik berdasarkan data/informasi yang diberikan. (8)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKORSHKK06SA-000000-0225",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Suatu hidrokarbon pada suhu kamar berbentuk gas dan tidak berwarna, digunakan sebagai komponen utama LPG dan kompor portabel. Hasil pembakaran sempurna terhadap 2 mol hidrokarbon tersebut menghasilkan 8 mol CO_(2) dan 10 mol H_(2)O.\nSenyawa hidrokarbon tersebut memiliki:\n\r\n\r\n2 atom C primer\r\n2 atom C sekunder\r\n\nBagaimana hasil analisis terhadap senyawa hidrokarbon tersebut? Tentukan Benar atau Salah untuk setiap pernyataan berikut ini terkait senyawa hidrokarbon tersebut!",
+    "imgs": [],
+    "opsi": [],
+    "tabel": "| Pernyataan | Benar | Salah |\n| Rumus kimia hidrokarbon tersebut adalah C4H10. |  |  |\n| Struktur hidrokarbon tersebut adalah:[IMG0] |  |  |\n| Hidrokarbon tersebut diperkirakan memiliki titik didih lebih rendah dibandingkan pasangan isomernya. |  |  |",
+    "imgsTabel": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/07572_6d97d660a605004f2851b90283857858.png"
+    ],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 9,
+  "nomor": 9,
+  "nasional": 57.25,
+  "indikator": "Menganalisis senyawa isomer berdasarkan data entalpi pembakaran standar dan reaksi pembakaran.",
+  "hier": {
+   "Elemen:": "Kimia Organik",
+   "Subelemen:": "Struktur dan Sifat Hidrokarbon",
+   "Kompetensi:": "Menganalisis sifat fisik dan kimia senyawa organik berdasarkan strukturnya serta mampu mendeskripsikan manfaatnya dalam kehidupan sehari-hari.",
+   "Indikator:": "Menganalisis senyawa isomer berdasarkan data entalpi pembakaran standar dan reaksi pembakaran. (9)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKORSHKK06SA-000000-0088",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Suatu perusahaan energi sedang meneliti dua senyawa hidrokarbon, yaitu 1-butena dan 2-metil 1-propena, untuk digunakan sebagai bahan bakar tambahan dalam campuran bensin ramah lingkungan.\n\r\n[IMG0]\n\r\nTim peneliti ingin mengetahui senyawa mana yang memberikan energi pembakaran lebih besar per mol untuk meningkatkan efisiensi bahan bakar dengan cara membandingkan struktur kedua senyawa dan menganalisis reaksi pembakaran dari masing-masing isomer.\n Saat keduanya dibakar sempurna diperoleh data perubahan entalpi pembakaran (ΔH_(c)) masing-masing sebagai berikut.\n\r\n[IMG1]\n\nBagaimana hasil analisis terhadap kedua isomer tersebut? Tentukan Benar atau Salah pada setiap pernyataan berikut ini mengenai kedua isomer!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/52972_6d473de358f2583acb895a47a4f554ae.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/34072_667948e323c11bbeecffe06fc515b14e.png"
+    ],
+    "opsi": [],
+    "tabel": "| Pernyataan | Benar | Salah |\n| 1-butena memberikan efisiensi pembakaran yang lebih baik dibandingkan 2-metil 1-propena. |  |  |\n| Secara termodinamika 2-metil 1-propena lebih stabil dan memiliki tingkat energi lebih rendah dibandingkan 1-butena. |  |  |\n| Hibridisasi senyawa karbon hasil pembakaran adalah sp3. |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 10,
+  "nomor": 10,
+  "nasional": 27.86,
+  "indikator": "Menentukan spesi asam basa berdasarkan teori tertentu.",
+  "hier": {
+   "Elemen:": "Kimia Analitik",
+   "Subelemen:": "Larutan dan Sifatnya",
+   "Kompetensi:": "Menganalisis sifat larutan berdasarkan teori dan konsep asam basa.",
+   "Indikator:": "Menentukan spesi asam basa berdasarkan teori tertentu. (10)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKANLRTK08SA-000000-0355",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Dalam sebuah artikel ilmiah, dinyatakan bahwa \"Penggunaan pupuk amonium berlebih dalam pertanian dapat meningkatkan keasaman tanah. Ion amonium (NH_(4)^(+)) yang terhidrolisis akan menghasilkan ion hidronium (H_(3)O^(+)), yang dapat menurunkan pH tanah dan memengaruhi ketersediaan unsur hara bagi tanaman.\"\nTertarik dengan fenomena ini, Hayyan dan temannya mempelajari lebih lanjut. Dari hasil studi pustaka, mereka menemukan bahwa salah satu reaksi yang terjadi dalam tanah adalah:\n\r\nNH_(4)^(+) + H_(2)O [IMG0] NH_(3) + H_(3)O^(+)\n\nBerdasarkan reaksi dan teori Bronsted-Lowry, manakah yang merupakan pasangan asam-basa konjugasi yang tepat?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/64415_8d5f23b0a41814e63955ebbb5ac9a665.png"
+    ],
+    "opsi": [
+     {
+      "teks": "NH_(4)^(+)dan H_(2)O",
+      "imgs": []
+     },
+     {
+      "teks": "NH_(3 )dan H_(3)O^(+)",
+      "imgs": []
+     },
+     {
+      "teks": "_(3)O^(+) dan NH_(4)^(+)",
+      "imgs": []
+     },
+     {
+      "teks": "NH_(3 )dan H_(2)O",
+      "imgs": []
+     },
+     {
+      "teks": "NH_(4)^(+) dan NH_(3)",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 11,
+  "nomor": 13,
+  "nasional": 24.39,
+  "indikator": "Memprediksi senyawa berdasarkan percobaan daya hantar listrik pada fase lelehan dan larutan.",
+  "hier": {
+   "Elemen:": "Kimia Analitik",
+   "Subelemen:": "Larutan dan Sifatnya",
+   "Kompetensi:": "Menganalisis penerapan konsep konsentrasi dan daya hantar listrik larutan.",
+   "Indikator:": "Memprediksi senyawa berdasarkan percobaan daya hantar listrik pada fase lelehan dan larutan. (13)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKANLRTK07SA-000000-0018",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Sekelompok siswa sedang melakukan praktikum untuk menguji daya hantar listrik larutan yang belum diketahui. Tiga senyawa yang belum diketahui (X, Y, dan Z) diuji daya hantar listriknya menggunakan indikator lampu. Hasil yang diperoleh dapat dilihat pada tabel pengamatan berikut.\n\r\n[IMG0]\n\nBerdasarkan data hasil percobaan, manakah kemungkinan pasangan zat/senyawa yang sesuai dengan hasil percobaan?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/35804_257d6d3b5fb3a2222f3006d2cda97519.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Senyawa X adalah Na_(2)S_(2)O_(3) dan senyawa Y adalah KI.",
+      "imgs": []
+     },
+     {
+      "teks": "Senyawa X adalah Na_(2)S_(2)O_(3) dan senyawa Y adalah CH_(3)COOH.",
+      "imgs": []
+     },
+     {
+      "teks": "Senyawa X adalah KI dan senyawa Z adalah CH_(3)COOH.",
+      "imgs": []
+     },
+     {
+      "teks": "Senyawa Y adalah CH_(3)COOH dan senyawa Z adalah Na_(2)S_(2)O_(3).",
+      "imgs": []
+     },
+     {
+      "teks": "Senyawa Y adalah HCl dan senyawa Z adalah Na_(2)S_(2)O_(3).",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 12,
+  "nomor": 14,
+  "nasional": 22.7,
+  "indikator": "Menyimpulkan kelayakan suatu produk berdasarkan perbandingan komposisinya dengan standar keamanan produk.",
+  "hier": {
+   "Elemen:": "Kimia Analitik",
+   "Subelemen:": "Larutan dan Sifatnya",
+   "Kompetensi:": "Menganalisis penerapan konsep konsentrasi dan daya hantar listrik larutan.",
+   "Indikator:": "Menyimpulkan kelayakan suatu produk berdasarkan perbandingan komposisinya dengan standar keamanan produk. (14)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKANLRTK07SA-000000-0079",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Sebuah pabrik farmasi memproduksi sirup obat batuk untuk anak-anak. Berdasarkan formulasi, kandungan zat aktif dan bahan tambahan per botol (isi 50 ml) adalah sebagai berikut:\n\r\n[IMG0]\n\r\nMenurut pedoman keamanan obat untuk anak-anak, standar mutu aman (dalam persen massa per 100 mL) adalah:\n- Dekstrometorfan HBr maksimal 1% (untuk mencegah overdosis)\n- Gula (sukrosa) maksimal 15% (untuk mencegah kadar gula berlebih)\n- Perisa buah sintetis maksimal 0,3% (agar rasa tidak berlebihan)\n\nPernyataan manakah yang paling tepat mengenai komposisi sirup tersebut? (Diketahui massa jenis sirup adalah 1 g/ml).",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/06113_3808bb5a55fc3788b8762170278c3f6e.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Mengandung dekstrometorfan HBr sebesar 2%, sudah tidak aman untuk digunakan.",
+      "imgs": []
+     },
+     {
+      "teks": "Mengandung gula sebesar 20%, sudah melebihi batas aman untuk anak-anak.",
+      "imgs": []
+     },
+     {
+      "teks": "Mengandung perisa buah sintetis sebesar 0,2% masih pada batas aman.",
+      "imgs": []
+     },
+     {
+      "teks": "Semua kandungan zat aktif dan bahan tambahan berada pada batas aman sesuai standar mutu.",
+      "imgs": []
+     },
+     {
+      "teks": "Kandungan dekstrometorfan HBr dan perisa buah masih berada pada batas aman untuk anak-anak.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 13,
+  "nomor": 16,
+  "nasional": 29.75,
+  "indikator": "Menginterpretasi diagram P-T larutan dan pelarut murni.",
+  "hier": {
+   "Elemen:": "Kimia Analitik",
+   "Subelemen:": "Larutan dan Sifatnya",
+   "Kompetensi:": "Menganalisis parameter sifat koligatif larutan serta penerapannya dalam kehidupan sehari-hari.",
+   "Indikator:": "Menginterpretasi diagram P-T larutan dan pelarut murni. (16)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKANLRTK09SA-000000-0510",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Perhatikan diagram P-T pelarut murni (H₂O) dan larutan KBr berikut.\n\r\n[IMG0]\n\nPernyataan yang tepat terkait diagram P-T pelarut murni (H₂O) dan KBr adalah …",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/09730_61a5e64ef23614b98cbe97a6123dddb5.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Titik H menunjukkan titik didih H₂O pada tekanan 1 atm.",
+      "imgs": []
+     },
+     {
+      "teks": "Titik X merupakan titik tripel pelarut murni (H₂O).",
+      "imgs": []
+     },
+     {
+      "teks": "Garis E–F menunjukkan kenaikan titik didih KBr.",
+      "imgs": []
+     },
+     {
+      "teks": "Garis G–H kedua zat berada dalam fase padat pada tekanan 1 atm.",
+      "imgs": []
+     },
+     {
+      "teks": "Titik S menunjukkan tekanan uap KBr pada suatu suhu.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 14,
+  "nomor": 17,
+  "nasional": 29.02,
+  "indikator": "Menjelaskan fenomena menggunakan konsep sifat koligatif larutan.",
+  "hier": {
+   "Elemen:": "Kimia Analitik",
+   "Subelemen:": "Larutan dan Sifatnya",
+   "Kompetensi:": "Menganalisis parameter sifat koligatif larutan serta penerapannya dalam kehidupan sehari-hari.",
+   "Indikator:": "Menjelaskan fenomena menggunakan konsep sifat koligatif larutan. (17)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKANLRTK09SA-000000-0099",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Natrium klorida (NaCl), sukrosa (C_(12)H_(22)O_(11)), dan metanol (CH_(3)OH) memiliki peran yang berbeda dalam industri. Natrium klorida digunakan dalam proses produksi klorin dan soda kaustik. Metanol sebagai pelarut dan bahan baku untuk berbagai produk kimia dan industri, sedangkan sukrosa digunakan dalam industri makanan dan minuman. Natrium klorida (NaCl), sukrosa (C_(12)H_(22)O_(11)), dan metanol (CH_(3)OH) dalam jumlah sama dilarutkan dalam air dengan volume sama. Berikut disajikan ilustrasi ketiga larutan dengan komposisi dan nilai tekanan uapnya.\n\r\n[IMG0]\n\nBerdasarkan wacana, pernyataan berikut yang benar terkait tekanan uap dari ketiga larutan adalah ....",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/74416_3d4a33b394aa1b986af3bc27c16f9850.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Tekanan uap larutan A < Larutan C < Larutan B karena jumlah partikel NaCl> CH_(3)OH >C_(12)H_(22)O_(11)",
+      "imgs": []
+     },
+     {
+      "teks": "Larutan C memiliki tekanan uap tinggi karena metanol memperbesar kecenderungan molekul meninggalkan fase cair.",
+      "imgs": []
+     },
+     {
+      "teks": "Larutan A memiliki tekanan uap lebih rendah karena penambahan NaCl menyebabkan lebih banyak air yang diubah menjadi uap air.",
+      "imgs": []
+     },
+     {
+      "teks": "Tekanan uap larutan C lebih tinggi dari larutan B karena jumlah partikel metanol lebih banyak meskipun jumlah molnya sama.",
+      "imgs": []
+     },
+     {
+      "teks": "Penambahan sukrosa pada larutan B menyebabkan tekanan uap turun karena sukrosa merupakan partikel ionik.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 15,
+  "nomor": 18,
+  "nasional": 22.73,
+  "indikator": "Menentukan tekanan osmotik berdasarkan parameter yang diberikan.",
+  "hier": {
+   "Elemen:": "Kimia Analitik",
+   "Subelemen:": "Larutan dan Sifatnya",
+   "Kompetensi:": "Menganalisis parameter sifat koligatif larutan serta penerapannya dalam kehidupan sehari-hari.",
+   "Indikator:": "Menentukan tekanan osmotik berdasarkan parameter yang diberikan. (18)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKANLRTK09SA-000000-0471",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Tekanan osmotik memiliki beberapa aplikasi penting dalam bidang kesehatan, salah satu diantaranya adalah pembatas cairan infus dan proses dialisis. Kalium klorida adalah obat yang digunakan dalam pada pasien dengan gangguan elektrolit yang berat (kadar kalium darah dangat rendah) yang sering digunakan dokter ketika memberikan obat lain yang dapat menurunkan kadar kalium dalam darah. Ani, seorang peneliti di laboratorium farmasi membuat cairan infus yang diukur pada suhu 27^(o)C. Ia mengambil sebanyak 14,9 g KCl (Mr = 74,5) dan melarutkannya ke dalam 1000 mL air. Berapakah tekanan osmotik larutan KCl tersebut?\n(Diketahui: R = 0,082 L atm mol^(− )K^(−))",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "10,16 atm.",
+      "imgs": []
+     },
+     {
+      "teks": "9,84 atm.",
+      "imgs": []
+     },
+     {
+      "teks": "4,92 atm.",
+      "imgs": []
+     },
+     {
+      "teks": "0,88 atm.",
+      "imgs": []
+     },
+     {
+      "teks": "0,44 atm.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 16,
+  "nomor": 19,
+  "nasional": 30.42,
+  "indikator": "Menganalisis kelayakan/kesesuaian suatu formulasi dengan kondisi yang diinginkan.",
+  "hier": {
+   "Elemen:": "Kimia Analitik",
+   "Subelemen:": "Larutan dan Sifatnya",
+   "Kompetensi:": "Menganalisis parameter sifat koligatif larutan serta penerapannya dalam kehidupan sehari-hari.",
+   "Indikator:": "Menganalisis kelayakan/kesesuaian suatu formulasi dengan kondisi yang diinginkan. (19)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKANLRTK09SA-000000-0772",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Larutan antibeku yang mengandung propilen glikol (C_(3)H_(8)O_(2)) digunakan dalam pencairan es untuk menghilangkan salju, es, atau embun beku yang menempel pada permukaan pesawat seperti sayap dan ekor sebelum lepas landas yang dapat membahayakan penerbangan. Larutan antibeku ini juga digunakan untuk mencegah pembentukan es pada permukaan pesawat selama kondisi cuaca dingin yang disebut anti-icing. Sebelum pesawat lepas landas disemprotkan larutan antibeku yang mengandung 1140 g propilen glikol dalam 1 liter air.\n\nBerdasarkan wacana, apakah larutan antibeku tersebut dapat mencegah pembentukan es ketika pesawat terbang di daerah dengan suhu –22,3^(o)C?\n(Diketahui Ar C = 12, H = 1, O =16, K_(f )air = 1,86^(o)C/molal)",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Ya, karena titik beku larutan tersebut mencapai –18,6^(o)C.",
+      "imgs": []
+     },
+     {
+      "teks": "Ya, karena titik beku larutan tersebut mencapai –22,3^(o)C.",
+      "imgs": []
+     },
+     {
+      "teks": "Ya, karena titik beku larutan tersebut mencapai –27,9^(o)C.",
+      "imgs": []
+     },
+     {
+      "teks": "Tidak, karena titik beku larutan tersebut hanya 18,6^(o)C.",
+      "imgs": []
+     },
+     {
+      "teks": "Tidak, karena titik beku larutan tersebut hanya 27,9^(o)C",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 17,
+  "nomor": 11,
+  "nasional": 28.33,
+  "indikator": "Memprediksi perubahan warna larutan asam basa menggunakan indikator tertentu.",
+  "hier": {
+   "Elemen:": "Kimia Analitik",
+   "Subelemen:": "Kesetimbangan Dalam Larutan Berair",
+   "Kompetensi:": "Menganalisis pH larutan berdasarkan sifat asam dan basa.",
+   "Indikator:": "Memprediksi perubahan warna larutan asam basa menggunakan indikator tertentu. (11)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKANKSLK10SA-000000-0542",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Seorang peneliti lingkungan mengambil 5 sampel air limbah cair dari industri peternakan yang diduga mengandung spesi asam/basa. Peneliti melakukan analisis pada 5 sampel tersebut untuk membuktikan apakah benar pada masing-masing sampel mengandung spesi asam/basa sesuai dengan yang digunakan industri tersebut. Penelitian dilakukan dengan menggunakan indikator fenolftalein yang memiliki trayek pH 8,0-10,0 dengan perubahan warna dari tidak berwarna menjadi merah muda (merah) pada rentang pH tersebut.\n\r\nBerikut adalah tabel data kandungan senyawa pada sampel limbah berdasarkan dugaan peneliti:\n\r\n[IMG0]\n\nBerdasarkan data tersebut, dugaan peneliti kemungkinan benar jika sampel tersebut ditetesi indikator fenolftalein menunjukkan warna ….",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/78957_e7f75bbf6f5b059216d9ac44eb176e84.png"
+    ],
+    "opsi": [
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/78957_ce54fc4e4fabea249844ef2b670d24f7.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/78957_2a645e5a0dbc31caf2309955a6dd547c.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/78957_2c655e7c7f7292a39b1708af39cd06b8.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/78957_0cebef875570f442d86071a35dc2b8c4.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/78957_5163839fc76eb1de837992743c9f9e7a.png"
+      ]
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 18,
+  "nomor": 12,
+  "nasional": 20.49,
+  "indikator": "Menentukan kualitas suatu produk menggunakan konsep titrasi asam basa.",
+  "hier": {
+   "Elemen:": "Kimia Analitik",
+   "Subelemen:": "Kesetimbangan Dalam Larutan Berair",
+   "Kompetensi:": "Menerapkan konsep titrasi asam basa untuk menyelesaikan masalah.",
+   "Indikator:": "Menentukan kualitas suatu produk menggunakan konsep titrasi asam basa. (12)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKANKSLK13SA-000000-0610",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Deterjen cair memiliki beberapa keunggulan dibandingkan deterjen bubuk, terutama dalam hal kelarutan, kemudahan penggunaan, dan potensi residu pada pakaian dan mesin cuci. Deterjen cair juga relatif lebih aman bagi kulit sensitif. Annisa memeriksa komposisi deterjen cair di rumahnya dan menemukan senyawa basa Natrium hidroksida (NaOH) dengan kadar 0,1%, sesuai kadar alkali bebas maksimal yang ditentukan BSN. Annisa ingin menguji deterjen tersebut di laboratorium kimia sekolah. Ia mengambil 10 mL sampel deterjen lalu diencerkan dengan akuades sampai 100 mL. Kemudian 20 mL larutan encer dititrasi dengan larutan asam klorida HCl 0,1 M. Titrasi dilakukan tiga kali dan diperoleh data sebagai berikut:\n\r\n[IMG0]\n\nBerdasarkan hasil titrasi yang dilakukan, manakah pernyataan yang tepat mengenai kadar NaOH dalam deterjen cair tersebut?\n(Ar Na= 23, O= 16, H=1)",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/27006_f3f7b4d34c3ead2af7a1ebcf56a6c731.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Kadar NaOH di bawah yang tercantum pada label, yaitu mengandung 0,04% NaOH.",
+      "imgs": []
+     },
+     {
+      "teks": "Kadar NaOH sesuai dengan yang tercantum pada label, yaitu mengandung 0,1% NaOH.",
+      "imgs": []
+     },
+     {
+      "teks": "Kadar NaOH melebihi yang tercantum pada label, yaitu mengandung 0,4% NaOH.",
+      "imgs": []
+     },
+     {
+      "teks": "Kadar NaOH melebihi yang tercantum pada label, yaitu mengandung 0,16% NaOH.",
+      "imgs": []
+     },
+     {
+      "teks": "Kadar NaOH melebihi yang tercantum pada label, yaitu mengandung 1,6% NaOH.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 19,
+  "nomor": 15,
+  "nasional": 26.16,
+  "indikator": "Memprediksi kelarutan garam dengan membandingkan nilai Ksp dan Q.",
+  "hier": {
+   "Elemen:": "Kimia Analitik",
+   "Subelemen:": "Kesetimbangan Dalam Larutan Berair",
+   "Kompetensi:": "Menganalisis reaksi kesetimbangan senyawa yang sukar larut dalam air serta penerapannya dalam menyelesaikan masalah.",
+   "Indikator:": "Memprediksi kelarutan garam dengan membandingkan nilai Ksp dan Q. (15)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKANKSLK14SA-000000-0252",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Dalam upaya mempelajari proses pengolahan limbah rumah tangga, Anisa dan Kristin melakukan simulasi sederhana di laboratorium. Anisa dan Kristin melakukan percobaan dengan mencampurkan 100 mL CaBr_(2) 0,01 M dengan 100 mL Na_(2)SO_(4) 0,02 M.\n\r\nIon Ca^(2+) dan SO_(4)^(2—) dapat membentuk endapan CaSO_(4) yang sukar larut, sehingga dimanfaatkan untuk mengisolasi ion sulfat pada air limbah rumah tangga.\n\nBerdasarkan informasi tersebut, manakah pernyataan yang tepat mengenai kemungkinan terbentuknya endapan CaSO_(4) pada percobaan yang dilakukan? (Diketahui K_(sp) CaSO_(4) = 2,4 x 10^(— )^(6))",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Terbentuk endapan CaSO_(4) karena Ksp lebih kecil dari harga Q.",
+      "imgs": []
+     },
+     {
+      "teks": "Garam CaSO_(4) akan terus larut karena Ksp lebih besar dari harga Q.",
+      "imgs": []
+     },
+     {
+      "teks": "Larutan CaSO_(4) tepat jenuh karena Ksp sama dengan harga Q.",
+      "imgs": []
+     },
+     {
+      "teks": "Terbentuk endapan CaSO_(4) karena Ksp lebih besar dari harga Q.",
+      "imgs": []
+     },
+     {
+      "teks": "Garam CaSO_(4) akan larut karena harga Q lebih besar dari Ksp.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 20,
+  "nomor": 20,
+  "nasional": 36.8,
+  "indikator": "Menentukan produk atau reaktan suatu reaksi berdasarkan grafik laju reaksi.",
+  "hier": {
+   "Elemen:": "Kimia Fisik",
+   "Subelemen:": "Dinamika",
+   "Kompetensi:": "Menganalisis konsep laju dalam suatu reaksi serta faktor-faktor yang dapat mempengaruhinya.",
+   "Indikator:": "Menentukan produk atau reaktan suatu reaksi berdasarkan grafik laju reaksi. (20)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKFSDNMK18SA-000000-0114",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Perhatikan grafik yang menggambarkan konsep laju reaksi dari suatu reaksi berikut.\n\r\n[IMG0]\n\nBerdasarkan grafik tersebut, reaktan dari reaksi tersebut adalah ….",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/01889_f6705a3c4d862787d8652eed6ed9d55d.png"
+    ],
+    "opsi": [
+     {
+      "teks": "NO dan H_(2)O",
+      "imgs": []
+     },
+     {
+      "teks": "NH_(3) dan NO",
+      "imgs": []
+     },
+     {
+      "teks": "NH_(3) dan O_(2)",
+      "imgs": []
+     },
+     {
+      "teks": "NH_(3 )dan H_(2)O",
+      "imgs": []
+     },
+     {
+      "teks": "H_(2)O dan O_(2)",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 21,
+  "nomor": 22,
+  "nasional": 23.58,
+  "indikator": "Menyelesaikan masalah menggunakan konsep kesetimbangan kimia pada kondisi tertentu sesuai grafik dan informasi yang diberikan.",
+  "hier": {
+   "Elemen:": "Kimia Fisik",
+   "Subelemen:": "Dinamika",
+   "Kompetensi:": "Menganalisis konsep/proses kimia yang berkaitan dengan reaksi kesetimbangan.",
+   "Indikator:": "Menyelesaikan masalah menggunakan konsep kesetimbangan kimia pada kondisi tertentu sesuai grafik dan informasi yang diberikan. (22)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKFSDNMK20SA-000000-0068",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Dalam industri bahan bakar ramah lingkungan, salah satu proses penting yaitu pengubahan etena (C_(2)H_(4)) menjadi etanol (C_(2)H_(5)OH) melalui reaksi kesetimbangan berikut:\n\r\nC_(2)H_(4)(g) + H_(2)O (g) [IMG0] C_(2)H_(5)OH (g)\n\r\nReaksi tersebut dilakukan pada kondisi suhu dan tekanan tinggi dalam suatu reaktor. Operator ingin menentukan suhu optimal untuk memaksimalkan produksi etanol. Hasil pengamatan terhadap konsentrasi C_(2)H_(4) selama reaksi pada dua suhu (T) berbeda disajikan dalam grafik berikut:\n\r\n[IMG1]\n\nOperator tersebut menggunakan reaktor yang sama pada suhu = 400 ^(o)C, ia memperoleh nilai K_(c) pada suhu tersebut = 0,9. Agar gas etanol yang dihasilkan meningkat, upaya terbaik yang dapat dilakukan selain menambah lebih banyak C_(2)H_(4) (reaktan) ke dalam reaktor adalah ...",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/37016_8d5f23b0a41814e63955ebbb5ac9a665.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/37016_79be7e10234fd045aece4818d3f3eb5b.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Menurunkan suhu hingga mendekati suhu kamar +25 ^(o)C karena reaksinya bersifat eksoterm, sehingga nilai K_(c) akan berkurang (K_(c) < 0,9).",
+      "imgs": []
+     },
+     {
+      "teks": "Menurunkan suhu dengan kisaran: 400 ^(o)C > T > 300 ^(o)C karena reaksinya bersifat eksoterm, sehingga nilai K_(c) meningkat (K_(c) > 0,9).",
+      "imgs": []
+     },
+     {
+      "teks": "Menurunkan suhu dengan kisaran: 400 ^(o)C > T > 25 ^(o)C karena reaksinya bersifat eksoterm, sehingga nilai K_(c) meningkat (K_(c) > 0,9).",
+      "imgs": []
+     },
+     {
+      "teks": "Meningkatkan suhu dengan kisaran 500 ^(o)C > T > 400 ^(o)C karena reaksinya bersifat endoterm, sehingga nilai K_(c) meningkat (K_(c) > 0,9).",
+      "imgs": []
+     },
+     {
+      "teks": "Meningkatkan suhu dengan kisaran: 500 ^(o)C > T > 400 ^(o)C karena reaksinya bersifat eksoterm, sehingga nilai K_(c) berkurang (K_(c) < 0,9).",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 22,
+  "nomor": 23,
+  "nasional": 24.0,
+  "indikator": "Menentukan arah pergeseran kesetimbangan suatu reaksi pada grafik jika diberikan perlakuan eksternal.",
+  "hier": {
+   "Elemen:": "Kimia Fisik",
+   "Subelemen:": "Dinamika",
+   "Kompetensi:": "Menganalisis konsep/proses kimia yang berkaitan dengan reaksi kesetimbangan.",
+   "Indikator:": "Menentukan arah pergeseran kesetimbangan suatu reaksi pada grafik jika diberikan perlakuan eksternal. (23)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKFSDNMK20SA-000000-0310",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Seorang peneliti sedang melakukan studi reaksi kesetimbangan gas buang kendaraan di atmosfer. Reaksi kesetimbangan tersebut disajikan pada grafik berikut:\n\r\n [IMG0]\n\nBerdasarkan grafik reaksi kesetimbangan tersebut, apakah yang terjadi jika tekanan wadah dinaikkan dua kali lipat?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14069_7911233a9559e3a2b4cd08acc6bd4b60.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Kesetimbangan reaksi bergeser ke kiri karena jumlah mol produk lebih kecil.",
+      "imgs": []
+     },
+     {
+      "teks": "Kesetimbangan reaksi bergeser ke kiri karena jumlah mol reaktan lebih besar.",
+      "imgs": []
+     },
+     {
+      "teks": "Kesetimbangan reaksi bergeser ke kanan karena jumlah mol produk lebih kecil.",
+      "imgs": []
+     },
+     {
+      "teks": "Kesetimbangan tidak akan bergeser, karena semua zat berwujud gas.",
+      "imgs": []
+     },
+     {
+      "teks": "Kesetimbangan akan bergeser ke kanan, karena konsentrasi semua zat meningkat.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 23,
+  "nomor": 21,
+  "nasional": 20.28,
+  "indikator": "Menentukan hidrokarbon yang memenuhi spesifikasi tertentu berdasarkan parameter yang diberikan.",
+  "hier": {
+   "Elemen:": "Kimia Fisik",
+   "Subelemen:": "Elektrokimia",
+   "Kompetensi:": "Menganalisis sel elektrokimia serta penerapannya dalam kehidupan sehari-hari.",
+   "Indikator:": "Menentukan hidrokarbon yang memenuhi spesifikasi tertentu berdasarkan parameter yang diberikan. (21)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKFSELKK16SA-000000-0387",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Rania mencari informasi mengenai senyawa hidrokarbon yang memiliki 5 atom karbon. Hidrokarbon dengan atom karbon rendah banyak digunakan sebagai sumber bahan bakar. Berikut ini data entalpi pembakaran standar (ΔH_(c)°) yang diperoleh Rania dari berbagai sumber:\n\r\n[IMG0]\n\nBerdasarkan data yang diperoleh, senyawa yang dapat dijadikan sebagai bahan bakar yang paling ramah lingkungan adalah …",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/88261_60798043b897ca38f8e7b80719bb47d1.png"
+    ],
+    "opsi": [
+     {
+      "teks": "n-pentana karena menghasilkan CO₂ paling sedikit per energi yang sama.",
+      "imgs": []
+     },
+     {
+      "teks": "1-pentena karena memiliki ikatan rangkap sehingga pembakaran lebih mudah.",
+      "imgs": []
+     },
+     {
+      "teks": "Siklopentana karena menghasilkan energi paling besar untuk setiap mol pembakaran.",
+      "imgs": []
+     },
+     {
+      "teks": "Semua sama karena masing-masing menghasilkan 5 mol CO₂ per mol.",
+      "imgs": []
+     },
+     {
+      "teks": "1-pentena karena menghasilkan H₂O lebih banyak dibandingkan n pentana dan siklopentana.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 24,
+  "nomor": 25,
+  "nasional": 21.79,
+  "indikator": "Menganalisis fenomena makroskpis suatu skema reaksi elektrolisis larutan senyawa logam.",
+  "hier": {
+   "Elemen:": "Kimia Fisik",
+   "Subelemen:": "Elektrokimia",
+   "Kompetensi:": "Menganalisis sel elektrokimia serta penerapannya dalam kehidupan sehari-hari.",
+   "Indikator:": "Menganalisis fenomena makroskpis suatu skema reaksi elektrolisis larutan senyawa logam. (25)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKFSELKK16SA-000000-0022",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Sebuah sel volta disusun menggunakan dua logam, X dan Y, yang dicelupkan ke dalam larutan berisi ion dari masing-masing logam. Rangkaian lengkapnya dapat dilihat pada gambar di bawah ini.\n\r\n [IMG0]\n\nDari informasi dan skema yang diberikan, manakah pernyataan berikut yang tepat mengenai reaksi reduksi dan oksidasi pada sel volta tersebut?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/80472_e070ed493286771fafe614b4a5dc79ea.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Elektroda X mengalami oksidasi, X(s) → X_(2)^(+)(aq) + 2e.",
+      "imgs": []
+     },
+     {
+      "teks": "Massa logam Y berkurang seiring waktu disebabkan Y mengalami oksidasi.",
+      "imgs": []
+     },
+     {
+      "teks": "Konsentrasi ion Y^(2+) berkurang seiring waktu sebab ion ini mengalami reduksi.",
+      "imgs": []
+     },
+     {
+      "teks": "Elektroda Y berperan sebagai katoda, tempat terjadinya reaksi reduksi.",
+      "imgs": []
+     },
+     {
+      "teks": "Konsentrasi ion X^(2+ )bertambah seiring waktu karena oksidasi logam X.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 25,
+  "nomor": 24,
+  "nasional": 26.05,
+  "indikator": "Menentukan senyawa yang berperan sebagai reduktor atau oksidator dari suatu reaksi kimia.",
+  "hier": {
+   "Elemen:": "Kimia Fisik",
+   "Subelemen:": "Elektrokimia",
+   "Kompetensi:": "Menganalisis komponen redoks dalam suatu reaksi kimia.",
+   "Indikator:": "Menentukan senyawa yang berperan sebagai reduktor atau oksidator dari suatu reaksi kimia. (24)"
+  },
+  "kartu": [
+   {
+    "kode": "25KIMKFSELKK15SA-000000-0118",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Sel Volta (sel galvanik) merupakan dasar konsep baterai, termasuk sel kering seperti baterai Leclanche. Jenis-jenis baterai meliputi baterai alkalin, baterai biasa, dan baterai nikel-kadmium yang menggunakan nikel dan kadmium sebagai bahan aktif.\n\r\n\r\nKelebihannya: cepat diisi ulang dan tahan suhu ekstrem.\r\nKelemahannya: kapasitas menurun setelah siklus isi-ulang berulang.\r\n\r\nBaterai ini umum digunakan pada perangkat portabel seperti kamera, ponsel, dan laptop. Berikut reaksi pada baterai nikel-kadmium:\nCd(s) + NiO_(2)(s) + 2H_(2)O(l) → Cd(OH)_(2)(s) + Ni(OH)_(2)(s)\n\nZat apakah yang berperan sebagai reduktor dalam reaksi pada baterai nikel-kadmium?",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Cd",
+      "imgs": []
+     },
+     {
+      "teks": "NiO_(2)",
+      "imgs": []
+     },
+     {
+      "teks": "H_(2)O",
+      "imgs": []
+     },
+     {
+      "teks": "Cd(OH)_(2)",
+      "imgs": []
+     },
+     {
+      "teks": "Ni(OH)_(2)",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ }
+]

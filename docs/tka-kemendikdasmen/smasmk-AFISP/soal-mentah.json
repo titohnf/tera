@@ -1,0 +1,1145 @@
+[
+ {
+  "urutan": 1,
+  "nomor": 1,
+  "nasional": 18.66,
+  "indikator": "Menganalisis hasil pembacaan pengukuran besaran panjang menggunakan salah satu alat ukur panjang.",
+  "hier": {
+   "Elemen:": "Kinematika",
+   "Subelemen:": "Pengukuran",
+   "Kompetensi:": "Menelaah hasil pengukuran suatu besaran dengan alat ukur yang sesuai serta menyatakan hasil pengukuran sesuai aturan angka penting",
+   "Indikator:": "Menganalisis hasil pembacaan pengukuran besaran panjang menggunakan salah satu alat ukur panjang. (1)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISKINUKRF01SA-000000-0537",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Hega akan membuat wadah untuk tempat manik-manik yang berbentuk tabung dan terbuat dari karton bekas. Hega mengukur ketebalan dan diameter luar tabung dengan menggunakan mikrometer sekrup. Hasil pengukurannya sebagai berikut.\n\r\nDiameter luar tabung\n[IMG0]\n\r\nSumber: https://simphy.com/\n\r\nKetebalan tabung\n[IMG1]\n\r\nSumber: https://simphy.com/\n\nBerdasarkan hasil pengukuran tersebut, diameter manik-manik mana saja yang dapat masuk ke dalam wadah yang dibuat oleh Hega?\nKlik pada setiap diameter yang sesuai. Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/36131_3982493361181d05f3c77c0bcb03c6d0.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/36131_313ddaf2e27aceda9800e3d9f16734c3.png"
+    ],
+    "opsi": [
+     {
+      "teks": "8,80 mm",
+      "imgs": []
+     },
+     {
+      "teks": "9,30 mm",
+      "imgs": []
+     },
+     {
+      "teks": "9,60 mm",
+      "imgs": []
+     },
+     {
+      "teks": "10,10 mm",
+      "imgs": []
+     },
+     {
+      "teks": "10,30 mm",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 2,
+  "nomor": 2,
+  "nasional": 29.58,
+  "indikator": "Mengevaluasi strategi-strategi dalam menyelesaikan permasalahan sehari-hari menggunakan konsep gerak relatif.",
+  "hier": {
+   "Elemen:": "Kinematika",
+   "Subelemen:": "Gerak Lurus",
+   "Kompetensi:": "Menganalisis keterkaitan beberapa besaran pada gerak lurus berdasarkan data yang ada untuk menyelesaikan masalah yang relevan",
+   "Indikator:": "Mengevaluasi strategi-strategi dalam menyelesaikan permasalahan sehari-hari menggunakan konsep gerak relatif. (2)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISKINGLRF02SA-000000-0009",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Sebuah kapal bergerak dari pulau A menuju pulau B dengan jarak 10 km. Pulau B berada tepat di sebelah timur pulau A. Diketahui kapal berangkat dari pulau A pada pukul 08.00.\n\r\n[IMG0]\n\nJika saat itu arus air laut bergerak dari arah barat ke timur dengan kecepatan 2 km.jam^(-1 )dan kapal harus sampai tepat pukul 09.00, strategi apa yang harus diterapkan agar kapal datang tepat waktu?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/92524_686894c4738c77f5fdac15eabf17096a.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Bergerak ke arah timur dengan kecepatan 12 km.jam^(-1)",
+      "imgs": []
+     },
+     {
+      "teks": "Bergerak ke arah tenggara dengan kecepatan 10 km.jam^(-1).",
+      "imgs": []
+     },
+     {
+      "teks": "Bergerak ke arah barat dengan kecepatan 10 km.jam^(-1).",
+      "imgs": []
+     },
+     {
+      "teks": "Bergerak ke arah timur laut dengan kecepatan 10 km.jam^(-1)",
+      "imgs": []
+     },
+     {
+      "teks": "Bergerak ke arah timur dengan kecepatan 8 km.jam^(-1).",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 3,
+  "nomor": 3,
+  "nasional": 20.42,
+  "indikator": "Menginterpretasikan grafik kecepatan terhadap waktu dari peristiwa gerak lurus dalam kehidupan sehari-hari.",
+  "hier": {
+   "Elemen:": "Kinematika",
+   "Subelemen:": "Gerak Lurus",
+   "Kompetensi:": "Menganalisis keterkaitan beberapa besaran pada gerak lurus berdasarkan data yang ada untuk menyelesaikan masalah yang relevan",
+   "Indikator:": "Menginterpretasikan grafik kecepatan terhadap waktu dari peristiwa gerak lurus dalam kehidupan sehari-hari. (3)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISKINGLRF02SA-250004-0708",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Uji Coba Mobil\n\r\nDi sebuah jalan lurus yang sepi di pinggiran kota, dua sahabat yaitu Rafi dan Dion memutuskan untuk melakukan uji coba mobil mereka. Dua mobil yaitu mobil A dan mobil B berangkat dari titik yang sama secara bersamaan (t = 0) dan ingin mencapai jarak tertentu. Mereka ingin mengetahui mobil mana yang akan sampai tujuan lebih cepat. Kedua mobil tersebut memiliki kombinasi kecepatan awal dan percepatan seperti pada grafik berikut.\n\r\n[IMG0]\n\nBerdasarkan grafik, kondisi manakah yang menggambarkan gerak dari mobil A dan B?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/46716_bda25bf678efd52429239b32c22ffb02.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Kecepatan mobil A dan kecepatan mobil B selalu konstan.",
+      "imgs": []
+     },
+     {
+      "teks": "Pada detik ke-5, mobil A dan mobil B berada pada posisi yang sama.",
+      "imgs": []
+     },
+     {
+      "teks": "Mobil A akan menyalip mobil B pada detik ke-5.",
+      "imgs": []
+     },
+     {
+      "teks": "Pada detik ke-5, kecepatan kedua mobil sama.",
+      "imgs": []
+     },
+     {
+      "teks": "Percepatan kedua mobil pada detik ke-5 yaitu 25 m.s^(-2)",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 4,
+  "nomor": 4,
+  "nasional": 23.75,
+  "indikator": "Menentukan salah satu besaran berdasarkan grafik kecepatan terhadap waktu dari peristiwa gerak lurus dalam kehidupan sehari-hari.",
+  "hier": {
+   "Elemen:": "Kinematika",
+   "Subelemen:": "Gerak Lurus",
+   "Kompetensi:": "Menganalisis keterkaitan beberapa besaran pada gerak lurus berdasarkan data yang ada untuk menyelesaikan masalah yang relevan",
+   "Indikator:": "Menentukan salah satu besaran berdasarkan grafik kecepatan terhadap waktu dari peristiwa gerak lurus dalam kehidupan sehari-hari. (4)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISKINGLRF02SA-250004-0702",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Uji Coba Mobil\n\r\nDi sebuah jalan lurus yang sepi di pinggiran kota, dua sahabat yaitu Rafi dan Dion memutuskan untuk melakukan uji coba mobil mereka. Dua mobil yaitu mobil A dan mobil B berangkat dari titik yang sama secara bersamaan (t = 0) dan ingin mencapai jarak tertentu. Mereka ingin mengetahui mobil mana yang akan sampai tujuan lebih cepat. Kedua mobil tersebut memiliki kombinasi kecepatan awal dan percepatan seperti pada grafik berikut.\n\r\n[IMG0]\n\nMobil A akan menyusul mobil B setelah menempuh jarak ....",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/43935_a0f91878c2d3d0e04e87def79341d27b.png"
+    ],
+    "opsi": [
+     {
+      "teks": "150 m",
+      "imgs": []
+     },
+     {
+      "teks": "200 m",
+      "imgs": []
+     },
+     {
+      "teks": "250 m",
+      "imgs": []
+     },
+     {
+      "teks": "300 m",
+      "imgs": []
+     },
+     {
+      "teks": "400 m",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 5,
+  "nomor": 5,
+  "nasional": 41.89,
+  "indikator": "Menyelesaikan permasalahan kontekstual dan relevan menggunakan konsep gerak vertikal.",
+  "hier": {
+   "Elemen:": "Kinematika",
+   "Subelemen:": "Gerak Lurus",
+   "Kompetensi:": "Menganalisis keterkaitan beberapa besaran pada gerak lurus berdasarkan data yang ada untuk menyelesaikan masalah yang relevan",
+   "Indikator:": "Menyelesaikan permasalahan kontekstual dan relevan menggunakan konsep gerak vertikal. (5)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISKINGLRF02SA-000000-0460",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Sekelompok murid menerbangkan 2 buah roket air lurus ke atas pada waktu yang bersamaan dari lapangan dengan kecepatan awal yang berbeda seperti pada gambar berikut.\n\r\n[IMG0]\n\r\nPercepatan gravitasi Bumi 10 m.s^(-2).\n\nBerapakah perbedaan ketinggian kedua roket air setelah 3 detik diluncurkan?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30415_aae1671c958deecb5a11eafc5f049552.png"
+    ],
+    "opsi": [
+     {
+      "teks": "30 m",
+      "imgs": []
+     },
+     {
+      "teks": "50 m",
+      "imgs": []
+     },
+     {
+      "teks": "75 m",
+      "imgs": []
+     },
+     {
+      "teks": "105 m",
+      "imgs": []
+     },
+     {
+      "teks": "180 m",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 6,
+  "nomor": 6,
+  "nasional": 29.46,
+  "indikator": "Menganalisis keterkaitan beberapa besaran gerak melingkar pada peristiwa sehari-hari.",
+  "hier": {
+   "Elemen:": "Kinematika",
+   "Subelemen:": "Gerak Lengkung",
+   "Kompetensi:": "Mengaitkan hubungan antar variabel dalam gerak parabola dan gerak melingkar beraturan pada peristiwa dalam kehidupan sehari-hari",
+   "Indikator:": "Menganalisis keterkaitan beberapa besaran gerak melingkar pada peristiwa sehari-hari. (6)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISKINGLKF03SA-000000-0378",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Dua benda A dan B bergerak melingkar beraturan pada lintasan yang berbeda, seperti pada gambar berikut.\n\r\n[IMG0]\n\nApabila kecepatan sudut benda A ditingkatkan menjadi 6 rad.s^(-1), sementara kecepatan sudut benda B tetap, apa kemungkinan paling logis yang akan terjadi pada kedua benda tersebut?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/25698_e8ebf6ac1add2abb5568052f8287c26d.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Kecepatan linear benda A menjadi empat kali kecepatan linear benda B.",
+      "imgs": []
+     },
+     {
+      "teks": "Waktu tempuh satu putaran benda B menjadi empat kali waktu tempuh benda A.",
+      "imgs": []
+     },
+     {
+      "teks": "Banyaknya rotasi per sekon benda A tetap lebih kecil dari benda B.",
+      "imgs": []
+     },
+     {
+      "teks": "Percepatan sentripetal benda A menjadi empat kali percepatan sentripetal benda B.",
+      "imgs": []
+     },
+     {
+      "teks": "Gaya sentripetal benda A dan B tetap sama jika massa kedua benda dijaga sama.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 7,
+  "nomor": 7,
+  "nasional": 32.83,
+  "indikator": "Menganalisis keterkaitan beberapa besaran gerak parabola pada peristiwa sehari-hari.",
+  "hier": {
+   "Elemen:": "Kinematika",
+   "Subelemen:": "Gerak Lengkung",
+   "Kompetensi:": "Mengaitkan hubungan antar variabel dalam gerak parabola dan gerak melingkar beraturan pada peristiwa dalam kehidupan sehari-hari",
+   "Indikator:": "Menganalisis keterkaitan beberapa besaran gerak parabola pada peristiwa sehari-hari. (7)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISKINGLKF03SA-000000-0520",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Adrian dan Bisma merupakan tim olah raga basket di sekolahnya. Saat latihan basket, Adrian dan Bisma melakukan lemparan melompat (jump shot) dari titik yang sama 3 m dari ring basket. Keduanya melepaskan bola pada sudut 50° dari horizontal dan dari ketinggian 2 m. Tinggi ring basket adalah 3,05 m. Pada percobaan pertama keduanya menembakkan bola dengan kecepatan awal 7,5 m.s^(-1) sehingga bola masuk ke ring.\n\r\n[IMG0]\n\r\nPada percobaan kedua, Adrian tetap menembakkan bola dengan kecepatan 7,5 m.s^(-1), sedangkan Bisma menembakkan bola dengan menurunkan kecepatan menjadi 6,5 m.s^(-1) dengan sudut tetap.\n\nBerdasarkan perubahan tersebut, kondisi apa yang akan terjadi pada hasil tembakan bola Bisma jika dibandingkan dengan bola Adrian? (Diketahui sin (50) = 0.766 dan cos (50) = 0.643)",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/20845_77e4054d19242e3a5394f133efd7bf7f.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Kedua bola tetap masuk ke ring karena sudut dan tinggi awalnya tidak berubah.",
+      "imgs": []
+     },
+     {
+      "teks": "Bola Bisma dipastikan masih dapat masuk ke dalam ring karena sudutnya besar.",
+      "imgs": []
+     },
+     {
+      "teks": "Bola Bisma jatuh lebih cepat dan gagal masuk karena kecepatannya lebih kecil.",
+      "imgs": []
+     },
+     {
+      "teks": "Bola Bisma akan melengkung lebih tinggi sehingga justru lebih mudah masuk.",
+      "imgs": []
+     },
+     {
+      "teks": "Bola Adrian diperkirakan akan melewati ring karena kecepatannya terlalu besar.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 8,
+  "nomor": 8,
+  "nasional": 41.95,
+  "indikator": "Mengidentifikasi beberapa fenomena yang menerapkan hukum Newton yang sama.",
+  "hier": {
+   "Elemen:": "Dinamika",
+   "Subelemen:": "Hubungan Gaya dan Gerak (Hukum Newton)",
+   "Kompetensi:": "Mengaitkan hubungan antara gaya dan gerak pada peristiwa yang terjadi dalam kehidupan sehari-hari",
+   "Indikator:": "Mengidentifikasi beberapa fenomena yang menerapkan hukum Newton yang sama. (8)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISDINHGNF04SA-000000-0637",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Ketika sebuah mobil tiba-tiba mengerem, penumpang di dalamnya akan terdorong ke depan seperti pada gambar berikut ini.\n\r\n[IMG0] \n\nDiantara beberapa fenomena berikut ini yang menunjukkan penerapan hukum yang sama dengan fenomena sesuai pada gambar adalah...",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/58967_fba3762decdf82ea6d70346437061d17.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Semakin besar gaya yang diberikan pada suatu benda, semakin besar percepatannya.",
+      "imgs": []
+     },
+     {
+      "teks": "Ketika mendayung perahu ke depan, air akan mendorong perahu ke belakang.",
+      "imgs": []
+     },
+     {
+      "teks": "Sebuah buku akan tetap diam di atas meja sampai ada gaya yang menggerakkannya.",
+      "imgs": []
+     },
+     {
+      "teks": "Sebuah bola kasti yang dilempar vertikal ke atas oleh seseorang akan kembali jatuh ke tanah.",
+      "imgs": []
+     },
+     {
+      "teks": "Dibutuhkan gaya yang lebih besar untuk mempercepat truk dibandingkan mempercepat sepeda motor.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 9,
+  "nomor": 9,
+  "nasional": 18.63,
+  "indikator": "Menganalisis keterkaitan gaya yang bekerja terhadap perubahan kondisi gerak benda pada peristiwa sehari-hari.",
+  "hier": {
+   "Elemen:": "Dinamika",
+   "Subelemen:": "Hubungan Gaya dan Gerak (Hukum Newton)",
+   "Kompetensi:": "Mengaitkan hubungan antara gaya dan gerak pada peristiwa yang terjadi dalam kehidupan sehari-hari",
+   "Indikator:": "Menganalisis keterkaitan gaya yang bekerja terhadap perubahan kondisi gerak benda pada peristiwa sehari-hari. (9)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISDINHGNF04SA-000000-0102",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Seorang nelayan tradisional menggunakan perahu motor untuk melaut di perairan yang terkenal dengan arus lautnya yang kuat. Perahu nelayan bergerak dengan kecepatan konstan 6 m.s^(-1) ke arah utara menuju lokasi penangkapan ikan. Tiba-tiba, arus laut yang kuat dari arah barat memberikan gaya horizontal sebesar 300 N selama 4 detik ke arah timur. Massa perahu beserta muatannya adalah 150 kg. Selama gaya arus bekerja, mesin perahu tetap memberikan gaya dorong konstan ke utara sehingga kecepatan ke utara tetap 6 m.s^(-1).\n\r\n[IMG0]\n\nSetelah 4 detik gaya arus bekerja, kondisi gerak perahu adalah... .",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/25178_6ce9236eeade35150243d75f43de841b.png"
+    ],
+    "opsi": [
+     {
+      "teks": "kecepatan resultannya 10 m.s^(-1) dengan arah 53° ke timur dari utara, kemudian bergerak lurus dengan kecepatan konstan",
+      "imgs": []
+     },
+     {
+      "teks": "kecepatan resultannya 8 m.s^(-1) dengan arah 45° ke timur dari utara, kemudian bergerak lurus dengan percepatan tetap",
+      "imgs": []
+     },
+     {
+      "teks": "kecepatan resultannya 10 m.s^(-1) dengan arah 37° ke timur dari utara, kemudian bergerak lurus dan mengalami perlambatan",
+      "imgs": []
+     },
+     {
+      "teks": "kecepatan resultannya 12 m.s^(-1) dengan arah 37° ke timur dari utara, kemudian bergerak lurus dengan percepatan konstan",
+      "imgs": []
+     },
+     {
+      "teks": "kecepatan resultannya 6 m.s^(-1) dengan arah 45° ke timur dari utara, kemudian bergerak lurus dengan percepatan tetap",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 10,
+  "nomor": 10,
+  "nasional": 46.08,
+  "indikator": "Menjelaskan fenomena kehidupan sehari-hari menggunakan konsep momentum dan impuls.",
+  "hier": {
+   "Elemen:": "Dinamika",
+   "Subelemen:": "Momentum dan Impuls",
+   "Kompetensi:": "Menerapkan konsep momentum dan impuls bagi penyelesaian masalah sehari-hari",
+   "Indikator:": "Menjelaskan fenomena kehidupan sehari-hari menggunakan konsep momentum dan impuls. (10)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISDINMMIF05SA-000000-0545",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Dalam sebuah pertunjukan bela diri, seorang atlet karate berhasil memecahkan tumpukan batu bata ringan (hebel) dengan pukulan cepat. Tumpukan batu bata dapat pecah meskipun hanya bersentuhan dengan tangan dalam waktu singkat.\n\nPenjelasan yang paling tepat tuntuk fenomena ini adalah ...",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Impuls yang kecil menyebabkan tumpukan batu bata pecah karena kecepatan pukulan sangat tinggi.",
+      "imgs": []
+     },
+     {
+      "teks": "Gaya menjadi sangat besar karena perubahan momentum terjadi dalam waktu yang sangat singkat.",
+      "imgs": []
+     },
+     {
+      "teks": "Impuls yang diterima hebel menjadi kecil karena waktu sentuh sangat singkat.",
+      "imgs": []
+     },
+     {
+      "teks": "Tidak ada perubahan momentum, karena batu bata kodisi awalnya diam.",
+      "imgs": []
+     },
+     {
+      "teks": "Impuls yang besar terjadi karena gaya dan waktu sentuh yang besar.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 11,
+  "nomor": 11,
+  "nasional": 23.1,
+  "indikator": "Menyelesaikan permasalahan kontekstual dan relevan menggunakan konsep dinamika rotasi terkait momen gaya dan momen inersia.",
+  "hier": {
+   "Elemen:": "Dinamika",
+   "Subelemen:": "Dinamika Rotasi (Momen Gaya dan Momen Inersia)",
+   "Kompetensi:": "Menerapkan konsep momen gaya dan momen inersia yang dimanfaatkan dalam kehidupan sehari-hari",
+   "Indikator:": "Menyelesaikan permasalahan kontekstual dan relevan menggunakan konsep dinamika rotasi terkait momen gaya dan momen inersia. (11)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISDINDRTF06SA-000000-0290",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Sebuah kunci pas digunakan untuk memutar baut dengan tujuan mengencangkan atau mengendorkan baut seperti gambar.\n\r\n[IMG0]\n\nAgar kunci pas dapat berfungsi optimal untuk mengencangkan baut, maka diperlukan gaya F = 15 N membentuk sudut 37^(o) terhadap posisi horizontal kunci pas yang panjangnya 20 cm. Berapakah percepatan sudut yang dihasilkan oleh gaya F tersebut jika kunci pas dianggap batang homogen bermassa 500 gram?\n(sin 37^(o) = 0,6 dan cos 37^(o) = 0,8)",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/57493_1b9a09c8a1f58addc3eac6018acfd9ad.png"
+    ],
+    "opsi": [
+     {
+      "teks": "180 rad.s^(-2)",
+      "imgs": []
+     },
+     {
+      "teks": "270 rad.s^(-2)",
+      "imgs": []
+     },
+     {
+      "teks": "360 rad.s^(-2)",
+      "imgs": []
+     },
+     {
+      "teks": "1080 rad.s^(-2)",
+      "imgs": []
+     },
+     {
+      "teks": "1440 rad.s^(-2)",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 12,
+  "nomor": 12,
+  "nasional": 30.28,
+  "indikator": "Menentukan nilai besaran yang tidak diketahui menggunakan konsep Hukum Pascal.",
+  "hier": {
+   "Elemen:": "Fluida",
+   "Subelemen:": "Fluida Statis dan Dinamis",
+   "Kompetensi:": "Menerapkan konsep yang berkaitan dengan fluida statis dan dinamis pada teknologi yang dimanfaatkan dalam kehidupan sehari-hari",
+   "Indikator:": "Menentukan nilai besaran yang tidak diketahui menggunakan konsep Hukum Pascal. (12)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISFLUFLDF07SA-000000-0109",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Kursi yang digunakan oleh dokter gigi saat praktik seringkali dapat dinaikkan dan diturunkan dengan mudah menggunakan sistem hidrolik seperti gambar berikut.\n\r\n[IMG0]\n\nPada sistem hidrolik ini bekerja gaya tertentu pada piston kecil sehingga dapat mengangkat beban tertentu melalui piston yang lebih besar. Jika beban yang dapat diangkat oleh piston besar yaitu 540 N dengan diameter 3 cm, maka gaya terkecil yang digunakan pada piston kecil yang berukuran 0,5 cm adalah...",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/47213_f7374aa50abed91e35db8e1be7dcdcf7.png"
+    ],
+    "opsi": [
+     {
+      "teks": "15 N",
+      "imgs": []
+     },
+     {
+      "teks": "90 N",
+      "imgs": []
+     },
+     {
+      "teks": "240 N",
+      "imgs": []
+     },
+     {
+      "teks": "3240 N",
+      "imgs": []
+     },
+     {
+      "teks": "19440 N",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 13,
+  "nomor": 13,
+  "nasional": 21.52,
+  "indikator": "Menyelesaikan permasalahan kontekstual dan relevan menggunakan konsep hukum Archimedes.",
+  "hier": {
+   "Elemen:": "Fluida",
+   "Subelemen:": "Fluida Statis dan Dinamis",
+   "Kompetensi:": "Menerapkan konsep yang berkaitan dengan fluida statis dan dinamis pada teknologi yang dimanfaatkan dalam kehidupan sehari-hari",
+   "Indikator:": "Menyelesaikan permasalahan kontekstual dan relevan menggunakan konsep hukum Archimedes. (13)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISFLUFLDF07SA-000000-0177",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Sebuah kapal selam sedang berada di dasar laut seperti gambar.\n\r\n[IMG0]\n\r\nKapal selam memiliki komponen tangki ballast. Tangki ballast berisi air yang volumenya dapat ditambah atau dikurangi. Hal ini membuat volume kapal selam berubah. Saat di dasar laut, kapal selam bermassa 200.000 kg memiliki massa jenis 1.250 kg.m^(-3).\n\nAgar kapal selam dapat terapung mendekati permukaan laut (asumsikan massa jenis air laut 1.000 kg.m^(-3)), perubahan volume yang dilakukan pada tangki ballast kapal selam adalah ….",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/09432_48492f2fc9815998b60791a0d2d648d4.png"
+    ],
+    "opsi": [
+     {
+      "teks": "40 m^(3)",
+      "imgs": []
+     },
+     {
+      "teks": "160 m^(3)",
+      "imgs": []
+     },
+     {
+      "teks": "200 m^(3)",
+      "imgs": []
+     },
+     {
+      "teks": "240 m^(3)",
+      "imgs": []
+     },
+     {
+      "teks": "360 m^(3)",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 14,
+  "nomor": 14,
+  "nasional": 11.7,
+  "indikator": "Menjelaskan cara kerja objek menggunakan prinsip fluida dinamis.",
+  "hier": {
+   "Elemen:": "Fluida",
+   "Subelemen:": "Fluida Statis dan Dinamis",
+   "Kompetensi:": "Menerapkan konsep yang berkaitan dengan fluida statis dan dinamis pada teknologi yang dimanfaatkan dalam kehidupan sehari-hari",
+   "Indikator:": "Menjelaskan cara kerja objek menggunakan prinsip fluida dinamis. (14)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISFLUFLDF07SA-000000-0163",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Sayap pada burung membantu burung untuk beraktivitas terbang. Sayap yang dibentangkan dan gerakan melawan arah angin membuat burung terangkat terbang. Saat terbang, bentuk sayap burung dapat berubah sesuai kondisi.\n\nBerdasarkan fenomena tersebut, bagaimana penjelasan ilmiah mengenai sayap membantu burung terbang?\nKlik pada setiap penjelasan yang benar. Penjelasan benar lebih dari satu.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Saat udara mengalir di atas dan bawah sayap, kecepatan udara di atas lebih tinggi.",
+      "imgs": []
+     },
+     {
+      "teks": "Rendahnya kecepatan aliran udara di bawah sayap, menghasilkan tekanan yang lebih rendah.",
+      "imgs": []
+     },
+     {
+      "teks": "Perbedaan tekanan menciptakan gaya angkat yang memungkinkan burung tetap terbang.",
+      "imgs": []
+     },
+     {
+      "teks": "Gerakan melawan arah angin menciptakan hambatan sehingga burung dapat terbang.",
+      "imgs": []
+     },
+     {
+      "teks": "Bentuk sayap berubah untuk menghasilkan perubahan gaya angkat.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 15,
+  "nomor": 15,
+  "nasional": 22.63,
+  "indikator": "Menentukan salah satu besaran fisis terkait bunyi dan gelombang menggunakan data yang disajikan.",
+  "hier": {
+   "Elemen:": "Gelombang",
+   "Subelemen:": "Bunyi",
+   "Kompetensi:": "Menganalisis keterkaitan sifat bunyi dengan parameter gelombangnya berdasarkan peristiwa dalam kehidupan sehari-hari",
+   "Indikator:": "Menentukan salah satu besaran fisis terkait bunyi dan gelombang menggunakan data yang disajikan. (15)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISGELBNYF08SA-000000-0332",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Seorang siswa melakukan percobaan membuat alat musik sederhana dari pipa PVC yang diisi air. Ia memukul bagian atas pipa untuk menghasilkan bunyi. Panjang pipa adalah 80 cm dan sebagian diisi air sehingga hanya tersisa kolom udara setinggi 40 cm yang berfungsi sebagai kolom udara terbuka di salah satu ujungnya. Diketahui bahwa cepat rambat bunyi di udara adalah 340 m.s^(-1).\n\nJika pada saat itu pipa menghasilkan nada dasar (harmonik pertama), berapa frekuensi bunyi yang dihasilkan oleh pipa tersebut?",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "212,5 Hz",
+      "imgs": []
+     },
+     {
+      "teks": "425,0 Hz",
+      "imgs": []
+     },
+     {
+      "teks": "637,5 Hz",
+      "imgs": []
+     },
+     {
+      "teks": "850 Hz",
+      "imgs": []
+     },
+     {
+      "teks": "1062,5 Hz",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 16,
+  "nomor": 16,
+  "nasional": 39.94,
+  "indikator": "Menjelaskan fenomena kehidupan sehari-hari menggunakan konsep sifat-sifat cahaya.",
+  "hier": {
+   "Elemen:": "Gelombang",
+   "Subelemen:": "Cahaya",
+   "Kompetensi:": "Menganalisis keterkaitan sifat cahaya dengan peristiwa dalam kehidupan sehari-hari serta penerapannya dalam cermin, lensa, dan alat optik",
+   "Indikator:": "Menjelaskan fenomena kehidupan sehari-hari menggunakan konsep sifat-sifat cahaya. (16)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISGELCHYF09SA-000000-0212",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Seseorang sedang dalam perjalanan pulang melalui tanah lapang. Kondisi permukaan lapangan tersebut sangat panas. Saat itu dia melihat tanaman-tanaman pendek di seberang lapangan seperti dalam gelombang air yang tampak seperti pada gambar.\n\r\n[IMG0]\n\r\nSetelah dia mendekatinya, ternyata itu hanyalah ilusi.\n\nSesuai prinsip sifat-sifat cahaya, bagaimana penjelasan ilmiah dari fenomena ilusi tersebut?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/32905_ebec9bfca3c0a21675d7a8e9fb371658.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Cahaya dari tanaman terlihat beriak seperti gelombang air karena tertiup angin.",
+      "imgs": []
+     },
+     {
+      "teks": "Permukaan lapangan terlihat bergelombang sehingga cahaya dari tanaman terlihat beriak.",
+      "imgs": []
+     },
+     {
+      "teks": "Permukaan lapangan yang tidak rata menyebabkan pemantulan cahaya yang tidak teratur.",
+      "imgs": []
+     },
+     {
+      "teks": "Panas permukaan lapangan menyebabkan perbedaan kerapatan udara sehingga cahaya mengalami pembiasan.",
+      "imgs": []
+     },
+     {
+      "teks": "Tanah lapang yang panas membuat tarikan gravitasi saat cahaya merambat menuju siswa menjadi berbelok.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 17,
+  "nomor": 17,
+  "nasional": 51.35,
+  "indikator": "Mengevaluasi strategi-strategi dalam menyelesaikan permasalahan sehari-hari menggunakan prinsip cermin, lensa, dan alat optik.",
+  "hier": {
+   "Elemen:": "Gelombang",
+   "Subelemen:": "Cahaya",
+   "Kompetensi:": "Menganalisis keterkaitan sifat cahaya dengan peristiwa dalam kehidupan sehari-hari serta penerapannya dalam cermin, lensa, dan alat optik",
+   "Indikator:": "Mengevaluasi strategi-strategi dalam menyelesaikan permasalahan sehari-hari menggunakan prinsip cermin, lensa, dan alat optik. (17)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISGELCHYF09SA-000000-0247",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Rina adalah seorang pelajar SMA yang sering mengeluh pusing dan mata lelah saat membaca buku atau menatap layar laptop. Setelah memeriksakan diri ke dokter mata, diketahui bahwa ia menderita hipermetropi dengan titik dekat mata 50 cm (titik dekat mata normal adalah 25 cm). Dokter meresepkan lensa kacamata untuk membantunya melihat jelas. Namun, Rina menunda-nunda untuk membuat kacamatanya hingga ia kerepotan saat mengerjakan tugas kelompok di rumah teman.\n\nBagaimana strategi yang tepat untuk dilakukan Rina dalam situasi tersebut?\nPilihlah Tepat atau Tidak Tepat untuk setiap strategi berikut.",
+    "imgs": [],
+    "opsi": [],
+    "tabel": "| Strategi | Tepat | Tidak Tepat |\n| Membuat kacamata dengan kekuatan +2 dioptri. |  |  |\n| Membaca dengan jarak lebih dari 50 cm. |  |  |\n| Menggunakan kacamata temannya yang terbuat dari lensa cekung. |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 18,
+  "nomor": 18,
+  "nasional": 31.67,
+  "indikator": "Menentukan jenis variabel dalam rancangan percobaan terkait konsep kalor.",
+  "hier": {
+   "Elemen:": "Kalor dan Termodinamika",
+   "Subelemen:": "Kalor dan Perpindahannya",
+   "Kompetensi:": "Menguraikan pengaruh kalor terhadap kenaikan suhu, perubahan wujud zat, serta faktor-faktor yang mempengaruhi perpindahan kalor dalam kehidupan sehari-hari",
+   "Indikator:": "Menentukan jenis variabel dalam rancangan percobaan terkait konsep kalor. (18)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISKALKLPF10SA-250023-0720",
+    "bentuk": "Pilihan Ganda",
+    "stem": "PERCOBAAN KONDUKSI KALOR\n\r\nPerhatikan rancangan percobaan berikut.\nTujuan\nMenyelidiki pengaruh panjang efektif logam terhadap daya konduksinya.\n\r\n[IMG0]\n\r\nAlat dan Bahan\n\r\n\r\nBatang logam panjang (besi);\r\nLilin kecil (dipotong tipis-tipis) atau mentega padat;\r\nKompor listrik atau spiritus;\r\nStopwatch;\r\nPenggaris; dan\r\nKorek api\r\n\r\nLangkah Percobaan\n\r\n\r\nSiapkan batang logam (besi) dan letakkan secara horizontal (dapat diletakkan di atas penyangga atau bata tahan panas).\r\nLetakkan potongan-potongan kecil lilin (atau mentega) pada batang logam dengan jarak yang sama, misalnya tiap 5 cm dari ujung yang akan dipanaskan.\r\nNyalakan sumber panas dan arahkan ke salah satu ujung batang logam.\r\nMulai nyalakan stopwatch saat pemanasan dimulai.\r\nAmati urutan lilin yang meleleh dan catat waktu melelehnya setiap titik.\r\nCatat waktu melelehnya lilin (waktu) dan jaraknya diukur dari sumber kalor (spirtus) (sebagai panjang logam) pada tabel hasil pengamatan\r\nDengan definisi daya sebagai energi tiap satuan waktu, buat kesimpulan bagaimana hubungan antara panjang logam dengan daya konduksinya.\r\n\nBerdasarkan rancangan percobaan, apa variabel kontrol, variabel bebas, dan variabel terikat dari percobaan tersebut?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/86707_bea103277f2923f691eb886bc666290d.png"
+    ],
+    "opsi": [
+     {
+      "teks": "variabel kontrol = jenis bahanvariabel bebas = daya konduksivariabel terikat = panjang logam",
+      "imgs": []
+     },
+     {
+      "teks": "variabel kontrol = waktu melelehnya lilinvariabel bebas = jenis bahanvariabel terikat = daya konduksi",
+      "imgs": []
+     },
+     {
+      "teks": "variabel kontrol = jenis logamvariabel bebas = jarak lilin dari sumbervariabel terikat = waktu melelehnya lilin",
+      "imgs": []
+     },
+     {
+      "teks": "variabel kontrol = waktu melelehnya lilinvariabel bebas = panjang logamvariabel terikat = jenis logam",
+      "imgs": []
+     },
+     {
+      "teks": "variabel kontrol = panjang logamvariabel bebas = jenis bahanvariabel terikat = daya konduksi",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 19,
+  "nomor": 19,
+  "nasional": 47.88,
+  "indikator": "Mengevaluasi prosedur percobaan dari rancangan percobaan terkait konsep kalor.",
+  "hier": {
+   "Elemen:": "Kalor dan Termodinamika",
+   "Subelemen:": "Kalor dan Perpindahannya",
+   "Kompetensi:": "Menguraikan pengaruh kalor terhadap kenaikan suhu, perubahan wujud zat, serta faktor-faktor yang mempengaruhi perpindahan kalor dalam kehidupan sehari-hari",
+   "Indikator:": "Mengevaluasi prosedur percobaan dari rancangan percobaan terkait konsep kalor. (19)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISKALKLPF10SA-250023-0717",
+    "bentuk": "Pilihan Ganda",
+    "stem": "PERCOBAAN KONDUKSI KALOR\n\r\nPerhatikan rancangan percobaan berikut.\nTujuan\nMenyelidiki pengaruh panjang efektif logam terhadap daya konduksinya.\n\r\n[IMG0]\n\r\nAlat dan Bahan\n\r\n\r\nBatang logam panjang (besi);\r\nLilin kecil (dipotong tipis-tipis) atau mentega padat;\r\nKompor listrik atau spiritus;\r\nStopwatch;\r\nPenggaris; dan\r\nKorek api\r\n\r\nLangkah Percobaan\n\r\n\r\nSiapkan batang logam (besi) dan letakkan secara horizontal (dapat diletakkan di atas penyangga atau bata tahan panas).\r\nLetakkan potongan-potongan kecil lilin (atau mentega) pada batang logam dengan jarak yang sama, misalnya tiap 5 cm dari ujung yang akan dipanaskan.\r\nNyalakan sumber panas dan arahkan ke salah satu ujung batang logam.\r\nMulai nyalakan stopwatch saat pemanasan dimulai.\r\nAmati urutan lilin yang meleleh dan catat waktu melelehnya setiap titik.\r\nCatat waktu melelehnya lilin (waktu) dan jaraknya diukur dari sumber kalor (spirtus) (sebagai panjang logam) pada tabel hasil pengamatan\r\nDengan definisi daya sebagai energi tiap satuan waktu, buat kesimpulan bagaimana hubungan antara panjang logam dengan daya konduksinya.\r\n\nDari rancangan percobaan, apa salah satu kelemahan yang akan menyebabkan data tidak akurat?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/86707_bea103277f2923f691eb886bc666290d.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Jenis lilin dan ukuran lilin tidak dipastikan sama sehingga tidak homogen.",
+      "imgs": []
+     },
+     {
+      "teks": "Jenis logam yang tidak diganti-ganti sehingga menyebabkan tidak ada pembanding.",
+      "imgs": []
+     },
+     {
+      "teks": "Penempatan sumber panas di ujung logam menyebabkan kalor tidak menyebar secara merata.",
+      "imgs": []
+     },
+     {
+      "teks": "Pengukuran waktu menggunakan stopwatch sulit dilakukan sehingga muncul penyimpangan data waktu.",
+      "imgs": []
+     },
+     {
+      "teks": "Panjang keseluruhan logam tidak dukur sehingga tidak dapat dibandingkan.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 20,
+  "nomor": 20,
+  "nasional": 22.99,
+  "indikator": "Menentukan salah satu nilai besaran fisis menggunakan konsep gas ideal.",
+  "hier": {
+   "Elemen:": "Kalor dan Termodinamika",
+   "Subelemen:": "Gas Ideal",
+   "Kompetensi:": "Mengidentifikasi besaran tertentu pada perubahan suhu, tekanan, dan/atau volume gas ideal dalam ruang tertutup",
+   "Indikator:": "Menentukan salah satu nilai besaran fisis menggunakan konsep gas ideal. (20)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISKALGIDF12SA-000000-0115",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Gas ideal di dalam tabung memiliki volume awal 2 liter, suhu 300 kelvin dan tekanan 1 atmosfer. Jika gas dimampatkan hingga volumenya menjadi 1 liter dengan suhu dinaikkan 2 kali semula, maka tekanan akhirnya adalah ....",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "0,5 atmosfer",
+      "imgs": []
+     },
+     {
+      "teks": "1 atmosfer",
+      "imgs": []
+     },
+     {
+      "teks": "2 atmosfer",
+      "imgs": []
+     },
+     {
+      "teks": "4 atmosfer",
+      "imgs": []
+     },
+     {
+      "teks": "6 atmosfer",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 21,
+  "nomor": 21,
+  "nasional": 26.64,
+  "indikator": "Menganalisis salah satu besaran fisis berdasarkan data menggunakan prinsip hukum termodinamika.",
+  "hier": {
+   "Elemen:": "Kalor dan Termodinamika",
+   "Subelemen:": "Termodinamika",
+   "Kompetensi:": "Menganalisis perubahan kalor, perubahan energi dalam, atau usaha dalam proses termodinamika",
+   "Indikator:": "Menganalisis salah satu besaran fisis berdasarkan data menggunakan prinsip hukum termodinamika. (21)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISKALTRMF13SA-000000-0438",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Sebuah mesin kalor menyerap kalor dari sumber panas, melakukan usaha, dan membuang sisa kalor ke lingkungan. Pada tahap awal, mesin ini memiliki efisiensinya 30%, dan usaha yang dihasilkan tiap siklus adalah 600 J. Setelah beberapa waktu, mesin ini diperbaiki sehinga memiliki efisiensi 50%.\n\nAgar mesin ini tetap dapat menghasilkan usaha yang sama dan kondisi lingkungan kerja tetap, bagaimana kebutuhan kalor masuk pada mesin tersebut setelah diperbaiki?",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Membutuhkan kalor 40% lebih banyak.",
+      "imgs": []
+     },
+     {
+      "teks": "Membutuhkan kalor 40% lebih sedikit.",
+      "imgs": []
+     },
+     {
+      "teks": "Membutuhkan kalor 75% kalor lebih sedikit.",
+      "imgs": []
+     },
+     {
+      "teks": "Membutuhkan kalor 25% kalor lebih banyak.",
+      "imgs": []
+     },
+     {
+      "teks": "Membutuhkan kalor 50% kalor lebih sedikit.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 22,
+  "nomor": 22,
+  "nasional": 33.05,
+  "indikator": "Menganalisis penyebab/penanganan dari anomali kondisi lingkungan akibat pemanasan global.",
+  "hier": {
+   "Elemen:": "Kalor dan Termodinamika",
+   "Subelemen:": "Pemanasan Global",
+   "Kompetensi:": "Menganalisis penyebab, proses, dan cara mengatasi permasalahan terkait dengan pemanasan global",
+   "Indikator:": "Menganalisis penyebab/penanganan dari anomali kondisi lingkungan akibat pemanasan global. (22)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISKALPMGF11SA-000000-0027",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Grafik berikut ini menunjukkan data hasil pengukuran suhu rerata tahunan di kota X dalam kurun waktu 2005 sampai 2025.\n\r\n [IMG0]\n\r\nData lainnya menunjukkan bahwa selama periode yang sama (2005-2025), terjadi peningkatan drastis dalam jumlah kendaraan bermotor dan penggunaan AC di rumah dan gedung perkantoran. Selain itu, area hijau kota menurun 40% akibat pembangunan.\n\nBerdasarkan data di atas, pilihlah semua pernyataan yang benar sesuai dengan kondisi dan fenomena tersebut !\nKlik pada setiap jawaban yang Benar! Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/58603_2951c5b84154eccb039f27e0ec514b2a.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Grafik menunjukkan tren kenaikan suhu yang dapat disebabkan oleh peningkatan energi termal di lingkungan akibat aktivitas manusia.",
+      "imgs": []
+     },
+     {
+      "teks": "Emisi dari kendaraan dan AC menyebabkan peningkatan kalor laten di udara yang mengurangi efek rumah kaca.",
+      "imgs": []
+     },
+     {
+      "teks": "Penurunan area hijau menyebabkan berkurangnya pendinginan alami akibat proses transpirasi dan evaporasi.",
+      "imgs": []
+     },
+     {
+      "teks": "Kenaikan suhu udara dalam jangka panjang menunjukkan adanya ketidakseimbangan antara energi yang diserap dan dipancarkan kembali oleh permukaan bumi.",
+      "imgs": []
+     },
+     {
+      "teks": "Peningkatan suhu udara berarti peningkatan energi kinetik rata-rata partikel udara di atmosfer.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 23,
+  "nomor": 23,
+  "nasional": 21.66,
+  "indikator": "Menentukan salah satu nilai besaran tertentu menggunakan konsep listrik statis.",
+  "hier": {
+   "Elemen:": "Kelistrikan",
+   "Subelemen:": "Listrik Statis",
+   "Kompetensi:": "Menganalisis keterkaitan besaran listrik statis dalam peristiwa yang terjadi dalam kehidupan sehari-hari",
+   "Indikator:": "Menentukan salah satu nilai besaran tertentu menggunakan konsep listrik statis. (23)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISLISLSSF14SA-000000-0606",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Dalam sistem printer elektrostatik, dua elektroda dipasang sejajar pada kertas cetak untuk mengarahkan partikel toner. Perhatikan kedua muatan yang terpisah pada jarak tertentu seperti ditunjukkan dalam gambar berikut.\n\r\n [IMG0]\n\nDimanakah letak suatu titik di sepanjang sumbu-x yang dapat memiliki kuat medan listrik total sama dengan nol?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/48219_5eaa9ea3df83d952436fe18a4064f691.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Di sebelah kiri Q_(1), yaitu pada x = −3,2 cm.",
+      "imgs": []
+     },
+     {
+      "teks": "Di sebelah kanan Q_(1), yaitu pada x = 3,2 cm.",
+      "imgs": []
+     },
+     {
+      "teks": "Tepat di antara kedua muatan, yaitu pada x = 4 cm.",
+      "imgs": []
+     },
+     {
+      "teks": "Di sebelah kanan Q_(1), yaitu pada x = 4,8 cm.",
+      "imgs": []
+     },
+     {
+      "teks": "Di sebelah kanan Q_(2), yaitu pada x = 11,2 cm.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 24,
+  "nomor": 24,
+  "nasional": 26.62,
+  "indikator": "Memodifikasi rangkaian listrik sederhana sehingga memenuhi kondisi tertentu berdasarkan hukum kelistrikan.",
+  "hier": {
+   "Elemen:": "Kelistrikan",
+   "Subelemen:": "Rangkaian Arus Searah",
+   "Kompetensi:": "Menguraikan hubungan antara kuat arus, tegangan, dan hambatan dalam rangkaian listrik arus searah berdasarkan hukum-hukum kelistrikan",
+   "Indikator:": "Memodifikasi rangkaian listrik sederhana sehingga memenuhi kondisi tertentu berdasarkan hukum kelistrikan. (24)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISLISRASF15SA-000000-0361",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Perhatikan dua rangkaian listrik berikut:\n\r\n[IMG0]\n\nAgar besar arus listrik pada kedua rangkaian tersebut nilainya sama, bagaimana cara modifikasi rangkaian yang tepat?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/29026_e14aefd30411277506085a7691fd24b6.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Ubah sumber tegangan rangkaian A menjadi 6 V.",
+      "imgs": []
+     },
+     {
+      "teks": "Tambah satu resistor 6 Ω secara paralel pada Rangkaian A.",
+      "imgs": []
+     },
+     {
+      "teks": "Ubah susunan resistor Rangkaian B menjadi seri.",
+      "imgs": []
+     },
+     {
+      "teks": "Ganti tegangan sumber Rangkaian B menjadi 12 V.",
+      "imgs": []
+     },
+     {
+      "teks": "Tambah satu resistor 3 Ω secara seri pada Rangkaian B.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 25,
+  "nomor": 25,
+  "nasional": 42.54,
+  "indikator": "Menganalisis keputusan berdasarkan permasalahan kontekstual sehari-hari menggunakan konsep energi dan daya listrik.",
+  "hier": {
+   "Elemen:": "Kelistrikan",
+   "Subelemen:": "Rangkaian Arus Searah",
+   "Kompetensi:": "Menguraikan hubungan antara kuat arus, tegangan, dan hambatan dalam rangkaian listrik arus searah berdasarkan hukum-hukum kelistrikan",
+   "Indikator:": "Menganalisis keputusan berdasarkan permasalahan kontekstual sehari-hari menggunakan konsep energi dan daya listrik. (25)"
+  },
+  "kartu": [
+   {
+    "kode": "25FISLISRASF15SA-000000-0362",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Diberikan data spesifikasi dan durasi penggunaan peralatan elektronik dari sebuah keluarga sebagai berikut:\n\r\n[IMG0]\n\nJika tarif listrik yang berlaku adalah Rp1.500,00 per kWh, dan keluarga tersebut ingin agar total biaya listrik tetap di bawah Rp375.000,00 per bulan, keputusan terbaik apa yang dapat diambil untuk mencapai tujuan tersebut?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/63665_306fa9d0ab589b8d6e42c06ea8f06afe.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Mengurangi penggunaan AC menjadi 4 jam per hari.",
+      "imgs": []
+     },
+     {
+      "teks": "Mengurangi durasi menonton televisi 1 jam per hari dan mengurangi penggunaan mesin cuci 1 hari per bulan.",
+      "imgs": []
+     },
+     {
+      "teks": "Mengurangi durasi menonton TV menjadi 2 jam per hari.",
+      "imgs": []
+     },
+     {
+      "teks": "Tidak menggunakan mesin cuci sama sekali.",
+      "imgs": []
+     },
+     {
+      "teks": "Mengurangi frekuensi menyetrika menjadi 4 hari per bulan.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ }
+]

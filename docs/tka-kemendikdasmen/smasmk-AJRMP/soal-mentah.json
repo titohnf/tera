@@ -1,0 +1,1246 @@
+[
+ {
+  "urutan": 1,
+  "nomor": 1,
+  "nasional": 36.06,
+  "indikator": "Menentukan informasi tersurat dari dialog dengan gelembung ujaran tentang perkenalan diri (Identität)",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menentukan informasi spesifik (selektiv) yang tersurat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional",
+   "Indikator:": "Menentukan informasi tersurat dari dialog dengan gelembung ujaran tentang perkenalan diri (Identität) (1)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMALITG01SA-000000-0112",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Lies den folgenden Dialog!\n\r\n[IMG0]\n\nWelche Aussage passt zu dem Dialog?\nKlicke auf die richtige Antwort!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/70663_a977c894ed4cd9663d7fba434f4da44f.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Leni kommt aus Berlin.",
+      "imgs": []
+     },
+     {
+      "teks": "Leni wohnt in Rostock.",
+      "imgs": []
+     },
+     {
+      "teks": "Leni kommt aus Rostock.",
+      "imgs": []
+     },
+     {
+      "teks": "Tom wohnt in Rostock.",
+      "imgs": []
+     },
+     {
+      "teks": "Tom kommt aus Dresden.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 2,
+  "nomor": 4,
+  "nasional": 25.28,
+  "indikator": "Mengidentifikasi informasi tersurat dari teks berbentuk poster pertunjukan",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menentukan informasi spesifik (selektiv) yang tersurat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional",
+   "Indikator:": "Mengidentifikasi informasi tersurat dari teks berbentuk poster pertunjukan (4)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMALITG01SA-000000-0008",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Lies die folgende Anzeige!\n\r\n[IMG0]\n\nWas darf man bei dem Theaterstück machen?\nKlick auf die richtige Antwort!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/93228_54223a98b5630af795daeea3e62ff0d0.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Spaß garantieren",
+      "imgs": []
+     },
+     {
+      "teks": "Die Eintrittkarte kaufen",
+      "imgs": []
+     },
+     {
+      "teks": "Den König besiegen",
+      "imgs": []
+     },
+     {
+      "teks": "Sich auf die Schüler freuen",
+      "imgs": []
+     },
+     {
+      "teks": "Getränke und Scnacks kaufen",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 3,
+  "nomor": 12,
+  "nasional": 46.95,
+  "indikator": "Menentukan informasi tersurat dari teks deskriptif sederhana tentang keluarga",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menentukan informasi spesifik (selektiv) yang tersurat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional",
+   "Indikator:": "Menentukan informasi tersurat dari teks deskriptif sederhana tentang keluarga (12)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMALITG01SA-000000-0007",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Lies den folgenden Text.\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMeine Großeltern heißen August und Sigrid. Sie wohnen in einem kleinen Dorf in Nordrhein-Westfalen, nicht weit von Düsseldorf. Mein Opa ist 78 Jahre alt. Er ist Rentner, aber er arbeitet gern im Garten. Er pflanzt gern Gemüse. Meine Oma ist 70 Jahre alt. Sie ist auch Rentnerin. Sie backt leckeren Kuchen sehr gern, besonders vor Weihnachten. Mein Opa und meine Oma gehen oft am Wochenende spazieren.\n\r\nIm Sommer besuchen wir unsere Großeltern und grillen zusammen im Garten. Auch spielen wir zusammen Karten oder ein Brettspiel. Unser Opa ist Profi-Spieler. Er gewinnt oft das Spiel. Wir lieben unsere Großeltern und vermissen sie immer.\n\r\n\nWas macht die Familie zusammen?\nKlick auf die richtige Antwort!",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Gemüse pflanzen",
+      "imgs": []
+     },
+     {
+      "teks": "Im Garten arbeiten",
+      "imgs": []
+     },
+     {
+      "teks": "Karten spielen",
+      "imgs": []
+     },
+     {
+      "teks": "Kuchen backen",
+      "imgs": []
+     },
+     {
+      "teks": "spazieren gehen",
+      "imgs": []
+     }
+    ],
+    "tabel": "| Meine Großeltern heißen August und Sigrid. Sie wohnen in einem kleinen Dorf in Nordrhein-Westfalen, nicht weit von Düsseldorf. Mein Opa ist 78 Jahre alt. Er ist Rentner, aber er arbeitet gern im Garten. Er pflanzt gern Gemüse. Meine Oma ist 70 Jahre alt. Sie ist auch Rentnerin. Sie backt leckeren Kuchen sehr gern, besonders vor Weihnachten. Mein Opa und meine Oma gehen oft am Wochenende spazieren.\r\nIm Sommer besuchen wir unsere Großeltern und grillen zusammen im Garten. Auch spielen wir zusammen Karten oder ein Brettspiel. Unser Opa ist Profi-Spieler. Er gewinnt oft das Spiel. Wir lieben unsere Großeltern und vermissen sie immer. |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 4,
+  "nomor": 14,
+  "nasional": 38.21,
+  "indikator": "Menentukan informasi tersurat dari teks kehidupan sekolah.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menentukan informasi spesifik (selektiv) yang tersurat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional",
+   "Indikator:": "Menentukan informasi tersurat dari teks kehidupan sekolah. (14)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMALITG01SA-250054-0612",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Jimmy. S_Unsere Schul-AGs\n\r\nLies den folgenden Text!\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nUnsere Schul-AGs\n\r\nAn unserer Schule gibt es viele interessante Arbeitsgemeinschaften (AGs). Die Theater-AG trifft sich jeden Dienstag und Donnerstag. Schüler*innen,die gern Sport machen, können die Fußball-AG oder die Volleyball-AG besuchen. Für Musikfans gibt es eine Band-AG, die sich einmal pro Woche trifft. Die Teilnahme an den AGs ist nicht notwendig aber viele Schüler*innen machen gern mit.\n\r\n[IMG0]\n\r\n\nWelche AG trifft sich zweimal pro Woche?\nKlick auf die richtige Antwort!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/46698_3a9b332dfe1ad0e4ba31a6aaf60c4eec.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Die Fußball-AG",
+      "imgs": []
+     },
+     {
+      "teks": "Die Volleyball-AG",
+      "imgs": []
+     },
+     {
+      "teks": "Die Theater-AG",
+      "imgs": []
+     },
+     {
+      "teks": "Die Band-AG",
+      "imgs": []
+     },
+     {
+      "teks": "Die Musik-AG",
+      "imgs": []
+     }
+    ],
+    "tabel": "| Unsere Schul-AGs\r\nAn unserer Schule gibt es viele interessante Arbeitsgemeinschaften (AGs). Die Theater-AG trifft sich jeden Dienstag und Donnerstag. Schüler*innen,die gern Sport machen, können die Fußball-AG oder die Volleyball-AG besuchen. Für Musikfans gibt es eine Band-AG, die sich einmal pro Woche trifft. Die Teilnahme an den AGs ist nicht notwendig aber viele Schüler*innen machen gern mit.\r\n[IMG0] |",
+    "imgsTabel": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/46698_3a9b332dfe1ad0e4ba31a6aaf60c4eec.png"
+    ],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 5,
+  "nomor": 17,
+  "nasional": 66.5,
+  "indikator": "Menemukan informasi tersurat dari teks terkait restoran/kantin/kafe.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menentukan informasi spesifik (selektiv) yang tersurat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional",
+   "Indikator:": "Menemukan informasi tersurat dari teks terkait restoran/kantin/kafe. (17)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMALITG01SA-000000-0493",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Lies das folgende Menü und den Dialog!\n\r\n[IMG0]\n\nWelche Speise kostet 1,90 €?\nKlick auf die richtige Antwort!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/06662_0b602305731c6fae4c2b1faed1cf77a3.png"
+    ],
+    "opsi": [
+     {
+      "teks": "CurrywurstCurrywurst",
+      "imgs": []
+     },
+     {
+      "teks": "Frikadelle",
+      "imgs": []
+     },
+     {
+      "teks": "Hamburger",
+      "imgs": []
+     },
+     {
+      "teks": "Pommes",
+      "imgs": []
+     },
+     {
+      "teks": "Schinkenbrot",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 6,
+  "nomor": 2,
+  "nasional": 56.53,
+  "indikator": "Mengidentifikasi informasi tersurat dari teks kegiatan sehari-hari",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menentukan informasi detail (detailliert) yang tersirat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional.",
+   "Indikator:": "Mengidentifikasi informasi tersurat dari teks kegiatan sehari-hari (2)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMALITG02SA-250002-0583",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Gerdas Freizeitaktivitäten am Sonntag.\n\r\nLies den Freizeitplan von Gerda!\nDie Freizeitaktivitäten von Gerda am Sonntag.\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n07:45 Uhr – aufstehen\n 09:30 Uhr – mit Mama frühstücken\n 10:00 Uhr – das Zimmer aufräumen\n 11:30 Uhr – Mittagessen\n 14:00 Uhr – in die Stadt gehen\n 17:15 Uhr – Mama beim Kochen helfen\n 18:00 Uhr – Hausaufgaben machen\n 20:00 Uhr – für den Test morgen lernen\n 21:00 Uhr – ins Bett gehen\n\r\n\nIst das richtig oder falsch?\nKlick auf Richtig oder Falsch!",
+    "imgs": [],
+    "opsi": [],
+    "tabel": "| 07:45 Uhr – aufstehen 09:30 Uhr – mit Mama frühstücken 10:00 Uhr – das Zimmer aufräumen 11:30 Uhr – Mittagessen 14:00 Uhr – in die Stadt gehen 17:15 Uhr – Mama beim Kochen helfen 18:00 Uhr – Hausaufgaben machen 20:00 Uhr – für den Test morgen lernen 21:00 Uhr – ins Bett gehen |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 7,
+  "nomor": 6,
+  "nasional": 53.02,
+  "indikator": "Menentukan informasi tersurat dari teks berbentuk iklan.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menentukan informasi detail (detailliert) yang tersurat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional",
+   "Indikator:": "Menentukan informasi tersurat dari teks berbentuk iklan. (6)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMALITG02SA-250001-0148",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Der Musikkurs \"Doremi\"\n\r\nLies die folgende Anzeige!\n\r\n[IMG0]\n\nWann beginnen die neuen Kurse?\nKlick auf die richtige Antwort!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/48449_9dcfbc5c6a562505be324c711ebe0188.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Ab August 2025",
+      "imgs": []
+     },
+     {
+      "teks": "Ab sofort",
+      "imgs": []
+     },
+     {
+      "teks": "Am 10. Juni 2025",
+      "imgs": []
+     },
+     {
+      "teks": "Am 15. Juni 2025",
+      "imgs": []
+     },
+     {
+      "teks": "Jeden Montag",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 8,
+  "nomor": 10,
+  "nasional": 56.14,
+  "indikator": "Menentukan informasi tersurat dari teks kegiatan sekolah.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menentukan informasi detail (detailliert) yang tersurat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional",
+   "Indikator:": "Menentukan informasi tersurat dari teks kegiatan sekolah. (10)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMALITG02SA-250088-0675",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Dienstag in der Schule\n\r\nLies den folgenden Text!\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nDienstag in der Schule\n Hallo, ich bin Saskia. Am Dienstag habe ich fünf Stunden in der Schule. Der Tag beginnt um sieben Uhr. Meine erste Stunde ist Chemie. Chemie finde ich schwer. Danach habe ich Englisch. Die Lehrerin ist sehr nett, aber die Grammatik ist manchmal schwer.\nIn der dritten Stunde habe ich Biologie. Ich lerne über Pflanzen und Blumen. Das ist interessant.\nNach der Pause haben wir Deutsch. Das ist mein Lieblingsfach! Ich mag die Sprache und wir machen oft Spiele oder Dialoge. Unser Lehrer ist lustig und erklärt alles gut. Die letzte Stunde ist Sport. Ich spiele gern Badminton oder machen Gymnastik.\n\r\n\nWer erklärt gut?\nKlick auf die richtige Antwort!",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Biologielehrer",
+      "imgs": []
+     },
+     {
+      "teks": "Deutschlehrer",
+      "imgs": []
+     },
+     {
+      "teks": "Chemielehrer",
+      "imgs": []
+     },
+     {
+      "teks": "Sportlehrer",
+      "imgs": []
+     },
+     {
+      "teks": "Englischlehrer",
+      "imgs": []
+     }
+    ],
+    "tabel": "| Dienstag in der Schule Hallo, ich bin Saskia. Am Dienstag habe ich fünf Stunden in der Schule. Der Tag beginnt um sieben Uhr. Meine erste Stunde ist Chemie. Chemie finde ich schwer. Danach habe ich Englisch. Die Lehrerin ist sehr nett, aber die Grammatik ist manchmal schwer.In der dritten Stunde habe ich Biologie. Ich lerne über Pflanzen und Blumen. Das ist interessant.Nach der Pause haben wir Deutsch. Das ist mein Lieblingsfach! Ich mag die Sprache und wir machen oft Spiele oder Dialoge. Unser Lehrer ist lustig und erklärt alles gut. Die letzte Stunde ist Sport. Ich spiele gern Badminton oder machen Gymnastik. |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 9,
+  "nomor": 7,
+  "nasional": 36.9,
+  "indikator": "Menyimpulkan makna kosakata yang tepat sesuai konteks dari teks berbentuk iklan.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menggunakan kosakata dan ungkapan komunikatif yang tepat sesuai konteks secara literal dalam teks tulis rumpang sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional",
+   "Indikator:": "Menyimpulkan makna kosakata yang tepat sesuai konteks dari teks berbentuk iklan. (7)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMALITG03SA-250001-0364",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Der Musikkurs \"Doremi\"\n\r\nLies die folgende Anzeige!\n\r\n[IMG0]\n\n\"Für Anfänger und Fortgeschrittene gut geeignet\". Was bedeutet das?\nKlicke auf die richtige Antwort!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/17882_9dcfbc5c6a562505be324c711ebe0188.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Anfänger und Erwachsene können an dem Kurs teilnehmen.",
+      "imgs": []
+     },
+     {
+      "teks": "Anfänger und Fortgeschrittene können an dem Kurs teilnehmen.",
+      "imgs": []
+     },
+     {
+      "teks": "Jugendliche und Erwachsene können an dem Kurs teilnehmen.",
+      "imgs": []
+     },
+     {
+      "teks": "Kinder und Fortgeschrittene können an dem Kurs teilnehmen.",
+      "imgs": []
+     },
+     {
+      "teks": "Kinder und Jugendliche können an dem Kurs teilnehmen.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 10,
+  "nomor": 15,
+  "nasional": 20.62,
+  "indikator": "Menentukan kosakata yang tepat sesuai konteks dalam teks.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menggunakan kosakata dan ungkapan komunikatif yang tepat sesuai konteks secara literal dalam teks tulis rumpang sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional",
+   "Indikator:": "Menentukan kosakata yang tepat sesuai konteks dalam teks. (15)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMALITG03SA-250054-0624",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Jimmy. S_Unsere Schul-AGs\n\r\nLies den folgenden Text!\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nUnsere Schul-AGs\n\r\nAn unserer Schule gibt es viele interessante Arbeitsgemeinschaften (AGs). Die Theater-AG trifft sich jeden Dienstag und Donnerstag. Schüler*innen,die gern Sport machen, können die Fußball-AG oder die Volleyball-AG besuchen. Für Musikfans gibt es eine Band-AG, die sich einmal pro Woche trifft. Die Teilnahme an den AGs ist nicht notwendig aber viele Schüler*innen machen gern mit.\n\r\n[IMG0]\n\r\n\nDie Teilnahme an den AGs ist ___, aber viele Schüler*innen machen gern mit.\nErgänz den Satz! Klick auf die richtige Antwort!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/48644_3a9b332dfe1ad0e4ba31a6aaf60c4eec.png"
+    ],
+    "opsi": [
+     {
+      "teks": "notwendig",
+      "imgs": []
+     },
+     {
+      "teks": "freiwillig",
+      "imgs": []
+     },
+     {
+      "teks": "kostenlos",
+      "imgs": []
+     },
+     {
+      "teks": "anstrengend",
+      "imgs": []
+     },
+     {
+      "teks": "schwierig",
+      "imgs": []
+     }
+    ],
+    "tabel": "| Unsere Schul-AGs\r\nAn unserer Schule gibt es viele interessante Arbeitsgemeinschaften (AGs). Die Theater-AG trifft sich jeden Dienstag und Donnerstag. Schüler*innen,die gern Sport machen, können die Fußball-AG oder die Volleyball-AG besuchen. Für Musikfans gibt es eine Band-AG, die sich einmal pro Woche trifft. Die Teilnahme an den AGs ist nicht notwendig aber viele Schüler*innen machen gern mit.\r\n[IMG0] |",
+    "imgsTabel": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/48644_3a9b332dfe1ad0e4ba31a6aaf60c4eec.png"
+    ],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 11,
+  "nomor": 22,
+  "nasional": 59.63,
+  "indikator": "Menentukan kosakata yang tepat sesuai konteks dalam suatu teks.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menggunakan kosakata dan ungkapan komunikatif yang tepat sesuai konteks secara literal dalam teks tulis rumpang sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional",
+   "Indikator:": "Menentukan kosakata yang tepat sesuai konteks dalam suatu teks. (22)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMALITG03SA-000000-0075",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Lies den folgenden Dialog!\n\r\n[IMG0]\n\nWas muss Jonas in der Metzgerei kaufen?\n\r\nKlick auf richtig oder falsch!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/63991_7bcc70a235de5a295c86681ed344ba9d.png"
+    ],
+    "opsi": [],
+    "tabel": "| Was? | Richtig | Falsch |\n| Fleisch und Wurst |  |  |\n| Torte und Kuchen. |  |  |\n| Obst und Gemüse |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 12,
+  "nomor": 3,
+  "nasional": 20.79,
+  "indikator": "Mengidentifikasi informasi tersirat dari teks kegiatan sehari-hari.",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menentukan informasi detail (detailliert) yang tersirat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional.",
+   "Indikator:": "Mengidentifikasi informasi tersirat dari teks kegiatan sehari-hari. (3)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMAINFG07SA-250002-0567",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Gerdas Freizeitaktivitäten am Sonntag.\n\r\nLies den Freizeitplan von Gerda!\nDie Freizeitaktivitäten von Gerda am Sonntag.\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n07:45 Uhr – aufstehen\n09:30 Uhr – mit Mama frühstücken\n 10:00 Uhr – das Zimmer aufräumen\n 11:30 Uhr – Mittagessen\n 14:00 Uhr – in die Stadt gehen\n 17:15 Uhr – Mama beim Kochen helfen\n 18:00 Uhr – Hausaufgaben machen\n 20:00 Uhr – für den Test morgen lernen\n 21:00 Uhr – ins Bett gehen\n\r\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlick auf zwei Antworten!",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Gerda isst eine halbe Stunde zum Frühstück.",
+      "imgs": []
+     },
+     {
+      "teks": "Gerda hat keine Zeit, der Mutter zu helfen.",
+      "imgs": []
+     },
+     {
+      "teks": "Gerda geht ins Bett vor dem Lernen.",
+      "imgs": []
+     },
+     {
+      "teks": "Vor dem Schlafen lernt Gerda für den Test.",
+      "imgs": []
+     }
+    ],
+    "tabel": "| 07:45 Uhr – aufstehen09:30 Uhr – mit Mama frühstücken 10:00 Uhr – das Zimmer aufräumen 11:30 Uhr – Mittagessen 14:00 Uhr – in die Stadt gehen 17:15 Uhr – Mama beim Kochen helfen 18:00 Uhr – Hausaufgaben machen 20:00 Uhr – für den Test morgen lernen 21:00 Uhr – ins Bett gehen |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 13,
+  "nomor": 5,
+  "nasional": 52.99,
+  "indikator": "Menentukan informasi tersirat yang sesuai dari teks berbentuk E-mail tentang kegiatan pada saat liburan.",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menentukan informasi detail (detailliert) yang tersirat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional.",
+   "Indikator:": "Menentukan informasi tersirat yang sesuai dari teks berbentuk E-mail tentang kegiatan pada saat liburan. (5)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMAINFG07SA-000000-0010",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Lies den folgende Text!\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nBetreff (Subjekt): Endlich Sonne und Strand!\nVon: emilio.meier@email.de\nAn: levi.schule@email.de\nHallo Tom,\nhurra…endlich Ferien! Ich bin mit meiner Cousine in Spanien– wir wohnen bei unserer Tante am Strand. Das Wetter ist so perfekt: jeden Tag Sonne, kein Regen! Morgens gehen wir oft an den Strand, laufen den Strand entlang oder nehmen wir ein Sonnenbad. Abends grillen wir Fisch oder spielen Karten. Gestern haben wir Meeresfrüchte gegessen. Das schmeckt total lecker. Dieser Ort ist wie ein Paradies, ganz unvergesslich.\n\r\nLeider sind nächste Woche die Schulferien zu Ende. So schnell vergeht ja die Zeit.\n\r\nViele Grüße\n\r\nEmilio\n\r\n\nIst das richtig oder falsch?\nKlick auf Richtig oder Falsch!",
+    "imgs": [],
+    "opsi": [],
+    "tabel": "| Betreff (Subjekt): Endlich Sonne und Strand!Von: emilio.meier@email.deAn: levi.schule@email.deHallo Tom,hurra…endlich Ferien! Ich bin mit meiner Cousine in Spanien– wir wohnen bei unserer Tante am Strand. Das Wetter ist so perfekt: jeden Tag Sonne, kein Regen! Morgens gehen wir oft an den Strand, laufen den Strand entlang oder nehmen wir ein Sonnenbad. Abends grillen wir Fisch oder spielen Karten. Gestern haben wir Meeresfrüchte gegessen. Das schmeckt total lecker. Dieser Ort ist wie ein Paradies, ganz unvergesslich.\r\nLeider sind nächste Woche die Schulferien zu Ende. So schnell vergeht ja die Zeit.\r\nViele Grüße\r\nEmilio |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 14,
+  "nomor": 9,
+  "nasional": 26.62,
+  "indikator": "Menentukan informasi tersirat dari teks kegiatan sekolah.",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menentukan informasi detail (detailliert) yang tersirat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional.",
+   "Indikator:": "Menentukan informasi tersirat dari teks kegiatan sekolah. (9)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMAINFG07SA-250088-0695",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Dienstag in der Schule\n\r\nLies den folgenden Text!\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nDienstag in der Schule\n\r\n Hallo, ich bin Saskia. Am Dienstag habe ich fünf Stunden in der Schule. Der Tag beginnt um sieben Uhr. Meine erste Stunde ist Chemie. Chemie finde ich schwer. Danach habe ich Englisch. Die Lehrerin ist sehr nett, aber die Grammatik ist manchmal schwer.\n In der dritten Stunde habe ich Biologie. Ich lerne über Pflanzen und Blumen. Das ist interessant.\nNach der Pause haben wir Deutsch. Das ist mein Lieblingsfach! Ich mag die Sprache und wir machen oft Spiele oder Dialoge. Unser Lehrer ist lustig und erklärt alles gut. Die letzte Stunde ist Sport. Ich spiele gern Badminton oder machen Gymnastik.\n\r\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlick die richtigen Antworten!",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Zu Beginn ist Grammatikunterricht.",
+      "imgs": []
+     },
+     {
+      "teks": "Die zweite Stunde ist Englisch.",
+      "imgs": []
+     },
+     {
+      "teks": "Am Dienstag endet der Unterricht mit Sport.",
+      "imgs": []
+     },
+     {
+      "teks": "Nach der Pause spielen die Schüler.",
+      "imgs": []
+     }
+    ],
+    "tabel": "| Dienstag in der Schule\r\n Hallo, ich bin Saskia. Am Dienstag habe ich fünf Stunden in der Schule. Der Tag beginnt um sieben Uhr. Meine erste Stunde ist Chemie. Chemie finde ich schwer. Danach habe ich Englisch. Die Lehrerin ist sehr nett, aber die Grammatik ist manchmal schwer. In der dritten Stunde habe ich Biologie. Ich lerne über Pflanzen und Blumen. Das ist interessant.Nach der Pause haben wir Deutsch. Das ist mein Lieblingsfach! Ich mag die Sprache und wir machen oft Spiele oder Dialoge. Unser Lehrer ist lustig und erklärt alles gut. Die letzte Stunde ist Sport. Ich spiele gern Badminton oder machen Gymnastik. |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 15,
+  "nomor": 13,
+  "nasional": 33.92,
+  "indikator": "Menentukan informasi tersirat dari ilustrasi sebuah pohon keluarga,",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menentukan informasi detail (detailliert) yang tersirat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional.",
+   "Indikator:": "Menentukan informasi tersirat dari ilustrasi sebuah pohon keluarga, (13)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMAINFG07SA-000000-0236",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Lies den folgenden Stammbaum!\n\r\n[IMG0]\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlicke auf die richtigen Antworten!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/02492_b25df923a8b6e5896c5ef49144783670.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Benno und Heidi sind Geschwister.",
+      "imgs": []
+     },
+     {
+      "teks": "Brigitta und Frederich sind die zweite Generation.",
+      "imgs": []
+     },
+     {
+      "teks": "Die Familie besteht aus zwei Generationen.",
+      "imgs": []
+     },
+     {
+      "teks": "Die Familie ist eine Patchworkfamilie.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 16,
+  "nomor": 16,
+  "nasional": 41.77,
+  "indikator": "Menentukan informasi tersirat dari teks tentang program ekstrakurikuler.",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menentukan informasi detail (detailliert) yang tersirat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional.",
+   "Indikator:": "Menentukan informasi tersirat dari teks tentang program ekstrakurikuler. (16)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMAINFG07SA-250054-0193",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Jimmy. S_Unsere Schul-AGs\n\r\nLies den folgenden Text!\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nUnsere Schul-AGs\n\r\nAn unserer Schule gibt es viele interessante Arbeitsgemeinschaften (AGs). Die Theater-AG trifft sich jeden Dienstag und Donnerstag. Schüler*innen,die gern Sport machen, können die Fußball-AG oder die Volleyball-AG besuchen. Für Musikfans gibt es eine Band-AG, die sich einmal pro Woche trifft. Die Teilnahme an den AGs ist nicht notwendig aber viele Schüler*innen machen gern mit.\n\r\n[IMG0]\n\r\n\nWelche Aussage passt zu dem Text?\nKlick auf die richtige Antwort!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/16386_3a9b332dfe1ad0e4ba31a6aaf60c4eec.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Die Theater-AG trifft sich einmal pro Woche.",
+      "imgs": []
+     },
+     {
+      "teks": "Die Band-AG trifft sich jeden Dienstag.",
+      "imgs": []
+     },
+     {
+      "teks": "Die Schul-AGs sind nur für Jugendlicher.",
+      "imgs": []
+     },
+     {
+      "teks": "Fußball- oder Volleyball-AG ist für Sportfans.",
+      "imgs": []
+     },
+     {
+      "teks": "Die Schüler*innen müssen mitmachen.",
+      "imgs": []
+     }
+    ],
+    "tabel": "| Unsere Schul-AGs\r\nAn unserer Schule gibt es viele interessante Arbeitsgemeinschaften (AGs). Die Theater-AG trifft sich jeden Dienstag und Donnerstag. Schüler*innen,die gern Sport machen, können die Fußball-AG oder die Volleyball-AG besuchen. Für Musikfans gibt es eine Band-AG, die sich einmal pro Woche trifft. Die Teilnahme an den AGs ist nicht notwendig aber viele Schüler*innen machen gern mit.\r\n[IMG0] |",
+    "imgsTabel": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/16386_3a9b332dfe1ad0e4ba31a6aaf60c4eec.png"
+    ],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 17,
+  "nomor": 18,
+  "nasional": 18.64,
+  "indikator": "Menemukan informasi tersirat yang dari teks statistik tentang makanan dan minuman.",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menentukan informasi detail (detailliert) yang tersirat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional.",
+   "Indikator:": "Menemukan informasi tersirat yang dari teks statistik tentang makanan dan minuman. (18)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMAINFG07SA-000000-0005",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Lies die folgende Statistik!\n\r\n[IMG0]\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlick auf die richtigen Antworten!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/10170_8fa781df91c6350f0677130111f0a195.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Die Deutschen konsumieren täglich Fleisch und Getreideprodukte.",
+      "imgs": []
+     },
+     {
+      "teks": "Viele Deutsche essen nur wenig Gemüse.",
+      "imgs": []
+     },
+     {
+      "teks": "Die Deutschen trinken jeden Tag wenige Wasser.",
+      "imgs": []
+     },
+     {
+      "teks": "Die Deutschen essen jeden Tag nur wenig Obst.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 18,
+  "nomor": 19,
+  "nasional": 30.78,
+  "indikator": "Menentukan informasi tersirat dari teks tentang makanan sehat.",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menentukan informasi detail (detailliert) yang tersirat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional.",
+   "Indikator:": "Menentukan informasi tersirat dari teks tentang makanan sehat. (19)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMAINFG07SA-000000-0028",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Lies den folgenden Text!\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nEin gesunder Körper braucht ausreichend Nährstoffe. Dazu zählen Obst, Gemüse, Vollkornprodukte, Milchprodukte und viel Wasser. Diese Lebensmittel sind reich an Vitaminen, Mineralstoffen und Ballaststoffen. Wer sich gesund ernähren möchte, sollte frische Lebensmittel zubereiten, nur natürliche Zutaten verwenden und Fast Food möglichst vermeiden. Fast Food ist lecker, aber nicht gesund. Es enthält in der Regel viel Fett, Zucker und Salz. Ein regelmäßiger Konsum von Fast Food kann zu Übergewicht, Diabetes oder Herzerkrankungen führen.\n\r\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlick auf die richtigen Antworten!",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Bananen, Äpfel, Spinat, Salat haben sehr wenig Vitaminen und Mineralstoffen.",
+      "imgs": []
+     },
+     {
+      "teks": "Früchte, Spinat, Joghurt, Käse und Butter sind gesunde Lebensmittel.",
+      "imgs": []
+     },
+     {
+      "teks": "Hamburger, Pizza und Döner Kebap sind lecker und gesund.",
+      "imgs": []
+     },
+     {
+      "teks": "Wer viel Fast Food isst, hat später probleme mit dem Herz.",
+      "imgs": []
+     }
+    ],
+    "tabel": "| Ein gesunder Körper braucht ausreichend Nährstoffe. Dazu zählen Obst, Gemüse, Vollkornprodukte, Milchprodukte und viel Wasser. Diese Lebensmittel sind reich an Vitaminen, Mineralstoffen und Ballaststoffen. Wer sich gesund ernähren möchte, sollte frische Lebensmittel zubereiten, nur natürliche Zutaten verwenden und Fast Food möglichst vermeiden. Fast Food ist lecker, aber nicht gesund. Es enthält in der Regel viel Fett, Zucker und Salz. Ein regelmäßiger Konsum von Fast Food kann zu Übergewicht, Diabetes oder Herzerkrankungen führen. |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 19,
+  "nomor": 20,
+  "nasional": 48.77,
+  "indikator": "Menemukan informasi tersirat dari teks deskriptif tentang kebiasaan makan beberapa individu.",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menentukan informasi detail (detailliert) yang tersirat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional.",
+   "Indikator:": "Menemukan informasi tersirat dari teks deskriptif tentang kebiasaan makan beberapa individu. (20)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMAINFG07SA-000000-0218",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Lies den folgenden Text!\n\r\n[IMG0]\n\nWer sagt was?\nKlick auf die richtige Antwort!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/02754_8b335277bace44be861cae510d1e223f.png"
+    ],
+    "opsi": [],
+    "tabel": "| Aussagen | Laura | Lena | Cem |\n| Ich frühstücke normalerweise ohne Obst. |  |  |\n| Ich esse zum Frühstück eher salzig. |  |  |\n| Ich nehme oft Cerealien mit Milchprodukten. |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 20,
+  "nomor": 23,
+  "nasional": 21.37,
+  "indikator": "Menemukan informasi tersirat dari ilustrasi data statistik sederhana tentang Wohnen.",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menentukan informasi detail (detailliert) yang tersirat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional.",
+   "Indikator:": "Menemukan informasi tersirat dari ilustrasi data statistik sederhana tentang Wohnen. (23)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMAINFG07SA-000000-0341",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Lies bitte die folgende Grafik!\n\r\n[IMG0]\n\nWie war die Wohnsituation im Jahr 2024? Zwei Antworten sind richtig.\nKlick auf die richtgen Antworten!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/20386_ddfedc0eaf1f7984e125006cfd8149ea.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Mehr Leute lebten in der Wohngemeinschaft.",
+      "imgs": []
+     },
+     {
+      "teks": "Mehr Leute mieteten eine Wohnung oder ein Haus.",
+      "imgs": []
+     },
+     {
+      "teks": "Viele Leute hatten ein eigenes Haus im Jahr 2019.",
+      "imgs": []
+     },
+     {
+      "teks": "Seit 2019 haben mehr Leute eine Wohnung.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 21,
+  "nomor": 25,
+  "nasional": 18.89,
+  "indikator": "Menentukan informai tersirat dalam teks deskripsi sebuah perayaan keluarga.",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menentukan informasi detail (detailliert) yang tersirat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional.",
+   "Indikator:": "Menentukan informai tersirat dalam teks deskripsi sebuah perayaan keluarga. (25)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMAINFG07SA-000000-0271",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Lies den folgenden Text!\n\r\n[IMG0]\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlick auf die richtigen Antworten!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/42781_935b23fbff598f3d53bcd31dc20280c8.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Die Familie feiert Opa Karls Geburtstag.",
+      "imgs": []
+     },
+     {
+      "teks": "Die Familie macht im Garten eine Geburtstagsparty.",
+      "imgs": []
+     },
+     {
+      "teks": "Die ganze Familie kommt zusammen.",
+      "imgs": []
+     },
+     {
+      "teks": "Oma mag die Geschenke nicht.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 22,
+  "nomor": 28,
+  "nasional": 22.26,
+  "indikator": "Menentukan informasi detail (detailliert) yang tersirat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional.",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menentukan informasi detail (detailliert) yang tersirat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional.",
+   "Indikator:": "Menentukan informasi detail (detailliert) yang tersirat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional. (28)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMAINFG07SA-000000-0017",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Lies die folgende Anzeige!\n\r\n[IMG0]\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlick auf die richtigen Antworten!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/12864_7008a625ab8788ff5e60f11f31881757.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Jeden Tag produziert der lokale Bauer frisches Brot.",
+      "imgs": []
+     },
+     {
+      "teks": "Einmal pro Monat gibt es Rabatt für die Kunde.",
+      "imgs": []
+     },
+     {
+      "teks": "Es gibt nur Rabatt auf Obst und Brot.",
+      "imgs": []
+     },
+     {
+      "teks": "Jedes Wochenende kauft man billiger ein.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 23,
+  "nomor": 29,
+  "nasional": 56.57,
+  "indikator": "Menentukan informasi tersirat dari teks deskriptif tentang tempat tinggal dari beberapa orang",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menentukan informasi detail (detailliert) yang tersirat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional.",
+   "Indikator:": "Menentukan informasi tersirat dari teks deskriptif tentang tempat tinggal dari beberapa orang (29)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMAINFG07SA-000000-0429",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Lies die folgenden Aussagen!\n\r\n[IMG0]\n\nWelche Aussage passt zu dem text?\nKlick auf richtig oder falsch!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/43103_539cee0d1955c17ee6353a5aeba83c09.png"
+    ],
+    "opsi": [],
+    "tabel": "| Aussagen | Richtig | Falsch |\n| Maja hat einen Garten hinter dem Haus. |  |  |\n| Tom lebt allein in einer kleinen Wohnung. |  |  |\n| Sarah wohnt nicht im Erdgeschoss. |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 24,
+  "nomor": 30,
+  "nasional": 52.23,
+  "indikator": "Menentukan informasi tersirat dari teks deskriptif tentang pengalaman perjalanan dua orang yang berbeda.",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menentukan informasi detail (detailliert) yang tersirat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional.",
+   "Indikator:": "Menentukan informasi tersirat dari teks deskriptif tentang pengalaman perjalanan dua orang yang berbeda. (30)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMAINFG07SA-000000-0505",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Lies die folgenden Texte!\n\r\n[IMG0]\n\nWer sagt was?\nKlick auf die richtige Person!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/19839_3408b469bb8bf594a9702912a563d77e.png"
+    ],
+    "opsi": [],
+    "tabel": "| Aussagen | Anna | Jonas |\n| Die Person war mit jemandem unterwegs. |  |  |\n| Die Person hat neue Kontakte im Urlaub gemacht. |  |  |\n| Die Person hat eine Musikveranstaltung besucht. |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 25,
+  "nomor": 21,
+  "nasional": 34.11,
+  "indikator": "Menentukan topik dari ilustrasi statistik tentang pekerjaan.",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menentukan informasi umum (global) yang tersirat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional.",
+   "Indikator:": "Menentukan topik dari ilustrasi statistik tentang pekerjaan. (21)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMAINFG05SA-000000-0488",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Lies die folgende Grafik!\n\r\n[IMG0]\n\nWorum geht es imText ?\nKlick auf die richtige Antwort!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/17961_43002b7272438d76f2ccae80d4256dd9.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Die Berufe in Deutschland",
+      "imgs": []
+     },
+     {
+      "teks": "Die Traumberufe von den Kindern in Deutschland",
+      "imgs": []
+     },
+     {
+      "teks": "Die Berufe für die Jugendliche in Deutschland",
+      "imgs": []
+     },
+     {
+      "teks": "Die Sommerferienjobs in Deutschland",
+      "imgs": []
+     },
+     {
+      "teks": "Die Traumberufe in die ganzen Welt",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 26,
+  "nomor": 27,
+  "nasional": 34.44,
+  "indikator": "Menentukan topik dari teks berbentuk wawancara tentang kehidupan sekolah.",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menentukan informasi umum (global) yang tersirat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional.",
+   "Indikator:": "Menentukan topik dari teks berbentuk wawancara tentang kehidupan sekolah. (27)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMAINFG05SA-000000-0114",
+    "bentuk": "Pilihan Ganda",
+    "stem": "[IMG0]\n\nWorum geht es im Text?\nKlicke auf die richtige Antwort.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/45177_b99ecedd5aa858eeef55e650e35f9345.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Die besten Lehrerinnen und Lehrer.",
+      "imgs": []
+     },
+     {
+      "teks": "Warum Schüler bestimmte Fächer mögen.",
+      "imgs": []
+     },
+     {
+      "teks": "Warum Schüler Mathe nicht interessant finden.",
+      "imgs": []
+     },
+     {
+      "teks": "Wie Schüler in der Schule täglich lernen.",
+      "imgs": []
+     },
+     {
+      "teks": "Wie viele Fächer die Schüler lernen müssen.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 27,
+  "nomor": 24,
+  "nasional": 33.45,
+  "indikator": "Menentukan informasi tersirat dari poster tentang wisata (Reisen).",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menentukan informasi spesifik (selektiv) yang tersirat dalam teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional",
+   "Indikator:": "Menentukan informasi tersirat dari poster tentang wisata (Reisen). (24)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMAINFG06SA-000000-0319",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Lies das folgende Poster!\n\r\n[IMG0]\n\nWas ist richtig?\nKlick auf die richtige Antwort!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30003_f336a5b0992f3f714c039d9ad4cc3bc1.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Die Reise dauert nur zwei Tage.",
+      "imgs": []
+     },
+     {
+      "teks": "Die Reise kostet 400.000 für zwei Personen.",
+      "imgs": []
+     },
+     {
+      "teks": "Bei dieser Reise muss man selbst fotografieren.",
+      "imgs": []
+     },
+     {
+      "teks": "Die Reiseleiter kostet extra.",
+      "imgs": []
+     },
+     {
+      "teks": "Die Reise bietet Discount an.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 28,
+  "nomor": 26,
+  "nasional": 23.87,
+  "indikator": "Menentukan kosakata sesuai konteks dalam teks tertentu",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menggunakan kosakata dan ungkapan komunikatif yang tepat sesuai konteks secara inferensial dalam teks tulis rumpang sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional",
+   "Indikator:": "Menentukan kosakata sesuai konteks dalam teks tertentu (26)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMAINFG08SA-000000-0554",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Lies die folgende Einladungskarte!\n\r\n[IMG0]\n\nEs fehlt noch: Wir____ uns auf euch.\nErgänz die Einladungskarte! Klick auf das richtige Wort!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/82732_98734cbe21a5b729f7d1f40f082a0c3d.png"
+    ],
+    "opsi": [
+     {
+      "teks": "interessieren",
+      "imgs": []
+     },
+     {
+      "teks": "treffen",
+      "imgs": []
+     },
+     {
+      "teks": "beschäftigen",
+      "imgs": []
+     },
+     {
+      "teks": "verabschieden",
+      "imgs": []
+     },
+     {
+      "teks": "freuen",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 29,
+  "nomor": 8,
+  "nasional": 30.96,
+  "indikator": "Menyusun potongan-potongan kalimat menjadi teks berbentuk iklan.",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Menyusun sebuah teks berdasarkan pemahaman terhadap sebuah teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional",
+   "Indikator:": "Menyusun potongan-potongan kalimat menjadi teks berbentuk iklan. (8)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMAREOG04SA-250001-0332",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Der Musikkurs \"Doremi\"\n\r\nLies die folgende Anzeige!\n\r\n[IMG0]\n\nWie soll die Anzeige aussehen?\nOrdne die folgenden Sätze in die richtige Reihenfolge.\n\r\n\r\nDer Kurs ist gut für Anfänger und Fortgeschrittene.\r\nIst Musik für dich wichtig?\r\nDu kannst auch eine freie Kennenlernstunde haben.\r\nBei uns kannst du einige Musikinstrumente lernen.\r\nMan kann allein oder in einer Gruppe Kurs machen.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/36299_9dcfbc5c6a562505be324c711ebe0188.png"
+    ],
+    "opsi": [
+     {
+      "teks": "1 - 2 - 5 - 4 - 3",
+      "imgs": []
+     },
+     {
+      "teks": "1 - 3 - 2 - 4 - 5",
+      "imgs": []
+     },
+     {
+      "teks": "2 - 4 - 1 - 5 - 3",
+      "imgs": []
+     },
+     {
+      "teks": "2 - 4 - 3 - 5 - 1",
+      "imgs": []
+     },
+     {
+      "teks": "4 - 2 - 1 - 3 - 5",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 30,
+  "nomor": 11,
+  "nasional": 45.95,
+  "indikator": "Menyusun potongan-potongan kalimat menjadi teks jenis interview tentang aktivitas seseorang di kegiatan sehari-hari.",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Menyusun sebuah teks berdasarkan pemahaman terhadap sebuah teks tulis sederhana berbentuk naratif, deskripsi, transaksional atau teks fungsional",
+   "Indikator:": "Menyusun potongan-potongan kalimat menjadi teks jenis interview tentang aktivitas seseorang di kegiatan sehari-hari. (11)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JRMSMAREOG04SA-000000-0033",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Lies das folgende Interview!\n\r\n[IMG0]\n\nWas macht Nina Weber in der Freizeit?\nOrdne die folgenden Sätze in die richtige Reihenfolge!\n\r\n\r\nSie schwimmt gerne in ihrer Freizeit\r\nAber sie macht nicht so viel mit ihrem Handy.\r\nNina Weber spricht über ihre Freizietaktivitäten.\r\nSie mag nicht gern chatten.\r\nSie sieht auch gern Filme.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/96385_ed994e48129fdf171209c2d8f28b9454.png"
+    ],
+    "opsi": [
+     {
+      "teks": "3-1-5-2-4",
+      "imgs": []
+     },
+     {
+      "teks": "3-1-4-2-5",
+      "imgs": []
+     },
+     {
+      "teks": "3-2-1-5-4",
+      "imgs": []
+     },
+     {
+      "teks": "3-4-5-2-1",
+      "imgs": []
+     },
+     {
+      "teks": "3-5-1-2-4",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ }
+]

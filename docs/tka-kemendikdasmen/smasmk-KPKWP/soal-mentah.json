@@ -1,0 +1,1334 @@
+[
+ {
+  "urutan": 1,
+  "nomor": 1,
+  "nasional": 66.28,
+  "indikator": "Mengidentifikasi komponen dalam proses produksi dan pemasaran produk",
+  "hier": {
+   "Elemen:": "Kegiatan Produksi, Pemasaran, dan Distribusi",
+   "Subelemen:": "proses produksi",
+   "Kompetensi:": "menerapkan proses produksi",
+   "Indikator:": "Mengidentifikasi komponen dalam proses produksi dan pemasaran produk (1)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPPDPPSW10SK-000000-0521",
+    "bentuk": "Pilihan Ganda",
+    "stem": "UMKM Arya sedang memproduksi gantungan kunci akrilik dengan desain custom. Dalam proses produksinya, mereka melalui beberapa tahapan: pembuatan desain digital, pemotongan bahan, pencetakan, dan perakitan. Untuk mendukung produksi tersebut, mereka menggunakan laptop, perangkat lunak desain grafis, mesin laser cutting, akrilik lembaran, cincin logam kecil, lem akrilik khusus.\n\nBerdasarkan deskripsi, manakah alat yang digunakan dalam proses produksi gantungan kunci akrilik tersebut?",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Akrilik lembaran, cincin logam kecil, lem akrilik khusus",
+      "imgs": []
+     },
+     {
+      "teks": "Laptop, perangkat lunak desain grafis, mesin laser cutting",
+      "imgs": []
+     },
+     {
+      "teks": "Gantungan kunci jadi, akrilik lembaran, lem akrilik",
+      "imgs": []
+     },
+     {
+      "teks": "Desain digital, cincin logam kecil, mesin laser cutting",
+      "imgs": []
+     },
+     {
+      "teks": "Laptop, cincin logam kecil, desain digital",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 2,
+  "nomor": 13,
+  "nasional": 26.64,
+  "indikator": "Mengidentifikasi komponen informasi pada kemasan produk berdasarkan ketentuan standar pelabelan produk",
+  "hier": {
+   "Elemen:": "Kegiatan Produksi, Pemasaran, dan Distribusi",
+   "Subelemen:": "proses produksi",
+   "Kompetensi:": "menerapkan proses produksi",
+   "Indikator:": "Mengidentifikasi komponen informasi pada kemasan produk berdasarkan ketentuan standar pelabelan produk (13)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPPDPPSW10SK-000000-0081",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Perhatikan informasi yang tertera pada kemasan produk cairan pembersih piring dan gelas “Bersih”.\nDiproduksi: PT CAHAYA INDONESIA\nBerat bersih: 1500 ml\nTanggal kadaluwarsa: 10 Agustus 2026\nManfaat: menghilangkan bau amis dan lemak hilang, serta lembut ditangan\nCara penggunaan:\n- Tuang ½ sendok cairan pembersih ke dalam mangkok berisi 1 gelas air bersih\n- Masukan spons ke dalam larutan, kemudian diremas sampai berbusa\n- Cuci pirang dan gelas, lalu bilas sampai bersih\nPerhatian dan peringatan :\n- Jauhkan dari jangkauan anak-anak\n- Bila terkena mata, bilas dengan air bersih\n\nBerdasarkan informasi pada kemasan tersebut, manakah informasi yang sesuai dengan kemasan produk tersebut?\nTentukan jawaban yang benar. Jawaban benar lebih dari satu.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Perbandingan campuran adalah setengah sendok cairan dicampur dengan satu mangkok air",
+      "imgs": []
+     },
+     {
+      "teks": "Cairan pembersih ini tidak boleh digunakan langsung tanpa dicampur air",
+      "imgs": []
+     },
+     {
+      "teks": "Jika cairan terkena mata, bilaslah dengan air bersih",
+      "imgs": []
+     },
+     {
+      "teks": "Produk ini hanya boleh digunakan sebelum 10 Agustus 2027",
+      "imgs": []
+     },
+     {
+      "teks": "Saat menggunakan produk, penting untuk menjauhkan dari jangkauan anak-anak",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 3,
+  "nomor": 14,
+  "nasional": 29.71,
+  "indikator": "Menentukan solusi permasalahan pada tahapan proses produksi",
+  "hier": {
+   "Elemen:": "Kegiatan Produksi, Pemasaran, dan Distribusi",
+   "Subelemen:": "proses produksi",
+   "Kompetensi:": "menerapkan proses produksi",
+   "Indikator:": "Menentukan solusi permasalahan pada tahapan proses produksi (14)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPPDPPSW10SK-000000-0070",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Pada proses pengecekan kualitas produk lemari besi, ditemukan adanya pengelupasan cat pada bagian dinding lemari. Akibatnya, produk tersebut dinyatakan tidak lolos quality control dan tidak dapat dikirim ke pelanggan. Setelah dilakukan investigasi lebih lanjut, diketahui bahwa pengelupasan cat tersebut disebabkan oleh benturan atau gesekan yang terjadi saat proses pemindahan lemari dari area produksi ke gudang penyimpanan.\n\nTindakan yang paling tepat untuk mengatasi dan mencegah masalah tersebut adalah….\nTentukan jawaban yang benar. Jawaban benar lebih dari satu.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Melatih ulang petugas pemindahan barang agar lebih berhati-hati dan menggunakan teknik angkat yang tepat",
+      "imgs": []
+     },
+     {
+      "teks": "Menerapkan pelindung tambahan pada bagian yang rawan benturan selama proses pemindahan",
+      "imgs": []
+     },
+     {
+      "teks": "Mengurangi frekuensi pemindahan lemari agar mengurangi risiko kerusakan selama proses tersebut",
+      "imgs": []
+     },
+     {
+      "teks": "Meninjau dan memperbaiki prosedur pemindahan produk agar lebih aman dan efisien",
+      "imgs": []
+     },
+     {
+      "teks": "Memperketat inspeksi visual pada setiap produk sebelum dikirimkan agar pengelupasan dapat dideteksi lebih awal",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 4,
+  "nomor": 15,
+  "nasional": 67.4,
+  "indikator": "Menentukan solusi permasalahan pada tahapan proses produksi.",
+  "hier": {
+   "Elemen:": "Kegiatan Produksi, Pemasaran, dan Distribusi",
+   "Subelemen:": "proses produksi",
+   "Kompetensi:": "menerapkan proses produksi",
+   "Indikator:": "Menentukan solusi permasalahan pada tahapan proses produksi. (15)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPPDPPSW10SK-000000-0350",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Sebuah unit usaha sekolah memproduksi totebag berbahan kanvas. Proses produksi dilakukan oleh murid yang mengikuti ekstrakulikuler menjahit di sekolah. Namun saat mengerjakan pesanan totebag, kelompok produksi mengalami kendala saat tahap menjahit. Benang sering putus dan jahitan menjadi tidak rapi, padahal mesin jahit sudah digunakan sesuai petunjuk. Setelah ditelusuri, diketahui bahwa benang yang digunakan terlalu tipis untuk bahan kanvas yang tebal.\n\nSolusi terbaik yang dapat dilakukan untuk mengatasi masalah tersebut adalah...",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Mengganti bahan totebag dengan bahan kanvas yang lebih tipis",
+      "imgs": []
+     },
+     {
+      "teks": "Mengganti mesin jahit yang lebih berkualitas agar benang tidak cepat putus",
+      "imgs": []
+     },
+     {
+      "teks": "Menambahkan lem kain pada totebag agar sambungan tetap kuat dan tahan lama",
+      "imgs": []
+     },
+     {
+      "teks": "Melatih ulang murid dalam teknik menjahit yang lebih terampil dan teliti dalam menjahit",
+      "imgs": []
+     },
+     {
+      "teks": "Mengganti benang dengan jenis yang lebih tebal dan kuat sesuai karakter kanvas",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 5,
+  "nomor": 16,
+  "nasional": 54.43,
+  "indikator": "Mengidentifikasi komponen yang dibutuhkan dalam proses produksi.",
+  "hier": {
+   "Elemen:": "Kegiatan Produksi, Pemasaran, dan Distribusi",
+   "Subelemen:": "proses produksi",
+   "Kompetensi:": "menerapkan proses produksi",
+   "Indikator:": "Mengidentifikasi komponen yang dibutuhkan dalam proses produksi. (16)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPPDPPSW10SK-000000-0033",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Sekelompok murid farmasi merancang produk aromatherapy candle (lilin aroma terapi) dari bahan alami untuk keperluan relaksasi. Produk ini akan dikemas dalam toples kecil kaca. Target pasarnya adalah konsumen rumah tangga dan spa lokal.\nDalam proses perancangan, murid menemukan beberapa bahan utama yang dapat digunakan:\n- Parafin (turunan minyak bumi)\n- Beeswax (lilin lebah)\n- Minyak esensial (lavender, kayu putih, melati)\n- Pewarna lilin sintetis\n- Bubuk kayu manis\nMereka ingin memastikan bahwa produk tetap alami, aman, dan ramah lingkungan.\n\nBerdasarkan situasi tersebut, kombinasi bahan baku mana untuk mendukung proses produksi lilin aroma terapi yang alami dan ramah lingkungan adalah ....",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Menggunakan parafin, pewarna sintetis, dan minyak esensial",
+      "imgs": []
+     },
+     {
+      "teks": "Menggunakan beeswax, bubuk kayu manis, dan minyak esensia",
+      "imgs": []
+     },
+     {
+      "teks": "Menggabungkan parafin, beeswax, dan pewarna sintetis",
+      "imgs": []
+     },
+     {
+      "teks": "Memadukan bubuk kayu manis, pewarna sintetis, dan parafin",
+      "imgs": []
+     },
+     {
+      "teks": "Memilih beeswax, parafin, dan pengharum ruangan kimiawi",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 6,
+  "nomor": 2,
+  "nasional": 58.67,
+  "indikator": "menerapkan proses pengembangan produk",
+  "hier": {
+   "Elemen:": "Kegiatan Produksi, Pemasaran, dan Distribusi",
+   "Subelemen:": "pengemasan produk",
+   "Kompetensi:": "menerapkan pengemasan produk",
+   "Indikator:": "menerapkan proses pengembangan produk (2)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPPDPKMW11SK-000000-0432",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Kelompok murid SMK jurusan Tata Boga memproduksi kue kering (cookies) dalam skala rumahan untuk dipasarkan secara daring. Selama proses distribusi ke luar kota, mereka menerima keluhan dari pelanggan bahwa cookies banyak yang remuk dan melempem saat diterima. Setelah dievaluasi, diketahui bahwa kemasan hanya menggunakan plastik tipis biasa dan tanpa lapisan kedap udara.\n\nBerdasarkan kasus tersebut, teknik pengemasan yang paling tepat untuk menjaga kualitas dan bentuk produk cookies adalah…",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Menggunakan kantong plastik tebal ziplock dan menambahkan bubble wrap untuk daya tahan",
+      "imgs": []
+     },
+     {
+      "teks": "Mengemas cookies dalam plastik tipis bening agar isi mudah terlihat oleh pelanggan",
+      "imgs": []
+     },
+     {
+      "teks": "Mengemas cookies dalam kotak karton bergelombang tanpa pelapis plastik, tapi menggunakan kertas tisu",
+      "imgs": []
+     },
+     {
+      "teks": "Menggunakan plastik OPP dan menyisipkan silica gel untuk mengurangi kelembapan dalam kemasan",
+      "imgs": []
+     },
+     {
+      "teks": "Menambahkan label “Fragile” dan “Keep Dry” di luar kemasan serta menggunakan kertas tisu sebagai pelapis",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 7,
+  "nomor": 10,
+  "nasional": 57.65,
+  "indikator": "Menerapkan kesesuaian kemasan produk dengan target pasar",
+  "hier": {
+   "Elemen:": "Kegiatan Produksi, Pemasaran, dan Distribusi",
+   "Subelemen:": "pengemasan produk",
+   "Kompetensi:": "menerapkan pengemasan produk",
+   "Indikator:": "Menerapkan kesesuaian kemasan produk dengan target pasar (10)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPPDPKMW11SK-000000-0027",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Seorang murid jurusan Agribisnis SMK Tunas Mandiri memproduksi keripik bayam sebagai produk unggulan dalam program kewirausahaan sekolah. Produk ini dikemas dalam plastik bening dengan stiker nama produk pada bagian depan. Sasaran utama pasar mereka adalah remaja dan anak-anak sekolah. Namun, saat dipamerkan di bazar kuliner, banyak pengunjung menyampaikan bahwa kemasannya tidak kekinian dan tidak menampilkan identitas merek dengan jelas. Selain itu, beberapa pelanggan mengalami kesulitan membaca tanggal kedaluwarsa karena ukuran huruf yang terlalu kecil.\n\nBerdasarkan deskripsi tersebut, langkah analisis kemasan yang paling tepat untuk meningkatkan daya tarik produk bagi target pasar adalah .…",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "mendesain ulang kemasan dengan warna dan ilustrasi yang menarik serta memperbesar ukuran informasi",
+      "imgs": []
+     },
+     {
+      "teks": "mengganti kemasan plastik bening dengan toples kaca agar lebih eksklusif dan terlihat jelas tulisannya",
+      "imgs": []
+     },
+     {
+      "teks": "menambahkan brosur informasi gizi dan manfaat bayam dalam setiap kemasan sebagai nilai edukasi",
+      "imgs": []
+     },
+     {
+      "teks": "menyederhanakan desain kemasan dan merek produk agar biaya produksi dan harga jual lebih murah",
+      "imgs": []
+     },
+     {
+      "teks": "menggunakan bahan kemasan kertas cokelat alami untuk menonjolkan kesan yang ramah lingkungan",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 8,
+  "nomor": 3,
+  "nasional": 60.0,
+  "indikator": "Menganalisis perencanaan pengembangan dan pemasaran suatu produk",
+  "hier": {
+   "Elemen:": "Kegiatan Produksi, Pemasaran, dan Distribusi",
+   "Subelemen:": "perencanaan produksi",
+   "Kompetensi:": "menganalisis perencanaan produksi",
+   "Indikator:": "Menganalisis perencanaan pengembangan dan pemasaran suatu produk (3)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPPDPRDW09SK-000000-0446",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Tim wirausaha muda sedang merancang produksi roti isi cokelat kemasan sebagai bagian dari kegiatan promosi. Mereka menargetkan produksi sebanyak 500 pcs dalam waktu 4 hari kerja sesuai pemesanan oleh konsumen.\nBahan baku utama yang disiapkan sejak awal terdiri dari:\n- 25 kg tepung terigu\n- 10 kg pasta cokelat\n- Bahan pelengkap lainnya dalam jumlah cukup\nSetiap hari, 4 orang bekerja selama 5 jam. Namun, pada hari pertama hanya 90 roti berhasil diproduksi. Hal ini karena dua kendala utama:\n\r\n\r\nWaktu fermentasi adonan yang lebih lama dari perkiraan\r\nKapasitas oven terbatas, hanya bisa menampung 15 loyang per siklus\r\n\r\nKondisi ini membuat tim khawatir target produksi tidak tercapai tepat waktu agar konsumen tidak kecewa.\n\nKeputusan produksi yang tepat untuk memastikan target tercapai adalah ....",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Menambah jam kerja harian agar fermentasi dan pemanggangan bisa diatur lebih fleksibel",
+      "imgs": []
+     },
+     {
+      "teks": "Mengganti jenis adonan agar tidak memerlukan proses fermentasi dan pemanggangan",
+      "imgs": []
+     },
+     {
+      "teks": "Menambah jumlah bahan baku agar cadangan tetap tersedia jika produksi roti terhambat",
+      "imgs": []
+     },
+     {
+      "teks": "Mengurangi target produksi menjadi 400 pcs agar lebih realistis",
+      "imgs": []
+     },
+     {
+      "teks": "Mengganti isian roti dari cokelat ke selai agar proses lebih cepat",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 9,
+  "nomor": 12,
+  "nasional": 24.11,
+  "indikator": "Menentukan hasil perhitungan biaya produksi",
+  "hier": {
+   "Elemen:": "Kegiatan Produksi, Pemasaran, dan Distribusi",
+   "Subelemen:": "perencanaan produksi",
+   "Kompetensi:": "menghitung biaya produksi",
+   "Indikator:": "Menentukan hasil perhitungan biaya produksi (12)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPPDPRDW08SK-000000-0019",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Perusahaan konveksi lokal bernama CV Karya Atlet Mandiri mendapatkan pesanan besar dari panitia Marathon 2025. Mereka diminta memproduksi 10.000 jersey lari yang akan digunakan peserta dari berbagai kota di Indonesia. Pihak CV telah menyetujui spesifikasi tersebut dan mulai menghitung kebutuhan produksi.\nBerikut rincian biaya produksi :\n[IMG0]\n\r\nCV Karya Atlet Mandiri perlu menyelesaikan semua produksi dalam 1 bulan. Tim produksi harus menghitung total biaya produksi agar dapat menentukan harga jual dan margin keuntungan yang optimal.\n\nBerdasarkan data di atas, berapakah total biaya produksi jersey Borobudur Marathon 2025?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/59282_a82002502898779161a0c204862fb91d.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Rp428.000.000,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp412.000.000,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp400.000.000,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp28.000.000,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp16.800.000,00",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 10,
+  "nomor": 4,
+  "nasional": 70.08,
+  "indikator": "Mengimplementasikan strategi pemasaran produk secara online dan offline.",
+  "hier": {
+   "Elemen:": "Kegiatan Produksi, Pemasaran, dan Distribusi",
+   "Subelemen:": "pemasaran produk",
+   "Kompetensi:": "menganalisis kasus terkait pemasaran produk",
+   "Indikator:": "Mengimplementasikan strategi pemasaran produk secara online dan offline. (4)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPPDPMRW14SK-000000-0094",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Sekelompok Murid SMK membuat produk tempat pensil berbahan bambu yang diberi lukisan motif etnik. Produk ini unik, ramah lingkungan, dan ditujukan untuk pelajar dan pecinta kerajinan lokal. Penjualan selama bazar sekolah cukup baik, namun menurun setelah bazar berakhir. Mereka juga berencana meningkatkan penjualan sampai luar sekolah. Berdasarkan hasil evaluasi, perlu dilakukan perbaikan strategi pemasaran.\n\nTentukan Benar/Salah pernyataan berikut ini berdasarkan strategi yang paling tepat dalam memasarkan produk agar penjualan meningkat.",
+    "imgs": [],
+    "opsi": [],
+    "tabel": "| Pernyataan | Benar | Salah |\n| Menunggu bazar berikutnya untuk fokus menjual produk agar tidak menambah biaya promosi. |  |  |\n| Melakukan penjualan melalui grup chat murid agar penjualan meningkat. |  |  |\n| Membuat akun media sosial dan mengunggah konten produk secara rutin |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 11,
+  "nomor": 5,
+  "nasional": 31.96,
+  "indikator": "Menerapkan strategi pemasaran usaha yang inovatif.",
+  "hier": {
+   "Elemen:": "Kegiatan Produksi, Pemasaran, dan Distribusi",
+   "Subelemen:": "pemasaran produk",
+   "Kompetensi:": "menganalisis kasus terkait pemasaran produk",
+   "Indikator:": "Menerapkan strategi pemasaran usaha yang inovatif. (5)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPPDPMRW14SK-000000-0230",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Anatama seorang wirausaha muda yang memproduksi sabun organik alami tanpa bahan kimia. Produk tersebut memiliki target pasar konsumen yang memiliki kesadaran menggunakan produk alami dengan rentang usia antara 20–40 tahun. Ia berencana menyusun strategi pemasaran secara online agar produknya menjangkau pasar yang lebih luas.\n\nManakah strategi pemasaran online berikut yang paling relevan untuk diterapkan dalam memasarkan produk sabun organik tersebut?\nTentukan jawaban yang benar. Jawaban benar lebih dari satu!",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Membagikan konten edukatif dan visual di media sosial tentang manfaat sabun organik",
+      "imgs": []
+     },
+     {
+      "teks": "Menyusun artikel blog tentang manfaat sabun alami dan mengoptimalkannya agar mudah ditemukan di mesin pencari",
+      "imgs": []
+     },
+     {
+      "teks": "Menyusun kampanye online yang mengajak konsumen membagikan pengalaman mereka menggunakan produk",
+      "imgs": []
+     },
+     {
+      "teks": "Mengirim broadcast massage sebagai bagian promosi ke nomor acak sebanyak mungkin agar menjangkau audiens luas",
+      "imgs": []
+     },
+     {
+      "teks": "Membuat siaran langsung rutin di platform video daring untuk membahas tren bisnis global",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 12,
+  "nomor": 7,
+  "nasional": 54.09,
+  "indikator": "Menentukan penyebab permasalahan pemasaran produk",
+  "hier": {
+   "Elemen:": "Kegiatan Produksi, Pemasaran, dan Distribusi",
+   "Subelemen:": "pemasaran produk",
+   "Kompetensi:": "menganalisis kasus terkait pemasaran produk",
+   "Indikator:": "Menentukan penyebab permasalahan pemasaran produk (7)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPPDPMRW14SK-000000-0496",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Kelompok wirausaha siswa jurusan Rekayasa Perangkat Lunak mengembangkan aplikasi berbasis Android bernama \"TASK+ EDU\", yaitu aplikasi pencatat tugas dan pengingat belajar. Aplikasi ini memiliki fitur penjadwalan, notifikasi, dan sinkronisasi ke kalender elektronik. Tim mereka sangat fokus pada pengembangan fitur dan desain antarmuka.\nNamun setelah 2 bulan berjalan, aplikasi hanya diunduh 57 kali dan mendapatkan ulasan minim. Berdasarkan hasil survei kecil yang dilakukan tim usaha, ditemukan bahwa strategi promosi digital yang jarang dilakukan, sehingga aplikasi tidak dikenal secara luas oleh target penggunanya, yakni pelajar yang aktif di media sosial. Selain itu, tidak adanya evaluasi dari pengguna melalui survei, sehingga pengembang tidak mengetahui kebutuhan atau keluhan pengguna setelah aplikasi digunakan.\n\nBerdasarkan analisis terhadap strategi pemasaran pada kasus tersebut, penyebab utama dari tidak berhasilnya pemasaran produk “TASK+EDU” adalah .…",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Aplikasi memiliki banyak fitur yang membingungkan pengguna trutama pelajar",
+      "imgs": []
+     },
+     {
+      "teks": "Tim terlalu fokus pada desain antarmuka dan melupakan keamanan data",
+      "imgs": []
+     },
+     {
+      "teks": "Tidak ada strategi promosi digital yang relevan dengan kebiasaan target pasar",
+      "imgs": []
+     },
+     {
+      "teks": "Aplikasi yang ditawarkan tidak bisa digunakan secara offline sehingga tidak optimal",
+      "imgs": []
+     },
+     {
+      "teks": "Desain antar muka yang tidak sesuai dengan minat pelajar sehingga tidak optimal",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 13,
+  "nomor": 6,
+  "nasional": 53.1,
+  "indikator": "Mengimplementasikan strategi pemasaran produk berdasarkan survei pasar",
+  "hier": {
+   "Elemen:": "Kegiatan Produksi, Pemasaran, dan Distribusi",
+   "Subelemen:": "pemasaran produk",
+   "Kompetensi:": "merancang strategi pemasaran produk",
+   "Indikator:": "Mengimplementasikan strategi pemasaran produk berdasarkan survei pasar (6)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPPDPMRW15SK-000000-0001",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Intan dan teman-temannya membuat minuman herbal botol berlabel “Segar Rempah” dengan varian jahe, kunyit, dan serai. Produk ini telah uji coba di lingkungan sekolah dan pasar tradisional dekat sekolah, dan mendapat respon positif dari guru, pegawai, dan pembeli umum.\nDari uji coba tersebut diperoleh informasi sebagai berikut:\n- Target pasar utama: konsumen usia 30–50 tahun yang peduli kesehatan.\n- Lokasi: sekolah, dan lingkungan di sekitar sekolah\n- Kompetitor: produk minuman kemasan pabrikan dengan harga lebih tinggi.\n- Keunggulan produk: lebih segar, tanpa pengawet, dan harga lebih terjangkau.\n- Kelemahan: belum dikenal luas di luar lingkungan sekolah.\n\nBerdasarkan hasil analisis pasar tersebut, strategi pemasaran yang paling tepat untuk meningkatkan penjualan produk “Segar Rempah” adalah …",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Menjual produk di pasar tradisional dengan sistem paket beli 2 gratis 1",
+      "imgs": []
+     },
+     {
+      "teks": "Mencetak brosur yang menarik untuk meningkatkan penjualan ke warga sekolah",
+      "imgs": []
+     },
+     {
+      "teks": "Membuat video testimoni manfaat produk dan menjualnya di media sosial",
+      "imgs": []
+     },
+     {
+      "teks": "Mengganti nama produk agar terdengar lebih modern dan berbahasa asing",
+      "imgs": []
+     },
+     {
+      "teks": "Menurunkan harga hingga 50% tanpa mempertimbangkan biaya produksi",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 14,
+  "nomor": 8,
+  "nasional": 61.29,
+  "indikator": "Mengimplementasikan desain kemasan yang sesuai dengan karakteristik produk",
+  "hier": {
+   "Elemen:": "Kegiatan Produksi, Pemasaran, dan Distribusi",
+   "Subelemen:": "pengembangan prototipe produk barang/jasa",
+   "Kompetensi:": "menerapkan desain label produk",
+   "Indikator:": "Mengimplementasikan desain kemasan yang sesuai dengan karakteristik produk (8)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPPDPTPW06SK-000000-0445",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Perhatikan gambar label produk minuman herbal \"Jamoe Si Mbok\" untuk kemasan botol berikut ini:\n\r\n[IMG0]\n\nDari gambar label tersebut, penerapan yang paling tepat pada kemasan produk minuman herbal \"Jamoe Si Mbok\" adalah...",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/27466_eb2d778590a4c083f5d9341a73424bbb.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Menempelkan label di bagian tengah botol agar mudah dilihat oleh konsumen",
+      "imgs": []
+     },
+     {
+      "teks": "Menempatkan label di bagian bawah botol agar tidak mengganggu tampilan warna minuman",
+      "imgs": []
+     },
+     {
+      "teks": "Menempelkan label dengan posisi miring di depan dan samping botol agar lebih dikenal",
+      "imgs": []
+     },
+     {
+      "teks": "Menempelkan label di dalam botol untuk menghindari kerusakan saat pengiriman",
+      "imgs": []
+     },
+     {
+      "teks": "Label sebaiknya tidak ditempel pada produk namun ditempel di kardus kemasan botol",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 15,
+  "nomor": 11,
+  "nasional": 31.89,
+  "indikator": "Menentukan penyelesaian masalah pada tahapan pengembangan prototipe produk",
+  "hier": {
+   "Elemen:": "Kegiatan Produksi, Pemasaran, dan Distribusi",
+   "Subelemen:": "pengembangan prototipe produk barang/jasa",
+   "Kompetensi:": "menerapkan pengembangan prototipe produk barang/jasa",
+   "Indikator:": "Menentukan penyelesaian masalah pada tahapan pengembangan prototipe produk (11)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPPDPTPW05SK-000000-0044",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "PT Cipta Kreasi Nusantara menciptakan inovasi Meja Lipat 3-in-1, yang dapat diubah menjadi rak, meja kerja, atau meja makan. Setelah rancang gambar selesai, maka dibuatlah protipe pertama untuk menguji kosep ide produk serta masukan dan perbaikan.\nKesimpulan yang di dapat dari uji coba prototipe pertama sebagai berikut:\n- Pada saat difungsikan menjadi meja makan, ukurannya terlalu kecil dan tidak proporsional\n- Meja mudah diubah menjadi rak, tapi kurang stabil saat difungsikan sebagai meja makan\n- Saat berubah fungsi, bagian-bagian tertentu tidak kokoh untuk menopang beban\n- Kesulitan mengubah fungsi meja karena sistem geser yang berat\n\nDari situasi tersebut, langkah manakah yang paling tepat dilakukan dalam tahapan pengembangan prototipe produk?\nTentukan jawaban yang benar. Jawaban benar lebih dari satu.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Melakukan evaluasi pasar secara terbatas untuk mengetahui potensi minat konsumen",
+      "imgs": []
+     },
+     {
+      "teks": "Menyesuaikan kembali rancangan ukuran dan proporsi meja agar lebih ergonomis",
+      "imgs": []
+     },
+     {
+      "teks": "Meninjau kembali pemilihan bahan dan struktur sambungan untuk meningkatkan stabilitas",
+      "imgs": []
+     },
+     {
+      "teks": "Menambahkan fitur estetika agar produk terlihat lebih menarik di pasaran",
+      "imgs": []
+     },
+     {
+      "teks": "Menyempurnakan mekanisme perubahan fungsi agar lebih ringan dan mudah digunakan",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 16,
+  "nomor": 9,
+  "nasional": 48.45,
+  "indikator": "Menentukan prosedur analisis desain produk dan metode pemasaran yang sesuai dengan kebutuhan pasaM",
+  "hier": {
+   "Elemen:": "Kegiatan Produksi, Pemasaran, dan Distribusi",
+   "Subelemen:": "pengembangan desain produk barang/jasa",
+   "Kompetensi:": "menganalisis desain produk barang/jasa",
+   "Indikator:": "Menentukan prosedur analisis desain produk dan metode pemasaran yang sesuai dengan kebutuhan pasaM (9)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPPDDPBW02SK-000000-0436",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Tim murid SMK jurusan Desain Komunikasi Visual membuat prototipe desain kemasan minuman herbal “Wedang Rempah Saku”. Produk ini ditargetkan untuk kalangan muda dan pekerja kantor. Desain awal mereka menggunakan botol kaca tinggi dengan label berwarna coklat klasik. Setelah dilakukan uji pasar kecil, banyak responden mengatakan bahwa desain terlihat jadul, sulit dibawa bepergian, dan rawan pecah. Mereka kemudian menyarankan melakukan analisis ulang desain dan kemasan produk dengan mempertimbangkan kebutuhan pasar dan efisiensi dalam proses produksi dan distribusi.\n\nLangkah yang dapat diterapkan untuk memperbaiki produk sesuai kebutuhan pasar adalah...",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Mengganti warna label menjadi lebih cerah dan menarik agar menarik pelanggan",
+      "imgs": []
+     },
+     {
+      "teks": "Mengganti bahan kemasan ke plastik fleksibel dan desain yang lebih kekinian",
+      "imgs": []
+     },
+     {
+      "teks": "Mengubah label produk dengan desain berwarna abu dan gambar yang menarik",
+      "imgs": []
+     },
+     {
+      "teks": "Mengganti kemasan dengan botol kaca dengan dua lapis agar lebih estetik",
+      "imgs": []
+     },
+     {
+      "teks": "Menambahkan hiasan pada botol kaca guna menambah kesan tradisional",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   },
+   {
+    "kode": "25PKWPPDDPBW02SK-000000-0436",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Tim murid SMK jurusan Desain Komunikasi Visual membuat prototipe desain kemasan minuman herbal “Wedang Rempah Saku”. Produk ini ditargetkan untuk kalangan muda dan pekerja kantor. Desain awal mereka menggunakan botol kaca tinggi dengan label berwarna coklat klasik. Setelah dilakukan uji pasar kecil, banyak responden mengatakan bahwa desain terlihat jadul, sulit dibawa bepergian, dan rawan pecah. Mereka kemudian menyarankan melakukan analisis ulang desain dan kemasan produk dengan mempertimbangkan kebutuhan pasar dan efisiensi dalam proses produksi dan distribusi.\n\nLangkah yang dapat diterapkan untuk memperbaiki produk sesuai kebutuhan pasar adalah...",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Mengganti warna label menjadi lebih cerah dan menarik agar menarik pelanggan",
+      "imgs": []
+     },
+     {
+      "teks": "Mengganti bahan kemasan ke plastik fleksibel dan desain yang lebih kekinian",
+      "imgs": []
+     },
+     {
+      "teks": "Mengubah label produk dengan desain berwarna abu dan gambar yang menarik",
+      "imgs": []
+     },
+     {
+      "teks": "Mengganti kemasan dengan botol kaca dengan dua lapis agar lebih estetik",
+      "imgs": []
+     },
+     {
+      "teks": "Menambahkan hiasan pada botol kaca guna menambah kesan tradisional",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 17,
+  "nomor": 17,
+  "nasional": 32.99,
+  "indikator": "Menganalisis upaya perbaikan mutu produk.",
+  "hier": {
+   "Elemen:": "Kegiatan Produksi, Pemasaran, dan Distribusi",
+   "Subelemen:": "pengendalian mutu produk (quality assurance)",
+   "Kompetensi:": "menerapkan pengendalian mutu produk",
+   "Indikator:": "Menganalisis upaya perbaikan mutu produk. (17)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPPDPMTW13SK-000000-0025",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Yuli dan Anita memproduksi minuman instan serbuk rasa buah tropis (mango-pineapple) yang terbuat dari sari buah dan gula alami. Produk tersebut dikemas dalam sachet kecil dan dipasarkan secara daring. Pada tiga bulan pertama, produk mendapatkan banyak ulasan positif dari konsumen karena cita rasanya yang segar serta kemasannya yang menarik. Namun, setelah beberapa bulan, muncul sejumlah keluhan seperti bubuk minuman yang menggumpal, aroma yang tidak lagi segar, dan perubahan rasa. Hasil penelusuran menunjukkan bahwa sebagian bahan baku disimpan di tempat lembap dan proses pengemasan dilakukan tanpa tahap penyaringan akhir untuk memisahkan partikel kasar.\n\nBerdasarkan kasus tersebut, manakah tindakan yang tepat untuk perbaikan pengendalian mutu produk minuman serbuk rasa buah tersebut?\nTentukan jawaban yang benar. Jawaban benar lebih dari satu.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Menyimpan bahan baku di tempat yang kering dan bersuhu stabil",
+      "imgs": []
+     },
+     {
+      "teks": "Mengurangi penggunaan bahan pengawet agar produk lebih alami",
+      "imgs": []
+     },
+     {
+      "teks": "Menghilangkan tahap penyaringan akhir sebelum pengemasan",
+      "imgs": []
+     },
+     {
+      "teks": "Melakukan uji kualitas secara berkala terkait aroma, rasa, dan warna",
+      "imgs": []
+     },
+     {
+      "teks": "Menambah kemasan yang lebih tebal dan kedap udara untuk melindungi produk",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 18,
+  "nomor": 18,
+  "nasional": 57.38,
+  "indikator": "Menerapkan pengembangan dan pengendalian mutu produk",
+  "hier": {
+   "Elemen:": "Kegiatan Produksi, Pemasaran, dan Distribusi",
+   "Subelemen:": "pengendalian mutu produk (quality assurance)",
+   "Kompetensi:": "menerapkan pengendalian mutu produk",
+   "Indikator:": "Menerapkan pengembangan dan pengendalian mutu produk (18)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPPDPMTW13SK-000000-0467",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Kelompok wirausaha Tata Busana memproduksi masker kain tiga lapis untuk kegiatan sosial. Mereka telah menetapkan standar kualitas produk, yaitu jahitan yang rapi dan simetris, ukuran masker sesuai pola (17 x 9 cm), terdiri dari tiga lapis kain dengan saku filter, serta tali elastis yang tidak terlalu longgar. Namun, saat dilakukan pemeriksaan terhadap hasil produksi, dari 100 masker yang dicek, 25 di antaranya ditemukan memiliki ukuran yang tidak konsisten, beberapa hanya terdiri atas dua lapis kain, dan ada yang jahitannya lepas. Tim pengendalian mutu kemudian mencatat dan mengelompokkan jenis cacat pada produk tersebut.\n\nLangkah pengendalian mutu yang paling tepat untuk diterapkan berdasarkan kasus tersebut adalah…",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Mendistribusikan semua produk yang telah dibuat untuk efisiensi waktu",
+      "imgs": []
+     },
+     {
+      "teks": "Memperbaiki produk yang rusak setelah dikirim ke konsumen",
+      "imgs": []
+     },
+     {
+      "teks": "Mengganti standar kualitas agar lebih fleksibel dan mudah dipenuhi",
+      "imgs": []
+     },
+     {
+      "teks": "Menarik seluruh produk yang telah dipasarkan dan menghentikan produksi",
+      "imgs": []
+     },
+     {
+      "teks": "Melakukan evaluasi dan perbaikan prosedur produksi sesuai hasil inspeksi",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 19,
+  "nomor": 19,
+  "nasional": 41.14,
+  "indikator": "Mengidentifikasi tahapan produksi dan distribusi produk",
+  "hier": {
+   "Elemen:": "Kegiatan Produksi, Pemasaran, dan Distribusi",
+   "Subelemen:": "distribusi produk",
+   "Kompetensi:": "menjelaskan konsep distribusi produk",
+   "Indikator:": "Mengidentifikasi tahapan produksi dan distribusi produk (19)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPPDDSTW16SK-000000-0407",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Weni dan Mira memproduksi sabun cair cuci tangan dan menjualnya melalui platform marketplace. Produk dikirim langsung ke konsumen melalui jasa ekspedisi. Selain itu, mereka juga menerima pesanan langsung melalui media sosial.\n\nBerdasarkan informasi tersebut, jenis saluran distribusi yang digunakan adalah…",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Distribusi langsung",
+      "imgs": []
+     },
+     {
+      "teks": "Distribusi tidak langsung tingkat dua",
+      "imgs": []
+     },
+     {
+      "teks": "Distribusi melalui agen tunggal",
+      "imgs": []
+     },
+     {
+      "teks": "Distribusi multilevel",
+      "imgs": []
+     },
+     {
+      "teks": "Distribusi eksklusif ke toko retail besar",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 20,
+  "nomor": 20,
+  "nasional": 41.2,
+  "indikator": "Menentukan sumber peluang usaha",
+  "hier": {
+   "Elemen:": "Pengelolaan Usaha",
+   "Subelemen:": "analisis peluang usaha",
+   "Kompetensi:": "menerapkan analisis peluang usaha",
+   "Indikator:": "Menentukan sumber peluang usaha (20)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPGUAPUW18SK-000000-0381",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Sebuah bengkel otomotif bernama Bengkel Solusi Cepat yang berlokasi di daerah perkotaan mengalami peningkatan permintaan terhadap layanan perbaikan kendaraan. Melihat peluang tersebut, pemilik bengkel, Budi, mulai mempertimbangkan untuk menambah layanan baru berupa perawatan berkala dan modifikasi kendaraan.\n\nBerdasarkan ilustrasi tersebut, hal apa yang sebaiknya menjadi fokus utama Budi dalam menganalisis sumber peluang usaha?",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Membandingkan harga jasa modifikasi dengan bengkel besar di kota lain",
+      "imgs": []
+     },
+     {
+      "teks": "Mengandalkan tren modifikasi kendaraan yang viral di media sosial",
+      "imgs": []
+     },
+     {
+      "teks": "Menganalisis kebutuhan pelanggan dan tren pasar lokal yang berkembang",
+      "imgs": []
+     },
+     {
+      "teks": "Mengurangi jumlah mekanik untuk menekan biaya operasional",
+      "imgs": []
+     },
+     {
+      "teks": "Membeli suku cadang dalam jumlah besar untuk mendapatkan diskon",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 21,
+  "nomor": 22,
+  "nasional": 26.91,
+  "indikator": "Menganalisis rancangan usaha inovatif dengan menggunakan metode analisis SWOT.",
+  "hier": {
+   "Elemen:": "Pengelolaan Usaha",
+   "Subelemen:": "analisis peluang usaha",
+   "Kompetensi:": "menerapkan analisis peluang usaha",
+   "Indikator:": "Menganalisis rancangan usaha inovatif dengan menggunakan metode analisis SWOT. (22)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPGUAPUW18SK-000000-0102",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Sebuah bisnis lokal bernama \"Tirta Botani\" memproduksi dan menjual infused water dari buah lokal. Berikut ringkasan dari Business Model Canvas (BMC) mereka:\n\r\n[IMG0]\n\nBerdasarkan BMC usaha Tirta Botani, manakah dari pernyataan berikut yang menunjukkan hasil analisis SWOT?\nTentukan jawaban yang benar. Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/56044_354c082bb8b05ebba7414a68f5a9ba72.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Ketersediaan buah lokal segar merupakan kekuatan dalam produksi",
+      "imgs": []
+     },
+     {
+      "teks": "Ketergantungan pada satu jalur distribusi bisa menjadi kelemahan",
+      "imgs": []
+     },
+     {
+      "teks": "Distribusi pemasaran melalui media sosial dan makterplace menjadi peluang pasar yang potensial",
+      "imgs": []
+     },
+     {
+      "teks": "Biaya kemasan botol kaca yang tinggi merupakan bagian dari strategi pemasaran",
+      "imgs": []
+     },
+     {
+      "teks": "Banyaknya pesaing dengan produk sejenis merupakan peluang untuk saling menjaga keunggulan produk",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 22,
+  "nomor": 23,
+  "nasional": 15.37,
+  "indikator": "Menerapkan analisis SWOT untuk menentukan potensi usaha.",
+  "hier": {
+   "Elemen:": "Pengelolaan Usaha",
+   "Subelemen:": "analisis peluang usaha",
+   "Kompetensi:": "menerapkan analisis peluang usaha",
+   "Indikator:": "Menerapkan analisis SWOT untuk menentukan potensi usaha. (23)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPGUAPUW18SK-000000-0052",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Cahya membuka usaha minuman kekinian berbasis susu dan buah lokal dengan merek “SegarKu”. Usaha ini dijalankan dari rumah dan dipasarkan melalui media sosial. Meskipun belum memiliki izin usaha resmi, produk SegarKu mulai dikenal di lingkungan sekitar karena rasanya yang segar dan unik. Namun, kapasitas produksinya masih terbatas karena alat yang digunakan bersifat manual dan belum modern. Lokasi rumah yang berada di dekat sekolah dan kawasan perumahan padat penduduk menjadi salah satu keunggulan usaha ini. Dalam jangka panjang, pelaku usaha berharap dapat mengembangkan usaha secara lebih profesional dan menjangkau konsumen yang lebih luas.\n\nBerdasarkan informasi tersebut, manakah dari pernyataan berikut ini yang merupakan bagian dari analisis SWOT usaha “SegarKu”?\nTentukan jawaban yang benar. Jawaban benar lebih dari satu",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Promosi melalui media sosial berpotensi menjangkau pelanggan yang lebih luas",
+      "imgs": []
+     },
+     {
+      "teks": "Belum memiliki izin usaha resmi merupakan ancaman yang harus segera diatasi",
+      "imgs": []
+     },
+     {
+      "teks": "Alat produksi manual membuat proses produksi menjadi kurang efisien",
+      "imgs": []
+     },
+     {
+      "teks": "Strategi branding lewat nama unik seperti “SegarKu” dapat menjadi kekuatan",
+      "imgs": []
+     },
+     {
+      "teks": "Lokasi yang strategis yang dekat dengan perumahan menjadi ancaman utama",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 23,
+  "nomor": 21,
+  "nasional": 34.15,
+  "indikator": "Mengidentifikasi bagian atau komponen proposal usaha",
+  "hier": {
+   "Elemen:": "Pengelolaan Usaha",
+   "Subelemen:": "proposal usaha",
+   "Kompetensi:": "menganalisis proposal usaha",
+   "Indikator:": "Mengidentifikasi bagian atau komponen proposal usaha (21)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPGUPSUW20SK-000000-0377",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Sekelompok murid SMK jurusan Agribisnis menyusun proposal usaha untuk memproduksi teh herbal daun kelor \"Kelora\". Proposal tersebut mencakup:\n\r\n\r\nUraian mengenai kebutuhan masyarakat akan minuman sehat\r\nPenjelasan mengenai produk usaha dan keterangan produksi usaha oleh murid SMK berbasis home industri\r\nAnalisis kekuatan, peluang, dan kelemahan pada bahan lokal dan peluang pasar online\r\nProses produksi yang meliputi pengeringan daun, pengemasan, dan distribusi\r\n\r\nPemasaran melalui promosi di media sosial dan bazar sekolah\n\nBerdasarkan data di atas, bagian proposal usaha yang perlu ditambahkan agar menjadi proposal lengkap dan layak dikaji investor adalah…",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Latar belakang dan nama usaha",
+      "imgs": []
+     },
+     {
+      "teks": "Strategi distribusi dan bentuk kemasan",
+      "imgs": []
+     },
+     {
+      "teks": "Rincian kebutuhan modal dan analisis keuangan",
+      "imgs": []
+     },
+     {
+      "teks": "Analisis SWOT dan profil pembimbing usaha",
+      "imgs": []
+     },
+     {
+      "teks": "Logo kemasan dan dokumentasi produksi",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 24,
+  "nomor": 24,
+  "nasional": 13.09,
+  "indikator": "Mengidentifikasi jenis Hak kekayaan intelektual (HaKI)",
+  "hier": {
+   "Elemen:": "Pengelolaan Usaha",
+   "Subelemen:": "HaKI",
+   "Kompetensi:": "menjelaskan ragam HaKI",
+   "Indikator:": "Mengidentifikasi jenis Hak kekayaan intelektual (HaKI) (24)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPGUHKIW23SK-000000-0124",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Pada tahun 2023, Heldy berhasil menciptakan alat penyaring air sederhana yang dapat mengubah air hujan menjadi air layak minum hanya dengan menggunakan bahan-bahan rumah tangga. Alat ini bekerja berdasarkan sistem penyaringan bertingkat dengan tambahan arang aktif dan UV sederhana. Heldy kemudian mengajukan permohonan perlindungan hukum terhadap alat yang ditemukannya agar tidak ditiru oleh pihak lain tanpa izin.\n\nBerdasarkan ilustrasi di atas, bentuk perlindungan HaKI yang sesuai untuk karya Heldy adalah ....",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Hak Cipta",
+      "imgs": []
+     },
+     {
+      "teks": "Desain Industri",
+      "imgs": []
+     },
+     {
+      "teks": "Merek Dagang",
+      "imgs": []
+     },
+     {
+      "teks": "Hak Paten",
+      "imgs": []
+     },
+     {
+      "teks": "Rahasia Dagang",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 25,
+  "nomor": 25,
+  "nasional": 59.7,
+  "indikator": "Menjelaskan karakteristik salah satu Hak Kekayaan Intelektual (HaKI)",
+  "hier": {
+   "Elemen:": "Pengelolaan Usaha",
+   "Subelemen:": "HaKI",
+   "Kompetensi:": "menjelaskan ragam HaKI",
+   "Indikator:": "Menjelaskan karakteristik salah satu Hak Kekayaan Intelektual (HaKI) (25)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPGUHKIW23SK-000000-0015",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Diah dan Sofyan merintis usaha produk kreatif “Kaligrafika”, yaitu lukisan kaligrafi digital yang bisa dikustom sesuai nama pembeli. Mereka juga membuat desainnya menggunakan aplikasi grafis dan menjualnya melalui platform digital. Dalam sebuah diskusi, mereka menyadari pentingnya melindungi karya dari penjiplakan dengan mendaftarkannya ke sistem Hak Kekayaan Intelektual (HaKI).\n\nTentukan Benar atau Salah pernyataan berikut ini berkaitan dengan jenis dan karakteristik HaKI yang mungkin relevan dengan usaha Kaligrafika.",
+    "imgs": [],
+    "opsi": [],
+    "tabel": "| Pernyataan | Benar | Salah |\n| Dengan adanya hak cipta, produk Kaligrafika dapat terjamin karyanya |  |  |\n| Merek produk dapat digunakan untuk melindungi teknik produksi perusahaan |  |  |\n| Desain industri melindungi tampilan luar produk kaligrafika agar tidak ditiru |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 26,
+  "nomor": 26,
+  "nasional": 63.6,
+  "indikator": "Menentukan penyelesaian permasalahan terkait HaKI",
+  "hier": {
+   "Elemen:": "Pengelolaan Usaha",
+   "Subelemen:": "HaKI",
+   "Kompetensi:": "menganalisis kasus terkait HaKI",
+   "Indikator:": "Menentukan penyelesaian permasalahan terkait HaKI (26)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPGUHKIW24SK-000000-0091",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Yuli menciptakan sebuah lagu orisinal dan mengunggahnya di platform berbagi video. Beberapa bulan kemudian, temannya, Ikhsan, memakai lagu tersebut sebagai latar musik untuk video promosi produknya tanpa meminta izin. Lagu itu diedit dengan cara dipotong, diberi efek tambahan, dan tidak mencantumkan nama Yuli sebagai penciptanya. Selain itu, Ikhsan juga mengunggah ulang video tersebut ke akun bisnisnya dan mengklaim lagu itu sebagai hasil karya timnya.\n\nBerdasarkan informasi tersebut, tentukan Benar/Salah pernyataan berikut ini mengenai pelanggaran HaKI.",
+    "imgs": [],
+    "opsi": [],
+    "tabel": "| Pernyataan | Benar | Salah |\n| Karya yang digunakan Ikhsan tanpa izin dan tanpa mencantumkan nama pencipta merupakan pelanggaran HaKI |  |  |\n| Video yang diunggah Ikhsan sudah diedit dan tidak mirip dengan versi asli sehingga tidak termasuk pelanggaran HaKI |  |  |\n| Video yang diunggah hanya digunakan oleh teman sendiri sehingga tidak perlu izin dan bukan sebagai pelanggaran |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 27,
+  "nomor": 27,
+  "nasional": 17.78,
+  "indikator": "Menentukan harga jual produk untuk memperoleh laba tertentu",
+  "hier": {
+   "Elemen:": "Pengelolaan Usaha",
+   "Subelemen:": "pelaporan keuangan",
+   "Kompetensi:": "menganalisis laporan keuangan",
+   "Indikator:": "Menentukan harga jual produk untuk memperoleh laba tertentu (27)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPGULKUW22SK-000000-0193",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Perhatikan laporan biaya produksi usaha minuman dari sebuah UMKM berikut.\n\r\n[IMG0]\n\nApabila UMKM menargetkan laba: 30-40% dari total biaya produksi, berapakah harga jual per botol yang sebaiknya ditetapkan?\nTentukan jawaban yang benar. Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/35630_6fbed59c5495e9e4bd2c01d069936f72.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Rp11.250,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp12.500,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp13.700,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp14.000,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp15.500,00",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 28,
+  "nomor": 29,
+  "nasional": 36.28,
+  "indikator": "Menganalisis laporan keuangan pengelolaan usaha",
+  "hier": {
+   "Elemen:": "Pengelolaan Usaha",
+   "Subelemen:": "pelaporan keuangan",
+   "Kompetensi:": "menganalisis laporan keuangan",
+   "Indikator:": "Menganalisis laporan keuangan pengelolaan usaha (29)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPGULKUW22SK-000000-0095",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Berikut ini adalah ringkasan laporan keuangan usaha sablon kaos Kreatif Muda bulan April 2025:\n\r\n[IMG0]\n\r\nUsaha sablon tersebut masih memiliki sejumlah persediaan bahan yang menumpuk di gudang.\n\nBerdasarkan laporan keuangan tersebut, manakah langkah tindak lanjut yang paling tepat dilakukan oleh usaha sablon tersebut?\nTentukan jawaban yang benar! Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/89491_25b6689089a114b10e437e184f91ec51.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Meninkatkan biaya promosi agar volume penjualan bertambah",
+      "imgs": []
+     },
+     {
+      "teks": "Menambah pembelian bahan baku baru untuk meningkatkan penjualan",
+      "imgs": []
+     },
+     {
+      "teks": "Mengoptimalkan penggunaan persediaan bahan yang masih menumpuk",
+      "imgs": []
+     },
+     {
+      "teks": "Menghentikan kegiatan produksi karena laba terlalu kecil",
+      "imgs": []
+     },
+     {
+      "teks": "Mengevaluasi harga jual atau mencari cara efisiensi produksi",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 29,
+  "nomor": 28,
+  "nasional": 26.53,
+  "indikator": "Mengimplementasikan laporan keuangan pengelolaan usaha.",
+  "hier": {
+   "Elemen:": "Pengelolaan Usaha",
+   "Subelemen:": "pelaporan keuangan",
+   "Kompetensi:": "menerapkan pelaporan keuangan",
+   "Indikator:": "Mengimplementasikan laporan keuangan pengelolaan usaha. (28)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPGULKUW21SK-000000-0221",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Perhatikan transaksi usaha jasa \"Servis Elektronik Cahaya\" selama bulan Mei 2025:\n\r\n[IMG0]\n\nBerdasarkan transaksi tersebut, Berapa saldo akhir kas untuk bulan Mei 2025?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/22777_d79b5aa4d199432e035ee3443ccdf60b.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Rp14.500.000,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp16.500.000,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp17.000.000,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp18.500.000,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp20.000.000,00",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 30,
+  "nomor": 30,
+  "nasional": 27.5,
+  "indikator": "Mengimplementasikan laporan keuangan pengelolaan usaha",
+  "hier": {
+   "Elemen:": "Pengelolaan Usaha",
+   "Subelemen:": "pelaporan keuangan",
+   "Kompetensi:": "menerapkan pelaporan keuangan",
+   "Indikator:": "Mengimplementasikan laporan keuangan pengelolaan usaha (30)"
+  },
+  "kartu": [
+   {
+    "kode": "25PKWPGULKUW21SK-000000-0018",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Usaha minuman kopi susu kekinian bernama \"Kopi Kita\" mencatat laporan keuangan bulan Mei sebagai berikut:\n\r\n[IMG0]\n\nBerdasarkan data tersebut, berapakah laba bersih yang diperoleh usaha Kopi Kita pada bulan Mei?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/92449_a0e0b950cbec09bab81165cdcd0d2234.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Rp1.000.000,00.",
+      "imgs": []
+     },
+     {
+      "teks": "Rp2.000.000,00.",
+      "imgs": []
+     },
+     {
+      "teks": "Rp2.500.000,00.",
+      "imgs": []
+     },
+     {
+      "teks": "Rp3.000.000,00.",
+      "imgs": []
+     },
+     {
+      "teks": "Rp3.500.000,00.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ }
+]

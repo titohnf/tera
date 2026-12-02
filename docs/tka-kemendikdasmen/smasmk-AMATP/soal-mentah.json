@@ -1,0 +1,1238 @@
+[
+ {
+  "urutan": 1,
+  "nomor": 1,
+  "nasional": 32.96,
+  "indikator": "Menentukan invers matriks berordo 2x2",
+  "hier": {
+   "Elemen:": "Aljabar",
+   "Subelemen:": "Matriks",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait invers matriks",
+   "Indikator:": "Menentukan invers matriks berordo 2x2 (1)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATALJMTXM26SL-000000-2629",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Perhatikan matriks berikut!\n\r\n[IMG0]\n\nInvers dari matrik F adalah ....",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/82655_d8744f2d8763b85d214f2ffbdb161ff4.png"
+    ],
+    "opsi": [
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/82655_14402e1c859818d4db928e44ffcf2347.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/82655_f538d3149c22e39b867108477cd707e1.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/82655_e122b049092f4fbe69ecc35400e3b4b6.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/82655_6c04f7a46b12455d6134d834688dc06a.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/82655_009c5ed452bc50f2e7357961d04fc31f.png"
+      ]
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 2,
+  "nomor": 3,
+  "nasional": 14.29,
+  "indikator": "Menentukan solusi dari persamaan linear dua variabel menggunakan konsep invers matriks",
+  "hier": {
+   "Elemen:": "Aljabar",
+   "Subelemen:": "Matriks",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait invers matriks",
+   "Indikator:": "Menentukan solusi dari persamaan linear dua variabel menggunakan konsep invers matriks (3)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATALJMTXM26SL-000000-0694",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Pak Andi memiliki beberapa sapi dan kambing. Semua hewan ternaknya selalu diberikan pakan berupa campuran rumput gajah dan rumput gamal. Setiap hari, dia selalu menyediakan 38 kg rumput gajah dan 34 kg rumput gamal untuk seluruh kambing dan sapi miliknya (tanpa sisa). Berikut adalah kebutuhan pakan untuk setiap ekor ternak milik Pak Andi per hari.\n\r\n[IMG0]\n\nJika banyaknya sapi dan kambing yang dipelihara oleh Pak Andi berturut-turut adalah [IMG1] dan [IMG2], maka [IMG3]",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/57613_a9fbed0afa7b2d9eac571bcfd7f631ae.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/57613_8942e852504e3643bf634c418ea22ebe.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/57613_7fbe517896aa2e51c67df243ebd68d81.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/57613_3c6aaf76f1184db133ae8042c44e2790.png"
+    ],
+    "opsi": [
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/57613_5933a21481192d79cab56edb347822be.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/57613_6dc7b9d54bb77fcad32ffa204b01f318.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/57613_b2f7f62179d5457ae504590c1e970583.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/57613_d911c509cde1385118590ddcb97cdda0.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/57613_b2b59d7ec3e3116694527179a16a70f9.png"
+      ]
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 3,
+  "nomor": 4,
+  "nasional": 40.93,
+  "indikator": "Menganalisis hasil operasi perkalian dua matriks",
+  "hier": {
+   "Elemen:": "Aljabar",
+   "Subelemen:": "Matriks",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait invers matriks",
+   "Indikator:": "Menganalisis hasil operasi perkalian dua matriks (4)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATALJMTXM27SL-000000-2607",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Sebuah pabrik minuman tradisional memproduksi tiga jenis minuman yaitu wedang jahe (WJ), beras kencur (BK), dan kunir asem (KA).\nDalam proses produksinya, digunakan tiga bahan utama yaitu jahe (J) dalam gram, gula merah (GM) dalam gram, dan air ( A) dalam mililiter.\nSetiap botol minuman memerlukan bahan sebagai berikut:\n\r\n[IMG0]\n\r\nPada suatu hari pabrik tersebut menerima pesanan sebagai berikut:\n\r\n[IMG1]\n\r\nJumlah bahan baku yang digunakan dalam proses pembuatan setiap minuman adalah:\n\r\n[IMG2]\n\nBanyak air yang dibutuhkan untuk memproduksi satu botol kunir asem adalah ....",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/48115_d42a68c71c744435eee0930f6510dc27.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/48115_941683d29c6a7b7299e477fbe76a1fcc.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/48115_d4c85bee67cad14150dcfa0cef878097.png"
+    ],
+    "opsi": [
+     {
+      "teks": "30 ml",
+      "imgs": []
+     },
+     {
+      "teks": "35 ml",
+      "imgs": []
+     },
+     {
+      "teks": "40 ml",
+      "imgs": []
+     },
+     {
+      "teks": "45 ml",
+      "imgs": []
+     },
+     {
+      "teks": "50 ml",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 4,
+  "nomor": 2,
+  "nasional": 20.79,
+  "indikator": "Menginterpretasi solusi permasalahan kontekstual yang dihasilkan menggunakan operasi matriks",
+  "hier": {
+   "Elemen:": "Aljabar",
+   "Subelemen:": "Matriks",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi aljabar pada matriks",
+   "Indikator:": "Menginterpretasi solusi permasalahan kontekstual yang dihasilkan menggunakan operasi matriks (2)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATALJMTXM27SL-000000-0718",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Seorang pemilik Hotel mengelola 3 hotel yang berada pada kota yang berbeda. Hotel tersebut memiliki konsep dan tipe kamar yang sama yaitu Standard Room, Deluxe Room, dan Suite Room, dengan kapasitas dan harga per malam sebagai berikut.\n\r\n[IMG0]\n\nPemilik hotel akan melakukan perhitungan pendapatan yang diperoleh dari ketiga hotel tersebut. Bagaimana kondisi pendapatan ketiga hotel tersebut dalam 1 hari jika semua tipe kamar terisi penuh?\nPilih pada semua jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/08388_d93ed4186ea32ecc523ff5707329a2a4.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Pendapatan Hotel A dan Hotel C sama besar.",
+      "imgs": []
+     },
+     {
+      "teks": "Pendapatan Hotel B lebih besar daripada Hotel A.",
+      "imgs": []
+     },
+     {
+      "teks": "Pendapatan paling besar diperoleh dari Hotel C.",
+      "imgs": []
+     },
+     {
+      "teks": "Masing-masing hotel memiliki selisih pendapatan yang sama besar.",
+      "imgs": []
+     },
+     {
+      "teks": "Pendapatan yang diperoleh dari ketiga hotel tersebut lebih dari Rp20.000.000.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 5,
+  "nomor": 5,
+  "nasional": 23.14,
+  "indikator": "Menentukan nilai-nilai pembuat nol dari fungsi polinomial berorde tiga",
+  "hier": {
+   "Elemen:": "Aljabar",
+   "Subelemen:": "Polinomial",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait pemfaktoran polinomial dan suku sisa",
+   "Indikator:": "Menentukan nilai-nilai pembuat nol dari fungsi polinomial berorde tiga (5)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATALJPOLM29SL-000000-0746",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Di manakah koordinat titik perpotongan grafik fungsi [IMG0] terhadap sumbu X?\nPilih pada semua jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/23650_b9f58fa707201f44aae42bc9adad0437.png"
+    ],
+    "opsi": [
+     {
+      "teks": "(-2,0)",
+      "imgs": []
+     },
+     {
+      "teks": "(-1,0)",
+      "imgs": []
+     },
+     {
+      "teks": "(3,0)",
+      "imgs": []
+     },
+     {
+      "teks": "(4,0)",
+      "imgs": []
+     },
+     {
+      "teks": "(5,0)",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 6,
+  "nomor": 8,
+  "nasional": 20.37,
+  "indikator": "Menentukan hasil operasi aljabar dua parameter yang merupakan komponen dari bentuk polinomial dengan disertai informasi pembagi dan sisa hasil bagi",
+  "hier": {
+   "Elemen:": "Aljabar",
+   "Subelemen:": "Polinomial",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait pemfaktoran polinomial dan suku sisa",
+   "Indikator:": "Menentukan hasil operasi aljabar dua parameter yang merupakan komponen dari bentuk polinomial dengan disertai informasi pembagi dan sisa hasil bagi (8)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATALJPOLM29SL-000000-2773",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Diketahui suku banyak [IMG0]  apabila dibagi oleh [IMG1] menghasilkan sisa [IMG2], Nilai dari [IMG3]",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14684_48d66023c8e271d59d2bbbf00e17268e.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14684_8420ca637f485035fc6c20444d9463d2.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14684_c31105c1750fa33f7e23a3c74b5e8c82.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14684_7b93e425a4213276dce4df2d8622d305.png"
+    ],
+    "opsi": [
+     {
+      "teks": "11",
+      "imgs": []
+     },
+     {
+      "teks": "5",
+      "imgs": []
+     },
+     {
+      "teks": "-1",
+      "imgs": []
+     },
+     {
+      "teks": "-5",
+      "imgs": []
+     },
+     {
+      "teks": "-7",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 7,
+  "nomor": 6,
+  "nasional": 44.16,
+  "indikator": "Menentukan hasil perkalian skalar dengan polinomial yang tepat dalam konteks permasalahan sehari-hari",
+  "hier": {
+   "Elemen:": "Aljabar",
+   "Subelemen:": "Polinomial",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi hitung polinomial",
+   "Indikator:": "Menentukan hasil perkalian skalar dengan polinomial yang tepat dalam konteks permasalahan sehari-hari (6)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATALJPOLM28SL-000000-2861",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Sebuah drum bahan bakar logam mengalami penambahan kapasitas volume saat terkena panas, yang dapat dinyatakan dalam fungsi berikut:\n\r\n[IMG0]\n\r\ndengan [IMG1] adalah suhu dalam derajat celsius dan [IMG2] adalah penambahan volume dalam liter.\n\nApabila terdapat 10 drum dengan jenis dan ukuran yang sama, total penambahan volume dari drum-drum tersebut ketika terkena panas dengan suhu yang sama dapat dinyatakan dengan ....",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/71595_c86922168c3ced7faa202a8be0835d30.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/71595_2803fd096d72c49ca7a21bf534d2544c.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/71595_b42661f76e5bf0b5a669f758079b74da.png"
+    ],
+    "opsi": [
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/71595_86870ea26318140abe0feacabd5db73a.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/71595_5507dbe7a69b8ab5512161dd8b7d122c.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/71595_740fe354f953cb654559e0515db6f13d.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/71595_71d39770bb4c5dfb03db5281e6ad7a01.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/71595_a77eb1374ae02ee7d3c068f70a85542a.png"
+      ]
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 8,
+  "nomor": 7,
+  "nasional": 52.56,
+  "indikator": "Menentukan ukuran dimensi bangun ruang yang diketahui volumenya",
+  "hier": {
+   "Elemen:": "Aljabar",
+   "Subelemen:": "Polinomial",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi hitung polinomial",
+   "Indikator:": "Menentukan ukuran dimensi bangun ruang yang diketahui volumenya (7)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATALJPOLM29SL-000000-0707",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Sebuah perusahaan menawarkan saham kepada pembeli. Perusahaan menyiapkan modal saham yang akan dijual dan dapat dinyatakan sebagai fungsi [IMG0] dimana nilai [IMG1] dalam jutaan rupiah dan [IMG2] menyatakan banyak saham dalam satuan unit saham.\n\nApabila modal saham yang dimiliki perusahaan tersebut adalah 2 milyar (2.000 juta), tentukan Mungkin atau Tidak Mungkin perusahaan dapat menjual sejumlah unit saham berikut!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/22551_097a42a68369dbba421aaf4a5dc6228c.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/22551_f7de150c0b5974bb0ecf130953775adc.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/92010_8942e852504e3643bf634c418ea22ebe.png"
+    ],
+    "opsi": [],
+    "tabel": "| Banyak Unit Saham | Mungkin | Tidak Mungkin |\n| 30 unit |  |  |\n| 40 unit |  |  |\n| 60 unit |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 9,
+  "nomor": 9,
+  "nasional": 57.95,
+  "indikator": "Menginterpretasikan model pertumbuhan bentuk eksponensial dalam konteks kehidupan sehari-hari",
+  "hier": {
+   "Elemen:": "Aljabar",
+   "Subelemen:": "Fungsi",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait domain, kodomain, daerah hasil (range), dan grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, trigonometri",
+   "Indikator:": "Menginterpretasikan model pertumbuhan bentuk eksponensial dalam konteks kehidupan sehari-hari (9)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATALJFNGM30SL-000000-0398",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Populasi kelinci di suatu pulau dimodelkan dengan fungsi eksponensial, yaitu: [IMG0]\n\r\ndengan [IMG1] menyatakan waktu dalam satuan tahun dan [IMG2] menyatakan populasi dalam ribu ekor.\n\nBagaimana interpretasi yang tepat mengenai model eksponensial populasi kelinci tersebut?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30391_364b6aac814ff9726deee52a8eecd08a.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/83889_9aa09008b281c73ac938250f0f3ff200.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30391_04a4c2aec94daefa512543668c0cfa36.png"
+    ],
+    "opsi": [],
+    "tabel": "| Pernyataan | Benar | Salah |\n| Setiap 4 tahun populasi bertambah menjadi 4 kalinya. |  |  |\n| Pada saat awal populasi kelinci berjumlah 4 ribu ekor. |  |  |\n| Populasi mencapai 1 juta sebelum 20 tahun dari awal pengamatan. |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 10,
+  "nomor": 10,
+  "nasional": 30.6,
+  "indikator": "Menentukan beberapa nilai yang memenuhi persyaratan tertentu dari grafik fungsi eksponensial dalam konteks permasalahan sehari-hari",
+  "hier": {
+   "Elemen:": "Aljabar",
+   "Subelemen:": "Fungsi",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait domain, kodomain, daerah hasil (range), dan grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, trigonometri",
+   "Indikator:": "Menentukan beberapa nilai yang memenuhi persyaratan tertentu dari grafik fungsi eksponensial dalam konteks permasalahan sehari-hari (10)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATALJFNGM30SL-000000-2955",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Seorang peneliti lingkungan melakukan pengamatan terhadap pertumbuhan tanaman eceng gondok di beberapa danau sekitar wilayah X. Pengamatan dilakukan selama 3 tahun dan hasil menunjukkan bahwa pertumbuhan eceng gondok dapat dimodelkan dengan fungsi berikut:\n\r\n[IMG0]\n\r\nSetelah 3 tahun pengamatan, peneliti mencatat banyak tanaman eceng gondok di beberapa wilayah perairan tersebut. Berikut data yang diperoleh:\n\r\n[IMG1]\n\nBerdasarkan data tersebut, wilayah perairan manakah dengan luas area yang tertutupi tanaman eceng gondok lebih dari 49 m^(2) pada awal pengamatan dilakukan?\nPilihlah setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/59784_28f51ab5d7d5d280cb4015b75272ad53.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/06417_960f8b89ec9ce6e35f81d2ca30244969.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Danau A",
+      "imgs": []
+     },
+     {
+      "teks": "Danau B",
+      "imgs": []
+     },
+     {
+      "teks": "Danau C",
+      "imgs": []
+     },
+     {
+      "teks": "Danau D",
+      "imgs": []
+     },
+     {
+      "teks": "Danau E",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 11,
+  "nomor": 11,
+  "nasional": 47.98,
+  "indikator": "Menyimpulkan karakteristik dari suatu model fungsi trigonometri dalam konteks permasalahan sehari-hari",
+  "hier": {
+   "Elemen:": "Aljabar",
+   "Subelemen:": "Fungsi",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait domain, kodomain, daerah hasil (range), dan grafik fungsi polinom, rasional, akar, eksponensial, logaritma, mutlak, trigonometri",
+   "Indikator:": "Menyimpulkan karakteristik dari suatu model fungsi trigonometri dalam konteks permasalahan sehari-hari (11)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATALJFNGM30SL-000000-2856",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Grafik berikut menyatakan perubahan kedalaman air laut di sebuah teluk.\n\r\n[IMG0]\n\r\nPada grafik tersebut, [IMG1] menyatakan kedalaman air laut dalam meter, [IMG2] dalam jam, serta [IMG3] dan [IMG4] adalah konstanta. Berkenaan dengan nilai t pada grafik, nilai t = 6 menyatakan 6 jam setelah pukul 00.00, aturan serupa untuk nilai t lainnya.\n\nWaktu saat kedalaman air laut mencapai 12,3 meter untuk ketiga kalinya setelah pukul 00.00 adalah ....",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/66250_ad662786b414e4daf18e85cbf6b8fdaa.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/66250_7fbe517896aa2e51c67df243ebd68d81.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/66250_9aa09008b281c73ac938250f0f3ff200.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/66250_2bb1a52fded3d42e12a66544a01e07db.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/66250_caad2eb31faa7be9ecde8a3535c34ba1.png"
+    ],
+    "opsi": [
+     {
+      "teks": "3 jam",
+      "imgs": []
+     },
+     {
+      "teks": "9 jam",
+      "imgs": []
+     },
+     {
+      "teks": "10 jam",
+      "imgs": []
+     },
+     {
+      "teks": "12 jam",
+      "imgs": []
+     },
+     {
+      "teks": "15 jam",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 12,
+  "nomor": 12,
+  "nasional": 22.38,
+  "indikator": "Menentukan vektor-vektor diagonal yang terdapat pada suatu ruang berbentuk balok",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Vektor",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait vektor pada bidang dan ruang",
+   "Indikator:": "Menentukan vektor-vektor diagonal yang terdapat pada suatu ruang berbentuk balok (12)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPVKTM32SL-000000-0557",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Diketahui vektor [IMG0]\n\nJika nilai vektor [IMG1] satuan panjang, maka nilai m yang memenuhi vektor [IMG2] adalah ...",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/87464_f5b2da8b881eb407e65cc337fbf366a3.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/31777_908f1c87a3be494f9279469085d6f761.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/31777_c3b2aaa5e6988087fc157a54f029143a.png"
+    ],
+    "opsi": [
+     {
+      "teks": "-4 atau -3",
+      "imgs": []
+     },
+     {
+      "teks": "-4 atau 3",
+      "imgs": []
+     },
+     {
+      "teks": "-3 atau 4",
+      "imgs": []
+     },
+     {
+      "teks": "3 atau 4",
+      "imgs": []
+     },
+     {
+      "teks": "4 atau 3",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 13,
+  "nomor": 13,
+  "nasional": 31.71,
+  "indikator": "Menentukan hasil operasi nilai-nilai parameter pembentuk vektor-vektor yang berelasi dalam bangun segiempat",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Vektor",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait panjang dan operasi vektor",
+   "Indikator:": "Menentukan hasil operasi nilai-nilai parameter pembentuk vektor-vektor yang berelasi dalam bangun segiempat (13)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPVKTM32SL-000000-2576",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Diketahui trapesium sama kaki ABCD dengan AD = BC dan titik A(0,0).\nVektor-vektor posisi dari pembentuk trapesium adalah [IMG0] dan [IMG1] Nilai dari [IMG2]",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/81595_8f5411337363a1a31b694ce371f82788.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/81595_3c1d27b202f979cd14bdd6ed3ae61663.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/81595_1064d36361ea7fe24db4936354fc8207.png"
+    ],
+    "opsi": [
+     {
+      "teks": "5",
+      "imgs": []
+     },
+     {
+      "teks": "7",
+      "imgs": []
+     },
+     {
+      "teks": "9",
+      "imgs": []
+     },
+     {
+      "teks": "10",
+      "imgs": []
+     },
+     {
+      "teks": "13",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 14,
+  "nomor": 14,
+  "nasional": 27.14,
+  "indikator": "Menganalisis lintasan yang panjang vektornya memenuhi kriteria tertentu menggunakan konsep perbandingan vektor",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Vektor",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait panjang dan operasi vektor",
+   "Indikator:": "Menganalisis lintasan yang panjang vektornya memenuhi kriteria tertentu menggunakan konsep perbandingan vektor (14)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPVKTM32SL-000000-2830",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Sebuah kereta api sedang melaju dengan kecepatan konstan pada sebuah lintasan lurus dari stasiun A sampai stasiun E. Diketahui koordinat stasiun A dan E (dalam km) berturut-turut adalah (2, 3, 5) dan (11, 6, 8).\nPerhatikan gambar berikut yang menggambarkan waktu tempuh (dalam menit) kereta tersebut antar stasiun:\n\r\n[IMG0]\n\nManakah stasiun-stasiun yang jaraknya kurang dari 3,5 km?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/63897_2c730a27565b9d6fd681af5935b8e4ec.png"
+    ],
+    "opsi": [
+     {
+      "teks": "AB",
+      "imgs": []
+     },
+     {
+      "teks": "BC",
+      "imgs": []
+     },
+     {
+      "teks": "CD",
+      "imgs": []
+     },
+     {
+      "teks": "DE",
+      "imgs": []
+     },
+     {
+      "teks": "CE",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 15,
+  "nomor": 15,
+  "nasional": 26.92,
+  "indikator": "Mengidentifikasi persamaan-persamaan lingkaran yang sepusat",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Lingkaran",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait persamaan lingkaran dan persamaan garis singgung lingkaran",
+   "Indikator:": "Mengidentifikasi persamaan-persamaan lingkaran yang sepusat (15)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPLKRM33SL-000000-2848",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Perhartikan gambar lingkaran berikut:\n\r\n[IMG0]\n\nDiameter lingkaran di atas adalah 4 satuan, persamaan lingkaran yang sepusat dengan lingkaran pada gambar di atas adalah ....",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/92865_f0d27987eb16cea2fe0a15b32d3c8a13.png"
+    ],
+    "opsi": [
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/92865_bd8a833b19a7e86405704cb6c5d346db.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/92865_80b1932ea7f58f11dab1f3bdf4fcfd7b.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/92865_89eebc52e778972dace4df36b727e2cc.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/92865_2a1dfa66b7ac313e3ee8ad8a2183b108.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/92865_b7529c75e0cf5511ff68e4affe2dbd53.png"
+      ]
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 16,
+  "nomor": 16,
+  "nasional": 9.74,
+  "indikator": "Menentukan koordinat titik singgung dari garis-garis singgung lingkaran yang tegak lurus terhadap suatu garis tertentu",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Lingkaran",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait persamaan lingkaran dan persamaan garis singgung lingkaran",
+   "Indikator:": "Menentukan koordinat titik singgung dari garis-garis singgung lingkaran yang tegak lurus terhadap suatu garis tertentu (16)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPLKRM33SL-000000-2609",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Perhatikan gambar berikut!\n\r\n [IMG0]\n\nTentukan semua koordinat titik singgung lingkaran dari garis-garis singgung lingkaran yang tegak lurus terhadap garis ƒ!.\nKlik pada setiap jawaban benar. Jawaban Benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/07072_812097e399e951a855c285970f5b84b2.png"
+    ],
+    "opsi": [
+     {
+      "teks": "(3, 1)",
+      "imgs": []
+     },
+     {
+      "teks": "(1, -5)",
+      "imgs": []
+     },
+     {
+      "teks": "(-1, 5)",
+      "imgs": []
+     },
+     {
+      "teks": "(3, -1)",
+      "imgs": []
+     },
+     {
+      "teks": "(-3, -1)",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 17,
+  "nomor": 17,
+  "nasional": 22.51,
+  "indikator": "Menganalisis hubungan luas area dari suatu objek (gabungan beberapa bangun datar) untuk menyelesaikan masalah",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Lingkaran",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait luas dan keliling daerah lingkaran atau bagian daerah lingkaran",
+   "Indikator:": "Menganalisis hubungan luas area dari suatu objek (gabungan beberapa bangun datar) untuk menyelesaikan masalah (17)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPLKRM34SL-000000-2771",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Suatu rumah makan terdapat gambar rambu lalu lintas. Gambarnya seperti gambar rambu lalu lintas balai pertolongan pertama namun tidak sama persis.\nBiasanya rambu lalu lintas itu berfungsi untuk memberikan informasi mengenai lokasi pelayanan kesehatan terdekat seperti balai kesehatan, puskesmas, atau tempat pertolongan pertama jika terjadi keadaan darurat atau kecelakaan.\nRumah makan ini mempunyai tanda rambu lalu lintas tersebut tujuannya jika perut pelanggan sedang kelaparan segera merapat ke rumah makan tersebut supaya mendapatkan pertolongan pertama.\nBerikut gambar rambu lalu lintas balai pertolongan pertama di rumah makan tersebut.\n\r\n[IMG0]\n\npemilik rumah makan ingin membuat rambu tersebut dalam jumlah banyak untuk cabang yang baru dan cat yang dibeli dalam ukuran yang sama.\nCat warna apakah yang lebih banyak digunakan dibanding cat warna hitam?\nKlik pada semua jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/78793_07e3eb97d63a3d1d340676151177b080.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Setengah hitam dan biru.",
+      "imgs": []
+     },
+     {
+      "teks": "Setengah hitam dan merah.",
+      "imgs": []
+     },
+     {
+      "teks": "Setengah hitam dan putih.",
+      "imgs": []
+     },
+     {
+      "teks": "Biru dan putih.",
+      "imgs": []
+     },
+     {
+      "teks": "Biru dan merah.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 18,
+  "nomor": 18,
+  "nasional": 53.82,
+  "indikator": "Menentukan kesesuaian ukuran-ukuran objek berdasarkan konsep lingkaran dalam konteks permasalahan sehari-hari",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Lingkaran",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait luas dan keliling daerah lingkaran atau bagian daerah lingkaran",
+   "Indikator:": "Menentukan kesesuaian ukuran-ukuran objek berdasarkan konsep lingkaran dalam konteks permasalahan sehari-hari (18)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPLKRM34SL-000000-0588",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Pak Baskara akan membuat daun pintu dengan ornamen kaca patri berbentuk bulat di tengahnya. Berikut ini adalah detail dari daun pintu yang akan dibuat.\n\r\n[IMG0]\n\r\nKerangka ornamen terbuat dari logam. Berfungsi untuk menempelkan potongan-potongan kaca patri. Pak Baskara sedang memilih logam yang dapat digunakan untuk membuat kerangka ornamen kaca patri. Beliau ingin memilih yang pas. Maksud pas di sini adalah: cukup untuk membuat kerangka dan sisanya tidak lebih dari 1 m.\nBerikut ini adalah jenis logam dan panjangnya yang dapat dipilih Pak Baskara untuk membuat kerangka ornamen.\n\r\n[IMG1]\n\nTentukan apakah pilihan logam yang akan dibeli Pak Baskara berikut ini Pas atau Tidak Pas!\nKlik pada kolom yang sesuai!\n[IMG2]",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/64863_54c6318e02be58fb28ceb05fd412626d.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/93338_b8264572e8bcd3506b50832d40df78a7.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/64863_66ae096d70f90e90d2b12978c66ba1a7.png"
+    ],
+    "opsi": [],
+    "tabel": "| Pilihan | Pas | Tidak Pas |\n| Membeli 2 buah logam A |  |  |\n| Membeli 1 buah logam B |  |  |\n| Membeli 1 buah logam C |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 19,
+  "nomor": 19,
+  "nasional": 18.98,
+  "indikator": "Menentukan hasil operasi dari dua parameter yang merupakan komponen pembentuk dua garis lurus disertai dengan informasi bayangan hasil dua kali transformasi geometri.",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Transformasi Geometri",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan transformasi geometri (translasi, refleksi, rotasi, dilatasi, serta komposisinya) dari bentuk geometris dan matriks transformasinya",
+   "Indikator:": "Menentukan hasil operasi dari dua parameter yang merupakan komponen pembentuk dua garis lurus disertai dengan informasi bayangan hasil dua kali transformasi geometri. (19)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPTRGM35SL-000000-2697",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Apabila garis [IMG0] dan [IMG1] dicerminkan terhadap garis [IMG2] kemudian dilanjutkan translasi [IMG3] , menghasilkan bayangan dengan persamaan berturut-turut [IMG4] dan [IMG5].\n\nNilai dari [IMG6]",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/01147_9a9eb28c4e55880e2153e0f48c7bcbb6.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/01147_d6be65a917ca3a8f67ce0c12a09da446.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/01147_c411d51c2df23a68e1e101fe0a05ed8e.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/01147_0b56cd7d59644d6ce9f7b9eccc8be37d.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/01147_66adb5330caeac144f55755510bdf888.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/01147_20f9b09a9da50cc4721e35a5dc5c9dd6.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/01147_2f6f0a32f8bf2bc0fcc15c1605323e9c.png"
+    ],
+    "opsi": [
+     {
+      "teks": "-6",
+      "imgs": []
+     },
+     {
+      "teks": "-2",
+      "imgs": []
+     },
+     {
+      "teks": "0",
+      "imgs": []
+     },
+     {
+      "teks": "2",
+      "imgs": []
+     },
+     {
+      "teks": "6",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 20,
+  "nomor": 20,
+  "nasional": 35.13,
+  "indikator": "Menentukan transformasi geometri yang terjadi pada sebuah lingkaran dengan disertakan informasi bayangan hasil transformasi",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Transformasi Geometri",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan transformasi geometri (translasi, refleksi, rotasi, dilatasi, serta komposisinya) dari bentuk geometris dan matriks transformasinya",
+   "Indikator:": "Menentukan transformasi geometri yang terjadi pada sebuah lingkaran dengan disertakan informasi bayangan hasil transformasi (20)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPTRGM35SL-000000-2767",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Lingkaran [IMG0] memiliki pusat di (-5, 3) dan jari-jari 2. Lingkaran [IMG1] adalah bayangan dari [IMG2] setelah dilakukan translasi .[IMG3] Lingkaran [IMG4] dengan persamaan [IMG5] adalah bayangan dari [IMG6] setelah dilakukan dilatasi dengan pusat [IMG7] dengan faktor skala tertentu. Pernyataan yang benar mengenai translasi [IMG8] dan faktor skala dilatasi yang dilakukan adalah ….",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30474_598c64dcc5cf4187b5762a54f1141da2.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30474_598c64dcc5cf4187b5762a54f1141da2_598c64dcc5cf4187b5762a54f1141da2.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30474_598c64dcc5cf4187b5762a54f1141da2_598c64dcc5cf4187b5762a54f1141da2.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30474_bf078422da3c66e12c6d3bb88ced707e.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30474_598c64dcc5cf4187b5762a54f1141da2_598c64dcc5cf4187b5762a54f1141da2.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30474_de84eed6f6089106f7d7b44d4ac28841.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30474_598c64dcc5cf4187b5762a54f1141da2_598c64dcc5cf4187b5762a54f1141da2.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30474_8f1645989851bd04747a378bd5cefc6e.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30474_bf078422da3c66e12c6d3bb88ced707e_bf078422da3c66e12c6d3bb88ced707e.png"
+    ],
+    "opsi": [
+     {
+      "teks": "[IMG0] dan skala dilatasi 8",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30474_b9adea335bf103c02a4f7f80f2e9c81e.png"
+      ]
+     },
+     {
+      "teks": "[IMG0] dan skala dilatasi 4",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30474_3789c2ce20c7207b97f7438ee7a33883.png"
+      ]
+     },
+     {
+      "teks": "[IMG0] dan skala dilatasi 2",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30474_7b7f7c241f86a05dad406e7c44aecc54.png"
+      ]
+     },
+     {
+      "teks": "[IMG0] dan skala dilatasi 2",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30474_11c307eafac2b978624227c516893149.png"
+      ]
+     },
+     {
+      "teks": "[IMG0] dan skala dilatasi 8",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30474_fc2bc4a017a3796692b93ec315170824.png"
+      ]
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 21,
+  "nomor": 21,
+  "nasional": 11.68,
+  "indikator": "Menentukan titik-titik yang terletak pada suatu garis dengan disertakan informasi bayangan garis tersebut hasil transformasi rotasi",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Transformasi Geometri",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan transformasi geometri (translasi, refleksi, rotasi, dilatasi, serta komposisinya) dari bentuk geometris dan matriks transformasinya",
+   "Indikator:": "Menentukan titik-titik yang terletak pada suatu garis dengan disertakan informasi bayangan garis tersebut hasil transformasi rotasi (21)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPTRGM35SL-000000-2601",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Garis [IMG0] merupakan bayangan garis [IMG1] dirotasikan sejauh 90º berlawanan arah jarum jam dengan pusat rotasi (2,0).\n\r\nManakah koordinat titik yang terletak pada garis [IMG2]?\n\nPilihlah semua jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/73885_7b3231ad1a3fea45c2fc86a49e9c566f.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/73885_6fe69b12d000c1a9773b320d435fb8d5.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/73885_7b3231ad1a3fea45c2fc86a49e9c566f_7b3231ad1a3fea45c2fc86a49e9c566f.png"
+    ],
+    "opsi": [
+     {
+      "teks": "(-3, -2)",
+      "imgs": []
+     },
+     {
+      "teks": "(-2, -1)",
+      "imgs": []
+     },
+     {
+      "teks": "(1, 2)",
+      "imgs": []
+     },
+     {
+      "teks": "(2, 0)",
+      "imgs": []
+     },
+     {
+      "teks": "(5, 2)",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 22,
+  "nomor": 22,
+  "nasional": 33.59,
+  "indikator": "Menghitung nilai limit tentu fungsi aljabar dalam bentuk pecahan rasional (pangkat dua dan tiga)",
+  "hier": {
+   "Elemen:": "Kalkulus",
+   "Subelemen:": "Limit",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait limit fungsi aljabar",
+   "Indikator:": "Menghitung nilai limit tentu fungsi aljabar dalam bentuk pecahan rasional (pangkat dua dan tiga) (22)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATKLKLMTM36SL-000000-2835",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Nilai dari [IMG0]",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/34647_5afbdd1002168e00ef91d0a457d5be0e.png"
+    ],
+    "opsi": [
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/34647_be047372e56d840a31c36edaf4f97f5d.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/34647_dde43caf69957fa1a277bd1693cc0b73.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/34647_e68065b33e932b15932b4482a48ea8a5.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/34647_5949852c08dff20938704669381db41a.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/34647_abfc4508ac1d321fac3cba82a771302f.png"
+      ]
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 23,
+  "nomor": 23,
+  "nasional": 24.58,
+  "indikator": "Menentukan kecenderungan nilai tertentu menggunakan konsep limit tak tentu di ketakhinggaan dalam konteks kehidupan sehari-hari.",
+  "hier": {
+   "Elemen:": "Kalkulus",
+   "Subelemen:": "Limit",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait limit fungsi aljabar",
+   "Indikator:": "Menentukan kecenderungan nilai tertentu menggunakan konsep limit tak tentu di ketakhinggaan dalam konteks kehidupan sehari-hari. (23)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATKLKLMTM36SL-000000-2710",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Roni, penjual nasi goreng, menjual dagangannya sebanyak [IMG0] porsi dan akan memperoleh keuntungan (dalam jutaan rupiah) yang dapat dinyatakan dengan fungsi\n\r\n[IMG1]\n\nKeuntungan yang akan diperoleh Roni, apabila dia menjual nasi goreng dengan porsi sangat banyak adalah ….",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/26210_53c19178be4aa7ed59e1a99ffbebddf3.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/26210_4c30d9ca2450bedaf88c474885514bb0.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Rp2.000.000,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp3.000.000,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp5.000.000,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp9.000.000,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp10.000.000,00",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 24,
+  "nomor": 24,
+  "nasional": 5.95,
+  "indikator": "Menentukan nilai limit dari rasio luas segitiga dengan luas setengah lingkaran untuk nilai parameter mendekati suatu sudut dalam pi.",
+  "hier": {
+   "Elemen:": "Kalkulus",
+   "Subelemen:": "Limit",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait limit fungsi trigonometri",
+   "Indikator:": "Menentukan nilai limit dari rasio luas segitiga dengan luas setengah lingkaran untuk nilai parameter mendekati suatu sudut dalam pi. (24)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATKLKLMTM37SL-000000-0582",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Diberikan segitiga pada setengah lingkaran seperti pada gambar berikut.\n\r\n[IMG0]\n\r\nKedua sisi segitiga sama dengan jari-jari setengah lingkaran dan titik O merupakan titik pusat lingkaran.\n\r\nLuas daerah segitiga dinyatakan dengan [IMG1] dan luas daerah setengah lingkaran dinyatakan dengan [IMG2] dimana nilai [IMG3].\n\r\n\nSuatu limit fungsi dipetakan sebagai [IMG4]. Bagaimana nilai limit fungsi perbandingan luas tersebut?\n\r\nPilihlah semua jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/61765_3b2a90fdf57ce740ce2cb3d9438b3164.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/61765_99da5a9414ffeb3583ff6e4baaa0a8ba.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/61765_3dc59e9beb11d3dfac66c0208d7732d1.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/61765_5a1ee00f1e35720bc798b15872c2a0b6.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/61765_675f44415cd853dac4d4fbd874c9c170.png"
+    ],
+    "opsi": [
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/88153_19daff628b86eeb20cc405b2ecbfc6a5.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14730_ff7756c15302e78ef490c9e03a2f6629.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14730_1f35bb10e5ef08155d1ed6734a916c95.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14730_959f0a7579798c5ac8c3ea805cc237da.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14730_40649ecec83051cc0454d300ec92549e.png"
+      ]
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 25,
+  "nomor": 25,
+  "nasional": 23.78,
+  "indikator": "Menentukan pasangan parameter pembentuk fungsi trigonometri yang memenuhi persamaan limit fungsi trigonometri tertentu",
+  "hier": {
+   "Elemen:": "Kalkulus",
+   "Subelemen:": "Limit",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait limit fungsi trigonometri",
+   "Indikator:": "Menentukan pasangan parameter pembentuk fungsi trigonometri yang memenuhi persamaan limit fungsi trigonometri tertentu (25)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATKLKLMTM37SL-000000-2914",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Nilai [IMG0]",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/88215_aa2a30d1547c22e2582f9325111f9deb.png"
+    ],
+    "opsi": [
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/88215_9e8c28c0fc2cccc0a4a10031e1670b8b.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/88215_50ef7275cc9d8a9e9edb34c233a5f7be.png"
+      ]
+     },
+     {
+      "teks": "0",
+      "imgs": []
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/88215_dd96b0522a079b5fd78278d154a466dc.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/88215_46f958d9049ce63426b88d5d95566247.png"
+      ]
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ }
+]

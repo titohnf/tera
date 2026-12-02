@@ -1,0 +1,226 @@
+Hierarki Detail
+Total Peserta:
+Nasional (4.451.475)
+HIERARKI	NASIONAL
+(4.451.475)	CONTOH SOAL
+
+1.
+Bilangan
+	43.13%	
+
+Bilangan Rasional
+	43.13%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait pecahan senilai menggunakan gambar dan simbol matematika
+	38.87%	
+
+•
+Menentukan representasi pecahan dari bagian suatu objek utuh. (1)
+	38.87%	Lihat Soal
+
+Mengurutkan beberapa bilangan yang dinyatakan dalam bentuk berbeda (bilangan cacah, pecahan, desimal, dan persentase)
+	37.71%	
+
+•
+Mengurutkan beberapa bilangan yang dinyatakan dalam bentuk berbeda (2)
+	37.71%	Lihat Soal
+
+Menentukan faktor suatu bilangan cacah dan mengenal bilangan prima
+	38.97%	
+
+•
+Membandingkan dan mengurutkan berbagai jenis bilangan yang meliputi pecahan, bilangan cacah, desimal, serta persentase. (3)
+	38.97%	Lihat Soal
+
+Menggunakan penjumlahan/ pengurangan/perkalian/ pembagian dua bilangan cacah (bilangan dan hasil operasi maks. empat angka). (termasuk mengestimasi hasil operasi)
+	44.44%	
+
+•
+Menggunakan operasi bilangan cacah (maks. empat angka) dan menyatakannya dalam berbagai bentuk. (4)
+	44.44%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi penjumlahan, pengurangan, perkalian, dan pembagian bilangan cacah
+	42.37%	
+
+•
+Memodelkan masalah kontekstual ke dalam bentuk kalimat matematika yang melibatkan bilangan cacah. (5)
+	44.51%	Lihat Soal
+
+•
+Mengevaluasi kebenaran hasil operasi aritmetika bilangan cacah pada diagram alir. (7)
+	40.23%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait operasi penjumlahan dan pengurangan bilangan pecahan, serta operasi perkalian dan pembagian bilangan pecahan dengan bilangan asli
+	44.75%	
+
+•
+Menentukan hasil operasi hitung campuran yang melibatkan pecahan dan bilangan asli. (6)
+	44.75%	Lihat Soal
+
+Menyelesaikan persamaan sederhana menggunakan operasi penjumlahan atau pengurangan (dalam bentuk sederhana)
+	43.74%	
+
+•
+Menyelesaikan persamaan sederhana menggunakan operasi penjumlahan atau pengurangan dalam bentuk sederhana (8)
+	44.76%	Lihat Soal
+
+•
+Menyelesaikan persamaan sederhana menggunakan operasi penjumlahan atau pengurangan dalam bentuk sederhana. (9)
+	42.72%	Lihat Soal
+
+Menyelesaikan persamaan sederhana menggunakan operasi penjumlahan, pengurangan, perkalian, dan pembagian (dalam bentuk sederhana)
+	45.92%	
+
+•
+Menyelesaikan persamaan sederhana menggunakan berbagai bentuk operasi bilangan (dalam bentuk sederhana) (10)
+	44.43%	Lihat Soal
+
+•
+Mengevaluasi informasi dengan menggunakan persamaan sederhana dengan operasi penjumlahan, pengurangan, perkalian, dan pembagian (11)
+	47.41%	Lihat Soal
+
+Menentukan KPK dan FPB
+	48.77%	
+
+•
+Menentukan KPK dan FPB dari informasi (12)
+	48.77%	Lihat Soal
+
+
+2.
+Geometri dan Pengukuran
+	41.91%	
+
+Objek Geometri
+	41.74%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait bentuk bangun datar
+	41.89%	
+
+•
+Membedakan ciri-ciri berbagai jenis bangun datar. (13)
+	42.85%	Lihat Soal
+
+•
+Mengidentifikasi berbagai bangun datar penyusun suatu bangun segi banyak. (14)
+	40.94%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait konstruksi bangun ruang dan visualisasi spasial (bagian depan, atas, dan samping).
+	41.60%	
+
+•
+Menyelesaikan masalah terkait konstruksi bangun ruang dan visualisasi spasial. (15)
+	41.60%	Lihat Soal
+
+Mengidentifikasi ciri-ciri dari segiempat, segitiga, segibanyak, dan lingkaran.
+	41.58%	
+
+•
+Mengidentifikasi bentuk gambar benda berdasarkan ciri-ciri dari segiempat, segitiga, segibanyak, dan lingkaran (23)
+	41.58%	Lihat Soal
+
+
+Pengukuran
+	41.98%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait panjang benda menggunakan satuan baku
+	39.85%	
+
+•
+Mengidentifikasi kelogisan penggunaan satuan baku panjang dalam masalah pengukuran. (16)
+	39.85%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait volume benda menggunakan satuan baku
+	42.30%	
+
+•
+Menentukan representasi visual dari volume benda menggunakan satuan baku. (17)
+	42.30%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait berat benda menggunakan satuan baku
+	41.34%	
+
+•
+Menentukan representasi kesetimbangan neraca berdasarkan perbandingan berat benda. (18)
+	41.34%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait waktu
+	47.76%	
+
+•
+Menentukan durasi suatu aktivitas berdasarkan keterangan waktu pada jam analog. (19)
+	47.76%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait keliling dan luas bangun datar (segitiga, segiempat, dan segi banyak)
+	43.57%	
+
+•
+Menghitung keliling bangun datar segi banyak tidak beraturan yang diketahui panjang semua sisinya. (20)
+	43.88%	Lihat Soal
+
+•
+Menentukan luas bangun datar segi banyak yang terbentuk dari gabungan beberapa segitiga. (21)
+	43.26%	Lihat Soal
+
+Menghitung keliling dan luas persegi panjang bila diketahui panjang dan lebarnya, dan menghitung panjang atau lebar bila diketahui luas/keliling dan salah satu sisinya.
+	37.75%	
+
+•
+Menggunakan konsep keliling atau luas persegi/persegi panjang dalam menyelesaikan permasalahan (22)
+	37.75%	Lihat Soal
+
+Menentukan panjang dan berat benda menggunakan satuan baku (termasuk menentukan satuan yang tepat)
+	35.64%	
+
+•
+Menganalisis/mengevaluasi pernyataan berdasarkan konsep pengukuran panjang dan berat benda menggunakan satuan baku. (24)
+	35.64%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait besar sudut
+	46.03%	
+
+•
+Menentukan besar sudut yang terbentuk dari ilustrasi masalah kontekstual berdasarkan jenis sudutnya. (25)
+	46.03%	Lihat Soal
+
+
+3.
+Data dan Ketidakpastian
+	47.07%	
+
+Penyajian dan Penggunaan Data
+	47.07%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait pengambilan informasi dan penggunaan data
+	48.04%	
+
+•
+Mengidentifikasi kesalahan penyajian data dalam bentuk diagram batang. (26)
+	48.04%	Lihat Soal
+
+Menyajikan, menganalisis, dan menginterpretasi data dalam bentuk diagram batang atau tabel.
+	46.82%	
+
+•
+Menginterpretasi informasi diagram atau tabel untuk menyelesaikan permasalahan yang disajikan. (27)
+	48.87%	Lihat Soal
+
+•
+Menginterpretasi data berdasarkan kategori tertentu. (28)
+	48.66%	Lihat Soal
+
+•
+Menyelesaikan permasalahan berkaitan dengan penyajian data dalam bentuk diagram batang atau tabel (29)
+	44.35%	Lihat Soal
+
+•
+Menginterpretasi data diagram batang atau tabel untuk menyelesaikan permasalahan. (30)
+	45.40%	Lihat Soal
+
+
+Copyright © Pusat Asesmen Pendidikan 2025
+
+Hits:
+5.219.956
+Pengunjung:
+684.616

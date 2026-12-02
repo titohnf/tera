@@ -1,0 +1,261 @@
+Hierarki Detail
+Total Peserta:
+Nasional (4.218.005)
+HIERARKI	NASIONAL
+(4.218.005)	CONTOH SOAL
+
+1.
+Bilangan
+	36.03%	
+
+Bilangan Real
+	35.63%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait perbandingan dan sifat-sifat bilangan
+	34.09%	
+
+•
+Menyelesaikan operasi bilangan bentuk pangkat (1)
+	34.09%	Lihat Soal
+
+Melakukan operasi hitung pada berbagai jenis bilangan yang meliputi bilangan bulat, pecahan, desimal, persen, dan bilangan berpangkat bulat.
+	32.20%	
+
+•
+Menyelesaikan permasalahan menggunakan operasi bilangan (2)
+	32.20%	Lihat Soal
+
+Operasi pada bilangan (bilangan bulat, pecahan, desimal, persen, dan bilangan berpangkat bulat)
+	39.14%	
+
+•
+Menganalisis/mengevaluasi beberapa pernyataan berkaitan dengan operasi bilangan berdasarkan informasi (3)
+	39.14%	Lihat Soal
+
+Mengurutkan bilangan termasuk bilangan bulat negatif, desimal, persentase dan pecahan
+	37.08%	
+
+•
+Mengurutkan bilangan termasuk bilangan bulat dan bilangan desimal desimal, berdasarkan informasi (4)
+	37.08%	Lihat Soal
+
+
+Bilangan real
+	37.65%	
+
+Memahami bilangan bulat, bilangan berpangkat, dan bentuk akar
+	37.65%	
+
+•
+Menentukan lambang bilangan lain dari suatu bilangan (5)
+	37.65%	Lihat Soal
+
+
+2.
+Aljabar
+	41.27%	
+
+Bentuk Aljabar
+	37.92%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait bentuk aljabar dan sifat-sifat operasinya (komutatif, asosiatif, dan distributif)
+	37.92%	
+
+•
+Mengidentifikasi unsur-unsur pembentuk suatu bentuk aljabar. (6)
+	36.14%	Lihat Soal
+
+•
+Memodelkan masalah kontekstual ke dalam bentuk aljabar menggunakan sifat-sifat operasinya. (12)
+	39.69%	Lihat Soal
+
+
+Fungsi
+	40.90%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait relasi dan fungsi (domain, kodomain, range) dan penyajiannya
+	40.94%	
+
+•
+Mengelompokkan berbagai bentuk penyajian relasi ke dalam fungsi atau bukan fungsi. (7)
+	42.08%	Lihat Soal
+
+•
+Menentukan rumus fungsi linear berdasarkan himpunan pasangan berurutan dari masalah kontekstual. (13)
+	39.81%	Lihat Soal
+
+Menyajikan, menganalisis, dan menyelesaikan masalah dengan menggunakan relasi, fungsi dan persamaan linear beserta grafiknya.
+	38.66%	
+
+•
+Menginterpretasi grafik fungsi linear dan memberikan beberapa kesimpulan menggunakan konsep relasi, fungsi, persamaan linear dan grafiknya. (8)
+	38.66%	Lihat Soal
+
+Menggunakan sistem koordinat kartesius
+	43.06%	
+
+•
+Menyelesaikan permasalahan dengan menerapkan konsep sistem koordinat kartesius (9)
+	43.06%	Lihat Soal
+
+
+Persamaan dan Pertidaksamaan Linear
+	45.48%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait pertidaksamaan linear satu variabel
+	45.92%	
+
+•
+Menyatakan grafik penyelesaian pertidaksamaan linear satu variabel pada garis bilangan. (10)
+	45.92%	Lihat Soal
+
+Menyelesaikan persamaan dan pertidaksamaan linier 1 variabel serta sistem persamaan linear 2 variabel.
+	45.04%	
+
+•
+Menyelesaikan permasalahan terkait informasi tersebut menggunakan konsep sistem persamaan linier 2 variabel (11)
+	45.04%	Lihat Soal
+
+
+Barisan dan Deret
+	41.15%	
+
+Menggeneralisasi pola barisan bilangan dan konfigurasi objek
+	41.15%	
+
+•
+Menentukan suku ke-n (lebih dari 3 suku berikutnya dari yang diketahui) dari pola bilangan berdasarkan konfigurasi objek tersebut (14)
+	41.89%	Lihat Soal
+
+•
+Menyelesaikan permasalahan terkait pola bilangan berdasarkan konfigurasi objek (15)
+	40.40%	Lihat Soal
+
+
+3.
+Geometri dan Pengukuran
+	39.29%	
+
+Objek Geometri
+	41.93%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait hubungan antar-sudut yang terbentuk oleh dua garis yang berpotongan, dan oleh dua garis sejajar yang dipotong suatu garis transversal (termasuk penentuan besar sudut dalam segitiga)
+	40.80%	
+
+•
+Menentukan nilai variabel pada sudut yang terbentuk dari dua garis berpotongan menggunakan hubungan antar-sudut. (16)
+	38.85%	Lihat Soal
+
+•
+Menentukan besar sudut pada gabungan segitiga dan dua garis sejajar menggunakan hubungan antar-sudut. (18)
+	42.76%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait jaring-jaring bangun ruang (prisma, tabung, limas dan kerucut)
+	42.54%	
+
+•
+Menginterpretasikan posisi masing-masing sisi pada jaring-jaring prisma yang dibentuk menjadi bangun ruang. (17)
+	42.54%	Lihat Soal
+
+Menggunakan konsep Teorema Pythagoras
+	43.57%	
+
+•
+Menyelesaikan permasalahan yang menggunakan konsep teorema Phytagoras (19)
+	43.57%	Lihat Soal
+
+
+Transformasi Geometri
+	42.42%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait transformasi tunggal (refleksi, translasi, rotasi, dan dilatasi) terhadap titik, garis, dan bangun datar pada bidang
+	42.42%	
+
+•
+Menganalisis hubungan posisi antara dua bangun datar setelah mengalami operasi translasi. (20)
+	42.42%	Lihat Soal
+
+
+Pengukuran
+	35.87%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait keliling dan luas bangun datar (daerah segi banyak dan daerah lingkaran, serta daerah gabungannya)
+	35.23%	
+
+•
+Membandingkan luas juring atau panjang busur pada lingkaran berdasarkan komponen yang diketahui. (21)
+	35.23%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait kekongruenan dan kesebangunan bangun datar
+	38.20%	
+
+•
+Menentukan luas atau keliling persegi panjang lain menggunakan konsep kesebangunan bangun datar. (22)
+	38.20%	Lihat Soal
+
+Menghitung dan mengestimasi volume dan luas permukaan balok, kubus, dan gabungannya (termasuk yang membutuhkan konversi satuan baku volume)
+	35.01%	
+
+•
+Menyelesaian permasalahan yang berkaitan dengan luas permukaaan atau volume bangun ruang (23)
+	34.81%	Lihat Soal
+
+•
+Menganalisis/mengevaluasi beberapa pernyataan yang berkaitan dengan luas permukaaan atau volume bangun ruang (24)
+	35.22%	Lihat Soal
+
+
+4.
+Data dan Peluang
+	42.43%	
+
+Data
+	39.21%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait perumusan pertanyaan untuk mendapatkan data, serta penyajian dan peginterpretasian data
+	41.11%	
+
+•
+Menyajikan sebagian data acak dari tabel ke dalam bentuk diagram garis atau batang. (25)
+	41.11%	Lihat Soal
+
+Menentukan dan menggunakan mean, median, dan modus dalam pemecahan masalah.
+	38.27%	
+
+•
+Menentukan modus dari kumpulan data yang ada dalam informasi (26)
+	33.69%	Lihat Soal
+
+•
+Menyelesaikan permasalahan menggunakan konsep rata-rata (mean) (27)
+	42.84%	Lihat Soal
+
+
+Peluang
+	45.65%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait peluang dan frekuensi relatif dari kejadian tunggal
+	50.38%	
+
+•
+Menentukan nilai peluang kejadian tunggal dengan dua kemungkinan kondisi dari suatu masalah kontekstual. (28)
+	47.63%	Lihat Soal
+
+•
+Memperkirakan jumlah awal suatu objek dari percobaan pengambilan tanpa pengembalian menggunakan konsep peluang. (30)
+	53.13%	Lihat Soal
+
+Menghitung peluang kejadian sederhana.
+	36.20%	
+
+•
+Menghitung peluang kejadian sederhana berdasarkan informasi (29)
+	36.20%	Lihat Soal
+
+
+Copyright © Pusat Asesmen Pendidikan 2025
+
+Hits:
+5.219.947
+Pengunjung:
+684.615

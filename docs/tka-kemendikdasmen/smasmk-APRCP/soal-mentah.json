@@ -1,0 +1,1351 @@
+[
+ {
+  "urutan": 1,
+  "nomor": 1,
+  "nasional": 55.08,
+  "indikator": "Menentukan gambar berdasarkan dialog tentang salutation et prendre congé.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menentukan gambar berdasarkan dialog tentang salutation et prendre congé. (1)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMALITP01SA-250016-0297",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Emma, Léo, et Nina se rencontrent\n\r\nLisez le dialogue !\nEmma : Bonjour Léo !\n Léo : Bonjour Emma ! Ça va ?\n Emma : Oui, ça va bien. Et toi ?\n Léo : Ça va, merci.\n Nina : Salut tout le monde !\n Emma et Leo : Salut Nina !\n Nina : Bon, j’ai un cours de musique. À bientôt !\n Léo : D’accord, à bientôt !\n Emma : Bonne journée, Nina !\n\nChoisissez la bonne phrase selon le dialogue !",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/35053_2e1ba9fb08cf3566b32f1686796c769c.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/35053_32a5b035054c31fbe31b1f22c274ad24.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/35053_ae1d4c6a8f3908839dd286943bdeefda.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/35053_5b86f83439e3cfa074a41974ae454800.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/35053_f5d63e8a9f38105076ad2c781453bdad.png"
+      ]
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 2,
+  "nomor": 2,
+  "nasional": 71.08,
+  "indikator": "Menemukan informasi tersurat dari gambar atau teks pendek",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menemukan informasi tersurat dari gambar atau teks pendek (2)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMALITP01SA-250016-0285",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Emma, Léo, et Nina se rencontrent\n\r\nLisez le dialogue !\nEmma : Bonjour Léo !\nLéo : Bonjour Emma ! Ça va ?\nEmma : Oui, ça va bien. Et toi ?\nLéo : Ça va, merci.\nNina : Salut tout le monde !\nEmma et Leo : Salut Nina !\nNina : Bon, j’ai un cours de musique. À bientôt !\nLéo : D’accord, à bientôt !\nEmma : Bonne journée, Nina !\n\nLisez les affirmations et choisissez vrai ou faux selon le dialogue!",
+    "imgs": [],
+    "opsi": [],
+    "tabel": "| Les affirmations | Vrai | Faux |\n| Emma dit « Bonjour » à Léo |  |  |\n| Léo a un cours de musique |  |  |\n| Nina a un cours de musique |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 3,
+  "nomor": 5,
+  "nasional": 35.91,
+  "indikator": "Menentukan gambar sesuai teks tentang aktivitas",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menentukan gambar sesuai teks tentang aktivitas (5)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMALITP01SA-000000-0219",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Lisez le texte !\nJ’ai un emploi du temps assez chargé pendant la semaine. Du lundi au vendredi, j’ai cours à l’université de 8h à 16h. Le matin, j’ai des cours de mathématiques et de littérature. L’après-midi, j’étudie l’histoire, la biologie, et le français. Le mercredi, je termine plus tôt à 13h. Le week-end, je me repose, je fais mes devoirs et je passe du temps avec ma famille. C’est important d’avoir un emploi du temps bien organisé pour réussir mes études.\n\nÀ quelle heure termine-t-il son emploi au Mercredi?\nChoisissez un bon réponse !",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/48318_1b4893f086f275a3567834badf0d2d02.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/48318_d65203a16bb834cc4e3bc7dfdcf7a9c7.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/48318_5d9ea5093b5476bd36e66af79228d14c.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/48318_d23aefa83aea9e0d7ae569bebb83b1af.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/48318_7e5aa80b876206568736bb9ed14ece5e.png"
+      ]
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 4,
+  "nomor": 7,
+  "nasional": 28.34,
+  "indikator": "Menentukan informasi tersurat dari tabel beberapa harga pakaian.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menentukan informasi tersurat dari tabel beberapa harga pakaian. (7)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMALITP01SA-000000-0364",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Regardez le tableau !\n\r\n[IMG0]\n\nQuel est le prix d'une jupe ?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/74138_aed45f04717ba92f59c227e3846a41b8.png"
+    ],
+    "opsi": [
+     {
+      "teks": "48,20 €",
+      "imgs": []
+     },
+     {
+      "teks": "50,15 €",
+      "imgs": []
+     },
+     {
+      "teks": "65 €",
+      "imgs": []
+     },
+     {
+      "teks": "70,30 €",
+      "imgs": []
+     },
+     {
+      "teks": "83,20 €",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 5,
+  "nomor": 10,
+  "nasional": 54.29,
+  "indikator": "Menentukan informasi tersurat dari undangan ulang tahun (message court)",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menentukan informasi tersurat dari undangan ulang tahun (message court) (10)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMALITP01SA-000000-0427",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Observez la carte d'invitation !\n\r\n[IMG0]\n\nÀ quelle heure est-ce que la fête commence?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/34541_65c8eeb158384d614e9466de63d273ec.png"
+    ],
+    "opsi": [
+     {
+      "teks": "À dix heures",
+      "imgs": []
+     },
+     {
+      "teks": "À treize heures",
+      "imgs": []
+     },
+     {
+      "teks": "À quatorze heures",
+      "imgs": []
+     },
+     {
+      "teks": "À quinze heures",
+      "imgs": []
+     },
+     {
+      "teks": "À dix huit heures",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 6,
+  "nomor": 14,
+  "nasional": 55.82,
+  "indikator": "Menyusun pohon keluarga sesuai teks pendek hubungan kekeluargaan dan usia beberapa anggota hubungan.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menyusun pohon keluarga sesuai teks pendek hubungan kekeluargaan dan usia beberapa anggota hubungan. (14)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMALITP01SA-250068-0184",
+    "bentuk": "Pilihan Ganda",
+    "stem": "La famille de Charlotte\n\r\nLisez bien le texte !\nBonjour! Je vous présente. Moi, je m'appelle Charlotte. J'ai 16 ans. Je veux vous parler de ma famille. Mon père s'appelle Michel, Il a 45 ans. Ma mère s'appelle Élise, elle a 41 ans. Mes parents ont 3 enfants. Le premier enfant est Pierre. Moi, je suis la deuxième. La plus petite s’appelle Nadine, elle a 12 ans. Mon père a une sœur, elle s’appelle Jeanne. Elle a 40 ans. Elle s'est mariée avec Daniel. Ils ont deux enfants : Claire a 12 ans et Thierry a 7 ans. Mon grand-père, Victor et sa femme, Christine. Il a 73 ans et elle a 70 ans, vivent avec nous à Toulouse.\n\nQuelle image correspond avec l'arbre généalogique de La famille de Charlotte?\nChoisissez la bonne réponse!",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/15443_20c1d1075eca4d8a67e61b321ae88769.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/15443_7fca955fe5dd3ef099dea437ec384204.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/15443_4216dac9d01f4798c2e28dd23db31349.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/15443_c99e4c2e6deb5295530887b1e5c421dd.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/15443_d8bf057f1115fb8b93e381e0ee63ca35.png"
+      ]
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 7,
+  "nomor": 15,
+  "nasional": 51.41,
+  "indikator": "Menentukan informasi tentang usia dari salah satu anggota keluaga.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menentukan informasi tentang usia dari salah satu anggota keluaga. (15)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMALITP01SA-250068-0302",
+    "bentuk": "Pilihan Ganda",
+    "stem": "La famille de Charlotte\n\r\nLisez bien le texte !\nBonjour! Je vous présente. Moi, je m'appelle Charlotte. J'ai 16 ans. Je veux vous parler de ma famille. Mon père s'appelle Michel, Il a 45 ans. Ma mère s'appelle Élise, elle a 41 ans. Mes parents ont 3 enfants. Le premier enfant est Pierre. Moi, je suis la deuxième. La plus petite s’appelle Nadine, elle a 12 ans. Mon père a une sœur, elle s’appelle Jeanne. Elle a 40 ans. Elle s'est mariée avec Daniel. Ils ont deux enfants : Claire a 12 ans et Thierry a 7 ans. Mon grand-père, Victor et sa femme, Christine. Il a 73 ans et elle a 70 ans, vivent avec nous à Toulouse.\n\nSelon le texte, choisissez la bonne réponse pour compléter la phrase !\nQuel âge a le grand-père de Charlotte ? Il a ____ .",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "40 ans",
+      "imgs": []
+     },
+     {
+      "teks": "41 ans",
+      "imgs": []
+     },
+     {
+      "teks": "45 ans",
+      "imgs": []
+     },
+     {
+      "teks": "70 ans",
+      "imgs": []
+     },
+     {
+      "teks": "73 ans",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 8,
+  "nomor": 17,
+  "nasional": 56.16,
+  "indikator": "Menentukan gambar yang sesuai dengan dialog tentang panneaux.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menentukan gambar yang sesuai dengan dialog tentang panneaux. (17)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMALITP01SA-000000-0566",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Lisez le dialogue !\nUne famille est dans une voiture\nPapa : Il fait beau aujourd’hui. On va au parc ?\nLa fille : Oui, c'est une bonne idée Papa.\nPapa : D’accord, on arrive tout de suite. Je vais garer la voiture devant cet arbre.\nMaman : Mais non Papa, regarde le panneau ! C’est interdit de faire le parking.\nPapa : Ah oui, c’est vrai. Allez, on cherche le parking.\n\nQuel panneau est-ce qu’ils voient ?",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/81583_95d6372c64d8bce12c962f0d66a9d192.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/81583_8ba89619004a663c080ce07f009ac1dd.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/81583_f844da39aed2f4f49daf8e284a265f65.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/81583_3acf3fbf0e3490d920c0f810cb46973a.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/81583_50f0d8cd6bbe34fbd4df18832d33c57c.png"
+      ]
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 9,
+  "nomor": 18,
+  "nasional": 45.26,
+  "indikator": "Menentukan informasi tersurat sesuai isi pengumuman tentang perpustakaan sekolah.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menentukan informasi tersurat sesuai isi pengumuman tentang perpustakaan sekolah. (18)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMALITP01SA-000000-0487",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Observez l'annonce !\n\r\n[IMG0]\n\nÀ quelle heure commence le programme Bibliothèque Vivante ?\nÀ partir de _____.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/24503_1beaf720199357dc582fe4d13c07a283.png"
+    ],
+    "opsi": [
+     {
+      "teks": "1h30 de l’après-midi",
+      "imgs": []
+     },
+     {
+      "teks": "2h00 de l’après-midi",
+      "imgs": []
+     },
+     {
+      "teks": "2h30 de l’après-midi",
+      "imgs": []
+     },
+     {
+      "teks": "2h00 du matin",
+      "imgs": []
+     },
+     {
+      "teks": "2h30 du matin",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 10,
+  "nomor": 21,
+  "nasional": 48.5,
+  "indikator": "Menentukan kegiatan pada gambar tentang bangunan publik.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menentukan kegiatan pada gambar tentang bangunan publik. (21)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMALITP01SA-000000-0515",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Observez l’image !\n\r\n[IMG0]\n\nQu'est-ce qu'on fait dans ce lieu ?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/93752_f98ced69d53c56aeb7d3c518a1ec7334.png"
+    ],
+    "opsi": [
+     {
+      "teks": "On fait des devoirs",
+      "imgs": []
+     },
+     {
+      "teks": "On peint la mer",
+      "imgs": []
+     },
+     {
+      "teks": "On voit des œuvres d'art",
+      "imgs": []
+     },
+     {
+      "teks": "On emprunte des livres",
+      "imgs": []
+     },
+     {
+      "teks": "On joue de la guitare",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 11,
+  "nomor": 22,
+  "nasional": 30.46,
+  "indikator": "Menentukan kosa kata benda berdasarkan deskripsi ciri dan fungsinya.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menentukan kosa kata benda berdasarkan deskripsi ciri dan fungsinya. (22)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMALITP01SA-000000-0567",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Lisez le texte !\nC’est un endroit privé dans la maison. Il y a un lit, une lampe de chevet, une armoire, et parfois un bureau. Il y a aussi une fenêtre. Les murs sont décorés avec des photos et des affiches. Pendant la journée, On fait souvent des devoirs et on étudie dans cette pièce. La nuit, on dort et on se repose.\n\nQuelle pièce est décrite sur le texte ?",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "La cuisine",
+      "imgs": []
+     },
+     {
+      "teks": "La chambre",
+      "imgs": []
+     },
+     {
+      "teks": "Le garage",
+      "imgs": []
+     },
+     {
+      "teks": "La salle de bains",
+      "imgs": []
+     },
+     {
+      "teks": "La salle à manger",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 12,
+  "nomor": 24,
+  "nasional": 58.8,
+  "indikator": "Menemukan informasi tersurat dari isi dialog pendek tentang situasi di kantor balai kota.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menemukan informasi tersurat dari isi dialog pendek tentang situasi di kantor balai kota. (24)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMALITP01SA-250072-0662",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "L'activité dans un bureau\n\r\nLisez le dialogue !\nFemme : Bonjour.\nEmployé : Bonjour, Madame. Est-ce que je peux vous aider ?\nFemme : Je voudrais des informations pour inscrire mon fils à l’école, s’il vous plaît.\nEmployé : Bien sûr. Votre enfant a quel âge ?\nFemme : Il a 5 ans.\nEmployé : Et vous habitez dans quel quartier ?\nFemme : J’habite dans le quartier Saint-Paul, rue Victor Hugo.\nEmployé : D’accord. L’école du secteur est l’école maternelle Saint-Paul. Voici la liste des documents à fournir.\nFemme : Merci beaucoup.\n\nLisez les affirmations et choisissez vrai ou faux selon le dialogue !",
+    "imgs": [],
+    "opsi": [],
+    "tabel": "| Affirmations | Vrai | Faux |\n| L’enfant de la femme a cinq ans. |  |  |\n| La femme n’habite pas dans la rue Victor Hugo. |  |  |\n| La femme veut s’inscrire à l'école maternelle. |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 13,
+  "nomor": 3,
+  "nasional": 29.75,
+  "indikator": "Melengkapi teks rumpang dengan ungkapan souhaiter quelqu'un",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Melengkapi teks yang dirumpangkan untuk menerapkan kosakata dan ungkapan komunikatif sesuai topik dari isi teks pendek: interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Melengkapi teks rumpang dengan ungkapan souhaiter quelqu'un (3)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMALITP02SA-000000-0333",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Lisez le dialogue !\nNoah : Salut Adam! Ça va aujourd’hui ?\nAdam : Salut! Oui, un peu mieux.\nNoah : Le docteur dit quelque chose ?\nAdam : Oui, Il me dit de rester au lit et de boire beaucoup d’eau.\nNoah : _____, repose-toi bien.\nAdam : Merci.\n\nChoisissez la bonne réponse selon le dialogue !",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Bonne fête",
+      "imgs": []
+     },
+     {
+      "teks": "Bon appétit",
+      "imgs": []
+     },
+     {
+      "teks": "Bonne route",
+      "imgs": []
+     },
+     {
+      "teks": "Bon anniversaire",
+      "imgs": []
+     },
+     {
+      "teks": "Bon rétablissement",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 14,
+  "nomor": 4,
+  "nasional": 36.19,
+  "indikator": "Melengkapi dialog rumpang dengan ungkapan donner des opinions.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Melengkapi teks yang dirumpangkan untuk menerapkan kosakata dan ungkapan komunikatif sesuai topik dari isi teks pendek: interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Melengkapi dialog rumpang dengan ungkapan donner des opinions. (4)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMALITP02SA-000000-0461",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Complétez le dialogue !\nClara : Salut Hugo ! Salut Salim !\nHugo : Salut Clara !\nSalim : Salut !\nClara : Aujourd'hui, c’est l’anniversaire de Madame Lila, notre professeur de biologie !\nHugo : Oui, j’ai un cadeau pour elle.\nSalim : Moi aussi, j’ai une carte.\nClara : On chante “Joyeux anniversaire” ?\nHugo : _____ !\nSalim : Je suis d'accord. C'est génial !\nHugo : Elle arrive !\nClara : Chut ! surprise !\n\nChoisissez la bonne réponse !",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Je ne veux pas chanter",
+      "imgs": []
+     },
+     {
+      "teks": "Ce n’est pas vrai",
+      "imgs": []
+     },
+     {
+      "teks": "Bonne idée",
+      "imgs": []
+     },
+     {
+      "teks": "C’est nul",
+      "imgs": []
+     },
+     {
+      "teks": "Ce n’est pas important",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 15,
+  "nomor": 6,
+  "nasional": 29.84,
+  "indikator": "Melengkapi dialog rumpang dengan ungkapan menanyakan harga.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Melengkapi teks yang dirumpangkan untuk menerapkan kosakata dan ungkapan komunikatif sesuai topik dari isi teks pendek: interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Melengkapi dialog rumpang dengan ungkapan menanyakan harga. (6)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMALITP02SA-000000-0275",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Lisez le dialogue !\nClient : Bonjour, _____ ce sac ?\nVendeur : Bonjour ! Il coûte 80 euros.\nClient : Ah, c’est un peu cher. Avez-vous quelque chose de moins cher ?\nVendeur : Oui, regardez celui-ci. Il est à 50 euros.\nClient : D’accord. Je voudrais celui-là.\nVendeur : Très bien, je vous fais un paquet cadeau ?\nClient : Oui, merci.\n\nQuelle expression convient pour compléter le dialogue ?",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Quelle est la taille",
+      "imgs": []
+     },
+     {
+      "teks": "Qu’est-ce que c'est",
+      "imgs": []
+     },
+     {
+      "teks": "Combien coûte",
+      "imgs": []
+     },
+     {
+      "teks": "Qu’est-ce qu'il y a",
+      "imgs": []
+     },
+     {
+      "teks": "C’est qui",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 16,
+  "nomor": 13,
+  "nasional": 40.4,
+  "indikator": "Melengkapi kalimat-kalimat yang dirumpangkan dengan kosa kata kerja dan ungkapan komunikatif.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Melengkapi teks yang dirumpangkan untuk menerapkan kosakata dan ungkapan komunikatif sesuai topik dari isi teks pendek: interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Melengkapi kalimat-kalimat yang dirumpangkan dengan kosa kata kerja dan ungkapan komunikatif. (13)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMALITP02SA-000000-0321",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Complétez le texte !\nJe m'appelle Sylvie. J'aime bien mon école. À l’école, j’ _____ (1) les mathématiques. Le cours de maths, c'est super ! À la pause, on mange à la cantine et je discute avec mon ami. À la fin du cours, je dis au professeur : _____ (2) Madame !\n\nChoisissez la bonne réponse !",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "(1) étudie, (2) Bon appétit",
+      "imgs": []
+     },
+     {
+      "teks": "(1) joue, (2) À demain",
+      "imgs": []
+     },
+     {
+      "teks": "(1) apprends, (2) Bonne nuit",
+      "imgs": []
+     },
+     {
+      "teks": "(1) étudie, (2) Merci",
+      "imgs": []
+     },
+     {
+      "teks": "(1) fais, (2) Bonsoir",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 17,
+  "nomor": 26,
+  "nasional": 41.91,
+  "indikator": "Melengkapi teks dengan kosakata atau ungkapan komunikatif sesuai topik dari isi teks pendek.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Melengkapi teks yang dirumpangkan untuk menerapkan kosakata dan ungkapan komunikatif sesuai topik dari isi teks pendek: interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Melengkapi teks dengan kosakata atau ungkapan komunikatif sesuai topik dari isi teks pendek. (26)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMALITP02SA-000000-0152",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Complétez le texte !\nBonjour, je m’appelle Gilbert, j’ai 55 ans, je suis directeur d’une entreprise d'export-import. Je suis marié avec Nathalie, professeure. Nous avons 2 enfants, une fille, Nadine, 19 ans et un fils, Nicolas, 15 ans. Nadine est _____, elle étudie la biologie dans une université à Paris. Et Nicolas va passer son baccalaureat bientôt. Voilà ma famille.\n\nChoisissez la bonne réponse !",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "professeure",
+      "imgs": []
+     },
+     {
+      "teks": "lycéenne",
+      "imgs": []
+     },
+     {
+      "teks": "collégienne",
+      "imgs": []
+     },
+     {
+      "teks": "directrice",
+      "imgs": []
+     },
+     {
+      "teks": "étudiante",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 18,
+  "nomor": 8,
+  "nasional": 16.27,
+  "indikator": "Mengidentifikasi informasi tersirat dari 3 teks pendek tentang messages courts et annonces di sekolah",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menemukan informasi tersirat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Mengidentifikasi informasi tersirat dari 3 teks pendek tentang messages courts et annonces di sekolah (8)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMAINFP04SA-250026-0683",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Petite Annonce 1\n\r\nObservez chaque annonce à l'image ci-dessous!\n\r\n[IMG0]\n\nEn lisant les annonces “TROUVÉ” et “URGENT”, que est-ce qu'on peut comprendre de la situation ?\nChoisissez les bonnes réponses ! Plusieurs réponses possibles !",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/71376_999306bd12b25820b488ad500806034f.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Madame Dubois est probablement une secrétaire ou une employée de l'école",
+      "imgs": []
+     },
+     {
+      "teks": "Sarah se trouve dans une situation stressante et a besoin d'aide rapidement",
+      "imgs": []
+     },
+     {
+      "teks": "La personne qui a trouvé les clés a décidé de les garder pour elle",
+      "imgs": []
+     },
+     {
+      "teks": "Sarah a perdu son téléphone en même temps que les clés ont été trouvées",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 19,
+  "nomor": 9,
+  "nasional": 45.15,
+  "indikator": "Menentukan gambar yang sesuai untuk 3 teks pendek tentang messages courts et annonces di sekolah",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menemukan informasi tersirat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menentukan gambar yang sesuai untuk 3 teks pendek tentang messages courts et annonces di sekolah (9)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMAINFP04SA-250026-0653",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Petite Annonce 1\n\r\nObservez chaque annonce à l'image ci-dessous!\n\r\n[IMG0]\n\nQuelle image correspond le mieux à l'annonce de Chloé ?\nChoisissez la bonne réponse !",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/74602_999306bd12b25820b488ad500806034f.png"
+    ],
+    "opsi": [
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/74602_10686e4d1e011849dbc364a39ee5d995.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/74602_fe6be69ca0f530012496d96fb17d7dc7.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/74602_b0b7ca8bbf5ba4823f806b38b4147097.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/74602_710929293f9ffde8c8515b978dc478cf.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/74602_d81d00ecd34390cd02a1866c387a77fd.png"
+      ]
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 20,
+  "nomor": 11,
+  "nasional": 36.04,
+  "indikator": "Menentukan informasi tersirat dari teks pendek tentang activité quotidienne di sekolah.",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menemukan informasi tersirat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menentukan informasi tersirat dari teks pendek tentang activité quotidienne di sekolah. (11)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMAINFP04SA-000000-0248",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Lisez le texte !\n\r\nMarta se lève toujours à six heures et quart. Ensuite, elle prend le petit-déjeuner et elle réveille sa fille, Léa. Puis, elle se douche, elle s’habille et elle part travailler au lycée. Elle a cours avec ses élèves à huit heures pile. À midi, elle ne rentre jamais chez elle et elle déjeune à la cantine. Après, elle corrige les devoirs de ses élèves ou elle a des réunions avec les autres profs. Le soir, elle arrive chez elle. Elle dîne avec sa fille vers huit heures et, après, elles regardent la télé ensemble et, souvent, elles lisent. Marta adore les romans historiques : la lecture, c’est relaxant ! Elle se couche à dix heures et demie du soir. Et voilà sa journée !\n\nQuelle est la profession de Marta ?",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Elle est actrice",
+      "imgs": []
+     },
+     {
+      "teks": "Elle est avocate",
+      "imgs": []
+     },
+     {
+      "teks": "Elle est professeur",
+      "imgs": []
+     },
+     {
+      "teks": "Elle est chanteuse",
+      "imgs": []
+     },
+     {
+      "teks": "Elle est sportive",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 21,
+  "nomor": 16,
+  "nasional": 43.23,
+  "indikator": "Menemukan informasi tersirat dari denah yang disajikan",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menemukan informasi tersirat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menemukan informasi tersirat dari denah yang disajikan (16)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMAINFP04SA-000000-0224",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Regardez bien le plan !\n\r\n[IMG0]\n\nChoisissez la bonne affirmation basée sur le plan !",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/86894_786a0560b18ff9d230d584ab0db424c4.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Il faut marcher très loin du cinéma pour aller au commissariat de police",
+      "imgs": []
+     },
+     {
+      "teks": "La banque, le bureau de poste, et le théâtre, se trouvent dans la même rue",
+      "imgs": []
+     },
+     {
+      "teks": "Le jardin public se trouve au coin de la Rue de la Mairie",
+      "imgs": []
+     },
+     {
+      "teks": "Les lycéens doivent traverser la rue des Rosiers pour aller à la gare",
+      "imgs": []
+     },
+     {
+      "teks": "La rue de la Mairie est très loin de la rue Leclerc",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 22,
+  "nomor": 20,
+  "nasional": 24.34,
+  "indikator": "Menentukan informasi tersirat dari isi teks pendek tentang caractères des personnes..",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menemukan informasi tersirat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menentukan informasi tersirat dari isi teks pendek tentang caractères des personnes.. (20)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMAINFP04SA-250061-0713",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Ma Copine Aimée\n\r\nLisez le texte !\nSalut ! C’est Fantine et je voudrais vous présenter une personne spéciale dans ma vie. J’ai une copine aimée dans la classe. Elle s’appelle Mia. Elle est d’origine allemande. Elle est la première personne qui me salue lors de mon déménagement dans cette école au milieu du semestre. Avec elle, je peux parler de tout et de rien. Elle m'écoute avec attention sans juger. Elle offre souvent des soutiens et m’encourage dans mes moments difficiles. J’ai de la chance d’avoir une amie comme elle.\n\nSelon le texte, Mia est _____.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "intelligente",
+      "imgs": []
+     },
+     {
+      "teks": "indifférente",
+      "imgs": []
+     },
+     {
+      "teks": "rigide",
+      "imgs": []
+     },
+     {
+      "teks": "gentille",
+      "imgs": []
+     },
+     {
+      "teks": "généreuse",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 23,
+  "nomor": 23,
+  "nasional": 39.55,
+  "indikator": "Menemukan informasi tersirat dari dialog pendek tentang situasi di kantor balai kota.",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menemukan informasi tersirat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menemukan informasi tersirat dari dialog pendek tentang situasi di kantor balai kota. (23)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMAINFP04SA-250072-0691",
+    "bentuk": "Pilihan Ganda",
+    "stem": "L'activité dans un bureau\n\r\nLisez le dialogue !\nFemme : Bonjour.\nEmployé : Bonjour, Madame. Est-ce que je peux vous aider ?\nFemme : Je voudrais des informations pour inscrire mon fils à l’école, s’il vous plaît.\nEmployé : Bien sûr. Votre enfant a quel âge ?\nFemme : Il a 5 ans.\nEmployé : Et vous habitez dans quel quartier ?\nFemme : J’habite dans le quartier Saint-Paul, rue Victor Hugo.\nEmployé : D’accord. L’école du secteur est l’école maternelle Saint-Paul. Voici la liste des documents à fournir.\nFemme : Merci beaucoup.\n\nQu'est-ce que la femme demande ?",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "L’acte de naissance",
+      "imgs": []
+     },
+     {
+      "teks": "L’horaire d’ouverture",
+      "imgs": []
+     },
+     {
+      "teks": "L’inscription scolaire",
+      "imgs": []
+     },
+     {
+      "teks": "La carte d’identité",
+      "imgs": []
+     },
+     {
+      "teks": "L’attestation de domicile",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 24,
+  "nomor": 25,
+  "nasional": 23.36,
+  "indikator": "Menentukan orang yang berargumen pro/kontra dari obrolan forum tentang donner des opinions mengenai sesuatu yang menimbulkan pro kontra.",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menemukan informasi tersirat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menentukan orang yang berargumen pro/kontra dari obrolan forum tentang donner des opinions mengenai sesuatu yang menimbulkan pro kontra. (25)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMAINFP04SA-000000-0215",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Observez le forum de discussion !\n\r\n[IMG0]\n\nQui sont d'accord avec l'utilisation de l'uniforme scolaire ?\nChoisissez les bonnes réponses ! Plusieurs réponses sont possibles !",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/97731_37f79fd3b9621113803265fd01ddee03.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Danielle",
+      "imgs": []
+     },
+     {
+      "teks": "Camille",
+      "imgs": []
+     },
+     {
+      "teks": "Jeremy",
+      "imgs": []
+     },
+     {
+      "teks": "Tomas",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 25,
+  "nomor": 28,
+  "nasional": 63.83,
+  "indikator": "Menemukan informasi tersirat dari dialog tentang hobi.",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menemukan informasi tersirat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menemukan informasi tersirat dari dialog tentang hobi. (28)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMAINFP04SA-000000-0178",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Lisez le dialogue !\nEmma : Salut Lucas ! Ça va ?\nLucas : Salut ! Ça va très bien. Et toi ?\nEmma : Moi aussi, ça va, merci. Tu écoutes toujours du rock ?\nLucas : Oui, j’adore le rock. Mais en ce moment, j’écoute aussi un peu de jazz.\nEmma : Ah bon ? Moi, je préfère la pop.\nLucas : J’aime bien aussi la pop, surtout les chansons anglaises.\nEmma : Tu joues d’un instrument ?\nLucas : Oui, je joue de la guitare. Et toi ?\nEmma : Moi, je ne joue pas d’instrument, mais je chante dans une chorale.\nLucas : Super !\n\nLisez les affirmations et choisissez vrai ou faux selon le dialogue !",
+    "imgs": [],
+    "opsi": [],
+    "tabel": "| Les affirmations | Vrai | Faux |\n| Lucas déteste la musique pop |  |  |\n| Emma aime chanter |  |  |\n| Lucas joue d’un instrument |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 26,
+  "nomor": 30,
+  "nasional": 32.4,
+  "indikator": "Menunjukkan denah arah tempat tujuan dari sebuah email .",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menemukan informasi tersirat dari gambar atau teks pendek interpersonal/transaksional, pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menunjukkan denah arah tempat tujuan dari sebuah email . (30)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMAINFP04SA-000000-0145",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Lisez le mail !\n\r\n[IMG0]\n\nChoisissez le plan correct pour aller à la bibliothèque selon les indices du mail.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/67261_fe38506a33632887022d4f158c65db11.png"
+    ],
+    "opsi": [
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/67261_0a06a339463e0c39fd871882d228505c.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/67261_2aeb1b9aeb857915b3888825b59c9811.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/67261_8bbee8b3c527ce967391972d750b1572.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/67261_dfbd44feba0b9cc84ae893d14b3842ee.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/67261_66ae5a5954c85047467b95ff98c4fffb.png"
+      ]
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 27,
+  "nomor": 19,
+  "nasional": 41.29,
+  "indikator": "Menyimpulkan isi teks pendek tentang caractères des personnes.",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menyimpulkan gambar atau isi teks pendek interpersonal/transaksional/pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menyimpulkan isi teks pendek tentang caractères des personnes. (19)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMAINFP05SA-250061-0715",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Ma Copine Aimée\n\r\nLisez le texte !\nSalut ! C’est Fantine et je voudrais vous présenter une personne spéciale dans ma vie. J’ai une copine aimée dans la classe. Elle s’appelle Mia. Elle est d’origine allemande. Elle est la première personne qui me salue lors de mon déménagement dans cette école au milieu du semestre. Avec elle, je peux parler de tout et de rien. Elle m'écoute avec attention sans juger. Elle offre souvent des soutiens et m’encourage dans mes moments difficiles. J’ai de la chance d’avoir une amie comme elle.\n\nQuelles affirmations sont correctes selon le texte ?\nPlusieurs réponses possibles !",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Mia est une fille bavarde",
+      "imgs": []
+     },
+     {
+      "teks": "Fantine est nouvelle dans cette école",
+      "imgs": []
+     },
+     {
+      "teks": "Mia est une personne attentive",
+      "imgs": []
+     },
+     {
+      "teks": "Fantine est triste de connaître Mia",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 28,
+  "nomor": 27,
+  "nasional": 20.47,
+  "indikator": "Menyimpulkan isi dari teks pendek tentang jadwal harian seorang pekerja.",
+  "hier": {
+   "Kompetensi:": "Pemahaman inferensial",
+   "Subkompetensi:": "Menyimpulkan gambar atau isi teks pendek interpersonal/transaksional/pengumuman, pesan singkat, deskripsi orang dan tempat, serta instruksi tanda dan rambu.",
+   "Indikator:": "Menyimpulkan isi dari teks pendek tentang jadwal harian seorang pekerja. (27)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMAINFP05SA-000000-0448",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "LIsez le texte !\nAlex travaille dans une entreprise très connue. Le matin, il commence par une réunion à 9 h. Ensuite, à 10 h, il a un appel téléphonique important. À midi, il déjeune rapidement tout seul, puis il retourne au travail. L'après-midi, il a une présentation à 14h. Après la présentation, il doit répondre aux e-mails. À 16 h, il a encore une réunion avec son équipe. Enfin, à 18 h, il termine sa journée de travail, mais il doit encore organiser son agenda pour le lendemain.\n\nQu'est-ce qu'Alex fait pendant sa journée du travail ?\nChoisissez les bonnes réponses ! Plusieurs réponses possibles !",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Il participe à une réunion",
+      "imgs": []
+     },
+     {
+      "teks": "Il déjeune avec ses collègues",
+      "imgs": []
+     },
+     {
+      "teks": "Il répond aux courriels",
+      "imgs": []
+     },
+     {
+      "teks": "Il donne une présentation",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 29,
+  "nomor": 12,
+  "nasional": 51.47,
+  "indikator": "Menyusun potongan-potongan kalimat sesuai dengan isi teks.",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Mengorganisir kalimat-kalimat pernyataan menjadi paragraf padu.",
+   "Indikator:": "Menyusun potongan-potongan kalimat sesuai dengan isi teks. (12)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMAREOP03SA-000000-0250",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Lisez le dialogue !\nClaire : Salut Léa ! Qu’est-ce que tu fais pendant ton temps libre ?\n Léa : J’aime lire des romans, surtout le week-end. Et toi ?\n Claire : Moi, je fais souvent du vélo avec mon frère.\n Léa : C’est cool ! Tu fais du sport aussi ?\n Claire : Oui, je vais à la piscine le samedi matin. Et toi, tu fais du sport ?\n Léa : Non, pas trop. Je préfère rester à la maison.\n\n\r\nVoici quelques informations aléatoires tirées du dialogue (mais elles ne sont pas dans le bon ordre) :\n 1. Claire va à la piscine le samedi matin.\n 2. Léa préfère rester à la maison.\n 3. Claire fait du vélo avec son frère.\n 4. Léa aime lire des romans le week-end.\n\nQuel est le bon ordre des phrases selon le dialogue ?",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "4 – 3 – 1 – 2",
+      "imgs": []
+     },
+     {
+      "teks": "4 – 2 – 3 – 1",
+      "imgs": []
+     },
+     {
+      "teks": "3 – 1 – 2 – 4",
+      "imgs": []
+     },
+     {
+      "teks": "2 – 4 – 3 – 1",
+      "imgs": []
+     },
+     {
+      "teks": "1 – 3 – 4 – 2",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 30,
+  "nomor": 29,
+  "nasional": 39.18,
+  "indikator": "Menyusun beberapa kalimat menjadi paragraf padu.",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Mengorganisir kalimat-kalimat pernyataan menjadi paragraf padu.",
+   "Indikator:": "Menyusun beberapa kalimat menjadi paragraf padu. (29)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25PRCSMAREOP03SA-000000-0373",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Observez les phrases !\n\n\r\n\r\nJe me réveille à six heures.\r\nLes cours commencent à sept heures trente.\r\nJe prends une douche à six heures quinze.\r\nLe soir, je me couche vers vingt-deux heures.\r\nÀ midi, je mange à la cantine avec mes amis.\r\nPuis je m’habille.\r\nJe prends mon petit-déjeuner.\r\nAprès l’école, je fais mes devoirs.\r\n9. Je vais à l’école à sept heures.\r\n\nMettez les phrases dans le bon ordre pour former un texte logique !",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "4 – 1 – 2 – 3 – 5 – 6 – 8 – 7 – 9",
+      "imgs": []
+     },
+     {
+      "teks": "3 – 1 – 2 – 4 – 5 – 6 – 7 – 8 – 9",
+      "imgs": []
+     },
+     {
+      "teks": "2 – 1 – 3 – 4 – 5 – 7 – 6 – 9 – 8",
+      "imgs": []
+     },
+     {
+      "teks": "1 – 3 – 6 – 7 – 9 – 2 – 5 – 8 – 4",
+      "imgs": []
+     },
+     {
+      "teks": "1 – 3 – 2 – 5 – 4 – 6 – 8 – 7 – 9",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ }
+]

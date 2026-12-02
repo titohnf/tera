@@ -1,0 +1,242 @@
+{
+ "sumber": "https://tka.kemendikdasmen.go.id/hasiltka/daya-serap (tahun pelajaran 2025/2026, Wilayah Nasional, Jenjang Semua, Jenis Sekolah Semua)",
+ "diambil": "2026-12-02",
+ "catatan": "Satu \"Lihat Soal\" = satu indikator; sebagian indikator punya lebih dari satu kartu soal. `urutan` = urutan di halaman (hierarki), `nomor` = nomor indikator. Gambar tidak diunduh (alamat ada di tiap kartu). Kunci tidak ditampilkan situs.",
+ "selesai": true,
+ "daftar": [
+  {
+   "folder": "smasmk-ABINW",
+   "jenjang": "SMA/SMK",
+   "mapel": "Bahasa Indonesia",
+   "kode": "ABINW",
+   "indikator": 25,
+   "kartu": 25,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-AMATW",
+   "jenjang": "SMA/SMK",
+   "mapel": "Matematika",
+   "kode": "AMATW",
+   "indikator": 25,
+   "kartu": 25,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-ABIGW",
+   "jenjang": "SMA/SMK",
+   "mapel": "Bahasa Inggris",
+   "kode": "ABIGW",
+   "indikator": 25,
+   "kartu": 25,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-APKNP",
+   "jenjang": "SMA/SMK",
+   "mapel": "PPKn",
+   "kode": "APKNP",
+   "indikator": 30,
+   "kartu": 30,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-AANTP",
+   "jenjang": "SMA/SMK",
+   "mapel": "Antropologi",
+   "kode": "AANTP",
+   "indikator": 30,
+   "kartu": 31,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-KPKWP",
+   "jenjang": "SMA/SMK",
+   "mapel": "Projek Kreatif dan Kewirausahaan",
+   "kode": "KPKWP",
+   "indikator": 30,
+   "kartu": 31,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-ABINP",
+   "jenjang": "SMA/SMK",
+   "mapel": "Bahasa Indonesia Lanjut",
+   "kode": "ABINP",
+   "indikator": 30,
+   "kartu": 30,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-AMATP",
+   "jenjang": "SMA/SMK",
+   "mapel": "Matematika Lanjut",
+   "kode": "AMATP",
+   "indikator": 25,
+   "kartu": 25,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-ABIGP",
+   "jenjang": "SMA/SMK",
+   "mapel": "Bahasa Inggris Lanjut",
+   "kode": "ABIGP",
+   "indikator": 30,
+   "kartu": 30,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-ABIOP",
+   "jenjang": "SMA/SMK",
+   "mapel": "Biologi",
+   "kode": "ABIOP",
+   "indikator": 30,
+   "kartu": 30,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-ASOSP",
+   "jenjang": "SMA/SMK",
+   "mapel": "Sosiologi",
+   "kode": "ASOSP",
+   "indikator": 30,
+   "kartu": 31,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-AEKOP",
+   "jenjang": "SMA/SMK",
+   "mapel": "Ekonomi",
+   "kode": "AEKOP",
+   "indikator": 30,
+   "kartu": 30,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-AKIMP",
+   "jenjang": "SMA/SMK",
+   "mapel": "Kimia",
+   "kode": "AKIMP",
+   "indikator": 25,
+   "kartu": 25,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-ASEJP",
+   "jenjang": "SMA/SMK",
+   "mapel": "Sejarah",
+   "kode": "ASEJP",
+   "indikator": 30,
+   "kartu": 30,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-AFISP",
+   "jenjang": "SMA/SMK",
+   "mapel": "Fisika",
+   "kode": "AFISP",
+   "indikator": 25,
+   "kartu": 25,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-AGEOP",
+   "jenjang": "SMA/SMK",
+   "mapel": "Geografi",
+   "kode": "AGEOP",
+   "indikator": 30,
+   "kartu": 30,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-AARBP",
+   "jenjang": "SMA/SMK",
+   "mapel": "Bahasa Arab",
+   "kode": "AARBP",
+   "indikator": 30,
+   "kartu": 30,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-AJEPP",
+   "jenjang": "SMA/SMK",
+   "mapel": "Bahasa Jepang",
+   "kode": "AJEPP",
+   "indikator": 30,
+   "kartu": 30,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-AMANP",
+   "jenjang": "SMA/SMK",
+   "mapel": "Bahasa Mandarin",
+   "kode": "AMANP",
+   "indikator": 30,
+   "kartu": 30,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-AJRMP",
+   "jenjang": "SMA/SMK",
+   "mapel": "Bahasa Jerman",
+   "kode": "AJRMP",
+   "indikator": 30,
+   "kartu": 30,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-AKORP",
+   "jenjang": "SMA/SMK",
+   "mapel": "Bahasa Korea",
+   "kode": "AKORP",
+   "indikator": 30,
+   "kartu": 30,
+   "lengkap": true
+  },
+  {
+   "folder": "smasmk-APRCP",
+   "jenjang": "SMA/SMK",
+   "mapel": "Bahasa Prancis",
+   "kode": "APRCP",
+   "indikator": 30,
+   "kartu": 30,
+   "lengkap": true
+  },
+  {
+   "folder": "smp-BINP",
+   "jenjang": "SMP",
+   "mapel": "Bahasa Indonesia",
+   "kode": "BINP",
+   "indikator": 30,
+   "kartu": 30,
+   "lengkap": true
+  },
+  {
+   "folder": "smp-MATP",
+   "jenjang": "SMP",
+   "mapel": "Matematika",
+   "kode": "MATP",
+   "indikator": 30,
+   "kartu": 30,
+   "lengkap": true
+  },
+  {
+   "folder": "sd-BIND",
+   "jenjang": "SD",
+   "mapel": "Bahasa Indonesia",
+   "kode": "BIND",
+   "indikator": 30,
+   "kartu": 30,
+   "lengkap": true
+  },
+  {
+   "folder": "sd-MATD",
+   "jenjang": "SD",
+   "mapel": "Matematika",
+   "kode": "MATD",
+   "indikator": 30,
+   "kartu": 30,
+   "lengkap": true
+  }
+ ]
+}
