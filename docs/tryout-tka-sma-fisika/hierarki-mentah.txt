@@ -1,0 +1,241 @@
+Hierarki Detail
+Total Peserta:
+Nasional (294.424)
+HIERARKI	NASIONAL
+(294.424)	CONTOH SOAL
+
+1.
+Kinematika
+	28.08%	
+
+Pengukuran
+	18.66%	
+
+Menelaah hasil pengukuran suatu besaran dengan alat ukur yang sesuai serta menyatakan hasil pengukuran sesuai aturan angka penting
+	18.66%	
+
+•
+Menganalisis hasil pembacaan pengukuran besaran panjang menggunakan salah satu alat ukur panjang. (1)
+	18.66%	Lihat Soal
+
+
+Gerak Lurus
+	28.91%	
+
+Menganalisis keterkaitan beberapa besaran pada gerak lurus berdasarkan data yang ada untuk menyelesaikan masalah yang relevan
+	28.91%	
+
+•
+Mengevaluasi strategi-strategi dalam menyelesaikan permasalahan sehari-hari menggunakan konsep gerak relatif. (2)
+	29.58%	Lihat Soal
+
+•
+Menginterpretasikan grafik kecepatan terhadap waktu dari peristiwa gerak lurus dalam kehidupan sehari-hari. (3)
+	20.42%	Lihat Soal
+
+•
+Menentukan salah satu besaran berdasarkan grafik kecepatan terhadap waktu dari peristiwa gerak lurus dalam kehidupan sehari-hari. (4)
+	23.75%	Lihat Soal
+
+•
+Menyelesaikan permasalahan kontekstual dan relevan menggunakan konsep gerak vertikal. (5)
+	41.89%	Lihat Soal
+
+
+Gerak Lengkung
+	31.15%	
+
+Mengaitkan hubungan antar variabel dalam gerak parabola dan gerak melingkar beraturan pada peristiwa dalam kehidupan sehari-hari
+	31.15%	
+
+•
+Menganalisis keterkaitan beberapa besaran gerak melingkar pada peristiwa sehari-hari. (6)
+	29.46%	Lihat Soal
+
+•
+Menganalisis keterkaitan beberapa besaran gerak parabola pada peristiwa sehari-hari. (7)
+	32.83%	Lihat Soal
+
+
+2.
+Dinamika
+	32.44%	
+
+Hubungan Gaya dan Gerak (Hukum Newton)
+	30.29%	
+
+Mengaitkan hubungan antara gaya dan gerak pada peristiwa yang terjadi dalam kehidupan sehari-hari
+	30.29%	
+
+•
+Mengidentifikasi beberapa fenomena yang menerapkan hukum Newton yang sama. (8)
+	41.95%	Lihat Soal
+
+•
+Menganalisis keterkaitan gaya yang bekerja terhadap perubahan kondisi gerak benda pada peristiwa sehari-hari. (9)
+	18.63%	Lihat Soal
+
+
+Momentum dan Impuls
+	46.08%	
+
+Menerapkan konsep momentum dan impuls bagi penyelesaian masalah sehari-hari
+	46.08%	
+
+•
+Menjelaskan fenomena kehidupan sehari-hari menggunakan konsep momentum dan impuls. (10)
+	46.08%	Lihat Soal
+
+
+Dinamika Rotasi (Momen Gaya dan Momen Inersia)
+	23.10%	
+
+Menerapkan konsep momen gaya dan momen inersia yang dimanfaatkan dalam kehidupan sehari-hari
+	23.10%	
+
+•
+Menyelesaikan permasalahan kontekstual dan relevan menggunakan konsep dinamika rotasi terkait momen gaya dan momen inersia. (11)
+	23.10%	Lihat Soal
+
+
+3.
+Fluida
+	21.17%	
+
+Fluida Statis dan Dinamis
+	21.17%	
+
+Menerapkan konsep yang berkaitan dengan fluida statis dan dinamis pada teknologi yang dimanfaatkan dalam kehidupan sehari-hari
+	21.17%	
+
+•
+Menentukan nilai besaran yang tidak diketahui menggunakan konsep Hukum Pascal. (12)
+	30.28%	Lihat Soal
+
+•
+Menyelesaikan permasalahan kontekstual dan relevan menggunakan konsep hukum Archimedes. (13)
+	21.52%	Lihat Soal
+
+•
+Menjelaskan cara kerja objek menggunakan prinsip fluida dinamis. (14)
+	11.70%	Lihat Soal
+
+
+4.
+Gelombang
+	37.98%	
+
+Bunyi
+	22.63%	
+
+Menganalisis keterkaitan sifat bunyi dengan parameter gelombangnya berdasarkan peristiwa dalam kehidupan sehari-hari
+	22.63%	
+
+•
+Menentukan salah satu besaran fisis terkait bunyi dan gelombang menggunakan data yang disajikan. (15)
+	22.63%	Lihat Soal
+
+
+Cahaya
+	45.65%	
+
+Menganalisis keterkaitan sifat cahaya dengan peristiwa dalam kehidupan sehari-hari serta penerapannya dalam cermin, lensa, dan alat optik
+	45.65%	
+
+•
+Menjelaskan fenomena kehidupan sehari-hari menggunakan konsep sifat-sifat cahaya. (16)
+	39.94%	Lihat Soal
+
+•
+Mengevaluasi strategi-strategi dalam menyelesaikan permasalahan sehari-hari menggunakan prinsip cermin, lensa, dan alat optik. (17)
+	51.35%	Lihat Soal
+
+
+5.
+Kalor dan Termodinamika
+	32.45%	
+
+Kalor dan Perpindahannya
+	39.77%	
+
+Menguraikan pengaruh kalor terhadap kenaikan suhu, perubahan wujud zat, serta faktor-faktor yang mempengaruhi perpindahan kalor dalam kehidupan sehari-hari
+	39.77%	
+
+•
+Menentukan jenis variabel dalam rancangan percobaan terkait konsep kalor. (18)
+	31.67%	Lihat Soal
+
+•
+Mengevaluasi prosedur percobaan dari rancangan percobaan terkait konsep kalor. (19)
+	47.88%	Lihat Soal
+
+
+Gas Ideal
+	22.99%	
+
+Mengidentifikasi besaran tertentu pada perubahan suhu, tekanan, dan/atau volume gas ideal dalam ruang tertutup
+	22.99%	
+
+•
+Menentukan salah satu nilai besaran fisis menggunakan konsep gas ideal. (20)
+	22.99%	Lihat Soal
+
+
+Termodinamika
+	26.64%	
+
+Menganalisis perubahan kalor, perubahan energi dalam, atau usaha dalam proses termodinamika
+	26.64%	
+
+•
+Menganalisis salah satu besaran fisis berdasarkan data menggunakan prinsip hukum termodinamika. (21)
+	26.64%	Lihat Soal
+
+
+Pemanasan Global
+	33.05%	
+
+Menganalisis penyebab, proses, dan cara mengatasi permasalahan terkait dengan pemanasan global
+	33.05%	
+
+•
+Menganalisis penyebab/penanganan dari anomali kondisi lingkungan akibat pemanasan global. (22)
+	33.05%	Lihat Soal
+
+
+6.
+Kelistrikan
+	30.27%	
+
+Listrik Statis
+	21.66%	
+
+Menganalisis keterkaitan besaran listrik statis dalam peristiwa yang terjadi dalam kehidupan sehari-hari
+	21.66%	
+
+•
+Menentukan salah satu nilai besaran tertentu menggunakan konsep listrik statis. (23)
+	21.66%	Lihat Soal
+
+
+Rangkaian Arus Searah
+	34.58%	
+
+Menguraikan hubungan antara kuat arus, tegangan, dan hambatan dalam rangkaian listrik arus searah berdasarkan hukum-hukum kelistrikan
+	34.58%	
+
+•
+Memodifikasi rangkaian listrik sederhana sehingga memenuhi kondisi tertentu berdasarkan hukum kelistrikan. (24)
+	26.62%	Lihat Soal
+
+•
+Menganalisis keputusan berdasarkan permasalahan kontekstual sehari-hari menggunakan konsep energi dan daya listrik. (25)
+	42.54%	Lihat Soal
+
+
+Copyright © Pusat Asesmen Pendidikan 2025
+
+Hits:
+5.219.919
+Pengunjung:
+684.610

@@ -1,0 +1,196 @@
+{
+ "catatan": "Kunci dikerjakan Claude; situs tidak menampilkan kunci.",
+ "kunci": {
+  "1": {
+   "indikator": 1,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "8,80 mm",
+    "9,30 mm"
+   ],
+   "alasan": "Diameter luar = 10,5 + 0,45 = 10,95 mm; tebal dinding = 0,5 + 0,30 = 0,80 mm; diameter dalam = 10,95 − 2 × 0,80 = 9,35 mm. Manik-manik yang muat: 8,80 mm dan 9,30 mm. PERIKSA: bergantung pembacaan skala mikrometer pada gambar.",
+   "periksa": true
+  },
+  "2": {
+   "indikator": 2,
+   "jenis": "mcq_single",
+   "jawaban": "Bergerak ke arah timur dengan kecepatan 8 km.jam⁻¹.",
+   "alasan": "Resultan harus 10 km/jam ke timur (10 km dalam 1 jam). Arus 2 km/jam ke timur membantu, sehingga kapal cukup bergerak ke timur dengan 8 km/jam relatif terhadap air.",
+   "periksa": false
+  },
+  "3": {
+   "indikator": 3,
+   "jenis": "mcq_single",
+   "jawaban": "Pada detik ke-5, kecepatan kedua mobil sama.",
+   "alasan": "Kedua grafik berpotongan pada t = 5 s dengan v = 25 m/s: kecepatan sama pada detik ke-5 (posisi belum tentu sama; percepatan A = 5 m/s², B = 2 m/s²).",
+   "periksa": false
+  },
+  "4": {
+   "indikator": 4,
+   "jenis": "mcq_single",
+   "jawaban": "250 m",
+   "alasan": "A: v = 5t, s = 2,5t²; B: v = 15 + 2t, s = 15t + t². Sama bila 1,5t² = 15t, t = 10 s, s = 2,5 × 100 = 250 m.",
+   "periksa": false
+  },
+  "5": {
+   "indikator": 5,
+   "jenis": "mcq_single",
+   "jawaban": "30 m",
+   "alasan": "h = v₀t − 5t²: A = 40(3) − 45 = 75 m; B = 50(3) − 45 = 105 m; selisih 30 m.",
+   "periksa": false
+  },
+  "6": {
+   "indikator": 6,
+   "jenis": "mcq_single",
+   "jawaban": "Kecepatan linear benda A menjadi empat kali kecepatan linear benda B.",
+   "alasan": "Setelah ωA = 6 rad/s: vA = ωr = 6 × 4 = 24 m/s, vB = 3 × 2 = 6 m/s, jadi vA = 4 vB. Percepatan sentripetal A : B = 144 : 18 = 8 kali (D salah).",
+   "periksa": false
+  },
+  "7": {
+   "indikator": 7,
+   "jenis": "mcq_single",
+   "jawaban": "Bola Bisma jatuh lebih cepat dan gagal masuk karena kecepatannya lebih kecil.",
+   "alasan": "Dengan v₀ = 6,5 m/s dan 50°: vx = 4,18 m/s, t = 0,72 s menuju x = 3 m, y = 2 + 4,98(0,72) − 5(0,72)² ≈ 3,0 m < 3,05 m: bola Bisma jatuh sedikit sebelum ring dan gagal masuk. PERIKSA: dengan v₀ = 7,5 m/s hitungan saya menghasilkan y ≈ 3,6 m di atas ring, tidak persis \"masuk\"; data soal kurang konsisten, tetapi pilihan C paling sesuai.",
+   "periksa": true
+  },
+  "8": {
+   "indikator": 8,
+   "jenis": "mcq_single",
+   "jawaban": "Sebuah buku akan tetap diam di atas meja sampai ada gaya yang menggerakkannya.",
+   "alasan": "Penumpang terdorong ke depan saat mobil mengerem: Hukum I Newton (kelembaman). Buku tetap diam sebelum ada gaya: Hukum I.",
+   "periksa": false
+  },
+  "9": {
+   "indikator": 9,
+   "jenis": "mcq_single",
+   "jawaban": "kecepatan resultannya 10 m.s⁻¹ dengan arah 53° ke timur dari utara, kemudian bergerak lurus dengan kecepatan konstan",
+   "alasan": "a = F/m = 300/150 = 2 m/s²; setelah 4 s, vx = 8 m/s. Resultan = √(6² + 8²) = 10 m/s, arah tan θ = 8/6 sehingga 53° ke timur dari utara; setelah gaya hilang bergerak lurus dengan kecepatan konstan.",
+   "periksa": false
+  },
+  "10": {
+   "indikator": 10,
+   "jenis": "mcq_single",
+   "jawaban": "Gaya menjadi sangat besar karena perubahan momentum terjadi dalam waktu yang sangat singkat.",
+   "alasan": "Impuls F·Δt = Δp: waktu sentuh sangat singkat menghasilkan gaya sangat besar sehingga batu bata pecah.",
+   "periksa": false
+  },
+  "11": {
+   "indikator": 11,
+   "jenis": "mcq_single",
+   "jawaban": "270 rad.s⁻²",
+   "alasan": "τ = F sin 37° × L = 15 × 0,6 × 0,2 = 1,8 N·m. Kunci pas sebagai batang berputar pada ujung (baut): I = ⅓mL² = ⅓(0,5)(0,2)² = 0,00667 kg·m². α = τ/I = 270 rad/s². PERIKSA: bila poros dianggap di pusat batang hasilnya 1.080 (pilihan D).",
+   "periksa": true
+  },
+  "12": {
+   "indikator": 12,
+   "jenis": "mcq_single",
+   "jawaban": "15 N",
+   "alasan": "Hukum Pascal: F₁/A₁ = F₂/A₂ dengan A ∝ d²: F₁ = 540 × (0,5/3)² = 540/36 = 15 N.",
+   "periksa": false
+  },
+  "13": {
+   "indikator": 13,
+   "jenis": "mcq_single",
+   "jawaban": "40 m³",
+   "alasan": "V kapal = 200.000/1.250 = 160 m³. Agar terapung, ρ rata-rata 1.000 kg/m³ sehingga V = 200 m³: perubahan volume 40 m³.",
+   "periksa": false
+  },
+  "14": {
+   "indikator": 14,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Saat udara mengalir di atas dan bawah sayap, kecepatan udara di atas lebih tinggi.",
+    "Perbedaan tekanan menciptakan gaya angkat yang memungkinkan burung tetap terbang.",
+    "Bentuk sayap berubah untuk menghasilkan perubahan gaya angkat."
+   ],
+   "alasan": "Aliran udara lebih cepat di atas sayap sehingga tekanan di atas lebih rendah (Bernoulli); beda tekanan menghasilkan gaya angkat; bentuk sayap berubah mengubah gaya angkat. B terbalik (kecepatan rendah = tekanan lebih tinggi) dan D salah.",
+   "periksa": false
+  },
+  "15": {
+   "indikator": 15,
+   "jenis": "mcq_single",
+   "jawaban": "212,5 Hz",
+   "alasan": "Kolom udara terbuka di satu ujung (pipa tertutup sebelah): f₁ = v/4L = 340/(4 × 0,4) = 212,5 Hz.",
+   "periksa": false
+  },
+  "16": {
+   "indikator": 16,
+   "jenis": "mcq_single",
+   "jawaban": "Panas permukaan lapangan menyebabkan perbedaan kerapatan udara sehingga cahaya mengalami pembiasan.",
+   "alasan": "Fatamorgana: udara panas di atas permukaan memiliki kerapatan berbeda dengan udara di atasnya sehingga cahaya dibiaskan.",
+   "periksa": false
+  },
+  "17": {
+   "indikator": 17,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Tepat",
+    "Tepat",
+    "Tidak Tepat"
+   ],
+   "alasan": "Titik dekat 50 cm: P = 100/25 − 100/50 = +2 dioptri (Tepat). Membaca lebih dari 50 cm adalah cara sementara yang masih dapat memberi bayangan jelas (Tepat). Lensa cekung untuk rabun jauh (miopi) dan memperburuk hipermetropi (Tidak Tepat). PERIKSA: pernyataan 2 dapat dinilai sebaliknya.",
+   "periksa": true
+  },
+  "18": {
+   "indikator": 18,
+   "jenis": "mcq_single",
+   "jawaban": "variabel kontrol = jenis logam, variabel bebas = jarak lilin dari sumber, variabel terikat = waktu melelehnya lilin",
+   "alasan": "Variabel kontrol: jenis logam; bebas: jarak lilin dari sumber panas (panjang logam); terikat: waktu melelehnya lilin.",
+   "periksa": false
+  },
+  "19": {
+   "indikator": 19,
+   "jenis": "mcq_single",
+   "jawaban": "Jenis lilin dan ukuran lilin tidak dipastikan sama sehingga tidak homogen.",
+   "alasan": "Kelemahan yang menurunkan akurasi: lilin yang jenis dan ukurannya tidak seragam mengubah waktu leleh. PERIKSA: pilihan lain juga dapat dinilai sebagai kekurangan.",
+   "periksa": true
+  },
+  "20": {
+   "indikator": 20,
+   "jenis": "mcq_single",
+   "jawaban": "4 atmosfer",
+   "alasan": "P₁V₁/T₁ = P₂V₂/T₂: (1 × 2)/300 = (P × 1)/600, P = 4 atm.",
+   "periksa": false
+  },
+  "21": {
+   "indikator": 21,
+   "jenis": "mcq_single",
+   "jawaban": "Membutuhkan kalor 40% lebih sedikit.",
+   "alasan": "Qin awal = W/η = 600/0,3 = 2.000 J; Qin akhir = 600/0,5 = 1.200 J: 40% lebih sedikit.",
+   "periksa": false
+  },
+  "22": {
+   "indikator": 22,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Grafik menunjukkan tren kenaikan suhu yang dapat disebabkan oleh peningkatan energi termal di lingkungan akibat aktivitas manusia.",
+    "Penurunan area hijau menyebabkan berkurangnya pendinginan alami akibat proses transpirasi dan evaporasi.",
+    "Kenaikan suhu udara dalam jangka panjang menunjukkan adanya ketidakseimbangan antara energi yang diserap dan dipancarkan kembali oleh permukaan bumi.",
+    "Peningkatan suhu udara berarti peningkatan energi kinetik rata-rata partikel udara di atmosfer."
+   ],
+   "alasan": "Kenaikan suhu bersama aktivitas manusia (A), hilangnya pendinginan transpirasi/evaporasi (C), ketidakseimbangan energi serap dan pancar (D), suhu berkaitan dengan energi kinetik rata-rata partikel (E). B salah (kalor laten tidak mengurangi efek rumah kaca). PERIKSA: A dan D tumpang tindih.",
+   "periksa": true
+  },
+  "23": {
+   "indikator": 23,
+   "jenis": "mcq_single",
+   "jawaban": "Di sebelah kanan Q₁, yaitu pada x = 3,2 cm.",
+   "alasan": "Kedua muatan sejenis: medan nol di antara keduanya. kQ₁/x² = kQ₂/(8 − x)²: 2/x = 3/(8 − x), x = 3,2 cm dari Q₁ (di sebelah kanan Q₁).",
+   "periksa": false
+  },
+  "24": {
+   "indikator": 24,
+   "jenis": "mcq_single",
+   "jawaban": "Ubah susunan resistor Rangkaian B menjadi seri.",
+   "alasan": "Rangkaian A: R = 12 Ω, I = 1 A. B: R = 1,5 Ω, I = 4 A. Bila resistor B dibuat seri (6 Ω): I = 6/6 = 1 A.",
+   "periksa": false
+  },
+  "25": {
+   "indikator": 25,
+   "jenis": "mcq_single",
+   "jawaban": "Mengurangi penggunaan AC menjadi 4 jam per hari.",
+   "alasan": "Energi per bulan: AC 240 kWh, kulkas 108, TV 15, setrika 3,6, mesin cuci 2,8 = 369,4 kWh (Rp554.100). Target < 250 kWh: kurangi ≥ 119,4 kWh. AC 4 jam/hari menghemat 120 kWh (total 249,4 kWh, Rp374.100).",
+   "periksa": false
+  }
+ }
+}

@@ -1,0 +1,478 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try out TKA Fisika SMA, 25 contoh soal resmi Pusat Asesmen Pendidikan (daya serap TKA 2025/2026, Fisika SMA/SMK), urutan = urutan halaman daya serap. Kunci buatan Claude, perlu ditinjau guru Fisika.",
+ "butir": [
+  {
+   "type": "mcq_multi",
+   "prompt": "Hega akan membuat wadah untuk tempat manik-manik yang berbentuk tabung dan terbuat dari karton bekas. Hega mengukur ketebalan dan diameter luar tabung dengan menggunakan mikrometer sekrup. Hasil pengukurannya sebagai berikut.\n\nDiameter luar tabung\n[gambar: @@g001.png@@]\n\nSumber: https://simphy.com/\n\nKetebalan tabung\n[gambar: @@g002.png@@]\n\nSumber: https://simphy.com/\n\n[pertanyaan]\n\nBerdasarkan hasil pengukuran tersebut, diameter manik-manik mana saja yang dapat masuk ke dalam wadah yang dibuat oleh Hega?\nKlik pada setiap diameter yang sesuai. Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "8,80 mm",
+     "9,30 mm",
+     "9,60 mm",
+     "10,10 mm",
+     "10,30 mm"
+    ]
+   },
+   "correct_answer": [
+    "8,80 mm",
+    "9,30 mm"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Diameter luar = 10,5 + 0,45 = 10,95 mm; tebal dinding = 0,5 + 0,30 = 0,80 mm; diameter dalam = 10,95 − 2 × 0,80 = 9,35 mm. Manik-manik yang muat: 8,80 mm dan 9,30 mm. PERIKSA: bergantung pembacaan skala mikrometer pada gambar. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah kapal bergerak dari pulau A menuju pulau B dengan jarak 10 km. Pulau B berada tepat di sebelah timur pulau A. Diketahui kapal berangkat dari pulau A pada pukul 08.00.\n\n[gambar: @@g003.png@@]\n\n[pertanyaan]\n\nJika saat itu arus air laut bergerak dari arah barat ke timur dengan kecepatan 2 km.jam⁻¹ dan kapal harus sampai tepat pukul 09.00, strategi apa yang harus diterapkan agar kapal datang tepat waktu?",
+   "options": {
+    "choices": [
+     "Bergerak ke arah timur dengan kecepatan 12 km.jam⁻¹",
+     "Bergerak ke arah tenggara dengan kecepatan 10 km.jam⁻¹.",
+     "Bergerak ke arah barat dengan kecepatan 10 km.jam⁻¹.",
+     "Bergerak ke arah timur laut dengan kecepatan 10 km.jam⁻¹",
+     "Bergerak ke arah timur dengan kecepatan 8 km.jam⁻¹."
+    ]
+   },
+   "correct_answer": "Bergerak ke arah timur dengan kecepatan 8 km.jam⁻¹.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Resultan harus 10 km/jam ke timur (10 km dalam 1 jam). Arus 2 km/jam ke timur membantu, sehingga kapal cukup bergerak ke timur dengan 8 km/jam relatif terhadap air. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Uji Coba Mobil\n\nDi sebuah jalan lurus yang sepi di pinggiran kota, dua sahabat yaitu Rafi dan Dion memutuskan untuk melakukan uji coba mobil mereka. Dua mobil yaitu mobil A dan mobil B berangkat dari titik yang sama secara bersamaan (t = 0) dan ingin mencapai jarak tertentu. Mereka ingin mengetahui mobil mana yang akan sampai tujuan lebih cepat. Kedua mobil tersebut memiliki kombinasi kecepatan awal dan percepatan seperti pada grafik berikut.\n\n[gambar: @@g004.png@@]\n\n[pertanyaan]\n\nBerdasarkan grafik, kondisi manakah yang menggambarkan gerak dari mobil A dan B?",
+   "options": {
+    "choices": [
+     "Kecepatan mobil A dan kecepatan mobil B selalu konstan.",
+     "Pada detik ke-5, mobil A dan mobil B berada pada posisi yang sama.",
+     "Mobil A akan menyalip mobil B pada detik ke-5.",
+     "Pada detik ke-5, kecepatan kedua mobil sama.",
+     "Percepatan kedua mobil pada detik ke-5 yaitu 25 m.s⁻²"
+    ]
+   },
+   "correct_answer": "Pada detik ke-5, kecepatan kedua mobil sama.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kedua grafik berpotongan pada t = 5 s dengan v = 25 m/s: kecepatan sama pada detik ke-5 (posisi belum tentu sama; percepatan A = 5 m/s², B = 2 m/s²). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Uji Coba Mobil\n\nDi sebuah jalan lurus yang sepi di pinggiran kota, dua sahabat yaitu Rafi dan Dion memutuskan untuk melakukan uji coba mobil mereka. Dua mobil yaitu mobil A dan mobil B berangkat dari titik yang sama secara bersamaan (t = 0) dan ingin mencapai jarak tertentu. Mereka ingin mengetahui mobil mana yang akan sampai tujuan lebih cepat. Kedua mobil tersebut memiliki kombinasi kecepatan awal dan percepatan seperti pada grafik berikut.\n\n[gambar: @@g005.png@@]\n\n[pertanyaan]\n\nMobil A akan menyusul mobil B setelah menempuh jarak ....",
+   "options": {
+    "choices": [
+     "150 m",
+     "200 m",
+     "250 m",
+     "300 m",
+     "400 m"
+    ]
+   },
+   "correct_answer": "250 m",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "A: v = 5t, s = 2,5t²; B: v = 15 + 2t, s = 15t + t². Sama bila 1,5t² = 15t, t = 10 s, s = 2,5 × 100 = 250 m. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sekelompok murid menerbangkan 2 buah roket air lurus ke atas pada waktu yang bersamaan dari lapangan dengan kecepatan awal yang berbeda seperti pada gambar berikut.\n\n[gambar: @@g006.png@@]\n\nPercepatan gravitasi Bumi 10 m.s⁻².\n\n[pertanyaan]\n\nBerapakah perbedaan ketinggian kedua roket air setelah 3 detik diluncurkan?",
+   "options": {
+    "choices": [
+     "30 m",
+     "50 m",
+     "75 m",
+     "105 m",
+     "180 m"
+    ]
+   },
+   "correct_answer": "30 m",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "h = v₀t − 5t²: A = 40(3) − 45 = 75 m; B = 50(3) − 45 = 105 m; selisih 30 m. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dua benda A dan B bergerak melingkar beraturan pada lintasan yang berbeda, seperti pada gambar berikut.\n\n[gambar: @@g007.png@@]\n\n[pertanyaan]\n\nApabila kecepatan sudut benda A ditingkatkan menjadi 6 rad.s⁻¹, sementara kecepatan sudut benda B tetap, apa kemungkinan paling logis yang akan terjadi pada kedua benda tersebut?",
+   "options": {
+    "choices": [
+     "Kecepatan linear benda A menjadi empat kali kecepatan linear benda B.",
+     "Waktu tempuh satu putaran benda B menjadi empat kali waktu tempuh benda A.",
+     "Banyaknya rotasi per sekon benda A tetap lebih kecil dari benda B.",
+     "Percepatan sentripetal benda A menjadi empat kali percepatan sentripetal benda B.",
+     "Gaya sentripetal benda A dan B tetap sama jika massa kedua benda dijaga sama."
+    ]
+   },
+   "correct_answer": "Kecepatan linear benda A menjadi empat kali kecepatan linear benda B.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Setelah ωA = 6 rad/s: vA = ωr = 6 × 4 = 24 m/s, vB = 3 × 2 = 6 m/s, jadi vA = 4 vB. Percepatan sentripetal A : B = 144 : 18 = 8 kali (D salah). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Adrian dan Bisma merupakan tim olah raga basket di sekolahnya. Saat latihan basket, Adrian dan Bisma melakukan lemparan melompat (jump shot) dari titik yang sama 3 m dari ring basket. Keduanya melepaskan bola pada sudut 50° dari horizontal dan dari ketinggian 2 m. Tinggi ring basket adalah 3,05 m. Pada percobaan pertama keduanya menembakkan bola dengan kecepatan awal 7,5 m.s⁻¹ sehingga bola masuk ke ring.\n\n[gambar: @@g008.png@@]\n\nPada percobaan kedua, Adrian tetap menembakkan bola dengan kecepatan 7,5 m.s⁻¹, sedangkan Bisma menembakkan bola dengan menurunkan kecepatan menjadi 6,5 m.s⁻¹ dengan sudut tetap.\n\n[pertanyaan]\n\nBerdasarkan perubahan tersebut, kondisi apa yang akan terjadi pada hasil tembakan bola Bisma jika dibandingkan dengan bola Adrian? (Diketahui sin (50) = 0.766 dan cos (50) = 0.643)",
+   "options": {
+    "choices": [
+     "Kedua bola tetap masuk ke ring karena sudut dan tinggi awalnya tidak berubah.",
+     "Bola Bisma dipastikan masih dapat masuk ke dalam ring karena sudutnya besar.",
+     "Bola Bisma jatuh lebih cepat dan gagal masuk karena kecepatannya lebih kecil.",
+     "Bola Bisma akan melengkung lebih tinggi sehingga justru lebih mudah masuk.",
+     "Bola Adrian diperkirakan akan melewati ring karena kecepatannya terlalu besar."
+    ]
+   },
+   "correct_answer": "Bola Bisma jatuh lebih cepat dan gagal masuk karena kecepatannya lebih kecil.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dengan v₀ = 6,5 m/s dan 50°: vx = 4,18 m/s, t = 0,72 s menuju x = 3 m, y = 2 + 4,98(0,72) − 5(0,72)² ≈ 3,0 m < 3,05 m: bola Bisma jatuh sedikit sebelum ring dan gagal masuk. PERIKSA: dengan v₀ = 7,5 m/s hitungan saya menghasilkan y ≈ 3,6 m di atas ring, tidak persis \"masuk\"; data soal kurang konsisten, tetapi pilihan C paling sesuai. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Ketika sebuah mobil tiba-tiba mengerem, penumpang di dalamnya akan terdorong ke depan seperti pada gambar berikut ini.\n\n[gambar: @@g009.png@@]\n\n[pertanyaan]\n\nDiantara beberapa fenomena berikut ini yang menunjukkan penerapan hukum yang sama dengan fenomena sesuai pada gambar adalah...",
+   "options": {
+    "choices": [
+     "Semakin besar gaya yang diberikan pada suatu benda, semakin besar percepatannya.",
+     "Ketika mendayung perahu ke depan, air akan mendorong perahu ke belakang.",
+     "Sebuah buku akan tetap diam di atas meja sampai ada gaya yang menggerakkannya.",
+     "Sebuah bola kasti yang dilempar vertikal ke atas oleh seseorang akan kembali jatuh ke tanah.",
+     "Dibutuhkan gaya yang lebih besar untuk mempercepat truk dibandingkan mempercepat sepeda motor."
+    ]
+   },
+   "correct_answer": "Sebuah buku akan tetap diam di atas meja sampai ada gaya yang menggerakkannya.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Penumpang terdorong ke depan saat mobil mengerem: Hukum I Newton (kelembaman). Buku tetap diam sebelum ada gaya: Hukum I. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang nelayan tradisional menggunakan perahu motor untuk melaut di perairan yang terkenal dengan arus lautnya yang kuat. Perahu nelayan bergerak dengan kecepatan konstan 6 m.s⁻¹ ke arah utara menuju lokasi penangkapan ikan. Tiba-tiba, arus laut yang kuat dari arah barat memberikan gaya horizontal sebesar 300 N selama 4 detik ke arah timur. Massa perahu beserta muatannya adalah 150 kg. Selama gaya arus bekerja, mesin perahu tetap memberikan gaya dorong konstan ke utara sehingga kecepatan ke utara tetap 6 m.s⁻¹.\n\n[gambar: @@g010.png@@]\n\n[pertanyaan]\n\nSetelah 4 detik gaya arus bekerja, kondisi gerak perahu adalah... .",
+   "options": {
+    "choices": [
+     "kecepatan resultannya 10 m.s⁻¹ dengan arah 53° ke timur dari utara, kemudian bergerak lurus dengan kecepatan konstan",
+     "kecepatan resultannya 8 m.s⁻¹ dengan arah 45° ke timur dari utara, kemudian bergerak lurus dengan percepatan tetap",
+     "kecepatan resultannya 10 m.s⁻¹ dengan arah 37° ke timur dari utara, kemudian bergerak lurus dan mengalami perlambatan",
+     "kecepatan resultannya 12 m.s⁻¹ dengan arah 37° ke timur dari utara, kemudian bergerak lurus dengan percepatan konstan",
+     "kecepatan resultannya 6 m.s⁻¹ dengan arah 45° ke timur dari utara, kemudian bergerak lurus dengan percepatan tetap"
+    ]
+   },
+   "correct_answer": "kecepatan resultannya 10 m.s⁻¹ dengan arah 53° ke timur dari utara, kemudian bergerak lurus dengan kecepatan konstan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "a = F/m = 300/150 = 2 m/s²; setelah 4 s, vx = 8 m/s. Resultan = √(6² + 8²) = 10 m/s, arah tan θ = 8/6 sehingga 53° ke timur dari utara; setelah gaya hilang bergerak lurus dengan kecepatan konstan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam sebuah pertunjukan bela diri, seorang atlet karate berhasil memecahkan tumpukan batu bata ringan (hebel) dengan pukulan cepat. Tumpukan batu bata dapat pecah meskipun hanya bersentuhan dengan tangan dalam waktu singkat.\n\n[pertanyaan]\n\nPenjelasan yang paling tepat tuntuk fenomena ini adalah ...",
+   "options": {
+    "choices": [
+     "Impuls yang kecil menyebabkan tumpukan batu bata pecah karena kecepatan pukulan sangat tinggi.",
+     "Gaya menjadi sangat besar karena perubahan momentum terjadi dalam waktu yang sangat singkat.",
+     "Impuls yang diterima hebel menjadi kecil karena waktu sentuh sangat singkat.",
+     "Tidak ada perubahan momentum, karena batu bata kodisi awalnya diam.",
+     "Impuls yang besar terjadi karena gaya dan waktu sentuh yang besar."
+    ]
+   },
+   "correct_answer": "Gaya menjadi sangat besar karena perubahan momentum terjadi dalam waktu yang sangat singkat.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Impuls F·Δt = Δp: waktu sentuh sangat singkat menghasilkan gaya sangat besar sehingga batu bata pecah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah kunci pas digunakan untuk memutar baut dengan tujuan mengencangkan atau mengendorkan baut seperti gambar.\n\n[gambar: @@g011.png@@]\n\n[pertanyaan]\n\nAgar kunci pas dapat berfungsi optimal untuk mengencangkan baut, maka diperlukan gaya F = 15 N membentuk sudut 37° terhadap posisi horizontal kunci pas yang panjangnya 20 cm. Berapakah percepatan sudut yang dihasilkan oleh gaya F tersebut jika kunci pas dianggap batang homogen bermassa 500 gram?\n(sin 37° = 0,6 dan cos 37° = 0,8)",
+   "options": {
+    "choices": [
+     "180 rad.s⁻²",
+     "270 rad.s⁻²",
+     "360 rad.s⁻²",
+     "1080 rad.s⁻²",
+     "1440 rad.s⁻²"
+    ]
+   },
+   "correct_answer": "270 rad.s⁻²",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "τ = F sin 37° × L = 15 × 0,6 × 0,2 = 1,8 N·m. Kunci pas sebagai batang berputar pada ujung (baut): I = ⅓mL² = ⅓(0,5)(0,2)² = 0,00667 kg·m². α = τ/I = 270 rad/s². PERIKSA: bila poros dianggap di pusat batang hasilnya 1.080 (pilihan D). [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Kursi yang digunakan oleh dokter gigi saat praktik seringkali dapat dinaikkan dan diturunkan dengan mudah menggunakan sistem hidrolik seperti gambar berikut.\n\n[gambar: @@g012.png@@]\n\n[pertanyaan]\n\nPada sistem hidrolik ini bekerja gaya tertentu pada piston kecil sehingga dapat mengangkat beban tertentu melalui piston yang lebih besar. Jika beban yang dapat diangkat oleh piston besar yaitu 540 N dengan diameter 3 cm, maka gaya terkecil yang digunakan pada piston kecil yang berukuran 0,5 cm adalah...",
+   "options": {
+    "choices": [
+     "15 N",
+     "90 N",
+     "240 N",
+     "3240 N",
+     "19440 N"
+    ]
+   },
+   "correct_answer": "15 N",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hukum Pascal: F₁/A₁ = F₂/A₂ dengan A ∝ d²: F₁ = 540 × (0,5/3)² = 540/36 = 15 N. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah kapal selam sedang berada di dasar laut seperti gambar.\n\n[gambar: @@g013.png@@]\n\nKapal selam memiliki komponen tangki ballast. Tangki ballast berisi air yang volumenya dapat ditambah atau dikurangi. Hal ini membuat volume kapal selam berubah. Saat di dasar laut, kapal selam bermassa 200.000 kg memiliki massa jenis 1.250 kg.m⁻³.\n\n[pertanyaan]\n\nAgar kapal selam dapat terapung mendekati permukaan laut (asumsikan massa jenis air laut 1.000 kg.m⁻³), perubahan volume yang dilakukan pada tangki ballast kapal selam adalah ….",
+   "options": {
+    "choices": [
+     "40 m³",
+     "160 m³",
+     "200 m³",
+     "240 m³",
+     "360 m³"
+    ]
+   },
+   "correct_answer": "40 m³",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "V kapal = 200.000/1.250 = 160 m³. Agar terapung, ρ rata-rata 1.000 kg/m³ sehingga V = 200 m³: perubahan volume 40 m³. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sayap pada burung membantu burung untuk beraktivitas terbang. Sayap yang dibentangkan dan gerakan melawan arah angin membuat burung terangkat terbang. Saat terbang, bentuk sayap burung dapat berubah sesuai kondisi.\n\n[pertanyaan]\n\nBerdasarkan fenomena tersebut, bagaimana penjelasan ilmiah mengenai sayap membantu burung terbang?\nKlik pada setiap penjelasan yang benar. Penjelasan benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Saat udara mengalir di atas dan bawah sayap, kecepatan udara di atas lebih tinggi.",
+     "Rendahnya kecepatan aliran udara di bawah sayap, menghasilkan tekanan yang lebih rendah.",
+     "Perbedaan tekanan menciptakan gaya angkat yang memungkinkan burung tetap terbang.",
+     "Gerakan melawan arah angin menciptakan hambatan sehingga burung dapat terbang.",
+     "Bentuk sayap berubah untuk menghasilkan perubahan gaya angkat."
+    ]
+   },
+   "correct_answer": [
+    "Saat udara mengalir di atas dan bawah sayap, kecepatan udara di atas lebih tinggi.",
+    "Perbedaan tekanan menciptakan gaya angkat yang memungkinkan burung tetap terbang.",
+    "Bentuk sayap berubah untuk menghasilkan perubahan gaya angkat."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Aliran udara lebih cepat di atas sayap sehingga tekanan di atas lebih rendah (Bernoulli); beda tekanan menghasilkan gaya angkat; bentuk sayap berubah mengubah gaya angkat. B terbalik (kecepatan rendah = tekanan lebih tinggi) dan D salah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang siswa melakukan percobaan membuat alat musik sederhana dari pipa PVC yang diisi air. Ia memukul bagian atas pipa untuk menghasilkan bunyi. Panjang pipa adalah 80 cm dan sebagian diisi air sehingga hanya tersisa kolom udara setinggi 40 cm yang berfungsi sebagai kolom udara terbuka di salah satu ujungnya. Diketahui bahwa cepat rambat bunyi di udara adalah 340 m.s⁻¹.\n\n[pertanyaan]\n\nJika pada saat itu pipa menghasilkan nada dasar (harmonik pertama), berapa frekuensi bunyi yang dihasilkan oleh pipa tersebut?",
+   "options": {
+    "choices": [
+     "212,5 Hz",
+     "425,0 Hz",
+     "637,5 Hz",
+     "850 Hz",
+     "1062,5 Hz"
+    ]
+   },
+   "correct_answer": "212,5 Hz",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kolom udara terbuka di satu ujung (pipa tertutup sebelah): f₁ = v/4L = 340/(4 × 0,4) = 212,5 Hz. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seseorang sedang dalam perjalanan pulang melalui tanah lapang. Kondisi permukaan lapangan tersebut sangat panas. Saat itu dia melihat tanaman-tanaman pendek di seberang lapangan seperti dalam gelombang air yang tampak seperti pada gambar.\n\n[gambar: @@g014.png@@]\n\nSetelah dia mendekatinya, ternyata itu hanyalah ilusi.\n\n[pertanyaan]\n\nSesuai prinsip sifat-sifat cahaya, bagaimana penjelasan ilmiah dari fenomena ilusi tersebut?",
+   "options": {
+    "choices": [
+     "Cahaya dari tanaman terlihat beriak seperti gelombang air karena tertiup angin.",
+     "Permukaan lapangan terlihat bergelombang sehingga cahaya dari tanaman terlihat beriak.",
+     "Permukaan lapangan yang tidak rata menyebabkan pemantulan cahaya yang tidak teratur.",
+     "Panas permukaan lapangan menyebabkan perbedaan kerapatan udara sehingga cahaya mengalami pembiasan.",
+     "Tanah lapang yang panas membuat tarikan gravitasi saat cahaya merambat menuju siswa menjadi berbelok."
+    ]
+   },
+   "correct_answer": "Panas permukaan lapangan menyebabkan perbedaan kerapatan udara sehingga cahaya mengalami pembiasan.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Fatamorgana: udara panas di atas permukaan memiliki kerapatan berbeda dengan udara di atasnya sehingga cahaya dibiaskan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Rina adalah seorang pelajar SMA yang sering mengeluh pusing dan mata lelah saat membaca buku atau menatap layar laptop. Setelah memeriksakan diri ke dokter mata, diketahui bahwa ia menderita hipermetropi dengan titik dekat mata 50 cm (titik dekat mata normal adalah 25 cm). Dokter meresepkan lensa kacamata untuk membantunya melihat jelas. Namun, Rina menunda-nunda untuk membuat kacamatanya hingga ia kerepotan saat mengerjakan tugas kelompok di rumah teman.\n\n[pertanyaan]\n\nBagaimana strategi yang tepat untuk dilakukan Rina dalam situasi tersebut?\nPilihlah Tepat atau Tidak Tepat untuk setiap strategi berikut.",
+   "options": {
+    "statements": [
+     "Membuat kacamata dengan kekuatan +2 dioptri.",
+     "Membaca dengan jarak lebih dari 50 cm.",
+     "Menggunakan kacamata temannya yang terbuat dari lensa cekung."
+    ],
+    "answer_labels": [
+     "Tepat",
+     "Tidak Tepat"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Titik dekat 50 cm: P = 100/25 − 100/50 = +2 dioptri (Tepat). Membaca lebih dari 50 cm adalah cara sementara yang masih dapat memberi bayangan jelas (Tepat). Lensa cekung untuk rabun jauh (miopi) dan memperburuk hipermetropi (Tidak Tepat). PERIKSA: pernyataan 2 dapat dinilai sebaliknya. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "PERCOBAAN KONDUKSI KALOR\n\nPerhatikan rancangan percobaan berikut.\nTujuan\nMenyelidiki pengaruh panjang efektif logam terhadap daya konduksinya.\n\n[gambar: @@g015.png@@]\n\nAlat dan Bahan\n\nBatang logam panjang (besi);\nLilin kecil (dipotong tipis-tipis) atau mentega padat;\nKompor listrik atau spiritus;\nStopwatch;\nPenggaris; dan\nKorek api\n\nLangkah Percobaan\n\nSiapkan batang logam (besi) dan letakkan secara horizontal (dapat diletakkan di atas penyangga atau bata tahan panas).\nLetakkan potongan-potongan kecil lilin (atau mentega) pada batang logam dengan jarak yang sama, misalnya tiap 5 cm dari ujung yang akan dipanaskan.\nNyalakan sumber panas dan arahkan ke salah satu ujung batang logam.\nMulai nyalakan stopwatch saat pemanasan dimulai.\nAmati urutan lilin yang meleleh dan catat waktu melelehnya setiap titik.\nCatat waktu melelehnya lilin (waktu) dan jaraknya diukur dari sumber kalor (spirtus) (sebagai panjang logam) pada tabel hasil pengamatan\nDengan definisi daya sebagai energi tiap satuan waktu, buat kesimpulan bagaimana hubungan antara panjang logam dengan daya konduksinya.\n\n[pertanyaan]\n\nBerdasarkan rancangan percobaan, apa variabel kontrol, variabel bebas, dan variabel terikat dari percobaan tersebut?",
+   "options": {
+    "choices": [
+     "variabel kontrol = jenis bahan, variabel bebas = daya konduksi, variabel terikat = panjang logam",
+     "variabel kontrol = waktu melelehnya lilin, variabel bebas = jenis bahan, variabel terikat = daya konduksi",
+     "variabel kontrol = jenis logam, variabel bebas = jarak lilin dari sumber, variabel terikat = waktu melelehnya lilin",
+     "variabel kontrol = waktu melelehnya lilin, variabel bebas = panjang logam, variabel terikat = jenis logam",
+     "variabel kontrol = panjang logam, variabel bebas = jenis bahan, variabel terikat = daya konduksi"
+    ]
+   },
+   "correct_answer": "variabel kontrol = jenis logam, variabel bebas = jarak lilin dari sumber, variabel terikat = waktu melelehnya lilin",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Variabel kontrol: jenis logam; bebas: jarak lilin dari sumber panas (panjang logam); terikat: waktu melelehnya lilin. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "PERCOBAAN KONDUKSI KALOR\n\nPerhatikan rancangan percobaan berikut.\nTujuan\nMenyelidiki pengaruh panjang efektif logam terhadap daya konduksinya.\n\n[gambar: @@g015.png@@]\n\nAlat dan Bahan\n\nBatang logam panjang (besi);\nLilin kecil (dipotong tipis-tipis) atau mentega padat;\nKompor listrik atau spiritus;\nStopwatch;\nPenggaris; dan\nKorek api\n\nLangkah Percobaan\n\nSiapkan batang logam (besi) dan letakkan secara horizontal (dapat diletakkan di atas penyangga atau bata tahan panas).\nLetakkan potongan-potongan kecil lilin (atau mentega) pada batang logam dengan jarak yang sama, misalnya tiap 5 cm dari ujung yang akan dipanaskan.\nNyalakan sumber panas dan arahkan ke salah satu ujung batang logam.\nMulai nyalakan stopwatch saat pemanasan dimulai.\nAmati urutan lilin yang meleleh dan catat waktu melelehnya setiap titik.\nCatat waktu melelehnya lilin (waktu) dan jaraknya diukur dari sumber kalor (spirtus) (sebagai panjang logam) pada tabel hasil pengamatan\nDengan definisi daya sebagai energi tiap satuan waktu, buat kesimpulan bagaimana hubungan antara panjang logam dengan daya konduksinya.\n\n[pertanyaan]\n\nDari rancangan percobaan, apa salah satu kelemahan yang akan menyebabkan data tidak akurat?",
+   "options": {
+    "choices": [
+     "Jenis lilin dan ukuran lilin tidak dipastikan sama sehingga tidak homogen.",
+     "Jenis logam yang tidak diganti-ganti sehingga menyebabkan tidak ada pembanding.",
+     "Penempatan sumber panas di ujung logam menyebabkan kalor tidak menyebar secara merata.",
+     "Pengukuran waktu menggunakan stopwatch sulit dilakukan sehingga muncul penyimpangan data waktu.",
+     "Panjang keseluruhan logam tidak dukur sehingga tidak dapat dibandingkan."
+    ]
+   },
+   "correct_answer": "Jenis lilin dan ukuran lilin tidak dipastikan sama sehingga tidak homogen.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kelemahan yang menurunkan akurasi: lilin yang jenis dan ukurannya tidak seragam mengubah waktu leleh. PERIKSA: pilihan lain juga dapat dinilai sebagai kekurangan. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Gas ideal di dalam tabung memiliki volume awal 2 liter, suhu 300 kelvin dan tekanan 1 atmosfer.\n\n[pertanyaan]\n\nJika gas dimampatkan hingga volumenya menjadi 1 liter dengan suhu dinaikkan 2 kali semula, maka tekanan akhirnya adalah ....",
+   "options": {
+    "choices": [
+     "0,5 atmosfer",
+     "1 atmosfer",
+     "2 atmosfer",
+     "4 atmosfer",
+     "6 atmosfer"
+    ]
+   },
+   "correct_answer": "4 atmosfer",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "P₁V₁/T₁ = P₂V₂/T₂: (1 × 2)/300 = (P × 1)/600, P = 4 atm. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah mesin kalor menyerap kalor dari sumber panas, melakukan usaha, dan membuang sisa kalor ke lingkungan. Pada tahap awal, mesin ini memiliki efisiensinya 30%, dan usaha yang dihasilkan tiap siklus adalah 600 J. Setelah beberapa waktu, mesin ini diperbaiki sehinga memiliki efisiensi 50%.\n\n[pertanyaan]\n\nAgar mesin ini tetap dapat menghasilkan usaha yang sama dan kondisi lingkungan kerja tetap, bagaimana kebutuhan kalor masuk pada mesin tersebut setelah diperbaiki?",
+   "options": {
+    "choices": [
+     "Membutuhkan kalor 40% lebih banyak.",
+     "Membutuhkan kalor 40% lebih sedikit.",
+     "Membutuhkan kalor 75% kalor lebih sedikit.",
+     "Membutuhkan kalor 25% kalor lebih banyak.",
+     "Membutuhkan kalor 50% kalor lebih sedikit."
+    ]
+   },
+   "correct_answer": "Membutuhkan kalor 40% lebih sedikit.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Qin awal = W/η = 600/0,3 = 2.000 J; Qin akhir = 600/0,5 = 1.200 J: 40% lebih sedikit. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Grafik berikut ini menunjukkan data hasil pengukuran suhu rerata tahunan di kota X dalam kurun waktu 2005 sampai 2025.\n\n [gambar: @@g016.png@@]\n\nData lainnya menunjukkan bahwa selama periode yang sama (2005-2025), terjadi peningkatan drastis dalam jumlah kendaraan bermotor dan penggunaan AC di rumah dan gedung perkantoran. Selain itu, area hijau kota menurun 40% akibat pembangunan.\n\n[pertanyaan]\n\nBerdasarkan data di atas, pilihlah semua pernyataan yang benar sesuai dengan kondisi dan fenomena tersebut !\nKlik pada setiap jawaban yang Benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Grafik menunjukkan tren kenaikan suhu yang dapat disebabkan oleh peningkatan energi termal di lingkungan akibat aktivitas manusia.",
+     "Emisi dari kendaraan dan AC menyebabkan peningkatan kalor laten di udara yang mengurangi efek rumah kaca.",
+     "Penurunan area hijau menyebabkan berkurangnya pendinginan alami akibat proses transpirasi dan evaporasi.",
+     "Kenaikan suhu udara dalam jangka panjang menunjukkan adanya ketidakseimbangan antara energi yang diserap dan dipancarkan kembali oleh permukaan bumi.",
+     "Peningkatan suhu udara berarti peningkatan energi kinetik rata-rata partikel udara di atmosfer."
+    ]
+   },
+   "correct_answer": [
+    "Grafik menunjukkan tren kenaikan suhu yang dapat disebabkan oleh peningkatan energi termal di lingkungan akibat aktivitas manusia.",
+    "Penurunan area hijau menyebabkan berkurangnya pendinginan alami akibat proses transpirasi dan evaporasi.",
+    "Kenaikan suhu udara dalam jangka panjang menunjukkan adanya ketidakseimbangan antara energi yang diserap dan dipancarkan kembali oleh permukaan bumi.",
+    "Peningkatan suhu udara berarti peningkatan energi kinetik rata-rata partikel udara di atmosfer."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kenaikan suhu bersama aktivitas manusia (A), hilangnya pendinginan transpirasi/evaporasi (C), ketidakseimbangan energi serap dan pancar (D), suhu berkaitan dengan energi kinetik rata-rata partikel (E). B salah (kalor laten tidak mengurangi efek rumah kaca). PERIKSA: A dan D tumpang tindih. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam sistem printer elektrostatik, dua elektroda dipasang sejajar pada kertas cetak untuk mengarahkan partikel toner. Perhatikan kedua muatan yang terpisah pada jarak tertentu seperti ditunjukkan dalam gambar berikut.\n\n [gambar: @@g017.png@@]\n\n[pertanyaan]\n\nDimanakah letak suatu titik di sepanjang sumbu-x yang dapat memiliki kuat medan listrik total sama dengan nol?",
+   "options": {
+    "choices": [
+     "Di sebelah kiri Q₁, yaitu pada x = −3,2 cm.",
+     "Di sebelah kanan Q₁, yaitu pada x = 3,2 cm.",
+     "Tepat di antara kedua muatan, yaitu pada x = 4 cm.",
+     "Di sebelah kanan Q₁, yaitu pada x = 4,8 cm.",
+     "Di sebelah kanan Q₂, yaitu pada x = 11,2 cm."
+    ]
+   },
+   "correct_answer": "Di sebelah kanan Q₁, yaitu pada x = 3,2 cm.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kedua muatan sejenis: medan nol di antara keduanya. kQ₁/x² = kQ₂/(8 − x)²: 2/x = 3/(8 − x), x = 3,2 cm dari Q₁ (di sebelah kanan Q₁). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan dua rangkaian listrik berikut:\n\n[gambar: @@g018.png@@]\n\n[pertanyaan]\n\nAgar besar arus listrik pada kedua rangkaian tersebut nilainya sama, bagaimana cara modifikasi rangkaian yang tepat?",
+   "options": {
+    "choices": [
+     "Ubah sumber tegangan rangkaian A menjadi 6 V.",
+     "Tambah satu resistor 6 Ω secara paralel pada Rangkaian A.",
+     "Ubah susunan resistor Rangkaian B menjadi seri.",
+     "Ganti tegangan sumber Rangkaian B menjadi 12 V.",
+     "Tambah satu resistor 3 Ω secara seri pada Rangkaian B."
+    ]
+   },
+   "correct_answer": "Ubah susunan resistor Rangkaian B menjadi seri.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Rangkaian A: R = 12 Ω, I = 1 A. B: R = 1,5 Ω, I = 4 A. Bila resistor B dibuat seri (6 Ω): I = 6/6 = 1 A. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Diberikan data spesifikasi dan durasi penggunaan peralatan elektronik dari sebuah keluarga sebagai berikut:\n\n[gambar: @@g019.png@@]\n\n[pertanyaan]\n\nJika tarif listrik yang berlaku adalah Rp1.500,00 per kWh, dan keluarga tersebut ingin agar total biaya listrik tetap di bawah Rp375.000,00 per bulan, keputusan terbaik apa yang dapat diambil untuk mencapai tujuan tersebut?",
+   "options": {
+    "choices": [
+     "Mengurangi penggunaan AC menjadi 4 jam per hari.",
+     "Mengurangi durasi menonton televisi 1 jam per hari dan mengurangi penggunaan mesin cuci 1 hari per bulan.",
+     "Mengurangi durasi menonton TV menjadi 2 jam per hari.",
+     "Tidak menggunakan mesin cuci sama sekali.",
+     "Mengurangi frekuensi menyetrika menjadi 4 hari per bulan."
+    ]
+   },
+   "correct_answer": "Mengurangi penggunaan AC menjadi 4 jam per hari.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Energi per bulan: AC 240 kWh, kulkas 108, TV 15, setrika 3,6, mesin cuci 2,8 = 369,4 kWh (Rp554.100). Target < 250 kWh: kurangi ≥ 119,4 kWh. AC 4 jam/hari menghemat 120 kWh (total 249,4 kWh, Rp374.100). [Kunci buatan Claude.]"
+  }
+ ]
+}

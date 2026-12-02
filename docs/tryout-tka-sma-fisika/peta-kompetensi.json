@@ -1,0 +1,502 @@
+{
+ "1": {
+  "elemen": {
+   "nama": "Kinematika",
+   "nasional": 28.08
+  },
+  "subelemen": {
+   "nama": "Pengukuran",
+   "nasional": 18.66
+  },
+  "kompetensi": {
+   "nama": "Menelaah hasil pengukuran suatu besaran dengan alat ukur yang sesuai serta menyatakan hasil pengukuran sesuai aturan angka penting",
+   "nasional": 18.66
+  },
+  "indikator": {
+   "nama": "Menganalisis hasil pembacaan pengukuran besaran panjang menggunakan salah satu alat ukur panjang.",
+   "nomor": 1,
+   "nasional": 18.66
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "2": {
+  "elemen": {
+   "nama": "Kinematika",
+   "nasional": 28.08
+  },
+  "subelemen": {
+   "nama": "Gerak Lurus",
+   "nasional": 28.91
+  },
+  "kompetensi": {
+   "nama": "Menganalisis keterkaitan beberapa besaran pada gerak lurus berdasarkan data yang ada untuk menyelesaikan masalah yang relevan",
+   "nasional": 28.91
+  },
+  "indikator": {
+   "nama": "Mengevaluasi strategi-strategi dalam menyelesaikan permasalahan sehari-hari menggunakan konsep gerak relatif.",
+   "nomor": 2,
+   "nasional": 29.58
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "3": {
+  "elemen": {
+   "nama": "Kinematika",
+   "nasional": 28.08
+  },
+  "subelemen": {
+   "nama": "Gerak Lurus",
+   "nasional": 28.91
+  },
+  "kompetensi": {
+   "nama": "Menganalisis keterkaitan beberapa besaran pada gerak lurus berdasarkan data yang ada untuk menyelesaikan masalah yang relevan",
+   "nasional": 28.91
+  },
+  "indikator": {
+   "nama": "Menginterpretasikan grafik kecepatan terhadap waktu dari peristiwa gerak lurus dalam kehidupan sehari-hari.",
+   "nomor": 3,
+   "nasional": 20.42
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "4": {
+  "elemen": {
+   "nama": "Kinematika",
+   "nasional": 28.08
+  },
+  "subelemen": {
+   "nama": "Gerak Lurus",
+   "nasional": 28.91
+  },
+  "kompetensi": {
+   "nama": "Menganalisis keterkaitan beberapa besaran pada gerak lurus berdasarkan data yang ada untuk menyelesaikan masalah yang relevan",
+   "nasional": 28.91
+  },
+  "indikator": {
+   "nama": "Menentukan salah satu besaran berdasarkan grafik kecepatan terhadap waktu dari peristiwa gerak lurus dalam kehidupan sehari-hari.",
+   "nomor": 4,
+   "nasional": 23.75
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "5": {
+  "elemen": {
+   "nama": "Kinematika",
+   "nasional": 28.08
+  },
+  "subelemen": {
+   "nama": "Gerak Lurus",
+   "nasional": 28.91
+  },
+  "kompetensi": {
+   "nama": "Menganalisis keterkaitan beberapa besaran pada gerak lurus berdasarkan data yang ada untuk menyelesaikan masalah yang relevan",
+   "nasional": 28.91
+  },
+  "indikator": {
+   "nama": "Menyelesaikan permasalahan kontekstual dan relevan menggunakan konsep gerak vertikal.",
+   "nomor": 5,
+   "nasional": 41.89
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "6": {
+  "elemen": {
+   "nama": "Kinematika",
+   "nasional": 28.08
+  },
+  "subelemen": {
+   "nama": "Gerak Lengkung",
+   "nasional": 31.15
+  },
+  "kompetensi": {
+   "nama": "Mengaitkan hubungan antar variabel dalam gerak parabola dan gerak melingkar beraturan pada peristiwa dalam kehidupan sehari-hari",
+   "nasional": 31.15
+  },
+  "indikator": {
+   "nama": "Menganalisis keterkaitan beberapa besaran gerak melingkar pada peristiwa sehari-hari.",
+   "nomor": 6,
+   "nasional": 29.46
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "7": {
+  "elemen": {
+   "nama": "Kinematika",
+   "nasional": 28.08
+  },
+  "subelemen": {
+   "nama": "Gerak Lengkung",
+   "nasional": 31.15
+  },
+  "kompetensi": {
+   "nama": "Mengaitkan hubungan antar variabel dalam gerak parabola dan gerak melingkar beraturan pada peristiwa dalam kehidupan sehari-hari",
+   "nasional": 31.15
+  },
+  "indikator": {
+   "nama": "Menganalisis keterkaitan beberapa besaran gerak parabola pada peristiwa sehari-hari.",
+   "nomor": 7,
+   "nasional": 32.83
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "8": {
+  "elemen": {
+   "nama": "Dinamika",
+   "nasional": 32.44
+  },
+  "subelemen": {
+   "nama": "Hubungan Gaya dan Gerak (Hukum Newton)",
+   "nasional": 30.29
+  },
+  "kompetensi": {
+   "nama": "Mengaitkan hubungan antara gaya dan gerak pada peristiwa yang terjadi dalam kehidupan sehari-hari",
+   "nasional": 30.29
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi beberapa fenomena yang menerapkan hukum Newton yang sama.",
+   "nomor": 8,
+   "nasional": 41.95
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "9": {
+  "elemen": {
+   "nama": "Dinamika",
+   "nasional": 32.44
+  },
+  "subelemen": {
+   "nama": "Hubungan Gaya dan Gerak (Hukum Newton)",
+   "nasional": 30.29
+  },
+  "kompetensi": {
+   "nama": "Mengaitkan hubungan antara gaya dan gerak pada peristiwa yang terjadi dalam kehidupan sehari-hari",
+   "nasional": 30.29
+  },
+  "indikator": {
+   "nama": "Menganalisis keterkaitan gaya yang bekerja terhadap perubahan kondisi gerak benda pada peristiwa sehari-hari.",
+   "nomor": 9,
+   "nasional": 18.63
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "10": {
+  "elemen": {
+   "nama": "Dinamika",
+   "nasional": 32.44
+  },
+  "subelemen": {
+   "nama": "Momentum dan Impuls",
+   "nasional": 46.08
+  },
+  "kompetensi": {
+   "nama": "Menerapkan konsep momentum dan impuls bagi penyelesaian masalah sehari-hari",
+   "nasional": 46.08
+  },
+  "indikator": {
+   "nama": "Menjelaskan fenomena kehidupan sehari-hari menggunakan konsep momentum dan impuls.",
+   "nomor": 10,
+   "nasional": 46.08
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "11": {
+  "elemen": {
+   "nama": "Dinamika",
+   "nasional": 32.44
+  },
+  "subelemen": {
+   "nama": "Dinamika Rotasi (Momen Gaya dan Momen Inersia)",
+   "nasional": 23.1
+  },
+  "kompetensi": {
+   "nama": "Menerapkan konsep momen gaya dan momen inersia yang dimanfaatkan dalam kehidupan sehari-hari",
+   "nasional": 23.1
+  },
+  "indikator": {
+   "nama": "Menyelesaikan permasalahan kontekstual dan relevan menggunakan konsep dinamika rotasi terkait momen gaya dan momen inersia.",
+   "nomor": 11,
+   "nasional": 23.1
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "12": {
+  "elemen": {
+   "nama": "Fluida",
+   "nasional": 21.17
+  },
+  "subelemen": {
+   "nama": "Fluida Statis dan Dinamis",
+   "nasional": 21.17
+  },
+  "kompetensi": {
+   "nama": "Menerapkan konsep yang berkaitan dengan fluida statis dan dinamis pada teknologi yang dimanfaatkan dalam kehidupan sehari-hari",
+   "nasional": 21.17
+  },
+  "indikator": {
+   "nama": "Menentukan nilai besaran yang tidak diketahui menggunakan konsep Hukum Pascal.",
+   "nomor": 12,
+   "nasional": 30.28
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "13": {
+  "elemen": {
+   "nama": "Fluida",
+   "nasional": 21.17
+  },
+  "subelemen": {
+   "nama": "Fluida Statis dan Dinamis",
+   "nasional": 21.17
+  },
+  "kompetensi": {
+   "nama": "Menerapkan konsep yang berkaitan dengan fluida statis dan dinamis pada teknologi yang dimanfaatkan dalam kehidupan sehari-hari",
+   "nasional": 21.17
+  },
+  "indikator": {
+   "nama": "Menyelesaikan permasalahan kontekstual dan relevan menggunakan konsep hukum Archimedes.",
+   "nomor": 13,
+   "nasional": 21.52
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "14": {
+  "elemen": {
+   "nama": "Fluida",
+   "nasional": 21.17
+  },
+  "subelemen": {
+   "nama": "Fluida Statis dan Dinamis",
+   "nasional": 21.17
+  },
+  "kompetensi": {
+   "nama": "Menerapkan konsep yang berkaitan dengan fluida statis dan dinamis pada teknologi yang dimanfaatkan dalam kehidupan sehari-hari",
+   "nasional": 21.17
+  },
+  "indikator": {
+   "nama": "Menjelaskan cara kerja objek menggunakan prinsip fluida dinamis.",
+   "nomor": 14,
+   "nasional": 11.7
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "15": {
+  "elemen": {
+   "nama": "Gelombang",
+   "nasional": 37.98
+  },
+  "subelemen": {
+   "nama": "Bunyi",
+   "nasional": 22.63
+  },
+  "kompetensi": {
+   "nama": "Menganalisis keterkaitan sifat bunyi dengan parameter gelombangnya berdasarkan peristiwa dalam kehidupan sehari-hari",
+   "nasional": 22.63
+  },
+  "indikator": {
+   "nama": "Menentukan salah satu besaran fisis terkait bunyi dan gelombang menggunakan data yang disajikan.",
+   "nomor": 15,
+   "nasional": 22.63
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "16": {
+  "elemen": {
+   "nama": "Gelombang",
+   "nasional": 37.98
+  },
+  "subelemen": {
+   "nama": "Cahaya",
+   "nasional": 45.65
+  },
+  "kompetensi": {
+   "nama": "Menganalisis keterkaitan sifat cahaya dengan peristiwa dalam kehidupan sehari-hari serta penerapannya dalam cermin, lensa, dan alat optik",
+   "nasional": 45.65
+  },
+  "indikator": {
+   "nama": "Menjelaskan fenomena kehidupan sehari-hari menggunakan konsep sifat-sifat cahaya.",
+   "nomor": 16,
+   "nasional": 39.94
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "17": {
+  "elemen": {
+   "nama": "Gelombang",
+   "nasional": 37.98
+  },
+  "subelemen": {
+   "nama": "Cahaya",
+   "nasional": 45.65
+  },
+  "kompetensi": {
+   "nama": "Menganalisis keterkaitan sifat cahaya dengan peristiwa dalam kehidupan sehari-hari serta penerapannya dalam cermin, lensa, dan alat optik",
+   "nasional": 45.65
+  },
+  "indikator": {
+   "nama": "Mengevaluasi strategi-strategi dalam menyelesaikan permasalahan sehari-hari menggunakan prinsip cermin, lensa, dan alat optik.",
+   "nomor": 17,
+   "nasional": 51.35
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "18": {
+  "elemen": {
+   "nama": "Kalor dan Termodinamika",
+   "nasional": 32.45
+  },
+  "subelemen": {
+   "nama": "Kalor dan Perpindahannya",
+   "nasional": 39.77
+  },
+  "kompetensi": {
+   "nama": "Menguraikan pengaruh kalor terhadap kenaikan suhu, perubahan wujud zat, serta faktor-faktor yang mempengaruhi perpindahan kalor dalam kehidupan sehari-hari",
+   "nasional": 39.77
+  },
+  "indikator": {
+   "nama": "Menentukan jenis variabel dalam rancangan percobaan terkait konsep kalor.",
+   "nomor": 18,
+   "nasional": 31.67
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "19": {
+  "elemen": {
+   "nama": "Kalor dan Termodinamika",
+   "nasional": 32.45
+  },
+  "subelemen": {
+   "nama": "Kalor dan Perpindahannya",
+   "nasional": 39.77
+  },
+  "kompetensi": {
+   "nama": "Menguraikan pengaruh kalor terhadap kenaikan suhu, perubahan wujud zat, serta faktor-faktor yang mempengaruhi perpindahan kalor dalam kehidupan sehari-hari",
+   "nasional": 39.77
+  },
+  "indikator": {
+   "nama": "Mengevaluasi prosedur percobaan dari rancangan percobaan terkait konsep kalor.",
+   "nomor": 19,
+   "nasional": 47.88
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "20": {
+  "elemen": {
+   "nama": "Kalor dan Termodinamika",
+   "nasional": 32.45
+  },
+  "subelemen": {
+   "nama": "Gas Ideal",
+   "nasional": 22.99
+  },
+  "kompetensi": {
+   "nama": "Mengidentifikasi besaran tertentu pada perubahan suhu, tekanan, dan/atau volume gas ideal dalam ruang tertutup",
+   "nasional": 22.99
+  },
+  "indikator": {
+   "nama": "Menentukan salah satu nilai besaran fisis menggunakan konsep gas ideal.",
+   "nomor": 20,
+   "nasional": 22.99
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "21": {
+  "elemen": {
+   "nama": "Kalor dan Termodinamika",
+   "nasional": 32.45
+  },
+  "subelemen": {
+   "nama": "Termodinamika",
+   "nasional": 26.64
+  },
+  "kompetensi": {
+   "nama": "Menganalisis perubahan kalor, perubahan energi dalam, atau usaha dalam proses termodinamika",
+   "nasional": 26.64
+  },
+  "indikator": {
+   "nama": "Menganalisis salah satu besaran fisis berdasarkan data menggunakan prinsip hukum termodinamika.",
+   "nomor": 21,
+   "nasional": 26.64
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "22": {
+  "elemen": {
+   "nama": "Kalor dan Termodinamika",
+   "nasional": 32.45
+  },
+  "subelemen": {
+   "nama": "Pemanasan Global",
+   "nasional": 33.05
+  },
+  "kompetensi": {
+   "nama": "Menganalisis penyebab, proses, dan cara mengatasi permasalahan terkait dengan pemanasan global",
+   "nasional": 33.05
+  },
+  "indikator": {
+   "nama": "Menganalisis penyebab/penanganan dari anomali kondisi lingkungan akibat pemanasan global.",
+   "nomor": 22,
+   "nasional": 33.05
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "23": {
+  "elemen": {
+   "nama": "Kelistrikan",
+   "nasional": 30.27
+  },
+  "subelemen": {
+   "nama": "Listrik Statis",
+   "nasional": 21.66
+  },
+  "kompetensi": {
+   "nama": "Menganalisis keterkaitan besaran listrik statis dalam peristiwa yang terjadi dalam kehidupan sehari-hari",
+   "nasional": 21.66
+  },
+  "indikator": {
+   "nama": "Menentukan salah satu nilai besaran tertentu menggunakan konsep listrik statis.",
+   "nomor": 23,
+   "nasional": 21.66
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "24": {
+  "elemen": {
+   "nama": "Kelistrikan",
+   "nasional": 30.27
+  },
+  "subelemen": {
+   "nama": "Rangkaian Arus Searah",
+   "nasional": 34.58
+  },
+  "kompetensi": {
+   "nama": "Menguraikan hubungan antara kuat arus, tegangan, dan hambatan dalam rangkaian listrik arus searah berdasarkan hukum-hukum kelistrikan",
+   "nasional": 34.58
+  },
+  "indikator": {
+   "nama": "Memodifikasi rangkaian listrik sederhana sehingga memenuhi kondisi tertentu berdasarkan hukum kelistrikan.",
+   "nomor": 24,
+   "nasional": 26.62
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ },
+ "25": {
+  "elemen": {
+   "nama": "Kelistrikan",
+   "nasional": 30.27
+  },
+  "subelemen": {
+   "nama": "Rangkaian Arus Searah",
+   "nasional": 34.58
+  },
+  "kompetensi": {
+   "nama": "Menguraikan hubungan antara kuat arus, tegangan, dan hambatan dalam rangkaian listrik arus searah berdasarkan hukum-hukum kelistrikan",
+   "nasional": 34.58
+  },
+  "indikator": {
+   "nama": "Menganalisis keputusan berdasarkan permasalahan kontekstual sehari-hari menggunakan konsep energi dan daya listrik.",
+   "nomor": 25,
+   "nasional": 42.54
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Fisika 2025/2026 (nasional)"
+ }
+}
