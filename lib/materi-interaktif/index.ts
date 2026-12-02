@@ -48,6 +48,7 @@ import { HTML_D16 } from './d16'
 import { HTML_D17 } from './d17'
 import { HTML_D18 } from './d18'
 import { HTML_D19 } from './d19'
+import { HTML_EF01 } from './ef01'
 
 /**
  * Daftar materi interaktif, dikunci dengan kode topik Misi (`topik.id`, mis.
@@ -365,6 +366,12 @@ const DAFTAR: MateriInteraktif[] = [
     judul: 'Peluang dan Frekuensi Relatif',
     ringkas: 'Ruang sampel, peluang kejadian tunggal, dan frekuensi relatif',
     html: HTML_D19,
+  },
+  {
+    kode: 'EF-01',
+    judul: 'Bunga Majemuk dan Anuitas',
+    ringkas: 'Bunga tunggal dan majemuk, bunga efektif, dan angsuran anuitas',
+    html: HTML_EF01,
   },
 ]
 
