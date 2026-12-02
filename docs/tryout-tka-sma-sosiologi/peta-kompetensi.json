@@ -1,0 +1,602 @@
+{
+ "1": {
+  "elemen": {
+   "nama": "Sosiologi sebagai Ilmu",
+   "nasional": 57.03
+  },
+  "subelemen": {
+   "nama": "Pengertian dan perkembangan sosiologi dan manfaat sosiologi dalam kehidupan masyarakat.",
+   "nasional": 57.03
+  },
+  "kompetensi": {
+   "nama": "Mendeskripsikan dan menganalisis pengertian dan perkembangan serta manfaat sosiologi sebagai ilmu pengetahuan.",
+   "nasional": 57.03
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi fenomena sosial ke dalam ruang lingkup kajian sosiologi.",
+   "nomor": 1,
+   "nasional": 57.03
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "2": {
+  "elemen": {
+   "nama": "Hubungan dan Gejala Sosial",
+   "nasional": 54.17
+  },
+  "subelemen": {
+   "nama": "Konsep dan bentuk hubungan sosial",
+   "nasional": 57.46
+  },
+  "kompetensi": {
+   "nama": "Mengidentifikasi dan menganalisis konsep dan bentuk hubungan sosial yang terjadi di masyarakat",
+   "nasional": 57.46
+  },
+  "indikator": {
+   "nama": "Menentukan syarat interaksi sosial berdasarkan kasus yang diberikan.",
+   "nomor": 2,
+   "nasional": 57.46
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "3": {
+  "elemen": {
+   "nama": "Hubungan dan Gejala Sosial",
+   "nasional": 54.17
+  },
+  "subelemen": {
+   "nama": "Masyarakat multikultural.",
+   "nasional": 32.87
+  },
+  "kompetensi": {
+   "nama": "Menganalisis dinamika masyarakat multikultural",
+   "nasional": 32.87
+  },
+  "indikator": {
+   "nama": "Mengevaluasi ciri-ciri masyarakat multikultural.",
+   "nomor": 3,
+   "nasional": 32.87
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "4": {
+  "elemen": {
+   "nama": "Hubungan dan Gejala Sosial",
+   "nasional": 54.17
+  },
+  "subelemen": {
+   "nama": "Pembentukan kepribadian, kelompok dan lembaga sosial.",
+   "nasional": 63.44
+  },
+  "kompetensi": {
+   "nama": "Mengidentifikasi pembentukan kepribadian, kelompok dan lembaga sosial serta perannya di masyarakat.",
+   "nasional": 63.44
+  },
+  "indikator": {
+   "nama": "Menentukan bentuk hubungan sosial berdasarkan kasus yang diberikan.",
+   "nomor": 4,
+   "nasional": 55.74
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "5": {
+  "elemen": {
+   "nama": "Hubungan dan Gejala Sosial",
+   "nasional": 54.17
+  },
+  "subelemen": {
+   "nama": "Pembentukan kepribadian, kelompok dan lembaga sosial.",
+   "nasional": 63.44
+  },
+  "kompetensi": {
+   "nama": "Mengidentifikasi pembentukan kepribadian, kelompok dan lembaga sosial serta perannya di masyarakat.",
+   "nasional": 63.44
+  },
+  "indikator": {
+   "nama": "Menganalisis proses terbentuknya kelompok sosial.",
+   "nomor": 5,
+   "nasional": 71.15
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "6": {
+  "elemen": {
+   "nama": "Hubungan dan Gejala Sosial",
+   "nasional": 54.17
+  },
+  "subelemen": {
+   "nama": "Ragam gejala sosial",
+   "nasional": 53.63
+  },
+  "kompetensi": {
+   "nama": "Menjelaskan ragam gejala sosial di lingkungan sekitar.",
+   "nasional": 53.63
+  },
+  "indikator": {
+   "nama": "Mengevaluasi dampak gejala sosial terhadap masyarakat.",
+   "nomor": 6,
+   "nasional": 53.63
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "7": {
+  "elemen": {
+   "nama": "Penelitian Sosial",
+   "nasional": 41.75
+  },
+  "subelemen": {
+   "nama": "Langkah penelitian sosial dan metode penelitian.",
+   "nasional": 41.75
+  },
+  "kompetensi": {
+   "nama": "Menjelaskan dan menganalisis berbagai langkah dan metode penelitian sosial.",
+   "nasional": 41.75
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi tujuan/simpulan penelitian sosial.",
+   "nomor": 7,
+   "nasional": 38.91
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "8": {
+  "elemen": {
+   "nama": "Penelitian Sosial",
+   "nasional": 41.75
+  },
+  "subelemen": {
+   "nama": "Langkah penelitian sosial dan metode penelitian.",
+   "nasional": 41.75
+  },
+  "kompetensi": {
+   "nama": "Menjelaskan dan menganalisis berbagai langkah dan metode penelitian sosial.",
+   "nasional": 41.75
+  },
+  "indikator": {
+   "nama": "Menentukan struktur dan sistematika penelitian sosial.",
+   "nomor": 8,
+   "nasional": 41.85
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "9": {
+  "elemen": {
+   "nama": "Penelitian Sosial",
+   "nasional": 41.75
+  },
+  "subelemen": {
+   "nama": "Langkah penelitian sosial dan metode penelitian.",
+   "nasional": 41.75
+  },
+  "kompetensi": {
+   "nama": "Menjelaskan dan menganalisis berbagai langkah dan metode penelitian sosial.",
+   "nasional": 41.75
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi metode penelitian sosial berdasarkan kasus yang diberikan.",
+   "nomor": 9,
+   "nasional": 23.1
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "10": {
+  "elemen": {
+   "nama": "Penelitian Sosial",
+   "nasional": 41.75
+  },
+  "subelemen": {
+   "nama": "Langkah penelitian sosial dan metode penelitian.",
+   "nasional": 41.75
+  },
+  "kompetensi": {
+   "nama": "Menjelaskan dan menganalisis berbagai langkah dan metode penelitian sosial.",
+   "nasional": 41.75
+  },
+  "indikator": {
+   "nama": "Mengevaluasi manfaat hasil penelitian sosial.",
+   "nomor": 10,
+   "nasional": 47.78
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "11": {
+  "elemen": {
+   "nama": "Penelitian Sosial",
+   "nasional": 41.75
+  },
+  "subelemen": {
+   "nama": "Langkah penelitian sosial dan metode penelitian.",
+   "nasional": 41.75
+  },
+  "kompetensi": {
+   "nama": "Menjelaskan dan menganalisis berbagai langkah dan metode penelitian sosial.",
+   "nasional": 41.75
+  },
+  "indikator": {
+   "nama": "Menginterpretasi hasil penelitian sosial.",
+   "nomor": 11,
+   "nasional": 55.64
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "12": {
+  "elemen": {
+   "nama": "Penelitian Sosial",
+   "nasional": 41.75
+  },
+  "subelemen": {
+   "nama": "Langkah penelitian sosial dan metode penelitian.",
+   "nasional": 41.75
+  },
+  "kompetensi": {
+   "nama": "Menjelaskan dan menganalisis berbagai langkah dan metode penelitian sosial.",
+   "nasional": 41.75
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi teknik penelitian sosial berdasarkan kasus yang diberikan.",
+   "nomor": 12,
+   "nasional": 46.16
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "13": {
+  "elemen": {
+   "nama": "Penelitian Sosial",
+   "nasional": 41.75
+  },
+  "subelemen": {
+   "nama": "Langkah penelitian sosial dan metode penelitian.",
+   "nasional": 41.75
+  },
+  "kompetensi": {
+   "nama": "Menjelaskan dan menganalisis berbagai langkah dan metode penelitian sosial.",
+   "nasional": 41.75
+  },
+  "indikator": {
+   "nama": "Menentukan rancangan penelitian berdasarkan kasus yang diberikan.",
+   "nomor": 13,
+   "nasional": 38.84
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "14": {
+  "elemen": {
+   "nama": "Kelompok Sosial, Kesetaraan, dan Konflik Sosial",
+   "nasional": 50.0
+  },
+  "subelemen": {
+   "nama": "Konflik sosial dan penanganan konflik.",
+   "nasional": 40.08
+  },
+  "kompetensi": {
+   "nama": "Mendeskripsikan berbagai konsep konflik sosial dan menganalisis berbagai upaya penanganan konflik.",
+   "nasional": 40.08
+  },
+  "indikator": {
+   "nama": "Menentukan bentuk konflik sosial berdasarkan kasus yang diberikan.",
+   "nomor": 14,
+   "nasional": 24.49
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "15": {
+  "elemen": {
+   "nama": "Kelompok Sosial, Kesetaraan, dan Konflik Sosial",
+   "nasional": 50.0
+  },
+  "subelemen": {
+   "nama": "Konflik sosial dan penanganan konflik.",
+   "nasional": 40.08
+  },
+  "kompetensi": {
+   "nama": "Mendeskripsikan berbagai konsep konflik sosial dan menganalisis berbagai upaya penanganan konflik.",
+   "nasional": 40.08
+  },
+  "indikator": {
+   "nama": "Menentukan rekomendasi penanganan konflik pada kasus sosial.",
+   "nomor": 15,
+   "nasional": 43.69
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "16": {
+  "elemen": {
+   "nama": "Kelompok Sosial, Kesetaraan, dan Konflik Sosial",
+   "nasional": 50.0
+  },
+  "subelemen": {
+   "nama": "Konflik sosial dan penanganan konflik.",
+   "nasional": 40.08
+  },
+  "kompetensi": {
+   "nama": "Mendeskripsikan berbagai konsep konflik sosial dan menganalisis berbagai upaya penanganan konflik.",
+   "nasional": 40.08
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi penyebab konflik sosial.",
+   "nomor": 16,
+   "nasional": 52.06
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "17": {
+  "elemen": {
+   "nama": "Kelompok Sosial, Kesetaraan, dan Konflik Sosial",
+   "nasional": 50.0
+  },
+  "subelemen": {
+   "nama": "Ketidaksetaraan sosial dan upaya mewujudkan kesetaraan sosial.",
+   "nasional": 53.78
+  },
+  "kompetensi": {
+   "nama": "Memahami faktor yang memengaruhi ketidaksetaraan sosial dan menganalisis upaya mewujudkan kesetaraan sosial",
+   "nasional": 53.78
+  },
+  "indikator": {
+   "nama": "Menganalisis upaya membangun perdamaian pada kasus konflik sosial.",
+   "nomor": 17,
+   "nasional": 61.25
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "18": {
+  "elemen": {
+   "nama": "Kelompok Sosial, Kesetaraan, dan Konflik Sosial",
+   "nasional": 50.0
+  },
+  "subelemen": {
+   "nama": "Ketidaksetaraan sosial dan upaya mewujudkan kesetaraan sosial.",
+   "nasional": 53.78
+  },
+  "kompetensi": {
+   "nama": "Memahami faktor yang memengaruhi ketidaksetaraan sosial dan menganalisis upaya mewujudkan kesetaraan sosial",
+   "nasional": 53.78
+  },
+  "indikator": {
+   "nama": "Menganalisis faktor penyebab ketidaksetaraan.",
+   "nomor": 19,
+   "nasional": 42.36
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "19": {
+  "elemen": {
+   "nama": "Kelompok Sosial, Kesetaraan, dan Konflik Sosial",
+   "nasional": 50.0
+  },
+  "subelemen": {
+   "nama": "Ketidaksetaraan sosial dan upaya mewujudkan kesetaraan sosial.",
+   "nasional": 53.78
+  },
+  "kompetensi": {
+   "nama": "Memahami faktor yang memengaruhi ketidaksetaraan sosial dan menganalisis upaya mewujudkan kesetaraan sosial",
+   "nasional": 53.78
+  },
+  "indikator": {
+   "nama": "Mengevaluasi dampak ketidaksetaraan sosial terhadap masyarakat.",
+   "nomor": 20,
+   "nasional": 49.92
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "20": {
+  "elemen": {
+   "nama": "Kelompok Sosial, Kesetaraan, dan Konflik Sosial",
+   "nasional": 50.0
+  },
+  "subelemen": {
+   "nama": "Ketidaksetaraan sosial dan upaya mewujudkan kesetaraan sosial.",
+   "nasional": 53.78
+  },
+  "kompetensi": {
+   "nama": "Memahami faktor yang memengaruhi ketidaksetaraan sosial dan menganalisis upaya mewujudkan kesetaraan sosial",
+   "nasional": 53.78
+  },
+  "indikator": {
+   "nama": "Menentukan prinsip kesetaraan yang diterapkan pada kasus yang diberikan.",
+   "nomor": 21,
+   "nasional": 61.58
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "21": {
+  "elemen": {
+   "nama": "Kelompok Sosial, Kesetaraan, dan Konflik Sosial",
+   "nasional": 50.0
+  },
+  "subelemen": {
+   "nama": "Konsep Kelompok Sosial dan dinamika Kelompok Sosial.",
+   "nasional": 57.31
+  },
+  "kompetensi": {
+   "nama": "Mengidentifikasi, menjelaskan, dan menganalisis berbagai kelompok sosial dengan dinamikanya.",
+   "nasional": 57.31
+  },
+  "indikator": {
+   "nama": "Mengkategorikan perbedaan kelompok sosial.",
+   "nomor": 18,
+   "nasional": 53.34
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "22": {
+  "elemen": {
+   "nama": "Kelompok Sosial, Kesetaraan, dan Konflik Sosial",
+   "nasional": 50.0
+  },
+  "subelemen": {
+   "nama": "Konsep Kelompok Sosial dan dinamika Kelompok Sosial.",
+   "nasional": 57.31
+  },
+  "kompetensi": {
+   "nama": "Mengidentifikasi, menjelaskan, dan menganalisis berbagai kelompok sosial dengan dinamikanya.",
+   "nasional": 57.31
+  },
+  "indikator": {
+   "nama": "Menganalisis dinamika permasalahan sosial yang terjadi.",
+   "nomor": 22,
+   "nasional": 61.28
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "23": {
+  "elemen": {
+   "nama": "Perubahan Sosial dan Globalisasi",
+   "nasional": 48.99
+  },
+  "subelemen": {
+   "nama": "Globalisasi dan dampak globalisasi.",
+   "nasional": 48.19
+  },
+  "kompetensi": {
+   "nama": "Menjelaskan dan menganalisis pengaruh globalisasi dan dampaknya",
+   "nasional": 48.19
+  },
+  "indikator": {
+   "nama": "Mengevaluasi dampak globalisasi terhadap ketimpangan sosial.",
+   "nomor": 23,
+   "nasional": 39.29
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "24": {
+  "elemen": {
+   "nama": "Perubahan Sosial dan Globalisasi",
+   "nasional": 48.99
+  },
+  "subelemen": {
+   "nama": "Globalisasi dan dampak globalisasi.",
+   "nasional": 48.19
+  },
+  "kompetensi": {
+   "nama": "Menjelaskan dan menganalisis pengaruh globalisasi dan dampaknya",
+   "nasional": 48.19
+  },
+  "indikator": {
+   "nama": "Menentukan pengaruh globalisasi pada perubahan sosial di masyarakat.",
+   "nomor": 24,
+   "nasional": 59.26
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "25": {
+  "elemen": {
+   "nama": "Perubahan Sosial dan Globalisasi",
+   "nasional": 48.99
+  },
+  "subelemen": {
+   "nama": "Globalisasi dan dampak globalisasi.",
+   "nasional": 48.19
+  },
+  "kompetensi": {
+   "nama": "Menjelaskan dan menganalisis pengaruh globalisasi dan dampaknya",
+   "nasional": 48.19
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi masalah sosial akibat globalisasi.",
+   "nomor": 27,
+   "nasional": 46.02
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "26": {
+  "elemen": {
+   "nama": "Perubahan Sosial dan Globalisasi",
+   "nasional": 48.99
+  },
+  "subelemen": {
+   "nama": "Bentuk-bentuk perubahan sosial dan dampaknya.",
+   "nasional": 48.71
+  },
+  "kompetensi": {
+   "nama": "Mengidentifikasi bentuk-bentuk perubahan sosial dan menganalisis dampak perubahan sosial.",
+   "nasional": 48.71
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi bentuk perubahan sosial pada kasus yang diberikan.",
+   "nomor": 25,
+   "nasional": 50.66
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "27": {
+  "elemen": {
+   "nama": "Perubahan Sosial dan Globalisasi",
+   "nasional": 48.99
+  },
+  "subelemen": {
+   "nama": "Bentuk-bentuk perubahan sosial dan dampaknya.",
+   "nasional": 48.71
+  },
+  "kompetensi": {
+   "nama": "Mengidentifikasi bentuk-bentuk perubahan sosial dan menganalisis dampak perubahan sosial.",
+   "nasional": 48.71
+  },
+  "indikator": {
+   "nama": "Menganalisis dampak perubahan sosial berdasarkan kasus yang diberikan.",
+   "nomor": 26,
+   "nasional": 46.76
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "28": {
+  "elemen": {
+   "nama": "Perubahan Sosial dan Globalisasi",
+   "nasional": 48.99
+  },
+  "subelemen": {
+   "nama": "Sikap kritis globalisasi.",
+   "nasional": 49.98
+  },
+  "kompetensi": {
+   "nama": "Menganalisis fenomena sosial yang dipengaruhi globalisasi secara kritis.",
+   "nasional": 49.98
+  },
+  "indikator": {
+   "nama": "Menentukan solusi kritis terhadap perubahan sosial di masyarakat.",
+   "nomor": 28,
+   "nasional": 53.12
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "29": {
+  "elemen": {
+   "nama": "Perubahan Sosial dan Globalisasi",
+   "nasional": 48.99
+  },
+  "subelemen": {
+   "nama": "Sikap kritis globalisasi.",
+   "nasional": 49.98
+  },
+  "kompetensi": {
+   "nama": "Menganalisis fenomena sosial yang dipengaruhi globalisasi secara kritis.",
+   "nasional": 49.98
+  },
+  "indikator": {
+   "nama": "Menentukan rekomendasi sikap kritis dalam menghadapi globalisasi.",
+   "nomor": 29,
+   "nasional": 29.38
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ },
+ "30": {
+  "elemen": {
+   "nama": "Perubahan Sosial dan Globalisasi",
+   "nasional": 48.99
+  },
+  "subelemen": {
+   "nama": "Sikap kritis globalisasi.",
+   "nasional": 49.98
+  },
+  "kompetensi": {
+   "nama": "Menganalisis fenomena sosial yang dipengaruhi globalisasi secara kritis.",
+   "nasional": 49.98
+  },
+  "indikator": {
+   "nama": "Menentukan langkah penguatan budaya lokal dalam menghadapi globalisasi.",
+   "nomor": 30,
+   "nasional": 67.43
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Sosiologi 2025/2026 (nasional)"
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "catatan": "Kunci dikerjakan Claude; situs tidak menampilkan kunci.",
+ "kunci": {
+  "1": {
+   "indikator": 1,
+   "jenis": "mcq_single",
+   "jawaban": "Perubahan nilai sosial yang memengaruhi interaksi antarwarga.",
+   "alasan": "Hilangnya gotong royong adalah perubahan nilai sosial yang memengaruhi interaksi antarwarga.",
+   "periksa": false
+  },
+  "2": {
+   "indikator": 2,
+   "jenis": "mcq_single",
+   "jawaban": "Komunikasi tetap terjalin melalui media daring.",
+   "alasan": "Interaksi tetap terjadi karena komunikasi masih terjalin lewat media daring.",
+   "periksa": false
+  },
+  "3": {
+   "indikator": 3,
+   "jenis": "mcq_single",
+   "jawaban": "Bersifat tidak eksklusif untuk satu kelompok etnik melainkan inklusif dan terbuka bagi semua etnik yang hidup di Indonesia.",
+   "alasan": "Sumpah Pemuda bersifat inklusif dan terbuka bagi semua etnik, ciri multikulturalisme (bukan asimilasi atau penghapusan identitas).",
+   "periksa": false
+  },
+  "4": {
+   "indikator": 4,
+   "jenis": "mcq_single",
+   "jawaban": "Akomodasi, karena terdapat upaya meredakan ketegangan dengan kesepakatan bersama dan saling membantu.",
+   "alasan": "Kedua kelompok meredakan ketegangan lewat kesepakatan dan kerja sama, tetap mempertahankan budaya masing-masing: akomodasi.",
+   "periksa": false
+  },
+  "5": {
+   "indikator": 5,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "Kekerasan berulang (lima kasus serupa) yang meresahkan dan menyimpang dari norma adalah gejala sosial; pernyataan 3 bertentangan dengan teks.",
+   "periksa": false
+  },
+  "6": {
+   "indikator": 6,
+   "jenis": "mcq_single",
+   "jawaban": "Kenaikan harga terjadi seiring penurunan pasokan pangan karena banyak lahan yang tidak tergarap.",
+   "alasan": "Infografis menyebut pedesaan sebagai penghasil utama pangan; bila urbanisasi berlanjut lahan tak tergarap, pasokan pangan turun dan harga naik.",
+   "periksa": false
+  },
+  "7": {
+   "indikator": 7,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Untuk mengidentifikasi kesempatan dan peran yang dapat diambil perempuan dalam aktivitas politik di partai.",
+    "Untuk memahami kontribusi spesifik perempuan terhadap dinamika dan keputusan politik di dalam partai.",
+    "Untuk mengetahui sejauh mana kesetaraan gender terwujud dalam struktur dan praktik partai politik."
+   ],
+   "alasan": "Tujuan penelitian kualitatif studi kasus: mengidentifikasi peran, memahami kontribusi, dan mengetahui kesetaraan gender dalam partai. C dan E mengukur korelasi/pengaruh, ciri kuantitatif.",
+   "periksa": false
+  },
+  "8": {
+   "indikator": 8,
+   "jenis": "mcq_single",
+   "jawaban": "Mengumpulkan data melalui wawancara, observasi, dan dokumentasi dan Mengolah dan menganalisis data hasil penelitian.",
+   "alasan": "Tahap pelaksanaan: pengumpulan data lalu pengolahan dan analisis data. Landasan teori dan latar belakang adalah tahap persiapan. PERIKSA: C (kesimpulan dan rekomendasi) juga bisa dianggap tahap pelaksanaan/pelaporan.",
+   "periksa": true
+  },
+  "9": {
+   "indikator": 9,
+   "jenis": "mcq_single",
+   "jawaban": "Penelitian kuantitatif dengan teknik penentuan sampel simple random sampling berdasarkan rentang usia yang diambil secara acak untuk menganalisis pengaruh penggunaan media sosial terhadap tingkat kenakalan remaja.",
+   "alasan": "Kuesioner kepada 150 remaja untuk mengukur dua variabel adalah penelitian kuantitatif dengan sampel acak.",
+   "periksa": false
+  },
+  "10": {
+   "indikator": 10,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Menambah wawasan tentang dampak fisik, psikologis maupun sosial yang dialami oleh pengemis di bawah umur.",
+    "Memberikan solusi atau saran kepada pemerintah untuk dapat dijadikan sebagai dasar pengambilan kebijakan.",
+    "Menjadi referensi utama bagi penelitian selanjutnya dan memberikan manfaat bagi para pembaca."
+   ],
+   "alasan": "Kontribusi penelitian sosial: menambah wawasan (A), dasar kebijakan (B), dan referensi penelitian lanjutan (C). D dan E bukan dampak langsung penelitian.",
+   "periksa": false
+  },
+  "11": {
+   "indikator": 11,
+   "jenis": "mcq_single",
+   "jawaban": "Kegiatan bersih sungai adalah yang paling populer dan menarik partisipasi komunitas terbanyak.",
+   "alasan": "Grafik: bersih sungai 120, penanaman pohon 80, daur ulang 50; paling populer adalah bersih sungai.",
+   "periksa": false
+  },
+  "12": {
+   "indikator": 12,
+   "jenis": "mcq_single",
+   "jawaban": "Stratified Random Sampling, karena sampel diambil dari kelompok kelas yang berbeda agar hasil mencerminkan perbedaan usia dan kematangan.",
+   "alasan": "Sampel dari tiga jenjang kelas (strata) memakai stratified random sampling.",
+   "periksa": false
+  },
+  "13": {
+   "indikator": 13,
+   "jenis": "mcq_single",
+   "jawaban": "Peneliti membuat panduan wawancara yang diturunkan dari rumusan masalah penelitian, lalu melakukan pengumpulan data, mengecek kelengkapan jawaban, mengidentifikasi hasil jawaban, lalu mengelompokkannya dalam kategori yang sama.",
+   "alasan": "Tabel tema, subtema, dan kutipan informan adalah hasil wawancara: panduan wawancara dari rumusan masalah, pengumpulan data, pengecekan, lalu pengelompokan ke kategori. PERIKSA: D juga memuat panduan wawancara.",
+   "periksa": true
+  },
+  "14": {
+   "indikator": 14,
+   "jenis": "mcq_single",
+   "jawaban": "Konflik antarkelompok kepentingan karena adanya perbedaan kepentingan ekonomi yang berbeda.",
+   "alasan": "Pedagang pasar tradisional dan pengelola mal berbeda kepentingan ekonomi: konflik antarkelompok kepentingan.",
+   "periksa": false
+  },
+  "15": {
+   "indikator": 15,
+   "jenis": "mcq_single",
+   "jawaban": "Melakukan dialog multi-pihak yang melibatkan pemerintah, akademisi, dan organisasi non pemerintah untuk membangun pemahaman bersama.",
+   "alasan": "Mediasi awal gagal; dialog multipihak (pemerintah, akademisi, LSM) membangun pemahaman bersama untuk damai berkelanjutan.",
+   "periksa": false
+  },
+  "16": {
+   "indikator": 16,
+   "jenis": "mcq_single",
+   "jawaban": "Terjadi benturan kepentingan antara perusahaan dan hak masyarakat adat atas lahan.",
+   "alasan": "Penyebab utama: benturan kepentingan perusahaan dan hak masyarakat adat atas lahan. PERIKSA: D (kurang komunikasi dan partisipasi) juga muncul di teks.",
+   "periksa": true
+  },
+  "17": {
+   "indikator": 17,
+   "jenis": "mcq_single",
+   "jawaban": "Melakukan dialog untuk menciptakan kesepakatan yang inklusif.",
+   "alasan": "Kesepakatan inklusif dicapai lewat dialog yang difasilitasi tim perdamaian.",
+   "periksa": false
+  },
+  "18": {
+   "indikator": 19,
+   "jenis": "mcq_single",
+   "jawaban": "Ketidakadilan dalam pengambilan keputusan musyawarah membentuk jarak sosial antar kelompok dan menurunkan rasa dihargai.",
+   "alasan": "Pemicu awal: kelompok lain jarang dilibatkan dalam musyawarah. PERIKSA: A dan D hampir sama, B juga dapat dipertahankan.",
+   "periksa": true
+  },
+  "19": {
+   "indikator": 20,
+   "jenis": "mcq_single",
+   "jawaban": "Menimbulkan aksi protes masyarakat miskin untuk menyuarakan pendapat.",
+   "alasan": "Ketidakpuasan masyarakat miskin berdampak pada aksi protes menyuarakan pendapat. PERIKSA: B, C, dan E juga dapat dipertahankan.",
+   "periksa": true
+  },
+  "20": {
+   "indikator": 21,
+   "jenis": "mcq_single",
+   "jawaban": "Kesetaraan kesempatan, karena siswa diberi peluang yang setara untuk maju.",
+   "alasan": "Beasiswa mempertimbangkan latar belakang ekonomi dan akses: kesetaraan kesempatan.",
+   "periksa": false
+  },
+  "21": {
+   "indikator": 18,
+   "jenis": "mcq_single",
+   "jawaban": "Organisasi OSIS menunjukkan kelompok sekunder yang dicirikan oleh hubungan yang lebih formal, impersonal, dan berdasarkan tujuan atau kepentingan tertentu.",
+   "alasan": "Infografis: kelompok sekunder bersifat formal dan berorientasi tujuan, contohnya organisasi sekolah (OSIS). Pilihan lain menukar jenis kelompoknya.",
+   "periksa": false
+  },
+  "22": {
+   "indikator": 22,
+   "jenis": "mcq_single",
+   "jawaban": "Akses yang tidak merata terhadap layanan dasar dan ketidakberpihakan kebijakan yang menyebabkan warga terpinggirkan dan tidak mendapat layanan memadai.",
+   "alasan": "Ketimpangan meningkatkan kemiskinan karena akses layanan dasar tidak merata dan kebijakan tidak berpihak.",
+   "periksa": false
+  },
+  "23": {
+   "indikator": 23,
+   "jenis": "mcq_single",
+   "jawaban": "Kesenjangan sosial pada kasus terjadi karena kurangnya perencanaan dan peran pemerintah dalam pembangunan ekonomi.",
+   "alasan": "Pembangunan terpusat dan upah rendah dibiarkan: kurangnya perencanaan dan peran pemerintah. PERIKSA: B (alienasi) juga mungkin dimaksud.",
+   "periksa": true
+  },
+  "24": {
+   "indikator": 24,
+   "jenis": "mcq_single",
+   "jawaban": "Globalisasi menyebabkan peningkatan aktivitas jual beli melalui platform digital.",
+   "alasan": "Dampak ekonomi paling menonjol: meningkatnya jual beli lewat platform digital.",
+   "periksa": false
+  },
+  "25": {
+   "indikator": 27,
+   "jenis": "mcq_single",
+   "jawaban": "Globalisasi memungkinkan penyebaran informasi, termasuk hoaks, secara cepat dan masif melintasi batas geografis.",
+   "alasan": "Globalisasi mempercepat penyebaran informasi, termasuk hoaks, melintasi batas geografis.",
+   "periksa": false
+  },
+  "26": {
+   "indikator": 25,
+   "jenis": "mcq_single",
+   "jawaban": "Teknologi memudahkan akses nilai baru karena siswa terbiasa informasi global, mencerminkan pola pikir masyarakat yang terbuka.",
+   "alasan": "Siswa terbiasa dengan informasi global dan membuka diri pada nilai baru: pola pikir terbuka. PERIKSA: semua pilihan masuk akal, kunci bergantung penafsiran.",
+   "periksa": true
+  },
+  "27": {
+   "indikator": 26,
+   "jenis": "mcq_single",
+   "jawaban": "Rasa memiliki terhadap komunitas perlahan terkikis karena kurangnya keterlibatan.",
+   "alasan": "Dampak jangka panjang: rasa memiliki terhadap komunitas terkikis karena kurang terlibat. PERIKSA: A dan B juga dapat dipertahankan.",
+   "periksa": true
+  },
+  "28": {
+   "indikator": 28,
+   "jenis": "mcq_single",
+   "jawaban": "Menanamkan rasa bangga terhadap budaya lokal sambil tetap membuka ruang eksplorasi budaya luar.",
+   "alasan": "Menanamkan rasa bangga budaya lokal sambil membuka ruang eksplorasi budaya luar.",
+   "periksa": false
+  },
+  "29": {
+   "indikator": 29,
+   "jenis": "mcq_single",
+   "jawaban": "Membangun pusat riset yang berkonsentrasi pada lingkungan agar menghasilkan strategi dan pembangunan berkelanjutan.",
+   "alasan": "Institusi pendidikan tinggi berkontribusi lewat pusat riset lingkungan untuk strategi dan pembangunan berkelanjutan.",
+   "periksa": false
+  },
+  "30": {
+   "indikator": 30,
+   "jenis": "mcq_single",
+   "jawaban": "Mengampanyekan gaya hidup lokal melalui media sosial dengan pendekatan visual modern.",
+   "alasan": "Pemuda menjaga nilai budaya dengan mengampanyekan gaya hidup lokal lewat media sosial. Pilihan lain mengomersialkan atau menggeser makna tradisi.",
+   "periksa": false
+  }
+ }
+}
