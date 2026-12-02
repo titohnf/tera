@@ -1,0 +1,662 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try out TKA Bahasa Inggris Lanjut SMA, 30 contoh soal resmi Pusat Asesmen Pendidikan (daya serap TKA 2025/2026, Bahasa Inggris Lanjut SMA/SMK), urutan = urutan halaman daya serap. Kunci buatan Claude, perlu ditinjau guru Bahasa Inggris Lanjut.",
+ "butir": [
+  {
+   "type": "mcq_multi",
+   "prompt": "Balancing Our Online and Offline Selves\n\r\nIn today’s world, the line between our online and offline lives is becoming less clear. Many people create ideal versions of themselves on social media, which often do not fully match who they really are. This difference is called \"digital dissonance\"—the gap between how we present ourselves online and who we truly are in real life. This can affect our mental health and the quality of our relationships.\nFirst, the pressure to keep a perfect online image can cause stress, anxiety, and low self-esteem. When we compare ourselves to the happy and successful posts of others, we may feel like we are not good enough. It is important to remember that what we see online is only a small part of someone’s life, not the whole story. Reminding ourselves of this can reduce the harmful effects of unrealistic comparisons and improve our self-worth.\nSecond, carefully crafted online personas can reduce honesty in real-life interactions. People might act differently online to gain approval or likes. This can harm genuine communication and relationships. Over time, this may create distance between friends or family members who feel they no longer know the “real” person behind the screen.\nTo address this, we need to be mindful and responsible when using digital platforms. Being mindful means paying attention to whether our online behavior reflects our true values. It means thinking carefully before posting, being honest about our experiences, and understanding that social media is not the only way to measure success. Practicing digital mindfulness can help us use technology in a healthier, more balanced way.\nBy staying true to ourselves both online and offline, we can enjoy the benefits of technology without losing our authenticity. This balance helps us build better self-confidence and stronger, more meaningful relationships. In a connected world, being mindful of how we present ourselves online leads to a more honest and peaceful life.\n\r\nAdapted from:\nhttps://medium.com/@alextimofte/the-vanishing-line-where-our-online-and-offline-selves-meet-90188f187b42\n\n[pertanyaan]\n\nWhat are the negative effects of online life on a person's mental health?\nThere is more than one correct answer. Click on every correct answer.",
+   "options": {
+    "choices": [
+     "It may distance friends or family.",
+     "It can lower self-confidence.",
+     "It can reduce honesty.",
+     "It may cause anxiety.",
+     "It can lead to stress."
+    ]
+   },
+   "correct_answer": [
+    "It can lower self-confidence.",
+    "It may cause anxiety.",
+    "It can lead to stress."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Efek negatif pada kesehatan mental menurut teks: stres, kecemasan, dan harga diri rendah (B, D, E). A dan C adalah dampak pada hubungan dan kejujuran, bukan kesehatan mental. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "The Rise of Finfluencers\n\r\nIn today’s rapidly evolving digital age, understanding personal finance has become essential—yet many still find investing, budgeting, and growing wealth difficult to grasp. That’s where financial influencers, or “finfluencers,” play a crucial role. These individuals simplify complex financial topics, making them accessible to a broader audience and empowering people to make informed financial choices.\nFinfluencers share useful advice on managing money, from saving and investing to tackling debt. Unlike conservative advisors, they utilize social media and create short videos as tools to educate followers. A study in 2023 found that 76% of people learn faster through visual and short form content vs. traditional articles. Therefore, whether you're just starting to study the stock market or trying to structure monthly budget, finfluencers provide real, practical, and easy-to-understand insights.\nOne of the major advantages of following finfluencers is their openness. Many share their personal experiences, including financial wins and setbacks, which builds authenticity and trust. A survey in 2024 reveals that 78% of consumers trust ‘people like themselves’ or relatable experts over corporations. This shows their authenticity will drive positive result. Furthermore, they also stay current with economic trends, cryptocurrency updates, and passive income ideas, which help their audiences stay ahead in a shifting financial landscape.\nAdditionally, finfluencers serve as motivation by sharing relatable success stories and encouraging habits like saving for early retirement or building financial independence. Some even help protect their followers by debunking financial myths and warning against high-risk ventures like meme stocks and speculative crypto schemes.\nWith the right guidance, you can become more financially empowered. There's no need to navigate your financial journey alone when credible, expert advice is just a scroll away. Start learning from finfluencers today and begin shaping a more secure financial future.\n\r\nAdapted from:\n1. https://artafinance.com/insights/gen-z-in-crisis-money-mental-health-and-the-fight-for-stability#whats-fueling-the-crisis\n2. ⁠⁠https://www.wesleyan.co.uk/the-next-step/blog/detail/financial-influencers\n3. ⁠https://dfpi.ca.gov/news/insights/social-media-finfluencers-who-should-you-trust/\n4. ⁠https://www.simplyacademy.com/news-post/the-impact-of-finfluencers-on-the-financial-advice-sector/\n5. ⁠https://www.youtube.com/watch?v=ILsXSJeF9Xc&ab_channel=ThePlainBagel\n\n[pertanyaan]\n\nPeople learn more easily from finfluencers and believe in them because the people ...",
+   "options": {
+    "choices": [
+     "enjoy finfluencers’ short contents and think they have things in common.",
+     "no longer believe in traditional advisors because they are out of date.",
+     "anticipate a financial change which require guidance from finfluencers.",
+     "are facing more complicated financial issues that are difficult to tackle.",
+     "have used social media frequently in recent years and trust them more."
+    ]
+   },
+   "correct_answer": "enjoy finfluencers’ short contents and think they have things in common.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Orang lebih mudah belajar dari finfluencer karena kontennya pendek dan mereka merasa punya kesamaan (relatable). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "The Influence of Buy Now Pay Later (BNPL) Existence on the Level of Impulsive Buying Behavior in Society\n\r\nThe impact of the Buy Now Pay Later (BNPL) system is evident in individual behaviors, where it can ease payments in urgent situations, particularly when buying necessary items rather than merely desired ones, especially when financial conditions are inadequate. This phenomenon is notably prevalent among individuals aged 18 to 21 years, as late adolescents are still influenced by various internal and external psychological factors, which hampers their ability to self-regulate.\nThe findings from a study highlight the significant impact of BNPL on impulsive buying behavior among e-commerce users in Indonesia. The increasing integration of pay later options within e-commerce platforms offers a convenient solution for users to defer payments. This convenience, while beneficial for those in need of flexible financial solutions, inadvertently encourages users to make more impulsive purchases, driven by the perceived ease and lack of immediate financial commitment.\nOne notable aspect observed in the study is the correlation between gender and shopping frequency, with women showing a higher tendency for frequent shopping compared to men. Women, for example, tend to be more responsive to promotions and discounts, especially in ecommerce, where targeted advertisements are tailored to attract shoppers with offers that appeal to their preferences.\nAdditionally, the convenience of shopping from home and the availability of various options for household, personal care, and family needs align more closely with women’s purchasing behavior patterns. Technological advancements in online transactions have made shopping easier and more accessible than ever before. Features like BNPL not only add flexibility but also make the purchasing process more seamless.\nTo wrap up, the BNPL system has two sides: the positive aspect, which assists users in acquiring essential products during financial crises and represents an innovation in payment methods; and the negative aspect, where this system may encourage consumerist behavior and lead to impulsive buying tendencies within society.\n\r\nAdapted from:\nhttps://journal.unm.ac.id/index.php/JE3S/article/download/4659/2722\n\n[pertanyaan]\n\nWhich statement supports the study result about BNPL impact on consumerism?",
+   "options": {
+    "choices": [
+     "Simplified payments via BNPL can prompt impulsive purchases.",
+     "Adults who manage spending well are the main BNPL users.",
+     "BNPL drives customers to seek unnecessary promotions.",
+     "Payment preferences such as BNPL affects global economic conditions.",
+     "BNPL offers a convenient lifestyle for young adults aged 18-21 years old."
+    ]
+   },
+   "correct_answer": "Simplified payments via BNPL can prompt impulsive purchases.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kemudahan pembayaran BNPL mendorong pembelian impulsif, sesuai hasil studi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Do Electric Vehicles Shape a Sustainable Future?\n\r\nThe growing popularity of electric vehicles (EVs) has sparked global discussions about their role in shaping a sustainable future. As nations strive to reduce carbon emissions and transition to cleaner energy sources, EVs have been widely promoted as a practical alternative to traditional gasoline-powered cars. However, despite their many benefits, the future of electric vehicles remains a topic of debate due to various challenges that must still be addressed.\nOn the one hand, the advantages of electric vehicles are clear. EVs produce zero tailpipe emissions, which means they do not release harmful gases such as carbon dioxide or nitrogen oxide that contribute to air pollution and climate change. Furthermore, they are quieter, reducing noise pollution in cities. As battery technology improves, EVs can travel longer distances, making them more convenient for everyday use. Additionally, governments around the world are offering financial incentives, including tax breaks and subsidies, to encourage people to buy electric cars, making them more affordable than ever before.\nOn the other hand, there are still several drawbacks to consider. One major concern is the limited availability of charging stations, especially in rural or remote areas, which makes long-distance travel more difficult. Charging times can also be inconvenient compared to the quick refueling of conventional cars. Another issue is the environmental cost of battery production. Mining for lithium and other rare materials used in EV batteries can harm ecosystems and involve high energy use. Moreover, disposing of used batteries poses a long-term environmental risk unless proper recycling methods are widely adopted.\nIn conclusion, while electric vehicles offer a promising solution to some of the world’s most pressing environmental problems, their future success depends on addressing current limitations. Investment in charging infrastructure, sustainable battery production, and public awareness will be essential to ensure that EVs are not only clean but also practical and accessible for everyone. The future of transportation may well be electric, but it will require careful planning and cooperation among governments, industries, and individuals to realize its full potential.\n\r\nAdapted from:\nSME News Service. (2025, July 12). Electric vehicles: The road ahead - Benefits, drawbacks & what the future holds. Sustainability ME News. https://www.sustainabilitymenews.com/transport/electric-vehicles-the-road-ahead-benefits-drawbacks-what-the-future-holds\nThe Lifeology Editorial Team. (2024, July 3). Advantages and disadvantages of electric vehicles: A comprehensive analysis. Lifeology. https://thelifeology.com/advantages-and-disadvantages-of-electric-vehicles/2024\nAlanazi, F. (2023). Electric vehicles: benefits, challenges, and potential solutions for widespread adaptation. Applied sciences, 13(10), 6016.\n\n[pertanyaan]\n\nAccording to the text, why are electric vehicles considered better for the environment?",
+   "options": {
+    "choices": [
+     "They help reduce noise and air pollution.",
+     "They require no energy to produce batteries.",
+     "Their battery production is cheaper and more efficient.",
+     "They can be charged easily anywhere, even in rural areas.",
+     "They release carbon dioxide that contributes to global warming."
+    ]
+   },
+   "correct_answer": "They help reduce noise and air pollution.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teks: EV mengurangi polusi udara (nol emisi knalpot) dan kebisingan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "The Rise of Finfluencers\n\r\nIn today’s rapidly evolving digital age, understanding personal finance has become essential—yet many still find investing, budgeting, and growing wealth difficult to grasp. That’s where financial influencers, or “finfluencers,” play a crucial role. These individuals simplify complex financial topics, making them accessible to a broader audience and empowering people to make informed financial choices.\nFinfluencers share useful advice on managing money, from saving and investing to tackling debt. Unlike conservative advisors, they utilize social media and create short videos as tools to educate followers. A study in 2023 found that 76% of people learn faster through visual and short form content vs. traditional articles. Therefore, whether you're just starting to study the stock market or trying to structure monthly budget, finfluencers provide real, practical, and easy-to-understand insights.\nOne of the major advantages of following finfluencers is their openness. Many share their personal experiences, including financial wins and setbacks, which builds authenticity and trust. A survey in 2024 reveals that 78% of consumers trust ‘people like themselves’ or relatable experts over corporations. This shows their authenticity will drive positive result. Furthermore, they also stay current with economic trends, cryptocurrency updates, and passive income ideas, which help their audiences stay ahead in a shifting financial landscape.\nAdditionally, finfluencers serve as motivation by sharing relatable success stories and encouraging habits like saving for early retirement or building financial independence. Some even help protect their followers by debunking financial myths and warning against high-risk ventures like meme stocks and speculative crypto schemes.\nWith the right guidance, you can become more financially empowered. There's no need to navigate your financial journey alone when credible, expert advice is just a scroll away. Start learning from finfluencers today and begin shaping a more secure financial future.\n\r\nAdapted from:\n1. https://artafinance.com/insights/gen-z-in-crisis-money-mental-health-and-the-fight-for-stability#whats-fueling-the-crisis\n2. ⁠⁠https://www.wesleyan.co.uk/the-next-step/blog/detail/financial-influencers\n3. ⁠https://dfpi.ca.gov/news/insights/social-media-finfluencers-who-should-you-trust/\n4. ⁠https://www.simplyacademy.com/news-post/the-impact-of-finfluencers-on-the-financial-advice-sector/\n5. ⁠https://www.youtube.com/watch?v=ILsXSJeF9Xc&ab_channel=ThePlainBagel\n\n[pertanyaan]\n\nWhat extra evidence could strengthen the point made in the text?",
+   "options": {
+    "choices": [
+     "Many social media channels invite finfluencers to their programme.",
+     "Finfluencers’ contents used to get a little hype in social media.",
+     "Most of the people remain think financial issues are negligible.",
+     "Most audience are already well informed about personal finance.",
+     "Current financial topics rarely become trending in social media."
+    ]
+   },
+   "correct_answer": "Many social media channels invite finfluencers to their programme.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tambahan bukti yang paling selaras dengan pokok teks (finfluencer berpengaruh): banyak kanal media sosial mengundang finfluencer. PERIKSA: pilihan lain lemah atau melemahkan argumen. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Urban Farming: Vertical Garden as an Alternative\n\r\nAs urban populations grow and farmland becomes scarcer, vertical farming has emerged as an innovative solution to food production challenges. Vertical farming involves growing crops in stacked layers, often in controlled indoor environments using hydroponics or aeroponics. This method promises many benefits, but it also comes with some drawbacks that must be considered.\nOne major advantage of vertical farming is its efficient use of space. Since crops are grown vertically rather than horizontally, this system is ideal for cities where land is limited. It allows fresh produce to be grown close to consumers, reducing transportation costs and carbon emissions. Additionally, vertical farms can operate year-round, independent of seasonal changes, ensuring a steady supply of food.\nAnother benefit is the reduced environmental impact compared to traditional farming. Vertical gardens use up to 90% less water because they recycle water within the system. They also eliminate the need for chemical pesticides and herbicides, resulting in cleaner water systems and healthier ecosystems. Moreover, since crops don’t require soil, there is no risk of soil degradation or erosion.\nHowever, there are also notable disadvantages to vertical farming. One of the biggest concerns is the high initial cost of setting up a vertical farm. These systems require advanced technology, LED lighting, climate control, and automation, which can be expensive to install and maintain. In addition, vertical farming uses a significant amount of electricity, especially for lighting, which may offset some of its environmental benefits if the energy is not sourced from renewable resources.\nDespite these challenges, vertical farming remains a promising option for sustainable agriculture, especially in urban areas. While it may not fully replace traditional farming, it offers a way to grow food more efficiently in the face of population growth and climate change. As technology improves and costs decrease, vertical farming could play a key role in feeding future generations in a more sustainable way.\n\r\nAdapted from:\n(n.d.). Advantages and disadvantages of vertical farming. Agri Planting. https://agriplanting.com/advantages-and-disadvantages-of-vertical-farming/\nGlover, E., & Urwin, M. (2024, January 5). Is vertical farming the future of agriculture? Inside the growing tech industry changing the way we cultivate food. Built In. https://builtin.com/articles/vertical-farming\nNew Agri India. (2024, November 1). Vertical farming: A modern approach to urban agriculture. New Agri India. https://newagriindia.com/vertical-farming-an-approach-to-urban-agriculture/\n\n[pertanyaan]\n\nAccording to the text, which of the following is a major disadvantage of vertical farming?",
+   "options": {
+    "choices": [
+     "It uses more land than traditional farming.",
+     "It requires a large amount of electricity.",
+     "It pollutes water sources with pesticides.",
+     "It can only grow crops in certain seasons.",
+     "It increases transportation costs."
+    ]
+   },
+   "correct_answer": "It requires a large amount of electricity.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kekurangan utama pertanian vertikal: butuh banyak listrik (teks menyebut penggunaan listrik signifikan). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Urban Farming: Vertical Garden as an Alternative\n\r\nAs urban populations grow and farmland becomes scarcer, vertical farming has emerged as an innovative solution to food production challenges. Vertical farming involves growing crops in stacked layers, often in controlled indoor environments using hydroponics or aeroponics. This method promises many benefits, but it also comes with some drawbacks that must be considered.\nOne major advantage of vertical farming is its efficient use of space. Since crops are grown vertically rather than horizontally, this system is ideal for cities where land is limited. It allows fresh produce to be grown close to consumers, reducing transportation costs and carbon emissions. Additionally, vertical farms can operate year-round, independent of seasonal changes, ensuring a steady supply of food.\nAnother benefit is the reduced environmental impact compared to traditional farming. Vertical gardens use up to 90% less water because they recycle water within the system. They also eliminate the need for chemical pesticides and herbicides, resulting in cleaner water systems and healthier ecosystems. Moreover, since crops don’t require soil, there is no risk of soil degradation or erosion.\nHowever, there are also notable disadvantages to vertical farming. One of the biggest concerns is the high initial cost of setting up a vertical farm. These systems require advanced technology, LED lighting, climate control, and automation, which can be expensive to install and maintain. In addition, vertical farming uses a significant amount of electricity, especially for lighting, which may offset some of its environmental benefits if the energy is not sourced from renewable resources.\nDespite these challenges, vertical farming remains a promising option for sustainable agriculture, especially in urban areas. While it may not fully replace traditional farming, it offers a way to grow food more efficiently in the face of population growth and climate change. As technology improves and costs decrease, vertical farming could play a key role in feeding future generations in a more sustainable way.\n\r\nAdapted from:\n(n.d.). Advantages and disadvantages of vertical farming. Agri Planting. https://agriplanting.com/advantages-and-disadvantages-of-vertical-farming/\nGlover, E., & Urwin, M. (2024, January 5). Is vertical farming the future of agriculture? Inside the growing tech industry changing the way we cultivate food. Built In. https://builtin.com/articles/vertical-farming\nNew Agri India. (2024, November 1). Vertical farming: A modern approach to urban agriculture. New Agri India. https://newagriindia.com/vertical-farming-an-approach-to-urban-agriculture/\n\n[pertanyaan]\n\nWhat is the main focus of the text above?\nChoose the correct category!",
+   "options": {
+    "statements": [
+     "The development of vertical farming in cities.",
+     "The advanced technology system o used in vertical farming.",
+     "The potential benefits and challenges of vertical farming"
+    ],
+    "answer_labels": [
+     "True",
+     "False"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Fokus utama teks: potensi manfaat dan tantangan pertanian vertikal. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Fast Fashion: Convenience at a Cost\n\r\nFast fashion refers to the production of inexpensive clothing in response to rapidly changing trends. It allows people to buy stylish clothes quickly and at low prices. In many cities, young people enjoy following online trends and changing their outfits often. But this lifestyle choice comes with serious consequences, especially for the environment.\nSupporters of fast fashion argue that it makes clothing more accessible. In the past, many people could only afford new clothes a few times a year. Now, with lower prices and faster delivery, fashion feels more democratic. Some businesses are even trying to reduce waste by reusing materials or selling secondhand clothing. These small steps are part of what is called a “circular economy,” where products are reused or recycled instead of thrown away. If supported by technology and better systems, this approach could help reduce the negative impact of fast fashion.\nHowever, the problems linked to fast fashion are still severe. The fashion industry is responsible for around 8–10% of global carbon emissions and about 20% of industrial water pollution. Producing just one cotton shirt uses up enough water to supply a person with drinking water for two years. Many fast fashion items are made from materials that are not biodegradable, meaning they stay in landfills for hundreds of years. Because these clothes are often low in quality, people wear them only a few times before discarding them. In some countries, clothing consumption has grown by over 50% in the last decade, while the average use of each item has fallen sharply.\nFinding a balance between style and responsibility is not easy. Recycling clothes remains a challenge, and not all donated clothes are reused. Still, changes are possible. Some governments are starting to create rules that make companies more responsible for waste. Education also plays an important role. If more people understand the impact of their shopping habits, they may begin to choose better quality items and buy fewer things. In the end, fashion can still be fun—but it must also be fair and sustainable.\n\r\nSource:\nLong, X. (2025). How does fast fashion affect the environment? Economics Observatory. https://www.economicsobservatory.com/how-does-fast-fashion-affect-the-environment\n\n[pertanyaan]\n\nAccording to the text, what is one environmental impact caused by fast fashion?",
+   "options": {
+    "choices": [
+     "It makes clothes more affordable for many people.",
+     "It encourages people to recycle their old clothes.",
+     "It produces a significant amount of water pollution.",
+     "It produces appealing but low-quality clothing.",
+     "It encourages the emergence of the \"circular economy\"."
+    ]
+   },
+   "correct_answer": "It produces a significant amount of water pollution.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teks: industri fesyen menyumbang sekitar 20% pencemaran air industri. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Fast Fashion: Convenience at a Cost\n\r\nFast fashion refers to the production of inexpensive clothing in response to rapidly changing trends. It allows people to buy stylish clothes quickly and at low prices. In many cities, young people enjoy following online trends and changing their outfits often. But this lifestyle choice comes with serious consequences, especially for the environment.\nSupporters of fast fashion argue that it makes clothing more accessible. In the past, many people could only afford new clothes a few times a year. Now, with lower prices and faster delivery, fashion feels more democratic. Some businesses are even trying to reduce waste by reusing materials or selling secondhand clothing. These small steps are part of what is called a “circular economy,” where products are reused or recycled instead of thrown away. If supported by technology and better systems, this approach could help reduce the negative impact of fast fashion.\nHowever, the problems linked to fast fashion are still severe. The fashion industry is responsible for around 8–10% of global carbon emissions and about 20% of industrial water pollution. Producing just one cotton shirt uses up enough water to supply a person with drinking water for two years. Many fast fashion items are made from materials that are not biodegradable, meaning they stay in landfills for hundreds of years. Because these clothes are often low in quality, people wear them only a few times before discarding them. In some countries, clothing consumption has grown by over 50% in the last decade, while the average use of each item has fallen sharply.\nFinding a balance between style and responsibility is not easy. Recycling clothes remains a challenge, and not all donated clothes are reused. Still, changes are possible. Some governments are starting to create rules that make companies more responsible for waste. Education also plays an important role. If more people understand the impact of their shopping habits, they may begin to choose better quality items and buy fewer things. In the end, fashion can still be fun—but it must also be fair and sustainable.\n\r\nSource:\nLong, X. (2025). How does fast fashion affect the environment? Economics Observatory. https://www.economicsobservatory.com/how-does-fast-fashion-affect-the-environment\n\n[pertanyaan]\n\nWhat does the text say about fast fashion?\nThere is more than one correct answer. Click on every correct answer.",
+   "options": {
+    "choices": [
+     "The fashion industry is responsible for up to 10% of global carbon emissions.",
+     "A circular economy involves customers reusing or recycling materials to reduce waste.",
+     "Fast fashion clothes are created to be worn only a few times before being thrown away.",
+     "The use of biodegradable materials has reduced fast fashion’s environmental impact.",
+     "Fast fashion became popular because it offers stylish and trendy clothes at low prices."
+    ]
+   },
+   "correct_answer": [
+    "The fashion industry is responsible for up to 10% of global carbon emissions.",
+    "A circular economy involves customers reusing or recycling materials to reduce waste.",
+    "Fast fashion became popular because it offers stylish and trendy clothes at low prices."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "A (8-10% emisi), B (ekonomi sirkular: produk dipakai ulang atau didaur ulang), dan E (pakaian bergaya, cepat, murah) sesuai teks. D salah. PERIKSA: C (\"dibuat untuk dipakai beberapa kali\") menyiratkan niat yang tidak ada di teks. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Fast Fashion: Convenience at a Cost\n\r\nFast fashion refers to the production of inexpensive clothing in response to rapidly changing trends. It allows people to buy stylish clothes quickly and at low prices. In many cities, young people enjoy following online trends and changing their outfits often. But this lifestyle choice comes with serious consequences, especially for the environment.\nSupporters of fast fashion argue that it makes clothing more accessible. In the past, many people could only afford new clothes a few times a year. Now, with lower prices and faster delivery, fashion feels more democratic. Some businesses are even trying to reduce waste by reusing materials or selling secondhand clothing. These small steps are part of what is called a “circular economy,” where products are reused or recycled instead of thrown away. If supported by technology and better systems, this approach could help reduce the negative impact of fast fashion.\nHowever, the problems linked to fast fashion are still severe. The fashion industry is responsible for around 8–10% of global carbon emissions and about 20% of industrial water pollution. Producing just one cotton shirt uses up enough water to supply a person with drinking water for two years. Many fast fashion items are made from materials that are not biodegradable, meaning they stay in landfills for hundreds of years. Because these clothes are often low in quality, people wear them only a few times before discarding them. In some countries, clothing consumption has grown by over 50% in the last decade, while the average use of each item has fallen sharply.\nFinding a balance between style and responsibility is not easy. Recycling clothes remains a challenge, and not all donated clothes are reused. Still, changes are possible. Some governments are starting to create rules that make companies more responsible for waste. Education also plays an important role. If more people understand the impact of their shopping habits, they may begin to choose better quality items and buy fewer things. In the end, fashion can still be fun—but it must also be fair and sustainable.\n\r\nSource:\nLong, X. (2025). How does fast fashion affect the environment? Economics Observatory. https://www.economicsobservatory.com/how-does-fast-fashion-affect-the-environment\n\n[pertanyaan]\n\nThe text discusses the phenomenon of fast fashion. Which of the following flowcharts best reflects the structure of the text?",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-inggris-lanjut/g001.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-inggris-lanjut/g002.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-inggris-lanjut/g003.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-inggris-lanjut/g004.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-inggris-lanjut/g005.png]"
+    ]
+   },
+   "correct_answer": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-inggris-lanjut/g001.png]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Struktur teks: pengantar fast fashion dan daya tariknya, manfaat (aksesibilitas, langkah awal keberlanjutan), dampak lingkungan dan konsumsi berlebih, lalu ajakan sadar konsumen dan perubahan sistem. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Balancing Our Online and Offline Selves\n\r\nIn today’s world, the line between our online and offline lives is becoming less clear. Many people create ideal versions of themselves on social media, which often do not fully match who they really are. This difference is called \"digital dissonance\"—the gap between how we present ourselves online and who we truly are in real life. This can affect our mental health and the quality of our relationships.\nFirst, the pressure to keep a perfect online image can cause stress, anxiety, and low self-esteem. When we compare ourselves to the happy and successful posts of others, we may feel like we are not good enough. It is important to remember that what we see online is only a small part of someone’s life, not the whole story. Reminding ourselves of this can reduce the harmful effects of unrealistic comparisons and improve our self-worth.\nSecond, carefully crafted online personas can reduce honesty in real-life interactions. People might act differently online to gain approval or likes. This can harm genuine communication and relationships. Over time, this may create distance between friends or family members who feel they no longer know the “real” person behind the screen.\nTo address this, we need to be mindful and responsible when using digital platforms. Being mindful means paying attention to whether our online behavior reflects our true values. It means thinking carefully before posting, being honest about our experiences, and understanding that social media is not the only way to measure success. Practicing digital mindfulness can help us use technology in a healthier, more balanced way.\nBy staying true to ourselves both online and offline, we can enjoy the benefits of technology without losing our authenticity. This balance helps us build better self-confidence and stronger, more meaningful relationships. In a connected world, being mindful of how we present ourselves online leads to a more honest and peaceful life.\n\r\nAdapted from:\nhttps://medium.com/@alextimofte/the-vanishing-line-where-our-online-and-offline-selves-meet-90188f187b42\n\n[pertanyaan]\n\nWhich option indicates that the text represents only a single viewpoint?",
+   "options": {
+    "choices": [
+     "The text discusses only the negative effects of social media.",
+     "The text only discusses the history of digital dissonance.",
+     "The text only emphasizes the solution for mental illness.",
+     "The text presents problems without solutions.",
+     "The text provide less factual evidence."
+    ]
+   },
+   "correct_answer": "The text discusses only the negative effects of social media.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teks hanya menyoroti efek negatif media sosial (dissonansi digital) sebagai satu sudut pandang. PERIKSA: teks juga menawarkan solusi (kesadaran digital). [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Balancing Our Online and Offline Selves\n\r\nIn today’s world, the line between our online and offline lives is becoming less clear. Many people create ideal versions of themselves on social media, which often do not fully match who they really are. This difference is called \"digital dissonance\"—the gap between how we present ourselves online and who we truly are in real life. This can affect our mental health and the quality of our relationships.\nFirst, the pressure to keep a perfect online image can cause stress, anxiety, and low self-esteem. When we compare ourselves to the happy and successful posts of others, we may feel like we are not good enough. It is important to remember that what we see online is only a small part of someone’s life, not the whole story. Reminding ourselves of this can reduce the harmful effects of unrealistic comparisons and improve our self-worth.\nSecond, carefully crafted online personas can reduce honesty in real-life interactions. People might act differently online to gain approval or likes. This can harm genuine communication and relationships. Over time, this may create distance between friends or family members who feel they no longer know the “real” person behind the screen.\nTo address this, we need to be mindful and responsible when using digital platforms. Being mindful means paying attention to whether our online behavior reflects our true values. It means thinking carefully before posting, being honest about our experiences, and understanding that social media is not the only way to measure success. Practicing digital mindfulness can help us use technology in a healthier, more balanced way.\nBy staying true to ourselves both online and offline, we can enjoy the benefits of technology without losing our authenticity. This balance helps us build better self-confidence and stronger, more meaningful relationships. In a connected world, being mindful of how we present ourselves online leads to a more honest and peaceful life.\n\r\nAdapted from:\nhttps://medium.com/@alextimofte/the-vanishing-line-where-our-online-and-offline-selves-meet-90188f187b42\n\n[pertanyaan]\n\nWhich of the following situations may lead to increased stress or a loss of authenticity?\nPlease choose Increased Stress or Loss of Authencity based on the information presented in the text!",
+   "options": {
+    "statements": [
+     "Creating an idealized online persona that differs from one’s real self.",
+     "Constantly comparing oneself to others’ seemingly perfect social media posts.",
+     "Hiding one’s true feelings on social media to avoid judgment."
+    ],
+    "answer_labels": [
+     "Increased Stress",
+     "Loss of Authenticity"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Membandingkan diri dengan unggahan orang lain meningkatkan stres; persona ideal dan menyembunyikan perasaan merusak keaslian. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Do Electric Vehicles Shape a Sustainable Future?\n\r\nThe growing popularity of electric vehicles (EVs) has sparked global discussions about their role in shaping a sustainable future. As nations strive to reduce carbon emissions and transition to cleaner energy sources, EVs have been widely promoted as a practical alternative to traditional gasoline-powered cars. However, despite their many benefits, the future of electric vehicles remains a topic of debate due to various challenges that must still be addressed.\nOn the one hand, the advantages of electric vehicles are clear. EVs produce zero tailpipe emissions, which means they do not release harmful gases such as carbon dioxide or nitrogen oxide that contribute to air pollution and climate change. Furthermore, they are quieter, reducing noise pollution in cities. As battery technology improves, EVs can travel longer distances, making them more convenient for everyday use. Additionally, governments around the world are offering financial incentives, including tax breaks and subsidies, to encourage people to buy electric cars, making them more affordable than ever before.\nOn the other hand, there are still several drawbacks to consider. One major concern is the limited availability of charging stations, especially in rural or remote areas, which makes long-distance travel more difficult. Charging times can also be inconvenient compared to the quick refueling of conventional cars. Another issue is the environmental cost of battery production. Mining for lithium and other rare materials used in EV batteries can harm ecosystems and involve high energy use. Moreover, disposing of used batteries poses a long-term environmental risk unless proper recycling methods are widely adopted.\nIn conclusion, while electric vehicles offer a promising solution to some of the world’s most pressing environmental problems, their future success depends on addressing current limitations. Investment in charging infrastructure, sustainable battery production, and public awareness will be essential to ensure that EVs are not only clean but also practical and accessible for everyone. The future of transportation may well be electric, but it will require careful planning and cooperation among governments, industries, and individuals to realize its full potential.\n\r\nAdapted from:\nSME News Service. (2025, July 12). Electric vehicles: The road ahead - Benefits, drawbacks & what the future holds. Sustainability ME News. https://www.sustainabilitymenews.com/transport/electric-vehicles-the-road-ahead-benefits-drawbacks-what-the-future-holds\nThe Lifeology Editorial Team. (2024, July 3). Advantages and disadvantages of electric vehicles: A comprehensive analysis. Lifeology. https://thelifeology.com/advantages-and-disadvantages-of-electric-vehicles/2024\nAlanazi, F. (2023). Electric vehicles: benefits, challenges, and potential solutions for widespread adaptation. Applied sciences, 13(10), 6016.\n\n[pertanyaan]\n\nWhat is mainly discussed in the text?\nDecide whether each statement is True or False according to the text!",
+   "options": {
+    "statements": [
+     "Electric vehicles do not produce harmful gases that cause air pollution and climate change.",
+     "The future of electric vehicles remains a topic of debate due to various challenges that must still be addressed.",
+     "Electric vehicles offer environmental solutions, but their success depends on addressing existing challenges."
+    ],
+    "answer_labels": [
+     "True",
+     "False"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Fokus utama teks: EV menawarkan solusi lingkungan tetapi keberhasilannya bergantung pada tantangan yang ada; pernyataan 1 hanya satu sisi. PERIKSA: pernyataan 1 benar secara fakta teks tetapi bukan topik utama. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Do Electric Vehicles Shape a Sustainable Future?\n\r\nThe growing popularity of electric vehicles (EVs) has sparked global discussions about their role in shaping a sustainable future. As nations strive to reduce carbon emissions and transition to cleaner energy sources, EVs have been widely promoted as a practical alternative to traditional gasoline-powered cars. However, despite their many benefits, the future of electric vehicles remains a topic of debate due to various challenges that must still be addressed.\nOn the one hand, the advantages of electric vehicles are clear. EVs produce zero tailpipe emissions, which means they do not release harmful gases such as carbon dioxide or nitrogen oxide that contribute to air pollution and climate change. Furthermore, they are quieter, reducing noise pollution in cities. As battery technology improves, EVs can travel longer distances, making them more convenient for everyday use. Additionally, governments around the world are offering financial incentives, including tax breaks and subsidies, to encourage people to buy electric cars, making them more affordable than ever before.\nOn the other hand, there are still several drawbacks to consider. One major concern is the limited availability of charging stations, especially in rural or remote areas, which makes long-distance travel more difficult. Charging times can also be inconvenient compared to the quick refueling of conventional cars. Another issue is the environmental cost of battery production. Mining for lithium and other rare materials used in EV batteries can harm ecosystems and involve high energy use. Moreover, disposing of used batteries poses a long-term environmental risk unless proper recycling methods are widely adopted.\nIn conclusion, while electric vehicles offer a promising solution to some of the world’s most pressing environmental problems, their future success depends on addressing current limitations. Investment in charging infrastructure, sustainable battery production, and public awareness will be essential to ensure that EVs are not only clean but also practical and accessible for everyone. The future of transportation may well be electric, but it will require careful planning and cooperation among governments, industries, and individuals to realize its full potential.\n\r\nAdapted from:\nSME News Service. (2025, July 12). Electric vehicles: The road ahead - Benefits, drawbacks & what the future holds. Sustainability ME News. https://www.sustainabilitymenews.com/transport/electric-vehicles-the-road-ahead-benefits-drawbacks-what-the-future-holds\nThe Lifeology Editorial Team. (2024, July 3). Advantages and disadvantages of electric vehicles: A comprehensive analysis. Lifeology. https://thelifeology.com/advantages-and-disadvantages-of-electric-vehicles/2024\nAlanazi, F. (2023). Electric vehicles: benefits, challenges, and potential solutions for widespread adaptation. Applied sciences, 13(10), 6016.\n\n[pertanyaan]\n\nWhich additional facts would strengthen the writer's opinion that the limited availability of charging stations makes long-distance travel difficult?\nThere is more than one correct answer. Click on every correct answer.",
+   "options": {
+    "choices": [
+     "Rural zones often have well-maintained roads for EV travel.",
+     "Some rural communities prefer gasoline cars over EVs.",
+     "Rural regions often lack more than a few charging stations per 100 km.",
+     "A new technology allows EV batteries to be fully recharged in under 10 minutes.",
+     "In rural zones, EV drivers may travel over 50 km before reaching a charging station."
+    ]
+   },
+   "correct_answer": [
+    "Rural regions often lack more than a few charging stations per 100 km.",
+    "In rural zones, EV drivers may travel over 50 km before reaching a charging station."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Fakta yang memperkuat kesulitan perjalanan jauh: stasiun pengisian sedikit per 100 km (C) dan jarak lebih dari 50 km ke stasiun (E). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "The Rise of Finfluencers\n\r\nIn today’s rapidly evolving digital age, understanding personal finance has become essential—yet many still find investing, budgeting, and growing wealth difficult to grasp. That’s where financial influencers, or “finfluencers,” play a crucial role. These individuals simplify complex financial topics, making them accessible to a broader audience and empowering people to make informed financial choices.\nFinfluencers share useful advice on managing money, from saving and investing to tackling debt. Unlike conservative advisors, they utilize social media and create short videos as tools to educate followers. A study in 2023 found that 76% of people learn faster through visual and short form content vs. traditional articles. Therefore, whether you're just starting to study the stock market or trying to structure monthly budget, finfluencers provide real, practical, and easy-to-understand insights.\nOne of the major advantages of following finfluencers is their openness. Many share their personal experiences, including financial wins and setbacks, which builds authenticity and trust. A survey in 2024 reveals that 78% of consumers trust ‘people like themselves’ or relatable experts over corporations. This shows their authenticity will drive positive result. Furthermore, they also stay current with economic trends, cryptocurrency updates, and passive income ideas, which help their audiences stay ahead in a shifting financial landscape.\nAdditionally, finfluencers serve as motivation by sharing relatable success stories and encouraging habits like saving for early retirement or building financial independence. Some even help protect their followers by debunking financial myths and warning against high-risk ventures like meme stocks and speculative crypto schemes.\nWith the right guidance, you can become more financially empowered. There's no need to navigate your financial journey alone when credible, expert advice is just a scroll away. Start learning from finfluencers today and begin shaping a more secure financial future.\n\r\nAdapted from:\n1. https://artafinance.com/insights/gen-z-in-crisis-money-mental-health-and-the-fight-for-stability#whats-fueling-the-crisis\n2. ⁠⁠https://www.wesleyan.co.uk/the-next-step/blog/detail/financial-influencers\n3. ⁠https://dfpi.ca.gov/news/insights/social-media-finfluencers-who-should-you-trust/\n4. ⁠https://www.simplyacademy.com/news-post/the-impact-of-finfluencers-on-the-financial-advice-sector/\n5. ⁠https://www.youtube.com/watch?v=ILsXSJeF9Xc&ab_channel=ThePlainBagel\n\n[pertanyaan]\n\nFrom the text, the writer wants to convince people to ….",
+   "options": {
+    "choices": [
+     "follow finfluencers in transforming their finance condition",
+     "join the trend by watching more finfluencers in social media",
+     "tackle their own finance problems by becoming finfluencer",
+     "learn how to be a reputable and knowledgeable finfluencer",
+     "create more short-form contents about financial independence"
+    ]
+   },
+   "correct_answer": "follow finfluencers in transforming their finance condition",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Penulis mengajak pembaca mengikuti finfluencer untuk memperbaiki kondisi keuangan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "The Rise of Finfluencers\n\r\nIn today’s rapidly evolving digital age, understanding personal finance has become essential—yet many still find investing, budgeting, and growing wealth difficult to grasp. That’s where financial influencers, or “finfluencers,” play a crucial role. These individuals simplify complex financial topics, making them accessible to a broader audience and empowering people to make informed financial choices.\nFinfluencers share useful advice on managing money, from saving and investing to tackling debt. Unlike conservative advisors, they utilize social media and create short videos as tools to educate followers. A study in 2023 found that 76% of people learn faster through visual and short form content vs. traditional articles. Therefore, whether you're just starting to study the stock market or trying to structure monthly budget, finfluencers provide real, practical, and easy-to-understand insights.\nOne of the major advantages of following finfluencers is their openness. Many share their personal experiences, including financial wins and setbacks, which builds authenticity and trust. A survey in 2024 reveals that 78% of consumers trust ‘people like themselves’ or relatable experts over corporations. This shows their authenticity will drive positive result. Furthermore, they also stay current with economic trends, cryptocurrency updates, and passive income ideas, which help their audiences stay ahead in a shifting financial landscape.\nAdditionally, finfluencers serve as motivation by sharing relatable success stories and encouraging habits like saving for early retirement or building financial independence. Some even help protect their followers by debunking financial myths and warning against high-risk ventures like meme stocks and speculative crypto schemes.\nWith the right guidance, you can become more financially empowered. There's no need to navigate your financial journey alone when credible, expert advice is just a scroll away. Start learning from finfluencers today and begin shaping a more secure financial future.\n\r\nAdapted from:\n1. https://artafinance.com/insights/gen-z-in-crisis-money-mental-health-and-the-fight-for-stability#whats-fueling-the-crisis\n2. ⁠⁠https://www.wesleyan.co.uk/the-next-step/blog/detail/financial-influencers\n3. ⁠https://dfpi.ca.gov/news/insights/social-media-finfluencers-who-should-you-trust/\n4. ⁠https://www.simplyacademy.com/news-post/the-impact-of-finfluencers-on-the-financial-advice-sector/\n5. ⁠https://www.youtube.com/watch?v=ILsXSJeF9Xc&ab_channel=ThePlainBagel\n\n[pertanyaan]\n\nWhat reasons does the writer give to support their main opinion?\nThere is more than one correct answer. Click on every correct answer.",
+   "options": {
+    "choices": [
+     "Finfluencers’ content is easy-to-digest for their audience.",
+     "Finfluencers’ openness will damage their trustworthiness.",
+     "Finfluencers protect people from making reckless financial choices.",
+     "Finfluencers are those who study finance in higher education.",
+     "Finfluencers broaden their audience by employing social media."
+    ]
+   },
+   "correct_answer": [
+    "Finfluencers’ content is easy-to-digest for their audience.",
+    "Finfluencers protect people from making reckless financial choices.",
+    "Finfluencers broaden their audience by employing social media."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Alasan penulis: kontennya mudah dicerna (A), melindungi pengikut dari keputusan keuangan ceroboh (C), dan menjangkau audiens luas lewat media sosial (E). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Urban Farming: Vertical Garden as an Alternative\n\r\nAs urban populations grow and farmland becomes scarcer, vertical farming has emerged as an innovative solution to food production challenges. Vertical farming involves growing crops in stacked layers, often in controlled indoor environments using hydroponics or aeroponics. This method promises many benefits, but it also comes with some drawbacks that must be considered.\nOne major advantage of vertical farming is its efficient use of space. Since crops are grown vertically rather than horizontally, this system is ideal for cities where land is limited. It allows fresh produce to be grown close to consumers, reducing transportation costs and carbon emissions. Additionally, vertical farms can operate year-round, independent of seasonal changes, ensuring a steady supply of food.\nAnother benefit is the reduced environmental impact compared to traditional farming. Vertical gardens use up to 90% less water because they recycle water within the system. They also eliminate the need for chemical pesticides and herbicides, resulting in cleaner water systems and healthier ecosystems. Moreover, since crops don’t require soil, there is no risk of soil degradation or erosion.\nHowever, there are also notable disadvantages to vertical farming. One of the biggest concerns is the high initial cost of setting up a vertical farm. These systems require advanced technology, LED lighting, climate control, and automation, which can be expensive to install and maintain. In addition, vertical farming uses a significant amount of electricity, especially for lighting, which may offset some of its environmental benefits if the energy is not sourced from renewable resources.\nDespite these challenges, vertical farming remains a promising option for sustainable agriculture, especially in urban areas. While it may not fully replace traditional farming, it offers a way to grow food more efficiently in the face of population growth and climate change. As technology improves and costs decrease, vertical farming could play a key role in feeding future generations in a more sustainable way.\n\r\nAdapted from:\n(n.d.). Advantages and disadvantages of vertical farming. Agri Planting. https://agriplanting.com/advantages-and-disadvantages-of-vertical-farming/\nGlover, E., & Urwin, M. (2024, January 5). Is vertical farming the future of agriculture? Inside the growing tech industry changing the way we cultivate food. Built In. https://builtin.com/articles/vertical-farming\nNew Agri India. (2024, November 1). Vertical farming: A modern approach to urban agriculture. New Agri India. https://newagriindia.com/vertical-farming-an-approach-to-urban-agriculture/\n\n[pertanyaan]\n\nWhat is the implied purpose of the text?\nThere is more than one correct answer. Click on every correct answer.",
+   "options": {
+    "choices": [
+     "To describe how vertical farming works and where it is typically used.",
+     "To explain why vertical farming is suitable for areas with limited farmland.",
+     "To persuade readers to support vertical farming over traditional farming.",
+     "To highlight both the benefits and challenges of vertical farming.",
+     "To show how vertical farming can contribute to future food sustainability."
+    ]
+   },
+   "correct_answer": [
+    "To explain why vertical farming is suitable for areas with limited farmland.",
+    "To highlight both the benefits and challenges of vertical farming.",
+    "To show how vertical farming can contribute to future food sustainability."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tujuan tersirat: menjelaskan mengapa pertanian vertikal cocok untuk lahan terbatas (B), menyoroti manfaat dan tantangan (D), dan menunjukkan kontribusinya bagi pangan berkelanjutan (E). PERIKSA: A juga bisa dianggap tujuan. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Fast Fashion: Convenience at a Cost\n\r\nFast fashion refers to the production of inexpensive clothing in response to rapidly changing trends. It allows people to buy stylish clothes quickly and at low prices. In many cities, young people enjoy following online trends and changing their outfits often. But this lifestyle choice comes with serious consequences, especially for the environment.\nSupporters of fast fashion argue that it makes clothing more accessible. In the past, many people could only afford new clothes a few times a year. Now, with lower prices and faster delivery, fashion feels more democratic. Some businesses are even trying to reduce waste by reusing materials or selling secondhand clothing. These small steps are part of what is called a “circular economy,” where products are reused or recycled instead of thrown away. If supported by technology and better systems, this approach could help reduce the negative impact of fast fashion.\nHowever, the problems linked to fast fashion are still severe. The fashion industry is responsible for around 8–10% of global carbon emissions and about 20% of industrial water pollution. Producing just one cotton shirt uses up enough water to supply a person with drinking water for two years. Many fast fashion items are made from materials that are not biodegradable, meaning they stay in landfills for hundreds of years. Because these clothes are often low in quality, people wear them only a few times before discarding them. In some countries, clothing consumption has grown by over 50% in the last decade, while the average use of each item has fallen sharply.\nFinding a balance between style and responsibility is not easy. Recycling clothes remains a challenge, and not all donated clothes are reused. Still, changes are possible. Some governments are starting to create rules that make companies more responsible for waste. Education also plays an important role. If more people understand the impact of their shopping habits, they may begin to choose better quality items and buy fewer things. In the end, fashion can still be fun—but it must also be fair and sustainable.\n\r\nSource:\nLong, X. (2025). How does fast fashion affect the environment? Economics Observatory. https://www.economicsobservatory.com/how-does-fast-fashion-affect-the-environment\n\n[pertanyaan]\n\nWhat important values about fast fashion does the writer want readers to understand from the text?\nThere is more than one correct answer. Click on every correct answer.",
+   "options": {
+    "choices": [
+     "Fast fashion allows people to access popular clothing from everywhere with fast delivery.",
+     "The fashion industry causes major environmental problems such as pollution and waste.",
+     "Buying better quality and fewer clothing items is one solution to fast fashion’s problem.",
+     "Instead of buying, people should donate and reuse their old clothes to avoid fast fashion.",
+     "A circular economy by clothing producers helps make the fashion industry more sustainable."
+    ]
+   },
+   "correct_answer": [
+    "The fashion industry causes major environmental problems such as pollution and waste.",
+    "Buying better quality and fewer clothing items is one solution to fast fashion’s problem.",
+    "A circular economy by clothing producers helps make the fashion industry more sustainable."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Nilai penting: dampak lingkungan besar (B), membeli lebih sedikit dengan kualitas lebih baik (C), dan ekonomi sirkular produsen (E). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "The Influence of Buy Now Pay Later (BNPL) Existence on the Level of Impulsive Buying Behavior in Society\n\r\nThe impact of the Buy Now Pay Later (BNPL) system is evident in individual behaviors, where it can ease payments in urgent situations, particularly when buying necessary items rather than merely desired ones, especially when financial conditions are inadequate. This phenomenon is notably prevalent among individuals aged 18 to 21 years, as late adolescents are still influenced by various internal and external psychological factors, which hampers their ability to self-regulate.\nThe findings from a study highlight the significant impact of BNPL on impulsive buying behavior among e-commerce users in Indonesia. The increasing integration of pay later options within e-commerce platforms offers a convenient solution for users to defer payments. This convenience, while beneficial for those in need of flexible financial solutions, inadvertently encourages users to make more impulsive purchases, driven by the perceived ease and lack of immediate financial commitment.\nOne notable aspect observed in the study is the correlation between gender and shopping frequency, with women showing a higher tendency for frequent shopping compared to men. Women, for example, tend to be more responsive to promotions and discounts, especially in ecommerce, where targeted advertisements are tailored to attract shoppers with offers that appeal to their preferences.\nAdditionally, the convenience of shopping from home and the availability of various options for household, personal care, and family needs align more closely with women’s purchasing behavior patterns. Technological advancements in online transactions have made shopping easier and more accessible than ever before. Features like BNPL not only add flexibility but also make the purchasing process more seamless.\nTo wrap up, the BNPL system has two sides: the positive aspect, which assists users in acquiring essential products during financial crises and represents an innovation in payment methods; and the negative aspect, where this system may encourage consumerist behavior and lead to impulsive buying tendencies within society.\n\r\nAdapted from:\nhttps://journal.unm.ac.id/index.php/JE3S/article/download/4659/2722\n\n[pertanyaan]\n\nWhy did the writer choose to present both the benefits and drawbacks of the Buy Now Pay Later system?",
+   "options": {
+    "choices": [
+     "To analyze and inform readers about the dual impact of the BNPL system, especially in the context of e-commerce in Indonesia.",
+     "To expose the downside of BNPL, where the ease and convenience of deferred payment can lead to impulsive buying behavior.",
+     "To generalize the concept of the Buy Now Pay Later (BNPL) system and its tremendous effect on Indonesian e-commerce.",
+     "To evaluate the effectiveness of the Buy Now Pay Later (BNPL) system on the economic growth in Indonesia.",
+     "To convince the readers to use the Buy Now Pay Later (BNPL) system as the ultimate payment system in Indonesia."
+    ]
+   },
+   "correct_answer": "To analyze and inform readers about the dual impact of the BNPL system, especially in the context of e-commerce in Indonesia.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Penulis menyajikan manfaat dan kerugian BNPL untuk menganalisis dan menginformasikan dampak ganda sistem ini. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Do Electric Vehicles Shape a Sustainable Future?\n\r\nThe growing popularity of electric vehicles (EVs) has sparked global discussions about their role in shaping a sustainable future. As nations strive to reduce carbon emissions and transition to cleaner energy sources, EVs have been widely promoted as a practical alternative to traditional gasoline-powered cars. However, despite their many benefits, the future of electric vehicles remains a topic of debate due to various challenges that must still be addressed.\nOn the one hand, the advantages of electric vehicles are clear. EVs produce zero tailpipe emissions, which means they do not release harmful gases such as carbon dioxide or nitrogen oxide that contribute to air pollution and climate change. Furthermore, they are quieter, reducing noise pollution in cities. As battery technology improves, EVs can travel longer distances, making them more convenient for everyday use. Additionally, governments around the world are offering financial incentives, including tax breaks and subsidies, to encourage people to buy electric cars, making them more affordable than ever before.\nOn the other hand, there are still several drawbacks to consider. One major concern is the limited availability of charging stations, especially in rural or remote areas, which makes long-distance travel more difficult. Charging times can also be inconvenient compared to the quick refueling of conventional cars. Another issue is the environmental cost of battery production. Mining for lithium and other rare materials used in EV batteries can harm ecosystems and involve high energy use. Moreover, disposing of used batteries poses a long-term environmental risk unless proper recycling methods are widely adopted.\nIn conclusion, while electric vehicles offer a promising solution to some of the world’s most pressing environmental problems, their future success depends on addressing current limitations. Investment in charging infrastructure, sustainable battery production, and public awareness will be essential to ensure that EVs are not only clean but also practical and accessible for everyone. The future of transportation may well be electric, but it will require careful planning and cooperation among governments, industries, and individuals to realize its full potential.\n\r\nAdapted from:\nSME News Service. (2025, July 12). Electric vehicles: The road ahead - Benefits, drawbacks & what the future holds. Sustainability ME News. https://www.sustainabilitymenews.com/transport/electric-vehicles-the-road-ahead-benefits-drawbacks-what-the-future-holds\nThe Lifeology Editorial Team. (2024, July 3). Advantages and disadvantages of electric vehicles: A comprehensive analysis. Lifeology. https://thelifeology.com/advantages-and-disadvantages-of-electric-vehicles/2024\nAlanazi, F. (2023). Electric vehicles: benefits, challenges, and potential solutions for widespread adaptation. Applied sciences, 13(10), 6016.\n\n[pertanyaan]\n\nWhat is the overall purpose of the text?\nThere is more than one correct answer. Click on every correct answer.",
+   "options": {
+    "choices": [
+     "To promote electric vehicles as a key solution to climate problems.",
+     "To argue that EVs may currently cause more harm than good.",
+     "To inform readers about both the pros and cons of electric vehicles.",
+     "To encourage balanced thinking about electric vehicle development.",
+     "To criticize governments for lacking support for electric transport."
+    ]
+   },
+   "correct_answer": [
+    "To inform readers about both the pros and cons of electric vehicles.",
+    "To encourage balanced thinking about electric vehicle development."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tujuan keseluruhan: menginformasikan pro dan kontra EV (C) dan mendorong cara pandang seimbang (D). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Urban Farming: Vertical Garden as an Alternative\n\r\nAs urban populations grow and farmland becomes scarcer, vertical farming has emerged as an innovative solution to food production challenges. Vertical farming involves growing crops in stacked layers, often in controlled indoor environments using hydroponics or aeroponics. This method promises many benefits, but it also comes with some drawbacks that must be considered.\nOne major advantage of vertical farming is its efficient use of space. Since crops are grown vertically rather than horizontally, this system is ideal for cities where land is limited. It allows fresh produce to be grown close to consumers, reducing transportation costs and carbon emissions. Additionally, vertical farms can operate year-round, independent of seasonal changes, ensuring a steady supply of food.\nAnother benefit is the reduced environmental impact compared to traditional farming. Vertical gardens use up to 90% less water because they recycle water within the system. They also eliminate the need for chemical pesticides and herbicides, resulting in cleaner water systems and healthier ecosystems. Moreover, since crops don’t require soil, there is no risk of soil degradation or erosion.\nHowever, there are also notable disadvantages to vertical farming. One of the biggest concerns is the high initial cost of setting up a vertical farm. These systems require advanced technology, LED lighting, climate control, and automation, which can be expensive to install and maintain. In addition, vertical farming uses a significant amount of electricity, especially for lighting, which may offset some of its environmental benefits if the energy is not sourced from renewable resources.\nDespite these challenges, vertical farming remains a promising option for sustainable agriculture, especially in urban areas. While it may not fully replace traditional farming, it offers a way to grow food more efficiently in the face of population growth and climate change. As technology improves and costs decrease, vertical farming could play a key role in feeding future generations in a more sustainable way.\n\r\nAdapted from:\n(n.d.). Advantages and disadvantages of vertical farming. Agri Planting. https://agriplanting.com/advantages-and-disadvantages-of-vertical-farming/\nGlover, E., & Urwin, M. (2024, January 5). Is vertical farming the future of agriculture? Inside the growing tech industry changing the way we cultivate food. Built In. https://builtin.com/articles/vertical-farming\nNew Agri India. (2024, November 1). Vertical farming: A modern approach to urban agriculture. New Agri India. https://newagriindia.com/vertical-farming-an-approach-to-urban-agriculture/\n\n[pertanyaan]\n\nRead each statement below. Decide whether it is an argument or an explanation.",
+   "options": {
+    "statements": [
+     "Another benefit is the reduced environmental impact compared to traditional farming.",
+     "Vertical gardens use up to 90% less water because they recycle water within the system.",
+     "They eliminate the need for chemical pesticides and herbicides, resulting in cleaner water systems."
+    ],
+    "answer_labels": [
+     "Argument",
+     "Explanation"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kalimat 1 adalah klaim (argumen); kalimat 2 dan 3 menjelaskan alasan atau akibat (penjelasan). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "The Influence of Buy Now Pay Later (BNPL) Existence on the Level of Impulsive Buying Behavior in Society\n\r\nThe impact of the Buy Now Pay Later (BNPL) system is evident in individual behaviors, where it can ease payments in urgent situations, particularly when buying necessary items rather than merely desired ones, especially when financial conditions are inadequate. This phenomenon is notably prevalent among individuals aged 18 to 21 years, as late adolescents are still influenced by various internal and external psychological factors, which hampers their ability to self-regulate.\nThe findings from a study highlight the significant impact of BNPL on impulsive buying behavior among e-commerce users in Indonesia. The increasing integration of pay later options within e-commerce platforms offers a convenient solution for users to defer payments. This convenience, while beneficial for those in need of flexible financial solutions, inadvertently encourages users to make more impulsive purchases, driven by the perceived ease and lack of immediate financial commitment.\nOne notable aspect observed in the study is the correlation between gender and shopping frequency, with women showing a higher tendency for frequent shopping compared to men. Women, for example, tend to be more responsive to promotions and discounts, especially in ecommerce, where targeted advertisements are tailored to attract shoppers with offers that appeal to their preferences.\nAdditionally, the convenience of shopping from home and the availability of various options for household, personal care, and family needs align more closely with women’s purchasing behavior patterns. Technological advancements in online transactions have made shopping easier and more accessible than ever before. Features like BNPL not only add flexibility but also make the purchasing process more seamless.\nTo wrap up, the BNPL system has two sides: the positive aspect, which assists users in acquiring essential products during financial crises and represents an innovation in payment methods; and the negative aspect, where this system may encourage consumerist behavior and lead to impulsive buying tendencies within society.\n\r\nAdapted from:\nhttps://journal.unm.ac.id/index.php/JE3S/article/download/4659/2722\n\n[pertanyaan]\n\nHow does BNPL affect shopping behaviour of certain gender?\nThere is more than one correct answer. Click on every correct answer.",
+   "options": {
+    "choices": [
+     "Both men and women have a similar shopping behavior that leads to consumerism.",
+     "BNPL leads women to be more impulsive in their buying behavior as it is easier and more comfortable.",
+     "Factors like age, gender, marketing strategies, and technology are related to the shift of BNPL.",
+     "The BNPL, as the latest payment system, enables men to purchase items they previously could not afford.",
+     "BNPL prevents men from aggressive shopping behaviour as it is mostly used by women."
+    ]
+   },
+   "correct_answer": [
+    "BNPL leads women to be more impulsive in their buying behavior as it is easier and more comfortable.",
+    "Factors like age, gender, marketing strategies, and technology are related to the shift of BNPL."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teks: perempuan lebih sering berbelanja dan lebih responsif pada promosi, dan BNPL mempermudah (B); faktor usia, gender, strategi pemasaran, dan teknologi berkaitan (C). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Urban Farming: Vertical Garden as an Alternative\n\r\nAs urban populations grow and farmland becomes scarcer, vertical farming has emerged as an innovative solution to food production challenges. Vertical farming involves growing crops in stacked layers, often in controlled indoor environments using hydroponics or aeroponics. This method promises many benefits, but it also comes with some drawbacks that must be considered.\nOne major advantage of vertical farming is its efficient use of space. Since crops are grown vertically rather than horizontally, this system is ideal for cities where land is limited. It allows fresh produce to be grown close to consumers, reducing transportation costs and carbon emissions. Additionally, vertical farms can operate year-round, independent of seasonal changes, ensuring a steady supply of food.\nAnother benefit is the reduced environmental impact compared to traditional farming. Vertical gardens use up to 90% less water because they recycle water within the system. They also eliminate the need for chemical pesticides and herbicides, resulting in cleaner water systems and healthier ecosystems. Moreover, since crops don’t require soil, there is no risk of soil degradation or erosion.\nHowever, there are also notable disadvantages to vertical farming. One of the biggest concerns is the high initial cost of setting up a vertical farm. These systems require advanced technology, LED lighting, climate control, and automation, which can be expensive to install and maintain. In addition, vertical farming uses a significant amount of electricity, especially for lighting, which may offset some of its environmental benefits if the energy is not sourced from renewable resources.\nDespite these challenges, vertical farming remains a promising option for sustainable agriculture, especially in urban areas. While it may not fully replace traditional farming, it offers a way to grow food more efficiently in the face of population growth and climate change. As technology improves and costs decrease, vertical farming could play a key role in feeding future generations in a more sustainable way.\n\r\nAdapted from:\n(n.d.). Advantages and disadvantages of vertical farming. Agri Planting. https://agriplanting.com/advantages-and-disadvantages-of-vertical-farming/\nGlover, E., & Urwin, M. (2024, January 5). Is vertical farming the future of agriculture? Inside the growing tech industry changing the way we cultivate food. Built In. https://builtin.com/articles/vertical-farming\nNew Agri India. (2024, November 1). Vertical farming: A modern approach to urban agriculture. New Agri India. https://newagriindia.com/vertical-farming-an-approach-to-urban-agriculture/\n\n[pertanyaan]\n\nWhich of the following ideas would support the argument that vertical farming is a promising solution for sustainable food production?\nThere is more than one correct answer. Click on every correct answer.",
+   "options": {
+    "choices": [
+     "Pests are rarely a problem in indoor vertical farms.",
+     "Some vertical farms are powered by solar and wind energy.",
+     "Many urban consumers prefer locally grown food from vertical farms.",
+     "Vertical farms use up to 95% less water than traditional farming.",
+     "Vertical farms need technical skills that few people currently have."
+    ]
+   },
+   "correct_answer": [
+    "Pests are rarely a problem in indoor vertical farms.",
+    "Some vertical farms are powered by solar and wind energy.",
+    "Many urban consumers prefer locally grown food from vertical farms."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pendukung argumen: hama jarang (A), energi surya/angin mengatasi kelemahan listrik (B), konsumen perkotaan menyukai produk lokal (C). E melemahkan. PERIKSA: D menyebut 95%, berbeda dari \"up to 90%\" di teks. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "The Influence of Buy Now Pay Later (BNPL) Existence on the Level of Impulsive Buying Behavior in Society\n\r\nThe impact of the Buy Now Pay Later (BNPL) system is evident in individual behaviors, where it can ease payments in urgent situations, particularly when buying necessary items rather than merely desired ones, especially when financial conditions are inadequate. This phenomenon is notably prevalent among individuals aged 18 to 21 years, as late adolescents are still influenced by various internal and external psychological factors, which hampers their ability to self-regulate.\nThe findings from a study highlight the significant impact of BNPL on impulsive buying behavior among e-commerce users in Indonesia. The increasing integration of pay later options within e-commerce platforms offers a convenient solution for users to defer payments. This convenience, while beneficial for those in need of flexible financial solutions, inadvertently encourages users to make more impulsive purchases, driven by the perceived ease and lack of immediate financial commitment.\nOne notable aspect observed in the study is the correlation between gender and shopping frequency, with women showing a higher tendency for frequent shopping compared to men. Women, for example, tend to be more responsive to promotions and discounts, especially in ecommerce, where targeted advertisements are tailored to attract shoppers with offers that appeal to their preferences.\nAdditionally, the convenience of shopping from home and the availability of various options for household, personal care, and family needs align more closely with women’s purchasing behavior patterns. Technological advancements in online transactions have made shopping easier and more accessible than ever before. Features like BNPL not only add flexibility but also make the purchasing process more seamless.\nTo wrap up, the BNPL system has two sides: the positive aspect, which assists users in acquiring essential products during financial crises and represents an innovation in payment methods; and the negative aspect, where this system may encourage consumerist behavior and lead to impulsive buying tendencies within society.\n\r\nAdapted from:\nhttps://journal.unm.ac.id/index.php/JE3S/article/download/4659/2722\n\n[pertanyaan]\n\nWhich of the following ideas could be effectively added before the conclusion to strengthen the writer’s argument?",
+   "options": {
+    "choices": [
+     "BNPL is also influenced by seasonal changes such as end-of-year sales or the holiday season.",
+     "Many BNPL companies have experienced rapid growth and have expanded into international markets.",
+     "BNPL allows consumers to purchase goods and services and defer payment over time.",
+     "The growing use of BNPL reflects broader shifts in consumer culture and financial habits.",
+     "The concept of BNPL offers consumers an alternative to traditional credit."
+    ]
+   },
+   "correct_answer": "The growing use of BNPL reflects broader shifts in consumer culture and financial habits.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gagasan yang memperkuat argumen sebelum kesimpulan: pergeseran budaya konsumen dan kebiasaan keuangan. PERIKSA: pilihan lain tidak terkait argumen, tetapi D bergantung penafsiran. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Balancing Our Online and Offline Selves\n\r\nIn today’s world, the line between our online and offline lives is becoming less clear. Many people create ideal versions of themselves on social media, which often do not fully match who they really are. This difference is called \"digital dissonance\"—the gap between how we present ourselves online and who we truly are in real life. This can affect our mental health and the quality of our relationships.\nFirst, the pressure to keep a perfect online image can cause stress, anxiety, and low self-esteem. When we compare ourselves to the happy and successful posts of others, we may feel like we are not good enough. It is important to remember that what we see online is only a small part of someone’s life, not the whole story. Reminding ourselves of this can reduce the harmful effects of unrealistic comparisons and improve our self-worth.\nSecond, carefully crafted online personas can reduce honesty in real-life interactions. People might act differently online to gain approval or likes. This can harm genuine communication and relationships. Over time, this may create distance between friends or family members who feel they no longer know the “real” person behind the screen.\nTo address this, we need to be mindful and responsible when using digital platforms. Being mindful means paying attention to whether our online behavior reflects our true values. It means thinking carefully before posting, being honest about our experiences, and understanding that social media is not the only way to measure success. Practicing digital mindfulness can help us use technology in a healthier, more balanced way.\nBy staying true to ourselves both online and offline, we can enjoy the benefits of technology without losing our authenticity. This balance helps us build better self-confidence and stronger, more meaningful relationships. In a connected world, being mindful of how we present ourselves online leads to a more honest and peaceful life.\n\r\nAdapted from:\nhttps://medium.com/@alextimofte/the-vanishing-line-where-our-online-and-offline-selves-meet-90188f187b42\n\n[pertanyaan]\n\nThe text presents certain facts about the issue. Mrs Laurent claims these facts are not entirely accurate.\nWhich statement below most strongly supports her claim?\nThere is more than one correct answers. Please choose more than one correct answers!",
+   "options": {
+    "choices": [
+     "Certain information in the text cannot be verified.",
+     "The facts presented happened only in the past.",
+     "Some information in the text lacks verifiable evidence.",
+     "The text presents problems without providing solutions.",
+     "The text highlights issues that are irrelevant to modern times"
+    ]
+   },
+   "correct_answer": [
+    "Certain information in the text cannot be verified.",
+    "Some information in the text lacks verifiable evidence."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Klaim bahwa fakta tidak sepenuhnya akurat didukung oleh informasi yang tak dapat diverifikasi (A) dan kurang bukti terverifikasi (C). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Balancing Our Online and Offline Selves\n\r\nIn today’s world, the line between our online and offline lives is becoming less clear. Many people create ideal versions of themselves on social media, which often do not fully match who they really are. This difference is called \"digital dissonance\"—the gap between how we present ourselves online and who we truly are in real life. This can affect our mental health and the quality of our relationships.\nFirst, the pressure to keep a perfect online image can cause stress, anxiety, and low self-esteem. When we compare ourselves to the happy and successful posts of others, we may feel like we are not good enough. It is important to remember that what we see online is only a small part of someone’s life, not the whole story. Reminding ourselves of this can reduce the harmful effects of unrealistic comparisons and improve our self-worth.\nSecond, carefully crafted online personas can reduce honesty in real-life interactions. People might act differently online to gain approval or likes. This can harm genuine communication and relationships. Over time, this may create distance between friends or family members who feel they no longer know the “real” person behind the screen.\nTo address this, we need to be mindful and responsible when using digital platforms. Being mindful means paying attention to whether our online behavior reflects our true values. It means thinking carefully before posting, being honest about our experiences, and understanding that social media is not the only way to measure success. Practicing digital mindfulness can help us use technology in a healthier, more balanced way.\nBy staying true to ourselves both online and offline, we can enjoy the benefits of technology without losing our authenticity. This balance helps us build better self-confidence and stronger, more meaningful relationships. In a connected world, being mindful of how we present ourselves online leads to a more honest and peaceful life.\n\r\nAdapted from:\nhttps://medium.com/@alextimofte/the-vanishing-line-where-our-online-and-offline-selves-meet-90188f187b42\n\n[pertanyaan]\n\nWhich of the following statements reflect digital dissonance or mindful digital behavior? For each statement, select DIGITAL DISSONANCE or DIGITAL BEHAVIOUR!",
+   "options": {
+    "statements": [
+     "Thinking carefully before posting to reflect personal values.",
+     "Using social media as a tool to build authentic relationships.",
+     "Acting differently online to hide true feelings and impress others."
+    ],
+    "answer_labels": [
+     "Digital Dissonance",
+     "Mindful Digital Behavior"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Berpikir sebelum memposting dan membangun hubungan autentik: perilaku digital yang sadar. Bertingkah berbeda daring untuk menyembunyikan perasaan: dissonansi digital. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Do Electric Vehicles Shape a Sustainable Future?\n\r\nThe growing popularity of electric vehicles (EVs) has sparked global discussions about their role in shaping a sustainable future. As nations strive to reduce carbon emissions and transition to cleaner energy sources, EVs have been widely promoted as a practical alternative to traditional gasoline-powered cars. However, despite their many benefits, the future of electric vehicles remains a topic of debate due to various challenges that must still be addressed.\nOn the one hand, the advantages of electric vehicles are clear. EVs produce zero tailpipe emissions, which means they do not release harmful gases such as carbon dioxide or nitrogen oxide that contribute to air pollution and climate change. Furthermore, they are quieter, reducing noise pollution in cities. As battery technology improves, EVs can travel longer distances, making them more convenient for everyday use. Additionally, governments around the world are offering financial incentives, including tax breaks and subsidies, to encourage people to buy electric cars, making them more affordable than ever before.\nOn the other hand, there are still several drawbacks to consider. One major concern is the limited availability of charging stations, especially in rural or remote areas, which makes long-distance travel more difficult. Charging times can also be inconvenient compared to the quick refueling of conventional cars. Another issue is the environmental cost of battery production. Mining for lithium and other rare materials used in EV batteries can harm ecosystems and involve high energy use. Moreover, disposing of used batteries poses a long-term environmental risk unless proper recycling methods are widely adopted.\nIn conclusion, while electric vehicles offer a promising solution to some of the world’s most pressing environmental problems, their future success depends on addressing current limitations. Investment in charging infrastructure, sustainable battery production, and public awareness will be essential to ensure that EVs are not only clean but also practical and accessible for everyone. The future of transportation may well be electric, but it will require careful planning and cooperation among governments, industries, and individuals to realize its full potential.\n\r\nAdapted from:\nSME News Service. (2025, July 12). Electric vehicles: The road ahead - Benefits, drawbacks & what the future holds. Sustainability ME News. https://www.sustainabilitymenews.com/transport/electric-vehicles-the-road-ahead-benefits-drawbacks-what-the-future-holds\nThe Lifeology Editorial Team. (2024, July 3). Advantages and disadvantages of electric vehicles: A comprehensive analysis. Lifeology. https://thelifeology.com/advantages-and-disadvantages-of-electric-vehicles/2024\nAlanazi, F. (2023). Electric vehicles: benefits, challenges, and potential solutions for widespread adaptation. Applied sciences, 13(10), 6016.\n\n[pertanyaan]\n\nWhich of the following statements presents a cause or an effect based on the text?\nDecide whether each statement is  CAUSE or  EFFECT according to the text!",
+   "options": {
+    "statements": [
+     "People are being incentivized to invest in electric vehicles.",
+     "Governments worldwide offer incentives to make EVs affordable.",
+     "People are encouraged to buy electric cars."
+    ],
+    "answer_labels": [
+     "Cause",
+     "Effect"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pemerintah memberi insentif (sebab); orang terdorong membeli EV (akibat). PERIKSA: pernyataan 1 dan 3 mirip sehingga pembedaannya bergantung penafsiran. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "The Rise of Finfluencers\n\r\nIn today’s rapidly evolving digital age, understanding personal finance has become essential—yet many still find investing, budgeting, and growing wealth difficult to grasp. That’s where financial influencers, or “finfluencers,” play a crucial role. These individuals simplify complex financial topics, making them accessible to a broader audience and empowering people to make informed financial choices.\nFinfluencers share useful advice on managing money, from saving and investing to tackling debt. Unlike conservative advisors, they utilize social media and create short videos as tools to educate followers. A study in 2023 found that 76% of people learn faster through visual and short form content vs. traditional articles. Therefore, whether you're just starting to study the stock market or trying to structure monthly budget, finfluencers provide real, practical, and easy-to-understand insights.\nOne of the major advantages of following finfluencers is their openness. Many share their personal experiences, including financial wins and setbacks, which builds authenticity and trust. A survey in 2024 reveals that 78% of consumers trust ‘people like themselves’ or relatable experts over corporations. This shows their authenticity will drive positive result. Furthermore, they also stay current with economic trends, cryptocurrency updates, and passive income ideas, which help their audiences stay ahead in a shifting financial landscape.\nAdditionally, finfluencers serve as motivation by sharing relatable success stories and encouraging habits like saving for early retirement or building financial independence. Some even help protect their followers by debunking financial myths and warning against high-risk ventures like meme stocks and speculative crypto schemes.\nWith the right guidance, you can become more financially empowered. There's no need to navigate your financial journey alone when credible, expert advice is just a scroll away. Start learning from finfluencers today and begin shaping a more secure financial future.\n\r\nAdapted from:\n1. https://artafinance.com/insights/gen-z-in-crisis-money-mental-health-and-the-fight-for-stability#whats-fueling-the-crisis\n2. ⁠⁠https://www.wesleyan.co.uk/the-next-step/blog/detail/financial-influencers\n3. ⁠https://dfpi.ca.gov/news/insights/social-media-finfluencers-who-should-you-trust/\n4. ⁠https://www.simplyacademy.com/news-post/the-impact-of-finfluencers-on-the-financial-advice-sector/\n5. ⁠https://www.youtube.com/watch?v=ILsXSJeF9Xc&ab_channel=ThePlainBagel\n\n[pertanyaan]\n\nIn the text, the crucial role of finfluencers is well explained.\nWhich statement best supports the idea above?\nDecide whether each statement is Suitable or Unsuitable according to the text!",
+   "options": {
+    "statements": [
+     "They make financial lessons easier to understand for everyone.",
+     "Finfluencers mainly focus on warning people about risky investments.",
+     "Finfluencers’ openness builds trust and keeps followers informed."
+    ],
+    "answer_labels": [
+     "SUITABLE",
+     "UNSUITABLE"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Finfluencer menyederhanakan materi keuangan dan keterbukaan membangun kepercayaan (Sesuai). Fokus \"terutama pada peringatan investasi berisiko\" tidak sesuai teks. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Fast Fashion: Convenience at a Cost\n\r\nFast fashion refers to the production of inexpensive clothing in response to rapidly changing trends. It allows people to buy stylish clothes quickly and at low prices. In many cities, young people enjoy following online trends and changing their outfits often. But this lifestyle choice comes with serious consequences, especially for the environment.\nSupporters of fast fashion argue that it makes clothing more accessible. In the past, many people could only afford new clothes a few times a year. Now, with lower prices and faster delivery, fashion feels more democratic. Some businesses are even trying to reduce waste by reusing materials or selling secondhand clothing. These small steps are part of what is called a “circular economy,” where products are reused or recycled instead of thrown away. If supported by technology and better systems, this approach could help reduce the negative impact of fast fashion.\nHowever, the problems linked to fast fashion are still severe. The fashion industry is responsible for around 8–10% of global carbon emissions and about 20% of industrial water pollution. Producing just one cotton shirt uses up enough water to supply a person with drinking water for two years. Many fast fashion items are made from materials that are not biodegradable, meaning they stay in landfills for hundreds of years. Because these clothes are often low in quality, people wear them only a few times before discarding them. In some countries, clothing consumption has grown by over 50% in the last decade, while the average use of each item has fallen sharply.\nFinding a balance between style and responsibility is not easy. Recycling clothes remains a challenge, and not all donated clothes are reused. Still, changes are possible. Some governments are starting to create rules that make companies more responsible for waste. Education also plays an important role. If more people understand the impact of their shopping habits, they may begin to choose better quality items and buy fewer things. In the end, fashion can still be fun—but it must also be fair and sustainable.\n\r\nSource:\nLong, X. (2025). How does fast fashion affect the environment? Economics Observatory. https://www.economicsobservatory.com/how-does-fast-fashion-affect-the-environment\n\r\nThe writer states, “Fashion can still be fun—but it must also be fair and sustainable.”\n\n[pertanyaan]\n\nWhich fact in the text best supports this opinion?",
+   "options": {
+    "choices": [
+     "Some businesses now reuse materials and promote secondhand clothing to reduce waste.",
+     "Many people enjoy following online trends and buying new clothes at low prices.",
+     "Clothing consumption has risen while the average use of each item has gone down.",
+     "Producing cotton shirts consumes large amounts of water and affects global resources.",
+     "Governments are beginning to make fashion companies more responsible for waste."
+    ]
+   },
+   "correct_answer": "Some businesses now reuse materials and promote secondhand clothing to reduce waste.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Fakta yang mendukung \"keren tetapi adil dan berkelanjutan\": bisnis memakai ulang bahan dan menjual pakaian bekas. PERIKSA: E (pemerintah) juga mendukung. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "The Influence of Buy Now Pay Later (BNPL) Existence on the Level of Impulsive Buying Behavior in Society\n\r\nThe impact of the Buy Now Pay Later (BNPL) system is evident in individual behaviors, where it can ease payments in urgent situations, particularly when buying necessary items rather than merely desired ones, especially when financial conditions are inadequate. This phenomenon is notably prevalent among individuals aged 18 to 21 years, as late adolescents are still influenced by various internal and external psychological factors, which hampers their ability to self-regulate.\nThe findings from a study highlight the significant impact of BNPL on impulsive buying behavior among e-commerce users in Indonesia. The increasing integration of pay later options within e-commerce platforms offers a convenient solution for users to defer payments. This convenience, while beneficial for those in need of flexible financial solutions, inadvertently encourages users to make more impulsive purchases, driven by the perceived ease and lack of immediate financial commitment.\nOne notable aspect observed in the study is the correlation between gender and shopping frequency, with women showing a higher tendency for frequent shopping compared to men. Women, for example, tend to be more responsive to promotions and discounts, especially in ecommerce, where targeted advertisements are tailored to attract shoppers with offers that appeal to their preferences.\nAdditionally, the convenience of shopping from home and the availability of various options for household, personal care, and family needs align more closely with women’s purchasing behavior patterns. Technological advancements in online transactions have made shopping easier and more accessible than ever before. Features like BNPL not only add flexibility but also make the purchasing process more seamless.\nTo wrap up, the BNPL system has two sides: the positive aspect, which assists users in acquiring essential products during financial crises and represents an innovation in payment methods; and the negative aspect, where this system may encourage consumerist behavior and lead to impulsive buying tendencies within society.\n\r\nAdapted from:\nhttps://journal.unm.ac.id/index.php/JE3S/article/download/4659/2722\n\n[pertanyaan]\n\nPlease decide whether you agree or disagree with the writer's arguments below.",
+   "options": {
+    "statements": [
+     "The arguments presented in the text are not only logical but also persuasive as they are supported by data from a study.",
+     "The text presents reasonable arguments and may possibly convince readers aged 18–21 to use BNPL.",
+     "The text has strong points about BNPL because the data are based on research."
+    ],
+    "answer_labels": [
+     "Agree",
+     "Disagree"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Argumen penulis logis dan didukung data penelitian (1 dan 3 Setuju); teks tidak membujuk pembaca 18-21 tahun memakai BNPL (2 Tidak Setuju). PERIKSA: soal opini. [Kunci buatan Claude; PERIKSA.]"
+  }
+ ]
+}

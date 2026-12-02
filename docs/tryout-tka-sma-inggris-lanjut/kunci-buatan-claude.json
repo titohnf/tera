@@ -1,0 +1,283 @@
+{
+ "catatan": "Kunci dikerjakan Claude; situs tidak menampilkan kunci.",
+ "kunci": {
+  "1": {
+   "indikator": 1,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "It can lower self-confidence.",
+    "It may cause anxiety.",
+    "It can lead to stress."
+   ],
+   "alasan": "Efek negatif pada kesehatan mental menurut teks: stres, kecemasan, dan harga diri rendah (B, D, E). A dan C adalah dampak pada hubungan dan kejujuran, bukan kesehatan mental.",
+   "periksa": false
+  },
+  "2": {
+   "indikator": 11,
+   "jenis": "mcq_single",
+   "jawaban": "enjoy finfluencers’ short contents and think they have things in common.",
+   "alasan": "Orang lebih mudah belajar dari finfluencer karena kontennya pendek dan mereka merasa punya kesamaan (relatable).",
+   "periksa": false
+  },
+  "3": {
+   "indikator": 26,
+   "jenis": "mcq_single",
+   "jawaban": "Simplified payments via BNPL can prompt impulsive purchases.",
+   "alasan": "Kemudahan pembayaran BNPL mendorong pembelian impulsif, sesuai hasil studi.",
+   "periksa": false
+  },
+  "4": {
+   "indikator": 6,
+   "jenis": "mcq_single",
+   "jawaban": "They help reduce noise and air pollution.",
+   "alasan": "Teks: EV mengurangi polusi udara (nol emisi knalpot) dan kebisingan.",
+   "periksa": false
+  },
+  "5": {
+   "indikator": 12,
+   "jenis": "mcq_single",
+   "jawaban": "Many social media channels invite finfluencers to their programme.",
+   "alasan": "Tambahan bukti yang paling selaras dengan pokok teks (finfluencer berpengaruh): banyak kanal media sosial mengundang finfluencer. PERIKSA: pilihan lain lemah atau melemahkan argumen.",
+   "periksa": true
+  },
+  "6": {
+   "indikator": 16,
+   "jenis": "mcq_single",
+   "jawaban": "It requires a large amount of electricity.",
+   "alasan": "Kekurangan utama pertanian vertikal: butuh banyak listrik (teks menyebut penggunaan listrik signifikan).",
+   "periksa": false
+  },
+  "7": {
+   "indikator": 17,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "False",
+    "False",
+    "True"
+   ],
+   "alasan": "Fokus utama teks: potensi manfaat dan tantangan pertanian vertikal.",
+   "periksa": false
+  },
+  "8": {
+   "indikator": 21,
+   "jenis": "mcq_single",
+   "jawaban": "It produces a significant amount of water pollution.",
+   "alasan": "Teks: industri fesyen menyumbang sekitar 20% pencemaran air industri.",
+   "periksa": false
+  },
+  "9": {
+   "indikator": 22,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "The fashion industry is responsible for up to 10% of global carbon emissions.",
+    "A circular economy involves customers reusing or recycling materials to reduce waste.",
+    "Fast fashion became popular because it offers stylish and trendy clothes at low prices."
+   ],
+   "alasan": "A (8-10% emisi), B (ekonomi sirkular: produk dipakai ulang atau didaur ulang), dan E (pakaian bergaya, cepat, murah) sesuai teks. D salah. PERIKSA: C (\"dibuat untuk dipakai beberapa kali\") menyiratkan niat yang tidak ada di teks.",
+   "periksa": true
+  },
+  "10": {
+   "indikator": 23,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g001.png@@]",
+   "alasan": "Struktur teks: pengantar fast fashion dan daya tariknya, manfaat (aksesibilitas, langkah awal keberlanjutan), dampak lingkungan dan konsumsi berlebih, lalu ajakan sadar konsumen dan perubahan sistem.",
+   "periksa": false
+  },
+  "11": {
+   "indikator": 2,
+   "jenis": "mcq_single",
+   "jawaban": "The text discusses only the negative effects of social media.",
+   "alasan": "Teks hanya menyoroti efek negatif media sosial (dissonansi digital) sebagai satu sudut pandang. PERIKSA: teks juga menawarkan solusi (kesadaran digital).",
+   "periksa": true
+  },
+  "12": {
+   "indikator": 5,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Loss of Authenticity",
+    "Increased Stress",
+    "Loss of Authenticity"
+   ],
+   "alasan": "Membandingkan diri dengan unggahan orang lain meningkatkan stres; persona ideal dan menyembunyikan perasaan merusak keaslian.",
+   "periksa": false
+  },
+  "13": {
+   "indikator": 7,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "False",
+    "True",
+    "True"
+   ],
+   "alasan": "Fokus utama teks: EV menawarkan solusi lingkungan tetapi keberhasilannya bergantung pada tantangan yang ada; pernyataan 1 hanya satu sisi. PERIKSA: pernyataan 1 benar secara fakta teks tetapi bukan topik utama.",
+   "periksa": true
+  },
+  "14": {
+   "indikator": 8,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Rural regions often lack more than a few charging stations per 100 km.",
+    "In rural zones, EV drivers may travel over 50 km before reaching a charging station."
+   ],
+   "alasan": "Fakta yang memperkuat kesulitan perjalanan jauh: stasiun pengisian sedikit per 100 km (C) dan jarak lebih dari 50 km ke stasiun (E).",
+   "periksa": false
+  },
+  "15": {
+   "indikator": 13,
+   "jenis": "mcq_single",
+   "jawaban": "follow finfluencers in transforming their finance condition",
+   "alasan": "Penulis mengajak pembaca mengikuti finfluencer untuk memperbaiki kondisi keuangan.",
+   "periksa": false
+  },
+  "16": {
+   "indikator": 14,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Finfluencers’ content is easy-to-digest for their audience.",
+    "Finfluencers protect people from making reckless financial choices.",
+    "Finfluencers broaden their audience by employing social media."
+   ],
+   "alasan": "Alasan penulis: kontennya mudah dicerna (A), melindungi pengikut dari keputusan keuangan ceroboh (C), dan menjangkau audiens luas lewat media sosial (E).",
+   "periksa": false
+  },
+  "17": {
+   "indikator": 19,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "To explain why vertical farming is suitable for areas with limited farmland.",
+    "To highlight both the benefits and challenges of vertical farming.",
+    "To show how vertical farming can contribute to future food sustainability."
+   ],
+   "alasan": "Tujuan tersirat: menjelaskan mengapa pertanian vertikal cocok untuk lahan terbatas (B), menyoroti manfaat dan tantangan (D), dan menunjukkan kontribusinya bagi pangan berkelanjutan (E). PERIKSA: A juga bisa dianggap tujuan.",
+   "periksa": true
+  },
+  "18": {
+   "indikator": 24,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "The fashion industry causes major environmental problems such as pollution and waste.",
+    "Buying better quality and fewer clothing items is one solution to fast fashion’s problem.",
+    "A circular economy by clothing producers helps make the fashion industry more sustainable."
+   ],
+   "alasan": "Nilai penting: dampak lingkungan besar (B), membeli lebih sedikit dengan kualitas lebih baik (C), dan ekonomi sirkular produsen (E).",
+   "periksa": false
+  },
+  "19": {
+   "indikator": 28,
+   "jenis": "mcq_single",
+   "jawaban": "To analyze and inform readers about the dual impact of the BNPL system, especially in the context of e-commerce in Indonesia.",
+   "alasan": "Penulis menyajikan manfaat dan kerugian BNPL untuk menganalisis dan menginformasikan dampak ganda sistem ini.",
+   "periksa": false
+  },
+  "20": {
+   "indikator": 9,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "To inform readers about both the pros and cons of electric vehicles.",
+    "To encourage balanced thinking about electric vehicle development."
+   ],
+   "alasan": "Tujuan keseluruhan: menginformasikan pro dan kontra EV (C) dan mendorong cara pandang seimbang (D).",
+   "periksa": false
+  },
+  "21": {
+   "indikator": 20,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Argument",
+    "Explanation",
+    "Explanation"
+   ],
+   "alasan": "Kalimat 1 adalah klaim (argumen); kalimat 2 dan 3 menjelaskan alasan atau akibat (penjelasan).",
+   "periksa": false
+  },
+  "22": {
+   "indikator": 29,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "BNPL leads women to be more impulsive in their buying behavior as it is easier and more comfortable.",
+    "Factors like age, gender, marketing strategies, and technology are related to the shift of BNPL."
+   ],
+   "alasan": "Teks: perempuan lebih sering berbelanja dan lebih responsif pada promosi, dan BNPL mempermudah (B); faktor usia, gender, strategi pemasaran, dan teknologi berkaitan (C).",
+   "periksa": false
+  },
+  "23": {
+   "indikator": 18,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Pests are rarely a problem in indoor vertical farms.",
+    "Some vertical farms are powered by solar and wind energy.",
+    "Many urban consumers prefer locally grown food from vertical farms."
+   ],
+   "alasan": "Pendukung argumen: hama jarang (A), energi surya/angin mengatasi kelemahan listrik (B), konsumen perkotaan menyukai produk lokal (C). E melemahkan. PERIKSA: D menyebut 95%, berbeda dari \"up to 90%\" di teks.",
+   "periksa": true
+  },
+  "24": {
+   "indikator": 27,
+   "jenis": "mcq_single",
+   "jawaban": "The growing use of BNPL reflects broader shifts in consumer culture and financial habits.",
+   "alasan": "Gagasan yang memperkuat argumen sebelum kesimpulan: pergeseran budaya konsumen dan kebiasaan keuangan. PERIKSA: pilihan lain tidak terkait argumen, tetapi D bergantung penafsiran.",
+   "periksa": true
+  },
+  "25": {
+   "indikator": 3,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Certain information in the text cannot be verified.",
+    "Some information in the text lacks verifiable evidence."
+   ],
+   "alasan": "Klaim bahwa fakta tidak sepenuhnya akurat didukung oleh informasi yang tak dapat diverifikasi (A) dan kurang bukti terverifikasi (C).",
+   "periksa": false
+  },
+  "26": {
+   "indikator": 4,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Mindful Digital Behavior",
+    "Mindful Digital Behavior",
+    "Digital Dissonance"
+   ],
+   "alasan": "Berpikir sebelum memposting dan membangun hubungan autentik: perilaku digital yang sadar. Bertingkah berbeda daring untuk menyembunyikan perasaan: dissonansi digital.",
+   "periksa": false
+  },
+  "27": {
+   "indikator": 10,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Effect",
+    "Cause",
+    "Effect"
+   ],
+   "alasan": "Pemerintah memberi insentif (sebab); orang terdorong membeli EV (akibat). PERIKSA: pernyataan 1 dan 3 mirip sehingga pembedaannya bergantung penafsiran.",
+   "periksa": true
+  },
+  "28": {
+   "indikator": 15,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "SUITABLE",
+    "UNSUITABLE",
+    "SUITABLE"
+   ],
+   "alasan": "Finfluencer menyederhanakan materi keuangan dan keterbukaan membangun kepercayaan (Sesuai). Fokus \"terutama pada peringatan investasi berisiko\" tidak sesuai teks.",
+   "periksa": false
+  },
+  "29": {
+   "indikator": 25,
+   "jenis": "mcq_single",
+   "jawaban": "Some businesses now reuse materials and promote secondhand clothing to reduce waste.",
+   "alasan": "Fakta yang mendukung \"keren tetapi adil dan berkelanjutan\": bisnis memakai ulang bahan dan menjual pakaian bekas. PERIKSA: E (pemerintah) juga mendukung.",
+   "periksa": true
+  },
+  "30": {
+   "indikator": 30,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Agree",
+    "Disagree",
+    "Agree"
+   ],
+   "alasan": "Argumen penulis logis dan didukung data penelitian (1 dan 3 Setuju); teks tidak membujuk pembaca 18-21 tahun memakai BNPL (2 Tidak Setuju). PERIKSA: soal opini.",
+   "periksa": true
+  }
+ }
+}
