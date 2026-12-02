@@ -45,6 +45,9 @@ import { HTML_D13 } from './d13'
 import { HTML_D14 } from './d14'
 import { HTML_D15 } from './d15'
 import { HTML_D16 } from './d16'
+import { HTML_D17 } from './d17'
+import { HTML_D18 } from './d18'
+import { HTML_D19 } from './d19'
 
 /**
  * Daftar materi interaktif, dikunci dengan kode topik Misi (`topik.id`, mis.
@@ -344,6 +347,24 @@ const DAFTAR: MateriInteraktif[] = [
     judul: 'Transformasi Geometri',
     ringkas: 'Translasi, refleksi, rotasi, dan dilatasi pada titik',
     html: HTML_D16,
+  },
+  {
+    kode: 'D-17',
+    judul: 'Juring dan Bangun Gabungan',
+    ringkas: 'Luas juring, luas dan volume bangun gabungan',
+    html: HTML_D17,
+  },
+  {
+    kode: 'D-18',
+    judul: 'Pemusatan dan Penyebaran',
+    ringkas: 'Membandingkan dua kelompok data: rata-rata, jangkauan, dan IQR',
+    html: HTML_D18,
+  },
+  {
+    kode: 'D-19',
+    judul: 'Peluang dan Frekuensi Relatif',
+    ringkas: 'Ruang sampel, peluang kejadian tunggal, dan frekuensi relatif',
+    html: HTML_D19,
   },
 ]
 
