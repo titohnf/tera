@@ -1,0 +1,252 @@
+{
+ "catatan": "Kunci dikerjakan Claude; situs tidak menampilkan kunci.",
+ "kunci": {
+  "1": {
+   "indikator": 1,
+   "jenis": "mcq_single",
+   "jawaban": "mengingatkan pentingnya kebersamaan dalam menjamin rasa keadilan dan keseimbangan antara hak dan kewajiban",
+   "alasan": "Soal bertanya peran Pancasila memastikan semua orang punya akses sama terhadap keadilan; C memuat kebersamaan, rasa keadilan, dan keseimbangan hak-kewajiban. PERIKSA: E hampir sama (harmoni sosial, keseimbangan hak dan kewajiban).",
+   "periksa": true
+  },
+  "2": {
+   "indikator": 10,
+   "jenis": "mcq_single",
+   "jawaban": "menghormati perbedaan pendapat dan pilihan politik dalam masyarakat",
+   "alasan": "Sila keempat menekankan musyawarah dan penghormatan perbedaan; perilaku hak asasi yang sesuai adalah menghormati perbedaan pendapat dan pilihan politik.",
+   "periksa": false
+  },
+  "3": {
+   "indikator": 18,
+   "jenis": "mcq_single",
+   "jawaban": "Nilai Persatuan, karena perbedaan yang ada tidak menjadi penghalang untuk hidup rukun dan harmonis",
+   "alasan": "Warga berbeda agama, budaya, latar belakang tetapi hidup rukun dan harmonis: nilai persatuan. D salah karena kegiatan tidak dibagi menurut kelompok budaya.",
+   "periksa": false
+  },
+  "4": {
+   "indikator": 6,
+   "jenis": "mcq_single",
+   "jawaban": "menjadi dasar mempertimbangkan setiap perubahan agar tetap menjamin kedaulatan rakyat dan keadilan sosial secara seimbang",
+   "alasan": "Pancasila menjadi dasar menimbang perubahan UUD agar kedaulatan rakyat dan keadilan sosial tetap terjaga. Pilihan lain keliru tentang fungsi Pancasila (bukan alat hukum teknis lembaga).",
+   "periksa": false
+  },
+  "5": {
+   "indikator": 14,
+   "jenis": "mcq_single",
+   "jawaban": "memberikan bantuan kepada korban banjir suatu daerah berdasarkan hasil musyawarah seluruh warga kampung",
+   "alasan": "Sila kedua (kemanusiaan) dan keempat (musyawarah) terpadu pada bantuan korban banjir yang diputuskan lewat musyawarah warga.",
+   "periksa": false
+  },
+  "6": {
+   "indikator": 22,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Salah",
+    "Benar"
+   ],
+   "alasan": "Pernyataan 1 (hubungan internasional harmonis dan berkeadilan) dan 3 (role model) sesuai teks. Pernyataan 2 memakai \"efektif\", bukan nilai Pancasila. PERIKSA: pernyataan 1 dan 2 hampir kembar, sehingga kunci bergantung penafsiran.",
+   "periksa": true
+  },
+  "7": {
+   "indikator": 30,
+   "jenis": "mcq_single",
+   "jawaban": "mewujudkan solidaritas kemanusiaan melalui politik luar negeri bebas aktif",
+   "alasan": "Misi perdamaian dunia mencerminkan solidaritas kemanusiaan (sila kedua) dan politik luar negeri bebas aktif. PERIKSA: C (keadilan sosial dan perdamaian, sesuai Pembukaan UUD) juga bisa dipertahankan.",
+   "periksa": true
+  },
+  "8": {
+   "indikator": 26,
+   "jenis": "mcq_single",
+   "jawaban": "menjadi pendorong adanya dialog sesama agama untuk meningkatkan kebersamaan umat dan mengurangi rasa curiga",
+   "alasan": "Pancasila sebagai ideologi pemersatu mendorong dialog dan kebersamaan antarumat beragama untuk menekan rasa curiga.",
+   "periksa": false
+  },
+  "9": {
+   "indikator": 2,
+   "jenis": "mcq_single",
+   "jawaban": "memperoleh perlindungan negara dan wajib ikut berpartisipasi menjaga keamanan serta kedaulatan bangsa",
+   "alasan": "Pasal 27 ayat (3) tentang pembelaan negara: hak memperoleh perlindungan negara disertai kewajiban menjaga keamanan dan kedaulatan.",
+   "periksa": false
+  },
+  "10": {
+   "indikator": 23,
+   "jenis": "mcq_single",
+   "jawaban": "adanya keterbatasan akses terhadap pekerjaan akibat ketidaksetaraan dan infrastruktur",
+   "alasan": "Tantangan pasal 27 ayat (2): akses pekerjaan terbatas akibat ketidaksetaraan dan infrastruktur. Pilihan C dan lainnya berlawanan dengan masalah nyata (tingkat keterampilan \"merata\").",
+   "periksa": false
+  },
+  "11": {
+   "indikator": 7,
+   "jenis": "mcq_single",
+   "jawaban": "Pemerintah pusat mengembangkan program-program yang dapat diimplementasikan oleh pemerintah daerah, seperti program pelatihan kerja, bantuan sosial, dan pengembangan ekonomi lokal",
+   "alasan": "Kerja sama pusat-daerah: pusat menyusun kebijakan/program dan daerah melaksanakannya, seperti pelatihan kerja, bansos, dan ekonomi lokal.",
+   "periksa": false
+  },
+  "12": {
+   "indikator": 11,
+   "jenis": "mcq_single",
+   "jawaban": "Mahkamah Konstitusi melaksanakan kewenangannya dengan memutus perselisihan tentang hasil pemilukada",
+   "alasan": "Sengketa hasil pilkada diputus Mahkamah Konstitusi (Pasal 24C UUD NRI 1945 dan ketentuan perselisihan hasil pemilihan).",
+   "periksa": false
+  },
+  "13": {
+   "indikator": 15,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Salah",
+    "Salah"
+   ],
+   "alasan": "MK memutus pendapat DPR atas dugaan pelanggaran Presiden/Wapres (Benar). Menguji peraturan di bawah UU terhadap UU adalah wewenang Mahkamah Agung (Salah). MK tidak mengganti dan melantik Presiden (Salah).",
+   "periksa": false
+  },
+  "14": {
+   "indikator": 19,
+   "jenis": "mcq_single",
+   "jawaban": "melakukan mediasi sehingga para pihak memahami hak dan kewajibannya yang melandasi kepentingannya",
+   "alasan": "Pelanggaran hak dan kewajiban dua pihak yang berbeda kepentingan paling tepat diselesaikan dengan mediasi agar kedua pihak memahami hak dan kewajibannya.",
+   "periksa": false
+  },
+  "15": {
+   "indikator": 27,
+   "jenis": "mcq_single",
+   "jawaban": "maraknya pengaruh kekuasaan dan praktik suap dalam menjalankan proses hukum",
+   "alasan": "Proses hukum lambat dan ada \"uang pelicin\": tantangannya adalah pengaruh kekuasaan dan praktik suap.",
+   "periksa": false
+  },
+  "16": {
+   "indikator": 3,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "terlibat secara aktif dalam pertukaran budaya dan belajar mengenali keunikan budaya yang lain",
+    "menghormati simbol-simbol dari berbagai adat dan agama saat berkunjung ke daerah-daerah lain",
+    "membagikan pengalaman kegiatan lintas budaya di media sosial sebagai inspirasi untuk masyarakat"
+   ],
+   "alasan": "Pertukaran budaya (A), menghormati simbol adat dan agama (C), dan berbagi pengalaman lintas budaya sebagai inspirasi (D) menunjukkan sikap positif. PERIKSA: B juga mungkin benar; E (agar keputusan segera terwujud) dianggap keliru.",
+   "periksa": true
+  },
+  "17": {
+   "indikator": 24,
+   "jenis": "mcq_single",
+   "jawaban": "kebudayaan menjadi identitas pembangunan bangsa di tengah maraknya gempuran budaya asing",
+   "alasan": "Budaya sebagai identitas bangsa yang menjaga jati diri pembangunan di tengah arus budaya asing: modal sosial. PERIKSA: B dan E menekankan pengakuan internasional, bisa jadi kunci.",
+   "periksa": true
+  },
+  "18": {
+   "indikator": 28,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Meningkatkan kreativitas dan inovasi melalui pertukaran ide dan pengalaman antar kelompok masyarakat, sehingga dapat mempromosikan pembangunan yang inovatif dan efektif.",
+    "Membantu meningkatkan interaksi dan pemahaman antara budaya yang berbeda serta kerja sama seni dan budaya dalam rangka meningkatkan penghargaan terhadap budaya lain.",
+    "Menjalin kerja sama seni dan budaya dapat membantu meningkatkan penghargaan terhadap budaya serta penggunaan teknologi yang dapat meningkatkan komunikasi dan interaksi antara budaya yang berbeda."
+   ],
+   "alasan": "Pernyataan yang berkaitan langsung dengan interaksi dan kerja sama antarbudaya: B, C, E. PERIKSA: A dan D umum (pembangunan dan tanggung jawab), tidak khusus kebinekaan.",
+   "periksa": true
+  },
+  "19": {
+   "indikator": 8,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Integrasi bangsa Indonesia bertujuan untuk membangun kesatuan dan persatuan bangsa, sehingga masyarakat Indonesia dapat hidup harmonis dan sejahtera",
+    "Integrasi yang berasal dari kebinekaan bangsa Indonesia bertujuan meningkatkan kerjasama antarpemeluk agama dan suku bangsa sehingga tercipta bangsa yang besar",
+    "Integrasi nasional Indonesia bertujuan mengembangkan identitas nasional yang kuat dan bangga, sehingga masyarakat Indonesia dapat memiliki rasa kebanggaan dan cinta tanah air"
+   ],
+   "alasan": "Tujuan integrasi nasional: persatuan dan harmoni (A), kerja sama antaragama/suku (D), identitas nasional dan cinta tanah air (E). B dan C adalah akibat/tujuan pembangunan lain. PERIKSA.",
+   "periksa": true
+  },
+  "20": {
+   "indikator": 16,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "Pernyataan 1 (HAM tanpa diskriminasi) dan 2 (menangani konflik) benar. Pernyataan 3 salah: persatuan tidak dicapai dengan \"menyesuaikan perkembangan budaya lain\".",
+   "periksa": false
+  },
+  "21": {
+   "indikator": 20,
+   "jenis": "mcq_single",
+   "jawaban": "munculnya sikap sukuisme dalam kehidupan bermasyarakat",
+   "alasan": "Banyaknya suku bangsa menantang integrasi lewat munculnya sikap sukuisme (mengutamakan suku sendiri).",
+   "periksa": false
+  },
+  "22": {
+   "indikator": 12,
+   "jenis": "mcq_single",
+   "jawaban": "menumbuhkan sikap saling menghormati karena setiap manusia memiliki harkat dan martabat yang sama",
+   "alasan": "Diskriminasi diatasi dengan menghormati harkat dan martabat semua manusia. PERIKSA: C (dialog mencegah prasangka) juga masuk akal.",
+   "periksa": true
+  },
+  "23": {
+   "indikator": 4,
+   "jenis": "mcq_single",
+   "jawaban": "memperkuat pendidikan Pancasila dan literasi digital di sekolah serta melibatkan tokoh agama dalam edukasi masyarakat",
+   "alasan": "Menghadapi radikalisme di media sosial: pendidikan Pancasila, literasi digital, dan melibatkan tokoh agama.",
+   "periksa": false
+  },
+  "24": {
+   "indikator": 9,
+   "jenis": "mcq_single",
+   "jawaban": "melibatkan potensi dan partisipasi dari seluruh masyarakat, bukan hanya pihak tertentu",
+   "alasan": "Demokrasi ekonomi dalam wawasan nusantara: melibatkan potensi dan partisipasi seluruh masyarakat. PERIKSA: A (pemerataan pendapatan) juga dekat.",
+   "periksa": true
+  },
+  "25": {
+   "indikator": 21,
+   "jenis": "mcq_single",
+   "jawaban": "menyelenggarakan musyawarah antarwarga untuk mencapai kesepakatan dan memperkuat persatuan masyarakat desa",
+   "alasan": "Wawasan nusantara menekankan persatuan: konflik lahan diselesaikan dengan musyawarah warga.",
+   "periksa": false
+  },
+  "26": {
+   "indikator": 5,
+   "jenis": "mcq_single",
+   "jawaban": "menyebarkan informasi yang benar dan membangun dialog antarkelompok untuk mencegah konflik",
+   "alasan": "Mengatasi disintegrasi akibat hoaks dan diskriminasi: menyebarkan informasi benar dan membangun dialog antarkelompok.",
+   "periksa": false
+  },
+  "27": {
+   "indikator": 13,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "Mendukung produk dalam negeri dan ikut kegiatan ekonomi berdaya saing adalah peran warga negara (Benar). Alasan \"karena harganya lebih murah\" bukan alasan kebangsaan (Salah).",
+   "periksa": false
+  },
+  "28": {
+   "indikator": 17,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Salah",
+    "Benar",
+    "Benar"
+   ],
+   "alasan": "Bhinneka Tunggal Ika menghargai perbedaan, bukan menghilangkannya: pernyataan 1 salah; 2 dan 3 benar.",
+   "periksa": false
+  },
+  "29": {
+   "indikator": 25,
+   "jenis": "mcq_single",
+   "jawaban": "mengedepankan keberagaman budaya Indonesia yang mempererat hubungan antarwarga negara",
+   "alasan": "Festival budaya memperkukuh persatuan karena mengedepankan keberagaman yang mempererat hubungan antarwarga. Pilihan lain bertema ekonomi/pariwisata.",
+   "periksa": false
+  },
+  "30": {
+   "indikator": 29,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Memberikan suara untuk menentukan pemimpin yang membawa perubahan positif.",
+    "Menunjukkan jati diri sebagai pelajar yang bertanggung jawab terhadap masa depan.",
+    "Membangun kesadaran para pemilih pemula untuk terlibat dalam proses pemilihan.",
+    "Menggunakan hak pilih seseuai hati nurani dengan mempertimbangkan kompetensi pemimpin."
+   ],
+   "alasan": "Tujuan partisipasi pemilih pemula: memilih pemimpin berkualitas (A), tanggung jawab pelajar (B), membangun kesadaran pemilih (C), memilih sesuai hati nurani (E). D salah karena \"berdasarkan kepentingan kelompok\". PERIKSA: B bisa dianggap bukan tujuan.",
+   "periksa": true
+  }
+ }
+}
