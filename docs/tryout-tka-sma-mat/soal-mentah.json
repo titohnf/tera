@@ -1,0 +1,1134 @@
+[
+ {
+  "urutan": 1,
+  "nomor": 1,
+  "nasional": "21.18",
+  "indikator": "Menentukan gabungan atau irisan dari beberapa himpunan bilangan.",
+  "hier": {
+   "Elemen:": "Bilangan",
+   "Subelemen:": "Bilangan Real",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait jenis dan sifat bilangan",
+   "Indikator:": "Menentukan gabungan atau irisan dari beberapa himpunan bilangan. (1)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATBLGBRLM01SU-000000-2437",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Diberikan tiga himpunan bilangan sebagai berikut:\n[IMG0]\n[IMG1]\n[IMG2]\n\nBerdasarkan himpunan-himpunan tersebut, hasil dari [IMG3] adalah ....",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/51382_83568e2ce5283614ef1adbde4e3b57d4.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/51382_09b3a7178d9b69d5c0dc83d119d799ae.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/51382_3337237ec8eaa27d557a82473d6b1be0.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/51382_709a4241c966436f5941db0b23d7337e.png"
+    ],
+    "opsi": [
+     {
+      "teks": "{2, 3, 5, 7}",
+      "imgs": []
+     },
+     {
+      "teks": "{0, 2, 3, 5, 7}",
+      "imgs": []
+     },
+     {
+      "teks": "{2, 3, 4, 5, 7}",
+      "imgs": []
+     },
+     {
+      "teks": "{0, 2, 3, 4, 5, 7}",
+      "imgs": []
+     },
+     {
+      "teks": "{2, 3, 4, 5, 7, 10}",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 2,
+  "nomor": 2,
+  "nasional": "25.05",
+  "indikator": "Menyederhanakan bentuk bilangan berpangkat bulat atau pecahan dengan menggunakan sifat-sifat operasi bilangan berpangkat.",
+  "hier": {
+   "Elemen:": "Bilangan",
+   "Subelemen:": "Bilangan Real",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait jenis dan sifat bilangan",
+   "Indikator:": "Menyederhanakan bentuk bilangan berpangkat bulat atau pecahan dengan menggunakan sifat-sifat operasi bilangan berpangkat. (2)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATBLGBRLM01SU-000000-0246",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Bentuk sederhana dari [IMG0] adalah ....",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/93978_32bddc031666e5acff74549868918915.png"
+    ],
+    "opsi": [
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/96731_ac396610107b26ec947316ebdfe7f9d3.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/96731_dd96b0522a079b5fd78278d154a466dc.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/96731_572347098a4727370f27b846e5a0c1b2.png"
+      ]
+     },
+     {
+      "teks": "6",
+      "imgs": []
+     },
+     {
+      "teks": "12",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 3,
+  "nomor": 3,
+  "nasional": "44.04",
+  "indikator": "Menerapkan sifat operasi hitung bilangan asli (penjumlahan, pengurangan, perkalian, dan pembagian) pada konteks permasalahan matematika yang kompleks.",
+  "hier": {
+   "Elemen:": "Bilangan",
+   "Subelemen:": "Bilangan Real",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait jenis dan sifat bilangan",
+   "Indikator:": "Menerapkan sifat operasi hitung bilangan asli (penjumlahan, pengurangan, perkalian, dan pembagian) pada konteks permasalahan matematika yang kompleks. (3)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATBLGBRLM02SU-000000-0176",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Operasi biner [IMG0] didefinisikan sebagai [IMG1] untuk setiap bilangan real tidak negatif [IMG2] dan [IMG3].\n\nJika [IMG4] , tentukan Benar atau Salah pada setiap pernyataan berikut!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/95623_1cdeb7377c003361bb3569ce4cb6f507.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/95623_2b3d68333e72d5b7f819a5a23cf2566c.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/95623_2bb1a52fded3d42e12a66544a01e07db.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/95623_caad2eb31faa7be9ecde8a3535c34ba1.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/95623_1f639009283bc5ed86ac5a6c5cf640d7.png"
+    ],
+    "opsi": [],
+    "tabel": "| Pernyataan | Benar | Salah |\n| [IMG0]merupakan kelipatan dari 3. |  |  |\n| [IMG1]merupakan bilangan prima. |  |  |\n| [IMG2] |  |  |",
+    "imgsTabel": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/95623_2bb1a52fded3d42e12a66544a01e07db.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/95623_2bb1a52fded3d42e12a66544a01e07db.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/95623_b055d44b7afcb163ec2a707ef21766f7.png"
+    ]
+   }
+  ]
+ },
+ {
+  "urutan": 4,
+  "nomor": 4,
+  "nasional": "22.15",
+  "indikator": "Menentukan nilai invers suatu fungsi dan penerapannya dalam permasalahan kontekstual sehari-hari.",
+  "hier": {
+   "Elemen:": "Aljabar",
+   "Subelemen:": "Fungsi",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait invers fungsi dan representasinya",
+   "Indikator:": "Menentukan nilai invers suatu fungsi dan penerapannya dalam permasalahan kontekstual sehari-hari. (4)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATALJFNGM07SU-000000-2527",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Seorang peneliti memodelkan peningkatan suhu akibat pemanasan global yang terjadi dengan fungsi linear berikut:\n[IMG0]\ndengan [IMG1] mewakili tahun dan [IMG2] mewakili peningkatan suhu dalam derajat Celsius.\n\nPada tahun berapakah peningkatan suhu diperkirakan mencapai 0,7^(o)C?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/26815_985a2067f0f9c74b4f1e4060ce5aeda9.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/37486_8942e852504e3643bf634c418ea22ebe.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/26815_7fbe517896aa2e51c67df243ebd68d81.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Tahun 2000.",
+      "imgs": []
+     },
+     {
+      "teks": "Tahun 2003.",
+      "imgs": []
+     },
+     {
+      "teks": "Tahun 2025.",
+      "imgs": []
+     },
+     {
+      "teks": "Tahun 2030.",
+      "imgs": []
+     },
+     {
+      "teks": "Tahun 2345.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 5,
+  "nomor": 5,
+  "nasional": "43.82",
+  "indikator": "Megidentifikasi syarat komposisi dua fungsi serta penerapannya dalam permasalahan kontekstual sehari-hari.",
+  "hier": {
+   "Elemen:": "Aljabar",
+   "Subelemen:": "Fungsi",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait fungsi komposisi dan representasinya",
+   "Indikator:": "Megidentifikasi syarat komposisi dua fungsi serta penerapannya dalam permasalahan kontekstual sehari-hari. (5)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATALJFNGM08SU-000000-2406",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Tempat Les Pintarku memberikan potongan biaya kursus kepada 50 pendaftar pertama, sedangkan harga normal berlaku untuk pendaftar lainnya. Biaya kursus setelah mendapatkan potongan harga dapat dihitung dengan fungsi berikut:\n[IMG0]\ndengan [IMG1] adalah biaya kursus mula-mula dan [IMG2] adalah biaya setelah potongan harga.\nSelain itu, bagi siswa yang berprestasi akan mendapat tambahan potongan harga yang besarnya disesuaikan dengan nilai rapor mereka. Setelah mendapatkan tambahan potongan harga maka biaya akhir kursus menjadi sebagai berikut:\n[IMG3]\ndengan [IMG4] adalah biaya akhir setelah tambahan diskon.\nSalah satu siswa bernama Fira, merupakan pendaftar ke-50 dan membayar biaya kursus sebesar Rp180.000,00.\nSetelah itu, datang empat siswa lainnya yang juga ingin mengikuti kursus dengan informasi berikut:\n\r\n[IMG5]\n\nDengan uang yang dimiliki, siapakah siswa yang pasti dapat mengikuti kursus?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/32466_4f904f836e311210af5eef173b93dbd2.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/32466_8942e852504e3643bf634c418ea22ebe.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/49088_7fbe517896aa2e51c67df243ebd68d81.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/32466_743d771d24a93692bce6d3ae018e3ac4.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/32466_d560630c11084ceb8405cf80d4486147.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/22958_020cf3d020ad6157b300236fe215acc4.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Dini.",
+      "imgs": []
+     },
+     {
+      "teks": "Dini dan Budi.",
+      "imgs": []
+     },
+     {
+      "teks": "Dini, Budi dan Andi.",
+      "imgs": []
+     },
+     {
+      "teks": "Dini, Cici, Budi dan Andi.",
+      "imgs": []
+     },
+     {
+      "teks": "Cici dan Andi.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 6,
+  "nomor": 6,
+  "nasional": "40.07",
+  "indikator": "Menyelesaikan permasalahan kontekstual sehari-hari yang berkaitan dengan barisan dan deret bilangan aritmatika.",
+  "hier": {
+   "Elemen:": "Aljabar",
+   "Subelemen:": "Barisan dan Deret",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait barisan dan deret aritmetika",
+   "Indikator:": "Menyelesaikan permasalahan kontekstual sehari-hari yang berkaitan dengan barisan dan deret bilangan aritmatika. (6)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATALJBDRM09SU-000000-0007",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Pada saat pertandingan sepak bola Indonesia melawan Jepang, kelompok pendukung tim Indonesia akan duduk membentuk koreo dengan beberapa orang memegang kertas berwarna yang dibentangkan. Total kertas berwarna yang dipegang oleh pendukung di barisan kursi paling bawah adalah sebanyak 400 lembar, kemudian di baris kedua sebanyak 550 lembar, dan semakin bertambah pada barisan kursi berikutnya dengan pola penambahan yang sama.\n\nJika pola penambahan tersebut berlaku sampai pada baris kursi ketujuh, maka berapa banyak penonton yang memegang kertas koreo di baris ke-5?",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "700 orang.",
+      "imgs": []
+     },
+     {
+      "teks": "850 orang.",
+      "imgs": []
+     },
+     {
+      "teks": "1.000 orang.",
+      "imgs": []
+     },
+     {
+      "teks": "1.150 orang.",
+      "imgs": []
+     },
+     {
+      "teks": "1.300 orang.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 7,
+  "nomor": 7,
+  "nasional": "16.14",
+  "indikator": "Menyelesaikan permasalahan kontekstual sehari-hari yang berkaitan dengan konsep barisan dan deret bilangan geometri",
+  "hier": {
+   "Elemen:": "Aljabar",
+   "Subelemen:": "Barisan dan Deret",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait barisan dan deret geometri",
+   "Indikator:": "Menyelesaikan permasalahan kontekstual sehari-hari yang berkaitan dengan konsep barisan dan deret bilangan geometri (7)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATALJBDRM10SU-000000-0321",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Seorang pasien dengan kadar asam urat tinggi menjalani terapi menggunakan obat penurun kadar asam urat. Pada hari pertama, kadar asam urat dalam darah tercatat 13 mg/dL. Obat bekerja menurunkan kadar asam urat sebesar 20% setiap hari secara konsisten. Beberapa hal yang perlu diperhatikan dalam mengonsumsi obat penurun asam urat:\n- Pasien mulai merasa lebih nyaman saat kadar asam urat ada di bawah 7 mg/dL.\n- Pasien dianggap sembuh secara klinis jika kadar asam urat telah mencapai kurang dari 5 mg/dL.\n\nPada hari keberapa berapa pasien merasa nyaman namun belum dianggap sembuh secara klinis?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Hari ke-2",
+      "imgs": []
+     },
+     {
+      "teks": "Hari ke-3",
+      "imgs": []
+     },
+     {
+      "teks": "Hari ke-4",
+      "imgs": []
+     },
+     {
+      "teks": "Hari ke-5",
+      "imgs": []
+     },
+     {
+      "teks": "Hari ke-6",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 8,
+  "nomor": 8,
+  "nasional": "24.85",
+  "indikator": "Memodelkan permasalahan kontekstual sehari-hari atau grafik suatu daerah penyelesaian ke dalam bentuk sistem pertidaksamaan linear dua variabel",
+  "hier": {
+   "Elemen:": "Aljabar",
+   "Subelemen:": "Persamaan dan Pertidaksamaan Linear",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait sistem pertidaksamaan linear multivariabel",
+   "Indikator:": "Memodelkan permasalahan kontekstual sehari-hari atau grafik suatu daerah penyelesaian ke dalam bentuk sistem pertidaksamaan linear dua variabel (8)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATALJPSLM04SU-000000-2470",
+    "bentuk": "Pilihan Ganda",
+    "stem": "[IMG0]\n\nDaerah yang diarsir pada gambar tersebut merupakan himpunan penyelesaian dari sistem pertidaksamaan ....",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/91959_ac5da8c280a93bc1b22188b3947f463f.png"
+    ],
+    "opsi": [
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/91959_9ac78fa9d8dca18c383a21b368c187cb.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/91959_5b0ea11090291f2888e8700352a145ba.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/68760_5baecd53a6c568780678ad2843bfcd5a.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/91959_1c65f0a419a5553afb1c0b8b3df70924.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/91959_f8870613adce415cf92553dc8e139411.png"
+      ]
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 9,
+  "nomor": 9,
+  "nasional": "23.36",
+  "indikator": "Menyelesaikan permasalahan kontekstual sehari-hari yang dapat dimodelkan ke dalam bentuk sistem persamaan atau sistem pertidaksamaan linear multivariabel (maksimal 3 variabel).",
+  "hier": {
+   "Elemen:": "Aljabar",
+   "Subelemen:": "Persamaan dan Pertidaksamaan Linear",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait program linear",
+   "Indikator:": "Menyelesaikan permasalahan kontekstual sehari-hari yang dapat dimodelkan ke dalam bentuk sistem persamaan atau sistem pertidaksamaan linear multivariabel (maksimal 3 variabel). (9)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATALJPSLM03SU-000000-2458",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Bu Silma adalah seorang perangkai bunga yang disusun dalam buket bunga. Di tokonya, ia memiliki bunga mawar, lili, dan anyelir. Harga buket ditentukan dari total harga bunga yang digunakan dalam buket tersebut. Adapun tiga jenis buket yang biasa ia siapkan dengan komposisi ketiga bunga beserta harga per buketnya diberikan pada gambar berikut.\n\r\n[IMG0]\n\nBila seorang pembeli ingin membeli buket bunga tipe C namun ingin menambah 2 tangkai lili dan 1 tangkai anyelir dengan harga satuan, maka total harga yang harus dibayar pembeli tersebut adalah ....",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/20079_44ab092f311777af1b78d9d26bbf826f.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Rp75.000,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp102.000,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp110.000,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp115.000,00",
+      "imgs": []
+     },
+     {
+      "teks": "Rp116.000,00",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 10,
+  "nomor": 10,
+  "nasional": "34.92",
+  "indikator": "Mengidentifikasi hubungan antar dua garis atau antar dua sudut.",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Objek Geometri",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait hubungan dua sudut, dua garis, dan dua bidang",
+   "Indikator:": "Mengidentifikasi hubungan antar dua garis atau antar dua sudut. (10)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPGEOM11SU-000000-0150",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Perhatikan gambar berikut!\n\r\n[IMG0]\n\nBerdasarkan gambar tersebut, pasangan sudut manakah yang membentuk sudut 180^(o)?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/12234_36b722c7193a22a2f1fb15fe0568ee1e.png"
+    ],
+    "opsi": [
+     {
+      "teks": "∠A dan ∠B",
+      "imgs": []
+     },
+     {
+      "teks": "∠A dan ∠E",
+      "imgs": []
+     },
+     {
+      "teks": "∠B dan ∠C",
+      "imgs": []
+     },
+     {
+      "teks": "∠B dan ∠D",
+      "imgs": []
+     },
+     {
+      "teks": "∠E dan ∠C",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 11,
+  "nomor": 11,
+  "nasional": "40.03",
+  "indikator": "Menentukan hubungan antar bidang atau antar garis pada suatu bangun ruang.",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Objek Geometri",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait hubungan objek geometri pada bangun datar dan bangun ruang",
+   "Indikator:": "Menentukan hubungan antar bidang atau antar garis pada suatu bangun ruang. (11)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPGEOM12SU-000000-0040",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Zara ingin menata kembali kamarnya dengan menambahkan papan jadwal di dinding. Papan jadwal tidak diletakkan pada dinding yang sejajar dengan rak buku gantung. Posisi rak buku gantung dapat dilihat pada gambar berikut.\n\r\n[IMG0]\n\nBerdasarkan posisi yang diinginkan, pada dinding manakah papan jadwal akan diletakkan?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/64733_fbe3ba5df8fbeb0908ff9708cd02a314.png"
+    ],
+    "opsi": [
+     {
+      "teks": "CDHG",
+      "imgs": []
+     },
+     {
+      "teks": "BCGF",
+      "imgs": []
+     },
+     {
+      "teks": "ABFE",
+      "imgs": []
+     },
+     {
+      "teks": "BCFA",
+      "imgs": []
+     },
+     {
+      "teks": "ADHE",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 12,
+  "nomor": 12,
+  "nasional": "37.85",
+  "indikator": "Menentukan panjang sisi yang tidak diketahui pada suatu bangun datar dengan menerapkan konsep kesebangunan.",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Objek Geometri",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait kesebangunan atau kekongruenan bangun datar",
+   "Indikator:": "Menentukan panjang sisi yang tidak diketahui pada suatu bangun datar dengan menerapkan konsep kesebangunan. (12)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPGEOM13SU-000000-0250",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Perhatikan gambar berikut!\n\r\n[IMG0]\n\nDiketahui trapesium KLMN dan NMPO sebangun.\n Berdasarkan informasi tersebut, berapakah panjang sisi LM?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14401_ad577987a31166011b00dd9fdb0a064f.png"
+    ],
+    "opsi": [
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14401_ba246d1f58e381941a65ec08f1c76279.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14401_b6a5d1525039bb3c941a1ee5a487b7f7.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14401_419f073c4051c1c465a8ea1a9a3aabca.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14401_0ea66ec73a5a03ad9478b3e9c2c4a151.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14401_25b71b6ad7c205e10df241012aa36539.png"
+      ]
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 13,
+  "nomor": 13,
+  "nasional": "43.96",
+  "indikator": "Menerapkan teorema Pythagoras dalam menyelesaikan permasalahan kontekstual sehari-hari.",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Objek Geometri",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait Teorema Pythagoras",
+   "Indikator:": "Menerapkan teorema Pythagoras dalam menyelesaikan permasalahan kontekstual sehari-hari. (13)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPGEOM14SU-000000-0073",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Tim adiwiyata SMA Gemilang sedang menata sayuran di kebun sekolah. Mereka menanam beberapa tanaman obat keluarga (toga) seperti jahe, kunyit dan lengkuas. Setiap tanaman ditempatkan di pot yang berbeda-beda ukurannya. Pot tersebut akan diletakkan di salah satu sisi kebun seperti pada ilustrasi berikut.\n\r\n[IMG0]\n\r\nUkuran diameter pot yang digunakan untuk jahe berukuran 15 cm, kunyit berukuran 26 cm dan lengkuas berukuran 30 cm.\n\nBerdasarkan ilustrasi, tentukan benar atau salah pernyataan berkaitan dengan ukuran sisi kebun yang ditanami tanaman toga tersebut!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/26870_28d84b1c8bb4276207e514799580df77.png"
+    ],
+    "opsi": [],
+    "tabel": "| Banyak Tanaman | Benar | Salah |\n| Ada 25 tanaman jahe yang bisa ditanam. |  |  |\n| Ada 15 tanaman kunyit yang bisa ditanam. |  |  |\n| Ada 10 tanaman lengkuas yang bisa ditanam. |  |  |",
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 14,
+  "nomor": 14,
+  "nasional": "18.28",
+  "indikator": "Menentukan bayangan atau titik asal dari suatu koordinat titik ketika diterapkan komposisi dua jenis transformasi geometri.",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Transformasi Geometri",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait transformasi geometri (translasi, refleksi, rotasi, dan dilatasi, serta komposisinya) dari titik",
+   "Indikator:": "Menentukan bayangan atau titik asal dari suatu koordinat titik ketika diterapkan komposisi dua jenis transformasi geometri. (14)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPTRGM15SU-000000-0126",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Perhatikan gambar berikut.\n\r\n[IMG0]\n\nTitik B direfleksikan oleh garis y=1, kemudian dirotasi dengan pusat di O(0,0) sebesar 180º searah jarum jam. Titik B' pada gambar merupakan bayangan titik B hasil komposisi kedua transformasi tersebut. Gambar titik B yang sesuai adalah ....",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/29003_da603e459c05c9a9e1a14a557262716e.png"
+    ],
+    "opsi": [
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/29003_2aaa637e70e5f4a8812328d66a70acaa.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/29003_59eaa5162a06f8f7bc33ac216dac2f0e.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/29003_b70215aa26d67469cb220a90b813e35f.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/29003_a294ac1891bba760a35ad1c894d50a1b.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/29003_a0d231905be87e1b8df9986cba1f3173.png"
+      ]
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 15,
+  "nomor": 15,
+  "nasional": "19.29",
+  "indikator": "Menyelesaikan permasalahan kontekstual sehari-hari yang melibatkan jarak dua titik dalam suatu bangun ruang.",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Pengukuran",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait jarak dua objek geometri",
+   "Indikator:": "Menyelesaikan permasalahan kontekstual sehari-hari yang melibatkan jarak dua titik dalam suatu bangun ruang. (15)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPUKRM18SU-000000-2440",
+    "bentuk": "Pilihan Ganda",
+    "stem": "SD Jaya Makmur baru saja mendapat ruangan kelas baru. Murid-murid ingin menghias kelasnya dengan memasang tali hiasan pada bagian langit-langit kelas. Tali hiasan dipasang dari pojok dinding pintu masuk ke bagian tengah langit-langit dinding papan tulis seperti pada gambar berikut.\n\r\n[IMG0]\n\r\nMereka akan membuat tali kedua yang sama seperti tali hiasan pertama untuk dipasang ke pojok yang lain pada dinding pintu.\n\nApabila mereka membeli gulungan tali yang panjangnya 20 meter, berapakah sisa tali yang tidak terpakai?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/25190_7c3e03f350b87a561bc4c71568f97da4.png"
+    ],
+    "opsi": [
+     {
+      "teks": "6 m.",
+      "imgs": []
+     },
+     {
+      "teks": "10 m.",
+      "imgs": []
+     },
+     {
+      "teks": "11 m.",
+      "imgs": []
+     },
+     {
+      "teks": "13 m.",
+      "imgs": []
+     },
+     {
+      "teks": "15 m.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 16,
+  "nomor": 16,
+  "nasional": "26.71",
+  "indikator": "Menyelesaikan permasalahan kontekstual sehari-hari yang melibatkan perhitungan keliling gabungan bangun datar.",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Pengukuran",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait keliling dan luas bangun datar",
+   "Indikator:": "Menyelesaikan permasalahan kontekstual sehari-hari yang melibatkan perhitungan keliling gabungan bangun datar. (16)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPUKRM16SU-000000-2432",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Arif, seorang desain interior akan membuat suatu desain ornamen jam dinding baru. Ornamen tersebut memiliki bentuk dasar gabungan segitiga dan lingkaran. Adapun bentuk ornamen jam dan ukuran yang akan dibuat diberikan pada gambar berikut.\n\r\n[IMG0]\n\nDi sekeliling ornamen jam tersebut akan ditempel kayu tipis untuk menambah efek tiga dimensi.\nApabila Arif akan membuat dua buah ornamen jam dinding untuk dijadikan model contoh, berapa panjang kayu tipis yang ia perlukan?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/13067_2686059096b60017046a9d87b7828ffd.png"
+    ],
+    "opsi": [
+     {
+      "teks": "322,8 cm.",
+      "imgs": []
+     },
+     {
+      "teks": "352,8 cm.",
+      "imgs": []
+     },
+     {
+      "teks": "362,8 cm.",
+      "imgs": []
+     },
+     {
+      "teks": "382,8 cm.",
+      "imgs": []
+     },
+     {
+      "teks": "445,6 cm.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 17,
+  "nomor": 17,
+  "nasional": "22.81",
+  "indikator": "Menggunakan keterkaitan antara konsep keliling dan luas dari suatu bangun datar dalam menyelesaikan suatu permasalahan matematika atau permasalahan kontekstual sehari-hari.",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Pengukuran",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait keliling dan luas bangun datar",
+   "Indikator:": "Menggunakan keterkaitan antara konsep keliling dan luas dari suatu bangun datar dalam menyelesaikan suatu permasalahan matematika atau permasalahan kontekstual sehari-hari. (17)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPUKRM16SU-000000-2240",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Perhatikan permasalahan dalam kotak berikut!\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPanjang salah satu diagonal suatu layang-layang adalah 20 cm.\n\r\n[IMG0]\n\r\nBerapakah keliling layang-layang tersebut?\n\r\n\nPutuskan apakah pernyataan (1) dan pernyataan (2) berikut cukup untuk menjawab permasalahan dalam kotak tersebut!\n(1) Luas layang-layang adalah 160 cm^(2).\n(2) Panjang salah satu sisi layang-layang adalah 10 cm.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/59350_43c53b7b11969504259adbc792a4e868.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "imgs": []
+     },
+     {
+      "teks": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "imgs": []
+     },
+     {
+      "teks": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup",
+      "imgs": []
+     },
+     {
+      "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "imgs": []
+     },
+     {
+      "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+      "imgs": []
+     }
+    ],
+    "tabel": "| Panjang salah satu diagonal suatu layang-layang adalah 20 cm.\r\n[IMG0]\r\nBerapakah keliling layang-layang tersebut? |",
+    "imgsTabel": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/59350_43c53b7b11969504259adbc792a4e868.png"
+    ]
+   }
+  ]
+ },
+ {
+  "urutan": 18,
+  "nomor": 18,
+  "nasional": "21.60",
+  "indikator": "Menyelesaikan permasalahan kontekstual sehari-hari dengan menerapkan konsep volume bangun ruang dan gabungannya.",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Pengukuran",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait volume dan luas permukaan bangun ruang",
+   "Indikator:": "Menyelesaikan permasalahan kontekstual sehari-hari dengan menerapkan konsep volume bangun ruang dan gabungannya. (18)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPUKRM17SU-000000-0281",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Pak Omar adalah seorang distributor helm. Hari ini, ia mendapat pesanan untuk mengirimkan helm yang sama dalam jumlah besar menggunakan truk. Agar kualitas terjaga, helm dikemas dalam wadah kardus helm. Adapun ukuran kardus helm dan bak truk diberikan pada gambar berikut.\n\r\n[IMG0]\n\r\nPak Omar memberikan arahan pada kurir untuk mengatur posisi atas kardus helm tidak boleh dibalik (tempat masuk kepala harus menghadap ke bawah). Semua kardus helm disusun menghadap depan (seperti pada gambar) atau menghadap samping (apabila gambar diputar 90°). Namun, apabila masih terdapat ruang kosong yang mungkin, maka penyusunan kardus helm dengan posisi berbeda untuk mengisi ruang kosong tersebut dapat dilakukan.\n\nBerdasarkan posisi susunan tersebut, berapa paling banyak kardus helm yang dapat dimuat di truk tersebut?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/88891_672e667e0a5270d7c790f26f7053149a.png"
+    ],
+    "opsi": [
+     {
+      "teks": "336 kardus.",
+      "imgs": []
+     },
+     {
+      "teks": "360 kardus.",
+      "imgs": []
+     },
+     {
+      "teks": "384 kardus.",
+      "imgs": []
+     },
+     {
+      "teks": "432 kardus.",
+      "imgs": []
+     },
+     {
+      "teks": "504 kardus.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 19,
+  "nomor": 19,
+  "nasional": "22.96",
+  "indikator": "Menyelesaikan permasalahan kontekstual sehari-hari yang melibatkan perhitungan luas permukaan bangun ruang sisi lengkung.",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Pengukuran",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait volume dan luas permukaan bangun ruang",
+   "Indikator:": "Menyelesaikan permasalahan kontekstual sehari-hari yang melibatkan perhitungan luas permukaan bangun ruang sisi lengkung. (19)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPUKRM17SU-000000-2434",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Bu Sita, seorang desainer interior, sedang mengerjakan proyek pribadi untuk mempercantik kamar tidurnya. Ia berencana membuat beberapa hiasan lampu tidur dari bahan akrilik. Setiap hiasan akan berbentuk tabung berongga (tanpa alas dan tutup) dengan diameter 14 cm dan tinggi 25 cm. Bagian luar hiasan tabung ini akan dilapisi dengan stiker vinil motif bunga seperti pada gambar berikut.\n\r\n[IMG0]\n\nStiker vinil dijual dalam lembaran, dan harga satu lembarnya adalah Rp9.000,00. Setiap lembar stiker vinil mampu menutupi area seluas 300 cm^(2). Jika Bu Sita berencana membuat 8 buah hiasan lampu tidur, berapakah biaya minimal yang harus dikeluarkan Bu Sita untuk membeli stiker vinil tersebut?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/20080_8b17d82a6c1c5a16706642d9079560a6.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Rp72.000,00.",
+      "imgs": []
+     },
+     {
+      "teks": "Rp108.000,00.",
+      "imgs": []
+     },
+     {
+      "teks": "Rp252.000,00.",
+      "imgs": []
+     },
+     {
+      "teks": "Rp270.000,00.",
+      "imgs": []
+     },
+     {
+      "teks": "Rp288.000,00.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 20,
+  "nomor": 20,
+  "nasional": "46.14",
+  "indikator": "Menentukan suatu nilai perbandingan trigonometri apabila diketahui nilai perbandingan trigonometri lainnya.",
+  "hier": {
+   "Elemen:": "Geometri dan Pengukuran",
+   "Subelemen:": "Perbandingan Trigonometri",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait perbandingan trigonometri (sinus, kosinus, tangen, kotangen, sekan, kosekan).",
+   "Indikator:": "Menentukan suatu nilai perbandingan trigonometri apabila diketahui nilai perbandingan trigonometri lainnya. (20)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATGMPTRIM19SU-000000-0278",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Perhatikan gambar berikut.\n\r\n[IMG0]\n\nJika diketahui nilai [IMG1] tentukan Benar atau Salah terkait perbandingan trigonometri berikut!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14962_012e984631e677fca2f6c544689d4ef7.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14962_920ca2e608712f2ea6de4801adffb5a2.png"
+    ],
+    "opsi": [],
+    "tabel": "| Pernyataan | Benar | Salah |\n| [IMG0] |  |  |\n| [IMG1] |  |  |\n| [IMG2] |  |  |",
+    "imgsTabel": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14962_d5db2d3432f4989ff34fb840e11d1f47.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14962_a1a23add4104511b4cb098693bf6c0d3.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/14962_5188c427303cfa722c4112c03a217bf2.png"
+    ]
+   }
+  ]
+ },
+ {
+  "urutan": 21,
+  "nomor": 21,
+  "nasional": "22.90",
+  "indikator": "Menginterpretasi penyajian data dalam bentuk diagram garis.",
+  "hier": {
+   "Elemen:": "Data dan Peluang",
+   "Subelemen:": "Data",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait penyajian data dalam bentuk diagram batang, diagram garis, diagram lingkaran, grafik, tabel, dan bentuk visual",
+   "Indikator:": "Menginterpretasi penyajian data dalam bentuk diagram garis. (21)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATDPLDATM20SU-000000-2342",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Banyak siswa yang lulus di sekolah Yayasan Cahaya beragam setiap tahunnya. Berikut adalah data banyak lulusan di tiga sekolah menengah swasta milik Yayasan Cahaya.\n\r\n[IMG0]\n\nBerdasarkan grafik tersebut, berikut ini pernyataan mana saja yang tepat mendeskripsikan banyak lulusan di ketiga sekolah milik Yayasan Cahaya?\nPilih setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/54324_c1fcae756cc66f6899b3ea1ebbd1abbd.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Banyak siswa SMA 1 Bintang yang lulus selalu bertambah mulai tahun 2020.",
+      "imgs": []
+     },
+     {
+      "teks": "Pada tahun 2017-2020, banyak lulusan dari ketiga sekolah di yayasan Cahaya selalu bertambah.",
+      "imgs": []
+     },
+     {
+      "teks": "Banyak lulusan SMK Kejora konsisten naik selama lima tahun terakhir.",
+      "imgs": []
+     },
+     {
+      "teks": "Banyak lulusan SMA 2 Bintang tetap sama selama tiga tahun terakhir.",
+      "imgs": []
+     },
+     {
+      "teks": "Banyak lulusan ketiga sekolah di tahun 2023 menurun dibanding tahun sebelumnya.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 22,
+  "nomor": 22,
+  "nasional": "24.64",
+  "indikator": "Menyelesaikan permasalahan kontekstual sehari-hari dengan menerapkan aturan pencacahan (aturan penjumlahan atau aturan perkalian)",
+  "hier": {
+   "Elemen:": "Data dan Peluang",
+   "Subelemen:": "Data",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait aturan pencacahan (aturan penjumlahan, aturan perkalian, permutasi, dan kombinasi)",
+   "Indikator:": "Menyelesaikan permasalahan kontekstual sehari-hari dengan menerapkan aturan pencacahan (aturan penjumlahan atau aturan perkalian) (22)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATDPLDATM22SU-000000-0181",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Di sebuah acara bazar yang diadakan oleh suatu sekolah, terdapat 5 stan yang masing-masing dikelola oleh pedagang yang berbeda.\n\r\n[IMG0]\n\nDalam bazar tersebut, stan pedagang C ingin berada di antara pedagang A dan pedagang D. Banyak kemungkinan susunan atau penataan stan sesuai keinginan pedagang C tersebut adalah ....",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/61144_bab2e2936f9906add5d8d3fc46fddaff.png"
+    ],
+    "opsi": [
+     {
+      "teks": "6 susunan",
+      "imgs": []
+     },
+     {
+      "teks": "12 susunan",
+      "imgs": []
+     },
+     {
+      "teks": "120 susunan",
+      "imgs": []
+     },
+     {
+      "teks": "240 susunan",
+      "imgs": []
+     },
+     {
+      "teks": "720 susunan",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 23,
+  "nomor": 23,
+  "nasional": "40.21",
+  "indikator": "Menggunakan informasi ukuran pemusatan atau sebaran data untuk melengkapi kumpulan data yang diberikan.",
+  "hier": {
+   "Elemen:": "Data dan Peluang",
+   "Subelemen:": "Data",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait ukuran pemusatan dan penyebaran data tunggal dan data kelompok",
+   "Indikator:": "Menggunakan informasi ukuran pemusatan atau sebaran data untuk melengkapi kumpulan data yang diberikan. (23)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATDPLDATM21SU-000000-2474",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Perhatikan tabel distribusi data jumlah pengunjung perpustakaan Desa Sukamaju pada minggu ke-1 bulan Januari!\n\r\n[IMG0]\n\r\nPada minggu ke-1 bulan Januari tersebut, diketahui informasi sebagai berikut:\n 1) rata-rata pengunjung perpustakaan setiap hari adalah 6 orang,\n 2) selalu ada minimal dua pengunjung perpustakaan namun tidak pernah melebihi 10 pengunjung pada setiap hari buka (Senin-Jumat), dan\n 3) median dari data pada tabel adalah 6.\n\nTentukan Benar atau Salah pada setiap pernyataan berikut terkait jumlah pengunjung perpustakaan pada minggu ke-1 bulan Januari tersebut!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/44740_626ada04625c9728ab8c9944c147be01.png"
+    ],
+    "opsi": [],
+    "tabel": "| Pernyataan | Benar | Salah |\n| Banyak pengunjung pada hari Selasa pasti selalu lebih banyak dibandingkan hari lain. |  |  |\n| Banyak pengunjung pada hari Kamis pasti lebih dari 5 orang. |  |  |\n| Banyak pengunjung pada hari Jumat dan Kamis mungkin saja sama. |  |  |",
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 24,
+  "nomor": 24,
+  "nasional": "23.13",
+  "indikator": "Menggunakan berbagai informasi untuk menentukan kondisi yang mungkin atau peluang kejadian dalam permasalahan kontekstual sehari-hari.",
+  "hier": {
+   "Elemen:": "Data dan Peluang",
+   "Subelemen:": "Peluang",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait peluang suatu kejadian tunggal",
+   "Indikator:": "Menggunakan berbagai informasi untuk menentukan kondisi yang mungkin atau peluang kejadian dalam permasalahan kontekstual sehari-hari. (24)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATDPLPLGM23SU-000000-2356",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Dalam rangka memperingati Tahun Baru Imlek, sebuah supermarket membuat kotak undian yang berisi hadiah untuk para pelanggannya. Terdapat 60 angpao yang dimasukkan ke dalam kotak tersebut. Hadiahnya terbagi dalam dua kategori, yaitu kupon belanja dan peralatan rumah tangga. Untuk hadiah kupon belanja, terdapat 15 angpao berisi kupon senilai Rp25.000,00 dan 12 angpao berisi kupon senilai Rp50.000,00. Untuk hadiah peralatan rumah tangga, terdapat 10 angpao berisi set sendok-garpu, 8 angpao berisi pemanas air, dan sisanya angpao kosong.\nRini menjadi orang pertama yang berkesempatan mengambil satu angpao secara acak dari kotak tersebut\n\nBerapakah peluang Rini mengambil angpao yang kosong?",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/69739_95484c031eabce6333501510d764c0c6.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/69739_ba88e2a4dfbcc2652503c8b70fa7d0eb.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/69739_4c241b0ebd7e4719258715f91a8f5f3a.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/69739_39a4a5c1ec7c3f5ba0fdeedc8f4a6c1a.png"
+      ]
+     },
+     {
+      "teks": "[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/69739_83905e6313cf8907cd7f002dd3e4cb3c.png"
+      ]
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ },
+ {
+  "urutan": 25,
+  "nomor": 25,
+  "nasional": "14.71",
+  "indikator": "Menerapkan konsep peluang kejadian majemuk dalam permasalahan kontekstual sehari-hari.",
+  "hier": {
+   "Elemen:": "Data dan Peluang",
+   "Subelemen:": "Peluang",
+   "Kompetensi:": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait peluang suatu kejadian majemuk",
+   "Indikator:": "Menerapkan konsep peluang kejadian majemuk dalam permasalahan kontekstual sehari-hari. (25)"
+  },
+  "kartu": [
+   {
+    "kode": "25MATDPLPLGM24SU-000000-2386",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Sebuah kantin sekolah mengadakan undian berhadiah.\n\r\n[IMG0]\n\r\nHanya kertas yang kosong yang akan selalu dikembalikan lagi ke dalam kotak meskipun terambil berkali-kali . Ani akan mengambil satu buah kertas dari kotak undian. Ani adalah orang kelima yang mengambil kertas undian.\n\nKertas apa sajakah yang mungkin sudah terambil oleh orang-orang sebelumnya sehingga peluang Ani memperoleh minuman atau makanan adalah [IMG1]",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/61924_dd8a2e5d09f6c81b8f5837d25999cfa5.png",
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/61924_7e0e3bf066d25f1358164cab4fb9ab16.png"
+    ],
+    "opsi": [
+     {
+      "teks": "1 minuman gratis, 1 makanan gratis, dan 2 kertas kosong.",
+      "imgs": []
+     },
+     {
+      "teks": "2 makanan gratis dan 2 minuman gratis.",
+      "imgs": []
+     },
+     {
+      "teks": "2 minuman gratis dan 2 kertas kosong.",
+      "imgs": []
+     },
+     {
+      "teks": "4 kertas kosong.",
+      "imgs": []
+     },
+     {
+      "teks": "4 minuman gratis.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": []
+   }
+  ]
+ }
+]

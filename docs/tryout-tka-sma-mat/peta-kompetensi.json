@@ -1,0 +1,502 @@
+{
+ "1": {
+  "elemen": {
+   "nama": "Bilangan",
+   "nasional": 30.09
+  },
+  "subelemen": {
+   "nama": "Bilangan Real",
+   "nasional": 30.09
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait jenis dan sifat bilangan",
+   "nasional": 30.09
+  },
+  "indikator": {
+   "nama": "Menentukan gabungan atau irisan dari beberapa himpunan bilangan.",
+   "nomor": 1,
+   "nasional": 21.18
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "2": {
+  "elemen": {
+   "nama": "Bilangan",
+   "nasional": 30.09
+  },
+  "subelemen": {
+   "nama": "Bilangan Real",
+   "nasional": 30.09
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait jenis dan sifat bilangan",
+   "nasional": 30.09
+  },
+  "indikator": {
+   "nama": "Menyederhanakan bentuk bilangan berpangkat bulat atau pecahan dengan menggunakan sifat-sifat operasi bilangan berpangkat.",
+   "nomor": 2,
+   "nasional": 25.05
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "3": {
+  "elemen": {
+   "nama": "Bilangan",
+   "nasional": 30.09
+  },
+  "subelemen": {
+   "nama": "Bilangan Real",
+   "nasional": 30.09
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait jenis dan sifat bilangan",
+   "nasional": 30.09
+  },
+  "indikator": {
+   "nama": "Menerapkan sifat operasi hitung bilangan asli (penjumlahan, pengurangan, perkalian, dan pembagian) pada konteks permasalahan matematika yang kompleks.",
+   "nomor": 3,
+   "nasional": 44.04
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "4": {
+  "elemen": {
+   "nama": "Aljabar",
+   "nasional": 28.4
+  },
+  "subelemen": {
+   "nama": "Fungsi",
+   "nasional": 32.99
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait invers fungsi dan representasinya",
+   "nasional": 22.15
+  },
+  "indikator": {
+   "nama": "Menentukan nilai invers suatu fungsi dan penerapannya dalam permasalahan kontekstual sehari-hari.",
+   "nomor": 4,
+   "nasional": 22.15
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "5": {
+  "elemen": {
+   "nama": "Aljabar",
+   "nasional": 28.4
+  },
+  "subelemen": {
+   "nama": "Fungsi",
+   "nasional": 32.99
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait fungsi komposisi dan representasinya",
+   "nasional": 43.82
+  },
+  "indikator": {
+   "nama": "Megidentifikasi syarat komposisi dua fungsi serta penerapannya dalam permasalahan kontekstual sehari-hari.",
+   "nomor": 5,
+   "nasional": 43.82
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "6": {
+  "elemen": {
+   "nama": "Aljabar",
+   "nasional": 28.4
+  },
+  "subelemen": {
+   "nama": "Barisan dan Deret",
+   "nasional": 28.11
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait barisan dan deret aritmetika",
+   "nasional": 40.07
+  },
+  "indikator": {
+   "nama": "Menyelesaikan permasalahan kontekstual sehari-hari yang berkaitan dengan barisan dan deret bilangan aritmatika.",
+   "nomor": 6,
+   "nasional": 40.07
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "7": {
+  "elemen": {
+   "nama": "Aljabar",
+   "nasional": 28.4
+  },
+  "subelemen": {
+   "nama": "Barisan dan Deret",
+   "nasional": 28.11
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait barisan dan deret geometri",
+   "nasional": 16.14
+  },
+  "indikator": {
+   "nama": "Menyelesaikan permasalahan kontekstual sehari-hari yang berkaitan dengan konsep barisan dan deret bilangan geometri",
+   "nomor": 7,
+   "nasional": 16.14
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "8": {
+  "elemen": {
+   "nama": "Aljabar",
+   "nasional": 28.4
+  },
+  "subelemen": {
+   "nama": "Persamaan dan Pertidaksamaan Linear",
+   "nasional": 24.11
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait sistem pertidaksamaan linear multivariabel",
+   "nasional": 24.85
+  },
+  "indikator": {
+   "nama": "Memodelkan permasalahan kontekstual sehari-hari atau grafik suatu daerah penyelesaian ke dalam bentuk sistem pertidaksamaan linear dua variabel",
+   "nomor": 8,
+   "nasional": 24.85
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "9": {
+  "elemen": {
+   "nama": "Aljabar",
+   "nasional": 28.4
+  },
+  "subelemen": {
+   "nama": "Persamaan dan Pertidaksamaan Linear",
+   "nasional": 24.11
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait program linear",
+   "nasional": 23.36
+  },
+  "indikator": {
+   "nama": "Menyelesaikan permasalahan kontekstual sehari-hari yang dapat dimodelkan ke dalam bentuk sistem persamaan atau sistem pertidaksamaan linear multivariabel (maksimal 3 variabel).",
+   "nomor": 9,
+   "nasional": 23.36
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "10": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 30.41
+  },
+  "subelemen": {
+   "nama": "Objek Geometri",
+   "nasional": 39.19
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait hubungan dua sudut, dua garis, dan dua bidang",
+   "nasional": 34.92
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi hubungan antar dua garis atau antar dua sudut.",
+   "nomor": 10,
+   "nasional": 34.92
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "11": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 30.41
+  },
+  "subelemen": {
+   "nama": "Objek Geometri",
+   "nasional": 39.19
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait hubungan objek geometri pada bangun datar dan bangun ruang",
+   "nasional": 40.03
+  },
+  "indikator": {
+   "nama": "Menentukan hubungan antar bidang atau antar garis pada suatu bangun ruang.",
+   "nomor": 11,
+   "nasional": 40.03
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "12": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 30.41
+  },
+  "subelemen": {
+   "nama": "Objek Geometri",
+   "nasional": 39.19
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait kesebangunan atau kekongruenan bangun datar",
+   "nasional": 37.85
+  },
+  "indikator": {
+   "nama": "Menentukan panjang sisi yang tidak diketahui pada suatu bangun datar dengan menerapkan konsep kesebangunan.",
+   "nomor": 12,
+   "nasional": 37.85
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "13": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 30.41
+  },
+  "subelemen": {
+   "nama": "Objek Geometri",
+   "nasional": 39.19
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait Teorema Pythagoras",
+   "nasional": 43.96
+  },
+  "indikator": {
+   "nama": "Menerapkan teorema Pythagoras dalam menyelesaikan permasalahan kontekstual sehari-hari.",
+   "nomor": 13,
+   "nasional": 43.96
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "14": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 30.41
+  },
+  "subelemen": {
+   "nama": "Transformasi Geometri",
+   "nasional": 18.28
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait transformasi geometri (translasi, refleksi, rotasi, dan dilatasi, serta komposisinya) dari titik",
+   "nasional": 18.28
+  },
+  "indikator": {
+   "nama": "Menentukan bayangan atau titik asal dari suatu koordinat titik ketika diterapkan komposisi dua jenis transformasi geometri.",
+   "nomor": 14,
+   "nasional": 18.28
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "15": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 30.41
+  },
+  "subelemen": {
+   "nama": "Pengukuran",
+   "nasional": 22.67
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait jarak dua objek geometri",
+   "nasional": 19.29
+  },
+  "indikator": {
+   "nama": "Menyelesaikan permasalahan kontekstual sehari-hari yang melibatkan jarak dua titik dalam suatu bangun ruang.",
+   "nomor": 15,
+   "nasional": 19.29
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "16": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 30.41
+  },
+  "subelemen": {
+   "nama": "Pengukuran",
+   "nasional": 22.67
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait keliling dan luas bangun datar",
+   "nasional": 24.76
+  },
+  "indikator": {
+   "nama": "Menyelesaikan permasalahan kontekstual sehari-hari yang melibatkan perhitungan keliling gabungan bangun datar.",
+   "nomor": 16,
+   "nasional": 26.71
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "17": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 30.41
+  },
+  "subelemen": {
+   "nama": "Pengukuran",
+   "nasional": 22.67
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait keliling dan luas bangun datar",
+   "nasional": 24.76
+  },
+  "indikator": {
+   "nama": "Menggunakan keterkaitan antara konsep keliling dan luas dari suatu bangun datar dalam menyelesaikan suatu permasalahan matematika atau permasalahan kontekstual sehari-hari.",
+   "nomor": 17,
+   "nasional": 22.81
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "18": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 30.41
+  },
+  "subelemen": {
+   "nama": "Pengukuran",
+   "nasional": 22.67
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait volume dan luas permukaan bangun ruang",
+   "nasional": 22.28
+  },
+  "indikator": {
+   "nama": "Menyelesaikan permasalahan kontekstual sehari-hari dengan menerapkan konsep volume bangun ruang dan gabungannya.",
+   "nomor": 18,
+   "nasional": 21.6
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "19": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 30.41
+  },
+  "subelemen": {
+   "nama": "Pengukuran",
+   "nasional": 22.67
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait volume dan luas permukaan bangun ruang",
+   "nasional": 22.28
+  },
+  "indikator": {
+   "nama": "Menyelesaikan permasalahan kontekstual sehari-hari yang melibatkan perhitungan luas permukaan bangun ruang sisi lengkung.",
+   "nomor": 19,
+   "nasional": 22.96
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "20": {
+  "elemen": {
+   "nama": "Geometri dan Pengukuran",
+   "nasional": 30.41
+  },
+  "subelemen": {
+   "nama": "Perbandingan Trigonometri",
+   "nasional": 46.14
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait perbandingan trigonometri (sinus, kosinus, tangen, kotangen, sekan, kosekan).",
+   "nasional": 46.14
+  },
+  "indikator": {
+   "nama": "Menentukan suatu nilai perbandingan trigonometri apabila diketahui nilai perbandingan trigonometri lainnya.",
+   "nomor": 20,
+   "nasional": 46.14
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "21": {
+  "elemen": {
+   "nama": "Data dan Peluang",
+   "nasional": 25.12
+  },
+  "subelemen": {
+   "nama": "Data",
+   "nasional": 29.25
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait penyajian data dalam bentuk diagram batang, diagram garis, diagram lingkaran, grafik, tabel, dan bentuk visual",
+   "nasional": 22.9
+  },
+  "indikator": {
+   "nama": "Menginterpretasi penyajian data dalam bentuk diagram garis.",
+   "nomor": 21,
+   "nasional": 22.9
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "22": {
+  "elemen": {
+   "nama": "Data dan Peluang",
+   "nasional": 25.12
+  },
+  "subelemen": {
+   "nama": "Data",
+   "nasional": 29.25
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait aturan pencacahan (aturan penjumlahan, aturan perkalian, permutasi, dan kombinasi)",
+   "nasional": 24.64
+  },
+  "indikator": {
+   "nama": "Menyelesaikan permasalahan kontekstual sehari-hari dengan menerapkan aturan pencacahan (aturan penjumlahan atau aturan perkalian)",
+   "nomor": 22,
+   "nasional": 24.64
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "23": {
+  "elemen": {
+   "nama": "Data dan Peluang",
+   "nasional": 25.12
+  },
+  "subelemen": {
+   "nama": "Data",
+   "nasional": 29.25
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait ukuran pemusatan dan penyebaran data tunggal dan data kelompok",
+   "nasional": 40.21
+  },
+  "indikator": {
+   "nama": "Menggunakan informasi ukuran pemusatan atau sebaran data untuk melengkapi kumpulan data yang diberikan.",
+   "nomor": 23,
+   "nasional": 40.21
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "24": {
+  "elemen": {
+   "nama": "Data dan Peluang",
+   "nasional": 25.12
+  },
+  "subelemen": {
+   "nama": "Peluang",
+   "nasional": 18.92
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait peluang suatu kejadian tunggal",
+   "nasional": 23.13
+  },
+  "indikator": {
+   "nama": "Menggunakan berbagai informasi untuk menentukan kondisi yang mungkin atau peluang kejadian dalam permasalahan kontekstual sehari-hari.",
+   "nomor": 24,
+   "nasional": 23.13
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ },
+ "25": {
+  "elemen": {
+   "nama": "Data dan Peluang",
+   "nasional": 25.12
+  },
+  "subelemen": {
+   "nama": "Peluang",
+   "nasional": 18.92
+  },
+  "kompetensi": {
+   "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait peluang suatu kejadian majemuk",
+   "nasional": 14.71
+  },
+  "indikator": {
+   "nama": "Menerapkan konsep peluang kejadian majemuk dalam permasalahan kontekstual sehari-hari.",
+   "nomor": 25,
+   "nasional": 14.71
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Matematika 2025/2026 (nasional)"
+ }
+}

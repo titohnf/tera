@@ -1,0 +1,231 @@
+Hierarki Detail
+Total Peserta:
+Nasional (3.464.569)
+HIERARKI	NASIONAL
+(3.464.569)	CONTOH SOAL
+
+1.
+Bilangan
+	30.09%	
+
+Bilangan Real
+	30.09%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait jenis dan sifat bilangan
+	30.09%	
+
+•
+Menentukan gabungan atau irisan dari beberapa himpunan bilangan. (1)
+	21.18%	Lihat Soal
+
+•
+Menyederhanakan bentuk bilangan berpangkat bulat atau pecahan dengan menggunakan sifat-sifat operasi bilangan berpangkat. (2)
+	25.05%	Lihat Soal
+
+•
+Menerapkan sifat operasi hitung bilangan asli (penjumlahan, pengurangan, perkalian, dan pembagian) pada konteks permasalahan matematika yang kompleks. (3)
+	44.04%	Lihat Soal
+
+
+2.
+Aljabar
+	28.40%	
+
+Fungsi
+	32.99%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait invers fungsi dan representasinya
+	22.15%	
+
+•
+Menentukan nilai invers suatu fungsi dan penerapannya dalam permasalahan kontekstual sehari-hari. (4)
+	22.15%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait fungsi komposisi dan representasinya
+	43.82%	
+
+•
+Megidentifikasi syarat komposisi dua fungsi serta penerapannya dalam permasalahan kontekstual sehari-hari. (5)
+	43.82%	Lihat Soal
+
+
+Barisan dan Deret
+	28.11%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait barisan dan deret aritmetika
+	40.07%	
+
+•
+Menyelesaikan permasalahan kontekstual sehari-hari yang berkaitan dengan barisan dan deret bilangan aritmatika. (6)
+	40.07%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait barisan dan deret geometri
+	16.14%	
+
+•
+Menyelesaikan permasalahan kontekstual sehari-hari yang berkaitan dengan konsep barisan dan deret bilangan geometri (7)
+	16.14%	Lihat Soal
+
+
+Persamaan dan Pertidaksamaan Linear
+	24.11%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait sistem pertidaksamaan linear multivariabel
+	24.85%	
+
+•
+Memodelkan permasalahan kontekstual sehari-hari atau grafik suatu daerah penyelesaian ke dalam bentuk sistem pertidaksamaan linear dua variabel (8)
+	24.85%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait program linear
+	23.36%	
+
+•
+Menyelesaikan permasalahan kontekstual sehari-hari yang dapat dimodelkan ke dalam bentuk sistem persamaan atau sistem pertidaksamaan linear multivariabel (maksimal 3 variabel). (9)
+	23.36%	Lihat Soal
+
+
+3.
+Geometri dan Pengukuran
+	30.41%	
+
+Objek Geometri
+	39.19%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait hubungan dua sudut, dua garis, dan dua bidang
+	34.92%	
+
+•
+Mengidentifikasi hubungan antar dua garis atau antar dua sudut. (10)
+	34.92%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait hubungan objek geometri pada bangun datar dan bangun ruang
+	40.03%	
+
+•
+Menentukan hubungan antar bidang atau antar garis pada suatu bangun ruang. (11)
+	40.03%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait kesebangunan atau kekongruenan bangun datar
+	37.85%	
+
+•
+Menentukan panjang sisi yang tidak diketahui pada suatu bangun datar dengan menerapkan konsep kesebangunan. (12)
+	37.85%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait Teorema Pythagoras
+	43.96%	
+
+•
+Menerapkan teorema Pythagoras dalam menyelesaikan permasalahan kontekstual sehari-hari. (13)
+	43.96%	Lihat Soal
+
+
+Transformasi Geometri
+	18.28%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait transformasi geometri (translasi, refleksi, rotasi, dan dilatasi, serta komposisinya) dari titik
+	18.28%	
+
+•
+Menentukan bayangan atau titik asal dari suatu koordinat titik ketika diterapkan komposisi dua jenis transformasi geometri. (14)
+	18.28%	Lihat Soal
+
+
+Pengukuran
+	22.67%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait jarak dua objek geometri
+	19.29%	
+
+•
+Menyelesaikan permasalahan kontekstual sehari-hari yang melibatkan jarak dua titik dalam suatu bangun ruang. (15)
+	19.29%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait keliling dan luas bangun datar
+	24.76%	
+
+•
+Menyelesaikan permasalahan kontekstual sehari-hari yang melibatkan perhitungan keliling gabungan bangun datar. (16)
+	26.71%	Lihat Soal
+
+•
+Menggunakan keterkaitan antara konsep keliling dan luas dari suatu bangun datar dalam menyelesaikan suatu permasalahan matematika atau permasalahan kontekstual sehari-hari. (17)
+	22.81%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait volume dan luas permukaan bangun ruang
+	22.28%	
+
+•
+Menyelesaikan permasalahan kontekstual sehari-hari dengan menerapkan konsep volume bangun ruang dan gabungannya. (18)
+	21.60%	Lihat Soal
+
+•
+Menyelesaikan permasalahan kontekstual sehari-hari yang melibatkan perhitungan luas permukaan bangun ruang sisi lengkung. (19)
+	22.96%	Lihat Soal
+
+
+Perbandingan Trigonometri
+	46.14%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait perbandingan trigonometri (sinus, kosinus, tangen, kotangen, sekan, kosekan).
+	46.14%	
+
+•
+Menentukan suatu nilai perbandingan trigonometri apabila diketahui nilai perbandingan trigonometri lainnya. (20)
+	46.14%	Lihat Soal
+
+
+4.
+Data dan Peluang
+	25.12%	
+
+Data
+	29.25%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait penyajian data dalam bentuk diagram batang, diagram garis, diagram lingkaran, grafik, tabel, dan bentuk visual
+	22.90%	
+
+•
+Menginterpretasi penyajian data dalam bentuk diagram garis. (21)
+	22.90%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait aturan pencacahan (aturan penjumlahan, aturan perkalian, permutasi, dan kombinasi)
+	24.64%	
+
+•
+Menyelesaikan permasalahan kontekstual sehari-hari dengan menerapkan aturan pencacahan (aturan penjumlahan atau aturan perkalian) (22)
+	24.64%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait ukuran pemusatan dan penyebaran data tunggal dan data kelompok
+	40.21%	
+
+•
+Menggunakan informasi ukuran pemusatan atau sebaran data untuk melengkapi kumpulan data yang diberikan. (23)
+	40.21%	Lihat Soal
+
+
+Peluang
+	18.92%	
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait peluang suatu kejadian tunggal
+	23.13%	
+
+•
+Menggunakan berbagai informasi untuk menentukan kondisi yang mungkin atau peluang kejadian dalam permasalahan kontekstual sehari-hari. (24)
+	23.13%	Lihat Soal
+
+Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait peluang suatu kejadian majemuk
+	14.71%	
+
+•
+Menerapkan konsep peluang kejadian majemuk dalam permasalahan kontekstual sehari-hari. (25)
+	14.71%	Lihat Soal
+
+
+Copyright © Pusat Asesmen Pendidikan 2025
+
+Hits:
+5.219.585
+Pengunjung:
+684.563
