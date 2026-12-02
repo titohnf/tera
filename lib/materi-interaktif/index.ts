@@ -53,6 +53,7 @@ import { HTML_EF02 } from './ef02'
 import { HTML_EF03 } from './ef03'
 import { HTML_EF04 } from './ef04'
 import { HTML_EF05 } from './ef05'
+import { HTML_EF06 } from './ef06'
 
 /**
  * Daftar materi interaktif, dikunci dengan kode topik Misi (`topik.id`, mis.
@@ -400,6 +401,12 @@ const DAFTAR: MateriInteraktif[] = [
     judul: 'Himpunan Bilangan',
     ringkas: 'Asli sampai real, irisan dan gabungan, serta sifat rasional dan irasional',
     html: HTML_EF05,
+  },
+  {
+    kode: 'EF-06',
+    judul: 'Bentuk Akar dan Pangkat',
+    ringkas: 'Menyederhanakan akar, merasionalkan penyebut, dan pangkat pecahan',
+    html: HTML_EF06,
   },
 ]
 

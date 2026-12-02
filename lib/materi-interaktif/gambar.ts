@@ -282,6 +282,12 @@ export const himpBil = (
 export const venn = (a: (string | number)[], b: (string | number)[], o: { nama?: [string, string]; sorot?: 'irisan' | 'gabungan' | 'a' | 'b' } = {}): Gambar => ({ k: 'venn', a, b, ...o })
 
 /**
+ * model luas untuk menyederhanakan akar: m persegi, masing-masing bersisi s (luas s x s), jadi luas seluruhnya m x s^2.
+ * Akar dari luas itu = s x akar(m). lab: luas (tulisan di atas, mis. 'luas 72'), bawah (tulisan di bawah, mis. 'akar 72 = 6 akar 2').
+ */
+export const akarBlok = (s: number, m: number, o: { lab?: { luas?: string; bawah?: string } } = {}): Gambar => ({ k: 'akarblok', s, m, ...o })
+
+/**
  * diagram titik sebaran data, satu baris per kelompok {l (nama), d (data), w (warna)}, di atas garis bilangan lo sampai hi.
  * jk: garis jangkauan dengan tulisannya; kotak: kotak kuartil (Q1, median, Q3) dan sungut; rata: tanda rata-rata (segitiga).
  */
@@ -1938,6 +1944,22 @@ GBR.venn=function(g){
   }
   taruh(ha,cxa-40,cy);taruh(hb,cxb+40,cy);
   if(hi.length)taruh(hi,160,cy);else if(so==='irisan')tks(s,160,cy+5,'\u2205',{s:20});
+  return s;
+};
+
+/* model luas akar: m persegi bersisi s */
+GBR.akarblok=function(g){
+  var m=g.m,L=g.lab||{},sd=g.s,cols=Math.min(m,6),rows=Math.ceil(m/cols),gap=8,W=Math.min(66,Math.floor(280/cols)-gap),H=46+rows*(W+gap)+(L.bawah?64:36),s=kanvas(320,H,400),y0=44,k;
+  if(L.luas)tks(s,160,22,L.luas,{s:15});
+  for(k=0;k<m;k++){
+    var c=k%cols,r=Math.floor(k/cols),n=r<rows-1?cols:m-(rows-1)*cols,x0=(320-(cols*W+(cols-1)*gap))/2,x=x0+c*(W+gap),y=y0+r*(W+gap);
+    sg('rect',{x:x,y:y,width:W,height:W,rx:5,fill:PL.hijau,'fill-opacity':.45,stroke:'currentColor','stroke-width':2.2},s);
+    tks(s,x+W/2,y+W/2+5,String(sd*sd),{s:W<30?11:(W<44?13:16)});
+  }
+  var xs=(320-(cols*W+(cols-1)*gap))/2,yb=y0+rows*(W+gap);
+  sg('line',{x1:xs,y1:yb+2,x2:xs+W,y2:yb+2,stroke:PL.merah,'stroke-width':3,'stroke-linecap':'round'},s);
+  tks(s,xs+W/2,yb+20,'sisi '+sd,{s:13,c:PL.merah});
+  if(L.bawah)tks(s,160,yb+48,L.bawah,{s:14});
   return s;
 };
 
