@@ -329,6 +329,17 @@ export const ruang = (
 ): Gambar => ({ k: 'ruang', ...o })
 
 /**
+ * kerucut terpancung (frustum): R jari-jari alas bawah, r jari-jari alas atas (0 membuat kerucut utuh), t tinggi.
+ * lab: tulisan R, r, t, s (garis pelukis); sorot: 's' menebalkan garis pelukis, 't' menebalkan tinggi.
+ */
+export const frustum = (R: number, r: number, t: number, o: { lab?: { R?: string; r?: string; t?: string; s?: string }; sorot?: 's' | 't' } = {}): Gambar => ({ k: 'frustum', R, r, t, ...o })
+/**
+ * pipa (tabung berlubang): R jari-jari luar, r jari-jari lubang (0 berarti pejal), t tinggi.
+ * lab: tulisan R, r, t.
+ */
+export const pipa = (R: number, r: number, t: number, o: { lab?: { R?: string; r?: string; t?: string } } = {}): Gambar => ({ k: 'pipa', R, r, t, ...o })
+
+/**
  * diagram titik sebaran data, satu baris per kelompok {l (nama), d (data), w (warna)}, di atas garis bilangan lo sampai hi.
  * jk: garis jangkauan dengan tulisannya; kotak: kotak kuartil (Q1, median, Q3) dan sungut; rata: tanda rata-rata (segitiga).
  */
@@ -2111,6 +2122,37 @@ GBR.ruang=function(g){
     tks(s,q[0]+dxn,q[1]+dyn,c,{s:14});
     if(T.indexOf(c)>=0)sg('circle',{cx:q[0],cy:q[1],r:3.4,fill:'currentColor'},s);
   });
+  return s;
+};
+
+/* kerucut terpancung */
+GBR.frustum=function(g){
+  var s=kanvas(320,230,400),L=g.lab||{},cx=160,Rp=92,rp=Rp*g.r/g.R,Hp=Math.max(56,Math.min(120,92*g.t/g.R)),yb=186,yt=yb-Hp,ry=Rp*0.26,rry=Math.max(1,rp*0.26);
+  garisan(sg('path',{d:'M'+(cx-Rp)+' '+yb+' L'+(cx-rp)+' '+yt+' L'+(cx+rp)+' '+yt+' L'+(cx+Rp)+' '+yb+' A'+Rp+' '+ry+' 0 0 1 '+(cx-Rp)+' '+yb+' Z',fill:PL.roti,'fill-opacity':.4},s),2.6);
+  var ab=sg('path',{d:'M'+(cx-Rp)+' '+yb+' A'+Rp+' '+ry+' 0 0 0 '+(cx+Rp)+' '+yb,fill:'none',stroke:'currentColor','stroke-width':2,'stroke-dasharray':'5 4'},s);
+  var at=sg('ellipse',{cx:cx,cy:yt,rx:Math.max(1,rp),ry:rry,fill:PL.kuning,'fill-opacity':.55,stroke:'currentColor','stroke-width':2.2},s);
+  var th=sg('line',{x1:cx,y1:yt,x2:cx,y2:yb,stroke:g.sorot==='t'?PL.hijau:'currentColor','stroke-width':g.sorot==='t'?4:1.8,'stroke-dasharray':'5 4'},s);
+  sg('line',{x1:cx+rp,y1:yt,x2:cx+Rp,y2:yb,stroke:PL.merah,'stroke-width':g.sorot==='s'?5:3,'stroke-linecap':'round'},s);
+  if(L.t)tks(s,cx-8,(yt+yb)/2+4,L.t,{a:'end',s:14,c:PL.hijau});
+  if(L.R)tks(s,cx+Rp/2,yb+17,L.R,{s:14});
+  if(L.r)tks(s,cx+Math.max(rp,10)/2+4,yt-6,L.r,{s:14});
+  if(L.s)tks(s,cx+(rp+Rp)/2+14,(yt+yb)/2,L.s,{a:'start',s:14,c:PL.merah});
+  return s;
+};
+
+/* pipa: tabung berlubang */
+GBR.pipa=function(g){
+  var s=kanvas(320,230,400),L=g.lab||{},cx=160,Rp=82,rp=Rp*g.r/g.R,Hp=Math.max(50,Math.min(110,82*g.t/g.R)),yb=190,yt=yb-Hp,ry=Rp*0.3,rry=rp*0.3;
+  garisan(sg('path',{d:'M'+(cx-Rp)+' '+yt+' L'+(cx-Rp)+' '+yb+' A'+Rp+' '+ry+' 0 0 0 '+(cx+Rp)+' '+yb+' L'+(cx+Rp)+' '+yt+' Z',fill:PL.biru,'fill-opacity':.35},s),2.6);
+  sg('ellipse',{cx:cx,cy:yt,rx:Rp,ry:ry,fill:PL.biru,'fill-opacity':.55,stroke:'currentColor','stroke-width':2.4},s);
+  if(rp>1){
+    var h=sg('ellipse',{cx:cx,cy:yt,rx:rp,ry:rry,stroke:'currentColor','stroke-width':2.2},s);h.style.fill='var(--card)';
+    var d1=sg('line',{x1:cx-rp,y1:yt,x2:cx-rp,y2:yb,stroke:'currentColor','stroke-width':1.6},s);d1.setAttribute('stroke-dasharray','5 4');
+    var d2=sg('line',{x1:cx+rp,y1:yt,x2:cx+rp,y2:yb,stroke:'currentColor','stroke-width':1.6},s);d2.setAttribute('stroke-dasharray','5 4');
+  }
+  if(L.t)tks(s,cx+Rp+8,(yt+yb)/2+4,L.t,{a:'start',s:14,c:PL.hijau});
+  if(L.R){sg('line',{x1:cx,y1:yt,x2:cx+Rp,y2:yt,stroke:PL.merah,'stroke-width':2.6},s);tks(s,cx+Rp*0.78,yt-ry-4,L.R,{s:13,c:PL.merah})}
+  if(L.r&&rp>1){sg('line',{x1:cx,y1:yt,x2:cx+rp,y2:yt,stroke:PL.ungu,'stroke-width':2.6},s);tks(s,cx+rp/2,yt+4+rry+11,L.r,{s:13,c:PL.ungu})}
   return s;
 };
 

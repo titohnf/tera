@@ -59,6 +59,7 @@ import { HTML_EF08 } from './ef08'
 import { HTML_EF09 } from './ef09'
 import { HTML_EF10 } from './ef10'
 import { HTML_EF11 } from './ef11'
+import { HTML_EF12 } from './ef12'
 
 /**
  * Daftar materi interaktif, dikunci dengan kode topik Misi (`topik.id`, mis.
@@ -442,6 +443,12 @@ const DAFTAR: MateriInteraktif[] = [
     judul: 'Komposisi Transformasi Geometri',
     ringkas: 'Urutan transformasi, yang selalu komutatif, dan dua refleksi menjadi rotasi',
     html: HTML_EF11,
+  },
+  {
+    kode: 'EF-12',
+    judul: 'Jarak Titik dan Bangun Ruang Gabungan',
+    ringkas: 'Jarak dua titik di ruang, bangun gabungan dan berlubang, dan kerucut terpancung',
+    html: HTML_EF12,
   },
 ]
 
