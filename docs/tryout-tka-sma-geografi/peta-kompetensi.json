@@ -1,0 +1,602 @@
+{
+ "1": {
+  "elemen": {
+   "nama": "Memahami proses yang memengaruhi lingkungan fisik dan sosial",
+   "nasional": 54.19
+  },
+  "subelemen": {
+   "nama": "Menganalisis faktor yang berpengaruh terhadap keberagaman sumberdaya hayati",
+   "nasional": 69.15
+  },
+  "kompetensi": {
+   "nama": "Menganalisis persebaran bioma di dunia dan pengaruhnya terhadap manusia",
+   "nasional": 69.15
+  },
+  "indikator": {
+   "nama": "Menganalisis perbedaan pengelolaan flora antar wilayah di Indonesia menggunakan peta wallace dan weber",
+   "nomor": 1,
+   "nasional": 69.15
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "2": {
+  "elemen": {
+   "nama": "Memahami proses yang memengaruhi lingkungan fisik dan sosial",
+   "nasional": 54.19
+  },
+  "subelemen": {
+   "nama": "Memahami proses/fenomena yang memengaruhi lingkungan fisik",
+   "nasional": 51.17
+  },
+  "kompetensi": {
+   "nama": "Menganalisis peranan manusia dalam mengubah lingkungan fisik",
+   "nasional": 56.27
+  },
+  "indikator": {
+   "nama": "mengidentifikasi alih fungsi lahan yang terjadi dari dua citra multitemporal",
+   "nomor": 3,
+   "nasional": 50.72
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "3": {
+  "elemen": {
+   "nama": "Memahami proses yang memengaruhi lingkungan fisik dan sosial",
+   "nasional": 54.19
+  },
+  "subelemen": {
+   "nama": "Memahami proses/fenomena yang memengaruhi lingkungan fisik",
+   "nasional": 51.17
+  },
+  "kompetensi": {
+   "nama": "Menganalisis peranan manusia dalam mengubah lingkungan fisik",
+   "nasional": 56.27
+  },
+  "indikator": {
+   "nama": "menganalisis dampak/ penyebab alih fungsi lahan yang terjadi.",
+   "nomor": 4,
+   "nasional": 50.96
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "4": {
+  "elemen": {
+   "nama": "Memahami proses yang memengaruhi lingkungan fisik dan sosial",
+   "nasional": 54.19
+  },
+  "subelemen": {
+   "nama": "Memahami proses/fenomena yang memengaruhi lingkungan fisik",
+   "nasional": 51.17
+  },
+  "kompetensi": {
+   "nama": "Menganalisis peranan manusia dalam mengubah lingkungan fisik",
+   "nasional": 56.27
+  },
+  "indikator": {
+   "nama": "mengidentifikasi episentrum gempabumi gempabumi untuk memahami penyebab perubahan bentuk muka bumi",
+   "nomor": 20,
+   "nasional": 67.14
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "5": {
+  "elemen": {
+   "nama": "Memahami proses yang memengaruhi lingkungan fisik dan sosial",
+   "nasional": 54.19
+  },
+  "subelemen": {
+   "nama": "Memahami proses/fenomena yang memengaruhi lingkungan fisik",
+   "nasional": 51.17
+  },
+  "kompetensi": {
+   "nama": "Menjelaskan proses alam yang memengaruhi lingkungan fisik",
+   "nasional": 35.88
+  },
+  "indikator": {
+   "nama": "mengidentifikasi episentrum gempabumi untuk mengetahui dampaknya",
+   "nomor": 19,
+   "nasional": 35.88
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "6": {
+  "elemen": {
+   "nama": "Memahami proses yang memengaruhi lingkungan fisik dan sosial",
+   "nasional": 54.19
+  },
+  "subelemen": {
+   "nama": "Menentukan faktor yang berpengaruh dalam dinamika kependudukan",
+   "nasional": 51.27
+  },
+  "kompetensi": {
+   "nama": "Menjelaskan indikator-indikator keberhasilan Pembangunan",
+   "nasional": 51.27
+  },
+  "indikator": {
+   "nama": "Menjelaskan capaian pembangunan antar kawasan berdasarkan data statistik",
+   "nomor": 18,
+   "nasional": 51.27
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "7": {
+  "elemen": {
+   "nama": "Memahami interaksi antar gejala fisik alam dan manusia dan pengaruhnya terhadap kehidupan",
+   "nasional": 46.2
+  },
+  "subelemen": {
+   "nama": "Mengalisis pengaruh potensi Sumber Daya Alam Indonesia terhadap dinamika kehidupan",
+   "nasional": 46.04
+  },
+  "kompetensi": {
+   "nama": "Menganalisis pengelolan SDA secara berkelanjutan",
+   "nasional": 46.04
+  },
+  "indikator": {
+   "nama": "Menentukan bentuk pengelolaan energi terbarukan yang berkelanjutan pada wilayah tertentu.",
+   "nomor": 2,
+   "nasional": 39.67
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "8": {
+  "elemen": {
+   "nama": "Memahami interaksi antar gejala fisik alam dan manusia dan pengaruhnya terhadap kehidupan",
+   "nasional": 46.2
+  },
+  "subelemen": {
+   "nama": "Mengalisis pengaruh potensi Sumber Daya Alam Indonesia terhadap dinamika kehidupan",
+   "nasional": 46.04
+  },
+  "kompetensi": {
+   "nama": "Menganalisis pengelolan SDA secara berkelanjutan",
+   "nasional": 46.04
+  },
+  "indikator": {
+   "nama": "menganalisis pengelolaan SDA yang berkelanjutan berkaitan dengan kasus Lingkungan hidup",
+   "nomor": 13,
+   "nasional": 64.61
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "9": {
+  "elemen": {
+   "nama": "Memahami interaksi antar gejala fisik alam dan manusia dan pengaruhnya terhadap kehidupan",
+   "nasional": 46.2
+  },
+  "subelemen": {
+   "nama": "Mengalisis pengaruh potensi Sumber Daya Alam Indonesia terhadap dinamika kehidupan",
+   "nasional": 46.04
+  },
+  "kompetensi": {
+   "nama": "Menganalisis pengelolan SDA secara berkelanjutan",
+   "nasional": 46.04
+  },
+  "indikator": {
+   "nama": "Menyelesaikan permasalahan ketimpangan pemanfaatan ekonomi dengan pelestarian SDA berkaitan dengan kasus Lingkungan hidup",
+   "nomor": 14,
+   "nasional": 33.85
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "10": {
+  "elemen": {
+   "nama": "Memahami interaksi antar gejala fisik alam dan manusia dan pengaruhnya terhadap kehidupan",
+   "nasional": 46.2
+  },
+  "subelemen": {
+   "nama": "Menganalisis posisi strategis Indonesia dan pengaruhnya bagi kehidupan ekonomi, sosial, budaya secara nasional maupun internasional",
+   "nasional": 46.44
+  },
+  "kompetensi": {
+   "nama": "Menjelaskan posisi geografis Indonesia",
+   "nasional": 41.27
+  },
+  "indikator": {
+   "nama": "menginterpretasi distribusi variasi iklim dari peta tematik.",
+   "nomor": 5,
+   "nasional": 41.27
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "11": {
+  "elemen": {
+   "nama": "Memahami interaksi antar gejala fisik alam dan manusia dan pengaruhnya terhadap kehidupan",
+   "nasional": 46.2
+  },
+  "subelemen": {
+   "nama": "Menganalisis posisi strategis Indonesia dan pengaruhnya bagi kehidupan ekonomi, sosial, budaya secara nasional maupun internasional",
+   "nasional": 46.44
+  },
+  "kompetensi": {
+   "nama": "Menganalisis Pengaruh Pembangunan terhadap kualitas lingkungan",
+   "nasional": 51.6
+  },
+  "indikator": {
+   "nama": "menganalisis posisi geografis Indonesia terhadap perkembangan sektor pariwisata",
+   "nomor": 6,
+   "nasional": 51.6
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "12": {
+  "elemen": {
+   "nama": "Memahami wilayah tempat tinggal dan lingkungan sekitar (karakteristik, keunikan, persamaan–perbedaan wilayah)",
+   "nasional": 41.81
+  },
+  "subelemen": {
+   "nama": "Menganalisis karakteristik wilayah tempat tinggal dan lingkungan",
+   "nasional": 51.95
+  },
+  "kompetensi": {
+   "nama": "Menentukan karakteristik wilayah berdasarkan informasi spasial",
+   "nasional": 60.79
+  },
+  "indikator": {
+   "nama": "Menentukan arah perkembangan kota dari peta Rencana Tata Ruang",
+   "nomor": 7,
+   "nasional": 56.52
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "13": {
+  "elemen": {
+   "nama": "Memahami wilayah tempat tinggal dan lingkungan sekitar (karakteristik, keunikan, persamaan–perbedaan wilayah)",
+   "nasional": 41.81
+  },
+  "subelemen": {
+   "nama": "Menganalisis karakteristik wilayah tempat tinggal dan lingkungan",
+   "nasional": 51.95
+  },
+  "kompetensi": {
+   "nama": "Menentukan karakteristik wilayah berdasarkan informasi spasial",
+   "nasional": 60.79
+  },
+  "indikator": {
+   "nama": "menginterpretasi citra penginderaan jauh untuk menganalisis dampak lingkungan",
+   "nomor": 24,
+   "nasional": 65.05
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "14": {
+  "elemen": {
+   "nama": "Memahami wilayah tempat tinggal dan lingkungan sekitar (karakteristik, keunikan, persamaan–perbedaan wilayah)",
+   "nasional": 41.81
+  },
+  "subelemen": {
+   "nama": "Menganalisis karakteristik wilayah tempat tinggal dan lingkungan",
+   "nasional": 51.95
+  },
+  "kompetensi": {
+   "nama": "Memahami konsep dan teori dasar mengenai dinamika kependudukan pada suatu wilayah tempat tinggal",
+   "nasional": 43.11
+  },
+  "indikator": {
+   "nama": "Menentukan peruntukan kawasan yang sesuai dengan Rencana Tata Ruang",
+   "nomor": 8,
+   "nasional": 54.2
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "15": {
+  "elemen": {
+   "nama": "Memahami wilayah tempat tinggal dan lingkungan sekitar (karakteristik, keunikan, persamaan–perbedaan wilayah)",
+   "nasional": 41.81
+  },
+  "subelemen": {
+   "nama": "Menganalisis karakteristik wilayah tempat tinggal dan lingkungan",
+   "nasional": 51.95
+  },
+  "kompetensi": {
+   "nama": "Memahami konsep dan teori dasar mengenai dinamika kependudukan pada suatu wilayah tempat tinggal",
+   "nasional": 43.11
+  },
+  "indikator": {
+   "nama": "mengidentifikasi objek yang nampak dari citra penginderaan jauh menggunakan unsur-unsur interpretasi",
+   "nomor": 25,
+   "nasional": 32.01
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "16": {
+  "elemen": {
+   "nama": "Memahami wilayah tempat tinggal dan lingkungan sekitar (karakteristik, keunikan, persamaan–perbedaan wilayah)",
+   "nasional": 41.81
+  },
+  "subelemen": {
+   "nama": "Menganalisis masalah wilayah dan pembangunan",
+   "nasional": 28.3
+  },
+  "kompetensi": {
+   "nama": "Menganalisis masalah struktur kependudukan",
+   "nasional": 28.25
+  },
+  "indikator": {
+   "nama": "Menjelaskan kegunaan data kependudukan dalam perencanaan wilayah",
+   "nomor": 9,
+   "nasional": 21.87
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "17": {
+  "elemen": {
+   "nama": "Memahami wilayah tempat tinggal dan lingkungan sekitar (karakteristik, keunikan, persamaan–perbedaan wilayah)",
+   "nasional": 41.81
+  },
+  "subelemen": {
+   "nama": "Menganalisis masalah wilayah dan pembangunan",
+   "nasional": 28.3
+  },
+  "kompetensi": {
+   "nama": "Menganalisis masalah struktur kependudukan",
+   "nasional": 28.25
+  },
+  "indikator": {
+   "nama": "Menentukan karakteristik kependudukan yang sesuai dengan piramida penduduk",
+   "nomor": 10,
+   "nasional": 34.64
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "18": {
+  "elemen": {
+   "nama": "Memahami wilayah tempat tinggal dan lingkungan sekitar (karakteristik, keunikan, persamaan–perbedaan wilayah)",
+   "nasional": 41.81
+  },
+  "subelemen": {
+   "nama": "Menganalisis masalah wilayah dan pembangunan",
+   "nasional": 28.3
+  },
+  "kompetensi": {
+   "nama": "Menerapkan penelitian geografi (data statistik) untuk memecahkan permasalahan kewilayahan",
+   "nasional": 28.39
+  },
+  "indikator": {
+   "nama": "Menyelesaikan permasalahan kontekstual yang tepat dari penelitian geografi sosial",
+   "nomor": 11,
+   "nasional": 28.39
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "19": {
+  "elemen": {
+   "nama": "Menganalisis secara spasial fenomena geografi dalam kehidupan sehari-hari dan manfaatnya",
+   "nasional": 51.03
+  },
+  "subelemen": {
+   "nama": "Menganalisis peta/citra penginderaan jauh",
+   "nasional": 51.03
+  },
+  "kompetensi": {
+   "nama": "Menginterpretasi fenomena pada peta/ citra penginderaan jauh (membaca peta/menggunakan unsur interpretasi)",
+   "nasional": 56.71
+  },
+  "indikator": {
+   "nama": "Menyimpulkan permasalahan kontekstual dari penelitian geografi sosial",
+   "nomor": 12,
+   "nasional": 59.7
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "20": {
+  "elemen": {
+   "nama": "Menganalisis secara spasial fenomena geografi dalam kehidupan sehari-hari dan manfaatnya",
+   "nasional": 51.03
+  },
+  "subelemen": {
+   "nama": "Menganalisis peta/citra penginderaan jauh",
+   "nasional": 51.03
+  },
+  "kompetensi": {
+   "nama": "Menginterpretasi fenomena pada peta/ citra penginderaan jauh (membaca peta/menggunakan unsur interpretasi)",
+   "nasional": 56.71
+  },
+  "indikator": {
+   "nama": "menginterpretasi citra penginderaan jauh untuk menentukan tematik peta yang dihasilkan",
+   "nomor": 23,
+   "nasional": 44.89
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "21": {
+  "elemen": {
+   "nama": "Menganalisis secara spasial fenomena geografi dalam kehidupan sehari-hari dan manfaatnya",
+   "nasional": 51.03
+  },
+  "subelemen": {
+   "nama": "Menganalisis peta/citra penginderaan jauh",
+   "nasional": 51.03
+  },
+  "kompetensi": {
+   "nama": "Menginterpretasi fenomena pada peta/ citra penginderaan jauh (membaca peta/menggunakan unsur interpretasi)",
+   "nasional": 56.71
+  },
+  "indikator": {
+   "nama": "Merencanakan pembangunan infrastruktur berdasarkan peta citra berkontur",
+   "nomor": 28,
+   "nasional": 56.59
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "22": {
+  "elemen": {
+   "nama": "Menganalisis secara spasial fenomena geografi dalam kehidupan sehari-hari dan manfaatnya",
+   "nasional": 51.03
+  },
+  "subelemen": {
+   "nama": "Menganalisis peta/citra penginderaan jauh",
+   "nasional": 51.03
+  },
+  "kompetensi": {
+   "nama": "Menginterpretasi fenomena pada peta/ citra penginderaan jauh (membaca peta/menggunakan unsur interpretasi)",
+   "nasional": 56.71
+  },
+  "indikator": {
+   "nama": "menginterpretasi fenomena/program yang sesuai, berdasarkan peta citra berkontur.",
+   "nomor": 29,
+   "nasional": 65.64
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "23": {
+  "elemen": {
+   "nama": "Menganalisis secara spasial fenomena geografi dalam kehidupan sehari-hari dan manfaatnya",
+   "nasional": 51.03
+  },
+  "subelemen": {
+   "nama": "Menganalisis peta/citra penginderaan jauh",
+   "nasional": 51.03
+  },
+  "kompetensi": {
+   "nama": "Menganalisis fenomena geosfer dari peta/citra penginderaan jauh",
+   "nasional": 43.47
+  },
+  "indikator": {
+   "nama": "Menganalisis peran teknologi geospasial pada bidang tertentu",
+   "nomor": 22,
+   "nasional": 45.7
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "24": {
+  "elemen": {
+   "nama": "Menganalisis secara spasial fenomena geografi dalam kehidupan sehari-hari dan manfaatnya",
+   "nasional": 51.03
+  },
+  "subelemen": {
+   "nama": "Menganalisis peta/citra penginderaan jauh",
+   "nasional": 51.03
+  },
+  "kompetensi": {
+   "nama": "Menganalisis fenomena geosfer dari peta/citra penginderaan jauh",
+   "nasional": 43.47
+  },
+  "indikator": {
+   "nama": "menginterpretasikan informasi geospasial untuk dampak pencapaian pembangunan",
+   "nomor": 26,
+   "nasional": 65.26
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "25": {
+  "elemen": {
+   "nama": "Menganalisis secara spasial fenomena geografi dalam kehidupan sehari-hari dan manfaatnya",
+   "nasional": 51.03
+  },
+  "subelemen": {
+   "nama": "Menganalisis peta/citra penginderaan jauh",
+   "nasional": 51.03
+  },
+  "kompetensi": {
+   "nama": "Menganalisis fenomena geosfer dari peta/citra penginderaan jauh",
+   "nasional": 43.47
+  },
+  "indikator": {
+   "nama": "menganalisis kelayakan objek pembangunan yang direncanakan",
+   "nomor": 27,
+   "nasional": 19.46
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "26": {
+  "elemen": {
+   "nama": "Mengenal cara mitigasi dan adaptasi terhadap bencana alam di lingkungan tempat tinggal dan negaranya.",
+   "nasional": 46.68
+  },
+  "subelemen": {
+   "nama": "Menganalisis penyebab bencana geologis/hidroklimatologis",
+   "nasional": 55.57
+  },
+  "kompetensi": {
+   "nama": "Menggunakan konsep dasar geografi untuk menjelaskan kejadian dan dampak bencana",
+   "nasional": 55.57
+  },
+  "indikator": {
+   "nama": "menerapkan konsep dasar geografi dalam menjelaskan kejadian bencana",
+   "nomor": 15,
+   "nasional": 30.96
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "27": {
+  "elemen": {
+   "nama": "Mengenal cara mitigasi dan adaptasi terhadap bencana alam di lingkungan tempat tinggal dan negaranya.",
+   "nasional": 46.68
+  },
+  "subelemen": {
+   "nama": "Menganalisis penyebab bencana geologis/hidroklimatologis",
+   "nasional": 55.57
+  },
+  "kompetensi": {
+   "nama": "Menggunakan konsep dasar geografi untuk menjelaskan kejadian dan dampak bencana",
+   "nasional": 55.57
+  },
+  "indikator": {
+   "nama": "menerapkan konsep dasar geografi dalam menjelaskan pengaruh bencana Gunung Apo terhadap kondisi lahan",
+   "nomor": 16,
+   "nasional": 67.32
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "28": {
+  "elemen": {
+   "nama": "Mengenal cara mitigasi dan adaptasi terhadap bencana alam di lingkungan tempat tinggal dan negaranya.",
+   "nasional": 46.68
+  },
+  "subelemen": {
+   "nama": "Menganalisis penyebab bencana geologis/hidroklimatologis",
+   "nasional": 55.57
+  },
+  "kompetensi": {
+   "nama": "Menggunakan konsep dasar geografi untuk menjelaskan kejadian dan dampak bencana",
+   "nasional": 55.57
+  },
+  "indikator": {
+   "nama": "menganalisis hubungan antara peristiwa bencana dengan peta tematik kebencanaan",
+   "nomor": 21,
+   "nasional": 68.43
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "29": {
+  "elemen": {
+   "nama": "Mengenal cara mitigasi dan adaptasi terhadap bencana alam di lingkungan tempat tinggal dan negaranya.",
+   "nasional": 46.68
+  },
+  "subelemen": {
+   "nama": "Mengevaluasi upaya pengurangan risiko bencana dan adaptasi manusia terhadap bencana geologis/hidroklimatologis",
+   "nasional": 20.02
+  },
+  "kompetensi": {
+   "nama": "Mengidentifikasi bentuk adaptasi masyarakat terhadap bencana geologis/hidroklimatologis",
+   "nasional": 20.02
+  },
+  "indikator": {
+   "nama": "menjelaskan bentuk adaptasi penduduk dalam menghadapi bencana alam",
+   "nomor": 17,
+   "nasional": 20.02
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ },
+ "30": {
+  "elemen": {
+   "nama": "Menganalisis peta/citra penginderaan jauh",
+   "nasional": 41.0
+  },
+  "subelemen": {
+   "nama": "0",
+   "nasional": 41.0
+  },
+  "kompetensi": {
+   "nama": "Menganalisis fenomena geosfer dari peta/citra penginderaan jauh",
+   "nasional": 41.0
+  },
+  "indikator": {
+   "nama": "menginterpretasi citra satelit untuk menentukan dampak lingkungan dari alih fungsi lahan",
+   "nomor": 30,
+   "nasional": 41.0
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Geografi 2025/2026 (nasional)"
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "catatan": "Kunci dikerjakan Claude; situs tidak menampilkan kunci.",
+ "kunci": {
+  "1": {
+   "indikator": 1,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Salah",
+    "Benar",
+    "Benar"
+   ],
+   "alasan": "Matoa adalah flora Papua (zona Australia), bukan Pulau Bangka (zona Asia); sagu cocok di Kepulauan Aru; rotan cocok di Jambi (zona Asia).",
+   "periksa": false
+  },
+  "2": {
+   "indikator": 3,
+   "jenis": "mcq_single",
+   "jawaban": "Sawah menjadi bangunan",
+   "alasan": "Citra 2007 didominasi sawah; citra 2024 menampilkan bangunan (pabrik dan permukiman) di lahan yang sama: sawah menjadi bangunan.",
+   "periksa": false
+  },
+  "3": {
+   "indikator": 4,
+   "jenis": "mcq_single",
+   "jawaban": "Peningkatan jumlah bangunan pada kawasan vegetatif mencerminkan tekanan penduduk terhadap lingkungan",
+   "alasan": "Meningkatnya bangunan di kawasan vegetatif mencerminkan tekanan penduduk pada lingkungan.",
+   "periksa": false
+  },
+  "4": {
+   "indikator": 20,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Fakta",
+    "Fakta",
+    "Opini"
+   ],
+   "alasan": "Pusat gempa di darat kedalaman 10 km adalah fakta; guncangan lebih kuat di batuan sedimen lunak adalah fakta; klaim hanya berdampak bila M>6,0 adalah opini (keliru). PERIKSA: pernyataan 2 bisa dianggap interpretasi.",
+   "periksa": true
+  },
+  "5": {
+   "indikator": 19,
+   "jenis": "mcq_single",
+   "jawaban": "Lokasi titik episenter dapat mengalami beberapa kerusakan struktur ringan pada bangunan permukiman",
+   "alasan": "Episenter berada di zona intensitas 6 MMI (kuning): kerusakan ringan pada bangunan. PERIKSA: 6 MMI kadang dideskripsikan sebagai kerusakan ringan hingga sedang.",
+   "periksa": true
+  },
+  "6": {
+   "indikator": 18,
+   "jenis": "mcq_single",
+   "jawaban": "Kota Makassar menunjukkan keunggulan pelayanan dasar dan kualitas pendidikan, meskipun menghadapi tantangan lapangan kerja.",
+   "alasan": "Makassar unggul pendidikan, air minum, dan tenaga kesehatan tetapi pengangguran lebih tinggi.",
+   "periksa": false
+  },
+  "7": {
+   "indikator": 2,
+   "jenis": "mcq_single",
+   "jawaban": "Rendahnya fluktuasi suhu air di bawah panel surya berpotensi mengurangi laju pertumbuhan alga",
+   "alasan": "Suhu air stabil di bawah panel menurunkan risiko blooming alga (manfaat langsung yang tertulis). A salah angka dan sektor; C dan E tidak didukung teks.",
+   "periksa": false
+  },
+  "8": {
+   "indikator": 13,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Salah",
+    "Benar"
+   ],
+   "alasan": "Revegetasi adalah restorasi (Benar); audit lingkungan berkaitan dengan konservasi (Salah); zonasi wilayah adat melindungi wilayah hidup dan lingkungan (Benar).",
+   "periksa": false
+  },
+  "9": {
+   "indikator": 14,
+   "jenis": "mcq_single",
+   "jawaban": "Mendorong program pertanian ramah gambut dan mengembangkan produk hasil hutan bukan kayu.",
+   "alasan": "Menyeimbangkan ekonomi dan pelestarian gambut: pertanian ramah gambut dan hasil hutan bukan kayu.",
+   "periksa": false
+  },
+  "10": {
+   "indikator": 5,
+   "jenis": "mcq_single",
+   "jawaban": "Papua selatan",
+   "alasan": "Pada peta SPI Februari 2025, kekeringan sangat parah (merah) terlihat di Papua bagian selatan dan Kalimantan Tengah/Selatan; di pilihan hanya Papua Selatan.",
+   "periksa": false
+  },
+  "11": {
+   "indikator": 6,
+   "jenis": "mcq_single",
+   "jawaban": "Karena memiliki karakter geografis khas dan dekat dengan jalur internasional laut atau udara",
+   "alasan": "Labuan Bajo dan Likupang dekat jalur laut/udara internasional dan punya karakter geografis khas (tabel).",
+   "periksa": false
+  },
+  "12": {
+   "indikator": 7,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Tidak Sesuai",
+    "Sesuai",
+    "Sesuai"
+   ],
+   "alasan": "Selatan Binjai berupa R3 berkepadatan rendah dengan botanical garden, pertanian, wisata: bukan arah perkembangan signifikan. Barat (perdagangan/jasa, pemerintahan, jalur transportasi) dan utara (industri regional, perdagangan/jasa) sesuai peta. PERIKSA: bergantung penafsiran peta.",
+   "periksa": true
+  },
+  "13": {
+   "indikator": 24,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "Polusi udara jangka panjang menurunkan kualitas vegetasi dan memicu hujan asam; tidak menyebabkan kekeringan total.",
+   "periksa": false
+  },
+  "14": {
+   "indikator": 8,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Sesuai",
+    "Tidak Sesuai",
+    "Sesuai"
+   ],
+   "alasan": "Lokasi X di Binjai Barat, berdekatan kawasan perdagangan/jasa dan permukiman padat (R1): apartemen dan mal sesuai; peternakan tidak. PERIKSA: bergantung penafsiran posisi X.",
+   "periksa": true
+  },
+  "15": {
+   "indikator": 25,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Warna gelap pada aliran sungai menunjukkan tingkat pencemaran yang tinggi",
+    "Pola aliran sungai yang berkelok-kelok menunjukkan wilayah cenderung landai.",
+    "Tekstur kasar pada citra menunjukkan area dengan vegetasi lebat."
+   ],
+   "alasan": "Rona gelap pada sungai menandakan pencemaran (A), sungai berkelok khas wilayah landai (B), tekstur kasar menandakan vegetasi lebat (C). D salah (persegi gelap pada citra adalah tambak) dan E salah (bayangan memberi informasi). PERIKSA: C dan D bergantung citra.",
+   "periksa": true
+  },
+  "16": {
+   "indikator": 9,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Mengembangkan pusat-pusat vokasi serta program magang industri yang relevan bagi lulusan SMA/sederajat.",
+    "Menganalisis potensi investasi dan membuka lapangan kerja baru di sektor unggulan lokal seperti pertanian, perikanan, dan ekonomi digital."
+   ],
+   "alasan": "Piramida penduduk didominasi usia produktif muda (15-34): vokasi/magang (A) dan investasi/lapangan kerja di sektor unggulan (E). PERIKSA: B (pendidikan tinggi) juga mungkin.",
+   "periksa": true
+  },
+  "17": {
+   "indikator": 10,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Kota Banjar sedang menikmati bonus demografi karena dominasi penduduk usia produktif.",
+    "Perencanaan pembangunan perlu fokus pada peningkatan kualitas tenaga kerja dan pendidikan."
+   ],
+   "alasan": "Penduduk usia produktif dominan (bonus demografi), perlu fokus kualitas tenaga kerja dan pendidikan. B dan D salah. PERIKSA: E tidak dapat dinilai dari piramida.",
+   "periksa": true
+  },
+  "18": {
+   "indikator": 11,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Menyediakan program perlindungan sosial bagi penduduk tua agar tetap sejahtera",
+    "Menciptakan lingkungan yang ramah lansia agar mereka tetap mandiri dan produktif",
+    "Mengkampanyekan budaya hidup sehat di lingkungan masyarakat",
+    "Kebijakan penambahan usia pensiun untuk aparatur sipil negara"
+   ],
+   "alasan": "Perlindungan sosial (A), lingkungan ramah lansia (C), budaya hidup sehat (D), dan perpanjangan usia pensiun (E) sesuai teks. PERIKSA: B (menambah belanja negara) terlalu umum.",
+   "periksa": true
+  },
+  "19": {
+   "indikator": 12,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Tidak Sesuai",
+    "Sesuai",
+    "Tidak Sesuai"
+   ],
+   "alasan": "Lokasi C adalah hutan (bukan sumber pakan), A adalah lahan pertanian (irigasi tetes sesuai), terasering tidak untuk semua wilayah. PERIKSA: penafsiran citra.",
+   "periksa": true
+  },
+  "20": {
+   "indikator": 23,
+   "jenis": "mcq_single",
+   "jawaban": "Peta tutupan lahan, indeks kekeruhan perairan, serta perubahan garis pantai.",
+   "alasan": "Dari citra satelit pesisir: tutupan lahan, kekeruhan perairan, dan perubahan garis pantai.",
+   "periksa": false
+  },
+  "21": {
+   "indikator": 28,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Salah",
+    "Benar"
+   ],
+   "alasan": "Jalan konservasi mengikuti kontur (Benar); tambang terbuka di hutan lindung tidak sesuai (Salah); menara pemantau kebakaran di hutan produksi terbatas (Benar).",
+   "periksa": false
+  },
+  "22": {
+   "indikator": 29,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Sesuai",
+    "Tidak Sesuai",
+    "Sesuai"
+   ],
+   "alasan": "A adalah kawasan hutan kota; C adalah perairan (situ), bukan hutan; B adalah permukiman.",
+   "periksa": false
+  },
+  "23": {
+   "indikator": 22,
+   "jenis": "mcq_single",
+   "jawaban": "Menyediakan informasi spasial dan temporal tentang kondisi atmosfer secara visual.",
+   "alasan": "Windy menyajikan informasi spasial dan temporal kondisi atmosfer secara visual.",
+   "periksa": false
+  },
+  "24": {
+   "indikator": 26,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Salah",
+    "Benar"
+   ],
+   "alasan": "PLTS terapung memakai perairan buatan tanpa mengurangi lahan; tidak mengendalikan banjir; mengurangi emisi dan mendukung transisi energi.",
+   "periksa": false
+  },
+  "25": {
+   "indikator": 27,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Pembangunan jalan nasional baru di wilayah pedalaman Kalimantan Tengah yang saat ini minim akses layak dilakukan karena dapat membuka isolasi daerah dan mendukung pemerataan wilayah, meskipun menghadapi tantangan morfologis dan pembiayaan.",
+    "Pengembangan jaringan jalan di sekitar wilayah konsentrasi penduduk dan pusat-pusat kegiatan ekonomi seperti Balikpapan dan Samarinda memiliki kelayakan tinggi karena dapat langsung meningkatkan efisiensi logistik dan mendukung pertumbuhan ekonomi.",
+    "Peningkatan kapasitas jalan nasional yang sudah menghubungkan pelabuhan utama di Kalimantan dianggap lebih layak daripada membuka jalur baru, karena memaksimalkan infrastruktur yang telah ada dan menurunkan biaya distribusi."
+   ],
+   "alasan": "Jalan baru di pedalaman membuka isolasi (A), jaringan jalan di pusat ekonomi berkelayakan tinggi (B), peningkatan jalan yang sudah ada lebih efisien (E). PERIKSA: C dan D juga bernada penilaian yang wajar.",
+   "periksa": true
+  },
+  "26": {
+   "indikator": 15,
+   "jenis": "mcq_single",
+   "jawaban": "pola",
+   "alasan": "Keteraturan terjadinya bencana pada musim yang sama setiap tahun adalah konsep pola.",
+   "periksa": false
+  },
+  "27": {
+   "indikator": 16,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Opini",
+    "Fakta",
+    "Fakta"
+   ],
+   "alasan": "Klaim kesuburan sepenuhnya bergantung pada letusan tahunan adalah opini; dua pernyataan lain adalah fakta ilmiah.",
+   "periksa": false
+  },
+  "28": {
+   "indikator": 21,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "Tumbukan Indo-Australia dengan Eurasia memicu gempa di Sumatera dan Jawa; subduksi selatan Jawa dan Nusa Tenggara berpotensi tsunami; Kalimantan relatif jauh dari batas lempeng sehingga cenderung aman (pernyataan 3 Salah).",
+   "periksa": false
+  },
+  "29": {
+   "indikator": 17,
+   "jenis": "mcq_single",
+   "jawaban": "membangun rumah berpondasi beton berat agar tidak mudah roboh saat gempa",
+   "alasan": "Adaptasi struktural: bangunan tahan gempa. PERIKSA: C (mikrozonasi) lebih bersifat perencanaan, dan A menyebut pondasi beton berat.",
+   "periksa": true
+  },
+  "30": {
+   "indikator": 30,
+   "jenis": "mcq_single",
+   "jawaban": "Deforestasi di hutan primer menyebabkan percepatan peningkatan emisi karbon, sehingga berkontribusi pada pemanasan global.",
+   "alasan": "Deforestasi hutan primer mempercepat emisi karbon dan pemanasan global. PERIKSA: A, C, dan E juga benar sebagian.",
+   "periksa": true
+  }
+ }
+}

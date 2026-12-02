@@ -1,0 +1,685 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try out TKA Geografi SMA, 30 contoh soal resmi Pusat Asesmen Pendidikan (daya serap TKA 2025/2026, Geografi SMA/SMK), urutan = urutan halaman daya serap. Kunci buatan Claude, perlu ditinjau guru Geografi.",
+ "butir": [
+  {
+   "type": "statement_grid",
+   "prompt": "PETA BIOGEOGRAFI INDONESIA\n\r\nPerhatikan peta berikut!\n\r\n[gambar: @@g001.png@@]\n\r\nPeta diatas menunjukkan batas persebaran flora dan fauna di Indonesia, yang dipengaruhi oleh sejarah geologi kawasan. Garis Wallace dan Weber memisahkan wilayah dengan karakteristik flora dan fauna Asia, kawasan transisi, dan Australia.\n\n[pertanyaan]\n\nGaris Wallace dan Weber menunjukkan batas persebaran flora dan fauna di Indonesia. Pengelolaan flora lokal yang tepat sesuai karakter wilayah dapat meningkatkan kesejahteraan masyarakat setempat. Tentukan penyataan Benar dan Salah mengenai pengelolaan flora lokal berikut!",
+   "options": {
+    "statements": [
+     "Pengembangan perkebunan matoa secara besar-besaran di Pulau Bangka sesuai potensi flora lokal di wilayah tersebut.",
+     "Pohon sagu sebaiknya dibudidayakan di Kepulauan Aru untuk ketahanan pangan masyarakat setempat.",
+     "Budidaya tanaman rotan di Jambi sesuai dengan karakteristik flora lokalnya."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Matoa adalah flora Papua (zona Australia), bukan Pulau Bangka (zona Asia); sagu cocok di Kepulauan Aru; rotan cocok di Jambi (zona Asia). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Fenomena Sebelum dan Sesudah Alih Fungsi Lahan di Ceper Kabupaten Klaten\n\r\nBerikut disajikan gambar citra satelit dari Wilayah Ceper, Kabupaten Klaten dan Sekitarnya pada tahun 2007 dan 2024.\nPada gambar tersebut terlihat perubahan penggunaan lahan.\n\r\n[gambar: @@g002.png@@]\n\r\n[gambar: @@g003.png@@]\n\n[pertanyaan]\n\nBerdasarkan perbandingan citra satelit tahun 2007 dan 2024 wilayah Ceper, Kabupaten Klaten, perubahan penggunaan lahan yang paling dominan adalah...",
+   "options": {
+    "choices": [
+     "Hutan lindung menjadi lahan perkebunan",
+     "Sawah menjadi bangunan",
+     "Lahan tandus menjadi kawasan resapan air",
+     "Sawah menjadi kawasan konservasi alam",
+     "Permukiman menjadi kawasan pertanian organik"
+    ]
+   },
+   "correct_answer": "Sawah menjadi bangunan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Citra 2007 didominasi sawah; citra 2024 menampilkan bangunan (pabrik dan permukiman) di lahan yang sama: sawah menjadi bangunan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Fenomena Alih Fungsi Lahan Banjarmasin\n\r\nBerikut disajikan gambar citra satelit dari Kota Banjarmasin dan Sekitarnya pada tahun 2002 dan 2024.\nPada gambar terlihat perbedaan penggunaan lahan.\n\r\n[gambar: @@g004.png@@]\n[gambar: @@g005.png@@]\n\n[pertanyaan]\n\nBerdasarkan perubahan penggunaan lahan yang tampak pada citra satelit Banjarmasin tahun 2002 dan 2024, konsep alih fungsi lahan dapat diterapkan untuk menjelaskan bahwa ... .",
+   "options": {
+    "choices": [
+     "Perubahan dari kawasan terbuka menjadi kawasan terbangun merupakan bentuk dari alih fungsi lahan yang alami",
+     "Alih fungsi lahan hanya terjadi pada daerah pegunungan dan lereng curam",
+     "Peningkatan jumlah bangunan pada kawasan vegetatif mencerminkan tekanan penduduk terhadap lingkungan",
+     "Semua kawasan kota seharusnya dialihfungsikan agar memenuhi kebutuhan ekonomi",
+     "Perubahan tersebut tidak berdampak pada lingkungan karena berada di wilayah datar"
+    ]
+   },
+   "correct_answer": "Peningkatan jumlah bangunan pada kawasan vegetatif mencerminkan tekanan penduduk terhadap lingkungan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Meningkatnya bangunan di kawasan vegetatif mencerminkan tekanan penduduk pada lingkungan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Gempa Sigi\n\r\nPerhatikan peta dan narasi berikut!\n\r\n[gambar: @@g006.png@@]\n\r\nGempa Sigi – Sulawesi Tengah 2023\nPada 27 Februari 2023 pukul 08:26:02 WIB, wilayah Kabupaten Sigi, Sulawesi Tengah diguncang gempa tektonik berkekuatan magnitudo 5,5 dengan kedalaman 10 km. Episenter gempa terletak di darat pada koordinat 1,59° LS dan 120,21° BT. Berdasarkan peta isoseismal, intensitas getaran tertinggi tercatat di wilayah Kulawi dan Dolo Selatan, yang terletak dekat dengan Sesar Palu-Koro—salah satu sesar aktif utama di Sulawesi. Getaran dirasakan cukup kuat di permukiman padat yang berada di lereng dan bantaran sungai, menyebabkan beberapa kerusakan ringan pada bangunan tidak tahan gempa. Aktivitas manusia yang membangun tanpa mempertimbangkan aspek geologi semakin meningkatkan risiko kerusakan saat terjadi gempabumi.\n\n[pertanyaan]\n\nMerujuk pada narasi dan data Gempa Sigi, tentukan Fakta atau Opini yang sesuai dari pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Pusat gempa Sigi 2023 berada di darat dengan kedalaman 10 km",
+     "Guncangan gempa lebih terasa di wilayah dengan batuan sedimen dan lembek",
+     "Gempa bumi hanya berdampak jika terjadi dengan magnitudo di atas 6,0"
+    ],
+    "answer_labels": [
+     "Fakta",
+     "Opini"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pusat gempa di darat kedalaman 10 km adalah fakta; guncangan lebih kuat di batuan sedimen lunak adalah fakta; klaim hanya berdampak bila M>6,0 adalah opini (keliru). PERIKSA: pernyataan 2 bisa dianggap interpretasi. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Peta Isoseismal Tapanuli Utara\n\r\nPerhatikan peta dan narasi berikut!\n\r\n[gambar: @@g007.png@@]\n\r\nPada 1 Oktober 2022 pukul 02:28:41 WIB, wilayah Kabupaten Pasaman Barat diguncang gempa bumi berkekuatan magnitudo 5,8 dengan kedalaman 10 km. Episenter gempa berada di darat pada koordinat 2,11° LU dan 98,83° BT. Getaran kuat dirasakan di beberapa kecamatan seperti Talamau, Kinali, dan Pasaman, menyebabkan kerusakan pada rumah tidak tahan gempa serta memicu longsor di kawasan perbukitan. Peta isoseismal menunjukkan bahwa wilayah dengan intensitas getaran tertinggi berada di sekitar zona patahan aktif Sumatera. Aktivitas manusia seperti pembangunan permukiman di kaki bukit tanpa perkuatan struktur turut memperbesar kerusakan akibat getaran tanah dan pergerakan lereng.\n\n[pertanyaan]\n\nBerdasarkan peta dan narasi di atas, bagaimana dampak yang kemungkinan terjadi akibat gempa Tapanuli Utara di lokasi titik episenter?",
+   "options": {
+    "choices": [
+     "Lokasi titik episenter dapat mengalami beberapa kerusakan struktur ringan pada bangunan permukiman",
+     "Lokasi titik episenter tidak mengalami kerusakan bangunan dan hanya dapat menjatuhkan benda kecil di atas meja",
+     "Lokasi titik episenter menglami kerusakan besar seperti robohnya seluruh bangunan",
+     "Lokasi titik episenter mengalami kerusakan sedang seperti robohnya sebagian bangunan",
+     "Lokasi titik episenter tidak mengalami kerusakan apapun"
+    ]
+   },
+   "correct_answer": "Lokasi titik episenter dapat mengalami beberapa kerusakan struktur ringan pada bangunan permukiman",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Episenter berada di zona intensitas 6 MMI (kuning): kerusakan ringan pada bangunan. PERIKSA: 6 MMI kadang dideskripsikan sebagai kerusakan ringan hingga sedang. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Data Statistik Capaian Pembangunan Tahun 2023\n\r\nTabel Indikator Pembangunan Sosial Kota Makassar dan Kota Medan Tahun 2023\n\r\n[gambar: @@g008.png@@]\n\r\nSumber:\nBadan Pusat Statistik 2023. Indikator Kesejahteraan Rakyat Kota Makassar & Kota Medan. https://bps.go.id\n\r\nPemerintah Indonesia terus memantau perkembangan pembangunan manusia di berbagai kota. Berdasarkan data tahun 2023, Kota Makassar menunjukkan capaian yang lebih tinggi dibanding Kota Medan dalam beberapa indikator sosial.\n\r\n\r\nRata-rata lama sekolah di Makassar mencapai 11,47 tahun, sedangkan di Medan 10,69 tahun.\r\nAngka melek huruf Makassar berada pada 99,23%, sedikit lebih tinggi dari Medan (98,94%).\r\nAkses air minum layak hampir merata di Makassar (99,92%), namun masih cukup rendah di Medan (87,39%).\r\nAngka pengangguran terbuka justru lebih tinggi di Makassar (9,53%) dibanding Medan (8,86%).\r\nRasio tenaga kesehatan per 100.000 penduduk di Makassar mencapai 989, sedangkan Medan hanya 732.\r\n\r\nPerbedaan capaian ini menunjukkan adanya dinamika dalam pembangunan sosial antara dua kota besar di Indonesia yang memiliki kondisi geografis dan karakter penduduk yang berbeda.\n\n[pertanyaan]\n\nBerdasarkan Tabel Indikator Pembangunan Sosial Kota Makassar dan Kota Medan Tahun 2023, tentukan simpulan yang paling tepat dan logis dari pernyataan berikut!",
+   "options": {
+    "choices": [
+     "Kota Medan secara umum menunjukkan kualitas sosial lebih tinggi karena angka penganggurannya lebih rendah.",
+     "Kota Makassar menunjukkan keunggulan pelayanan dasar dan kualitas pendidikan, meskipun menghadapi tantangan lapangan kerja.",
+     "Kota Medan memiliki rasio tenaga kesehatan yang lebih baik, tetapi tertinggal dalam pendidikan dasar.",
+     "Kota Makassar memiliki tantangan serius dalam akses air minum dan layanan kesehatan dibandingkan Kota Medan.",
+     "Kedua kota menunjukkan capaian pembangunan yang seimbang, karena perbedaan data masing-masing hanya terjadi dalam selisih kecil."
+    ]
+   },
+   "correct_answer": "Kota Makassar menunjukkan keunggulan pelayanan dasar dan kualitas pendidikan, meskipun menghadapi tantangan lapangan kerja.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Makassar unggul pendidikan, air minum, dan tenaga kesehatan tetapi pengangguran lebih tinggi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "PLTS Terapung Cirata\n\r\nPerhatikan narasi berikut ini!\nPembangkit Listrik Tenaga Surya (PLTS) Terapung Cirata yang dibangun di atas Waduk Cirata, Jawa Barat, merupakan proyek energi terbarukan strategis nasional dan terbesar di Asia Tenggara. PLTS ini dibangun di atas area seluas sekitar 200 hektar dari total permukaan waduk 6.200 hektar atau sekitar 3,2% dari luas waduk. Dengan kapasitas daya mencapai 192 megawatt peak (MWp), PLTS ini mampu menghasilkan listrik sekitar 300 GWh per tahun, cukup untuk memenuhi kebutuhan energi lebih dari 50.000 rumah tangga.\nSelain menghasilkan listrik bersih, PLTS terapung memberikan manfaat tambahan berupa pengurangan penguapan air waduk hingga 30% di area tertutup panel surya. Suhu air di bawah modul terapung cenderung lebih stabil, yang terbukti menurunkan risiko blooming alga dan meningkatkan kualitas oksigen terlarut (DO) pada pagi hari. Hal ini menguntungkan bagi biota perairan, khususnya ikan nila dan patin yang menjadi komoditas utama budidaya masyarakat sekitar.\nNamun demikian, pembangunan sistem terapung ini menimbulkan tantangan teknis seperti biaya pemasangan yang lebih tinggi dibanding PLTS darat, potensi pelapukan material karena kelembaban tinggi, serta kekhawatiran akan terganggunya jalur perahu nelayan. Oleh karena itu, keterlibatan masyarakat lokal dan evaluasi berkala terhadap dampak lingkungan menjadi bagian penting dalam manajemen proyek ini.\n\n[pertanyaan]\n\nBerdasarkan data dan informasi pada stimulus tentang PLTS Terapung Cirata, manakah dari pernyataan berikut yang merupakan manfaat atau implikasi langsung dari pembangunan pembangkit tersebut?",
+   "options": {
+    "choices": [
+     "PLTS Cirata dapat mengurangi emisi karbon dari sektor transportasi sebesar 300 ribu ton CO₂ per tahun",
+     "Rendahnya fluktuasi suhu air di bawah panel surya berpotensi mengurangi laju pertumbuhan alga",
+     "Selain menghasilkan energi terbarukan, panel surya menahan panas yang diterima permukaan air",
+     "Nelayan lokal berpeluang berkolaborasi untuk pemeliharaan PLTS yang bermanfaat membangun kesadaran bersama",
+     "Instalasi PLTS terapung memungkinkan peningkatan debit air masuk ke waduk saat musim hujan"
+    ]
+   },
+   "correct_answer": "Rendahnya fluktuasi suhu air di bawah panel surya berpotensi mengurangi laju pertumbuhan alga",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Suhu air stabil di bawah panel menurunkan risiko blooming alga (manfaat langsung yang tertulis). A salah angka dan sektor; C dan E tidak didukung teks. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Studi Kasus: Penambangan Nikel di Halmahera Timur\n\r\nPerhatikan informasi berikut!\n\r\n[gambar: @@g009.png@@]\n\r\nGambar: Pertambangan Nikel di Halmahera dan Produk turunan dari Nikel\n\r\nSejak 2019, Halmahera Timur, Maluku Utara, menjadi lokasi ekspansi besar-besaran industri pertambangan nikel untuk mendukung kebutuhan baterai kendaraan listrik global. Aktivitas ini membuka lapangan kerja dan meningkatkan pendapatan daerah, namun juga menimbulkan masalah lingkungan serius seperti kerusakan hutan mangrove, pencemaran sungai akibat limbah tailing, dan gangguan ekosistem pesisir.\nSebuah laporan (2023) menyebutkan bahwa hanya sebagian kecil perusahaan tambang yang menjalankan reklamasi dan revegetasi pasca tambang. Pemerintah daerah menghadapi dilema antara mendorong investasi atau melindungi keberlanjutan ekologi. Sementara itu, masyarakat adat mulai kehilangan akses terhadap hutan dan sumber daya alam yang sebelumnya menjadi tumpuan hidup.\nUpaya konservasi seperti audit lingkungan, zonasi wilayah adat, dan restorasi mangrove telah diusulkan, namun implementasinya berjalan lambat.\nSumber:Mongabay Indonesia, 2023.\n\n[pertanyaan]\n\nBerdasarkan informasi diatas, bagaimana keberlanjutan pengelolaan sumber daya alam berdasarkan prinsip konservasi dan restorasi lingkungan?\nPillih pada pernyataan yang benar dan salah!",
+   "options": {
+    "statements": [
+     "Revegetasi yang dilakukan sebagian kecil perusahaan merupakan bentuk pengelolaan SDA berbasis restorasi.",
+     "Audit lingkungan tidak berkaitan dengan konservasi karena hanya berupa kegiatan administratif yang tidak berdampak pada ekosistem.",
+     "Zonasi wilayah adat merupakan bentuk konservasi karena menjaga wilayah hidup masyarakat sekaligus melindungi lingkungan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Revegetasi adalah restorasi (Benar); audit lingkungan berkaitan dengan konservasi (Salah); zonasi wilayah adat melindungi wilayah hidup dan lingkungan (Benar). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Kebakaran Hutan dan Lahan Gambut di Kalimantan Tengah\n\r\nPerhatikan informasi berikut!\n\r\n[gambar: @@g010.png@@]\n\r\nsumber:https://desyyusnita.com/ngobrol-tempo-lahan-gambut.html\n\r\nSetiap musim kemarau, wilayah Kabupaten Pulang Pisau dan Kabupaten Kapuas, Kalimantan Tengah mengalami kebakaran hutan dan lahan gambut yang meluas. Data kejadian Karhutla mulai Januari hingga September 2023 sebanyak 358 kejadian di Pulang Pisau, dan 352 kejadian di Kapas. Pembukaan lahan dengan cara dibakar oleh oknum yang tidak bertanggung jawab menjadi salah satu penyebab kebakaran.\nKebakaran ini tidak hanya menyebabkan kerusakan ekosistem, tetapi juga mengganggu kesehatan masyarakat akibat kabut asap, serta menurunkan produktivitas pertanian dan perikanan lokal. Sejak 2020, pemerintah dan organisasi masyarakat sipil bekerja sama melalui program restorasi gambut dengan pendekatan 3R: Rewetting (pembasahan), Revegetation (penanaman ulang), dan Revitalization (pemberdayaan ekonomi lokal). Sebelum musim kemarau tiba, sebuah kelompok juga sudah melakukan perawatan sumur bor yang sebelumnya dibangun oleh BRGM (Badan Restorasi Gambut dan Mangrove). Tujuannya agar sumur tetap berfungsi optimal saat dibutuhkan.\n\r\nSumber: MMC Kalteng (2023); Antara Kalteng (2023)\n\n[pertanyaan]\n\nBerdasarkan narasi tersebut, bagaimana langkah yang tepat untuk menjaga keseimbangan antara pemanfaatan ekonomi dan pelestarian lahan gambut di Kalimantan Tengah?",
+   "options": {
+    "choices": [
+     "Meningkatkan produktivitas lahan gambut dengan memperluas pembukaan lahan secara efisien.",
+     "Menetapkan larangan total aktivitas masyarakat di seluruh kawasan gambut untuk mencegah kerusakan.",
+     "Melanjutkan pembukaan lahan gambut dengan sistem tebang pilih agar tetap lestari dan menjaga rotasi tanaman.",
+     "Mendorong program pertanian ramah gambut dan mengembangkan produk hasil hutan bukan kayu.",
+     "Mengganti lahan gambut dengan tambak agar menghasilkan keuntungan ekonomi yang lebih tinggi."
+    ]
+   },
+   "correct_answer": "Mendorong program pertanian ramah gambut dan mengembangkan produk hasil hutan bukan kayu.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Menyeimbangkan ekonomi dan pelestarian gambut: pertanian ramah gambut dan hasil hutan bukan kayu. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Peta SPI (Standardized Precipitation Index) bulan Februari 2025\n\r\nPerhatikan peta berikut yang menunjukkan kondisi SPI 1 bulan (Februari 2025) berdasarkan data BMKG!\n\r\n[gambar: @@g011.png@@]\n\r\nSumber:bmkg.go.id\n\r\nIndonesia secara geografis terletak di antara dua benua dan dua samudra, serta memiliki wilayah yang membentang dari barat ke timur sepanjang sekitar 5.200 km. Kondisi ini menyebabkan adanya perbedaan pola curah hujan dan iklim antar daerah. Salah satu bentuk analisis iklim adalah melalui peta Standardized Precipitation Index (SPI) yang digunakan untuk mengetahui kondisi kekeringan atau kebasahan suatu wilayah dalam jangka waktu tertentu.\n\n[pertanyaan]\n\nBerdasarkan peta SPI dan pemahaman tentang variasi iklim di Indonesia, manakah wilayah berikut yang kemungkinan besar mengalami risiko gagal panen akibat kekeringan ekstrem pada Februari 2025?",
+   "options": {
+    "choices": [
+     "Kalimantan Utara",
+     "Papua selatan",
+     "Jawa Barat",
+     "Sulawesi Tengah",
+     "Sumatera Selatan"
+    ]
+   },
+   "correct_answer": "Papua selatan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pada peta SPI Februari 2025, kekeringan sangat parah (merah) terlihat di Papua bagian selatan dan Kalimantan Tengah/Selatan; di pilihan hanya Papua Selatan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "POSISI STRATEGIS INDONESIA\n\r\nPerhatikan informasi berikut ini!\nIndonesia memiliki lima Destinasi Super Prioritas (DSP) yang tersebar di berbagai wilayah, yakni Danau Toba di Sumatera Utara, Borobudur di Jawa Tengah–DIY, Mandalika di Nusa Tenggara Barat, Labuan Bajo di Nusa Tenggara Timur, dan Likupang di Sulawesi Utara. Masing-masing destinasi memiliki karakter geografis yang berbeda, baik dari sisi kedekatannya dengan jalur pelayaran internasional, keberadaan bandara internasional, maupun potensi alam dan budaya yang dimiliki. Pemerintah mengembangkan kawasan ini sebagai bagian dari upaya meningkatkan peran sektor pariwisata dan memperkuat keterhubungan Indonesia dengan kawasan regional maupun internasional.\n\r\n[gambar: @@g012.png@@]\n\r\nSumber:\nhttps://paltv.disway.id/read/18478/ini-5-destinasi-super-prioritas-di-indonesia\n\r\n[gambar: @@g013.png@@]\n\n[pertanyaan]\n\nBerdasarkan data dalam tabel, mengapa pengembangan destinasi wisata super prioritas di wilayah seperti Labuan Bajo dan Likupang berpotensi menarik wisatawan internasional?",
+   "options": {
+    "choices": [
+     "Karena berada di tengah-tengah pulau utama Indonesia yang mudah dijangkau dengan jalur darat",
+     "Karena letaknya di dataran tinggi yang bebas dari bencana alam dan polusi udara",
+     "Karena memiliki karakter geografis khas dan dekat dengan jalur internasional laut atau udara",
+     "Karena letaknya terpencil sehingga menawarkan eksklusivitas penuh bagi wisatawan asing",
+     "Karena menjadi pusat administrasi dan pemerintahan di wilayah timur Indonesia"
+    ]
+   },
+   "correct_answer": "Karena memiliki karakter geografis khas dan dekat dengan jalur internasional laut atau udara",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Labuan Bajo dan Likupang dekat jalur laut/udara internasional dan punya karakter geografis khas (tabel). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Peta Tata Ruang Kota Binjai\n\r\nPerhatikan Peta Tata Ruang Kota Binjai berikut!\n\r\n[gambar: @@g014.png@@]\n\r\nSumber: Pemerintahan Kota Binjai\n\n[pertanyaan]\n\nManakah pernyataan berikut yang menunjukkan arah perkembangan kota di Kota Binjai berdasarkan Peta Tata Ruang Wilayah tersebut?\nKlik pilihan yang Sesuai dan Tidak Sesuai untuk setiap pernyataan!",
+   "options": {
+    "statements": [
+     "Perkembangan kota ke arah selatan secara siginifikan yang didukung adanya kawasan botani dan pertanian, serta kawasan wisata",
+     "Perkembangan kota ke arah barat secara signifikan yang didukung selaras dengan kawasan perdagangan/ jasa, pusat pemerintahan, dan jalur trasnportasi",
+     "Perkembangan kota ke arah utara secara signifikan karena adanya dukungan kawasan industri serta kawasan perdagangan/ jasa"
+    ],
+    "answer_labels": [
+     "Sesuai",
+     "Tidak Sesuai"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Selatan Binjai berupa R3 berkepadatan rendah dengan botanical garden, pertanian, wisata: bukan arah perkembangan signifikan. Barat (perdagangan/jasa, pemerintahan, jalur transportasi) dan utara (industri regional, perdagangan/jasa) sesuai peta. PERIKSA: bergantung penafsiran peta. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Citra Satelit Pencemaran Lingkungan\n\r\n[gambar: @@g015.png@@]\n\r\nSumber gambar: https://www.greenpeace.org/indonesia/siaran-pers-2/45007/setahun-setelah-periode-awal-penguncian-dan-pembatasan-sosial-covid-19-gambar-satelit-mengungkapkan-peningkatan-polusi-udara-global/\n\r\nGambar di atas merupakan citra satelit yang menunjukkan tingkat polusi udara di wilayah Jakarta dan sekitarnya selama periode April 2018 hingga April 2021. Warna-warna pada peta menunjukkan konsentrasi Nitrogen Dioksida (NO₂), dengan legenda sebagai berikut:\nMerah: Konsentrasi NO₂ Tinggi\nKuning: Konsentrasi NO₂ Sedang\nHijau: Konsentrasi NO₂ Rendah\nPeta ini dapat digunakan untuk menganalisis dampak pencemaran udara terhadap lingkungan dan kesehatan masyarakat, serta mengidentifikasi sumber-sumber polusi berdasarkan ciri visual pada citra satelit.\n\n[pertanyaan]\n\nBerdasarkan pola distribusi konsentrasi NO₂ dalam citra satelit, pilih benar atau salah pernyataan dampak lingkungan dan sosial yang dapat terjadi di wilayah yang menunjukkan konsentrasi tinggi!",
+   "options": {
+    "statements": [
+     "Penurunan kualitas vegetasi akibat paparan polusi udara jangka panjang",
+     "Terjadinya hujan asam yang berdampak pada kualitas tanah dan air",
+     "Polusi udara menurunkan curah hujan dan mengakibatkan kekeringan total"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Polusi udara jangka panjang menurunkan kualitas vegetasi dan memicu hujan asam; tidak menyebabkan kekeringan total. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Peta Tata Ruang Kota Binjai\n\r\nPerhatikan Peta Tata Ruang Kota Binjai berikut!\n\r\n[gambar: @@g016.png@@]\n\r\nSumber: Pemerintahan Kota Binjai\n\n[pertanyaan]\n\nSeorang pengusaha akan membangun sebuah bisnis properti komersial pada lokasi X, jenis usaha yang sesuai oleh pengusaha tersebut adalah...\nKlik pilihan yang Sesuai dan Tidak Sesuai!",
+   "options": {
+    "statements": [
+     "Pembangunan Apartemen",
+     "Budidaya Peternakan",
+     "Pusat Bisnis dan perekonomian (Mall)"
+    ],
+    "answer_labels": [
+     "Sesuai",
+     "Tidak Sesuai"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Lokasi X di Binjai Barat, berdekatan kawasan perdagangan/jasa dan permukiman padat (R1): apartemen dan mal sesuai; peternakan tidak. PERIKSA: bergantung penafsiran posisi X. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Citra Satelit Pencemaran Sungai di Pekalongan\n\r\nGambar berikut menunjukkan citra satelit yang menampilkan kondisi pencemaran air sungai di Pekalongan, Jawa Tengah. Warna gelap pada aliran sungai menunjukkan tingkat pencemaran yang tinggi akibat limbah industri dan domestik.\n\r\n[gambar: @@g017.png@@]\n\r\nSumber gambar: Google Earth\n\n[pertanyaan]\n\nBerdasarkan citra satelit, pernyataan manakah yang benar mengenai interpretasi visual dari citra? (Pilih semua jawaban yang benar, Jawaban Benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Warna gelap pada aliran sungai menunjukkan tingkat pencemaran yang tinggi",
+     "Pola aliran sungai yang berkelok-kelok menunjukkan wilayah cenderung landai.",
+     "Tekstur kasar pada citra menunjukkan area dengan vegetasi lebat.",
+     "Bentuk persegi dengan rona gelap menunjukkan area persawahan.",
+     "Bayangan pada citra satelit tidak memberikan informasi penting dalam interpretasi pencemaran air."
+    ]
+   },
+   "correct_answer": [
+    "Warna gelap pada aliran sungai menunjukkan tingkat pencemaran yang tinggi",
+    "Pola aliran sungai yang berkelok-kelok menunjukkan wilayah cenderung landai.",
+    "Tekstur kasar pada citra menunjukkan area dengan vegetasi lebat."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Rona gelap pada sungai menandakan pencemaran (A), sungai berkelok khas wilayah landai (B), tekstur kasar menandakan vegetasi lebat (C). D salah (persegi gelap pada citra adalah tambak) dan E salah (bayangan memberi informasi). PERIKSA: C dan D bergantung citra. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Data Proyeksi Penduduk ex Provinsi Papua Berdasarkan Kelompok Umur\n\r\nPerhatikan tabel Proyeksi Penduduk ex Provinsi Papua (Provinsi Papua, Papua Tengah, Papua Pegunungan, dan Papua Selatan) berikut!\n\r\n[gambar: @@g018.png@@]\n\r\nSumber: BPS Provinsi Papua\n\n[pertanyaan]\n\nBerdasarkan proyeksi penduduk tahun 2025, strategi pembangunan yang PALING TEPAT untuk 10 tahun mendatang adalah ... .\n(Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Mengembangkan pusat-pusat vokasi serta program magang industri yang relevan bagi lulusan SMA/sederajat.",
+     "Memperluas akses pendidikan tinggi dan beasiswa untuk jenjang sarjana dan pascasarjana.",
+     "Mendorong program transmigrasi ke wilayah luar Papua untuk mengurangi tekanan demografi di kota besar.",
+     "Menambah anggaran subsidi energi dan pangan untuk semua kelompok usia sebagai bentuk pemerataan pembangunan.",
+     "Menganalisis potensi investasi dan membuka lapangan kerja baru di sektor unggulan lokal seperti pertanian, perikanan, dan ekonomi digital."
+    ]
+   },
+   "correct_answer": [
+    "Mengembangkan pusat-pusat vokasi serta program magang industri yang relevan bagi lulusan SMA/sederajat.",
+    "Menganalisis potensi investasi dan membuka lapangan kerja baru di sektor unggulan lokal seperti pertanian, perikanan, dan ekonomi digital."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Piramida penduduk didominasi usia produktif muda (15-34): vokasi/magang (A) dan investasi/lapangan kerja di sektor unggulan (E). PERIKSA: B (pendidikan tinggi) juga mungkin. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Piramida Penduduk Kota Banjar\n\r\nPerhatikan piramida penduduk kota Banjar, Provinsi Jawa Barat berikut!\n\r\n[gambar: @@g019.png@@]\n\r\nBerdasarkan data jumlah penduduk Kota Banjar, tercatat sebanyak 210.000 jiwa. Dari jumlah tersebut, sebanyak 105.300 jiwa merupakan penduduk laki-laki, dan 104.600 jiwa merupakan penduduk perempuan.\nJika dilihat dari rasio jenis kelamin, terdapat sekitar 99,34 perempuan untuk setiap 100 laki-laki. Rasio ini menunjukkan bahwa jumlah laki-laki dan perempuan hampir seimbang, dengan selisih yang sangat kecil.\n\n[pertanyaan]\n\nBerdasarkan struktur penduduk tersebut, simpulan yang tepat untuk menggambarkan kondisi demografi wilayah tersebut adalah?\n(Pilih semua jawaban yang benar! Jawaban benar lebih dari satu.)",
+   "options": {
+    "choices": [
+     "Kota Banjar sedang menikmati bonus demografi karena dominasi penduduk usia produktif.",
+     "Rasio ketergantungan tinggi karena sebagian besar penduduk berada pada usia tua.",
+     "Perencanaan pembangunan perlu fokus pada peningkatan kualitas tenaga kerja dan pendidikan.",
+     "Rasio ketergantungan tinggi karena sebagian besar penduduk masih remaja non produktif.",
+     "Mobilitas antar wilayah yang menyumbang pertumbuhan penduduk masih rendah."
+    ]
+   },
+   "correct_answer": [
+    "Kota Banjar sedang menikmati bonus demografi karena dominasi penduduk usia produktif.",
+    "Perencanaan pembangunan perlu fokus pada peningkatan kualitas tenaga kerja dan pendidikan."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Penduduk usia produktif dominan (bonus demografi), perlu fokus kualitas tenaga kerja dan pendidikan. B dan D salah. PERIKSA: E tidak dapat dinilai dari piramida. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Fenomena Penuaan Penduduk di Indonesia\n\r\n[gambar: @@g020.png@@]\n\r\nIndonesia dan negara-negara ASEAN sedang menghadapi tantangan penuaan penduduk, yaitu bertambahnya jumlah lansia dan berkurangnya penduduk usia produktif. Akibatnya, beban ekonomi negara meningkat karena pengeluaran untuk pensiun dan kesehatan bertambah, sementara tenaga kerja menurun. Jika tidak dipersiapkan sejak sekarang, kondisi ini bisa menghambat pertumbuhan ekonomi. Untuk itu, pemerintah perlu menyiapkan strategi agar lansia tetap sehat, mandiri, dan produktif, seperti melalui program perlindungan sosial dan lingkungan yang ramah lansia.\n\n[pertanyaan]\n\nApa saja upaya yang dapat dilakukan pemerintah untuk mengurangi dampak negatif dari penuaan penduduk di masa depan?\n(Pilih semua jawaban benar! Jawaban benar lebih dari satu!)",
+   "options": {
+    "choices": [
+     "Menyediakan program perlindungan sosial bagi penduduk tua agar tetap sejahtera",
+     "Meningkatkan belanja negara untuk peningkatan kualitas hidup masyarakat",
+     "Menciptakan lingkungan yang ramah lansia agar mereka tetap mandiri dan produktif",
+     "Mengkampanyekan budaya hidup sehat di lingkungan masyarakat",
+     "Kebijakan penambahan usia pensiun untuk aparatur sipil negara"
+    ]
+   },
+   "correct_answer": [
+    "Menyediakan program perlindungan sosial bagi penduduk tua agar tetap sejahtera",
+    "Menciptakan lingkungan yang ramah lansia agar mereka tetap mandiri dan produktif",
+    "Mengkampanyekan budaya hidup sehat di lingkungan masyarakat",
+    "Kebijakan penambahan usia pensiun untuk aparatur sipil negara"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Perlindungan sosial (A), lingkungan ramah lansia (C), budaya hidup sehat (D), dan perpanjangan usia pensiun (E) sesuai teks. PERIKSA: B (menambah belanja negara) terlalu umum. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Citra dan Elevasi Hutan di Gunung Arjuno, Kota Batu\n\r\nPerhatikan Citra dan Elevasi Berikut!\n\r\n[gambar: @@g021.png@@]\n\n[pertanyaan]\n\nManakah pernyataan berikut yang menunjukkan perencanaan infrastruktur yang sesuai dengan karakteristik wilayah pada citra dan elevasi tersebut?\n\r\nPilih Sesuai atau Tidak Sesuai untuk setiap pernyataan!",
+   "options": {
+    "statements": [
+     "Pembangunan peternakan Sapi, mendekatkan dengan sumberpakan di Lokasi C",
+     "Pembangunan sistem irigasi tetes di lokasi A, guna penghematan energi",
+     "Pembuatan terasering pada semua wilayah sebagai upaya pencegahan laju erosi di lokasi A"
+    ],
+    "answer_labels": [
+     "Sesuai",
+     "Tidak Sesuai"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Lokasi C adalah hutan (bukan sumber pakan), A adalah lahan pertanian (irigasi tetes sesuai), terasering tidak untuk semua wilayah. PERIKSA: penafsiran citra. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan gambar Citra Satelit wilayah demak dan sekitarnya berikut ini!\n\r\n[gambar: @@g022.png@@]\n\r\nSumber:\nCitra satelit Copernicus Sentinel-2B\n\r\nPerhatikan dengan saksama citra satelit wilayah pesisir Semarang, Indonesia, yang disajikan di bawah ini. Citra ini diambil oleh satelit Copernicus Sentinel-2B dan menampilkan interaksi kompleks antara daratan dan lautan, menunjukkan area perkotaan, lahan pertanian, serta berbagai bentuk pemanfaatan wilayah pesisir. Amati perbedaan warna dan pola yang mengindikasikan jenis tutupan lahan, kondisi perairan, dan aktivitas manusia di sepanjang garis pantai.\n\n[pertanyaan]\n\nUntuk tujuan perencanaan tata ruang dan pengelolaan lingkungan wilayah pesisir Semarang, informasi spasial esensial apa yang dapat diekstraksi dan divisualisasikan menjadi peta tematik yang paling tepat dari pengolahan citra satelit sumber daya seperti yang disajikan di atas?",
+   "options": {
+    "choices": [
+     "Peta kepadatan penduduk serta persebaran fasilitas umum perkotaan.",
+     "Peta jalur migrasi hewan laut dan identifikasi vegetasi alami ekosistem pesisir.",
+     "Peta tutupan lahan, indeks kekeruhan perairan, serta perubahan garis pantai.",
+     "Peta persebaran jenis batuan dan potensi kandungan mineral di bawah permukaan laut.",
+     "Peta jaringan transportasi darat dan laut serta analisis aksesibilitas pusat-pusat ekonomi."
+    ]
+   },
+   "correct_answer": "Peta tutupan lahan, indeks kekeruhan perairan, serta perubahan garis pantai.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dari citra satelit pesisir: tutupan lahan, kekeruhan perairan, dan perubahan garis pantai. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Penutup Lahan Hutan dan Kontur\n\r\nPerhatikan gambar berikut!\n\r\n[gambar: @@g023.png@@]\n\r\nsumber gambar: https://kphropang.wordpress.com/2017/01/20/peta-kawasan-hutan/\n\r\nGambar di atas merupakan peta kawasan hutan dan kontur di Kabupaten Sumbawa, Nusa Tenggara Barat. Kawasan hutan tersebut diklasifikasikan menjadi hutan lindung, hutan produksi, dan hutan produksi terbatas. Informasi ini penting untuk perencanaan infrastruktur, konservasi lingkungan, dan pengelolaan sumber daya alam di wilayah tersebut.\n\n[pertanyaan]\n\nBerdasarkan distribusi kawasan hutan dan kontur wilayah pada peta, pilih benar atau salah infrastruktur pendukung yang paling tepat direncanakan untuk menunjang keberlanjutan wilayah pada wilayah tersebut!",
+   "options": {
+    "statements": [
+     "Pembangunan jalan konservasi yang mengikuti kontur untuk meminimalisir erosi tanah",
+     "Pembukaan jalur tambang terbuka di dalam kawasan hutan lindung",
+     "Pembangunan menara pemantau kebakaran hutan di wilayah hutan produksi terbatas"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jalan konservasi mengikuti kontur (Benar); tambang terbuka di hutan lindung tidak sesuai (Salah); menara pemantau kebakaran di hutan produksi terbatas (Benar). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Citra dan Elevasi Kawasan Hutan Kota Bogor\n\r\nPerhatikan Citra dan Elevasi Berikut!\n\r\n[gambar: @@g024.png@@]\n\n[pertanyaan]\n\nManakah pernyataan berikut yang menunjukkan interpretasi citra yang sesuai dengan karakteristik wilayah pada citra dan elevasi tersebut?\nentukan Sesuai atau Tidak Sesuai untuk setiap pernyataan!",
+   "options": {
+    "statements": [
+     "Lokasi A menunjukkan kawasan hutan kota",
+     "Lokasi C menunjukkan kawasan hutan",
+     "Lokasi B menunjukkan kawasan permukiman"
+    ],
+    "answer_labels": [
+     "Sesuai",
+     "Tidak Sesuai"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "A adalah kawasan hutan kota; C adalah perairan (situ), bukan hutan; B adalah permukiman. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan informasi berikut!\n\r\n[gambar: @@g025.png@@]\n\r\nWindy.com adalah sebuah aplikasi berbasis peta yang sangat populer, dirancang untuk memvisualisasikan data cuaca dan angin secara global. Pengguna dapat melihat pola angin, suhu, curah hujan, tekanan atmosfer, gelombang laut, dan berbagai parameter meteorologi lainnya dalam bentuk animasi yang menarik. Data untuk Windy dikumpulkan dari berbagai model prakiraan cuaca global (seperti GFS, ECMWF) dan observasi satelit cuaca. Dengan Windy, pengguna dapat memprediksi kondisi cuaca di lokasi tertentu, merencanakan aktivitas yang bergantung pada cuaca (misalnya pelayaran, penerbangan, atau pendakian), serta memahami fenomena atmosfer secara visual dan intuitif.\n\n[pertanyaan]\n\nAplikasi tersebut dapat berperan untuk ... .",
+   "options": {
+    "choices": [
+     "Mengelola basis data historis tentang peristiwa bencana alam dan dampaknya.",
+     "Menyediakan informasi spasial dan temporal tentang kondisi atmosfer secara visual.",
+     "Mengembangkan instrumen pengukuran cuaca baru yang lebih akurat dan canggih.",
+     "Menganalisis perilaku sosial manusia dalam menghadapi perubahan iklim global.",
+     "Memfasilitasi komunikasi langsung antara ahli meteorologi dan masyarakat umum."
+    ]
+   },
+   "correct_answer": "Menyediakan informasi spasial dan temporal tentang kondisi atmosfer secara visual.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Windy menyajikan informasi spasial dan temporal kondisi atmosfer secara visual. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Pembangunan PLTS Terapung Cirata di Waduk Cirata, Jawa Barat\n\r\n[gambar: @@g026.png@@]\n\r\nSumber gambar: https://www.antaranews.com/infografik/3800178/potensi-plts-terapung-di-indonesia\n\r\nGambar menunjukkan informasi geospasial tentang potensi pemanfaatan Pembangkit Listrik Tenaga Surya (PLTS) terapung di berbagai wilayah perairan Indonesia, baik di danau, waduk, hingga area pengelolaan air buangan. Menurut data BRIN (2023), wilayah Maluku dan Papua memiliki potensi terbesar dengan pemanfaatan mencapai 99,7%, sementara PLTS terapung aktif saat ini baru terdapat di Waduk Cirata, Jawa Barat, seluas 200 ha dengan kapasitas 192 MWp dan investasi Rp1,7 triliun.\n\n[pertanyaan]\n\nManakah dampak dari pembangunan PLTS terapung berikut yang benar?",
+   "options": {
+    "statements": [
+     "PLTS terapung mengoptimalkan ruang perairan buatan tanpa mengurangi lahan pertanian atau permukiman.",
+     "PLTS terapung secara langsung mengendalikan banjir dan berfungsi sebagai tanggul air.",
+     "PLTS terapung berkontribusi pada pengurangan emisi karbon dan mendukung transisi energi bersih."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "PLTS terapung memakai perairan buatan tanpa mengurangi lahan; tidak mengendalikan banjir; mengurangi emisi dan mendukung transisi energi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "PETA JARINGAN JALAN PULAU KALIMANTAN\n\r\n[gambar: @@g027.png@@]\n\r\nSumber: Satker PJN Provinsi Kalimantan Barat Tahun 2018\n\n[pertanyaan]\n\nPilih pernyataan yang paling tepat yang menunjukkan kelayakan pembangunan jalan nasional berdasarkan pertimbangan spasial dan keberlanjutan! (jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Pembangunan jalan nasional baru di wilayah pedalaman Kalimantan Tengah yang saat ini minim akses layak dilakukan karena dapat membuka isolasi daerah dan mendukung pemerataan wilayah, meskipun menghadapi tantangan morfologis dan pembiayaan.",
+     "Pengembangan jaringan jalan di sekitar wilayah konsentrasi penduduk dan pusat-pusat kegiatan ekonomi seperti Balikpapan dan Samarinda memiliki kelayakan tinggi karena dapat langsung meningkatkan efisiensi logistik dan mendukung pertumbuhan ekonomi.",
+     "Pembangunan jalan nasional di pesisir utara Kalimantan Timur menuju perbatasan Serawak belum dapat dinilai sepenuhnya layak karena masih memerlukan kajian potensi wilayah dan fungsi strategis lintas batas.",
+     "Perpanjangan jalan nasional menuju daerah terpencil di Kalimantan Utara menunjukkan tantangan kelayakan, terutama dari aspek biaya pembangunan dan aksesibilitas, namun tetap memerlukan studi potensi sumber daya wilayah.",
+     "Peningkatan kapasitas jalan nasional yang sudah menghubungkan pelabuhan utama di Kalimantan dianggap lebih layak daripada membuka jalur baru, karena memaksimalkan infrastruktur yang telah ada dan menurunkan biaya distribusi."
+    ]
+   },
+   "correct_answer": [
+    "Pembangunan jalan nasional baru di wilayah pedalaman Kalimantan Tengah yang saat ini minim akses layak dilakukan karena dapat membuka isolasi daerah dan mendukung pemerataan wilayah, meskipun menghadapi tantangan morfologis dan pembiayaan.",
+    "Pengembangan jaringan jalan di sekitar wilayah konsentrasi penduduk dan pusat-pusat kegiatan ekonomi seperti Balikpapan dan Samarinda memiliki kelayakan tinggi karena dapat langsung meningkatkan efisiensi logistik dan mendukung pertumbuhan ekonomi.",
+    "Peningkatan kapasitas jalan nasional yang sudah menghubungkan pelabuhan utama di Kalimantan dianggap lebih layak daripada membuka jalur baru, karena memaksimalkan infrastruktur yang telah ada dan menurunkan biaya distribusi."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jalan baru di pedalaman membuka isolasi (A), jaringan jalan di pusat ekonomi berkelayakan tinggi (B), peningkatan jalan yang sudah ada lebih efisien (E). PERIKSA: C dan D juga bernada penilaian yang wajar. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan informasi berikut ini!\n\r\n\r\nSaat musim kemarau, wilayah Kalimantan Selatan sering mengalami kebakaran lahan gambut, seperti di Kota Banjarbaru pada Juli 2024. Sementara itu saat musim hujan, wilayah ini sering dilanda banjir karena daya serap air yang rendah seperti di Kabupaten Banjar dan Kabupaten Barito Kuala pada Desember 2024\r\nWilayah Nusa Tenggara Timur (NTT) rentan mengalami bencana kekeringan saat musim kemarau. Kabupaten Kupang menjadi salah satu daerah yang mengalami kekeringan ekstrem pada November 2023, dan menyebabkan kelangkaan air bersih. Sementara itu, NTT juga rentan dilanda banjir saat musim hujan. Pada bulan Maret 2023, desa di Kabupaten Kupang mengalami banjir akibat curah hujan sedang hingga lebat yang terjadi selama beberapa hari.\n\n[pertanyaan]\n\nFenomena bencana di Kalimantan Selatan maupun NTT cenderung berulang setiap tahunnya. Konsep geografi yang tepat untuk menjelaskan keteraturan terjadinya bencana tersebut adalah…",
+   "options": {
+    "choices": [
+     "diferensiasi area",
+     "keterjangkauan",
+     "interaksi",
+     "pola",
+     "aglomerasi"
+    ]
+   },
+   "correct_answer": "pola",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Keteraturan terjadinya bencana pada musim yang sama setiap tahun adalah konsep pola. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: @@g028.png@@]\n\r\nPertanian di Gunung Marapi Sumatera Barat\n\n[pertanyaan]\n\nPilih Fakta atau Opini tetang pernyataan yang berhubungan antara aktivitas Gunung Marapi dan kondisi lahan pertanian subur di sekitarnya !",
+   "options": {
+    "statements": [
+     "Keberadaan lahan subur di sekitar Gunung Marapi sepenuhnya bergantung pada intensitas letusan yang terjadi setiap tahun.",
+     "Material hasil letusan gunung api dapat memperbaiki struktur tanah dan memperkaya unsur hara setelah mengalami pelapukan.",
+     "Tanah vulkanik dari Gunung Marapi cenderung memiliki kandungan mineral yang tinggi sehingga cocok untuk pertanian sayur dan buah."
+    ],
+    "answer_labels": [
+     "Fakta",
+     "Opini"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Klaim kesuburan sepenuhnya bergantung pada letusan tahunan adalah opini; dua pernyataan lain adalah fakta ilmiah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "PERTEMUAN LEMPENG TEKTONIK INDONESIA\n\r\nPerhatikan gambar berikut!\n\r\n[gambar: @@g029.png@@]\n\r\nSumber:\nEric Gaba (Sting - fr:Sting)derivative work: Mikenorton (talk) - Tectonic_plates_boundaries_detailed-en.svg, CC BY 2.5, https://commons.wikimedia.org/w/index.php?curid=8357551\n\n[pertanyaan]\n\nBerdasarkan gambar di atas, manakah pernyataan yang benar dan salah berdasarkan analisis subduksi lempeng yang terjadi di Indonesia?",
+   "options": {
+    "statements": [
+     "Gempa tektonik di wilayah Aceh, Sumatera Barat, dan selatan Jawa terjadi akibat tumbukan Lempeng Indo-Australia dan Eurasia.",
+     "Zona subduksi di selatan Pulau Jawa dan Nusa Tenggara menunjukkan potensi tsunami tinggi.",
+     "Wilayah Kalimantan relatif tidak aman dari aktivitas tektonik karena dekat dari batas lempeng aktif."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tumbukan Indo-Australia dengan Eurasia memicu gempa di Sumatera dan Jawa; subduksi selatan Jawa dan Nusa Tenggara berpotensi tsunami; Kalimantan relatif jauh dari batas lempeng sehingga cenderung aman (pernyataan 3 Salah). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan informasi wilayah berikut!\n\r\n[gambar: @@g030.png@@]\n\r\nSumber: BMKG\n\r\nGempa bumi bermagnitudo 4,1 mengguncang Bogor, Jawa Barat, pada Kamis malam, 10 April 2025. Akibatnya, 35 unit rumah rusak. Gempa tersebut dipicu oleh aktivitas Sesar Citarik, yang merupakan salah satu sesar aktif di bagian barat Pulau Jawa.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, salah satu bentuk adaptasi struktural yang paling tepat dilakukan untuk mengurangi risiko korban jiwa dan kerusakan adalah....",
+   "options": {
+    "choices": [
+     "membangun rumah berpondasi beton berat agar tidak mudah roboh saat gempa",
+     "melakukan simulasi evakuasi gempa secara rutin kepada seluruh masyarakat",
+     "merancang pemukiman baru dengan peta mikrozonasi gempa sebagai acuan",
+     "membangun pemukiman padat di dataran rendah agar jauh dari pusat gempa",
+     "menunda pembangunan infrastruktur hingga sesar dinyatakan tidak aktif"
+    ]
+   },
+   "correct_answer": "membangun rumah berpondasi beton berat agar tidak mudah roboh saat gempa",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Adaptasi struktural: bangunan tahan gempa. PERIKSA: C (mikrozonasi) lebih bersifat perencanaan, dan A menyebut pondasi beton berat. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan citra satelit berikut!\n\r\n[gambar: @@g031.png@@]\n\r\nSumber: Mongabay (2024)\n\r\nCitra satelit dari kawasan hutan Taman Nasional Tesso Nilo pada Oktober 2020 dan Oktober 2024 memperlihatkan adanya deforestasi yang signifikan di kawasan tersebut. Data menunjukkan bahwa antara tahun 2009 hingga 2023, Taman Nasional Tesso Nilo telah kehilangan sekitar 78% tutupan hutan primer akibat aktivitas pembukaan lahan. Pada tahun 2024, deforestasi masih terus berlangsung di sisa hutan yang ada, dengan penyebab utama adalah ekspansi perkebunan kelapa sawit. Selain itu, pembangunan jalan di kawasan ini juga meningkatkan aktivitas perburuan liar terhadap satwa di wilayah tersebut.\n\n[pertanyaan]\n\nBagaimana dampak fenomena tersebut terhadap lingkungannya?",
+   "options": {
+    "choices": [
+     "Hilangnya tutupan hutan primer di kawasan taman nasional akibat deforestasi membuat hutan ini tidak memiliki umur yang panjang.",
+     "Deforestasi hutan primer berakibat penurunan suhu lokal di kawasan karena perkebunan kelapa sawit lebih efektif menaungi tanah.",
+     "Proses penyerapan karbon dioksida pada hutan primer di kawasan Taman Nasional Tesso Nilo kini tidak terjadi lagi secara signifikan.",
+     "Deforestasi di hutan primer menyebabkan percepatan peningkatan emisi karbon, sehingga berkontribusi pada pemanasan global.",
+     "Kawasan hutan primer Taman Nasional Tesso Nilo yang di alih fungsikan tidak dapat dipulihkan dalam jangka waktu yang cepat."
+    ]
+   },
+   "correct_answer": "Deforestasi di hutan primer menyebabkan percepatan peningkatan emisi karbon, sehingga berkontribusi pada pemanasan global.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Deforestasi hutan primer mempercepat emisi karbon dan pemanasan global. PERIKSA: A, C, dan E juga benar sebagian. [Kunci buatan Claude; PERIKSA.]"
+  }
+ ]
+}
