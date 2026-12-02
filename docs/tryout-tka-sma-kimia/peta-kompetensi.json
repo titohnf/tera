@@ -1,0 +1,502 @@
+{
+ "1": {
+  "elemen": {
+   "nama": "Kimia Dasar",
+   "nasional": 29.0
+  },
+  "subelemen": {
+   "nama": "Stoikiometri",
+   "nasional": 29.0
+  },
+  "kompetensi": {
+   "nama": "Menerapkan perhitungan kimia untuk menyelesaikan masalah.",
+   "nasional": 29.0
+  },
+  "indikator": {
+   "nama": "Menentukan senyawa yang mengandung suatu unsur tertentu dengan kadar tertinggi.",
+   "nomor": 1,
+   "nasional": 20.34
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "2": {
+  "elemen": {
+   "nama": "Kimia Dasar",
+   "nasional": 29.0
+  },
+  "subelemen": {
+   "nama": "Stoikiometri",
+   "nasional": 29.0
+  },
+  "kompetensi": {
+   "nama": "Menerapkan perhitungan kimia untuk menyelesaikan masalah.",
+   "nasional": 29.0
+  },
+  "indikator": {
+   "nama": "Menentukan persen massa salah satu unsur penyusun suatu senyawa.",
+   "nomor": 2,
+   "nasional": 21.8
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "3": {
+  "elemen": {
+   "nama": "Kimia Dasar",
+   "nasional": 29.0
+  },
+  "subelemen": {
+   "nama": "Stoikiometri",
+   "nasional": 29.0
+  },
+  "kompetensi": {
+   "nama": "Menerapkan perhitungan kimia untuk menyelesaikan masalah.",
+   "nasional": 29.0
+  },
+  "indikator": {
+   "nama": "Menentukan volume reaktan atau produk dari reaksi pembakaran hidrokarbon.",
+   "nomor": 3,
+   "nasional": 26.32
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "4": {
+  "elemen": {
+   "nama": "Kimia Dasar",
+   "nasional": 29.0
+  },
+  "subelemen": {
+   "nama": "Stoikiometri",
+   "nasional": 29.0
+  },
+  "kompetensi": {
+   "nama": "Menerapkan perhitungan kimia untuk menyelesaikan masalah.",
+   "nasional": 29.0
+  },
+  "indikator": {
+   "nama": "Menentukan jumlah molekul suatu gas pada kondisi tertentu sesuai parameter yang diberikan.",
+   "nomor": 4,
+   "nasional": 20.19
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "5": {
+  "elemen": {
+   "nama": "Kimia Dasar",
+   "nasional": 29.0
+  },
+  "subelemen": {
+   "nama": "Stoikiometri",
+   "nasional": 29.0
+  },
+  "kompetensi": {
+   "nama": "Menerapkan perhitungan kimia untuk menyelesaikan masalah.",
+   "nasional": 29.0
+  },
+  "indikator": {
+   "nama": "Menentukan massa produk yang dihasilkan dari suatu reaksi kimia berdasarkan prinsip pereaksi pembatas.",
+   "nomor": 5,
+   "nasional": 28.43
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "6": {
+  "elemen": {
+   "nama": "Kimia Dasar",
+   "nasional": 29.0
+  },
+  "subelemen": {
+   "nama": "Stoikiometri",
+   "nasional": 29.0
+  },
+  "kompetensi": {
+   "nama": "Menerapkan perhitungan kimia untuk menyelesaikan masalah.",
+   "nasional": 29.0
+  },
+  "indikator": {
+   "nama": "Menentukan komposisi campuran larutan untuk menghasilkan senyawa dengan jumlah tertentu sesuai parameter yang diberikan.",
+   "nomor": 6,
+   "nasional": 56.96
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "7": {
+  "elemen": {
+   "nama": "Kimia Organik",
+   "nasional": 41.56
+  },
+  "subelemen": {
+   "nama": "Struktur dan Sifat Hidrokarbon",
+   "nasional": 41.56
+  },
+  "kompetensi": {
+   "nama": "Menganalisis sifat fisik dan kimia senyawa organik berdasarkan strukturnya serta mampu mendeskripsikan manfaatnya dalam kehidupan sehari-hari.",
+   "nasional": 41.56
+  },
+  "indikator": {
+   "nama": "Menentukan kegunaan senyawa hidrokarbon berdasarkan titik didih dan berat molekul.",
+   "nomor": 7,
+   "nasional": 9.32
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "8": {
+  "elemen": {
+   "nama": "Kimia Organik",
+   "nasional": 41.56
+  },
+  "subelemen": {
+   "nama": "Struktur dan Sifat Hidrokarbon",
+   "nasional": 41.56
+  },
+  "kompetensi": {
+   "nama": "Menganalisis sifat fisik dan kimia senyawa organik berdasarkan strukturnya serta mampu mendeskripsikan manfaatnya dalam kehidupan sehari-hari.",
+   "nasional": 41.56
+  },
+  "indikator": {
+   "nama": "Menganalisis suatu senyawa organik berdasarkan data/informasi yang diberikan.",
+   "nomor": 8,
+   "nasional": 58.1
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "9": {
+  "elemen": {
+   "nama": "Kimia Organik",
+   "nasional": 41.56
+  },
+  "subelemen": {
+   "nama": "Struktur dan Sifat Hidrokarbon",
+   "nasional": 41.56
+  },
+  "kompetensi": {
+   "nama": "Menganalisis sifat fisik dan kimia senyawa organik berdasarkan strukturnya serta mampu mendeskripsikan manfaatnya dalam kehidupan sehari-hari.",
+   "nasional": 41.56
+  },
+  "indikator": {
+   "nama": "Menganalisis senyawa isomer berdasarkan data entalpi pembakaran standar dan reaksi pembakaran.",
+   "nomor": 9,
+   "nasional": 57.25
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "10": {
+  "elemen": {
+   "nama": "Kimia Analitik",
+   "nasional": 26.18
+  },
+  "subelemen": {
+   "nama": "Larutan dan Sifatnya",
+   "nasional": 26.69
+  },
+  "kompetensi": {
+   "nama": "Menganalisis sifat larutan berdasarkan teori dan konsep asam basa.",
+   "nasional": 27.86
+  },
+  "indikator": {
+   "nama": "Menentukan spesi asam basa berdasarkan teori tertentu.",
+   "nomor": 10,
+   "nasional": 27.86
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "11": {
+  "elemen": {
+   "nama": "Kimia Analitik",
+   "nasional": 26.18
+  },
+  "subelemen": {
+   "nama": "Kimia Analitik",
+   "nasional": 26.18
+  },
+  "kompetensi": {
+   "nama": "Menganalisis penerapan konsep konsentrasi dan daya hantar listrik larutan.",
+   "nasional": 23.54
+  },
+  "indikator": {
+   "nama": "Memprediksi senyawa berdasarkan percobaan daya hantar listrik pada fase lelehan dan larutan.",
+   "nomor": 13,
+   "nasional": 24.39
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "12": {
+  "elemen": {
+   "nama": "Kimia Analitik",
+   "nasional": 26.18
+  },
+  "subelemen": {
+   "nama": "Kimia Analitik",
+   "nasional": 26.18
+  },
+  "kompetensi": {
+   "nama": "Menganalisis penerapan konsep konsentrasi dan daya hantar listrik larutan.",
+   "nasional": 23.54
+  },
+  "indikator": {
+   "nama": "Menyimpulkan kelayakan suatu produk berdasarkan perbandingan komposisinya dengan standar keamanan produk.",
+   "nomor": 14,
+   "nasional": 22.7
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "13": {
+  "elemen": {
+   "nama": "Kimia Analitik",
+   "nasional": 26.18
+  },
+  "subelemen": {
+   "nama": "Kimia Analitik",
+   "nasional": 26.18
+  },
+  "kompetensi": {
+   "nama": "Menganalisis parameter sifat koligatif larutan serta penerapannya dalam kehidupan sehari-hari.",
+   "nasional": 27.98
+  },
+  "indikator": {
+   "nama": "Menginterpretasi diagram P-T larutan dan pelarut murni.",
+   "nomor": 16,
+   "nasional": 29.75
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "14": {
+  "elemen": {
+   "nama": "Kimia Analitik",
+   "nasional": 26.18
+  },
+  "subelemen": {
+   "nama": "Kimia Analitik",
+   "nasional": 26.18
+  },
+  "kompetensi": {
+   "nama": "Menganalisis parameter sifat koligatif larutan serta penerapannya dalam kehidupan sehari-hari.",
+   "nasional": 27.98
+  },
+  "indikator": {
+   "nama": "Menjelaskan fenomena menggunakan konsep sifat koligatif larutan.",
+   "nomor": 17,
+   "nasional": 29.02
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "15": {
+  "elemen": {
+   "nama": "Kimia Analitik",
+   "nasional": 26.18
+  },
+  "subelemen": {
+   "nama": "Kimia Analitik",
+   "nasional": 26.18
+  },
+  "kompetensi": {
+   "nama": "Menganalisis parameter sifat koligatif larutan serta penerapannya dalam kehidupan sehari-hari.",
+   "nasional": 27.98
+  },
+  "indikator": {
+   "nama": "Menentukan tekanan osmotik berdasarkan parameter yang diberikan.",
+   "nomor": 18,
+   "nasional": 22.73
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "16": {
+  "elemen": {
+   "nama": "Kimia Analitik",
+   "nasional": 26.18
+  },
+  "subelemen": {
+   "nama": "Kimia Analitik",
+   "nasional": 26.18
+  },
+  "kompetensi": {
+   "nama": "Menganalisis parameter sifat koligatif larutan serta penerapannya dalam kehidupan sehari-hari.",
+   "nasional": 27.98
+  },
+  "indikator": {
+   "nama": "Menganalisis kelayakan/kesesuaian suatu formulasi dengan kondisi yang diinginkan.",
+   "nomor": 19,
+   "nasional": 30.42
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "17": {
+  "elemen": {
+   "nama": "Kimia Analitik",
+   "nasional": 26.18
+  },
+  "subelemen": {
+   "nama": "Kesetimbangan Dalam Larutan Berair",
+   "nasional": 24.99
+  },
+  "kompetensi": {
+   "nama": "Menganalisis pH larutan berdasarkan sifat asam dan basa.",
+   "nasional": 28.33
+  },
+  "indikator": {
+   "nama": "Memprediksi perubahan warna larutan asam basa menggunakan indikator tertentu.",
+   "nomor": 11,
+   "nasional": 28.33
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "18": {
+  "elemen": {
+   "nama": "Kimia Analitik",
+   "nasional": 26.18
+  },
+  "subelemen": {
+   "nama": "Kimia Analitik",
+   "nasional": 26.18
+  },
+  "kompetensi": {
+   "nama": "Menerapkan konsep titrasi asam basa untuk menyelesaikan masalah.",
+   "nasional": 20.49
+  },
+  "indikator": {
+   "nama": "Menentukan kualitas suatu produk menggunakan konsep titrasi asam basa.",
+   "nomor": 12,
+   "nasional": 20.49
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "19": {
+  "elemen": {
+   "nama": "Kimia Analitik",
+   "nasional": 26.18
+  },
+  "subelemen": {
+   "nama": "Kimia Analitik",
+   "nasional": 26.18
+  },
+  "kompetensi": {
+   "nama": "Menganalisis reaksi kesetimbangan senyawa yang sukar larut dalam air serta penerapannya dalam menyelesaikan masalah.",
+   "nasional": 26.16
+  },
+  "indikator": {
+   "nama": "Memprediksi kelarutan garam dengan membandingkan nilai Ksp dan Q.",
+   "nomor": 15,
+   "nasional": 26.16
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "20": {
+  "elemen": {
+   "nama": "Kimia Fisik",
+   "nasional": 25.42
+  },
+  "subelemen": {
+   "nama": "Dinamika",
+   "nasional": 28.13
+  },
+  "kompetensi": {
+   "nama": "Menganalisis konsep laju dalam suatu reaksi serta faktor-faktor yang dapat mempengaruhinya.",
+   "nasional": 36.8
+  },
+  "indikator": {
+   "nama": "Menentukan produk atau reaktan suatu reaksi berdasarkan grafik laju reaksi.",
+   "nomor": 20,
+   "nasional": 36.8
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "21": {
+  "elemen": {
+   "nama": "Kimia Fisik",
+   "nasional": 25.42
+  },
+  "subelemen": {
+   "nama": "Kimia Fisik",
+   "nasional": 25.42
+  },
+  "kompetensi": {
+   "nama": "Menganalisis konsep/proses kimia yang berkaitan dengan reaksi kesetimbangan.",
+   "nasional": 23.79
+  },
+  "indikator": {
+   "nama": "Menyelesaikan masalah menggunakan konsep kesetimbangan kimia pada kondisi tertentu sesuai grafik dan informasi yang diberikan.",
+   "nomor": 22,
+   "nasional": 23.58
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "22": {
+  "elemen": {
+   "nama": "Kimia Fisik",
+   "nasional": 25.42
+  },
+  "subelemen": {
+   "nama": "Kimia Fisik",
+   "nasional": 25.42
+  },
+  "kompetensi": {
+   "nama": "Menganalisis konsep/proses kimia yang berkaitan dengan reaksi kesetimbangan.",
+   "nasional": 23.79
+  },
+  "indikator": {
+   "nama": "Menentukan arah pergeseran kesetimbangan suatu reaksi pada grafik jika diberikan perlakuan eksternal.",
+   "nomor": 23,
+   "nasional": 24.0
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "23": {
+  "elemen": {
+   "nama": "Kimia Fisik",
+   "nasional": 25.42
+  },
+  "subelemen": {
+   "nama": "Elektrokimia",
+   "nasional": 22.71
+  },
+  "kompetensi": {
+   "nama": "Menganalisis sel elektrokimia serta penerapannya dalam kehidupan sehari-hari.",
+   "nasional": 21.03
+  },
+  "indikator": {
+   "nama": "Menentukan hidrokarbon yang memenuhi spesifikasi tertentu berdasarkan parameter yang diberikan.",
+   "nomor": 21,
+   "nasional": 20.28
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "24": {
+  "elemen": {
+   "nama": "Kimia Fisik",
+   "nasional": 25.42
+  },
+  "subelemen": {
+   "nama": "Elektrokimia",
+   "nasional": 22.71
+  },
+  "kompetensi": {
+   "nama": "Menganalisis sel elektrokimia serta penerapannya dalam kehidupan sehari-hari.",
+   "nasional": 21.03
+  },
+  "indikator": {
+   "nama": "Menganalisis fenomena makroskpis suatu skema reaksi elektrolisis larutan senyawa logam.",
+   "nomor": 25,
+   "nasional": 21.79
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ },
+ "25": {
+  "elemen": {
+   "nama": "Kimia Fisik",
+   "nasional": 25.42
+  },
+  "subelemen": {
+   "nama": "Kimia Fisik",
+   "nasional": 25.42
+  },
+  "kompetensi": {
+   "nama": "Menganalisis komponen redoks dalam suatu reaksi kimia.",
+   "nasional": 26.05
+  },
+  "indikator": {
+   "nama": "Menentukan senyawa yang berperan sebagai reduktor atau oksidator dari suatu reaksi kimia.",
+   "nomor": 24,
+   "nasional": 26.05
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Kimia 2025/2026 (nasional)"
+ }
+}

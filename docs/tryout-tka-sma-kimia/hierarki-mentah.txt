@@ -1,0 +1,188 @@
+Hierarki Detail
+Total Peserta:
+Nasional (361.634)
+HIERARKI	NASIONAL
+(361.634)	CONTOH SOAL
+
+1.
+Kimia Dasar
+	29.00%	
+
+Stoikiometri
+	29.00%	
+
+Menerapkan perhitungan kimia untuk menyelesaikan masalah.
+	29.00%	
+
+•
+Menentukan senyawa yang mengandung suatu unsur tertentu dengan kadar tertinggi. (1)
+	20.34%	Lihat Soal
+
+•
+Menentukan persen massa salah satu unsur penyusun suatu senyawa. (2)
+	21.80%	Lihat Soal
+
+•
+Menentukan volume reaktan atau produk dari reaksi pembakaran hidrokarbon. (3)
+	26.32%	Lihat Soal
+
+•
+Menentukan jumlah molekul suatu gas pada kondisi tertentu sesuai parameter yang diberikan. (4)
+	20.19%	Lihat Soal
+
+•
+Menentukan massa produk yang dihasilkan dari suatu reaksi kimia berdasarkan prinsip pereaksi pembatas. (5)
+	28.43%	Lihat Soal
+
+•
+Menentukan komposisi campuran larutan untuk menghasilkan senyawa dengan jumlah tertentu sesuai parameter yang diberikan. (6)
+	56.96%	Lihat Soal
+
+
+2.
+Kimia Organik
+	41.56%	
+
+Struktur dan Sifat Hidrokarbon
+	41.56%	
+
+Menganalisis sifat fisik dan kimia senyawa organik berdasarkan strukturnya serta mampu mendeskripsikan manfaatnya dalam kehidupan sehari-hari.
+	41.56%	
+
+•
+Menentukan kegunaan senyawa hidrokarbon berdasarkan titik didih dan berat molekul. (7)
+	9.32%	Lihat Soal
+
+•
+Menganalisis suatu senyawa organik berdasarkan data/informasi yang diberikan. (8)
+	58.10%	Lihat Soal
+
+•
+Menganalisis senyawa isomer berdasarkan data entalpi pembakaran standar dan reaksi pembakaran. (9)
+	57.25%	Lihat Soal
+
+
+3.
+Kimia Analitik
+	26.18%	
+
+Larutan dan Sifatnya
+	26.69%	
+
+Menganalisis sifat larutan berdasarkan teori dan konsep asam basa.
+	27.86%	
+
+•
+Menentukan spesi asam basa berdasarkan teori tertentu. (10)
+	27.86%	Lihat Soal
+
+Menganalisis penerapan konsep konsentrasi dan daya hantar listrik larutan.
+	23.54%	
+
+•
+Memprediksi senyawa berdasarkan percobaan daya hantar listrik pada fase lelehan dan larutan. (13)
+	24.39%	Lihat Soal
+
+•
+Menyimpulkan kelayakan suatu produk berdasarkan perbandingan komposisinya dengan standar keamanan produk. (14)
+	22.70%	Lihat Soal
+
+Menganalisis parameter sifat koligatif larutan serta penerapannya dalam kehidupan sehari-hari.
+	27.98%	
+
+•
+Menginterpretasi diagram P-T larutan dan pelarut murni. (16)
+	29.75%	Lihat Soal
+
+•
+Menjelaskan fenomena menggunakan konsep sifat koligatif larutan. (17)
+	29.02%	Lihat Soal
+
+•
+Menentukan tekanan osmotik berdasarkan parameter yang diberikan. (18)
+	22.73%	Lihat Soal
+
+•
+Menganalisis kelayakan/kesesuaian suatu formulasi dengan kondisi yang diinginkan. (19)
+	30.42%	Lihat Soal
+
+
+Kesetimbangan Dalam Larutan Berair
+	24.99%	
+
+Menganalisis pH larutan berdasarkan sifat asam dan basa.
+	28.33%	
+
+•
+Memprediksi perubahan warna larutan asam basa menggunakan indikator tertentu. (11)
+	28.33%	Lihat Soal
+
+Menerapkan konsep titrasi asam basa untuk menyelesaikan masalah.
+	20.49%	
+
+•
+Menentukan kualitas suatu produk menggunakan konsep titrasi asam basa. (12)
+	20.49%	Lihat Soal
+
+Menganalisis reaksi kesetimbangan senyawa yang sukar larut dalam air serta penerapannya dalam menyelesaikan masalah.
+	26.16%	
+
+•
+Memprediksi kelarutan garam dengan membandingkan nilai Ksp dan Q. (15)
+	26.16%	Lihat Soal
+
+
+4.
+Kimia Fisik
+	25.42%	
+
+Dinamika
+	28.13%	
+
+Menganalisis konsep laju dalam suatu reaksi serta faktor-faktor yang dapat mempengaruhinya.
+	36.80%	
+
+•
+Menentukan produk atau reaktan suatu reaksi berdasarkan grafik laju reaksi. (20)
+	36.80%	Lihat Soal
+
+Menganalisis konsep/proses kimia yang berkaitan dengan reaksi kesetimbangan.
+	23.79%	
+
+•
+Menyelesaikan masalah menggunakan konsep kesetimbangan kimia pada kondisi tertentu sesuai grafik dan informasi yang diberikan. (22)
+	23.58%	Lihat Soal
+
+•
+Menentukan arah pergeseran kesetimbangan suatu reaksi pada grafik jika diberikan perlakuan eksternal. (23)
+	24.00%	Lihat Soal
+
+
+Elektrokimia
+	22.71%	
+
+Menganalisis sel elektrokimia serta penerapannya dalam kehidupan sehari-hari.
+	21.03%	
+
+•
+Menentukan hidrokarbon yang memenuhi spesifikasi tertentu berdasarkan parameter yang diberikan. (21)
+	20.28%	Lihat Soal
+
+•
+Menganalisis fenomena makroskpis suatu skema reaksi elektrolisis larutan senyawa logam. (25)
+	21.79%	Lihat Soal
+
+Menganalisis komponen redoks dalam suatu reaksi kimia.
+	26.05%	
+
+•
+Menentukan senyawa yang berperan sebagai reduktor atau oksidator dari suatu reaksi kimia. (24)
+	26.05%	Lihat Soal
+
+
+Copyright © Pusat Asesmen Pendidikan 2025
+
+Hits:
+5.219.883
+Pengunjung:
+684.607

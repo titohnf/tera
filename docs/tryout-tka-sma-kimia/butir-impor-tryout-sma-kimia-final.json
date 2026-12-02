@@ -1,0 +1,490 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try out TKA Kimia SMA, 25 contoh soal resmi Pusat Asesmen Pendidikan (daya serap TKA 2025/2026, Kimia SMA/SMK), urutan = urutan halaman daya serap. Kunci buatan Claude, perlu ditinjau guru Kimia.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Fosfor merupakan salah satu unsur penting yang banyak digunakan dalam berbagai produk kimia, baik di bidang pertanian, industri, maupun laboratorium. Senyawa-senyawa fosfor memiliki peranan yang beragam, misalnya sebagai bahan pupuk, bahan tambahan makanan, hingga bahan baku pembuatan zat kimia lainnya.\nBeberapa contoh senyawa yang mengandung fosfor beserta massa molekul relatifnya (Mr) dapat dilihat pada tabel berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g001.png]\n\n[pertanyaan]\n\nSenyawa yang memiliki kandungan fosfor tertinggi adalah …. (diketahui Ar P = 31)",
+   "options": {
+    "choices": [
+     "Natrium dihidrogen fosfat",
+     "Natrium hidrogen fosfat",
+     "Natrium fosfat",
+     "Fosfor triklorida",
+     "Fosfor pentaklorida"
+    ]
+   },
+   "correct_answer": "Natrium dihidrogen fosfat",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kadar P = 31/Mr: NaH₂PO₄ 25,8%; Na₂HPO₄ 21,8%; Na₃PO₄ 18,9%; PCl₃ 22,5%; PCl₅ 14,9%. Tertinggi pada natrium dihidrogen fosfat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Alanin merupakan monomer salah satu asam amino esensial pembentuk protein. Protein sangat penting dalam tubuh karena berperan sebagai enzim, hormon, dan pembangun jaringan. Dalam industri farmasi dan makanan, alanin dapat diproduksi secara sintetik atau melalui fermentasi. Berikut merupakan struktur alanin:\n\n [gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g002.png]\n\n[pertanyaan]\n\nBerdasarkan struktur alanin, berapa persentase massa karbon dalam molekul alanin?\n(Diketahui Ar : C=12, H=1, N=14, O=16)",
+   "options": {
+    "choices": [
+     "7,87 %",
+     "15,73 %",
+     "35,96 %",
+     "40,45 %",
+     "40,90 %"
+    ]
+   },
+   "correct_answer": "40,45 %",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Alanin C₃H₇NO₂, Mr = 36 + 7 + 14 + 32 = 89. Persen massa C = 36/89 × 100% = 40,45%. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Penggunaan gas etana dan propana sebagai bahan bakar alternatif semakin meningkat di kawasan industri. Meski pembakarannya berlangsung sempurna, gas rumah kaca berupa CO₂ tetap dihasilkan yang berkontribusi terhadap pemanasan global.\nDalam suatu percobaan, campuran 10 liter etana (C₂H₆) dan propana (C₃H₈) dibakar sempurna menghasilkan gas karbon dioksida dan 36 L air. Reaksi pembakaran masing-masing gas sebagai berikut:\n\nC₂H₆(g) + O₂(g) → CO₂(g) + H₂O (g) (belum setara)\nC₃H₈(g) + O₂(g) → CO₂(g) + H₂O (g) (belum setara)\n\n[pertanyaan]\n\nBerapakah volume total gas CO₂ yang dihasilkan dari pembakaran campuran tersebut jika semua gas diukur pada suhu dan tekanan yang sama?",
+   "options": {
+    "choices": [
+     "8 L",
+     "18 L",
+     "20 L",
+     "26 L",
+     "44 L"
+    ]
+   },
+   "correct_answer": "26 L",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Misal etana x L dan propana y L: x + y = 10 dan H₂O = 3x + 4y = 36, sehingga y = 6 dan x = 4. CO₂ = 2x + 3y = 8 + 18 = 26 L. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sulfur dioksida (SO₂) merupakan polutan udara berbahaya yang dihasilkan dari pembakaran bahan bakar fosil dan aktivitas industri. Gas SO₂ dapat menyebabkan hujan asam dan masalah pernapasan. Sebuah stasiun pemantau kualitas udara mengambil sampel udara di area industri sebanyak 6 liter pada suhu 25°C dan tekanan 1 atm. Hasil pengukuran menunjukkan konsentrasi sulfur dioksida di area industri sebanyak 0,0002% volume.\n\n[pertanyaan]\n\nBerapakah jumlah molekul SO₂ yang terdeteksi dalam sampel?\n(Diketahui: Bilangan Avogadro: 6,02×10²³ molekul/mol)",
+   "options": {
+    "choices": [
+     "2,95 × 10¹⁷ molekul",
+     "12,02 x 10¹⁷ molekul",
+     "3,23 ×10¹⁸ molekul",
+     "1,51 × 10²³ molekul",
+     "2,41 × 10²⁴ molekul"
+    ]
+   },
+   "correct_answer": "2,95 × 10¹⁷ molekul",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "SO₂ = 0,0002% × 6 L = 1,2 × 10⁻⁵ L; pada 25 °C, 1 atm volume molar ≈ 24,45 L/mol, sehingga n ≈ 4,9 × 10⁻⁷ mol; molekul = 4,9 × 10⁻⁷ × 6,02 × 10²³ ≈ 2,95 × 10¹⁷. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Tembaga (Cu) banyak dimanfaatkan dalam industri kelistrikan seperti pembuatan kabel, kumparan motor, dan komponen elektronik, karena memiliki konduktivitas listrik yang sangat tinggi. Salah satu cara mendapatkan tembaga murni adalah dengan mereduksi CuO menggunakan karbon. Reaksi berlangsung sebagai berikut:\n\n2CuO(s) + C(s) → 2Cu(s) + CO₂(g)\n\n[pertanyaan]\n\nDi laboratorium sekolah seorang murid mereaksikan 39,75 gram CuO dan 3,0 gram karbon, berapa gram tembaga murni (Cu) maksimum yang dapat diperoleh?\n(Diketahui: Ar: Cu = 63,5; O = 16; C = 12)",
+   "options": {
+    "choices": [
+     "16 gram",
+     "23,8 gram",
+     "25,4 gram",
+     "31,75 gram",
+     "47,62 gram"
+    ]
+   },
+   "correct_answer": "31,75 gram",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "CuO 39,75 g = 0,5 mol; C 3,0 g = 0,25 mol. Perbandingan 2 : 1 tepat habis, sehingga Cu = 0,5 mol × 63,5 = 31,75 g. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Kristal kalium klorida (KCl) merupakan garam penting yang memiliki banyak kegunaan, misalnya sebagai sumber suplemen kalium untuk mengatasi hipokalemia dan hipertensi, atau di bidang pertanian sebagai pupuk tanaman. Seorang peneliti bidang pertanian ingin membuat kristal kalium klorida (KCl) dari kalium hidroksida dan asam klorida. Persamaan reaksi yang terjadi:\n\nKOH(aq) + HCl(aq) → KCl(aq) + H₂O(l)\n\nTahapan reaksi mencakup reaksi netralisasi diikuti dengan pemisahan dan pemurnian produk dengan cara rekristalisasi.\nLarutan yang tersedia di laboratorium adalah sebagai berikut\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g003.png]\n\n(Diketahui Ar K = 39, Cl = 35,5)\n\n[pertanyaan]\n\nSecara teori, manakah komposisi berikut yang jika direaksikan akan menghasilkan tepat 29,8 gram kristal KCl? Tentukan Benar atau Salah pada setiap pernyataan!",
+   "options": {
+    "statements": [
+     "300 mL larutan dari botol B + 200 mL larutan dari botol C.",
+     "200 mL larutan dari botol B + 300 mL larutan dari botol D.",
+     "400 mL larutan dari botol A + 500 mL larutan dari botol C."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "KCl 29,8 g = 0,4 mol. (1) 0,6 mol HCl + 0,2 mol KOH menghasilkan 0,2 mol (Salah); (2) 0,4 mol HCl + 0,6 mol KOH menghasilkan 0,4 mol (Benar); (3) 0,4 mol HCl + 0,5 mol KOH menghasilkan 0,4 mol (Benar). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Minyak bumi merupakan campuran berbagai macam zat organik dengan komponen pokok senyawa hidrokarbon. Pemisahan minyak mentah dilakukan dalam kilang minyak melalui proses destilasi bertingkat berdasarkan perbedaan titik didih. Beberapa fraksi minyak bumi antara lain: senyawa P, senyawa Q , senyawa R , dan senyawa S memiliki kegunaan yang berbeda.\n\nBerikut disajikan grafik hubungan bobot molekul senyawa hidrokarbon P, Q, R, dan S dengan titik didihnya:\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g004.png]\n\n[pertanyaan]\n\nBerdasarkan grafik, tentukan pasangan senyawa hidrokarbon dengan potensi pemanfaatannya yang benar! Pilih semua jawaban benar. Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Senyawa Q dimanfaatkan sebagai bahan bakar kendaraan bermotor.",
+     "Senyawa R dapat digunakan sebagai minyak pelumas.",
+     "Senyawa P bermanfaat sebagai bahan bakar pesawat terbang.",
+     "Senyawa S dapat digunakan sebagai bahan pembuatan lilin.",
+     "Senyawa P dapat dimanfaatkan sebagai pelarut."
+    ]
+   },
+   "correct_answer": [
+    "Senyawa Q dimanfaatkan sebagai bahan bakar kendaraan bermotor.",
+    "Senyawa R dapat digunakan sebagai minyak pelumas.",
+    "Senyawa S dapat digunakan sebagai bahan pembuatan lilin."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Titik didih P sangat rendah (gas, LPG), Q sedang (bensin/minyak ringan), R tinggi (minyak pelumas), S paling tinggi (parafin/lilin). A, B, D sesuai; P bukan bahan bakar pesawat atau pelarut cair. PERIKSA: A (Q sebagai bensin) bergantung penafsiran grafik. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Suatu hidrokarbon pada suhu kamar berbentuk gas dan tidak berwarna, digunakan sebagai komponen utama LPG dan kompor portabel. Hasil pembakaran sempurna terhadap 2 mol hidrokarbon tersebut menghasilkan 8 mol CO₂ dan 10 mol H₂O.\nSenyawa hidrokarbon tersebut memiliki:\n\n2 atom C primer\n2 atom C sekunder\n\nStruktur yang diajukan pada pernyataan kedua:\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g005.png]\n\n[pertanyaan]\n\nBagaimana hasil analisis terhadap senyawa hidrokarbon tersebut? Tentukan Benar atau Salah untuk setiap pernyataan berikut ini terkait senyawa hidrokarbon tersebut!",
+   "options": {
+    "statements": [
+     "Rumus kimia hidrokarbon tersebut adalah C₄H₁₀.",
+     "Struktur hidrokarbon tersebut sesuai dengan struktur pada gambar di atas.",
+     "Hidrokarbon tersebut diperkirakan memiliki titik didih lebih rendah dibandingkan pasangan isomernya."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "2 mol hidrokarbon menghasilkan 8 mol CO₂ dan 10 mol H₂O sehingga rumusnya C₄H₁₀ dengan 2 C primer dan 2 C sekunder: n-butana (struktur zigzag pada gambar). Titik didih n-butana (−0,5 °C) lebih tinggi daripada isobutana (−11,7 °C), jadi pernyataan 3 salah. Pernyataan 2 diubah dari gambar di dalam tabel menjadi rujukan ke gambar di atas. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Suatu perusahaan energi sedang meneliti dua senyawa hidrokarbon, yaitu 1-butena dan 2-metil 1-propena, untuk digunakan sebagai bahan bakar tambahan dalam campuran bensin ramah lingkungan.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g006.png]\n\nTim peneliti ingin mengetahui senyawa mana yang memberikan energi pembakaran lebih besar per mol untuk meningkatkan efisiensi bahan bakar dengan cara membandingkan struktur kedua senyawa dan menganalisis reaksi pembakaran dari masing-masing isomer.\nSaat keduanya dibakar sempurna diperoleh data perubahan entalpi pembakaran (ΔHc) masing-masing sebagai berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g007.png]\n\n[pertanyaan]\n\nBagaimana hasil analisis terhadap kedua isomer tersebut? Tentukan Benar atau Salah pada setiap pernyataan berikut ini mengenai kedua isomer!",
+   "options": {
+    "statements": [
+     "1-butena memberikan efisiensi pembakaran yang lebih baik dibandingkan 2-metil 1-propena.",
+     "Secara termodinamika 2-metil 1-propena lebih stabil dan memiliki tingkat energi lebih rendah dibandingkan 1-butena.",
+     "Hibridisasi senyawa karbon hasil pembakaran adalah sp3."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "|ΔHc| 1-butena (2.721) > 2-metil-1-propena (2.715): energi per mol lebih besar (Benar); isomer dengan kalor pembakaran lebih kecil lebih stabil (Benar); produk CO₂ berhibridisasi sp, bukan sp³ (Salah). PERIKSA: pernyataan 1 memakai istilah \"efisiensi\" yang dapat ditafsirkan lain. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam sebuah artikel ilmiah, dinyatakan bahwa \"Penggunaan pupuk amonium berlebih dalam pertanian dapat meningkatkan keasaman tanah. Ion amonium (NH₄⁺) yang terhidrolisis akan menghasilkan ion hidronium (H₃O⁺), yang dapat menurunkan pH tanah dan memengaruhi ketersediaan unsur hara bagi tanaman.\"\nTertarik dengan fenomena ini, Hayyan dan temannya mempelajari lebih lanjut. Dari hasil studi pustaka, mereka menemukan bahwa salah satu reaksi yang terjadi dalam tanah adalah:\n\nNH₄⁺ + H₂O  ⇌  NH₃ + H₃O⁺\n\n[pertanyaan]\n\nBerdasarkan reaksi dan teori Bronsted-Lowry, manakah yang merupakan pasangan asam-basa konjugasi yang tepat?",
+   "options": {
+    "choices": [
+     "NH₄⁺ dan H₂O",
+     "NH₃ dan H₃O⁺",
+     "H₃O⁺ dan NH₄⁺",
+     "NH₃ dan H₂O",
+     "NH₄⁺ dan NH₃"
+    ]
+   },
+   "correct_answer": "NH₄⁺ dan NH₃",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pasangan asam-basa konjugasi menurut Brønsted-Lowry: NH₄⁺ (asam) dan NH₃ (basa konjugasinya). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sekelompok siswa sedang melakukan praktikum untuk menguji daya hantar listrik larutan yang belum diketahui. Tiga senyawa yang belum diketahui (X, Y, dan Z) diuji daya hantar listriknya menggunakan indikator lampu. Hasil yang diperoleh dapat dilihat pada tabel pengamatan berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g009.png]\n\n[pertanyaan]\n\nBerdasarkan data hasil percobaan, manakah kemungkinan pasangan zat/senyawa yang sesuai dengan hasil percobaan?",
+   "options": {
+    "choices": [
+     "Senyawa X adalah Na₂S₂O₃ dan senyawa Y adalah KI.",
+     "Senyawa X adalah Na₂S₂O₃ dan senyawa Y adalah CH₃COOH.",
+     "Senyawa X adalah KI dan senyawa Z adalah CH₃COOH.",
+     "Senyawa Y adalah CH₃COOH dan senyawa Z adalah Na₂S₂O₃.",
+     "Senyawa Y adalah HCl dan senyawa Z adalah Na₂S₂O₃."
+    ]
+   },
+   "correct_answer": "Senyawa X adalah Na₂S₂O₃ dan senyawa Y adalah CH₃COOH.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Lelehan X menghantarkan listrik (senyawa ion) dan larutan terang (elektrolit kuat); Y tidak menghantar dalam lelehan tetapi redup dalam larutan (kovalen, elektrolit lemah); Z tidak menghantar dalam lelehan tetapi terang dalam larutan (kovalen polar elektrolit kuat). X = Na₂S₂O₃ (ion) dan Y = CH₃COOH. PERIKSA: dugaan senyawa bergantung pada pengetahuan sifat Na₂S₂O₃. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah pabrik farmasi memproduksi sirup obat batuk untuk anak-anak. Berdasarkan formulasi, kandungan zat aktif dan bahan tambahan per botol (isi 50 ml) adalah sebagai berikut:\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g010.png]\n\nMenurut pedoman keamanan obat untuk anak-anak, standar mutu aman (dalam persen massa per 100 mL) adalah:\n- Dekstrometorfan HBr maksimal 1% (untuk mencegah overdosis)\n- Gula (sukrosa) maksimal 15% (untuk mencegah kadar gula berlebih)\n- Perisa buah sintetis maksimal 0,3% (agar rasa tidak berlebihan)\n\n[pertanyaan]\n\nPernyataan manakah yang paling tepat mengenai komposisi sirup tersebut? (Diketahui massa jenis sirup adalah 1 g/ml).",
+   "options": {
+    "choices": [
+     "Mengandung dekstrometorfan HBr sebesar 2%, sudah tidak aman untuk digunakan.",
+     "Mengandung gula sebesar 20%, sudah melebihi batas aman untuk anak-anak.",
+     "Mengandung perisa buah sintetis sebesar 0,2% masih pada batas aman.",
+     "Semua kandungan zat aktif dan bahan tambahan berada pada batas aman sesuai standar mutu.",
+     "Kandungan dekstrometorfan HBr dan perisa buah masih berada pada batas aman untuk anak-anak."
+    ]
+   },
+   "correct_answer": "Mengandung gula sebesar 20%, sudah melebihi batas aman untuk anak-anak.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dalam 50 g sirup: dekstrometorfan 0,6/50 = 1,2% (> 1%), gula 10/50 = 20% (> 15%), perisa 0,2/50 = 0,4% (> 0,3%). Hanya pernyataan B yang benar: gula 20% melebihi batas aman. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan diagram P-T pelarut murni (H₂O) dan larutan KBr berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g011.png]\n\n[pertanyaan]\n\nPernyataan yang tepat terkait diagram P-T pelarut murni (H₂O) dan KBr adalah …",
+   "options": {
+    "choices": [
+     "Titik H menunjukkan titik didih H₂O pada tekanan 1 atm.",
+     "Titik X merupakan titik tripel pelarut murni (H₂O).",
+     "Garis E–F menunjukkan kenaikan titik didih KBr.",
+     "Garis G–H kedua zat berada dalam fase padat pada tekanan 1 atm.",
+     "Titik S menunjukkan tekanan uap KBr pada suatu suhu."
+    ]
+   },
+   "correct_answer": "Titik X merupakan titik tripel pelarut murni (H₂O).",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Titik X berpotongan dua kurva biru (H₂O): titik tripel pelarut murni. H adalah titik didih larutan KBr (merah), E-F penurunan titik beku, G-H fase cair-gas, S pada kurva H₂O. PERIKSA: pembacaan diagram. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Natrium klorida (NaCl), sukrosa (C₁₂H₂₂O₁₁), dan metanol (CH₃OH) memiliki peran yang berbeda dalam industri. Natrium klorida digunakan dalam proses produksi klorin dan soda kaustik. Metanol sebagai pelarut dan bahan baku untuk berbagai produk kimia dan industri, sedangkan sukrosa digunakan dalam industri makanan dan minuman. Natrium klorida (NaCl), sukrosa (C₁₂H₂₂O₁₁), dan metanol (CH₃OH) dalam jumlah sama dilarutkan dalam air dengan volume sama. Berikut disajikan ilustrasi ketiga larutan dengan komposisi dan nilai tekanan uapnya.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g012.png]\n\n[pertanyaan]\n\nBerdasarkan wacana, pernyataan berikut yang benar terkait tekanan uap dari ketiga larutan adalah ....",
+   "options": {
+    "choices": [
+     "Tekanan uap larutan A < Larutan C < Larutan B karena jumlah partikel NaCl> CH₃OH >C₁₂H₂₂O₁₁",
+     "Larutan C memiliki tekanan uap tinggi karena metanol memperbesar kecenderungan molekul meninggalkan fase cair.",
+     "Larutan A memiliki tekanan uap lebih rendah karena penambahan NaCl menyebabkan lebih banyak air yang diubah menjadi uap air.",
+     "Tekanan uap larutan C lebih tinggi dari larutan B karena jumlah partikel metanol lebih banyak meskipun jumlah molnya sama.",
+     "Penambahan sukrosa pada larutan B menyebabkan tekanan uap turun karena sukrosa merupakan partikel ionik."
+    ]
+   },
+   "correct_answer": "Larutan C memiliki tekanan uap tinggi karena metanol memperbesar kecenderungan molekul meninggalkan fase cair.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Metanol mudah menguap: tekanan uap larutan C tinggi. NaCl (elektrolit, 2 partikel) menurunkan tekanan uap paling besar (A terendah). PERIKSA: pilihan A juga memuat urutan tekanan uap tetapi alasannya keliru; pembacaan jarum alat ukur kurang jelas. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Tekanan osmotik memiliki beberapa aplikasi penting dalam bidang kesehatan, salah satu diantaranya adalah pembatas cairan infus dan proses dialisis. Kalium klorida adalah obat yang digunakan dalam pada pasien dengan gangguan elektrolit yang berat (kadar kalium darah dangat rendah) yang sering digunakan dokter ketika memberikan obat lain yang dapat menurunkan kadar kalium dalam darah. Ani, seorang peneliti di laboratorium farmasi membuat cairan infus yang diukur pada suhu 27°C. Ia mengambil sebanyak 14,9 g KCl (Mr = 74,5) dan melarutkannya ke dalam 1000 mL air.\n\n[pertanyaan]\n\nBerapakah tekanan osmotik larutan KCl tersebut?\n(Diketahui: R = 0,082 L atm mol⁻¹ K⁻¹)",
+   "options": {
+    "choices": [
+     "10,16 atm.",
+     "9,84 atm.",
+     "4,92 atm.",
+     "0,88 atm.",
+     "0,44 atm."
+    ]
+   },
+   "correct_answer": "9,84 atm.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "KCl 14,9 g = 0,2 mol dalam 1 L: M = 0,2 M; i = 2; π = M·R·T·i = 0,2 × 0,082 × 300 × 2 = 9,84 atm. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Larutan antibeku yang mengandung propilen glikol (C₃H₈O₂) digunakan dalam pencairan es untuk menghilangkan salju, es, atau embun beku yang menempel pada permukaan pesawat seperti sayap dan ekor sebelum lepas landas yang dapat membahayakan penerbangan. Larutan antibeku ini juga digunakan untuk mencegah pembentukan es pada permukaan pesawat selama kondisi cuaca dingin yang disebut anti-icing. Sebelum pesawat lepas landas disemprotkan larutan antibeku yang mengandung 1140 g propilen glikol dalam 1 liter air.\n\n[pertanyaan]\n\nBerdasarkan wacana, apakah larutan antibeku tersebut dapat mencegah pembentukan es ketika pesawat terbang di daerah dengan suhu –22,3°C?\n(Diketahui Ar C = 12, H = 1, O =16, Kfair = 1,86°C/molal)",
+   "options": {
+    "choices": [
+     "Ya, karena titik beku larutan tersebut mencapai –18,6°C.",
+     "Ya, karena titik beku larutan tersebut mencapai –22,3°C.",
+     "Ya, karena titik beku larutan tersebut mencapai –27,9°C.",
+     "Tidak, karena titik beku larutan tersebut hanya 18,6°C.",
+     "Tidak, karena titik beku larutan tersebut hanya 27,9°C"
+    ]
+   },
+   "correct_answer": "Ya, karena titik beku larutan tersebut mencapai –27,9°C.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Propilen glikol C₃H₈O₂ Mr = 76: 1.140 g = 15 mol dalam 1 kg air, molal = 15; ΔTf = 1,86 × 15 = 27,9 °C; titik beku = −27,9 °C, lebih rendah daripada −22,3 °C: es tidak terbentuk. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang peneliti lingkungan mengambil 5 sampel air limbah cair dari industri peternakan yang diduga mengandung spesi asam/basa. Peneliti melakukan analisis pada 5 sampel tersebut untuk membuktikan apakah benar pada masing-masing sampel mengandung spesi asam/basa sesuai dengan yang digunakan industri tersebut. Penelitian dilakukan dengan menggunakan indikator fenolftalein yang memiliki trayek pH 8,0-10,0 dengan perubahan warna dari tidak berwarna menjadi merah muda (merah) pada rentang pH tersebut.\n\nBerikut adalah tabel data kandungan senyawa pada sampel limbah berdasarkan dugaan peneliti:\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g013.png]\n\n[pertanyaan]\n\nBerdasarkan data tersebut, dugaan peneliti kemungkinan benar jika sampel tersebut ditetesi indikator fenolftalein menunjukkan warna ….",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g014.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g015.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g016.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g017.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g018.png]"
+    ]
+   },
+   "correct_answer": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g018.png]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Fenolftalein merah muda pada pH 8-10: Sr(OH)₂ (C) dan Ca(OH)₂ (D) basa, sedangkan HI, H₂SO₃, dan HClO₃ asam (tak berwarna): tak berwarna, tak berwarna, merah muda, merah muda, tak berwarna. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Deterjen cair memiliki beberapa keunggulan dibandingkan deterjen bubuk, terutama dalam hal kelarutan, kemudahan penggunaan, dan potensi residu pada pakaian dan mesin cuci. Deterjen cair juga relatif lebih aman bagi kulit sensitif. Annisa memeriksa komposisi deterjen cair di rumahnya dan menemukan senyawa basa Natrium hidroksida (NaOH) dengan kadar 0,1%, sesuai kadar alkali bebas maksimal yang ditentukan BSN. Annisa ingin menguji deterjen tersebut di laboratorium kimia sekolah. Ia mengambil 10 mL sampel deterjen lalu diencerkan dengan akuades sampai 100 mL. Kemudian 20 mL larutan encer dititrasi dengan larutan asam klorida HCl 0,1 M. Titrasi dilakukan tiga kali dan diperoleh data sebagai berikut:\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g019.png]\n\n[pertanyaan]\n\nBerdasarkan hasil titrasi yang dilakukan, manakah pernyataan yang tepat mengenai kadar NaOH dalam deterjen cair tersebut?\n(Ar Na= 23, O= 16, H=1)",
+   "options": {
+    "choices": [
+     "Kadar NaOH di bawah yang tercantum pada label, yaitu mengandung 0,04% NaOH.",
+     "Kadar NaOH sesuai dengan yang tercantum pada label, yaitu mengandung 0,1% NaOH.",
+     "Kadar NaOH melebihi yang tercantum pada label, yaitu mengandung 0,4% NaOH.",
+     "Kadar NaOH melebihi yang tercantum pada label, yaitu mengandung 0,16% NaOH.",
+     "Kadar NaOH melebihi yang tercantum pada label, yaitu mengandung 1,6% NaOH."
+    ]
+   },
+   "correct_answer": "Kadar NaOH melebihi yang tercantum pada label, yaitu mengandung 1,6% NaOH.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Rata-rata HCl 8,0 mL: n = 0,8 mmol = n NaOH dalam 20 mL, sehingga 0,04 M; sebelum pengenceran 10× menjadi 0,4 M = 16 g/L = 1,6%, jauh melebihi 0,1% pada label. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam upaya mempelajari proses pengolahan limbah rumah tangga, Anisa dan Kristin melakukan simulasi sederhana di laboratorium. Anisa dan Kristin melakukan percobaan dengan mencampurkan 100 mL CaBr₂ 0,01 M dengan 100 mL Na₂SO₄ 0,02 M.\n\nIon Ca²⁺ dan SO₄²⁻ dapat membentuk endapan CaSO₄ yang sukar larut, sehingga dimanfaatkan untuk mengisolasi ion sulfat pada air limbah rumah tangga.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, manakah pernyataan yang tepat mengenai kemungkinan terbentuknya endapan CaSO₄ pada percobaan yang dilakukan? (Diketahui Ksp CaSO₄ = 2,4 x 10⁻⁶)",
+   "options": {
+    "choices": [
+     "Terbentuk endapan CaSO₄ karena Ksp lebih kecil dari harga Q.",
+     "Garam CaSO₄ akan terus larut karena Ksp lebih besar dari harga Q.",
+     "Larutan CaSO₄ tepat jenuh karena Ksp sama dengan harga Q.",
+     "Terbentuk endapan CaSO₄ karena Ksp lebih besar dari harga Q.",
+     "Garam CaSO₄ akan larut karena harga Q lebih besar dari Ksp."
+    ]
+   },
+   "correct_answer": "Terbentuk endapan CaSO₄ karena Ksp lebih kecil dari harga Q.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Setelah pencampuran [Ca²⁺] = 0,005 M dan [SO₄²⁻] = 0,01 M, Q = 5 × 10⁻⁵ > Ksp (2,4 × 10⁻⁶): terbentuk endapan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan grafik yang menggambarkan konsep laju reaksi dari suatu reaksi berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g020.png]\n\n[pertanyaan]\n\nBerdasarkan grafik tersebut, reaktan dari reaksi tersebut adalah ….",
+   "options": {
+    "choices": [
+     "NO dan H₂O",
+     "NH₃ dan NO",
+     "NH₃ dan O₂",
+     "NH₃ dan H₂O",
+     "H₂O dan O₂"
+    ]
+   },
+   "correct_answer": "NH₃ dan O₂",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Zat yang konsentrasinya menurun (NH₃ dan O₂) adalah reaktan; NO dan H₂O bertambah (produk). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam industri bahan bakar ramah lingkungan, salah satu proses penting yaitu pengubahan etena (C₂H₄) menjadi etanol (C₂H₅OH) melalui reaksi kesetimbangan berikut:\n\nC₂H₄(g) + H₂O (g)  ⇌  C₂H₅OH (g)\n\nReaksi tersebut dilakukan pada kondisi suhu dan tekanan tinggi dalam suatu reaktor. Operator ingin menentukan suhu optimal untuk memaksimalkan produksi etanol. Hasil pengamatan terhadap konsentrasi C₂H₄ selama reaksi pada dua suhu (T) berbeda disajikan dalam grafik berikut:\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g022.png]\n\n[pertanyaan]\n\nOperator tersebut menggunakan reaktor yang sama pada suhu = 400 °C, ia memperoleh nilai Kc pada suhu tersebut = 0,9. Agar gas etanol yang dihasilkan meningkat, upaya terbaik yang dapat dilakukan selain menambah lebih banyak C₂H₄ (reaktan) ke dalam reaktor adalah ...",
+   "options": {
+    "choices": [
+     "Menurunkan suhu hingga mendekati suhu kamar +25 °C karena reaksinya bersifat eksoterm, sehingga nilai Kc akan berkurang (Kc < 0,9).",
+     "Menurunkan suhu dengan kisaran: 400 °C > T > 300 °C karena reaksinya bersifat eksoterm, sehingga nilai Kc meningkat (Kc > 0,9).",
+     "Menurunkan suhu dengan kisaran: 400 °C > T > 25 °C karena reaksinya bersifat eksoterm, sehingga nilai Kc meningkat (Kc > 0,9).",
+     "Meningkatkan suhu dengan kisaran 500 °C > T > 400 °C karena reaksinya bersifat endoterm, sehingga nilai Kc meningkat (Kc > 0,9).",
+     "Meningkatkan suhu dengan kisaran: 500 °C > T > 400 °C karena reaksinya bersifat eksoterm, sehingga nilai Kc berkurang (Kc < 0,9)."
+    ]
+   },
+   "correct_answer": "Menurunkan suhu dengan kisaran: 400 °C > T > 300 °C karena reaksinya bersifat eksoterm, sehingga nilai Kc meningkat (Kc > 0,9).",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pada 500 °C konsentrasi C₂H₄ sisa lebih besar daripada 300 °C: kenaikan suhu mengurangi produk, reaksi eksoterm. Menurunkan suhu menaikkan Kc; kisaran 300-400 °C sesuai data grafik. PERIKSA: pilihan C (hingga 25 °C) juga menyatakan eksoterm tetapi di luar data. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang peneliti sedang melakukan studi reaksi kesetimbangan gas buang kendaraan di atmosfer. Reaksi kesetimbangan tersebut disajikan pada grafik berikut:\n\n [gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g023.png]\n\n[pertanyaan]\n\nBerdasarkan grafik reaksi kesetimbangan tersebut, apakah yang terjadi jika tekanan wadah dinaikkan dua kali lipat?",
+   "options": {
+    "choices": [
+     "Kesetimbangan reaksi bergeser ke kiri karena jumlah mol produk lebih kecil.",
+     "Kesetimbangan reaksi bergeser ke kiri karena jumlah mol reaktan lebih besar.",
+     "Kesetimbangan reaksi bergeser ke kanan karena jumlah mol produk lebih kecil.",
+     "Kesetimbangan tidak akan bergeser, karena semua zat berwujud gas.",
+     "Kesetimbangan akan bergeser ke kanan, karena konsentrasi semua zat meningkat."
+    ]
+   },
+   "correct_answer": "Kesetimbangan reaksi bergeser ke kanan karena jumlah mol produk lebih kecil.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dari grafik: 2A + B ⇌ A₂B (A turun 4, B turun 2, A₂B naik 2): mol reaktan 3, mol produk 1. Tekanan dinaikkan: kesetimbangan bergeser ke kanan (jumlah mol lebih kecil). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Rania mencari informasi mengenai senyawa hidrokarbon yang memiliki 5 atom karbon. Hidrokarbon dengan atom karbon rendah banyak digunakan sebagai sumber bahan bakar. Berikut ini data entalpi pembakaran standar (ΔHc°) yang diperoleh Rania dari berbagai sumber:\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g024.png]\n\n[pertanyaan]\n\nBerdasarkan data yang diperoleh, senyawa yang dapat dijadikan sebagai bahan bakar yang paling ramah lingkungan adalah …",
+   "options": {
+    "choices": [
+     "n-pentana karena menghasilkan CO₂ paling sedikit per energi yang sama.",
+     "1-pentena karena memiliki ikatan rangkap sehingga pembakaran lebih mudah.",
+     "Siklopentana karena menghasilkan energi paling besar untuk setiap mol pembakaran.",
+     "Semua sama karena masing-masing menghasilkan 5 mol CO₂ per mol.",
+     "1-pentena karena menghasilkan H₂O lebih banyak dibandingkan n pentana dan siklopentana."
+    ]
+   },
+   "correct_answer": "n-pentana karena menghasilkan CO₂ paling sedikit per energi yang sama.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ketiganya menghasilkan 5 mol CO₂ per mol; n-pentana memiliki |ΔH| terbesar sehingga CO₂ per satuan energi paling sedikit: paling ramah lingkungan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah sel volta disusun menggunakan dua logam, X dan Y, yang dicelupkan ke dalam larutan berisi ion dari masing-masing logam. Rangkaian lengkapnya dapat dilihat pada gambar di bawah ini.\n\n [gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-kimia/g025.png]\n\n[pertanyaan]\n\nDari informasi dan skema yang diberikan, manakah pernyataan berikut yang tepat mengenai reaksi reduksi dan oksidasi pada sel volta tersebut?",
+   "options": {
+    "choices": [
+     "Elektroda X mengalami oksidasi, X(s) → X₂⁺(aq) + 2e.",
+     "Massa logam Y berkurang seiring waktu disebabkan Y mengalami oksidasi.",
+     "Konsentrasi ion Y²⁺ berkurang seiring waktu sebab ion ini mengalami reduksi.",
+     "Elektroda Y berperan sebagai katoda, tempat terjadinya reaksi reduksi.",
+     "Konsentrasi ion X²⁺bertambah seiring waktu karena oksidasi logam X."
+    ]
+   },
+   "correct_answer": "Massa logam Y berkurang seiring waktu disebabkan Y mengalami oksidasi.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Elektron mengalir dari Y ke X (panah pada gambar): Y anode (oksidasi, massa berkurang) dan X katoda. PERIKSA: arah panah elektron pada gambar. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sel Volta (sel galvanik) merupakan dasar konsep baterai, termasuk sel kering seperti baterai Leclanche. Jenis-jenis baterai meliputi baterai alkalin, baterai biasa, dan baterai nikel-kadmium yang menggunakan nikel dan kadmium sebagai bahan aktif.\n\nKelebihannya: cepat diisi ulang dan tahan suhu ekstrem.\nKelemahannya: kapasitas menurun setelah siklus isi-ulang berulang.\n\nBaterai ini umum digunakan pada perangkat portabel seperti kamera, ponsel, dan laptop. Berikut reaksi pada baterai nikel-kadmium:\nCd(s) + NiO₂(s) + 2H₂O(l) → Cd(OH)₂(s) + Ni(OH)₂(s)\n\n[pertanyaan]\n\nZat apakah yang berperan sebagai reduktor dalam reaksi pada baterai nikel-kadmium?",
+   "options": {
+    "choices": [
+     "Cd",
+     "NiO₂",
+     "H₂O",
+     "Cd(OH)₂",
+     "Ni(OH)₂"
+    ]
+   },
+   "correct_answer": "Cd",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Cd bilangan oksidasinya naik dari 0 ke +2 (teroksidasi), sehingga Cd adalah reduktor. [Kunci buatan Claude.]"
+  }
+ ]
+}

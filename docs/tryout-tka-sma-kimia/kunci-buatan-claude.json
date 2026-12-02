@@ -1,0 +1,196 @@
+{
+ "catatan": "Kunci dikerjakan Claude; situs tidak menampilkan kunci.",
+ "kunci": {
+  "1": {
+   "indikator": 1,
+   "jenis": "mcq_single",
+   "jawaban": "Natrium dihidrogen fosfat",
+   "alasan": "Kadar P = 31/Mr: NaH₂PO₄ 25,8%; Na₂HPO₄ 21,8%; Na₃PO₄ 18,9%; PCl₃ 22,5%; PCl₅ 14,9%. Tertinggi pada natrium dihidrogen fosfat.",
+   "periksa": false
+  },
+  "2": {
+   "indikator": 2,
+   "jenis": "mcq_single",
+   "jawaban": "40,45 %",
+   "alasan": "Alanin C₃H₇NO₂, Mr = 36 + 7 + 14 + 32 = 89. Persen massa C = 36/89 × 100% = 40,45%.",
+   "periksa": false
+  },
+  "3": {
+   "indikator": 3,
+   "jenis": "mcq_single",
+   "jawaban": "26 L",
+   "alasan": "Misal etana x L dan propana y L: x + y = 10 dan H₂O = 3x + 4y = 36, sehingga y = 6 dan x = 4. CO₂ = 2x + 3y = 8 + 18 = 26 L.",
+   "periksa": false
+  },
+  "4": {
+   "indikator": 4,
+   "jenis": "mcq_single",
+   "jawaban": "2,95 × 10¹⁷ molekul",
+   "alasan": "SO₂ = 0,0002% × 6 L = 1,2 × 10⁻⁵ L; pada 25 °C, 1 atm volume molar ≈ 24,45 L/mol, sehingga n ≈ 4,9 × 10⁻⁷ mol; molekul = 4,9 × 10⁻⁷ × 6,02 × 10²³ ≈ 2,95 × 10¹⁷.",
+   "periksa": false
+  },
+  "5": {
+   "indikator": 5,
+   "jenis": "mcq_single",
+   "jawaban": "31,75 gram",
+   "alasan": "CuO 39,75 g = 0,5 mol; C 3,0 g = 0,25 mol. Perbandingan 2 : 1 tepat habis, sehingga Cu = 0,5 mol × 63,5 = 31,75 g.",
+   "periksa": false
+  },
+  "6": {
+   "indikator": 6,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Salah",
+    "Benar",
+    "Benar"
+   ],
+   "alasan": "KCl 29,8 g = 0,4 mol. (1) 0,6 mol HCl + 0,2 mol KOH menghasilkan 0,2 mol (Salah); (2) 0,4 mol HCl + 0,6 mol KOH menghasilkan 0,4 mol (Benar); (3) 0,4 mol HCl + 0,5 mol KOH menghasilkan 0,4 mol (Benar).",
+   "periksa": false
+  },
+  "7": {
+   "indikator": 7,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Senyawa Q dimanfaatkan sebagai bahan bakar kendaraan bermotor.",
+    "Senyawa R dapat digunakan sebagai minyak pelumas.",
+    "Senyawa S dapat digunakan sebagai bahan pembuatan lilin."
+   ],
+   "alasan": "Titik didih P sangat rendah (gas, LPG), Q sedang (bensin/minyak ringan), R tinggi (minyak pelumas), S paling tinggi (parafin/lilin). A, B, D sesuai; P bukan bahan bakar pesawat atau pelarut cair. PERIKSA: A (Q sebagai bensin) bergantung penafsiran grafik.",
+   "periksa": true
+  },
+  "8": {
+   "indikator": 8,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "2 mol hidrokarbon menghasilkan 8 mol CO₂ dan 10 mol H₂O sehingga rumusnya C₄H₁₀ dengan 2 C primer dan 2 C sekunder: n-butana (struktur zigzag pada gambar). Titik didih n-butana (−0,5 °C) lebih tinggi daripada isobutana (−11,7 °C), jadi pernyataan 3 salah. Pernyataan 2 diubah dari gambar di dalam tabel menjadi rujukan ke gambar di atas.",
+   "periksa": false
+  },
+  "9": {
+   "indikator": 9,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "|ΔHc| 1-butena (2.721) > 2-metil-1-propena (2.715): energi per mol lebih besar (Benar); isomer dengan kalor pembakaran lebih kecil lebih stabil (Benar); produk CO₂ berhibridisasi sp, bukan sp³ (Salah). PERIKSA: pernyataan 1 memakai istilah \"efisiensi\" yang dapat ditafsirkan lain.",
+   "periksa": true
+  },
+  "10": {
+   "indikator": 10,
+   "jenis": "mcq_single",
+   "jawaban": "NH₄⁺ dan NH₃",
+   "alasan": "Pasangan asam-basa konjugasi menurut Brønsted-Lowry: NH₄⁺ (asam) dan NH₃ (basa konjugasinya).",
+   "periksa": false
+  },
+  "11": {
+   "indikator": 13,
+   "jenis": "mcq_single",
+   "jawaban": "Senyawa X adalah Na₂S₂O₃ dan senyawa Y adalah CH₃COOH.",
+   "alasan": "Lelehan X menghantarkan listrik (senyawa ion) dan larutan terang (elektrolit kuat); Y tidak menghantar dalam lelehan tetapi redup dalam larutan (kovalen, elektrolit lemah); Z tidak menghantar dalam lelehan tetapi terang dalam larutan (kovalen polar elektrolit kuat). X = Na₂S₂O₃ (ion) dan Y = CH₃COOH. PERIKSA: dugaan senyawa bergantung pada pengetahuan sifat Na₂S₂O₃.",
+   "periksa": true
+  },
+  "12": {
+   "indikator": 14,
+   "jenis": "mcq_single",
+   "jawaban": "Mengandung gula sebesar 20%, sudah melebihi batas aman untuk anak-anak.",
+   "alasan": "Dalam 50 g sirup: dekstrometorfan 0,6/50 = 1,2% (> 1%), gula 10/50 = 20% (> 15%), perisa 0,2/50 = 0,4% (> 0,3%). Hanya pernyataan B yang benar: gula 20% melebihi batas aman.",
+   "periksa": false
+  },
+  "13": {
+   "indikator": 16,
+   "jenis": "mcq_single",
+   "jawaban": "Titik X merupakan titik tripel pelarut murni (H₂O).",
+   "alasan": "Titik X berpotongan dua kurva biru (H₂O): titik tripel pelarut murni. H adalah titik didih larutan KBr (merah), E-F penurunan titik beku, G-H fase cair-gas, S pada kurva H₂O. PERIKSA: pembacaan diagram.",
+   "periksa": true
+  },
+  "14": {
+   "indikator": 17,
+   "jenis": "mcq_single",
+   "jawaban": "Larutan C memiliki tekanan uap tinggi karena metanol memperbesar kecenderungan molekul meninggalkan fase cair.",
+   "alasan": "Metanol mudah menguap: tekanan uap larutan C tinggi. NaCl (elektrolit, 2 partikel) menurunkan tekanan uap paling besar (A terendah). PERIKSA: pilihan A juga memuat urutan tekanan uap tetapi alasannya keliru; pembacaan jarum alat ukur kurang jelas.",
+   "periksa": true
+  },
+  "15": {
+   "indikator": 18,
+   "jenis": "mcq_single",
+   "jawaban": "9,84 atm.",
+   "alasan": "KCl 14,9 g = 0,2 mol dalam 1 L: M = 0,2 M; i = 2; π = M·R·T·i = 0,2 × 0,082 × 300 × 2 = 9,84 atm.",
+   "periksa": false
+  },
+  "16": {
+   "indikator": 19,
+   "jenis": "mcq_single",
+   "jawaban": "Ya, karena titik beku larutan tersebut mencapai –27,9°C.",
+   "alasan": "Propilen glikol C₃H₈O₂ Mr = 76: 1.140 g = 15 mol dalam 1 kg air, molal = 15; ΔTf = 1,86 × 15 = 27,9 °C; titik beku = −27,9 °C, lebih rendah daripada −22,3 °C: es tidak terbentuk.",
+   "periksa": false
+  },
+  "17": {
+   "indikator": 11,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g018.png@@]",
+   "alasan": "Fenolftalein merah muda pada pH 8-10: Sr(OH)₂ (C) dan Ca(OH)₂ (D) basa, sedangkan HI, H₂SO₃, dan HClO₃ asam (tak berwarna): tak berwarna, tak berwarna, merah muda, merah muda, tak berwarna.",
+   "periksa": false
+  },
+  "18": {
+   "indikator": 12,
+   "jenis": "mcq_single",
+   "jawaban": "Kadar NaOH melebihi yang tercantum pada label, yaitu mengandung 1,6% NaOH.",
+   "alasan": "Rata-rata HCl 8,0 mL: n = 0,8 mmol = n NaOH dalam 20 mL, sehingga 0,04 M; sebelum pengenceran 10× menjadi 0,4 M = 16 g/L = 1,6%, jauh melebihi 0,1% pada label.",
+   "periksa": false
+  },
+  "19": {
+   "indikator": 15,
+   "jenis": "mcq_single",
+   "jawaban": "Terbentuk endapan CaSO₄ karena Ksp lebih kecil dari harga Q.",
+   "alasan": "Setelah pencampuran [Ca²⁺] = 0,005 M dan [SO₄²⁻] = 0,01 M, Q = 5 × 10⁻⁵ > Ksp (2,4 × 10⁻⁶): terbentuk endapan.",
+   "periksa": false
+  },
+  "20": {
+   "indikator": 20,
+   "jenis": "mcq_single",
+   "jawaban": "NH₃ dan O₂",
+   "alasan": "Zat yang konsentrasinya menurun (NH₃ dan O₂) adalah reaktan; NO dan H₂O bertambah (produk).",
+   "periksa": false
+  },
+  "21": {
+   "indikator": 22,
+   "jenis": "mcq_single",
+   "jawaban": "Menurunkan suhu dengan kisaran: 400 °C > T > 300 °C karena reaksinya bersifat eksoterm, sehingga nilai Kc meningkat (Kc > 0,9).",
+   "alasan": "Pada 500 °C konsentrasi C₂H₄ sisa lebih besar daripada 300 °C: kenaikan suhu mengurangi produk, reaksi eksoterm. Menurunkan suhu menaikkan Kc; kisaran 300-400 °C sesuai data grafik. PERIKSA: pilihan C (hingga 25 °C) juga menyatakan eksoterm tetapi di luar data.",
+   "periksa": true
+  },
+  "22": {
+   "indikator": 23,
+   "jenis": "mcq_single",
+   "jawaban": "Kesetimbangan reaksi bergeser ke kanan karena jumlah mol produk lebih kecil.",
+   "alasan": "Dari grafik: 2A + B ⇌ A₂B (A turun 4, B turun 2, A₂B naik 2): mol reaktan 3, mol produk 1. Tekanan dinaikkan: kesetimbangan bergeser ke kanan (jumlah mol lebih kecil).",
+   "periksa": false
+  },
+  "23": {
+   "indikator": 21,
+   "jenis": "mcq_single",
+   "jawaban": "n-pentana karena menghasilkan CO₂ paling sedikit per energi yang sama.",
+   "alasan": "Ketiganya menghasilkan 5 mol CO₂ per mol; n-pentana memiliki |ΔH| terbesar sehingga CO₂ per satuan energi paling sedikit: paling ramah lingkungan.",
+   "periksa": false
+  },
+  "24": {
+   "indikator": 25,
+   "jenis": "mcq_single",
+   "jawaban": "Massa logam Y berkurang seiring waktu disebabkan Y mengalami oksidasi.",
+   "alasan": "Elektron mengalir dari Y ke X (panah pada gambar): Y anode (oksidasi, massa berkurang) dan X katoda. PERIKSA: arah panah elektron pada gambar.",
+   "periksa": true
+  },
+  "25": {
+   "indikator": 24,
+   "jenis": "mcq_single",
+   "jawaban": "Cd",
+   "alasan": "Cd bilangan oksidasinya naik dari 0 ke +2 (teroksidasi), sehingga Cd adalah reduktor.",
+   "periksa": false
+  }
+ }
+}
