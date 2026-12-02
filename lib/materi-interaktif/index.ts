@@ -60,6 +60,7 @@ import { HTML_EF09 } from './ef09'
 import { HTML_EF10 } from './ef10'
 import { HTML_EF11 } from './ef11'
 import { HTML_EF12 } from './ef12'
+import { HTML_EF13 } from './ef13'
 
 /**
  * Daftar materi interaktif, dikunci dengan kode topik Misi (`topik.id`, mis.
@@ -449,6 +450,12 @@ const DAFTAR: MateriInteraktif[] = [
     judul: 'Jarak Titik dan Bangun Ruang Gabungan',
     ringkas: 'Jarak dua titik di ruang, bangun gabungan dan berlubang, dan kerucut terpancung',
     html: HTML_EF12,
+  },
+  {
+    kode: 'EF-13',
+    judul: 'Diagram Garis dan Pencacahan',
+    ringkas: 'Membaca diagram garis, skala sumbu, serta aturan penjumlahan dan perkalian',
+    html: HTML_EF13,
   },
 ]
 

@@ -340,6 +340,21 @@ export const frustum = (R: number, r: number, t: number, o: { lab?: { R?: string
 export const pipa = (R: number, r: number, t: number, o: { lab?: { R?: string; r?: string; t?: string } } = {}): Gambar => ({ k: 'pipa', R, r, t, ...o })
 
 /**
+ * diagram garis: seri = [{nama, d (nilai tiap kategori), w (warna)}], label = nama kategori (sumbu x).
+ * lo, hi, langkah: skala sumbu vertikal. sorot: nomor kategori (mulai 1) yang diberi tanda merah besar;
+ * nilai: menampilkan angka di tiap titik; potong: menandai sumbu vertikal yang TIDAK dimulai dari nol.
+ */
+export const diagramGaris = (
+  seri: { nama?: string; d: number[]; w?: string }[], label: string[],
+  o: { lo?: number; hi: number; langkah?: number; sorot?: number[]; nilai?: boolean; potong?: boolean } = { hi: 100 },
+): Gambar => ({ k: 'diagramgaris', seri, label, ...o })
+/**
+ * ilustrasi aturan pencacahan. jenis 'kali': a pilihan tahap pertama (kiri) tiap-tiapnya dipasangkan dengan b pilihan tahap kedua (kanan);
+ * jenis 'tambah': a pilihan kelompok pertama ATAU b pilihan kelompok kedua. lab: la, lb (nama kelompok), hasil (teks di bawah).
+ */
+export const pencacahan = (jenis: 'kali' | 'tambah', a: number, b: number, lab: { la?: string; lb?: string; hasil?: string } = {}): Gambar => ({ k: 'pencacahan', jenis, a, b, lab })
+
+/**
  * diagram titik sebaran data, satu baris per kelompok {l (nama), d (data), w (warna)}, di atas garis bilangan lo sampai hi.
  * jk: garis jangkauan dengan tulisannya; kotak: kotak kuartil (Q1, median, Q3) dan sungut; rata: tanda rata-rata (segitiga).
  */
@@ -2153,6 +2168,60 @@ GBR.pipa=function(g){
   if(L.t)tks(s,cx+Rp+8,(yt+yb)/2+4,L.t,{a:'start',s:14,c:PL.hijau});
   if(L.R){sg('line',{x1:cx,y1:yt,x2:cx+Rp,y2:yt,stroke:PL.merah,'stroke-width':2.6},s);tks(s,cx+Rp*0.78,yt-ry-4,L.R,{s:13,c:PL.merah})}
   if(L.r&&rp>1){sg('line',{x1:cx,y1:yt,x2:cx+rp,y2:yt,stroke:PL.ungu,'stroke-width':2.6},s);tks(s,cx+rp/2,yt+4+rry+11,L.r,{s:13,c:PL.ungu})}
+  return s;
+};
+
+/* diagram garis */
+GBR.diagramgaris=function(g){
+  var s=kanvas(320,236,420),X0=46,X1=304,Y0=26,Y1=176,lo=g.lo||0,hi=g.hi,st=g.langkah||(hi-lo)/5,n=g.label.length,i,v,war=['biru','merah','hijau','ungu'];
+  function Y(x){return Y1-(x-lo)/(hi-lo)*(Y1-Y0)}
+  function X(k){return n===1?(X0+X1)/2:X0+14+k*(X1-X0-28)/(n-1)}
+  for(v=lo;v<=hi+1e-9;v+=st){
+    var yy=Y(v),ln=sg('line',{x1:X0,y1:yy,x2:X1,y2:yy,'stroke-width':1},s);ln.style.stroke='var(--line)';
+    tks(s,X0-6,yy+4,String(Math.round(v*100)/100).replace('.',','),{a:'end',s:11,c:'#6b6878'});
+  }
+  garisan(sg('line',{x1:X0,y1:Y0-4,x2:X0,y2:Y1},s),2.4);garisan(sg('line',{x1:X0,y1:Y1,x2:X1+4,y2:Y1},s),2.4);
+  if(g.potong){
+    var zz=sg('path',{d:'M'+(X0-6)+' '+(Y1-10)+' l 12 -6 l -12 -6 l 12 -6',fill:'none',stroke:PL.merah,'stroke-width':2.4,'stroke-linecap':'round'},s);
+    tks(s,X0+8,Y0-10,'sumbu tidak mulai dari 0',{a:'start',s:11,c:PL.merah});
+  }
+  for(i=0;i<n;i++)tks(s,X(i),Y1+16,g.label[i],{s:g.label.length>6?10:11});
+  g.seri.forEach(function(sr,k){
+    var c=PL[sr.w||war[k%4]],pts=sr.d.map(function(x,j){return [X(j),Y(x)]});
+    sg('polyline',{points:pts.map(function(p){return p.join(',')}).join(' '),fill:'none',stroke:c,'stroke-width':3,'stroke-linejoin':'round','stroke-linecap':'round'},s);
+    pts.forEach(function(p,j){
+      var on=(g.sorot||[]).indexOf(j+1)>=0;
+      sg('circle',{cx:p[0],cy:p[1],r:on?7:4.5,fill:on?PL.merah:c,stroke:'currentColor','stroke-width':on?2.4:1.6},s);
+      if(g.nilai)tks(s,p[0],p[1]-(on?11:9),String(sr.d[j]),{s:10});
+    });
+    if(g.seri.length>1&&sr.nama){sg('line',{x1:X0+8+k*86,y1:12,x2:X0+26+k*86,y2:12,stroke:c,'stroke-width':3},s);tks(s,X0+30+k*86,16,sr.nama,{a:'start',s:11})}
+  });
+  return s;
+};
+
+/* ilustrasi aturan penjumlahan dan perkalian */
+GBR.pencacahan=function(g){
+  var s=kanvas(320,230,400),a=g.a,b=g.b,L=g.lab||{},i,j;
+  if(g.jenis==='kali'){
+    var ya=function(k){return 36+k*(120/Math.max(1,a-1))},yb=function(k){return 36+k*(120/Math.max(1,b-1))};
+    var xa=70,xb=250;
+    for(i=0;i<a;i++)for(j=0;j<b;j++){var ln=sg('line',{x1:xa,y1:a===1?96:ya(i),x2:xb,y2:b===1?96:yb(j),'stroke-width':1.4},s);ln.style.stroke='var(--line)'}
+    for(i=0;i<a;i++)sg('circle',{cx:xa,cy:a===1?96:ya(i),r:9,fill:PL.biru,stroke:'currentColor','stroke-width':2},s);
+    for(j=0;j<b;j++)sg('circle',{cx:xb,cy:b===1?96:yb(j),r:9,fill:PL.hijau,stroke:'currentColor','stroke-width':2},s);
+    tks(s,xa,20,L.la||'tahap 1',{s:12});tks(s,xb,20,L.lb||'tahap 2',{s:12});
+    tks(s,160,196,a+' x '+b+' = '+(a*b),{s:20});
+  }else{
+    function kotak(x,n,c,nm){
+      sg('rect',{x:x,y:30,width:108,height:120,rx:12,fill:PL[c],'fill-opacity':.2,stroke:'currentColor','stroke-width':2.2},s);
+      var cols=Math.min(n,3),k;
+      for(k=0;k<n;k++)sg('circle',{cx:x+22+(k%cols)*32,cy:60+Math.floor(k/cols)*34,r:10,fill:PL[c],stroke:'currentColor','stroke-width':1.8},s);
+      tks(s,x+54,170,nm,{s:12});
+    }
+    kotak(20,a,'biru',L.la||'kelompok 1');kotak(192,b,'hijau',L.lb||'kelompok 2');
+    tks(s,160,96,'ATAU',{s:13});
+    tks(s,160,206,a+' + '+b+' = '+(a+b),{s:20});
+  }
+  if(L.hasil)tks(s,160,224,L.hasil,{s:11,c:'#6b6878'});
   return s;
 };
 
