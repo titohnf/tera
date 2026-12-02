@@ -56,6 +56,7 @@ import { HTML_EF05 } from './ef05'
 import { HTML_EF06 } from './ef06'
 import { HTML_EF07 } from './ef07'
 import { HTML_EF08 } from './ef08'
+import { HTML_EF09 } from './ef09'
 
 /**
  * Daftar materi interaktif, dikunci dengan kode topik Misi (`topik.id`, mis.
@@ -421,6 +422,12 @@ const DAFTAR: MateriInteraktif[] = [
     judul: 'Barisan dan Deret Aritmatika',
     ringkas: 'Suku ke-n, jumlah n suku, sisipan, suku tengah, dan transformasi barisan',
     html: HTML_EF08,
+  },
+  {
+    kode: 'EF-09',
+    judul: 'Barisan dan Deret Geometri',
+    ringkas: 'Rasio, suku ke-n, jumlah n suku, dan jumlah tak hingga',
+    html: HTML_EF09,
   },
 ]
 

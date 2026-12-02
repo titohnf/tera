@@ -308,6 +308,17 @@ export const barisanAr = (
 ): Gambar => ({ k: 'barisanar', a, b, n, ...o })
 
 /**
+ * barisan geometri sebagai batang: a suku pertama, r rasio (boleh pecahan dan negatif), n banyak suku (sampai 9).
+ * Suku negatif digambar di bawah garis nol. sorot: nomor suku yang diwarnai merah; pasang: pasangan suku simetris diberi warna sama;
+ * jumlah: true menggambar jumlah parsial S1, S2, ... (bukan sukunya) dan, bila |r| < 1, garis putus-putus jumlah tak hingga;
+ * nilai: false menyembunyikan angka.
+ */
+export const barisanGeo = (
+  a: number, r: number, n: number,
+  o: { sorot?: number[]; pasang?: boolean; jumlah?: boolean; nilai?: boolean } = {},
+): Gambar => ({ k: 'barisangeo', a, r, n, ...o })
+
+/**
  * diagram titik sebaran data, satu baris per kelompok {l (nama), d (data), w (warna)}, di atas garis bilangan lo sampai hi.
  * jk: garis jangkauan dengan tulisannya; kotak: kotak kuartil (Q1, median, Q3) dan sungut; rata: tanda rata-rata (segitiga).
  */
@@ -2033,6 +2044,32 @@ GBR.barisanar=function(g){
     sg('rect',{x:x,y:yb-h,width:w,height:h,rx:3,fill:c,'fill-opacity':fo,stroke:'currentColor','stroke-width':1.8},s);
     if(g.nilai!==false)tks(s,x+w/2,yb-h-5,String(v[i]),{s:n>9?9:(n>7?11:13)});
     tks(s,x+w/2,yb+17,(n>9?'':'U')+(i+1),{s:n>9?9:11,c:'#6b6878'});
+  }
+  return s;
+};
+
+/* barisan geometri sebagai batang, juga jumlah parsial dan jumlah tak hingga */
+GBR.barisangeo=function(g){
+  var n=g.n,a=g.a,r=g.r,v=[],i,t=a,sm=0,mx=0,mn=0,so=g.sorot||[];
+  for(i=0;i<n;i++){sm+=t;v.push(g.jumlah?sm:t);t*=r}
+  var inf=(g.jumlah&&Math.abs(r)<1)?a/(1-r):null,all=v.slice();if(inf!==null)all.push(inf);
+  all.forEach(function(x){mx=Math.max(mx,x);mn=Math.min(mn,x)});
+  var s=kanvas(320,214,420),x0=14,x1=306,bw=(x1-x0)/n,top=26,bot=170,rng=Math.max(mx-mn,1e-9),yz=top+(bot-top)*mx/rng,kal=(bot-top)/rng;
+  function Y(x){return yz-x*kal}
+  function fn(x){var q=Math.round(Math.abs(x)*100)/100,t=String(q).replace('.',',');return (x<0?'-':'')+t}
+  garisan(sg('line',{x1:x0-4,y1:yz,x2:x1+4,y2:yz},s),2.2);
+  for(i=0;i<n;i++){
+    var h=v[i]*kal,y=v[i]>=0?Y(v[i]):yz,hh=Math.max(2,Math.abs(h)),c=PL.roti,fo=.8;
+    if(g.pasang){var pr=Math.min(i,n-1-i);c=PL[['biru','merah','kuning','ungu','oranye','hijau'][pr%6]];fo=.75}
+    if(so.indexOf(i+1)>=0){c=PL.merah;fo=.95}
+    var x=x0+i*bw+bw*0.12,w=bw*0.76;
+    sg('rect',{x:x,y:y,width:w,height:hh,rx:3,fill:c,'fill-opacity':fo,stroke:'currentColor','stroke-width':1.8},s);
+    if(g.nilai!==false)tks(s,x+w/2,v[i]>=0?y-4:y+hh+11,fn(v[i]),{s:n>7?9:11});
+    tks(s,x+w/2,bot+(mn<0?24:18),(g.jumlah?'S':'U')+(i+1),{s:n>7?9:11,c:'#6b6878'});
+  }
+  if(inf!==null){
+    var e=sg('line',{x1:x0-4,y1:Y(inf),x2:x1+4,y2:Y(inf),stroke:PL.hijau,'stroke-width':2.6},s);e.setAttribute('stroke-dasharray','7 5');
+    tks(s,x1,Y(inf)-5,'S\u221e = '+fn(inf),{a:'end',s:12,c:PL.hijau});
   }
   return s;
 };
