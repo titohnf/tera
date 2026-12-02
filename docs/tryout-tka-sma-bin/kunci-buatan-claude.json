@@ -1,0 +1,188 @@
+{
+ "catatan": "Kunci dikerjakan Claude; situs tidak menampilkan kunci. Bertanda periksa = bergantung penafsiran.",
+ "kunci": {
+  "1": {
+   "indikator": 1,
+   "jenis": "mcq_single",
+   "jawaban": "Acara atau pesta yang diadakan untuk memperingati hal penting.",
+   "alasan": "Konteks: \"tuan rumah mengadakan hajatan\", yaitu acara penting seperti pernikahan atau khitanan. Maknanya acara atau pesta yang diadakan untuk memperingati hal penting.",
+   "periksa": false
+  },
+  "2": {
+   "indikator": 22,
+   "jenis": "mcq_single",
+   "jawaban": "orang yang dituakan atau dijadikan pemimpin",
+   "alasan": "Sesepuh desa disejajarkan dengan \"orang-orang tua\" yang kukuh mempertahankan tradisi, yaitu orang yang dituakan dan dijadikan pemimpin.",
+   "periksa": false
+  },
+  "3": {
+   "indikator": 5,
+   "jenis": "mcq_single",
+   "jawaban": "Mudah cemas dan tabah",
+   "alasan": "Layur cemas (\"Jangan-jangan...\") tetapi tetap tabah menunggu sambil berdoa. PERIKSA: \"penuh harap dan kasih sayang\" (C) juga masuk akal, tetapi pilihan B memuat dua sifat yang sama-sama ditunjukkan teks.",
+   "periksa": true
+  },
+  "4": {
+   "indikator": 15,
+   "jenis": "mcq_single",
+   "jawaban": "Kenaikan harga barang dan jasa secara terus menerus dalam kurun waktu tertentu",
+   "alasan": "Teks menyebut kenaikan harga energi dan pangan sebagai pendorong inflasi. Inflasi = kenaikan harga barang dan jasa secara terus-menerus.",
+   "periksa": false
+  },
+  "5": {
+   "indikator": 18,
+   "jenis": "mcq_single",
+   "jawaban": "hutan belantara yang lebat",
+   "alasan": "Tempat kejadian: belantara dengan pohon besar berlumut, sulur, semak, dan sinar matahari hampir tak tembus: hutan belantara yang lebat.",
+   "periksa": false
+  },
+  "6": {
+   "indikator": 9,
+   "jenis": "mcq_single",
+   "jawaban": "Turis berfoto dan membuat konten → Pak Wayan memungut sampah → petugas kebersihan datang",
+   "alasan": "Urutan: turis berfoto dan membuat konten, lalu Pak Wayan memungut sampah, lalu petugas kebersihan datang. Kampanye pemerintah hanya latar awal, bukan bagian urutan peristiwa utama.",
+   "periksa": false
+  },
+  "7": {
+   "indikator": 2,
+   "jenis": "mcq_single",
+   "jawaban": "Penerima buwuhan merasa harus mengembalikan bantuan yang diterima di kemudian hari.",
+   "alasan": "Ide pokok: buwuhan sebagai utang. Gagasan pendukung: bantuan diyakini akan kembali, penerima merasa harus mengembalikannya (utang tidak tertulis).",
+   "periksa": false
+  },
+  "8": {
+   "indikator": 6,
+   "jenis": "mcq_single",
+   "jawaban": "Tidak kunjung pulang setelah enam hari melaut",
+   "alasan": "Layur kesal karena Bapak \"sudah tiga hari telat pulang\", yaitu tidak kunjung pulang setelah enam hari melaut. PERIKSA: pilihan E menyebut \"janji\" yang tidak ada di teks.",
+   "periksa": true
+  },
+  "9": {
+   "indikator": 10,
+   "jenis": "mcq_single",
+   "jawaban": "Kesadaran lingkungan sejati harus dibuktikan lewat tindakan, bukan hanya kata-kata di media sosial",
+   "alasan": "Dialog Pak Wayan dan petugas: kepedulian lingkungan hanya di caption media sosial. Pesan: kesadaran lingkungan harus dibuktikan lewat tindakan.",
+   "periksa": false
+  },
+  "10": {
+   "indikator": 16,
+   "jenis": "mcq_single",
+   "jawaban": "Harga energi, pangan, dan komoditas lainnya yang tidak menentu terus menekan daya beli masyarakat",
+   "alasan": "Tantangan ekonomi global dalam teks: kenaikan harga energi dan pangan (inflasi) menekan daya beli. PERIKSA: pilihan C menyebut resesi yang sudah terjadi, padahal teks hanya menyebut risiko resesi.",
+   "periksa": true
+  },
+  "11": {
+   "indikator": 19,
+   "jenis": "mcq_single",
+   "jawaban": "Kelompok tokoh utama dianggap mengancam kelestarian hutan",
+   "alasan": "Konflik: tetua menganggap kelompok tokoh utama (pemasang patok, penanda pohon untuk ditebang) mengancam kelestarian hutan. Wisa dan peta adalah akibat/bukti, bukan sumber konflik.",
+   "periksa": false
+  },
+  "12": {
+   "indikator": 23,
+   "jenis": "mcq_single",
+   "jawaban": "Belis menjadi wahana penghormatan dan juga penyatuan kedua pihak keluarga.",
+   "alasan": "Nilai positif belis: penghormatan kepada perempuan dan penyatuan kedua keluarga, bukan pengakuan sepihak atau syarat kaku.",
+   "periksa": false
+  },
+  "13": {
+   "indikator": 3,
+   "jenis": "mcq_single",
+   "jawaban": "penjelasan sebab dan akibat dari perbedaan pandangan mengenai buwuhan",
+   "alasan": "Paragraf 2 menjelaskan belis sebagai utang/pertukaran; paragraf 3 menjelaskan tekanan psikologis yang berujung pada terbaginya pandangan. PERIKSA: hubungan sebab-akibat antarparagraf ini bergantung penafsiran.",
+   "periksa": true
+  },
+  "14": {
+   "indikator": 12,
+   "jenis": "mcq_single",
+   "jawaban": "Paragraf 2 menguraikan penyebab dari permasalahan yang dijabarkan di paragraf 1",
+   "alasan": "Paragraf 2 dibuka dengan \"Salah satu faktor penyebab dari permasalahan tersebut\", jadi menguraikan penyebab permasalahan paragraf 1.",
+   "periksa": false
+  },
+  "15": {
+   "indikator": 24,
+   "jenis": "mcq_single",
+   "jawaban": "Paragraf ketiga memaparkan dampak negatif tradisi belis, meskipun maknanya baik seperti yang dijelaskan di paragraf kedua.",
+   "alasan": "Paragraf ketiga dimulai dengan \"Meskipun belis mengandung nilai-nilai yang positif, tantangannya...\", yaitu dampak negatif meski maknanya baik seperti di paragraf kedua.",
+   "periksa": false
+  },
+  "16": {
+   "indikator": 7,
+   "jenis": "mcq_single",
+   "jawaban": "Bapak meminta maaf pada Layur dan menceritakan penyebabnya pulang terlambat",
+   "alasan": "Cerita ditutup saat Bapak tiba dan Layur lega; penutup yang wajar: Bapak meminta maaf dan menceritakan penyebab terlambat. PERIKSA: pilihan C menyebut \"putrinya\", padahal jenis kelamin Layur tidak disebut.",
+   "periksa": true
+  },
+  "17": {
+   "indikator": 17,
+   "jenis": "mcq_single",
+   "jawaban": "Analisis mendalam mengenai skenario dan kemungkinan-kemungkinan terkait evolusi inflasi, respons kebijakan, serta situasi geopolitik",
+   "alasan": "Teks diakhiri dengan prospek yang bergantung pada evolusi inflasi, respons kebijakan, dan geopolitik, jadi kelanjutannya analisis hal itu. PERIKSA: pilihan C dan D hampir kembar (D menambah kata \"global\"); mohon dicek kunci resmi.",
+   "periksa": true
+  },
+  "18": {
+   "indikator": 20,
+   "jenis": "mcq_single",
+   "jawaban": "Meninggalkan pekerjaannya dan bergabung dengan tetua untuk melindungi hutan",
+   "alasan": "Tokoh utama berkata \"izinkan aku tinggal di sini dan bersama kaummu menjaga tempat ini\": ia akan bergabung dengan tetua melindungi hutan.",
+   "periksa": false
+  },
+  "19": {
+   "indikator": 4,
+   "jenis": "mcq_single",
+   "jawaban": "menggarisbawahi solusi untuk melestarikan tradisi buwuhan di seluruh wilayah Jawa",
+   "alasan": "Kalimat penutup menawarkan jalan keluar (meluruskan pemahaman agar nilai tolong-menolong terjaga), yaitu solusi pelestarian. PERIKSA: pilihan E menyebut \"seluruh wilayah Jawa\", sedikit melebar dari teks.",
+   "periksa": true
+  },
+  "20": {
+   "indikator": 14,
+   "jenis": "mcq_single",
+   "jawaban": "Memperkuat makna pentingnya kolaborasi berbagai pihak untuk mencapai tujuan",
+   "alasan": "\"Bahu-membahu\" memperkuat makna kerja sama berbagai pihak untuk mencapai tujuan bersama.",
+   "periksa": false
+  },
+  "21": {
+   "indikator": 25,
+   "jenis": "mcq_single",
+   "jawaban": "menyimpulkan solusi konkret untuk masalah yang dibahas, yaitu beban finansial akibat belis",
+   "alasan": "Kalimat tersebut menawarkan jalan keluar konkret atas beban finansial belis, jadi menyimpulkan solusi.",
+   "periksa": false
+  },
+  "22": {
+   "indikator": 8,
+   "jenis": "mcq_single",
+   "jawaban": "Sangat terkejut dan sungguh menyesal atas apa yang dilakukan",
+   "alasan": "Ledakan bondet melukai anak semata wayang; ini \"titik balik yang amat disesali Bapak\". Reaksinya terkejut dan menyesal, lalu ia berhenti membuat bondet.",
+   "periksa": false
+  },
+  "23": {
+   "indikator": 11,
+   "jenis": "mcq_single",
+   "jawaban": "Sindiran bagi pembuat konten \"liburan ramah lingkungan\" hanya untuk pencitraan semata karena tetap membuang sampah sembarangan",
+   "alasan": "Sindiran: turis membuat konten \"ramah lingkungan\" tetapi meninggalkan sampah, jadi hanya pencitraan.",
+   "periksa": false
+  },
+  "24": {
+   "indikator": 13,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "Pernyataan 1 dan 2 didukung data teks (sampah medis naik 30-50%; 96% paket berbungkus plastik tebal dan bubble wrap). Pernyataan 3 salah: kebakaran hutan tidak didukung data peringkat ke-2 penyumbang sampah laut. PERIKSA pernyataan 1: bergantung penafsiran kaitan data dengan klaim.",
+   "periksa": true
+  },
+  "25": {
+   "indikator": 21,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Salah",
+    "Salah"
+   ],
+   "alasan": "Tokoh utama meminta tinggal menjaga hutan: sikap pedulinya sesuai perubahan pandangan (Benar). Ia tidak meninggalkan kewajiban (Salah), dan tidak berambisi memimpin proyek (Salah).",
+   "periksa": false
+  }
+ }
+}
