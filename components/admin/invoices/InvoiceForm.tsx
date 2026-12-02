@@ -296,6 +296,16 @@ export default function InvoiceForm({ students, classes, classStudents, billingR
                 </option>
               ))}
             </select>
+            {classes.find(c => c.id === selectedClassId)?.class_type === 'private' && (
+              <p className="mt-1.5 text-xs text-amber-700 bg-amber-50 rounded-lg px-3 py-2">
+                Tagihan bulanan kelas privat sebaiknya dibuat dari{' '}
+                {selectedStudentId ? (
+                  <a href={`/admin/invoices/siswa/${selectedStudentId}`} className="underline font-medium">halaman riwayat tagihan siswa</a>
+                ) : 'halaman riwayat tagihan siswa'}
+                {' '}(tombol Buat Invoice). Jumlah pertemuannya dihitung dari kalender dan otomatis mengikuti perubahan jadwal.
+                Form ini tidak menandai bulan tagihan, jadi dipakai hanya untuk tagihan di luar pola itu.
+              </p>
+            )}
           </div>
 
           <div>

@@ -21,7 +21,7 @@ export default function RowActions({ studentId }: { studentId: string }) {
 
   const items = [
     { label: 'Jadwalkan Sesi', href: `/admin/sessions/new?studentId=${studentId}` },
-    { label: 'Buat Invoice', href: `/admin/invoices/new?studentId=${studentId}` },
+    { label: 'Buat Invoice', href: `/admin/invoices/new?student_id=${studentId}` },
     { label: 'Lihat Detail', href: `/admin/siswa/${studentId}` },
   ]
 

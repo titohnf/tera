@@ -772,6 +772,16 @@ export default async function SiswaDetailPage({
                 isActive={profile.is_active ?? true}
                 studentName={profile.full_name ?? 'Siswa'}
                 kelasAktif={enrolledClasses.map(c => ({ id: c.id, name: c.name }))}
+                tagihanBelumLunas={invoices
+                  .map(inv => ({
+                    nomor: inv.invoice_number,
+                    kelas: inv.classes?.name ?? null,
+                    sisa: ringkasPembayaran([inv], pembayaran.filter(p => p.invoice_id === inv.id)).belumBayar,
+                  }))
+                  .filter(t => t.sisa > 0)}
+                tagihanDraf={invoices
+                  .filter(inv => inv.status === 'draft')
+                  .map(inv => ({ nomor: inv.invoice_number, total: Number(inv.total_due) }))}
               />
               {/* Dipisah garis supaya tidak tertekan saat yang dimaksud
                   sebenarnya "nonaktifkan" — yang ini tidak bisa dibatalkan. */}

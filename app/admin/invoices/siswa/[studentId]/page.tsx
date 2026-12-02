@@ -162,11 +162,26 @@ export default async function StudentInvoiceDetailPage({
       classId: group.classId,
       className: group.className,
     }))
+  // Kelas privat yang sudah punya invoice paket (satuan bulan, bukan pertemuan)
+  // tidak ditagih bulanan lagi. Invoice per pertemuan tanpa `period` — yang
+  // dihasilkan form Buat Invoice manual — BUKAN paket: kelasnya tetap harus
+  // bisa ditagih bulan berikutnya, kalau tidak tombol Buat Invoice lenyap
+  // tanpa penjelasan. Duplikat di bulan yang sama sudah ditolak oleh aksinya.
+  const paketClassIds = new Set(
+    invoices
+      .filter(inv =>
+        inv.class_id
+        && inv.status !== 'cancelled'
+        && !inv.line_items.some(i => i.period)
+        && !inv.line_items.some(i => i.unit === 'pertemuan'),
+      )
+      .map(inv => inv.class_id as string),
+  )
   const monthlyEligibleClasses: MonthlyInvoiceClass[] = groups
     .filter((group): group is ClassGroup & { classId: string } =>
       !!group.classId
       && privateClassIds.has(group.classId)
-      && !(group.invoices.length > 0 && !monthlyClassIds.has(group.classId)) // no existing lump-sum invoice
+      && !paketClassIds.has(group.classId)
     )
     .map(group => ({ classId: group.classId, className: group.className }))
 

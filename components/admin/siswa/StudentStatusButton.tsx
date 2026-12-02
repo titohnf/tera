@@ -6,6 +6,8 @@ import { unenrollStudent } from '@/lib/actions/admin/classes'
 
 export type KelasAktif = { id: string; name: string | null }
 
+const rupiah = (n: number) => `Rp${Math.round(n).toLocaleString('id-ID')}`
+
 /**
  * Tombol status siswa di halaman detail admin — dan satu-satunya jalan untuk
  * mengeluarkan siswa dari kelas.
@@ -28,12 +30,18 @@ export default function StudentStatusButton({
   isActive,
   studentName,
   kelasAktif = [],
+  tagihanBelumLunas = [],
+  tagihanDraf = [],
 }: {
   userId: string
   isActive: boolean
   studentName: string
   /** Kelas yang masih aktif. Menentukan apakah pilihan "satu kelas" muncul. */
   kelasAktif?: KelasAktif[]
+  /** Invoice terkirim yang masih punya sisa. Hanya peringatan, tidak memblokir. */
+  tagihanBelumLunas?: { nomor: string; kelas: string | null; sisa: number }[]
+  /** Invoice draf: belum pernah dikirim, jadi tidak ikut sisa tagihan di atas. */
+  tagihanDraf?: { nomor: string; total: number }[]
 }) {
   const [showConfirm, setShowConfirm] = useState(false)
   const [error, setError] = useState('')
@@ -167,6 +175,51 @@ export default function StudentStatusButton({
                   )}{' '}
                   Data dan riwayat sesi tetap tersimpan.
                 </p>
+              )}
+
+              {pilihan === 'semua' && (
+                <div className="mb-4 space-y-2">
+                  {tagihanBelumLunas.length === 0 && tagihanDraf.length === 0 ? (
+                    <p className="text-xs text-green-700 bg-green-50 rounded-lg px-3 py-2">
+                      Semua tagihan sudah lunas dan tidak ada invoice draf.
+                    </p>
+                  ) : (
+                    <>
+                      {tagihanBelumLunas.length > 0 && (
+                        <div className="text-xs text-amber-800 bg-amber-50 rounded-lg px-3 py-2">
+                          <p className="font-medium mb-1">
+                            Masih ada tagihan belum lunas ({rupiah(tagihanBelumLunas.reduce((s, t) => s + t.sisa, 0))}):
+                          </p>
+                          <ul className="space-y-0.5">
+                            {tagihanBelumLunas.map(t => (
+                              <li key={t.nomor}>
+                                {t.nomor}{t.kelas ? ` — ${t.kelas}` : ''}: kurang {rupiah(t.sisa)}
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      )}
+                      {tagihanDraf.length > 0 && (
+                        <div className="text-xs text-amber-800 bg-amber-50 rounded-lg px-3 py-2">
+                          <p className="font-medium mb-1">
+                            {tagihanDraf.length} invoice draf belum dikirim. Hapus bila tidak perlu ditagih:
+                          </p>
+                          <ul className="space-y-0.5">
+                            {tagihanDraf.map(t => (
+                              <li key={t.nomor}>{t.nomor}: {rupiah(t.total)}</li>
+                            ))}
+                          </ul>
+                        </div>
+                      )}
+                      <a
+                        href={`/admin/invoices/siswa/${userId}`}
+                        className="block text-xs text-blue-600 underline"
+                      >
+                        Buka riwayat tagihan siswa
+                      </a>
+                    </>
+                  )}
+                </div>
               )}
 
               {error && <p className="text-xs text-red-600 mb-3">{error}</p>}
