@@ -1,0 +1,266 @@
+{
+ "catatan": "Kunci dikerjakan Claude; situs tidak menampilkan kunci.",
+ "kunci": {
+  "1": {
+   "indikator": 1,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "menekankan pentingnya menjaga keyakinan moral pribadi",
+    "menyadari pentingnya memperjuangkan keadilan sosial"
+   ],
+   "alasan": "Persamaan nilai sosial: kepedulian pada keadilan sosial (D) dan keyakinan moral pribadi (C). PERIKSA: pada wacana 1 kakek justru menghindari urusan sosial, jadi hanya D yang jelas sama.",
+   "periksa": true
+  },
+  "2": {
+   "indikator": 27,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "kesadaran bahwa kehilangan adalah bagian dari proses pendewasaan diri"
+   ],
+   "alasan": "Persamaan: kehilangan adalah bagian dari proses pendewasaan (B). Pilihan lain tidak ada di kedua wacana. PERIKSA: soal pilihan ganda kompleks tetapi hanya satu pilihan yang tampak sesuai.",
+   "periksa": true
+  },
+  "3": {
+   "indikator": 6,
+   "jenis": "mcq_single",
+   "jawaban": "Raja Ikan Todak berjanji akan memenuhi permintaan Datu Mabrur",
+   "alasan": "Setelah ditolong, Raja Ikan Todak berjanji memenuhi permintaan Datu Mabrur.",
+   "periksa": false
+  },
+  "4": {
+   "indikator": 8,
+   "jenis": "mcq_single",
+   "jawaban": "Pengorbanan dilakukan untuk tanah air bukan untuk orang tertentu",
+   "alasan": "Larik tersebut menggambarkan pengorbanan untuk tanah air, bukan untuk orang tertentu.",
+   "periksa": false
+  },
+  "5": {
+   "indikator": 9,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Menguatkan gambaran tentang pahlawan yang tewas tertembak",
+    "Menegaskan tentang adanya pahlawan yang gugur demi tanah air",
+    "Mengisyaratkan pengorbanan pahlawan yang tewas tanpa tanda jasa"
+   ],
+   "alasan": "Repetisi di bait awal dan akhir menguatkan gambaran pahlawan tertembak (A), gugur demi tanah air (C), dan pengorbanan tanpa tanda jasa (E).",
+   "periksa": false
+  },
+  "6": {
+   "indikator": 10,
+   "jenis": "mcq_single",
+   "jawaban": "Menghormati jasa para pahlawan yang gugur",
+   "alasan": "Merangkai karangan bunga melambangkan penghormatan atas jasa pahlawan yang gugur.",
+   "periksa": false
+  },
+  "7": {
+   "indikator": 18,
+   "jenis": "mcq_single",
+   "jawaban": "penggunaan konjungsi korelatif untuk menghubungkan dua manfaat",
+   "alasan": "Konjungsi korelatif \"tidak hanya ..., tetapi juga ...\" menghubungkan dua manfaat (melestarikan budaya dan langkah konkret menjaga bumi).",
+   "periksa": false
+  },
+  "8": {
+   "indikator": 12,
+   "jenis": "mcq_single",
+   "jawaban": "Berbentuk frasa nomina dan berperan sebagai pelaku",
+   "alasan": "Frasa \"urbanisasi yang terjadi secara masif\" adalah frasa nomina yang berperan sebagai pelaku (subjek).",
+   "periksa": false
+  },
+  "9": {
+   "indikator": 14,
+   "jenis": "mcq_single",
+   "jawaban": "Kata melepaskan merupakan verba transitif yang memerlukan objek langsung",
+   "alasan": "\"Melepaskan\" adalah verba transitif yang menuntut objek langsung (mis. \"melepaskan diri\"). PERIKSA: pilihan B juga memuat penalaran yang mirip.",
+   "periksa": true
+  },
+  "10": {
+   "indikator": 20,
+   "jenis": "mcq_single",
+   "jawaban": "Frasa \"tekanan inflasi\" merupakan frasa nomina, sedangkan frasa \"dari kejutan\" dan \"di sisi pasokan\" merupakan frasa preposisional.",
+   "alasan": "\"Tekanan inflasi\" frasa nomina; \"dari kejutan\" dan \"di sisi pasokan\" frasa preposisional.",
+   "periksa": false
+  },
+  "11": {
+   "indikator": 15,
+   "jenis": "mcq_single",
+   "jawaban": "Penurunan jumlah penduduk miskin paling besar terjadi antara tahun 2023 dan 2024, yaitu sebesar 1,84 juta jiwa.",
+   "alasan": "Penurunan 2023 ke 2024: 25,90 - 24,06 = 1,84 juta jiwa, terbesar dari semua pasangan tahun.",
+   "periksa": false
+  },
+  "12": {
+   "indikator": 21,
+   "jenis": "mcq_single",
+   "jawaban": "Bobot inflasi kota Jakarta paling tinggi dibandingkan kota lainnya, yaitu mencapai 22,49%, lebih dari tiga kali lipat bobot inflasi Surabaya.",
+   "alasan": "PERIKSA: di situs sumber pilihan D dan E identik, E diganti pengecoh baru (Jakarta + Surabaya = 28,96%). Jakarta 22,49% lebih dari tiga kali Surabaya 6,47% (3 x 6,47 = 19,41). C salah (gabungan kota lain 47,23%), D dan E (sama) tidak ada di tabel.",
+   "periksa": true
+  },
+  "13": {
+   "indikator": 23,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Tiket masuk ke kawasan pantai ini hanya Rp10.000,00 per orang, sudah termasuk biaya parkir. Ada banana boat yang dapat dinaiki lima orang dengan tarif Rp200.000,00 bagi pengunjung yang suka bermain air. Lalu, ada juga penyewaan perahu kayu untuk keliling pantai seharga Rp20.000,00 per orang.",
+    "Dengan membayar Rp10.000,00 per orang dan sudah termasuk biaya parkir, pengunjung sudah bisa masuk ke area pantai. Di sana, juga tersedia wahana banana boat seharga Rp200.000,00 untuk lima orang. Ada juga penyewaan perahu kayu untuk keliling pantai dengan tarif Rp20.000,00 per orang."
+   ],
+   "alasan": "Tabel: tiket Rp10.000/orang sudah termasuk parkir, banana boat Rp200.000 untuk 5 orang, perahu kayu Rp20.000/orang. Paragraf C dan E sesuai; A (4 orang), B (belum termasuk parkir), D (Rp25.000) tidak sesuai.",
+   "periksa": false
+  },
+  "14": {
+   "indikator": 24,
+   "jenis": "mcq_single",
+   "jawaban": "Fasilitas dan wahana yang disediakan pengelola Pantai Karang Jahe berbayar semua.",
+   "alasan": "Semua fasilitas dan wahana di tabel memiliki tarif: berbayar semua.",
+   "periksa": false
+  },
+  "15": {
+   "indikator": 2,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "Tindakan Atticus mencerminkan keberanian dan nilai antirasisme; pernyataan 3 menyebut risiko, bukan alasan relevansinya. PERIKSA.",
+   "periksa": true
+  },
+  "16": {
+   "indikator": 7,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Salah",
+    "Benar"
+   ],
+   "alasan": "Balas budi dan pandai berterima kasih sesuai; menolong semua orang tidak tergambar (janji timbal balik).",
+   "periksa": false
+  },
+  "17": {
+   "indikator": 28,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Salah",
+    "Benar"
+   ],
+   "alasan": "Ruang pribadi dan penghargaan pilihan individu relevan; tidak harus selalu terbuka di media sosial.",
+   "periksa": false
+  },
+  "18": {
+   "indikator": 3,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Merasa simpati sekaligus mempertanyakan sikap kakek."
+   ],
+   "alasan": "Tokoh Aku bersimpati pada kakek sekaligus mempertanyakan sikapnya (C). PERIKSA: soal pilihan ganda kompleks tetapi hanya satu pilihan yang jelas sesuai.",
+   "periksa": true
+  },
+  "19": {
+   "indikator": 4,
+   "jenis": "mcq_single",
+   "jawaban": "Sedih dan mulai merenungkan peran manusia dalam membantu sesama.",
+   "alasan": "Tokoh Aku sedih dan mulai merenungkan peran manusia membantu sesama.",
+   "periksa": false
+  },
+  "20": {
+   "indikator": 29,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "tenang dan mencoba menemukan keheningan"
+   ],
+   "alasan": "Liesel tenang dan mencoba menemukan keheningan.",
+   "periksa": false
+  },
+  "21": {
+   "indikator": 30,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Tertekan oleh suasana yang hampa dan merasa kehilangan arah.",
+    "Merasa tenang dan mampu menerima perasaannya dengan reflektif."
+   ],
+   "alasan": "Tokoh Hujan Bulan Juni merasakan hampa tetapi menerimanya secara reflektif (A dan E). PERIKSA: pilihan A dan E bergantung penafsiran.",
+   "periksa": true
+  },
+  "22": {
+   "indikator": 13,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Berhubungan dengan peningkatan jumlah penduduk di wilayah perkotaan",
+    "Menyebabkan tantangan serius dalam penyediaan pangan di kota",
+    "Menjadi pemicu perlu adanya inovasi, seperti pertanian vertikal"
+   ],
+   "alasan": "Urbanisasi berarti bertambahnya penduduk kota (A), menyebabkan tantangan pangan (C), dan memicu inovasi seperti pertanian vertikal (D).",
+   "periksa": false
+  },
+  "23": {
+   "indikator": 16,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Bantuan sosial belum mampu menurunkan angka kemiskinan secara signifikan",
+    "Bantuan sosial yang diberikan tidak menyentuh akar persoalan kemiskinan",
+    "Bantuan sosial harus dikombinasikan dengan pendidikan dan pemberdayaan ekonomi"
+   ],
+   "alasan": "Bantuan sosial belum menurunkan kemiskinan secara signifikan (A), tidak menyentuh akar masalah (B), dan perlu dikombinasikan dengan akses sumber daya (C). D dan E tidak ada atau berlawanan dengan teks. PERIKSA: B hanya tersirat.",
+   "periksa": true
+  },
+  "24": {
+   "indikator": 19,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Salah",
+    "Salah"
+   ],
+   "alasan": "Batik ringan mengurangi kebutuhan pendingin (Benar); jas tidak perlu dipertahankan; batik berdampak juga pada lingkungan.",
+   "periksa": false
+  },
+  "25": {
+   "indikator": 22,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Kajian mengenai persistensi inflasi penting dilakukan agar kebijakan moneter mampu mendukung pertumbuhan ekonomi secara berkelanjutan.",
+    "Bobot inflasi Jakarta mencapai 22,49% berdasarkan SBH 2007, menjadikannya kota dengan pengaruh tertinggi terhadap inflasi nasional.",
+    "Kebijakan moneter tidak cukup untuk mengatasi tekanan inflasi yang berasal dari sisi pasokan sehingga diperlukan strategi sektoral dan regional."
+   ],
+   "alasan": "Sesuai teks: pentingnya kajian persistensi (A), bobot Jakarta 22,49% (C), dan kebijakan moneter tidak cukup untuk tekanan sisi pasokan (D).",
+   "periksa": false
+  },
+  "26": {
+   "indikator": 25,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Salah",
+    "Benar",
+    "Benar"
+   ],
+   "alasan": "Ulasan: tidak ada kewajiban mencoba semua wahana; pantai favorit keluarga; tiket terjangkau. PERIKSA: pernyataan 3 adalah inferensi.",
+   "periksa": true
+  },
+  "27": {
+   "indikator": 26,
+   "jenis": "mcq_single",
+   "jawaban": "Kedua wacana menjelaskan keadaan Pantai Karang Jahe yang asri dengan fasilitas memadai sehingga menjadikannya pilihan untuk bersantai dengan sanak famili.",
+   "alasan": "Kedua wacana menggambarkan pantai asri dengan fasilitas memadai untuk bersantai bersama keluarga.",
+   "periksa": false
+  },
+  "28": {
+   "indikator": 5,
+   "jenis": "mcq_single",
+   "jawaban": "Raja Ikan Todak muncul — Datu Mabrur dan Raja Ikan Todak berkelahi — Raja Ikan Todak menyerah — perjanjian disepakati",
+   "alasan": "Urutan: Todak muncul menyerang, berkelahi dengan Datu, menyerah, lalu perjanjian disepakati. PERIKSA: C mirip tetapi menaruh pengepungan sebelum serangan.",
+   "periksa": true
+  },
+  "29": {
+   "indikator": 11,
+   "jenis": "mcq_single",
+   "jawaban": "Ketergantungan kota pada pasokan luar dapat dikurangi dengan menerapkan pertanian vertikal di ruang terbatas.",
+   "alasan": "Pemecahan masalah: ketergantungan pasokan luar dikurangi dengan pertanian vertikal.",
+   "periksa": false
+  },
+  "30": {
+   "indikator": 17,
+   "jenis": "mcq_single",
+   "jawaban": "Sudah saatnya Indonesia menetapkan batik sebagai pakaian resmi dalam berbagai forum formal.",
+   "alasan": "Tanggapan yang sesuai norma sosial dan budaya adalah ajakan menjadikan batik pakaian resmi.",
+   "periksa": false
+  }
+ }
+}
