@@ -1,0 +1,453 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Sosiologi SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Sekelompok murid mengikuti lomba karya tulis yang membahas tentang konflik sosial. Mereka membaca berbagai literatur dan menemukan bahwa teori-teori sosiologi yang berkaitan dengan topik tersebut terus mengalami perkembangan. Tokoh-tokoh sosiologi saat ini terus menyempurnakan teori yang sudah ada sehingga relevan dengan perubahan dan perkembangan zaman.\n\n[pertanyaan]\n\nManakah ciri sosiologi yang tepat berdasarkan ilustrasi tersebut?",
+   "options": {
+    "choices": [
+     "Teoritis.",
+     "Nonetis.",
+     "Empiris.",
+     "Objektif.",
+     "Kumulatif."
+    ]
+   },
+   "correct_answer": "Kumulatif.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teori terus disempurnakan: ciri kumulatif. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/01208_3ff5ed13ee5e20fdd16b7b4860e9b919.png]\n\nSumber: https://indonesia.go.id/mediapublik/detail/2365\n\n[pertanyaan]\n\nApa sajakah faktor-faktor yang dapat berpengaruh langsung terhadap tingkat penerimaan masyarakat terhadap informasi yang terdapat pada infografis tersebut?\n\nTentukan Benar atau Salah pada setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Kemudahan transaksi perbankan dan dompet digital.",
+     "Keberagaman letak geografis di suatu wilayah.",
+     "Pemahaman budaya yang berbeda di setiap daerah.",
+     "Kemampuan literasi teknologi masyarakat yang rendah."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Letak geografis, budaya, dan literasi teknologi memengaruhi penerimaan informasi; transaksi digital bukan faktor penerimaan. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Perhatikan kutipan artikel berikut!\n\nSetara Institute melaporkan perusakan dan penolakan pendirian tempat ibadah menempati lima urutan teratas dalam kategori jenis pelanggaran Kebebasan Beragama/Berkeyakinan (KBB) terbanyak sepanjang periode 2007-2022. Direktur Riset Setara Institute mengatakan sepanjang periode 2007-2022 terjadi 140 peristiwa perusakan dan 90 peristiwa penolakan rumah ibadah. Sejak Januari-September 2022 terdapat 32 peristiwa gangguan rumah ibadah. Angka ini cukup tinggi bila dibandingkan dengan data manual pada kategori yang sama dalam lima tahun terakhir.\n\nSumber: https://tirto.id/setara-institute-catat-140-perusakan-90-penolakan-rumah-ibadah-gyGc\n\n[pertanyaan]\n\nManakah pernyataan berikut yang menunjukkan sikap kritis untuk mewujudkan kehidupan masyarakat multikultural terkait kasus tersebut?\n\nPilihlah semua jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Mengatur jarak minimum pembangunan rumah ibadah antarumat beragama yang berbeda untuk meminimalkan konflik.",
+     "Mengadakan dialog antarumat beragama untuk membahas pembatasan aturan mengenai pembangunan rumah ibadah di setiap daerah.",
+     "Memetakan konflik terkait masalah pembangunan rumah ibadah dan merencanakan proses resolusi yang sesuai.",
+     "Melibatkan tokoh agama, tokoh daerah, dan masyarakat sipil dalam mempromosikan kebhinekaan dalam keberagaman.",
+     "Meminta pemerintah meninjau ulang peraturan pemerintah untuk semakin mendukung kebebasan hak dalam membangun rumah ibadah."
+    ]
+   },
+   "correct_answer": [
+    "Memetakan konflik terkait masalah pembangunan rumah ibadah dan merencanakan proses resolusi yang sesuai.",
+    "Melibatkan tokoh agama, tokoh daerah, dan masyarakat sipil dalam mempromosikan kebhinekaan dalam keberagaman.",
+    "Meminta pemerintah meninjau ulang peraturan pemerintah untuk semakin mendukung kebebasan hak dalam membangun rumah ibadah."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sikap kritis: memetakan konflik, melibatkan tokoh, mendorong kebijakan yang menjamin kebebasan; bukan membatasi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Penelitian kualitatif mengacu pada pendekatan penelitian yang menekankan pada pemahaman mendalam tentang fenomena sosial, budaya, atau perilaku manusia.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, manakah pernyataan yang menunjukkan urutan proses tahapan penelitian kualitatif yang sistematis yang dilakukan peneliti?\n\nPilihlah semua jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Menyusun hipotesis terlebih dahulu sebelum mengumpulkan data.",
+     "Menyusun panduan wawancara sebelum merumuskan pertanyaan penelitian.",
+     "Menentukan populasi dan sampel sebelum mengumpulkan data.",
+     "Membuat rumusan pertanyaan penelitian sebelum menentukan populasi dan sampel.",
+     "Memutuskan teknik pengolahan data sebelum menentukan metode penelitian."
+    ]
+   },
+   "correct_answer": [
+    "Menentukan populasi dan sampel sebelum mengumpulkan data.",
+    "Membuat rumusan pertanyaan penelitian sebelum menentukan populasi dan sampel."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Rumusan pertanyaan sebelum populasi/sampel, lalu pengumpulan data; hipotesis dan statistik khas kuantitatif. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Terdapat dua peneliti sosial yang ingin memahami dampak penggunaan media sosial terhadap interaksi sosial remaja di kota-kota besar. Masing-masing menggunakan pendekatan berikut:\n\nAndi menerapkan pendekatan kuantitatif dengan menyebar kuesioner/angket tertutup kepada 200 responden,\n\nYuli menerapkan pendekatan kualitatif dengan melakukan wawancara mendalam pada 10 remaja aktif pengguna media sosial.\n\n[pertanyaan]\n\nBerdasarkan pernyataan diatas, manakah pengolahan data yang sesuai dengan ilustrasi tersebut?\n\nPilihlah Sesuai atau Tidak Sesuai pada setiap pernyataan!",
+   "options": {
+    "statements": [
+     "Data dari kuesioner/angket yang dikumpulkan Andi dalam penelitian kuantitatif diolah menggunakan analisis statistik.",
+     "Hasil wawancara mendalam pada penelitian yang Yuli lakukan diolah dengan memberikan kode berupa angka-angka.",
+     "Andi perlu mengolah data menggunakan perangkat lunak statistik seperti SPSS atau Excel.",
+     "Dalam penelitian yang Yuli lakukan, makna dan konteks dari jawaban menjadi fokus utama data yang analisis."
+    ],
+    "answer_labels": [
+     "Sesuai",
+     "Tidak Sesuai"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kuantitatif: statistik, SPSS/Excel; kualitatif: makna dan konteks, bukan kode angka. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/44728_4ee229e926a6724ebe7275557e181be2.png]\n\nPemerintah Kota Maju baru saja menyetujui proyek pembangunan kompleks apartemen mewah di tengah kawasan perkotaan yang telah lama ada. Kawasan tersebut dihuni oleh keluarga berpenghasilan rendah yang telah menetap dari generasi ke generasi. Saat ini masyarakat di kawasan tersebut menghadapi ancaman penggusuran, namun ironisnya mereka merasa tidak dilibatkan dalam proses perencanaan. Protes akhirnya muncul, mulai dari aksi yang awalnya damai hingga menjadi konfrontatif. Masyarakat menuntut perlakuan yang adil dan meminta ganti rugi yang layak apabila digusur.\n\n[pertanyaan]\n\nApakah konflik yang terjadi pada ilustrasi tersebut?\n\nPilihlah semua jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Konflik kepentingan antara kelompok yang tidak setara secara ekonomi.",
+     "Konflik struktural akibat akses yang tidak setara dalam pengambilan keputusan.",
+     "Konflik interpersonal antar individu dengan komunitas yang sama.",
+     "Konflik budaya yang didasarkan atas latar belakang etnis yang berbeda.",
+     "Konflik nilai antara cara hidup tradisional dan tujuan pembangunan modern."
+    ]
+   },
+   "correct_answer": [
+    "Konflik kepentingan antara kelompok yang tidak setara secara ekonomi.",
+    "Konflik struktural akibat akses yang tidak setara dalam pengambilan keputusan."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Konflik kepentingan dan struktural akibat akses keputusan tak setara. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Desa Sigeru selama ini mengandalkan pertanian subsistem dan terkadang masih dapat dijumpai sistem barter. Dalam dua dekade terakhir, jalan baru telah dibangun yang membuka akses dari desa tersebut menuju pusat kota terdekat. Koneksi ini telah meningkatkan keterbukaan pasar, memperkenalkan teknologi digital kepada kaum muda, dan secara bertahap mulai menggeser nilai-nilai tradisional serta struktur keluarga. Beberapa orang tua mulai khawatir tentang pergeseran nilai komunitas dan meningkatnya perilaku individualis di kalangan generasi muda.\n\n[pertanyaan]\n\nProses sosiologis apakah yang terjadi di desa pada situasi di atas?",
+   "options": {
+    "choices": [
+     "Penyimpangan sosial yang disebabkan oleh runtuhnya nilai norma tradisional yang telah dilestarikan turun temurun.",
+     "Perubahan budaya melalui pengenalan nilai-nilai dan praktik baru dari sumber eksternal yang tidak terbatas.",
+     "Perubahan sosial yang dipicu oleh transformasi teknologi dan ekonomi yang memengaruhi kehidupan komunitas.",
+     "Mobilitas sosial yang dihasilkan dari peningkatan peluang ekonomi akibat dari interaksi eksternal.",
+     "Gegar budaya akibat keterlambatan adaptasi lembaga tradisional terhadap perubahan modernisasi yang cepat."
+    ]
+   },
+   "correct_answer": "Perubahan sosial yang dipicu oleh transformasi teknologi dan ekonomi yang memengaruhi kehidupan komunitas.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Perubahan sosial karena transformasi teknologi dan ekonomi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Arti merupakan murid SMA yang memiliki kebiasaan berkomunikasi dengan teman-teman dari berbagai negara melalui media sosial. Ia juga belajar Bahasa Korea dan Jepang menggunakan aplikasi bahasa online, berbelanja berbagai merek internasional melalui situs e-commerce, dan menonton tayangan global melalui layanan streaming online. Arti juga bergabung dengan bootcamp virtual (pelatihan intensif daring) bersama peserta dari berbagai negara. Aktivitas kesehariannya dilakukan dan dibentuk oleh akses instan budaya, pengetahuan dan komunikasi global.\n\n[pertanyaan]\n\nManakah pernyataan yang tepat untuk menggambarkan konsep globalisasi dan masyarakat digital sesuai kasus tersebut?\n\nPilihlah Tepat atau Tidak Tepat untuk setiap pernyataan!",
+   "options": {
+    "statements": [
+     "Globalisasi memfasilitasi pertukaran budaya dan interaksi lintas negara melalui teknologi digital.",
+     "Masyarakat digital mendorong penyebaran budaya lokal sambil menolak pengaruh budaya luar.",
+     "Internet memungkinkan individu untuk mengakses pendidikan global, pasar, dan jaringan secara cepat.",
+     "Globalisasi dan platform digital mengaburkan batas-batas wilayah dan menciptakan komunitas global."
+    ],
+    "answer_labels": [
+     "Tepat",
+     "Tidak Tepat"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Globalisasi dan masyarakat digital: B keliru karena menolak budaya luar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Giri Kriya merupakan UMKM kerajinan tangan yang berada di pelosok desa. Baru-baru ini usaha tersebut viral di media sosial yang mengakibatkan omzet kerajinannya naik signifikan. Satu tahun belakangan ini, pemilik usaha memanfaatkan media sosial dan e-commerce untuk memasarkan produk lintas negara, sehingga akhirnya dikenal dan mendapatkan banyak order. Namun, beberapa pengrajin di desa yang tidak akrab dengan teknologi digital merasa tertinggal dan kesulitan untuk mengikuti tren pemasaran online.\n\n[pertanyaan]\n\nBerdasarkan kasus tersebut, manakah pernyataan yang menunjukkan dampak globalisasi di era digital terhadap kehidupan masyarakat?",
+   "options": {
+    "choices": [
+     "Era digital menghilangkan pentingnya pelestarian budaya.",
+     "Globalisasi dapat melemahkan interaksi sosial di antara usaha kecil.",
+     "Penggunaan internet mendorong komunitas desa menolak kerajinan tradisional.",
+     "Era digital membuka peluang ekonomi, tetapi menciptakan ketidaksetaraan.",
+     "Globalisasi membatasi produk lokal karena bersaing ketat dengan produk asing."
+    ]
+   },
+   "correct_answer": "Era digital membuka peluang ekonomi, tetapi menciptakan ketidaksetaraan.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Era digital membuka peluang ekonomi sekaligus ketidaksetaraan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Di SMA Tarumaju, beberapa guru dan orang tua mulai gelisah dengan perubahan identitas dan gaya hidup murid. Dari hari ke hari, semakin banyak murid yang terpengaruh oleh tren di media sosial. beberapa diantara mereka mulai mengadopsi gaya hidup hedon dan membandingkan diri mereka dengan influencer (pemengaruh). Murid yang lain kecanduan game online sehingga berakibat pada penurunan kinerja akademis dan berkurangnya interaksi sosial di dunia nyata.\n\n[pertanyaan]\n\nApakah solusi yang tepat untuk mengatasi permasalahan sosial tersebut?",
+   "options": {
+    "choices": [
+     "Melarang akses ke semua media sosial khususnya di lingkungan sekolah.",
+     "Mempromosikan literasi digital dan pemikiran kritis dalam kurikulum sekolah.",
+     "Mendorong murid untuk menerima tren media sosial agar tetap up to date.",
+     "Membatasi akses internet hanya untuk kegiatan dan aktivitas akademik.",
+     "Mengizinkan penggunaan internet tanpa batas untuk mendorong kreativitas."
+    ]
+   },
+   "correct_answer": "Mempromosikan literasi digital dan pemikiran kritis dalam kurikulum sekolah.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Literasi digital dan berpikir kritis. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Objek kajian sosiologi memiliki karakteristik yang berbeda dibandingkan dengan cabang ilmu lainnya. Berdasarkan pernyataan berikut, manakah yang paling tepat menggambarkan objek kajian sosiologi?",
+   "options": {
+    "choices": [
+     "Gempa bumi berkekuatan 7,7 yang terjadi di Myanmar dan terasa hingga Thailand pada 28 Maret 2025 sebagai akibat pergeseran lempeng bumi.",
+     "Kecanduan teknologi di kalangan generasi muda yang mengubah cara berpikir, berperilaku, dan berinteraksi dalam kehidupan sehari-hari.",
+     "Long COVID yang menyebabkan gangguan kesehatan fisik dan mental selama berbulan-bulan pada sebagian besar penyintas COVID-19.",
+     "Aktivitas vulkanik yang menyebabkan kerusakan infrastruktur dan memaksa masyarakat mengungsi dari daerah rawan bencana.",
+     "Penyebaran virus baru yang menimbulkan krisis kesehatan global dan berdampak pada sistem imun tubuh manusia."
+    ]
+   },
+   "correct_answer": "Kecanduan teknologi di kalangan generasi muda yang mengubah cara berpikir, berperilaku, dan berinteraksi dalam kehidupan sehari-hari.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Objek sosiologi: interaksi dan perilaku sosial. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/30325_e3d27786ce80720effc4d634c3f05e66.png]\n\nSumber: https://indonesia.go.id/mediapublik/detail/2385\n\nAnjuran pada infografis tersebut mencerminkan adanya gejala sosial yang timbul akibat penggunaan internet yang tidak terkontrol oleh anak-anak.\n\n[pertanyaan]\n\nManakah dari pernyataan berikut yang paling tepat menggambarkan gejala sosial dalam infografis tersebut?",
+   "options": {
+    "statements": [
+     "Penggunaan internet pada anak perlu diawasi oleh orang tua agar anak tidak mudah terpapar konten negatif.",
+     "Pola asuh yang terlalu longgar terhadap penggunaan internet dapat memengaruhi pembentukan kepribadian anak.",
+     "Anak-anak merupakan salah satu kelompok pengguna internet terbesar di Indonesia dan dapat diklasifikasikan berdasarkan jenjang usia."
+    ],
+    "answer_labels": [
+     "Sesuai",
+     "Tidak Sesuai"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "A dan B sejalan dengan anjuran pendampingan; infografis tidak menyebut kelompok pengguna terbesar. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/31794_7423911a8dc05c2d895bd274745e75ee.png]\n\nSeorang murid ingin melakukan penelitian sosial sederhana mengenai pengaruh pergaulan sebaya terhadap kelekatan hubungan antar anggota keluarga di kalangan remaja. Ia telah merancang beberapa langkah awal, yaitu:\n\nMerumuskan masalah: Apakah terdapat hubungan antara pergaulan sebaya dengan kelekatan hubungan antar anggota keluarga?\n\nMenyusun pertanyaan terbuka sebanyak sepuluh butir untuk menggali pengalaman responden.\n\nMengolah jawaban informan menjadi bentuk angka dan menganalisisnya dengan aplikasi statistik.\n\n[pertanyaan]\n\nBerdasarkan langkah-langkah tersebut, manakah pernyataan yang tepat untuk menyempurnakan penelitian tersebut?\n\nPilihlah jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Peneliti perlu memperjelas rumusan masalah agar sesuai dengan pengalaman sosial remaja dalam berinteraksi dengan keluarga dan teman sebaya.",
+     "Peneliti perlu mengubah jenis pertanyaan menjadi pertanyaan tertutup agar data lebih mudah dianalisis secara statistik.",
+     "Peneliti perlu menyesuaikan kembali isi penelitian agar tidak terlalu rumit dan tetap sesuai dengan kemampuan.",
+     "Peneliti perlu menentukan jenis dan jumlah sampel terlebih dahulu sebelum menyusun instrumen pengumpulan data.",
+     "Peneliti sebaiknya menggunakan metode observasi partisipatif untuk menggantikan instrumen pertanyaan terbuka."
+    ]
+   },
+   "correct_answer": [
+    "Peneliti perlu memperjelas rumusan masalah agar sesuai dengan pengalaman sosial remaja dalam berinteraksi dengan keluarga dan teman sebaya.",
+    "Peneliti perlu mengubah jenis pertanyaan menjadi pertanyaan tertutup agar data lebih mudah dianalisis secara statistik."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Rumusan masalah perlu diperjelas; pertanyaan tertutup agar sesuai analisis statistik. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/03483_364f8c4813a533c35b6d48436a4f64d4.png]\n\nKota Praja merupakan kota multikultural yang memiliki banyak komunitas. Baru-baru ini di kota tersebut terjadi konflik antara penduduk lama dengan pendatang terkait dengan penggunaan ruang publik untuk kegiatan budaya. Penduduk lama merasa tradisi turun- temurun mereka mulai dipinggirkan, sedangkan pendatang mengklaim kebutuhan aktivitas mereka diabaikan. Ketegangan meningkat di media sosial melalui perang tagar dan mulai mengarah pada protes dan ancaman kekerasan. Pemerintah setempat berada di bawah tekanan untuk mengembalikan kedamaian dan mencegah eskalasi konflik lebih lanjut.\n\n[pertanyaan]\n\nApa rekomendasi yang dapat diberikan untuk menurunkan tensi konflik berdasarkan kasus tersebut?\n\nPilihlah jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Menegakkan regulasi ketat untuk melarang acara budaya guna menghindari bentrokan antar masyarakat.",
+     "Membentuk forum yang dipimpin oleh komunitas untuk pengambilan keputusan partisipatif tentang penggunaan ruang publik.",
+     "Memfasilitasi dialog komunitas yang inklusif dengan melibatkan kedua pihak untuk membangun saling pengertian",
+     "Menggunakan mediasi oleh pihak ketiga yang netral dan terlatih tentang kepekaan budaya.",
+     "Memisahkan kelompok secara permanen ke kawasan yang berbeda untuk mengurangi interaksi."
+    ]
+   },
+   "correct_answer": [
+    "Membentuk forum yang dipimpin oleh komunitas untuk pengambilan keputusan partisipatif tentang penggunaan ruang publik.",
+    "Memfasilitasi dialog komunitas yang inklusif dengan melibatkan kedua pihak untuk membangun saling pengertian",
+    "Menggunakan mediasi oleh pihak ketiga yang netral dan terlatih tentang kepekaan budaya."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Forum partisipatif, dialog inklusif, mediasi netral. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/07727_fe7cfd284925bc5b28bd8662f4411116.png]\n\nGelombang Korea (Hallyu) telah berkembang dan menyebar pesat satu dekade ini. Musik K-Pop, Drama Korea, mode, makanan dan tren gaya hidup banyak digandrungi anak muda di Indonesia. Pada satu sisi budaya ini memberikan inspirasi budaya baru dan konektivitas global. Di sisi lain, budaya ini juga memengaruhi perilaku remaja, mulai dari konsumerisme berlebih terhadap barang- barang bermerek, pengabaian produk lokal dan standar kecantikan yang tidak realistis. Beberapa kalangan mulai mengungkapkan keprihatinan atas pergeseran nilai dan identitas di kalangan remaja.\n\n[pertanyaan]\n\nManakah respon kritis yang tepat untuk menanggapi perubahan sosial tersebut?",
+   "options": {
+    "statements": [
+     "Mengikuti tren tanpa syarat sebagai bagian dari masyarakat global.",
+     "Mendorong refleksi diri dan literasi media untuk memahami pengaruh\n\nbudaya.",
+     "Menyeimbangkan penghargaan terhadap tren Korea dengan dukungan untuk budaya lokal."
+    ],
+    "answer_labels": [
+     "Tepat",
+     "Tidak Tepat"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Respons kritis: literasi media dan menyeimbangkan dengan budaya lokal. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/61736_6a0e1813b36426e2fd8f11915db82153.png]\n\nSumber: https://infografis.okezone.com/detail/778527/kadang-tak-disadari-ini-jenis-jenis-kerusakan-lingkungan-hidup\n\n[pertanyaan]\n\nTentukan Sesuai atau Tidak Sesuai pada peran ilmu sosiologi untuk menyikapi kasus pada infografis berikut!",
+   "options": {
+    "statements": [
+     "Meneliti dampak kerusakan lingkungan terhadap terjadinya perubahan perilaku sosial masyarakat.",
+     "Menganalisis proses peluruhan gas rumah kaca di atmosfer untuk mengurangi pemanasan global.",
+     "Mendorong pemberdayaan masyarakat di bidang pengelolaan sampah melalui komunitas bank sampah."
+    ],
+    "answer_labels": [
+     "Sesuai",
+     "Tidak Sesuai"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sosiologi meneliti perilaku sosial dan pemberdayaan; peluruhan gas rumah kaca ranah sains. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan kutipan jurnal berikut!\n\nFitur account switching di media sosial memungkinkan pengguna memiliki lebih dari satu akun. Hal ini melatarbelakangi maraknya penggunaan akun alter di media sosial. Akun alter biasanya dibuat untuk membangun sisi personalitas lain pengguna agar dikenal oleh banyak orang. Akibatnya, banyak akun anonim atau akun palsu yang menampilkan sisi lain dari penggunanya. Penalaran remaja yang belum sempurna dapat membuat mereka kesulitan memanfaatkan akun alter dengan baik.\n\nHasil penelitian menemukan bahwa ketika menggunakan akun utama remaja cenderung menampilkan diri yang ideal. Mereka menunjukkan identitas asli mereka secara jelas. Sementara itu, pada akun alter, remaja menyusun profil dengan membangun identitas baru yang tidak menampilkan identitas asli mereka secara jelas.\n\nDisadur dari:\n\nhttps://ejournal3.undip.ac.id/index.php/interaksi-online/article/download/42399/30466\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, apakah dampak negatif paling utama dari fenomena identitas multidimensi terhadap individu?",
+   "options": {
+    "choices": [
+     "Ketergantungan pada respons sosial untuk membentuk rasa percaya diri dalam berinteraksi.",
+     "Keinginan berlebihan untuk tampil sempurna dalam berbagai platform media sosial yang digunakan.",
+     "Kesulitan menjalin hubungan pertemanan yang terbuka karena tekanan untuk menjaga citra tertentu.",
+     "Ketidakmampuan membedakan antara citra diri ideal dan jati diri yang sebenarnya secara konsisten.",
+     "Kecenderungan menarik diri dari lingkungan sosial karena khawatir tidak sesuai ekspektasi publik."
+    ]
+   },
+   "correct_answer": "Ketidakmampuan membedakan antara citra diri ideal dan jati diri yang sebenarnya secara konsisten.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sulit membedakan citra ideal dan jati diri. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah tim pengabdian masyarakat dari perguruan tinggi mengembangkan model pengelolaan sampah berbasis partisipasi warga di sebuah kelurahan padat penduduk. Model ini menggabungkan pemilahan sampah rumah tangga, program bank sampah, serta edukasi rutin tentang pengurangan sampah plastik.\n\nSetelah diterapkan selama enam bulan, terjadi penurunan signifikan jumlah sampah dan peningkatan kesadaran warga terhadap lingkungan. Melihat dampak positifnya, model ini mulai diadaptasi oleh beberapa sekolah sebagai bagian dari pendidikan karakter dan kebijakan lingkungan.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, jenis penelitian sosial yang sesuai adalah ….",
+   "options": {
+    "choices": [
+     "Eksploratif – untuk menggambarkan realitas sosial yang belum diketahui secara jelas.",
+     "Verifikatif – untuk menguji kebenaran suatu teori dalam situasi sosial tertentu.",
+     "Deskriptif – untuk memetakan tingkat pengelolaan di berbagai sekolah secara statistik.",
+     "Praktis – untuk memberikan solusi nyata terhadap persoalan sosial yang diteliti.",
+     "Teoritis – untuk merumuskan konsep-konsep baru dalam memahami perilaku menyimpang."
+    ]
+   },
+   "correct_answer": "Praktis – untuk memberikan solusi nyata terhadap persoalan sosial yang diteliti.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Penelitian praktis memberi solusi nyata. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/58416_a01602f28781d1bc0c465e580f17a2f2.png]\n\nDi sebuah kota besar, terdapat komunitas pemuda bernama \"Gerak Kota\". Komunitas ini dibentuk oleh anak-anak muda dari latar belakang sosial yang beragam seperti mahasiswa, buruh, seniman jalanan, dan pengusaha muda. Mereka tidak memiliki hubungan kekerabatan atau kesamaan daerah asal, namun terhubung oleh cita-cita yang sama, yaitu mengadvokasi ruang kota yang inklusif dan mendorong ekspresi budaya. Kegiatan mereka meliputi diskusi rutin, pertunjukan seni, dan kampanye sosial melalui media digital.\n\n[pertanyaan]\n\nBerdasarkan karakteristik tersebut, apakah jenis kelompok sosial komunitas Gerak Kota?",
+   "options": {
+    "choices": [
+     "Kelompok primer, karena interaksi anggotanya bersifat akrab dan informal.",
+     "Kelompok okupasional, karena terdiri atas individu dari berbagai latar pekerjaan.",
+     "Kelompok etnis, karena anggotanya memiliki latar budaya yang sama.",
+     "Kelompok sekunder, karena terbentuk atas dasar tujuan dan kepentingan bersama.",
+     "Kerumunan sosial, karena terbentuk secara spontan dari masyarakat sekitar."
+    ]
+   },
+   "correct_answer": "Kelompok sekunder, karena terbentuk atas dasar tujuan dan kepentingan bersama.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kelompok sekunder: tujuan dan kepentingan bersama. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/16501_045fb614dd508654fcc4fe5cff636c32.png]\n\nLina adalah seorang mahasiswa yang aktif menggunakan media digital untuk mengakses berbagai konten gaya hidup dan hiburan dari luar negeri. Ia sering mengikuti influencer global yang menampilkan gaya hidup mewah, tren kecantikan, dan standar hidup serba instan. Tanpa disadari, Lina mulai mengubah penampilan, pola konsumsi, serta cara berbicara agar mirip dengan figur publik tersebut. Ia juga mulai merasa tidak percaya diri dengan kehidupannya sendiri dan jarang terlibat dalam kegiatan sosial di kampus. Teman-temannya khawatir karena Lina semakin menjauh dari interaksi nyata dan lebih banyak meniru budaya luar secara berlebihan tanpa mempertimbangkan nilai-nilai lokal maupun kondisi dirinya.\n\n[pertanyaan]\n\nApa saja langkah atau sikap kritis yang dapat dilakukan untuk menghindari dampak negatif globalisasi seperti yang dialami Lina?",
+   "options": {
+    "choices": [
+     "Mengadopsi pengaruh global secara selektif sambil mempertahankan identitas budaya lokal.",
+     "Sepenuhnya mengisolasi diri dari tren global untuk menghindari dampak negatif yang menyertainya.",
+     "Mendorong penggunaan media sosial untuk mempromosikan nilai-nilai budaya lokal.",
+     "Mengembangkan literasi media untuk menyaring konten secara kritis dan bertanggung jawab.",
+     "Meniru budaya global sepenuhnya agar diterima dalam pergaulan modern sebagai bentuk adaptasi."
+    ]
+   },
+   "correct_answer": [
+    "Mengadopsi pengaruh global secara selektif sambil mempertahankan identitas budaya lokal.",
+    "Mendorong penggunaan media sosial untuk mempromosikan nilai-nilai budaya lokal.",
+    "Mengembangkan literasi media untuk menyaring konten secara kritis dan bertanggung jawab."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Selektif, promosi budaya lokal, literasi media. [Kunci buatan Claude.]"
+  }
+ ]
+}

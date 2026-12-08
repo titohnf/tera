@@ -1,6 +1,6 @@
 {
  "format": "tera/butir-impor@1",
- "catatan": "Sosiologi Paket 1. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "catatan": "Try Out TKA Sosiologi SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
  "butir": [
   {
    "type": "mcq_single",
@@ -14,11 +14,11 @@
      "Kumulatif."
     ]
    },
-   "correct_answer": "Teoritis.",
+   "correct_answer": "Kumulatif.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Teori terus disempurnakan: ciri kumulatif. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -38,7 +38,7 @@
    },
    "correct_answer": {
     "answers": [
-     true,
+     false,
      true,
      true,
      true
@@ -48,7 +48,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Letak geografis, budaya, dan literasi teknologi memengaruhi penerimaan informasi; transaksi digital bukan faktor penerimaan. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "mcq_multi",
@@ -63,13 +63,14 @@
     ]
    },
    "correct_answer": [
-    "Mengatur jarak minimum pembangunan rumah ibadah antarumat beragama yang berbeda untuk meminimalkan konflik.",
-    "Mengadakan dialog antarumat beragama untuk membahas pembatasan aturan mengenai pembangunan rumah ibadah di setiap daerah."
+    "Memetakan konflik terkait masalah pembangunan rumah ibadah dan merencanakan proses resolusi yang sesuai.",
+    "Melibatkan tokoh agama, tokoh daerah, dan masyarakat sipil dalam mempromosikan kebhinekaan dalam keberagaman.",
+    "Meminta pemerintah meninjau ulang peraturan pemerintah untuk semakin mendukung kebebasan hak dalam membangun rumah ibadah."
    ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Sikap kritis: memetakan konflik, melibatkan tokoh, mendorong kebijakan yang menjamin kebebasan; bukan membatasi. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_multi",
@@ -84,13 +85,13 @@
     ]
    },
    "correct_answer": [
-    "Menyusun hipotesis terlebih dahulu sebelum mengumpulkan data.",
-    "Menyusun panduan wawancara sebelum merumuskan pertanyaan penelitian."
+    "Menentukan populasi dan sampel sebelum mengumpulkan data.",
+    "Membuat rumusan pertanyaan penelitian sebelum menentukan populasi dan sampel."
    ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Rumusan pertanyaan sebelum populasi/sampel, lalu pengumpulan data; hipotesis dan statistik khas kuantitatif. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "statement_grid",
@@ -111,7 +112,7 @@
    "correct_answer": {
     "answers": [
      true,
-     true,
+     false,
      true,
      true
     ],
@@ -120,7 +121,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Kuantitatif: statistik, SPSS/Excel; kualitatif: makna dan konteks, bukan kode angka. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "mcq_multi",
@@ -141,7 +142,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Konflik kepentingan dan struktural akibat akses keputusan tak setara. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "mcq_single",
@@ -155,11 +156,11 @@
      "Gegar budaya akibat keterlambatan adaptasi lembaga tradisional terhadap perubahan modernisasi yang cepat."
     ]
    },
-   "correct_answer": "Penyimpangan sosial yang disebabkan oleh runtuhnya nilai norma tradisional yang telah dilestarikan turun temurun.",
+   "correct_answer": "Perubahan sosial yang dipicu oleh transformasi teknologi dan ekonomi yang memengaruhi kehidupan komunitas.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Perubahan sosial karena transformasi teknologi dan ekonomi. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -180,7 +181,7 @@
    "correct_answer": {
     "answers": [
      true,
-     true,
+     false,
      true,
      true
     ],
@@ -189,7 +190,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Globalisasi dan masyarakat digital: B keliru karena menolak budaya luar. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -203,11 +204,11 @@
      "Globalisasi membatasi produk lokal karena bersaing ketat dengan produk asing."
     ]
    },
-   "correct_answer": "Era digital menghilangkan pentingnya pelestarian budaya.",
+   "correct_answer": "Era digital membuka peluang ekonomi, tetapi menciptakan ketidaksetaraan.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Era digital membuka peluang ekonomi sekaligus ketidaksetaraan. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -221,11 +222,11 @@
      "Mengizinkan penggunaan internet tanpa batas untuk mendorong kreativitas."
     ]
    },
-   "correct_answer": "Melarang akses ke semua media sosial khususnya di lingkungan sekolah.",
+   "correct_answer": "Mempromosikan literasi digital dan pemikiran kritis dalam kurikulum sekolah.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Literasi digital dan berpikir kritis. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -239,11 +240,11 @@
      "Penyebaran virus baru yang menimbulkan krisis kesehatan global dan berdampak pada sistem imun tubuh manusia."
     ]
    },
-   "correct_answer": "Gempa bumi berkekuatan 7,7 yang terjadi di Myanmar dan terasa hingga Thailand pada 28 Maret 2025 sebagai akibat pergeseran lempeng bumi.",
+   "correct_answer": "Kecanduan teknologi di kalangan generasi muda yang mengubah cara berpikir, berperilaku, dan berinteraksi dalam kehidupan sehari-hari.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Objek sosiologi: interaksi dan perilaku sosial. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -264,14 +265,14 @@
     "answers": [
      true,
      true,
-     true
+     false
     ],
     "grading_mode": "proportional"
    },
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "A dan B sejalan dengan anjuran pendampingan; infografis tidak menyebut kelompok pengguna terbesar. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "mcq_multi",
@@ -292,7 +293,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Rumusan masalah perlu diperjelas; pertanyaan tertutup agar sesuai analisis statistik. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "mcq_multi",
@@ -307,13 +308,14 @@
     ]
    },
    "correct_answer": [
-    "Menegakkan regulasi ketat untuk melarang acara budaya guna menghindari bentrokan antar masyarakat.",
-    "Membentuk forum yang dipimpin oleh komunitas untuk pengambilan keputusan partisipatif tentang penggunaan ruang publik."
+    "Membentuk forum yang dipimpin oleh komunitas untuk pengambilan keputusan partisipatif tentang penggunaan ruang publik.",
+    "Memfasilitasi dialog komunitas yang inklusif dengan melibatkan kedua pihak untuk membangun saling pengertian",
+    "Menggunakan mediasi oleh pihak ketiga yang netral dan terlatih tentang kepekaan budaya."
    ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Forum partisipatif, dialog inklusif, mediasi netral. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -332,7 +334,7 @@
    },
    "correct_answer": {
     "answers": [
-     true,
+     false,
      true,
      true
     ],
@@ -341,7 +343,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Respons kritis: literasi media dan menyeimbangkan dengan budaya lokal. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -361,7 +363,7 @@
    "correct_answer": {
     "answers": [
      true,
-     true,
+     false,
      true
     ],
     "grading_mode": "proportional"
@@ -369,10 +371,10 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Sosiologi meneliti perilaku sosial dan pemberdayaan; peluruhan gas rumah kaca ranah sains. [Kunci buatan Claude.]"
   },
   {
-   "type": "mcq_multi",
+   "type": "mcq_single",
    "prompt": "Perhatikan kutipan jurnal berikut!\n\nFitur account switching di media sosial memungkinkan pengguna memiliki lebih dari satu akun. Hal ini melatarbelakangi maraknya penggunaan akun alter di media sosial. Akun alter biasanya dibuat untuk membangun sisi personalitas lain pengguna agar dikenal oleh banyak orang. Akibatnya, banyak akun anonim atau akun palsu yang menampilkan sisi lain dari penggunanya. Penalaran remaja yang belum sempurna dapat membuat mereka kesulitan memanfaatkan akun alter dengan baik.\n\nHasil penelitian menemukan bahwa ketika menggunakan akun utama remaja cenderung menampilkan diri yang ideal. Mereka menunjukkan identitas asli mereka secara jelas. Sementara itu, pada akun alter, remaja menyusun profil dengan membangun identitas baru yang tidak menampilkan identitas asli mereka secara jelas.\n\nDisadur dari:\n\nhttps://ejournal3.undip.ac.id/index.php/interaksi-online/article/download/42399/30466\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, apakah dampak negatif paling utama dari fenomena identitas multidimensi terhadap individu?",
    "options": {
     "choices": [
@@ -383,14 +385,11 @@
      "Kecenderungan menarik diri dari lingkungan sosial karena khawatir tidak sesuai ekspektasi publik."
     ]
    },
-   "correct_answer": [
-    "Ketergantungan pada respons sosial untuk membentuk rasa percaya diri dalam berinteraksi.",
-    "Keinginan berlebihan untuk tampil sempurna dalam berbagai platform media sosial yang digunakan."
-   ],
+   "correct_answer": "Ketidakmampuan membedakan antara citra diri ideal dan jati diri yang sebenarnya secara konsisten.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Sulit membedakan citra ideal dan jati diri. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "mcq_single",
@@ -404,11 +403,11 @@
      "Teoritis – untuk merumuskan konsep-konsep baru dalam memahami perilaku menyimpang."
     ]
    },
-   "correct_answer": "Eksploratif – untuk menggambarkan realitas sosial yang belum diketahui secara jelas.",
+   "correct_answer": "Praktis – untuk memberikan solusi nyata terhadap persoalan sosial yang diteliti.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Penelitian praktis memberi solusi nyata. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -422,14 +421,14 @@
      "Kerumunan sosial, karena terbentuk secara spontan dari masyarakat sekitar."
     ]
    },
-   "correct_answer": "Kelompok primer, karena interaksi anggotanya bersifat akrab dan informal.",
+   "correct_answer": "Kelompok sekunder, karena terbentuk atas dasar tujuan dan kepentingan bersama.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Kelompok sekunder: tujuan dan kepentingan bersama. [Kunci buatan Claude.]"
   },
   {
-   "type": "mcq_single",
+   "type": "mcq_multi",
    "prompt": "[gambar: @@16501_045fb614dd508654fcc4fe5cff636c32.png@@]\n\nLina adalah seorang mahasiswa yang aktif menggunakan media digital untuk mengakses berbagai konten gaya hidup dan hiburan dari luar negeri. Ia sering mengikuti influencer global yang menampilkan gaya hidup mewah, tren kecantikan, dan standar hidup serba instan. Tanpa disadari, Lina mulai mengubah penampilan, pola konsumsi, serta cara berbicara agar mirip dengan figur publik tersebut. Ia juga mulai merasa tidak percaya diri dengan kehidupannya sendiri dan jarang terlibat dalam kegiatan sosial di kampus. Teman-temannya khawatir karena Lina semakin menjauh dari interaksi nyata dan lebih banyak meniru budaya luar secara berlebihan tanpa mempertimbangkan nilai-nilai lokal maupun kondisi dirinya.\n\n[pertanyaan]\n\nApa saja langkah atau sikap kritis yang dapat dilakukan untuk menghindari dampak negatif globalisasi seperti yang dialami Lina?",
    "options": {
     "choices": [
@@ -440,11 +439,15 @@
      "Meniru budaya global sepenuhnya agar diterima dalam pergaulan modern sebagai bentuk adaptasi."
     ]
    },
-   "correct_answer": "Mengadopsi pengaruh global secara selektif sambil mempertahankan identitas budaya lokal.",
+   "correct_answer": [
+    "Mengadopsi pengaruh global secara selektif sambil mempertahankan identitas budaya lokal.",
+    "Mendorong penggunaan media sosial untuk mempromosikan nilai-nilai budaya lokal.",
+    "Mengembangkan literasi media untuk menyaring konten secara kritis dan bertanggung jawab."
+   ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Selektif, promosi budaya lokal, literasi media. [Kunci buatan Claude.]"
   }
  ]
 }
