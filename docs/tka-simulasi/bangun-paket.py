@@ -46,7 +46,7 @@ for s in data['soal']:
         pern = []
         for r in baris[1:]:
             cel = re.findall(r'<td[^>]*>(.*?)</td>', r, re.S); pern.append(teks(cel[1]))
-        lab = ['Benar', 'Salah']
+        hc = re.findall(r'<td[^>]*>(.*?)</td>', baris[0], re.S); lab = [teks(hc[-2]), teks(hc[-1])]
         assert len(pern) == len(jawab), (n, pern)
         tipe = 'statement_grid'; opt = {'statements': pern, 'answer_labels': lab, 'statement_label': 'Pernyataan'}
         benar = {'answers': jawab, 'grading_mode': 'proportional'}; jw = [lab[0] if a else lab[1] for a in jawab]
