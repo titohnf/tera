@@ -1,6 +1,6 @@
 {
  "format": "tera/butir-impor@1",
- "catatan": "Antropologi Paket 1. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "catatan": "Try Out TKA Antropologi SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
  "butir": [
   {
    "type": "statement_grid",
@@ -20,7 +20,7 @@
    "correct_answer": {
     "answers": [
      true,
-     true,
+     false,
      true
     ],
     "grading_mode": "proportional"
@@ -28,10 +28,10 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Prinsip relativisme dan holistik; B menilai berdasarkan ukuran kemajuan. [Kunci buatan Claude.]"
   },
   {
-   "type": "mcq_single",
+   "type": "mcq_multi",
    "prompt": "[gambar: @@61416_a39bfb8e261eb662c7a7df1bc616f88f.png@@]\n\nBuku etnografi dengan judul Tempat Terbaik di Dunia mengisahkan kehidupan sehari-hari warga yang tinggal di kolong jembatan Jakarta, sebuah komunitas marginal yang kerap luput dari perhatian publik. Penulis buku tersebut, Roanne van Voorst, seorang antropolog asal Belanda, tinggal bersama komunitas ini selama beberapa waktu sebagai bagian dari penelitian lapangannya.\n\nMelalui pendekatan partisipatif dan observasi mendalam, Roanne merekam dinamika sosial, cara bertahan hidup, nilai kekeluargaan, solidaritas, serta harapan-harapan yang tumbuh di tengah kemiskinan ekstrem. Meski hidup dalam keterbatasan dan ancaman penggusuran, para penghuni kolong jembatan tidak memandang tempat tinggal mereka sebagai \"neraka\", melainkan sebagai tempat terbaik di dunia, karena di sanalah mereka menemukan komunitas, identitas, dan makna hidup.\n\n(Sumber: Nurcahyono, Okta Hadi. 2021. Buku murid Antropologi untuk Kelas SMA XI. Jakarta: Pusat Perbukuan Badan Standar, Kurikulum, dan Asesmen Pendidikan Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi)\n\n[pertanyaan]\n\nPenelitian sebagaimana dijelaskan di atas merupakan jenis penelitian etnografis. Manakah dari pernyataan berikut yang sesuai dengan prinsip-prinsip dasar penelitian tersebut?",
    "options": {
     "choices": [
@@ -42,11 +42,15 @@
      "Menghindari keterlibatan langsung karena peneliti harus menjaga jarak objektif dengan cara ke perpustakaan."
     ]
    },
-   "correct_answer": "Membaur dengan masyarakat dan mengikuti kegiatan sehari- hari warga yang tinggal di kolong jembatan Jakarta.",
+   "correct_answer": [
+    "Membaur dengan masyarakat dan mengikuti kegiatan sehari- hari warga yang tinggal di kolong jembatan Jakarta.",
+    "Menggunakan pendekatan observasi partisipatif untuk memahami praktik budaya secara langsung dari komunitas marjinal di Jakarta tersebut.",
+    "Mencatat secara rinci dengan observasi mendalam makna simbolik dari praktik dinamika sosial, cara bertahan hidup, dan nilai kekeluargaan."
+   ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Etnografi: membaur, observasi partisipatif, pencatatan mendalam; bukan wawancara aparat saja atau menjauh. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -60,11 +64,11 @@
      "Umat dari agama lain ikut membantu saat perayaan hari besar keagamaan suatu agama."
     ]
    },
-   "correct_answer": "Tokoh masyarakat menjalankan tradisi lokal sesuai dengan budaya daerahnya.",
+   "correct_answer": "Umat dari agama lain ikut membantu saat perayaan hari besar keagamaan suatu agama.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Warga lintas agama saling membantu saat perayaan = praktik keberagaman multikultural. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -84,7 +88,7 @@
    "correct_answer": {
     "answers": [
      true,
-     true,
+     false,
      true
     ],
     "grading_mode": "proportional"
@@ -92,7 +96,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Alih fungsi lahan menantang kearifan lokal; resistensi anak muda bukan pelestarian. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_multi",
@@ -108,12 +112,13 @@
    },
    "correct_answer": [
     "Mengkaji struktur sosial dan sistem gotong royong masyarakat Wae Rebo untuk merancang kebijakan pembangunan yang sesuai.",
-    "Meneliti makna simbolik rumah adat Mbaru Niang dan menjadikannya dasar pengembangan ekowisata berbasis budaya."
+    "Meneliti makna simbolik rumah adat Mbaru Niang dan menjadikannya dasar pengembangan ekowisata berbasis budaya.",
+    "Memberikan pelatihan kepada masyarakat tentang bagaimana mempertahankan identitas budaya di tengah arus wisatawan."
    ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Antropologi terapan: kajian struktur sosial, makna simbolik untuk ekowisata, pelatihan identitas; bukan mengganti atau menyeragamkan budaya. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -127,11 +132,11 @@
      "Etnografi adalah pendekatan untuk membandingkan data genetik dalam kajian antropologi ragawi."
     ]
    },
-   "correct_answer": "Etnografi adalah metode eksperimen yang menguji perilaku manusia secara kuantitatif di laboratorium.",
+   "correct_answer": "Etnografi adalah metode yang melibatkan peneliti secara langsung dalam kehidupan masyarakat untuk memahami budaya mereka secara mendalam.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Etnografi: keterlibatan langsung di masyarakat. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -151,7 +156,7 @@
    "correct_answer": {
     "answers": [
      true,
-     true,
+     false,
      true
     ],
     "grading_mode": "proportional"
@@ -159,7 +164,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Keterhubungan tanpa batas dan kerukunan karena saling menghargai; B keliru. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_multi",
@@ -174,13 +179,14 @@
     ]
    },
    "correct_answer": [
-    "Meningkatnya ketertarikan generasi muda terhadap budaya populer dari luar negeri.",
-    "Masyarakat mulai terbuka terhadap pentingnya pendidikan formal."
+    "Masyarakat mulai terbuka terhadap pentingnya pendidikan formal.",
+    "Meningkatnya akses terhadap teknologi komunikasi dan informasi.",
+    "Anak-anak menjadi lebih akrab dengan budaya digital dan gaya hidup global."
    ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Pendidikan formal, akses teknologi, keakraban budaya digital. PERIKSA: pilihan A dan E bisa dianggap positif. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "statement_grid",
@@ -201,14 +207,14 @@
     "answers": [
      true,
      true,
-     true
+     false
     ],
     "grading_mode": "proportional"
    },
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "A dan B memperhatikan budaya lokal; C mengabaikan nilai budaya. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -222,11 +228,11 @@
      "Kearifan lokal hanya berlaku jika dilakukan secara langsung tanpa media teknologi."
     ]
    },
-   "correct_answer": "Kearifan lokal seharusnya hanya diwariskan secara lisan dari generasi ke generasi.",
+   "correct_answer": "Kearifan lokal biasanya berkembang dari praktik dan nilai dalam masyarakat dalam waktu lama.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Kearifan lokal berkembang dari praktik dan nilai dalam waktu lama. [Kunci buatan Claude.]"
   }
  ]
 }
