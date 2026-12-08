@@ -1,0 +1,315 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Matematika Tingkat Lanjut SMA (Simulasi Paket 2). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_multi",
+   "prompt": "Diberikan segitiga pada setengah lingkaran seperti pada gambar berikut.\n\n[gambar: @@61765_3b2a90fdf57ce740ce2cb3d9438b3164.png@@]\n\nKedua sisi segitiga sama dengan jari-jari setengah lingkaran dan titik O merupakan titik pusat lingkaran.\n\nLuas daerah segitiga dinyatakan dengan $f(\\theta )$ dan luas daerah setengah lingkaran dinyatakan dengan $g(\\theta )$ dimana nilai $0\\, <\\, \\theta \\, <\\, \\pi$.\n\n[pertanyaan]\n\nSuatu limit fungsi dipetakan sebagai ${^{\\mathrm{l}\\mathrm{i}\\mathrm{m}}_{\\theta \\to n}\\frac {f(\\theta )} {g(\\theta )}}$. Bagaimana nilai limit fungsi perbandingan luas tersebut?\n\nPilihlah semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "${^{\\mathrm{l}\\mathrm{i}\\mathrm{m}}_{\\theta \\, \\to \\frac {\\pi } {6}}\\, \\frac {f(\\theta )} {g(\\theta )}}\\, =\\, \\frac {1} {2\\pi }$",
+     "${^{\\, \\, \\mathrm{l}\\mathrm{i}\\mathrm{m}}_{\\theta \\to \\frac {\\pi } {4}}}\\, \\, \\frac {f(\\theta )} {g(\\theta )}\\, =\\, \\frac {2} {\\pi }$",
+     "${^{\\, \\, \\mathrm{l}\\mathrm{i}\\mathrm{m}}_{\\theta \\, \\to \\, \\frac {\\pi } {3}}\\, \\frac {f(\\theta )} {g(\\theta )}}\\, =\\, \\frac {\\sqrt {3}} {2\\pi }$",
+     "${^{\\, \\, \\mathrm{l}\\mathrm{i}\\mathrm{m}}_{\\theta \\to \\frac {\\pi } {2}}\\, \\frac {f(\\theta )} {g(\\theta )}}\\, =\\, \\pi$",
+     "${^{\\, \\, \\mathrm{l}\\mathrm{i}\\mathrm{m}}_{\\theta \\to \\frac {2\\pi } {3}}\\, \\frac {f(\\theta )} {g(\\theta )}}\\, =\\, \\frac {\\sqrt {2}} {3}\\pi$"
+    ]
+   },
+   "correct_answer": [
+    "${^{\\mathrm{l}\\mathrm{i}\\mathrm{m}}_{\\theta \\, \\to \\frac {\\pi } {6}}\\, \\frac {f(\\theta )} {g(\\theta )}}\\, =\\, \\frac {1} {2\\pi }$",
+    "${^{\\, \\, \\mathrm{l}\\mathrm{i}\\mathrm{m}}_{\\theta \\, \\to \\, \\frac {\\pi } {3}}\\, \\frac {f(\\theta )} {g(\\theta )}}\\, =\\, \\frac {\\sqrt {3}} {2\\pi }$"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "f/g = sin(theta)/pi: pi/6 -> 1/(2pi), pi/3 -> sqrt3/(2pi); lainnya salah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pak Andi memiliki beberapa sapi dan kambing. Semua hewan ternaknya selalu diberikan pakan berupa campuran rumput gajah dan rumput gamal. Setiap hari, dia selalu menyediakan 38 kg rumput gajah dan 34 kg rumput gamal untuk seluruh kambing dan sapi miliknya (tanpa sisa). Berikut adalah kebutuhan pakan untuk setiap ekor ternak milik Pak Andi per hari.\n\n[gambar: @@57613_a9fbed0afa7b2d9eac571bcfd7f631ae.png@@]\n\n[pertanyaan]\n\nJika banyaknya sapi dan kambing yang dipelihara oleh Pak Andi berturut-turut adalah $x$ dan $y$, maka ${(}^{x}_{y})\\, =\\, .\\, .\\, .$",
+   "options": {
+    "choices": [
+     "[gambar: @@57613_5933a21481192d79cab56edb347822be.png@@]",
+     "[gambar: @@57613_6dc7b9d54bb77fcad32ffa204b01f318.png@@]",
+     "[gambar: @@57613_b2f7f62179d5457ae504590c1e970583.png@@]",
+     "[gambar: @@57613_d911c509cde1385118590ddcb97cdda0.png@@]",
+     "[gambar: @@57613_b2b59d7ec3e3116694527179a16a70f9.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@57613_b2b59d7ec3e3116694527179a16a70f9.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "10x+2y=38 dan 10x+y=34 memberi (x,y) = (3,4); invers (-1/5 1/5; 2 -1) benar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Di manakah koordinat titik perpotongan grafik fungsi [gambar: @@23650_b9f58fa707201f44aae42bc9adad0437.png@@] terhadap sumbu X?\nPilih pada semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "(-2,0)",
+     "(-1,0)",
+     "(3,0)",
+     "(4,0)",
+     "(5,0)"
+    ]
+   },
+   "correct_answer": [
+    "(-2,0)",
+    "(3,0)"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Akar x^3+3x^2-10x-24: -4, -2, 3. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah drum bahan bakar logam mengalami penambahan kapasitas volume saat terkena panas, yang dapat dinyatakan dalam fungsi berikut:\n\n$V(T)\\, =\\, {0,05T}^{3}\\, +\\, {0,4T}^{2}\\, +\\, 20T$\n\ndengan $T$ adalah suhu dalam derajat celsius dan $V(T)$ adalah penambahan volume dalam liter.\n\n[pertanyaan]\n\nApabila terdapat 10 drum dengan jenis dan ukuran yang sama, total penambahan volume dari drum-drum tersebut ketika terkena panas dengan suhu yang sama dapat dinyatakan dengan ....",
+   "options": {
+    "choices": [
+     "${50T}^{3}\\, +\\, {40T}^{2}\\, +\\, 200T$",
+     "${50T}^{3}\\, +\\, {4T}^{2}\\, +\\, 200T$",
+     "${5T}^{3}\\, +\\, {4T}^{2}\\, +\\, 200T$",
+     "${0,5T}^{3}\\, +\\, {4T}^{2}\\, +\\, 200T$",
+     "${0,5T}^{3}\\, +\\, {0,4T}^{2}\\, +\\, 200T$"
+    ]
+   },
+   "correct_answer": "${0,5T}^{3}\\, +\\, {4T}^{2}\\, +\\, 200T$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "10 V(T) = 0,5T^3 + 4T^2 + 200T. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Sebuah perusahaan menawarkan saham kepada pembeli. Perusahaan menyiapkan modal saham yang akan dijual dan dapat dinyatakan sebagai fungsi [gambar: @@22551_097a42a68369dbba421aaf4a5dc6228c.png@@] dimana nilai [gambar: @@22551_f7de150c0b5974bb0ecf130953775adc.png@@] dalam jutaan rupiah dan $x$ menyatakan banyak saham dalam satuan unit saham.\n\n[pertanyaan]\n\nApabila modal saham yang dimiliki perusahaan tersebut adalah 2 milyar (2.000 juta), tentukan Mungkin atau Tidak Mungkin perusahaan dapat menjual sejumlah unit saham berikut!",
+   "options": {
+    "statements": [
+     "30 unit",
+     "40 unit",
+     "60 unit"
+    ],
+    "answer_labels": [
+     "Mungkin",
+     "Tidak Mungkin"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "f(x)=2000 memiliki akar x = 40 dan 60 (juga -30), bukan 30. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Diketahui suku banyak [gambar: @@14684_48d66023c8e271d59d2bbbf00e17268e.png@@] apabila dibagi oleh ${x}^{2}\\, +\\, x\\, +\\, 1$ menghasilkan sisa $5x\\, -\\, 1$, Nilai dari $a\\, +\\, b\\, =\\, ...$",
+   "options": {
+    "choices": [
+     "11",
+     "5",
+     "-1",
+     "-5",
+     "-7"
+    ]
+   },
+   "correct_answer": "-1",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pembagian memberi a = 2, b = -3, a+b = -1. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Populasi kelinci di suatu pulau dimodelkan dengan fungsi eksponensial, yaitu: $K(t)\\, =\\, 4\\, \\cdot \\, {2}^{t/4}$\n\ndengan $t$ menyatakan waktu dalam satuan tahun dan $K(t)$ menyatakan populasi dalam ribu ekor.\n\n[pertanyaan]\n\nBagaimana interpretasi yang tepat mengenai model eksponensial populasi kelinci tersebut?",
+   "options": {
+    "statements": [
+     "Setiap 4 tahun populasi bertambah menjadi 4 kalinya.",
+     "Pada saat awal populasi kelinci berjumlah 4 ribu ekor.",
+     "Populasi mencapai 1 juta sebelum 20 tahun dari awal pengamatan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Setiap 4 tahun menjadi 2 kali; awal 4 ribu; 1 juta tercapai sekitar tahun ke-32. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Diketahui trapesium sama kaki ABCD dengan AD = BC dan titik A(0,0).\nVektor-vektor posisi dari pembentuk trapesium adalah [gambar: @@81595_8f5411337363a1a31b694ce371f82788.png@@] dan [gambar: @@81595_3c1d27b202f979cd14bdd6ed3ae61663.png@@] Nilai dari ${a}^{2}\\, +\\, 2b\\, =\\, ...$",
+   "options": {
+    "choices": [
+     "5",
+     "7",
+     "9",
+     "10",
+     "13"
+    ]
+   },
+   "correct_answer": "9",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Trapesium sama kaki: BC = (-1,4), a^2 + 2b = 9. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Pak Baskara akan membuat daun pintu dengan ornamen kaca patri berbentuk bulat di tengahnya. Berikut ini adalah detail dari daun pintu yang akan dibuat.\n\n[gambar: @@64863_54c6318e02be58fb28ceb05fd412626d.png@@]\n\nKerangka ornamen terbuat dari logam. Berfungsi untuk menempelkan potongan-potongan kaca patri. Pak Baskara sedang memilih logam yang dapat digunakan untuk membuat kerangka ornamen kaca patri. Beliau ingin memilih yang pas. Maksud pas di sini adalah: cukup untuk membuat kerangka dan sisanya tidak lebih dari 1 m.\nBerikut ini adalah jenis logam dan panjangnya yang dapat dipilih Pak Baskara untuk membuat kerangka ornamen.\n\n[gambar: @@93338_b8264572e8bcd3506b50832d40df78a7.png@@]\n\n[pertanyaan]\n\nTentukan apakah pilihan logam yang akan dibeli Pak Baskara berikut ini Pas atau Tidak Pas!\nKlik pada kolom yang sesuai!\n$\\sqrt {2}\\, \\approx \\, 1,4$",
+   "options": {
+    "statements": [
+     "Membeli 2 buah logam A",
+     "Membeli 1 buah logam B",
+     "Membeli 1 buah logam C"
+    ],
+    "answer_labels": [
+     "Pas",
+     "Tidak Pas"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "r = 40 cm; kerangka sekitar 635 cm = 6,35 m: hanya logam C (6,5 m) pas. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Apabila garis $ax\\, +\\, y\\, -\\, 9\\, =\\, 0$ dan $x\\, +\\, by\\, +\\, 6\\, =\\, 0$ dicerminkan terhadap garis $y\\, =\\, x$ kemudian dilanjutkan translasi $T{(}^{1}_{-1})$ , menghasilkan bayangan dengan persamaan berturut-turut $x\\, +\\, 2y\\, -\\, 8\\, =\\, 0$ dan $2x\\, -\\, y\\, -\\, 9\\, =\\, 0$.\n\n[pertanyaan]\n\nNilai dari $2a\\, -\\, b\\, =\\, ...$",
+   "options": {
+    "choices": [
+     "-6",
+     "-2",
+     "0",
+     "2",
+     "6"
+    ]
+   },
+   "correct_answer": "6",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pencerminan terhadap y=x lalu translasi memberi a = 2, b = -2; 2a-b = 6. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lingkaran [gambar: @@30474_598c64dcc5cf4187b5762a54f1141da2.png@@] memiliki pusat di (-5, 3) dan jari-jari 2. Lingkaran [gambar: @@30474_598c64dcc5cf4187b5762a54f1141da2_598c64dcc5cf4187b5762a54f1141da2.png@@] adalah bayangan dari [gambar: @@30474_598c64dcc5cf4187b5762a54f1141da2_598c64dcc5cf4187b5762a54f1141da2.png@@] setelah dilakukan translasi .[gambar: @@30474_bf078422da3c66e12c6d3bb88ced707e.png@@] Lingkaran [gambar: @@30474_598c64dcc5cf4187b5762a54f1141da2_598c64dcc5cf4187b5762a54f1141da2.png@@] dengan persamaan ${(x\\, +\\, 4)}^{2}\\, +\\, {(y\\, -\\, 4)}^{2}\\, =\\, 16$ adalah bayangan dari [gambar: @@30474_598c64dcc5cf4187b5762a54f1141da2_598c64dcc5cf4187b5762a54f1141da2.png@@] setelah dilakukan dilatasi dengan pusat $\\omicron (0,\\, 0)$ dengan faktor skala tertentu. Pernyataan yang benar mengenai translasi [gambar: @@30474_bf078422da3c66e12c6d3bb88ced707e_bf078422da3c66e12c6d3bb88ced707e.png@@] dan faktor skala dilatasi yang dilakukan adalah ….",
+   "options": {
+    "choices": [
+     "[gambar: @@30474_b9adea335bf103c02a4f7f80f2e9c81e.png@@] dan skala dilatasi 8",
+     "[gambar: @@30474_3789c2ce20c7207b97f7438ee7a33883.png@@] dan skala dilatasi 4",
+     "[gambar: @@30474_7b7f7c241f86a05dad406e7c44aecc54.png@@] dan skala dilatasi 2",
+     "[gambar: @@30474_11c307eafac2b978624227c516893149.png@@] dan skala dilatasi 2",
+     "[gambar: @@30474_fc2bc4a017a3796692b93ec315170824.png@@] dan skala dilatasi 8"
+    ]
+   },
+   "correct_answer": "[gambar: @@30474_7b7f7c241f86a05dad406e7c44aecc54.png@@] dan skala dilatasi 2",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pusat (-2,2) sebelum dilatasi: T = (3,-1), skala 2. PERIKSA: gambar pilihan kecil. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Garis [gambar: @@73885_7b3231ad1a3fea45c2fc86a49e9c566f.png@@] merupakan bayangan garis $3x\\, +\\, 2y\\, =\\, 6$ dirotasikan sejauh 90º berlawanan arah jarum jam dengan pusat rotasi (2,0).\n\nManakah koordinat titik yang terletak pada garis [gambar: @@73885_7b3231ad1a3fea45c2fc86a49e9c566f_7b3231ad1a3fea45c2fc86a49e9c566f.png@@]?\n\n[pertanyaan]\n\nPilihlah semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "(-3, -2)",
+     "(-2, -1)",
+     "(1, 2)",
+     "(2, 0)",
+     "(5, 2)"
+    ]
+   },
+   "correct_answer": [
+    "(2, 0)",
+    "(5, 2)"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Rotasi 90 derajat berlawanan arah jarum jam: (x,y) -> (2-y, x-2); titik (2,0) dan (5,2) pada bayangan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Nilai dari [gambar: @@34647_5afbdd1002168e00ef91d0a457d5be0e.png@@]",
+   "options": {
+    "choices": [
+     "$-\\frac {7} {67}$",
+     "$-\\frac {6} {67}$",
+     "$\\frac {6} {76}$",
+     "$\\frac {7} {67}$",
+     "$\\frac {7} {76}$"
+    ]
+   },
+   "correct_answer": "$-\\frac {7} {67}$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Substitusi x=3: 7/(-67). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Roni, penjual nasi goreng, menjual dagangannya sebanyak $P$ porsi dan akan memperoleh keuntungan (dalam jutaan rupiah) yang dapat dinyatakan dengan fungsi\n\n$K(p)\\, =\\, \\frac {{9p}^{2}\\, +\\, 2p\\, +\\, 10} {{3p}^{2}\\, +\\, 3p\\, +\\, 2}$\n\n[pertanyaan]\n\nKeuntungan yang akan diperoleh Roni, apabila dia menjual nasi goreng dengan porsi sangat banyak adalah ….",
+   "options": {
+    "choices": [
+     "Rp2.000.000,00",
+     "Rp3.000.000,00",
+     "Rp5.000.000,00",
+     "Rp9.000.000,00",
+     "Rp10.000.000,00"
+    ]
+   },
+   "correct_answer": "Rp3.000.000,00",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Limit p tak hingga = 9/3 = 3 juta. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Nilai [gambar: @@88215_aa2a30d1547c22e2582f9325111f9deb.png@@]",
+   "options": {
+    "choices": [
+     "$-\\frac {3} {2}$",
+     "$-\\frac {2} {3}$",
+     "0",
+     "$\\frac {2} {3}$",
+     "$\\frac {3} {2}$"
+    ]
+   },
+   "correct_answer": "$\\frac {3} {2}$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Substitusi u = 6x-18: limit = 3/2. [Kunci buatan Claude.]"
+  }
+ ]
+}
