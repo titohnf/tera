@@ -1,6 +1,6 @@
 {
  "format": "tera/butir-impor@1",
- "catatan": "Sejarah Paket 1. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "catatan": "Try Out TKA Sejarah SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
  "butir": [
   {
    "type": "mcq_single",
@@ -14,11 +14,11 @@
      "Menyusun narasi tentang kejadian di masa lalu berdasarkan imajinasi."
     ]
    },
-   "correct_answer": "Disusun berdasarkan kesaksian lisan dari para pelaku",
+   "correct_answer": "Mengkaji peristiwa masa lalu secara sistematis dan berdasarkan",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Sejarah sebagai ilmu: kajian sistematis peristiwa lampau. PERIKSA: teks pilihan terpotong di sumber. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "mcq_multi",
@@ -33,13 +33,13 @@
     ]
    },
    "correct_answer": [
-    "Upacara Kasada",
-    "Tradisi Sekaten"
+    "Tradisi Sekaten",
+    "Tradisi Trabuik"
    ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Sekaten (Keraton) dan Tabuik (Pariaman) berasal dari tradisi Islam; Kasada, Topeng Malangan, Reog bukan. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -59,7 +59,7 @@
    "correct_answer": {
     "answers": [
      true,
-     true,
+     false,
      true
     ],
     "grading_mode": "proportional"
@@ -67,7 +67,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Gowa dipaksa menyepakati Bongaya; hasilnya memperkuat monopoli VOC, bukan konsesi bagi Gowa. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -81,11 +81,11 @@
      "Terdesak dalam perang dan perlu dukungan rakyat Indonesia, maka memberi janji kemerdekaan sebagai strategi politik."
     ]
    },
-   "correct_answer": "Menjaga citra baiknya di mata rakyat Indonesia setelah kekalahan mulai tampak.",
+   "correct_answer": "Terdesak dalam perang dan perlu dukungan rakyat Indonesia, maka memberi janji kemerdekaan sebagai strategi politik.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Jepang terdesak perang dan butuh dukungan rakyat. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -104,8 +104,8 @@
    },
    "correct_answer": {
     "answers": [
-     true,
-     true,
+     false,
+     false,
      true
     ],
     "grading_mode": "proportional"
@@ -113,7 +113,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Pemilu 1955 menghasilkan banyak partai dan sistem parlementer; partisipasi tinggi. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_multi",
@@ -129,12 +129,13 @@
    },
    "correct_answer": [
     "Ketidakmampuan pemerintah menangani krisis ekonomi yang melanda seluruh sektor.",
-    "Kemenangan kubu oposisi dalam pemilihan umum yang demokratis."
+    "Desakan internasional agar Indonesia menerima bantuan IMF dengan syarat reformasi.",
+    "Kekecewaan masyarakat terhada rezim Orde Baru yang dianggap antidemokratis."
    ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Krisis ekonomi, desakan IMF, dan kekecewaan terhadap rezim Orde Baru. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_multi",
@@ -149,13 +150,14 @@
     ]
    },
    "correct_answer": [
-    "Buku Sejarah Nasional Indonesia Jilid 6.",
-    "Berita koran Asia Raya tanggal 18 Agustus 1945 tentang Proklamasi."
+    "Berita koran Asia Raya tanggal 18 Agustus 1945 tentang Proklamasi.",
+    "Teks proklamasi kemerdekaan Indonesia yang ditandatangani oleh Sukarno dan Hatta.",
+    "Foto suasana pengibaran bendera tanggal 17 Agustus 1945 di Jalan Pegangsaan Timur No 56."
    ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Sumber primer: koran sezaman, teks proklamasi, foto 17 Agustus 1945. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -169,11 +171,11 @@
      "Lokasi yang strategis dalam jalur perdagangan internasional."
     ]
    },
-   "correct_answer": "Tanah yang sangat subur untuk pertanian.",
+   "correct_answer": "Lokasi yang strategis dalam jalur perdagangan internasional.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Lokasi strategis di jalur perdagangan Selat Malaka. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_multi",
@@ -189,12 +191,13 @@
    },
    "correct_answer": [
     "Dilakukan secara sporadis di berbagai daerah.",
-    "Dipimpin oleh tokoh, ulama, atau bangsawan setempat."
+    "Dipimpin oleh tokoh, ulama, atau bangsawan setempat.",
+    "Kurangnya koordinasi yang baik antarwilayah."
    ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Perlawanan sporadis, dipimpin tokoh lokal, kurang terkoordinasi. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -213,7 +216,7 @@
    },
    "correct_answer": {
     "answers": [
-     true,
+     false,
      true,
      true
     ],
@@ -222,7 +225,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "PETA Blitar: perlawanan militer terorganisasi; Kalimantan Barat gagal karena bocor. [Kunci buatan Claude.]"
   }
  ]
 }

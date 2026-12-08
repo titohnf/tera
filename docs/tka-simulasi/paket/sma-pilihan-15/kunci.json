@@ -1,0 +1,83 @@
+{
+ "judul": "Try Out TKA Sejarah SMA (Simulasi Paket 1)",
+ "deskripsi": "Try out Sejarah SMA: soal contoh dari Simulasi TKA Pusmendik (Paket 1) tentang kerajaan Islam, perlawanan terhadap penjajah, pendudukan Jepang, Proklamasi, dan Demokrasi Liberal.",
+ "kunci": {
+  "1": [
+   1,
+   1,
+   "Sejarah sebagai ilmu: kajian sistematis peristiwa lampau. PERIKSA: teks pilihan terpotong di sumber."
+  ],
+  "2": [
+   [
+    1,
+    2
+   ],
+   0,
+   "Sekaten (Keraton) dan Tabuik (Pariaman) berasal dari tradisi Islam; Kasada, Topeng Malangan, Reog bukan."
+  ],
+  "3": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Gowa dipaksa menyepakati Bongaya; hasilnya memperkuat monopoli VOC, bukan konsesi bagi Gowa."
+  ],
+  "4": [
+   4,
+   0,
+   "Jepang terdesak perang dan butuh dukungan rakyat."
+  ],
+  "5": [
+   [
+    false,
+    false,
+    true
+   ],
+   0,
+   "Pemilu 1955 menghasilkan banyak partai dan sistem parlementer; partisipasi tinggi."
+  ],
+  "6": [
+   [
+    0,
+    2,
+    3
+   ],
+   0,
+   "Krisis ekonomi, desakan IMF, dan kekecewaan terhadap rezim Orde Baru."
+  ],
+  "7": [
+   [
+    1,
+    3,
+    4
+   ],
+   0,
+   "Sumber primer: koran sezaman, teks proklamasi, foto 17 Agustus 1945."
+  ],
+  "8": [
+   4,
+   0,
+   "Lokasi strategis di jalur perdagangan Selat Malaka."
+  ],
+  "9": [
+   [
+    0,
+    1,
+    2
+   ],
+   0,
+   "Perlawanan sporadis, dipimpin tokoh lokal, kurang terkoordinasi."
+  ],
+  "10": [
+   [
+    false,
+    true,
+    true
+   ],
+   0,
+   "PETA Blitar: perlawanan militer terorganisasi; Kalimantan Barat gagal karena bocor."
+  ]
+ }
+}
