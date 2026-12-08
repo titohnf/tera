@@ -1,6 +1,6 @@
 {
  "format": "tera/butir-impor@1",
- "catatan": "Bahasa Mandarin Paket 1. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "catatan": "Try Out TKA Bahasa Mandarin SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
  "butir": [
   {
    "type": "mcq_single",
@@ -14,11 +14,11 @@
      "Senang"
     ]
    },
-   "correct_answer": "Baik",
+   "correct_answer": "Senang",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "高兴 (gāoxìng) = senang. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -32,29 +32,11 @@
      "[gambar: @@07327_354c0ca2853e1292fcaf5eb8db0c84aa.png@@]"
     ]
    },
-   "correct_answer": "[gambar: @@07327_5403f55e712920fd63e07bc9226996a6.png@@]",
+   "correct_answer": "[gambar: @@07327_fa83cb0667b128a8ca512c4f25db5207.png@@]",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
-  },
-  {
-   "type": "mcq_single",
-   "prompt": "[gambar: @@23010_11069531843d66562d882eda6eb1e372.png@@]\n\n[pertanyaan]\n\nSusunlah kalimat tersebut menjadi paragraf padu!",
-   "options": {
-    "choices": [
-     "(1) – (3) – (4) – (2)",
-     "(2) – (3) – (1) – (4)",
-     "(2) – (4) – (3) – (1)",
-     "(2) – (4) – (1) – (3)",
-     "(1) – (4) – (3) – (2)"
-    ]
-   },
-   "correct_answer": "(1) – (3) – (4) – (2)",
-   "weight": 1,
-   "sumber_pembuatan": "manual",
-   "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Dialog tentang membaca/menulis hanzi: tempat yang cocok sekolah. PERIKSA: tidak ada petunjuk lokasi eksplisit. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "statement_grid",
@@ -73,8 +55,8 @@
    },
    "correct_answer": {
     "answers": [
-     true,
-     true,
+     false,
+     false,
      true
     ],
     "grading_mode": "proportional"
@@ -82,7 +64,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Percakapan: buku itu milik Mali. Pernyataan A dan B tampak sama di sumber (keduanya 'bukan buku'). PERIKSA. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "mcq_multi",
@@ -96,13 +78,13 @@
     ]
    },
    "correct_answer": [
-    "[gambar: @@00556_71adfbf89b3edd7a8ca156cd5c5d3665.png@@]",
-    "[gambar: @@00556_dcfb6e8548b4635ce788a65a3811ddae.png@@]"
+    "[gambar: @@00556_dcfb6e8548b4635ce788a65a3811ddae.png@@]",
+    "[gambar: @@00556_2947b566cf6313c77d8c687f12ff139d.png@@]"
    ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "你喜欢什么菜? dan 什么菜你喜欢? gramatikal. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -116,11 +98,11 @@
      "kànjiàn\n\n看见"
     ]
    },
-   "correct_answer": "zuòfàn\n\n做饭",
+   "correct_answer": "xuéxí\n\n学习",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "他很喜欢学习汉语. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -134,11 +116,11 @@
      "11 guratan"
     ]
    },
-   "correct_answer": "7 guratan",
+   "correct_answer": "9 guratan",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "语 = 9 guratan. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -152,11 +134,11 @@
      "Nǚér huì jiào māmā\n\n女儿 会 叫 妈妈。"
     ]
    },
-   "correct_answer": "Shuí de nǚér piào liang\n\n谁 的 女儿 漂 亮。",
+   "correct_answer": "Wǒ nǚér shuìjiào le\n\n我 女儿 睡觉 了。",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Gambar anak tidur: 我女儿睡觉了. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_multi",
@@ -171,12 +153,14 @@
    },
    "correct_answer": [
     "(Érzi)\n\n儿子",
-    "(Māmā)\n\n妈妈"
+    "(Māmā)\n\n妈妈",
+    "(Nǚér)\n\n女儿",
+    "(Bàba)\n\n爸爸"
    ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "他们都很高兴: semua orang senang. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -194,7 +178,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "星期天 = xīngqītiān. [Kunci buatan Claude.]"
   }
  ]
 }

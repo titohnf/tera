@@ -1,0 +1,66 @@
+{
+ "judul": "Try Out TKA Bahasa Mandarin SMA (Simulasi Paket 1)",
+ "deskripsi": "Try out Bahasa Mandarin SMA: soal contoh dari Simulasi TKA Pusmendik (Paket 1) tentang kosakata, pinyin, susunan kalimat, guratan, dan percakapan dasar.",
+ "lewati": {
+  "3": "duplikat bank"
+ },
+ "kunci": {
+  "1": [
+   4,
+   0,
+   "高兴 (gāoxìng) = senang."
+  ],
+  "2": [
+   1,
+   1,
+   "Dialog tentang membaca/menulis hanzi: tempat yang cocok sekolah. PERIKSA: tidak ada petunjuk lokasi eksplisit."
+  ],
+  "4": [
+   [
+    false,
+    false,
+    true
+   ],
+   1,
+   "Percakapan: buku itu milik Mali. Pernyataan A dan B tampak sama di sumber (keduanya 'bukan buku'). PERIKSA."
+  ],
+  "5": [
+   [
+    1,
+    3
+   ],
+   0,
+   "你喜欢什么菜? dan 什么菜你喜欢? gramatikal."
+  ],
+  "6": [
+   1,
+   0,
+   "他很喜欢学习汉语."
+  ],
+  "7": [
+   2,
+   0,
+   "语 = 9 guratan."
+  ],
+  "8": [
+   3,
+   0,
+   "Gambar anak tidur: 我女儿睡觉了."
+  ],
+  "9": [
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   0,
+   "他们都很高兴: semua orang senang."
+  ],
+  "10": [
+   0,
+   0,
+   "星期天 = xīngqītiān."
+  ]
+ }
+}
