@@ -1,0 +1,389 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Kimia SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang siswa melakukan percobaan di laboratorium untuk membuat larutan buffer asam. Ia mencampurkan 20 mL larutan asam asetat 0,1 M dengan 20 mL larutan natrium asetat 0,1 M. Diketahui bahwa tetapan ionisasi asam asetat adalah Ka = 1 × 10⁻⁵.\n\n[pertanyaan]\n\nBerdasarkan data tersebut, tentukan pH larutan buffer yang terbentuk!",
+   "options": {
+    "choices": [
+     "5 − log 5",
+     "5",
+     "7",
+     "9",
+     "9 + log 5"
+    ]
+   },
+   "correct_answer": "5",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Buffer sama mol: pH = pKa = 5. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Salah satu senyawa alkana bercabang digunakan sebagai bahan aditif dalam bahan bakar untuk meningkatkan kualitas pembakaran. Struktur senyawa tersebut ditunjukkan pada gambar berikut.\n\n[gambar: @@17088_295b9a7a96d0b1a26e60776261d8ee66.png@@]\n\n[pertanyaan]\n\nBanyaknya atom C primer dan tersier berturut-turut adalah ....",
+   "options": {
+    "choices": [
+     "5 dan 3",
+     "5 dan 2",
+     "5 dan 1",
+     "4 dan 2",
+     "4 dan1"
+    ]
+   },
+   "correct_answer": "5 dan 1",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "5 C primer (CH3), 1 C tersier (CH). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam sebuah percobaan laboratorium, dilakukan penguraian gas SO₃ pada suhu tertentu. Reaksi yang terjadi adalah:\n\n2SO_3(g) →2SO_2(g) +O_2(g)\n\nPerubahan konsentrasi SO₃ diamati terhadap waktu dan hasilnya ditunjukkan pada grafik berikut.\n\n[gambar: @@52646_7bcff0d2bb26acd27347a2cadd2a77bc.png@@]\n\n[pertanyaan]\n\nLaju reaksi penguraian 2SO_3(g) →2SO_2(g) +O_2(g) pada 40 detik pertama adalah ....",
+   "options": {
+    "choices": [
+     "2,0 × 10^–2 M/detik",
+     "2,0 × 10^–1 M/detik",
+     "2,5 × 10^–2 M/detik",
+     "2,5 × 10^–1 M/detik",
+     "5,0 × 10^–2 M/detik"
+    ]
+   },
+   "correct_answer": "5,0 × 10^–2 M/detik",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "[SO3] turun 3 ke 1 M dalam 40 s: 5,0e-2 M/s (jika dibagi koefisien 2 jadi 2,5e-2). PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam kehidupan sehari-hari, larutan asam dan basa sering digunakan, misalnya dalam industri makanan, obat-obatan, maupun pembersih rumah tangga. Larutan asam dan basa jika dicampurkan dapat membentuk larutan dengan pH netral.\n\nDiketahui beberapa larutan berikut:\nNomor\nNama Larutan\nKonsentrasi\nVolume\n(1)\nLarutan HCl\n0,1 M\n10 mL\n(2)\nLarutan NaOH\n0,2 M\n10 mL\n(3)\nLarutan H_2SO_4\n0,1 M\n10 mL\n(4)\nLarutan Mg(OH)_2\n0,2 M\n20 mL\n\n[pertanyaan]\n\nPasangan larutan jika dicampurkan menghasilkan campuran dengan pH netral ditunjukkan nomor ....",
+   "options": {
+    "choices": [
+     "(1) dan (2)",
+     "(2) dan (3)",
+     "(1) dan (4)",
+     "(1) dan (3)",
+     "(3) dan (4)"
+    ]
+   },
+   "correct_answer": "(2) dan (3)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "(2) 2 mmol OH- dan (3) 2 mmol H+ habis tepat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Diketahui notasi dua macam unsur :\n\n[gambar: @@40850_7e8c2286ca5ed7acd2f3258e090b80ba.png@@]dan [gambar: @@40850_d18be82b3c1eb6c74e73d6942169a8c7.png@@]\n\n[pertanyaan]\n\nJika kedua unsur bersenyawa, hibridisasi atom pusat, geometri molekul, dan kepolaran senyawanya berturut-turut adalah ....",
+   "options": {
+    "choices": [
+     "sp^2; segitiga piramida; polar",
+     "sp^2; segitiga planar; nonpolar",
+     "sp^3; segitiga piramida; nonpolar",
+     "sp^3; segitiga piramida; polar",
+     "sp^3; oktahedral; polar"
+    ]
+   },
+   "correct_answer": "sp^3; segitiga piramida; polar",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "NF3: sp3, segitiga piramida, polar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Gas sulfur dioksida (SO₂) di udara dapat mengalami reaksi oksidasi menghasilkan sulfur trioksida (SO₃). Persamaan reaksi kimia tersebut dapat dituliskan dalam bentuk:\n\na SO2 + b O_2 → c SO_3\n\n_Untuk menyetarakan reaksi, nilai koefisien a, b, dan c harus ditentukan.\n\n[pertanyaan]\n\nNilai a, b, dan c berturut-turut adalah ....",
+   "options": {
+    "choices": [
+     "4, 3, dan 2",
+     "2, 3, dan 4",
+     "2, 1, dan 2",
+     "2, 1, dan 3",
+     "2, 1, dan 1"
+    ]
+   },
+   "correct_answer": "2, 1, dan 2",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "2SO2 + O2 -> 2SO3. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah laboratorium pengolahan limbah industri melakukan uji cepat untuk menentukan sisa ion perak setelah proses netralisasi dan pemisahan garam. Sebanyak 50 mL larutan AgNO₃ 0,01 M dicampurkan dengan 50 mL larutan NaCl 0,03 M dalam bejana gelas. Karena terbentuk endapan AgCl, sistem mencapai kesetimbangan yang dipengaruhi oleh tetapan kelarutan Ksp dari AgCl (diketahui Ksp=1×10^−10).\n\n[pertanyaan]\n\nBerapakah konsentrasi ion Ag⁺ yang tersisa dalam larutan campuran setelah mencapai kesetimbangan?",
+   "options": {
+    "choices": [
+     "1x10^−10 M",
+     "1x10^−8 M",
+     "2 x 10^−8 M",
+     "6,7 x 10^−8 M",
+     "1x10^−5 M"
+    ]
+   },
+   "correct_answer": "1x10^−8 M",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sisa Cl- 0,01 M; [Ag+] = Ksp/[Cl-] = 1e-8 M. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Untuk mendinginkan adonan es doger, sejumlah urea dan NaCl dilarutkan dengan es berair hingga jenuh dalam bejana berbeda. Jika konsentrasi kedua larutan sama, penurunan titik beku larutan NaCl ternyata 2 kali lebih besar dibandingkan penurunan titik beku urea.\n\n[pertanyaan]\n\nPenjelasan dari fenomena tersebut adalah ....",
+   "options": {
+    "choices": [
+     "massa kedua zat sama",
+     "massa NaCl 2 kali lebih besar dibandingkan urea",
+     "massa urea 2 kali lebih besar dibandingkan NaCl",
+     "NaCl adalah garam biner",
+     "urea merupakan elektrolit lemah sedangkan NaCl elektrolit kuat"
+    ]
+   },
+   "correct_answer": "NaCl adalah garam biner",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "NaCl terurai menjadi 2 ion (biner), urea nonelektrolit. PERIKSA: pilihan terakhir menyebut urea elektrolit lemah. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Untuk mengetahui faktor yang memengaruhi laju korosi pada besi, dilakukan percobaan sederhana dengan merendam paku dalam beberapa kondisi sebagai berikut.\n\n[gambar: @@71157_7520159d7a2748dd3bba6cc49b6ba7a1.png@@]\n\n[pertanyaan]\n\nUrutan laju terjadinya korosi paku dari yang paling cepat adalah ....",
+   "options": {
+    "choices": [
+     "(1), (2), (3)",
+     "(2), (1), (3)",
+     "(2), (3), (1)",
+     "(3), (1), (2)",
+     "(3), (2), (1)"
+    ]
+   },
+   "correct_answer": "(3), (1), (2)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Udara+air+garam paling cepat, lalu udara+air, tanpa udara dan air paling lambat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Seorang murid akan melakukan eksperimen untuk menghasilkan 1,435 gram AgCl dari larutan AgNO_3 dan NaCl melalui reaksi kimia berikut: AgNO_3(aq) + NaCl (aq) → AgCl(s) + NaNO_3(aq) Terdapat empat botol zat yang berisi dua jenis reaktan dengan dua variasi konsentrasi berbeda untuk masing-masing reaktan.\n[gambar: @@86378_bf8b3bf640685dc0f06224f4de320455.png@@]\n\n[pertanyaan]\n\nMurid tersebut melakukan perhitungan untuk menentukan larutan dari botol mana yang akan digunakan dan menentukan jumlah larutannya untuk menghasilkan jumlah zat yang diinginkan. Komposisi mana saja yang dapat menghasilkan tepat 1,435 gram padatan AgCl? Tentukan Tepat atau Tidak Tepat pada pilihan komposisi berikut! (Ar Ag = 108; Ar N = 14; Ar O = 16; Ar Na = 23; Ar N = 14; Ar Cl = 35,5)",
+   "options": {
+    "statements": [
+     "5 mL larutan dari Botol A + 5 mL larutan dari Botol C",
+     "10 mL larutan dari Botol A + 5 mL larutan dari Botol D",
+     "10 mL larutan dari Botol B + 10 mL larutan dari Botol D"
+    ],
+    "answer_labels": [
+     "Tepat",
+     "Tidak Tepat"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "1,435 g = 10 mmol AgCl: hanya A(10 mL)+D(5 mL) = 10 mmol. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sekelompok peneliti kimia lingkungan sedang meneliti kandungan bahan organik dalam limbah cair industri makanan. Mereka berhasil memurnikan satu senyawa organik utama, yang diketahui hanya tersusun atas unsur karbon (C), hidrogen (H), dan oksigen (O).\n\nDari hasil uji laboratorium, senyawa tersebut memiliki komposisi massa sebagai berikut:\n\n40% karbon\n\n6,7% hidrogen\n\nsisanya adalah oksigen\n\nMelalui spektrometri massa, diketahui bahwa massa molar senyawa tersebut adalah 180 g/mol.\n\n[pertanyaan]\n\nMereka menyimpulkan bahwa rumus empiris dan rumus molekul senyawa itu adalah CH₂O. Apakah kesimpulan tersebut benar? (Ar C=12; H=1; dan O=16)",
+   "options": {
+    "choices": [
+     "Benar, karena CH₂O adalah rumus empiris dan sesuai dengan rumus molekulnya.",
+     "Benar, karena rumus molekul harus sama dengan rumus empiris.",
+     "Salah, karena rasio mol tidak sesuai dengan komposisi yang diberikan.",
+     "Salah, karena massa molar menunjukkan bahwa rumus molekulnya adalah C₆H₁₂O₆.",
+     "Salah, karena rumus empiris adalah CH₂O tetapi rumus molekulnya adalah C4H8O4."
+    ]
+   },
+   "correct_answer": "Salah, karena massa molar menunjukkan bahwa rumus molekulnya adalah C₆H₁₂O₆.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "CH2O empiris; M=180 memberi C6H12O6. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Suatu reaksi asam basa dapat didasarkan pada beberapa teori, yaitu teori asam basa Arrhenius, Bronsted-Lowry, dan Lewis.\n\nPerhatikan reaksi di bawah ini.\n\nH_2PO_4- + H_2O → HPO_4^2- + H_3O+\n\n[pertanyaan]\n\nBerdasarkan reaksi tersebut, pernyataan yang benar mengenai reaksi asam basa berdasarkan teori Bronsted-Lowry adalah ….",
+   "options": {
+    "choices": [
+     "H_2O menerima ion hidrogen dari H_2PO_4- dan bersifat asam",
+     "H_3O^+ memberikan ion hidrogen kepada H_2O dan bersifat asam",
+     "H_2PO_4- memberikan ion hidrogen kepada H_2O dan bersifat asam",
+     "H_2PO_4- memberikan ion hidrogen kepada H_2O dan bersifat basa",
+     "H_2PO_4_- memberikan ion hidrogen kepada HPO_42_- dan bersifat asam"
+    ]
+   },
+   "correct_answer": "H_2PO_4- memberikan ion hidrogen kepada H_2O dan bersifat asam",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "H2PO4- memberi H+ kepada air: asam. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Minyak bumi terdiri atas ribuan senyawa hidrokarbon yang sebagian besar bersifat nonpolar dan memiliki titik didih yang berbeda-beda. Proses distilasi fraksional digunakan untuk memisahkan hidrokarbon berdasarkan titik didihnya. Perbedaan titik didih ini tidak hanya ditentukan oleh massa molekul, tetapi juga bentuk molekul, karena bentuk molekul memengaruhi gaya Van der Waals antar molekul.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, tentukan Tepat atau Tidak Tepat untuk setiap pernyataan mengenai titik didih dari isomer-isomer hidrokarbon berikut!",
+   "options": {
+    "statements": [
+     "Titik didih n-butana lebih besar dari titik didih 2-metil-propana.",
+     "Titik didih 2,2-dimetil-propana lebih besar dari titik didih 2-metil- butana.",
+     "Titik didih n-heksana lebih besar dari titik didih 3-metil-pentana."
+    ],
+    "answer_labels": [
+     "Tepat",
+     "Tidak Tepat"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Isomer bercabang bertitik didih lebih rendah: n-butana>isobutana; neopentana<isopentana; n-heksana>3-metilpentana. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Produksi H_2SO_4 dilakukan melalui proses kontak yang berlangsung melalui reaksi kesetimbangan berikut.\n2SO_2 (g) + O_2(g) ⇋ 2SO_3 (g) ∆H = –197 kJmol-1\nUntuk meningkatkan produksi H_2SO_4 dapat dilakukan dengan memanfaatkan reaksi kesetimbangan yang terjadi.\n\n[pertanyaan]\n\nPernyataan mana saja yang menunjukkan upaya yang dapat dilakukan untuk mendapatkan SO_3 sebanyak-banyaknya? Pilihlah jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Memperbesar volume wadah",
+     "Menambah O_2 ke dalam campuran reaksi",
+     "Menurunkan tekanan gas",
+     "Menurunkan suhu reaksi",
+     "Mengeluarkan SO_3 dari wadah"
+    ]
+   },
+   "correct_answer": [
+    "Menambah O_2 ke dalam campuran reaksi",
+    "Menurunkan suhu reaksi",
+    "Mengeluarkan SO_3 dari wadah"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tambah O2, turunkan suhu (eksoterm), keluarkan SO3. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang murid melakukan percobaan reaksi antara 24 gram logam magnesium (Mg, Ar = 24 g/mol) dengan larutan asam klorida (HCl) 3 M sebanyak 1 Liter, pada kondisi STP (Standard Temperature and Pressure). Reaksi yang terjadi sebagai berikut:\n\nMg(s) + 2HCl(aq) → MgCl_2(aq) + H_2(g)\n\n[pertanyaan]\n\nBerdasarkan reaksi tersebut, pilihlah pernyataan yang benar berkaitan dengan zat reaktan dan produk! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Mol Mg yang bereaksi adalah 1 mol",
+     "Volume H₂ yang dihasilkan adalah 22,4 L.",
+     "HCl adalah reagen pembatas.",
+     "HCl yang bereaksi adalah 3 mol",
+     "MgCl_2 yang dihasilkan adalah 2 mol"
+    ]
+   },
+   "correct_answer": [
+    "Mol Mg yang bereaksi adalah 1 mol",
+    "Volume H₂ yang dihasilkan adalah 22,4 L."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Mg 1 mol bereaksi, H2 22,4 L; HCl berlebih dan hanya 2 mol bereaksi; MgCl2 1 mol. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Asam cuka (CH_3COOH) yang juga dikenal sebagai asam asetat atau asam etanoat adalah senyawa kimia asam organik yang memberikan rasa asam dan aroma khas pada makanan. Selain itu, asam asetat digunakan dalam produksi bahan kimia, seperti anhidrida asetat, aspirin, dan ester. Asam cuka dihasilkan dari fermentasi etanol oleh bakteri asam asetat. Seorang murid melarutkan 0,6 gram asam asetat dalam air sampai volume 1 liter (Ar C = 12; H = 1; O = 16; K_a = 1 10^-6).\n\n[pertanyaan]\n\nBerdasarkan data dan informasi dalam soal, tentukan Benar atau Salah pada setiap pernyataan berikut terkait pelarutan asam asetat dalam air!",
+   "options": {
+    "statements": [
+     "Nilai pH larutan asam cuka tersebut adalah 4.",
+     "Konsentrasi ion H+ dalam larutan adalah 110^-6M.",
+     "Asam asetat terionisasi dalam air sebanyak 1%."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "0,01 M: [H+] = 1e-4, pH 4, derajat ionisasi 1%. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Larutan penyangga adalah larutan yang dapat mempertahankan pH dengan penambahan sedikit asam atau basa. Dalam kehidupan sehari-hari, larutan penyangga berguna untuk menjaga pH darah, menjaga pH cairan intra sel, menjaga pH makanan olahan dalam kaleng, dan menjaga pH obat-obatan. Sebanyak 100 mL CH_3COOH 0,1 M ditambahkan 100 mL NaOH 0,05 M. Nilai tetapan ionisasi asam asetat adalah 110^-5.\n\n[pertanyaan]\n\nBerdasarkan data dan informasi tersebut, manakah di antara pernyataan berikut yang benar terkait dengan reaksi asam basa? Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Nilai pH larutan penyangga tersebut adalah 5.",
+     "Asam asetat yang bereaksi adalah 10 mmol.",
+     "Natrium hidroksida yang bereaksi adalah 5 mmol.",
+     "Asam asetat dan natrium hidroksida habis bereaksi.",
+     "Garam CH_3COONa yang terbentuk adalah 5 mmol"
+    ]
+   },
+   "correct_answer": [
+    "Nilai pH larutan penyangga tersebut adalah 5.",
+    "Natrium hidroksida yang bereaksi adalah 5 mmol.",
+    "Garam CH_3COONa yang terbentuk adalah 5 mmol"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "5 mmol NaOH bereaksi, sisa 5 mmol asam, garam 5 mmol: pH = 5. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pak Ardi adalah seorang teknisi proses yang bekerja di sebuah industri kimia yang memproduksi gas fluorokarbon, bahan baku penting untuk industri pendingin dan semikonduktor. Salah satu tahap yang dia awasi adalah dekomposisi karbonil fluorida (COF₂) dalam reaktor tertutup.\n\nReaksi yang terjadi dalam salah satu reaktor adalah:\n\n2COF_2(g) ⇋ CO_2(g) + CF_4(g)\n\nDalam suatu pengujian, di dalam wadah 5 liter terdapat 1 mol COF_2 yang terurai. Setelah beberapa waktu, reaksi mencapai kesetimbangan dengan nilai tetapan kesetimbangan (Kc) pada suhu tersebut adalah 4.\n\n[pertanyaan]\n\nBanyaknya COF_2 yang terdapat dalam wadah setelah reaksi mencapai kesetimbangan adalah….",
+   "options": {
+    "choices": [
+     "$\\frac {1} {3}\\, mol$",
+     "$\\frac {2} {3}\\, mol$",
+     "$\\frac {1} {5}\\, mol$",
+     "$\\frac {1} {15}\\, mol$",
+     "$\\frac {2} {15}\\, mol$"
+    ]
+   },
+   "correct_answer": "$\\frac {1} {5}\\, mol$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "x/(1-2x) = 2, x = 0,4 mol; COF2 sisa 0,2 mol. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Berikut adalah set percobaan yang dilakukan untuk menentukan laju suatu reaksi A(aq) + B(s) → Produk:\nPercobaan\n[A] (mol/L)\nB (gram)\nT (^oC)\nKatalis (%)\n1\n0,1\n1 (granul)\n30\n1\n2\n0,5\n1 (serbuk)\n30\n1\n3\n0,1\n1 (granul)\n60\n1\n4\n0,5\n2 (granul)\n60\n5\n5\n0,1\n2 (serbuk)\n60\n5\n6\n0,1\n2 (serbuk)\n30\n5\n\n[pertanyaan]\n\nPasangan set percobaan yang dapat dilakukan untuk mengetahui pengaruh suhu terhadap laju reaksi adalah….",
+   "options": {
+    "choices": [
+     "1 dan 3",
+     "2 dan 5",
+     "3 dan 4",
+     "2 dan 6",
+     "4 dan 6"
+    ]
+   },
+   "correct_answer": "1 dan 3",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hanya suhu yang berbeda pada percobaan 1 dan 3. [Kunci buatan Claude.]"
+  }
+ ]
+}
