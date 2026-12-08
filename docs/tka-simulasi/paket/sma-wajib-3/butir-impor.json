@@ -1,0 +1,430 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Bahasa Inggris SMA Kelas 12 (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Teks untuk soal nomor 1 s.d. 5!\n\nKing Hung Vuong VI had a beautiful daughter. He did not want her to marry just any prince. So, he made an announcement that he was looking for the right husband for her. Many princes came from faraway lands, but none of them was a good match for the princess.\n\nSon Tinh was the Spirit of the Mountain, and Thuy Tinh was the Spirit of the Waters. One day, they both appeared as young noblemen and asked to marry the princess. They were equally talented, powerful, and respected. The King found it hard to choose, so he decided to give them a test. He said that the one who brought the proper wedding gifts first the next morning would marry his daughter.\n\nThe next day, Son Tinh arrived early with his gifts. The King kept his promise and gave the princess to him. Thuy Tinh was angry about losing. He challenged Son Tinh to fight for the princess. But Son Tinh refused, believing he had already won fairly. Furious, Thuy Tinh used his power to call the rivers and streams to rise. Soon, the land was covered with floods that destroyed crops and homes.\n\nSon Tinh stayed calm in his mountain palace. Whenever the water rose, he made his mountains higher. After many days of fighting, Thuy Tinh grew tired and ordered the waters to retreat. Still, he never accepted his defeat. Every year, he tried again to attack, and this is how monsoons came to Vietnam.\n\n[pertanyaan]\n\nWhich of the following outlines shows the correct main points of the story?",
+   "options": {
+    "choices": [
+     "King Hung Vuong VI wanted the best husband for his daughter.\n\nMany princes came but none was suitable.\n\nSon Tinh and Thuy Tinh both wanted to marry her.\n\nThe King gave them a test.\n\nThuy Tinh arrived first with the wedding gifts.\n\nThe princess was given to Thuy Tinh.",
+     "King Hung Vuong VI had a beautiful daughter.\n\nHe announced he was looking for the right husband.\n\nSon Tinh and Thuy Tinh appeared and asked to marry her.\n\nThe King gave them a test with wedding gifts.\n\nSon Tinh arrived first and married the princess.\n\nThuy Tinh attacked with floods but was defeated.",
+     "King Hung Vuong VI asked his daughter to choose her husband.\n\nThe princess liked both Son Tinh and Thuy Tinh.\n\nThe King delayed his decision for many days.\n\nFinally, he asked them to fight each other.\n\nThuy Tinh lost the battle and left the land.\n\nThe country never suffered from floods again.",
+     "King Hung Vuong VI searched for a husband for his daughter.\n\nSon Tinh and Thuy Tinh wanted to marry her.\n\nThe King gave them a challenge.\n\nThuy Tinh lost the test and became angry.\n\nHe called the waters to rise and destroy the land.\n\nSon Tinh drowned in the floods.",
+     "The King wanted a nobleman for his daughter.\n\nHe invited many princes to the palace.\n\nSon Tinh and Thuy Tinh competed for the princess.\n\nSon Tinh refused the challenge of gifts.\n\nThe King chose Thuy Tinh as the winner.\n\nThuy Tinh ruled peacefully without floods."
+    ]
+   },
+   "correct_answer": "King Hung Vuong VI had a beautiful daughter.\n\nHe announced he was looking for the right husband.\n\nSon Tinh and Thuy Tinh appeared and asked to marry her.\n\nThe King gave them a test with wedding gifts.\n\nSon Tinh arrived first and married the princess.\n\nThuy Tinh attacked with floods but was defeated.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ringkasan yang urut dan benar: pengumuman, dua pelamar, tes hadiah, Son Tinh tiba lebih dulu, Thuy Tinh menyerang dengan banjir. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Teks untuk soal nomor 1 s.d. 5!\n\nKing Hung Vuong VI had a beautiful daughter. He did not want her to marry just any prince. So, he made an announcement that he was looking for the right husband for her. Many princes came from faraway lands, but none of them was a good match for the princess.\n\nSon Tinh was the Spirit of the Mountain, and Thuy Tinh was the Spirit of the Waters. One day, they both appeared as young noblemen and asked to marry the princess. They were equally talented, powerful, and respected. The King found it hard to choose, so he decided to give them a test. He said that the one who brought the proper wedding gifts first the next morning would marry his daughter.\n\nThe next day, Son Tinh arrived early with his gifts. The King kept his promise and gave the princess to him. Thuy Tinh was angry about losing. He challenged Son Tinh to fight for the princess. But Son Tinh refused, believing he had already won fairly. Furious, Thuy Tinh used his power to call the rivers and streams to rise. Soon, the land was covered with floods that destroyed crops and homes.\n\nSon Tinh stayed calm in his mountain palace. Whenever the water rose, he made his mountains higher. After many days of fighting, Thuy Tinh grew tired and ordered the waters to retreat. Still, he never accepted his defeat. Every year, he tried again to attack, and this is how monsoons came to Vietnam.\n\n[pertanyaan]\n\nWhy did Thuy Tinh attack Son Tinh after the wedding?",
+   "options": {
+    "choices": [
+     "He was jealous of Son Tinh’s victory",
+     "He believed the King had lied to him.",
+     "He thought the princess loved him more.",
+     "He wanted to show off his power to the king.",
+     "He had promised to fight until death."
+    ]
+   },
+   "correct_answer": "He was jealous of Son Tinh’s victory",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Thuy Tinh marah karena kalah (iri atas kemenangan Son Tinh). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Teks untuk soal nomor 1 s.d. 5!\n\nKing Hung Vuong VI had a beautiful daughter. He did not want her to marry just any prince. So, he made an announcement that he was looking for the right husband for her. Many princes came from faraway lands, but none of them was a good match for the princess.\n\nSon Tinh was the Spirit of the Mountain, and Thuy Tinh was the Spirit of the Waters. One day, they both appeared as young noblemen and asked to marry the princess. They were equally talented, powerful, and respected. The King found it hard to choose, so he decided to give them a test. He said that the one who brought the proper wedding gifts first the next morning would marry his daughter.\n\nThe next day, Son Tinh arrived early with his gifts. The King kept his promise and gave the princess to him. Thuy Tinh was angry about losing. He challenged Son Tinh to fight for the princess. But Son Tinh refused, believing he had already won fairly. Furious, Thuy Tinh used his power to call the rivers and streams to rise. Soon, the land was covered with floods that destroyed crops and homes.\n\nSon Tinh stayed calm in his mountain palace. Whenever the water rose, he made his mountains higher. After many days of fighting, Thuy Tinh grew tired and ordered the waters to retreat. Still, he never accepted his defeat. Every year, he tried again to attack, and this is how monsoons came to Vietnam.\n\n[pertanyaan]\n\nAfter reading the text, we can see that Son tinh and Thuy tinh are different, but they also have some similarities. Decide if each trait shows a similarity or a difference.",
+   "options": {
+    "statements": [
+     "Both are not humans.",
+     "They can control the elements.",
+     "They love the king's daughter."
+    ],
+    "answer_labels": [
+     "Similarity",
+     "Difference"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Keduanya roh/bukan manusia, sama-sama berkuasa atas unsur (gunung/air), dan sama-sama ingin menikahi putri. PERIKSA: butir B bisa dibaca sebagai perbedaan unsur. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Teks untuk soal nomor 1 s.d. 5!\n\nKing Hung Vuong VI had a beautiful daughter. He did not want her to marry just any prince. So, he made an announcement that he was looking for the right husband for her. Many princes came from faraway lands, but none of them was a good match for the princess.\n\nSon Tinh was the Spirit of the Mountain, and Thuy Tinh was the Spirit of the Waters. One day, they both appeared as young noblemen and asked to marry the princess. They were equally talented, powerful, and respected. The King found it hard to choose, so he decided to give them a test. He said that the one who brought the proper wedding gifts first the next morning would marry his daughter.\n\nThe next day, Son Tinh arrived early with his gifts. The King kept his promise and gave the princess to him. Thuy Tinh was angry about losing. He challenged Son Tinh to fight for the princess. But Son Tinh refused, believing he had already won fairly. Furious, Thuy Tinh used his power to call the rivers and streams to rise. Soon, the land was covered with floods that destroyed crops and homes.\n\nSon Tinh stayed calm in his mountain palace. Whenever the water rose, he made his mountains higher. After many days of fighting, Thuy Tinh grew tired and ordered the waters to retreat. Still, he never accepted his defeat. Every year, he tried again to attack, and this is how monsoons came to Vietnam.\n\n[pertanyaan]\n\nWhat does the phrase “kept his promise” in the text mean?",
+   "options": {
+    "choices": [
+     "Forgot about his decision.",
+     "Changed his mind about the wedding.",
+     "Did what he had promised to do.",
+     "Delayed the marriage for many days.",
+     "The King asked the princes to bring more gifts."
+    ]
+   },
+   "correct_answer": "Did what he had promised to do.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kept his promise = melakukan apa yang telah dijanjikan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Teks untuk soal nomor 1 s.d. 5!\n\nKing Hung Vuong VI had a beautiful daughter. He did not want her to marry just any prince. So, he made an announcement that he was looking for the right husband for her. Many princes came from faraway lands, but none of them was a good match for the princess.\n\nSon Tinh was the Spirit of the Mountain, and Thuy Tinh was the Spirit of the Waters. One day, they both appeared as young noblemen and asked to marry the princess. They were equally talented, powerful, and respected. The King found it hard to choose, so he decided to give them a test. He said that the one who brought the proper wedding gifts first the next morning would marry his daughter.\n\nThe next day, Son Tinh arrived early with his gifts. The King kept his promise and gave the princess to him. Thuy Tinh was angry about losing. He challenged Son Tinh to fight for the princess. But Son Tinh refused, believing he had already won fairly. Furious, Thuy Tinh used his power to call the rivers and streams to rise. Soon, the land was covered with floods that destroyed crops and homes.\n\nSon Tinh stayed calm in his mountain palace. Whenever the water rose, he made his mountains higher. After many days of fighting, Thuy Tinh grew tired and ordered the waters to retreat. Still, he never accepted his defeat. Every year, he tried again to attack, and this is how monsoons came to Vietnam.\n\n[pertanyaan]\n\nWhat is the main lesson of the story?\n\nThere is more than one correct answer. Click on every correct answer!",
+   "options": {
+    "choices": [
+     "Accept defeat gracefully to prevent harm to others.",
+     "Be fair and follow the agreed rules in competitions.",
+     "Choose peaceful solutions rather than angry reactions.",
+     "Prepare honestly and present your gifts properly.",
+     "Respect leaders’ decisions and community agreements."
+    ]
+   },
+   "correct_answer": [
+    "Accept defeat gracefully to prevent harm to others.",
+    "Be fair and follow the agreed rules in competitions.",
+    "Choose peaceful solutions rather than angry reactions."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pelajaran: menerima kekalahan, adil mengikuti aturan, memilih damai. PERIKSA: pilihan E (hormati keputusan pemimpin) juga mungkin. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Teks untuk soal nomor 6 s.d. 10!\n\n[gambar: @@04907_553dcd423e6da03fc4942ea98fcb90d4.png@@]\n\n[pertanyaan]\n\nThe following activities are suggested in the infographic. Categorize them as either preparation or breaks during study.",
+   "options": {
+    "statements": [
+     "Standing up",
+     "Bringing a book",
+     "Doing stretch"
+    ],
+    "answer_labels": [
+     "Preparation",
+     "Breaks"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Membawa buku = persiapan; berdiri dan peregangan = istirahat (langkah 5). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Teks untuk soal nomor 6 s.d. 10!\n\n[gambar: @@91591_553dcd423e6da03fc4942ea98fcb90d4.png@@]\n\n[pertanyaan]\n\nHow can we decide a certain table is perfect for studying according to the text?\n\nThere is more than one correct answer. Click on every correct answer!",
+   "options": {
+    "choices": [
+     "It has good lighting",
+     "It provides white noise",
+     "It is located near the entrance",
+     "It is far from the toilet",
+     "It provides stationery"
+    ]
+   },
+   "correct_answer": [
+    "It has good lighting",
+    "It is far from the toilet"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Infografis langkah 2: meja dengan cahaya baik, jauh dari pintu masuk dan toilet; white noise tidak disebut. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Teks untuk soal nomor 6 s.d. 10!\n\n[gambar: @@92769_553dcd423e6da03fc4942ea98fcb90d4.png@@]\n\n[pertanyaan]\n\nWho needs to read this infographic?",
+   "options": {
+    "choices": [
+     "The students of that school",
+     "People who happen to visit the school",
+     "The librarian of another school",
+     "The headmaster of that school",
+     "Parents who come to pick up their kids"
+    ]
+   },
+   "correct_answer": "The students of that school",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Infografis dipasang di perpustakaan sekolah untuk siswa sekolah itu. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Teks untuk soal nomor 6 s.d. 10!\n\n[gambar: @@92769_553dcd423e6da03fc4942ea98fcb90d4.png@@]\n\n[pertanyaan]\n\nWhich actions show disrespect for other students?\n\nThere is more than one correct answer. Click on every correct answer!",
+   "options": {
+    "choices": [
+     "Speaking loudly to friends.",
+     "Keeping the phone silent.",
+     "Eating snacks at the desk.",
+     "Playing music in the corner.",
+     "Moving chairs noisily."
+    ]
+   },
+   "correct_answer": [
+    "Speaking loudly to friends.",
+    "Eating snacks at the desk.",
+    "Playing music in the corner.",
+    "Moving chairs noisily."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bicara keras, makan, memutar musik, dan memindahkan kursi dengan berisik mengganggu; ponsel senyap tidak. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Teks untuk soal nomor 6 s.d. 10!\n\n[gambar: @@92769_553dcd423e6da03fc4942ea98fcb90d4.png@@]\n\n[pertanyaan]\n\nYou find this infographic in front of your school library. What will you do before your next visit to the library?",
+   "options": {
+    "choices": [
+     "Making sure that I bring my water bottle and lunch with me.",
+     "Bringing the books and stationery that I will use.",
+     "Organizing the book that I borrowed from the library.",
+     "Walking for five minutes so I can focus more when studying.",
+     "Making sure you look fresh because you will meet other students."
+    ]
+   },
+   "correct_answer": "Bringing the books and stationery that I will use.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Langkah 1: bawa buku, catatan, alat tulis. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Exploring Bali's Natural Wonders\n\nBali, a beautiful island in Indonesia, is known for its stunning landscapes and rich culture. While many come for the beaches and temples, the island also offers natural attractions that amaze nature lovers from around the world. From national parks and waterfalls to terraced rice fields, Bali is full of natural beauty.\n\nIn the west lies West Bali National Park, a peaceful area filled with green forests, calm mangrove swamps, and colorful coral reefs along the sea. The air is fresh, and the scenery feels untouched. One of the park’s most special sights is the Bali Starling—a rare white bird with bright blue around its eyes. Its soft song adds magic to the quiet forest. Visitors can walk along clear paths and enjoy the rich variety of plants and animals in this protected area.\n\nHeading north, travelers find the scenic Munduk Waterfall, surrounded by green hills and forests. Water flows gently over rocky cliffs into a cool clear pool. Mist rises into the air, mixing with the calming sound of falling water. The walk to the waterfall passes through narrow paths lined with coffee and clove trees. Their fresh scent fills the air, offering a pleasant and peaceful experience. Munduk is the perfect place to relax and enjoy Bali’s natural charm.\n\nNear the cultural center Ubud, the famous Tegalalang rice terraces stretch across the hills in green steps. These terraces are shaped by generations of farmers who work the land by hand. In the morning, mist rises above the fields, and sunlight reflects off the water in the paddies. Farmers in wide-brimmed hats plant rice carefully, their feet sinking into the soft earth. Water flows gently through small canals, keeping the fields healthy and green. The quiet surroundings and slow rhythm of farm life create a peaceful and inspiring scene.\n\nThese natural wonders highlight Bali's dedication in preserving its environmental and cultural treasures. By exploring these sites, tourists not only experience the island's scenic beauty but also support ongoing conservation efforts, helping to ensure that Bali's wonders last for future generations.\n\n[pertanyaan]\n\nWhat is the main purpose of visiting these places: to support conservation or to relax?\n\nClick Conservation or Relaxation for each place!",
+   "options": {
+    "statements": [
+     "Munduk Waterfall",
+     "West Bali National Park",
+     "Tegalalang Rice Terraces"
+    ],
+    "answer_labels": [
+     "Conservation",
+     "Relaxation"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Taman Nasional Bali Barat: area terlindungi (konservasi); air terjun dan sawah bertingkat: relaksasi. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Exploring Bali's Natural Wonders\n\nBali, a beautiful island in Indonesia, is known for its stunning landscapes and rich culture. While many come for the beaches and temples, the island also offers natural attractions that amaze nature lovers from around the world. From national parks and waterfalls to terraced rice fields, Bali is full of natural beauty.\n\nIn the west lies West Bali National Park, a peaceful area filled with green forests, calm mangrove swamps, and colorful coral reefs along the sea. The air is fresh, and the scenery feels untouched. One of the park’s most special sights is the Bali Starling—a rare white bird with bright blue around its eyes. Its soft song adds magic to the quiet forest. Visitors can walk along clear paths and enjoy the rich variety of plants and animals in this protected area.\n\nHeading north, travelers find the scenic Munduk Waterfall, surrounded by green hills and forests. Water flows gently over rocky cliffs into a cool clear pool. Mist rises into the air, mixing with the calming sound of falling water. The walk to the waterfall passes through narrow paths lined with coffee and clove trees. Their fresh scent fills the air, offering a pleasant and peaceful experience. Munduk is the perfect place to relax and enjoy Bali’s natural charm.\n\nNear the cultural center Ubud, the famous Tegalalang rice terraces stretch across the hills in green steps. These terraces are shaped by generations of farmers who work the land by hand. In the morning, mist rises above the fields, and sunlight reflects off the water in the paddies. Farmers in wide-brimmed hats plant rice carefully, their feet sinking into the soft earth. Water flows gently through small canals, keeping the fields healthy and green. The quiet surroundings and slow rhythm of farm life create a peaceful and inspiring scene.\n\nThese natural wonders highlight Bali's dedication in preserving its environmental and cultural treasures. By exploring these sites, tourists not only experience the island's scenic beauty but also support ongoing conservation efforts, helping to ensure that Bali's wonders last for future generations.\n\n[pertanyaan]\n\nThe text mainly talks about Bali’s …",
+   "options": {
+    "choices": [
+     "wildlife species and nature lovers",
+     "unique cultural treasures and sites.",
+     "stunning nature and remarkable sites.",
+     "generations and cultural conservation.",
+     "scenic beauty and local farming practices."
+    ]
+   },
+   "correct_answer": "stunning nature and remarkable sites.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teks membahas alam yang indah dan tempat-tempat menakjubkan di Bali. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Exploring Bali's Natural Wonders\n\nBali, a beautiful island in Indonesia, is known for its stunning landscapes and rich culture. While many come for the beaches and temples, the island also offers natural attractions that amaze nature lovers from around the world. From national parks and waterfalls to terraced rice fields, Bali is full of natural beauty.\n\nIn the west lies West Bali National Park, a peaceful area filled with green forests, calm mangrove swamps, and colorful coral reefs along the sea. The air is fresh, and the scenery feels untouched. One of the park’s most special sights is the Bali Starling—a rare white bird with bright blue around its eyes. Its soft song adds magic to the quiet forest. Visitors can walk along clear paths and enjoy the rich variety of plants and animals in this protected area.\n\nHeading north, travelers find the scenic Munduk Waterfall, surrounded by green hills and forests. Water flows gently over rocky cliffs into a cool clear pool. Mist rises into the air, mixing with the calming sound of falling water. The walk to the waterfall passes through narrow paths lined with coffee and clove trees. Their fresh scent fills the air, offering a pleasant and peaceful experience. Munduk is the perfect place to relax and enjoy Bali’s natural charm.\n\nNear the cultural center Ubud, the famous Tegalalang rice terraces stretch across the hills in green steps. These terraces are shaped by generations of farmers who work the land by hand. In the morning, mist rises above the fields, and sunlight reflects off the water in the paddies. Farmers in wide-brimmed hats plant rice carefully, their feet sinking into the soft earth. Water flows gently through small canals, keeping the fields healthy and green. The quiet surroundings and slow rhythm of farm life create a peaceful and inspiring scene.\n\nThese natural wonders highlight Bali's dedication in preserving its environmental and cultural treasures. By exploring these sites, tourists not only experience the island's scenic beauty but also support ongoing conservation efforts, helping to ensure that Bali's wonders last for future generations.\n\n[pertanyaan]\n\nWhich parts of the text best support the description of Bali as a \"Bali is full of natural beauty\"?\n\nThere is more than one correct answer. Click on every correct answer!",
+   "options": {
+    "choices": [
+     "A peaceful area filled with green forests, calm mangrove swamps, and colorful coral reefs along the sea.",
+     "These terraces are shaped by generations of farmers who work the land by hand.",
+     "Water flows gently over rocky cliffs into a cool, clear pool. Mist rises into the air, mixing with the calming sound of falling water.",
+     "In the morning, mist rises above the fields, and sunlight reflects off the water in the paddies.",
+     "Farmers in wide-brimmed hats plant rice carefully, their feet sinking into the soft earth."
+    ]
+   },
+   "correct_answer": [
+    "A peaceful area filled with green forests, calm mangrove swamps, and colorful coral reefs along the sea.",
+    "Water flows gently over rocky cliffs into a cool, clear pool. Mist rises into the air, mixing with the calming sound of falling water.",
+    "In the morning, mist rises above the fields, and sunlight reflects off the water in the paddies."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Deskripsi keindahan alam: hutan/mangrove/terumbu, air terjun, kabut dan sinar matahari di sawah. PERIKSA: pilihan B dan E soal petani. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "My Experience as an Intern at a Sports Club\n\nLast summer, I had the opportunity to work as an intern at a local sports club. It was my first time working in a professional sports environment, and I was both nervous and excited. The internship went through a few phases, starting from orientation until finally jumping in to help during practices and games.\n\nOn my first day, I met the head coach, who welcomed me and explained my tasks. I had to set up cones for drills, bring water for the players, and check the training schedules. The first few days were challenging because I was not used to the morning routine. Every morning I had to wake up early, arrive on time, and follow instructions carefully. I worried about making mistakes, but the coaches were kind and guided me.\n\nIn the second month of my internship, I was trained to handle emergency situations. I got the chance to put that knowledge into practice when something unexpected happened. During football practice, a player fell and hurt his ankle. Everyone stopped, and I quickly ran to get the first aid kit. I helped the coach assess the injury and ensured the player stayed calm while we got him seated safely. Luckily, it wasn’t serious, but the experience reinforced an important lesson: staying alert and prepared during emergencies can make a big difference.\n\nAt the end of my internship, the coaches held an evaluation and reflection session where they shared the results of their feedback. They highlighted my strengths in teamwork, responsibility, and communication, and even gave me a club T-shirt as a gift. I felt proud because I had improved in these areas. It was a great experience, and\n\nI hope to work in a sports club again in the future.\n\n[pertanyaan]\n\nDuring the internship, what did the writer do every morning?",
+   "options": {
+    "choices": [
+     "Made schedules and explained them to the coaches.",
+     "Played football with the team and got the first aid kit.",
+     "Prepared a club gift, guided the coaches, and gave t-shirts.",
+     "Woke up early, arrived on time, and followed the instructions.",
+     "Set up cones, brought water, and checked emergency schedules."
+    ]
+   },
+   "correct_answer": "Woke up early, arrived on time, and followed the instructions.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Setiap pagi bangun pagi, tiba tepat waktu, mengikuti instruksi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "My Experience as an Intern at a Sports Club\n\nLast summer, I had the opportunity to work as an intern at a local sports club. It was my first time working in a professional sports environment, and I was both nervous and excited. The internship went through a few phases, starting from orientation until finally jumping in to help during practices and games.\n\nOn my first day, I met the head coach, who welcomed me and explained my tasks. I had to set up cones for drills, bring water for the players, and check the training schedules. The first few days were challenging because I was not used to the morning routine. Every morning I had to wake up early, arrive on time, and follow instructions carefully. I worried about making mistakes, but the coaches were kind and guided me.\n\nIn the second month of my internship, I was trained to handle emergency situations. I got the chance to put that knowledge into practice when something unexpected happened. During football practice, a player fell and hurt his ankle. Everyone stopped, and I quickly ran to get the first aid kit. I helped the coach assess the injury and ensured the player stayed calm while we got him seated safely. Luckily, it wasn’t serious, but the experience reinforced an important lesson: staying alert and prepared during emergencies can make a big difference.\n\nAt the end of my internship, the coaches held an evaluation and reflection session where they shared the results of their feedback. They highlighted my strengths in teamwork, responsibility, and communication, and even gave me a club T-shirt as a gift. I felt proud because I had improved in these areas. It was a great experience, and\n\nI hope to work in a sports club again in the future.\n\n[pertanyaan]\n\nWhat are the best words to describe the writer’s personality during the internship?\n\nThere is more than one correct answer. Click on every correct answer!",
+   "options": {
+    "choices": [
+     "Careful and ready to help",
+     "Confident and enjoys working alone",
+     "Responsible and willing to learn",
+     "Friendly and works well with others",
+     "Creative and likes to try new things"
+    ]
+   },
+   "correct_answer": [
+    "Careful and ready to help",
+    "Responsible and willing to learn"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teliti dan siap membantu; bertanggung jawab dan mau belajar. PERIKSA: 'friendly' (D) juga mungkin. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "My Experience as an Intern at a Sports Club\n\nLast summer, I had the opportunity to work as an intern at a local sports club. It was my first time working in a professional sports environment, and I was both nervous and excited. The internship went through a few phases, starting from orientation until finally jumping in to help during practices and games.\n\nOn my first day, I met the head coach, who welcomed me and explained my tasks. I had to set up cones for drills, bring water for the players, and check the training schedules. The first few days were challenging because I was not used to the morning routine. Every morning I had to wake up early, arrive on time, and follow instructions carefully. I worried about making mistakes, but the coaches were kind and guided me.\n\nIn the second month of my internship, I was trained to handle emergency situations. I got the chance to put that knowledge into practice when something unexpected happened. During football practice, a player fell and hurt his ankle. Everyone stopped, and I quickly ran to get the first aid kit. I helped the coach assess the injury and ensured the player stayed calm while we got him seated safely. Luckily, it wasn’t serious, but the experience reinforced an important lesson: staying alert and prepared during emergencies can make a big difference.\n\nAt the end of my internship, the coaches held an evaluation and reflection session where they shared the results of their feedback. They highlighted my strengths in teamwork, responsibility, and communication, and even gave me a club T-shirt as a gift. I felt proud because I had improved in these areas. It was a great experience, and\n\nI hope to work in a sports club again in the future.\n\n[pertanyaan]\n\nWhat will the writer most likely do after finishing the internship?",
+   "options": {
+    "choices": [
+     "Considering a career in a sports medicine",
+     "Stop working and focus only on school",
+     "Look for another chance to work in a sports club",
+     "Study medicine to become a doctor",
+     "Train as a professional football player"
+    ]
+   },
+   "correct_answer": "Look for another chance to work in a sports club",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Penulis berharap bekerja lagi di klub olahraga. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Teks untuk soal nomor 17 s.d. 20!\n\nSocial Media Harms Teen Mental Health\n\nIn today’s world, social media is a big part of many teenagers’ daily lives. While it has some benefits, such as staying connected with friends, meeting new people, and learning about interesting topics, it also brings serious problems. I strongly believe that social media harms teen mental health, and we must pay more attention to this issue before it becomes even worse.\n\nFirst, social media often makes teenagers compare themselves to others in an unhealthy way. When teens see pictures of people who seem perfect, they feel that they are not good enough. These feelings can lower self-esteem and lead to sadness, anxiety, or even depression. The problem is that many of these online posts are edited, filtered, or fake, but teens still feel pressure to look or live the same way. They may think that their own life is boring or not successful, which is simply not true.\n\nSecond, too much time on social media affects sleep and study habits. Many teenagers use their phones late at night, checking messages or watching videos, which reduces sleep time and quality. Without enough sleep, teens cannot focus well in class, and their grades may suffer. This can increase stress and worry about the future, making them feel overwhelmed.\n\nFinally, online bullying, or cyberbullying, is another serious danger. Unlike face-to-face bullying, it can happen at any time and be shared with many people. Victims of cyberbullying often feel alone, scared, and helpless, and in some cases, it leads to serious mental health problems.\n\nIn conclusion, although social media has some good uses, its harm to teen mental health is much greater. Teenagers need support from parents, teachers, and society to use it wisely. Schools should teach students how to use social media in healthy ways, and parents should guide their children to take breaks and spend time offline. By doing this, we can help protect young people’s mental health in this digital age.\n\n[pertanyaan]\n\nWhat will happen if teenagers have poor sleep quality?\n\nThere is more than one correct answer. Click on every correct answer!",
+   "options": {
+    "choices": [
+     "Teenagers' grades could drop.",
+     "Teens struggle to focus in class.",
+     "Teens are likely to feel stressed.",
+     "Teenagers will be more confident",
+     "Teens will become mentally strong."
+    ]
+   },
+   "correct_answer": [
+    "Teenagers' grades could drop.",
+    "Teens struggle to focus in class.",
+    "Teens are likely to feel stressed."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kurang tidur: nilai turun, sulit fokus, stres. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Teks untuk soal nomor 17 s.d. 20!\n\nSocial Media Harms Teen Mental Health\n\nIn today’s world, social media is a big part of many teenagers’ daily lives. While it has some benefits, such as staying connected with friends, meeting new people, and learning about interesting topics, it also brings serious problems. I strongly believe that social media harms teen mental health, and we must pay more attention to this issue before it becomes even worse.\n\nFirst, social media often makes teenagers compare themselves to others in an unhealthy way. When teens see pictures of people who seem perfect, they feel that they are not good enough. These feelings can lower self-esteem and lead to sadness, anxiety, or even depression. The problem is that many of these online posts are edited, filtered, or fake, but teens still feel pressure to look or live the same way. They may think that their own life is boring or not successful, which is simply not true.\n\nSecond, too much time on social media affects sleep and study habits. Many teenagers use their phones late at night, checking messages or watching videos, which reduces sleep time and quality. Without enough sleep, teens cannot focus well in class, and their grades may suffer. This can increase stress and worry about the future, making them feel overwhelmed.\n\nFinally, online bullying, or cyberbullying, is another serious danger. Unlike face-to-face bullying, it can happen at any time and be shared with many people. Victims of cyberbullying often feel alone, scared, and helpless, and in some cases, it leads to serious mental health problems.\n\nIn conclusion, although social media has some good uses, its harm to teen mental health is much greater. Teenagers need support from parents, teachers, and society to use it wisely. Schools should teach students how to use social media in healthy ways, and parents should guide their children to take breaks and spend time offline. By doing this, we can help protect young people’s mental health in this digital age.\n\n[pertanyaan]\n\nWhich of the following additional facts would most likely make the text more persuasive?\n\nThere is more than one correct answer. Click on every correct answer!",
+   "options": {
+    "choices": [
+     "Research data showing the number of teenagers experiencing anxiety or depression because of social media.",
+     "Personal stories from teenagers who feel happier after reducing their social media use.",
+     "Statistics about how many teenagers use social media every day.",
+     "A list of the most popular social media platforms among teenagers.",
+     "Expert opinions from doctors or psychologists about the dangers of social media for mental health."
+    ]
+   },
+   "correct_answer": [
+    "Research data showing the number of teenagers experiencing anxiety or depression because of social media.",
+    "Expert opinions from doctors or psychologists about the dangers of social media for mental health."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Data penelitian dan pendapat ahli paling menguatkan argumen. PERIKSA: pilihan B bertentangan dengan tesis, C dan D netral. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Teks untuk soal nomor 17 s.d. 20!\n\nSocial Media Harms Teen Mental Health\n\nIn today’s world, social media is a big part of many teenagers’ daily lives. While it has some benefits, such as staying connected with friends, meeting new people, and learning about interesting topics, it also brings serious problems. I strongly believe that social media harms teen mental health, and we must pay more attention to this issue before it becomes even worse.\n\nFirst, social media often makes teenagers compare themselves to others in an unhealthy way. When teens see pictures of people who seem perfect, they feel that they are not good enough. These feelings can lower self-esteem and lead to sadness, anxiety, or even depression. The problem is that many of these online posts are edited, filtered, or fake, but teens still feel pressure to look or live the same way. They may think that their own life is boring or not successful, which is simply not true.\n\nSecond, too much time on social media affects sleep and study habits. Many teenagers use their phones late at night, checking messages or watching videos, which reduces sleep time and quality. Without enough sleep, teens cannot focus well in class, and their grades may suffer. This can increase stress and worry about the future, making them feel overwhelmed.\n\nFinally, online bullying, or cyberbullying, is another serious danger. Unlike face-to-face bullying, it can happen at any time and be shared with many people. Victims of cyberbullying often feel alone, scared, and helpless, and in some cases, it leads to serious mental health problems.\n\nIn conclusion, although social media has some good uses, its harm to teen mental health is much greater. Teenagers need support from parents, teachers, and society to use it wisely. Schools should teach students how to use social media in healthy ways, and parents should guide their children to take breaks and spend time offline. By doing this, we can help protect young people’s mental health in this digital age.\n\n[pertanyaan]\n\nWhich statements from the text support the author’s argument that social media harms teen mental health?\n\nThere is more than one correct answer. Click on every correct answer!",
+   "options": {
+    "choices": [
+     "\"When teens see pictures of people who seem perfect, they feel that they are not good enough.\"",
+     "\"Many teenagers use their phones late at night, which reduces sleep time and quality.\"",
+     "\"Schools should teach students how to use social media in healthy ways.\"",
+     "\"Social media helps teens stay connected with friends and learn about interesting topics.\"",
+     "\"Victims of cyberbullying often feel alone, scared, and helpless.\""
+    ]
+   },
+   "correct_answer": [
+    "\"When teens see pictures of people who seem perfect, they feel that they are not good enough.\"",
+    "\"Many teenagers use their phones late at night, which reduces sleep time and quality.\"",
+    "\"Victims of cyberbullying often feel alone, scared, and helpless.\""
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pernyataan yang mendukung tesis bahwa media sosial merugikan: perbandingan diri, kurang tidur, cyberbullying. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Teks untuk soal nomor 17 s.d. 20!\n\nSocial Media Harms Teen Mental Health\n\nIn today’s world, social media is a big part of many teenagers’ daily lives. While it has some benefits, such as staying connected with friends, meeting new people, and learning about interesting topics, it also brings serious problems. I strongly believe that social media harms teen mental health, and we must pay more attention to this issue before it becomes even worse.\n\nFirst, social media often makes teenagers compare themselves to others in an unhealthy way. When teens see pictures of people who seem perfect, they feel that they are not good enough. These feelings can lower self-esteem and lead to sadness, anxiety, or even depression. The problem is that many of these online posts are edited, filtered, or fake, but teens still feel pressure to look or live the same way. They may think that their own life is boring or not successful, which is simply not true.\n\nSecond, too much time on social media affects sleep and study habits. Many teenagers use their phones late at night, checking messages or watching videos, which reduces sleep time and quality. Without enough sleep, teens cannot focus well in class, and their grades may suffer. This can increase stress and worry about the future, making them feel overwhelmed.\n\nFinally, online bullying, or cyberbullying, is another serious danger. Unlike face-to-face bullying, it can happen at any time and be shared with many people. Victims of cyberbullying often feel alone, scared, and helpless, and in some cases, it leads to serious mental health problems.\n\nIn conclusion, although social media has some good uses, its harm to teen mental health is much greater. Teenagers need support from parents, teachers, and society to use it wisely. Schools should teach students how to use social media in healthy ways, and parents should guide their children to take breaks and spend time offline. By doing this, we can help protect young people’s mental health in this digital age.\n\n[pertanyaan]\n\nWhat is the most prominent impression you gain from the text?\n\nThere is more than one correct answer. Click on every correct answer!",
+   "options": {
+    "choices": [
+     "Social media makes teenagers unhappy because they compare their lives to unrealistic images online.",
+     "Teenagers should completely stop using social media to protect their mental health.",
+     "Using social media too much can disturb teenagers' sleep and make it harder for them to focus at school.",
+     "Cyberbullying is a serious problem on social media and can make teenagers feel lonely and scared.",
+     "The text explains that social media has only negative effects without any positive sides."
+    ]
+   },
+   "correct_answer": [
+    "Social media makes teenagers unhappy because they compare their lives to unrealistic images online.",
+    "Using social media too much can disturb teenagers' sleep and make it harder for them to focus at school.",
+    "Cyberbullying is a serious problem on social media and can make teenagers feel lonely and scared."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kesan utama: perbandingan diri, gangguan tidur dan fokus, cyberbullying. PERIKSA: B dan E terlalu mutlak. [Kunci buatan Claude; PERIKSA.]"
+  }
+ ]
+}
