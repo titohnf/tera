@@ -1,0 +1,207 @@
+{
+ "judul": "Try Out TKA Bahasa Indonesia SD Kelas 6 (Simulasi Paket 2)",
+ "deskripsi": "Try out Bahasa Indonesia untuk kelas 6 SD: 21 soal contoh dari Simulasi TKA Pusmendik (Paket 2) berupa teks hutan mangrove, bakwan, cerita botol minum, hujan meteor, Giga si Segitiga, Cap Go Meh, kota berkelanjutan, ruwatan, dan cerita persahabatan.",
+ "kunci": {
+  "1": [
+   1,
+   0,
+   "Hanya bagan kedua yang semuanya sesuai teks: dekat Pantai Congot, Jembatan Api-Api, udang."
+  ],
+  "2": [
+   [
+    1,
+    2
+   ],
+   0,
+   "Permata tersembunyi = indah tetapi belum banyak dikenal."
+  ],
+  "3": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Teks hanya membahas Kulon Progo; judul 'hutan-hutan Indonesia' terlalu luas."
+  ],
+  "4": [
+   [
+    1,
+    2
+   ],
+   0,
+   "Dipengaruhi budaya lain dan punya banyak nama daerah."
+  ],
+  "5": [
+   [
+    false,
+    true,
+    false
+   ],
+   0,
+   "Sebelum: daging dan tepung; sesudah: sayuran dan udang."
+  ],
+  "6": [
+   [
+    1,
+    2
+   ],
+   0,
+   "Peduli lingkungan dan langkah kecil."
+  ],
+  "7": [
+   0,
+   0,
+   "Tutup mata = mengabaikan masalah sampah."
+  ],
+  "8": [
+   [
+    true,
+    false,
+    true
+   ],
+   1,
+   "Botol isi ulang dan membatasi minuman kemasan; membelikan teman tidak ada di cerita. PERIKSA."
+  ],
+  "9": [
+   3,
+   0,
+   "Meteor habis terbakar di langit."
+  ],
+  "10": [
+   [
+    0,
+    2
+   ],
+   1,
+   "Senang bersama ayah dan berharap langit cerah; buku harian ditulis, bukan sambil melihat. PERIKSA."
+  ],
+  "11": [
+   0,
+   0,
+   "Dengan Heksagonal Giga menirukan bunga."
+  ],
+  "12": [
+   [
+    0,
+    1
+   ],
+   0,
+   "Pasukan Kotak: roket, ikan, menara."
+  ],
+  "13": [
+   2,
+   0,
+   "Pertama kali: naik kapal dari bawah jembatan Musi."
+  ],
+  "14": [
+   [
+    0,
+    2
+   ],
+   0,
+   "Barongsai dan lampion batal; mereka berkeliling dan mencicipi makanan khas Imlek."
+  ],
+  "15": [
+   0,
+   0,
+   "Berlapang dada dan menyusun rencana lain."
+  ],
+  "16": [
+   1,
+   1,
+   "Fokus: ciri dan pentingnya kota berkelanjutan. PERIKSA."
+  ],
+  "17": [
+   0,
+   0,
+   "Pengolahan sampah baik membuat kota bersih."
+  ],
+  "18": [
+   [
+    0,
+    1
+   ],
+   0,
+   "Gambar tanpa taman dan tanpa kendaraan listrik."
+  ],
+  "19": [
+   0,
+   0,
+   "Ketua adat memotong rambut gimbal."
+  ],
+  "20": [
+   3,
+   1,
+   "Rara menerima dan ikhlas. PERIKSA: pilihan lega/puas mirip."
+  ],
+  "21": [
+   [
+    0,
+    2
+   ],
+   0,
+   "Bertanya kemampuan orang tua dan menimbang kebutuhan."
+  ],
+  "22": [
+   3,
+   1,
+   "Harus mau belajar agar nilai bagus. PERIKSA: pilihan pertama mirip."
+  ],
+  "23": [
+   2,
+   0,
+   "Arul mengangguk, mau belajar bersama."
+  ],
+  "24": [
+   [
+    true,
+    false,
+    false
+   ],
+   1,
+   "Belajar kelompok didukung cerita; hobi bola dan bertanya guru tidak. PERIKSA."
+  ],
+  "25": [
+   [
+    0,
+    1
+   ],
+   0,
+   "Mengarungi laut dan melempar jala."
+  ],
+  "26": [
+   0,
+   0,
+   "Kamal melawan malas dan melaut setiap hari."
+  ],
+  "27": [
+   [
+    false,
+    true,
+    true
+   ],
+   0,
+   "Yunus menemani sampai Kamal melaut sendiri dan menegur saat kelewatan."
+  ],
+  "28": [
+   2,
+   0,
+   "Lianne suka menggambar."
+  ],
+  "29": [
+   2,
+   0,
+   "Pantang menyerah mengasah bakat menggambar."
+  ],
+  "30": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Sedih dan kecewa tidak diterima apa adanya; bukan marah."
+  ]
+ }
+}
