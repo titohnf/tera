@@ -1,0 +1,212 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Bahasa Prancis SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_multi",
+   "prompt": "Au parc\n\nLéo : Salut Emma ! Ça va ?\n\nEmma : Oui, ça va bien, merci. Et toi ?\n\nLeo : Ça va aussi ! Je te présente mon cousin Paul\n\nEmma : Enchantée, Paul ! Tu viens d’où?\n\nPaul : Enchanté, Emma ! Je viens de Lyon.\n\nEmma : Tu habites à Lyon aussi?\n\nPaul : Non, j’habite à Paris.\n\n[pertanyaan]\n\nQui est Paul ?\n\nCliquez sur chaque bonne réponse ! Il y a plus d’une bonne réponse.",
+   "options": {
+    "choices": [
+     "Il est parisien.",
+     "Il habite à Paris.",
+     "Il habite à Lyon.",
+     "Il est lyonnais."
+    ]
+   },
+   "correct_answer": [
+    "Il habite à Paris.",
+    "Il est lyonnais."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Paul habite à Paris tapi berasal dari Lyon (lyonnais). PERIKSA: 'Il est parisien' juga mungkin. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Lisez ce texte ci-dessous!\n\nComprendre les panneaux et les signes\n\nSur le chemin de l’école, Léa voit plusieurs panneaux et signes. Devant le passage piéton, un panneau indique aux voitures de s’arrêter. Près du parc, un autre panneau interdit l’entrée aux chiens. À côté du supermarché, un panneau bleu avec un \"P\" montre qu’il y a un parking. Léa regarde aussi les feux tricolores avant de traverser la rue. Quand le feu pour piétons est rouge, elle attend patiemment. À l’arrêt de bus, elle lit un panneau qui affiche les horaires des bus. Elle comprend que le prochain bus arrivera dans cinq minutes. Léa sait maintenant que les panneaux et les signes l’aident à se déplacer en toute sécurité\n\n[pertanyaan]\n\nCochez la bonne réponse à la question posée!\n\nChoisissez Vrai ou Faux pour chaque affirmation!",
+   "options": {
+    "statements": [
+     "Léa attend patiemment quand le feu pour piétons est rouge.",
+     "Il y a un panneau interdit l’entrée aux chiens près du parc.",
+     "Léa voit un panneau et un signe devant le passage piéton."
+    ],
+    "answer_labels": [
+     "Vrai",
+     "Fraux"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Panneau interdit aux chiens près du parc; Léa attend au feu rouge; devant le passage piéton hanya panneau. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Lisez ce texte ci-dessous!\n\nComprendre les panneaux et les signes\n\nSur le chemin de l’école, Léa voit plusieurs panneaux et signes. Devant le passage piéton, un panneau indique aux voitures de s’arrêter. Près du parc, un autre panneau interdit l’entrée aux chiens. À côté du supermarché, un panneau bleu avec un \"P\" montre qu’il y a un parking. Léa regarde aussi les feux tricolores avant de traverser la rue. Quand le feu pour piétons est rouge, elle attend patiemment. À l’arrêt de bus, elle lit un panneau qui affiche les horaires des bus. Elle comprend que le prochain bus arrivera dans cinq minutes. Léa sait maintenant que les panneaux et les signes l’aident à se déplacer en toute sécurité.\n\n[pertanyaan]\n\nDe quoi parle ce texte ?\n\nCliquez sur chaque bonne réponse ! Il y a plus d’une bonne réponse.",
+   "options": {
+    "choices": [
+     "Au supermarché, il n'y a pas de",
+     "À côté du parc, on peut amener des",
+     "Il y a beaucoup de panneaux et signes sur le chemin de l’école.",
+     "Léa lit les horaires et elle attend le prochain bus dans 5"
+    ]
+   },
+   "correct_answer": [
+    "Il y a beaucoup de panneaux et signes sur le chemin de l’école.",
+    "Léa lit les horaires et elle attend le prochain bus dans 5"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tema teks: banyak panneau di jalan sekolah; Léa membaca jadwal bus. PERIKSA: pilihan terpotong di sumber. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lisez le texte attentivement!\n\nHier, c'était un grand jour pour Marie. Elle a reçu un prix pour ses excellents résultats en mathématiques. Ses amis l'ont félicitée en disant : « Bravo, Marie ! Tu es vraiment en mathématiques ! » Marie était très heureuse et a remercié tout le monde pour leur soutien.\n\n[pertanyaan]\n\nComplétez la phrase en cochant la bonne réponse.",
+   "options": {
+    "choices": [
+     "mauvaise",
+     "bonne.",
+     "lente.",
+     "contente.",
+     "belle."
+    ]
+   },
+   "correct_answer": "bonne.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tu es vraiment bonne en mathématiques. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Remettez-les dans le bon ordre.\n\nEnsuite, elle prend son petit-déjeuner et se prépare pour aller au lycée.\n\nAprès les cours, elle rentre chez elle, fait ses devoirs et regarde une série.\n\nClaire se réveille à 6h30 chaque.\n\nÀ midi, elle déjeune avec ses amis à la.\n\nLe soir, elle dîne avec sa famille et se couche vers.\n\nElle commence ses cours à 8h et a plusieurs matières dans la journée.\n\n[pertanyaan]\n\nQuel est l’ordre correct du message?",
+   "options": {
+    "choices": [
+     "1 - 3 - 6 - 4 - 2 - 5",
+     "3 - 1 - 6 - 4 - 2 - 5",
+     "3 - 6 - 1 - 4 - 2 - 5",
+     "3 - 1 - 4 - 6 - 2 - 5",
+     "3 - 2 - 1 - 5 - 6 - 4"
+    ]
+   },
+   "correct_answer": "3 - 1 - 6 - 4 - 2 - 5",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan hari Claire: bangun, sarapan, kelas, makan siang, pulang, malam. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Lisez le texte attentivement !\n\nMa meilleure amie s'appelle Sophie. Elle est très belle et a les cheveux longs et blonds. Ses yeux sont bleus et elle a un sourire très gentil. Elle est aussi grande et assez sportive. Elle aime porter des vêtements de couleur claire. Tout le monde dit qu’elle a un style très élégant.\n\n[pertanyaan]\n\nCliquez sur chaque bonne réponse ! Il y a plus d’une bonne réponse.\n\nSophie a les cheveux ____.",
+   "options": {
+    "choices": [
+     "courts",
+     "blonds",
+     "longs",
+     "bouclés"
+    ]
+   },
+   "correct_answer": [
+    "blonds",
+    "longs"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Cheveux longs et blonds. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Complétez ce dialogue ci-dessous !\n\nPierre rencontre Lisa à l’école.\n\nPierre : Bonjour, Lisa.\n\nLisa : Bonjour, Pierre ! ___ ?\n\nPierre : Ça va bien, merci. Et toi ?\n\nLisa : Ça va bien aussi. Merci.",
+   "options": {
+    "choices": [
+     "Tu t'appelles comment ?",
+     "Comment ça va ?",
+     "Tu habites où ?",
+     "Où vas-tu ?",
+     "D’où viens-tu?"
+    ]
+   },
+   "correct_answer": "Comment ça va ?",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Setelah salam: Comment ça va ? [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lisez les dialogues en désordre ci-dessous.\n\nThomas : J’ai adoré les effets spéciaux, ils étaient impressionnants !\n\nThomas : Tu as raison, mais le scénario était intéressant, mais un peu prévisible.\n\nJulien : Salut Thomas ! Alors, qu’as-tu pensé du film d’hier soir ?\n\nJulien : Oui, c’est vrai. Mais les acteurs ont très bien joué !\n\nThomas : Oui, ils ont bien joué mais par contre, la musique ne m’a pas trop plu, elle était un peu répétitive.\n\nJulien : Moi aussi, j’ai bien aimé, mais j’ai trouvé la fin un peu trop rapide.\n\n[pertanyaan]\n\nQuel est le bon ordre du dialogue ?",
+   "options": {
+    "choices": [
+     "3 - 6 - 2 - 1 - 5 - 4",
+     "3 - 4 - 5 - 1 - 6 - 2",
+     "3 - 2 - 6 - 1 - 5 - 4",
+     "3 - 1 - 5 - 2 - 4 - 6",
+     "3 - 1 - 6 - 2 - 4 - 5"
+    ]
+   },
+   "correct_answer": "3 - 1 - 6 - 2 - 4 - 5",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan dialog 3-1-6-2-4-5. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Léo : Bonjour, excusez-moi, savez-vous où est la pharmacie ?\n\nSophie : Oui, bien sûr, vous voyez la boulangerie au bout de la rue ?\n\nLéo : Oui, je la vois.\n\nSophie : Très bien. Juste après, il y a une banque. La pharmacie est en face de la banque.\n\nLéo : D’accord, donc après la boulangerie, je traverse la rue et c’est là ?\n\nSophie : Exactement !\n\nLéo : Merci beaucoup pour votre aide !\n\nSophie : Avec plaisir, bonne journée.\n\n[pertanyaan]\n\nCochez la bonne réponse à la question posée : Vrai ou Faux!",
+   "options": {
+    "statements": [
+     "La pharmacie est à côté de la boulangerie",
+     "La banque est à côté de la boulangerie",
+     "Léo doit traverser la rue."
+    ],
+    "answer_labels": [
+     "Vrai",
+     "Faux"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Apotek di seberang bank; bank tepat setelah toko roti; Léo menyeberang. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/22959_ad9cf64f66715b39c6570786a72eff7f.png][gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/22959_84d77733fd16e7960dcac428dc6b31b7.png][gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/22959_a13bcbf95f44a69200dc7626961825e5.png]\n\nLisez attentivement la conversation entre Léa et Thomas !\n\nLéa : Regarde ce panneau bleu avec un P. On peut se garer ici, non ?\n\nThomas : Oui, c’est un parking, mais il faut vérifier s’il est payant ou gratuit.\n\nLéa : Et ce panneau rouge avec un vélo barré, ça veut dire Quoi?\n\nThomas : Ça signifie que les vélos n’ont pas le droit de passer par ici.\n\nLéa : D’accord, et ce panneau en forme de triangle avec des enfants ?\n\nThomas : C’est pour indiquer qu’il y a une école à proximité, donc il faut faire attention aux enfants qui traversent.\n\nLéa : Ah, je comprends ! Il est important de bien lire les panneaux pour éviter les dangers.\n\n[pertanyaan]\n\nQue peut-on déduire de la conversation ?",
+   "options": {
+    "choices": [
+     "Le parking est toujours gratuit.",
+     "Chaque panneau a sa propre signification",
+     "Tous les panneaux indiquent des parkings.",
+     "Un panneau bleu signifie toujours une interdiction.",
+     "Les enfants ne peuvent pas traverser près des écoles"
+    ]
+   },
+   "correct_answer": "Chaque panneau a sa propre signification",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Setiap rambu punya arti sendiri. [Kunci buatan Claude.]"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "judul": "Try Out TKA Bahasa Prancis SMA (Simulasi Paket 1)",
+ "deskripsi": "Try out Bahasa Prancis SMA: soal contoh dari Simulasi TKA Pusmendik (Paket 1) tentang dialog, bacaan pendek, rambu lalu lintas, dan urutan kalimat.",
+ "kunci": {
+  "1": [
+   [
+    1,
+    3
+   ],
+   1,
+   "Paul habite à Paris tapi berasal dari Lyon (lyonnais). PERIKSA: 'Il est parisien' juga mungkin."
+  ],
+  "2": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Panneau interdit aux chiens près du parc; Léa attend au feu rouge; devant le passage piéton hanya panneau."
+  ],
+  "3": [
+   [
+    2,
+    3
+   ],
+   1,
+   "Tema teks: banyak panneau di jalan sekolah; Léa membaca jadwal bus. PERIKSA: pilihan terpotong di sumber."
+  ],
+  "4": [
+   1,
+   0,
+   "Tu es vraiment bonne en mathématiques."
+  ],
+  "5": [
+   1,
+   0,
+   "Urutan hari Claire: bangun, sarapan, kelas, makan siang, pulang, malam."
+  ],
+  "6": [
+   [
+    1,
+    2
+   ],
+   0,
+   "Cheveux longs et blonds."
+  ],
+  "7": [
+   1,
+   0,
+   "Setelah salam: Comment ça va ?"
+  ],
+  "8": [
+   4,
+   0,
+   "Urutan dialog 3-1-6-2-4-5."
+  ],
+  "9": [
+   [
+    false,
+    true,
+    true
+   ],
+   0,
+   "Apotek di seberang bank; bank tepat setelah toko roti; Léo menyeberang."
+  ],
+  "10": [
+   1,
+   0,
+   "Setiap rambu punya arti sendiri."
+  ]
+ }
+}

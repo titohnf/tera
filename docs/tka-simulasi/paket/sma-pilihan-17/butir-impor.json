@@ -1,9 +1,9 @@
 {
  "format": "tera/butir-impor@1",
- "catatan": "Bahasa Prancis Paket 1. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "catatan": "Try Out TKA Bahasa Prancis SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
  "butir": [
   {
-   "type": "mcq_single",
+   "type": "mcq_multi",
    "prompt": "Au parc\n\nLéo : Salut Emma ! Ça va ?\n\nEmma : Oui, ça va bien, merci. Et toi ?\n\nLeo : Ça va aussi ! Je te présente mon cousin Paul\n\nEmma : Enchantée, Paul ! Tu viens d’où?\n\nPaul : Enchanté, Emma ! Je viens de Lyon.\n\nEmma : Tu habites à Lyon aussi?\n\nPaul : Non, j’habite à Paris.\n\n[pertanyaan]\n\nQui est Paul ?\n\nCliquez sur chaque bonne réponse ! Il y a plus d’une bonne réponse.",
    "options": {
     "choices": [
@@ -13,11 +13,14 @@
      "Il est lyonnais."
     ]
    },
-   "correct_answer": "Il est parisien.",
+   "correct_answer": [
+    "Il habite à Paris.",
+    "Il est lyonnais."
+   ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Paul habite à Paris tapi berasal dari Lyon (lyonnais). PERIKSA: 'Il est parisien' juga mungkin. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "statement_grid",
@@ -38,17 +41,17 @@
     "answers": [
      true,
      true,
-     true
+     false
     ],
     "grading_mode": "proportional"
    },
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Panneau interdit aux chiens près du parc; Léa attend au feu rouge; devant le passage piéton hanya panneau. [Kunci buatan Claude.]"
   },
   {
-   "type": "mcq_single",
+   "type": "mcq_multi",
    "prompt": "Lisez ce texte ci-dessous!\n\nComprendre les panneaux et les signes\n\nSur le chemin de l’école, Léa voit plusieurs panneaux et signes. Devant le passage piéton, un panneau indique aux voitures de s’arrêter. Près du parc, un autre panneau interdit l’entrée aux chiens. À côté du supermarché, un panneau bleu avec un \"P\" montre qu’il y a un parking. Léa regarde aussi les feux tricolores avant de traverser la rue. Quand le feu pour piétons est rouge, elle attend patiemment. À l’arrêt de bus, elle lit un panneau qui affiche les horaires des bus. Elle comprend que le prochain bus arrivera dans cinq minutes. Léa sait maintenant que les panneaux et les signes l’aident à se déplacer en toute sécurité.\n\n[pertanyaan]\n\nDe quoi parle ce texte ?\n\nCliquez sur chaque bonne réponse ! Il y a plus d’une bonne réponse.",
    "options": {
     "choices": [
@@ -58,11 +61,14 @@
      "Léa lit les horaires et elle attend le prochain bus dans 5"
     ]
    },
-   "correct_answer": "Au supermarché, il n'y a pas de",
+   "correct_answer": [
+    "Il y a beaucoup de panneaux et signes sur le chemin de l’école.",
+    "Léa lit les horaires et elle attend le prochain bus dans 5"
+   ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Tema teks: banyak panneau di jalan sekolah; Léa membaca jadwal bus. PERIKSA: pilihan terpotong di sumber. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "mcq_single",
@@ -76,11 +82,11 @@
      "belle."
     ]
    },
-   "correct_answer": "mauvaise",
+   "correct_answer": "bonne.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Tu es vraiment bonne en mathématiques. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -94,14 +100,14 @@
      "3 - 2 - 1 - 5 - 6 - 4"
     ]
    },
-   "correct_answer": "1 - 3 - 6 - 4 - 2 - 5",
+   "correct_answer": "3 - 1 - 6 - 4 - 2 - 5",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Urutan hari Claire: bangun, sarapan, kelas, makan siang, pulang, malam. [Kunci buatan Claude.]"
   },
   {
-   "type": "mcq_single",
+   "type": "mcq_multi",
    "prompt": "Lisez le texte attentivement !\n\nMa meilleure amie s'appelle Sophie. Elle est très belle et a les cheveux longs et blonds. Ses yeux sont bleus et elle a un sourire très gentil. Elle est aussi grande et assez sportive. Elle aime porter des vêtements de couleur claire. Tout le monde dit qu’elle a un style très élégant.\n\n[pertanyaan]\n\nCliquez sur chaque bonne réponse ! Il y a plus d’une bonne réponse.\n\nSophie a les cheveux ____.",
    "options": {
     "choices": [
@@ -111,11 +117,14 @@
      "bouclés"
     ]
    },
-   "correct_answer": "courts",
+   "correct_answer": [
+    "blonds",
+    "longs"
+   ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Cheveux longs et blonds. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -129,11 +138,11 @@
      "D’où viens-tu?"
     ]
    },
-   "correct_answer": "Tu t'appelles comment ?",
+   "correct_answer": "Comment ça va ?",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Setelah salam: Comment ça va ? [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -147,11 +156,11 @@
      "3 - 1 - 6 - 2 - 4 - 5"
     ]
    },
-   "correct_answer": "3 - 6 - 2 - 1 - 5 - 4",
+   "correct_answer": "3 - 1 - 6 - 2 - 4 - 5",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Urutan dialog 3-1-6-2-4-5. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -170,7 +179,7 @@
    },
    "correct_answer": {
     "answers": [
-     true,
+     false,
      true,
      true
     ],
@@ -179,7 +188,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Apotek di seberang bank; bank tepat setelah toko roti; Léo menyeberang. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -193,11 +202,11 @@
      "Les enfants ne peuvent pas traverser près des écoles"
     ]
    },
-   "correct_answer": "Le parking est toujours gratuit.",
+   "correct_answer": "Chaque panneau a sa propre signification",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Setiap rambu punya arti sendiri. [Kunci buatan Claude.]"
   }
  ]
 }
