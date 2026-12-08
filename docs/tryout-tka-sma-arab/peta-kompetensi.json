@@ -1,0 +1,602 @@
+{
+ "1": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "kompetensi": {
+   "nama": "Menentukan sinonim atau antonim kata dalam suatu kalimat",
+   "nasional": 46.52
+  },
+  "indikator": {
+   "nama": "Menentukan sinonim dari kosakata yang ditandai dalam kalimat.",
+   "nomor": 1,
+   "nasional": 48.79
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "2": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "kompetensi": {
+   "nama": "Menentukan sinonim atau antonim kata dalam suatu kalimat",
+   "nasional": 46.52
+  },
+  "indikator": {
+   "nama": "Menentukan sinonim dari kosakata yang ditandai dalam kalimat",
+   "nomor": 5,
+   "nasional": 51.63
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "3": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "kompetensi": {
+   "nama": "Menentukan sinonim atau antonim kata dalam suatu kalimat",
+   "nasional": 46.52
+  },
+  "indikator": {
+   "nama": "Menentukan antonim kata pada kosakata yang ditandai dalam teks",
+   "nomor": 11,
+   "nasional": 39.14
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "4": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "kompetensi": {
+   "nama": "Menentukan arti kosakata (mufradat) dalam konteks kalimat tertentu",
+   "nasional": 52.49
+  },
+  "indikator": {
+   "nama": "Menentukan arti kosa kata (mufrodat) dari kosakata yang ditandai dalam kalimat.",
+   "nomor": 2,
+   "nasional": 54.57
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "5": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "kompetensi": {
+   "nama": "Menentukan arti kosakata (mufradat) dalam konteks kalimat tertentu",
+   "nasional": 52.49
+  },
+  "indikator": {
+   "nama": "Menentukan arti kosa kata (mufrodat) dari kosakata yang ditandai dalam kalimat",
+   "nomor": 4,
+   "nasional": 50.14
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "6": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "kompetensi": {
+   "nama": "Menentukan arti kosakata (mufradat) dalam konteks kalimat tertentu",
+   "nasional": 52.49
+  },
+  "indikator": {
+   "nama": "Menentukan terjemahan frasa berupa tarkīb waṣfī (struktur ajektiva) yang tepat sesuai konteks kalimat",
+   "nomor": 7,
+   "nasional": 52.76
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "7": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "kompetensi": {
+   "nama": "Mengidentifikasi dan menjelaskan informasi tersurat dalam teks",
+   "nasional": 54.45
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi informasi tersurat dalam teks bacaan tentang makanan/minuman",
+   "nomor": 3,
+   "nasional": 55.71
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "8": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "kompetensi": {
+   "nama": "Mengidentifikasi dan menjelaskan informasi tersurat dalam teks",
+   "nasional": 54.45
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi informasi tersurat dari teks dialog sederhana tentang kehidupan keluarga",
+   "nomor": 6,
+   "nasional": 58.26
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "9": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "kompetensi": {
+   "nama": "Mengidentifikasi dan menjelaskan informasi tersurat dalam teks",
+   "nasional": 54.45
+  },
+  "indikator": {
+   "nama": "Menjelaskan informasi tersurat tentang waktu atau jam yang disebutkan dalam percakapan tentang kehidupan sehari-hari",
+   "nomor": 8,
+   "nasional": 66.54
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "10": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "kompetensi": {
+   "nama": "Mengidentifikasi dan menjelaskan informasi tersurat dalam teks",
+   "nasional": 54.45
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi informasi tersurat tentang sebab-akibat dalam teks percakapan sederhana tentang kehidupan sehari-hari",
+   "nomor": 9,
+   "nasional": 49.44
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "11": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 51.75
+  },
+  "kompetensi": {
+   "nama": "Mengidentifikasi dan menjelaskan informasi tersurat dalam teks",
+   "nasional": 54.45
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi informasi tersurat dalam teks sederhana yang disertai dengan gambar",
+   "nomor": 10,
+   "nasional": 42.29
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "12": {
+  "elemen": {
+   "nama": "Reorganisasi",
+   "nasional": 53.45
+  },
+  "subelemen": {
+   "nama": "Reorganisasi",
+   "nasional": 53.45
+  },
+  "kompetensi": {
+   "nama": "Menyusun kosakata acak menjadi kalimat yang tepat dalam konteks dialog atau teks sederhana",
+   "nasional": 59.52
+  },
+  "indikator": {
+   "nama": "Menyusun kosakata acak menjadi kalimat tentang kehidupan keluarga berdasarkan kaidah bahasa Arab",
+   "nomor": 12,
+   "nasional": 62.38
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "13": {
+  "elemen": {
+   "nama": "Reorganisasi",
+   "nasional": 53.45
+  },
+  "subelemen": {
+   "nama": "Reorganisasi",
+   "nasional": 53.45
+  },
+  "kompetensi": {
+   "nama": "Menyusun kosakata acak menjadi kalimat yang tepat dalam konteks dialog atau teks sederhana",
+   "nasional": 59.52
+  },
+  "indikator": {
+   "nama": "Menyusun kosakata acak menjadi kalimat tentang wisata berdasarkan kaidah bahasa Arab.",
+   "nomor": 13,
+   "nasional": 62.71
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "14": {
+  "elemen": {
+   "nama": "Reorganisasi",
+   "nasional": 53.45
+  },
+  "subelemen": {
+   "nama": "Reorganisasi",
+   "nasional": 53.45
+  },
+  "kompetensi": {
+   "nama": "Menyusun kosakata acak menjadi kalimat yang tepat dalam konteks dialog atau teks sederhana",
+   "nasional": 59.52
+  },
+  "indikator": {
+   "nama": "Menyusun kosakata acak menjadi kalimat tentang pelayanan umum berdasarkan kaidah bahasa Arab",
+   "nomor": 15,
+   "nasional": 52.64
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "15": {
+  "elemen": {
+   "nama": "Reorganisasi",
+   "nasional": 53.45
+  },
+  "subelemen": {
+   "nama": "Reorganisasi",
+   "nasional": 53.45
+  },
+  "kompetensi": {
+   "nama": "Menyusun kosakata acak menjadi kalimat yang tepat dalam konteks dialog atau teks sederhana",
+   "nasional": 59.52
+  },
+  "indikator": {
+   "nama": "Menyusun kosakata acak menjadi kalimat tentang pekerjaan berdasarkan kaidah bahasa Arab",
+   "nomor": 17,
+   "nasional": 64.05
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "16": {
+  "elemen": {
+   "nama": "Reorganisasi",
+   "nasional": 53.45
+  },
+  "subelemen": {
+   "nama": "Reorganisasi",
+   "nasional": 53.45
+  },
+  "kompetensi": {
+   "nama": "Menyusun kosakata acak menjadi kalimat yang tepat dalam konteks dialog atau teks sederhana",
+   "nasional": 59.52
+  },
+  "indikator": {
+   "nama": "Menyusun kosakata acak menjadi kalimat tentang wisata berdasarkan kaidah bahasa Arab",
+   "nomor": 19,
+   "nasional": 55.82
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "17": {
+  "elemen": {
+   "nama": "Reorganisasi",
+   "nasional": 53.45
+  },
+  "subelemen": {
+   "nama": "Reorganisasi",
+   "nasional": 53.45
+  },
+  "kompetensi": {
+   "nama": "Mengurutkan kalimat acak menjadi teks sederhana",
+   "nasional": 45.86
+  },
+  "indikator": {
+   "nama": "Mengurutkan kalimat acak menjadi sebuah teks sederhana yang runtut dan logis",
+   "nomor": 14,
+   "nasional": 45.53
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "18": {
+  "elemen": {
+   "nama": "Reorganisasi",
+   "nasional": 53.45
+  },
+  "subelemen": {
+   "nama": "Reorganisasi",
+   "nasional": 53.45
+  },
+  "kompetensi": {
+   "nama": "Mengurutkan kalimat acak menjadi teks sederhana",
+   "nasional": 45.86
+  },
+  "indikator": {
+   "nama": "Mengurutkan kalimat acak menjadi teks sederhana tentang hobi yang runtut dan logis",
+   "nomor": 16,
+   "nasional": 56.6
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "19": {
+  "elemen": {
+   "nama": "Reorganisasi",
+   "nasional": 53.45
+  },
+  "subelemen": {
+   "nama": "Reorganisasi",
+   "nasional": 53.45
+  },
+  "kompetensi": {
+   "nama": "Mengurutkan kalimat acak menjadi teks sederhana",
+   "nasional": 45.86
+  },
+  "indikator": {
+   "nama": "Mengurutkan kalimat acak menjadi teks sederhana tentang pekerjaan yang runtut dan logis",
+   "nomor": 18,
+   "nasional": 43.78
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "20": {
+  "elemen": {
+   "nama": "Reorganisasi",
+   "nasional": 53.45
+  },
+  "subelemen": {
+   "nama": "Reorganisasi",
+   "nasional": 53.45
+  },
+  "kompetensi": {
+   "nama": "Mengurutkan kalimat acak menjadi teks sederhana",
+   "nasional": 45.86
+  },
+  "indikator": {
+   "nama": "Mengurutkan kalimat acak menjadi teks sederhana tentang pelayanan umum yang runtut dan logis",
+   "nomor": 20,
+   "nasional": 37.51
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "21": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "kompetensi": {
+   "nama": "Menyimpulkan makna teks berdasarkan gramatika bahasa Arab (nahwu dan sharf)",
+   "nasional": 34.88
+  },
+  "indikator": {
+   "nama": "Menentukan kata kerja (fi'il) yang sesuai dengan pelaku (fa'il) dalam kalimat",
+   "nomor": 21,
+   "nasional": 24.88
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "22": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "kompetensi": {
+   "nama": "Menyimpulkan makna teks berdasarkan gramatika bahasa Arab (nahwu dan sharf)",
+   "nasional": 34.88
+  },
+  "indikator": {
+   "nama": "Menyimpulkan maksud suatu ungkapan atau informasi tersirat dalam teks atau dialog sederhana",
+   "nomor": 24,
+   "nasional": 44.88
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "23": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "kompetensi": {
+   "nama": "Menyimpulkan informasi atau makna tersirat dalam teks",
+   "nasional": 34.73
+  },
+  "indikator": {
+   "nama": "Menyimpulkan maksud suatu ungkapan atau informasi tersirat dalam teks atau dialog sederhana.",
+   "nomor": 22,
+   "nasional": 31.55
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "24": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "kompetensi": {
+   "nama": "Menyimpulkan informasi atau makna tersirat dalam teks",
+   "nasional": 34.73
+  },
+  "indikator": {
+   "nama": "Menyimpulkan informasi tersirat berdasarkan isi teks atau percakapan sederhana",
+   "nomor": 23,
+   "nasional": 35.11
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "25": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "kompetensi": {
+   "nama": "Menyimpulkan informasi atau makna tersirat dalam teks",
+   "nasional": 34.73
+  },
+  "indikator": {
+   "nama": "Menyimpulkan topik atau informasi tersirat dalam teks atau dialog sederhana",
+   "nomor": 25,
+   "nasional": 46.6
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "26": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "kompetensi": {
+   "nama": "Menyimpulkan informasi atau makna tersirat dalam teks",
+   "nasional": 34.73
+  },
+  "indikator": {
+   "nama": "Menyimpulkan informasi tersirat dalam teks atau dialog sederhana",
+   "nomor": 26,
+   "nasional": 27.18
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "27": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "kompetensi": {
+   "nama": "Menyimpulkan informasi atau makna tersirat dalam teks",
+   "nasional": 34.73
+  },
+  "indikator": {
+   "nama": "Menyimpulkan sikap atau nilai yang terkandung secara implisit dalam dialog sederhana yang disertai dengan gambar",
+   "nomor": 28,
+   "nasional": 26.56
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "28": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "kompetensi": {
+   "nama": "Menyimpulkan informasi atau makna tersirat dalam teks",
+   "nasional": 34.73
+  },
+  "indikator": {
+   "nama": "Menentukan informasi tersirat yang terdapat pada dialog sederhana tentang lingkungan (al-biah)",
+   "nomor": 29,
+   "nasional": 34.91
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "29": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "kompetensi": {
+   "nama": "Menyimpulkan informasi atau makna tersirat dalam teks",
+   "nasional": 34.73
+  },
+  "indikator": {
+   "nama": "Menentukan informasi tersirat yang terdapat pada dialog sederhana yang memuat ungkapan persetujuan atau larangan",
+   "nomor": 30,
+   "nasional": 41.2
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ },
+ "30": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 33.5
+  },
+  "kompetensi": {
+   "nama": "Menjelaskan topik atau ide pokok pada teks sederhana",
+   "nasional": 22.13
+  },
+  "indikator": {
+   "nama": "Menentukan topik yang tepat sesuai dengan isi teks sederhana",
+   "nomor": 27,
+   "nasional": 22.13
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Arab 2025/2026 (nasional)"
+ }
+}

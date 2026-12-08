@@ -1,0 +1,259 @@
+{
+ "catatan": "Kunci dikerjakan Claude; situs tidak menampilkan kunci.",
+ "kunci": {
+  "1": {
+   "indikator": 1,
+   "jenis": "mcq_single",
+   "jawaban": "أَصْحَابِيْ",
+   "alasan": "Sinonim أَصْدِقَائِي (teman-temanku) adalah أَصْحَابِي. PERIKSA: garis bawah pada soal asli tidak terbawa ekstraksi; kata bergaris bawah diduga أَصْدِقَائِي (kalimat juga memuat الْمُعَلِّم yang bersinonim dengan أُسْتَاذِي).",
+   "periksa": true
+  },
+  "2": {
+   "indikator": 5,
+   "jenis": "mcq_single",
+   "jawaban": "مَكْتَبٌ",
+   "alasan": "الطَّاوِلَة (meja) bersinonim dengan مَكْتَب (meja tulis). Kata bergaris bawah diduga الطَّاوِلَة.",
+   "periksa": false
+  },
+  "3": {
+   "indikator": 11,
+   "jenis": "mcq_single",
+   "jawaban": "بَعِيْدَةٌ",
+   "alasan": "Kata bergaris bawah diduga قَرِيبَة (dekat); antonimnya بَعِيدَة (jauh). PERIKSA: garis bawah tidak terbawa ekstraksi.",
+   "periksa": true
+  },
+  "4": {
+   "indikator": 2,
+   "jenis": "mcq_single",
+   "jawaban": "Membaca",
+   "alasan": "قِرَاءَة = membaca. Kata bergaris bawah diduga قِرَاءَةَ.",
+   "periksa": false
+  },
+  "5": {
+   "indikator": 4,
+   "jenis": "mcq_single",
+   "jawaban": "Membeli",
+   "alasan": "يَشْتَرِي = membeli. Kata bergaris bawah diduga يَشْتَرِي.",
+   "periksa": false
+  },
+  "6": {
+   "indikator": 7,
+   "jenis": "mcq_single",
+   "jawaban": "Cerita Yang Sedih",
+   "alasan": "قِصَّةً حَزِينَةً = cerita yang sedih (tarkib washfi: benda + sifat).",
+   "periksa": false
+  },
+  "7": {
+   "indikator": 3,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "السَّلَطَةَ",
+    "السَّمَكَ",
+    "الرُّزَّ"
+   ],
+   "alasan": "Makan siang (الغداء): nasi (الرز), ikan (السمك), salad (السلطة). Daging untuk makan malam (D salah).",
+   "periksa": false
+  },
+  "8": {
+   "indikator": 6,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "الصَحِيْحُ",
+    "الخَطَأُ",
+    "الصَحِيْحُ"
+   ],
+   "alasan": "Ibu Maryam mengajar kelas 11 (Benar); bekerja Senin sampai Jumat, bukan setiap hari (Salah); mengajar siswi (Benar).",
+   "periksa": false
+  },
+  "9": {
+   "indikator": 8,
+   "jenis": "mcq_single",
+   "jawaban": "فِيْ السَّاعَةِ الثَّامِنَةِ",
+   "alasan": "Pelajaran dimulai pukul delapan (السَّاعَةِ الثَّامِنَةِ).",
+   "periksa": false
+  },
+  "10": {
+   "indikator": 9,
+   "jenis": "mcq_single",
+   "jawaban": "لِأَنَّهَا تَأَخَّرَتْ",
+   "alasan": "Suad tergesa-gesa karena terlambat (تَأَخَّرْتُ).",
+   "periksa": false
+  },
+  "11": {
+   "indikator": 10,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "كُتُبٌ",
+    "طَاوِلَاتٌ"
+   ],
+   "alasan": "Gambar dan teks: buku (كتب) dan meja (طاولات) ada di perpustakaan; kipas angin tidak ada. PERIKSA: غرفة (ruangan) disebut dalam teks sebagai ruang guru, bukan benda di perpustakaan.",
+   "periksa": true
+  },
+  "12": {
+   "indikator": 12,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "الصَّحِيْحُ",
+    "الصَّحِيْحُ",
+    "الْخَطَأُ"
+   ],
+   "alasan": "Urutan baku: fi'il - fa'il - maf'ul - keterangan waktu (1 benar). Susunan 2 (mubtada' lalu fi'il) juga gramatikal. Susunan 3 (maf'ul mendahului fa'il) tidak baku. PERIKSA: pilihan 2 dan 3 bergantung kebijakan kunci.",
+   "periksa": true
+  },
+  "13": {
+   "indikator": 13,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "الْخَطَأُ",
+    "الْخَطَأُ",
+    "الصَّحِيْحُ"
+   ],
+   "alasan": "Susunan benar: يَزُورُ يَزِيدُ بَيْتَ جَدِّهِ يَوْمَ الْأَحَدِ. Susunan 1 dan 2 tidak gramatikal/berantakan.",
+   "periksa": false
+  },
+  "14": {
+   "indikator": 15,
+   "jenis": "mcq_single",
+   "jawaban": "يُنَظِّفُ الْعَامِلُ الحَدِيْقَةَ كُلَّ صَبَاحٍ",
+   "alasan": "يُنَظِّفُ الْعَامِلُ الْحَدِيقَةَ كُلَّ صَبَاحٍ (fi'il - fa'il - maf'ul - keterangan).",
+   "periksa": false
+  },
+  "15": {
+   "indikator": 17,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "الخَطَأُ",
+    "الصَحِيْحُ",
+    "الصَحِيْحُ"
+   ],
+   "alasan": "Susunan 1 mengubah makna (perawat memeriksa dokter): Salah. Susunan 2 (dokter memeriksa pasien dan perawat membantunya) dan 3 sama-sama gramatikal dan bermakna: Benar. PERIKSA: bisa dinilai hanya 3 yang benar.",
+   "periksa": true
+  },
+  "16": {
+   "indikator": 19,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "الْخَطَأُ",
+    "الصَّحِيْحُ",
+    "الصَّحِيْحُ"
+   ],
+   "alasan": "Susunan 1 tidak gramatikal: Salah. Susunan 2 (fi'il dahulu) dan 3 (mubtada' dahulu) sama-sama gramatikal: Benar. PERIKSA: bisa dinilai hanya 2 yang benar.",
+   "periksa": true
+  },
+  "17": {
+   "indikator": 14,
+   "jenis": "mcq_single",
+   "jawaban": "٣-١-٢",
+   "alasan": "Urutan logis: ٢ (ibuku dokter) - ١ (ia bekerja di rumah sakit umum) - ٣ (karena ia pegawai negeri di sana). Pilihan angka disusun terbalik (dibaca dari kanan): urutan ٢-١-٣ ditulis ٣-١-٢. PERIKSA: arah baca angka.",
+   "periksa": true
+  },
+  "18": {
+   "indikator": 16,
+   "jenis": "mcq_single",
+   "jawaban": "١-٣-٢",
+   "alasan": "Urutan logis: ٢ (suka sepak bola) - ٣ (bermain tiap Jumat) - ١ (karena mengajarkan kerja sama). Ditulis terbalik: ١-٣-٢. PERIKSA: arah baca angka.",
+   "periksa": true
+  },
+  "19": {
+   "indikator": 18,
+   "jenis": "mcq_single",
+   "jawaban": "٢-١-٣",
+   "alasan": "Urutan logis: ٣ (Fadil insinyur) - ١ (ia membangun gedung dan jembatan) - ٢ (untuk kepentingan umum). Ditulis terbalik: ٢-١-٣. PERIKSA: arah baca angka.",
+   "periksa": true
+  },
+  "20": {
+   "indikator": 20,
+   "jenis": "mcq_single",
+   "jawaban": "١-٢-٣",
+   "alasan": "Urutan logis: ٣ (pergi ke perpustakaan) - ٢ (membaca nama buku di rak) - ١ (meminjam buku sains). Ditulis terbalik: ١-٢-٣. PERIKSA: arah baca angka.",
+   "periksa": true
+  },
+  "21": {
+   "indikator": 21,
+   "jenis": "mcq_single",
+   "jawaban": "اِغْلِقْ",
+   "alasan": "Guru memerintah Ahmad (Hai Ahmad, ... jendela): fi'il amr, اِغْلِقْ.",
+   "periksa": false
+  },
+  "22": {
+   "indikator": 24,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "السَّيِّدَةُ فَاطِمَةُ تُسَاعِدُ زَوْجَهَا فِي الْبَيْعِ",
+    "يَمْلِكُ أَبُوْ جَعْفَرٍ الدُّكَانَ فِي السُّوْقِ"
+   ],
+   "alasan": "Fatimah menolong suaminya di toko (A); ayah Ja'far memiliki toko di pasar (D). B dan C tidak ada dalam teks.",
+   "periksa": false
+  },
+  "23": {
+   "indikator": 22,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "الْخَطَأُ",
+    "الْخَطَأُ",
+    "الصَّحِيْحُ"
+   ],
+   "alasan": "Fatimah menyikat gigi dan membaca cerita: tidak membaca koran, tidak mencuci piring; peduli kebersihan (menyikat gigi): Benar.",
+   "periksa": false
+  },
+  "24": {
+   "indikator": 23,
+   "jenis": "mcq_single",
+   "jawaban": "سِتَّةُ اَنْوَاعٍ",
+   "alasan": "Dibeli: ikan, daging, ayam, gula, teh, kopi = 6 jenis.",
+   "periksa": false
+  },
+  "25": {
+   "indikator": 25,
+   "jenis": "mcq_single",
+   "jawaban": "مِهْنَةُ مَرْيَمِ فِيْ الْمُسْتَقْبَلِ",
+   "alasan": "Dialog tentang cita-cita Maryam menjadi dokter: مِهْنَةُ مَرْيَمَ فِي الْمُسْتَقْبَلِ. PERIKSA: A juga dibicarakan (peran dokter bagi masyarakat).",
+   "periksa": true
+  },
+  "26": {
+   "indikator": 26,
+   "jenis": "mcq_single",
+   "jawaban": "ثَلَاثَةُ أَنْوَاعٍ",
+   "alasan": "Makanan: roti, nasi, makaroni = 3 jenis (خُبْزٌ وَرُزٌّ وَمَكْرُونَةٌ).",
+   "periksa": false
+  },
+  "27": {
+   "indikator": 28,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "الْمُسَاعَدَةُ",
+    "التَّعَاوُنُ"
+   ],
+   "alasan": "Ibu dan anak membersihkan halaman bersama: tolong-menolong (المساعدة) dan kerja sama (التعاون).",
+   "periksa": false
+  },
+  "28": {
+   "indikator": 29,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "الصَحِيْحُ",
+    "الصَحِيْحُ",
+    "الخَطَأُ"
+   ],
+   "alasan": "Lingkungan bersih membantu kesehatan (Benar); pohon memberi udara bersih (Benar); dialog tidak menyatakan kebersihan sekolah tanggung jawab siswa (Salah). PERIKSA: butir 3 dapat dinilai Benar.",
+   "periksa": true
+  },
+  "29": {
+   "indikator": 30,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "لِأَنَّ الشَّاطِئَ آمِنٌ",
+    "لِأَنَّ الْجَبَلَ خَطِيْرٌ"
+   ],
+   "alasan": "Khalid memilih pantai karena pantai aman (A) dan gunung berbahaya (ada peringatan longsor) (C).",
+   "periksa": false
+  },
+  "30": {
+   "indikator": 27,
+   "jenis": "mcq_single",
+   "jawaban": "حَيَاةُ الطَّبِيبِ اليَوْمِيَّةُ",
+   "alasan": "Teks menceritakan keseharian Muhammad sebagai dokter di rumah sakit: حَيَاةُ الطَّبِيبِ اليَوْمِيَّةُ. PERIKSA: pilihan C dan D juga dekat.",
+   "periksa": true
+  }
+ }
+}

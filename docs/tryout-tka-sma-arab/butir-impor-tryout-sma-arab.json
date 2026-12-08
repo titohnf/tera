@@ -1,0 +1,627 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try out TKA Bahasa Arab SMA, 30 contoh soal resmi Pusat Asesmen Pendidikan (daya serap TKA 2025/2026, Bahasa Arab SMA/SMK), urutan = urutan halaman daya serap. Kunci buatan Claude, perlu ditinjau guru Bahasa Arab.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": ".يَسْمَعُ أَصْدِقَائِيْ فِيْ الْفَصْلِ شَرْحَ ٱلْمُعَلِّمِ الْآنَ\n\n[pertanyaan]\n\n.مُرَادِفُ الْكَلِمَةِ الَّتِي تَحْتَهَا خَطٌّ هُوَ ...\n(Kata yang bergaris bawah: أَصْدِقَائِيْ)",
+   "options": {
+    "choices": [
+     "أُسْرَتِيْ",
+     "أُسْتَاذِيْ",
+     "أَصْحَابِيْ",
+     "مَدْرَسَتِيْ",
+     "إِخْوَتِي"
+    ]
+   },
+   "correct_answer": "أَصْحَابِيْ",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sinonim أَصْدِقَائِي (teman-temanku) adalah أَصْحَابِي. PERIKSA: garis bawah pada soal asli tidak terbawa ekstraksi; kata bergaris bawah diduga أَصْدِقَائِي (kalimat juga memuat الْمُعَلِّم yang bersinonim dengan أُسْتَاذِي). [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": ".وَضَعَ أَحْمَدُ حَقِيْبَتَهُ عَلَى الطَّاوِلَةِ\n\n[pertanyaan]\n\n...مُرادِفُ الكَلِمَةِ الَّتِي تَحْتَهَا خَطٌّ هُوَ\n(Kata yang bergaris bawah: الطَّاوِلَةِ)",
+   "options": {
+    "choices": [
+     "كُرْسِيٌّ",
+     "خِزَانَةٌ",
+     "نَافِذَةٌ",
+     "جِدَارٌ",
+     "مَكْتَبٌ"
+    ]
+   },
+   "correct_answer": "مَكْتَبٌ",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "الطَّاوِلَة (meja) bersinonim dengan مَكْتَب (meja tulis). Kata bergaris bawah diduga الطَّاوِلَة. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "المَكْتَبَةُ\n\n[gambar: @@g001.png@@]\n\nفِي مَدْرَسَتِي مَكْتَبَةٌ وَاسِعَةٌ. تَقَعُ الْمَكْتَبَةُ بَيْنَ غُرْفَةِ الْمُدَرِّسِيْنَ وَمَخْبَرَةِ الْعُلُومِ الطَّبِيعِيَّةِ. فِيهَا كُتُبٌ كَثِيرَةٌ مُتَنَوِّعَةٌ وَصُحُفٌ مِنَ الرُّفُوْفِ الَّتِي تُوْضَعُ عَلَيْهَا كُتُبٌ دِرَاسِيَّةٌ وَكُتُبٌ أُخْرَى تَحْتَوِيْ مَعْلُوْمَاتٍ نَافِعَةٍ .قَرِيْبَةٌ مِنَ الرُّفُوْفِ طَاوِلَاتٌ مُرَتَّبَةٌ بِكَرَاسِيْهَا تَسْهِيْلًا لِطَالِبٍ يُرِيْدُ أَنْ يَقْرَأَ فِيْهَا. هُنَاكَ خَزَائِنُ تُوْضَعُ فِيْهَا الْكُتُبُ المَوْسُوْعَةُ الْمُتَنَوِّعَةُ مَوْضُوْعُهَا\n\n[pertanyaan]\n\nمَا ضِدُّ ٱلْكَلِمَةِ الَّتِيْ تَحْتَهَا خَطٌّ فِي ٱلْجُمْلَةِ ؟\n(Kata yang bergaris bawah: قَرِيْبَةٌ)",
+   "options": {
+    "choices": [
+     "مُرَتَّبَةٌ",
+     "مُتَنَوِّعَةٌ",
+     "بَعِيْدَةٌ",
+     "خَفِيْفَةٌ",
+     "ثَقِيْلَةٌ"
+    ]
+   },
+   "correct_answer": "بَعِيْدَةٌ",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kata bergaris bawah diduga قَرِيبَة (dekat); antonimnya بَعِيدَة (jauh). PERIKSA: garis bawah tidak terbawa ekstraksi. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": ".تُحِبُّ عَائِشَةُ قِرَاءَةَ كُتُبِ التَّارِيْخِ وَالْمَجَلَّاتِ\n\n[pertanyaan]\n\nمَا مَعْنىَ الْكَلِمَة الَّتِي تَحْتَهَا خَطٌّ؟\n(Kata yang bergaris bawah: قِرَاءَةَ)",
+   "options": {
+    "choices": [
+     "Memasak",
+     "Membawa",
+     "Menulis",
+     "Melukis",
+     "Membaca"
+    ]
+   },
+   "correct_answer": "Membaca",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "قِرَاءَة = membaca. Kata bergaris bawah diduga قِرَاءَةَ. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": ".فِيْ مَحَطَّةِ القِطَارِ، يَشْتَرِي الْمُـسَافِرُ تَذْكِرَةً لِرِحْلَتِهِ\n\n[pertanyaan]\n\nمَا مَعْنَى الْكَلِمَةِ التَِّى تَحْتَهَا خَطٌّ؟\n(Kata yang bergaris bawah: يَشْتَرِي)",
+   "options": {
+    "choices": [
+     "Menjual",
+     "Membawa",
+     "Membeli",
+     "Meminta",
+     "Berjalan"
+    ]
+   },
+   "correct_answer": "Membeli",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "يَشْتَرِي = membeli. Kata bergaris bawah diduga يَشْتَرِي. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": ".قَرَأَتْ البِنْتُ قِصَّةً حَزِيْنَةً فِي ٱلْمَدْرَسَةِ\n\n[pertanyaan]\n\nماَ مَعْنىَ \"قِصَّةً حَزِيْنَةً\"؟",
+   "options": {
+    "choices": [
+     "Cerita Yang Bahagia",
+     "Cerita Yang Sedih",
+     "Cerita Yang Pendek",
+     "Cerita Yang lucu",
+     "Cerita Yang Menarik"
+    ]
+   },
+   "correct_answer": "Cerita Yang Sedih",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "قِصَّةً حَزِينَةً = cerita yang sedih (tarkib washfi: benda + sifat). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": ".فِي الْفَطُوْرِ، نَشْرَبُ الشَّايَ وَنَأْكُلُ الْكَعْكَ وَالْفَاكِهَةَ. فِي الْغَدَاءِ، نَأْكُلُ الرُّزَّ وَالسَّمَكَ وَالسَّلَطَةَ وَنَشْرَبُ الْمَاءَ. فِي الْعَشَاءِ، نَأْكُلُ اللَّحْمَ وَنَشْرَبُ الْعَصِيْرَ\n\n[pertanyaan]\n\nمَاذَا نَأْكُلُ فِي الْغَدَاءِ ؟\n.اِخْتَرْ أَكْثَرَ مِنْ إِجَابَةٍ صَحِيحَةٍ\n\n(Jawaban benar lebih dari satu.)",
+   "options": {
+    "choices": [
+     "السَّلَطَةَ",
+     "السَّمَكَ",
+     "الرُّزَّ",
+     "اللَّحْمَ"
+    ]
+   },
+   "correct_answer": [
+    "السَّلَطَةَ",
+    "السَّمَكَ",
+    "الرُّزَّ"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Makan siang (الغداء): nasi (الرز), ikan (السمك), salad (السلطة). Daging untuk makan malam (D salah). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "زَيْنَبُ : هَلْ أُمُّكِ مُدَرِّسَةٌ ؟\n.مَرْيَمُ : نَعَمْ، أُمِّيْ تُعَلِّمُ الْطَالِبَةَ فِيْ ٱلْمَدْرَسَة مِنَ الاِثْنَيْنِ إِلَى الْجُمْعَةِ\nزَيْنَبُ : فِيْ أَيِّ صَفٍّ تُعَلِّمُ أُمُّكِ الْطَالِبَةَ ؟\n.مَرْيَمُ : تُعَلِّمُهَا فِيْ الْصَّفِّ الْحَادِيْ عَشَرَ\n\n[pertanyaan]\n\nمَاذَا تَفْعَلُ أُمُّ مَرْيَمَ؟\n!اِخْتَرِ الصَّحِيْحَ أَوِ ٱلْخَطَأَ لِكُلِّ عِبَارَةٍ\n\n(Klik pilihan Benar atau Salah pada setiap pernyataan!)",
+   "options": {
+    "statements": [
+     "أُمُّ مَرْيَمَ تُعَلِّمُ فِيْ الصَّفِّ الْحَادِيْ عَشَرَ",
+     "أُمُّ مَرْيَمَ تَعْمَلُ فِي الْمَدْرَسَةِ كُلَّ يَوْمٍ",
+     "أُمُّ مَرْيَمَ تُدَرِّسُ المُتَعَلِّمَاتِ فِي الْمَدْرَسَةِ"
+    ],
+    "answer_labels": [
+     "الصَحِيْحُ",
+     "الخَطَأُ"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ibu Maryam mengajar kelas 11 (Benar); bekerja Senin sampai Jumat, bukan setiap hari (Salah); mengajar siswi (Benar). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "ذِهَابُ إِلَى الْمَكْتَبِ\n\nفَاطِمَةُ : مَرْحَبًا يَا سُعَادُ، لِمَاذَا أَنْتِ مُسْرِعَةٌ؟\n.سُعَادُ : لِأَنَّنِيْ تَأَخَّرْتُ، وَيُبْدَأُ الدَّرْسُ فِيْ السَّاعَةِ الثَّامِنَةِ\nفَاطِمَةُ : مَاذَا نَفْعَلُ بَعْدَ الدَّرْسِ؟\n.سُعَادُ : نَذْهَبُ إِلَى الْمَكْتَبَةِ لِنُكْمِلَ الْوَاجِبَ\n.فَاطِمَةُ : جَيِّدٌ، أَنَا أُحِبُّ الْمَكْتَبَةَ\nسُعَادُ : وَمَاذَا سَنَفْعَلُ بَعْدَ إِنْهَاءِ الْوَاجِبِ؟\n.فَاطِمَةُ : يُمْكِنُنَا أَنْ نَقْرَأَ كُتُبَ الْقِصَصِ قَلِيْلًا\n.سُعَادُ : هَذِهِ فِكْرَةٌ رَائِعَةٌ، أَنَا أُحِبُّ قِرَاءَةَ الْقِصَصِ مَعَكِ\n\n[pertanyaan]\n\nفِيْ أَيِّ سَاعَةٍ يُبْدَأُ الدَّرْسُ؟",
+   "options": {
+    "choices": [
+     "فِيْ السَّاعَةِ السَّادِسَةِ",
+     "فِيْ السَّاعَةِ السَّابِعَةِ",
+     "فِيْ السَّاعَةِ الثَّامِنَةِ",
+     "فِيْ السَّاعَةِ التَّاسِعَةِ",
+     "فِيْ السَّاعَةِ العَاشِرَةِ"
+    ]
+   },
+   "correct_answer": "فِيْ السَّاعَةِ الثَّامِنَةِ",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pelajaran dimulai pukul delapan (السَّاعَةِ الثَّامِنَةِ). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "ذِهَابُ إِلَى الْمَكْتَبِ\n\nفَاطِمَةُ : مَرْحَبًا يَا سُعَادُ، لِمَاذَا أَنْتِ مُسْرِعَةٌ؟\n.سُعَادُ : لِأَنَّنِيْ تَأَخَّرْتُ، وَيُبْدَأُ الدَّرْسُ فِيْ السَّاعَةِ الثَّامِنَةِ\nفَاطِمَةُ : مَاذَا نَفْعَلُ بَعْدَ الدَّرْسِ؟\n.سُعَادُ : نَذْهَبُ إِلَى الْمَكْتَبَةِ لِنُكْمِلَ الْوَاجِبَ\n.فَاطِمَةُ : جَيِّدٌ، أَنَا أُحِبُّ الْمَكْتَبَةَ\nسُعَادُ : وَمَاذَا سَنَفْعَلُ بَعْدَ إِنْهَاءِ الْوَاجِبِ؟\n.فَاطِمَةُ : يُمْكِنُنَا أَنْ نَقْرَأَ كُتُبَ الْقِصَصِ قَلِيْلًا\n.سُعَادُ : هَذِهِ فِكْرَةٌ رَائِعَةٌ، أَنَا أُحِبُّ قِرَاءَةَ الْقِصَصِ مَعَكِ\n\n[pertanyaan]\n\nلِمَاذَا سُعَادُ مُسْرِعَةٌ؟",
+   "options": {
+    "choices": [
+     "لِأَنَّهَا نَسِيَتْ كِتَابَهَا",
+     "لِأَنَّهَا تَأَخَّرَتْ",
+     "لِأَنَّهَا تَذْهَبُ إِلَى المَكْتَبَةِ",
+     "لِأَنَّهَا تَأْكُلُ الفُطُورَ",
+     "لِأَنَّهَا لا تُرِيدُ الدَّرْسَ"
+    ]
+   },
+   "correct_answer": "لِأَنَّهَا تَأَخَّرَتْ",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Suad tergesa-gesa karena terlambat (تَأَخَّرْتُ). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "المَكْتَبَةُ\n\n[gambar: @@g001.png@@]\n\nفِي مَدْرَسَتِي مَكْتَبَةٌ وَاسِعَةٌ. تَقَعُ الْمَكْتَبَةُ بَيْنَ غُرْفَةِ الْمُدَرِّسِيْنَ وَمَخْبَرَةِ الْعُلُومِ الطَّبِيعِيَّةِ. فِيهَا كُتُبٌ كَثِيرَةٌ مُتَنَوِّعَةٌ وَصُحُفٌ مِنَ الرُّفُوْفِ الَّتِي تُوْضَعُ عَلَيْهَا كُتُبٌ دِرَاسِيَّةٌ وَكُتُبٌ أُخْرَى تَحْتَوِيْ مَعْلُوْمَاتٍ نَافِعَةٍ .قَرِيْبَةٌ مِنَ الرُّفُوْفِ طَاوِلَاتٌ مُرَتَّبَةٌ بِكَرَاسِيْهَا تَسْهِيْلًا لِطَالِبٍ يُرِيْدُ أَنْ يَقْرَأَ فِيْهَا. هُنَاكَ خَزَائِنُ تُوْضَعُ فِيْهَا الْكُتُبُ المَوْسُوْعَةُ الْمُتَنَوِّعَةُ مَوْضُوْعُهَا\n\n[pertanyaan]\n\nمَا الأَشْيَاءُ فِي اَلمكْتَبَةِ؟\nإِخْتَرْ أَكْثَرَ مِنْ إِجَابَةٍ صَحِيْحَةٍ.\n\n(Jawaban benar lebih dari satu.)",
+   "options": {
+    "choices": [
+     "كُتُبٌ",
+     "مِرْوَحَةٌ",
+     "طَاوِلَاتٌ",
+     "غُرْفَةٌ"
+    ]
+   },
+   "correct_answer": [
+    "كُتُبٌ",
+    "طَاوِلَاتٌ"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar dan teks: buku (كتب) dan meja (طاولات) ada di perpustakaan; kipas angin tidak ada. PERIKSA: غرفة (ruangan) disebut dalam teks sebagai ruang guru, bukan benda di perpustakaan. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": ".!رَتِّبْ هَذِهِ الْكَلِمَاتِ لِتَكُوْنَ جُمْلَةً مُفِيْدَةً\n\n(Susunlah kata-kata berikut menjadi kalimat yang benar!)\n\n[pertanyaan]\n\n.الغُرْفَةَ / يُنَظِّفُ / أَحْمَدُ / صَبَاحًا\n.!اِخْتَرِ الصَّحِيْحَ أَوِ الْخَطَأَ لِكُلِّ عِبَارَةٍ\n\n(Klik pilihan Benar atau Salah pada setiap pernyataan!)",
+   "options": {
+    "statements": [
+     "يُنَظِّفُ أَحْمَدُ الغُرْفَةَ صَبَاحًا",
+     "أَحْمَدُ يُنَظِّفُ صَبَاحًا الغُرْفَةَ",
+     "يُنَظِّفُ الغُرْفَةَ أَحْمَدُ صَبَاحًا"
+    ],
+    "answer_labels": [
+     "الصَّحِيْحُ",
+     "الْخَطَأُ"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan baku: fi'il - fa'il - maf'ul - keterangan waktu (1 benar). Susunan 2 (mubtada' lalu fi'il) juga gramatikal. Susunan 3 (maf'ul mendahului fa'il) tidak baku. PERIKSA: pilihan 2 dan 3 bergantung kebijakan kunci. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": ".!رَتِّبْ هَذِهِ الْكَلِمَاتِ لِتَكُوْنَ جُمْلَةً مُفِيْدَةً\n\n(Susunlah kata-kata berikut menjadi kalimat yang benar!)\n\n[pertanyaan]\n\n.الأَحَدِ / يَزُوْرُ / بَيْتَ / يَزِيْدُ / جَدِّهِ / يَوْمَ\n.!اِخْتَرِ الصَّحِيْحَ أَوِ الْخَطَأَ لِكُلِّ عِبَارَةٍ\n\n(Klik pilihan Benar atau Salah pada setiap pernyataan!)",
+   "options": {
+    "statements": [
+     "يَزِيْدُ يَزُوْرُ الأَحَدِ بَيْتَ يَوْمَ جَدِّهِ",
+     "يَزُوْرُ يَزِيْدُ بَيْتَ يَوْمَ الأَحَدِ جَدِّهِ",
+     "يَزُوْرُ يَزِيْدُ بَيْتَ جَدِّهِ يَوْمَ الأَحَدِ"
+    ],
+    "answer_labels": [
+     "الصَّحِيْحُ",
+     "الْخَطَأُ"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Susunan benar: يَزُورُ يَزِيدُ بَيْتَ جَدِّهِ يَوْمَ الْأَحَدِ. Susunan 1 dan 2 tidak gramatikal/berantakan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "!رَتِّبْ هَذِهِ الْكَلِمَاتِ لِتَكُونَ جُمْلَةً مُفِيْدَةً\n\n(Susunlah kata-kata berikut menjadi kalimat yang benar!)\n\n[pertanyaan]\n\nيُنَظِّفُ /الحَدِيْقَةَ / كُلَّ / صَبَاحٍ / الْعَامِلُ",
+   "options": {
+    "choices": [
+     "يُنَظِّفُ الْعَامِلُ الحَدِيْقَةَ كُلَّ صَبَاحٍ",
+     "العَامِلُ كُلَّ يُنَظِّفُ صَبَاحٍ الحَدِيقَةَ",
+     "العَامِلُ الحَدِيقَةَ كُلَّ يُنَظِّفُ صَبَاحٍ",
+     "صَبَاحٍ العَامِلُ الحَدِيقَةَ كُلَّ يُنَظِّفُ",
+     "كُلَّ صَبَاحٍ العَامِلُ الحَدِيقَةَ يُنَظِّفُ"
+    ]
+   },
+   "correct_answer": "يُنَظِّفُ الْعَامِلُ الحَدِيْقَةَ كُلَّ صَبَاحٍ",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "يُنَظِّفُ الْعَامِلُ الْحَدِيقَةَ كُلَّ صَبَاحٍ (fi'il - fa'il - maf'ul - keterangan). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "!رَتِّبْ هَذِهِ الْكَلِمَاتِ لِتَكُونَ جُمْلَةً مُفِيْدَةً\n\n(Susunlah kata-kata berikut menjadi kalimat yang benar!)\n\n[pertanyaan]\n\n.الْمُمَرِّضُ / يَفْحَصُ / وَيُسَاعِدُهُ / الطَّبِيْبُ / اَلْمَرِيْضَ\n!اِخْتَرِ الصَحِيْحُ أَوِ الْخَطَأَ لِكُلِّ عِبَارَةٍ\n\n(Klik pilihan Benar atau Salah pada setiap pernyataan!)",
+   "options": {
+    "statements": [
+     "الْمُمَرِّضُ يَفْحَصُ الطَّبِيْبُ وَيُسَاعِدُهُ الْمَرِيْضَ",
+     "الطَّبِيْبُ يَفْحَصُ الْمَرِيْضَ وَيُسَاعِدُهُ الْمُمَرِّضُ",
+     "يَفْحَصُ الطَّبِيْبُ الْمَرِيْضَ وَيُسَاعِدُهُ الْمُمَرِّضُ"
+    ],
+    "answer_labels": [
+     "الصَحِيْحُ",
+     "الخَطَأُ"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Susunan 1 mengubah makna (perawat memeriksa dokter): Salah. Susunan 2 (dokter memeriksa pasien dan perawat membantunya) dan 3 sama-sama gramatikal dan bermakna: Benar. PERIKSA: bisa dinilai hanya 3 yang benar. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "!رَتِّبْ هَذِهِ الْكَلِمَاتِ لِتَكُوْنَ جُمْلَةً مُفِيْدَةً\n\n(Susunlah kata-kata berikut menjadi kalimat yang benar!)\n\n[pertanyaan]\n\nحَدِيْقَةِ / الْحَيَوَانَاتِ / تَمَشَّى / مُحَمَّدٌ / إِلَى\n!اِخْتَرِ الصَّحِيْحَ أَوِ الْخَطَأَ لِكُلِّ عِبَارَةٍ\n\n(Klik pilihan Benar atau Salah pada setiap pernyataan!)",
+   "options": {
+    "statements": [
+     "تَمَشَّى الْحَيَوَانَاتِ إِلَى حَدِيْقَةِ مُحَمَّدٌ",
+     "تَمَشَّى مُحَمَّدٌ إِلَى حَدِيْقَةِ الْحَيَوَانَاتِ",
+     "مُحَمَّدٌ تَمَشَّى إِلَى حَدِيْقَةِ الْحَيَوَانَاتِ"
+    ],
+    "answer_labels": [
+     "الصَّحِيْحُ",
+     "الْخَطَأُ"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Susunan 1 tidak gramatikal: Salah. Susunan 2 (fi'il dahulu) dan 3 (mubtada' dahulu) sama-sama gramatikal: Benar. PERIKSA: bisa dinilai hanya 2 yang benar. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "!رَتِّبِ الْجُمَلَ الْآتِيَةَ لِتُكَوِّنَ فَقْرَةً مُتَنَاسِقَةً\n\n[pertanyaan]\n\n(Susunlah kalimat berikut menjadi paragraf padu!)\n\n۱). هِيَ تَعْمَلُ فِي الْمُسْتَشْفَى الْعَامِّ\n۲). أُمِّيْ طَبِيْبَةٌ\n۳). لِأَنَّهَا مُوَظَّفَةٌ عَامَّةٌ فِيْهَا",
+   "options": {
+    "choices": [
+     "٣-٢-١",
+     "٢-٣-١",
+     "٣-١-٢",
+     "١-٣-٢",
+     "١-٢-٣"
+    ]
+   },
+   "correct_answer": "٣-١-٢",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan logis: ٢ (ibuku dokter) - ١ (ia bekerja di rumah sakit umum) - ٣ (karena ia pegawai negeri di sana). Pilihan angka disusun terbalik (dibaca dari kanan): urutan ٢-١-٣ ditulis ٣-١-٢. PERIKSA: arah baca angka. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "!رَتِّبِ الْجُمَلَ الْآتِيَةَ لِتُكَوِّنَ فَقْرَةً مُتَنَاسِقَةً\n\n[pertanyaan]\n\n(Susunlah kalimat berikut menjadi paragraf padu!)\n\n۱). لِأَنَّهَا تُعَلِّمُنِي التَّعَاوُنَ\n۲). أُحِبُّ لَعِبَ كُرَةِ الْقَدَمِ مَعَ أَصْدِقَائِي فِي الْمَلْعَبِ\n۳). وَأَلْعَبُ كُرَةَ الْقَدَمِ كُلَّ يَوْمِ جُمُعَةٍ بَعْدَ الدِّرَاسَةِ",
+   "options": {
+    "choices": [
+     "١-٣-٢",
+     "٢-١-٣",
+     "٣-١-٢",
+     "٣-٢-١",
+     "١-٢- ٣"
+    ]
+   },
+   "correct_answer": "١-٣-٢",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan logis: ٢ (suka sepak bola) - ٣ (bermain tiap Jumat) - ١ (karena mengajarkan kerja sama). Ditulis terbalik: ١-٣-٢. PERIKSA: arah baca angka. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "!رَتِّبِ الْجُمَلَ الْآتِيَةَ لِتُكَوِّنَ فَقْرَةً مُتَنَاسِقَةً\n\n[pertanyaan]\n\n(Susunlah kalimat berikut menjadi paragraf padu!)\n\n۱). وَهُوَ يَبْنِي الْمَبَانِيَ وَالْجُسُوْرَ\n۲). لِمَصْلَحَةِ الْمُجْتَمَعِ الْعَامِّ\n۳). فَاضِلُ مُهَنْدِسٌ فِي الشِرْكَةِ",
+   "options": {
+    "choices": [
+     "١-٣-٢",
+     "٢-٣-١",
+     "١-٢-٣",
+     "٢-١-٣",
+     "٣-٢-١"
+    ]
+   },
+   "correct_answer": "٢-١-٣",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan logis: ٣ (Fadil insinyur) - ١ (ia membangun gedung dan jembatan) - ٢ (untuk kepentingan umum). Ditulis terbalik: ٢-١-٣. PERIKSA: arah baca angka. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "!رَتِّبِ الْجُمَلَ الْآتِيَةَ لِتُكَوِّنَ فَقْرَةً مُتَنَاسِقَةً\n\n[pertanyaan]\n\n(Susunlah kalimat berikut menjadi paragraf padu!)\n\n۱). اِسْتَعَرْتُ كِتَابًا عَنْ الْعُلُوْمِ\n۲). قَرَأْتُ أسْمَاءَ الْكُتُبِ فِيْ الرَّفِّ\n۳). ذَهَبْتُ إِلَى الْمَكْتَبَةِ بَعْدَ الدِّرَاسَةِ",
+   "options": {
+    "choices": [
+     "٢-٣-١",
+     "٣-١-٢",
+     "١-٣-٢",
+     "٢-١-٣",
+     "١-٢-٣"
+    ]
+   },
+   "correct_answer": "١-٢-٣",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan logis: ٣ (pergi ke perpustakaan) - ٢ (membaca nama buku di rak) - ١ (meminjam buku sains). Ditulis terbalik: ١-٢-٣. PERIKSA: arah baca angka. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": ".طَلَبَ الْمُدَرِّسُ اَحْمَدَ لِيُغْلِقَ الشُّبَّاكَ، فَقَالَ لَهُ الْمُدَرِّسُ : يَااَحْمَدُ، .... الشُّبَّاكَ",
+   "options": {
+    "choices": [
+     "يُغْلِقُ",
+     "تُغْلِقُ",
+     "اِغْلِقْ",
+     "يُغْلَقُ",
+     "اَغْلِقُ"
+    ]
+   },
+   "correct_answer": "اِغْلِقْ",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Guru memerintah Ahmad (Hai Ahmad, ... jendela): fi'il amr, اِغْلِقْ. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": ".اُسْرَةُ جَعْفَرَ اُسْرَةٌ سَعِيْدَةٌ. اَبُوْهُ السَّيِّدُ عَبْدُ العَزِيْزِ يَمْلِكُ الدُّكَانَ فِي السُّوْقِ. هُوَ يَبِيْعُ الْخُضْرَوَاتِ. وَاَمَّا اُمُّهُ السَّيِّدَةُ فَاطِمَةُ، فَهِيَ مُدَرِّسَةٌ، وَتَذْهَبُ إِلَى الدُّكَّانِ لِتُسَاعِدَ زَوْجَهَا فِي الْمَسَاءِ\n\n[pertanyaan]\n\nالعِبَارَةُ الُمنَاسِبَةُ لِلنَّصِّ السَّابِقِ هِيَ ....\n.إِخْتَرْ أَكْثَرَ مِنْ إِجَابةٍ صَحِيْحَةٍ\n\n(Jawaban benar lebih dari satu.)",
+   "options": {
+    "choices": [
+     "السَّيِّدَةُ فَاطِمَةُ تُسَاعِدُ زَوْجَهَا فِي الْبَيْعِ",
+     "السَّيِّدُ عَبْدُ عَزِيزٌ يَعْمَلُ فِي الْمَكْتَبِ",
+     "تَطْبَخُ السَّيِّدَةُ فَاطِمَةُ الْخُضْرَوَاتَ",
+     "يَمْلِكُ أَبُوْ جَعْفَرٍ الدُّكَانَ فِي السُّوْقِ"
+    ]
+   },
+   "correct_answer": [
+    "السَّيِّدَةُ فَاطِمَةُ تُسَاعِدُ زَوْجَهَا فِي الْبَيْعِ",
+    "يَمْلِكُ أَبُوْ جَعْفَرٍ الدُّكَانَ فِي السُّوْقِ"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Fatimah menolong suaminya di toko (A); ayah Ja'far memiliki toko di pasar (D). B dan C tidak ada dalam teks. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "الأُمُّ : مَاذَا تَفْعَلُ قَبْلَ النَّوْمِ كُلَّ يَوْمٍ؟\n.فَاطِمَةُ : أَغْسِلُ أَسْنَانِي وَأَقْرَأُ الْقِصَّةَ\n\n[pertanyaan]\n\nمَا هِيَ عَادَاتُ فَاطِمَةِ قَبْلَ النَّوْمِ؟\n!اِخْتَرِ الصَّحِيْحَ أَوِ الْخَطَأَ لِكُلِّ عِبَارَةٍ\n\n(Klik pilihan Benar atau Salah pada setiap pernyataan!)",
+   "options": {
+    "statements": [
+     "تَقْرَأُ الجَرِيْدَةَ",
+     "تَغْسِلُ ٱلصُّحُوْن",
+     "تَهْتَمُّ بِالنَّظَافَةِ"
+    ],
+    "answer_labels": [
+     "الصَّحِيْحُ",
+     "الْخَطَأُ"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Fatimah menyikat gigi dan membaca cerita: tidak membaca koran, tidak mencuci piring; peduli kebersihan (menyikat gigi): Benar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "التَّاجِرُ : مَرْحَبًا، أَيُّ خِدْمَةٍ ؟\n.الشَّارِيْ : اُرِيْدُ سَمَكًا وَ لَحْمًا وَ دَجَاجًا\nالتَّاجِرُ : تَفَضَّلُ، هَذَا السَّمَكُ وَ الَحْمُ وَ الدَّجَاجُ. وَ مَاذَا تُرِيْدُ أَيْضًا ؟\n.الشَّارِيْ : اُرِيْدُ سُكَّرًا وَ شَايًا وَ قَهْوَةً\nالتَّاجِرُ : تَفَضَّلُ، هَذَا السُّكَّرَ وَ الشَّايَا وَ القَهْوَةَ. وَ هَلْ تُرِيْدُ شَيْئًا اَخَرَ؟\n.الشَّارِيْ : لَا، شُكْرًا لَكَ\n\n[pertanyaan]\n\nكَمْ اَنْوَاعًا التِّي تَشْتَرِيْ الشَّارِيْ ؟",
+   "options": {
+    "choices": [
+     "خَمْسَةُ اَنْواَعٍ",
+     "سِتَّةُ اَنْوَاعٍ",
+     "سَبْعَةُ اَنْوَاعٍ",
+     "ثمَاَنِيَّةُ اَنْوَاعٍ",
+     "تِسْعَةُ اَنْوَاعٍ"
+    ]
+   },
+   "correct_answer": "سِتَّةُ اَنْوَاعٍ",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dibeli: ikan, daging, ayam, gula, teh, kopi = 6 jenis. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "سَارَةُ : مَاذَا تُرِيْدُ أَنْ تَصْبَحَ فِي الْمُسْتَقْبَلِ يَا مَرْيَمُ؟\n.مَرْيَمُ : أُرِيْدَ أَنْ أَكُوْنَ طَبِيْبَةً\n.سَارَةُ : فِكْرَةٌ رَائِعَةٌ! مِهْنَةُ الطِّبِّ مُهِمَّةٌ جِدًا\n.مَرْيَمُ : نَعَمْ، أَنَا أُحِبُّ مُسَاعَدَةَ النَّاسِ\n.سَارَةُ : وَأَنَا أُوَافِقُكِ تَمَامًا. الطَبِيْبُ يُسَاعِدُ الْمُجْتَمَعَ كَثِيْرًا\n.مَرْيَمُ : شُكْرًا يَا سَارَةُ\n.سَارَةُ : عَفْوًا\n\n[pertanyaan]\n\nمَا ٱلْمَوْضُوعُ ٱلْمُنَاسِبُ لِلْحِوَارِِ ٱلسَّابِقِ؟",
+   "options": {
+    "choices": [
+     "دَوْرُ الطَّبِيْبِ فِيْ الْمُجْتَمَعِ",
+     "حِوَارٌ عَنِ المُجْتَمَعِ",
+     "فِكْرَةٌ عَنْ مُسَاعَدَةِ النَّاسِ",
+     "مِهْنَةُ مَرْيَمِ فِيْ الْمُسْتَقْبَلِ",
+     "مَرْيَمُ وَسَارَةُ فِيْ الْمَدْرَسَةِ"
+    ]
+   },
+   "correct_answer": "مِهْنَةُ مَرْيَمِ فِيْ الْمُسْتَقْبَلِ",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dialog tentang cita-cita Maryam menjadi dokter: مِهْنَةُ مَرْيَمَ فِي الْمُسْتَقْبَلِ. PERIKSA: A juga dibicarakan (peran dokter bagi masyarakat). [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": ".يُرِيْدُ خَالِدٌ وَ حَسَنٌ اَنْ يَاْكُلَ الطَّعَامَ وَ الشَّرَابَ، فَذَهَبَا اِلىَ السُّوْقِ\nبَائِعٌ : اَهْلًا وَسَهْلًا، أَيُّ خِدْمَةٍ ؟\n.خَالِدٌ : اَهْلاً بِكَ، نَحْن ُنُرِيْدُ اَنْ نَشْتَرِيَ الطَّعَامَ وَ الشَّرَابَ\nبَائِعٌ : مِنْ فَضْلِكَ، عِنْدَنَا المَطْعُوْمَاتُ مِنْهَا خُبْزٌ وَ رُزٌّ وَ مَكْرُوْنَةٌ وَعِنْدَنَا بَعْضَ الشَّرَابِ مِنْهَا مَاءٌ وَ عَصِيْرٌ وَ شَايٌ وَ قَهْوَةٌ. مَاذَا تُفَضِّلَانِ ؟\n.حَسَنٌ : اُفَضِّلُ الُخبْزَ وَ الشَّايَ\n.خَالِدٌ : اُفَضِّلُ الرُّزَّ وَ الْعَصِيْرَ\n\n[pertanyaan]\n\nكَمْ نَوْعًا مِنَ الْمَطْعُوْمَاتُ عِنْدَ البَائِعُ ؟",
+   "options": {
+    "choices": [
+     "نَوْعَانِ",
+     "ثَلَاثَةُ أَنْوَاعٍ",
+     "أَرْبَعَةُ أَنْوَاعٍ",
+     "خَمْسَةُ أَنْوَاعٍ",
+     "سِتَّةُ اَنْوَاعٍ"
+    ]
+   },
+   "correct_answer": "ثَلَاثَةُ أَنْوَاعٍ",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Makanan: roti, nasi, makaroni = 3 jenis (خُبْزٌ وَرُزٌّ وَمَكْرُونَةٌ). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: @@g003.png@@]\n\n.الأُمُّ : هَيَّا نُنَظِّفُ السَّاحَةَ مَعًا\n.الِابْنُ : نَعَمْ يَا أُمِّيْ، سَأُسَاعِدُكِ فِيْ كَنَسِ الْأَوْرَاقِ\n.الأُمُّ : أَنْتَ وَلَدٌ مُجْتَهِدٌ، أَفْخَرُ بِكَ\n.الِابْنُ : هَذَا وَاجِبِيْ، وَأُحِبُّ أَنْ أُسَاعِدَكِ دَائِمًا\n\n[pertanyaan]\n\nمَاالْقِيْمَةُ الَّتِي نَتَعَلَّمُهَا مِنَ الْحِوَارِ السَّابِقِ؟\n.اِخْتَرْ أَكْثَرَ مِنْ إِجَابَةٍ صَحِيحَةٍ\n\n(Jawaban benar lebih dari satu.)",
+   "options": {
+    "choices": [
+     "الْمُسَاعَدَةُ",
+     "ٱلْأَمَانَةُ",
+     "الصَّدَاقَةُ",
+     "التَّعَاوُنُ"
+    ]
+   },
+   "correct_answer": [
+    "الْمُسَاعَدَةُ",
+    "التَّعَاوُنُ"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ibu dan anak membersihkan halaman bersama: tolong-menolong (المساعدة) dan kerja sama (التعاون). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "مَالِكٌ : كَيْفَ نُحَافِظُ عَلَى نَظَافَةِ الْبِيئَةِ؟\nيَاسِرٌ: بِنَظَافَةِ الْمَدْرَسَةِ وَعَدَمِ رَمْيِ الْقُمَامَةِ\nمَالِكٌ : هَلْ تُوجَدُ أَشْجَارٌ فِي الْمَدْرَسَةِ؟\nيَاسِرٌ: نَعَمْ، وَهِيَ تُعْطِي الْهَوَاءَ النَّقِيَّ\nمَالِكٌ : لِمَاذَا يَجِبُ أَنْ نُحَافِظَ عَلَى النَّظَافَةِ؟\nيَاسِرٌ: لِأَنَّهَا تُسَاعِدُ عَلَى صِحَّتِنَا وَرَاحَتِنَا\n\n[pertanyaan]\n\nمَاذَا نَسْتَنْتِجُ مِنَ الْحِوَارِ السَابِقِ؟\n!اِخْتَرِ الصَّحِيحَ أَوِ الْخَطَأَ لِكُلِّ عِبَارَةٍ\n\n(Klik pilihan Benar atau Salah pada setiap pernyataan!)",
+   "options": {
+    "statements": [
+     "الْبِيْئَةُ النَّظِيْفَةُ تُسَاعِدُ عَلَى الصِّحَّةِ",
+     "الشَّجَرُ فِيْ الْمَدْرَسَةِ يُقَدِّمُ هَوَاءً نَقِيًّا",
+     "تَنْظِيْفُ الْمَدْرَسَةِ مَسْؤُولِيَّةُ الطُّلَّابِ"
+    ],
+    "answer_labels": [
+     "الصَحِيْحُ",
+     "الخَطَأُ"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Lingkungan bersih membantu kesehatan (Benar); pohon memberi udara bersih (Benar); dialog tidak menyatakan kebersihan sekolah tanggung jawab siswa (Salah). PERIKSA: butir 3 dapat dinilai Benar. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "أَحْمَدُ : يَا خَالِدُ، هَلْ تُرِيْدُ أَنْ نَذْهَبَ إِلَى الْجَبَلِ؟\nخَالِدٌ : لَا بَأْسَ، وَلَكِنَّ هَلْ الْجَبَلُ آمَنٌ الْآنَ؟\n.أَحْمَدُ : سَمِعْتُ أَنَّ هُنَاكَ تَحْذِيْرًا بِسَبَابِ الاِنْهِيَارَاتِ\nخَالِدٌ : لَا تَذْهَبْ! هَلْ تُرِيْدُ الذِّهَابَ إِلَى الشَاطِئِ؟\n.أَحْمَدُ : نَعَمْ، هَيّا نَذْهَبُ إلَى شَاطِئِ الْبَحْرِ\n\n[pertanyaan]\n\nلِمَاذَا اِخْتَارَ خَالِدٌ الذَّهَابَ إِلَى الشَّاطِئِ؟\n.إِخْتَرْ أَكْثَرَ مِنْ إِجَابَةٍ صَحِيْحَةٍ\n\n(Jawaban benar lebih dari satu.)",
+   "options": {
+    "choices": [
+     "لِأَنَّ الشَّاطِئَ آمِنٌ",
+     "لِأَنَّ يَوْمَهُ عُطْلَةٌ",
+     "لِأَنَّ الْجَبَلَ خَطِيْرٌ",
+     "لِأَنَّ الْجَبَلَ قَرِيْبٌ"
+    ]
+   },
+   "correct_answer": [
+    "لِأَنَّ الشَّاطِئَ آمِنٌ",
+    "لِأَنَّ الْجَبَلَ خَطِيْرٌ"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Khalid memilih pantai karena pantai aman (A) dan gunung berbahaya (ada peringatan longsor) (C). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": ".يَذْهَبُ مُحَمَّدٌ إِلَى الْمُسْتَشْفَى الْعَامِّ كُلَّ يَوْمٍ. يَعْمَلُ هُنَاكَ طَبِيْبًا. وَيَقْضِي يَوْمَهُ فِي مُعَالَجَةِ الْمَرْضَى. يُحِبُّ مُحَمَّدٌ عَمَلَهُ كَثِيْرًا لِأَنَّهُ يَسْعَدُ بِمُسَاعَدَةِ النَّاسِ\n\n[pertanyaan]\n\nماَ الفِكْرَةُ الرَّئِيْسَةُ فِي هَذَا النَّصِّ؟\n\n(Apa ide utama dalam teks tersebut?)",
+   "options": {
+    "choices": [
+     "تَأْثِيرُ الكُتُبِ الطِّبِّيَّةِ",
+     "كَيْفِيَّةُ عِلَاجِ المَرْضَى",
+     "العَمَلُ فِي المُسْتَشْفَيَاتِ",
+     "أَهَمِّيَّةُ الطَّبِيبِ",
+     "حَيَاةُ الطَّبِيبِ اليَوْمِيَّةُ"
+    ]
+   },
+   "correct_answer": "حَيَاةُ الطَّبِيبِ اليَوْمِيَّةُ",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teks menceritakan keseharian Muhammad sebagai dokter di rumah sakit: حَيَاةُ الطَّبِيبِ اليَوْمِيَّةُ. PERIKSA: pilihan C dan D juga dekat. [Kunci buatan Claude; PERIKSA.]"
+  }
+ ]
+}
