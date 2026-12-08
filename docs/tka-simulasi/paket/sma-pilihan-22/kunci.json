@@ -1,0 +1,66 @@
+{
+ "judul": "Try Out TKA Bahasa Arab SMA (Simulasi Paket 1)",
+ "deskripsi": "Try out Bahasa Arab SMA: soal contoh dari Simulasi TKA Pusmendik (Paket 1) tentang bacaan pendek, susunan kalimat, antonim, dan dialog.",
+ "kunci": {
+  "1": [
+   2,
+   0,
+   "Malam hari penulis duduk bersama keluarganya."
+  ],
+  "2": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "أشاهد = saya menyaksikan/menonton."
+  ],
+  "3": [
+   0,
+   0,
+   "نشاهد التلفاز مع العائلة في المساء."
+  ],
+  "4": [
+   [
+    0,
+    2
+   ],
+   1,
+   "Fatimah rajin bekerja dan pergi ke tempat kerja di sekolah setiap hari. PERIKSA: tafsiran pilihan 1."
+  ],
+  "5": [
+   0,
+   0,
+   "Umur Fadhli empat belas tahun."
+  ],
+  "6": [
+   1,
+   0,
+   "Dialog: Fadhli memperkenalkan diri dan temannya."
+  ],
+  "7": [
+   3,
+   0,
+   "Antonim ينظفون: يوسخون."
+  ],
+  "8": [
+   2,
+   0,
+   "Pohon membersihkan udara."
+  ],
+  "9": [
+   1,
+   1,
+   "Urutan (2)-(1)-(3): suka hobi, menggambar, mendengar musik. PERIKSA."
+  ],
+  "10": [
+   [
+    0,
+    1
+   ],
+   1,
+   "Guru mengajar membaca; siswa mendengarkan guru. PERIKSA."
+  ]
+ }
+}

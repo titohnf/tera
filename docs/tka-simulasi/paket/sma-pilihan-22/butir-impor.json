@@ -1,6 +1,6 @@
 {
  "format": "tera/butir-impor@1",
- "catatan": "Bahasa Arab Paket 1. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "catatan": "Try Out TKA Bahasa Arab SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
  "butir": [
   {
    "type": "mcq_single",
@@ -14,11 +14,11 @@
      "[gambar: @@79180_934f10e5be98470c1a488cc17796af65.png@@]"
     ]
    },
-   "correct_answer": "[gambar: @@79180_8992a69f177696fb0d7f2c63eafd7695.png@@]",
+   "correct_answer": "[gambar: @@79180_a6901d4f974fc2a5a84a1ebd98c51754.png@@]",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Malam hari penulis duduk bersama keluarganya. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -38,7 +38,7 @@
    "correct_answer": {
     "answers": [
      true,
-     true,
+     false,
      true
     ],
     "grading_mode": "proportional"
@@ -46,7 +46,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "أشاهد = saya menyaksikan/menonton. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -64,7 +64,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "نشاهد التلفاز مع العائلة في المساء. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_multi",
@@ -79,12 +79,12 @@
    },
    "correct_answer": [
     "[gambar: @@58658_0c3b683e655c48bf213fecac92839357.png@@]",
-    "[gambar: @@58658_54f9cd7f78cb891bdf685e360f7c9747.png@@]"
+    "[gambar: @@58658_ead73838b13f747a01a881d1dc4a230d.png@@]"
    ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Fatimah rajin bekerja dan pergi ke tempat kerja di sekolah setiap hari. PERIKSA: tafsiran pilihan 1. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "mcq_single",
@@ -102,7 +102,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Umur Fadhli empat belas tahun. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -116,11 +116,11 @@
      "[gambar: @@66728_c7701105bd77d8ff48900fa6edc9c019.png@@]"
     ]
    },
-   "correct_answer": "[gambar: @@66728_3a56ee33de6b2263da5d1ac07a4522e3.png@@]",
+   "correct_answer": "[gambar: @@66728_0c22fcf09faa037896ec8980400c4ad8.png@@]",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Dialog: Fadhli memperkenalkan diri dan temannya. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -134,11 +134,11 @@
      "يَكْسَلُوْنَ"
     ]
    },
-   "correct_answer": "يَتَأَخَّرُوْنَ",
+   "correct_answer": "يُوَسِّخُوْنَ",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Antonim ينظفون: يوسخون. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -152,11 +152,11 @@
      "تُغَيِّرُ لَوْنَ ٱلْهَوَاءِ"
     ]
    },
-   "correct_answer": "تَمْنَعُ طَرِيْقَ ٱلْهَوَاءِ",
+   "correct_answer": "تَجْعَلُ ٱلْهَوَاءَ نَظِيْفًا",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Pohon membersihkan udara. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -170,11 +170,11 @@
      "(۳) - (۱) - (۲)"
     ]
    },
-   "correct_answer": "(۱) - (۳) - (۲)",
+   "correct_answer": "(۲) - (۱) - (۳)",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Urutan (2)-(1)-(3): suka hobi, menggambar, mendengar musik. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "mcq_multi",
@@ -194,7 +194,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Guru mengajar membaca; siswa mendengarkan guru. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
   }
  ]
 }
