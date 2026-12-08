@@ -15,7 +15,9 @@ class P(HTMLParser):
             if a.get('data-latex') and not a['data-latex'].startswith('&quot;') and '"' not in a['data-latex'][:1]:
                 s.o.append('$' + re.sub(r'\s+', ' ', H.unescape(a['data-latex'])).strip() + '$')
             else:
-                f = a['src'].split('/')[-1]; dipakai.add(f); s.o.append(f'[gambar: @@{f}@@]')
+                f = a['src'].split('/')[-1]
+                if not os.path.exists('gambar/' + f): return   # rusak di sumber
+                dipakai.add(f); s.o.append(f'[gambar: @@{f}@@]')
         elif t in ('p', 'br', 'li', 'div', 'ul', 'ol', 'tr'): s.o.append('\n')
         elif t in ('td', 'th'): s.o.append(' | ')
         elif t == 'sup': s.o.append('^')

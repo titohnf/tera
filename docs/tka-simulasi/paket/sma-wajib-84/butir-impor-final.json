@@ -1,0 +1,343 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Bahasa Inggris SMA Kelas 12 (Simulasi Paket 2). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "The Lion and the Mouse\n\nOnce upon a time, in a thick jungle in Africa, there lived a strong and fierce lion. Every afternoon, the lion would rest under the cool shade of a big tree after walking through the forest.\nOne day, while he was sleeping, a playful little mouse passed by. The mouse saw the lion’s thick mane and was curious. He climbed up and began to jump around on the lion’s head, playing in his mane.\nThe lion woke up suddenly and was not happy at all. He quickly caught the mouse in his big paw and roared, “Who dares to wake me up?” He was very angry and almost killed the mouse.\nScared and shaking, the mouse begged the lion, “Please don’t kill me! I didn’t mean to bother you. If you let me go, I promise I’ll help you one day.”\nThe lion laughed loudly. “You? Help me? That’s funny.” But the lion was feeling kind, so he let the mouse go free.\nA few days later, the lion was walking through the jungle again when he fell into a trap. A net set by hunters caught him, and he couldn’t escape. He tried to bite and tear the ropes, but they were too strong. The lion roared loudly, hoping someone would come.\nThe mouse heard the roar and ran to help. He saw the lion trapped and quickly started to chew the ropes with his sharp teeth. After some time, the net broke, and the lion was free.\nThe lion looked at the mouse with surprise and said, “Thank you! You really saved my life.”\nThe mouse smiled and said, “I told you I would help you one day.”\nFrom that moment on, the lion and the mouse became close friends. The lion learned that even small creatures can do great things, and we all need help sometimes.\n\nSource: https://www.vedantu.com/stories/the-lion-and-the-mouse\n\n[pertanyaan]\n\nWhy did the lion trust the mouse and decide to let him go instead of eating him?",
+   "options": {
+    "choices": [
+     "The lion was too tired to eat the mouse",
+     "The mouse told the lion he might help him one day",
+     "The lion was felling happy to see the mouse",
+     "The lion heard someone coming and got scared",
+     "The mouse promised to bring food for the lion"
+    ]
+   },
+   "correct_answer": "The mouse told the lion he might help him one day",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tikus berjanji akan menolong suatu hari nanti. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Effective Study Technique\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/86328_258f74df4430580ef40c593c4a6bc632.png]\n\n[pertanyaan]\n\nBased on the information given, we can keep our mind focused and fresh by ….",
+   "options": {
+    "choices": [
+     "knowing your learning style",
+     "using Pomodoro Technique",
+     "using online quizzes apps",
+     "by reviewing materials",
+     "by creating mind maps"
+    ]
+   },
+   "correct_answer": "using Pomodoro Technique",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pomodoro menjaga pikiran tetap segar dan fokus. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Effective Study Technique\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/86920_258f74df4430580ef40c593c4a6bc632.png]\n\n[pertanyaan]\n\nBased on the infographic, determine whether each study technique listed on the left is categorized as Time Management or Self Management.",
+   "options": {
+    "statements": [
+     "Be patient and persistent",
+     "Use the Pomodoro technique",
+     "Set a consistent study schedule"
+    ],
+    "answer_labels": [
+     "Time Management",
+     "Self Management"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pomodoro dan jadwal belajar = manajemen waktu; sabar dan gigih = manajemen diri. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Effective Study Technique\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/47420_258f74df4430580ef40c593c4a6bc632.png]\n\n[pertanyaan]\n\nFrom the options provided, choose the sequence that best reflects the information in the infographic “Effective Study Techniques”.",
+   "options": {
+    "choices": [
+     "Set your goal → Watch lessons videos → Sleep well → Have group chat with friends → Eat nutritious meal",
+     "Plan study time → Join a study group → Take long breaks → Write a to do list → Write important points",
+     "Know your learning style → Find a quiet area → Set a timetable → Use less gadgets → Be patient and persistent",
+     "Know your study style → Plan your study time → Practice and repeat → Take a break → Watch lessons videos",
+     "Take notes → Join a study groups → Use different medias → Play music you like → Have good meal while studying"
+    ]
+   },
+   "correct_answer": "Know your study style → Plan your study time → Practice and repeat → Take a break → Watch lessons videos",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan yang semuanya ada di infografis: gaya belajar, jadwal, latihan, istirahat (Pomodoro), teknologi. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Effective Study Technique\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/89625_258f74df4430580ef40c593c4a6bc632.png]\n\n[pertanyaan]\n\nWhich of the following statements best reflect the author’s purpose in writing the text?\nThere is more than one correct answer. Click on every correct answer!",
+   "options": {
+    "choices": [
+     "To help students find fun strategies to play after studying",
+     "To offer students guidance on how to learn more efficiently",
+     "To encourage students to use simple habits to improve their learning",
+     "To explain why studying tips is difficult for most students",
+     "To show students that they can manage their time and focus better"
+    ]
+   },
+   "correct_answer": [
+    "To offer students guidance on how to learn more efficiently",
+    "To encourage students to use simple habits to improve their learning",
+    "To show students that they can manage their time and focus better"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tujuan penulis: memberi panduan belajar efisien dengan kebiasaan sederhana. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Effective Study Technique\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/08697_258f74df4430580ef40c593c4a6bc632.png]\n\n[pertanyaan]\n\nIf you are preparing for an important exam and want to improve your study routine, which of the following techniques do you think can be implemented effectively in your personal study time?\nThere is more than one correct answer. Click on every correct answer!",
+   "options": {
+    "choices": [
+     "Only study when you are in a group discussion with others",
+     "Use technology during all study sessions in or outside class",
+     "Use the Pomodoro Technique to structure your study and break time",
+     "Practice and repeat study material regularly to retain information",
+     "Create a quiet and comfortable study space to improve focus"
+    ]
+   },
+   "correct_answer": [
+    "Use the Pomodoro Technique to structure your study and break time",
+    "Practice and repeat study material regularly to retain information",
+    "Create a quiet and comfortable study space to improve focus"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pomodoro, latihan berulang, dan ruang belajar tenang ada di infografis; hanya belajar kelompok atau teknologi sepanjang waktu tidak. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Why Teenagers Should Learn to Manage Their Money\n\nMany young people today often spend money on things they like, such as snacks, clothes, or fun activities. But learning to handle money from a young age is very important. Good money habits can help students make a better future.\nHaving a clear plan for the future can show teenagers how to use their money. Students should think about short-term goals, like getting a new phone, and long-term goals, like saving for college or starting a business. Writing these goals down can help students stay motivated and focused.\nA budget helps students see where their money goes every month. It's important to list basic needs like food and travel, and also other costs like clothes or presents. A budget makes it easier to decide how much money to save, spend, or keep for unexpected problems.\nSometimes, students don't know how much they spend on small things. Keeping track of spending with notes or apps can help students understand their habits. This helps them stay within their budget and make changes if needed.\nTeenagers should also learn the difference between saving money and investing money. Saving is safer but slower, while investing has more risk but can earn more money. Knowing both can help students choose the best way for their money goals.\nTo sum up, students who learn to plan, budget, track, and understand saving choices are more ready for the future. That is why learning about money should start early and be done often.\nTable 1. How do students manage their money?\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/83205_e4b0cb4717fe82cd23be2f17a262a998.png]\n\n(Adapted from https://www.onefamily.com/savings/money-management-tips-for-teens/)\n\n[pertanyaan]\n\nBased on the text, choose the activity that best fits the description",
+   "options": {
+    "statements": [
+     "Saving money for university",
+     "Saving to buy a new phone",
+     "Starting a business"
+    ],
+    "answer_labels": [
+     "Short-term financial goals",
+     "Long-term financial goals"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ponsel baru = jangka pendek; kuliah dan bisnis = jangka panjang. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Why Teenagers Should Learn to Manage Their Money\n\nMany young people today often spend money on things they like, such as snacks, clothes, or fun activities. But learning to handle money from a young age is very important. Good money habits can help students make a better future.\nHaving a clear plan for the future can show teenagers how to use their money. Students should think about short-term goals, like getting a new phone, and long-term goals, like saving for college or starting a business. Writing these goals down can help students stay motivated and focused.\nA budget helps students see where their money goes every month. It's important to list basic needs like food and travel, and also other costs like clothes or presents. A budget makes it easier to decide how much money to save, spend, or keep for unexpected problems.\nSometimes, students don't know how much they spend on small things. Keeping track of spending with notes or apps can help students understand their habits. This helps them stay within their budget and make changes if needed.\nTeenagers should also learn the difference between saving money and investing money. Saving is safer but slower, while investing has more risk but can earn more money. Knowing both can help students choose the best way for their money goals.\nTo sum up, students who learn to plan, budget, track, and understand saving choices are more ready for the future. That is why learning about money should start early and be done often.\nTable 1. How do students manage their money?\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/69804_e4b0cb4717fe82cd23be2f17a262a998.png]\n\n(Adapted from https://www.onefamily.com/savings/money-management-tips-for-teens/)\n\n[pertanyaan]\n\nAccording to the text, which of the following actions support smart money management for students?\nThere is more than one correct answer. Click on every correct answer!",
+   "options": {
+    "choices": [
+     "Tracking daily expenses using a notebook or app",
+     "Spending more money than the monthly budget allows",
+     "Setting financial goals for the short and long term",
+     "Borrowing money whenever there is not enough left",
+     "Dividing money into saving, spending, and emergency funds"
+    ]
+   },
+   "correct_answer": [
+    "Tracking daily expenses using a notebook or app",
+    "Setting financial goals for the short and long term",
+    "Dividing money into saving, spending, and emergency funds"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Mencatat pengeluaran, menetapkan tujuan, membagi uang (tabungan, belanja, darurat). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Why Teenagers Should Learn to Manage Their Money\n\nMany young people today often spend money on things they like, such as snacks, clothes, or fun activities. But learning to handle money from a young age is very important. Good money habits can help students make a better future.\nHaving a clear plan for the future can show teenagers how to use their money. Students should think about short-term goals, like getting a new phone, and long-term goals, like saving for college or starting a business. Writing these goals down can help students stay motivated and focused.\nA budget helps students see where their money goes every month. It's important to list basic needs like food and travel, and also other costs like clothes or presents. A budget makes it easier to decide how much money to save, spend, or keep for unexpected problems.\nSometimes, students don't know how much they spend on small things. Keeping track of spending with notes or apps can help students understand their habits. This helps them stay within their budget and make changes if needed.\nTeenagers should also learn the difference between saving money and investing money. Saving is safer but slower, while investing has more risk but can earn more money. Knowing both can help students choose the best way for their money goals.\nTo sum up, students who learn to plan, budget, track, and understand saving choices are more ready for the future. That is why learning about money should start early and be done often.\nTable 1. How do students manage their money?\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/79536_e4b0cb4717fe82cd23be2f17a262a998.png]\n\n(Adapted from https://www.onefamily.com/savings/money-management-tips-for-teens/)\n\n[pertanyaan]\n\nWho is most likely to be the target audience of this text?\nThere is more than one correct answer. Click on every correct answer!",
+   "options": {
+    "choices": [
+     "Teenagers who are learning to manage their money",
+     "Parents looking for tips on how to control their children’s spending",
+     "Students who want to plan for their financial future",
+     "High school readers who need to understand saving and budgeting",
+     "Bankers and financial experts"
+    ]
+   },
+   "correct_answer": [
+    "Teenagers who are learning to manage their money",
+    "Students who want to plan for their financial future",
+    "High school readers who need to understand saving and budgeting"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sasaran: remaja, pelajar yang merencanakan masa depan, pembaca SMA. PERIKSA: pilihan B (orang tua). [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Why Teenagers Should Learn to Manage Their Money\n\nMany young people today often spend money on things they like, such as snacks, clothes, or fun activities. But learning to handle money from a young age is very important. Good money habits can help students make a better future.\nHaving a clear plan for the future can show teenagers how to use their money. Students should think about short-term goals, like getting a new phone, and long-term goals, like saving for college or starting a business. Writing these goals down can help students stay motivated and focused.\nA budget helps students see where their money goes every month. It's important to list basic needs like food and travel, and also other costs like clothes or presents. A budget makes it easier to decide how much money to save, spend, or keep for unexpected problems.\nSometimes, students don't know how much they spend on small things. Keeping track of spending with notes or apps can help students understand their habits. This helps them stay within their budget and make changes if needed.\nTeenagers should also learn the difference between saving money and investing money. Saving is safer but slower, while investing has more risk but can earn more money. Knowing both can help students choose the best way for their money goals.\nTo sum up, students who learn to plan, budget, track, and understand saving choices are more ready for the future. That is why learning about money should start early and be done often.\nTable 1. How do students manage their money?\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/93749_e4b0cb4717fe82cd23be2f17a262a998.png]\n\n(Adapted from https://www.onefamily.com/savings/money-management-tips-for-teens/)\n\n[pertanyaan]\n\nWhich information would make the text more informative about student spending habits?",
+   "options": {
+    "choices": [
+     "A paragraph about the history of financial education in schools",
+     "A table showing common monthly high school students expenses",
+     "A graph comparing saving habits between teenagers and adults",
+     "A chart listing popular entertainment choices among students",
+     "A paragraph about students' experiences in managing budget"
+    ]
+   },
+   "correct_answer": "A table showing common monthly high school students expenses",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tabel pengeluaran bulanan siswa paling informatif tentang kebiasaan belanja. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Why Teenagers Should Learn to Manage Their Money\n\nMany young people today often spend money on things they like, such as snacks, clothes, or fun activities. But learning to handle money from a young age is very important. Good money habits can help students make a better future.\nHaving a clear plan for the future can show teenagers how to use their money. Students should think about short-term goals, like getting a new phone, and long-term goals, like saving for college or starting a business. Writing these goals down can help students stay motivated and focused.\nA budget helps students see where their money goes every month. It's important to list basic needs like food and travel, and also other costs like clothes or presents. A budget makes it easier to decide how much money to save, spend, or keep for unexpected problems.\nSometimes, students don't know how much they spend on small things. Keeping track of spending with notes or apps can help students understand their habits. This helps them stay within their budget and make changes if needed.\nTeenagers should also learn the difference between saving money and investing money. Saving is safer but slower, while investing has more risk but can earn more money. Knowing both can help students choose the best way for their money goals.\nTo sum up, students who learn to plan, budget, track, and understand saving choices are more ready for the future. That is why learning about money should start early and be done often.\nTable 1. How do students manage their money?\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/40609_e4b0cb4717fe82cd23be2f17a262a998.png]\n\n(Adapted from https://www.onefamily.com/savings/money-management-tips-for-teens/)\n\n[pertanyaan]\n\nWhich of the following statements are supported by clear data or facts in the text and table?\nThere is more than one correct answer. Click on every correct answer.",
+   "options": {
+    "choices": [
+     "45% of students save money regularly",
+     "Tracking expenses can help understand spending habits",
+     "Most students do not care about money at all",
+     "Saving 10% of allowance is a good practice",
+     "Spending on fun activities is always better than saving"
+    ]
+   },
+   "correct_answer": [
+    "45% of students save money regularly",
+    "Saving 10% of allowance is a good practice"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Data tabel: 45% rutin menabung; menabung 10% uang saku. PERIKSA: pilihan B bukan angka. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "The False Lion King\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/06060_e9d47a075979b49c3775de9e395395ac.png]\n\nOnce upon a time, in Africa, there lived two lion kings. One was named Hera and the other was Shero. Hera was very strong and handsome. All the animals loved and respected him. He was a great leader. Shero was not like Hera. He had a small mane and a funny, squeaky voice. Shero liked to pretend he was as powerful as Hera. He often copied Hera’s roar, but it made the other animals laugh.\nOne day, the animals heard that some hyenas were causing trouble near the river. Hera quickly gathered his followers to stop the hyenas. Shero also wanted to come. He wanted to show everyone that he was strong too.\nWhen they reached the river, Hera roared loudly. His roar was so powerful that the hyenas got scared. Shero also tried to roar, but his voice was high and silly. The hyenas laughed at him. Their leader, Hank the Hyena, made jokes about Shero.\nHera stayed calm and smiled. Shero did not give up. He said, “I am just as strong as Hera!” The hyenas laughed even louder. Shero tried to show his power by jumping on a small dirt hill. But he tripped and fell into the ground. The hyenas laughed so much they cried. Even Hera laughed a little.\nAt the end of the day, the hyenas left, still laughing about Shero. Hera told Shero, “You are not like me, but you make everyone happy with your jokes.” Shero smiled and understood that he had his own special gift.\nFrom that day, Shero became the kingdom’s jester. He and Hera ruled together — one with strength, and one with laughter. The animals learned that both power and fun are important in life.\n\nAdapted from: https://wikibedtimestories.com/bedtime-short-stories-for-kids/The%20False%20Lion%20King\n\n[pertanyaan]\n\nWhich statement provides the most accurate chronological summary of the story's main events?",
+   "options": {
+    "choices": [
+     "Shero falls into the dirt.\nThe hyenas cause trouble at the river.\nHera tells Shero that he is funny.\nShero copies Hera’s roar.\nShero becomes the kingdom's funny helper.",
+     "Hera is a strong lion king.\nShero likes to pretend to be strong.\nThe hyenas cause trouble near the river.\nHera scares the hyenas, but Shero makes them laugh.\nShero learns that making others happy is special.",
+     "Hera and Shero are both strong leaders.\nThe hyenas come to help the lions.\nShero tells funny stories to the hyenas.\nHera is angry with Shero.\nThe lions and hyenas become friends.",
+     "Shero is a strong lion king.\nHera is jealous of Shero.\nThe hyenas attack the lions.\nShero defeats the hyenas.\nShero becomes the new king.",
+     "Shero wants to be king and fights Hera.\nThe hyenas help Shero.\nHera leaves the kingdom.\nShero becomes king.\nHera returns to forgive Shero."
+    ]
+   },
+   "correct_answer": "Hera is a strong lion king.\nShero likes to pretend to be strong.\nThe hyenas cause trouble near the river.\nHera scares the hyenas, but Shero makes them laugh.\nShero learns that making others happy is special.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ringkasan kronologis: Hera kuat, Shero berpura-pura, hyena, Hera menakuti dan Shero membuat tertawa, Shero belajar menghibur itu istimewa. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "The False Lion King\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/82144_e9d47a075979b49c3775de9e395395ac.png]\n\nOnce upon a time, in Africa, there lived two lion kings. One was named Hera and the other was Shero. Hera was very strong and handsome. All the animals loved and respected him. He was a great leader. Shero was not like Hera. He had a small mane and a funny, squeaky voice. Shero liked to pretend he was as powerful as Hera. He often copied Hera’s roar, but it made the other animals laugh.\nOne day, the animals heard that some hyenas were causing trouble near the river. Hera quickly gathered his followers to stop the hyenas. Shero also wanted to come. He wanted to show everyone that he was strong too.\nWhen they reached the river, Hera roared loudly. His roar was so powerful that the hyenas got scared. Shero also tried to roar, but his voice was high and silly. The hyenas laughed at him. Their leader, Hank the Hyena, made jokes about Shero.\nHera stayed calm and smiled. Shero did not give up. He said, “I am just as strong as Hera!” The hyenas laughed even louder. Shero tried to show his power by jumping on a small dirt hill. But he tripped and fell into the ground. The hyenas laughed so much they cried. Even Hera laughed a little.\nAt the end of the day, the hyenas left, still laughing about Shero. Hera told Shero, “You are not like me, but you make everyone happy with your jokes.” Shero smiled and understood that he had his own special gift.\nFrom that day, Shero became the kingdom’s jester. He and Hera ruled together — one with strength, and one with laughter. The animals learned that both power and fun are important in life.\n\nAdapted from: https://wikibedtimestories.com/bedtime-short-stories-for-kids/The%20False%20Lion%20King\n\n[pertanyaan]\n\nWhat can we learn from the story of Hera and Shero?\nThere is more than one correct answer. Click for every correct answer!",
+   "options": {
+    "choices": [
+     "Everyone has something special to give, even if they are not the leader",
+     "Being funny and making others smile is just as important as being strong",
+     "Good friends will support you and help you see your real strengths",
+     "Working together is better when people use their different talents",
+     "Trying your best to help others is more important than always being perfect"
+    ]
+   },
+   "correct_answer": [
+    "Everyone has something special to give, even if they are not the leader",
+    "Being funny and making others smile is just as important as being strong",
+    "Good friends will support you and help you see your real strengths"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Setiap orang punya kelebihan, menghibur sama penting dengan kuat, sahabat membantu melihat kekuatan. PERIKSA: D dan E juga mungkin. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "The False Lion King\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/26298_e9d47a075979b49c3775de9e395395ac.png]\n\nOnce upon a time, in Africa, there lived two lion kings. One was named Hera and the other was Shero. Hera was very strong and handsome. All the animals loved and respected him. He was a great leader. Shero was not like Hera. He had a small mane and a funny, squeaky voice. Shero liked to pretend he was as powerful as Hera. He often copied Hera’s roar, but it made the other animals laugh.\nOne day, the animals heard that some hyenas were causing trouble near the river. Hera quickly gathered his followers to stop the hyenas. Shero also wanted to come. He wanted to show everyone that he was strong too.\nWhen they reached the river, Hera roared loudly. His roar was so powerful that the hyenas got scared. Shero also tried to roar, but his voice was high and silly. The hyenas laughed at him. Their leader, Hank the Hyena, made jokes about Shero.\nHera stayed calm and smiled. Shero did not give up. He said, “I am just as strong as Hera!” The hyenas laughed even louder. Shero tried to show his power by jumping on a small dirt hill. But he tripped and fell into the ground. The hyenas laughed so much they cried. Even Hera laughed a little.\nAt the end of the day, the hyenas left, still laughing about Shero. Hera told Shero, “You are not like me, but you make everyone happy with your jokes.” Shero smiled and understood that he had his own special gift.\nFrom that day, Shero became the kingdom’s jester. He and Hera ruled together — one with strength, and one with laughter. The animals learned that both power and fun are important in life.\n\nAdapted from: https://wikibedtimestories.com/bedtime-short-stories-for-kids/The%20False%20Lion%20King\n\n[pertanyaan]\n\nThe hyenas laugh so much when Shero tries to roar like Hera because ....",
+   "options": {
+    "choices": [
+     "Shero tries to roar in a serious way and surprises the hyenas",
+     "Shero’s roar is funny, which the hyenas think he is joking",
+     "Hera tells a joke about Shero to make the hyenas laugh",
+     "Shero is acting like Hera, and it's absolutely brilliant",
+     "Shero trips and falls when trying to show his strength"
+    ]
+   },
+   "correct_answer": "Shero’s roar is funny, which the hyenas think he is joking",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Auman Shero lucu (tinggi dan konyol) sehingga hyena menganggapnya lelucon. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "The False Lion King\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/97208_e9d47a075979b49c3775de9e395395ac.png]\n\nOnce upon a time, in Africa, there lived two lion kings. One was named Hera and the other was Shero. Hera was very strong and handsome. All the animals loved and respected him. He was a great leader. Shero was not like Hera. He had a small mane and a funny, squeaky voice. Shero liked to pretend he was as powerful as Hera. He often copied Hera’s roar, but it made the other animals laugh.\nOne day, the animals heard that some hyenas were causing trouble near the river. Hera quickly gathered his followers to stop the hyenas. Shero also wanted to come. He wanted to show everyone that he was strong too.\nWhen they reached the river, Hera roared loudly. His roar was so powerful that the hyenas got scared. Shero also tried to roar, but his voice was high and silly. The hyenas laughed at him. Their leader, Hank the Hyena, made jokes about Shero.\nHera stayed calm and smiled. Shero did not give up. He said, “I am just as strong as Hera!” The hyenas laughed even louder. Shero tried to show his power by jumping on a small dirt hill. But he tripped and fell into the ground. The hyenas laughed so much they cried. Even Hera laughed a little.\nAt the end of the day, the hyenas left, still laughing about Shero. Hera told Shero, “You are not like me, but you make everyone happy with your jokes.” Shero smiled and understood that he had his own special gift.\nFrom that day, Shero became the kingdom’s jester. He and Hera ruled together — one with strength, and one with laughter. The animals learned that both power and fun are important in life.\n\nAdapted from: https://wikibedtimestories.com/bedtime-short-stories-for-kids/The%20False%20Lion%20King\n\n[pertanyaan]\n\nIf in the beginning of the story, Shero is a strong lion with a loud roar, just like Hera. What would happened in the end of the story?\nThere is more than one correct answer. Click for every correct answer!",
+   "options": {
+    "choices": [
+     "Shero and Hera would both scare the hyenas away together",
+     "Shero would become the king, and Hera would leave the savannah",
+     "Shero would get respect from the other animals for his strength",
+     "The hyenas would still laugh at Shero because he is funny",
+     "Shero would try to take Hera’s place as the only lion king"
+    ]
+   },
+   "correct_answer": [
+    "Shero and Hera would both scare the hyenas away together",
+    "Shero would get respect from the other animals for his strength"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jika Shero kuat, keduanya menakuti hyena dan dihormati. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "The False Lion King\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/79027_e9d47a075979b49c3775de9e395395ac.png]\n\nOnce upon a time, in Africa, there lived two lion kings. One was named Hera and the other was Shero. Hera was very strong and handsome. All the animals loved and respected him. He was a great leader. Shero was not like Hera. He had a small mane and a funny, squeaky voice. Shero liked to pretend he was as powerful as Hera. He often copied Hera’s roar, but it made the other animals laugh.\nOne day, the animals heard that some hyenas were causing trouble near the river. Hera quickly gathered his followers to stop the hyenas. Shero also wanted to come. He wanted to show everyone that he was strong too.\nWhen they reached the river, Hera roared loudly. His roar was so powerful that the hyenas got scared. Shero also tried to roar, but his voice was high and silly. The hyenas laughed at him. Their leader, Hank the Hyena, made jokes about Shero.\nHera stayed calm and smiled. Shero did not give up. He said, “I am just as strong as Hera!” The hyenas laughed even louder. Shero tried to show his power by jumping on a small dirt hill. But he tripped and fell into the ground. The hyenas laughed so much they cried. Even Hera laughed a little.\nAt the end of the day, the hyenas left, still laughing about Shero. Hera told Shero, “You are not like me, but you make everyone happy with your jokes.” Shero smiled and understood that he had his own special gift.\nFrom that day, Shero became the kingdom’s jester. He and Hera ruled together — one with strength, and one with laughter. The animals learned that both power and fun are important in life.\n\nAdapted from: https://wikibedtimestories.com/bedtime-short-stories-for-kids/The%20False%20Lion%20King\n\n[pertanyaan]\n\nShero is clumsy and funny, this is shown when he ....\nThere is more than one correct answer. Click for every correct answer!",
+   "options": {
+    "choices": [
+     "scares the hyenas away with his loud and powerful roar",
+     "makes the other animals smile by pretending to be a great king",
+     "tries to roar like Hera, but his voice is small and makes the hyenas laugh",
+     "walks with Hera to confront the hyenas, acting as if he is an important king too",
+     "tells the hyenas that he is as mighty as King Hera, even though no one believes him"
+    ]
+   },
+   "correct_answer": [
+    "tries to roar like Hera, but his voice is small and makes the hyenas laugh",
+    "tells the hyenas that he is as mighty as King Hera, even though no one believes him"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kikuk dan lucu: auman kecil membuat hyena tertawa; mengaku sekuat Hera padahal tak ada yang percaya. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  }
+ ]
+}
