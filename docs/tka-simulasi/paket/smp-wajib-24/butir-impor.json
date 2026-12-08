@@ -1,0 +1,626 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Bahasa Indonesia SMP Kelas 9 (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Teks Ulasan 1\n\n[gambar: @@08294_22bb150a75bdabf3dbde1484a6b157ca.png@@]\n\nTeks Ulasan 2\n\n[gambar: @@08294_c70d939f635c3f240874a10f259e5e34.png@@]\n\nDaftar Istilah:\nHidden gem: Tempat indah yang belum banyak diketahui orang.\nBucket list: Daftar hal yang ingin dilakukan.\nGolden hour: Waktu matahari terbit atau menjelang senja dengan cahaya keemasan.\nVibes: Suasana atau perasaan suatu tempat.\nEstetis: Indah dan enak dipandang.\n\n[pertanyaan]\n\nKosakata yang menggambarkan keserasian suara deburan alam pada teks ulasan ke-1 ditunjukkan pada frasa ....",
+   "options": {
+    "choices": [
+     "alternatif wisata",
+     "kanvas alam",
+     "panggung cahaya",
+     "harmoni alam"
+    ]
+   },
+   "correct_answer": "harmoni alam",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Frasa 'harmoni alam' pada ulasan 1 (deburan ombak menciptakan harmoni alam). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Teks Ulasan 1\n\n[gambar: @@08294_22bb150a75bdabf3dbde1484a6b157ca.png@@]\n\nTeks Ulasan 2\n\n[gambar: @@08294_c70d939f635c3f240874a10f259e5e34.png@@]\n\nDaftar Istilah:\nHidden gem: Tempat indah yang belum banyak diketahui orang.\nBucket list: Daftar hal yang ingin dilakukan.\nGolden hour: Waktu matahari terbit atau menjelang senja dengan cahaya keemasan.\nVibes: Suasana atau perasaan suatu tempat.\nEstetis: Indah dan enak dipandang.\n\n[pertanyaan]\n\nApa saja perbedaan informasi yang ada pada kedua teks tersebut?\nPilihlah jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Kemudahan akses.",
+     "Fasilitas yang tersedia.",
+     "Tempat untuk berfoto.",
+     "Keindahan saat senja."
+    ]
+   },
+   "correct_answer": [
+    "Kemudahan akses.",
+    "Tempat untuk berfoto."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ulasan 1 menyebut akses mudah; ulasan 2 menonjolkan tempat berfoto. Fasilitas dan senja ada di keduanya. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Teks Ulasan 1\n\n[gambar: @@08294_22bb150a75bdabf3dbde1484a6b157ca.png@@]\n\nTeks Ulasan 2\n\n[gambar: @@08294_c70d939f635c3f240874a10f259e5e34.png@@]\n\nDaftar Istilah:\nHidden gem: Tempat indah yang belum banyak diketahui orang.\nBucket list: Daftar hal yang ingin dilakukan.\nGolden hour: Waktu matahari terbit atau menjelang senja dengan cahaya keemasan.\nVibes: Suasana atau perasaan suatu tempat.\nEstetis: Indah dan enak dipandang.\n\n[pertanyaan]\n\nBanu: Aku lebih suka membaca ulasan pada teks 2 rasanya lebih dekat denganku. Aku jadi ingin ke sana! Teks ulasan 2 sangat menarik!\nKomar: Justru aku lebih suka ulasan pada teks 1 karena sangat jelas dan menarik minatku untuk mengunjungi pantai itu.\nMengapa penyataan Banu lebih tepat untuk menggambarkan keunggulan teks ulasan kedua yang tidak ada pada teks ulasan pertama\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Gaya penyajian teks menggunakan bahasa nonformal sehingga lebih santai.",
+     "Penyajian gambar pada teks yang membuat pembaca lebih tertarik membaca",
+     "Akhir ulasan dilengkapi kalimat ajakan kepada pembaca untuk mengunjungi pantai."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Keunggulan ulasan 2: gaya santai nonformal. Gambar justru ada pada ulasan 1; ulasan 2 tidak diakhiri ajakan eksplisit. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: @@70122_ff6ce4b947d021b0e2d3dd370335371d.png@@]\n\n[pertanyaan]\n\nPilihan kata mana saja yang menunjukkan latar waktu pada puisi tersebut?\nPilihlah jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Bukit-bukit desa",
+     "Sebelum hari bermula",
+     "Akar-akar yang melata",
+     "Berlomba dengan surya"
+    ]
+   },
+   "correct_answer": [
+    "Sebelum hari bermula",
+    "Berlomba dengan surya"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Latar waktu: 'sebelum hari bermula' dan 'berlomba dengan surya' (pagi). PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@70122_ff6ce4b947d021b0e2d3dd370335371d.png@@]\n\n[pertanyaan]\n\nApa makna merebut hidup di pasar-pasar kota pada teks puisi tersebut?",
+   "options": {
+    "choices": [
+     "Kegigihan dan perjuangan perempuan dalam bekerja.",
+     "Keuletan dan pencapaian seseorang dalam bekerja.",
+     "Aktivitas dan keseharian perempuan yang bekerja di pasar.",
+     "Tanggung jawab dan kewajiban perempuan pada keluarga."
+    ]
+   },
+   "correct_answer": "Kegigihan dan perjuangan perempuan dalam bekerja.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Merebut hidup = kegigihan dan perjuangan perempuan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: @@70122_ff6ce4b947d021b0e2d3dd370335371d.png@@]\n\n[pertanyaan]\n\nSetelah membaca puisi tersebut, tiga murid berpendapat sebagai berikut.\nDina: Wah, ternyata banyak perempuan hebat ya. Mereka bekerja penuh semangat!\nMira: Iya, mereka rela bangun pagi-pagi untuk bekerja.\nTika: Tapi, kasihan ya mereka pasti lelah setelah seharian bekerja.\nPendapat siapa yang tepat untuk menggambarkan suasana haru yang muncul setelah membaca puisi tersebut?\nTentukan Setuju atau Tidak Setuju untuk setiap pernyataan berikut berdasarkan teks!",
+   "options": {
+    "statements": [
+     "Dina karena menunjukkan kekagumannya kepada para perempuan yang bekerja.",
+     "Mira karena pendapatnya juga senada dengan pendapat yang disampaikan Dina.",
+     "Tika karena pendapatnya menunjukkan rasa empati terhadap perempuan pekerja."
+    ],
+    "answer_labels": [
+     "Setuju",
+     "Tidak Setuju"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Suasana haru ditunjukkan pendapat Tika yang berempati. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: @@20328_8f3016a1dc00c1495a8ba6e800b0cdbb.png@@]\n\nSumber:\nhttps://kumparan.com/kumparansains/mengenal-babi-rusa-hewan-langka-yang-hanya-ada-di-sulawesi-1tkPzp5uAVY/2\n\n[pertanyaan]\n\nApa jenis umbi-umbian yang menjadi makanan babirusa?\nKlik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Kilo.",
+     "Rebung.",
+     "Ulat.",
+     "Tunas globa."
+    ]
+   },
+   "correct_answer": [
+    "Kilo.",
+    "Rebung.",
+    "Tunas globa."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Umbi-umbian: kilo, tunas globa, rebung; ulat bukan umbi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: @@74621_8f3016a1dc00c1495a8ba6e800b0cdbb.png@@]\n\nSumber:\nhttps://kumparan.com/kumparansains/mengenal-babi-rusa-hewan-langka-yang-hanya-ada-di-sulawesi-1tkPzp5uAVY/2\n\n[pertanyaan]\n\nBabirusa adalah hewan unik yang ditemukan di Pulau Sulawesi. Pernyataan mana yang mendukung kalimat tersebut?\nKlik pada pilihan Benar atau Salah untuk setiap pernyataan!",
+   "options": {
+    "statements": [
+     "Babirusa betina di Pulau Sulawesi memiliki taring seperti babirusa jantan.",
+     "Babirusa hidup di hutan hujan dataran rendah di Pulau Sulawesi.",
+     "Babirusa di Pulau Sulawesi memiliki suara yang sangat khas."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Betina bertaring pendek atau tanpa taring; hidup di hutan hujan dataran rendah; suara khas. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: @@76985_8f3016a1dc00c1495a8ba6e800b0cdbb.png@@]\n\nSumber:\nhttps://kumparan.com/kumparansains/mengenal-babi-rusa-hewan-langka-yang-hanya-ada-di-sulawesi-1tkPzp5uAVY/2\n\n[pertanyaan]\n\nApa dampak yang terjadi jika habitat babirusa terus terancam?\nKlik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Populasi babirusa akan berkurang akibat aktivitas manusia.",
+     "Babirusa akan pindah ke dataran tinggi yang lebih aman.",
+     "Flora yang menjadi makanan utama babirusa bisa terpengaruh.",
+     "Terjadi peningkatan konflik antara manusia dan babirusa."
+    ]
+   },
+   "correct_answer": [
+    "Populasi babirusa akan berkurang akibat aktivitas manusia.",
+    "Flora yang menjadi makanan utama babirusa bisa terpengaruh."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Populasi berkurang dan flora makanannya terpengaruh. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: @@77619_35b44012e9b07f225c5bbcf5129b18f4.png@@]\n\nSumber:\nhttps://liberty-society.com/id/blogs/blog-1/cara-membuat-tas-dari-kain-perca\nhttps://kumparan.com/kabar-harian/mengenal-kerajinan-dari-limbah-kain-perca-dan-cara-membuatnya-1xIsfl2wgX8/4\n\n[pertanyaan]\n\nBenda apa saja yang digunakan sebagai alat dalam teks tersebut?\nKlik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Ritsleting.",
+     "Gunting.",
+     "Jarum.",
+     "Busa tipis."
+    ]
+   },
+   "correct_answer": [
+    "Gunting.",
+    "Jarum."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Alat: gunting dan jarum; ritsleting dan busa termasuk bahan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: @@67730_35b44012e9b07f225c5bbcf5129b18f4.png@@]\n\nSumber:\nhttps://liberty-society.com/id/blogs/blog-1/cara-membuat-tas-dari-kain-perca\nhttps://kumparan.com/kabar-harian/mengenal-kerajinan-dari-limbah-kain-perca-dan-cara-membuatnya-1xIsfl2wgX8/4\n\n[pertanyaan]\n\nKata manakah yang menunjukkan bahwa kain perca masih bisa diolah?\nKlik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Bermanfaat.",
+     "Siap digunakan.",
+     "Bernilai ekonomi.",
+     "Lebih menarik."
+    ]
+   },
+   "correct_answer": [
+    "Bermanfaat.",
+    "Bernilai ekonomi."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kain perca dapat diolah menjadi kerajinan bermanfaat dan bernilai ekonomi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@49119_35b44012e9b07f225c5bbcf5129b18f4.png@@]\n\nSumber:\nhttps://liberty-society.com/id/blogs/blog-1/cara-membuat-tas-dari-kain-perca\nhttps://kumparan.com/kabar-harian/mengenal-kerajinan-dari-limbah-kain-perca-dan-cara-membuatnya-1xIsfl2wgX8/4\n\n[pertanyaan]\n\nApa yang mungkin terjadi jika busa tidak diletakkan di dalam kain?",
+   "options": {
+    "choices": [
+     "Tas akan menjadi lebih berat.",
+     "Tas menjadi kurang empuk.",
+     "Tas tidak bisa digunakan.",
+     "Tas akan mudah rusak."
+    ]
+   },
+   "correct_answer": "Tas menjadi kurang empuk.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Busa menjadi lapisan empuk bagian dalam tas. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pelari Terakhir\n\nLomba maraton di kotaku biasanya diadakan setiap musim panas. Semua jalan raya yang dilalui para pelari akan ditutup. Hanya ambulans yang bisa melintas. Tugasku mengikuti pelari dari belakang sebagai petugas medis. Pak sopir dan aku berada di dalam mobil ambulans. Kami harus tetap berada di belakang pelari terakhir sampai garis finis.\nTanda memulai maraton terdengar. Para pelari terdepan mulai menjauh dari pandangan kami. Mataku tertuju pada wanita berbaju putih longgar dan celana biru.\n\"Pak, lihatlah itu,\" kataku sambil menunjuk wanita tersebut di depan kami.\nKami sadar bahwa dia akan menjadi \"pelari terakhir\". Rambutnya beruban, postur tubuhnya tidak lagi tegap, dan kakinya sedikit pincang. Berjalan pun sudah tampak sulit.\nPak sopir dan aku memperhatikan wanita itu. Kami akan bergerak maju sedikit. Lalu berhenti menjaga jarak darinya. Kemudian, kami maju lagi untuk terus mengikuti langkahnya. Aku ingin menghentikannya. Namun, pada saat yang sama, aku juga berdoa agar dia terus maju.\nAkhirnya, dia menjadi satu-satunya pelari yang tersisa. Air mataku mengalir karena aku merasa terharu dan kagum pada keberaniannya.\nSorak-sorai penonton sudah tidak terdengar lagi. Namun, seorang pria berdiri sendirian dengan bangga menunggu kedatangan pelari terakhir. Ia memegang salah satu ujung pita kertas yang terikat pada tiang. Pelan-pelan, pelari terakhir melintasi garis finis tersebut. Kedua ujung pita kertas itu berkibar di belakangnya.\n\n[gambar: @@60137_bff06c28f8646770b1ca98bfc2d043c4.png@@]\n\nAku tidak tahu nama wanita itu. Tetapi sejak saat itu, dia menjadi bagian dari kehidupanku. Bagi wanita itu, maraton bukanlah tentang mengalahkan orang lain atau memenangkan piala. Ini tentang menyelesaikan apa yang sudah dimulainya. Saat kesulitan hidup melanda, aku teringat kepadanya.\n\nSumber:\nDiterjemahkan dengan perubahan, dari Lisa Beach. The Last Runner. Chicken Soup for the Preteen Soul (2000).\n\n[pertanyaan]\n\nSeorang pria berdiri di garis finis saat pelari terakhir melintas. Apa yang dilakukan pria itu?",
+   "options": {
+    "choices": [
+     "Berdiri menunggu kedatangan mobil ambulans.",
+     "Menyaksikan perjuangan para pelari maraton.",
+     "Mengikuti pelari terakhir dari belakang.",
+     "Memegang ujung pita kertas yang diikat ke tiang."
+    ]
+   },
+   "correct_answer": "Memegang ujung pita kertas yang diikat ke tiang.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pria memegang ujung pita kertas di garis finis. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Pelari Terakhir\n\nLomba maraton di kotaku biasanya diadakan setiap musim panas. Semua jalan raya yang dilalui para pelari akan ditutup. Hanya ambulans yang bisa melintas. Tugasku mengikuti pelari dari belakang sebagai petugas medis. Pak sopir dan aku berada di dalam mobil ambulans. Kami harus tetap berada di belakang pelari terakhir sampai garis finis.\nTanda memulai maraton terdengar. Para pelari terdepan mulai menjauh dari pandangan kami. Mataku tertuju pada wanita berbaju putih longgar dan celana biru.\n\"Pak, lihatlah itu,\" kataku sambil menunjuk wanita tersebut di depan kami.\nKami sadar bahwa dia akan menjadi \"pelari terakhir\". Rambutnya beruban, postur tubuhnya tidak lagi tegap, dan kakinya sedikit pincang. Berjalan pun sudah tampak sulit.\nPak sopir dan aku memperhatikan wanita itu. Kami akan bergerak maju sedikit. Lalu berhenti menjaga jarak darinya. Kemudian, kami maju lagi untuk terus mengikuti langkahnya. Aku ingin menghentikannya. Namun, pada saat yang sama, aku juga berdoa agar dia terus maju.\nAkhirnya, dia menjadi satu-satunya pelari yang tersisa. Air mataku mengalir karena aku merasa terharu dan kagum pada keberaniannya.\nSorak-sorai penonton sudah tidak terdengar lagi. Namun, seorang pria berdiri sendirian dengan bangga menunggu kedatangan pelari terakhir. Ia memegang salah satu ujung pita kertas yang terikat pada tiang. Pelan-pelan, pelari terakhir melintasi garis finis tersebut. Kedua ujung pita kertas itu berkibar di belakangnya.\n\n[gambar: @@99432_bff06c28f8646770b1ca98bfc2d043c4.png@@]\n\nAku tidak tahu nama wanita itu. Tetapi sejak saat itu, dia menjadi bagian dari kehidupanku. Bagi wanita itu, maraton bukanlah tentang mengalahkan orang lain atau memenangkan piala. Ini tentang menyelesaikan apa yang sudah dimulainya. Saat kesulitan hidup melanda, aku teringat kepadanya.\n\nSumber:\nDiterjemahkan dengan perubahan, dari Lisa Beach. The Last Runner. Chicken Soup for the Preteen Soul (2000).\n\n[pertanyaan]\n\nDalam cerita, ada seorang wanita tua yang ikut berlomba. Bagaimana sikap tokoh Aku setelah mengetahuinya?\nKlik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+   "options": {
+    "statements": [
+     "Terharu melihat perjuangan wanita tua yang memiliki kondisi terbatas.",
+     "Bangga menunggu kedatangan wanita tua melintasi garis finis.",
+     "Terinspirasi oleh keteguhan wanita tua menghadapi tantangan maraton."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tokoh aku terharu, kagum, dan teringat saat kesulitan; yang bangga menunggu adalah pria di garis finis. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Pelari Terakhir\n\nLomba maraton di kotaku biasanya diadakan setiap musim panas. Semua jalan raya yang dilalui para pelari akan ditutup. Hanya ambulans yang bisa melintas. Tugasku mengikuti pelari dari belakang sebagai petugas medis. Pak sopir dan aku berada di dalam mobil ambulans. Kami harus tetap berada di belakang pelari terakhir sampai garis finis.\nTanda memulai maraton terdengar. Para pelari terdepan mulai menjauh dari pandangan kami. Mataku tertuju pada wanita berbaju putih longgar dan celana biru.\n\"Pak, lihatlah itu,\" kataku sambil menunjuk wanita tersebut di depan kami.\nKami sadar bahwa dia akan menjadi \"pelari terakhir\". Rambutnya beruban, postur tubuhnya tidak lagi tegap, dan kakinya sedikit pincang. Berjalan pun sudah tampak sulit.\nPak sopir dan aku memperhatikan wanita itu. Kami akan bergerak maju sedikit. Lalu berhenti menjaga jarak darinya. Kemudian, kami maju lagi untuk terus mengikuti langkahnya. Aku ingin menghentikannya. Namun, pada saat yang sama, aku juga berdoa agar dia terus maju.\nAkhirnya, dia menjadi satu-satunya pelari yang tersisa. Air mataku mengalir karena aku merasa terharu dan kagum pada keberaniannya.\nSorak-sorai penonton sudah tidak terdengar lagi. Namun, seorang pria berdiri sendirian dengan bangga menunggu kedatangan pelari terakhir. Ia memegang salah satu ujung pita kertas yang terikat pada tiang. Pelan-pelan, pelari terakhir melintasi garis finis tersebut. Kedua ujung pita kertas itu berkibar di belakangnya.\n\n[gambar: @@30466_bff06c28f8646770b1ca98bfc2d043c4.png@@]\n\nAku tidak tahu nama wanita itu. Tetapi sejak saat itu, dia menjadi bagian dari kehidupanku. Bagi wanita itu, maraton bukanlah tentang mengalahkan orang lain atau memenangkan piala. Ini tentang menyelesaikan apa yang sudah dimulainya. Saat kesulitan hidup melanda, aku teringat kepadanya.\n\nSumber:\nDiterjemahkan dengan perubahan, dari Lisa Beach. The Last Runner. Chicken Soup for the Preteen Soul (2000).\n\n[pertanyaan]\n\nMengapa penulis meletakkan gambar sebelum paragraf terakhir dalam cerita?\nKlik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+   "options": {
+    "statements": [
+     "Menunjukkan gambaran fisik wanita tua yang mengikuti lomba maraton.",
+     "Membantu pembaca membayangkan momen pelari terakhir melintasi garis finis.",
+     "Memperkuat pesan bahwa menyelesaikan sesuatu yang telah dimulai adalah berharga."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar menunjukkan momen melintasi garis finis dan menguatkan pesan menyelesaikan apa yang dimulai. PERIKSA: pernyataan A. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Laporan Observasi: Kehidupan Tradisional dan Alam di Desa Baduy\n\nDesa Baduy terletak di Kabupaten Lebak, Banten. Desa ini memiliki komunitas adat yang lestari. Mereka hidup sederhana dan harmonis dengan alam. Tradisi ini masih dipertahankan hingga saat ini. Masyarakat Baduy terbagi menjadi dua kelompok, yaitu Baduy Dalam dan Baduy Luar. Keduanya masih memegang teguh adat istiadat dan filosofi leluhur.\nMasyarakat Baduy Dalam, tinggal di wilayah yang lebih terpencil. Mereka tidak terpengaruh oleh teknologi modern. Kehidupan mereka diatur dengan aturan adat yang ketat. Pakaian khas yang digunakan terbuat dari bahan alami. Pola hidup mereka juga mengikuti prinsip-prinsip keberlanjutan ekosistem. Pertanian organik menjadi salah satu cara mereka menjaga kelestarian alam. Alam merupakan sumber daya utama bagi kehidupan mereka.\nKelompok Baduy Luar lebih terbuka terhadap pengaruh luar. Namun, mereka tetap menjaga nilai-nilai adat. Mereka rutin melaksanakan upacara adat, seperti Sedekah Bumi. Upacara ini menjadi bentuk rasa syukur atas hasil pertanian. Hal ini juga dilakukan untuk menjaga hubungan harmonis antara manusia dan alam.\nMasyarakat Baduy memiliki tradisi yang kaya dan unik. Namun, kawasan ini menghadapi berbagai tantangan. Pembangunan yang pesat mulai mengancam kelestarian alam sekitar. Selain itu, eksploitasi sumber daya alam di sekitar wilayah Baduy semakin meningkat. Banyak pihak yang tertarik mengakses sumber daya alam tersebut. Hal ini berisiko merusak keseimbangan budaya dan lingkungan mereka.\nSumber:\nhttps://kumparan.com/syalsa-raya/hidup-bersama-alam-kehidupan-tradisional-baduy-yang-berkelanjutan-21z9WYFRsow/2\nhttps://bantenlife.com/tradisi-kehidupan-suku-baduy-harmoni-dengan-alam-dan-kearifan-lokal/\n\n[pertanyaan]\n\nIstilah eksploitasi dalam paragraf keempat bermakna …",
+   "options": {
+    "choices": [
+     "pemanfaatan berlebihan yang dapat merusak lingkungan",
+     "perlindungan budaya masyarakat Baduy yang telah rusak",
+     "pengelolaan sumber daya alam yang mengancam lingkungan",
+     "penggunaan sumber daya alam secara terbatas namun berisiko"
+    ]
+   },
+   "correct_answer": "pemanfaatan berlebihan yang dapat merusak lingkungan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Eksploitasi = pemanfaatan berlebihan yang merusak lingkungan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Laporan Observasi: Kehidupan Tradisional dan Alam di Desa Baduy\n\nDesa Baduy terletak di Kabupaten Lebak, Banten. Desa ini memiliki komunitas adat yang lestari. Mereka hidup sederhana dan harmonis dengan alam. Tradisi ini masih dipertahankan hingga saat ini. Masyarakat Baduy terbagi menjadi dua kelompok, yaitu Baduy Dalam dan Baduy Luar. Keduanya masih memegang teguh adat istiadat dan filosofi leluhur.\nMasyarakat Baduy Dalam, tinggal di wilayah yang lebih terpencil. Mereka tidak terpengaruh oleh teknologi modern. Kehidupan mereka diatur dengan aturan adat yang ketat. Pakaian khas yang digunakan terbuat dari bahan alami. Pola hidup mereka juga mengikuti prinsip-prinsip keberlanjutan ekosistem. Pertanian organik menjadi salah satu cara mereka menjaga kelestarian alam. Alam merupakan sumber daya utama bagi kehidupan mereka.\nKelompok Baduy Luar lebih terbuka terhadap pengaruh luar. Namun, mereka tetap menjaga nilai-nilai adat. Mereka rutin melaksanakan upacara adat, seperti Sedekah Bumi. Upacara ini menjadi bentuk rasa syukur atas hasil pertanian. Hal ini juga dilakukan untuk menjaga hubungan harmonis antara manusia dan alam.\nMasyarakat Baduy memiliki tradisi yang kaya dan unik. Namun, kawasan ini menghadapi berbagai tantangan. Pembangunan yang pesat mulai mengancam kelestarian alam sekitar. Selain itu, eksploitasi sumber daya alam di sekitar wilayah Baduy semakin meningkat. Banyak pihak yang tertarik mengakses sumber daya alam tersebut. Hal ini berisiko merusak keseimbangan budaya dan lingkungan mereka.\nSumber:\nhttps://kumparan.com/syalsa-raya/hidup-bersama-alam-kehidupan-tradisional-baduy-yang-berkelanjutan-21z9WYFRsow/2\nhttps://bantenlife.com/tradisi-kehidupan-suku-baduy-harmoni-dengan-alam-dan-kearifan-lokal/\n\n[pertanyaan]\n\nKerangka yang tepat berdasarkan informasi dalam teks adalah ….",
+   "options": {
+    "choices": [
+     "[gambar: @@47516_104ef226a55f1bb2fb18875ebe4f056f.png@@]",
+     "[gambar: @@47516_04dd5ee88db62ebce1ab447c7033c968.png@@]",
+     "[gambar: @@47516_7e7f262c20b7db96314e8300a6dd625b.png@@]",
+     "[gambar: @@47516_9dcec97a9f3679b0a4f3cc8d135948d9.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@47516_04dd5ee88db62ebce1ab447c7033c968.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan teks: pengantar, Baduy Dalam, Baduy Luar, tantangan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Laporan Observasi: Kehidupan Tradisional dan Alam di Desa Baduy\n\nDesa Baduy terletak di Kabupaten Lebak, Banten. Desa ini memiliki komunitas adat yang lestari. Mereka hidup sederhana dan harmonis dengan alam. Tradisi ini masih dipertahankan hingga saat ini. Masyarakat Baduy terbagi menjadi dua kelompok, yaitu Baduy Dalam dan Baduy Luar. Keduanya masih memegang teguh adat istiadat dan filosofi leluhur.\nMasyarakat Baduy Dalam, tinggal di wilayah yang lebih terpencil. Mereka tidak terpengaruh oleh teknologi modern. Kehidupan mereka diatur dengan aturan adat yang ketat. Pakaian khas yang digunakan terbuat dari bahan alami. Pola hidup mereka juga mengikuti prinsip-prinsip keberlanjutan ekosistem. Pertanian organik menjadi salah satu cara mereka menjaga kelestarian alam. Alam merupakan sumber daya utama bagi kehidupan mereka.\nKelompok Baduy Luar lebih terbuka terhadap pengaruh luar. Namun, mereka tetap menjaga nilai-nilai adat. Mereka rutin melaksanakan upacara adat, seperti Sedekah Bumi. Upacara ini menjadi bentuk rasa syukur atas hasil pertanian. Hal ini juga dilakukan untuk menjaga hubungan harmonis antara manusia dan alam.\nMasyarakat Baduy memiliki tradisi yang kaya dan unik. Namun, kawasan ini menghadapi berbagai tantangan. Pembangunan yang pesat mulai mengancam kelestarian alam sekitar. Selain itu, eksploitasi sumber daya alam di sekitar wilayah Baduy semakin meningkat. Banyak pihak yang tertarik mengakses sumber daya alam tersebut. Hal ini berisiko merusak keseimbangan budaya dan lingkungan mereka.\nSumber:\nhttps://kumparan.com/syalsa-raya/hidup-bersama-alam-kehidupan-tradisional-baduy-yang-berkelanjutan-21z9WYFRsow/2\nhttps://bantenlife.com/tradisi-kehidupan-suku-baduy-harmoni-dengan-alam-dan-kearifan-lokal/\n\n[pertanyaan]\n\nParagraf 2 dan 3 membahas pelestarian adat dan lingkungan masyarakat Baduy. Bagaimana hubungan isi kedua paragraf tersebut dengan paragraf 4?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Pembangunan pesat mengancam keberlanjutan alam dan budaya.",
+     "Penggunaan sumber daya alam yang berlebihan bisa membahayakan.",
+     "Masyarakat di wilayah Baduy berpotensi mengancam kelestarian alam.",
+     "Upaya pelestarian menghadapi tantangan dari faktor eksternal."
+    ]
+   },
+   "correct_answer": [
+    "Pembangunan pesat mengancam keberlanjutan alam dan budaya.",
+    "Penggunaan sumber daya alam yang berlebihan bisa membahayakan.",
+    "Upaya pelestarian menghadapi tantangan dari faktor eksternal."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Paragraf 4 menyebut pembangunan, eksploitasi sumber daya, dan tantangan bagi pelestarian. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Bola Bekel Dinda\n\nSarah baru pulang sekolah. Ia berniat menuju ke kamar. Di ruang keluarga, terlihat Mama sedang asyik mengobrol dengan Tante Mira. Mbok Ginah datang untuk mengantarkan makanan dan minuman.\nMama memanggil Sarah saat melihat kedatangannya.\nSarah menghampiri Mama dan memberi salam kepada Tante Mira.\n“Kak Sarah!” tiba-tiba Dinda, anak Tante Mira, memanggilnya. Gadis kelas 5 SD itu tersenyum lebar.\n“Kak Sarah! Ayo, temani aku main bekel!” ajak Dinda.\n“Bekel?” tanya Sarah sambil mengernyitkan dahinya.\n“Kak Sarah sudah SMP, tapi tidak tahu bekel?” Dinda balik bertanya.\nDinda memperlihatkan mainan yang diletakkannya di lantai.\n“Ini namanya bola bekel,” jelas Dinda sambil mengambil satu bola karet kecil.\n“Nah, kalau yang ini, namanya biji bekel,” tambahnya seraya meraup enam mainan kecil berbentuk unik yang terbuat dari logam.\nSarah ikut memegang dan mengamati bola bekel beserta biji bekelnya.\n“Aku sering memainkannya bersama Mama. Kata Mama daripada main game online,” cerita Dinda.\nDeg! Sarah serasa ditampar. Ucapan Dinda itu benar.\n“Ajarin Kak Sarah cara main bekel, dong!” pinta Sarah, menutupi rasa malunya.\n“Begini caranya, Kak!” Dinda bersemangat mengajari Sarah.\n“Aku coba, ya!” pinta Sarah. Dia penasaran.\nPertama kali melontarkan bola bekel, Sarah sudah harus mengambilnya ke ruang tamu. Bola bekel itu menggelinding ke sana. Namun, Sarah jadi makin penasaran dan mencoba terus walaupun gagal berkali-kali. Dinda bertepuk tangan menyemangati Sarah.\n“Susah juga, ya!” ujar Sarah.\n“Nanti lama-lama juga bisa, Kak!” kata Dinda.\nSarah berniat mencari informasi lebih jelas tentang permainan ini. Dia akan belajar main bekel sampai bisa. Dinda saja bisa, dia juga pasti bisa.\n\n[pertanyaan]\n\nSiapa yang sedang asyik mengobrol dengan Mama di ruang keluarga?",
+   "options": {
+    "choices": [
+     "Dinda.",
+     "Sarah.",
+     "Tante Mira.",
+     "Mbok Ginah."
+    ]
+   },
+   "correct_answer": "Tante Mira.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Mama mengobrol dengan Tante Mira. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Bola Bekel Dinda\n\nSarah baru pulang sekolah. Ia berniat menuju ke kamar. Di ruang keluarga, terlihat Mama sedang asyik mengobrol dengan Tante Mira. Mbok Ginah datang untuk mengantarkan makanan dan minuman.\nMama memanggil Sarah saat melihat kedatangannya.\nSarah menghampiri Mama dan memberi salam kepada Tante Mira.\n“Kak Sarah!” tiba-tiba Dinda, anak Tante Mira, memanggilnya. Gadis kelas 5 SD itu tersenyum lebar.\n“Kak Sarah! Ayo, temani aku main bekel!” ajak Dinda.\n“Bekel?” tanya Sarah sambil mengernyitkan dahinya.\n“Kak Sarah sudah SMP, tapi tidak tahu bekel?” Dinda balik bertanya.\nDinda memperlihatkan mainan yang diletakkannya di lantai.\n“Ini namanya bola bekel,” jelas Dinda sambil mengambil satu bola karet kecil.\n“Nah, kalau yang ini, namanya biji bekel,” tambahnya seraya meraup enam mainan kecil berbentuk unik yang terbuat dari logam.\nSarah ikut memegang dan mengamati bola bekel beserta biji bekelnya.\n“Aku sering memainkannya bersama Mama. Kata Mama daripada main game online,” cerita Dinda.\nDeg! Sarah serasa ditampar. Ucapan Dinda itu benar.\n“Ajarin Kak Sarah cara main bekel, dong!” pinta Sarah, menutupi rasa malunya.\n“Begini caranya, Kak!” Dinda bersemangat mengajari Sarah.\n“Aku coba, ya!” pinta Sarah. Dia penasaran.\nPertama kali melontarkan bola bekel, Sarah sudah harus mengambilnya ke ruang tamu. Bola bekel itu menggelinding ke sana. Namun, Sarah jadi makin penasaran dan mencoba terus walaupun gagal berkali-kali. Dinda bertepuk tangan menyemangati Sarah.\n“Susah juga, ya!” ujar Sarah.\n“Nanti lama-lama juga bisa, Kak!” kata Dinda.\nSarah berniat mencari informasi lebih jelas tentang permainan ini. Dia akan belajar main bekel sampai bisa. Dinda saja bisa, dia juga pasti bisa.\n\n[pertanyaan]\n\nBagaimana sifat yang ditunjukkan Dinda berdasarkan cerita tersebut?\nKlik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Pantang menyerah.",
+     "Percaya diri.",
+     "Suportif.",
+     "Optimis."
+    ]
+   },
+   "correct_answer": [
+    "Percaya diri.",
+    "Suportif.",
+    "Optimis."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dinda percaya diri, mendukung Sarah, dan optimis. PERIKSA: pantang menyerah lebih cocok untuk Sarah. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Bola Bekel Dinda\n\nSarah baru pulang sekolah. Ia berniat menuju ke kamar. Di ruang keluarga, terlihat Mama sedang asyik mengobrol dengan Tante Mira. Mbok Ginah datang untuk mengantarkan makanan dan minuman.\nMama memanggil Sarah saat melihat kedatangannya.\nSarah menghampiri Mama dan memberi salam kepada Tante Mira.\n“Kak Sarah!” tiba-tiba Dinda, anak Tante Mira, memanggilnya. Gadis kelas 5 SD itu tersenyum lebar.\n“Kak Sarah! Ayo, temani aku main bekel!” ajak Dinda.\n“Bekel?” tanya Sarah sambil mengernyitkan dahinya.\n“Kak Sarah sudah SMP, tapi tidak tahu bekel?” Dinda balik bertanya.\nDinda memperlihatkan mainan yang diletakkannya di lantai.\n“Ini namanya bola bekel,” jelas Dinda sambil mengambil satu bola karet kecil.\n“Nah, kalau yang ini, namanya biji bekel,” tambahnya seraya meraup enam mainan kecil berbentuk unik yang terbuat dari logam.\nSarah ikut memegang dan mengamati bola bekel beserta biji bekelnya.\n“Aku sering memainkannya bersama Mama. Kata Mama daripada main game online,” cerita Dinda.\nDeg! Sarah serasa ditampar. Ucapan Dinda itu benar.\n“Ajarin Kak Sarah cara main bekel, dong!” pinta Sarah, menutupi rasa malunya.\n“Begini caranya, Kak!” Dinda bersemangat mengajari Sarah.\n“Aku coba, ya!” pinta Sarah. Dia penasaran.\nPertama kali melontarkan bola bekel, Sarah sudah harus mengambilnya ke ruang tamu. Bola bekel itu menggelinding ke sana. Namun, Sarah jadi makin penasaran dan mencoba terus walaupun gagal berkali-kali. Dinda bertepuk tangan menyemangati Sarah.\n“Susah juga, ya!” ujar Sarah.\n“Nanti lama-lama juga bisa, Kak!” kata Dinda.\nSarah berniat mencari informasi lebih jelas tentang permainan ini. Dia akan belajar main bekel sampai bisa. Dinda saja bisa, dia juga pasti bisa.\n\n[pertanyaan]\n\nApa yang mungkin terjadi jika Dinda tidak mengajak Sarah bermain?\nKlik pada pilihan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Sarah tidak akan tahu cara bermain bola bekel.",
+     "Sarah tetap akan sering bermain game online.",
+     "Sarah akan mencari informasi tentang bola bekel."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tanpa ajakan Dinda, Sarah tidak tahu bekel dan tetap sering main game online; ia mencari informasi karena terdorong ajakan itu. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Pidato Pagi\n\nYang terhormat Bapak dan Ibu Guru.\nYang saya banggakan murid-murid sekalian.\n\nPuji dan syukur kita panjatkan kepada Tuhan Yang Maha Esa.\nKita dapat berkumpul dalam keadaan sehat di pagi ini.\n\nBapak Ibu guru dan murid-murid sekalian, saat ini kita hidup di era informasi.\nInformasi mudah diakses melalui internet dan media sosial.\nNamun, tidak semua informasi tersebut benar.\nSebagian informasi tersebut disebut hoaks.\n\nHoaks adalah informasi palsu yang menyesatkan.\nHoaks dapat berbentuk teks, gambar, atau video.\nJudul hoaks biasanya bersifat provokatif.\nTujuannya agar pembaca segera menyebarkannya.\nPenyebaran hoaks dapat merugikan banyak orang.\n\nSebagai kepala sekolah, saya mengingatkan kita semua perlu literasi informasi.\nLiterasi informasi berarti menilai informasi secara kritis.\nKita semua harus memeriksa sumber informasi.\nKita juga perlu membandingkan beberapa sumber terpercaya.\nInformasi belum jelas sebaiknya tidak disebarkan.\n\nBersikap kritis adalah tanggung jawab kita bersama.\nTeknologi harus digunakan untuk menambah pengetahuan.\n\nAkhir kata saya sampaikan, “Mari bijak dalam bermedia sosial!”\n\nDemikian pidato ini saya sampaikan.\nSemoga bisa menjadi perenungan untuk kita semua.\n\n[pertanyaan]\n\nKepada siapakah pidato tersebut ditujukan?\nKlik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Murid.",
+     "Guru.",
+     "Pembaca.",
+     "Kepala Sekolah."
+    ]
+   },
+   "correct_answer": [
+    "Murid.",
+    "Guru."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pidato ditujukan kepada guru dan murid. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Pidato Pagi\n\nYang terhormat Bapak dan Ibu Guru.\nYang saya banggakan murid-murid sekalian.\n\nPuji dan syukur kita panjatkan kepada Tuhan Yang Maha Esa.\nKita dapat berkumpul dalam keadaan sehat di pagi ini.\n\nBapak Ibu guru dan murid-murid sekalian, saat ini kita hidup di era informasi.\nInformasi mudah diakses melalui internet dan media sosial.\nNamun, tidak semua informasi tersebut benar.\nSebagian informasi tersebut disebut hoaks.\n\nHoaks adalah informasi palsu yang menyesatkan.\nHoaks dapat berbentuk teks, gambar, atau video.\nJudul hoaks biasanya bersifat provokatif.\nTujuannya agar pembaca segera menyebarkannya.\nPenyebaran hoaks dapat merugikan banyak orang.\n\nSebagai kepala sekolah, saya mengingatkan kita semua perlu literasi informasi.\nLiterasi informasi berarti menilai informasi secara kritis.\nKita semua harus memeriksa sumber informasi.\nKita juga perlu membandingkan beberapa sumber terpercaya.\nInformasi belum jelas sebaiknya tidak disebarkan.\n\nBersikap kritis adalah tanggung jawab kita bersama.\nTeknologi harus digunakan untuk menambah pengetahuan.\n\nAkhir kata saya sampaikan, “Mari bijak dalam bermedia sosial!”\n\nDemikian pidato ini saya sampaikan.\nSemoga bisa menjadi perenungan untuk kita semua.\n\n[pertanyaan]\n\nPesan apa yang ingin disampaikan melalui pidato tersebut?\nKlik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+   "options": {
+    "statements": [
+     "Kedisiplinan dalam menyebarkan berita dari berbagai media.",
+     "Tanggung jawab sebagai pribadi dalam bermedia sosial.",
+     "Kesadaran diri untuk memilah informasi dari dunia maya."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pesan: tanggung jawab pribadi dalam bermedia sosial dan kesadaran memilah informasi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pidato Pagi\n\nYang terhormat Bapak dan Ibu Guru.\nYang saya banggakan murid-murid sekalian.\n\nPuji dan syukur kita panjatkan kepada Tuhan Yang Maha Esa.\nKita dapat berkumpul dalam keadaan sehat di pagi ini.\n\nBapak Ibu guru dan murid-murid sekalian, saat ini kita hidup di era informasi.\nInformasi mudah diakses melalui internet dan media sosial.\nNamun, tidak semua informasi tersebut benar.\nSebagian informasi tersebut disebut hoaks.\n\nHoaks adalah informasi palsu yang menyesatkan.\nHoaks dapat berbentuk teks, gambar, atau video.\nJudul hoaks biasanya bersifat provokatif.\nTujuannya agar pembaca segera menyebarkannya.\nPenyebaran hoaks dapat merugikan banyak orang.\n\nSebagai kepala sekolah, saya mengingatkan kita semua perlu literasi informasi.\nLiterasi informasi berarti menilai informasi secara kritis.\nKita semua harus memeriksa sumber informasi.\nKita juga perlu membandingkan beberapa sumber terpercaya.\nInformasi belum jelas sebaiknya tidak disebarkan.\n\nBersikap kritis adalah tanggung jawab kita bersama.\nTeknologi harus digunakan untuk menambah pengetahuan.\n\nAkhir kata saya sampaikan, “Mari bijak dalam bermedia sosial!”\n\nDemikian pidato ini saya sampaikan.\nSemoga bisa menjadi perenungan untuk kita semua.\n\n[pertanyaan]\n\nJudul pidato tersebut masih sangat umum. Judul mana yang lebih sesuai untuk menggantikan judul pidato tersebut?",
+   "options": {
+    "choices": [
+     "Mengenal Hoaks di Lingkungan Sekolah.",
+     "Cara Membedakan Hoaks dalam Media Sosial.",
+     "Literasi Informasi sebagai Benteng Melawan Hoaks.",
+     "Peran Sekolah dalam Literasi Informasi kepada Murid."
+    ]
+   },
+   "correct_answer": "Literasi Informasi sebagai Benteng Melawan Hoaks.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Judul yang mencerminkan isi pidato (hoaks dan literasi informasi). PERIKSA: pilihan B. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Peluang Karier di Sektor Hijau\n\nTransisi energi tidak hanya mengubah sumber daya energi. Hal ini juga menciptakan banyak peluang karier baru. Peluang tersebut khususnya di sektor hijau atau green jobs. Menurut International Labour Organization (ILO), akan ada 24 juta pekerjaan baru di sektor hijau pada tahun 2030. Ini terjadi karena transisi menuju energi baru dan terbarukan (EBT). Ada laporan terbaru dari International Renewable Energy Agency (IRENA) berjudul “Renewable Energy and Jobs: Annual Review 2023”. Laporan itu mencatat jumlah pekerja di sektor EBT terus meningkat setiap tahunnya.\nPada tahun 2018, IRENA mencatat ada 11,1 juta pekerja di sektor EBT. Jumlah ini terus bertambah. Pada tahun 2022 mencapai 13,8 juta. Hal tersebut menunjukkan komitmen global untuk mengurangi ketergantungan pada sumber energi konvensional. Dunia beralih ke energi yang lebih ramah lingkungan. Green jobs memiliki beberapa aspek yang bisa dilihat pada gambar berikut.\n\n[gambar: @@86131_12739783282d2669efb5a1bc6ff5a307.png@@]\n\nSaat ini, banyak jenis pekerjaan yang termasuk green jobs. Contohnya, desainer fesyen berkelanjutan, start-up energi berkelanjutan, start-up manajemen limbah, teknisi sistem energi matahari, peneliti transportasi ramah lingkungan, kreator gerakan hijau, hingga pengelola media sosial gerakan hijau. Para milenial perkotaan dapat menjajal urban farming. Itu dilakukan sebagai langkah awal memulai green jobs. Kegiatan urban farming bisa dilakukan di mana saja, seperti di halaman, kantor, balkon, bahkan atap rumah. Green jobs sudah ada di kawasan Asia Pasifik. Contohnya para penanam bakau dalam program adaptasi iklim di Vietnam dan teknisi sistem energi matahari di Cina.\nTertarik berkarier di sektor hijau?\n\nSumber:\nhttps://katadata.co.id/infografik/6581171bdd19c/green-jobs-peluang-karir-masa-depan\n\n[pertanyaan]\n\nContoh green jobs di kawasan Asia Pasifik yang disebutkan dalam teks adalah ….",
+   "options": {
+    "choices": [
+     "start-up manajemen limbah",
+     "desainer fesyen berkelanjutan",
+     "teknisi sistem energi matahari",
+     "peneliti transportasi ramah lingkungan"
+    ]
+   },
+   "correct_answer": "teknisi sistem energi matahari",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teks menyebut teknisi sistem energi matahari di Cina. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Peluang Karier di Sektor Hijau\n\nTransisi energi tidak hanya mengubah sumber daya energi. Hal ini juga menciptakan banyak peluang karier baru. Peluang tersebut khususnya di sektor hijau atau green jobs. Menurut International Labour Organization (ILO), akan ada 24 juta pekerjaan baru di sektor hijau pada tahun 2030. Ini terjadi karena transisi menuju energi baru dan terbarukan (EBT). Ada laporan terbaru dari International Renewable Energy Agency (IRENA) berjudul “Renewable Energy and Jobs: Annual Review 2023”. Laporan itu mencatat jumlah pekerja di sektor EBT terus meningkat setiap tahunnya.\nPada tahun 2018, IRENA mencatat ada 11,1 juta pekerja di sektor EBT. Jumlah ini terus bertambah. Pada tahun 2022 mencapai 13,8 juta. Hal tersebut menunjukkan komitmen global untuk mengurangi ketergantungan pada sumber energi konvensional. Dunia beralih ke energi yang lebih ramah lingkungan. Green jobs memiliki beberapa aspek yang bisa dilihat pada gambar berikut.\n\n[gambar: @@87928_12739783282d2669efb5a1bc6ff5a307.png@@]\n\nSaat ini, banyak jenis pekerjaan yang termasuk green jobs. Contohnya, desainer fesyen berkelanjutan, start-up energi berkelanjutan, start-up manajemen limbah, teknisi sistem energi matahari, peneliti transportasi ramah lingkungan, kreator gerakan hijau, hingga pengelola media sosial gerakan hijau. Para milenial perkotaan dapat menjajal urban farming. Itu dilakukan sebagai langkah awal memulai green jobs. Kegiatan urban farming bisa dilakukan di mana saja, seperti di halaman, kantor, balkon, bahkan atap rumah. Green jobs sudah ada di kawasan Asia Pasifik. Contohnya para penanam bakau dalam program adaptasi iklim di Vietnam dan teknisi sistem energi matahari di Cina.\nTertarik berkarier di sektor hijau?\n\nSumber:\nhttps://katadata.co.id/infografik/6581171bdd19c/green-jobs-peluang-karir-masa-depan\n\n[pertanyaan]\n\nMengapa urban farming cocok sebagai awal karier green jobs bagi milenial kota?",
+   "options": {
+    "choices": [
+     "Meningkatkan nilai estetika perkotaan dan peluang penghasilan milenial.",
+     "Mengajarkan milenial teknik bercocok tanam yang ramah lingkungan.",
+     "Menggunakan lahan yang luas sehingga mudah dilakukan oleh milenial.",
+     "Memberi pengalaman milenial dalam manajemen limbah perkotaan."
+    ]
+   },
+   "correct_answer": "Mengajarkan milenial teknik bercocok tanam yang ramah lingkungan.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urban farming sebagai langkah awal: belajar bercocok tanam ramah lingkungan di lahan mana saja. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Peluang Karier di Sektor Hijau\n\nTransisi energi tidak hanya mengubah sumber daya energi. Hal ini juga menciptakan banyak peluang karier baru. Peluang tersebut khususnya di sektor hijau atau green jobs. Menurut International Labour Organization (ILO), akan ada 24 juta pekerjaan baru di sektor hijau pada tahun 2030. Ini terjadi karena transisi menuju energi baru dan terbarukan (EBT). Ada laporan terbaru dari International Renewable Energy Agency (IRENA) berjudul “Renewable Energy and Jobs: Annual Review 2023”. Laporan itu mencatat jumlah pekerja di sektor EBT terus meningkat setiap tahunnya.\nPada tahun 2018, IRENA mencatat ada 11,1 juta pekerja di sektor EBT. Jumlah ini terus bertambah. Pada tahun 2022 mencapai 13,8 juta. Hal tersebut menunjukkan komitmen global untuk mengurangi ketergantungan pada sumber energi konvensional. Dunia beralih ke energi yang lebih ramah lingkungan. Green jobs memiliki beberapa aspek yang bisa dilihat pada gambar berikut.\n\n[gambar: @@66295_12739783282d2669efb5a1bc6ff5a307.png@@]\n\nSaat ini, banyak jenis pekerjaan yang termasuk green jobs. Contohnya, desainer fesyen berkelanjutan, start-up energi berkelanjutan, start-up manajemen limbah, teknisi sistem energi matahari, peneliti transportasi ramah lingkungan, kreator gerakan hijau, hingga pengelola media sosial gerakan hijau. Para milenial perkotaan dapat menjajal urban farming. Itu dilakukan sebagai langkah awal memulai green jobs. Kegiatan urban farming bisa dilakukan di mana saja, seperti di halaman, kantor, balkon, bahkan atap rumah. Green jobs sudah ada di kawasan Asia Pasifik. Contohnya para penanam bakau dalam program adaptasi iklim di Vietnam dan teknisi sistem energi matahari di Cina.\nTertarik berkarier di sektor hijau?\n\nSumber:\nhttps://katadata.co.id/infografik/6581171bdd19c/green-jobs-peluang-karir-masa-depan\n\n[pertanyaan]\n\nApa yang membuat data dalam teks tersebut bisa dipercaya?",
+   "options": {
+    "choices": [
+     "Mencantumkan laporan spesifik dan tahun publikasi dari lembaga resmi ternama.",
+     "Menyebutkan nama perusahaan besar yang terlibat dalam sektor energi terbarukan.",
+     "Berasal dari pengalaman pribadi penulis yang sangat berpengalaman di bidangnya.",
+     "Memuat wawancara dengan beberapa individu yang bekerja di sektor energi terbarukan."
+    ]
+   },
+   "correct_answer": "Mencantumkan laporan spesifik dan tahun publikasi dari lembaga resmi ternama.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Data bersumber laporan ILO dan IRENA lengkap dengan tahun. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Kuliner Ayam Panggang Dorong Perekonomian Desa Sragi, Ponorogo\n\n[gambar: @@36682_72aeda14110470f9ad43d7ea93263b08.png@@]\n\nKabupaten Ponorogo kini memiliki destinasi kuliner yang menarik wisatawan. Berlokasi di Desa Sragi, Kecamatan Sukorejo. Kawasan Dadapan menawarkan ayam panggang bercita rasa tradisional. Suasana pedesaan yang asri juga menambah daya tarik pengunjung.\nAyam panggang di kawasan ini diolah menggunakan ayam kampung pilihan. Ayam dipanggang di atas bara kayu dengan suhu terjaga. Proses pemanggangan tradisional tersebut menghasilkan aroma khas. Selain itu, juga menghasilkan tekstur daging yang lunak. Ayam kemudian disajikan dengan bumbu santan dan rempah-rempah. Bumbu terdiri dari cabai, bawang, dan kemiri. Kombinasi ini menghasilkan rasa gurih dan pedas.\nKehadiran kuliner ini memberikan dampak positif bagi perekonomian warga Desa Sragi. Area Dadapan yang sepi kini ramai dikunjungi wisatawan. Mereka menikmati sajian dan keramahan desa, terutama pada akhir pekan. Seorang warga setempat mengatakan, “Meningkatnya jumlah pengunjung mendorong warga membuka usaha kecil untuk menambah penghasilan.”\nBanyak yang tertarik pada cita rasa ayam panggang tersebut. Mereka berasal dari luar daerah Sragi. “Daging ayamnya mudah dikunyah dan bumbunya meresap. Rasanya sangat kaya bumbu,” ujar seorang pengunjung. Sajian ini dapat dinikmati oleh berbagai kalangan. Hal tersebut menunjukkan peran kuliner tradisional dalam mendukung perekonomian desa. Selain itu, menarik minat wisatawan untuk berkunjung.\n\nSumber: https://banjar.times.co.id/news/berita/Tvz7VcY9l/Menelusuri-Aroma-Asap-Desa-Sragi-Ayam-Panggang-Dadapan-Jadi-Magnet-Baru-Kuliner-Ponorogo dengan penyesuaian.\n\n[pertanyaan]\n\nIstilah perekonomian pada paragraf ketiga di dalam teks digunakan untuk ….",
+   "options": {
+    "choices": [
+     "menunjukkan peluang warga menjual camilan dan minuman",
+     "menggambarkan suasana pedesaan yang ramai pengunjung",
+     "menjelaskan dampak pusat kuliner terhadap pendapatan warga",
+     "memperlihatkan cara memperoleh penghasilan pada akhir pekan"
+    ]
+   },
+   "correct_answer": "menjelaskan dampak pusat kuliner terhadap pendapatan warga",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Perekonomian = dampak pusat kuliner terhadap pendapatan warga. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Kuliner Ayam Panggang Dorong Perekonomian Desa Sragi, Ponorogo\n\n[gambar: @@46202_72aeda14110470f9ad43d7ea93263b08.png@@]\n\nKabupaten Ponorogo kini memiliki destinasi kuliner yang menarik wisatawan. Berlokasi di Desa Sragi, Kecamatan Sukorejo. Kawasan Dadapan menawarkan ayam panggang bercita rasa tradisional. Suasana pedesaan yang asri juga menambah daya tarik pengunjung.\nAyam panggang di kawasan ini diolah menggunakan ayam kampung pilihan. Ayam dipanggang di atas bara kayu dengan suhu terjaga. Proses pemanggangan tradisional tersebut menghasilkan aroma khas. Selain itu, juga menghasilkan tekstur daging yang lunak. Ayam kemudian disajikan dengan bumbu santan dan rempah-rempah. Bumbu terdiri dari cabai, bawang, dan kemiri. Kombinasi ini menghasilkan rasa gurih dan pedas.\nKehadiran kuliner ini memberikan dampak positif bagi perekonomian warga Desa Sragi. Area Dadapan yang sepi kini ramai dikunjungi wisatawan. Mereka menikmati sajian dan keramahan desa, terutama pada akhir pekan. Seorang warga setempat mengatakan, “Meningkatnya jumlah pengunjung mendorong warga membuka usaha kecil untuk menambah penghasilan.”\nBanyak yang tertarik pada cita rasa ayam panggang tersebut. Mereka berasal dari luar daerah Sragi. “Daging ayamnya mudah dikunyah dan bumbunya meresap. Rasanya sangat kaya bumbu,” ujar seorang pengunjung. Sajian ini dapat dinikmati oleh berbagai kalangan. Hal tersebut menunjukkan peran kuliner tradisional dalam mendukung perekonomian desa. Selain itu, menarik minat wisatawan untuk berkunjung.\n\nSumber: https://banjar.times.co.id/news/berita/Tvz7VcY9l/Menelusuri-Aroma-Asap-Desa-Sragi-Ayam-Panggang-Dadapan-Jadi-Magnet-Baru-Kuliner-Ponorogo dengan penyesuaian.\n\n[pertanyaan]\n\nParagraf keempat menceritakan pengalaman pengunjung tentang cita rasa ayam panggang. Bagaimana paragraf kedua memperkuat pengalaman tersebut?",
+   "options": {
+    "choices": [
+     "Menjelaskan penggunaan santan dan ayam yang menghasilkan rasa pedas.",
+     "Menegaskan keunikan rasa ayam panggang yang berbeda dari daerah lain.",
+     "Menggambarkan perpaduan rasa yang lezat dan suasana yang nyaman.",
+     "Menguraikan teknik pemanggangan dan bumbu ayam kampung pilihan."
+    ]
+   },
+   "correct_answer": "Menguraikan teknik pemanggangan dan bumbu ayam kampung pilihan.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Paragraf 2 menguraikan pemanggangan dan bumbu yang menjelaskan daging lunak dan bumbu meresap. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Kuliner Ayam Panggang Dorong Perekonomian Desa Sragi, Ponorogo\n\n[gambar: @@94933_72aeda14110470f9ad43d7ea93263b08.png@@]\n\nKabupaten Ponorogo kini memiliki destinasi kuliner yang menarik wisatawan. Berlokasi di Desa Sragi, Kecamatan Sukorejo. Kawasan Dadapan menawarkan ayam panggang bercita rasa tradisional. Suasana pedesaan yang asri juga menambah daya tarik pengunjung.\nAyam panggang di kawasan ini diolah menggunakan ayam kampung pilihan. Ayam dipanggang di atas bara kayu dengan suhu terjaga. Proses pemanggangan tradisional tersebut menghasilkan aroma khas. Selain itu, juga menghasilkan tekstur daging yang lunak. Ayam kemudian disajikan dengan bumbu santan dan rempah-rempah. Bumbu terdiri dari cabai, bawang, dan kemiri. Kombinasi ini menghasilkan rasa gurih dan pedas.\nKehadiran kuliner ini memberikan dampak positif bagi perekonomian warga Desa Sragi. Area Dadapan yang sepi kini ramai dikunjungi wisatawan. Mereka menikmati sajian dan keramahan desa, terutama pada akhir pekan. Seorang warga setempat mengatakan, “Meningkatnya jumlah pengunjung mendorong warga membuka usaha kecil untuk menambah penghasilan.”\nBanyak yang tertarik pada cita rasa ayam panggang tersebut. Mereka berasal dari luar daerah Sragi. “Daging ayamnya mudah dikunyah dan bumbunya meresap. Rasanya sangat kaya bumbu,” ujar seorang pengunjung. Sajian ini dapat dinikmati oleh berbagai kalangan. Hal tersebut menunjukkan peran kuliner tradisional dalam mendukung perekonomian desa. Selain itu, menarik minat wisatawan untuk berkunjung.\n\nSumber: https://banjar.times.co.id/news/berita/Tvz7VcY9l/Menelusuri-Aroma-Asap-Desa-Sragi-Ayam-Panggang-Dadapan-Jadi-Magnet-Baru-Kuliner-Ponorogo dengan penyesuaian.\n\n[pertanyaan]\n\nSetelah membaca teks tersebut, Alia berpendapat:\n“Wisatawan menyukai ayam panggang bukan hanya karena rasanya. Mereka juga mempertimbangkan aspek lainnya.”\nAlasan apa yang mendukung pendapat Alia tersebut?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Suasana desa yang nyaman dan alami.",
+     "Penyajian makanan yang sangat cepat.",
+     "Harga makanan yang relatif terjangkau.",
+     "Pelayanan yang ramah dan menyenangkan."
+    ]
+   },
+   "correct_answer": [
+    "Suasana desa yang nyaman dan alami.",
+    "Pelayanan yang ramah dan menyenangkan."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Suasana desa asri dan keramahan desa disebut teks. [Kunci buatan Claude.]"
+  }
+ ]
+}
