@@ -8,9 +8,10 @@ slug = sys.argv[1]; dirp = f'paket/{slug}/'
 data = json.load(open(f'mentah/simulasi2-{slug}.json')); K = json.load(open(dirp + 'kunci.json'))
 dipakai = set()
 class P(HTMLParser):
-    def __init__(s): super().__init__(); s.o = []
+    def __init__(s): super().__init__(); s.o = []; s.td = 0; s.tb = 0
     def handle_starttag(s, t, a):
         a = dict(a)
+        if t == 'table': s.tb += 1
         if t == 'img':
             if a.get('data-latex') and not a['data-latex'].startswith('&quot;') and '"' not in a['data-latex'][:1]:
                 s.o.append('$' + re.sub(r'\s+', ' ', H.unescape(a['data-latex'])).strip() + '$')
@@ -18,11 +19,16 @@ class P(HTMLParser):
                 f = a['src'].split('/')[-1]
                 if not os.path.exists('gambar/' + f): return   # rusak di sumber
                 dipakai.add(f); s.o.append(f'[gambar: @@{f}@@]')
-        elif t in ('p', 'br', 'li', 'div', 'ul', 'ol', 'tr'): s.o.append('\n')
-        elif t in ('td', 'th'): s.o.append(' | ')
+        elif t in ('p', 'br', 'li', 'div', 'ul', 'ol', 'tr'): s.o.append(' ' if s.td else '\n')  # di dalam sel tabel: satu baris
+        elif t in ('td', 'th'): s.td += 1; s.o.append(' | ')
         elif t == 'sup': s.o.append('^')
         elif t == 'sub': s.o.append('_')
-    def handle_data(s, d): s.o.append(d)
+    def handle_endtag(s, t):
+        if t in ('td', 'th') and s.td: s.td -= 1
+        if t == 'table' and s.tb: s.tb -= 1
+    def handle_data(s, d):
+        if s.tb and not s.td and not d.strip(): return   # spasi antar-tag tabel
+        s.o.append(re.sub(r'\s+', ' ', d) if s.td else d)
 def teks(h):
     p = P(); p.feed(h); t = H.unescape(''.join(p.o)).replace('\xa0', ' ')
     t = re.sub(r'[ \t]+', ' ', t); t = re.sub(r' *\n *', '\n', t)

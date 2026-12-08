@@ -43,7 +43,7 @@
   },
   {
    "type": "mcq_single",
-   "prompt": "Daftar harga tomat di pasar tradisional di Kota B bulan Januari tahun 2024 sebagai berikut:\nNo.\nHarga\nPermintaan/Kg\nPenawaran/Kg\n1.\nRp9.000,00\n800\n1.000\n2.\nRp10.000,00\n600\n1.200\n\n[pertanyaan]\n\nDari data tersebut, maka titik keseimbangan pasar dengan kuantitas (Q); harga (P) adalah ....",
+   "prompt": "Daftar harga tomat di pasar tradisional di Kota B bulan Januari tahun 2024 sebagai berikut:\n\nNo. | Harga | Permintaan/Kg | Penawaran/Kg\n1. | Rp9.000,00 | 800 | 1.000\n2. | Rp10.000,00 | 600 | 1.200\n\n[pertanyaan]\n\nDari data tersebut, maka titik keseimbangan pasar dengan kuantitas (Q); harga (P) adalah ....",
    "options": {
     "choices": [
      "600; 10.000",
@@ -61,7 +61,7 @@
   },
   {
    "type": "mcq_single",
-   "prompt": "Tabel pendapatan Negara Astina, Negara Alengka, dan Negara Amarta selama tahun 2022 dan 2023!\nNo.\nNegara\nPendapatan Nasional (dalam Jutaan rupiah)\nJumlah Penduduk\n\n(dalam Jutaan)\n2022\n2023\n2022\n2023\n1.\nNegara Astina\n274.700\n283.300\n50\n51\n2.\nNegara Alengka\n305.000\n326.600\n30\n31\n3.\nNegara Amarta\n878.040\n917.700\n250\n255,5\n\n[pertanyaan]\n\nBerdasarkan data tersebut, kesimpulan yang dapat di ambil adalah ...",
+   "prompt": "Tabel pendapatan Negara Astina, Negara Alengka, dan Negara Amarta selama tahun 2022 dan 2023!\n\nNo. | Negara | Pendapatan Nasional (dalam Jutaan rupiah) | Jumlah Penduduk (dalam Jutaan)\n2022 | 2023 | 2022 | 2023\n1. | Negara Astina | 274.700 | 283.300 | 50 | 51\n2. | Negara Alengka | 305.000 | 326.600 | 30 | 31\n3. | Negara Amarta | 878.040 | 917.700 | 250 | 255,5\n\n[pertanyaan]\n\nBerdasarkan data tersebut, kesimpulan yang dapat di ambil adalah ...",
    "options": {
     "choices": [
      "Urutan pendapatan perkapita dari yang tertinggi pada tahun 2022 yaitu Negara Astina, Negara Alengka, dan Negara Amarta.",
@@ -97,7 +97,7 @@
   },
   {
    "type": "mcq_single",
-   "prompt": "Berikut data Produk Domestik Bruto (PDB) Negara Nusa Harapan pada 4 tahun terakhir.\nTahun\nPDB\n2021\nRp7.500 triliun\n2022\nRp7.600 triliun\n2023\nRp7.800 triliun\n2024\nRp8.000 triliun\n\n[pertanyaan]\n\nBerdasarkan data tersebut, laju pertumbuhan ekonomi Negara Nusa Harapan pada periode 2023-2024 adalah ….",
+   "prompt": "Berikut data Produk Domestik Bruto (PDB) Negara Nusa Harapan pada 4 tahun terakhir.\n\nTahun | PDB\n2021 | Rp7.500 triliun\n2022 | Rp7.600 triliun\n2023 | Rp7.800 triliun\n2024 | Rp8.000 triliun\n\n[pertanyaan]\n\nBerdasarkan data tersebut, laju pertumbuhan ekonomi Negara Nusa Harapan pada periode 2023-2024 adalah ….",
    "options": {
     "choices": [
      "1,33%",
