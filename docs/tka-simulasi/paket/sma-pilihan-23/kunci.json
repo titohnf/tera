@@ -1,0 +1,77 @@
+{
+ "judul": "Try Out TKA SMK Produk/Projek Kreatif dan Kewirausahaan (Simulasi Paket 1)",
+ "deskripsi": "Try out SMK Projek Kreatif dan Kewirausahaan: soal contoh dari Simulasi TKA Pusmendik (Paket 1) tentang label produk, proposal usaha, strategi pemasaran, biaya produksi, dan distribusi.",
+ "kunci": {
+  "1": [
+   2,
+   0,
+   "Label wajib: bahan, nomor PIRT, nama produk, tanggal kedaluwarsa; klaim menyembuhkan dilarang."
+  ],
+  "2": [
+   3,
+   1,
+   "Sasaran konsumen, saluran penjualan, dan keunggulan = strategi pemasaran. PERIKSA: bisa dianggap analisis peluang usaha."
+  ],
+  "3": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Logo orisinal dan legal, hentikan produk yang melanggar; ganti nama saja tidak cukup."
+  ],
+  "4": [
+   [
+    0,
+    1,
+    3
+   ],
+   0,
+   "Kemasan, distribusi, dan promosi digital; jangan menurunkan kualitas bahan."
+  ],
+  "5": [
+   2,
+   0,
+   "Setelah sketsa desain: prototipe awal untuk uji fitur."
+  ],
+  "6": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Bahan baku tepat waktu dan jadwal kerja; target produksi harus fleksibel saat permintaan naik."
+  ],
+  "7": [
+   2,
+   0,
+   "Total biaya 2.200.000 / 240 boks = Rp9.167 (≈ Rp9.170)."
+  ],
+  "8": [
+   2,
+   0,
+   "Dijual langsung tanpa perantara: distribusi langsung."
+  ],
+  "9": [
+   [
+    1,
+    2,
+    3,
+    4
+   ],
+   1,
+   "Bahan lokal, target sesuai kapasitas, jadwal hari kerja, bertahap. PERIKSA: pilihan A keliru, E mungkin."
+  ],
+  "10": [
+   [
+    true,
+    false,
+    false
+   ],
+   0,
+   "Solusi: inovasi sistem; bukan menurunkan harga produk lama atau mempertahankan desain lama."
+  ]
+ }
+}

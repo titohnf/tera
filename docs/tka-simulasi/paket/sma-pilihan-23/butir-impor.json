@@ -1,6 +1,6 @@
 {
  "format": "tera/butir-impor@1",
- "catatan": "SMK - Produk atau Projek Kreatif dan Kewirausahaan Paket 1. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "catatan": "Try Out TKA SMK Produk/Projek Kreatif dan Kewirausahaan (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
  "butir": [
   {
    "type": "mcq_single",
@@ -14,11 +14,11 @@
      "Gambar kunyit dan asam, kalimat promosi menarik, dan pernyataan \"terbukti menyembuhkan\"."
     ]
    },
-   "correct_answer": "Ilustrasi bunga yang artistik, logo modern, nama produk dalam bahasa asing.",
+   "correct_answer": "Informasi bahan utama sari kunyit asam, nomor PIRT, nama produk, dan tanggal kadaluarsa.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Label wajib: bahan, nomor PIRT, nama produk, tanggal kedaluwarsa; klaim menyembuhkan dilarang. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -32,11 +32,11 @@
      "Analisis peluang usaha."
     ]
    },
-   "correct_answer": "Rencana operasional.",
+   "correct_answer": "Strategi pemasaran.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Sasaran konsumen, saluran penjualan, dan keunggulan = strategi pemasaran. PERIKSA: bisa dianggap analisis peluang usaha. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "statement_grid",
@@ -57,14 +57,14 @@
     "answers": [
      true,
      true,
-     true
+     false
     ],
     "grading_mode": "proportional"
    },
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Logo orisinal dan legal, hentikan produk yang melanggar; ganti nama saja tidak cukup. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_multi",
@@ -80,12 +80,13 @@
    },
    "correct_answer": [
     "Mendesain ulang kemasan agar lebih menarik serta mencantumkan informasi manfaat kesehatan dan cara penyajiannya.",
-    "Membuka peluang distribusi di koperasi masyarakat, kafe lokal, dan platform e-commerce."
+    "Membuka peluang distribusi di koperasi masyarakat, kafe lokal, dan platform e-commerce.",
+    "Memperluas promosi digital dengan bekerja sama dengan konten kreator untuk meningkatkan penjualan."
    ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Kemasan, distribusi, dan promosi digital; jangan menurunkan kualitas bahan. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -99,11 +100,11 @@
      "Melakukan survei tambahan untuk memilih warna dan desain tampilan aplikasi."
     ]
    },
-   "correct_answer": "Menyusun rencana promosi aplikasi layanan laundry online\nuntuk mengenalkan kepada masyarakat.",
+   "correct_answer": "Membangun prototipe awal untuk menguji fitur dan fungsi aplikasi layanan laundry online.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Setelah sketsa desain: prototipe awal untuk uji fitur. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -123,7 +124,7 @@
    "correct_answer": {
     "answers": [
      true,
-     true,
+     false,
      true
     ],
     "grading_mode": "proportional"
@@ -131,11 +132,11 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Bahan baku tepat waktu dan jadwal kerja; target produksi harus fleksibel saat permintaan naik. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
-   "prompt": "Kelompok siswa SMK membuka usaha kuliner inovatif bernama NASPO (Nasi Populer), yang menjual nasi ayam bumbu bakar kemasan instan siap panaskan. Mereka menargetkan segmen pasar pekerja kantoran yang sering tidak sempat makan siang di luar.\n\nUntuk memenuhi permintaan pelanggan selama 5 hari kerja, mereka memproduksi 250 boks NASPO per minggu. Berikut adalah rincian biaya produksi:\nKomponen Biaya Produksi\nJumlah\nBahan baku langsung (per 250 box)\nBeras: Rp350.000,00\nAyam dan bumbu: Rp550.000,00\nKemasan foodgrade: Rp250.000,00\nTenaga kerja langsung\n2 orang × Rp150.000,00 × 2 hari = Rp600.000,00\nOverhead produksi\nListrik & air: Rp150.000,00\nGas & peralatan: Rp200.000,00\nBiaya transportasi logistik: Rp100.000,00\n\nMereka juga mencatat bahwa sekitar 10 boks rusak atau tidak layak jual akibat kesalahan pengemasan dan overcook, sehingga hanya 240 boks yang layak dijual ke konsumen.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, berapakah biaya produksi per unit (per boks) NASPO yang layak jual?",
+   "prompt": "Kelompok siswa SMK membuka usaha kuliner inovatif bernama NASPO (Nasi Populer), yang menjual nasi ayam bumbu bakar kemasan instan siap panaskan. Mereka menargetkan segmen pasar pekerja kantoran yang sering tidak sempat makan siang di luar.\n\nUntuk memenuhi permintaan pelanggan selama 5 hari kerja, mereka memproduksi 250 boks NASPO per minggu. Berikut adalah rincian biaya produksi:\n\nKomponen Biaya Produksi | Jumlah\nBahan baku langsung (per 250 box) | Beras: Rp350.000,00\nAyam dan bumbu: Rp550.000,00\nKemasan foodgrade: Rp250.000,00\nTenaga kerja langsung | 2 orang × Rp150.000,00 × 2 hari = Rp600.000,00\nOverhead produksi | Listrik & air: Rp150.000,00\nGas & peralatan: Rp200.000,00\nBiaya transportasi logistik: Rp100.000,00\n\nMereka juga mencatat bahwa sekitar 10 boks rusak atau tidak layak jual akibat kesalahan pengemasan dan overcook, sehingga hanya 240 boks yang layak dijual ke konsumen.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, berapakah biaya produksi per unit (per boks) NASPO yang layak jual?",
    "options": {
     "choices": [
      "Rp8.800,00",
@@ -145,11 +146,11 @@
      "Rp10.000,00"
     ]
    },
-   "correct_answer": "Rp8.800,00",
+   "correct_answer": "Rp9.170,00",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Total biaya 2.200.000 / 240 boks = Rp9.167 (≈ Rp9.170). [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -163,11 +164,11 @@
      "distribusi eksklusif"
     ]
    },
-   "correct_answer": "distribusi dua tingkat",
+   "correct_answer": "distribusi langsung",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Dijual langsung tanpa perantara: distribusi langsung. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_multi",
@@ -182,13 +183,15 @@
     ]
    },
    "correct_answer": [
-    "Penggunaan peralatan semi manual dikarenakan tenaga kerja berasal dari warga lokal.",
-    "Penggunaan bahan baku utama berasal dari wilayah setempat dapat menyebabkan efisiensi biaya."
+    "Penggunaan bahan baku utama berasal dari wilayah setempat dapat menyebabkan efisiensi biaya.",
+    "Target produksi disusun dengan mempertimbangkan kapasitas peralatan yang digunakan.",
+    "Produksi dijadwalkan pada hari kerja untuk memastikan efektivitas pelaksanaan.",
+    "Produksi dilakukan bertahap berdasarkan strategi perusahaan untuk menyesuaikan ritme kerja dan pengawasan mutu."
    ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Bahan lokal, target sesuai kapasitas, jadwal hari kerja, bertahap. PERIKSA: pilihan A keliru, E mungkin. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "statement_grid",
@@ -208,15 +211,15 @@
    "correct_answer": {
     "answers": [
      true,
-     true,
-     true
+     false,
+     false
     ],
     "grading_mode": "proportional"
    },
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Solusi: inovasi sistem; bukan menurunkan harga produk lama atau mempertahankan desain lama. [Kunci buatan Claude.]"
   }
  ]
 }
