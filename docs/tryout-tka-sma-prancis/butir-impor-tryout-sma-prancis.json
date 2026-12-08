@@ -1,0 +1,585 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try out TKA Bahasa Prancis SMA, 30 contoh soal resmi Pusat Asesmen Pendidikan (daya serap TKA 2025/2026, Bahasa Prancis SMA/SMK), urutan = urutan halaman daya serap. Kunci buatan Claude, perlu ditinjau guru Bahasa Prancis.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Emma, Léo, et Nina se rencontrent\n\nLisez le dialogue !\nEmma : Bonjour Léo !\nLéo : Bonjour Emma ! Ça va ?\nEmma : Oui, ça va bien. Et toi ?\nLéo : Ça va, merci.\nNina : Salut tout le monde !\nEmma et Leo : Salut Nina !\nNina : Bon, j’ai un cours de musique. À bientôt !\nLéo : D’accord, à bientôt !\nEmma : Bonne journée, Nina !\n\n[pertanyaan]\n\nChoisissez la bonne phrase selon le dialogue !",
+   "options": {
+    "choices": [
+     "[gambar: @@g001.png@@]",
+     "[gambar: @@g002.png@@]",
+     "[gambar: @@g003.png@@]",
+     "[gambar: @@g004.png@@]",
+     "[gambar: @@g005.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g002.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dialog: Emma, Léo, dan Nina bertemu, lalu Nina pergi karena ada kelas musik dan diberi \"Bonne journée\": suasana siang hari di sekolah (B). PERIKSA: gambar lain (stasiun, kafe) tidak bertentangan tegas dengan dialog. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Emma, Léo, et Nina se rencontrent\n\nLisez le dialogue !\nEmma : Bonjour Léo !\nLéo : Bonjour Emma ! Ça va ?\nEmma : Oui, ça va bien. Et toi ?\nLéo : Ça va, merci.\nNina : Salut tout le monde !\nEmma et Leo : Salut Nina !\nNina : Bon, j’ai un cours de musique. À bientôt !\nLéo : D’accord, à bientôt !\nEmma : Bonne journée, Nina !\n\n[pertanyaan]\n\nLisez les affirmations et choisissez vrai ou faux selon le dialogue!",
+   "options": {
+    "statements": [
+     "Emma dit « Bonjour » à Léo",
+     "Léo a un cours de musique",
+     "Nina a un cours de musique"
+    ],
+    "answer_labels": [
+     "Vrai",
+     "Faux"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Emma menyapa Léo \"Bonjour\" (Vrai); yang punya kelas musik adalah Nina, bukan Léo (Faux, lalu Vrai). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lisez le texte !\nJ’ai un emploi du temps assez chargé pendant la semaine. Du lundi au vendredi, j’ai cours à l’université de 8h à 16h. Le matin, j’ai des cours de mathématiques et de littérature. L’après-midi, j’étudie l’histoire, la biologie, et le français. Le mercredi, je termine plus tôt à 13h. Le week-end, je me repose, je fais mes devoirs et je passe du temps avec ma famille. C’est important d’avoir un emploi du temps bien organisé pour réussir mes études.\n\n[pertanyaan]\n\nÀ quelle heure termine-t-il son emploi au Mercredi?\nChoisissez un bon réponse !",
+   "options": {
+    "choices": [
+     "[gambar: @@g006.png@@]",
+     "[gambar: @@g007.png@@]",
+     "[gambar: @@g008.png@@]",
+     "[gambar: @@g009.png@@]",
+     "[gambar: @@g010.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g008.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hari Rabu kuliah selesai pukul 13.00 (13h): jam pada pilihan C menunjukkan pukul 1. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Regardez le tableau !\n\n[gambar: @@g011.png@@]\n\n[pertanyaan]\n\nQuel est le prix d'une jupe ?",
+   "options": {
+    "choices": [
+     "48,20 €",
+     "50,15 €",
+     "65 €",
+     "70,30 €",
+     "83,20 €"
+    ]
+   },
+   "correct_answer": "83,20 €",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tabel harga: rok (jupe) 83,20 €. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Observez la carte d'invitation !\n\n[gambar: @@g012.png@@]\n\n[pertanyaan]\n\nÀ quelle heure est-ce que la fête commence?",
+   "options": {
+    "choices": [
+     "À dix heures",
+     "À treize heures",
+     "À quatorze heures",
+     "À quinze heures",
+     "À dix huit heures"
+    ]
+   },
+   "correct_answer": "À quinze heures",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Undangan: samedi 10 avril 2018, à partir de 15h (D). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "La famille de Charlotte\n\nLisez bien le texte !\nBonjour! Je vous présente. Moi, je m'appelle Charlotte. J'ai 16 ans. Je veux vous parler de ma famille. Mon père s'appelle Michel, Il a 45 ans. Ma mère s'appelle Élise, elle a 41 ans. Mes parents ont 3 enfants. Le premier enfant est Pierre. Moi, je suis la deuxième. La plus petite s’appelle Nadine, elle a 12 ans. Mon père a une sœur, elle s’appelle Jeanne. Elle a 40 ans. Elle s'est mariée avec Daniel. Ils ont deux enfants : Claire a 12 ans et Thierry a 7 ans. Mon grand-père, Victor et sa femme, Christine. Il a 73 ans et elle a 70 ans, vivent avec nous à Toulouse.\n\n[pertanyaan]\n\nQuelle image correspond avec l'arbre généalogique de La famille de Charlotte?\nChoisissez la bonne réponse!",
+   "options": {
+    "choices": [
+     "[gambar: @@g013.png@@]",
+     "[gambar: @@g014.png@@]",
+     "[gambar: @@g015.png@@]",
+     "[gambar: @@g016.png@@]",
+     "[gambar: @@g017.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g014.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pohon keluarga: Victor dan Christine (kakek-nenek); anak: Michel (menikah dengan Élise) dan Jeanne (menikah dengan Daniel); cucu: Pierre, Charlotte, Nadine dan Claire, Thierry. Pilihan B memuat nama yang sama pada tingkat yang benar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "La famille de Charlotte\n\nLisez bien le texte !\nBonjour! Je vous présente. Moi, je m'appelle Charlotte. J'ai 16 ans. Je veux vous parler de ma famille. Mon père s'appelle Michel, Il a 45 ans. Ma mère s'appelle Élise, elle a 41 ans. Mes parents ont 3 enfants. Le premier enfant est Pierre. Moi, je suis la deuxième. La plus petite s’appelle Nadine, elle a 12 ans. Mon père a une sœur, elle s’appelle Jeanne. Elle a 40 ans. Elle s'est mariée avec Daniel. Ils ont deux enfants : Claire a 12 ans et Thierry a 7 ans. Mon grand-père, Victor et sa femme, Christine. Il a 73 ans et elle a 70 ans, vivent avec nous à Toulouse.\n\n[pertanyaan]\n\nSelon le texte, choisissez la bonne réponse pour compléter la phrase !\nQuel âge a le grand-père de Charlotte ? Il a ____ .",
+   "options": {
+    "choices": [
+     "40 ans",
+     "41 ans",
+     "45 ans",
+     "70 ans",
+     "73 ans"
+    ]
+   },
+   "correct_answer": "73 ans",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kakek Victor berusia 73 tahun. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lisez le dialogue !\nUne famille est dans une voiture\nPapa : Il fait beau aujourd’hui. On va au parc ?\nLa fille : Oui, c'est une bonne idée Papa.\nPapa : D’accord, on arrive tout de suite. Je vais garer la voiture devant cet arbre.\nMaman : Mais non Papa, regarde le panneau ! C’est interdit de faire le parking.\nPapa : Ah oui, c’est vrai. Allez, on cherche le parking.\n\n[pertanyaan]\n\nQuel panneau est-ce qu’ils voient ?",
+   "options": {
+    "choices": [
+     "[gambar: @@g018.png@@]",
+     "[gambar: @@g019.png@@]",
+     "[gambar: @@g020.png@@]",
+     "[gambar: @@g021.png@@]",
+     "[gambar: @@g022.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g019.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dialog: \"C'est interdit de faire le parking\": rambu dilarang parkir (P dicoret). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Observez l'annonce !\n\n[gambar: @@g023.png@@]\n\n[pertanyaan]\n\nÀ quelle heure commence le programme Bibliothèque Vivante ?\nÀ partir de _____.",
+   "options": {
+    "choices": [
+     "1h30 de l’après-midi",
+     "2h00 de l’après-midi",
+     "2h30 de l’après-midi",
+     "2h00 du matin",
+     "2h30 du matin"
+    ]
+   },
+   "correct_answer": "2h30 de l’après-midi",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Poster Bibliothèque Vivante: de 14H30 à 16H30 = 2h30 de l'après-midi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Observez l’image !\n\n[gambar: @@g024.png@@]\n\n[pertanyaan]\n\nQu'est-ce qu'on fait dans ce lieu ?",
+   "options": {
+    "choices": [
+     "On fait des devoirs",
+     "On peint la mer",
+     "On voit des œuvres d'art",
+     "On emprunte des livres",
+     "On joue de la guitare"
+    ]
+   },
+   "correct_answer": "On voit des œuvres d'art",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar museum (lukisan): on voit des œuvres d'art. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lisez le texte !\nC’est un endroit privé dans la maison. Il y a un lit, une lampe de chevet, une armoire, et parfois un bureau. Il y a aussi une fenêtre. Les murs sont décorés avec des photos et des affiches. Pendant la journée, On fait souvent des devoirs et on étudie dans cette pièce. La nuit, on dort et on se repose.\n\n[pertanyaan]\n\nQuelle pièce est décrite sur le texte ?",
+   "options": {
+    "choices": [
+     "La cuisine",
+     "La chambre",
+     "Le garage",
+     "La salle de bains",
+     "La salle à manger"
+    ]
+   },
+   "correct_answer": "La chambre",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ciri: ada tempat tidur, lampu tidur, lemari; belajar dan tidur: la chambre (kamar tidur). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "L'activité dans un bureau\n\nLisez le dialogue !\nFemme : Bonjour.\nEmployé : Bonjour, Madame. Est-ce que je peux vous aider ?\nFemme : Je voudrais des informations pour inscrire mon fils à l’école, s’il vous plaît.\nEmployé : Bien sûr. Votre enfant a quel âge ?\nFemme : Il a 5 ans.\nEmployé : Et vous habitez dans quel quartier ?\nFemme : J’habite dans le quartier Saint-Paul, rue Victor Hugo.\nEmployé : D’accord. L’école du secteur est l’école maternelle Saint-Paul. Voici la liste des documents à fournir.\nFemme : Merci beaucoup.\n\n[pertanyaan]\n\nLisez les affirmations et choisissez vrai ou faux selon le dialogue !",
+   "options": {
+    "statements": [
+     "L’enfant de la femme a cinq ans.",
+     "La femme n’habite pas dans la rue Victor Hugo.",
+     "La femme veut s’inscrire à l'école maternelle."
+    ],
+    "answer_labels": [
+     "Vrai",
+     "Faux"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Anak berusia 5 tahun (Vrai); tinggal di rue Victor Hugo (pernyataan negatif: Faux); mendaftarkan ke sekolah maternelle (Vrai). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lisez le dialogue !\nNoah : Salut Adam! Ça va aujourd’hui ?\nAdam : Salut! Oui, un peu mieux.\nNoah : Le docteur dit quelque chose ?\nAdam : Oui, Il me dit de rester au lit et de boire beaucoup d’eau.\nNoah : _____, repose-toi bien.\nAdam : Merci.\n\n[pertanyaan]\n\nChoisissez la bonne réponse selon le dialogue !",
+   "options": {
+    "choices": [
+     "Bonne fête",
+     "Bon appétit",
+     "Bonne route",
+     "Bon anniversaire",
+     "Bon rétablissement"
+    ]
+   },
+   "correct_answer": "Bon rétablissement",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dialog: sakit, harus istirahat: \"Bon rétablissement\" (semoga lekas sembuh). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Complétez le dialogue !\nClara : Salut Hugo ! Salut Salim !\nHugo : Salut Clara !\nSalim : Salut !\nClara : Aujourd'hui, c’est l’anniversaire de Madame Lila, notre professeur de biologie !\nHugo : Oui, j’ai un cadeau pour elle.\nSalim : Moi aussi, j’ai une carte.\nClara : On chante “Joyeux anniversaire” ?\nHugo : _____ !\nSalim : Je suis d'accord. C'est génial !\nHugo : Elle arrive !\nClara : Chut ! surprise !\n\n[pertanyaan]\n\nChoisissez la bonne réponse !",
+   "options": {
+    "choices": [
+     "Je ne veux pas chanter",
+     "Ce n’est pas vrai",
+     "Bonne idée",
+     "C’est nul",
+     "Ce n’est pas important"
+    ]
+   },
+   "correct_answer": "Bonne idée",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Clara mengusulkan menyanyikan Joyeux anniversaire; Salim setuju: \"Bonne idée !\" [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lisez le dialogue !\nClient : Bonjour, _____ ce sac ?\nVendeur : Bonjour ! Il coûte 80 euros.\nClient : Ah, c’est un peu cher. Avez-vous quelque chose de moins cher ?\nVendeur : Oui, regardez celui-ci. Il est à 50 euros.\nClient : D’accord. Je voudrais celui-là.\nVendeur : Très bien, je vous fais un paquet cadeau ?\nClient : Oui, merci.\n\n[pertanyaan]\n\nQuelle expression convient pour compléter le dialogue ?",
+   "options": {
+    "choices": [
+     "Quelle est la taille",
+     "Qu’est-ce que c'est",
+     "Combien coûte",
+     "Qu’est-ce qu'il y a",
+     "C’est qui"
+    ]
+   },
+   "correct_answer": "Combien coûte",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Menanyakan harga: Combien coûte ce sac ? [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Complétez le texte !\nJe m'appelle Sylvie. J'aime bien mon école. À l’école, j’ _____ (1) les mathématiques. Le cours de maths, c'est super ! À la pause, on mange à la cantine et je discute avec mon ami. À la fin du cours, je dis au professeur : _____ (2) Madame !\n\n[pertanyaan]\n\nChoisissez la bonne réponse !",
+   "options": {
+    "choices": [
+     "(1) étudie, (2) Bon appétit",
+     "(1) joue, (2) À demain",
+     "(1) apprends, (2) Bonne nuit",
+     "(1) étudie, (2) Merci",
+     "(1) fais, (2) Bonsoir"
+    ]
+   },
+   "correct_answer": "(1) étudie, (2) Merci",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "J'étudie les mathématiques; pada akhir pelajaran: \"Merci Madame !\" [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Complétez le texte !\nBonjour, je m’appelle Gilbert, j’ai 55 ans, je suis directeur d’une entreprise d'export-import. Je suis marié avec Nathalie, professeure. Nous avons 2 enfants, une fille, Nadine, 19 ans et un fils, Nicolas, 15 ans. Nadine est _____, elle étudie la biologie dans une université à Paris. Et Nicolas va passer son baccalaureat bientôt. Voilà ma famille.\n\n[pertanyaan]\n\nChoisissez la bonne réponse !",
+   "options": {
+    "choices": [
+     "professeure",
+     "lycéenne",
+     "collégienne",
+     "directrice",
+     "étudiante"
+    ]
+   },
+   "correct_answer": "étudiante",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Nadine 19 tahun, belajar biologi di universitas: étudiante. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Petite Annonce 1\n\nObservez chaque annonce à l'image ci-dessous!\n\n[gambar: @@g025.png@@]\n\n[pertanyaan]\n\nEn lisant les annonces “TROUVÉ” et “URGENT”, que est-ce qu'on peut comprendre de la situation ?\nChoisissez les bonnes réponses ! Plusieurs réponses possibles !",
+   "options": {
+    "choices": [
+     "Madame Dubois est probablement une secrétaire ou une employée de l'école",
+     "Sarah se trouve dans une situation stressante et a besoin d'aide rapidement",
+     "La personne qui a trouvé les clés a décidé de les garder pour elle",
+     "Sarah a perdu son téléphone en même temps que les clés ont été trouvées"
+    ]
+   },
+   "correct_answer": [
+    "Madame Dubois est probablement une secrétaire ou une employée de l'école",
+    "Sarah se trouve dans une situation stressante et a besoin d'aide rapidement"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Madame Dubois (tempat menanyakan kunci) kemungkinan pegawai sekolah (A); Sarah dalam situasi mendesak (B). Kunci disimpan di kantor kepala sekolah (C salah); telepon dan kunci tidak terkait (D salah). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Petite Annonce 1\n\nObservez chaque annonce à l'image ci-dessous!\n\n[gambar: @@g025.png@@]\n\n[pertanyaan]\n\nQuelle image correspond le mieux à l'annonce de Chloé ?\nChoisissez la bonne réponse !",
+   "options": {
+    "choices": [
+     "[gambar: @@g027.png@@]",
+     "[gambar: @@g028.png@@]",
+     "[gambar: @@g029.png@@]",
+     "[gambar: @@g030.png@@]",
+     "[gambar: @@g031.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g029.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pengumuman Chloé: syal biru hilang di kantin: gambar C. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lisez le texte !\n\nMarta se lève toujours à six heures et quart. Ensuite, elle prend le petit-déjeuner et elle réveille sa fille, Léa. Puis, elle se douche, elle s’habille et elle part travailler au lycée. Elle a cours avec ses élèves à huit heures pile. À midi, elle ne rentre jamais chez elle et elle déjeune à la cantine. Après, elle corrige les devoirs de ses élèves ou elle a des réunions avec les autres profs. Le soir, elle arrive chez elle. Elle dîne avec sa fille vers huit heures et, après, elles regardent la télé ensemble et, souvent, elles lisent. Marta adore les romans historiques : la lecture, c’est relaxant ! Elle se couche à dix heures et demie du soir. Et voilà sa journée !\n\n[pertanyaan]\n\nQuelle est la profession de Marta ?",
+   "options": {
+    "choices": [
+     "Elle est actrice",
+     "Elle est avocate",
+     "Elle est professeur",
+     "Elle est chanteuse",
+     "Elle est sportive"
+    ]
+   },
+   "correct_answer": "Elle est professeur",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Marta mengajar murid di lycée: dia guru (professeur). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Regardez bien le plan !\n\n[gambar: @@g032.png@@]\n\n[pertanyaan]\n\nChoisissez la bonne affirmation basée sur le plan !",
+   "options": {
+    "choices": [
+     "Il faut marcher très loin du cinéma pour aller au commissariat de police",
+     "La banque, le bureau de poste, et le théâtre, se trouvent dans la même rue",
+     "Le jardin public se trouve au coin de la Rue de la Mairie",
+     "Les lycéens doivent traverser la rue des Rosiers pour aller à la gare",
+     "La rue de la Mairie est très loin de la rue Leclerc"
+    ]
+   },
+   "correct_answer": "Les lycéens doivent traverser la rue des Rosiers pour aller à la gare",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Denah: lycée di sisi barat jalan, gare di sisi timur: siswa menyeberangi rue des Rosiers. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Ma Copine Aimée\n\nLisez le texte !\nSalut ! C’est Fantine et je voudrais vous présenter une personne spéciale dans ma vie. J’ai une copine aimée dans la classe. Elle s’appelle Mia. Elle est d’origine allemande. Elle est la première personne qui me salue lors de mon déménagement dans cette école au milieu du semestre. Avec elle, je peux parler de tout et de rien. Elle m'écoute avec attention sans juger. Elle offre souvent des soutiens et m’encourage dans mes moments difficiles. J’ai de la chance d’avoir une amie comme elle.\n\n[pertanyaan]\n\nSelon le texte, Mia est _____.",
+   "options": {
+    "choices": [
+     "intelligente",
+     "indifférente",
+     "rigide",
+     "gentille",
+     "généreuse"
+    ]
+   },
+   "correct_answer": "gentille",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Mia mendengarkan tanpa menghakimi dan menghibur: gentille. PERIKSA: généreuse juga masuk akal. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "L'activité dans un bureau\n\nLisez le dialogue !\nFemme : Bonjour.\nEmployé : Bonjour, Madame. Est-ce que je peux vous aider ?\nFemme : Je voudrais des informations pour inscrire mon fils à l’école, s’il vous plaît.\nEmployé : Bien sûr. Votre enfant a quel âge ?\nFemme : Il a 5 ans.\nEmployé : Et vous habitez dans quel quartier ?\nFemme : J’habite dans le quartier Saint-Paul, rue Victor Hugo.\nEmployé : D’accord. L’école du secteur est l’école maternelle Saint-Paul. Voici la liste des documents à fournir.\nFemme : Merci beaucoup.\n\n[pertanyaan]\n\nQu'est-ce que la femme demande ?",
+   "options": {
+    "choices": [
+     "L’acte de naissance",
+     "L’horaire d’ouverture",
+     "L’inscription scolaire",
+     "La carte d’identité",
+     "L’attestation de domicile"
+    ]
+   },
+   "correct_answer": "L’inscription scolaire",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Perempuan itu menanyakan pendaftaran sekolah anaknya. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Observez le forum de discussion !\n\n[gambar: @@g033.png@@]\n\n[pertanyaan]\n\nQui sont d'accord avec l'utilisation de l'uniforme scolaire ?\nChoisissez les bonnes réponses ! Plusieurs réponses sont possibles !",
+   "options": {
+    "choices": [
+     "Danielle",
+     "Camille",
+     "Jeremy",
+     "Tomas"
+    ]
+   },
+   "correct_answer": [
+    "Camille",
+    "Jeremy"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Camille (penting memakai seragam) dan Jeremy (sekolahnya berseragam sangat keren) setuju; Danielle dan Tomas tidak. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Lisez le dialogue !\nEmma : Salut Lucas ! Ça va ?\nLucas : Salut ! Ça va très bien. Et toi ?\nEmma : Moi aussi, ça va, merci. Tu écoutes toujours du rock ?\nLucas : Oui, j’adore le rock. Mais en ce moment, j’écoute aussi un peu de jazz.\nEmma : Ah bon ? Moi, je préfère la pop.\nLucas : J’aime bien aussi la pop, surtout les chansons anglaises.\nEmma : Tu joues d’un instrument ?\nLucas : Oui, je joue de la guitare. Et toi ?\nEmma : Moi, je ne joue pas d’instrument, mais je chante dans une chorale.\nLucas : Super !\n\n[pertanyaan]\n\nLisez les affirmations et choisissez vrai ou faux selon le dialogue !",
+   "options": {
+    "statements": [
+     "Lucas déteste la musique pop",
+     "Emma aime chanter",
+     "Lucas joue d’un instrument"
+    ],
+    "answer_labels": [
+     "Vrai",
+     "Faux"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Lucas suka pop (Faux); Emma bernyanyi di paduan suara (Vrai); Lucas bermain gitar (Vrai). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lisez le mail !\n\n[gambar: @@g034.png@@]\n\n[pertanyaan]\n\nChoisissez le plan correct pour aller à la bibliothèque selon les indices du mail.",
+   "options": {
+    "choices": [
+     "[gambar: @@g035.png@@]",
+     "[gambar: @@g036.png@@]",
+     "[gambar: @@g037.png@@]",
+     "[gambar: @@g038.png@@]",
+     "[gambar: @@g039.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g036.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Email: rue Rollin lurus, pasar di kanan, perpustakaan tepat sesudah pasar di kanan, di samping toko kue, di depannya taman besar: denah B. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Ma Copine Aimée\n\nLisez le texte !\nSalut ! C’est Fantine et je voudrais vous présenter une personne spéciale dans ma vie. J’ai une copine aimée dans la classe. Elle s’appelle Mia. Elle est d’origine allemande. Elle est la première personne qui me salue lors de mon déménagement dans cette école au milieu du semestre. Avec elle, je peux parler de tout et de rien. Elle m'écoute avec attention sans juger. Elle offre souvent des soutiens et m’encourage dans mes moments difficiles. J’ai de la chance d’avoir une amie comme elle.\n\n[pertanyaan]\n\nQuelles affirmations sont correctes selon le texte ?\nPlusieurs réponses possibles !",
+   "options": {
+    "choices": [
+     "Mia est une fille bavarde",
+     "Fantine est nouvelle dans cette école",
+     "Mia est une personne attentive",
+     "Fantine est triste de connaître Mia"
+    ]
+   },
+   "correct_answer": [
+    "Fantine est nouvelle dans cette école",
+    "Mia est une personne attentive"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Fantine pindah tengah semester (baru di sekolah) (B); Mia perhatian (C). A dan D salah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "LIsez le texte !\nAlex travaille dans une entreprise très connue. Le matin, il commence par une réunion à 9 h. Ensuite, à 10 h, il a un appel téléphonique important. À midi, il déjeune rapidement tout seul, puis il retourne au travail. L'après-midi, il a une présentation à 14h. Après la présentation, il doit répondre aux e-mails. À 16 h, il a encore une réunion avec son équipe. Enfin, à 18 h, il termine sa journée de travail, mais il doit encore organiser son agenda pour le lendemain.\n\n[pertanyaan]\n\nQu'est-ce qu'Alex fait pendant sa journée du travail ?\nChoisissez les bonnes réponses ! Plusieurs réponses possibles !",
+   "options": {
+    "choices": [
+     "Il participe à une réunion",
+     "Il déjeune avec ses collègues",
+     "Il répond aux courriels",
+     "Il donne une présentation"
+    ]
+   },
+   "correct_answer": [
+    "Il participe à une réunion",
+    "Il répond aux courriels",
+    "Il donne une présentation"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Rapat pukul 9 (A); balas e-mail (C); presentasi pukul 14.00 (D). Makan siang sendirian (B salah). PERIKSA: D (\"donne une présentation\") dapat dinilai berbeda. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lisez le dialogue !\nClaire : Salut Léa ! Qu’est-ce que tu fais pendant ton temps libre ?\nLéa : J’aime lire des romans, surtout le week-end. Et toi ?\nClaire : Moi, je fais souvent du vélo avec mon frère.\nLéa : C’est cool ! Tu fais du sport aussi ?\nClaire : Oui, je vais à la piscine le samedi matin. Et toi, tu fais du sport ?\nLéa : Non, pas trop. Je préfère rester à la maison.\n\nVoici quelques informations aléatoires tirées du dialogue (mais elles ne sont pas dans le bon ordre) :\n1. Claire va à la piscine le samedi matin.\n2. Léa préfère rester à la maison.\n3. Claire fait du vélo avec son frère.\n4. Léa aime lire des romans le week-end.\n\n[pertanyaan]\n\nQuel est le bon ordre des phrases selon le dialogue ?",
+   "options": {
+    "choices": [
+     "4 – 3 – 1 – 2",
+     "4 – 2 – 3 – 1",
+     "3 – 1 – 2 – 4",
+     "2 – 4 – 3 – 1",
+     "1 – 3 – 4 – 2"
+    ]
+   },
+   "correct_answer": "4 – 3 – 1 – 2",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan dialog: 4 (Léa suka membaca) - 3 (Claire bersepeda) - 1 (Claire ke kolam) - 2 (Léa lebih suka di rumah). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Observez les phrases !\n\nJe me réveille à six heures.\nLes cours commencent à sept heures trente.\nJe prends une douche à six heures quinze.\nLe soir, je me couche vers vingt-deux heures.\nÀ midi, je mange à la cantine avec mes amis.\nPuis je m’habille.\nJe prends mon petit-déjeuner.\nAprès l’école, je fais mes devoirs.\n9. Je vais à l’école à sept heures.\n\n[pertanyaan]\n\nMettez les phrases dans le bon ordre pour former un texte logique !",
+   "options": {
+    "choices": [
+     "4 – 1 – 2 – 3 – 5 – 6 – 8 – 7 – 9",
+     "3 – 1 – 2 – 4 – 5 – 6 – 7 – 8 – 9",
+     "2 – 1 – 3 – 4 – 5 – 7 – 6 – 9 – 8",
+     "1 – 3 – 6 – 7 – 9 – 2 – 5 – 8 – 4",
+     "1 – 3 – 2 – 5 – 4 – 6 – 8 – 7 – 9"
+    ]
+   },
+   "correct_answer": "1 – 3 – 6 – 7 – 9 – 2 – 5 – 8 – 4",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan kronologis: 1-3-6-7-9-2-5-8-4. [Kunci buatan Claude.]"
+  }
+ ]
+}
