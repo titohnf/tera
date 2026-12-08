@@ -1,0 +1,127 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Perhotelan. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Industri perhotelan memiliki karakteristik khusus di mana produk yang dijual tidak hanya berupa fasilitas fisik seperti kamar, tetapi juga melibatkan interaksi langsung dan semangat melayani untuk memberikan kepuasan bagi tamu. Konsep industri perhotelan yang paling tepat untuk menggambarkan karakteristik tersebut yaitu ….",
+   "options": {
+    "choices": [
+     "Hospitality mindset",
+     "Product Tangibility",
+     "Operational Efficiency",
+     "Labor Intensiveness",
+     "Business Seasonality"
+    ]
+   },
+   "correct_answer": "Hospitality mindset",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Kecelakaan kerja seringkali disebabkan oleh dua faktor utama, yaitu kondisi atau lingkungan tidak aman (unsafe condition) dan perilaku tidak aman (unsafe act). Perilaku tidak aman merupakan tindakan atau kesalahan manusia yang dapat memicu terjadinya insiden. Dari pilihan berikut, hal yang termasuk ke dalam kondisi tersebut yaitu ...",
+   "options": {
+    "choices": [
+     "Alat Pelindung Diri (APD) yang tersedia dalam kondisi tidak layak pakai.",
+     "Pencahayaan di area kerja yang redup dan ventilasi udara yang buruk.",
+     "Prosedur Operasional Standar (SOP) diabaikan saat bekerja.",
+     "Mesin produksi mengalami kerusakan mendadak tanpa peringatan.",
+     "Tidak adanya rambu peringatan bahaya di area kerja yang berisiko tinggi."
+    ]
+   },
+   "correct_answer": "Alat Pelindung Diri (APD) yang tersedia dalam kondisi tidak layak pakai.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Pada saat high occupancy, terjadi beberapa kondisi secara bersamaan di sebuah hotel: Area lobi licin karena tumpahan minuman, sementara tamu tetap berlalu-lalang; Staf housekeeping menemukan kabel vacuum cleaner yang terkelupas, tetapi pekerjaan harus segera selesai; Seorang staf baru diminta membantu memindahkan linen dalam jumlah besar ke gudang., dan Supervisor tidak berada di tempat, sehingga staf harus mengambil keputusan cepat secara mandiri.\n\n[pertanyaan]\n\nSebagai staf yang memahami prinsip K3, tindakan yang menjadi prioritas keselamatan untuk mencegah kecelakaan kerja dan risiko bagi tamu adalah …. (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Segera memasang tanda “Wet Floor” dan mengamankan area sebelum melanjutkan aktivitas lain.",
+     "Melapisi kabel vacuum cleaner yang terkelupas dengan lakban hitam untuk sementara waktu agar pembersihan karpet area lobi dapat segera diselesaikan.",
+     "Menunda pekerjaan pembersihan lain untuk melaporkan dan tidak menggunakan peralatan listrik yang rusak.",
+     "Meminta bantuan rekan kerja dan menggunakan teknik angkat yang benar (bertumpu pada kaki) saat memindahkan linen",
+     "Menyelesaikan pemindahan linen ke gudang secara cepat, kemudian segera menghubungi departemen housekeeping untuk membersihkan tumpahan di lobi."
+    ]
+   },
+   "correct_answer": [
+    "Segera memasang tanda “Wet Floor” dan mengamankan area sebelum melanjutkan aktivitas lain.",
+    "Melapisi kabel vacuum cleaner yang terkelupas dengan lakban hitam untuk sementara waktu agar pembersihan karpet area lobi dapat segera diselesaikan."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Sebuah hotel bintang empat mencatat produksi sampah plastik yang sangat tinggi dan sebagian besar berasal dari botol air mineral kemasan di 300 kamar tamu. Manajemen ingin menerapkan kebijakan baru yang selaras dengan tren sustainable hospitality tanpa mengurangi kenyamanan tamu dalam mendapatkan air minum. Tentukan Benar atau Salah untuk setiap rencana penerapan solusi berikut!",
+   "options": {
+    "statements": [
+     "Menyediakan botol kaca (glass pitcher) di setiap kamar dan memasang mesin filter air berteknologi tinggi di setiap lantai untuk pengisian ulang.",
+     "Mengganti botol air mineral plastik dengan kemasan karton sekali pakai di setiap kamar.",
+     "Menginformasikan lokasi titik pengisian air minum melalui kode QR di dalam kamar yang terhubung langsung ke peta digital hotel."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang staf dapur hotel bekerja dalam kondisi sibuk saat jam makan malam. Ia terburu-buru menyelesaikan pesanan sehingga tidak menggunakan sarung tangan tahan panas saat mengambil loyang dari oven. Di saat yang sama, kondisi dapur cukup panas dan ventilasi kurang optimal. Akibatnya, staf tersebut mengalami luka bakar pada tangannya. Unsafe act pada kondisi tersebut yaitu ....",
+   "options": {
+    "choices": [
+     "Mengabaikan prosedur kerja (SOP) yang telah ditetapkan",
+     "Menggunakan Alat Pelindung Diri (APD) yang sudah rusak",
+     "Ruang kerja dengan pencahayaan yang redup dan tidak memadai",
+     "Kondisi mesin yang tidak dilengkapi dengan pelindung pengaman",
+     "Lingkungan kerja dengan ventilasi udara yang buruk"
+    ]
+   },
+   "correct_answer": "Mengabaikan prosedur kerja (SOP) yang telah ditetapkan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang murid SMK yang sedang melaksanakan PKL di departemen Front Office sebuah hotel bintang empat mendapati seorang tamu warga negara asing melakukan check-in. Tamu tersebut datang bersama seorang remaja lokal yang terlihat sangat gugup, tidak membawa identitas resmi, dan tamu tersebut terus menjawab setiap pertanyaan yang diajukan staf hotel kepada si remaja. Tamu tersebut memberikan uang tips yang sangat besar kepada murid PKL agar proses check-in dipercepat tanpa harus menanyakan identitas remaja lebih lanjut.\n\n[pertanyaan]\n\nManakah analisis tindakan yang paling tepat dalam situasi ini?",
+   "options": {
+    "choices": [
+     "Hal tersebut bukan merupakan eksploitasi selama remaja tersebut tidak menangis atau tidak ada kekerasan fisik yang terlihat secara langsung di lobi hotel.",
+     "Situasi tersebut adalah hal yang wajar dalam industri hospitality karena tamu berhak membawa kerabat dan memberikan tips besar sebagai bentuk apresiasi layanan prima.",
+     "Memberikan dispensasi kepada tamu tersebut karena kepuasan pelanggan adalah prioritas utama dan remaja tersebut dianggap sudah cukup umur untuk bekerja.",
+     "Keadaan tersebut berpotensi menjadi bentuk eksploitasi jika terdapat pelibatan remaja (di bawah 18 tahun) dalam aktivitas komersial seksual, terlepas dari ada atau tidaknya unsur kekerasan atau persetujuan remaja tersebut.",
+     "Kejadian tersebut hanya bisa dikategorikan eksploitasi jika remaja tersebut dipaksa bekerja di bagian dapur atau kebersihan hotel secara ilegal tanpa upah."
+    ]
+   },
+   "correct_answer": "Hal tersebut bukan merupakan eksploitasi selama remaja tersebut tidak menangis atau tidak ada kekerasan fisik yang terlihat secara langsung di lobi hotel.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

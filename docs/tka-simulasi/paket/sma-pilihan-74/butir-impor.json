@@ -1,0 +1,137 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Seni Pertunjukan. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Salah satu profesi yang merupakan tim produksi dari sebuah pertunjukan seni bidang manajemen adalah ….",
+   "options": {
+    "choices": [
+     "Aktor dan Aktris",
+     "Penata Rias dan Busana",
+     "Publikasi",
+     "Sutradara",
+     "Lighting man"
+    ]
+   },
+   "correct_answer": "Aktor dan Aktris",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah perusahaan agensi periklanan digital sedang memproduksi video promosi komersial untuk produk pakaian olahraga. Sutradara ingin agar video tersebut tidak hanya menampilkan model yang berdiam diri, melainkan menampilkan rangkaian transisi visual yang dinamis, permainan tempo, serta ekspresi fisik yang kuat guna menyampaikan kesan fleksibilitas produk saat digunakan. Berdasarkan kebutuhan proses bisnis industri kreatif tersebut, keahlian dari profesi seni pertunjukan yang paling tepat untuk dilibatkan dalam tim produksi video adalah..",
+   "options": {
+    "choices": [
+     "Koreografer",
+     "Produser pelaksana",
+     "Direktur artistik panggung",
+     "Manajer panggung",
+     "Penulis naskah"
+    ]
+   },
+   "correct_answer": "Koreografer",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah kelompok seni tradisional diminta menampilkan pertunjukan yang lebih modern agar sesuai dengan selera pasar dan menarik lebih banyak penonton. Namun, kelompok tersebut tetap ingin mempertahankan ciri khas budaya yang dimiliki serta tidak melanggar norma etika, susila, dan hukum. Strategi yang paling tepat dilakukan oleh kelompok seni tersebut adalah…",
+   "options": {
+    "choices": [
+     "Memadukan unsur teknologi digital dalam pementasan dan memodifikasi gerakan inti tradisi agar durasinya lebih singkat dan dinamis.",
+     "Mengadopsi alur cerita populer dari film barat ke dalam pementasan tradisi untuk mempermudah penonton muda memahami pesan moralnya.",
+     "Memanfaatkan media sosial untuk memviralkan pertunjukan agar memicu rasa penasaran dan mendorong mereka untuk datang menonton secara langsung.",
+     "Menampilkan pertunjukan secara gratis di platform digital dan menggunakan kostum kontemporer yang minim untuk menarik perhatian penonton muda.",
+     "Melakukan inovasi pada kemasan pertunjukan, seperti tata panggung atau media promosi, tetapi tetap mempertahankan nilai, gerak, dan makna tradisi."
+    ]
+   },
+   "correct_answer": "Memadukan unsur teknologi digital dalam pementasan dan memodifikasi gerakan inti tradisi agar durasinya lebih singkat dan dinamis.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Anda sedang menyaksikan sebuah pertunjukan Topeng Ireng di Magelang. Suasana gegap gempita oleh gemerincing ratusan krincing di kaki penari. Denyut ritme tari yang biasanya hanya diiringi kendang dan kempul, kini berpadu dengan hentakan snare drum serta cymbal barat, mengiringi lengkingan vokal penyanyi yang membawakan lagu-lagu populer.\n\n[pertanyaan]\n\nBerdasarkan narasi tersebut, tentukan apakah pernyataan berikut ini Benar atau Salah!",
+   "options": {
+    "statements": [
+     "Komponen musik pengiring dalam pementasan tersebut menerapkan konsep musik modal barat secara murni sehingga menghilangkan sistem penalaan (tuning) gamelan tradisional.",
+     "Penggunaan aransemen lagu populer oleh penyanyi pengiring merupakan penerapan strategi komodifikasi seni untuk menyelaraskan pertunjukan dengan selera estetik penonton modern.",
+     "Kehadiran snare drum dan cymbal barat diterapkan dalam pementasan tersebut untuk menggantikan peran kendang dan kempul tradisional secara total. tanpa bantuan instrumen barat."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Sebuah panitia konser musik etnik kontemporer lintas negara sedang menggalang dana pementasan melalui sistem urun dana digital (crowdfunding). Namun, tiga minggu menjelang acara, target dana yang terkumpul baru mencapai 20%. Tim humas melaporkan bahwa hambatan utama disebabkan oleh video materi promosi digital di media sosial terlalu panjang, membosankan, dan tidak memiliki kaitan emosional (engagement) yang kuat, sehingga netizen global enggan menyumbang uang mereka.\n\n[pertanyaan]\n\nBerdasarkan hambatan pemasaran tersebut, tentukan Benar atau Salah pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Tim humas harus merancang ulang promosi dengan membuat video pendek yang menonjolkan kisah di balik layar perjuangan para musisi lokal agar memicu empati dan ketertarikan donor global.",
+     "Panitia sebaiknya mengalihkan sisa anggaran iklan untuk mengoptimalkan Search Engine Optimization (SEO) pada situs web agar tautan galang dana (crowdfunding) otomatis muncul di halaman pertama mesin pencari global.",
+     "Divisi humas sebaiknya menyewa jasa influencer internasional untuk mengunggah ulang tautan penggalangan dana di akun pribadi mereka tanpa mengubah format video promosi yang sudah ada."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Hari pementasan festival teater modern berskala regional telah tiba. Salah satu kelompok teater sedang bersiap di belakang panggung. Pementasan ini memanfaatkan teknologi digital live streaming global serta sistem pencahayaan pintar (smart lighting orchestration). Gerbang gedung pertunjukan telah dibuka dan penonton mulai memasuki area lobi.\n\n[pertanyaan]\n\nBerdasarkan manajemen operasional, manakah di antara tindakan berikut yang diklasifikasikan ke dalam aktivitas teknis Tim Pelaksana Lapangan pada hari-H pelaksanaan tersebut?\n(Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Stage Manager memberikan komando melalui handy-talkie kepada operator untuk melakukan uji coba sinyal live streaming terakhir.",
+     "Sutradara mendatangi ruang rias aktor untuk mengubah sebagian interpretasi karakter dan memotong naskah dialog agar durasi pertunjukan lebih efisien.",
+     "Tim penerima tamu memindai kode QR tiket digital penonton di pintu masuk gedung untuk mengatur sirkulasi kapasitas kursi.",
+     "Pimpinan produksi bersama perwakilan kru memimpin koordinasi akhir di area belakang panggung sesaat sebelum pintu auditorium dibuka.",
+     "Bendahara mengunci kotak penyimpanan uang kas di meja sekretariat panggung untuk menghitung total nominal hasil penjualan tiket manual."
+    ]
+   },
+   "correct_answer": [
+    "Stage Manager memberikan komando melalui handy-talkie kepada operator untuk melakukan uji coba sinyal live streaming terakhir.",
+    "Sutradara mendatangi ruang rias aktor untuk mengubah sebagian interpretasi karakter dan memotong naskah dialog agar durasi pertunjukan lebih efisien."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

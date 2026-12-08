@@ -1,0 +1,137 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknik Konstruksi Kapal. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah perusahaan pelayaran merencanakan pembangunan kapal baru yang akan digunakan untuk mengangkut minyak antarpulau. Kapal tersebut harus memiliki konstruksi yang mampu menjaga stabilitas muatan cair, mengurangi efek permukaan bebas (free surface effect), serta memaksimalkan kapasitas ruang muat dengan tetap memperhatikan keamanan operasional kapal. Berdasarkan kebutuhan tersebut, maka perencanaan konstruksi kapal yang paling tepat adalah ....",
+   "options": {
+    "choices": [
+     "kapal dilengkapi sekat memanjang dan sekat melintang, serta kamar mesin ditempatkan di bagian belakang kapal",
+     "kapal menggunakan ruang muat terbuka tanpa sekat memanjang supaya muatan mudah dipindahkan",
+     "Kapal dirancang dengan ruang palka menggunakan sistem cell guide, serta mesin ditempatkan di bagian tengah kapal",
+     "Kapal memiliki palka besar tanpa pembagian ruang agar muatan lebih mudah dimuat",
+     "Kapal menggunakan geladak terbuka dengan penguat khusus"
+    ]
+   },
+   "correct_answer": "kapal dilengkapi sekat memanjang dan sekat melintang, serta kamar mesin ditempatkan di bagian belakang kapal",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sistem konstruksi kapal yang menggunakan metode perancangan struktur kapal di mana gading-gading (frame), pelat lantai, dan balok geladak dipasang melintang (tegak lurus lunas) untuk menahan beban kapal. Sistem ini umumnya digunakan pada kapal kecil dengan panjang ≤ 90 meter. Sistem konstruksi yang dimaksud adalah ….",
+   "options": {
+    "choices": [
+     "sistem konstruksi melintang",
+     "sistem konstruksi memanjang",
+     "sistem konstruksi kombinasi",
+     "sistem konstruksi dasar ganda",
+     "sistem konstruksi dasar tunggal"
+    ]
+   },
+   "correct_answer": "sistem konstruksi melintang",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Proses peluncuran (launching) kapal dengan panjang 50 meter merupakan tahap krusial dalam tahapan pembangunan kapal baru, di mana kapal yang baru selesai proses pembangunannya dipindahkan dari landasan luncur ke air. Proses ini menggunakan gaya berat kapal atau dengan menggunakan dorongan mekanis. Jika galangan pembuat kapal baru ingin meluncurkan kapal, tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Peluncuran kapal dengan panjang 50 meter dilakukan dengan cara haluan menghadap langsung ke perairan.",
+     "Memindahkan kapal dengan panjang 50 meter dilakukan dengan cara menyamping.",
+     "Proses peluncuran kapal baru dengan panjang 50 meter dengan menggunakan airbag."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Kapal kargo merupakan kapal yang dirancang untuk mengangkut berbagai jenis muatan barang, baik dalam bentuk curah maupun kemasan, antar pelabuhan. Kapal ini memiliki karakteristik konstruksi yang disesuaikan dengan kebutuhan proses bongkar muat agar lebih efisien. Tentukan pernyataan berikut yang benar terkait ciri khas kapal kargo! (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Memiliki ruang palka untuk menyimpan muatan barang",
+     "Dilengkapi penutup palka untuk melindungi muatan",
+     "Memiliki sekat memanjang khusus untuk mengurangi free surface effect muatan cair",
+     "Umumnya memiliki alat bongkar muat seperti crane atau derrick",
+     "Memiliki tangki khusus dan jaringan pipa di atas dek utama"
+    ]
+   },
+   "correct_answer": [
+    "Memiliki ruang palka untuk menyimpan muatan barang",
+    "Dilengkapi penutup palka untuk melindungi muatan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah kapal tanker berlayar dari pelabuhan di air laut (densitas 1.025 ton/m3) ke pelabuhan di air tawar (densitas 1.000 ton/m3) dengan muatan penuh. Berdasarkan kondisi tersebut, tindakan operasional yang paling tepat agar kapal tetap berada dalam batas load line adalah ....",
+   "options": {
+    "choices": [
+     "memaksimalkan muatan hingga batas maksimum saat kapal berlayar supaya pas dengan load line.",
+     "mengurangi jumlah bahan bakar (fuel oil) secara signifikan untuk memberikan daya apung yang lebih besar.",
+     "mengurangi jumlah muatan daripada kapasitas batas maksimum untuk mengkompensasi hilangnya daya apung.",
+     "menambah jumlah muatan karena air tawar akan membuat kapal lebih ringan sehingga daya apung bisa bertambah.",
+     "mengisi ballast tambahan saat berlayar di air tawar supaya kapal bisa mengapung lebih tinggi di atas load line nya."
+    ]
+   },
+   "correct_answer": "memaksimalkan muatan hingga batas maksimum saat kapal berlayar supaya pas dengan load line.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Panjang kapal bervariasi tergantung jenis dan fungsinya, umumnya berkisar antara puluhan hingga ratusan meter. Panjang kapal yang dipergunakan dalam perhitungan adalah LPP. Tentukan Benar atau Salah untuk pernyataan berikut!",
+   "options": {
+    "statements": [
+     "LPP adalah panjang kapal yang diukur antara garis tegak haluan (Forward Perpendicular) dan garis tegak buritan (After Perpendicular).",
+     "LPP diukur sepanjang garis muat penuh dari perpotongan linggi haluan hingga garis tegak buritan.",
+     "LPP didapatkan dari panjang total kapal dari ujung haluan terdepan hingga ujung buritan terbelakang."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

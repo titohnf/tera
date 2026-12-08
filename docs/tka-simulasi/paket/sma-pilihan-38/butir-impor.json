@@ -1,0 +1,140 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknik Pesawat Udara. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "statement_grid",
+   "prompt": "Seorang teknisi sedang melakukan pengencangan baut pada bagian engine mounting menggunakan torque wrench. Teknisi tersebut menemukan bahwa baut sudah mencapai nilai torsi yang ditentukan, namun posisi lubang safety wire pada baut belum sejajar dengan lubang pada komponen.\nBerdasarkan kasus tersebut, tentukan tindakan berikut Benar atau Salah terkait prosedur maintenance pesawat udara!",
+   "options": {
+    "statements": [
+     "Mengganti baut lain yang sesuai dengan spesifikasi yang ditentukan",
+     "Mengendurkan baut sedikit hingga lubang sejajar lalu memasang safety wire",
+     "Menambahkan washer (ring) sesuai spesifikasi untuk menyesuaikan posisi baut"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang teknisi perlu menggambar ulang diagram sistem hidrolik pesawat yang memiliki banyak garis pipa melengkung dan simbol komponen berbentuk lingkaran. Alat gambar yang paling tepat digunakan agar hasil gambar rapi dan presisi adalah….",
+   "options": {
+    "choices": [
+     "French Curves",
+     "T-Square",
+     "Triangular Scales",
+     "Busur derajat",
+     "Jangka tusuk"
+    ]
+   },
+   "correct_answer": "French Curves",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Pesawat modern menggunakan konstruksi semi monocoque. Pernyataan yang menjadi alasan dari penggunaan stringers dan longerons pada tipe ini dianggap sebagai solusi atas kelemahan tipe monocoque adalah.... (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Stringers membantu skin agar tidak mudah mengalami buckling (tekuk) saat menerima beban tekan.",
+     "Mengalihkan seluruh beban dari skin ke rangka internal sepenuhnya.",
+     "Memungkinkan penggunaan skin yang lebih tipis namun tetap memiliki kekuatan tinggi.",
+     "Memudahkan proses distribusi beban terpusat dari komponen berat seperti mesin atau sayap.",
+     "Menghilangkan kebutuhan akan bulkhead di area bertekanan tinggi."
+    ]
+   },
+   "correct_answer": [
+    "Stringers membantu skin agar tidak mudah mengalami buckling (tekuk) saat menerima beban tekan.",
+    "Mengalihkan seluruh beban dari skin ke rangka internal sepenuhnya."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Sebuah pesawat udara sedang terbang. Tiba-tiba terjadi perubahan kecepatan aliran udara di atas sayap menjadi lebih cepat dibandingkan di bawah sayap sehingga terjadi perbedaan tekanan udara.\n\nTentukan apakah pernyataan berikut Benar atau Salah berdasarkan prinsip Bernoulli",
+   "options": {
+    "statements": [
+     "Tekanan di atas sayap lebih besar sehingga gaya angkat meningkat",
+     "Tekanan diatas sayap lebih kecil sehingga menghasilkan gaya angkat",
+     "Kecepatan aliran udara berbanding terbalik dengan besar tekanan"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan gambar komponen utama gas turbine engine berikut. Pernyataan yang benar tentang prinsip kerja gas turbine engine adalah....\n\n[gambar: @@32399_9496c096233614edd2e71dd174bf2925.png@@]\n\nSumber: Air Flying Handbook/FAA (2021)",
+   "options": {
+    "choices": [
+     "Turbine berfungsi mengubah energi expansion gas menjadi energi mekanik untuk memutar compressor pada engine pesawat udara.",
+     "Combustion chamber berfungsi mencampurkan udara dan bahan bakar kemudian melakukan proses pembakaran di dalam engine.",
+     "Exhaust berfungsi meningkatkan tekanan udara yang masuk ke dalam sistem engine sebelum proses pembakaran berlangsung.",
+     "Air inlet berfungsi menurunkan suhu gas hasil pembakaran sebelum gas dialirkan menuju bagian turbin mesin.",
+     "Compressor berfungsi membuang gas sisa hasil pembakaran keluar dari engine pesawat udara melalui saluran pembuangan."
+    ]
+   },
+   "correct_answer": "Turbine berfungsi mengubah energi expansion gas menjadi energi mekanik untuk memutar compressor pada engine pesawat udara.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang teknisi menemukan gangguan pada rangkain kelistrikan pesawat. Dua buah beban dirangkai paralel, namun salah satu cabang mengalami putus/open circuit. Tentukan dampak yang terjadi terhadap beban lainnya! (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Tegangan pada beban lain meningkat drastis",
+     "Beban lain tetap memperoleh tegangan sumber",
+     "Arus berhenti pada cabang yang putus",
+     "Sistem menjadi hubung singkat (short circuit)",
+     "Beban lain tetap dapat bekerja"
+    ]
+   },
+   "correct_answer": [
+    "Tegangan pada beban lain meningkat drastis",
+    "Beban lain tetap memperoleh tegangan sumber"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

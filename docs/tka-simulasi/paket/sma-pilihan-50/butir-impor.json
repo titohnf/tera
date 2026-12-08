@@ -1,0 +1,140 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Layanan Kesehatan. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Petugas kesehatan menanyakan alasan utama pasien mencari pertolongan medis melalui wawancara awal (anamnesis) dalam proses penerimaan pasien di fasilitas pelayanan kesehatan. Informasi tersebut dicatat pada bagian awal rekam medis sebagai dasar penentuan prioritas pelayanan.\n\n[pertanyaan]\n\nApa istilah yang digunakan untuk data tersebut?",
+   "options": {
+    "choices": [
+     "Riwayat Kesehatan Keluarga",
+     "Riwayat Kesehatan Masa Lalu",
+     "Keluhan Utama",
+     "Identitas Pasien",
+     "Tinjauan Sistem"
+    ]
+   },
+   "correct_answer": "Riwayat Kesehatan Keluarga",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Petugas kesehatan menerima seorang pasien korban kecelakaan di Instalasi Gawat Darurat (IGD) dengan kondisi luka robek besar pada paha yang mengalami perdarahan aktif, sumbatan jalan napas akibat lendir/darah yang menyebabkan pasien tampak sesak, serta keluhan nyeri pada area luka.\n\n[pertanyaan]\n\nBerdasarkan skala prioritas, bagaimanakah urutan rencana tindakan yang paling tepat untuk diterapkan?",
+   "options": {
+    "choices": [
+     "Membalut luka, lalu membersihkan jalan napas.",
+     "Membersihkan jalan napas, menghentikan perdarahan pada paha, baru kemudian mengatasi nyeri.",
+     "Mengatasi nyeri terlebih dahulu agar pasien tenang, lalu membersihkan jalan napas.",
+     "Menjahit luka robek di paha, memberikan oksigen, lalu mendokumentasikan kegiatan.",
+     "Menanyakan identitas keluarga pasien, membersihkan jalan napas, lalu menghentikan perdarahan."
+    ]
+   },
+   "correct_answer": "Membalut luka, lalu membersihkan jalan napas.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Mobilitas manusia merupakan hasil integrasi yang kompleks antara sistem rangka, otot, dan saraf (indera).\n\nManakah pernyataan berikut yang benar mengenai fungsi dan mekanisme komponen tersebut adalah … (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Sendi peluru merupakan jenis persendian yang memungkinkan gerakan ke segala arah, seperti pada hubungan tulang lengan atas dan bahu.",
+     "Kontraksi otot terjadi ketika filamen aktin dan miosin saling bergeser (sliding filament theory) yang dipicu oleh pelepasan kalsium.",
+     "Reseptor indera peraba (meissner dan paccini) di kulit berfungsi mendeteksi rangsangan mekanik untuk membantu koordinasi gerak.",
+     "Tulang rawan (kartilago) pada orang dewasa berfungsi sebagai tempat utama pembentukan sel darah merah (hematopoiesis).",
+     "Ligamen adalah jaringan ikat yang menghubungkan antara otot dengan tulang agar tulang dapat tertarik saat otot berkontraksi."
+    ]
+   },
+   "correct_answer": [
+    "Sendi peluru merupakan jenis persendian yang memungkinkan gerakan ke segala arah, seperti pada hubungan tulang lengan atas dan bahu.",
+    "Kontraksi otot terjadi ketika filamen aktin dan miosin saling bergeser (sliding filament theory) yang dipicu oleh pelepasan kalsium."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Pernyataan berikut adalah analisis keterkaitan antara kerja organ pencernaan dan sistem kekebalan tubuh. Tentukan apakah analisis tersebut Benar atau Salah sesuai dengan prinsip fisiologi manusia!",
+   "options": {
+    "statements": [
+     "Pola makan tinggi gula dan lemak tanpa serat yang cukup dapat mengganggu keseimbangan bakteri baik di usus, yang kemudian membuat dinding usus lebih mudah ditembus. Kondisi ini pada akhirnya dapat memicu respons kekebalan tubuh yang berlebihan dan peradangan kronis.",
+     "Stres yang berkepanjangan pada pasien dapat meningkatkan produksi hormon kortisol, yang secara langsung mempercepat proses pencernaan dan penyerapan semua jenis nutrisi di usus halus, sehingga tubuh menjadi lebih bertenaga.",
+     "Peradangan di usus akibat kebiasaan makan yang buruk akan merusak struktur vili usus, sehingga menghambat penyerapan zat gizi penting. Namun, hal ini justru akan mengaktifkan sel-sel imun khusus di usus untuk bekerja lebih keras dan meningkatkan daya tahan tubuh secara keseluruhan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Tentukan apakah tindakan tenaga kesehatan dalam skenario berikut ini benar atau salah, sesuai dengan 8 (delapan) prinsip etik keperawatan!",
+   "options": {
+    "statements": [
+     "Perawat memasang pengaman tempat tidur (side rail) pada pasien yang gelisah untuk mencegah jatuh adalah penerapan prinsip Non-maleficence",
+     "Seorang perawat memberikan perawatan yang lebih istimewa kepada pasien di ruang VIP dibandingkan pasien di bangsal umum karena perbedaan biaya adalah penerapan prinsip Justice",
+     "Perawat segera kembali ke kamar pasien tepat waktu sesuai janji sebelumnya untuk membantu pasien duduk di kursi roda adalah penerapan prinsip Fidelity"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang laki-laki berusia 22 tahun baru saja lulus kuliah dan sedang menjalani bulan pertama bekerja di sebuah perusahaan. Ia merasa sangat tertekan dengan beban kerja yang tinggi dan merasa terasing karena belum memiliki teman di lingkungan kantor. Kondisi ini membuatnya ragu apakah ia mampu bertahan di jalur karier tersebut.\n\n[pertanyaan]\n\nManakah dari strategi penerapan berikut yang paling sesuai untuk mendukung tercapainya kematangan emosional dan adaptasi peran sosial pada fase tersebut? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Mengembangkan teknik manajemen stres (seperti latihan pernapasan) untuk menjaga regulasi emosi saat menghadapi tenggat waktu kerja.",
+     "Membatasi seluruh interaksi sosial di kantor untuk menghindari konflik interpersonal yang dapat mengganggu konsentrasi kerja.",
+     "Mencari figur mentor di tempat kerja atau senior yang lebih berpengalaman untuk berdiskusi mengenai strategi pemecahan masalah secara logis.",
+     "Melatih keterampilan komunikasi asertif dan empati untuk mulai membangun jejaring profesional yang sehat.",
+     "Menyerahkan seluruh pengambilan keputusan terkait karier kepada orang tua guna meminimalisir risiko kegagalan pribadi."
+    ]
+   },
+   "correct_answer": [
+    "Mengembangkan teknik manajemen stres (seperti latihan pernapasan) untuk menjaga regulasi emosi saat menghadapi tenggat waktu kerja.",
+    "Membatasi seluruh interaksi sosial di kantor untuk menghindari konflik interpersonal yang dapat mengganggu konsentrasi kerja."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

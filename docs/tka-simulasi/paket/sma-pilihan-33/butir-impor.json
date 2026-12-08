@@ -1,0 +1,127 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknik Mesin. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Komponen pada mesin penebal (thicknesser) yang berfungsi sebagai penggerak untuk menarik dan mendorong papan kayu secara otomatis melewati pisau penyayat disebut...",
+   "options": {
+    "choices": [
+     "Cutter head",
+     "Feed roller",
+     "Hand wheel",
+     "Pressure bar",
+     "Table locking lever"
+    ]
+   },
+   "correct_answer": "Cutter head",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Lulusan baru SMK Teknik Furnitur dapat menempati pekerjaan-pekerjaan entry level pada beragam divisi di industri furnitur. Berikut ini yang merupakan deskripsi jabatan pekerjaan entry level yang tepat adalah …. (jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "mengoperasikan mesin planner",
+     "mengontrol kualitas hasil rakitan",
+     "melakukan pengaturan (setting) mesin",
+     "merakit bagian-bagian menjadi produk jadi",
+     "melakukan pengamplasan, staining, dan coating"
+    ]
+   },
+   "correct_answer": [
+    "mengoperasikan mesin planner",
+    "mengontrol kualitas hasil rakitan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Saat melakukan pembuangan sisa kayu (waste) di antara celah ekor burung menggunakan pahat tusuk, prosedur yang paling tepat untuk menghasilkan dasar sambungan yang rata dan menghindari pecahnya serat kayu di bagian belakang adalah...",
+   "options": {
+    "choices": [
+     "Memahat langsung dari satu sisi atas hingga tembus ke bawah.",
+     "Memahat dari arah samping dengan posisi bilah pahat sejajar dengan arah serat kayu.",
+     "Memahat secara bertahap dari kedua sisi (bolak-balik) menuju ke tengah dengan posisi sisi miring (bevel) pahat menghadap ke atas.",
+     "Memahat dengan posisi sisi miring (bevel) menghadap ke bawah langsung tepat pada garis batas.",
+     "Mencongkel sisa kayu menggunakan ujung pahat tanpa menggunakan palu kayu."
+    ]
+   },
+   "correct_answer": "Memahat langsung dari satu sisi atas hingga tembus ke bawah.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Setelah selesai melakukan proses perakitan lemari, meja kerja dipenuhi oleh klem, palu kayu, sisa potongan kayu, dan botol lem yang masih terbuka. Langkah penerapan prinsip Rapi yang paling tepat untuk memulihkan area kerja adalah...",
+   "options": {
+    "choices": [
+     "Menggeser semua benda ke bawah meja agar sementara permukaan meja bersih dari peralatan",
+     "Menutup botol dan membersihkan sisa lem, mengembalikan klem serta palu ke rak alat (shadow board) sesuai tanda polanya.",
+     "Menumpuk semua alat di tengah meja agar mudah ditemukan untuk penggunaan berikutnya.",
+     "Membuang sisa potongan kayu ke tempat sampah tanpa perlu menutup botol lem karena akan dipakai lagi",
+     "Menunggu instruksi dari instruktur sebelum menyentuh peralatan yang ada di meja."
+    ]
+   },
+   "correct_answer": "Menggeser semua benda ke bawah meja agar sementara permukaan meja bersih dari peralatan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Seorang Operator mesin ketam penebal (thicknesser) mendapati bahwa permukaan kayu hasil serutan tampak bergelombang dan ketebalannya tidak sama antara sisi kanan dan kiri. Kondisi tersebut menunjukkan adanya ketidaktepatan pada pengaturan atau komponen mesin.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, tentukan apakah setiap pernyataan berikut Benar atau Salah.",
+   "options": {
+    "statements": [
+     "Pengaturan ketinggian meja mesin dilakukan saat mesin sedang berputar.",
+     "Meja mesin dengan mata pisau atau rol penarik tidak sejajar atau presisi.",
+     "Permukaan kayu hasil serutan yang bergelombang menunjukkan adanya ketidaktepatan pada pengaturan mesin ketam penebal."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang pengrajin furnitur ingin meningkatkan kekuatan tekan pada sambungan rangka rak buku. Ia memutuskan untuk memperlebar bahu purus (shoulder) bagian atas dan bawah. Analisislah mengapa langkah ini secara teknis dapat mencegah kegagalan konstruksi...",
+   "options": {
+    "choices": [
+     "Bahu yang lebar berfungsi untuk menutupi lem yang berceceran agar terlihat rapi.",
+     "Bahu yang lebar memperluas distribusi beban tekan ke permukaan kayu kaki, sehingga tekanan per mm² berkurang dan mencegah serat kayu kaki mengalami kerusakan struktural.",
+     "Memperlebar bahu purus akan mengubah arah serat kayu dari vertikal menjadi horizontal.",
+     "Semakin lebar bahu purus, maka kebutuhan lem akan semakin sedikit sehingga biaya produksi lebih murah.",
+     "Bahu yang lebar hanya berfungsi sebagai hiasan dan tidak berpengaruh pada kekuatan tekan vertikal."
+    ]
+   },
+   "correct_answer": "Bahu yang lebar berfungsi untuk menutupi lem yang berceceran agar terlihat rapi.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Desain dan Produksi Kriya. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan dua ilustrasi proses kerja pembuatan produk kulit berikut ini:\nIlustrasi 1 (metode produksi tradisional): Perajin memotong kulit menggunakan pisau seset manual berdasarkan pola karton, lalu menjahitnya dengan teknik saddle stitch (tangan).\nIlustrasi 2 (Hybrid Production): Perajin memotong kulit menggunakan mesin CNC Laser berdasarkan desain komputer (CAD), tetapi proses perakitan dan penyelesaian akhir (finishing) tepi kulit tetap dilakukan secara manual.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, perbedaan utama antara metode produksi tradisional (Ilustrasi 1) dengan metode 'Hybrid Production' (Ilustrasi 2) adalah...",
+   "options": {
+    "choices": [
+     "Ilustrasi 1 memiliki nilai jual rendah, sedangkan Ilustrasi 2 memiliki nilai jual yang sangat tinggi karena teknologi.",
+     "Ilustrasi 1 menghasilkan produk massal, sedangkan Ilustrasi 2 hanya menghasilkan produk prototipe.",
+     "Ilustrasi 1 mengandalkan keterampilan tangan sepenuhnya, sedangkan Ilustrasi 2 menggabungkan presisi digital dengan sentuhan akhir manual.",
+     "Ilustrasi 1 menggunakan material alami, sedangkan Ilustrasi 2 menggunakan material sintetis sepenuhnya.",
+     "Ilustrasi 1 tidak memerlukan desain awal, sedangkan Ilustrasi 2 sangat bergantung pada desain digital."
+    ]
+   },
+   "correct_answer": "Ilustrasi 1 memiliki nilai jual rendah, sedangkan Ilustrasi 2 memiliki nilai jual yang sangat tinggi karena teknologi.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: @@64648_f612c43fb7070e638234513e4c80661b.png@@]\n\n[pertanyaan]\n\nBerdasarkan tabel perbandingan marketplace A dan marketplace B, tentukan apakah pernyataan berikut Benar atau Salah.",
+   "options": {
+    "statements": [
+     "Marketplace A lebih menekankan pada kenyamanan visual dan kategori produk, sedangkan Marketplace B menekankan pada interaksi melalui fitur hiburan",
+     "Marketplace B sangat cocok bagi pembeli yang memprioritaskan biaya pengiriman rendah karena kebijakan gratis ongkirnya yang lebih agresif",
+     "Marketplace A dan Marketplace B memiliki strategi yang sama dalam hal integrasi dompet digital sebagai satu-satunya alat pembayaran"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan deskripsi kedua produk kriya berikut!\nProduk A: wadah penyimpanan dari anyaman rotan alami dengan motif \"Pucuk Rebung\" yang memiliki makna pertumbuhan dan harapan dalam filosofi tradisional budaya Melayu.\nProduk B: lampu hias gantung berbahan acrylic transparan, dibuat dengan teknik laser cutting, dilengkapi sistem LED yang dapat dikontrol melalui aplikasi ponsel.\n\n[pertanyaan]\n\nBerdasarkan deskripsi tersebut, klasifikasi yang paling tepat adalah…",
+   "options": {
+    "choices": [
+     "Produk A adalah kriya kontemporer; Produk B adalah kriya tradisional.",
+     "Produk A adalah kriya tradisional; Produk B adalah kriya kontemporer.",
+     "Produk A dan Produk B keduanya termasuk dalam kategori kriya tradisional.",
+     "Produk A dan Produk B keduanya termasuk dalam kategori kriya kontemporer.",
+     "Produk A adalah kriya fungsional; Produk B adalah kriya hias murni."
+    ]
+   },
+   "correct_answer": "Produk A adalah kriya kontemporer; Produk B adalah kriya tradisional.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah kafe bertema Industrial-Minimalis ingin memesan desain gantungan kunci kriya kulit sebagai merchandise. Brief klien menyebutkan bahwa produk harus terlihat maskulin, tahan lama untuk penggunaan luar ruang (outdoor), serta menampilkan tekstur alami material kulit. Berdasarkan brief tersebut, manakah kombinasi teknik dan material yang paling tepat untuk dirancang?",
+   "options": {
+    "choices": [
+     "Menggunakan kulit samak nabati (vegetable tanned) tebal dengan teknik emboss logo dan kaitan tembaga (brass) bergaya rustik.",
+     "Menggunakan sisa perca kulit berbagai warna dengan teknik anyaman longgar dan kaitan berbahan tali nilon.",
+     "Menggunakan kulit krom tipis dengan teknik cetak digital warna penuh serta kaitan besi tipis agar ringan dibawa.",
+     "Menggunakan kulit suede berwarna pastel dengan teknik lukis kuas dan gantungan berbahan plastik warna-warni.",
+     "Menggunakan kulit sintetis imitasi dengan teknik jahit mesin motif bunga dan gantungan berbahan pita kain."
+    ]
+   },
+   "correct_answer": "Menggunakan kulit samak nabati (vegetable tanned) tebal dengan teknik emboss logo dan kaitan tembaga (brass) bergaya rustik.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sebuah Brand lokal bernama \"Eka-Leather\" akan merancang tas laptop untuk profesional muda usia 25–35 tahun dengan mobilitas tinggi. Produk harus mampu melindungi laptop 14 inci, memiliki kompartemen alat tulis, serta mengusung gaya modern-minimalist dengan material kulit pull-up.\n\n[pertanyaan]\n\nBerdasarkan studi kasus di atas, manakah poin design brief berikut yang paling sesuai dengan kebutuhan produk tersebut?\n(Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menambahkan bantalan busa (padding) dalam tas dan kompartemen dengan ketebalan minimal 5mm pada bagian dalam tas serta sekat pengatur alat tulis.",
+     "Menggunakan ornamen ukiran tradisional yang rumit dan berwarna kontras di seluruh permukaan tas agar terlihat mewah.",
+     "Menerapkan desain slim-fit dengan detail garis jahitan detail jahitan sederhana yang bersih dan minim ornamen logam untuk menonjolkan tekstur kulit.",
+     "Menggunakan tali pundak (shoulder strap) yang dilengkapi bantalan ergonomis untuk meningkatkan kenyamanan mobilitas pengguna.",
+     "Menggunakan bahan suede warna cerah agar produk terlihat tampil mencolok dan mudah dikenali di tempat umum."
+    ]
+   },
+   "correct_answer": [
+    "Menambahkan bantalan busa (padding) dalam tas dan kompartemen dengan ketebalan minimal 5mm pada bagian dalam tas serta sekat pengatur alat tulis.",
+    "Menggunakan ornamen ukiran tradisional yang rumit dan berwarna kontras di seluruh permukaan tas agar terlihat mewah."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Seorang desainer grafis di sebuah percetakan menerima pesanan untuk membuat logo perusahaan dan baliho berukuran 4 x 6 meter Desainer tersebut memilih menggunakan software berbasis vektor (seperti Adobe Illustrator atau CorelDRAW) dibandingkan perangkat lunak (software) berbasis bitmap.\n\n[pertanyaan]\n\nTentukan Benar atau Salah pada pernyataan berikut!",
+   "options": {
+    "statements": [
+     "File desain dapat diperbesar ke ukuran baliho tanpa kehilangan ketajaman atau menjadi pecah (pixelated)",
+     "Software vektor memiliki kemampuan untuk mengedit foto pemandangan dengan detail warna yang sangat kompleks dan halus",
+     "Garis dan bentuk yang dihasilkan tetap halus dan presisi karena didasarkan pada perhitungan matematis, bukan susunan titik warna"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

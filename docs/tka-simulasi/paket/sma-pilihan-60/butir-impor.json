@@ -1,0 +1,140 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknika Kapal Penangkap Ikan. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Manakah di antara tugas berikut yang merupakan tanggung jawab utama seorang Masinis Jaga di departemen mesin saat kapal sedang melakukan pelayaran menuju daerah penangkapan ikan (fishing ground)?",
+   "options": {
+    "choices": [
+     "Memantau parameter suhu dan tekanan pada mesin penggerak utama secara berkala.",
+     "Mengatur distribusi hasil tangkapan di dalam palka agar stabilitas kapal terjaga.",
+     "Memimpin proses bongkar muat ikan saat kapal telah tiba di pelabuhan.",
+     "Menyusun rencana navigasi dan menentukan posisi koordinat kapal.",
+     "Melakukan pemeliharaan alat tangkap perikanan di geladak kapal."
+    ]
+   },
+   "correct_answer": "Memantau parameter suhu dan tekanan pada mesin penggerak utama secara berkala.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang masinis diperintahkan untuk melakukan pengecekan kebocoran pada pipa uap panas di area kamar mesin yang sempit dan memiliki tingkat kebisingan tinggi. Manakah di antara tindakan dan penggunaan APD berikut yang merupakan prosedur kerja aman yang harus diterapkan untuk memitigasi risiko di lokasi tersebut? (Jawaban Benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menggunakan ear muff atau ear plug untuk melindungi pendengaran dari kebisingan mesin.",
+     "Menggunakan sarung tangan berbahan kain tipis agar lebih mudah meraba titik kebocoran uap.",
+     "Menggunakan wearpack lengan panjang dan sarung tangan tahan panas untuk mencegah luka bakar.",
+     "Membuka semua pintu kedap air di sekitar area kerja agar suhu ruangan menjadi lebih sejuk.",
+     "Memastikan area kerja memiliki pencahayaan yang cukup sebelum melakukan pemeriksaan."
+    ]
+   },
+   "correct_answer": [
+    "Menggunakan ear muff atau ear plug untuk melindungi pendengaran dari kebisingan mesin.",
+    "Menggunakan sarung tangan berbahan kain tipis agar lebih mudah meraba titik kebocoran uap."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah kapal penangkap ikan setelah dihantam ombak besar mengalami kebocoran parah hingga dinyatakan harus ditinggalkan. Setelah perintah “abandon ship” diberikan, awak kapal diarahkan untuk segera meninggalkan kapal dan menggunakan alat keselamatan yang mampu menampung seluruh awak dan menunjang kelangsungan hidup di laut. Peralatan yang paling tepat digunakan adalah ….",
+   "options": {
+    "choices": [
+     "Immersion suit",
+     "Rescue Boat",
+     "Life jacket",
+     "Life buoy",
+     "Life raft"
+    ]
+   },
+   "correct_answer": "Immersion suit",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Sebuah kapal penangkap ikan beroperasi di wilayah perairan yang mulai mengalami penurunan hasil tangkapan. Untuk tetap mendapatkan keuntungan, nakhoda mengambil beberapa kebijakan: menggunakan jaring dengan ukuran mata kecil agar semua ikan tertangkap, menambah jumlah alat tangkap di kapal, serta tetap beroperasi meskipun jumlah ikan semakin sedikit. Di sisi lain, perusahaan mempertimbangkan untuk membatasi jumlah kapal yang beroperasi dan mengganti alat tangkap dengan yang lebih selektif. Konsep pengelolaan perikanan yang bertanggung jawab mengacu pada pedoman Code of Conduct for Responsible Fisheries dari FAO. Berdasarkan studi kasus tersebut, tentukan pernyataan berikut termasuk Sesuai atau Tidak Sesuai dengan prinsip CCRF!",
+   "options": {
+    "statements": [
+     "Menggunakan jaring dengan ukuran mesh size kecil agar semua ikan tertangkap",
+     "Membatasi jumlah kapal yang beroperasi di wilayah tersebut",
+     "Mengganti alat tangkap dengan yang lebih selektif"
+    ],
+    "answer_labels": [
+     "Sesuai",
+     "Tidak Sesuai"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Perhatikan gambar dibawah ini!\n\n[gambar: @@13305_65be00c443b517e8ef3678295a7ee667.png@@]\n\n[pertanyaan]\n\nBerdasarkan gambar diatas, pernyataan yang benar adalah..... (Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Gambar 1 menunjukkan langkah hisap, katup masuk terbuka dan udara masuk ke dalam silinder",
+     "Gambar 2 menunjukkan langkah usaha, terjadi pembakaran yang menghasilkan tenaga untuk menggerakkan piston",
+     "Gambar 3 menunjukkan langkah kompresi, bahan bakar mulai disemprotkan oleh injektor",
+     "Gambar 4 menunjukkan langkah buang, katup buang terbuka dan sisa gas pembakaran keluar dari silinder",
+     "Urutan langkah kerja mesin diesel 4 tak ditunjukkan gambar 1-2-3-4"
+    ]
+   },
+   "correct_answer": [
+    "Gambar 1 menunjukkan langkah hisap, katup masuk terbuka dan udara masuk ke dalam silinder",
+    "Gambar 2 menunjukkan langkah usaha, terjadi pembakaran yang menghasilkan tenaga untuk menggerakkan piston"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Sebuah kapal penangkap ikan mengalami gangguan pada generator (genset) saat beroperasi di laut. Tegangan listrik yang dihasilkan tidak stabil, terkadang turun drastis ketika beban meningkat. Setelah dilakukan pemeriksaan awal, ditemukan bahwa putaran mesin relatif konstan, tetapi terjadi fluktuasi arus listrik.\n\n[pertanyaan]\n\nBerdasarkan kondisi tersebut, tindakan dan analisis yang paling tepat adalah …\nTentukan jawaban yang Sesuai dan Tidak Sesuai!",
+   "options": {
+    "statements": [
+     "Memeriksa sistem Automatic Voltage Regulator (AVR) karena berfungsi mengatur kestabilan tegangan",
+     "Melakukan bypass sementara pada sistem proteksi overload agar generator dapat terus menyuplai daya tanpa mengalami penurunan tegangan.",
+     "Memeriksa kondisi brush dan slip ring yang mungkin aus atau kotor"
+    ],
+    "answer_labels": [
+     "Sesuai",
+     "Tidak Sesuai"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

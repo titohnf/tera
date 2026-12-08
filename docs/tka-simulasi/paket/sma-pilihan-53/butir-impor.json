@@ -1,0 +1,127 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Pekerjaan Sosial. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "statement_grid",
+   "prompt": "Perhatikan kasus berikut!\nSeorang pekerja sosial membantu ibu tunggal dengan merancang program pelatihan kerja, menetapkan tujuan peningkatan ekonomi, menggunakan teknik konseling, dan bekerja sama dengan lembaga pelatihan. Tentukan Benar atau Salah dari pernyataan berikut.",
+   "options": {
+    "statements": [
+     "Tujuan intervensi telah ditentukan dengan jelas",
+     "Metode, teknik, dan sistem sumber digunakan secara terpadu.",
+     "Intervensi bersifat fleksibel agar proses pendampingan dapat menyesuaikan dinamika harian klien."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang pekerja sosial sedang melakukan layanan konseling kepada seorang remaja yang mengalami kesulitan beradaptasi di sekolah. Ia menggunakan komunikasi verbal untuk memberikan dukungan dan membangun kepercayaan remaja tersebut. Praktik dasar layanan sosial melalui komunikasi verbal yang paling tepat diterapkan pada situasi tersebut adalah….",
+   "options": {
+    "choices": [
+     "Menggunakan bahasa teknis untuk menunjukkan profesionalitas.",
+     "Memberikan empati dengan mendengarkan aktif dan mengakui perasaan remaja.",
+     "Memberikan instruksi langsung agar remaja segera mengubah perilakunya.",
+     "Memberikan nasihat dan menceritakan pengalaman pribadi sebagai motivasi",
+     "Menyampaikan kritik keras agar remaja merasa termotivasi untuk berubah."
+    ]
+   },
+   "correct_answer": "Menggunakan bahasa teknis untuk menunjukkan profesionalitas.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang pekerja sosial telah melakukan intervensi dan merujuk klien ke lembaga pelatihan. Dalam menyusun laporan layanan sosial, yang harus dilakukan pekerja sosial adalah…",
+   "options": {
+    "choices": [
+     "Menjelaskan proses intervensi dan rujukan",
+     "Menyajikan data hasil evaluasi klien",
+     "Memberikan rekomendasi tindak lanjut",
+     "Menuliskan opini pribadi pekerja sosial agar lebih lengkap",
+     "Mengintegrasikan data dari berbagai sumber"
+    ]
+   },
+   "correct_answer": "Menjelaskan proses intervensi dan rujukan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang pekerja sosial di sebuah lembaga melakukan intervensi terhadap klien remaja yang mengalami masalah penyesuaian sosial akibat konflik keluarga. Setelah beberapa sesi konseling dan pendampingan, klien menunjukkan perubahan positif dalam komunikasi, namun masih mengalami kesulitan dalam pengendalian emosi dan belum mampu kembali berfungsi optimal di lingkungan sekolah.\n\n[pertanyaan]\n\nBerdasarkan kasus tersebut, langkah profesional yang paling tepat dilakukan pekerja sosial pada tahap akhir layanan adalah ….",
+   "options": {
+    "choices": [
+     "Menghentikan layanan karena klien sudah menunjukkan perubahan perilaku positif dan dianggap cukup mandiri",
+     "Melanjutkan intervensi tanpa evaluasi ulang karena proses pendampingan masih berjalan",
+     "Melakukan evaluasi menyeluruh, menyusun laporan layanan sosial, serta merujuk klien ke layanan lanjutan yang lebih sesuai",
+     "Langsung merujuk klien ke lembaga lain tanpa melakukan evaluasi agar proses lebih cepat",
+     "Memfokuskan kembali intervensi hanya pada aspek komunikasi tanpa mempertimbangkan hasil evaluasi lain"
+    ]
+   },
+   "correct_answer": "Menghentikan layanan karena klien sudah menunjukkan perubahan perilaku positif dan dianggap cukup mandiri",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang pekerja sosial menangani klien yang mengalami kesulitan ekonomi dan membutuhkan layanan yang tidak dapat disediakan oleh lembaga saat ini. Pekerja sosial kemudian mempertimbangkan melakukan rujukan ke lembaga lain. Manakah tindakan berikut yang tepat terkait proses rujukan pada kasus di atas? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Klien dirujuk ke lembaga lain yang memiliki layanan sesuai kebutuhannya",
+     "Pekerja sosial menghentikan seluruh proses tanpa tindak lanjut untuk menghemat biaya",
+     "Pekerja sosial menghubungi lembaga tujuan untuk memastikan ketersediaan layanan",
+     "Pekerja sosial memberikan penjelasan kepada klien tanpa perlu koordinasi dengan lembaga lain",
+     "Langsung mengirimkan data dan berkas klien ke lembaga lain demi mempercepat proses bantuan"
+    ]
+   },
+   "correct_answer": [
+    "Klien dirujuk ke lembaga lain yang memiliki layanan sesuai kebutuhannya",
+    "Pekerja sosial menghentikan seluruh proses tanpa tindak lanjut untuk menghemat biaya"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang ibu tunggal mengalami kesulitan ekonomi setelah kehilangan pekerjaan. Ia merasa tertekan karena harus memenuhi kebutuhan anak-anaknya, sementara dukungan keluarga sangat terbatas. Sebagai pekerja sosial, metode intervensi apa yang paling tepat diterapkan untuk membantu klien dalam kasus ini?",
+   "options": {
+    "choices": [
+     "Konseling psikososial",
+     "Mediasi keluarga",
+     "Advokasi pekerjaan",
+     "Pendampingan akses layanan",
+     "Pelatihan keterampilan kerja"
+    ]
+   },
+   "correct_answer": "Konseling psikososial",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

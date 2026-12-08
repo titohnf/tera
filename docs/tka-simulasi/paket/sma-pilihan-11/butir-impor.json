@@ -1,0 +1,408 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA PPKn SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Sistem pemerintahan Indonesia terbagi antara pemerintah pusat dan pemerintah daerah yang hubungannya diatur sesuai peraturan perundang-undangan. Hubungan ini kerap menimbulkan berbagai tantangan, terutama dalam pelaksanaan otonomi daerah, pembagian anggaran, serta sinkronisasi kebijakan pusat dan daerah.\n\n[pertanyaan]\n\nBerdasar ilustrasi tersebut, tantangan dari hubungan antara pemerintah pusat dan daerah, yakni….",
+   "options": {
+    "choices": [
+     "ketidakmampuan pemerintah pusat dalam memenuhi semua kebutuhan anggaran pemerintah daerah",
+     "berbagai kebijakan pemerintah daerah kadangkala tidak sejalan dengan penerapan program nasional",
+     "terbatasnya kewenangan pemerintah pusat dalam mengatur pembagian alokasi anggaran di daerah",
+     "masih belum adanya sinkronisasi ruang lingkup otonomi antara pemerintah pusat dan daerah",
+     "keterbatasan kewenangan dari pemerintah pusat dalam mengawasi pelaksanaan otonomi di daerah"
+    ]
+   },
+   "correct_answer": "berbagai kebijakan pemerintah daerah kadangkala tidak sejalan dengan penerapan program nasional",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kebijakan daerah kadang tak sejalan dengan program nasional. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Sila pertama Pancasila berbunyi “Ketuhanan Yang Maha Esa”.\nTentukan Benar (B) atau Salah (S) makna dari sila pertama Pancasila pada pernyataan berikut ini !",
+   "options": {
+    "statements": [
+     "Semua penganut agama dan kepercayaan mengembangkan ajaran agama secara bersama.",
+     "Sila tersebut menjadi dasar penerapan toleransi dengan penganut kepercayaan yang sama.",
+     "Prinsip sila pertama Pancasila menjamin kebebasan beribadah semua agama dan kepercayaan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sila 1 menjamin kebebasan beribadah semua agama; A dan B menyempitkan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Masyarakat di seluruh wilayah tanah air Indonesia seharusnya memiliki kesadaran yang sama menjaga keutuhan NKRI, salah satunya dalam bidang pertahanan dan keamanan. Melemahnya peran masyarakat untuk menjaga pertanahan berdampak pada munculnya ancaman yang bisa datang dari dalam maupun luar. Berdasarkan ilustrasi di atas, tentukan alasan pentingnya masyarakat ikut serta dalam menjaga keutuhan NKRI!\n\n[pertanyaan]\n\nKlik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "memperkuat peran masyarakat untuk terlibat dalam mengatur urusan kenegaraan",
+     "membentuk lingkungan yang aman dan tertib untuk menjaga eksistensi NKRI",
+     "menjaga wilayah kedaulatan teritorial NKRI sesuai dengan amanah konstitusi",
+     "meringanan tugas aparat keamanan dalam menjaga ketertiban di wilayahnya",
+     "mengimplementasikan peran masyarakat dalam sistem pertahanan negara"
+    ]
+   },
+   "correct_answer": [
+    "membentuk lingkungan yang aman dan tertib untuk menjaga eksistensi NKRI",
+    "menjaga wilayah kedaulatan teritorial NKRI sesuai dengan amanah konstitusi",
+    "mengimplementasikan peran masyarakat dalam sistem pertahanan negara"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Menjaga lingkungan aman, kedaulatan wilayah, dan peran dalam sistem pertahanan; bukan mengatur urusan negara atau sekadar meringankan aparat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pada masa Orde Baru, pelaksanaan demokrasi Pancasila mengalami berbagai tantangan seperti pembatasan kebebasan berpendapat, dominasi partai politik tertentu, serta lemahnya fungsi pengawasan terhadap pemerintah. Upaya paling tepat untuk mencegah terulangnya kondisi tersebut adalah ….",
+   "options": {
+    "choices": [
+     "menyederhanakan sistem partai politik agar stabilitas politik terjaga",
+     "memberikan kewenangan kepada pemerintah untuk urusan ketertiban",
+     "mendorong keterlibatan masyarakat dalam pengambilan kebijakan publik",
+     "menjaga ketertiban sosial dengan membatasi perbedaan cara pandang",
+     "menjamin penyaluran aspirasi rakyat secara terpusat melalui satu partai"
+    ]
+   },
+   "correct_answer": "mendorong keterlibatan masyarakat dalam pengambilan kebijakan publik",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Keterlibatan masyarakat dalam kebijakan mencegah pembatasan kebebasan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Berdasarkan data dari Badan Nasional Penanggulangan Terorisme (BNPT) dan Kementerian Komunikasi dan Digital (Komdigi) terdapat sebanyak 180.954 konten bermuatan intoleransi, radikalisme, ekstremisme, dan terorisme di ruang siber. Oleh karena berbahaya bisa menimbulkan ancaman terhadap negara terutama bagi bhinneka tunggal ika, maka konten-konten tersebut telah diblokir.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, potensi akibat yang ditimbulkan dari ancaman tersebut, yaitu…",
+   "options": {
+    "choices": [
+     "turunnya kepercayaan masyarakat pada pemerintah karena tidak mampu mengatasi permasalahan akibat intoleransi dalam keberagaman",
+     "bertambahnya aktivitas generasi muda dalam melakukan penelusuran berbagai berita terkait permasalahan intoleransi yang terjadi di masyarakat",
+     "meningkatnya penyebaran paham ekstrem yang berakibat munculnya perpecahan dan konflik antaranggota masyarakat yang beragam",
+     "menurunnya semangat warga negara dalam menjaga kebhinekaan karena terjadinya perilaku diskriminatif yang disebabkan intoleransi",
+     "semakin banyaknya informasi yang mengandung konten negatif pada berbagai media internet yang mudah di konsumsi masyarakat"
+    ]
+   },
+   "correct_answer": "meningkatnya penyebaran paham ekstrem yang berakibat munculnya perpecahan dan konflik antaranggota masyarakat yang beragam",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Akibat paham ekstrem: perpecahan dan konflik. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Di suatu sekolah yang memiliki latar belakang yang beragam, Dimas aktif mengajak teman-temannya untuk saling menghargai perbedaan budaya dan tidak membeda-bedakan dalam bergaul. Ia juga mengingatkan agar tidak membuat konten media sosial yang dapat memecah belah.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi, tentukan hubungan antara perilaku tersebut dengan menjaga keutuhan NKRI!\n\nKlik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "menghargai budaya lain sebagai bentuk pengakuan terhadap perbedaan",
+     "mengakui adanya perbedaan merupakan bentuk kewajiban warga negara",
+     "selektif terhadap informasi di media sosial dapat menghindari berita hoaks",
+     "berinteraksi tanpa membedakan asal usul dapat memperkuat kerukunan",
+     "mempelajari budaya lain sebagai wujud kepatuhan rakyat terhadap pemerintah"
+    ]
+   },
+   "correct_answer": [
+    "menghargai budaya lain sebagai bentuk pengakuan terhadap perbedaan",
+    "selektif terhadap informasi di media sosial dapat menghindari berita hoaks",
+    "berinteraksi tanpa membedakan asal usul dapat memperkuat kerukunan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Menghargai budaya, selektif informasi, dan interaksi tanpa membedakan; B dan E keliru. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pada suatu peringatan hari besar keagamaan semua masyarakat menghormati pelaksanaan ibadah dan memberikan kesempatan untuk merayakannya dengan khidmat.\n\n[pertanyaan]\n\nPerilaku tersebut merupakan perwujudan Sila Pertama Pancasila yang penting dilakukan karena….",
+   "options": {
+    "choices": [
+     "membuat masyarakat agar tidak melupakan untuk selalu memperingati hari besar keagamaan",
+     "setiap peringatan hari besar keagamaan harus dilaksanakan dalam suasana damai dan menyenangkan",
+     "menjaga suasana agar tidak terjadi konflik dalam masyarakat pada saat memperingati hari raya",
+     "kebebasan beribadah sesuai agama dan kepercayaan merupakan perwujudan perlindungan HAM",
+     "pemerintah menjaga pelaksanaan peringatan hari besar keagaaman yang mayoritas di masyarakat"
+    ]
+   },
+   "correct_answer": "kebebasan beribadah sesuai agama dan kepercayaan merupakan perwujudan perlindungan HAM",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sila 1: kebebasan beribadah adalah perlindungan HAM. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pada sebuah wilayah perbatasan, pembangunan infrastruktur belum merata dibandingkan daerah lainnya. Kondisi ini menimbulkan rasa ketidakadilan dan keluhan dari masyarakat setempat. Beberapa kelompok mulai menyuarakan sikap antipemerintah dan mempertanyakan komitmen negara terhadap kesejahteraan seluruh rakyat. Jika dibiarkan, situasi ini dapat berkembang menjadi ancaman serius bagi persatuan nasional.\n\n[pertanyaan]\n\nBerdasar ilustrasi tersebut, solusi untuk mencegah dampak negatif dari kondisi tersebut terhadap persatuan bangsa, adalah….",
+   "options": {
+    "choices": [
+     "mengutamakan dialog terbuka agar warga perbatasan merasa didengar dan dihargai",
+     "mendorong warga perbatasan untuk menunggu bantuan keuangan dari pemerintah",
+     "mengirim aparat keamanan mensosialisasikan program pemerintah di perbatasan",
+     "menunjuk tokoh adat untuk menjaga kondisi masyarakat agar tetap kondusif",
+     "memberikan bantuan langsung tunai secara rutin kepada warga perbatasan"
+    ]
+   },
+   "correct_answer": "mengutamakan dialog terbuka agar warga perbatasan merasa didengar dan dihargai",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dialog terbuka mengatasi rasa ketidakadilan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pada masa berlakunya UUDS 1950, pemerintah sering berganti dan tidak stabil karena koalisi partai politik pecah yang menyebabkan pengambilan kebijakan negara menjadi tidak efektif. Berdasarkan peristiwa tersebut, pelaksanaan demokrasi tidak berjalan lancar karena ….",
+   "options": {
+    "choices": [
+     "sistem multipartai ekstrim dalam pelaksanaan demokrasi",
+     "seluruh kekuasaan terpusat pada Presiden Indonesia",
+     "negara mengakomodir seluruh kepentingan masyarakat",
+     "rakyat dapat memilih secara langsung kepala negara",
+     "keterlibatan rakyat dalam pemerintahan masih terbatas"
+    ]
+   },
+   "correct_answer": "sistem multipartai ekstrim dalam pelaksanaan demokrasi",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sistem multipartai ekstrem membuat kabinet jatuh bangun. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pada awal kemerdekaan Indonesia, terdapat perdebatan tajam tentang dasar negara karena perbedaan keinginan antara negara berdasarkan agama tertentu, paham sekuler, dan sosialisme. Namun pada akhirnya, Pancasila dipilih sebagai dasar dan ideologi negara. Alasan utama Pancasila diterima sebagai ideologi negara dalam situasi keberagaman ideologis tersebut karena Pancasila ….\n\n[pertanyaan]",
+   "options": {
+    "choices": [
+     "menyatukan paham ideologi-ideologi yang berkembang di masyarakat",
+     "berfungsi sebagai identitas nasional yang menghilangkan keberagaman",
+     "menjadi dokumen resmi pertama yang ditulis dalam Pembukaan UUD 1945",
+     "menyatukan perbedaan pandangan seluruh golongan masyarakat secara adil",
+     "merupakan ideologi yang nilai-nilainya mudah diterapkan pada masa tersebut"
+    ]
+   },
+   "correct_answer": "menyatukan perbedaan pandangan seluruh golongan masyarakat secara adil",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pancasila menyatukan perbedaan golongan secara adil. PERIKSA: pilihan A mirip. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Pada suatu masyarakat adat di suatu desa terpencil, terjadi penolakan terhadap pembangunan gedung pemerintah desa, karena merasa tidak membutuhkan fasilitas tersebut. Pemerintah daerah setempat berupaya mencari solusi agar pembangunan tetap berjalan dengan melakukan dialog dan bertemu dengan para tokoh masyarakat adat. Solusi yang dilakukan dengan mengangkat beberapa tokoh adat menjadi petugas di kantor desa tersebut.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi, tentukan alasan pentingnya dilakukan solusi atas kasus tersebut berdasarkan pernyataan berikut! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Menunjukkan kewenangan pemerintah pusat dalam mengendalikan masyarakat adat",
+     "Memudahkan pemerintah untuk membantu memenuhi kebutuhan masyarakat adat",
+     "Pemerintah menyadari masyarakat adat memiliki kekuasaan penuh pada daerahnya",
+     "Hak masyarakat untuk mendapatkan pelayanan publik dapat dipenuhi secara merata",
+     "Menghindari konflik yang dapat merusak hubungan pemerintah dan masyarakat adat"
+    ]
+   },
+   "correct_answer": [
+    "Memudahkan pemerintah untuk membantu memenuhi kebutuhan masyarakat adat",
+    "Hak masyarakat untuk mendapatkan pelayanan publik dapat dipenuhi secara merata",
+    "Menghindari konflik yang dapat merusak hubungan pemerintah dan masyarakat adat"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dialog dan pelibatan tokoh adat memenuhi pelayanan publik dan menghindari konflik. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Platform media sosial tidak hanya digunakan untuk hiburan, tetapi juga dijadikan sebagai sarana menyuarakan aspirasi politik, membentuk opini publik, bahkan memengaruhi kebijakan publik. Berdasarkan ilustrasi, dampak strategis tersebut terhadap eksistensi NKRI yaitu ….\n\n[pertanyaan]",
+   "options": {
+    "choices": [
+     "menguatkan stabilitas nasional dengan penyebaran informasi yang cepat dan merata ke seluruh wilayah",
+     "mendorong kemandirian masyarakat daerah dalam menentukan kebijakan politik secara otonom",
+     "meningkatkan risiko disintegrasi apabila informasi tersebut disalahgunakan oleh masyarakat",
+     "menumbuhkan kesadaran politik masyarakat yang mampu mengurangi konflik antarwilayah",
+     "menghasilkan kebijakan publik yang dapat menyerap seluruh keinginan dari masyarakat"
+    ]
+   },
+   "correct_answer": "meningkatkan risiko disintegrasi apabila informasi tersebut disalahgunakan oleh masyarakat",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dampak strategis: risiko disintegrasi bila disalahgunakan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Gotong royong dilakukan oleh warga lintas suku dalam membersihkan lingkungan di wilayah perkotaan yang penduduknya berasal dari berbagai daerah. Kondisi masyarakat tersebut sesuai dengan penerapan dari Bhinneka Tunggal Ika.\n\n[pertanyaan]\n\nTentukan Benar atau Salah untuk setiap pernyataan di bawah ini terkait hal tersebut!",
+   "options": {
+    "statements": [
+     "Kegiatan gotong royong mencerminkan semangat persatuan dan keberagaman.",
+     "Perilaku dalam ilustrasi aktualisasi nyata dari nilai Bhinneka Tunggal Ika.",
+     "Kegiatan lintas suku tersebut mengontrol kepentingan masyarakat yang beragam."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gotong royong lintas suku mencerminkan persatuan; C keliru (mengontrol kepentingan). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Pasca amandemen ketiga UUD NRI Tahun 1945 telah dibentuk Mahkamah Konstitusi (MK) sebagai salah satu lembaga yang melaksanakan kekuasaan kehakiman.\n\n[pertanyaan]\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut terkait contoh penerapan kewenangan Mahkamah Konstitusi!",
+   "options": {
+    "statements": [
+     "Menguji Undang-Undang terhadap UUD NRI Tahun 1945.",
+     "Mengawasi aktivitas organisasi lembaga partai politik.",
+     "Memutuskan sengketa kewenangan organisasi masyarakat."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "MK menguji UU terhadap UUD; pembubaran parpol, bukan pengawasan aktivitas; sengketa ormas bukan wewenang MK. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pada setiap penyusunan peraturan perundang-undangan, DPR bersama pemerintah secara musyawarah melakukan pembahasan dengan berpedoman pada Pancasila sebagai landasan filosofis. Hal tersebut merupakan salah satu perwujudan Pancasila sebagai dasar negara.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut pentingnya Pancasila sebagai dasar negara, yaitu….",
+   "options": {
+    "choices": [
+     "menjadi dasar dalam mengambil keputusan oleh para tokoh penting bangsa",
+     "merupakan cita-cita hukum yang harus ditaati oleh seluruh bangsa Indonesia",
+     "mengakui Pancasila sebagai ideologi negara yang telah ditetapkan pendiri bangsa",
+     "manifestasi dari kesepakatan yang telah dirumuskan saat sebelum kemerdekaan",
+     "menunjukkan kepada dunia bahwa ideologi Pancasila dihormati seluruh bangsa Indonesia"
+    ]
+   },
+   "correct_answer": "merupakan cita-cita hukum yang harus ditaati oleh seluruh bangsa Indonesia",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pancasila sebagai cita hukum yang ditaati. PERIKSA: tafsiran. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pemerintah daerah di suatu kabupaten mengusulkan pembangunan rumah sakit baru di wilayah pegunungan. Usulan tersebut kemudian disetujui dan mendapatkan dukungan dana dari pemerintah pusat. Pembangunan berjalan lancar karena adanya hubungan dalam bentuk koordinasi dan komunikasi yang baik antara pemerintah pusat dan daerah.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, manfaat dari hubungan tersebut, yakni … .",
+   "options": {
+    "choices": [
+     "menguatkan peran pemerintah pusat di daerah karena kesehatan merupakan urusan wajib",
+     "meningkatkan akses pelayanan kesehatan kepada semua masyarakat secara merata dan adil",
+     "menjamin terlaksananya semua kewajiban pemerintah pusat di daerah pada urusan kesehatan",
+     "memenuhi semua kebutuhan daerah dengan bantuan dana secara penuh oleh pemerintah pusat",
+     "menyelenggarakan urusan kesehatan masyarakat yang modern dan lengkap untuk masyarakat"
+    ]
+   },
+   "correct_answer": "meningkatkan akses pelayanan kesehatan kepada semua masyarakat secara merata dan adil",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Koordinasi pusat-daerah meningkatkan akses pelayanan merata. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Di sebuah desa yang beragam suku, agama, dan budaya, para pemudanya bekerja sama membangun balai desa. Mereka berbagi tugas secara adil dan saling menghargai perbedaan. Namun, sebagian warga enggan terlibat karena perbedaan pandangan.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, tentukan perilaku yang tepat untuk mendukung modal sosial dalam pembangunan nasional! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Pemuda bekerja sama tanpa mempersoalkan latar belakang masyarakat yang berbeda.",
+     "Keterlibatan sebagian warga pada aktivitas desa menunjukkan kesatuan cara pandang.",
+     "Mempelajari berbagai budaya yang ada sebagai wujud syukur terhadap keberagaman.",
+     "Mengakui perbedaan cara pandang sebagai kewajiban dari anggota masyarakat desa.",
+     "Berinteraksi dengan anggota masyarakat lain dengan menjunjung tinggi kesederajatan."
+    ]
+   },
+   "correct_answer": [
+    "Pemuda bekerja sama tanpa mempersoalkan latar belakang masyarakat yang berbeda.",
+    "Mempelajari berbagai budaya yang ada sebagai wujud syukur terhadap keberagaman.",
+    "Berinteraksi dengan anggota masyarakat lain dengan menjunjung tinggi kesederajatan."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bekerja sama, mempelajari budaya, kesederajatan; B dan D keliru. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Di sebuah wilayah perbatasan Indonesia, muncul konflik horizontal yang dipicu oleh perbedaan suku dan kesenjangan ekonomi yang berpotensi mengganggu stabilitas nasional dan menimbulkan kerawanan keamanan.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, tentukan pernyataan berikut ini yang benar terkait dengan peran warga negara dalam mendukung sistem pertahanan dan keamanan! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "mendorong dialog antarkelompok untuk memperkuat solidaritas",
+     "membentuk kelompok swadaya untuk menjaga keamanan lingkungan",
+     "aktif menyebarluaskan seluruh informasi secara langsung kepada masyarakat",
+     "mengajak komunikasi aktif dengan aparat keamanan di wilayah setempat",
+     "menghindari keterlibatan dalam menyelesaikan konflik agar tetap netral"
+    ]
+   },
+   "correct_answer": [
+    "mendorong dialog antarkelompok untuk memperkuat solidaritas",
+    "membentuk kelompok swadaya untuk menjaga keamanan lingkungan",
+    "mengajak komunikasi aktif dengan aparat keamanan di wilayah setempat"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dialog, swadaya keamanan, komunikasi dengan aparat; bukan menyebar semua informasi atau menghindar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Pasal 31 ayat (1) UUD NRI Tahun 1945 menjelaskan, bahwa “Setiap warga negara berhak mendapatkan pendidikan”.\n\n[pertanyaan]\n\nTentukan Benar atau Salah pada setiap pernyataan berikut terkait makna dari pasal tersebut!",
+   "options": {
+    "statements": [
+     "Pasal tersebut menunjukkan bahwa negara bertanggung jawab atas pendidikan warga negaranya.",
+     "Negara menjamin setiap warga negara untuk melanjutkan pendidikannya ke jenjang perguruan tinggi.",
+     "Pasal tersebut menjadi dasar hukum bahwa pendidikan merupakan hak setiap warga tanpa diskriminasi."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pasal 31(1): hak pendidikan, tanggung jawab negara; tidak menjamin perguruan tinggi. [Kunci buatan Claude.]"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Usaha Layanan Pariwisata. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam pengelolaan destinasi wisata modern, pemanfaatan teknologi digital menjadi bagian penting untuk meningkatkan daya saing dan kualitas layanan wisatawan. Sebuah destinasi ingin mempermudah akses informasi, pemesanan layanan wisata, serta meningkatkan interaksi dengan wisatawan secara real-time. Bagaimana cara penerapan pemanfaatan teknologi digital menjadi bagian penting untuk meningkatkan daya saing dan kualitas layanan wisatawan?",
+   "options": {
+    "choices": [
+     "Menyediakan komputer pencarian informasi statis yang diletakkan di area lobi utama destinasi.",
+     "Membuat grup diskusi di aplikasi pesan singkat untuk menyebarkan brosur digital kepada calon pengunjung.",
+     "Mengintegrasikan platform digital untuk promosi, reservasi, dan interaksi wisatawan secara langsung.",
+     "Memasang layar monitor digital di beberapa titik strategis untuk menampilkan peta dan jadwal pertunjukan.",
+     "Menggunakan sistem basis data internal komputer di kantor pengelola untuk mencatat data kunjungan wisatawan."
+    ]
+   },
+   "correct_answer": "Menyediakan komputer pencarian informasi statis yang diletakkan di area lobi utama destinasi.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Keberhasilan industri pariwisata sangat bergantung pada kolaborasi berbagai profesi yang mampu mengintegrasikan etika kerja, profesionalisme, dan pelayanan prima (excellent service). Tentukan Benar atau Salah untuk setiap pernyataan berikut mengenai profesi di industri pariwisata dan penerapan sikap profesional!",
+   "options": {
+    "statements": [
+     "Seorang Tour Guide yang secara jujur menyampaikan informasi sejarah suatu destinasi tanpa memanipulasi fakta telah menerapkan etika kerja.",
+     "Petugas Front Office yang tetap tersenyum dan menyapa tamu dengan sopan meskipun sedang kelelahan mencerminkan penerapan pelayanan prima.",
+     "Penerapan etika kerja dan pelayanan prima wajib dilakukan oleh profesi pariwisata yang hanya berinteraksi langsung dengan wisatawan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sebuah biro perjalanan mengelola paket wisata 4 hari 3 malam untuk rombongan perusahaan. Pada hari pertama peserta terlambat tiba di destinasi karena koordinasi kendaraan kurang baik. Hari kedua peserta mengeluhkan hotel terlalu jauh sehingga waktu istirahat berkurang. Hari ketiga beberapa peserta tidak mengikuti agenda karena jadwal makan berubah tanpa informasi yang jelas. Karena anggaran perbaikan terbatas, manajer operasional meminta staf memilih komponen yang paling berdampak langsung terhadap kualitas pengalaman wisatawan dan kelancaran operasional untuk paket berikutnya.\n\n[pertanyaan]\n\nTentukan komponen yang benar berikut! (Jawaban benar lebih dari satu.)",
+   "options": {
+    "choices": [
+     "Sistem transportasi dan koordinasi perpindahan peserta",
+     "Pemilihan akomodasi yang dekat dengan pusat kegiatan",
+     "Perencanaan konsumsi dan komunikasi jadwal makan",
+     "Pemberian kompensasi berupa voucher potongan harga",
+     "Penggantian armada bus wisata dengan fasilitas hiburan"
+    ]
+   },
+   "correct_answer": [
+    "Sistem transportasi dan koordinasi perpindahan peserta",
+    "Pemilihan akomodasi yang dekat dengan pusat kegiatan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang staf biro perjalanan wisata sedang menyusun paket perjalanan 3 hari 2 malam untuk 40 peserta tur. Dalam perencanaan tersebut, staf harus menghitung total biaya perjalanan berdasarkan beberapa komponen yang telah ditentukan. Rincian biaya yang digunakan adalah sebagai berikut: biaya sewa bus pariwisata sebesar Rp5.000.000 per hari, biaya hotel sebesar Rp350.000 per orang per malam, biaya makan sebesar Rp 250.000 per orang untuk lima kali makan, tiket masuk tujuh objek wisata sebesar Rp.200.000 per orang, tip supir Rp. 250.000 per hari, serta jasa pemandu wisata sebesar Rp500.000 per hari.\n\n[pertanyaan]\n\nBerdasarkan data di atas, maka jumlah biaya variabel/biaya perorangan setiap peserta adalah …",
+   "options": {
+    "choices": [
+     "Rp 810.000",
+     "Rp1.150.000",
+     "Rp11.500.000",
+     "Rp5.750.000",
+     "Rp1.160.000"
+    ]
+   },
+   "correct_answer": "Rp 810.000",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Dalam sebuah perjalanan wisata ke kawasan hutan tropis, rombongan menghadapi situasi sulit:\n\nSeorang wisatawan mengalami luka cukup serius akibat tergelincir.\n\nJalur utama tertutup karena pohon tumbang, sehingga rombongan harus mencari jalur alternatif.\n\nTerdapat laporan suara hewan liar di sekitar jalur alternatif.\n\nBeberapa wisatawan mulai panik dan kehilangan fokus.\n\nPemandu wisata harus segera mengambil keputusan yang tepat dengan tetap mengacu pada prosedur K3 agar keselamatan, kesehatan, dan keamanan wisatawan terjaga.\n\n[pertanyaan]\n\nBerdasarkan narasi di atas, tindakan manakah yang paling tepat mencerminkan penerapan prosedur K3 secara profesional? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Memberikan pertolongan pertama kepada wisatawan yang terluka dan segera menghubungi pihak medis/evakuasi",
+     "Membagi rombongan menjadi dua kelompok kecil untuk mencari jalan keluar masing-masing agar evakuasi lebih cepat.",
+     "Menenangkan wisatawan yang panik dengan komunikasi efektif dan instruksi jelas",
+     "Memastikan jalur alternatif aman dari risiko hewan liar sebelum diputuskan sebagai rute baru",
+     "Melanjutkan perjalanan melalui jalur utama dengan meminta wisatawan bergotong-royong memindahkan pohon yang tumbang."
+    ]
+   },
+   "correct_answer": [
+    "Memberikan pertolongan pertama kepada wisatawan yang terluka dan segera menghubungi pihak medis/evakuasi",
+    "Membagi rombongan menjadi dua kelompok kecil untuk mencari jalan keluar masing-masing agar evakuasi lebih cepat."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang wisatawan dijadwalkan berangkat ke bandara pukul 10.00 untuk penerbangan pukul 13.00. Pada pagi hari terjadi kemacetan lalu lintas di jalur utama menuju bandara. Sebagai petugas transfer out, tindakan paling tepat yang harus dilakukan agar wisatawan tetap dapat berangkat sesuai prosedur adalah ....",
+   "options": {
+    "choices": [
+     "Menunda waktu keberangkatan ke bandara sambil menunggu kemacetan di jalur utama mereda agar perjalanan wisatawan lebih nyaman.",
+     "Menyarankan wisatawan untuk menggunakan moda transportasi umum seperti kereta bandara (railink) secara mandiri agar bebas macet.",
+     "Segera menghubungi wisatawan, menyesuaikan waktu keberangkatan lebih awal, dan memilih rute alternatif menuju bandara",
+     "Tetap berangkat sesuai jadwal semula (pukul 10.00) dan mengandalkan reputasi sopir yang berpengalaman untuk mencari jalan tikus.",
+     "Menghubungi pihak maskapai penerbangan untuk meminta kompensasi pengunduran jadwal keberangkatan pesawat karena alasan kahar (force majeure)."
+    ]
+   },
+   "correct_answer": "Menunda waktu keberangkatan ke bandara sambil menunggu kemacetan di jalur utama mereda agar perjalanan wisatawan lebih nyaman.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

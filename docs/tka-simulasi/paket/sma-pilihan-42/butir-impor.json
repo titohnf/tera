@@ -1,0 +1,140 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknik Tekstil. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan infografik klasifikasi jenis benang berikut!\n\n[gambar: @@86535_9a1e160ff640bf02af7739893f81a903.png@@]\n\n[pertanyaan]\n\nBerdasarkan infografik di atas, pernyataan yang paling tepat mengenai perbedaan jenis benang berdasarkan struktur dan proses pembuatannya adalah …",
+   "options": {
+    "choices": [
+     "Benang stapel dan benang filamen memiliki proses pembuatan yang sama, karena keduanya melalui proses pemintalan untuk menghasilkan benang yang kuat dan seragam.",
+     "Benang tekstur dibuat dari serat stapel pendek yang dikeriting melalui proses pemanasan sehingga menghasilkan benang yang mengembang dan elastis.",
+     "Benang stapel dibuat dari serat pendek yang dipintal membentuk antihan sehingga permukaannya cenderung berbulu dan berdaya serap baik, sedangkan benang filamen dibuat dari serat panjang kontinu tanpa pemintalan sehingga permukaannya lebih halus dan mengkilap.",
+     "Benang multifilamen dan monofilamen merupakan jenis benang yang sama karena keduanya tersusun dari satu filamen panjang yang tidak terputus.",
+     "Benang rangkap hanya dapat dibuat dari dua helai benang stapel yang dipintal bersama dan tidak dapat dikombinasikan dengan benang filamen."
+    ]
+   },
+   "correct_answer": "Benang stapel dan benang filamen memiliki proses pembuatan yang sama, karena keduanya melalui proses pemintalan untuk menghasilkan benang yang kuat dan seragam.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Seorang teknisi quality control sedang menganalisis sampel kain tanpa label di laboratorium. Hasil pengamatan dicatat sebagai berikut:\n\nDATA HASIL PENGAMATAN SAMPEL KAIN\n\n[gambar: @@14412_bc1bc818b264a5d4a144b5d28cd4b948.png@@]\n\n[pertanyaan]\n\nTentukan apakah pernyataan berikut Benar atau Salah berdasarkan data hasil pengamatan di atas.",
+   "options": {
+    "statements": [
+     "Berdasarkan struktur jeratan benang dan elastisitas ke segala arah, sampel kain lebih tepat diklasifikasikan sebagai kain rajut dibandingkan kain tenun",
+     "Daya mulur tinggi pada kedua arah menunjukkan bahwa sampel kain merupakan hasil proses penenunan yang menghasilkan kain fleksibel.",
+     "Penggunaan kain pada pakaian dalam dan kaos olahraga sesuai dengan karakteristik kain rajut yang elastis, ringan, dan nyaman dipakai."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang analis laboratorium tekstil SMK Nusantara melakukan pengujian terhadap sampel benang katun. Hasil pengujian dicatat sebagai berikut:\n\nLaporan Hasil Pengujian Dasar Benang.\n\nParameter 1 : NOMOR BENANG\n\n[gambar: @@18971_b2ff64c95ff9e8e969468b1c9688d3a8.png@@]\n\nParameter 2 : ANTIHAN BENANG\n\n[gambar: @@18971_c5a631fb68dbe1e688b17a41bb3738f9.png@@]\n\nParameter 3 : KEKUATAN TARIK BENANG\n\n[gambar: @@18971_fecb27d9c662787c8487cc170d1f7e00.png@@]\n\nSpesifikasi standar pabrik: Benang katun Ne1 30, antihan 750–850 TM, kekuatan min. 300gf\n\n[pertanyaan]\n\nBerdasarkan data laporan pengujian di atas, pernyataan yang tepat mengenai prosedur, satuan pengukuran, dan interpretasi hasil pengujian dasar benang tersebut adalah … (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Pengujian nomor benang menggunakan metode gravimetri dengan satuan Ne1, di mana semakin besar angka Ne1 maka benang semakin halus dan ringan per satuan panjangnya.",
+     "Nilai antihan benang dinyatakan dalam satuan TM (Twist per Meter) dan dihitung dengan membagi jumlah putaran yang dibutuhkan untuk mengurai antihan dengan panjang sampel dalam meter, sehingga hasil pengujian sampel ini adalah 800 TM.",
+     "Hasil pengujian kekuatan tarik benang sebesar 350 gf menunjukkan bahwa benang tersebut tidak memenuhi spesifikasi standar pabrik karena berada di bawah nilai minimum kekuatan yang ditetapkan yaitu 300 gf.",
+     "Hasil pengujian antihan sebesar 800 TM menunjukkan bahwa benang tersebut tidak memenuhi spesifikasi standar pabrik karena berada di luar rentang antihan yang ditetapkan yaitu 750–850 TM.",
+     "Berdasarkan seluruh data hasil pengujian, sampel benang katun Ne1 30 ini memenuhi spesifikasi standar pabrik pada parameter antihan maupun kekuatan tarik benang."
+    ]
+   },
+   "correct_answer": [
+    "Pengujian nomor benang menggunakan metode gravimetri dengan satuan Ne1, di mana semakin besar angka Ne1 maka benang semakin halus dan ringan per satuan panjangnya.",
+    "Nilai antihan benang dinyatakan dalam satuan TM (Twist per Meter) dan dihitung dengan membagi jumlah putaran yang dibutuhkan untuk mengurai antihan dengan panjang sampel dalam meter, sehingga hasil pengujian sampel ini adalah 800 TM."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan infografik struktur organisasi lantai produksi PT. Nusantara Textile berikut!\n\n[gambar: @@60843_6d99365a82d4b773201367ae65b03c54.png@@]\n\n[pertanyaan]\n\nBudi bekerja di PT Nusantara Textile. Setiap hari ia bertanggung jawab memastikan mesin produksi dalam kondisi prima, melakukan pengecekan berkala terhadap komponen mesin,serta menangani perbaikan apabila terjadi gangguan agar lini produksi tidak terhenti. Berdasarkan infografik di atas, profesi Budi serta tanggung jawab utamanya adalah …",
+   "options": {
+    "choices": [
+     "Operator Produksi, karena bertugas mengoperasikan mesin sesuai prosedur dan memenuhi target produksi harian.",
+     "Teknisi Mesin Tekstil, karena bertugas melakukan perawatan, pemeriksaan dan perbaikan mesin agar tetap beroperasi optimal.",
+     "Quality Control, karena bertugas memastikan hasil produksi memenuhi standar mutu melalui proses pengujian dan inspeksi",
+     "Desainer Tekstil, karena bertugas merancang motif, warna dan variasi produk sesuai kebutuhan pasar.",
+     "Supervisor Produksi, karena bertugas mengawasi jalannya proses produksi dan mengoordinasikan tenaga kerja di lapangan."
+    ]
+   },
+   "correct_answer": "Operator Produksi, karena bertugas mengoperasikan mesin sesuai prosedur dan memenuhi target produksi harian.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Perhatikan informasi berikut!\n\nSebuah perusahaan tekstil sedang mengembangkan produk pakaian kerja untuk tenaga medis di rumah sakit. Tim riset dan pengembangan diminta memilih jenis serat yang sesuai agar memenuhi kebutuhan fungsional di lingkungan medis.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, sifat fungsional yang harus dimiliki serat tekstil untuk pakaian kerja tenaga medis adalah … (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Memiliki sifat antibakteri untuk mencegah penyebaran mikroorganisme patogen",
+     "Memiliki daya serap tinggi terhadap cairan tubuh untuk menjaga kenyamanan pemakai terjaga",
+     "Tahan terhadap paparan cairan kimia desinfektan yang digunakan saat sterilisasi",
+     "Bersifat transparan untuk menunjang penampilan yang modis",
+     "Memiliki kemampuan anti-statik untuk mengurangi risiko di lingkungan dengan peralatan medis elektronik"
+    ]
+   },
+   "correct_answer": [
+    "Memiliki sifat antibakteri untuk mencegah penyebaran mikroorganisme patogen",
+    "Memiliki daya serap tinggi terhadap cairan tubuh untuk menjaga kenyamanan pemakai terjaga"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Laboratorium tekstil SMK Nusantara melakukan pengujian konstruksi kain terhadap sampel kain katun tenun polos. Data hasil pengujian dicatat sebagai berikut:\n\nDATA HASIL PENGUJIAN KONSTRUKSI KAIN\n\n[gambar: @@95169_b6977570df855ba0cbfb547a7ecc8bb8.png@@]\n\n[pertanyaan]\n\nTentukan apakah pernyataan berikut Benar atau Salah berdasarkan data hasil pengujian konstruksi kain di atas.",
+   "options": {
+    "statements": [
+     "Berdasarkan data tetal lusi dan tetal pakan, konstruksi kain tersebut tidak seimbang karena tetal pakan sebesar 42 helai/cm berada di bawah rentang standar spesifikasi 45–55 helai/cm, sehingga kerapatan benang arah pakan tidak memenuhi syarat meskipun tetal lusi sudah memenuhi standar.",
+     "Nilai mengkeret pakan sebesar 6,8% yang melebihi batas maksimum 5,0% menunjukkan adanya penyusutan berlebih pada arah pakan, sehingga dapat mempengaruhi kestabilan dimensi kain dan menyebabkan permukaan kain mudah berubah bentuk setelah proses pencucian atau penyempurnaan.",
+     "Berdasarkan data hasil pengujian, kain tersebut dinyatakan memenuhi seluruh standar spesifikasi karena nilai berat kain, nomor benang, mengkeret lusi, dan tetal lusi telah sesuai standar yang ditetapkan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

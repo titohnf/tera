@@ -1,0 +1,127 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Agribisnis Perikanan. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang lulusan SMK perikanan memilih untuk tidak melakukan usaha budidaya komoditas perikanan secara langsung, melainkan fokus pada penyediaan sarana produksi seperti pakan, obat-obatan, dan benih kepada para pembudidaya di daerahnya. Selain itu, ia memberikan jasa konsultasi teknis bagi kolam yang mengalami masalah penyakit.\n\n[pertanyaan]\n\nProfesi dan jenis usaha yang dijalankan orang tersebut adalah...",
+   "options": {
+    "choices": [
+     "Pembudidaya ikan dan pemasaran ikan",
+     "Laboran kualitas air dan penyedia sarana perikanan",
+     "Pengolah hasil perikanan dan pengecer produk perikanan",
+     "Eksportir ikan hias dan pembudidaya ikan hias",
+     "Supplier sarana produksi dan konsultan perikanan"
+    ]
+   },
+   "correct_answer": "Pembudidaya ikan dan pemasaran ikan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam suatu ekosistem, kolam budidaya ikan sistem intensif, populasi fitoplankton dipelihara sebagai pakan alami dan penyedia oksigen. Namun, jika terjadi ledakan populasi (blooming) yang tidak terkendali, parameter kualitas air akan mengalami fluktuasi ekstrem.\n\n[pertanyaan]\n\nBerdasarkan hal tersebut di atas, dampak paling fatal yang terjadi pada malam hari terhadap kelangsungan hidup komoditas ikan adalah...",
+   "options": {
+    "choices": [
+     "Ikan akan memiliki makanan alami secara berlebih",
+     "Ikan mengalami keracunan amonia secara langsung",
+     "Air kolam menjadi terlalu keruh karena meledaknya fitoplankton",
+     "Ikan mati massal akibat kompetisi oksigen terlarut (DO)",
+     "Suhu air akan meningkat tajam karena fitoplankton"
+    ]
+   },
+   "correct_answer": "Ikan akan memiliki makanan alami secara berlebih",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Dalam sebuah percobaan, kolam A memiliki sistem aerasi (DO > 5 mg/L), sedangkan kolam B mengandalkan difusi alami (DO < 3 mg/L). Setelah 2 bulan, ikan di kolam A 30% lebih besar dari kolam B. Tentukan benar atau salah pada pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Kandungan oksigen yang cukup di kolam A mengoptimalkan proses metabolisme sehingga pakan yang dikonsumsi efektif diubah menjadi massa daging.",
+     "Ikan di kolam B mengalami penurunan nafsu makan karena sebagian besar energi tubuhnya habis digunakan hanya untuk upaya pernapasan (respirasi).",
+     "Laju pertumbuhan kolam A lebih tinggi karena kadar oksigen yang melimpah membantu ikan mengeluarkan kotoran (feses) lebih sering sehingga perut ikan lebih cepat kosong untuk makan kembali."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang pengusaha ikan lele mencatat data produksi sebagai berikut: Pakan yang digunakan 1.500 kg, hasil panen 1.000 kg. Harga pakan Rp12.000/kg dan harga jual ikan Rp20.000/kg. Analisis manakah yang tepat berdasarkan data efisiensi pakan tersebut? (Jawaban Lebih Dari Satu)",
+   "options": {
+    "choices": [
+     "Nilai FCR (Feed Conversion Ratio) usaha tersebut adalah 1,5.",
+     "Biaya pakan yang dikeluarkan untuk menghasilkan setiap 1 kg ikan adalah sebesar Rp18.000.",
+     "Total biaya pakan yang dikeluarkan mencapai Rp18.000.000.",
+     "Usaha tersebut mengalami keuntungan karena memiliki FCR yang baik.",
+     "Nilai FCR 1,5 menunjukkan bahwa untuk menghasilkan 1 kg ikan diperlukan 1,5 kg pakan."
+    ]
+   },
+   "correct_answer": "Nilai FCR (Feed Conversion Ratio) usaha tersebut adalah 1,5.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang teknisi atau pemilik usaha tambak, akan melakukan sterilisasi dinding kolam beton yang biasanya menggunakan bahan kimia berbahaya seperti larutan asam kuat atau kaporit dosis tinggi untuk mensterilkan wadah atau kolam yang digunakan. Prosedur K3LH (Kesehatan, Keselamatan Kerja, dan Lingkungan Hidup) wajib untuk dipatuhi agar dapat meminimalisir risiko kecelakaan kerja.\n\n[pertanyaan]\n\nHal apakah yang wajib dilaksanakan sesuai prosedur K3LH?",
+   "options": {
+    "choices": [
+     "Menggunakan alas kaki berbahan kain yang ringan guna menjaga fleksibilitas gerak di area kolam yang licin serta memastikan sirkulasi udara pada kaki tetap maksimal.",
+     "Mengenakan alat pelindung diri lengkap yang terdiri atas masker respirator, sarung tangan karet (nitril), dan sepatu boot antislip untuk menghindari kontak langsung.",
+     "Membatasi ventilasi udara di area kerja untuk memastikan konsentrasi bahan kimia tetap fokus pada dinding kolam sehingga proses sterilisasi menjadi lebih cepat.",
+     "Mencampurkan larutan kimia dengan air hangat dalam wadah tertutup guna meningkatkan daya sebar bahan tanpa perlu menggunakan perlindungan pernapasan tambahan.",
+     "Melakukan pengenceran sisa larutan kimia dengan air dalam volume besar sebelum dialirkan ke drainase umum agar kadar konsentrasinya berada di bawah ambang batas."
+    ]
+   },
+   "correct_answer": "Menggunakan alas kaki berbahan kain yang ringan guna menjaga fleksibilitas gerak di area kolam yang licin serta memastikan sirkulasi udara pada kaki tetap maksimal.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Suatu UMKM perikanan melakukan distribusi ikan segar dalam kondisi suhu lingkungan yang tinggi. Untuk mencegah ikan cepat membusuk, UMKM tersebut harus menerapkan sistem rantai dingin (cold chain system) dan standar sanitasi yang ketat. Berdasarkan informasi tersebut, tentukan pernyataan yang benar! (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Melakukan pembilasan ikan menggunakan air laut yang diambil langsung dari area bongkar muat untuk menjaga salinitas alami kulit ikan selama proses pengemasan.",
+     "Menyusun ikan di dalam wadah berinsulasi (styrofoam) dengan metode selang-seling antara lapisan es dan ikan menggunakan perbandingan massa 1:1 agar suhu tetap rendah dan merata.",
+     "Menempatkan ikan di area terbuka yang terkena aliran udara luar tanpa perlindungan pendinginan aktif agar panas tubuh ikan dapat hilang secara alami ke lingkungan.",
+     "Menggunakan es batu yang diproduksi dari air yang telah melalui proses filtrasi dan memenuhi standar kualitas air minum.",
+     "Memaksimalkan kapasitas ruang angkut dengan menyusun ikan secara padat tanpa sekat agar tidak ada ruang udara yang dapat mempercepat pencairan es di dalam wadah."
+    ]
+   },
+   "correct_answer": [
+    "Melakukan pembilasan ikan menggunakan air laut yang diambil langsung dari area bongkar muat untuk menjaga salinitas alami kulit ikan selama proses pengemasan.",
+    "Menyusun ikan di dalam wadah berinsulasi (styrofoam) dengan metode selang-seling antara lapisan es dan ikan menggunakan perbandingan massa 1:1 agar suhu tetap rendah dan merata."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "judul": "Try Out TKA PPKn SMA (Simulasi Paket 1)",
+ "deskripsi": "Try out PPKn SMA: soal contoh dari Simulasi TKA Pusmendik (Paket 1) tentang Pancasila, UUD NRI 1945, Bhinneka Tunggal Ika, pertahanan keamanan, dan hubungan pusat-daerah.",
+ "lewati": {
+  "9": "soal kembar dengan no. 6"
+ },
+ "kunci": {
+  "1": [
+   1,
+   0,
+   "Kebijakan daerah kadang tak sejalan dengan program nasional."
+  ],
+  "2": [
+   [
+    false,
+    false,
+    true
+   ],
+   0,
+   "Sila 1 menjamin kebebasan beribadah semua agama; A dan B menyempitkan."
+  ],
+  "3": [
+   [
+    1,
+    2,
+    4
+   ],
+   0,
+   "Menjaga lingkungan aman, kedaulatan wilayah, dan peran dalam sistem pertahanan; bukan mengatur urusan negara atau sekadar meringankan aparat."
+  ],
+  "4": [
+   2,
+   0,
+   "Keterlibatan masyarakat dalam kebijakan mencegah pembatasan kebebasan."
+  ],
+  "5": [
+   2,
+   0,
+   "Akibat paham ekstrem: perpecahan dan konflik."
+  ],
+  "6": [
+   [
+    0,
+    2,
+    3
+   ],
+   0,
+   "Menghargai budaya, selektif informasi, dan interaksi tanpa membedakan; B dan E keliru."
+  ],
+  "7": [
+   3,
+   0,
+   "Sila 1: kebebasan beribadah adalah perlindungan HAM."
+  ],
+  "8": [
+   0,
+   0,
+   "Dialog terbuka mengatasi rasa ketidakadilan."
+  ],
+  "10": [
+   0,
+   0,
+   "Sistem multipartai ekstrem membuat kabinet jatuh bangun."
+  ],
+  "11": [
+   3,
+   1,
+   "Pancasila menyatukan perbedaan golongan secara adil. PERIKSA: pilihan A mirip."
+  ],
+  "12": [
+   [
+    1,
+    3,
+    4
+   ],
+   0,
+   "Dialog dan pelibatan tokoh adat memenuhi pelayanan publik dan menghindari konflik."
+  ],
+  "13": [
+   2,
+   0,
+   "Dampak strategis: risiko disintegrasi bila disalahgunakan."
+  ],
+  "14": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Gotong royong lintas suku mencerminkan persatuan; C keliru (mengontrol kepentingan)."
+  ],
+  "15": [
+   [
+    true,
+    false,
+    false
+   ],
+   0,
+   "MK menguji UU terhadap UUD; pembubaran parpol, bukan pengawasan aktivitas; sengketa ormas bukan wewenang MK."
+  ],
+  "16": [
+   1,
+   1,
+   "Pancasila sebagai cita hukum yang ditaati. PERIKSA: tafsiran."
+  ],
+  "17": [
+   1,
+   0,
+   "Koordinasi pusat-daerah meningkatkan akses pelayanan merata."
+  ],
+  "18": [
+   [
+    0,
+    2,
+    4
+   ],
+   0,
+   "Bekerja sama, mempelajari budaya, kesederajatan; B dan D keliru."
+  ],
+  "19": [
+   [
+    0,
+    1,
+    3
+   ],
+   0,
+   "Dialog, swadaya keamanan, komunikasi dengan aparat; bukan menyebar semua informasi atau menghindar."
+  ],
+  "20": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Pasal 31(1): hak pendidikan, tanggung jawab negara; tidak menjamin perguruan tinggi."
+  ]
+ }
+}

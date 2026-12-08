@@ -1,0 +1,140 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Pemasaran. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "statement_grid",
+   "prompt": "Perhatikan ilustrasi berikut.\nSebuah usaha makanan ringan melakukan survei kepada 150 konsumen. Hasilnya menunjukkan bahwa 70% responden lebih menyukai kemasan praktis dan ukuran kecil dengan harga terjangkau. Berdasarkan hasil tersebut, perusahaan meluncurkan varian kemasan kecil dan menyesuaikan harga agar sesuai dengan daya beli mayoritas konsumen.\nTentukan Benar atau Salah untuk setiap pernyataan berikut.",
+   "options": {
+    "statements": [
+     "Keputusan perusahaan didasarkan pada data hasil survei konsumen",
+     "Perusahaan meluncurkan varian baru karena jumlah responden survei dinilai sudah mewakili seluruh populasi.",
+     "Penyesuaian ukuran dan harga menunjukkan penerapan strategi segmentasi pasar"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah perusahaan kosmetik berencana meluncurkan produk perawatan wajah untuk remaja. Sebelum menentukan formula, desain kemasan, dan kisaran harga, perusahaan melakukan survei dan wawancara kepada calon konsumen untuk mengetahui kebiasaan penggunaan produk, masalah kulit yang sering dialami, serta kisaran harga yang dianggap sesuai.\n\n[pertanyaan]\n\nTujuan utama perusahaan melakukan kegiatan tersebut adalah untuk …",
+   "options": {
+    "choices": [
+     "Memperkirakan jumlah pesaing yang akan muncul di pasar",
+     "Menentukan strategi promosi yang paling murah",
+     "Mengidentifikasi kebutuhan dan karakteristik calon konsumen",
+     "Menghitung proyeksi keuntungan setelah produk diluncurkan",
+     "Menyusun rencana distribusi ke berbagai daerah"
+    ]
+   },
+   "correct_answer": "Memperkirakan jumlah pesaing yang akan muncul di pasar",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sebuah perusahaan minuman melakukan riset pasar terhadap tiga varian produk (A, B, dan C) di dua segmen usia. Hasilnya ditunjukkan pada tabel berikut:\n\n[gambar: @@99336_cf9ed34a8b225533f62127647aaf9fad.png@@]\n\n[pertanyaan]\n\nData menunjukkan persentase minat beli pada masing-masing segmen usia. Berdasarkan data tersebut, keputusan pemasaran yang tepat adalah … (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Memfokuskan promosi varian A pada segmen usia 15–20 tahun",
+     "Mengurangi produksi varian B karena kurang diminati usia 15–20 tahun",
+     "Meningkatkan distribusi varian B pada segmen usia 21–30 tahun",
+     "Menyamakan strategi promosi semua varian pada kedua segmen usia",
+     "Menjadikan varian C sebagai produk utama di semua segmen usia"
+    ]
+   },
+   "correct_answer": [
+    "Memfokuskan promosi varian A pada segmen usia 15–20 tahun",
+    "Mengurangi produksi varian B karena kurang diminati usia 15–20 tahun"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Di area penjualan, kabel promosi elektronik ditata dan direkatkan ke lantai agar tidak menjadi sumber tersandung bagi pelanggan.\nTindakan tersebut merupakan penerapan prinsip …",
+   "options": {
+    "choices": [
+     "kesehatan kerja",
+     "keselamatan kerja",
+     "keamanan kerja",
+     "pengendalian mutu kerja",
+     "efisiensi operasional"
+    ]
+   },
+   "correct_answer": "kesehatan kerja",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Sebuah toko ritel pakaian di kota X menambahkan koleksi produk dari berbagai merek baru. Konsumen yang datang ke toko tersebut melihat-lihat produk, membandingkan harga dan kualitas, serta bertanya kepada teman melalui chat sebelum memutuskan membeli. Setelah pembelian, beberapa konsumen memberikan ulasan di marketplace toko tersebut.\nTentukan Benar atau Salah pada setiap pernyataan berikut.",
+   "options": {
+    "statements": [
+     "Membandingkan harga dan kualitas menunjukkan tahap evaluasi alternatif dalam keputusan pembelian",
+     "Bertanya kepada teman melalui chat termasuk faktor psikologis dalam perilaku konsumen",
+     "Memberikan ulasan setelah pembelian merupakan bagian dari perilaku pasca pembelian"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sebuah brand tas kerja menargetkan perempuan profesional usia 25–35 tahun yang aktif, menghargai efisiensi, dan mengutamakan kesan elegan dalam berpenampilan. Tim pemasaran membuat konten promosi berikut:\n“Diskon besar-besaran! Tas murah untuk semua kalangan! Buruan beli sekarang sebelum kehabisan!”\n\n[pertanyaan]\n\nBerdasarkan kasus tersebut, pernyataan yang tepat adalah …\n(Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Bahasa promosi belum sepenuhnya mencerminkan karakter profesional dan elegan sesuai buyer persona.",
+     "Pesan promosi sudah tepat karena menekankan harga murah yang selalu menjadi pertimbangan utama semua konsumen.",
+     "Kalimat “Buruan beli sekarang” menunjukkan unsur Action dalam konsep AIDA",
+     "Promosi telah membangun Desire karena menjelaskan manfaat produk secara spesifik.",
+     "Fokus pada “tas murah untuk semua kalangan” kurang sesuai dengan segmentasi yang dituju."
+    ]
+   },
+   "correct_answer": [
+    "Bahasa promosi belum sepenuhnya mencerminkan karakter profesional dan elegan sesuai buyer persona.",
+    "Pesan promosi sudah tepat karena menekankan harga murah yang selalu menjadi pertimbangan utama semua konsumen."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

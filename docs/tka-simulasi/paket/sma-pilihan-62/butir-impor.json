@@ -1,0 +1,140 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknika Kapal Niaga. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah kapal milik perusahaan Indonesia mengalami kerusakan pada konstruksi lambung saat berada di pelabuhan. Untuk memastikan kapal tersebut tetap memiliki kelaiklautan secara teknis dan tetap diakui asuransinya sebelum melanjutkan pelayaran, lembaga manakah yang memiliki otoritas untuk melakukan survei teknis dan mengeluarkan sertifikat klasifikasi?",
+   "options": {
+    "choices": [
+     "International Maritime Organization (IMO)",
+     "Biro Klasifikasi Indonesia (BKI)",
+     "Kesyahbandaran dan Otoritas Pelabuhan (KSOP)",
+     "Pelabuhan Indonesia (Pelindo)",
+     "Kementerian Kelautan dan Perikanan (KKP)"
+    ]
+   },
+   "correct_answer": "International Maritime Organization (IMO)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Terjadi percikan api akibat kebocoran pipa bahan bakar di atas mesin bantu (Auxiliary Engine). Sebagai personil mesin yang bertugas, tindakan manakah yang paling tepat dan alat keselamatan mana yang harus segera digunakan? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Segera memadamkan api menggunakan media air bertekanan tinggi",
+     "Menutup katup suplai bahan bakar (Quick Closing Valve) untuk memutus sumber api",
+     "Menggunakan APAR jenis CO2 atau Foam (Busa) untuk memadamkan api",
+     "Memakai sarung tangan tahan panas dan pelindung wajah sebelum mendekati area",
+     "Membuka pintu ruang mesin selebar mungkin agar asap cepat keluar"
+    ]
+   },
+   "correct_answer": [
+    "Segera memadamkan api menggunakan media air bertekanan tinggi",
+    "Menutup katup suplai bahan bakar (Quick Closing Valve) untuk memutus sumber api"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Kapal mengalami kebakaran di ruang mesin yang menyebabkan mesin induk mati total (Blackout) di tengah cuaca buruk. Tentukan apakah langkah mitigasi berikut Sesuai atau Tidak Sesuai untuk menghadapi situasi darurat ganda tersebut!",
+   "options": {
+    "statements": [
+     "Segera mengaktifkan Emergency Generator untuk memastikan pasokan listrik pada sistem kemudi dan alat navigasi",
+     "Menutup seluruh pintu kedap air dan ventilasi ruang mesin",
+     "Memprioritaskan pengaktifan mesin induk saat api di kamar mesin belum padam"
+    ],
+    "answer_labels": [
+     "Sesuai",
+     "Tidak Sesuai"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan gambar berikut!\n\n[gambar: @@38395_1ac02d6dae08c446a7110f507df8a46e.png@@]\n\n[pertanyaan]\n\nBerdasarkan gambar tersebut, jenis bentuk haluan (bow) yang ditampilkan adalah...",
+   "options": {
+    "choices": [
+     "Raked Bow",
+     "Bulbous Bow",
+     "Spoon Bow",
+     "Maier Bow",
+     "Axe Bow"
+    ]
+   },
+   "correct_answer": "Raked Bow",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang Masinis di atas kapal akan menjalankan Air Compressor (kompresor udara) untuk mengisi botol angin. Manakah pernyataan di bawah ini yang merupakan prosedur pengoperasian yang benar sesuai standar operasional? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Memeriksa level minyak pelumas pada bak engkol (crankcase) kompresor",
+     "Memastikan katup udara keluar (discharge valve) menuju botol angin dalam posisi terbuka",
+     "Membuka katup pembuangan air/kondensat (drain valve) pada intercooler saat pemanasan",
+     "Memeriksa kekencangan tali kipas (V-belt) penggerak dan sistem pendinginan air",
+     "Menutup rapat semua katup drain segera setelah mesin dinyalakan tanpa melakukan purging"
+    ]
+   },
+   "correct_answer": [
+    "Memeriksa level minyak pelumas pada bak engkol (crankcase) kompresor",
+    "Memastikan katup udara keluar (discharge valve) menuju botol angin dalam posisi terbuka"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Terjadi kecelakaan kerja di kapal kargo di mana seorang Oiler terpeleset di kamar mesin yang berminyak, menyebabkan cedera serius. Hasil investigasi menunjukkan bahwa kebocoran pipa minyak sudah terjadi selama 3 hari namun tidak segera diperbaiki, dan tidak ada tanda peringatan (warning sign) yang dipasang di area tersebut.\n\n[pertanyaan]\n\nBerdasarkan fungsi Controlling (Pengawasan) dalam manajemen keselamatan, tentukan apakah pernyataan berikut merupakan tindakan korektif yang benar untuk mencegah kejadian serupa:",
+   "options": {
+    "statements": [
+     "Memberikan sanksi teguran tertulis kepada Oiler sebagai langkah utama untuk memastikan kepatuhan terhadap keselamatan kerja.",
+     "Mengevaluasi jadwal inspeksi rutin kamar mesin karena kegagalan deteksi dini terhadap kebocoran pipa",
+     "Memastikan pemasangan rambu peringatan dan prosedur pembersihan tumpahan minyak melalui audit internal"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

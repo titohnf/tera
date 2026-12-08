@@ -1,0 +1,130 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Broadcasting dan Perfilman. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan informasi pembagian tugas dalam tim audio produksi film berikut!\n\nTim X: Bertanggung jawab memegang stik mikrofon panjang (boom pole) sedekat mungkin dengan aktor tanpa masuk ke dalam bingkai kamera.\n\nTim Y: Bertanggung jawab mengontrol volume, menjernihkan frekuensi suara, dan merekam seluruh dialog ke dalam perangkat audio recorder.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, nama profesi yang tepat untuk Tim X dan Tim Y adalah…",
+   "options": {
+    "choices": [
+     "Sound Designer dan Boom Operator",
+     "Boom Operator dan Sound Recordist",
+     "Audioman dan Music Director",
+     "Foley Artist dan Sound Editor",
+     "Sound Utility dan Sound Mixer"
+    ]
+   },
+   "correct_answer": "Sound Designer dan Boom Operator",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Tim kontrol kualitas (Quality Control) sebuah stasiun TV menemukan tiga potensi pelanggaran aturan P3SPS KPI pada draf final film remaja (Klasifikasi R) pukul 19.00 WIB, yaitu: adegan adegan visual yang mengeksploitasi keintiman tubuh, adegan visual botol minuman keras yang dituang ke gelas, dan adegan makian kata-kata kotor saat perkelahian.\n\n[pertanyaan]\n\nBerdasarkan regulasi penyiaran nasional dan standar swasensor industri, manakah kombinasi tindakan penyuntingan (editing) yang wajib diterapkan oleh tim editor sebelum program tersebut ditayangkan secara sah? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Melakukan pemotongan gambar secara total (cut) pada seluruh visual adegan yang mengeksploitasi keintiman tubuh antartokoh.",
+     "Melakukan teknik sensor pemburaman (blur) pada visual adegan yang mengeksploitasi keintiman tubuh agar siluet wajah tokoh tetap terlihat.",
+     "Menerapkan teknik sensor pemburaman (blur) pada objek botol dan aktivitas penuangan minuman keras.",
+     "Menghilangkan atau membungkam suara (mute) pada bagian pengucapan kata-kata kotor saat adegan perkelahian.",
+     "Menerapkan teknik sensor pembungkaman suara (mute) pada seluruh efek suara hantaman fisik selama adegan perkelahian berlangsung."
+    ]
+   },
+   "correct_answer": [
+    "Melakukan pemotongan gambar secara total (cut) pada seluruh visual adegan yang mengeksploitasi keintiman tubuh antartokoh.",
+    "Melakukan teknik sensor pemburaman (blur) pada visual adegan yang mengeksploitasi keintiman tubuh agar siluet wajah tokoh tetap terlihat."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Seorang kamerawan ditugaskan mengambil gambar adegan aksi kejar-kejaran (chase scene) yang intens antara dua karakter di gang sempit menggunakan teknik Following Shot (kamera mengejar dari belakang). Karena keterbatasan ruang gerak yang sempit, kamerawan terpaksa merekam tanpa menggunakan alat penstabil fisik (Gimbal/Steadicam). Hasil rekaman awal dinilai mengalami kerusakan estetika berupa guncangan liar yang ekstrem (shaky cam berlebihan) sehingga penonton menjadi pusing.\n\n[pertanyaan]\n\nTentukan apakah setiap tindakan teknis berikut Benar atau Salah untuk diterapkan oleh kamerawan dalam mereduksi guncangan tanpa mematikan ritem ketegangan adegan!",
+   "options": {
+    "statements": [
+     "Mengganti lensa ke jenis Wide Angle (panjang fokus pendek) dan memperpendek jarak fisik posisi kamera sedekat mungkin di belakang objek.",
+     "Mengganti lensa ke jenis Telephoto (panjang fokus panjang) lalu mengambil gambar dari jarak jauh menggunakan fitur Optical Zoom.",
+     "Mengaktifkan fitur Electronic Image Stabilization (EIS) atau In-Body Image Stabilization (IBIS) pada menu pengaturan sensor kamera."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Di sebuah set studio televisi yang sedang melangsungkan siaran langsung (live), penataan kabel lampu berdaya tinggi (lighting) tampak berserakan di lantai tanpa dilapisi lakban pengaman (gaffer tape). Beberapa kru dan presenter berulang kali hampir tersandung saat berpindah adegan. Pihak manajemen produksi khawatir jika siaran dihentikan mendadak untuk merapikan kabel, stasiun TV akan terkena penalti finansial akibat memotong durasi program milik sponsor utama.\n\n[pertanyaan]\n\nSolusi paling tepat yang harus diuraikan oleh seorang Floor Manager untuk mengatasi risiko bahaya tersebut tanpa merusak kesepakatan bisnis secara ekstrem adalah…",
+   "options": {
+    "choices": [
+     "Memasang papan penanda bahaya (safety sign) di titik-titik kabel berserakan serta merubah rute pergerakan (blocking) presenter secara mendadak di sela-sela adegan.",
+     "Menugaskan asisten produksi (runner) untuk berdiri di area set guna memegangi dan merapikan kabel secara manual tepat saat kamera mengarah ke objek lain.",
+     "Memanfaatkan jeda iklan komersial (commercial break) terdekat untuk memasang penutup kabel karet (cable protector) pada jalur lalu lintas utama secara cepat.",
+     "Berkoordinasi dengan Technical Director di ruang kontrol (control room) untuk menghentikan pasokan listrik pada lampu studio yang kabelnya paling berantakan.",
+     "Menyerahkan keputusan mitigasi kepada koordinator penata cahaya untuk merapikan area tersebut setelah seluruh segmen siaran langsung selesai."
+    ]
+   },
+   "correct_answer": "Memasang papan penanda bahaya (safety sign) di titik-titik kabel berserakan serta merubah rute pergerakan (blocking) presenter secara mendadak di sela-sela adegan.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sebuah tim kreatif ingin memproduksi program Live Streaming Talkshow interaktif melalui platform media baru. Agar program tersebut secara nyata mengoptimalkan karakteristik interactivity (komunikasi dua arah) dan hypertextuality (keterhubungan teks), manakah tindakan operasional yang tepat untuk diterapkan oleh kru teknis dan kreator? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Memasang stiker fitur jajak pendapat (polling) real-time di area layar digital untuk mengumpulkan opini penonton secara instan.",
+     "Menyematkan tautan (hyperlink) rujukan artikel atau modul digital di kolom obrolan langsung saat topik bahasan sedang diulas.",
+     "Menggunakan konfigurasi multi-camera yang berpindah otomatis (auto-switching) mengikuti deteksi suara narasumber aktif.",
+     "Mengaktifkan dan membacakan pertanyaan penonton yang masuk melalui fitur kotak tanya jawab (Q&A box) terjadwal di setiap segmen.",
+     "Melakukan proses penyuntingan audio (audio mixing) menggunakan mikrofon kondensor berkualitas studio untuk mereduksi bising."
+    ]
+   },
+   "correct_answer": [
+    "Memasang stiker fitur jajak pendapat (polling) real-time di area layar digital untuk mengumpulkan opini penonton secara instan.",
+    "Menyematkan tautan (hyperlink) rujukan artikel atau modul digital di kolom obrolan langsung saat topik bahasan sedang diulas."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Di dalam departemen tata artistik, benda-benda pendukung dekorasi yang diletakkan di dalam set lokasi syuting diklasifikasikan ke dalam beberapa kategori berdasarkan fungsi dan interaksinya dengan aktor. Salah satu unsurnya adalah benda-benda dekoratif berukuran kecil hingga sedang yang ditaruh di atas meja, ditempel di dinding, atau ditata di sudut ruangan untuk membangun keaslian atmosfer latar tempat cerita tanpa perlu disentuh langsung oleh aktor. Benda-benda dekoratif penunjang atmosfer latar tempat tersebut dikenal dengan istilah…",
+   "options": {
+    "choices": [
+     "Set Structure",
+     "Set Dressing",
+     "Set Property",
+     "Action Prop",
+     "Wardrobe Set"
+    ]
+   },
+   "correct_answer": "Set Structure",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

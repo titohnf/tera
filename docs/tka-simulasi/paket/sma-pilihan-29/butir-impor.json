@@ -1,0 +1,127 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Konstruksi dan Perawatan Bangunan Sipil. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang tenaga teknis bertugas melakukan evaluasi terhadap volume pekerjaan yang telah terealisasi, menghitung kebutuhan material untuk progres minggu depan, serta menyusun laporan progres biaya (cost control) kepada Project Manager.\n\n[pertanyaan]\n\nBerdasarkan deskripsi tersebut, posisi yang paling tepat untuk staf tersebut adalah...",
+   "options": {
+    "choices": [
+     "Site Engineer",
+     "Quality Control",
+     "Quantity Surveyor",
+     "Logistic Officer",
+     "Drafter"
+    ]
+   },
+   "correct_answer": "Site Engineer",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah menara telekomunikasi akan dibangun di daerah pesisir dengan kondisi tanah lunak hingga kedalaman 20 meter untuk struktur bawahnya. Beban menara bersifat dinamis akibat angin kencang.\n\n[pertanyaan]\n\nJenis pondasi yang paling direkomendasikan adalah...",
+   "options": {
+    "choices": [
+     "Pondasi Telapak (Foot plate)",
+     "Pondasi Jalur",
+     "Pondasi Bore Pile",
+     "Pondasi Sumuran",
+     "Pondasi Rakit (Raft Foundation)"
+    ]
+   },
+   "correct_answer": "Pondasi Telapak (Foot plate)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Untuk memastikan kualitas beton di lapangan, dilakukan pengujian nilai slump. Berikut adalah langkah-langkah acaknya:\n1. Mengangkat kerucut abrams secara tegak lurus ke atas.\n2. Mengisi kerucut dengan beton dalam 3 lapis, masing-masing ditusuk 25 kali.\n3. Membersihkan alas dan membasahi kerucut abrams.\n4. Mengukur penurunan puncak beton menggunakan mistar.\n5. Meratakan bagian atas beton.\n6. Meletakan kerucut abrams dengan posisi terbalik di dekat benda uji beton segar\n\n[pertanyaan]\n\nUrutan prosedur pengujian slump yang benar adalah...",
+   "options": {
+    "choices": [
+     "3-2-5-1-6-4",
+     "3-5-2-1-4-6",
+     "1-2-3-4-5-6",
+     "2-3-5-1-4-6",
+     "3-2-1-5-4-6"
+    ]
+   },
+   "correct_answer": "3-2-5-1-6-4",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sebuah balok dengan tumpuan sendi-rol, memiliki bentang panjang (L) 5.00 m dengan beban merata (q) 40 kg/m di sepanjang bentang. Manakah pernyataan berikut yang tepat terkait dari data diatas. (jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Q = q x L = 40 kg/m x 5.00 m = 200 kg",
+     "RA = ½ x (Q xL) = ½ x (200kg x 5.00m) = 500 kg.m",
+     "RB = ½ x (q xL) = ½ x (40kg/m x 5.00m) = 100 kg",
+     "Mmaks = ⅛ x (Q x L^2) = ⅛ x (200 kg x 25.m^2) = 625 kg.m^2",
+     "Mmaks = ⅛ x (q x L^2) = ⅛ x (40 kg/m x 25 m^2) = 125 kg.m"
+    ]
+   },
+   "correct_answer": [
+    "Q = q x L = 40 kg/m x 5.00 m = 200 kg",
+    "RA = ½ x (Q xL) = ½ x (200kg x 5.00m) = 500 kg.m"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah proyek mensyaratkan beton mutu fc=25 MPa. Setelah dilakukan uji tekan pada umur 28 hari terhadap 3 sampel silinder, didapatkan hasil: Sampel 1 (24 MPa), Sampel 2 (26 MPa), dan Sampel 3 (25 MPa).\n\n[pertanyaan]\n\nAnalisis yang paling tepat terhadap hasil campuran beton tersebut adalah ...",
+   "options": {
+    "choices": [
+     "Campuran beton sudah memenuhi syarat karena rata-ratanya 24 MPa.",
+     "Beton ditolak karena terdapat sampel yang nilainya di bawah 25 MPa.",
+     "Perlu dilakukan uji non-destruktif (UPV test) karena fluktuasi hasil terlalu tinggi.",
+     "Beton diterima dengan catatan penambahan additive pada pengecoran berikutnya.",
+     "Beton dianggap memenuhi syarat jika rata-rata dari 3 sampel minimal fc 25"
+    ]
+   },
+   "correct_answer": "Campuran beton sudah memenuhi syarat karena rata-ratanya 24 MPa.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Pada kolom lantai 1 sebuah gedung pasca pengecoran, ditemukan cacat berupa keropos (honeycomb) yang cukup parah akibat segregasi sehingga tulangan utama terlihat seperti pada gambar.\n\n[gambar: @@52470_93e8c0e6c6b8f46e74d876052b089cb4.png@@]\nsumber: dokumen pribadi\n\nAda beberapa faktor penyebab yang mengakibatkan kerusakan seperti tersebut.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, tentukan Benar atau Salah untuk setiap pernyataan dari faktor penyebab kerusakan berikut!",
+   "options": {
+    "statements": [
+     "Jarak antar tulangan terlalu rapat sehingga agregat kasar tertahan.",
+     "Penggunaan vibrator yang terlalu lama (over-vibration) pada satu titik.",
+     "Tinggi jatuh pengecoran beton melebihi 1,5 meter tanpa menggunakan tremi."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

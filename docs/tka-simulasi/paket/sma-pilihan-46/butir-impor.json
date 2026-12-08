@@ -1,0 +1,137 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknik Geologi Pertambangan. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Di sebuah tambang terbuka nikel, alat berat ekskavator tiba-tiba mengeruk lapisan batuan yang kadar mineralnya meragukan, diduga waste atau batuan limbah, bukan bijih nikel ekonomis. Operator alat berat segera menghentikan aktivitas pemuatan ke truk untuk menghindari kontaminasi kadar tambang. Berdasarkan struktur organisasi aktivitas kerja di bidang pertambangan, profesi/jabatan manakah yang paling berwenang untuk datang ke lokasi pit guna melakukan pengecekan kadar (sampling cepat) dan memutuskan apakah penggalian boleh dilanjutkan?",
+   "options": {
+    "choices": [
+     "Mine Plan Engineer (Insinyur Perencanaan Tambang)",
+     "Grade Controller Geologist (Geologis Pengontrol Kadar)",
+     "Safety Officer (Pengawas Keselamatan Kerja)",
+     "Surveyor Tambang (Juru Ukur Batas Tambang)",
+     "Mine Shift Supervisor (Pengawas Operasional/Supervisor Produksi)"
+    ]
+   },
+   "correct_answer": "Mine Plan Engineer (Insinyur Perencanaan Tambang)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam sebuah kegiatan pemetaan area prospek tambang emas, seorang murid magang diminta mengukur jarak rencana jalur jalan angkut (haul road) antara titik bor A dan titik bor B pada peta topografi. Setelah diukur menggunakan penggaris, jarak kedua titik tersebut di peta adalah 6 cm. Diketahui peta topografi yang digunakan memiliki skala angka 1:50.000. Berapa jarak sebenarnya antara titik bor A dan titik bor B?",
+   "options": {
+    "choices": [
+     "300 m",
+     "600 m",
+     "1.500 m",
+     "3.000 m",
+     "6.000 m"
+    ]
+   },
+   "correct_answer": "300 m",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sebuah komponen digambar menggunakan proyeksi orthogonal. Hasil pengamatan pada ketiga pandangan utama adalah sebagai berikut:\n\nPandangan Atas: Menunjukkan sebuah persegi besar dengan dua buah lingkaran konsentris (sepusat) di tengahnya. Lingkaran besar digambar dengan garis tebal kontinu, sedangkan lingkaran kecil digambar dengan garis putus-putus.\n\nPandangan Depan: Menunjukkan persegi panjang horizontal. Di bagian tengahnya terdapat dua garis putus-putus vertikal yang tidak menembus sampai bawah, melainkan berhenti pada sebuah garis horizontal putus-putus lainnya.\n\nPandangan Samping: Identik dengan pandangan depan.\n\n[pertanyaan]\n\nBerdasarkan hasil analisis proyeksi tersebut, manakah pernyataan yang tepat mengenai karakteristik fisik benda tersebut? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Benda tersebut memiliki lubang berbentuk silinder yang tidak tembus (blind hole) pada bagian dalamnya.",
+     "Terdapat fitur silindris (seperti bos atau poros) yang menonjol ke luar di permukaan atas benda.",
+     "Garis horizontal putus-putus pada pandangan depan menunjukkan kedalaman atau dasar dari lubang silinder tersebut.",
+     "Diameter luar dari fitur silindris tersebut lebih kecil dibandingkan lebar keseluruhan benda jika dilihat dari atas.",
+     "Seluruh fitur lingkaran pada benda tersebut akan terlihat sebagai garis kontinu jika benda dilihat dari arah bawah."
+    ]
+   },
+   "correct_answer": [
+    "Benda tersebut memiliki lubang berbentuk silinder yang tidak tembus (blind hole) pada bagian dalamnya.",
+    "Terdapat fitur silindris (seperti bos atau poros) yang menonjol ke luar di permukaan atas benda."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Perhatikan peta kontur berikut!\n\n[gambar: @@73759_51d02c560cada204e9e5c7e17b78cd51.png@@]\n\n[pertanyaan]\n\nBerdasarkan peta kontur tersebut, tentukan Benar atau Salah pernyataan berikut.",
+   "options": {
+    "statements": [
+     "Daerah utara memiliki lereng curam",
+     "Aliran sungai mengarah ke utara",
+     "Interval kontur adalah 25 meter"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Seorang geologist akan melakukan pengamatan singkapan batuan. Berdasarkan prosedur kerja geologi lapangan, tentukan apakah urutan prosedur berikut Benar atau Salah.",
+   "options": {
+    "statements": [
+     "Mencatat koordinat lokasi dengan GPS dilakukan sebelum membersihkan singkapan",
+     "Mengukur jurus dan kemiringan lapisan dilakukan sebelum mendeskripsikan ciri fisik batuan",
+     "Mendeskripsikan ciri fisik batuan dilakukan setelah mengambil sampel batuan"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan tiga skenario endapan bahan galian berikut:\n\n[gambar: @@71815_268568baee68b3e72403cf08720b6ac0.png@@]\n\n[pertanyaan]\n\nBerdasarkan karakteristik tersebut, manakah pernyataan yang BENAR mengenai metode penambangan yang paling tepat untuk masing-masing skenario? (Jawaban Lebih dari satu)",
+   "options": {
+    "choices": [
+     "Skenario 1 paling tepat ditambang dengan metode tambang terbuka (open pit) karena endapan dekat permukaan dan menyebar luas.",
+     "Skenario 2 paling tepat ditambang dengan metode tambang bawah tanah karena kedalaman >200 m dan rasio pengupasan tinggi.",
+     "Skenario 3 paling tepat ditambang dengan metode tambang terbuka (quarry) karena kedalaman masih memungkinkan untuk open pit.",
+     "Skenario 1 dan 2 sama-sama cocok ditambang dengan metode tambang bawah tanah karena bentuk endapannya tidak teratur.",
+     "Skenario 2 dan 3 lebih ekonomis jika ditambang dengan metode tambang terbuka karena rasio pengupasan masih di bawah 10:1."
+    ]
+   },
+   "correct_answer": "Skenario 1 paling tepat ditambang dengan metode tambang terbuka (open pit) karena endapan dekat permukaan dan menyebar luas.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

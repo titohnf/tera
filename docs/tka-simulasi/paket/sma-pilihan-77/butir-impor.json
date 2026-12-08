@@ -1,0 +1,130 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Busana. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_multi",
+   "prompt": "Sebuah perusahaan garmen akan memproduksi rok A-line secara massal menggunakan kain motif garis searah (directional fabric). Tim produksi membuat marker layout dengan kondisi sebagai berikut:\n\nBeberapa pola rok ditempatkan berlawanan arah serat (grain line)\n\nJarak antar pola cukup lebar sehingga menyisakan banyak ruang kosong\n\nPola ukuran kecil tidak dimanfaatkan untuk mengisi ruang sisa\n\nSusunan marker belum mempertimbangkan arah motif garis kain\n\nManajer produksi meminta perbaikan agar penggunaan bahan lebih efisien dan kualitas produk tetap terjaga.\n\n[pertanyaan]\n\nBerdasarkan kasus tersebut, pernyataan yang BENAR dari hasil analisis perbaikan marker layout adalah…(Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menyusun ulang pola agar seluruh grain line searah dengan arah serat kain",
+     "Menempatkan pola secara acak agar ruang kosong dapat terisi seluruhnya",
+     "Memanfaatkan potongan pola kecil untuk mengisi ruang kosong antar pola besar",
+     "Mengabaikan arah motif garis karena tidak mempengaruhi kualitas rok",
+     "Menata ulang posisi pola dengan teknik nesting untuk meningkatkan efisiensi bahan"
+    ]
+   },
+   "correct_answer": [
+    "Menyusun ulang pola agar seluruh grain line searah dengan arah serat kain",
+    "Menempatkan pola secara acak agar ruang kosong dapat terisi seluruhnya"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Prosedur memotong bahan (cutting) dalam pembuatan busana di Industri garmen perlu memperhatikan beberapa hal agar sesuai desain dan jenis bahannya. Pernyataan yang tepat dalam proses memotong bahan adalah ...",
+   "options": {
+    "choices": [
+     "Alat yang digunakan dalam proses memotong bahan hanya gunting kain",
+     "Straight knife digunakan untuk memotong kain dengan tumpukan sedikit serta cocok untuk pola rumit",
+     "Pemotongan bahan mengabaikan marker layout yang telah dibuat",
+     "Memotong bahan pada bagian kerah dan kelim secara massal bisa menggunakan die cutting",
+     "teknik memotong bahan dengan tumpukan yang tidak begitu tebal bisa menggunakan band knife"
+    ]
+   },
+   "correct_answer": "Alat yang digunakan dalam proses memotong bahan hanya gunting kain",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pembuatan lubang kancing kemeja pada busana bisa menggunakan mesin lubang kancing. Tetapi pada suatu keadaan mesin lubang kancing yang dimiliki rusak, maka kitab bisa menggunakan jahit tangan untuk itu. Tusuk yang tepat digunakan untuk membuat lubang kancing adalah tusuk…",
+   "options": {
+    "choices": [
+     "Rantai",
+     "Flannel",
+     "Feston",
+     "Feston berkepala",
+     "Jelujur ganda"
+    ]
+   },
+   "correct_answer": "Rantai",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Sebuah brand busana lokal mulai menerapkan konsep life cycle produk untuk mengurangi dampak lingkungan. Perusahaan tersebut melakukan beberapa kebijakan pada tahap produksi, distribusi, penggunaan, dan pasca-pakai produk.\n\n[pertanyaan]\n\nTentukan pernyataan berikut yang Benar dan yang Salah berdasarkan kasus di atas:",
+   "options": {
+    "statements": [
+     "Menggunakan bahan ramah lingkungan dan mudah didaur ulang merupakan bagian dari tahap produksi dalam life cycle",
+     "Mendesain produk fast fashion merupakan strategi yang sesuai dengan konsep life cycle",
+     "Memberikan layanan perbaikan (repair service) kepada konsumen membantu memperpanjang masa pakai produk"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perkembangan mode selalu berubah mengikuti zaman. Gaya berpakaian remaja saat ini banyak dipengaruhi oleh media sosial, desainer ternama, serta tren global. Namun, dalam memilih busana, seseorang tetap harus menyesuaikan dengan selera pribadi, bentuk tubuh, dan kebutuhan acara. Mode yang sedang tren belum tentu sesuai untuk semua orang. Oleh karena itu, penting memahami perbedaan antara gaya pribadi dan tren yang sedang populer.\n\n[pertanyaan]\n\nBerdasarkan bacaan tersebut, yang dimaksud dengan tren dalam dunia mode adalah …",
+   "options": {
+    "choices": [
+     "Gaya berpakaian yang tidak pernah berubah",
+     "Cara berpakaian yang hanya digunakan oleh desainer",
+     "Perkembangan gaya yang sedang populer pada waktu tertentu",
+     "Pakaian yang wajib digunakan oleh sekelompok anak remaja",
+     "Model busana yang tetap sepanjang masa"
+    ]
+   },
+   "correct_answer": "Gaya berpakaian yang tidak pernah berubah",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Perhatikan kasus di bawah ini:\nSeorang klien memesan gaun pesta (evening dress) model body fit dengan bahan satin stretch. Hasil pengukuran menunjukkan bahwa klien memiliki: lingkar dada lebih besar dari standar ukuran, bahu agak turun, pinggang kecil, dan pinggul proporsional. Setelah proses jahit awal (fitting pertama), ditemukan: bagian dada terlalu sempit, garis bahu jatuh ke belakang, namun bagian pinggang sudah sesuai.\n\n[pertanyaan]\n\nBerdasarkan kasus tersebut, maka pernyataan berikut yang benar yaitu… (Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Melakukan penyesuaian pola pada bagian kupnat dada untuk menambah ruang pada lingkar dada",
+     "Mengganti bahan satin stretch dengan kain katun agar lebih mudah dijahit",
+     "Menyesuaikan garis bahu pada pola agar sesuai dengan bentuk bahu klien",
+     "Mengurangi lingkar pinggang karena model busana body fit",
+     "Melakukan fitting ulang setelah revisi pola dan perbaikan konstruksi"
+    ]
+   },
+   "correct_answer": [
+    "Melakukan penyesuaian pola pada bagian kupnat dada untuk menambah ruang pada lingkar dada",
+    "Mengganti bahan satin stretch dengan kain katun agar lebih mudah dijahit"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

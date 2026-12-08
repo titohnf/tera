@@ -1,0 +1,130 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknik Jaringan Komputer dan Telekomunikasi. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Kasus:\nPada sebuah proyek pembangunan jaringan Fiber to the Home (FTTH), terdapat seorang personel yang bertugas merancang topologi jaringan, menentukan jalur kabel fiber optik, menghitung kebutuhan perangkat jaringan, serta membuat desain jaringan sebelum proses instalasi dilakukan. Berdasarkan skenario tugas tersebut, jenis profesi yang paling sesuai adalah …",
+   "options": {
+    "choices": [
+     "Teknisi instalasi fiber optik",
+     "Network planner / perencana jaringan",
+     "Teknisi pemeliharaan jaringan",
+     "Customer service layanan jaringan",
+     "Teknisi pengujian jaringan"
+    ]
+   },
+   "correct_answer": "Teknisi instalasi fiber optik",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Saat melakukan praktik instalasi sistem operasi Linux di VirtualBox, seorang siswa tidak sengaja mengatur alokasi dengan ukuran harddisk virtual yang sangat kecil. Akibatnya, proses instalasi gagal di tengah jalan karena muncul peringatan \"Installation failed: Insufficient disk space\" (Kapasitas media penyimpanan tidak mencukupi).\n\n[pertanyaan]\n\nLangkah penanganan yang paling tepat untuk diterapkan oleh siswa tersebut agar dapat mengulang proses instalasi dengan sukses adalah...",
+   "options": {
+    "choices": [
+     "Menghapus mesin virtual lalu membuat ulang mesin virtual baru dengan memperbesar alokasi kapasitas harddisk virtualnya.",
+     "Mengubah pengaturan jenis jaringan (Network Adapter) dari mode NAT menjadi Bridged Adapter.",
+     "Memilih menu Settings kemudian System, lalu menaikkan alokasi jumlah Core Processor (CPU) menjadi maksimal.",
+     "Mengubah format file installer Linux yang semula .iso menjadi file .exe melalui sistem operasi utama.",
+     "Mengklik tombol \"Refresh\" secara berulang-ulang pada jendela instalasi Linux sampai proses melompati peringatan tersebut."
+    ]
+   },
+   "correct_answer": "Menghapus mesin virtual lalu membuat ulang mesin virtual baru dengan memperbesar alokasi kapasitas harddisk virtualnya.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Dalam pekerjaan instalasi jaringan di ruangan tertutup, kabel-kabel berserakan di lantai dan peralatan tidak tertata sehingga berpotensi menyebabkan tersandung dan kecelakaan kerja. Berdasarkan kondisi tersebut, tentukan pernyataan berikut Benar atau Salah.",
+   "options": {
+    "statements": [
+     "Menata kabel menggunakan cable management agar tidak berserakan di area kerja",
+     "Melepas kabel dan menyeting ulang kabel dengan yang baru",
+     "Menjaga area kerja tetap rapi untuk mengurangi risiko kecelakaan"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang teknisi jaringan melakukan pengujian kualitas jaringan menggunakan Optical Time Domain Reflectometer (OTDR) pada jaringan yang digunakan untuk menghubungkan kantor pusat dengan beberapa gedung lain yang berjarak beberapa kilometer. Media transmisi yang digunakan pada jaringan tersebut adalah fiber optik.\n\n[pertanyaan]\n\nPenjelasan yang tepat mengenai karakteristik media transmisi fiber optik adalah …",
+   "options": {
+    "choices": [
+     "Menggunakan sinyal listrik melalui kabel tembaga dan memiliki jarak transmisi yang pendek",
+     "Menggunakan gelombang radio di udara sehingga mudah terpengaruh interferensi elektromagnetik",
+     "Menggunakan cahaya sebagai media transmisi data sehingga mampu mentransmisikan data berkecepatan tinggi dan jarak jauh",
+     "Menggunakan kabel koaksial dengan bandwidth terbatas untuk jaringan lokal",
+     "Menggunakan sinyal analog yang mudah terpengaruh gangguan listrik dari lingkungan sekitar"
+    ]
+   },
+   "correct_answer": "Menggunakan sinyal listrik melalui kabel tembaga dan memiliki jarak transmisi yang pendek",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Pada kegiatan pengujian jaringan fiber optik menggunakan Optical Power Meter (OPM) dan Light Source, teknisi memperoleh hasil pengukuran daya optik yang berubah-ubah dan tidak stabil, serta tidak sesuai dengan spesifikasi desain link budget.\nKondisi lapangan menunjukkan:\n\nJalur fiber sudah tersambung dengan benar\n\nPengukuran dilakukan tanpa pembersihan konektor\n\nTidak ada verifikasi panjang gelombang Light Source\n\nKoneksi antar perangkat dilakukan secara cepat tanpa pengecekan ulang\n\n[pertanyaan]\n\nSesuai prosedur kerja (SOP) pengukuran daya optik, tindakan yang harus diterapkan untuk memperoleh hasil pengukuran yang akurat adalah … (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Memastikan konektor dibersihkan sebelum pengukuran dilakukan.",
+     "Menggunakan Light Source dengan panjang gelombang sesuai standar pengujian.",
+     "Mengabaikan kondisi konektor karena tidak mempengaruhi hasil.",
+     "Menghubungkan OPM tanpa kalibrasi awal.",
+     "Memastikan koneksi antar perangkat terpasang dengan baik."
+    ]
+   },
+   "correct_answer": [
+    "Memastikan konektor dibersihkan sebelum pengukuran dilakukan.",
+    "Menggunakan Light Source dengan panjang gelombang sesuai standar pengujian."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Pada proyek instalasi jaringan FTTH di area perumahan, teknisi melakukan penarikan kabel dari ODP ke rumah pelanggan melalui jalur udara. Kondisi lapangan menunjukkan:\n\nJalur melewati tiang dengan ketinggian ±6–8 meter\n\nCuaca panas dan berangin\n\nTeknisi harus melakukan penarikan kabel dan pengikatan di tiang\n\nTerdapat risiko jatuh dan kerusakan kabel akibat penanganan yang tidak sesuai\n\n[pertanyaan]\n\nSesuai standar instalasi FTTH dan keselamatan kerja (K3LH), tindakan yang harus diterapkan agar instalasi aman dan hasil jaringan optimal adalah … (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menggunakan kabel drop fiber single-mode sesuai standar FTTH",
+     "Menggunakan APD berupa helm, safety harness, dan sepatu safety",
+     "Menarik kabel tanpa memperhatikan standar radius bending",
+     "Menggunakan kabel indoor untuk instalasi luar ruangan",
+     "Menggunakan sarung tangan kerja saat handling kabel"
+    ]
+   },
+   "correct_answer": [
+    "Menggunakan kabel drop fiber single-mode sesuai standar FTTH",
+    "Menggunakan APD berupa helm, safety harness, dan sepatu safety"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

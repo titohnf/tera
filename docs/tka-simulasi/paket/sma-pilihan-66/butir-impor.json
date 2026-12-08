@@ -1,0 +1,140 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Akuntansi dan Keuangan Lembaga. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang manajer menggunakan laporan akuntansi untuk merencanakan dan mengendalikan kegiatan operasional perusahaan, serta laporan tersebut disusun secara konsisten dari tahun ke tahun. Pernyataan tersebut menunjukkan penerapan cabang akuntansi dan prinsip dasar akuntansi yaitu …",
+   "options": {
+    "choices": [
+     "Akuntansi keuangan dan prinsip objektivitas",
+     "Akuntansi manajemen dan prinsip konsistensi",
+     "Akuntansi pemerintahan dan prinsip periode akuntansi",
+     "Akuntansi biaya dan prinsip konservatisme",
+     "Akuntansi perpajakan dan prinsip materialitas"
+    ]
+   },
+   "correct_answer": "Akuntansi keuangan dan prinsip objektivitas",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Perhatikan data laporan keuangan perusahaan jasa laundry “Ghanim Clean” per 31 Desember 2025 berikut:\n\nPendapatan jasa : Rp15.000.000\n\nBeban gaji : Rp5.000.000\n\nBeban sewa : Rp2.000.000\n\nBeban listrik : Rp1.000.000\n\nModal awal : Rp10.000.000\n\nPrive : Rp2.000.00\n\n[pertanyaan]\n\nBerdasarkan data tersebut, tentukan pernyataan yang benar berikut ini! (Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Laba bersih perusahaan sebesar Rp7.000.000",
+     "Total beban perusahaan sebesar Rp8.000.000",
+     "Modal akhir perusahaan sebesar Rp17.000.000",
+     "Laba bersih dihitung dari pendapatan dikurangi prive",
+     "Modal akhir = modal awal + laba bersih – prive"
+    ]
+   },
+   "correct_answer": [
+    "Laba bersih perusahaan sebesar Rp7.000.000",
+    "Total beban perusahaan sebesar Rp8.000.000"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam etika profesi akuntansi, objektivitas merupakan salah satu prinsip yang harus dimiliki oleh seorang karyawan. Objektivitas dalam pengambilan keputusan berarti ….",
+   "options": {
+    "choices": [
+     "Tidak memihak dan bebas dari konflik kepentingan",
+     "Bersikap jujur, tegas, dan berani dalam bertindak",
+     "Menjaga kerahasiaan data dan informasi klien",
+     "Menjamin kualitas pekerjaan dan kepercayaan publik",
+     "Mempertahankan pengetahuan dan keahlian profesional"
+    ]
+   },
+   "correct_answer": "Tidak memihak dan bebas dari konflik kepentingan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Kelangkaan minyak goreng bersubsidi di Indonesia disebabkan oleh tingginya permintaan masyarakat karena harganya terjangkau sementara pasokan terhambat akibat adanya penurunan kuota Domestic Market Obligation (DMO).\nBerdasarkan wacana di atas, tentukan Benar atau Salah dari pernyataan berikut:",
+   "options": {
+    "statements": [
+     "Tergerusnya daya beli masyarakat, khususnya bagi pelaku UMKM kuliner yang biaya produksinya meningkat tajam",
+     "Rantai distribusi menjadi lebih pendek dan efisien karena produsen langsung menjual ke konsumen akhir untuk menghindari biaya biaya perantara",
+     "Terjadinya praktik spekulan dan penimbunan barang oleh oknum distributor untuk mendapatkan keuntungan lebih besar saat harga barang naik"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Bank Sejahtera Mandiri melihat adanya tren kebutuhan modal kerja yang tinggi dari sektor UMKM di daerahnya. Di sisi lain, Masyarakat sekitar memiliki Tingkat simpanan yang tinggi tapi belum maksimal dalam berinvestasi. Bank Sejahtera Mandiri kemudian menghimpun dana melalui produk “Deposito Berjangka” dan “Tabungan Pendidikan” dengan bunga yang menarik. Dana yang dihimpun tersebut akan disalurkan Kembali dalam bentuk “Kredit Usaha Rakyat (KUR)” kepada UMKM sektor produktif untuk meningkatkan kapasitas produksi mereka.\n\n[pertanyaan]\n\nBerdasarkan kasus diatas, tentukan pernyataan di bawah ini BENAR atau SALAH dengan menganalisis peran Bank Sejahtera Mandiri.",
+   "options": {
+    "statements": [
+     "Penerbitan produk “Tabungan Pendidikan” dan “Deposito Berjangka” oleh Bank Sejahtera Mandiri merupakan fungsi utama bank dalam menciptakan uang giral secara primer untuk meningkatkan jumlah uang beredar di Masyarakat.",
+     "Tindakan Bank Sejahtera Mandiri menghimpun dana dari masyarakat (tabungan/deposito) dan menyalurkan kembali sebagai kredit (KUR) menunjukkan peran bank sebagai lembaga perantara (financial intermediary) yang mengatasi mismatch kebutuhan antara unit surplus dan unit defisit",
+     "Bank Sejahtera Mandiri bertindak sebagai asymmetric information manager dengan meminimumkan risiko bagi penabung (nasabah) dan mengambil risiko kredit dari UMKM, yang merupakan fungsi intermediasi berisiko"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Perhatikan tabel berikut pada program pengolah angka berikut ini: (misalnya Excel):\n\n[gambar: @@86854_cf6622515e62e76c234745561c74b82e.png@@]\n\n[pertanyaan]\n\nTentukan pernyataan yang BENAR untuk menghitung sel D2! (Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "=B2*C2",
+     "=PRODUCT(B2,C2)",
+     "=B2+C2",
+     "=SUM(B2:C2)",
+     "=C2*B2"
+    ]
+   },
+   "correct_answer": [
+    "=B2*C2",
+    "=PRODUCT(B2,C2)"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Agribisnis Ternak. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "statement_grid",
+   "prompt": "Seorang petani ingin meningkatkan produktivitas tanaman dilahannya. Ia menggunakan benih varietas unggul yang memiliki potensi hasil tinggi dan ketahanan terhadap beberapa hama serta penyakit. Namun, kondisi lingkungan seperti kesuburan tanah, ketersediaan air, iklim, dan teknik budidaya juga mempengaruhi hasil akhir tanaman. Berdasarkan kondisi tersebut, tentukan Benar atau Salah pada pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Sifat bawaan suatu tanaman menentukan potensi hasil maksimal yang dapat dicapai, meskipun lingkungan tidak mendukung",
+     "Penggunaan benih unggul adalah salah satu cara untuk meningkatkan hasil produksi dengan memanfaatkan sifat bawaan tanaman yang lebih baik",
+     "Sifat ketahanan terhadap hama dan penyakit pada tanaman sepenuhnya dipengaruhi oleh faktor lingkungan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Petani di daerah pegunungan X semula dikenal sebagai petani sayuran yang masih menerapkan sistem pertanian tumpang sari dan terasering, namun mereka berpindah menjadi petani yang hanya menanam kentang saja. Untuk memudahkan petani, pengolahan lahan dan pemanenan dilakukan menggunakan mesin, tidak lagi menggunakan sistem terasering.\n\n[pertanyaan]\n\nBerdasarkan kasus diatas, dampak negatif utama mungkin terjadi jika sistem tumpang sari dan terasering ditinggalkan adalah…",
+   "options": {
+    "choices": [
+     "Hasil panen menjadi kurang beragam meskipun harga jual ke pabrik lebih tinggi",
+     "Petani lebih memilih menggunakan mesin pertanian modern karena lahan menjadi rata",
+     "Meningkatnya resiko erosi tanah, longsor, hilangnya kesuburan tanah dan berkurangnya keanekaragaman hayati",
+     "Petani harus mengeluarkan biaya produksi lebih besar untuk membeli BBM karena menggunakan mesin",
+     "Petani lebih sulit mendapatkan bantuan bibit dari pemerintah karena semua memerlukan bibit yang sama"
+    ]
+   },
+   "correct_answer": "Hasil panen menjadi kurang beragam meskipun harga jual ke pabrik lebih tinggi",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Kelompok tani “Tani Maju” mengelola lahan seluas 2 hektar dengan komoditas sayuran. Dalam satu musim tanam, mereka menghasilkan limbah pertanian sekitar 1 ton (daun, batang, dan sisa panen).\nAwalnya limbah tersebut dibakar, namun setelah mendapat pelatihan, mereka mulai mengolah limbah menjadi kompos dan POC (Pupuk Organik Cair). Selain itu, sebagian petani mulai menggunakan teknologi modern seperti irigasi tetes, tetapi tetap mempertahankan beberapa teknik konvensional seperti penggunaan pupuk kandang.\nHasilnya:\n\nBiaya pupuk kimia turun 30%\n\nProduksi meningkat 15%\n\nKualitas tanah menjadi lebih baik\n\n[pertanyaan]\n\nBerdasarkan data di atas, tentukan pernyataan yang benar berikut ini! (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Teknologi modern dapat meningkatkan efisiensi produksi tanaman dibandingkan teknologi konvensional",
+     "Pengolahan limbah pertanian menjadi kompos dan POC merupakan inovasi pengelolaan limbah",
+     "Teknologi modern selalu menggantikan seluruh praktik konvensional tanpa perlu kombinasi",
+     "Pengelolaan limbah pertanian dapat mendukung keberlanjutan lingkungan",
+     "Teknologi konvensional mempunyai peran yang sama besar dengan teknologi modern khususnya efisiensi waktu"
+    ]
+   },
+   "correct_answer": [
+    "Teknologi modern dapat meningkatkan efisiensi produksi tanaman dibandingkan teknologi konvensional",
+    "Pengolahan limbah pertanian menjadi kompos dan POC merupakan inovasi pengelolaan limbah"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Secara umum benih akan segera berkecambah jika disemai pada media yang sesuai. Namun, saat praktik penanaman pala, terdapat beberapa benih pala yang tidak mau berkecambah dan melewati batas waktu yang ditetapkan. Dari kasus di atas, perlakuan mekanis apa yang harus dilakukan agar mempercepat perkecambahan ….",
+   "options": {
+    "choices": [
+     "Mengikir",
+     "Merendam dengan ZPT",
+     "Memberikan pestisida",
+     "Merendam dengan air panas",
+     "Memberikan urea"
+    ]
+   },
+   "correct_answer": "Mengikir",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Pada suatu wilayah persawahan seluas 10 hektar, produksi padi menurun dari 6 ton/ha menjadi 3 ton/ha akibat serangan wereng cokelat. Berdasarkan keterkaitan faktor biotik, tentukan pernyataan yang benar berikut ini! (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Penggunaan pestisida yang membunuh predator alami wereng",
+     "Penanaman padi varietas unggul secara terus-menerus (monokultur)",
+     "Peningkatan populasi burung elang di sekitar sawah",
+     "Kurangnya keberadaan tanaman refugia di pematang sawah",
+     "Penggunaan pupuk nitrogen yang berlebihan"
+    ]
+   },
+   "correct_answer": [
+    "Penggunaan pestisida yang membunuh predator alami wereng",
+    "Penanaman padi varietas unggul secara terus-menerus (monokultur)"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Berikut merupakan pernyataan tentang cara mencangkok\n\nPilih dahan\n\nKeratlah kulit dahan dengan pisau.\n\nKeringkan bagian dahan yang telah dikupas.\n\nSayatlah kulit dahan secara melingkar.\n\nMasukkan tanah basah ke dalam pembungkus\n\nBungkuslah dahan yang telah terkelupas dengan plastik\n\nRapikan sehingga dahan yang terkelupas tertutup tanah seluruhnya\n\n[pertanyaan]\n\nUrutkanlah tahapan-tahapan mencangkok yang benar!",
+   "options": {
+    "choices": [
+     "1-2-4-3-6-5-7",
+     "1-2-3-4-5-6-7",
+     "1-4-3-2-5-7-6",
+     "1-2-4-3-6-5-7 (pilihan kembar di sumber)",
+     "1-4-2-3-6-5-7"
+    ]
+   },
+   "correct_answer": "1-2-4-3-6-5-7",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

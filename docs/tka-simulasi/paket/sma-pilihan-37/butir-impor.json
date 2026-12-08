@@ -1,0 +1,130 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknik Elektronika. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam industri elektronika, pengendalian limbah (waste control) merupakan bagian penting dari industri. Manakah pernyataan berikut yang paling tepat menjelaskan konsep pengendalian limbah dalam industri elektronika?",
+   "options": {
+    "choices": [
+     "Proses menghitung nilai limbah elektronik dalam kegiatan pengelolaan lingkungan.",
+     "Upaya mengurangi, mengelola, dan memproses limbah agar tidak mencemari lingkungan.",
+     "Kegiatan mempercepat pembuangan limbah agar tidak mengganggu proses produksi.",
+     "Proses merancang alat elektronik dengan biaya produksi dan hasil limbah yang paling rendah.",
+     "Upaya meningkatkan jumlah limbah elektronik dalam rangka efisiensi dan optimalisasi produksi."
+    ]
+   },
+   "correct_answer": "Proses menghitung nilai limbah elektronik dalam kegiatan pengelolaan lingkungan.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah resistor memiliki kode warna: Merah – Ungu – Coklat – Emas.\n\nBerdasarkan kode warna tersebut, nilai hambatan resistor adalah…",
+   "options": {
+    "choices": [
+     "27 Ω ±5%",
+     "270 Ω ±5%",
+     "2,7 kΩ ±5%",
+     "2700 Ω ±10%",
+     "27 kΩ ±10%"
+    ]
+   },
+   "correct_answer": "27 Ω ±5%",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Dalam kegiatan praktik perakitan rangkaian penguat audio di bengkel elektronika, terdapat serangkaian tindakan penataan area kerja yang perlu dilakukan sebelum meninggalkan ruangan.\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Menyortir dan memisahkan alat yang masih digunakan dan tidak digunakan merupakan bagian dari prinsip Ringkas",
+     "Menumpuk komponen elektronika di atas meja agar mudah diambil termasuk prinsip Rapi",
+     "Membersihkan area kerja setelah praktik merupakan bagian dari prinsip Resik"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang teknisi sedang memperbaiki sebuah pemanas listrik sederhana. Ia mengukur resistansi elemen pemanas dan mendapatkan nilai 10 Ω. Kemudian ia mengalirkan arus sebesar 2 A melalui elemen pemanas tersebut dilanjutkan dengan melakukan pengukuran tegangan. Berdasarkan Hukum Ohm, berapakah tegangan yang seharusnya muncul pada elemen pemanas?",
+   "options": {
+    "choices": [
+     "5 V",
+     "10 V",
+     "20 V",
+     "30 V",
+     "40 V"
+    ]
+   },
+   "correct_answer": "5 V",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang murid mengukur frekuensi mengukur sinyal AC menggunakan osiloskop, namun tampilan gelombang terlihat tidak stabil dan terus bergerak ke samping, kemungkinan penyebabnya adalah… (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menyesuaikan pengaturan trigger agar sinkron dengan sinyal",
+     "Pengaturan posisi hold off pada bagian trigger kurang tepat",
+     "Mengubah pengaturan level trigger hingga tampilan stabil",
+     "Mengaktifkan mode sweep/time base dengan benar",
+     "Pemilihan sumber sinkronisasi trigger internal yang keliru"
+    ]
+   },
+   "correct_answer": [
+    "Menyesuaikan pengaturan trigger agar sinkron dengan sinyal",
+    "Pengaturan posisi hold off pada bagian trigger kurang tepat"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sebuah sistem alarm rumah menggunakan dua sensor, yaitu sensor pintu (A) dan sensor jendela (B). Alarm akan berbunyi jika salah satu atau kedua sensor aktif.\nPernyataan yang sesuai dengan sistem tersebut adalah…\n(Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menggunakan gerbang OR",
+     "Menggunakan gerbang AND",
+     "Jika A = 1 atau B = 0, Output = 0",
+     "Jika A = 1 atau B = 1, Output = 1",
+     "Jika A = 0 dan B = 0, Output = 0"
+    ]
+   },
+   "correct_answer": [
+    "Menggunakan gerbang OR",
+    "Menggunakan gerbang AND"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknik Kimia Industri. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam industri manufaktur pembuatan amonia (NH_3), seluruh tahapan produksi harus disusun secara sistematis guna menjamin efisiensi proses dan kualitas produk akhir. Manakah urutan berikut yang paling tepat dalam menggambarkan alur proses bisnis produksi pada industri kimia tersebut?",
+   "options": {
+    "choices": [
+     "Pemasaran → Pengadaan bahan baku → Reaksi sintesis → Pengemasan",
+     "Persiapan bahan baku → Reaksi sintesis → Pemisahan/Pemurnian → Penyimpanan & Distribusi",
+     "Pemurnian produk → Pengadaan katalis → Penjualan → Penanganan limbah",
+     "Reaksi kimia → Pembersihan area kerja → Persiapan bahan baku → Distribusi",
+     "Pengemasan → Reaksi sintesis → Pengadaan bahan baku → Pemasaran"
+    ]
+   },
+   "correct_answer": "Pemasaran → Pengadaan bahan baku → Reaksi sintesis → Pengemasan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah perusahaan industri kimia sedang melakukan pengembangan produk kemasan plastik berbasis polimer baru. Dalam analisis Life Cycle Assessment (LCA) atau siklus hidup produk, ditemukan bahwa tahap ekstraksi bahan baku fosil dan tahap akhir masa pakai (end-of-life) melalui pembakaran sampah (incineration) memberikan kontribusi emisi karbon terbesar yang memperburuk perubahan iklim.\n\n[pertanyaan]\n\nBerdasarkan isu tersebut, manakah strategi pengembangan produk yang paling tepat untuk meminimalkan dampak terhadap perubahan iklim di sepanjang siklus hidupnya?",
+   "options": {
+    "choices": [
+     "Meningkatkan volume produksi pada tahap pertumbuhan (growth) untuk menurunkan harga jual tanpa mengubah komposisi bahan baku.",
+     "Mengalihkan bahan baku fosil ke polimer berbasis biomassa (bio-based) dan merancang produk agar dapat didaur ulang secara mekanik maupun kimia.",
+     "Memperpanjang tahap kedewasaan (maturity) produk dengan menambah varian warna pada kemasan plastik yang sulit dipisahkan saat proses daur ulang.",
+     "Mengurangi penggunaan energi pada tahap distribusi, namun proses manufaktur tetap menggunakan energi tinggi dari batubara.",
+     "Menghentikan pengembangan produk baru dan beralih menggunakan kemasan kertas sekali pakai sehingga tidak perlu mempertimbangkan jejak air dalam proses produksinya."
+    ]
+   },
+   "correct_answer": "Meningkatkan volume produksi pada tahap pertumbuhan (growth) untuk menurunkan harga jual tanpa mengubah komposisi bahan baku.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Dalam persiapan pembuatan media Skim Milk Agar (SMA) di laboratorium, seorang praktikan harus menyiapkan alat dan bahan secara sistematis. Prosedur dimulai dengan mencuci bersih peralatan gelas, menyiapkan larutan susu skim secara terpisah dari larutan agar, serta menentukan metode sterilisasi yang tidak merusak kandungan nutrisi. Mengingat sifat protein susu yang termolabil (sensitif terhadap panas), kesalahan dalam pemilihan teknik sterilisasi dapat menyebabkan koagulasi (penggumpalan) atau caramelization.\n\n[pertanyaan]\n\nBerdasarkan prosedur penyiapan tersebut, tentukan apakah pernyataan mengenai teknik sterilisasi berikut ini Benar atau Salah!",
+   "options": {
+    "statements": [
+     "Teknik Tyndalisasi (pemanasan uap 100°C selama 30 menit dalam 3 hari berturut-turut) dapat diaplikasikan pada media susu untuk membunuh sel vegetatif dan spora tanpa merusak struktur protein secara ekstrem.",
+     "Sterilisasi alat gelas (erlenmeyer dan cawan petri) yang digunakan dalam pembuatan media ini paling tepat dilakukan menggunakan oven pada suhu 170°C selama 2 jam sebelum media dimasukkan.",
+     "Penggunaan autoklaf pada suhu 121°C selama 15 menit adalah metode tercepat dan paling aman untuk mensterilkan larutan susu karena tekanan tinggi dapat mencegah terjadinya denaturasi protein."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Dalam praktikum mikrobiologi industri, seorang murid melakukan isolasi bakteri menggunakan metode tuang (pour plate). Setelah proses sterilisasi media menggunakan autoklaf, siswa tersebut langsung menuangkan media agar ke dalam cawan petri yang telah berisi sampel (inokulum) saat suhu media masih berada di atas 60°C.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, tentukan apakah pernyataan-pernyataan berikut Benar atau Salah terkait kemungkinan hasil yang akan diperoleh.",
+   "options": {
+    "statements": [
+     "Jumlah koloni yang tumbuh akan sangat sedikit atau bahkan tidak ada karena sel bakteri mengalami kematian akibat paparan suhu yang terlalu tinggi.",
+     "Bakteri akan tumbuh lebih cepat dan membentuk koloni yang lebih besar karena suhu media yang hangat menstimulasi metabolisme mikroba secara ekstrem.",
+     "Media agar tetap akan memadat saat mencapai suhu ruang, namun efektivitas isolasi bakteri tersebut dianggap gagal karena faktor biotik yang rusak."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sebuah pabrik asam sulfat (H_2SO_4) menggunakan metode Proses Kontak dengan bahan baku belerang (S) murni. Dalam operasionalnya, pabrik tersebut menghadapi beberapa tantangan teknis: unit pembakaran belerang menghasilkan gas buang yang berbau menyengat, terjadi penurunan efisiensi pada reaktor oksidasi katalitik V_2O_5 akibat suhu yang tidak terkontrol, serta adanya laporan warga mengenai fenomena korosi yang lebih cepat pada bangunan seng di sekitar pabrik setelah turun hujan. Tim lingkungan hidup perusahaan juga sedang meninjau sistem penyerapan (absorber) untuk memastikan gas SO_3 terserap sempurna ke dalam H_2SO_4 pekat. Berdasarkan studi kasus tersebut, manakah analisis yang tepat mengenai proses kimia dan dampaknya bagi lingkungan? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Bau menyengat dari gas buang merupakan indikasi adanya gas Belerang Dioksida (SO_2) yang terlepas ke udara, yang secara kimiawi dapat bereaksi dengan uap air di atmosfer membentuk hujan asam.",
+     "Kerusakan bangunan seng di sekitar pabrik disebabkan oleh reaksi antara logam seng dengan air hujan yang bersifat asam, menghasilkan garam sulfat dan gas hidrogen melalui proses korosi.",
+     "Gas SO_3 hasil oksidasi harus diserap langsung ke dalam air murni (bukan asam pekat) untuk mencegah terbentuknya kabut asam sulfat yang sulit dikondensasi dan berbahaya bagi kesehatan pernapasan.",
+     "Penurunan efisiensi pada reaktor oksidasi dapat memicu peningkatan emisi gas SO_2 ke lingkungan karena reaksi pembentukan SO_3 bersifat eksoterm yang memerlukan kontrol suhu agar kesetimbangan tidak bergeser ke arah reaktan.",
+     "Gas Karbon Monoksida (CO) adalah produk sampingan utama dari proses pembakaran belerang yang menyebabkan pengikatan hemoglobin dalam darah pekerja di area reaktor."
+    ]
+   },
+   "correct_answer": [
+    "Bau menyengat dari gas buang merupakan indikasi adanya gas Belerang Dioksida (SO_2) yang terlepas ke udara, yang secara kimiawi dapat bereaksi dengan uap air di atmosfer membentuk hujan asam.",
+    "Kerusakan bangunan seng di sekitar pabrik disebabkan oleh reaksi antara logam seng dengan air hujan yang bersifat asam, menghasilkan garam sulfat dan gas hidrogen melalui proses korosi."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Dalam sebuah unit pemurnian logam di industri, sebuah sel elektrolisis digunakan untuk memurnikan tembaga kotor (anode) menjadi tembaga murni (katode) menggunakan larutan CuSO_4. Di dalam tembaga kotor tersebut, terdapat pengotor berupa logam Perak (Ag) dan Besi (Fe).\n\nData Potensial Reduksi Standar (E°):\n\nFe^2+(aq) + 2e- → Fe(s) E°=-0,44 V\n\nCu^2+(aq) + 2e- → Cu(s) E°=+0,34 V\n\nAg+(aq) + e- → Ag(s) E°=+0,80 V\n\nAgar proses pemurnian berjalan efisien dan menghasilkan tembaga dengan kemurnian tinggi di katode, analisislah pernyataan-pernyataan berikut dan pilihlah semua jawaban yang benar! (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Logam Besi (Fe) dari tembaga kotor akan ikut teroksidasi menjadi ion Fe^2+ di anode karena memiliki potensial reduksi yang lebih negatif daripada tembaga.",
+     "Logam Perak (Ag) akan teroksidasi di anode dan mengotori lapisan tembaga murni di katode jika tegangan sel dinaikkan terlalu tinggi",
+     "Lumpur anode yang mengendap di dasar sel kemungkinan besar mengandung logam Perak (Ag) karena Perak lebih sulit teroksidasi dibandingkan Tembaga.",
+     "Ion Fe^2+ yang berada di dalam larutan tidak akan mengendap di katode selama konsentrasi ion Cu^2+ masih mencukupi, karena Cu2+ lebih mudah tereduksi.",
+     "Untuk meningkatkan efisiensi energi, tegangan luar yang diberikan harus diatur serendah mungkin namun tetap berada di atas ambang batas oksidasi tembaga dan besi secara bersamaan."
+    ]
+   },
+   "correct_answer": [
+    "Logam Besi (Fe) dari tembaga kotor akan ikut teroksidasi menjadi ion Fe^2+ di anode karena memiliki potensial reduksi yang lebih negatif daripada tembaga.",
+    "Logam Perak (Ag) akan teroksidasi di anode dan mengotori lapisan tembaga murni di katode jika tegangan sel dinaikkan terlalu tinggi"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

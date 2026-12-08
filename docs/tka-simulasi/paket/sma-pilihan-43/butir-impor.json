@@ -1,0 +1,127 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknik Ketenagalistrikan. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan diagram alur sistem tenaga listrik berikut!\n\n[gambar: @@84809_a7f389201b5f611a714c5b4c7fd5ab59.png@@]\n\n[pertanyaan]\n\nKomponen yang tepat untuk mengisi bagian [?] pada gambar tersebut sehingga sistem tenaga listrik dapat menyalurkan energi ke konsumen adalah ....",
+   "options": {
+    "choices": [
+     "Generator sinkron yang mengubah energi mekanik menjadi energi listrik",
+     "Gardu Induk (GI) dengan transformator step-down 500 kV/20 kV",
+     "Saluran Udara Tegangan Menengah (SUTM) 20 kV",
+     "Kapasitor bank untuk perbaikan faktor daya",
+     "Panel distribusi tegangan rendah 380 V"
+    ]
+   },
+   "correct_answer": "Generator sinkron yang mengubah energi mekanik menjadi energi listrik",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Sebuah perusahaan distribusi listrik sedang merancang sistem smart grid untuk meningkatkan efisiensi pengelolaan energi. Tim teknis mempertimbangkan penggunaan berbagai teknologi Industri 4.0. Berdasarkan konsep smart grid dan Industri 4.0, tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "SCADA (Supervisory Control and Data Acquisition) digunakan untuk pemantauan dan kendali sistem distribusi listrik secara real-time dari pusat kendali.",
+     "IoT (Internet of Things) pada smart grid memungkinkan perangkat listrik pelanggan terhubung dan berkomunikasi dengan sistem distribusi untuk pengelolaan beban.",
+     "Smart meter hanya berfungsi sebagai pengganti kWh meter konvensional tanpa kemampuan komunikasi dua arah dengan perusahaan listrik."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sebuah rangkaian DC terdiri dari sumber tegangan 12 V, R₁ = 4 Ω yang tersusun seri, serta R₂ = 6 Ω dan R₃ = 6 Ω yang tersusun paralel satu sama lain (dan keduanya seri terhadap R₁).\n\nManakah pernyataan-pernyataan berikut yang tepat mengenai rangkaian tersebut? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Hambatan pengganti R₂ dan R₃ yang tersusun paralel adalah 3 Ω",
+     "Hambatan total rangkaian adalah 7 Ω",
+     "Arus total yang mengalir dari sumber adalah ± 1,71 A",
+     "Tegangan pada R₂ lebih besar dari tegangan pada R₁",
+     "Arus yang mengalir melalui R₂ dan R₃ adalah sama besar"
+    ]
+   },
+   "correct_answer": [
+    "Hambatan pengganti R₂ dan R₃ yang tersusun paralel adalah 3 Ω",
+    "Hambatan total rangkaian adalah 7 Ω"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah rangkaian seri AC terdiri dari resistor R = 30 Ω dan reaktansi induktif XL = 40 Ω. Rangkaian tersebut dihubungkan ke sumber tegangan AC 220 V, 50 Hz.\n\n[gambar: @@27468_352427bee3a9a2acbaa527eff674c935.png@@]\n\n[pertanyaan]\n\nBesar impedansi total (Z) rangkaian tersebut adalah ....",
+   "options": {
+    "choices": [
+     "10 Ω",
+     "35 Ω",
+     "50 Ω",
+     "70 Ω",
+     "100 Ω"
+    ]
+   },
+   "correct_answer": "10 Ω",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang teknisi akan mengukur hambatan tanah untuk menguji sistem grounding pada instalasi listrik. Alat ukur yang digunakan teknisi tersebut adalah …",
+   "options": {
+    "choices": [
+     "Mega Ohm meter",
+     "Multimeter",
+     "clamp meter",
+     "insulation tester",
+     "earth tester"
+    ]
+   },
+   "correct_answer": "Mega Ohm meter",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan gambar.\n\n[gambar: @@67575_7ed0bafe0d5fa33eab5899da47b9750c.png@@]\n\nGambar diatas adalah diagram garis tunggal, pada gambar tersebut terdapat beberapa beban listrik berupa lampu pijar. Lampu yang terpasang paralel memiliki daya berbeda, lampu 1 mempunyai daya lebih besar dibanding lampu 2. Terdapat 3 bagian sisi kabel yang ditandai huruf A, B, dan C. Jika kondisi semua lampu menyala, maka dapat diuraikan beberapa pernyataan, yaitu :\n\nKabel bagian A akan terlewati arus dari penjumlahan B dan C\n\nKabel bagian C melewatkan arus lebih kecil daripada bagian A dan B\n\nKabel bagian B memiliki besar arus yang sama dengan bagian A\n\nKedua lampu tidak dapat dimatikan dari sebuah saklar tunggal\n\n[pertanyaan]\n\nPernyataan yang tepat berdasarkan penjelasan dan gambar yang disajikan adalah ....",
+   "options": {
+    "choices": [
+     "1 dan 2",
+     "2 dan 3",
+     "1 dan 3",
+     "3 dan 4",
+     "1 dan 4"
+    ]
+   },
+   "correct_answer": "1 dan 2",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

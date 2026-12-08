@@ -1,0 +1,147 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknik Perminyakan. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "statement_grid",
+   "prompt": "Sebuah usaha jasa perawatan pompa dan tangki penyimpanan BBM di industri migas mengalami persaingan yang ketat. Beberapa pelanggan mulai berpindah ke perusahaan lain karena keterlambatan pekerjaan dan kurangnya penerapan prosedur keselamatan kerja. Pemilik usaha kemudian menyusun strategi baru agar usahanya tetap berkembang dan mampu bersaing.\n\n[pertanyaan]\n\nTentukan apakah pernyataan berikut Benar atau Salah berdasarkan prinsip kewirausahaan di bidang usaha pengolahan minyak bumi!",
+   "options": {
+    "statements": [
+     "Melakukan pelatihan kompetensi tenaga kerja dan meningkatkan disiplin K3 dapat membantu meningkatkan kualitas layanan usaha jasa migas.",
+     "Mengurangi biaya perawatan alat keselamatan kerja merupakan keputusan yang tepat agar keuntungan usaha meningkat lebih cepat.",
+     "Menjaga kualitas pekerjaan, ketepatan waktu, dan kepercayaan pelanggan merupakan faktor penting dalam keberhasilan usaha jasa perawatan peralatan migas."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang pekerja melakukan kegiatan pengelasan di area fasilitas produksi minyak yang memiliki risiko tinggi seperti percikan api, suhu tinggi, radiasi cahaya las, dan paparan asap las yang dapat mengganggu kesehatan pernapasan. Berdasarkan hasil inspeksi, area kerja tidak memiliki tingkat kebisingan tinggi sehingga risiko gangguan pendengaran tergolong rendah.\n\n[pertanyaan]\n\nBerdasarkan situasi tersebut, untuk mencegah kecelakaan kerja dan melindungi pekerja sesuai SOP keselamatan kerja migas, maka APD yang wajib digunakan adalah….\n(Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Safety helmet",
+     "Pelindung wajah",
+     "Ear plug",
+     "Kacamata biasa",
+     "Respirator"
+    ]
+   },
+   "correct_answer": [
+    "Safety helmet",
+    "Pelindung wajah"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Sebuah rig pemboran akan dipindahkan dari lokasi sumur lama ke lokasi sumur baru dalam satu area lapangan. Proses moving rig harus dilakukan secara sistematis sesuai SOP agar perpindahan peralatan berjalan aman, efisien, dan tidak mengganggu operasi pengeboran berikutnya.\n\n[pertanyaan]\n\nTentukan Benar atau Salah pada setiap pernyataan berikut yang berkaitan dengan tahapan proses moving rig!",
+   "options": {
+    "statements": [
+     "Rig-down peralatan pengeboran sebelumnya merupakan bagian dari tahapan moving rig",
+     "Instalasi tubing dan wellhead merupakan bagian utama dari tahapan moving rig.",
+     "Rig-up dan pemasangan kembali peralatan di lokasi baru termasuk tahapan proses moving rig."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah sumur minyak memiliki tekanan reservoir yang masih cukup besar sehingga fluida dapat mengalir secara alami ke permukaan tanpa memerlukan bantuan alat pengangkatan buatan. Kondisi tersebut menunjukkan bahwa energi alami reservoir masih mampu mengalirkan fluida secara mandiri. Metode produksi yang paling sesuai untuk kondisi tersebut adalah …",
+   "options": {
+    "choices": [
+     "Gas lift",
+     "Artificial lift dengan pompa angguk",
+     "Natural flow (sembur alam)",
+     "Electric submersible pump (ESP)",
+     "Hydraulic pumping"
+    ]
+   },
+   "correct_answer": "Gas lift",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah tangki penyimpanan minyak berada pada kondisi tertutup dan bertekanan tinggi. Untuk menjaga keselamatan kerja, operator tidak diperbolehkan membuka tangki, namun tetap harus mengetahui ketinggian cairan secara akurat untuk keperluan operasi produksi.\n\n[pertanyaan]\n\nBerdasarkan kondisi tersebut, diperlukan alat ukur level yang mampu bekerja pada sistem tertutup bertekanan tanpa kontak langsung dengan atmosfer luar.\nAlat ukur level yang paling sesuai untuk kondisi tersebut adalah …",
+   "options": {
+    "choices": [
+     "[gambar: @@40644_a7258c79cfe9e7a3f7c4f4d7e6b476f0.png@@]",
+     "[gambar: @@40644_81f98e9963145203652eac26ba6ad5c2.png@@]",
+     "[gambar: @@40644_b435f63fc27bdfa6fa5e5746079b2fa3.png@@]",
+     "[gambar: @@40644_acb5a07dd974ab39ed01d97c5f1ed3f6.png@@]",
+     "[gambar: @@40644_1777f1100bbddb7be4121b414599bd8d.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@40644_a7258c79cfe9e7a3f7c4f4d7e6b476f0.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Sebuah kilang minyak memiliki berbagai sistem utilitas untuk mendukung kelancaran proses produksi, seperti penyediaan energi, pendinginan, dan sistem pendukung lainnya. Utilitas ini tidak secara langsung menghasilkan produk, tetapi sangat penting untuk menjaga operasi tetap berjalan stabil dan aman.\n\n[pertanyaan]\n\nSebagai teknisi, Anda diminta untuk mengidentifikasi apakah pernyataan berikut termasuk sistem utilitas atau bukan. Tentukan setiap pernyataan dengan memilih Benar (B) atau Salah (S)!",
+   "options": {
+    "statements": [
+     "Sistem udara tekan digunakan untuk mengoperasikan peralatan pneumatik",
+     "Sistem nitrogen digunakan untuk inerting pada peralatan",
+     "Pompa transfer digunakan sebagai sistem utilitas utama dalam proses produksi"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

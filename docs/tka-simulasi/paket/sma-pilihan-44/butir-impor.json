@@ -1,0 +1,140 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknik Energi Terbarukan. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@65582_f5927d5b0dc47b719c8465290458579d.png@@]\n\nPerhatikan gambar berikut yang menunjukkan komponen dan alur kerja sistem Pembangkit Listrik Tenaga Surya (PLTS).\n\n[pertanyaan]\n\nBerdasarkan gambar komponen dan alur kerja pembangkit energi terbarukan tersebut, tahapan proses produksi energi listrik yang paling tepat pada sistem PLTS adalah ....",
+   "options": {
+    "choices": [
+     "Panel surya menyerap panas matahari → energi diubah menjadi energi mekanik → listrik disalurkan ke jaringan.",
+     "Panel surya menangkap radiasi matahari → diubah menjadi listrik arus searah (DC) → inverter mengubah menjadi arus bolak-balik (AC) → listrik digunakan oleh beban atau disimpan dalam baterai.",
+     "Panel surya menghasilkan energi panas → turbin berputar → generator menghasilkan listrik.",
+     "Panel surya mengubah energi matahari menjadi energi kimia → baterai mengubahnya menjadi listrik AC.",
+     "Panel surya menangkap cahaya → energi disimpan langsung dalam baterai tanpa proses konversi listrik."
+    ]
+   },
+   "correct_answer": "Panel surya menyerap panas matahari → energi diubah menjadi energi mekanik → listrik disalurkan ke jaringan.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah rumah menggunakan sistem Pembangkit Listrik Tenaga Surya (PLTS) dengan data berikut:\n\nDaya panel : 500 Wp\n\nLama penyinaran matahari : 5 jam per hari\n\nEfisiensi sistem : 75%\n\nEnergi yang dihasilkan digunakan untuk menyalakan beberapa peralatan berikut:\n\n[gambar: @@31715_8098c9d26b5c2673ea4fb4b0193e3e54.png@@]\n\n[pertanyaan]\n\nBerdasarkan data tersebut kesimpulan yang paling tepat adalah …",
+   "options": {
+    "choices": [
+     "Energi listrik yang dihasilkan PLTS tidak cukup karena kebutuhan energi lebih besar daripada energi yang dihasilkan panel surya.",
+     "Energi listrik yang dihasilkan PLTS cukup karena energi yang dihasilkan lebih besar daripada total kebutuhan energi peralatan",
+     "Energi listrik yang dihasilkan PLTS mencukupi karena semua peralatan tidak digunakan secara bersama-sama",
+     "Energi listrik yang dihasilkan PLTS tetap stabil meskipun intensitas cahaya matahari berubah-ubah",
+     "Energi listrik yang dihasilkan PLTS hanya dipengaruhi oleh jumlah peralatan yang digunakan tanpa memperhatikan efisiensi sistem"
+    ]
+   },
+   "correct_answer": "Energi listrik yang dihasilkan PLTS tidak cukup karena kebutuhan energi lebih besar daripada energi yang dihasilkan panel surya.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sebuah Pembangkit Listrik Tenaga Bayu (PLTB) memiliki turbin angin dengan keluaran rata-rata daya 800 W. Turbin beroperasi selama 6 jam efektif setiap hari dengan efisiensi sistem 75%.\nEnergi listrik PLTB digunakan untuk beberapa peralatan:\n\nLampu LED sebanyak 6 buah memiliki daya masing-masing sebesar 10 watt dinyalakan selama 8 jam\n\nKipas angin sebanyak 1 buah memiliki daya sebesar 45 watt dinyalakan selama 8 jam\n\nPenanak nasi sebanyak 1 buah memiliki daya 300 watt dinyalakan selama 2 jam\n\n[pertanyaan]\n\nBerdasarkan data tersebut, maka pernyataan yang benar adalah …. (jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Energi listrik yang dihasilkan turbin sebelum memperhitungkan efisiensi adalah 4800 W",
+     "Energi efektif yang dihasilkan turbin sebesar 3600 Wh",
+     "Energi total yang dibutuhkan peralatan sebesar 1400 Wh",
+     "Energi yang dihasilkan turbin angin tidak dapat memenuhi total kebutuhan energi peralatan",
+     "Energi yang dihasilkan turbin angin masih tersisa ketika semua peralatan digunakan"
+    ]
+   },
+   "correct_answer": [
+    "Energi listrik yang dihasilkan turbin sebelum memperhitungkan efisiensi adalah 4800 W",
+    "Energi efektif yang dihasilkan turbin sebesar 3600 Wh"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: @@59622_2eee020ba471c39f8ae5796a5af4eb1c.png@@]\n\n[pertanyaan]\n\nBerdasar gambar yang disajikan, peralatan gambar yang relevan diperlukan untuk menggambar teknik adalah….. (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Gambar 1",
+     "Gambar 2",
+     "Gambar 3",
+     "Gambar 4",
+     "Gambar 5"
+    ]
+   },
+   "correct_answer": [
+    "Gambar 1",
+    "Gambar 2"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Sebuah desa wisata menggunakan dua sumber energi terbarukan, yaitu Pembangkit Listrik Tenaga Surya (PLTS) dan Pembangkit Listrik Tenaga Mikrohidro (PLTMH), untuk memenuhi kebutuhan listrik area penginapan dan penerangan jalan. Pada musim hujan, debit air sungai meningkat sehingga PLTMH dapat menghasilkan listrik lebih besar. Namun, pada saat yang sama intensitas cahaya matahari menurun sehingga produksi listrik dari PLTS berkurang. Pengelola desa kemudian melakukan pengaturan penggunaan kedua sistem agar pasokan listrik tetap stabil.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, tentukan pernyataan berikut Benar atau Salah.",
+   "options": {
+    "statements": [
+     "Penurunan intensitas cahaya matahari saat musim hujan secara langsung mengurangi laju konversi foton menjadi energi listrik arus searah pada panel surya",
+     "Generator pada sistem PLTMH berfungsi mengubah energi kimia yang terkandung dalam aliran air sungai menjadi energi listrik melalui proses elektromagnetik",
+     "Pengelola desa melakukan optimalisasi beban dengan menjadikan PLTMH sebagai penopang utama pasokan listrik saat efisiensi PLTS menurun akibat faktor cuaca"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Seorang teknisi pemula sedang mempelajari prosedur dasar pengoperasian Pembangkit Listrik Tenaga Air (PLTA) di sebuah pembangkit skala kecil. Ia harus mengikuti daftar langkah kerja sebelum dan saat pengoperasian turbin dan generator.\nBerdasar situasi tersebut, tentukan Benar atau Salah pernyataan berikut terkait prosedur pengoperasian PLTA dengan prinsip K3LH.",
+   "options": {
+    "statements": [
+     "Membuka pintu air secara tiba-tiba agar turbin berputar lebih cepat dan menghasilkan listrik lebih besar.",
+     "Memastikan tidak ada kebocoran oli atau limbah yang dapat mencemari lingkungan sekitar pembangkit.",
+     "Memeriksa kondisi turbin, generator, dan panel kontrol sebelum sistem dioperasikan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

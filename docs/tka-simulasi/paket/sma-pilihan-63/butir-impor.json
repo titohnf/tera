@@ -1,0 +1,140 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Nautika Kapal Niaga. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah perusahaan logistik akan mengirimkan komoditas muatan curah seperti gandum, bijih besi, dan semen dalam jumlah besar. Muatan tersebut dimuat langsung ke dalam palka kapal tanpa menggunakan kemasan atau peti, serta memerlukan sistem bongkar muat curah. Jenis kapal yang paling tepat digunakan adalah …",
+   "options": {
+    "choices": [
+     "General cargo",
+     "Tanker",
+     "Container",
+     "Bulk carrier",
+     "Ro-Ro"
+    ]
+   },
+   "correct_answer": "General cargo",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Pada saat kapal berlayar di malam hari, seorang awak kapal terjatuh ke laut (man overboard). Cuaca berangin dengan gelombang sedang dan jarak pandang terbatas. Awak kapal yang melakukan dinas jaga di dek melihat kejadian tersebut dan harus segera bertindak sesuai prosedur keselamatan dalam penanganan korban jatuh ke laut.\n\n[pertanyaan]\n\nJika prosedur dilakukan dengan benar dalam penanganan korban jatuh ke laut, tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Awak kapal segera berteriak “Man Overboard”, menunjuk ke arah korban, dan melempar lifebuoy yang dilengkapi lampu",
+     "Awak kapal fokus menyiapkan sekoci tanpa melaporkan kejadian ke anjungan agar proses evakuasi lebih cepat",
+     "Awak kapal menjaga kontak visual dengan korban dan membantu penandaan posisi sambil menunggu kapal berolah gerak ke posisi korban"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang pelaut Indonesia akan bekerja di kapal berbendera asing. Saat pemeriksaan oleh otoritas pelabuhan, pelaut tersebut diminta menunjukkan dokumen yang sesuai dengan ketentuan STCW 78 amandemen 2010 sebelum bekerja di atas kapal. Berdasarkan kondisi tersebut, tindakan yang tepat untuk memenuhi persyaratan STCW 78 amandemen 2010 adalah...\n(Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menunjukkan Certificate of Competency (CoC) sesuai jabatan di kapal",
+     "Menunjukkan Certificate of Endorsement (CoE) dari negara bendera kapal",
+     "Menunjukkan Buku Pelaut sebagai bukti utama kompetensi",
+     "Menunjukkan sertifikat Basic Safety Training (BST) yang masih berlaku",
+     "Menggantikan CoC dengan surat pengalaman kerja"
+    ]
+   },
+   "correct_answer": [
+    "Menunjukkan Certificate of Competency (CoC) sesuai jabatan di kapal",
+    "Menunjukkan Certificate of Endorsement (CoE) dari negara bendera kapal"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Dalam operasional kapal, terdapat berbagai sumber pencemaran yang dapat berdampak terhadap lingkungan laut. Untuk memahami hal tersebut, perhatikan pernyataan berikut!\nTentukan Benar atau Salah pada setiap pernyataan di bawah ini!",
+   "options": {
+    "statements": [
+     "Tumpahan minyak dari kapal termasuk salah satu sumber pencemaran laut",
+     "Pembuangan limbah oli ke laut diperbolehkan jika jumlahnya sedikit",
+     "Pembuangan limbah makanan dari kapal dapat menjadi sumber pencemaran laut jika tidak sesuai aturan"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Perhatikan gambar ukuran panjang kapal berikut!\n\n[gambar: @@67429_efd375730b5e3ebcdfb180add5903db2.png@@]\n\nPada gambar ditunjukkan tiga garis ukuran kapal yang diberi label A, B, dan C, serta ditandai posisi FP (Fore Perpendicular) dan AP (After Perpendicular).\n\n[pertanyaan]\n\nBerdasarkan analisis gambar diatas, pernyataan yang TEPAT adalah… (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Garis A menunjukkan Length Over All (LOA) karena diukur dari ujung haluan hingga buritan kapal",
+     "Garis B menunjukkan Length Between Perpendicular (LBP) karena diukur antara FP dan AP",
+     "Garis C menunjukkan Length Water Line (LWL) karena berada pada garis air kapal",
+     "Garis A menunjukkan ukuran panjang kapal yang dibatasi secara vertikal oleh posisi Fore Perpendicular dan After Perpendicular.",
+     "Garis C menunjukkan Length Between Perpendicular (LBP) karena diukur berdasarkan tinggi syarat air kapal saat bermuatan penuh."
+    ]
+   },
+   "correct_answer": [
+    "Garis A menunjukkan Length Over All (LOA) karena diukur dari ujung haluan hingga buritan kapal",
+    "Garis B menunjukkan Length Between Perpendicular (LBP) karena diukur antara FP dan AP"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang Second Officer / mualim 2 sedang melaksanakan dinas jaga pada pukul 00.00–04.00 di anjungan kapal. Pada saat itu kondisi cuaca berkabut tebal dan lalu lintas kapal cukup padat. Radar menunjukkan adanya kapal lain yang mendekat dengan CPA (Closest Point of Approach) yang kecil.\n\n[pertanyaan]\n\nSebagai Officer on Watch (OOW) / perwira jaga, tindakan yang PALING tepat dilakukan adalah...",
+   "options": {
+    "choices": [
+     "Mengubah haluan kapal ke arah kiri secepatnya untuk menjauh dari kapal yang mendekat tersebut.",
+     "Segera memanggil nakhoda, meningkatkan kewaspadaan, dan mengambil tindakan sesuai COLREG 72.",
+     "Mempertahankan kecepatan dan haluan sambil memantau pergerakan kapal lain pada layar radar hingga jarak aman terlewati.",
+     "Menghubungi kapal lain melalui radio VHF untuk bernegosiasi mengenai arah olah gerak menghindari tubrukan.",
+     "Menyalakan seluruh lampu dek kapal agar kapal Anda lebih terlihat oleh kapal lain yang mendekat."
+    ]
+   },
+   "correct_answer": "Mengubah haluan kapal ke arah kiri secepatnya untuk menjauh dari kapal yang mendekat tersebut.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

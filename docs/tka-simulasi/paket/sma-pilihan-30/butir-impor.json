@@ -1,0 +1,127 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknik Konstruksi dan Perumahan. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Pada pelaksanaan pembangunan rumah, tim pelaksana melakukan serangkaian kegiatan di lokasi proyek. Area yang sebelumnya berupa lahan kosong tidak terawat ditata dengan cara membersihkan semak belukar, meratakan sebagian permukaan tanah, serta menyingkirkan material yang dapat mengganggu proses pembangunan.\nSetelah itu, dilakukan pengukuran lokasi untuk menentukan batas-batas bangunan sesuai gambar rencana. Beberapa patok dipasang sebagai penanda titik-titik penting, dan benang ditarik untuk membantu menentukan posisi bangunan. Selain itu, peralatan kerja yang diperlukan mulai dipersiapkan agar proses pembangunan dapat berjalan lancar.\n\n[pertanyaan]\n\nDari deskripsi di atas tahapan yang dilakukan dalam pembangunan rumah tersebut adalah ….",
+   "options": {
+    "choices": [
+     "Pekerjaan Dinding",
+     "Pekerjaan Persiapan",
+     "Pekerjaan Atap",
+     "Pekerjaan Struktur",
+     "Pekerjaan Perapian"
+    ]
+   },
+   "correct_answer": "Pekerjaan Dinding",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Pada proyek pembangunan perumahan sederhana, berbagai aktivitas konstruksi dilakukan seperti pengangkutan material menggunakan kendaraan bermotor, penggunaan alat berat berbahan bakar fosil, serta pemanfaatan bahan bangunan dalam jumlah besar. Aktivitas tersebut dapat memberikan dampak terhadap lingkungan, terutama berkaitan dengan emisi karbon dan penggunaan sumber daya alam.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, tentukan pernyataan berikut Benar atau Salah terkait dampak aktivitas pembangunan terhadap lingkungan.",
+   "options": {
+    "statements": [
+     "Penggunaan kendaraan pengangkut material yang menggunakan bahan bakar fosil dapat meningkatkan emisi karbon di lingkungan.",
+     "Pemilihan material bangunan dari sumber yang berkelanjutan dapat membantu mengurangi dampak lingkungan dari kegiatan konstruksi.",
+     "Semakin banyak penggunaan energi dalam proses pembangunan, semakin kecil kemungkinan terjadinya peningkatan jejak karbon (carbon footprint)"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pada saat pekerjaan pemasangan rangka atap rumah sederhana, beberapa pekerja harus bekerja pada ketinggian menggunakan perancah sederhana. Salah satu pekerja terlihat berdiri di atas papan perancah yang tidak terpasang dengan stabil. Jika kondisi tersebut dibiarkan, risiko kecelakaan kerja dapat meningkat.\n\n[pertanyaan]\n\nTindakan yang paling tepat dilakukan untuk mencegah terjadinya kecelakaan kerja pada situasi tersebut adalah ....",
+   "options": {
+    "choices": [
+     "Meminta pekerja menggunakan helm proyek sebelum melanjutkan pekerjaan",
+     "Mengurangi jumlah material yang dibawa pekerja ke atas perancah",
+     "Memastikan perancah terpasang stabil dan aman sebelum pekerjaan dilanjutkan",
+     "Mengingatkan pekerja agar lebih berhati-hati saat bekerja di atas perancah",
+     "Menambahkan tali pengaman pada area sekitar pekerjaan"
+    ]
+   },
+   "correct_answer": "Meminta pekerja menggunakan helm proyek sebelum melanjutkan pekerjaan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pada sebuah rumah sederhana, terdapat rangka kanopi yang dipasang menonjol dari dinding untuk melindungi area teras. Rangka tersebut terbuat dari baja ringan dan dirancang agar mampu menahan beban penutup atap serta pengaruh lingkungan. Saat terjadi angin kencang dari arah samping, rangka kanopi menerima gaya horizontal sebesar 8 N ke arah kanan. Jika tidak ada gaya penyeimbang, rangka dapat mengalami pergeseran yang berpotensi merusak sambungan pada dinding. Untuk menjaga kestabilan struktur, diperlukan gaya lain yang bekerja pada arah horizontal. Berdasarkan kondisi tersebut, gaya yang harus bekerja agar struktur tetap seimbang adalah ....",
+   "options": {
+    "choices": [
+     "8 N ke bawah",
+     "8 N ke kiri",
+     "8 N ke atas",
+     "16 N ke kanan",
+     "16 N ke Atas"
+    ]
+   },
+   "correct_answer": "8 N ke bawah",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah pengembang perumahan di daerah pesisir yang panas ingin membangun unit rumah tipe 45 dengan konsep Green Building. Namun, pengembang memiliki keterbatasan anggaran. Tim perencana dihadapkan pada beberapa pilihan teknis sebagai berikut:\n\nMemasang jendela kaca besar yang permanen (tidak bisa dibuka) agar tampilan rumah mewah.\n\nMenggunakan plafon tinggi dan roster (lubang angin) pada dinding untuk sirkulasi udara silang.\n\nMenutup seluruh sisa lahan halaman dengan semen agar rumah terlihat bersih dan rapi.\n\nMenggunakan cat dinding berwarna cerah (putih/krem) untuk eksterior bangunan.\n\nMengimpor marmer dari luar negeri untuk lantai agar suhu ruangan terasa dingin.\n\n[pertanyaan]\n\nBerdasarkan prinsip Green Building yang paling tepat dan efisien untuk iklim tropis, kombinasi strategi yang harus dipilih oleh tim perencana adalah ....",
+   "options": {
+    "choices": [
+     "1 dan 3",
+     "1 dan 5",
+     "2 dan 4",
+     "2 dan 5",
+     "3 dan 4"
+    ]
+   },
+   "correct_answer": "1 dan 3",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Dalam pembangunan sebuah rumah tinggal, tim pelaksana proyek mempertimbangkan beberapa alternatif bahan bangunan agar material yang digunakan sesuai dengan fungsi elemen bangunan serta kondisi pelaksanaannya di lapangan. Pemilihan bahan dilakukan dengan memperhatikan sifat kekuatan, kemudahan pengerjaan, serta fungsi material dalam konstruksi.\n\n[pertanyaan]\n\nUsulan penggunaan bahan bangunan yang sesuai dengan karakteristik materialnya dalam konstruksi bangunan adalah…. (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menggunakan baja ringan sebagai rangka atap karena memiliki kekuatan yang cukup baik terhadap gaya tarik serta bobot yang relatif ringan.",
+     "Menggunakan batu bata sebagai bahan penyusun dinding karena memiliki kekuatan tekan yang cukup baik untuk menahan beban sendiri.",
+     "Menggunakan pasir sebagai bahan utama pembentuk elemen struktur balok karena memiliki ukuran butiran yang halus.",
+     "Menggunakan kayu sebagai bahan kusen pintu dan jendela karena mudah dipotong serta dapat dibentuk sesuai ukuran bukaan.",
+     "Menggunakan semen sebagai bahan pengikat dalam campuran mortar pasangan bata."
+    ]
+   },
+   "correct_answer": [
+    "Menggunakan baja ringan sebagai rangka atap karena memiliki kekuatan yang cukup baik terhadap gaya tarik serta bobot yang relatif ringan.",
+    "Menggunakan batu bata sebagai bahan penyusun dinding karena memiliki kekuatan tekan yang cukup baik untuk menahan beban sendiri."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

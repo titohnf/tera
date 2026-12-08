@@ -1,0 +1,232 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Antropologi Paket 1. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: @@35372_d35dfd4a8e8ae3e8e2d223cd9a6b0d3f.png@@]\n\nSeorang murid melakukan observasi terhadap komunitas adat yang masih melakukan ritual panen secara turun-temurun. Komunitas tersebut juga menolak teknologi pertanian modern karena dianggap mengganggu keseimbangan alam dan leluhur.\n\n[pertanyaan]\n\nManakah dari pernyataan berikut yang mencerminkan penerapan prinsip-prinsip dasar Antropologi yang dapat diterapkan oleh murid tersebut?",
+   "options": {
+    "statements": [
+     "Menghargai sistem kepercayaan komunitas sebagai bagian dari pandangan dunia mereka",
+     "Menilai bahwa komunitas tersebut bersifat tradisional karena tidak mengikuti kemajuan zaman.",
+     "Menggunakan pendekatan holistik untuk memahami hubungan antara ritual dan sistem kepercayaan mereka."
+    ],
+    "answer_labels": [
+     "Tepat",
+     "Tidak Tepat"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@61416_a39bfb8e261eb662c7a7df1bc616f88f.png@@]\n\nBuku etnografi dengan judul Tempat Terbaik di Dunia mengisahkan kehidupan sehari-hari warga yang tinggal di kolong jembatan Jakarta, sebuah komunitas marginal yang kerap luput dari perhatian publik. Penulis buku tersebut, Roanne van Voorst, seorang antropolog asal Belanda, tinggal bersama komunitas ini selama beberapa waktu sebagai bagian dari penelitian lapangannya.\n\nMelalui pendekatan partisipatif dan observasi mendalam, Roanne merekam dinamika sosial, cara bertahan hidup, nilai kekeluargaan, solidaritas, serta harapan-harapan yang tumbuh di tengah kemiskinan ekstrem. Meski hidup dalam keterbatasan dan ancaman penggusuran, para penghuni kolong jembatan tidak memandang tempat tinggal mereka sebagai \"neraka\", melainkan sebagai tempat terbaik di dunia, karena di sanalah mereka menemukan komunitas, identitas, dan makna hidup.\n\n(Sumber: Nurcahyono, Okta Hadi. 2021. Buku murid Antropologi untuk Kelas SMA XI. Jakarta: Pusat Perbukuan Badan Standar, Kurikulum, dan Asesmen Pendidikan Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi)\n\n[pertanyaan]\n\nPenelitian sebagaimana dijelaskan di atas merupakan jenis penelitian etnografis. Manakah dari pernyataan berikut yang sesuai dengan prinsip-prinsip dasar penelitian tersebut?",
+   "options": {
+    "choices": [
+     "Membaur dengan masyarakat dan mengikuti kegiatan sehari- hari warga yang tinggal di kolong jembatan Jakarta.",
+     "Menggunakan pendekatan observasi partisipatif untuk memahami praktik budaya secara langsung dari komunitas marjinal di Jakarta tersebut.",
+     "Melakukan wawancara dengan aparat desa saja agar tidak mengganggu praktik sosial warga.",
+     "Mencatat secara rinci dengan observasi mendalam makna simbolik dari praktik dinamika sosial, cara bertahan hidup, dan nilai kekeluargaan.",
+     "Menghindari keterlibatan langsung karena peneliti harus menjaga jarak objektif dengan cara ke perpustakaan."
+    ]
+   },
+   "correct_answer": "Membaur dengan masyarakat dan mengikuti kegiatan sehari- hari warga yang tinggal di kolong jembatan Jakarta.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Masyarakat multikultural terdiri atas beragam suku, ras, agama, dan budaya, seperti masyarakat Indonesia yang dikenal kaya akan keberagaman.\n\n[pertanyaan]\n\nManakah contoh penerapan keberagaman masyarakat multikultural yang tepat dalam kehidupan sehari-hari?",
+   "options": {
+    "choices": [
+     "Tokoh masyarakat menjalankan tradisi lokal sesuai dengan budaya daerahnya.",
+     "Masyarakat adat mengadakan upacara adat sesuai dengan kebiasaan nenek moyang.",
+     "Masyarakat mengenakan pakaian batik dalam peringatan Hari Batik Nasional.",
+     "Warga melakukan kegiatan jual beli di pasar tradisional setiap hari.",
+     "Umat dari agama lain ikut membantu saat perayaan hari besar keagamaan suatu agama."
+    ]
+   },
+   "correct_answer": "Tokoh masyarakat menjalankan tradisi lokal sesuai dengan budaya daerahnya.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: @@56399_7c27bdb8d01a70d0828fceb0e8a129fd.png@@]\n\nSumber Foto: https://www.tribunnews.com/pendidikan/2020/12/11/mengenal- warisan-budaya-subak-di-bali-pengertian-filosofi-dan-nilai-budaya-subak\n\nDi sebuah desa adat di Bali, masyarakat secara turun-temurun menjalankan tradisi Subak, yaitu sistem irigasi berbasis komunitas yang mengatur pembagian air untuk sawah secara adil. Sistem ini juga mengandung nilai spiritual karena melibatkan upacara dan koordinasi antar kelompok petani.\n\nNamun, dalam beberapa tahun terakhir, muncul tantangan: lahan pertanian banyak dijual untuk pembangunan vila, anak muda tidak lagi tertarik bertani, dan sistem teknologi irigasi modern perlahan menggantikan peran tradisional Subak.\n\n[pertanyaan]\n\nBerdasarkan cerita tersebut, tentukan Sesuai atau Tidak Sesuai untuk setiap pernyataan berikut yang menggambarkan fungsi kearifan lokal dalam masyarakat!",
+   "options": {
+    "statements": [
+     "Alih fungsi lahan dan pembangunan vila menunjukkan tantangan kearifan lokal sebagai dampak pariwisata",
+     "Resistensi anak muda terhadap sistem Subak merupakan bentuk pelestarian budaya sebagai bagian kearifan lokal",
+     "Penggantian sistem Subak dengan irigasi modern dapat mengikis nilai-nilai kolektivitas dalam masyarakat."
+    ],
+    "answer_labels": [
+     "Sesuai",
+     "Tidak Sesuai"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: @@21099_b728cf5b9364c0cce33fd763e3ccb16d.png@@]\n\nSumber: https://www.detik.com/properti/arsitektur/d-6960277/mengenal-mbaru-niang-rumah-adat-di-ntt-beratap-kerucut-di-atas-ketinggian-1-117-meter\n\nDi Desa Wae Rebo, Nusa Tenggara Timur, masyarakat masih mempertahankan bentuk rumah adat Mbaru Niang dan sistem gotong royong dalam kehidupan sehari-hari. Dalam menghadapi arus pariwisata dan modernisasi, pemerintah daerah bekerja sama dengan antropolog untuk menjaga nilai-nilai budaya lokal sambil mengembangkan potensi ekonomi masyarakat\n\n[pertanyaan]\n\nBerdasarkan ilustrasi di atas, manakah yang merupakan bentuk penerapan Antropologi Sosial dan Antropologi Budaya sebagai Antropologi Terapan?\n\nPilihlah jawaban yang benar! Jawaban benar lebih dari satu",
+   "options": {
+    "choices": [
+     "Mengkaji struktur sosial dan sistem gotong royong masyarakat Wae Rebo untuk merancang kebijakan pembangunan yang sesuai.",
+     "Meneliti makna simbolik rumah adat Mbaru Niang dan menjadikannya dasar pengembangan ekowisata berbasis budaya.",
+     "Mengganti tradisi lokal dengan budaya global agar masyarakat dapat lebih cepat beradaptasi dengan pariwisata modern.",
+     "Memberikan pelatihan kepada masyarakat tentang bagaimana mempertahankan identitas budaya di tengah arus wisatawan.",
+     "Menstandarkan budaya lokal agar seragam dan mudah dipromosikan secara nasional"
+    ]
+   },
+   "correct_answer": [
+    "Mengkaji struktur sosial dan sistem gotong royong masyarakat Wae Rebo untuk merancang kebijakan pembangunan yang sesuai.",
+    "Meneliti makna simbolik rumah adat Mbaru Niang dan menjadikannya dasar pengembangan ekowisata berbasis budaya."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Manakah pernyataan berikut yang paling tepat menggambarkan etnografi sebagai metode penelitian dalam antropologi?",
+   "options": {
+    "choices": [
+     "Etnografi adalah metode eksperimen yang menguji perilaku manusia secara kuantitatif di laboratorium.",
+     "Etnografi adalah metode yang digunakan untuk menganalisis dokumen sejarah secara statistik",
+     "Etnografi adalah metode yang melibatkan peneliti secara langsung dalam kehidupan masyarakat untuk memahami budaya mereka secara mendalam.",
+     "Etnografi adalah metode pengumpulan data yang hanya dilakukan melalui kuesioner dan survei daring.",
+     "Etnografi adalah pendekatan untuk membandingkan data genetik dalam kajian antropologi ragawi."
+    ]
+   },
+   "correct_answer": "Etnografi adalah metode eksperimen yang menguji perilaku manusia secara kuantitatif di laboratorium.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Globalisasi membawa arus informasi, teknologi, dan budaya yang melintasi batas-batas geografis dan budaya dengan sangat cepat. Dalam masyarakat multikultural, globalisasi berdampak pada pergeseran nilai, perubahan pola konsumsi budaya, serta gaya hidup global yang terkadang mengaburkan identitas budaya lokal. Di satu sisi, globalisasi mendorong toleransi, kolaborasi, dan keterbukaan antarbudaya. Namun di sisi lain, ia juga dapat memicu homogenisasi budaya, konflik identitas, dan ketimpangan akses sumberdaya global.\n\n[pertanyaan]\n\nManakah pernyataan yang mendeskripsikan dampak globalisasi pada ilustrasi tersebut?\n\nTentukan Tepat atau Tidak Tepat pada setiap pernyataan terkait dampak globalisasi berikut!",
+   "options": {
+    "statements": [
+     "Keberagaman dalam masyarakat global dapat terhubung tanpa batas wilayah sehingga membentuk keterhubungan",
+     "Masyarakat multikultural sulit untuk disatukan karena perbedaan warna dan karakteristik yang terlalu banyak",
+     "Masyarakat multikultural dapat hidup rukun jika ada kesediaan untuk bersatu dan saling menghargai."
+    ],
+    "answer_labels": [
+     "Tepat",
+     "Tidak Tepat"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Dalam sepuluh tahun terakhir, sebuah desa di daerah terpencil mulai terhubung dengan dunia luar melalui internet dan pembangunan jalan baru. Anak-anak mulai mengenal teknologi digital, orang tua mulai mendorong pendidikan anak hingga ke kota, dan masyarakat perlahan meninggalkan kebiasaan adat yang dianggap menghambat kemajuan. Di sisi lain, anak muda mulai jarang berbicara dalam bahasa daerah, dan beberapa tradisi mulai ditinggalkan karena dianggap tidak relevan.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, manakah yang merupakan dampak positif dari perubahan sosial budaya bagi masyarakat?\n\nPilihlah jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Meningkatnya ketertarikan generasi muda terhadap budaya populer dari luar negeri.",
+     "Masyarakat mulai terbuka terhadap pentingnya pendidikan formal.",
+     "Meningkatnya akses terhadap teknologi komunikasi dan informasi.",
+     "Anak-anak menjadi lebih akrab dengan budaya digital dan gaya hidup global.",
+     "Adanya pergeseran nilai ke arah pemikiran yang lebih rasional dan modern."
+    ]
+   },
+   "correct_answer": [
+    "Meningkatnya ketertarikan generasi muda terhadap budaya populer dari luar negeri.",
+    "Masyarakat mulai terbuka terhadap pentingnya pendidikan formal."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Antropologi terapan merupakan cabang antropologi yang menerapkan teori, konsep, dan metode antropologi untuk memecahkan persoalan praktis dalam kehidupan masyarakat. Dalam konteks sosial budaya, pendekatan antropologi terapan digunakan dalam berbagai bidang seperti pendidikan, kesehatan, pengembangan masyarakat, dan mitigasi konflik.\n\n[pertanyaan]\n\nManakah pernyataan yang mencerminkan penerapan antropologi sosial budaya dalam sistem sosial masyarakat?\n\nTentukan Sesuai atau Tidak Sesuai pada setiap pernyataan yang mencerminkan penerapan antropologi sosial budaya dalam sistem sosial masyarakat berikut!",
+   "options": {
+    "statements": [
+     "Seorang tenaga kesehatan mempelajari kepercayaan masyarakat tentang penyakit sebelum menyusun program penyuluhan.",
+     "Tim pengembangan desa mengidentifikasi struktur sosial dan adat lokal sebelum merancang program pembangunan masyarakat.",
+     "Peneliti menilai efektivitas program sosial hanya berdasarkan indikator ekonomi tanpa memperhatikan nilai budaya"
+    ],
+    "answer_labels": [
+     "Sesuai",
+     "Tidak Sesuai"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Masyarakat kini mulai memanfaatkan media digital untuk memperkenalkan budaya lokal. Mereka membuat konten video tentang upacara adat, membagikan resep masakan tradisional melalui media sosial, serta mengadakan pelatihan daring untuk melestarikan keterampilan seperti membatik atau membuat kerajinan tangan.\n\n[pertanyaan]\n\nNamun, sebagian ahli antropologi mempertanyakan apakah praktik semacam itu masih mencerminkan bentuk kearifan lokal. Mengapa para ahli berpendapat seperti itu?",
+   "options": {
+    "choices": [
+     "Kearifan lokal seharusnya hanya diwariskan secara lisan dari generasi ke generasi.",
+     "Penggunaan media digital dianggap mengurangi nilai tradisi budaya secara otomatis.",
+     "Kearifan lokal biasanya berkembang dari praktik dan nilai dalam masyarakat dalam waktu lama.",
+     "Budaya digital berasal dari luar dan tidak memiliki unsur budaya sama sekali.",
+     "Kearifan lokal hanya berlaku jika dilakukan secara langsung tanpa media teknologi."
+    ]
+   },
+   "correct_answer": "Kearifan lokal seharusnya hanya diwariskan secara lisan dari generasi ke generasi.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

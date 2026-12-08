@@ -1,0 +1,134 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknik Geospasial. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah tim diminta membuat peta situasi sederhana untuk penataan fasilitas sekolah. Produk akhir yang diminta adalah peta sederhana dan laporan singkat. Urutan alur layanan geospasial yang paling tepat adalah …",
+   "options": {
+    "choices": [
+     "Pengolahan data → pengumpulan data lapangan → perencanaan → pelaporan → QA/QC",
+     "Perencanaan → survei lapangan → pengolahan data → QA/QC → penyajian peta",
+     "Perencanaan → pengolahan data → penyajian peta → survei lapangan → pelaporan",
+     "Survei lapangan → perencanaan → QA/QC → pengolahan data → penyajian peta",
+     "Perencanaan → survei lapangan → penyajian peta → pengolahan data → QA/QC"
+    ]
+   },
+   "correct_answer": "Pengolahan data → pengumpulan data lapangan → perencanaan → pelaporan → QA/QC",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Manakah pernyataan yang PALING TEPAT mengenai fungsi GNSS, Total Station (TS), Drone, dan GIS/CAD dalam proyek pengukuran topografi?",
+   "options": {
+    "choices": [
+     "GNSS untuk detil, TS untuk titik kontrol area terbuka, Drone untuk data citra, GIS/CAD untuk atribut spasial",
+     "GNSS untuk data koordinat, TS untuk data beda tinggi saja, Drone untuk foro udara, GIS/CAD untuk data ketinggian",
+     "GNSS untuk data ketinggian, TS untuk data koordinat, Drone untuk analisis spasial, GIS/CAD untuk penyajian peta",
+     "GNSS untuk titik kontrol terbuka, TS untuk detail tertutup, Drone untuk DEM luas, GIS/CAD untuk analisis desain",
+     "GNSS untuk data ketinggian, TS untuk titik kontrol area terbuka, Drone untuk koordinat, GIS/CAD untuk analisis desain"
+    ]
+   },
+   "correct_answer": "GNSS untuk detil, TS untuk titik kontrol area terbuka, Drone untuk data citra, GIS/CAD untuk atribut spasial",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam proyek pengukuran topografi untuk pembangunan jalan tol, tim surveyor membuat tabel koordinat (x, y, z) dari beberapa titik ikat. Salah satu titik memiliki koordinat (x = 250 m, y = 150 m, z = 45 m). Pada saat akan memasang rambu-rambu keselamatan di lokasi titik tersebut, seorang teknisi baru harus memahami letak titik berdasarkan koordinat tersebut. Berdasarkan koordinat yang diberikan, di manakah posisi titik tersebut di lapangan?",
+   "options": {
+    "choices": [
+     "250 meter ke arah timur, 150 meter ke arah utara, dan 45 meter di atas permukaan tanah (elevasi)",
+     "250 meter ke arah barat, 150 meter ke arah selatan, dan 45 meter di bawah permukaan tanah",
+     "150 meter ke arah timur, 250 meter ke arah utara, dan 45 meter ke arah barat",
+     "45 meter ke arah utara, 250 meter ke arah timur, dan 150 meter ke arah selatan",
+     "250 meter ke arah selatan, 150 meter ke arah barat, dan 45 meter sebagai sudut kemiringan"
+    ]
+   },
+   "correct_answer": "250 meter ke arah timur, 150 meter ke arah utara, dan 45 meter di atas permukaan tanah (elevasi)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Sebuah sekolah meminta dibuatkan peta situasi sederhana untuk penataan fasilitas dan jalur evakuasi internal. Area yang dipetakan relatif kecil, banyak pepohonan rindang (tajuk rapat), ada beberapa bangunan bertingkat, dan terdapat lorong sempit yang tidak mudah terlihat dari atas. Waktu pengerjaan terbatas, dan peta digunakan untuk perencanaan internal (bukan penetapan batas legal). Tim mempertimbangkan beberapa opsi: GNSS genggam, total station/alat terestris, drone, serta memanfaatkan denah lama yang tersedia.\n\n[pertanyaan]\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Pada area kecil dengan banyak halangan (tajuk pohon/bangunan), metode terestris seperti total station lebih layak dipertimbangkan daripada hanya mengandalkan GNSS genggam untuk seluruh titik.",
+     "Oleh karena ini pekerjaan pemetaan, maka drone wajib digunakan agar hasil dianggap benar, meskipun ada lorong sempit dan area tertutup tajuk pohon.",
+     "Oleh karena output hanya untuk pelaporan/perencanaan internal, pemilihan alat/metode harus mempertimbangkan kecukupan hasil, efisiensi waktu, serta kondisi lapangan, tidak selalu harus memakai metode dengan tuntutan presisi paling tinggi."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Tim kecil melakukan pemetaan sederhana area sekolah untuk pelaporan internal. Tim terdiri dari surveyor lapangan, operator GIS, drafter/CAD, dan petugas QC. Data yang tersedia: (1) tabel rekap hasil ukur jarak dan koordinat titik, (2) sketsa lapangan kasar, (3) draf peta sederhana yang akan dicetak. Saat ditinjau, ditemukan: satuan jarak pada tabel tidak tertulis, arah utara pada sketsa belum ada, dan pada peta belum ada legenda.\n\n[pertanyaan]\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Operator GIS bertanggung jawab menyusun layout peta dengan komponen minimum (judul, legenda, skala, arah utara), sedangkan surveyor memastikan data lapangan (tabel/sketsa) lengkap dan konsisten untuk diolah.",
+     "Tabel rekap tidak perlu memuat satuan/identitas titik karena sudah tertera di peta sehingga pembaca dapat memahaminya berdasarkan konteks peta.",
+     "Petugas QC seharusnya meminta perbaikan berupa penambahan satuan pada tabel, arah utara pada sketsa, dan legenda pada peta, karena ketiganya mempengaruhi keterbacaan dan konsistensi pelaporan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang siswa melakukan pengukuran jarak A–B sebanyak 4 kali. Rekap hasil pengukuran sebagai berikut:\n- Ulangan 1 = 25,30 m\n- Ulangan 2 = 25,35 m\n- Ulangan 3 = 25,28 m\n- Ulangan 4 = 27,10 m\n\n[pertanyaan]\n\nBerdasarkan rekap tersebut, pernyataan yang benar adalah … (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Ulangan ke-4 patut dicurigai sebagai data menyimpang karena jauh berbeda dibanding ulangan 1-3",
+     "Rata-rata ulangan 1-3 adalah sekitar 25,31 m (pembulatan dua desimal)",
+     "Nilai akhir paling tepat adalah rata-rata ulangan 1-4 karena jumlah ulangan sudah cukup, tanpa perlu pengecekan ulang",
+     "Selisih relative ulangan ke-4 terhadap rata-rata ulangan 1-3 lebih dari 5%, sehingga perlu verifikasi/ukur ulang sebelum digunakan dalam laporan",
+     "Ulangan ke-2 termasuk data menyimpang karena nilainya paling besar dibanding ulangan 1-3"
+    ]
+   },
+   "correct_answer": "Ulangan ke-4 patut dicurigai sebagai data menyimpang karena jauh berbeda dibanding ulangan 1-3",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Desain Pemodelan dan Informasi Bangunan. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah perusahaan konstruksi akan membangun gedung perkantoran baru di atas sebidang tanah kosong. Sebelum desain arsitektur difinalisasi, tim survei pemetaan (surveyor) perlu menentukan batas-batas tanah secara presisi, menentukan posisi koordinat (x,y) untuk sudut-sudut bidang tanah, serta mengukur beda tinggi tanah. Surveyor memerlukan data sudut horizontal untuk menentukan arah batas tanah (azimuth) dan data sudut vertikal untuk menghitung jarak datar yang akurat dari jarak miring pada lahan berbukit.\n\n[pertanyaan]\n\nAlat optik yang digunakan untuk mengukur sudut horizontal dan sudut vertikal dalam penentuan posisi koordinat (x,y) adalah...",
+   "options": {
+    "choices": [
+     "Waterpass",
+     "Pita ukur",
+     "Theodolite",
+     "Barometer",
+     "Rambu ukur"
+    ]
+   },
+   "correct_answer": "Waterpass",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Dalam dunia konstruksi modern, pemilihan metode, teknologi, dan alat berat sangat krusial untuk memastikan kualitas struktur, efisiensi waktu, dan efektivitas biaya. Kesalahan prosedur pada tahap teknis (seperti pengecoran) atau kesalahan pemilihan metode (seperti modular vs konvensional) dapat berdampak fatal pada lifecycle bangunan dan membengkaknya anggaran.\n\n[pertanyaan]\n\nBerdasarkan informasi diatas terkait penggunaan teknologi pada pekerjaan konstruksi, tentukan pernyataan berikut Benar atau Salah!",
+   "options": {
+    "statements": [
+     "Concrete Vibrator digunakan pada pekerjaan pengecoran beton untuk menghaluskan permukaan akhir beton agar mengkilap.",
+     "Teknologi Modular dan Prefabrikasi diterapkan untuk mempercepat waktu pengerjaan bangunan dengan membuat komponen struktur di pabrik, bukan di lokasi proyek.",
+     "Excavator digunakan untuk mengangkut dan menjaga campuran beton agar campuran beton tidak mengeras sebelum digunakan pada proses pengecoran konstruksi."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pada saat melakukan pengukuran menggunakan waterpass, seorang petugas menemukan bahwa gelembung nivo belum berada tepat di tengah meskipun alat sudah dipasang di tripod. Jika pengukuran tetap dilakukan tanpa penyetelan ulang, hasil pengukuran dapat menjadi tidak akurat. Tindakan yang paling tepat dilakukan petugas tersebut adalah ....",
+   "options": {
+    "choices": [
+     "Mengubah posisi rambu ukur agar garis bidik lebih mudah terlihat",
+     "Menyetel sekrup pengatur dan kaki tripod hingga gelembung nivo berada di posisi seimbang",
+     "Memindahkan alat ukur ke titik lain yang permukaannya lebih rata",
+     "Mengurangi jarak pengamatan agar kesalahan pembacaan dapat diperkecil",
+     "Mengulangi pembacaan rambu ukur tanpa melakukan penyetelan alat"
+    ]
+   },
+   "correct_answer": "Mengubah posisi rambu ukur agar garis bidik lebih mudah terlihat",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang estimator menggunakan perangkat lunak BIM seperti Autodesk Navisworks/Revit untuk menghitung estimasi proyek pembangunan gedung perkantoran 3 lantai. Estimator tersebut telah memiliki : Model 3D yang detail (Struktur & Arsitektur), Jadwal kerja 4D (Time Scheduling) yang terhubung dengan elemen model dan Database AHSP (Analisis Harga Satuan Pekerjaan) SNI terbaru.\n\n[pertanyaan]\n\nApa fungsi utama mengintegrasikan jadwal 4D (scheduling) dengan model 3D dalam penyusunan estimasi proyek tersebut?",
+   "options": {
+    "choices": [
+     "Memastikan estimasi proyek hanya menghitung material yang terpasang saja.",
+     "Menyesuaikan harga satuan bahan berdasarkan inflasi waktu.",
+     "Mengaitkan volume pekerjaan dengan waktu pelaksanaan untuk estimasi arus kas (cash flow).",
+     "Mempercepat proses modeling 3D.",
+     "Menentukan jenis material yang digunakan."
+    ]
+   },
+   "correct_answer": "Memastikan estimasi proyek hanya menghitung material yang terpasang saja.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan tabel penggalan dokumen Job Safety Analysis (JSA) pekerjaan galian tanah untuk pondasi bangunan berikut:\n\n[gambar: @@58517_b7fb7fc79991864b45bdd14f775d8eb1.png@@]\n\n[pertanyaan]\n\nBerdasarkan tabel JSA di atas, manakah analisis yang paling tepat mengenai fungsi dokumen tersebut dalam menjaga mutu dan keselamatan konstruksi?",
+   "options": {
+    "choices": [
+     "Menjamin pekerjaan selesai lebih cepat dan mengurangi biaya pembelian APD (Alat Pelindung Diri).",
+     "Mengidentifikasi potensi bahaya tanah longsor dan memastikan pekerja menggunakan helm proyek agar tidak cedera.",
+     "Mencegah risiko kecelakaan kerja berupa tanah longsor serta memastikan galian tidak merusak struktur bangunan di sekitarnya.",
+     "Sebagai dokumen administratif untuk memenuhi syarat tender proyek agar lolos verifikasi.",
+     "Mengatur jumlah tenaga kerja agar tidak terlalu banyak di lapangan sehingga efisien."
+    ]
+   },
+   "correct_answer": "Menjamin pekerjaan selesai lebih cepat dan mengurangi biaya pembelian APD (Alat Pelindung Diri).",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sebuah perusahaan kontraktor sedang mengerjakan proyek gedung bertingkat yang kompleks dan sering mengalami keterlambatan serta pemborosan material akibat ketidakcocokan desain antara struktur dan sistem MEP (Mechanical, Electrical, and Plumbing) di lapangan. Berdasarkan berdasarkan kasus di atas, langkah penerapan BIM yang paling tepat untuk mengatasi masalah tersebut adalah... (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menggunakan BIM untuk membuat visualisasi 3D yang indah bagi investor",
+     "Menggunakan fitur Clash Detection pada model BIM untuk mendeteksi bentrokan antar elemen struktur dan MEP sebelum konstruksi fisik",
+     "Mengabaikan model BIM dan kembali ke metode gambar 2D manual untuk mempercepat pekerjaan",
+     "Mengintegrasikan data model BIM untuk melakukan estimasi kebutuhan material secara presisi guna mengurangi limbah",
+     "Menggunakan data simulasi waktu (4D BIM) untuk merencanakan urutan kerja lapangan agar tidak terjadi pengerjaan ulang"
+    ]
+   },
+   "correct_answer": [
+    "Menggunakan BIM untuk membuat visualisasi 3D yang indah bagi investor",
+    "Menggunakan fitur Clash Detection pada model BIM untuk mendeteksi bentrokan antar elemen struktur dan MEP sebelum konstruksi fisik"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

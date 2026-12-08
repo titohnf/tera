@@ -1,0 +1,127 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Kehutanan. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Hutan yang tumbuh dan berkembang secara alami tanpa campur tangan manusia dalam proses penanamannya dikategorikan sebagai…",
+   "options": {
+    "choices": [
+     "Hutan Tanaman",
+     "Hutan Alam",
+     "Hutan Rakyat",
+     "Hutan Produksi",
+     "Hutan Lindung"
+    ]
+   },
+   "correct_answer": "Hutan Tanaman",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Peningkatan suhu rata-rata atmosfer, laut, dan daratan Bumi secara drastis, terutama diakibatkan oleh efek rumah kaca dari aktivitas manusia seperti pembakaran bahan bakar fosil dan deforestasi. Mengapa kegagalan dalam menjaga simpanan karbon di hutan dapat memperburuk kualitas hidup manusia secara global?",
+   "options": {
+    "choices": [
+     "Karena deforestasi tidak berdampak pada iklim secara global",
+     "Karena lepasnya karbon ke atmosfer meningkatkan efek rumah kaca yang memicu bencana iklim ekstrim",
+     "Karena hutan yang ditebang akan tumbuh kembali dalam 1-2 tahun sehingga jumlah CO₂ di atmosfer tetap stabil.",
+     "Kerusakan hutan tidak berpengaruh langsung terhadap kualitas hidup manusia.",
+     "Karena karbon dari hutan dapat langsung diserap oleh atmosfer"
+    ]
+   },
+   "correct_answer": "Karena deforestasi tidak berdampak pada iklim secara global",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sebuah perusahaan kehutanan ingin melakukan inventarisasi pada hutan tanaman yang memiliki tegakan sangat seragam (homogen) untuk efisiensi waktu dan biaya. Manakah teknik sampling yang paling tepat dan umum diterapkan untuk kondisi tersebut? (jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Sampling Acak Sederhana (Simple Random Sampling)",
+     "Sampling Sistematik (Systematic Sampling)",
+     "Sensus 100% (Seluruh pohon dihitung satu per satu)",
+     "Sampling Luas (Area Sampling) dengan petak ukur lingkaran",
+     "Sampling Tanpa Plot (Bitterlich) untuk pohon langka"
+    ]
+   },
+   "correct_answer": [
+    "Sampling Acak Sederhana (Simple Random Sampling)",
+    "Sampling Sistematik (Systematic Sampling)"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Hutan berperan sebagai penyerap karbon (carbon sink). Unsur karbon tersebut oleh pepohonan paling banyak disimpan dalam bentuk …",
+   "options": {
+    "choices": [
+     "Oksigen di daun",
+     "Biomassa (batang, cabang, akar)",
+     "Unsur hara di tanah",
+     "Air di dalam jaringan kayu",
+     "Gas di sekitar tajuk pohon"
+    ]
+   },
+   "correct_answer": "Oksigen di daun",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Manakah di antara tanaman berikut yang termasuk dalam kategori tanaman hutan komersial penghasil kayu pertukangan?",
+   "options": {
+    "choices": [
+     "Jati (Tectona grandis)",
+     "Meranti (Shorea sp.)",
+     "Kayu manis (Cinnamomum verum)",
+     "Sengon (Falcataria moluccana)",
+     "Coklat (Theobroma cacao)"
+    ]
+   },
+   "correct_answer": "Jati (Tectona grandis)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Dalam kegiatan praktikum pengenalan jenis di hutan alam, seorang murid mengamati sebuah pohon dengan ciri-ciri: batang memiliki banir (akar papan), kulit pecah-pecah memanjang, dan mengeluarkan getah berwarna merah jika dilukai. Manakah pernyataan identifikasi yang tepat terkait pohon tersebut?",
+   "options": {
+    "statements": [
+     "Pengamatan getah dan banir merupakan teknik identifikasi secara morfologi (fisik).",
+     "Pohon dengan ciri getah merah dan berbanir tersebut adalah jenis Bambu.",
+     "Identifikasi jenis pohon penyusun hutan penting untuk menentukan komposisi tegakan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

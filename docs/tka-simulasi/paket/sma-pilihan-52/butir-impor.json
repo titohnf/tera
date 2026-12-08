@@ -1,0 +1,130 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknologi Farmasi. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang siswa akan membuat sediaan suspensi menggunakan metode dispersi. Saat proses berlangsung, serbuk zat aktif sulit terdispersi dalam medium cair karena cenderung mengapung dan menggumpal. Tindakan yang paling tepat dilakukan sesuai prinsip (Good Laboratory Practice) dan teknik pembuatan suspensi adalah ....",
+   "options": {
+    "choices": [
+     "Langsung menambahkan air dalam jumlah besar agar serbuk cepat larut",
+     "Menambahkan zat pembasah (wetting agent) sebelum pencampuran dengan medium cair",
+     "Memanaskan campuran agar partikel cepat menyatu dengan pelarut",
+     "Mengganti seluruh pelarut dengan pelarut organik agar zat aktif larut sempurna",
+     "Menyaring kembali suspensi untuk menghilangkan partikel tidak larut"
+    ]
+   },
+   "correct_answer": "Langsung menambahkan air dalam jumlah besar agar serbuk cepat larut",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sebuah perusahaan farmasi memiliki produk obat antidiabetes \"Dia-X\" yang telah dipasarkan selama 18 tahun. Saat ini, grafik penjualan menunjukkan kurva yang mulai melandai, meskipun dokter yang meresepkan merek ini masih tinggi. Diketahui bahwa masa paten produk akan habis dalam 1 tahun ke depan, dan beberapa industri farmasi lain sudah mulai mendaftarkan obat generik dengan zat aktif yang sama ke BPOM. Manakah pernyataan yang paling tepat untuk menganalisis kondisi produk tersebut berdasarkan siklus hidupnya? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Produk \"Dia-X\" saat ini berada pada tahap kematangan (Maturity).",
+     "Strategi yang paling tepat dilakukan adalah meningkatkan biaya promosi secara besar-besaran untuk edukasi dasar indikasi obat.",
+     "Perusahaan harus mulai merencanakan strategi \"brand extension\" atau reformulasi (misalnya menjadi sediaan extended release) untuk mempertahankan pangsa pasar.",
+     "Penurunan laba dalam waktu dekat kemungkinan besar disebabkan oleh munculnya kompetitor generik yang menawarkan harga jauh lebih murah.",
+     "Produk tersebut sedang berada pada tahap pertumbuhan (Growth) karena jumlah pengguna sudah mencapai maksimal."
+    ]
+   },
+   "correct_answer": [
+    "Produk \"Dia-X\" saat ini berada pada tahap kematangan (Maturity).",
+    "Strategi yang paling tepat dilakukan adalah meningkatkan biaya promosi secara besar-besaran untuk edukasi dasar indikasi obat."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan uraian tugas berikut:\nSeorang tenaga kesehatan bertugas menyiapkan obat berdasarkan resep dokter, melakukan pengecekan kesesuaian obat, serta memberikan informasi penggunaan obat kepada pasien di bawah pengawasan apoteker\n\n[pertanyaan]\n\nBerdasarkan uraian tugas tersebut, lembaga yang paling sesuai dengan uraian tugas tersebut adalah ....",
+   "options": {
+    "choices": [
+     "Laboratorium uji bagian in process control yang memeriksa sampel produk antara",
+     "Apotek yang memberikan pelayanan kefarmasian langsung kepada pasien",
+     "Industri farmasi yang melakukan proses produksi obat dalam skala besar",
+     "Perusahaan distribusi farmasi yang menyalurkan obat ke fasilitas kesehatan",
+     "Instansi pemerintahan yang melakukan pengawasan pada peredaran obat"
+    ]
+   },
+   "correct_answer": "Laboratorium uji bagian in process control yang memeriksa sampel produk antara",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang lulusan SMK Farmasi memperoleh berbagai informasi selama pembelajaran, antara lain: meningkatnya tren gaya hidup sehat, berkembangnya produk berbasis bahan alam, serta pentingnya inovasi dan pemahaman kebutuhan pasar dalam menjalankan usaha di bidang kesehatan. Ia memiliki keterbatasan modal, tetapi memiliki keterampilan dasar dalam pengolahan bahan herbal dan pengetahuan tentang produk farmasi. Berdasarkan kondisi tersebut, keputusan yang paling tepat dalam menerapkan informasi peluang usaha adalah ....",
+   "options": {
+    "choices": [
+     "Memulai usaha di bidang kesehatan dengan meniru produk yang sudah ada tanpa melakukan penyesuaian",
+     "Menunda memulai usaha hingga memiliki modal besar agar dapat bersaing dengan usaha lain",
+     "Memulai usaha skala kecil dengan memanfaatkan keahlian diri serta menyesuaikan kebutuhan pasar",
+     "Memilih bekerja di bidang lain terlebih dahulu tanpa memanfaatkan peluang usaha farmasi",
+     "Menjalankan usaha secara sederhana tanpa memperhatikan tren dan kebutuhan konsumen"
+    ]
+   },
+   "correct_answer": "Memulai usaha di bidang kesehatan dengan meniru produk yang sudah ada tanpa melakukan penyesuaian",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Perhatikan pernyataan berikut terkait prinsip Cara Pembuatan Obat Tradisional yang Baik (CPOTB).\nTentukan Benar atau Salah pernyataan-pernyataan berikut.",
+   "options": {
+    "statements": [
+     "CPOTB bertujuan untuk menjamin mutu, keamanan, dan khasiat produk obat tradisional melalui pengendalian proses produksi",
+     "Farmakope Herbal Indonesia digunakan sebagai acuan dalam menetapkan standar mutu bahan baku dan produk obat tradisional",
+     "Penerapan CPOTB lebih menekankan pada proses produksi, sedangkan aspek pengawasan mutu dilakukan secara terpisah dari sistem tersebut"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang tenaga kefarmasian akan membuat simplisia kering dari rimpang tanaman obat. Setelah dilakukan pencucian, bahan langsung dijemur di bawah sinar matahari dengan irisan yang cukup tebal. Setelah kering, bahan dikemas dalam wadah terbuka dan disimpan di ruang lembab. Berdasarkan prosedur tersebut, pernyataan yang sesuai dengan prinsip pembuatan simplisia yang benar adalah .... (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Pencucian menggunakan air bersih bertujuan menghilangkan kotoran yang menempel pada bahan",
+     "Pengeringan dengan irisan tebal dapat mempercepat proses pengeringan simplisia",
+     "Pengeringan bertujuan menurunkan kadar air untuk mencegah pertumbuhan mikroorganisme",
+     "Pengemasan simplisia sebaiknya menggunakan wadah tertutup untuk melindungi dari kelembaban dan udara",
+     "Penyimpanan simplisia di tempat lembab dapat mempertahankan kandungan dan stabilitas zat aktif"
+    ]
+   },
+   "correct_answer": [
+    "Pencucian menggunakan air bersih bertujuan menghilangkan kotoran yang menempel pada bahan",
+    "Pengeringan dengan irisan tebal dapat mempercepat proses pengeringan simplisia"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

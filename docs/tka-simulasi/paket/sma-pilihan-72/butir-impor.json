@@ -1,0 +1,140 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Desain Komunikasi Visual. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Disebut apakah jenis huruf yang memiliki kait atau garis kecil pada ujung-ujung huruf dan sering digunakan pada media cetak?",
+   "options": {
+    "choices": [
+     "Sans-serif",
+     "Script",
+     "Serif",
+     "Display",
+     "Monospace"
+    ]
+   },
+   "correct_answer": "Sans-serif",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sebuah perusahaan minuman membuat iklan media cetak untuk mempromosikan produk barunya. Dalam iklan tersebut, ilustrasi produk ditampilkan dengan bentuk yang sederhana namun tetap menarik perhatian, sementara pada bagian tertentu terlihat detail yang dibuat sangat realistis agar produk tampak meyakinkan. Selain itu, gaya ilustrasi dipilih agar sesuai dengan target pasar remaja.\n\n[pertanyaan]\n\nBerdasarkan situasi tersebut, manakah pernyataan berikut yang menunjukkan hasil analisis teknik ilustrasi pada iklan media cetak? (Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Ilustrasi menggunakan teknik stilisasi untuk menyederhanakan bentuk agar pesan cepat dipahami",
+     "Ilustrasi dibuat secara digital hanya menggunakan software grafis vektor",
+     "Teknik rendering digunakan untuk menonjolkan detail produk dan kesan yang realistis",
+     "Pemilihan teknik ilustrasi disesuaikan dengan target audiens iklan",
+     "Ilustrasi hanya berfungsi sebagai hiasan tanpa adanya hubungan dengan pesan iklan yang disampaikan"
+    ]
+   },
+   "correct_answer": [
+    "Ilustrasi menggunakan teknik stilisasi untuk menyederhanakan bentuk agar pesan cepat dipahami",
+    "Ilustrasi dibuat secara digital hanya menggunakan software grafis vektor"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sudut pengambilan gambar yang diambil dari posisi kamera lebih tinggi dari objek disebut....",
+   "options": {
+    "choices": [
+     "Eye level",
+     "Low angle",
+     "High angle",
+     "Frog eye",
+     "Normal angle"
+    ]
+   },
+   "correct_answer": "Eye level",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Seorang fotografer sedang mengambil foto mercusuar yang ada di tepi pantai untuk diunggah ke media sosial. Fotografer itu ingin hasil fotonya terlihat lebih menarik dan tidak monoton, sehingga ia menerapkan prinsip komposisi rule of thirds.\n\n[pertanyaan]\n\nTentukanlah benar atau salah pernyataan berikut yang berkaitan dengan penerapan rule of thirds dalam komposisi fotografi!",
+   "options": {
+    "statements": [
+     "Mercusuar ditempatkan pada garis atau titik pertemuan garis imajiner pada frame agar komposisi terlihat lebih menarik.",
+     "Rule of thirds membagi bidang foto menjadi tiga bagian secara horizontal dan vertikal sehingga membentuk sembilan bagian yang sama.",
+     "Dalam rule of thirds, objek mercusuar harus selalu ditempatkan tepat di tengah frame agar komposisi terlihat seimbang."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Riana adalah seorang fotografer. Dia sedang melakukan dokumentasi untuk lomba lari. Riana memotret atlet yang sedang berlari di lapangan pada sore hari. Riana ingin menangkap momen saat atlet berlari dengan hasil foto yang tajam tanpa efek blur. Untuk itu, Riana harus mengatur segitiga exposure dengan tepat.\n\n[pertanyaan]\n\nTentukanlah pernyataan Benar atau Salah sesuai pengaturan segitiga exposure untuk memotret objek yang sedang bergerak cepat berikut ini:",
+   "options": {
+    "statements": [
+     "Shutter speed cepat membantu membekukan gerakan objek",
+     "ISO dapat dinaikkan saat cahaya kurang agar foto tetap terang",
+     "Shutter speed lambat membuat objek bergerak menjadi lebih tajam"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang fotografer sedang memotret produk di dalam ruangan dengan pencahayaan yang minim dan tidak menggunakan lampu tambahan (lighting). Ia ingin hasil foto tetap terang dan detail tanpa terlalu gelap. Oleh karena itu, fotografer harus mengatur segitiga exposure secara tepat.\n\n[pertanyaan]\n\nBerdasarkan situasi tersebut, manakah pernyataan pengaturan kamera yang tepat untuk mendapatkan pencahayaan yang cukup? (Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menggunakan ISO tinggi",
+     "Menggunakan aperture lebih besar (angka ‘f’ kecil)",
+     "Menggunakan shutter speed lebih lambat",
+     "Menggunakan ISO sangat rendah",
+     "Menggunakan shutter speed sangat cepat"
+    ]
+   },
+   "correct_answer": [
+    "Menggunakan ISO tinggi",
+    "Menggunakan aperture lebih besar (angka ‘f’ kecil)"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

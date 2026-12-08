@@ -1,0 +1,140 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Agriteknologi Pengolahan Hasil Pertanian. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_multi",
+   "prompt": "Dalam produksi minyak cengkeh untuk bahan baku flavor makanan, seorang teknolog pangan menggunakan teknik ekstraksi dan destilasi. Berikut ini pernyataan yang benar mengenai aplikasi kedua teknik tersebut dalam pengolahan pangan adalah …\n\n(Pilih lebih dari satu jawaban)",
+   "options": {
+    "choices": [
+     "Destilasi uap cocok untuk memisahkan minyak atsiri dari daun cengkeh karena minyak atsiri tidak larut air dan mudah menguap bersama uap air.",
+     "Ekstraksi sokletasi dengan n-heksana dapat digunakan untuk mengambil oleoresin cengkeh, tetapi tidak cocok untuk senyawa yang sangat termolabil.",
+     "Destilasi fraksinasi vakum digunakan untuk memisahkan eugenol (titik didih 253°C) dari minyak cengkeh tanpa dekomposisi.",
+     "Maserasi dengan air panas pada suhu 90°C adalah metode terbaik untuk mengekstrak senyawa antioksidan dari cengkeh.",
+     "Ekstraksi cair-cair dengan etanol dapat digunakan untuk memisahkan eugenol dari air hasil kondensasi destilasi uap."
+    ]
+   },
+   "correct_answer": [
+    "Destilasi uap cocok untuk memisahkan minyak atsiri dari daun cengkeh karena minyak atsiri tidak larut air dan mudah menguap bersama uap air.",
+    "Ekstraksi sokletasi dengan n-heksana dapat digunakan untuk mengambil oleoresin cengkeh, tetapi tidak cocok untuk senyawa yang sangat termolabil."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Dalam proses pembuatan mayones, seorang chef mencampurkan minyak, kuning telur, cuka, dan mustard. Beberapa pernyataan berikut ini benar mengenai teknik emulsifikasi yang terjadi. Tentukan Benar atau Salah pada pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Kuning telur berfungsi sebagai emulsifier karena mengandung lesitin yang menstabilkan emulsi minyak dalam air.",
+     "Penambahan cuka secara bertahap sambil terus diaduk bertujuan untuk membentuk emulsi tipe air dalam minyak (A/M).",
+     "Jika minyak ditambahkan terlalu cepat dan pengadukan berhenti, emulsi dapat pecah (separation) karena lapisan film emulsifier rusak."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam produksi sate ayam, seorang pengolah pangan melakukan teknik deboning pada paha ayam untuk menghasilkan daging tanpa tulang. Setelah proses, ia menemukan bahwa masih terdapat potongan tulang rawan kecil dan sebagian tendon yang tertinggal pada daging. Apabila dilihat dari aspek analisis hasil teknik deboning, Tindakan yang paling tepat untuk memperbaiki kualitas produk adalah....",
+   "options": {
+    "choices": [
+     "Meningkatkan suhu pemanggangan guna memaksimalkan pelunakan tekstur tulang rawan yang tersisa.",
+     "Melakukan deboning ulang secara manual guna memastikan hasil daging benar-benar bebas tulang/tendon.",
+     "Mengalihkan seluruh bahan baku menjadi produk giling guna menyamarkan tekstur tulang yang tertinggal .",
+     "Menambahkan enzim proteolitik dalam marinasi guna mendegradasi seluruh struktur sisa jaringan keras .",
+     "Memvalidasi hasil rendemen tersebut karena dianggap telah memenuhi ambang batas toleransi produksi massal."
+    ]
+   },
+   "correct_answer": "Meningkatkan suhu pemanggangan guna memaksimalkan pelunakan tekstur tulang rawan yang tersisa.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang pemilik usaha perikanan sedang merancang prosedur penggaraman (salting) untuk mengawetkan fillet ikan tuna agar mendapatkan daya simpan optimal namun tetap mempertahankan tekstur yang tidak terlalu keras akibat dehidrasi berlebih.\n\n[pertanyaan]\n\nBerdasarkan prinsip difusi dan osmosis, manakah langkah-langkah perancangan yang tepat untuk mencapai tujuan tersebut? (Pilih lebih dari satu jawaban)",
+   "options": {
+    "choices": [
+     "Menggunakan metode brining (penggaraman basah) dengan konsentrasi garam yang dikontrol untuk mengatur laju perpindahan air dari dalam sel ikan secara bertahap.",
+     "Menambahkan gula (sukrosa) ke dalam larutan garam untuk menyeimbangkan tekanan osmotik sehingga tekstur ikan tetap kenyal.",
+     "Menggunakan garam dengan tingkat kemurnian rendah (banyak mengandung kalsium dan magnesium) agar proses penetrasi garam ke dalam jaringan ikan lebih cepat terjadi.",
+     "Mengatur suhu larutan penggaraman tetap dingin selama proses berlangsung untuk memperlambat denaturasi protein berlebih dan menghambat pertumbuhan bakteri halofilik.",
+     "Melakukan penggaraman dengan metode dry salting (penggaraman kering) secara langsung dengan dosis garam berlebih untuk memastikan air keluar sepenuhnya dari jaringan dalam waktu singkat."
+    ]
+   },
+   "correct_answer": [
+    "Menggunakan metode brining (penggaraman basah) dengan konsentrasi garam yang dikontrol untuk mengatur laju perpindahan air dari dalam sel ikan secara bertahap.",
+    "Menambahkan gula (sukrosa) ke dalam larutan garam untuk menyeimbangkan tekanan osmotik sehingga tekstur ikan tetap kenyal."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Pengawetan makanan secara kimiawi dilakukan dengan menambahkan zat kimia tertentu ke dalam makanan untuk menghambat pertumbuhan mikroorganisme penyebab kebusukan. Beberapa zat kimia yang umum digunakan antara lain: asam benzoat, asam asetat, garam dapur (NaCl), gula, natrium nitrit, dan natrium metabisulfit. Setiap zat memiliki mekanisme kerja dan target mikroorganisme yang berbeda. Tentukan benar atau salah pada pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Penambahan asam cuka (asam asetat) pada acar sayuran menciptakan lingkungan asam yang menghambat pertumbuhan bakteri pembusuk.",
+     "Garam dapur (NaCl) dalam konsentrasi tinggi mengawetkan ikan asin dengan cara mendenaturasi protein sel mikroba dan menyebabkan plasmolisis",
+     "Natrium metabisulfit pada udang segar dapat menghambat pertumbuhan jamur dan bakteri, serta tidak memengaruhi enzim pencoklatan alami pada udang."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pada rangkaian alur penanganan pasca panen, komoditas hasil pertanian sering kali melalui tahap sortasi dan grading sebelum dikemas. Pernyataan berikut yang paling tepat menjelaskan perbedaan antara kedua prosedur tersebut adalah …",
+   "options": {
+    "choices": [
+     "Sortasi berfokus pada pengelompokan mutu, sedangkan grading memisahkan kotoran fisik.",
+     "Sortasi bertujuan meningkatkan harga jual, sedangkan grading memperpanjang daya simpan.",
+     "Sortasi pemisahan bahan berdasarkan kondisi fisik, sedangkan grading mengelompokkan mutu.",
+     "Sortasi dilakukan khusus di pabrik pengolahan, sedangkan grading dilakukan di lahan tani.",
+     "Sortasi hanya diterapkan pada komoditas hewani, sedangkan grading pada komoditas nabati."
+    ]
+   },
+   "correct_answer": "Sortasi berfokus pada pengelompokan mutu, sedangkan grading memisahkan kotoran fisik.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

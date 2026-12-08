@@ -1,0 +1,127 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknik Perawatan Gedung. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang teknisi perawatan gedung menerima laporan adanya beberapa kerusakan pada fasilitas gedung, seperti kebocoran atap, retak dinding, dan kerusakan instalasi listrik ringan. Berdasarkan kondisi tersebut, Kegiatan awal yang paling tepat dilakukan sebelum pekerjaan perawatan dimulai adalah …",
+   "options": {
+    "choices": [
+     "Melakukan pembayaran jasa kepada pihak terkait",
+     "Mengidentifikasi dan menganalisis kondisi serta jenis kerusakan bangunan",
+     "Mengganti seluruh komponen bangunan yang mengalami kerusakan",
+     "Menyiapkan alat dan bahan pekerjaan yang akan digunakan",
+     "Membersihkan area kerja sebelum melakukan pemeriksaan awal"
+    ]
+   },
+   "correct_answer": "Melakukan pembayaran jasa kepada pihak terkait",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sekelompok tim teknisi perawatan gedung menangani berbagai pekerjaan rutin dan darurat. Dalam beberapa kasus sebelumnya, ditemukan perbedaan cara kerja antar teknisi yang menyebabkan hasil pekerjaan tidak konsisten dan berpotensi menimbulkan risiko keselamatan.\n\nUntuk mengatasi permasalahan tersebut, manajemen gedung memutuskan untuk menyusun dan menerapkan SOP (Standard Operating Procedure) secara lebih sistematis.\n\n[pertanyaan]\n\nBerdasarkan kasus tersebut, manakah pernyataan berikut yang merupakan alasan utama pentingnya penyusunan SOP dalam proses bisnis teknik perawatan gedung? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menjamin konsistensi kualitas pekerjaan dan keselamatan kerja teknisi",
+     "Memastikan cara kerja teknisi sesuai prosedur yang ditetapkan",
+     "Memastikan setiap pekerjaan dilakukan tanpa perlu pengawasan",
+     "Menjadi acuan standar dalam pelaksanaan dan evaluasi pekerjaan perawatan",
+     "Berfungsi sebagai dokumen administratif untuk kepentingan laporan"
+    ]
+   },
+   "correct_answer": [
+    "Menjamin konsistensi kualitas pekerjaan dan keselamatan kerja teknisi",
+    "Memastikan cara kerja teknisi sesuai prosedur yang ditetapkan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang teknisi bertugas mengganti saklar lampu yang rusak di area koridor gedung. Setelah mematikan aliran listrik pada MCB, urutan penggunaan peralatan yang paling tepat untuk menyelesaikan tugas tersebut adalah...",
+   "options": {
+    "choices": [
+     "Menggunakan palu untuk membuka penutup saklar dan tang kombinasi untuk memotong kabel.",
+     "Menggunakan obeng tespen untuk memastikan tidak ada arus, lalu obeng plus/minus untuk melepas sekrup saklar.",
+     "Menggunakan obeng plus untuk membuka tutup saklar dan isolasi hitam untuk membungkus seluruh bagian saklar.",
+     "Menggunakan bor listrik untuk melubangi tembok baru dan tang potong untuk menyambung kabel tanpa isolasi.",
+     "Menggunakan obeng plus untuk membuka skrup pada tutup saklar, dan tang kombinasi untuk memotong kabel"
+    ]
+   },
+   "correct_answer": "Menggunakan palu untuk membuka penutup saklar dan tang kombinasi untuk memotong kabel.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang teknisi gedung diminta untuk memperbaiki kebocoran atap pada area void lantai tiga. Berdasarkan standar K3LH, perlengkapan keselamatan tambahan apa yang wajib digunakan teknisi tersebut selain helm dan sepatu keselamatan?",
+   "options": {
+    "choices": [
+     "Masker respirator dan kacamata debu (goggles).",
+     "Sabuk pengaman seluruh tubuh (full body harness) yang dikaitkan ke titik tambat (anchor).",
+     "Sarung tangan karet isolasi listrik agar tidak terkena sambaran petir.",
+     "Jas hujan plastik agar pakaian tidak basah saat mencari sumber kebocoran.",
+     "Tangga lipat aluminium dengan alas karet yang lebar agar tidak licin."
+    ]
+   },
+   "correct_answer": "Masker respirator dan kacamata debu (goggles).",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang konsultan manajemen mengevaluasi dua perusahaan dengan karakteristik berbeda. Perusahaan pertama adalah industri manufaktur yang telah menerapkan budaya kerja 5S (Seiri, Seiton, Seiso, Seiketsu, Shitsuke) secara ketat, namun mulai muncul keluhan dari karyawan terkait tekanan kerja akibat disiplin yang terlalu kaku.\nSementara itu, perusahaan kedua adalah startup teknologi yang menerapkan budaya kerja Agile, yang fleksibel dan cepat, namun sering mengalami kendala dalam dokumentasi pekerjaan dan inkonsistensi prosedur. Konsultan tersebut diminta memberikan rekomendasi berbasis perbandingan yang tepat untuk meningkatkan produktivitas kedua perusahaan tanpa mengabaikan aspek budaya kerja masing-masing.\n\n[pertanyaan]\n\nBerdasarkan kondisi tersebut, langkah pembandingan dan analisis yang paling tepat adalah …",
+   "options": {
+    "choices": [
+     "Menyarankan perusahaan manufaktur untuk mengganti pemberlakuan sistem 5S secara menyeluruh dengan sistem Agile agar tidak meningkatkan stres pada karyawan",
+     "Menyarankan perusahaan startup untuk lebih mementingkan kecepatan kerja dibanding keteraturan prosedur",
+     "Menyarankan perusahaan manufaktur untuk memodifikasi penerapan Shitsuke (disiplin) dengan pendekatan partisipatif agar standar tetap terjaga tanpa membebani karyawan",
+     "Menyarankan perusahaan startup teknologi untuk menerapkan prinsip 5S secara ketat dan masif layaknya perusahaan industri manufaktur demi penyeragaman standar kerja",
+     "Menyarankan kepada kedua perusahaan untuk tetap menggunakan budaya kerjanya masing-masing"
+    ]
+   },
+   "correct_answer": "Menyarankan perusahaan manufaktur untuk mengganti pemberlakuan sistem 5S secara menyeluruh dengan sistem Agile agar tidak meningkatkan stres pada karyawan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Pada proyek perawatan gedung, tim teknisi telah menerapkan budaya kerja 5S. Area kerja terlihat rapi dan bersih, namun masih ditemukan pekerja yang tidak menggunakan APD serta mengabaikan batas beban kerja. Hal ini menunjukkan bahwa penerapan budaya kerja belum sepenuhnya adaptif terhadap aspek keselamatan kerja.\n\n[pertanyaan]\n\nBerdasarkan kondisi tersebut, tentukan Benar atau Salah pernyataan berikut.",
+   "options": {
+    "statements": [
+     "Kegagalan penerapan 5S menunjukkan bahwa unsur Shitsuke (disiplin) belum terbentuk sepenuhnya mencakup kepatuhan terhadap keselamatan kerja.",
+     "Penerapan Seiri, Seiton, dan Seiso yang baik sudah cukup menjamin lingkungan kerja aman tanpa perlu memperhatikan prosedur keselamatan tambahan.",
+     "Budaya kerja 5S yang adaptif seharusnya mengintegrasikan aspek keselamatan kerja ke dalam kebiasaan disiplin (Shitsuke)."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

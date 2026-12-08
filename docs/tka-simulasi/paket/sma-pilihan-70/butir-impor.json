@@ -1,0 +1,137 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Kecantikan dan Spa. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Industri kecantikan dan SPA merupakan sektor bidang jasa yang memiliki ciri khas tersendiri.\n\n[pertanyaan]\n\nKarakteristik yang paling tepat adalah ...",
+   "options": {
+    "choices": [
+     "menekankan kualitas pelayanan, kebersihan, kenyamanan, dan keterampilan tenaga kerja",
+     "menekankan penggunaan promosi dan paket layanan untuk menarik minat pelanggan",
+     "menekankan kecepatan pelayanan agar dapat melayani pelanggan dalam jumlah banyak",
+     "menekankan pemilihan produk perawatan yang mengikuti tren kecantikan terbaru",
+     "menekankan penataan ruang usaha yang menarik agar pelanggan merasa nyaman"
+    ]
+   },
+   "correct_answer": "menekankan kualitas pelayanan, kebersihan, kenyamanan, dan keterampilan tenaga kerja",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Salon \"Jelita\" menerima banyak ulasan pelanggan melalui platform digital. Sebagian ulasan memuji kemudahan reservasi online, tetapi ada juga yang menyoroti kebersihan alat yang kurang konsisten. Pemilik salon ingin membaca situasi ini sebagai peluang perbaikan usaha.\n\n[pertanyaan]\n\nPerhatikan pernyataan berikut yang sesuai dengan peningkatan mutu layanan adalah … (Jawaban benar Lebih dari satu)",
+   "options": {
+    "choices": [
+     "ulasan digital dapat mempengaruhi reputasi usaha dan keputusan calon pelanggan",
+     "keluhan pelanggan di platform digital bukan menjadi prioritas jika jumlah pelanggan tetap stabil",
+     "evaluasi SOP kebersihan penting dilakukan karena kualitas layanan tetap menjadi inti usaha",
+     "promosi digital sudah cukup untuk memperbaiki citra usaha tanpa berfokus pembenahan layanan",
+     "pengalaman pelanggan yang dibagikan secara online dapat menjadi bahan evaluasi mutu layanan"
+    ]
+   },
+   "correct_answer": "ulasan digital dapat mempengaruhi reputasi usaha dan keputusan calon pelanggan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Pelaku usaha kecantikan dan SPA harus memperhatikan beberapa hal terkait ketertarikan pelanggan remaja pada perawatan sederhana dan harga terjangkau, sedangkan pelanggan dewasa lebih membutuhkan layanan premium, kenyamanan, dan konsultasi personal. Ia ingin menyesuaikan strategi usahanya dengan kondisi tersebut.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, analisis yang tepat adalah … (Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Pelaku usaha perlu membedakan layanan berdasarkan karakteristik pasar yang dituju",
+     "Semua pelanggan sebaiknya diberi layanan yang sama agar usaha lebih mudah dikelola",
+     "Segmentasi pasar dapat membantu menentukan jenis layanan, harga, dan cara promosi",
+     "Perbedaan kebutuhan pelanggan menunjukkan bahwa peluang usaha di bidang kecantikan sangat dipengaruhi pasar",
+     "Strategi terbaik adalah hanya fokus pada pelanggan dengan daya beli tertinggi"
+    ]
+   },
+   "correct_answer": [
+    "Pelaku usaha perlu membedakan layanan berdasarkan karakteristik pasar yang dituju",
+    "Semua pelanggan sebaiknya diberi layanan yang sama agar usaha lebih mudah dikelola"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Saat jam pelayanan berlangsung, seorang terapis SPA membawa baskom berisi air dari area pencucian menuju ruang perawatan. Beberapa tetes air jatuh ke lantai, tetapi terapis tetap melanjutkan pekerjaan karena pelanggan berikutnya sudah menunggu. Tidak lama kemudian, pelanggan yang berjalan melewati area tersebut terpeleset dan mengalami memar ringan pada bagian tangan.\n\n[pertanyaan]\n\nBerdasarkan kasus tersebut, tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Penanganan yang tepat adalah memastikan kondisi pelanggan aman dan segera membersihkan area yang licin",
+     "Pemasangan tanda peringatan pada lantai licin dapat membantu mencegah kecelakaan serupa.",
+     "Kecelakaan terjadi karena penataan ruang kurang aman (letak area pencucian dengan ruang perawatan terlalu jauh)."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Seorang pelanggan melakukan reservasi perawatan wajah dasar. Pada tahap observasi, kulit wajah terlihat normal, tidak berjerawat, dan tidak sensitif. Petugas melakukan pembersihan, penyegaran, pemijatan ringan, mengoleskan masker, mengaplikasikan penyegar, lalu mengakhiri layanan dengan pelembab sesuai kebutuhan kulit pelanggan.\n\nTentukan Benar atau Salah pada pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Perawatan wajah dasar untuk kulit tidak bermasalah bertujuan menjaga kebersihan, kesegaran, dan kenyamanan kulit.",
+     "Pada kulit wajah normal, tindakan korektif intensif selalu harus ditambahkan agar hasil layanan lebih terlihat.",
+     "Pembersihan, penyegaran, masker, dan pelembab termasuk rangkaian yang sesuai untuk perawatan wajah dasar."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang pelanggan datang untuk perawatan wajah dengan keluhan kulit tampak kusam dan terasa kasar pada beberapa bagian. Pelanggan mengaku sering beraktivitas di luar ruangan, jarang menggunakan pelembap, dan ingin wajah terlihat lebih cerah dalam waktu singkat. Petugas mempertimbangkan penggunaan scrub wajah dengan intensitas tinggi agar hasil perawatan lebih cepat terlihat. Kemungkinan yang terjadi ketika petugas melakukan hal tersebut adalah ....",
+   "options": {
+    "choices": [
+     "Kulit menjadi lebih lembap karena seluruh sel kulit mati terangkat sekaligus.",
+     "Kulit mengalami iritasi dan terasa lebih kering karena lapisan pelindung kulit ikut terkikis.",
+     "Produksi minyak pada wajah berkurang sehingga kulit tampak lebih halus.",
+     "Warna kulit langsung berubah lebih cerah setelah satu kali perawatan intensif.",
+     "Pori-pori wajah tertutup sempurna sehingga kulit tampak lebih bersih."
+    ]
+   },
+   "correct_answer": "Kulit menjadi lebih lembap karena seluruh sel kulit mati terangkat sekaligus.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

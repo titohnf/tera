@@ -1,0 +1,130 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknik Logistik. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah perusahaan e-commerce menerima barang dari pemasok untuk disimpan di gudang, kemudian barang diproses dan dikirim kepada pelanggan sesuai pesanan. Urutan proses bisnis logistik yang tepat pada kegiatan tersebut adalah…",
+   "options": {
+    "choices": [
+     "Outbound → Proses → Inbound",
+     "Inbound → Proses → Outbound",
+     "Proses → Outbound → Inbound",
+     "Distribusi → Produksi → Konsumsi",
+     "Penyimpanan → Produksi → Pengiriman"
+    ]
+   },
+   "correct_answer": "Outbound → Proses → Inbound",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang admin logistik menyimpan dokumen pengadaan dengan nama file \"data1\", \"data2\", “dokumenbaru”, “filefix” dan \"filebaru\" sehingga staf lain kesulitan mencari dokumen saat diperlukan. Tindakan yang paling tepat untuk memperbaiki sistem penyimpanan file kerja adalah…",
+   "options": {
+    "choices": [
+     "Membiarkan nama file karena dokumen sudah tersimpan di komputer",
+     "Menghapus file lama dan membuat file baru",
+     "Mengganti nama file menggunakan format penamaan yang jelas dan sistematis",
+     "Menyimpan ulang seluruh dokumen dengan tidak mengubah nama file",
+     "Menggabungkan seluruh dokumen menjadi satu file besar"
+    ]
+   },
+   "correct_answer": "Membiarkan nama file karena dokumen sudah tersimpan di komputer",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Perhatikan kondisi berikut di area gudang logistik:\n\nBarang disimpan tidak beraturan\n\nArea kerja kotor dan berdebu\n\nBarang tidak memiliki label identifikasi\n\nJalur perpindahan barang terhalang kardus kosong\n\n[pertanyaan]\n\nPada kondisi tersebut, tindakan yang harus dilakukan agar sesuai dengan penerapan budaya kerja 5R (Ringkas, Rapi, Resik, Rawat, Rajin) adalah…\n\n(Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menyusun barang sesuai kategori dan lokasi penyimpanan",
+     "Membersihkan area kerja secara rutin",
+     "Membiarkan barang di bawah agar mudah dijangkau",
+     "Memberi label identifikasi pada barang",
+     "Menunda perbaikan area kerja sampai ada inspeksi"
+    ]
+   },
+   "correct_answer": [
+    "Menyusun barang sesuai kategori dan lokasi penyimpanan",
+    "Membersihkan area kerja secara rutin"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang pelanggan mengeluhkan barang yang diterima dalam kondisi rusak dan mengalami keterlambatan pengiriman. Pelanggan merasa kecewa karena tidak memperoleh informasi sebelumnya mengenai kendala pengiriman dan meminta penjelasan dari pihak layanan pelanggan. Berdasarkan prinsip kualitas pelayanan pelanggan, tindakan yang paling tepat dilakukan petugas adalah …. (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menyampaikan permintaan maaf dan menunjukkan empati kepada pelanggan",
+     "Menjelaskan penyebab keterlambatan tanpa memberikan solusi",
+     "Memberikan solusi penggantian barang atau kompensasi sesuai prosedur",
+     "Mengabaikan keluhan karena kerusakan terjadi di pihak pengiriman",
+     "Menjelaskan prosedur penanganan keluhan secara transparan"
+    ]
+   },
+   "correct_answer": [
+    "Menyampaikan permintaan maaf dan menunjukkan empati kepada pelanggan",
+    "Menjelaskan penyebab keterlambatan tanpa memberikan solusi"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah perusahaan logistik mengalami keterlambatan pengiriman barang karena proses pengepakan di gudang tidak dilakukan berdasarkan jadwal dan prioritas pengiriman. Akibatnya, beberapa barang dengan jadwal pengiriman lebih awal justru terlambat dikirim ke pelanggan. Solusi operasional yang paling tepat untuk mengatasi masalah tersebut adalah…",
+   "options": {
+    "choices": [
+     "Mengurangi jumlah barang yang diproses setiap hari",
+     "Mengatur proses pengepakan berdasarkan prioritas dan jadwal pengiriman barang",
+     "Menghentikan sementara aktivitas distribusi sampai gudang kembali normal",
+     "Mengurangi jumlah tenaga kerja pada bagian pengepakan",
+     "Memproses pengepakan dengan tidak menggunakan urutan prioritas."
+    ]
+   },
+   "correct_answer": "Mengurangi jumlah barang yang diproses setiap hari",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Sebuah perusahaan logistik melakukan evaluasi proses distribusi barang untuk meningkatkan ketepatan waktu pengiriman dan efisiensi operasional. Perusahaan meninjau beberapa praktek distribusi yang diterapkan pada proses pengumpulan, pengepakan, transportasi, dan pengantaran barang.\n\nTentukan apakah pernyataan berikut Benar atau Salah!",
+   "options": {
+    "statements": [
+     "Distribusi barang yang efektif mempertimbangkan waktu, jarak dan rute pengiriman",
+     "Pemilihan moda transportasi tidak mempengaruhi ketepatan waktu pengiriman barang",
+     "Pengelompokan barang berdasarkan tujuan pengiriman meningkatkan efisiensi distribusi"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Usaha Pertanian Terpadu. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang petani muda mengembangkan usaha dengan mengintegrasikan budidaya padi dengan memelihara ikan dalam satu lahan yang saling mendukung dan berkelanjutan, sehingga dapat meningkatkan produktivitas usaha pertanian. Sistem usaha pertanian terpadu tersebut dikenal dengan istilah…",
+   "options": {
+    "choices": [
+     "Sistem silvikultur",
+     "Sistem tanam tumpang sari",
+     "Sistem agroforestri",
+     "Sistem mina padi",
+     "Sistem strip cropping"
+    ]
+   },
+   "correct_answer": "Sistem silvikultur",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Produksi pangan melalui proses pengolahan (processing) bertujuan meningkatkan nilai tambah melalui perubahan bentuk, rasa, daya simpan, dan nilai ekonomi. Berikut yang termasuk proses pengolahan (processing) pangan adalah…",
+   "options": {
+    "choices": [
+     "Pengolahan singkong menjadi keripik melalui pengirisan dan penggorengan",
+     "Pengolahan beras melalui proses penyimpanan di gudang untuk menjaga kualitas",
+     "Pengolahan kedelai melalui proses pengangkutan dari gudang ke pasar tradisional",
+     "Penanganan pisang melalui proses pencucian, sortasi, dan penggolongan (grading)",
+     "Pengolahan hasil pertanian dilakukan proses penimbangan sebelum dijual dipasar"
+    ]
+   },
+   "correct_answer": "Pengolahan singkong menjadi keripik melalui pengirisan dan penggorengan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang teknisi menemukan bahwa sistem biogas tidak bekerja dengan baik yang disertai dengan penurunan produksi gas. Untuk mengatasi permasalahan tersebut, teknisi perlu melakukan langkah perbaikan yang tepat sesuai prosedur K3LH. Langkah paling tepat yang perlu dilakukan adalah…",
+   "options": {
+    "choices": [
+     "mengganti seluruh instalasi biogas dengan komponen yang baru",
+     "melakukan pembongkaran total pada bagian reaktor digester",
+     "menggunakan APD lengkap dan memeriksa seluruh sistem sesuai prosedur",
+     "menambahkan zat aktivator pengurai ke dalam reaktor digester",
+     "meningkatkan kuantitas input bahan baku (kotoran) dalam digester"
+    ]
+   },
+   "correct_answer": "mengganti seluruh instalasi biogas dengan komponen yang baru",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Elisa membuat pestisida organik cair menggunakan limbah batok kelapa dengan proses pirolisis. Langkah yang harus dilakukan Elisa untuk mendapat pestisida organik cair secara optimal adalah… (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Memastikan suhu pirolisis berada pada suhu optimal yaitu 300℃",
+     "Melakukan pirolisis selama 2 jam, setelah suhu optimal tercapai",
+     "Membakar batok kelapa menggunakan oksigen yang ada di udara agar suhu cepat meningkat",
+     "Melakukan proses pendinginan agar proses kondensasi asap terjadi secara optimal",
+     "Memastikan pipa kondensor yang tersambung dengan reaktor pirolisis tidak bocor"
+    ]
+   },
+   "correct_answer": [
+    "Memastikan suhu pirolisis berada pada suhu optimal yaitu 300℃",
+    "Melakukan pirolisis selama 2 jam, setelah suhu optimal tercapai"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: @@46085_d846588f7dadd02f92746e6448000b46.png@@]\n\n[pertanyaan]\n\nPerhatikan gambar ilustrasi pengolahan limbah diatas diatas. Tentukan semua pernyataan berikut yang tepat mengenai usaha pertanian terpadu berdasarkan gambar tersebut. (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Hasil samping dari biogas dapat digunakan untuk memupuk tanaman dan menghemat biaya produksi",
+     "Untuk dapat menyediakan pakan secara kontinyu, manajemen budidaya tanaman perlu dilakukan",
+     "Biogas dapat digunakan sebagai fertilizer untuk menyuburkan tanaman, sehingga menekan biaya produksi",
+     "Untuk meningkatkan efisiensi sistem perlu dibuat mekanisme penyimpanan biogas",
+     "Sistem pertanian terpadu dapat mencapai zero waste apabila setiap bidang usaha saling terhubung dan mendukung secara berkelanjutan"
+    ]
+   },
+   "correct_answer": [
+    "Hasil samping dari biogas dapat digunakan untuk memupuk tanaman dan menghemat biaya produksi",
+    "Untuk dapat menyediakan pakan secara kontinyu, manajemen budidaya tanaman perlu dilakukan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Seorang siswa membuat pestisida organik untuk mengendalikan hama pada tanaman bawang menggunakan campuran daun mimba, cabai, dan bawang putih. Setelah diaplikasikan, hama masih menyerang tanaman sehingga pestisida yang dibuat kurang efektif. Tentukan Tepat atau Tidak Tepat pada pernyataan-pernyataan terkait penyebab ketidak efektifkan pestisida organik berikut.",
+   "options": {
+    "statements": [
+     "Konsentrasi bahan aktif pestisida organik terlalu rendah sehingga hama tidak bisa mati",
+     "Waktu fermentasi atau perendaman bahan belum optimal sehingga produk yang dihasilkan untuk membuat pestisida organik tidak sesuai sesuai dengan standar industri",
+     "Pestisida organik selalu bekerja lebih cepat dibanding pestisida kimia karena pestisida organik pembuatannya menggunakan bahan alami dari alam sehingga hama cepat mati"
+    ],
+    "answer_labels": [
+     "Tepat",
+     "Tidak Tepat"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

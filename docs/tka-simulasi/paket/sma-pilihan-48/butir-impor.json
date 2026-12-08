@@ -1,0 +1,127 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Pengembangan Perangkat Lunak dan Gim. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam sebuah tim pengembangan perangkat lunak terdapat beberapa profesi dengan tugas yang berbeda. Tugas utama dari UI/UX Designer dalam proses pengembangan aplikasi adalah …",
+   "options": {
+    "choices": [
+     "mengelola server agar aplikasi dapat berjalan stabil",
+     "merancang tampilan antarmuka dan pengalaman pengguna aplikasi",
+     "menulis kode program untuk memproses data pada sisi server",
+     "melakukan pengujian keamanan terhadap sistem aplikasi",
+     "mengatur proses distribusi aplikasi ke pengguna"
+    ]
+   },
+   "correct_answer": "mengelola server agar aplikasi dapat berjalan stabil",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang pengembang aplikasi web sedang menyiapkan proyek pada server lokal untuk keperluan pengujian. Saat aplikasi diakses melalui browser, muncul pesan kesalahan berikut:\n\nPermission denied: /var/www/html/index.php\n\nAgar aplikasi web dapat diakses dengan normal, tindakan yang paling tepat adalah ....",
+   "options": {
+    "choices": [
+     "mengaktifkan layanan web server agar dapat memproses file PHP",
+     "mengubah hak akses pada file atau direktori proyek",
+     "memasang bahasa pemrograman PHP pada sistem server",
+     "mengatur ulang port yang digunakan oleh web server",
+     "memindahkan file aplikasi ke direktori lain pada sistem"
+    ]
+   },
+   "correct_answer": "mengaktifkan layanan web server agar dapat memproses file PHP",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan koding berikut!\n\n[gambar: @@07428_bd115f860f3461d2dc87ae8a354ab822.png@@]\n\n[pertanyaan]\n\nAgar output program menghasilkan angka 11, maka kode yang harus dilengkapi pada baris 8 adalah …",
+   "options": {
+    "choices": [
+     "nilai = proses(3)",
+     "nilai = hitung(5,6)",
+     "nilai = proses(11)",
+     "nilai = proses(hitung(3,0))",
+     "nilai = hitung(11,0)"
+    ]
+   },
+   "correct_answer": "nilai = proses(3)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Cermati topologi berikut!\n\n[gambar: @@55291_b1db424a8c545b589af2448ad3987d71.png@@]\n\nTopologi tersebut menggambarkan infrastruktur aplikasi web yang terdiri dari server aplikasi, file storage, dan database server.\n\n[pertanyaan]\n\nAgar database server dapat berkomunikasi dengan server aplikasi, alamat IP yang paling tepat digunakan pada titik A adalah …",
+   "options": {
+    "choices": [
+     "192.168.10.100/24",
+     "192.168.100.1/24",
+     "192.168.10.20/24",
+     "192.168.100.100/24",
+     "192.168.100.300/24"
+    ]
+   },
+   "correct_answer": "192.168.10.100/24",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Perhatikan potongan program berikut.\n\nnilai = [70, 85, 60, 90]\n\njumlah_lulus = 0\n\nfor n in nilai:\n\nif n >= 75:\n\njumlah_lulus += 1\n\nprint(jumlah_lulus)\n\n[pertanyaan]\n\nTentukan Benar atau Salah setiap pernyataan berikut berdasarkan program tersebut.",
+   "options": {
+    "statements": [
+     "Perulangan digunakan untuk memeriksa setiap nilai dalam daftar nilai.",
+     "Nilai 75 masuk kategori Lulus",
+     "Pada akhir program, isi variabel jumlah_lulus adalah 3"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Perhatikan potongan program berikut.\n\nclass A:\n\ndef xxx(self):\n\nreturn \"\"A\"\"\n\nclass B(A):\n\ndef xxx(self):\n\nreturn \"\"B\"\"\n\nclass C(A):\n\ndef xxx(self):\n\nreturn \"\"C\"\"\n\ndef proses(obj):\n\nreturn obj.xxx()\n\ndata = [A(), B(), C()]\n\nfor item in data:\n\nprint(proses(item))\n\n[pertanyaan]\n\nTentukan pernyataan yang benar terkait penerapan konsep polymorphism pada program tersebut! (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Method xxx() pada class B dan C merupakan bentuk method overriding dari class A.",
+     "Fungsi proses() dapat menerima objek dari class yang berbeda selama memiliki method xxx().",
+     "Output program akan selalu sama untuk setiap objek karena menggunakan fungsi yang sama.",
+     "Pemanggilan obj.xxx() akan menyesuaikan dengan class dari objek yang diproses.",
+     "Polymorphism pada program hanya dapat terjadi jika semua objek memiliki nilai atribut yang sama."
+    ]
+   },
+   "correct_answer": [
+    "Method xxx() pada class B dan C merupakan bentuk method overriding dari class A.",
+    "Fungsi proses() dapat menerima objek dari class yang berbeda selama memiliki method xxx()."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

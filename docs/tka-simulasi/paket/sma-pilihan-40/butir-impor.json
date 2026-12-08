@@ -1,0 +1,133 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Kimia Analisis. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang murid akan melakukan standarisasi larutan HCl menggunakan boraks (Na₂B₄O₇·10H₂O) sebagai standar primer. Sebanyak 0,381 gram boraks ditimbang dengan teliti, kemudian dilarutkan dalam 100 ml akuades, dipipet 10 ml dan dititrasi dengan larutan HCl menggunakan indikator metil merah. Volume HCl yang diperlukan untuk mencapai titik akhir titrasi adalah 20,00 mL. Jika diketahui Mr (Na₂B₄O₇·10H₂O) = 381 g/mol, maka konsentrasi HCl yang diperoleh sebesar….",
+   "options": {
+    "choices": [
+     "0,050 M",
+     "0,075 M",
+     "0,100 M",
+     "0,150 M",
+     "0,200 M"
+    ]
+   },
+   "correct_answer": "0,050 M",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang murid tidak sengaja menjatuhkan botol berisi asam sulfat pekat (H_2SO_4) hingga tumpah di meja praktikum. Berdasarkan prinsip K3 (Kesehatan dan Keselamatan Kerja), manakah tindakan yang benar untuk menangani tumpahan tersebut? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Langsung mengelap tumpahan dengan kain lap basah.",
+     "Menetralkan tumpahan dengan serbuk natrium bikarbonat",
+     "Membilas tumpahan dengan air mengalir setelah dinetralkan.",
+     "Menyiram langsung dengan air dalam jumlah banyak tanpa bahan penetral.",
+     "Melapisi sisa tumpahan dengan pasir atau adsorben, lalu membersihkannya."
+    ]
+   },
+   "correct_answer": [
+    "Langsung mengelap tumpahan dengan kain lap basah.",
+    "Menetralkan tumpahan dengan serbuk natrium bikarbonat"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Murid secara berkelompok praktik analisis kualitatif lemak. Analisis kualitatif yang dilakukan meliputi uji kertas buram, uji kelarutan lemak dalam pelarut organik, uji sudan III/sudan IV, uji emulsi dengan etanol, uji brom untuk uji ketidakjenuhan lemak. Hasil pengamatan dicatat di lembar pengamatan, kemudian dianalisis untuk menentukan apakah sampel yang diuji positif mengandung lemak atau tidak. Pernyataan mana saja yang menunjukkan hasil positif pada analisis kualitatif lemak? Pilihlah jawaban yang benar! (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Hasil uji noda lemak yang positif mengandung lemak adalah pada kertas buram terdapat noda transparan yang tidak hilang.",
+     "Hasil uji kelarutan pada pelarut nonpolar yang positif mengandung lemak yaitu lemak dapat larut dalam pelarut nonpolar",
+     "Hasil uji pewarna sudan yang positif mengandung lemak yaitu terbentuk warna putih pada lemak.",
+     "Hasil uji emulsi yang positif mengandung lemak yaitu terbentuk emulsi berwarna coklat saat dicampur alkohol dan air",
+     "Hasil uji brom yang positif mengandung lemak yaitu warna brom memudar menandakan lemak tak jenuh."
+    ]
+   },
+   "correct_answer": [
+    "Hasil uji noda lemak yang positif mengandung lemak adalah pada kertas buram terdapat noda transparan yang tidak hilang.",
+    "Hasil uji kelarutan pada pelarut nonpolar yang positif mengandung lemak yaitu lemak dapat larut dalam pelarut nonpolar"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Disajikan data hasil jumlah koloni metode total plate count secara duplo pada sampel air.\n\n[gambar: @@20930_b73526de1377eb3b502d00d8e78d7183.png@@]\n\n[pertanyaan]\n\nBerdasarkan data tersebut maka jumlah koloni mikroba pada sampel yang dilaporkan sesuai standar plate count adalah …",
+   "options": {
+    "choices": [
+     "1,4 x 10^3",
+     "1,5 x 10^3",
+     "2,0 x 10^3",
+     "4,2 x 10^3",
+     "4,8 x 10^3"
+    ]
+   },
+   "correct_answer": "1,4 x 10^3",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Murid secara berkelompok praktek membuat media nutrient agar. Prosedur yang dilakukan yaitu murid menimbang media nutrient agar kemudian dilarutkan dengan akuades. Kemudian didihkan, dilanjutkan sterilisasi dengan autoklaf. Setelah dimasukkan ke cawan petri, terjadi masalah yaitu media nutrient agar tidak bisa padat. Pernyataan mana saja yang menunjukkan penyebab media nutrient agar tidak dapat berbentuk padat? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "waktu proses preparasi yang singkat.",
+     "Terjadi kesalahan dapat menimbang agar.",
+     "Derajat keasaman media yang tinggi.",
+     "Proses pelarutan agar yang tidak sempurna.",
+     "Pengadukan larutan agar yang tidak homogen."
+    ]
+   },
+   "correct_answer": [
+    "waktu proses preparasi yang singkat.",
+    "Terjadi kesalahan dapat menimbang agar."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Seorang murid melakukan praktikum analisis Cu secara elektrogravimetri. Dalam prosedur praktikum tersebut digunakan larutan sampel berupa larutan CuSO4. Sebanyak 100 mL larutan sampel dielektrolisis dengan menggunakan elektroda platina sebagai elektroda anoda dan elektroda Nikel sebagai elektroda katoda dengan berat 14,1230 gram. Setelah dilakukan elektrolisis diperoleh berat katoda + Cu adalah 14,1360 gram. Berdasarkan prosedur dan data-data yang ada, tentukan Benar atau Salah pernyataan-pernyataan berikut.",
+   "options": {
+    "statements": [
+     "Elektroda Nikel dihubungkan dengan kutub negatif pada sumber arus yang digunakan.",
+     "Selama proses elektrolisis terbentuk gelembung-gelembung gas di anoda. Gas tersebut merupakan gas H_2",
+     "Konsentrasi Cu dalam larutan sampel adalah 130 mg/L"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

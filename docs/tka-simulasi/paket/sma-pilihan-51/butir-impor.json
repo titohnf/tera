@@ -1,0 +1,127 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknik Laboratorium Medik. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang pasien datang dengan keluhan demam tinggi selama 4 hari dan bintik merah di kulit. Dokter mencurigai adanya infeksi virus dengue dan meminta pemeriksaan darah lengkap serta hitung jenis. Berdasarkan alur pelayanan laboratorium, jenis layanan laboratorium apa yang paling tepat untuk menangani pemeriksaan tersebut adalah….",
+   "options": {
+    "choices": [
+     "Toksikologi",
+     "Mikrobiologi",
+     "Kimia klinik",
+     "Hematologi",
+     "Imunologi"
+    ]
+   },
+   "correct_answer": "Toksikologi",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang murid sedang melakukan praktikum pewarnaan gram. Tiba-tiba, botol berisi larutan alkohol tumpah di atas meja praktikum yang dekat dengan pembakar spiritus. Simbol bahaya yang harus diwaspadai dalam situasi ini adalah….",
+   "options": {
+    "choices": [
+     "Corrosive",
+     "Explosive",
+     "Toxic",
+     "Flammable",
+     "Biohazard"
+    ]
+   },
+   "correct_answer": "Corrosive",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang laboran sedang mengamati preparat darah tepi menggunakan mikroskop. Objek tampak sangat kecil dan tidak detail. Langkah apa yang paling tepat dilakukan untuk mendapatkan perbesaran yang lebih kuat dan jelas….",
+   "options": {
+    "choices": [
+     "Memutar revolver untuk menggunakan lensa objektif 100x dengan menambahkan minyak imersi.",
+     "Memutar makrometer dengan cepat sehingga objek terlihat jelas.",
+     "Mengganti lensa okuler dengan perbesaran lebih kecil.",
+     "Menurunkan kondensor serendah mungkin agar cahaya redup.",
+     "Menggeser preparat ke arah kiri jika ingin melihat bagian kanan objek."
+    ]
+   },
+   "correct_answer": "Memutar revolver untuk menggunakan lensa objektif 100x dengan menambahkan minyak imersi.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang pasien mengalami gejala sering kencing, berat badan turun drastis, atau lelah ekstrem. Dokter meminta melakukan pemeriksaan glukosa puasa pada pasien. Prosedur persiapan pasien yang benar di bawah ini adalah…. (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Pasien harus menginformasikan obat-obatan yang sedang dikonsumsi kepada petugas.",
+     "Pasien harus berpuasa makan selama 10-12 jam sebelum pengambilan darah.",
+     "Pasien dilarang melakukan aktivitas fisik berat atau olahraga sebelum pengambilan sampel.",
+     "Pasien dilarang minum air putih selama masa puasa.",
+     "Pasien diperbolehkan minum teh manis agar tidak lemas saat puasa."
+    ]
+   },
+   "correct_answer": [
+    "Pasien harus menginformasikan obat-obatan yang sedang dikonsumsi kepada petugas.",
+    "Pasien harus berpuasa makan selama 10-12 jam sebelum pengambilan darah."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang murid melakukan pengukuran larutan menggunakan gelas ukur yang diletakkan pada meja datar. Saat membaca skala, murid tetap berdiri sehingga posisi matanya berada jauh di atas permukaan cairan (meniskus). Hasil yang diperoleh menunjukkan volume lebih kecil dibandingkan volume sebenarnya. Murid beberapa kali mengulang pengukuran, hasilnya tetap konsisten lebih rendah. Berdasarkan situasi tersebut, penyebab paling logis dari kesalahan pengukuran yang terjadi adalah ….",
+   "options": {
+    "choices": [
+     "Adanya cacat pada gelas ukur yang menyebabkan skala tidak akurat sehingga hasil selalu lebih kecil",
+     "Posisi gelas ukur sedikit miring sehingga distribusi cairan tidak merata dan mempengaruhi pembacaan volume",
+     "Terjadinya kesalahan paralaks akibat posisi mata tidak sejajar dengan meniskus sehingga pembacaan volume menjadi bias",
+     "Konsentrasi larutan yang terlalu pekat sehingga meniskus sulit diamati dengan tepat",
+     "Perbedaan suhu ruangan yang menyebabkan perubahan volume cairan secara signifikan dalam waktu singkat"
+    ]
+   },
+   "correct_answer": "Adanya cacat pada gelas ukur yang menyebabkan skala tidak akurat sehingga hasil selalu lebih kecil",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Seorang analis laboratorium menerima beberapa permintaan pemeriksaan dari dokter untuk pasien yang berbeda. Namun, karena keterbatasan waktu, beberapa sampel dikirim tidak sesuai dengan jenis pemeriksaan yang diminta. Analis harus mengevaluasi apakah jenis sampel yang digunakan sudah tepat atau berpotensi menyebabkan hasil yang tidak valid.\n\n[pertanyaan]\n\nBerdasarkan kondisi tersebut, tentukan apakah pernyataan berikut Benar atau Salah!",
+   "options": {
+    "statements": [
+     "Pemeriksaan golongan darah menggunakan sampel darah dengan tabung EDTA",
+     "Pemeriksaan kultur urin menggunakan sampel urin yang telah disimpan pada suhu ruang",
+     "Pemeriksaan hematologi lengkap menggunakan darah dengan antikoagulan EDTA"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

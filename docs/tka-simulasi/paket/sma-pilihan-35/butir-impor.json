@@ -1,0 +1,140 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Teknik Pengelasan dan Fabrikasi Logam. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "statement_grid",
+   "prompt": "Tentukan pernyataan berikut benar atau salah terkait prosedur keselamatan kerja dalam proses pengelasan dan fabrikasi logam!",
+   "options": {
+    "statements": [
+     "Menggunakan kedok las (welding helmet) dengan nomor kegelapan kaca (shade) yang sesuai untuk melindungi mata dari radiasi sinar ultraviolet dan inframerah",
+     "Memastikan area kerja memiliki ventilasi yang cukup atau sistem penghisap asap (fume extractor) untuk menghindari penghirupan gas berbahaya hasil pengelasan",
+     "Menggunakan sarung tangan berbahan katun tipis agar tangan tidak terasa panas dan gerakan jari tetap fleksibel saat melakukan pengelasan busur manual."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam sebuah proyek konstruksi, seorang welder harus menyambung dua pelat tebal menggunakan posisi 1F. Saat melakukan pengelasan, welder tersebut menyadari bahwa meskipun sudut benda kerja sudah benar, tetapi logam cair selalu mengalir lebih banyak ke salah satu sisi pelat, sehingga kaki las (leg length) menjadi tidak sama panjang dan dimensi lasan tidak memenuhi spesifikasi. Penyebab masalah dan solusi yang harus diambil adalah…",
+   "options": {
+    "choices": [
+     "Kecepatan tangan (travel speed) terlalu tinggi, solusinya adalah memperlambat gerakan tangan secara linear",
+     "Terjadi ketidakseimbangan distribusi panas karena sudut kerja elektroda tidak tepat, solusinya adalah mengatur ulang sudut kerja elektroda",
+     "Arus listrik (ampere) terlalu rendah sehingga logam tidak mencair sempurna, solusinya adalah menaikkan arus pada mesin las",
+     "Elektroda yang digunakan terlalu lembab, solusinya adalah mengeringkan elektroda di dalam oven sebelum digunakan kembali",
+     "Jarak busur (arc length) terlalu pendek, solusinya adalah menjauhkan jarak elektroda dari kawah las agar busur lebih lebar/panjang"
+    ]
+   },
+   "correct_answer": "Kecepatan tangan (travel speed) terlalu tinggi, solusinya adalah memperlambat gerakan tangan secara linear",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Di sebuah bengkel, seorang welder baru saja menyelesaikan proyek pembuatan pagar besi. Setelah selesai welder tersebut melakukan aktivitas 5R, salah satu hal yang dilakukan adalah aktivitas rapi. Aktivitas rapi yang dilakukan oleh welder tersebut adalah …..",
+   "options": {
+    "choices": [
+     "Memisahkan sisa potongan besi yang masih bisa digunakan dan yang tidak digunakan",
+     "Membuang terak las (slag) ke tempat sampah agar kerak las tidak tercecer di area kerja",
+     "Mengembalikan tabung gas serta mesin las ke posisi semula sesuai garis pembatas yang ada di lantai",
+     "Mengisi check sheet penggunaan mesin las yang sudah disediakan sebagai kontrol penggunaan mesin las",
+     "Membersihkan area yang digunakan untuk bekerja agar area kerja tetap terasa nyaman"
+    ]
+   },
+   "correct_answer": "Memisahkan sisa potongan besi yang masih bisa digunakan dan yang tidak digunakan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Pada box elektroda terdapat tabel spesifikasi elektroda seperti berikut ini:\n\n[gambar: @@17124_b61fc12e4eb10278c18c62668d7e838b.png@@]\n\n[pertanyaan]\n\nBerdasarkan tabel spesifikasi elektroda tersebut, pilihlah pernyataan yang Benar atau Salah jika seorang welder mengelas menggunakan elektroda sesuai spesifikasi tersebut!",
+   "options": {
+    "statements": [
+     "Welder bisa setting arus 45 ~ 95 ampere saat mengelas pada posisi bawah tangan",
+     "Welder hanya bisa menggunakan mesin las dengan polaritas AC dan DC+",
+     "Welder bisa setting arus 90 ampere saat mengelas posisi horizontal"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Saat melakukan pengeboran pada plat baja setebal 10 mm menggunakan bor tangan, tindakan yang harus dilakukan untuk menjaga keselamatan kerja dan kualitas hasil lubang adalah … (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menggunakan kacamata pelindung (safety goggles) untuk menghindari percikan tatal.",
+     "Menekan mesin bor sekuat tenaga agar proses pemakanan cepat selesai.",
+     "Membuat tanda dengan center punch (penitik) sebelum mulai mengebor.",
+     "Memegang benda kerja dengan tangan kosong agar posisi lebih fleksibel.",
+     "Mengatur kecepatan putar (RPM) lebih rendah untuk diameter mata bor yang besar."
+    ]
+   },
+   "correct_answer": [
+    "Menggunakan kacamata pelindung (safety goggles) untuk menghindari percikan tatal.",
+    "Menekan mesin bor sekuat tenaga agar proses pemakanan cepat selesai."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang welder sedang menyambung dua plat besi tebal dengan teknik SMAW. Setelah selesai, ditemukan bahwa permukaan hasil lasnya sangat kasar, tidak rata, dan terdapat banyak percikan logam (spatter) yang menempel keras di sekitar jalur las, seperti terlihat pada gambar di bawah ini.\n\n[gambar: @@97579_38408b260b2bc5249c008c0c2af1eb97.png@@]\n\n[pertanyaan]\n\nBerdasarkan pemeriksaan visual, analisis hasil las tersebut adalah… (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Percikan logam (spatter) yang berlebih kemungkinan besar disebabkan karena pengaturan arus listrik (ampere) yang terlalu tinggi.",
+     "Permukaan las yang kasar dan tidak rata menunjukkan bahwa kecepatan tangan pengelas (travel speed) tidak stabil atau tidak konsisten.",
+     "Jarak busur las (arc length) yang terlalu pendek adalah penyebab utama banyaknya percikan logam yang keluar dari kubangan las.",
+     "Meskipun terlihat kasar secara estetika, banyaknya spatter di permukaan logam induk tidak perlu dibersihkan karena tidak mempengaruhi kualitas sambungan sama sekali.",
+     "Kondisi permukaan yang kasar ini dapat menyulitkan proses inspeksi visual selanjutnya, karena bisa menyembunyikan cacat lain seperti retak halus atau porositas."
+    ]
+   },
+   "correct_answer": [
+    "Percikan logam (spatter) yang berlebih kemungkinan besar disebabkan karena pengaturan arus listrik (ampere) yang terlalu tinggi.",
+    "Permukaan las yang kasar dan tidak rata menunjukkan bahwa kecepatan tangan pengelas (travel speed) tidak stabil atau tidak konsisten."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

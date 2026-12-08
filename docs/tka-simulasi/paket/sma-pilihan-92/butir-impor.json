@@ -1,0 +1,578 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Ekonomi Paket 2. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Safia baru saja menyelesaikan pendidikan S1. Setelah lulus kuliah, ia dihadapkan pada tiga pilihan, yaitu bekerja di salah satu perusahaan kolega orang tuanya dengan gaji Rp10.000.000,00 per bulan, menempuh pendidikan S2 di dalam negeri dengan jalur beasiswa dan mendapatkan uang saku sebesar Rp2.000.000,00 setiap bulannya, serta membuka usaha di bidang kuliner yaitu steak tendaan bersama salah satu temannya dengan perkiraan omset sebesar Rp16.000.000,00 per bulan.\n\n[pertanyaan]\n\nBerapakah jumlah biaya peluang yang dikorbankan oleh Safia apabila ia memilih untuk membuka usaha di bidang kuliner?",
+   "options": {
+    "choices": [
+     "Rp18.000.000,00.",
+     "Rp16.000.000,00.",
+     "Rp12.000.000,00.",
+     "Rp10.000.000,00.",
+     "Rp2.000.000,00."
+    ]
+   },
+   "correct_answer": "Rp18.000.000,00.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perusahaan minuman sehat “Segar Abadi” mengalami kenaikan harga bahan baku utama seperti jahe, madu, dan lemon akibat gagal panen di daerah penghasil. Jika perusahaan tetap menggunakan bahan yang sama, biaya produksi meningkat dan keuntungan menurun. Namun jika mengganti bahan baku dengan bahan sintetis, harga bisa ditekan, tetapi kualitas produk menurun dan kepercayaan konsumen bisa terganggu.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, manakah tindakan yang paling tepat diambil oleh perusahaan dengan mempertimbangkan prinsip ekonomi?",
+   "options": {
+    "choices": [
+     "Mencari alternatif bahan baku alami dari daerah lain dengan harga lebih kompetitif.",
+     "Mengganti bahan alami dengan bahan sintetis agar biaya produksi murah dan harga produk tetap.",
+     "Mengurangi produksi agar tidak mengalami kerugian besar sampai harga bahan baku kembali normal.",
+     "Menurunkan kualitas produk untuk menjaga keuntungan dan keberlangsungan perusahaan.",
+     "Menaikkan harga jual dua kali lipat agar perusahaan tetap memperoleh keuntungan dan keberlangsungan usaha tetap terjaga."
+    ]
+   },
+   "correct_answer": "Mencari alternatif bahan baku alami dari daerah lain dengan harga lebih kompetitif.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perusahaan “Adiwastra Jaya” merupakan perusahaan yang memproduksi berbagai macam pakaian jadi dalam jumlah besar sehingga perusahaan tersebut memiliki tenaga kerja yang cukup banyak. Ketika pemerintah menetapkan Kenaikan Upah Minimum Provinsi (UMP) tahun 2025 sebesar 6,5% dari UMP tahun sebelumnya, maka biaya produksi Perusahaan “Adiwastra Jaya” mengalami kenaikan. Kenaikan biaya produksi tersebut akan berdampak pada keseimbangan pasar yaitu ....",
+   "options": {
+    "choices": [
+     "harga naik dan jumlah barang tetap",
+     "harga naik dan jumlah barang turun",
+     "harga naik dan jumlah barang naik",
+     "harga turun dan jumlah barang naik",
+     "harga turun dan jumlah barang turun"
+    ]
+   },
+   "correct_answer": "harga naik dan jumlah barang tetap",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Toko “Kue Impian” merupakan toko bahan-bahan kue yang terkenal di daerahnya. Toko ini menjual berbagai macam kebutuhan untuk membuat kue seperti halnya tepung, telur, dan gula. Berikut ini fungsi penawaran dan harga dari ketiga bahan tersebut.\n\n[gambar: @@02602_6fe87c5c4132c17b1076023af7f049ca.png@@]\n\n[pertanyaan]\n\nJika semua harga jual dari ketiga bahan tersebut naik sebesar Rp3.000,00/kg maka berapakah jumlah tepung, telur, dan gula yang ditawarkan Toko “Kue Impian”?",
+   "options": {
+    "choices": [
+     "Tepung 3.250kg, Telur 1.820kg, dan Gula 5.700kg.",
+     "Tepung 3.250kg, Telur 1.700kg, dan Gula 5.700kg.",
+     "Tepung 3.250kg, Telur 1.700kg, dan Gula 4.800kg.",
+     "Tepung 2.500kg, Telur 1.700kg, dan Gula 4.800kg.",
+     "Tepung 2.500kg, Telur 1.820kg, dan Gula 4.800kg."
+    ]
+   },
+   "correct_answer": "Tepung 3.250kg, Telur 1.820kg, dan Gula 5.700kg.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Pasar komoditas barang konsumsi X memiliki fungsi permintaan Qd = -20P + 500 dan fungsi penawaran Qs = 5P + 100. Pemerintah menetapkan pajak untuk barang tersebut yaitu sebesar Rp25,00 per unit. Manakah kesimpulan yang tepat berdasarkan kondisi tersebut?\nKlik jawaban yang benar dari setiap pernyataan. Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Kuantitas keseimbangan sebelum pajak yaitu sebesar 80 unit dan setelah pajak sebesar 180 unit.",
+     "Terjadi penurunan harga barang sebesar Rp4,00 .",
+     "Terjadi kenaikan harga barang sebesar Rp3,00.",
+     "Kuantitas barang mengalami penurunan sebanyak 60 unit.",
+     "Titik harga keseimbangan sebelum pajak yaitu Rp16,00 dan setelah pajak yaitu 19."
+    ]
+   },
+   "correct_answer": [
+    "Kuantitas keseimbangan sebelum pajak yaitu sebesar 80 unit dan setelah pajak sebesar 180 unit.",
+    "Terjadi penurunan harga barang sebesar Rp4,00 ."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan kurva permintaan sepeda motor berikut ini.\n\n[gambar: @@61876_a12c09ba96f10a97b5069e9126bb67af.png@@]\n\n[pertanyaan]\n\nPada awalnya, kurva permintaan sepeda motor berada pada titik D1. Sepeda motor dan BBM merupakan barang komplementer sehingga ketika terjadi kenaikan harga BBM, maka analisis perubahan permintaan sepeda motor yang baru adalah....",
+   "options": {
+    "choices": [
+     "kurva permintaan sepeda motor bergerak ke atas (D2)",
+     "kurva permintaan sepeda motor bergerak kebawah (D3)",
+     "jumlah permintaan sepeda motor bergeser ke kanan (Q2)",
+     "jumlah permintaan sepeda motor bergeser ke kiri (Q3)",
+     "jumlah permintaan tetap, tidak mengalami perubahan (Q1)"
+    ]
+   },
+   "correct_answer": "kurva permintaan sepeda motor bergerak ke atas (D2)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Berikut ini data pendapatan nasional dari Negara “Alamanda” tahun 2025 (dalam miliar):\n\n[gambar: @@13586_8d3c2d54ad86f95b9e347da0a54ff2db.png@@]\n\n[pertanyaan]\n\nBerdasarkan data tersebut, besarnya Disposible Income (DI) adalah ….",
+   "options": {
+    "choices": [
+     "Rp1.030.000 miliar",
+     "Rp1.166.000 miliar",
+     "Rp1.190.000 miliar",
+     "Rp1.220.000 miliar",
+     "Rp1.284.000 miliar"
+    ]
+   },
+   "correct_answer": "Rp1.030.000 miliar",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Pertumbuhan ekonomi adalah aspek yang mendukung serta meningkatkan kemakmuran rakyat dalam suatu negara.\n\n[pertanyaan]\n\nBerdasarkan pernyataan tersebut, manakah faktor yang dapat memengaruhi pertumbuhan ekonomi suatu negara?\nKlik jawaban benar pada setiap pernyataan. Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Munculnya inovasi dan penggunaan teknologi terbaru dalam kegiatan ekonomi.",
+     "Peningkatan dan pemerataan akses pendidikan di seluruh wilayah.",
+     "Meningkatnya akses layanan perbankan terutama dalam penyaluran kredit usaha.",
+     "Peningkatan pemberian bantuan sosial untuk masyarakat menengah bawah.",
+     "Kestabilan harga barang kebutuhan pokok dalam perekonomian negara"
+    ]
+   },
+   "correct_answer": [
+    "Munculnya inovasi dan penggunaan teknologi terbaru dalam kegiatan ekonomi.",
+    "Peningkatan dan pemerataan akses pendidikan di seluruh wilayah."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Perhatikan data pertumbuhan ekonomi dan indeks gini di Indonesia tahun 2020 hingga 2024 berdasarkan data dari Badan Pusat Statistik (BPS):\n\n[gambar: @@26430_50eeee4af1242975469596c49c38168c.png@@]\n\n[pertanyaan]\n\nBerdasarkan data di atas, lakukan analisis bagaimana keterkaitan pertumbuhan ekonomi dengan kesejahteraan masyarakat Indonesia dengan menentukan pernyataan berikut benar atau salah!",
+   "options": {
+    "statements": [
+     "Peningkatan pertumbuhan ekonomi dari tahun 2021 hingga 2023 diikuti oleh peningkatan Indeks Gini, yang menunjukkan bahwa ketimpangan pendapatan.",
+     "Penurunan Indeks Gini pada tahun 2024 menunjukkan bahwa pertumbuhan ekonomi yang stabil mulai dirasakan lebih merata oleh masyarakat.",
+     "Setiap kali pertumbuhan ekonomi meningkat, Indeks Gini selalu menurun, menandakan distribusi pendapatan yang lebih merata."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Berikut ini merupakan informasi terkait kondisi perekonomian negara Vietnam dan Indonesia pada tahun 2024.\n\n[gambar: @@51470_e43ec269afbc4a4aad4e1ddd9329db96.png@@]\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut manakah pernyataan yang tepat terkait kondisi pembangunan ekonomi di kedua negara?\nKlik jawaban benar pada setiap pernyataan. Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Nilai Indeks Pembangunan Manusia (IPM) kedua negara termasuk dalam kategori tinggi yang mencerminkan tingginya tingkat pendidikan, tingkat kesehatan, dan kesejahteraan penduduknya.",
+     "Tingkat laju pertumbuhan ekonomi pada Negara Indonesia lebih pesat dibandingkan dengan Negara Vietnam meningkat sebesar 2%.",
+     "Kedua negara termasuk dalam kategori negara berpendapatan menengah atas meskipun tingkat kesejahteraan penduduk negara Indonesia lebih tinggi dibandingkan negara Vietnam.",
+     "Tingkat kesejahateraan pada penduduk Negara Vietnam lebih tinggi dibandingkan penduduk Negara Indonesia.",
+     "Kapasitas produksi barang dan jasa kedua negara tersebut terbilang pesat sehingga mencerminkan terjadinya pembangunan ekonomi."
+    ]
+   },
+   "correct_answer": [
+    "Nilai Indeks Pembangunan Manusia (IPM) kedua negara termasuk dalam kategori tinggi yang mencerminkan tingginya tingkat pendidikan, tingkat kesehatan, dan kesejahteraan penduduknya.",
+    "Tingkat laju pertumbuhan ekonomi pada Negara Indonesia lebih pesat dibandingkan dengan Negara Vietnam meningkat sebesar 2%."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Perhatikan pernyataan tentang kondisi pengangguran berikut ini.\n\nMely baru saja lulus kuliah jurusan ekonomi pembangunan dari salah satu universitas ternama di kotanya, dan sedang berusaha mendapatkan pekerjaan pertamanya.\n\nYoga seorang lulusan SMA yang sedang mencoba melamar beberapa pekerjaan, namun Yoga belum juga mendapatkan panggilan akibat tidak memenuhi kualifikasi perusahaan.\n\nPratiwi mengundurkan diri dari pekerjaannya sebagai pegawai pemerintah daerah karena harus pindah ke luar kota mengikuti keluarganya.\n\nBagas menolak untuk menerima pekerjaan sebagai staf keuangan salah satu perusahaan karena upah yang ditawarkan perusahaan tidak sesuai dengan harapannya.\n\nAndi mengalami pemutusan hubungan kerja karena perusahaan tempatnya bekerja mengalami kerugian akibat menurunnya permintaan barang yang diproduksi perusahaannya.\n\n[pertanyaan]\n\nTentukan Benar atau Salah pernyataan berikut ini terkait jenis pengangguran yang dialami oleh masing-masing individu.",
+   "options": {
+    "statements": [
+     "Mely dan Yoga merupakan pengangguran siklis.",
+     "Mely dan Bagas merupakan pengangguran friksional.",
+     "Andy dan Pratiwi merupakan pengangguran struktural."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan data BPS per Februari 2025 tentang Tingkat Pengangguran Terbuka (TPT) berdasarkan umur berikut ini!\n\n[gambar: @@51977_7f7d11496e2d59d4a80cb1ae33e34351.png@@]\n\nMeskipun Tingkat Pengangguran Terbuka (TPT) secara nasional menurun menjadi 4,76%, kelompok usia muda (15-24 Tahun) tetap menjadi penyumbang tertinggi pengangguran dengan TPT mencapai 16,16%. Kondisi ini menunjukkan adanya permasalah serius terkait ketidaksesuaian antara keterampilan lulusan muda dan kebutuhan dunia kerja.\n\n[pertanyaan]\n\nBerdasarkan informasi, solusi apa yang paling tepat untuk mengatasi permasalahan tersebut?",
+   "options": {
+    "choices": [
+     "Memberikan bantuan keuangan rutin kepada lulusan muda hingga mendapat pekerjaan tetap.",
+     "Menurunkan batas usia minimum bekerja agar remaja dapat memasuki dunia kerja lebih awal.",
+     "Mewajibkan perusahaan swasta mempekerjakan lulusan muda tanpa persyaratan memiliki pengalaman kerja.",
+     "Membangun lebih banyak industri padat karya di daerah dengan tingkat pengangguran muda yang tinggi.",
+     "Menyediakan pelatihan keterampilan di bidang kewirausahaan industri melalui integrasi dalam sistem pendidikan."
+    ]
+   },
+   "correct_answer": "Memberikan bantuan keuangan rutin kepada lulusan muda hingga mendapat pekerjaan tetap.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pada kuartal pertama tahun ini, Badan Pusat Statistik (BPS) mencatat lonjakan harga pada sejumlah bahan pokok seperti beras, minyak goreng, telur ayam, dan cabai rawit di berbagai daerah di Indonesia. Kenaikan harga ini terjadi menjelang bulan Ramadan, di mana konsumsi masyarakat meningkat pesat. Di sisi lain, hasil panen beberapa komoditas menurun akibat curah hujan yang sangat tinggi dan banjir di sejumlah sentra pertanian.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, faktor utama yang menyebabkan inflasi adalah ….",
+   "options": {
+    "choices": [
+     "melemahnya nilai tukar Rupiah terhadap dolar Amerika Serikat",
+     "kenaikan upah buruh dan harga bahan baku industri",
+     "peningkatan biaya distribusi karena kenaikan harga Bahan Bakar Minyak (BBM)",
+     "penurunan produksi akibat perpindahan tenaga kerja ke sektor jasa",
+     "peningkatan permintaan barang yang lebih cepat dari pasokannya"
+    ]
+   },
+   "correct_answer": "melemahnya nilai tukar Rupiah terhadap dolar Amerika Serikat",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan data harga bahan pokok di daerah Adidaya berikut ini.\n\n[gambar: @@01473_cbf8ae4af0a4f0e271e86276e8d01353.png@@]\n\n[pertanyaan]\n\nBesarnya nilai Indeks Harga Konsumen (IHK) tahun 2025 dengan metode agregatif sederhana adalah ....",
+   "options": {
+    "choices": [
+     "115%",
+     "111,62%",
+     "110%",
+     "95,6%",
+     "90,9%"
+    ]
+   },
+   "correct_answer": "115%",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan data Indeks Harga Konsumen (IHK) berikut, berdasarkan tiga sektor dalam empat periode. Dengan tahun 2022 sebagai indeks harga tahun dasar.\n\n[gambar: @@24425_e738441f7959c716a5bd9552cb524b51.png@@]\n\n[pertanyaan]\n\nBerdasarkan tabel tersebut, manakah sektor yang paling berdampak terhadap tingkat inflasi?",
+   "options": {
+    "choices": [
+     "Sektor pariwisata memberikan dampak tertinggi terhadap inflasi karena mengalami kenaikan IHK sebesar 17% selama periode 2022–2025.",
+     "Sektor transportasi menjadi penyumbang inflasi terbesar karena memiliki lonjakan indeks paling tajam pada tahun 2024.",
+     "Kenaikan indeks sektor kesehatan relatif rendah, sehingga tidak signifikan terhadap inflasi nasional.",
+     "Semua sektor mengalami kenaikan IHK yang sama, sehingga dampaknya terhadap inflasi dianggap setara.",
+     "Sektor kesehatan memberikan dampak terbesar karena mengalami kenaikan indeks harga tertinggi selama periode 2022–2025."
+    ]
+   },
+   "correct_answer": "Sektor pariwisata memberikan dampak tertinggi terhadap inflasi karena mengalami kenaikan IHK sebesar 17% selama periode 2022–2025.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Bank Sentral bertanggung jawab agar keuangan suatu negara tetap stabil. Berikut ini mana yang merupakan peran dan fungsi Bank Indonesia?\nKlik jawaban benar pada setiap pernyataan. Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Mengatur suku bunga acuan untuk mengendalikan inflasi",
+     "Menyediakan layanan giro, tabungan, dan deposito untuk masyarakat",
+     "Mengawasi kelancaran sistem pembayaran nasional",
+     "Menyalurkan kredit langsung kepada pelaku usaha kecil",
+     "Menjaga stabilitas sistem keuangan nasional"
+    ]
+   },
+   "correct_answer": [
+    "Mengatur suku bunga acuan untuk mengendalikan inflasi",
+    "Menyediakan layanan giro, tabungan, dan deposito untuk masyarakat"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Di Indonesia, momen Hari Raya telah menjadi bagian penting dari siklus ekonomi tahunan. Pada periode ini, terjadi peningkatan aktivitas ekonomi masyarakat yang ditandai dengan percepatan peredaran uang dan peningkatan konsumsi rumah tangga. Efek kenaikan upah dari THR (Tunjangan Hari Raya) mendorong peningkatan konsumsi yang kemudian berimbas pada kenaikan harga. Hari Raya juga identik dengan meningkatnya belanja di kalangan masyarakat. Hampir setiap rumah tangga mengalokasikan anggaran konsumsi untuk berbagai hal. Berbagai aktivitas masyarakat di masa Lebaran ini terpotret dari arus perputaran uang yang lebih cepat dibandingkan dengan hari biasa sehingga memicu terjadinya inflasi.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, kebijakan moneter apa yang sesuai untuk mengantisipasi kondisi tersebut? Klik semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Menaikkan suku bunga simpanan untuk mendorong peningkatan tabungan masyarakat di perbankan.",
+     "Menjual surat berharga untuk menarik dana masyarakat dan mendukung pembiayaan fiskal.",
+     "Menurunkan suku bunga simpanan guna mengalihkan preferensi masyarakat dari menabung ke investasi.",
+     "Melonggarkan kebijakan kredit untuk meningkatkan akses pembiayaan bagi sektor rumah tangga dan industri.",
+     "Menurunkan rasio cadangan wajib minimum (reserve requirement) agar bank memiliki ruang likuiditas lebih besar untuk menyalurkan kredit dan investasi."
+    ]
+   },
+   "correct_answer": [
+    "Menaikkan suku bunga simpanan untuk mendorong peningkatan tabungan masyarakat di perbankan.",
+    "Menjual surat berharga untuk menarik dana masyarakat dan mendukung pembiayaan fiskal."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Pertumbuhan ekonomi Indonesia pada kuartal I-2025 hanya mencapai 4,87%, mengalami penurunan dibanding kuartal-kuartal sebelumnya. Penurunan ini terutama disebabkan oleh lesunya konsumsi rumah tangga, yang hanya tumbuh 4,89% (YOY), meskipun kontribusinya terhadap PDB masih sangat besar, yaitu sekitar 54,53%. Penurunan konsumsi ini erat kaitannya dengan melemahnya daya beli dan penyusutan kelas menengah dari 57,33 juta orang pada 2019 menjadi hanya 47,85 juta orang pada 2024. Untuk merespons situasi tersebut, Bank Indonesia (BI) mengambil langkah menurunkan rasio Cadangan Wajib Minimum (GWM).\n\n[pertanyaan]\n\nManakah pernyataan berikut yang tepat menggambarkan konsekuensi dan efektivitas dari kebijakan tersebut? Klik semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Langkah yang diambil BI dapat memperluas ruang likuiditas perbankan sehingga memperkuat kemampuan pembiayaan terhadap konsumsi rumah tangga.",
+     "Kebijakan yang dilakukan BI berisiko gagal meningkatkan konsumsi jika tidak dibarengi dengan perbaikan sisi permintaan seperti kenaikan pendapatan riil Masyarakat.",
+     "Kebijakan yang dilakukan BI dapat menjadi sinyal ekspansi moneter, namun dampaknya terbatas bila perbankan memilih menahan kredit karena kehati-hatian terhadap risiko gagal bayar.",
+     "Langkah BI ini akan secara otomatis meningkatkan konsumsi karena dana murah akan terserap langsung oleh rumah tangga menengah bawah.",
+     "Kebijakan yang diambil BI dengan pengawasan alokasi kredit dapat membuat dana justru terserap ke sektor spekulatif seperti aset finansial dan property."
+    ]
+   },
+   "correct_answer": [
+    "Langkah yang diambil BI dapat memperluas ruang likuiditas perbankan sehingga memperkuat kemampuan pembiayaan terhadap konsumsi rumah tangga.",
+    "Kebijakan yang dilakukan BI berisiko gagal meningkatkan konsumsi jika tidak dibarengi dengan perbaikan sisi permintaan seperti kenaikan pendapatan riil Masyarakat."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Rokok, minuman beralkohol, dan kendaraan berbahan bakar fosil merupakan barang yang dikategorikan sebagai demerit goods karena dapat membahayakan kesehatan. Oleh karena, pemerintah menerapkan kebijakan fungsi regulasi pajak, yakni menaikkan tarif pajak atas produk-produk yang memiliki eksternalitas negatif. Sebagai pelengkap, pemerintah juga memberikan insentif pajak kepada industri yang mengembangkan alternatif ramah lingkungan seperti kendaraan listrik dan produk substitusi non-alkohol.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, dampak yang paling tepat dari penerapan fungsi regulasi pajak adalah....",
+   "options": {
+    "choices": [
+     "terhambatnya ekspansi industri berbasis energi fosil akibat insentif yang tidak merata",
+     "perubahan preferensi konsumsi masyarakat menuju barang yang lebih sehat dan ramah lingkungan",
+     "meningkatnya ketergantungan fiskal terhadap sektor barang dengan dampak eksternalitas tinggi",
+     "penurunan pendapatan masyarakat akibat meningkatnya harga barang konsumsi umum",
+     "peningkatan keuntungan produsen barang substitusi sebagai akibat dari kenaikan permintaan"
+    ]
+   },
+   "correct_answer": "terhambatnya ekspansi industri berbasis energi fosil akibat insentif yang tidak merata",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Pak Andi seorang karyawan swasta. Gaji bulanannya dipotong secara otomatis untuk membayar Pajak Penghasilan (PPh) Pasal 21, yang disetorkan oleh perusahaannya ke kas negara. Ia memiliki Nomor Pokok Wajib Pajak (NPWP) dan rutin melaporkan SPT Tahunan secara online. Sedangkan Ibu Rani seorang pemilik toko kelontong. Ia menjual barang-barang kebutuhan rumah tangga dan secara berkala menyetorkan Pajak Pertambahan Nilai (PPN) atas penjualannya serta membayar PPh Final UMKM. Uang pajak yang disetorkan oleh Pak Andi dan Ibu Rani digunakan untuk membangun fasilitas umum seperti puskesmas dan sekolah, serta membayar gaji pegawai Aparatur Sipil Negara (ASN).\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, manakah pernyataan berikut yang benar terkait jenis pajak, peran, fungsi, dan prinsip pajak? Tentukan jawaban yang benar. Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Pak Andi membayar pajak langsung, sedangkan Ibu Rani membayar pajak tidak langsung. Keduanya menerapkan prinsip kemudahan dalam pembayaran pajak.",
+     "Pajak yang dibayarkan keduanya menunjukkan penerapan fungsi budgeter karena uang pajak digunakan untuk membiayai pengeluaran negara.",
+     "Pak Andi membayar pajak tidak langsung dengan prinsip kemudahan, sedangkan Ibu Rani membayar pajak langsung dengan prinsip efisiensi karena rendahnya biaya yang dikeluarkan untuk membayar pajak.",
+     "Pajak yang dibayarkan keduanya menunjukkan penerapan fungsi distribusi karena uang yang diterima pemerintah dialokasikan ke berbagai sektor pembangunan dan perluasan lapangan pekerjaan.",
+     "Pak Andi dan Ibu Rani membayar pajak langsung dengan prinsip keadilan karena besarnya jumlah pajak yang dibayarkan keduanya sama tanpa memperhatikan objek pajaknya."
+    ]
+   },
+   "correct_answer": [
+    "Pak Andi membayar pajak langsung, sedangkan Ibu Rani membayar pajak tidak langsung. Keduanya menerapkan prinsip kemudahan dalam pembayaran pajak.",
+    "Pajak yang dibayarkan keduanya menunjukkan penerapan fungsi budgeter karena uang pajak digunakan untuk membiayai pengeluaran negara."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Taliukir adalah sebuah perusahaan yang bergerak di bidang kerajinan tangan berbahan dasar kulit, seperti tas, dompet, dan sabuk. CV. Taliukir sangat mengutamakan kualitas produk yang dibuat secara tradisional, sehingga setiap produk memiliki sentuhan unik dan nilai seni tinggi. Produk mereka beredar di pasar menengah atas dan turis. Meskipun produknya berkualitas, CV. Taliukir kesulitan mendapatkan modal besar untuk mengembangkan usaha, seperti membeli mesin modern untuk efisiensi produksi massal atau membuka cabang di kota besar. Selain itu pasokan kulit berkualitas tinggi mulai langka dan harganya terus naik. Hal ini disebabkan semakin ketatnya regulasi lingkungan yang membatasi industri penyamakan kulit dan peningkatan permintaan dari industri fesyen global. Solusi yang bisa dilakukan untuk mengatasi permasalahan tersebut yaitu ….\nPilihlah jawaban benar pada setiap pernyataan. Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "menghentikan produksi kerajinan kulit dan beralih ke kerajinan dengan bahan baku lain yang lebih mudah didapat.",
+     "membentuk kerjasama dengan peternak sapi atau industri pengolahan kulit mentah untuk memastikan pasokan kulit, dan mencari investor dengan skema bagi hasil.",
+     "menimbun kulit berkualitas tinggi dalam jumlah besar saat tersedia, meskipun harganya mahal, dan mengajukan pinjaman bank dengan agunan aset pribadi pemilik CV.",
+     "berinvestasi dalam riset dan pengembangan untuk menemukan bahan kulit sintetis berkualitas tinggi yang menyerupai kulit asli.",
+     "mengurangi standar kualitas produk agar bisa menggunakan bahan baku kulit dengan kualitas lebih rendah dan biaya produksi lebih murah."
+    ]
+   },
+   "correct_answer": [
+    "menghentikan produksi kerajinan kulit dan beralih ke kerajinan dengan bahan baku lain yang lebih mudah didapat.",
+    "membentuk kerjasama dengan peternak sapi atau industri pengolahan kulit mentah untuk memastikan pasokan kulit, dan mencari investor dengan skema bagi hasil."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "CV Surya Karya, sebuah badan usaha jasa interior, menghadapi masalah keuangan dalam tiga bulan terakhir. Meski pendapatan meningkat karena banyaknya proyek, perusahaan justru mengalami kesulitan membayar gaji karyawan dan tagihan vendor tepat waktu. Setelah dilakukan penelusuran, diketahui bahwa manajer keuangan sering menggunakan dana masuk untuk membayar utang lama tanpa membuat perencanaan arus kas yang jelas. Selain itu, tidak ada pemisahan dana antara proyek satu dengan proyek lainnya, sehingga dana dari satu proyek sering digunakan untuk kebutuhan proyek lain. Akibatnya, banyak pengeluaran tidak terkontrol dan laporan keuangan sulit disusun secara akurat.\n\n[pertanyaan]\n\nBerdasarkan uraian tersebut, solusi yang paling tepat untuk mengatasi permasalahan manajemen keuangan yang terjadi adalah...",
+   "options": {
+    "choices": [
+     "menambah jumlah staf administrasi keuangan agar pengelolaan dana lebih terdistribusi.",
+     "mengajukan pinjaman jangka pendek ke bank agar kebutuhan operasional segera terpenuhi.",
+     "meningkatkan pemasaran agar pemasukan lebih besar dan menutupi kekurangan kas.",
+     "menyusun sistem pengelolaan arus kas yang terencana dan pemisahan dana untuk setiap proyek.",
+     "mengurangi proyek yang dikerjakan agar fokus pengelolaan keuangan tidak tersebar."
+    ]
+   },
+   "correct_answer": "menambah jumlah staf administrasi keuangan agar pengelolaan dana lebih terdistribusi.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan data laporan keuangan Koperasi Kilau Gemitang berikut ini.\n\n[gambar: @@43711_2fd7d7c1282a657b5d194e274321dddb.png@@]\n\n[pertanyaan]\n\nBerdasarkan data tersebut, jika jumlah pengurus koperasi sebanyak 20 orang, dan Pak Faiz merupakan salah satu pengurus dengan total simpanan Rp1.000.000,00 serta transaksi penjualan Rp2.000.000,00, maka total SHU yang diterima pak Faiz pada akhir tahun 2025 adalah ....",
+   "options": {
+    "choices": [
+     "Rp4.550.000,00",
+     "Rp3.400.000,00",
+     "Rp3.230.000,00",
+     "Rp3.050.000,00",
+     "Rp3.000.000,00"
+    ]
+   },
+   "correct_answer": "Rp4.550.000,00",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Beberapa negara di Asia Tenggara termasuk Indonesia membentuk sebuah organisasi yang bertujuan mempererat hubungan politik, ekonomi, dan sosial di kawasan mereka. Sementara itu, Indonesia juga menjalin perjanjian perdagangan barang dan jasa dengan Korea Selatan yang hanya melibatkan kedua negara tersebut. Di sisi lain, ada organisasi global yang anggotanya berasal dari berbagai negara di seluruh dunia yang fokus pada masalah perdagangan internasional. Berdasarkan ilustrasi tersebut, apa jenis kerja sama internasional yang tepat?",
+   "options": {
+    "choices": [
+     "Kerja sama bilateral untuk ASEAN, kerja sama regional untuk perjanjian Indonesia-Korea, dan kerja sama multilateral untuk organisasi perdagangan global.",
+     "Kerja sama multilateral untuk ASEAN, kerja sama bilateral untuk perjanjian Indonesia-Korea, dan kerja sama multilateral untuk organisasi perdagangan global.",
+     "Kerja sama regional untuk ASEAN, kerja sama multilateral untuk perjanjian Indonesia-Korea, dan kerja sama bilateral untuk organisasi perdagangan global.",
+     "Kerja sama bilateral untuk ASEAN, kerja sama multilateral untuk perjanjian Indonesia-Korea, dan kerja sama regional untuk organisasi perdagangan global.",
+     "Kerja sama regional untuk ASEAN, kerja sama bilateral untuk perjanjian Indonesia-Korea, dan kerja sama multilateral untuk organisasi perdagangan global."
+    ]
+   },
+   "correct_answer": "Kerja sama bilateral untuk ASEAN, kerja sama regional untuk perjanjian Indonesia-Korea, dan kerja sama multilateral untuk organisasi perdagangan global.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Selama beberapa tahun terakhir, Negara X mengalami defisit neraca perdagangan yang semakin memburuk. Sebagai negara berkembang, negara X bergantung pada ekspor sumber daya alam seperti kelapa sawit, batubara, dan karet. Nilai ekspor negara tersebut stagnan bahkan cenderung mengalami penurunan karena rendahnya kualitas dan inovasi produk domestik. Rendahnya nilai ekspor juga dipengaruhi oleh tingginya biaya logistik sehingga menyebabkan harga produk ekspor menjadi tinggi. Di sisi lain, negara X juga dibanjiri produk impor. Tingginya volume impor barang konsumsi seperti tekstil dan makanan olahan menyebabkan produk lokal kehilangan daya saing. Sementara itu, Pemerintah ingin mengambil kebijakan perdagangan internasional yang tepat untuk menyeimbangkan kembali kondisi tersebut dan melindungi industri nasional.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, manakah kebijakan perdagangan internasional yang paling tepat untuk mengatasi permasalahan Negara X?",
+   "options": {
+    "choices": [
+     "Meningkatkan kuota impor barang konsumsi agar harga barang di dalam negeri lebih stabil dan tercukupinya kebutuhan masyarakat.",
+     "Menghapus semua hambatan perdagangan agar negara lebih terbuka terhadap investasi asing, sehingga terciptanya lapangan pekerjaan.",
+     "Memberikan subsidi dan insentif kepada industri lokal serta melakukan diversifikasi produk agar lebih kompetitif di pasar global.",
+     "Menurunkan nilai tukar mata uang secara drastis untuk mendorong ekspor, sehingga neraca perdagangan kembali surplus.",
+     "Menurunkan tarif impor agar masyarakat menikmati barang konsumsi impor dengan harga murah sehingga daya beli masyarakat meningkat."
+    ]
+   },
+   "correct_answer": "Meningkatkan kuota impor barang konsumsi agar harga barang di dalam negeri lebih stabil dan tercukupinya kebutuhan masyarakat.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Pada Oktober 2023, American Shrimp Processors Association (ASPA) mengajukan petisi kepada Departemen Perdagangan Amerika Serikat (USDOC) dan Komisi Perdagangan Internasional Amerika Serikat (USITC). Petisi tersebut menuduh bahwa Indonesia melakukan praktik dumping dan menerima subsidi tidak adil dalam ekspor udang tropis beku, yang dianggap merugikan industri udang lokal di Amerika Serikat. Akibat tuduhan ini, ekspor udang Indonesia menghadapi risiko dikenai bea masuk anti-dumping dan countervailing duty (tarif subsidi). Jika tuduhan tersebut berlanjut dan pemerintah Amerika Serikat mengenakan bea masuk tambahan terhadap udang Indonesia.\n\n[pertanyaan]\n\nManakah yang merupakan dampak logis terhadap daya saing ekspor udang Indonesia ke Amerika Serikat?\nKlik setiap pernyataan jawaban benar.Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Harga jual udang Indonesia menjadi lebih rendah di pasar Amerika Serikat dibandingkan pesaing seperti India atau Ekuador.",
+     "Dapat menurunkan kepercayaan pembeli dan mencoreng reputasi produk perikanan Indonesia di pasar global.",
+     "Eksportir Indonesia harus meningkatkan sertifikasi perdagangan untuk menghindari diskriminasi tarif di masa mendatang.",
+     "Dapat menjadi peluang bagi Indonesia untuk mendominasi pasar udang beku karena dianggap memiliki harga yang kompetitif.",
+     "Dapat memicu negara tujuan lain untuk melakukan penyelidikan serupa terhadap produk ekspor Indonesia."
+    ]
+   },
+   "correct_answer": [
+    "Harga jual udang Indonesia menjadi lebih rendah di pasar Amerika Serikat dibandingkan pesaing seperti India atau Ekuador.",
+    "Dapat menurunkan kepercayaan pembeli dan mencoreng reputasi produk perikanan Indonesia di pasar global."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Perhatikan beberapa transaksi keuangan berikut yang terjadi di PT Solusi Jasa Mandiri bergerak di perusahaan jasa konsultan teknologi:\n\nDiterima pembayaran tunai sebesar Rp10.000.000,00 dari klien atas jasa yang telah diberikan.\n\nDibayar sewa kantor untuk 3 bulan ke depan sebesar Rp6.000.000,00 secara tunai.\n\nMembeli peralatan kantor senilai Rp12.000.000,00 secara kredit.\n\nPemilik menambahkan investasi pribadi ke dalam perusahaan sebesar Rp15.000.000,00 melalui rekening bank perusahaan.\n\nMenerima tagihan listrik bulan ini sebesar Rp800.000,00 yang belum dibayar.\n\n[pertanyaan]\n\nBerdasarkan transaksi tersebut, manakah yang menyebabkan perubahan pada aset maupun kewajiban dalam persamaan dasar akuntansi?\nKlik pada semua jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Transaksi 1",
+     "Transaksi 2",
+     "Transaksi 3",
+     "Transaksi 4",
+     "Transaksi 5"
+    ]
+   },
+   "correct_answer": [
+    "Transaksi 1",
+    "Transaksi 2"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Data keuangan Bengkel Tuan Akhtar periode Desember 2024 sebagai berikut:\n\nKas Rp10.000.000,00\n\nPiutang Rp7.000.000,00\n\nSewa dibayar dimuka Rp6.000.000,00\n\nPeralatan Rp8.500.000,00\n\nUtang usaha Rp8.000.000,00\n\nModal Rp23.500.000,00.\n\n[pertanyaan]\n\nApabila perusahaan membayar utang sebesar Rp2.000.000,00 dan biaya bunga sebesar Rp50.000,00 maka perubahan persamaan dasar akuntansi yang benar adalah ....",
+   "options": {
+    "choices": [
+     "harta berkurang menjadi Rp23.450.000,00, utang berkurang menjadi Rp6.000.000,00, dan modal bertambah menjadi Rp29.450.000,00",
+     "harta berkurang menjadi Rp29.450.000,00, utang berkurang menjadi Rp6.000.000,00, dan modal berkurang menjadi Rp23.450.000,00",
+     "harta berkurang menjadi Rp29.500.000,00, utang berkurang menjadi Rp6.000.000,00, dan modal tetap sebesar Rp23.500.000,00",
+     "harta bertambah menjadi Rp31.500.000,00, utang bertambah menjadi Rp8.000.000,00, dan modal tetap sebesar Rp23.500.000,00",
+     "harta bertambah menjadi Rp33.550.000,00, utang bertambah menjadi Rp10.000.000,00, dan modal bertambah menjadi Rp23.550.000,00"
+    ]
+   },
+   "correct_answer": "harta berkurang menjadi Rp23.450.000,00, utang berkurang menjadi Rp6.000.000,00, dan modal bertambah menjadi Rp29.450.000,00",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Diketahui data keuangan rental kendaraan “Sat Set” pada bulan Desember 2024 sebagai berikut!\n\n[gambar: @@67589_31c3fa3118d325ed671d57795c34e1b4.png@@]\n\n[pertanyaan]\n\nBerdasarkan data tersebut, besarnya modal awal adalah ….",
+   "options": {
+    "choices": [
+     "Rp120.200.000,00",
+     "Rp122.700.000,00",
+     "Rp125.200.000,00",
+     "Rp267.300.000,00",
+     "Rp269.800.000,00"
+    ]
+   },
+   "correct_answer": "Rp120.200.000,00",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

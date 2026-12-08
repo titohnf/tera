@@ -1,0 +1,127 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Kuliner. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Jenis usaha untuk memenuhi kebutuhan masyarakat dalam bidang kuliner dapat bersifat komersial dan semi komersial. berdasarkan pernyataan tersebut salah satu contoh usaha bisnis kuliner yang bersifat semi komersial adalah...",
+   "options": {
+    "choices": [
+     "Restoran",
+     "Katering",
+     "Kafetaria",
+     "Kedai kopi",
+     "Kantin sekolah"
+    ]
+   },
+   "correct_answer": "Restoran",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pelanggan pada sebuah restoran mengeluhkan adanya rasa makanan yang kurang pas pada seorang pramusaji. Berdasarkan uraian tersebut, tindakan yang seharusnya diterapkan oleh pramusaji adalah ....",
+   "options": {
+    "choices": [
+     "Menjelaskan bahwa rasa makanan sudah sesuai standar resep dari dapur.",
+     "Menyarankan pelanggan untuk menambahkan bumbu sendiri sesuai selera.",
+     "Meminta maaf sambil menawarkan solusi penggantian atau perbaikan menu.",
+     "Menyampaikan bahwa setiap pelanggan memiliki selera rasa yang berbeda.",
+     "Menyarankan pelanggan untuk tidak terlalu sensitif terhadap rasa makanan."
+    ]
+   },
+   "correct_answer": "Menjelaskan bahwa rasa makanan sudah sesuai standar resep dari dapur.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam praktik siswa berkelompok di sebuah mata pelajaran kewirausahaan, mereka menjual sandwich seharga 3.000 dengan total biaya food cost 100.000 kemudian menjual sebanyak 25 porsi. Berdasarkan kondisi tersebut, mereka mengalami kerugian. Evaluasi paling tepat dalam masalah tersebut adalah…",
+   "options": {
+    "choices": [
+     "Meningkatkan promosi agar jumlah produk terjual semakin banyak",
+     "Harga jual perlu mengikuti harga pasaran sekitar",
+     "Kemasan perlu dicari yang lebih menarik",
+     "Memasukkan overhead cost dan menentukan harga jual ulang",
+     "Mengatur ulang struktur organisasi agar pekerjaan lebih jelas"
+    ]
+   },
+   "correct_answer": "Meningkatkan promosi agar jumlah produk terjual semakin banyak",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang food handler menyimpan makanan di suhu ruang dalam waktu lama sebelum disajikan. Berdasarkan uraian tersebut resiko utama yang dapat terjadi adalah ....",
+   "options": {
+    "choices": [
+     "Mikroorganisme menjadi lebih pasif karena perubahan suhu ruang",
+     "Mikroorganisme dapat berkembang cepat pada makanan",
+     "Terjadinya kontaminasi silang akibat perpindahan bakteri pada suhu ruang.",
+     "Makanan mengalami kerusakan fisik akibat penurunan kadar air",
+     "Mikroorganisme mengkontaminasi makanan lain"
+    ]
+   },
+   "correct_answer": "Mikroorganisme menjadi lebih pasif karena perubahan suhu ruang",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Suatu dapur hotel mendapatkan orderan untuk acara wedding party dengan tema buffet internasional Eropa. Penyajian menu disusun berdasarkan tema tersebut. Tentukan Benar atau Salah pada setiap pernyataan berikut.",
+   "options": {
+    "statements": [
+     "Disajikan pada chafing dish agar tetap hangat",
+     "Hidangan dibagi menjadi beberapa station sesuai set menu",
+     "Terdapat traditional corner bar, dan garnish juga plating menu yang berasal dari kombinasi bahan-bahan olahan yang meriah"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang siswa jurusan kuliner diminta untuk mengidentifikasi beberapa metode pengolahan (cooking method) yang tepat digunakan dalam pembuatan menu oxtail soup dan cheese cake dessert. Berdasarkan menu yang dibuat seharusnya metode yang digunakan adalah metode moist-heat cooking method yaitu… (jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "stewing untuk soup adalah proses mengolah bahan makanan dengan menumis bumbu terlebih dahulu, lalu ditambahkan cairan dan menggunakan api sedang.",
+     "Au bai marie untuk cake adalah proses mengolah bahan makanan dalam sebuah tempat yang dipanaskan dalam air mendidih.",
+     "Baking untuk cake adalah proses mengolah bahan makan dengan oven pada suhu 120 - 240 derajat Celcius, tanpa disiram minyak selama pemanasan.",
+     "Boiling untuk soup yaitu memasak dengan air hingga titik didih.",
+     "Blanching untuk soup merupakan metode memasak dengan merebus sebentar dalam air mendidih kemudian direndam dalam air es untuk menghentikan proses pemanasan"
+    ]
+   },
+   "correct_answer": [
+    "stewing untuk soup adalah proses mengolah bahan makanan dengan menumis bumbu terlebih dahulu, lalu ditambahkan cairan dan menggunakan api sedang.",
+    "Au bai marie untuk cake adalah proses mengolah bahan makanan dalam sebuah tempat yang dipanaskan dalam air mendidih."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

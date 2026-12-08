@@ -1,0 +1,127 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Manajemen Perkantoran dan Layanan Bisnis. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan dokumen administrasi berikut ini!\nPT Maju Jaya\nTanggal : 10 Februari 2026\nKepada : Toko Sinar Abadi\nBarang : 50 dus air mineral\nHarga : Rp2.500.000\n\n[pertanyaan]\n\nBerdasarkan dokumen di atas, jenis dokumen administrasi yang dimaksud adalah …",
+   "options": {
+    "choices": [
+     "Nota pembelian",
+     "Faktur penjualan",
+     "Kwitansi Pembayaran",
+     "Bukti kas masuk",
+     "Laporan penjualan"
+    ]
+   },
+   "correct_answer": "Nota pembelian",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan karakteristik suatu badan usaha berikut ini.\n\nModal usaha berasal dari satu sumber dan dikelola sendiri oleh pemiliknya.\n\nKeuntungan dan kerugian usaha sepenuhnya menjadi tanggung jawab pemilik, termasuk harta pribadi jika usaha merugi.\n\nPengambilan keputusan dilakukan secara cepat tanpa harus bermusyawarah dengan pihak lain.\n\nTidak memerlukan akta pendirian resmi dari notaris untuk memulai usaha.\n\nKelangsungan usaha sangat bergantung pada kemampuan dan kondisi pemiliknya.\n\n[pertanyaan]\n\nBerdasarkan kombinasi karakteristik di atas, jenis badan usaha yang paling sesuai adalah ....",
+   "options": {
+    "choices": [
+     "Firma",
+     "CV",
+     "Perusahaan perseorangan",
+     "Koperasi",
+     "PT"
+    ]
+   },
+   "correct_answer": "Firma",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Sebuah usaha pakaian 'Butik Nusantara' menjual produknya melalui berbagai cara kepada berbagai jenis pembeli. Tentukan bentuk pasar pada pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Pembeli datang langsung ke toko, mencoba pakaian, dan membayar di kasir.",
+     "Pembeli memesan pakaian melalui aplikasi dan melakukan pembayaran via transfer bank.",
+     "Pembeli mengirim pesan melalui aplikasi chatting untuk memesan pakaian, kemudian mengambil dan membayar langsung di toko."
+    ],
+    "answer_labels": [
+     "Pasar Konvensional",
+     "e-commerce"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Anda adalah anggota tim K3 di sebuah organisasi perkantoran. Dalam dua bulan terakhir, sebagian besar staf administrasi mengeluhkan gejala yang sama: rasa kesemutan, mati rasa, dan nyeri pada pergelangan tangan hingga jari-jari, terutama setelah jam kerja. Dokter perusahaan mendiagnosis kondisi tersebut sebagai Carpal Tunnel Syndrome (CTS) gangguan akibat tekanan berlebihan pada saraf di pergelangan tangan.\n\n[pertanyaan]\n\nSebagai tim K3, langkah inspeksi pertama yang paling tepat untuk mengidentifikasi akar penyebab dan mencegah gejala semakin memburuk adalah ....",
+   "options": {
+    "choices": [
+     "Menginspeksi posisi dan teknik mengetik staf administrasi saat bekerja, termasuk sudut pergelangan tangan dan tumpuan saat menekan tombol keyboard.",
+     "Menginspeksi cara staf administrasi menggunakan mouse komputer, termasuk posisi genggaman dan seberapa sering pergelangan ditekuk saat menggerakkan mouse.",
+     "Menginspeksi posisi duduk dan penyesuaian tinggi kursi staf administrasi untuk memastikan postur tubuh ergonomis saat bekerja.",
+     "Menginspeksi pengaturan kecerahan dan posisi layar monitor staf administrasi untuk mengurangi ketegangan visual.",
+     "Menginspeksi cara staf administrasi menggunakan telepon, termasuk apakah mereka menjepit gagang telepon di antara bahu dan telinga saat bekerja."
+    ]
+   },
+   "correct_answer": "Menginspeksi posisi dan teknik mengetik staf administrasi saat bekerja, termasuk sudut pergelangan tangan dan tumpuan saat menekan tombol keyboard.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Perhatikan informasi surat bisnis berikut!\n\nSurat dikirim oleh PT Mitra Sentosa.\n\nIsi surat: permintaan konfirmasi pembayaran tagihan perangkat jaringan.\n\nPada buku register, nomor PT Mitra Sentosa adalah 47.\n\nSurat ini merupakan surat ke-23 dari PT Mitra Sentosa.\n\nNomor folder yang digunakan adalah 40 (karena laci 40–49 dikelompokkan dalam folder 40).\n\nSeorang petugas arsip memberi nomor: 47.40.23 dan menempatkan surat tersebut pada kelompok 47 sebagai nomor laci utama dalam sistem terminal digit.\n\n[pertanyaan]\n\nBerdasarkan informasi di atas, manakah pernyataan yang benar! (Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Penomoran sudah benar karena 47 adalah nomor register perusahaan yang menjadi laci utama.",
+     "Kode laci 47 seharusnya dipindahkan ke posisi pertama dalam urutan terminal digit.",
+     "Nomor folder 40 seharusnya ditempatkan di posisi pertama sebagai nomor urut surat.",
+     "Nomor urut surat 23 seharusnya ditempatkan di posisi pertama dalam urutan terminal digit.",
+     "Urutan yang benar seharusnya: 23.40.47."
+    ]
+   },
+   "correct_answer": [
+    "Penomoran sudah benar karena 47 adalah nomor register perusahaan yang menjadi laci utama.",
+    "Kode laci 47 seharusnya dipindahkan ke posisi pertama dalam urutan terminal digit."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan pesan komplain berikut yang diterima melalui email resmi perusahaan logistik XYZ!\n\"Kepada Tim XYZ, saya mengirimkan dokumen penting pada 14 April 2026 dengan nomor resi XYZ-00912. Hingga hari ini (21 April) dokumen belum sampai, padahal estimasi pengiriman hanya 3 hari kerja. Saya sudah menghubungi call center namun tidak ada respons. Dokumen ini sangat mendesak untuk keperluan legal perusahaan saya. Mohon segera ditindaklanjuti. Bpk. Hendra, PT Maju Bersama\"\n\n[pertanyaan]\n\nSebagai staf administrasi senior yang bertugas menangani komplain digital, manakah tindakan yang paling tepat sesuai konsep pelayanan prima!",
+   "options": {
+    "choices": [
+     "Membalas email dengan menjelaskan keterlambatan disebabkan oleh kendala operasional eksternal di lapangan dan meminta pelanggan memantau secara mandiri lewat fitur tracking secara berkala.",
+     "Membalas email dalam waktu maksimal 1×24 jam dengan menyampaikan permohonan maaf, mengonfirmasi nomor resi yang diterima, dan memberikan estimasi waktu penyelesaian yang jelas.",
+     "Meneruskan email komplain tersebut kepada manajer operasional dan bagian kurir agar mereka segera melakukan investigasi internal terlebih dahulu sebelum membalas email pelanggan.",
+     "Melacak status pengiriman resi XYZ-00912 pada sistem internal dan menyampaikan informasi terkini kepada pelanggan melalui email yang sama.",
+     "Meminta pelanggan mengirimkan dokumen kelengkapan administrasi tambahan sebagai bukti formal pengaduan agar laporan dapat diproses ke sistem antrean komplain utama."
+    ]
+   },
+   "correct_answer": "Membalas email dengan menjelaskan keterlambatan disebabkan oleh kendala operasional eksternal di lapangan dan meminta pelanggan memantau secara mandiri lewat fitur tracking secara berkala.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

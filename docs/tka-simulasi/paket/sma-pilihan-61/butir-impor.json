@@ -1,0 +1,137 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Nautika Kapal Penangkap Ikan. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah kapal kargo memuat muatan berat di palka bawah (dek dasar). Saat berlayar di laut lepas, kapal terkena ombak yang menyebabkan kapal miring beberapa derajat. Setelah ombak berlalu, kapal kembali ke posisi tegak semula secara perlahan.\nPerhatikan gambar di bawah ini!\n\n[gambar: @@40683_66d427b02713bf86dd18a1aa1dc631d1.png@@]\n\nGambar : Stabilitas Kapal\nSumber : Nautical Voice,2026\n\n[pertanyaan]\n\nJika Kondisi Posisi titik G di bawah titik M (G-M), berdasarkan kondisi tersebut, jenis stabilitas apa yang dimiliki kapal tersebut?",
+   "options": {
+    "choices": [
+     "Stabilitas Negatif.",
+     "Stabilitas Netral.",
+     "Stabilitas Positif.",
+     "Stabilitas Goyah.",
+     "Stabilitas Nol."
+    ]
+   },
+   "correct_answer": "Stabilitas Negatif.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Saat sedang dalam perjalanan menuju tempat penangkapan ikan (fishing ground), Budi, seorang ABK kapal penangkap ikan, melihat asap tebal keluar dari palka kamar mesin. Ia mencium bau kabel terbakar dan api mulai terlihat di dekat generator utama.\n\n[pertanyaan]\n\nApa tindakan pertama yang seharusnya dilakukan oleh Budi sesuai prosedur darurat?",
+   "options": {
+    "choices": [
+     "Mengambil alat pemadam api ringan (APAR) dan langsung menyemprot api.",
+     "Mengoperasikan sistem pompa air laut dan mengarahkan ke area yang diduga mengalami kebakaran.",
+     "Berteriak \"Kebakaran!\" dan membunyikan alarm tanda bahaya (general alarm).",
+     "Meninggalkan area kejadian, menuju titik kumpul darurat, dan menuju sekoci penyelama",
+     "Mengaktifkan pompa air utama dan menyiapkan sistem pemadaman ."
+    ]
+   },
+   "correct_answer": "Mengambil alat pemadam api ringan (APAR) dan langsung menyemprot api.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah perusahaan perikanan di Jakarta akan membeli kapal penangkap ikan baru untuk melaut. Dalam dokumen teknis, tertulis ukuran kapal: Length Over All (LOA) = 25,45 meter, Lebar (B) = 5,40 meter, dan Tinggi (H) = 2,20 meter.\n\n[gambar: @@18045_c62caa6eed4053501ba89c7598a4b669.png@@]\nSumber: Lee, B. S. (2019), Hydrostatics and Stability of Marine Vehicles: Theory and Practice, Springer.\n\n[pertanyaan]\n\nBerdasarkan data teknis tersebut, yang dimaksud dengan Length Over All (LOA) adalah…",
+   "options": {
+    "choices": [
+     "Panjang kapal yang diukur melintang dari sisi kiri lambung ke sisi kanan lambung.",
+     "Panjang kapal yang diukur vertikal dari lunas hingga ke geladak utama kapal.",
+     "Panjang kapal yang diukur dari garis air sampai ke bagian struktur tertinggi kapal.",
+     "Panjang keseluruhan kapal yang diukur dari ujung haluan hingga ujung buritan.",
+     "Panjang kapal yang diukur antara garis tegak haluan dan garis tegak buritan kapal."
+    ]
+   },
+   "correct_answer": "Panjang kapal yang diukur melintang dari sisi kiri lambung ke sisi kanan lambung.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Seorang ABK baru sedang bertugas di ruang penyimpanan. Ia melihat beberapa balok es mulai mencair dan area penyimpanan sedikit kotor karena sisa lendir ikan sebelumnya.\n\n[pertanyaan]\n\nJika ABK Tersebut melakukan kegiatan tersebut sesuai SOP, tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Penggunaan es yang hancur (crushed ice) lebih baik daripada es balok besar karena dapat mendinginkan permukaan ikan secara lebih merata.",
+     "Menumpuk ikan dengan tinggi lebih dari 1 meter di dalam palka agar dapat menghemat ruang penyimpanan.",
+     "Darah ikan yang berceceran di geladak sebaiknya dibersihkan secara massal setelah seluruh proses pembongkaran selesai untuk menghemat waktu operasional."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Sebuah perusahaan perikanan ingin menangkap ikan tongkol (ikan pelagis kecil) yang hidup bergerombol di permukaan laut. Kapal yang dipilih harus memiliki geladak luas di bagian belakang untuk menampung jaring yang sangat panjang. Kapal tersebut dirancang sebagai kapal purse seine.\n\n[pertanyaan]\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut berdasarkan kesesuaiannya dengan karakteristik, operasi kapal purse seine dan jenis ikan yang ditangkap.",
+   "options": {
+    "statements": [
+     "Memiliki jaring lingkar berukuran besar yang digunakan untuk mengurung gerombolan ikan di perairan.",
+     "Memiliki lampu sorot bukan komponen penting dalam operasi kapal purse seine, sehingga kapal tetap dapat beroperasi efektif tanpa penggunaannya.",
+     "Memiliki kecepatan relatif tinggi untuk mendekati dan mengikuti pergerakan gerombolan ikan di laut."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang manajer operasional penangkapan ikan sedang merencanakan lokasi penebaran jaring untuk armada kapal purse seine. Berdasarkan data satelit dan oseanografi minggu ini, ditemukan kondisi berikut di Wilayah Pengelolaan Perikanan (WPP) X :\n\nSuhu Permukaan Laut (SPL) : Terdeteksi adanya fenomena upwelling (kenaikan massa air dingin) yang membawa nutrien ke permukaan.\n\nKlorofil-a : Konsentrasi klorofil-a sangat tinggi, menandakan kelimpahan fitoplankton.\n\nSalinitas : Berada pada rentang optimal untuk ikan pelagis kecil.\n\nArus : Terdapat daerah pertemuan dua arus (daerah konvergensi) yang mengumpulkan plankton secara mekanis.\n\n[pertanyaan]\n\nBerdasarkan analisis kondisi perairan tersebut, tentukan pernyataan berikut yang benar mengenai potensi daerah operasi penangkapan ikan tersebut! (Jawaban Benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Lokasi tersebut merupakan fishing ground yang potensial karena rantai makanan (fitoplankton hingga ikan) terkumpul di sana.",
+     "Fenomena upwelling justru harus dihindari karena suhu dingin akan membuat ikan bermigrasi menjauh ke perairan yang lebih hangat.",
+     "Tingginya klorofil-a merupakan indikator kuat adanya kelimpahan stok ikan di wilayah tersebut.",
+     "Kombinasi upwelling dan tingginya klorofil-a menciptakan zona kesuburan primer yang meningkatkan peluang hasil tangkapan.",
+     "Daerah konvergensi arus tidak berpengaruh pada konsentrasi ikan, hanya berpengaruh pada navigasi kapal."
+    ]
+   },
+   "correct_answer": [
+    "Lokasi tersebut merupakan fishing ground yang potensial karena rantai makanan (fitoplankton hingga ikan) terkumpul di sana.",
+    "Fenomena upwelling justru harus dihindari karena suhu dingin akan membuat ikan bermigrasi menjauh ke perairan yang lebih hangat."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}

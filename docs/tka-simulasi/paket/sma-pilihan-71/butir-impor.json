@@ -1,0 +1,137 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "SMK - Seni Rupa. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang pelukis atau pematung mendaftarkan sertifikat hak cipta atas karyanya berupa lukisan atau patung. Dokumen tersebut menyatakan bahwa karya tersebut dilindungi hukum sehingga tidak boleh diperbanyak, dipublikasikan, atau digunakan pihak lain tanpa izin dari penciptanya.\n\n[pertanyaan]\n\nBerdasarkan uraian tersebut, manakah pernyataan yang tepat tentang konsep dasar Hak Kekayaan Intelektual (HKI) dalam konteks karya seni?",
+   "options": {
+    "choices": [
+     "HKI hanya melindungi karya seni yang memiliki nilai jual tinggi",
+     "HKI merupakan perlindungan hukum terhadap hasil karya cipta seseorang",
+     "HKI bertujuan membatasi penyebaran karya seni kepada masyarakat",
+     "HKI hanya berlaku untuk karya seni yang sudah dipamerkan",
+     "HKI diberikan kepada orang yang membeli karya seni tersebut"
+    ]
+   },
+   "correct_answer": "HKI hanya melindungi karya seni yang memiliki nilai jual tinggi",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: @@33216_6965b217443ca2e86d4d2e555ccd8849.png@@]\n(sumber: lutse.2016)\n\nPerhatikan gambar diatas, nirmana datar ini menampilkan susunan titik-titik kecil membentuk pola, berbagai garis melengkung dan lurus, bidang geometris berwarna, serta kombinasi warna kontras dan harmonis.\n\n[pertanyaan]\n\nBerdasarkan gambar tersebut, manakah pernyataan yang Benar atau Salah terkait analisis unsur-unsur seni rupa dan fungsinya dalam karya nirmana datar?",
+   "options": {
+    "statements": [
+     "Titik berfungsi sebagai unsur dasar pembentuk pola visual.",
+     "Bidang hanya berfungsi sebagai latar tanpa makna visual.",
+     "Warna berfungsi menciptakan kesan kontras, harmoni, dan penekanan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Nirmana datar merupakan karya seni rupa yang disusun dari unsur-unsur visual seperti titik, garis, bidang, warna, dan tekstur pada bidang dua dimensi tanpa menampilkan bentuk nyata.\n\n[pertanyaan]\n\nBerdasarkan pernyataan tersebut, pengertian nirmana datar yang tepat adalah …",
+   "options": {
+    "choices": [
+     "Karya seni rupa tiga dimensi yang memiliki panjang, lebar, dan tinggi",
+     "Karya seni rupa dua dimensi yang menekankan penyusunan unsur visual secara estetis",
+     "Karya seni rupa yang hanya menggunakan satu warna",
+     "Karya seni rupa yang meniru bentuk benda secara realistis",
+     "Karya seni rupa yang dibuat hanya untuk fungsi pakai"
+    ]
+   },
+   "correct_answer": "Karya seni rupa tiga dimensi yang memiliki panjang, lebar, dan tinggi",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: @@02927_d51584d2be4d9e471cb8ee35fe268c80.png@@]\n\n(sumber: Marsidik, 2005)\n\nPerhatikan contoh gambar di atas. Gambar bentuk tersebut dibuat dengan teknik pensil yang menampilkan variasi gelap terang, bayangan, serta kesan ruang.\n\n[pertanyaan]\n\nBerdasarkan gambar tersebut, pernyataan yang Benar atau Salah terkait analisis gambar bentuk adalah ...",
+   "options": {
+    "statements": [
+     "Proporsi antara botol, anggur, dan apel terlihat seimbang sehingga tidak ada objek yang tampak terlalu besar atau kecil secara tidak wajar",
+     "Pencahayaan tidak berpengaruh pada kesan volume, sehingga bayangan tidak perlu diperhatikan dalam gambar bentuk.",
+     "Penggunaan gelap terang (value) membantu menampilkan kedalaman dan volume pada objek."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang murid menggambar sebuah jalan lurus yang diapit oleh deretan bangunan di kedua sisi. Pada gambar tersebut, garis-garis bangunan tampak semakin menyempit dan bertemu pada satu titik di kejauhan. Namun, hasil gambar terlihat kurang realistis. Berdasarkan kasus tersebut, kesalahan yang dilakukan adalah …",
+   "options": {
+    "choices": [
+     "Murid tidak menambahkan detail tekstur pada bangunan",
+     "Murid tidak menggunakan warna yang sesuai pada objek",
+     "Murid kurang tepat dalam mengarahkan garis ke titik lenyap",
+     "Murid menggambar objek terlalu besar di bagian depan",
+     "Murid tidak menggunakan alat gambar seperti penggaris"
+    ]
+   },
+   "correct_answer": "Murid tidak menambahkan detail tekstur pada bangunan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: @@76530_007287717acbbc0ea0637fc21af25d0c.png@@]\n\n(sumber: Marsidik, 2004)\n\nPerhatikan gambar di atas. Sketsa suasana tersebut menggambarkan aktivitas jual beli dengan banyak figur manusia dan lingkungan pasar.\n\n[pertanyaan]\n\nTentukan pernyataan benar atau salah berdasarkan gambar tersebut! (Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Proporsi antar objek (manusia, lapak, dan barang dagangan) terlihat cukup seimbang sehingga suasana mudah dipahami.",
+     "Ekspresi suasana ramai tidak terlihat karena semua figur digambar statis tanpa interaksi.",
+     "Penggunaan garis yang cepat dan spontan membantu menangkap dinamika aktivitas pasar.",
+     "Kualitas garis yang berani membuat sketsa lebih hidup meskipun tidak detail.",
+     "Sketsa suasana sebaiknya selalu dibuat dengan garis halus dan rapi agar terlihat realistis."
+    ]
+   },
+   "correct_answer": [
+    "Proporsi antar objek (manusia, lapak, dan barang dagangan) terlihat cukup seimbang sehingga suasana mudah dipahami.",
+    "Ekspresi suasana ramai tidak terlihat karena semua figur digambar statis tanpa interaksi."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sementara [Kunci buatan Claude.]"
+  }
+ ]
+}
