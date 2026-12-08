@@ -1,0 +1,144 @@
+{
+ "judul": "Try Out TKA Fisika SMA (Simulasi Paket 1)",
+ "deskripsi": "Try out Fisika SMA: soal contoh dari Simulasi TKA Pusmendik (Paket 1) tentang kinematika, dinamika, fluida, listrik, optik, gelombang, dan termodinamika.",
+ "lewati": {
+  "7": "tabel tiga kolom jawaban (lebih besar/lebih kecil/tetap) belum didukung"
+ },
+ "kunci": {
+  "1": [
+   [
+    false,
+    true,
+    false
+   ],
+   1,
+   "t = 12/30 = 0,4 s, y = 0,8 m; B perlu 30 m/s, bukan 10; massa tak berpengaruh. PERIKSA: pernyataan A."
+  ],
+  "2": [
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   0,
+   "Batas R = mu g / omega^2 = 0,3 m = 30 cm."
+  ],
+  "3": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Tumbukan tak lenting sempurna: kecepatan sama, momentum kekal, e = 0."
+  ],
+  "4": [
+   [
+    0,
+    1,
+    2
+   ],
+   0,
+   "Frekuensi lebih tinggi bila jarak relatif mengecil."
+  ],
+  "5": [
+   4,
+   0,
+   "s = 48 cm: M = 1/4; s = 64 cm: M = 1/5; perbandingan 5 : 4."
+  ],
+  "6": [
+   3,
+   0,
+   "F=20 N di R=3 cm: q2 = 1,0e-6 C, q1 = 2,0e-6 C."
+  ],
+  "8": [
+   0,
+   0,
+   "rho_X x 12 = 1000 x 8 sehingga 666,7."
+  ],
+  "9": [
+   0,
+   0,
+   "F = 1/2 rho (v1^2 - v2^2) A = 4.515 N."
+  ],
+  "10": [
+   2,
+   0,
+   "rho_P = 0,65 g/cm3, massa P 130 g; melayang: massa Q = 195 g."
+  ],
+  "11": [
+   [
+    0,
+    1
+   ],
+   0,
+   "v = 2t; a = 2 tetap; jarak t^2 (bukan garis lurus); kelajuan tidak menurun."
+  ],
+  "12": [
+   1,
+   0,
+   "Tongkat menurunkan pusat massa sistem di bawah titik tumpu."
+  ],
+  "13": [
+   [
+    1,
+    2
+   ],
+   0,
+   "Tekanan di atas turun (Bernoulli); tekanan udara luar mendorong parfum naik."
+  ],
+  "14": [
+   [
+    true,
+    false,
+    true
+   ],
+   1,
+   "Ikan tampak lebih dangkal; kecepatan tombak tidak mengoreksi pembiasan; makin besar sudut, makin besar selisih. PERIKSA."
+  ],
+  "15": [
+   [
+    1,
+    2
+   ],
+   0,
+   "Efisiensi awal 40%: pilihan 2 = 50%, pilihan 3 = 44,4%; pilihan 5 = 40% (sama)."
+  ],
+  "16": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "F = qV/d = 0,01 N tepat batas; d 1,5 mm naik; V minimal tetap 200 V; q dua kali memadai."
+  ],
+  "17": [
+   1,
+   0,
+   "Pengukuran ke-2 terbaca sekitar 1,0x pada gambar, bukan 1,88 cm."
+  ],
+  "18": [
+   [
+    0,
+    1
+   ],
+   1,
+   "Memperlama waktu kontak memperkecil gaya (impuls tetap). PERIKSA: pilihan 5 (tekanan) bisa dianggap benar."
+  ],
+  "19": [
+   3,
+   0,
+   "Lubang cincin ikut memuai sehingga bertambah."
+  ],
+  "20": [
+   [
+    1,
+    4
+   ],
+   0,
+   "Rangkaian paralel memberi tegangan penuh pada tiap lampu."
+  ]
+ }
+}
