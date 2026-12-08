@@ -1,0 +1,617 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Matematika SD Kelas 6 (Simulasi Paket 2). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "statement_grid",
+   "prompt": "Bangun datar berikut merupakan potongan yang terlihat mewakili bagian dari suatu objek utuh.\n\n[gambar: @@72392_e5c72fbf16fbf9407db0fb2022cd8cef.jpg@@]\n\nManakah dari gambar berikut ini yang merupakan gambar objek utuh tersebut?\n\nTentukan Benar atau Salah pada setiap gambar berikut!",
+   "options": {
+    "statements": [
+     "[gambar: @@72392_38574d970dbfad3d9f55d6f6e0d16551.jpg@@]",
+     "[gambar: @@72392_827ded66af4cfd84ac38d6035e1cdebf.jpg@@]",
+     "[gambar: @@72392_ffd015bab853962c32bf955fe9c5bc49.jpg@@]"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Potongan 1/6 berukuran 2:3; A dan C tersusun enam persegi panjang sama, B punya kolom tengah lebih sempit. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Tahukah kamu dari mana listrik berasal? Listrik berasal dari pembangkit listrik. Di Indonesia terdapat berbagai macam pembangkit listrik. Pembangkit listrik tersebut telah menghasilkan tenaga listrik sebanyak 40.000 megawatt. Berikut kapasitas listrik yang dihasilkan dari setiap pembangkit listrik\n\n[gambar: @@24NUM22BILSURB11K6-240361-1506.png@@]\n\n[pertanyaan]\n\nJenis pembangkit listrik yang menghasilkan listrik terbesar adalah ....",
+   "options": {
+    "choices": [
+     "PLTA",
+     "PLTG",
+     "PLTU",
+     "PLTGU"
+    ]
+   },
+   "correct_answer": "PLTU",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "PLTU 1/2 = 50% terbesar (PLTA 7,5%, PLTG 5%, PLTGU 30%). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Pemerintah suatu desa membuat program untuk memenuhi kebutuhan pokok warganya.\n\nPemerintah desa tersebut akan memberikan bantuan berupa beras kepada warga setempat.\n\nBantuan ini diberikan untuk keluarga kurang mampu.\n\nSebelum dibagikan, beras tersebut dimasukkan ke dalam karung-karung dengan ukuran yang sama.\n\nPemerintah desa hanya dapat menggunakan salah satu jenis karung berikut.\n\n[gambar: @@46503_863e5730117b8e9e96a8c5cce976f480.jpg@@]\n\nPada bulan Januari 2024, terdapat 150 karung beras yang akan dibagikan ke beberapa keluarga kurang mampu.\n\nMasing-masing keluarga tersebut akan memperoleh beras dengan jumlah yang sama.\n\n[pertanyaan]\n\nPemerintah akan membagikan beras dengan jumlah yang sama ke setiap keluarga kurang mampu.\n\nSetiap keluarga dapat menerima lebih dari satu karung beras.\n\nBerapa banyak keluarga kurang mampu yang mungkin akan menerima beras pada bulan Januari 2024?\n\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "30",
+     "25",
+     "20"
+    ]
+   },
+   "correct_answer": [
+    "30",
+    "25"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "150 karung dibagi rata dengan lebih dari satu karung: 30 keluarga (5 karung) dan 25 keluarga (6 karung); 20 keluarga tidak habis dibagi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pemerintah suatu desa membuat program untuk memenuhi kebutuhan pokok warganya.\n\nPemerintah desa tersebut akan memberikan bantuan berupa beras kepada warga setempat.\n\nBantuan ini diberikan untuk keluarga kurang mampu.\n\nSebelum dibagikan, beras tersebut dimasukkan ke dalam karung-karung dengan ukuran yang sama.\n\nPemerintah desa hanya dapat menggunakan salah satu jenis karung berikut.\n\n[gambar: @@01644_863e5730117b8e9e96a8c5cce976f480.jpg@@]\n\nPada bulan Januari 2024, terdapat 150 karung beras yang akan dibagikan ke beberapa keluarga kurang mampu.\n\nMasing-masing keluarga tersebut akan memperoleh beras dengan jumlah yang sama.\n\n[pertanyaan]\n\nPada bulan Juli 2024, pemerintah hanya memiliki persediaan beras sebanyak 1.500 kg.\n\nSebagian beras tersebut akan dibagikan kepada 450 keluarga kurang mampu.\n\nKeseluruhan beras akan dikemas dalam ukuran karung jenis B.\n\nPemerintah berencana membagikan satu karung beras untuk masing-masing keluarga kurang mampu.\n\nSetelah semua keluarga kurang mampu memperoleh bantuan beras, berapa karung beras yang tersisa?",
+   "options": {
+    "choices": [
+     "500 karung.",
+     "300 karung.",
+     "150 karung.",
+     "50 karung."
+    ]
+   },
+   "correct_answer": "50 karung.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "1.500 kg/3 kg = 500 karung; 500-450 = 50. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah pabrik home industry memproduksi keripik kentang.\n\nKentang mentah disimpan dalam karung sebagai berikut.\n\n[gambar: @@03755_0e1d4ae2fe434dc3c1e27b7d92541c38.jpg@@]\n\nDari satu karung kentang telah dibuat sejumlah keripik dan masih tersisa 4 kg.\n\nSetiap 1 kg kentang dapat dibuat menjadi 6 bungkus keripik.\n\nKeripik yang sudah jadi dimasukkan ke dalam kardus.\n\nSetiap kardus dapat memuat 12 bungkus keripik.\n\nPerhitungan yang tepat untuk menentukan banyak kardus yang dibutuhkan untuk mengemas keripik kentang adalah ....",
+   "options": {
+    "choices": [
+     "(100 – 4) x 6 : 12",
+     "(100 – 4) : 6 x 12",
+     "(100 + 4) x 6 : 12",
+     "(100 + 4) : 6 x 12"
+    ]
+   },
+   "correct_answer": "(100 – 4) x 6 : 12",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "(100-4) x 6 : 12. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Hasil dari [gambar: @@99250_1f45fb7296ce592f8c4bffcb1abb9305.jpg@@] adalah ....",
+   "options": {
+    "choices": [
+     "[gambar: @@99250_ea7539dd97ee9a93051a7528a17ed804.jpg@@]",
+     "[gambar: @@99250_efa50f626fc6764d57c25dc69a7c7c35.jpg@@]",
+     "[gambar: @@99250_83f9dc99472fd4a046de11e93ee50ec1.jpg@@]",
+     "[gambar: @@99250_d4254dac78d963f7374841f2c7aea5b3.jpg@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@99250_83f9dc99472fd4a046de11e93ee50ec1.jpg@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "3/25 x 25/6 = 1/2; 135:15 = 9; hasil 9 1/2. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Sebuah program memiliki proses berpikir sebagai berikut:\n\n[gambar: @@20839_886ffd94f5a7f89baddd931d7d5fc69a.jpg@@]\n\nTentukan Benar atau Salah pada setiap pernyataan berikut berdasarkan program tersebut!",
+   "options": {
+    "statements": [
+     "Jika bilangan yang dimasukkan adalah bilangan ganjil, maka hasil akhir juga bilangan ganjil.",
+     "Hasil akhir adalah nol jika bilangan yang dimasukkan adalah bilangan 0.",
+     "Jika bilangan yang dimasukkan adalah bilangan genap, maka hasil akhir adalah bilangan kelipatan dua."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hasil akhir selalu genap; n=0 menghasilkan 0; n genap menghasilkan 2n. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Tahukah kamu bahwa tidak semua benda dapat ditarik magnet?\n[gambar: @@70231_373c0308944e636b6fc946b73829a6f7.jpg@@]\n\nFeromagnetik adalah benda yang mudah ditarik magnet.\n\nParamagnetik adalah benda yang lemah ditarik magnet.\n\nDiamagnetik adalah benda yang sulit ditarik magnet.\n\nDi dalam suatu wadah, terdapat 25 benda yang berbeda jenisnya. Satu persatu benda tersebut akan dicoba didekati magnet. Ternyata 12 diantaranya termasuk feromagnetik dan 7 lainnya termasuk paramagnetik. Sisanya adalah benda diamagnetik. Setelah itu, benda tersebut ditambah sehingga menjadi 9 benda diamagnetik.\n\nBerapakah benda diamagnetik yang baru ditambahkan?",
+   "options": {
+    "choices": [
+     "3 benda.",
+     "5 benda.",
+     "9 benda.",
+     "15 benda."
+    ]
+   },
+   "correct_answer": "3 benda.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "25-12-7 = 6 diamagnetik; ditambah menjadi 9, jadi 3. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Listrik saat ini menjadi kebutuhan utama bagi kehidupan masyarakat. Salah satu cara yang biasa digunakan untuk mendapat akses listrik adalah dengan menggunakan pembangkit listrik tenaga air.\n\nDi suatu desa, terdapat tiga buah kincir air yang sedang digunakan untuk memenuhi kebutuhan listrik di desa tersebut, yaitu kincir A, B, dan C. Besar daya listrik yang dihasilkan oleh masing-masing kincir setiap harinya dapat dilihat pada gambar berikut.\n\n[gambar: @@22494_a2321c11070d8e65445d12d1bb0a786d.jpg@@]\n\nListrik yang dihasilkan akan disimpan di dalam baterai penyimpan sebelum nantinya digunakan. Ketiga kincir tersebut coba digunakan selama dua hari. Setelah itu, daya listrik dan sisa daya yang digunakan oleh warga desa dicatat. Sisa daya listrik dari kincir A 42 watt, kincir B 13 watt, dan kincir C 30 watt.\n\nBerdasarkan penggunaan daya listrik masyarakat, daya listrik dari kincir mana saja yang telah digunakan warga desa lebih dari 150 watt?\n\nPilih semua jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Kincir A",
+     "Kincir B",
+     "Kincir C"
+    ]
+   },
+   "correct_answer": [
+    "Kincir B",
+    "Kincir C"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dua hari: A 188-42 = 146; B 164-13 = 151; C 192-30 = 162. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Ikan salmon merupakan salah satu ikan yang memiliki banyak kandungan bergizi.\n\nBerikut ini informasi terkait manfaat mengkonsumsi ikan salmon.\n\n[gambar: @@34675_7287de0140b755f50895d68c36c20225.jpg@@]\n\n[pertanyaan]\n\nJika dalam satu sajian ikan salmon terdapat 80 gram protein, berapa porsi salmon yang disajikan dalam sajian tersebut?",
+   "options": {
+    "choices": [
+     "8 porsi.",
+     "6 porsi",
+     "4 porsi.",
+     "2 porsi."
+    ]
+   },
+   "correct_answer": "4 porsi.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "80 g/20 g per porsi = 4 porsi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Keju adalah salah satu produk olahan susu yang memiliki kandungan protein yang tinggi.\n\nKeju dibuat melalui proses koagulasi atau pengentalan susu sapi segar yang bertujuan untuk memindahkan zat-zat padat dalam susu.\n\nProses selanjutnya adalah flokulasi atau penggumpalan protein dalam susu serta 90% lemak susu.\n\nProses pembuatan keju sederhana dapat dilakukan sendiri dengan menggunakan bahan-bahan sebagai berikut.\n\n[gambar: @@42199_26d84e7df1f608c81b916ac17a499b60.jpg@@]\n\nPenggunaan cuka akan membantu mengendapkan protein sehingga terbentuk gumpalan.\n\nSementara itu, penambahan garam bertujuan untuk menurunkan kadar air sekaligus sebagai pengawet.\n\nBerikut merupakan proses pembuatan keju sederhana dari susu segar.\n\n[gambar: @@42199_8e70d6e3f8fc1ce84d11eeedf26695e2.jpg@@]\n\n[pertanyaan]\n\nSetelah dihitung, ternyata setiap satu resep pembuatan keju dibutuhkan garam sebanyak 4 gr.\n\nSeseorang akan membuat keju sebanyak 5 kali resep awal. Persediaan bahan yang dimiliki orang tersebut adalah 2.000 ml susu sapi segar, 140 ml cuka, dan 16 gr garam.\n\nApakah bahan yang tersedia cukup?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Seharusnya disediakan garam sebanyak 20 gr.",
+     "Terdapat kekurangan cuka sebanyak 40 ml.",
+     "Tidak perlu tambahan susu sapi segar."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "5 resep: susu 2.000 ml cukup, cuka 100 ml (tersedia 140, lebih), garam 20 g (kurang 4 g). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Laundry Koin\n\nLaundry koin adalah tempat mencuci pakaian yang sangat mudah digunakan. Di sini, kita tidak perlu mencuci baju sendiri di rumah. Kita hanya perlu membawa baju kotor ke laundry koin. Di tempat ini, ada mesin cuci besar yang bisa digunakan oleh siapa saja.\n\nLinda dan Vidya mencuci baju kotor mereka di tempat laundry koin yang sama. Mereka memiliki jadwal berbeda untuk pergi ke laundry koin. Akan tetapi, keduanya memiliki jam kedatangan yang sama yaitu sekitar pukul 16.00. Perhatikan gambar berikut ini.\n\n[gambar: @@76761_26e91c758510147a09835be72a8cf3a9.jpg@@][gambar: @@76761_8fbf631f59986778fbd14df4739d1d2b.jpg@@]\n\nPada tanggal 10 Agustus 2024, Linda dan Vidya bertemu di tempat laundry tersebut. Kapankah mereka akan bertemu kembali?\n\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "3 September 2024",
+     "27 September 2024",
+     "21 October 2024"
+    ]
+   },
+   "correct_answer": [
+    "3 September 2024",
+    "27 September 2024",
+    "21 October 2024"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "KPK 8 dan 6 = 24 hari: 3 Sept, 27 Sept, 21 Okt. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Perajin kayu sedang membuat hiasan dinding berbentuk huruf berikut.\n\n[gambar: @@90827_73fff36ce9ad90fb9444709338d49619.jpg@@]\n\nBentuk huruf tersebut dianggap menjadi satu bidang datar.\n\nBagaimanakah ciri-ciri hiasan dinding tersebut?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Memiliki 12 sisi.",
+     "Terdapat 12 titik sudut.",
+     "Terdapat 10 sudut siku-siku."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Huruf E: 12 sisi, 12 titik sudut, 8 sudut siku-siku (4 sudut dalam 270 derajat). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Gambar berikut memperlihatkan sebuah segi banyak yang dibentuk dari gabungan beberapa bangun datar tanpa beririsan.\n\n[gambar: @@04736_aa178941f11f4977bcb7578822969b05.jpg@@]\n\nBerikut ini adalah pernyataan banyak segitiga dan segiempat yang menyusun segi banyak tersebut.\nTentukan Benar atau Salah pada setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "3 segitiga dan 1 persegi panjang.",
+     "4 segitiga dan 1 trapesium.",
+     "5 segitiga dan 1 layang-layang."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tiga segitiga dan satu persegi panjang (bagian tengah digabung). PERIKSA: pemecahan bangun. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Gambar berikut memperlihatkan susunan kubus berukuran sama.\n\n[gambar: @@57040_78d008c50756c91dcf4bef6ffefe5eda.jpg@@]\n\nBerdasarkan gambar tersebut, jumlah semua kubus yang mungkin adalah ....",
+   "options": {
+    "choices": [
+     "12",
+     "13",
+     "14",
+     "15"
+    ]
+   },
+   "correct_answer": "14",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Perkiraan hitungan kubus dari gambar (14). PERIKSA: paling goyah. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Berikut ini, manakah yang menunjukkan hasil pengukuran yang paling tepat dan masuk akal?\n\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Tinggi tiang bendera di sekolah adalah 8 meter.",
+     "Jarak rumah Budi ke sekolah adalah 30 milimeter.",
+     "Lebar buku tulis ini sekitar 20 centimeter."
+    ]
+   },
+   "correct_answer": [
+    "Tinggi tiang bendera di sekolah adalah 8 meter.",
+    "Lebar buku tulis ini sekitar 20 centimeter."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tiang 8 m dan lebar buku 20 cm masuk akal. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sepulang sekolah, Dewi dan temannya bermain air warna-warni yang dimasukkan dalam botol. Ukuran dan bentuk botol yang digunakan sama.\n\nBotol A diisi air berwarna merah sebanyak 450 ml, botol B diisi air berwarna hijau sebanyak 530 ml, botol C diisi air berwarna kuning sebanyak 540 ml dan botol D diisi air berwarna biru sebanyak 470 ml.\n\nManakah gambar yang tepat menunjukkan tinggi permukaan air berwarna di setiap botol?",
+   "options": {
+    "choices": [
+     "[gambar: @@94823_a4a5d797bac9e0836a8e229759712e81.jpg@@]",
+     "[gambar: @@94823_670195597f1df7c90cd0caa63d8109b4.jpg@@]",
+     "[gambar: @@94823_02ecab5d7004f3bdaeeb17b2cd601f7f.jpg@@]",
+     "[gambar: @@94823_a56335a6b76f89c1fd8e2be9cafc17ee.jpg@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@94823_670195597f1df7c90cd0caa63d8109b4.jpg@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Volume terurut C>B>D>A; gambar kedua yang urut tingginya benar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Bu Halimah berjualan jajanan cireng isi ayam suwir pedas. Bahan-bahan yang ia gunakan untuk membuat cireng adalah sebagai berikut.\n\n[gambar: @@84380_79a7bdfa24cf5c18515af01b1a27b498.jpg@@]\n\nBagaimana hubungan berat bahan-bahan tersebut jika ditimbang menggunakan neraca?\n\nTentukan Benar atau Salah pada setiap gambar berikut!",
+   "options": {
+    "statements": [
+     "[gambar: @@84380_5e81d34bda09e3a3f8e386b617d8015a.jpg@@]",
+     "[gambar: @@84380_4c2ae94092d0cbe2f40f29eaf64777b5.jpg@@]",
+     "[gambar: @@84380_7a9161ac047d87c68c4a1abdc836111c.jpg@@]"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bawang = cabai (seimbang); terigu 500 g lebih ringan dari ayam 1.500 g; terigu lebih ringan dari tapioka. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Bu Nina memasak beberapa jenis makanan untuk keluarganya yang akan berkunjung dari luar kota. Waktu memulai dan selesai masak ditunjukkan seperti pada gambar jam berikut ini.\n\n[gambar: @@49529_9743aaa144c6603599f087dc4a334dab.jpg@@]\n\nBerapa lama Bu Nina memasak makanan tersebut?",
+   "options": {
+    "choices": [
+     "2 jam 10 menit.",
+     "2 jam 40 menit.",
+     "3 jam 10 menit.",
+     "3 jam 40 menit."
+    ]
+   },
+   "correct_answer": "2 jam 10 menit.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "08.15 sampai 10.25 = 2 jam 10 menit. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Gambar berikut menunjukkan sketsa bangun datar beserta ukurannya.\n[gambar: @@61657_40d82b90ae239892395ca61adfd1c0b1.jpg@@]\n\nKeliling bangun tersebut adalah ….",
+   "options": {
+    "choices": [
+     "46 cm",
+     "50 cm",
+     "56 cm",
+     "60 cm"
+    ]
+   },
+   "correct_answer": "60 cm",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "12+10+10+4+4+20 = 60 cm. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Segi banyak tersebut tersusun dari beberapa segitiga yang berukuran sama.\n\nGambar berikut ini memperlihatkan kenampakan bangun segi banyak tersebut.\n\n[gambar: @@71768_4df814aeda2e2c912a1fc736fa6180ec.jpg@@]\n\nBerapakah luas segi banyak tersebut?",
+   "options": {
+    "choices": [
+     "176 cm^2.",
+     "160 cm^2.",
+     "144 cm^2.",
+     "128 cm^2."
+    ]
+   },
+   "correct_answer": "160 cm^2.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "10 segitiga x 16 cm2 = 160 cm2. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Jimmi merupakan anak yang sangat menyukai lukisan. Suatu hari, ia diajak orangtuanya untuk melihat pameran lukisan yang sedang diadakan di kotanya. Jimmi sangat tertarik pada suatu dinding yang terpajang 5 lukisan bertema binatang seperti pada gambar.\n[gambar: @@52487_23a510fee27620d28808a525c0d929d8.jpg@@]\n\n[pertanyaan]\n\nJimmi ingin membeli lukisan untuk dipajang di rumahnya. Ia menyediakan tempat di kamarnya dengan luas 4.800 cm^2. Lukisan manakah yang bisa dipajang Jimmi?",
+   "options": {
+    "choices": [
+     "Lukisan A dan Lukisan B",
+     "Lukisan C dan Lukisan D",
+     "Lukisan E dan A",
+     "Lukisan B dan Lukisan D"
+    ]
+   },
+   "correct_answer": "Lukisan C dan Lukisan D",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "C 40x80 = 3.200 + D 40x40 = 1.600 = 4.800 cm2. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Desa Makmur salah satu desa yang terkenal dengan pembuat kerajinan dari kain perca. Kain perca adalah kain sisa yang sudah tidak digunakan. Hal ini disebabkan di Desa Makmur terdapat industri konveksi (perusahaan pakaian). Kain-kain sisa produksi tersebut dimanfaatkan oleh warga Desa Makmur untuk membuat kerajinan. Salah satu produk yang dihasilkan adalah keset. Keset buatan warga Desa Makmur sudah terjual di berbagai daerah di Indonesia.\n\nKeset yang diproduksi terdapat tiga jenis. Berikut adalah bentuk, panjang, dan berat masing-masing jenis keset produksi Desa Makmur.\n\n[gambar: @@38828_6a6bd1680bd8211c1e6bba0dc2c1b6b5.jpg@@]\n\n[pertanyaan]\n\nSuatu hari, terdapat pesanan keset jenis 2 yang diberi hiasan pada setiap sudutnya. Berapa banyak hiasan yang ada pada satu keset tersebut?",
+   "options": {
+    "choices": [
+     "2 hiasan",
+     "4 hiasan",
+     "5 hiasan",
+     "6 hiasan"
+    ]
+   },
+   "correct_answer": "4 hiasan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Keset jenis 2 persegi panjang: 4 sudut, 4 hiasan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Desa Makmur salah satu desa yang terkenal dengan pembuat kerajinan dari kain perca. Kain perca adalah kain sisa yang sudah tidak digunakan. Hal ini disebabkan di Desa Makmur terdapat industri konveksi (perusahaan pakaian). Kain-kain sisa produksi tersebut dimanfaatkan oleh warga Desa Makmur untuk membuat kerajinan. Salah satu produk yang dihasilkan adalah keset. Keset buatan warga Desa Makmur sudah terjual di berbagai daerah di Indonesia.\n\nKeset yang diproduksi terdapat tiga jenis. Berikut adalah bentuk, panjang, dan berat masing-masing jenis keset produksi Desa Makmur.\n\n[gambar: @@83069_6a6bd1680bd8211c1e6bba0dc2c1b6b5.jpg@@]\n\n[pertanyaan]\n\nKeset-keset ini akan dikirim ke berbagai daerah di Indonesia. Keset dikemas dalam sebuah kardus. Di dalam satu kardus, ada dua jenis keset yang berbeda. Banyak keset pada setiap kardus akan dimaksimalkan namun total berat tidak boleh melebihi 10 kg.\n\nBerapa banyak keset yang sebaiknya dimasukkan ke dalam kardus?\n\nPilih Benar atau Salah untuk setiap jumlah keset!",
+   "options": {
+    "statements": [
+     "12 buah keset.",
+     "7 buah keset.",
+     "6 buah keset."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Maksimum 12: 11 jenis 1 (800 g) + 1 jenis 2 (1.200 g) = 10 kg. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Dua buah gunting terbuka sehingga masing-masing membentuk sudut seperti tampak pada gambar berikut.\n[gambar: @@67553_bd70568df62df7153df5f096cee60867.jpg@@]\n\nBerapa sudut yang mungkin dibentuk oleh gunting B?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "29^0.",
+     "51^0.",
+     "63^0."
+    ]
+   },
+   "correct_answer": [
+    "51^0.",
+    "63^0."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sudut B lebih besar dari 35 derajat: 51 dan 63. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pengusaha UMKM sedang merintis usaha roti. Ada dua cabang yang telah dibuka yakni cabang Jakarta dan Tangerang. Berikut ini data produksi roti dari dua cabang tersebut:\n\n[gambar: @@65911_1072b6e22bb0a550cb93e292ba8fb7b2.jpg@@][gambar: @@10663_bb212f07aff1de102b14d73e044df297.png@@]\n\nSumbu x menyatakan bulan produksi, sedangkan sumbu y menyatakan jumlah roti yang diproduksi.\n\n[pertanyaan]\n\nBerdasarkan informasi yang diberikan, manakah gabungan produksi roti yang tepat dari dua cabang tersebut?",
+   "options": {
+    "choices": [
+     "[gambar: @@10663_58f59d6075f6abb24dd3a6bbebf6ba71.png@@]",
+     "[gambar: @@10663_076d3f4dd2ab9e1c6fc4acda98d2c4ce.png@@]",
+     "[gambar: @@10663_53ca36779cafaf26a1a3dd9ff0e0d3e5.png@@]",
+     "[gambar: @@10663_e6544e3cc9051b3ea8f079ab933b64a7.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@10663_53ca36779cafaf26a1a3dd9ff0e0d3e5.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jumlah per bulan: 1.000, 1.500, 2.250, 3.200 (3.250), 4.000. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Tahukah kamu apa itu Screen Time? Screen Time adalah waktu yang dihabiskan untuk menonton TV, menggunakan komputer atau laptop, bermain game, handphone, dan sejenisnya. Screen Time secara berlebihan memberikan dampak yang tidak baik, seperti mata minus atau rabun jauh. Oleh karena itu, Kementrian Kesehatan memberikan batas Screen Time anak. Batas screen time Siska yang berusia 16 tahun yaitu 2 jam pada hari sekolah dan 2,5 jam pada hari libur.\n\nPemantauan lebih lanjut dilakukan oleh sekolah dengan meminta laporan screen time Siska setiap hari. Berikut laporan yang Siska berikan kepada sekolah.\n\n[gambar: @@23051_bad621fe5db54b4d9f0cbddf5f692d72.jpg@@]\n\nSumber gambar: canva.com\n\n[pertanyaan]\n\nSiska sudah melewati batas screen time yang diperbolehkan. Ia disarankan untuk mengurangi screen time agar tidak timbul dampak yang buruk. Tentukanlah pengurangan waktu total screen time yang dapat dilakukan oleh Siska pada hari sekolah! Jawaban benar lebih dari satu!",
+   "options": {
+    "choices": [
+     "6 jam",
+     "5 jam",
+     "4 jam"
+    ]
+   },
+   "correct_answer": [
+    "6 jam",
+    "5 jam"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hari sekolah total 7 jam, batas 2 jam: kurangi minimal 5 jam (5 atau 6). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pak Fajar adalah pengurus kantin sekolah yang menjual beraneka macam makanan dan minuman. Pak Fajar selalu mendata jumlah menu yang terjual setiap hari. Berikut adalah penjualan di kantin untuk hari ini (Kamis).\n\n[gambar: @@93299_c13e67fa3276371f4d89b2dead6935ac.jpg@@]\n\n[pertanyaan]\n\nBerapa banyak murid yang membeli telur gulung?",
+   "options": {
+    "choices": [
+     "22",
+     "23",
+     "24",
+     "25"
+    ]
+   },
+   "correct_answer": "23",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Telur gulung 23. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Tahukah kalian, ternyata panas bumi yang dihasilkan oleh gunung berapi bisa menjadi pembangkit listrik, loh.\n\nPenelitian menunjukkan bahwa beberapa gunung berapi bisa menghasilkan daya listrik sebesar 1.000 Megawatt (Mw). Wow, banyak sekali kan!\n\nPadahal 50 Mw saja sudah cukup untuk 50.000 rumah. Indonesia sebenarnya bisa menjadi pemimpin dunia di bidang ini, karena banyak gunung berapi yang masih aktif. Indonesia bisa memanfaatkan panasnya magma dan uap yang keluar sebagai sumber penghasil listrik. Berikut ini adalah data gunung berapi yang masih aktif di beberapa negara dari tahun 1960 sampai tahun 2023.\n\n[gambar: @@48620_7c525f593fa2ee2508be447e49f264fb.jpg@@]\n\nSumber:\n\nhttps://bobo.grid.id/read/08679610/ternyata-gunung-berapi-bisa-menjadi-pembangkit-listrik\n\nhttps://databoks.katadata.co.id/datapublish/2024/01/04/negara-dengan-gunung-berapi-aktif-terbanyak-di-dunia-indonesia-pertama\n\n[pertanyaan]\n\nPeneliti mengatakan bahwa dengan jumlah gunung berapi yang ada di Tonga, negara tersebut dapat menghasilkan paling sedikit 450 Mw listrik. Bila setiap gunung api aktif diasumsikan dapat menghasilkan setidaknya energi listrik yang sama, maka berapakah besar energi listrik yang dihasilkan oleh negara lainnya?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut ini!",
+   "options": {
+    "statements": [
+     "Gunung berapi di Rusia dapat menghasilkan paling sedikit 1.350 Mw listrik.",
+     "Gunung berapi di Vanuatu dapat menghasilkan paling sedikit 450 Mw listrik.",
+     "Gunung berapi di Papua Nugini dapat menghasilkan paling sedikit 550 Mw listrik."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Per gunung 450/9 = 50 Mw: Rusia 27x50 = 1.350; Vanuatu 450; Papua Nugini 13x50 = 650, bukan 550. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Karya Wisata\n\nSD Pelita mengadakan kegiatan karya wisata ke Monumen Nasional (Monas). Siswa akan berangkat dari sekolah menuju ke Monas menggunakan bus. Pak Amir sebagai guru mendata jumlah siswa kelas 6 yang mengikuti kegiatan karya wisata tersebut. Berikut data yang didapatkan Pak Amir.\n\n[gambar: @@88783_bee566854c58b26d96790920f319684a.jpg@@]\n\nSeluruh siswa kelas 6 akan menempati 1 bus yang dapat menampung paling banyak 72 orang siswa. Diketahui tidak ada kursi tersisa di bus tersebut. Berapa banyak siswa kelas 6C yang mengikuti kegiatan karya wisata?",
+   "options": {
+    "choices": [
+     "22 siswa.",
+     "23 siswa.",
+     "24 siswa.",
+     "25 siswa."
+    ]
+   },
+   "correct_answer": "23 siswa.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "72-25-24 = 23. [Kunci buatan Claude.]"
+  }
+ ]
+}

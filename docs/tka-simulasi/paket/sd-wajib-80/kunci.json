@@ -1,0 +1,207 @@
+{
+ "judul": "Try Out TKA Matematika SD Kelas 6 (Simulasi Paket 2)",
+ "deskripsi": "Try out Matematika untuk kelas 6 SD: 24 soal contoh dari Simulasi TKA Pusmendik (Paket 2) tentang pecahan, bangun datar, kubus, pengukuran, waktu, KPK, diagram, dan data (pilihan ganda, pilihan ganda kompleks, dan tabel pernyataan).",
+ "kunci": {
+  "1": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Potongan 1/6 berukuran 2:3; A dan C tersusun enam persegi panjang sama, B punya kolom tengah lebih sempit."
+  ],
+  "2": [
+   2,
+   0,
+   "PLTU 1/2 = 50% terbesar (PLTA 7,5%, PLTG 5%, PLTGU 30%)."
+  ],
+  "3": [
+   [
+    0,
+    1
+   ],
+   0,
+   "150 karung dibagi rata dengan lebih dari satu karung: 30 keluarga (5 karung) dan 25 keluarga (6 karung); 20 keluarga tidak habis dibagi."
+  ],
+  "4": [
+   3,
+   0,
+   "1.500 kg/3 kg = 500 karung; 500-450 = 50."
+  ],
+  "5": [
+   0,
+   0,
+   "(100-4) x 6 : 12."
+  ],
+  "6": [
+   2,
+   0,
+   "3/25 x 25/6 = 1/2; 135:15 = 9; hasil 9 1/2."
+  ],
+  "7": [
+   [
+    false,
+    true,
+    true
+   ],
+   0,
+   "Hasil akhir selalu genap; n=0 menghasilkan 0; n genap menghasilkan 2n."
+  ],
+  "8": [
+   0,
+   0,
+   "25-12-7 = 6 diamagnetik; ditambah menjadi 9, jadi 3."
+  ],
+  "9": [
+   [
+    1,
+    2
+   ],
+   0,
+   "Dua hari: A 188-42 = 146; B 164-13 = 151; C 192-30 = 162."
+  ],
+  "10": [
+   2,
+   0,
+   "80 g/20 g per porsi = 4 porsi."
+  ],
+  "11": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "5 resep: susu 2.000 ml cukup, cuka 100 ml (tersedia 140, lebih), garam 20 g (kurang 4 g)."
+  ],
+  "12": [
+   [
+    0,
+    1,
+    2
+   ],
+   0,
+   "KPK 8 dan 6 = 24 hari: 3 Sept, 27 Sept, 21 Okt."
+  ],
+  "13": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Huruf E: 12 sisi, 12 titik sudut, 8 sudut siku-siku (4 sudut dalam 270 derajat)."
+  ],
+  "14": [
+   [
+    true,
+    false,
+    false
+   ],
+   1,
+   "Tiga segitiga dan satu persegi panjang (bagian tengah digabung). PERIKSA: pemecahan bangun."
+  ],
+  "15": [
+   2,
+   1,
+   "Perkiraan hitungan kubus dari gambar (14). PERIKSA: paling goyah."
+  ],
+  "16": [
+   [
+    0,
+    2
+   ],
+   0,
+   "Tiang 8 m dan lebar buku 20 cm masuk akal."
+  ],
+  "17": [
+   1,
+   0,
+   "Volume terurut C>B>D>A; gambar kedua yang urut tingginya benar."
+  ],
+  "18": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Bawang = cabai (seimbang); terigu 500 g lebih ringan dari ayam 1.500 g; terigu lebih ringan dari tapioka."
+  ],
+  "19": [
+   0,
+   0,
+   "08.15 sampai 10.25 = 2 jam 10 menit."
+  ],
+  "20": [
+   3,
+   0,
+   "12+10+10+4+4+20 = 60 cm."
+  ],
+  "21": [
+   1,
+   0,
+   "10 segitiga x 16 cm2 = 160 cm2."
+  ],
+  "22": [
+   1,
+   0,
+   "C 40x80 = 3.200 + D 40x40 = 1.600 = 4.800 cm2."
+  ],
+  "23": [
+   1,
+   0,
+   "Keset jenis 2 persegi panjang: 4 sudut, 4 hiasan."
+  ],
+  "24": [
+   [
+    true,
+    false,
+    false
+   ],
+   0,
+   "Maksimum 12: 11 jenis 1 (800 g) + 1 jenis 2 (1.200 g) = 10 kg."
+  ],
+  "25": [
+   [
+    1,
+    2
+   ],
+   0,
+   "Sudut B lebih besar dari 35 derajat: 51 dan 63."
+  ],
+  "26": [
+   2,
+   0,
+   "Jumlah per bulan: 1.000, 1.500, 2.250, 3.200 (3.250), 4.000."
+  ],
+  "27": [
+   [
+    0,
+    1
+   ],
+   0,
+   "Hari sekolah total 7 jam, batas 2 jam: kurangi minimal 5 jam (5 atau 6)."
+  ],
+  "28": [
+   1,
+   0,
+   "Telur gulung 23."
+  ],
+  "29": [
+   [
+    true,
+    true,
+    false
+   ],
+   1,
+   "Per gunung 450/9 = 50 Mw: Rusia 27x50 = 1.350; Vanuatu 450; Papua Nugini 13x50 = 650, bukan 550. PERIKSA."
+  ],
+  "30": [
+   1,
+   0,
+   "72-25-24 = 23."
+  ]
+ }
+}
