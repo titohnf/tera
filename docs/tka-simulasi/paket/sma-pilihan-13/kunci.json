@@ -1,0 +1,76 @@
+{
+ "judul": "Try Out TKA Geografi SMA (Simulasi Paket 1)",
+ "deskripsi": "Try out Geografi SMA: soal contoh dari Simulasi TKA Pusmendik (Paket 1) tentang citra satelit, bencana, lingkungan, kependudukan, dan teknologi geospasial.",
+ "kunci": {
+  "1": [
+   2,
+   0,
+   "Banjir di tepi laut: hubungan pasang air laut dengan topografi."
+  ],
+  "2": [
+   [
+    true,
+    false,
+    false
+   ],
+   1,
+   "Perkakas obsidian menunjukkan hunian sudah lama; tidak ada bukti pertanian di utara danau. PERIKSA no. B."
+  ],
+  "3": [
+   [
+    false,
+    true,
+    true
+   ],
+   0,
+   "Kerusakan karena konversi mangrove (aktivitas manusia); ekowisata konservasi dan penanaman mangrove mengurangi abrasi."
+  ],
+  "4": [
+   [
+    true,
+    false,
+    false
+   ],
+   0,
+   "Abu vulkanik memperkaya hara; pernyataan B dan C terlalu mutlak."
+  ],
+  "5": [
+   1,
+   1,
+   "Citra gunung api pascaletusan: peta kawasan rawan bencana. PERIKSA: pilihan penggunaan lahan mirip."
+  ],
+  "6": [
+   3,
+   0,
+   "Megapolitan: peri-urbanisasi ke pinggiran dan kota satelit."
+  ],
+  "7": [
+   [
+    true,
+    true,
+    true
+   ],
+   1,
+   "Tropis bertani menetap; kutub berburu-meramu; lintang sedang berburu musiman. PERIKSA."
+  ],
+  "8": [
+   [
+    0,
+    1,
+    3
+   ],
+   1,
+   "Wisatawan Indonesia dari Malaysia/Tiongkok; Thailand (28 juta) lebih besar dari Indonesia (10,5). PERIKSA."
+  ],
+  "9": [
+   2,
+   0,
+   "Banjir akibat hujan tinggi (fisik) dan alih fungsi lahan (manusia)."
+  ],
+  "10": [
+   1,
+   0,
+   "Aplikasi rute: SIG."
+  ]
+ }
+}

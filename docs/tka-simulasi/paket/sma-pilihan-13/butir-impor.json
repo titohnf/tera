@@ -1,6 +1,6 @@
 {
  "format": "tera/butir-impor@1",
- "catatan": "Geografi  Paket 1. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "catatan": "Try Out TKA Geografi SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
  "butir": [
   {
    "type": "mcq_single",
@@ -14,11 +14,11 @@
      "Bagaimana bentuk mitigasi bencana beserta dengan contohnya yang konkret di sekolah?"
     ]
    },
-   "correct_answer": "Bagaimana pengaruh bencana terhadap perekonomian penduduk?",
+   "correct_answer": "Bagaimana hubungan antara pasang air laut dengan topografi wilayah?",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Banjir di tepi laut: hubungan pasang air laut dengan topografi. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -38,15 +38,15 @@
    "correct_answer": {
     "answers": [
      true,
-     true,
-     true
+     false,
+     false
     ],
     "grading_mode": "proportional"
    },
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Perkakas obsidian menunjukkan hunian sudah lama; tidak ada bukti pertanian di utara danau. PERIKSA no. B. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "statement_grid",
@@ -65,7 +65,7 @@
    },
    "correct_answer": {
     "answers": [
-     true,
+     false,
      true,
      true
     ],
@@ -74,7 +74,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Kerusakan karena konversi mangrove (aktivitas manusia); ekowisata konservasi dan penanaman mangrove mengurangi abrasi. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -94,15 +94,15 @@
    "correct_answer": {
     "answers": [
      true,
-     true,
-     true
+     false,
+     false
     ],
     "grading_mode": "proportional"
    },
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Abu vulkanik memperkaya hara; pernyataan B dan C terlalu mutlak. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -116,11 +116,11 @@
      "peta penggunaan lahan"
     ]
    },
-   "correct_answer": "peta jenis vegetasi",
+   "correct_answer": "peta kawasan rawan bencana",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Citra gunung api pascaletusan: peta kawasan rawan bencana. PERIKSA: pilihan penggunaan lahan mirip. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "mcq_single",
@@ -134,11 +134,11 @@
      "Dinamika penduduk hanya akan terjadi di kawasan industri besar karena fasilitas penunjangnya paling lengkap."
     ]
    },
-   "correct_answer": "Urbanisasi akan menurun karena masyarakat mulai kembali ke desa akibat tekanan hidup di kota besar.",
+   "correct_answer": "Pergerakan penduduk akan membentuk pola peri-urbanisasi, yaitu menyebar ke wilayah pinggiran dan kota-kota satelit di luar Jabodetabek.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Megapolitan: peri-urbanisasi ke pinggiran dan kota satelit. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -166,11 +166,11 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Tropis bertani menetap; kutub berburu-meramu; lintang sedang berburu musiman. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
   },
   {
-   "type": "mcq_single",
-   "prompt": "Perhatikan data Perdagangan dan Kerja Sama regional berikut!\nIndonesia\nMalaysia\nThailand\nVietnam\nSingapura\nPerdagangan Internasional (Miliar USD)\nEkspor Migas (Miliar USD)\n52\n40\n30\n20\n18\nEkspor Non-Migas (Miliar USD)\n263\n250\n490\n440\n822\nImpor Migas (Miliar USD)\n63\n50\n35\n25\n16\nImpor Non-Migas (Miliar USD)\n117\n110\n465\n420\n824\nPariwisata\nJumlah Wisatawan Asing (Juta Orang)\n10,5\n15,3\n28\n8,5\n19\nAsal Wisatawan Terbanyak\nMalaysia, Tiongkok\nSingapura, Indonesia\nTiongkok, Malaysia\nKorea Selatan, Jepang\nIndonesia, Malaysia\nKerja Sama Regional dan Global (jumlah kesepakatan)\nKerja Sama Ekonomi\n5\n4\n5\n3\n6\nKerja Sama Lingkungan\n4\n3\n2\n2\n3\nKerja Sama Sosial\n3\n4\n3\n2\n3\nKerja Sama Politik\n4\n3\n2\n3\n4\n\n[pertanyaan]\n\nBerdasarkan data pariwisata Indonesia dan negara ASEAN tahun 2024, pilih semua pernyataan yang benar terkait pola kunjungan wisatawan dan pengaruh letak geografis Indonesia!",
+   "type": "mcq_multi",
+   "prompt": "Perhatikan data Perdagangan dan Kerja Sama regional berikut!\n\n| Indonesia | Malaysia | Thailand | Vietnam | Singapura\nPerdagangan Internasional (Miliar USD)\nEkspor Migas (Miliar USD) | 52 | 40 | 30 | 20 | 18\nEkspor Non-Migas (Miliar USD) | 263 | 250 | 490 | 440 | 822\nImpor Migas (Miliar USD) | 63 | 50 | 35 | 25 | 16\nImpor Non-Migas (Miliar USD) | 117 | 110 | 465 | 420 | 824\nPariwisata | | | |\nJumlah Wisatawan Asing (Juta Orang) | 10,5 | 15,3 | 28 | 8,5 | 19\nAsal Wisatawan Terbanyak | Malaysia, Tiongkok | Singapura, Indonesia | Tiongkok, Malaysia | Korea Selatan, Jepang | Indonesia, Malaysia\nKerja Sama Regional dan Global (jumlah kesepakatan)\nKerja Sama Ekonomi | 5 | 4 | 5 | 3 | 6\nKerja Sama Lingkungan | 4 | 3 | 2 | 2 | 3\nKerja Sama Sosial | 3 | 4 | 3 | 2 | 3\nKerja Sama Politik | 4 | 3 | 2 | 3 | 4\n\n[pertanyaan]\n\nBerdasarkan data pariwisata Indonesia dan negara ASEAN tahun 2024, pilih semua pernyataan yang benar terkait pola kunjungan wisatawan dan pengaruh letak geografis Indonesia!",
    "options": {
     "choices": [
      "Sebagian besar wisatawan asing ke Indonesia berasal dari kawasan ASEAN dan Asia Timur, mendukung konektivitas regional.",
@@ -180,11 +180,15 @@
      "Dominasi wisatawan dari Asia menunjukkan bahwa ASEAN belum menarik wisatawan dari kawasan Eropa secara signifikan."
     ]
    },
-   "correct_answer": "Sebagian besar wisatawan asing ke Indonesia berasal dari kawasan ASEAN dan Asia Timur, mendukung konektivitas regional.",
+   "correct_answer": [
+    "Sebagian besar wisatawan asing ke Indonesia berasal dari kawasan ASEAN dan Asia Timur, mendukung konektivitas regional.",
+    "Meningkatnya kunjungan wisatawan dari Tiongkok mencerminkan perluasan pasar wisata Indonesia di luar ASEAN.",
+    "Lokasi Indonesia yang berada di jalur internasional memperbesar peluang akses wisatawan dari berbagai kawasan dunia."
+   ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Wisatawan Indonesia dari Malaysia/Tiongkok; Thailand (28 juta) lebih besar dari Indonesia (10,5). PERIKSA. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "mcq_single",
@@ -198,11 +202,11 @@
      "Jarak, lokasi, dan keterkaitan lingkungan"
     ]
    },
-   "correct_answer": "Interaksi, interdependensi, dan diferensiasi",
+   "correct_answer": "Keterkaitan antara faktor fisik dan manusia",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Banjir akibat hujan tinggi (fisik) dan alih fungsi lahan (manusia). [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -216,11 +220,11 @@
      "Sensor cahaya untuk mendeteksi kepadatan lalu lintas."
     ]
    },
-   "correct_answer": "Remote sensing untuk mendeteksi suhu tubuh pengguna.",
+   "correct_answer": "GIS menampilkan dan mengelola data lokasi serta rute optimal.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Aplikasi rute: SIG. [Kunci buatan Claude.]"
   }
  ]
 }

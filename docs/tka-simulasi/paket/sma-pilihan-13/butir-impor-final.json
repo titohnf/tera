@@ -1,0 +1,230 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Geografi SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan gambar tangkapan citra satelit berikut!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/17311_ac644e6d73c9f1e819eeca5e4d64af47.png]\n\nberdasarkan tangkapan citra satelit tersebut, seorang kepala daerah mengidentifikasi terdapatnya indikasi banjir pada wilayah yang berbatasan dengan laut.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, seorang peneliti akan menindaklanjuti permasalahan tersebut. Rumusan masalah manakah yang tepat?",
+   "options": {
+    "choices": [
+     "Bagaimana pengaruh bencana terhadap perekonomian penduduk?",
+     "Apa saja jenis-jenis bencana alam yang berdampak luas terhadap masyarakat?",
+     "Bagaimana hubungan antara pasang air laut dengan topografi wilayah?",
+     "Mengapa siswa perlu mengetahui pentingnya menjaga lingkungan secara berkelanjutan?",
+     "Bagaimana bentuk mitigasi bencana beserta dengan contohnya yang konkret di sekolah?"
+    ]
+   },
+   "correct_answer": "Bagaimana hubungan antara pasang air laut dengan topografi wilayah?",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Banjir di tepi laut: hubungan pasang air laut dengan topografi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/72185_98a971fa3fca1b96870de7ab6cc603d4.png]\n\nDanau Bandung Purba\n\nDanau Bandung purba terbentuk sekitar 125.000 tahun lalu ketika material erupsi Gunung Sunda membendung aliran Sungai Citarum Purba. Kedalaman rata-rata danau Bandung Purba saat itu sekitar 20-30 meter. Peristiwa gempa bumi dan longsor akibat erosi di antara Curug Cukangrahong dan Curug Halimun sekitar 16.000 tahun lalu berakibat air danau ini mengalir ke utara. Dampaknya adalah air danau mulai terkuras kemudian membuat bentang lahan Cekungan Bandung menjadi rawa dan berangsur-angsur mengering. Danau Bandung Purba juga menjadi wilayah yang dihuni oleh manusia sejak lama dengan ditemukan adanya perkakas obsidian yang tersebar di sekitarnya.\n\n[pertanyaan]\n\nTentukan apakah pernyataan tentang fenomena Bandung Purba terkait aktivitas manusia berikut Benar atau Salah!",
+   "options": {
+    "statements": [
+     "Data menunjukkan bahwa Bandung pernah berada di bawah permukaan air.",
+     "Manusia mulai menempati kawasan Danau Bandung Purba setelah mengering.",
+     "Manusia mulai mengembangkan pertanian di utara danau."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Perkakas obsidian menunjukkan hunian sudah lama; tidak ada bukti pertanian di utara danau. PERIKSA no. B. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Studi Kasus Abrasi Pantai Demak\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/47004_e20f6be71e41ff70f319bdb1fc4fdd5a.png]\n\nSumber: googlemap.com\n\nKawasan pesisir di Desa Bedono, Kabupaten Demak, Jawa Tengah, mengalami abrasi parah sejak tahun 1990-an akibat kombinasi faktor alami dan aktivitas manusia (lihat gambar). Sekitar 6 km² daratan tenggelam, memaksa ratusan keluarga meninggalkan rumah mereka. Kerusakan ini diperparah oleh konversi hutan mangrove menjadi tambak udang tanpa mempertimbangkan daya dukung lingkungan. Data Dinas Lingkungan Hidup tahun 2022 mencatat bahwa hanya sekitar 20% dari luasan mangrove awal yang masih bertahan, menyebabkan kerusakan ekosistem pesisir dan memperparah risiko bencana.\n\nSejak 2015, berbagai upaya rehabilitasi dilakukan oleh pemerintah daerah, LSM, dan masyarakat setempat. Program restorasi mangrove ditargetkan menanam kembali 150.000 bibit mangrove hingga tahun 2025. Selain itu, dikembangkan konsep ekowisata berbasis konservasi, di mana masyarakat diberdayakan sebagai pengelola kawasan wisata edukasi mangrove. Hasil awal monitoring tahun 2023 menunjukkan bahwa 65% dari bibit mangrove yang ditanam berhasil tumbuh, mengurangi kecepatan abrasi rata-rata sebesar 10% per tahun di beberapa titik kritis. Program ini juga meningkatkan pendapatan tambahan masyarakat hingga 20% melalui sektor ekowisata.\n\n[pertanyaan]\n\nTentukan fakta berikut ini Benar atau Salah terkait keberlanjutan pengelolaan SDA berdasarkan prinsip konservasi dan restorasi lingkungan!",
+   "options": {
+    "statements": [
+     "Kerusakan hutan mangrove di Desa Bedono disebabkan oleh faktor alami.",
+     "Contoh pengelolaan berkelanjutan adalah ekowisata berbasis konservasi.",
+     "Penanaman mangrove terbukti dapat mengurangi abrasi pantai."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kerusakan karena konversi mangrove (aktivitas manusia); ekowisata konservasi dan penanaman mangrove mengurangi abrasi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Perhatikan gambar berikut!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/91655_36196f5fedb4ea2ab6f7bc8309ef9944.png]\n\nGambar tersebut menunjukkan tanaman sayuran seperti kubis, wortel, dan kentang tumbuh dengan baik di lahan sekitar gunung berapi. Sebagian lahan pernah tertimbun abu vulkanik dari letusan beberapa tahun sebelumnya. Petani menyebut tanah di wilayah tersebut sangat cocok untuk pertanian karena kandungan mineralnya tinggi.\n\n[pertanyaan]\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut terkait hubungan antara letusan gunung api dengan kondisi lahan!",
+   "options": {
+    "statements": [
+     "Abu vulkanik yang jatuh ke permukaan tanah akan memperkaya unsur hara seperti kalium dan fosfor yang bermanfaat bagi tanaman.",
+     "Letusan gunung berapi selalu merusak seluruh lahan pertanian dan membuatnya tidak dapat digunakan selama puluhan tahun.",
+     "Lahan bekas aliran lava tidak pernah bisa dimanfaatkan kembali untuk pertanian."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Abu vulkanik memperkaya hara; pernyataan B dan C terlalu mutlak. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan gambar citra satelit berikut dengan seksama!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/47864_7cab0cab57e661fb3be827d1a6688d37.png]\n\n[pertanyaan]\n\nBerdasarkan gambar di atas, produk analisis yang dapat dihasilkan dari olahan citra tersebut adalah ….",
+   "options": {
+    "choices": [
+     "peta jenis vegetasi",
+     "peta kawasan rawan bencana",
+     "peta stratigrafi batuan",
+     "peta oksigen terlarut",
+     "peta penggunaan lahan"
+    ]
+   },
+   "correct_answer": "peta kawasan rawan bencana",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Citra gunung api pascaletusan: peta kawasan rawan bencana. PERIKSA: pilihan penggunaan lahan mirip. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Wilayah Jakarta diproyeksikan akan berkembang menjadi kawasan megapolitan yang melibatkan wilayah di luar Jabodetabek pasca menjadi Ibukota. Pertumbuhan penduduk yang terus meningkat, khususnya akibat migrasi dari berbagai daerah, menyebabkan tekanan terhadap ruang, infrastruktur, dan layanan publik di wilayah Jakarta dan sekitarnya. Keadaan ini mendorong perluasan wilayah fungsional kota hingga menjangkau kawasan yang lebih luas, termasuk kota-kota di provinsi tetangga (Jawa Barat dan Banten).\n\n[pertanyaan]\n\nBerdasarkan dinamika pertumbuhan penduduk yang terus meningkat akibat migrasi, bagaimana kemungkinan pola pergerakan penduduk di wilayah megapolitan Jakarta akan berkembang di masa depan?",
+   "options": {
+    "choices": [
+     "Urbanisasi akan menurun karena masyarakat mulai kembali ke desa akibat tekanan hidup di kota besar.",
+     "Penduduk akan akan bermigrasi secara merata di seluruh wilayah kota karena program industri padat modal.",
+     "Pergerakan penduduk cenderung terkonsentrasi di pusat kota karena akses pekerjaan dan layanan publik yang lebih baik.",
+     "Pergerakan penduduk akan membentuk pola peri-urbanisasi, yaitu menyebar ke wilayah pinggiran dan kota-kota satelit di luar Jabodetabek.",
+     "Dinamika penduduk hanya akan terjadi di kawasan industri besar karena fasilitas penunjangnya paling lengkap."
+    ]
+   },
+   "correct_answer": "Pergerakan penduduk akan membentuk pola peri-urbanisasi, yaitu menyebar ke wilayah pinggiran dan kota-kota satelit di luar Jabodetabek.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Megapolitan: peri-urbanisasi ke pinggiran dan kota satelit. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/69979_cd7d90d5a9bae166e306ab73c4719859.png]\n\nWilayah-wilayah di dunia pada sekitar tahun 1500 menunjukkan hubungan erat antara kondisi geografis, termasuk bioma dan iklim, dengan cara manusia memenuhi kebutuhan hidupnya. Aktivitas agraris berkembang pesat di kawasan tropis dengan tanah subur dan curah hujan tinggi, seperti Asia Tenggara, termasuk Nusantara (kini Indonesia), yang dikelilingi oleh hutan hujan tropis. Dalam konteks ini, bioma hutan hujan tropis menyediakan sumber daya alam yang melimpah, mulai dari lahan subur untuk bertani hingga keanekaragaman flora dan fauna yang dapat dimanfaatkan untuk pangan, obat-obatan, dan bahan bangunan. Masyarakat di kepulauan Indonesia mengembangkan sistem pertanian padi sawah, perkebunan rempah-rempah, dan pemanfaatan hasil hutan sebagai bagian dari strategi adaptasi terhadap lingkungannya. Hal ini mencerminkan bahwa persebaran bioma tidak hanya memengaruhi cara hidup, tetapi juga menjadi fondasi penting bagi kesejahteraan masyarakat melalui pemanfaatan sumber daya hayati yang berkelanjutan. Dengan demikian, aktivitas manusia pada masa itu menjadi cerminan awal dari proses pemanfaatan alam yang terstruktur, yang dalam perkembangan selanjutnya menjadi bagian dari sistem ekonomi dan budaya suatu wilayah.\n\n[pertanyaan]\n\nTentukan fakta berikut Benar atau Salah terkait kondisi manfaat flora dan fauna terhadap aktivitas manusia pada masa lalu!",
+   "options": {
+    "statements": [
+     "Wilayah tropis telah mengembangkan pertanian menetap karena curah hujan tinggi.",
+     "Wilayah lingkar kutub menjadi pusat kelompok berburu dan meramu.",
+     "Kelompok masyarakat di lintang sedang cenderung berburu berdasarkan musim."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tropis bertani menetap; kutub berburu-meramu; lintang sedang berburu musiman. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Perhatikan data Perdagangan dan Kerja Sama regional berikut!\n\n| Indonesia | Malaysia | Thailand | Vietnam | Singapura\nPerdagangan Internasional (Miliar USD)\nEkspor Migas (Miliar USD) | 52 | 40 | 30 | 20 | 18\nEkspor Non-Migas (Miliar USD) | 263 | 250 | 490 | 440 | 822\nImpor Migas (Miliar USD) | 63 | 50 | 35 | 25 | 16\nImpor Non-Migas (Miliar USD) | 117 | 110 | 465 | 420 | 824\nPariwisata | | | |\nJumlah Wisatawan Asing (Juta Orang) | 10,5 | 15,3 | 28 | 8,5 | 19\nAsal Wisatawan Terbanyak | Malaysia, Tiongkok | Singapura, Indonesia | Tiongkok, Malaysia | Korea Selatan, Jepang | Indonesia, Malaysia\nKerja Sama Regional dan Global (jumlah kesepakatan)\nKerja Sama Ekonomi | 5 | 4 | 5 | 3 | 6\nKerja Sama Lingkungan | 4 | 3 | 2 | 2 | 3\nKerja Sama Sosial | 3 | 4 | 3 | 2 | 3\nKerja Sama Politik | 4 | 3 | 2 | 3 | 4\n\n[pertanyaan]\n\nBerdasarkan data pariwisata Indonesia dan negara ASEAN tahun 2024, pilih semua pernyataan yang benar terkait pola kunjungan wisatawan dan pengaruh letak geografis Indonesia!",
+   "options": {
+    "choices": [
+     "Sebagian besar wisatawan asing ke Indonesia berasal dari kawasan ASEAN dan Asia Timur, mendukung konektivitas regional.",
+     "Meningkatnya kunjungan wisatawan dari Tiongkok mencerminkan perluasan pasar wisata Indonesia di luar ASEAN.",
+     "Jumlah wisatawan asing Indonesia lebih besar dari Thailand karena pengaruh posisi geografis Indonesia yang lebih strategis.",
+     "Lokasi Indonesia yang berada di jalur internasional memperbesar peluang akses wisatawan dari berbagai kawasan dunia.",
+     "Dominasi wisatawan dari Asia menunjukkan bahwa ASEAN belum menarik wisatawan dari kawasan Eropa secara signifikan."
+    ]
+   },
+   "correct_answer": [
+    "Sebagian besar wisatawan asing ke Indonesia berasal dari kawasan ASEAN dan Asia Timur, mendukung konektivitas regional.",
+    "Meningkatnya kunjungan wisatawan dari Tiongkok mencerminkan perluasan pasar wisata Indonesia di luar ASEAN.",
+    "Lokasi Indonesia yang berada di jalur internasional memperbesar peluang akses wisatawan dari berbagai kawasan dunia."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Wisatawan Indonesia dari Malaysia/Tiongkok; Thailand (28 juta) lebih besar dari Indonesia (10,5). PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Setiap musim hujan, wilayah Kota Bekasi kerap dilanda banjir yang menyebabkan kemacetan lalu lintas, kerusakan rumah warga, dan terganggunya aktivitas ekonomi. Berdasarkan data BMKG, curah hujan di wilayah ini cukup tinggi pada bulan Januari hingga Maret. Selain itu, sistem drainase yang buruk, tingginya alih fungsi lahan menjadi permukiman, dan pendangkalan sungai dan tumpukan sampah memperparah kondisi banjir. Pemerintah setempat telah melakukan beberapa upaya seperti normalisasi sungai dan pembangunan waduk.\n\n[pertanyaan]\n\nKonsep geografi yang paling tepat digunakan untuk menjelaskan penyebab banjir tersebut adalah … .",
+   "options": {
+    "choices": [
+     "Interaksi, interdependensi, dan diferensiasi",
+     "Diferensiasi area, lokasi dan interaksi",
+     "Keterkaitan antara faktor fisik dan manusia",
+     "Aglomerasi, interaksi, dan lokasi bencana",
+     "Jarak, lokasi, dan keterkaitan lingkungan"
+    ]
+   },
+   "correct_answer": "Keterkaitan antara faktor fisik dan manusia",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Banjir akibat hujan tinggi (fisik) dan alih fungsi lahan (manusia). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah aplikasi berbasis peta digunakan oleh masyarakat Kota B untuk mencari rute tercepat menuju lokasi vaksinasi COVID-19 dengan mempertimbangkan tingkat kemacetan.\n\n[pertanyaan]\n\nTeknologi geospasial apa yang paling berperan dalam aplikasi tersebut?",
+   "options": {
+    "choices": [
+     "Remote sensing untuk mendeteksi suhu tubuh pengguna.",
+     "GIS menampilkan dan mengelola data lokasi serta rute optimal.",
+     "Peta kontur untuk menghindari wilayah berbukit.",
+     "Sistem manual berbasis input teks dari pengguna.",
+     "Sensor cahaya untuk mendeteksi kepadatan lalu lintas."
+    ]
+   },
+   "correct_answer": "GIS menampilkan dan mengelola data lokasi serta rute optimal.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Aplikasi rute: SIG. [Kunci buatan Claude.]"
+  }
+ ]
+}
