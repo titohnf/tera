@@ -57,6 +57,8 @@ for s in data['soal']:
         for r in baris:
             cel = re.findall(r'<td[^>]*>(.*?)</td>', r, re.S)
             if cel: pil.append(teks(cel[-1]))
+        for i2 in range(len(pil)):  # pilihan kembar di sumber: bedakan agar tetap utuh
+            if pil[i2] in pil[:i2]: pil[i2] += ' (pilihan kembar di sumber)'
         assert len(pil) >= 3 and len(set(pil)) == len(pil), (n, pil)
         opt = {'choices': pil}
         if isinstance(jawab, list): tipe = 'mcq_multi'; benar = [pil[j] for j in jawab]; jw = benar
