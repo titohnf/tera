@@ -1,0 +1,66 @@
+{
+ "judul": "Try Out TKA Bahasa Korea SMA (Simulasi Paket 1)",
+ "deskripsi": "Try out Bahasa Korea SMA: soal contoh dari Simulasi TKA Pusmendik (Paket 1) tentang memo, kartu mahasiswa, tiket kereta, kegiatan harian, dan kalimat dasar.",
+ "kunci": {
+  "1": [
+   1,
+   0,
+   "Memo ditandatangani 수미 (untuk 미영)."
+  ],
+  "2": [
+   [
+    0,
+    1
+   ],
+   1,
+   "수미 makan siang dengan temannya; 미영 tidak bertemu 수미. PERIKSA: pilihan B tafsiran."
+  ],
+  "3": [
+   2,
+   0,
+   "Urutan: 나 (pagi musik), 가 (senang), 다 (maka sering mendengar)."
+  ],
+  "4": [
+   4,
+   0,
+   "Kartu mahasiswa: nama 김지원; jurusan 국어국문학."
+  ],
+  "5": [
+   2,
+   0,
+   "Malam hari mengerjakan PR."
+  ],
+  "6": [
+   [
+    false,
+    true,
+    true
+   ],
+   0,
+   "Ingin ke Korea bersama ibu dan adik."
+  ],
+  "7": [
+   2,
+   0,
+   "Kereta Seoul ke Busan."
+  ],
+  "8": [
+   [
+    1,
+    3
+   ],
+   0,
+   "Tiket 70.000 won; kursi 11D; berangkat 20.00, tiba 22.30."
+  ],
+  "9": [
+   0,
+   0,
+   "Kucing di dalam kotak."
+  ],
+  "10": [
+   0,
+   1,
+   "'아니요, 안 가요.' PERIKSA: 가지 않아요 sama benarnya."
+  ]
+ }
+}

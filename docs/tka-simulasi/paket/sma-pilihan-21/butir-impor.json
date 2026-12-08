@@ -1,6 +1,6 @@
 {
  "format": "tera/butir-impor@1",
- "catatan": "Bahasa Korea Paket 1. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "catatan": "Try Out TKA Bahasa Korea SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
  "butir": [
   {
    "type": "mcq_single",
@@ -14,11 +14,11 @@
      "수미의 친구"
     ]
    },
-   "correct_answer": "미영",
+   "correct_answer": "수미",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Memo ditandatangani 수미 (untuk 미영). [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_multi",
@@ -38,7 +38,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "수미 makan siang dengan temannya; 미영 tidak bertemu 수미. PERIKSA: pilihan B tafsiran. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "mcq_single",
@@ -52,11 +52,11 @@
      "다 — 가 — 나"
     ]
    },
-   "correct_answer": "다 — 나 — 가",
+   "correct_answer": "나 — 가 — 다",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Urutan: 나 (pagi musik), 가 (senang), 다 (maka sering mendengar). [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -70,11 +70,11 @@
      "이 학생은 대학교에서 국어국문학을 배웁니다."
     ]
    },
-   "correct_answer": "이 학생의 이름은 김원지입니다.",
+   "correct_answer": "이 학생은 대학교에서 국어국문학을 배웁니다.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Kartu mahasiswa: nama 김지원; jurusan 국어국문학. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -88,11 +88,11 @@
      "일어나요."
     ]
    },
-   "correct_answer": "아침을 먹어요.",
+   "correct_answer": "숙제를 해요.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Malam hari mengerjakan PR. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -111,7 +111,7 @@
    },
    "correct_answer": {
     "answers": [
-     true,
+     false,
      true,
      true
     ],
@@ -120,7 +120,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Ingin ke Korea bersama ibu dan adik. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -134,14 +134,14 @@
      "좌석번호"
     ]
    },
-   "correct_answer": "KTX 063",
+   "correct_answer": "부산",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Kereta Seoul ke Busan. [Kunci buatan Claude.]"
   },
   {
-   "type": "mcq_single",
+   "type": "mcq_multi",
    "prompt": "Teks untuk soal nomor 7 dan 8!\n\n[gambar: @@17406_7a8bbe4fac8769d2590635be4cb46d9c.png@@]\n\n[pertanyaan]\n\n그림을 보고 맞는 것을 모두 고르십시오.",
    "options": {
     "choices": [
@@ -151,11 +151,14 @@
      "11D 좌석에 앉을 겁니다."
     ]
    },
-   "correct_answer": "서울에서 오후 열 시 반에 출발할 겁니다.",
+   "correct_answer": [
+    "KTX 열차표를 칠만원으로 샀습니다.",
+    "11D 좌석에 앉을 겁니다."
+   ],
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Tiket 70.000 won; kursi 11D; berangkat 20.00, tiba 22.30. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -173,7 +176,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Kucing di dalam kotak. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -191,7 +194,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "'아니요, 안 가요.' PERIKSA: 가지 않아요 sama benarnya. [Kunci buatan Claude; PERIKSA.]"
   }
  ]
 }

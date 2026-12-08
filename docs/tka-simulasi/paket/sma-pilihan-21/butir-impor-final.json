@@ -1,0 +1,200 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Bahasa Korea SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/38838_1a343ebf3af271ec2a3a59dca5f51691.png]\n\n[pertanyaan]\n\n이 메모를 쓴 사람은 누구입니까?",
+   "options": {
+    "choices": [
+     "미영",
+     "수미",
+     "제 친구",
+     "회사 친구",
+     "수미의 친구"
+    ]
+   },
+   "correct_answer": "수미",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Memo ditandatangani 수미 (untuk 미영). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/97728_1a343ebf3af271ec2a3a59dca5f51691.png]\n\n[pertanyaan]\n\n다음을 읽고 맞는 것을 고르십시오.\n\nMana saja kesimpulan yang tepat terkait memo tersebut?\n\nPilihlah jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "수미 씨는 친구랑 점심을 먹을 거예요.",
+     "미영 씨는 수미 씨를 못 만나요.",
+     "오늘은 미영 씨가 점심을 안 먹을 거예요.",
+     "수미 씨는 미영 씨의 회사에 안 왔어요."
+    ]
+   },
+   "correct_answer": [
+    "수미 씨는 친구랑 점심을 먹을 거예요.",
+    "미영 씨는 수미 씨를 못 만나요."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "수미 makan siang dengan temannya; 미영 tidak bertemu 수미. PERIKSA: pilihan B tafsiran. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "다음을 순서대로 맞게 배열한 것을 고르십시오.\n\n[pertanyaan]\n\n가) 음악을 들으면 기분이 좋습니다.\n\n나) 저는 아침에 일어나서 라디오를 켜고 음악을 듣습니다.\n\n다) 그래서 청소할 때나 공부할 때 음악을 자주 듣습니다.\n\nSusunlah kalimat tersebut menjadi paragraf padu!",
+   "options": {
+    "choices": [
+     "다 — 나 — 가",
+     "나 — 다 — 가",
+     "나 — 가 — 다",
+     "가 — 다 — 나",
+     "다 — 가 — 나"
+    ]
+   },
+   "correct_answer": "나 — 가 — 다",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan: 나 (pagi musik), 가 (senang), 다 (maka sering mendengar). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/93095_816f565b3f3d897c4c3f6e47ff32c724.png]\n\n[pertanyaan]\n\n다음을 읽고 맞는 것을 고르십시오.",
+   "options": {
+    "choices": [
+     "이 학생의 이름은 김원지입니다.",
+     "이 학생은 김지원대학교에 다닙니다.",
+     "이 학생은 대학교에서 한국어로 일합니다.",
+     "이 학생의 전화번호는 96071520037 입니다.",
+     "이 학생은 대학교에서 국어국문학을 배웁니다."
+    ]
+   },
+   "correct_answer": "이 학생은 대학교에서 국어국문학을 배웁니다.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kartu mahasiswa: nama 김지원; jurusan 국어국문학. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "다음을 읽고 맞는 것을 고르십시오.\n\n민수는 아침 6 시에 일어나요. 7 시에 아침을 먹고 학교에 가요. 오후에는 학원에 가서 공부해요. 밤에는 숙제를 하고 10 시에 자요.\n\n[pertanyaan]\n\n밤 9 시에 민수가 한 일은 무엇인가요?",
+   "options": {
+    "choices": [
+     "아침을 먹어요.",
+     "잠을 자요.",
+     "숙제를 해요.",
+     "학교에 가요.",
+     "일어나요."
+    ]
+   },
+   "correct_answer": "숙제를 해요.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Malam hari mengerjakan PR. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "다음을 읽고 맞으면 O, 틀리면 X 로 답하십시오.\n\n저는 인도네시아에서 온 사람입니다. 자카르타에서 살고 있습니다. 그리고 저는 한국어를 아주 좋아해서 한국어를 배우기 시작했습니다. 친구들도 한국어를 할 수 있습니다. 저는 한국 음악, 드라마 그리고 문화를 관심이 많습니다. 나중에 시간이 있으면 한국에 가고 싶습니다. 한국에 가면 엄마와 동생이랑 가고 싶습니다.\n\n[pertanyaan]\n\n그 사람은 한국에 누구와 가고 싶습니까?\n\nTentukan Benar (O) atau Salah (X) untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "친구들",
+     "엄마",
+     "동생"
+    ],
+    "answer_labels": [
+     "Benar (O)",
+     "Salah (X)"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ingin ke Korea bersama ibu dan adik. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Teks untuk soal nomor 7 dan 8!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/42580_7a8bbe4fac8769d2590635be4cb46d9c.png]\n\n[pertanyaan]\n\n기차는 어디로 갑니까?",
+   "options": {
+    "choices": [
+     "KTX 063",
+     "서울",
+     "부산",
+     "영수액",
+     "좌석번호"
+    ]
+   },
+   "correct_answer": "부산",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kereta Seoul ke Busan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Teks untuk soal nomor 7 dan 8!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/17406_7a8bbe4fac8769d2590635be4cb46d9c.png]\n\n[pertanyaan]\n\n그림을 보고 맞는 것을 모두 고르십시오.",
+   "options": {
+    "choices": [
+     "서울에서 오후 열 시 반에 출발할 겁니다.",
+     "KTX 열차표를 칠만원으로 샀습니다.",
+     "토요일 아침에 도착할 겁니다.",
+     "11D 좌석에 앉을 겁니다."
+    ]
+   },
+   "correct_answer": [
+    "KTX 열차표를 칠만원으로 샀습니다.",
+    "11D 좌석에 앉을 겁니다."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tiket 70.000 won; kursi 11D; berangkat 20.00, tiba 22.30. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "그림을 보고 맞는 것을 고르십시오.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/80446_9864855b80e73bb09fbb7ecf993885ef.png]\n\n[pertanyaan]\n\n고양이는 어디에 있습니까?",
+   "options": {
+    "choices": [
+     "박스 안에 있어요.",
+     "박스 위에 있어요.",
+     "박스 뒤에 있어요.",
+     "박스 앞에 있어요.",
+     "박스 밑에 있어요."
+    ]
+   },
+   "correct_answer": "박스 안에 있어요.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kucing di dalam kotak. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/36003_4d6a20867ab8c4869265890db7af791c.png]\n\n그림을 보고 질문에 알맞은 답을 고르십시오\n\n[pertanyaan]\n\n빈칸에 들어갈 가장 알맞은 표현을 고르십시오.",
+   "options": {
+    "choices": [
+     "안 가요.",
+     "갔어요.",
+     "갈 거예요.",
+     "가지 않아요.",
+     "가는 거예요."
+    ]
+   },
+   "correct_answer": "안 가요.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "'아니요, 안 가요.' PERIKSA: 가지 않아요 sama benarnya. [Kunci buatan Claude; PERIKSA.]"
+  }
+ ]
+}
