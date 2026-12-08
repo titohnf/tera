@@ -1,0 +1,210 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Matematika SMA Kelas 12 (Simulasi Paket 2). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Diberikan tiga himpunan bilangan sebagai berikut:\n$A\\, =\\, \\{ x|x\\, <\\, 6,\\, x\\, \\in \\, Bilangan\\, Asli\\}$\n$B\\, =\\, \\{ x|x\\, bilangan\\, genap,\\, x\\, \\in \\, Bilangan\\, Cacah\\}$\n$C\\, =\\, \\{ x|x\\, \\leq \\, 10,\\, x\\, \\in \\, Bilangan\\, Prima\\}$\n\n[pertanyaan]\n\nBerdasarkan himpunan-himpunan tersebut, hasil dari $(A\\, \\cap \\, B)\\, \\cup \\, C$ adalah ....",
+   "options": {
+    "choices": [
+     "{2, 3, 5, 7}",
+     "{0, 2, 3, 5, 7}",
+     "{2, 3, 4, 5, 7}",
+     "{0, 2, 3, 4, 5, 7}",
+     "{2, 3, 4, 5, 7, 10}"
+    ]
+   },
+   "correct_answer": "{2, 3, 4, 5, 7}",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "(A irisan B) = {2,4}; gabung C {2,3,5,7} = {2,3,4,5,7}. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Bentuk sederhana dari [gambar: @@93978_32bddc031666e5acff74549868918915.png@@] adalah ....",
+   "options": {
+    "choices": [
+     "$\\frac {1} {42}$",
+     "$\\frac {2} {3}$",
+     "$\\frac {4} {3}$",
+     "6",
+     "12"
+    ]
+   },
+   "correct_answer": "$\\frac {4} {3}$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "3^(2/3) x 2^(9/2) / (2^(5/2) x 3^(5/3)) = 2^2 x 3^(-1) = 4/3. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Operasi biner [gambar: @@95623_1cdeb7377c003361bb3569ce4cb6f507.png@@] didefinisikan sebagai [gambar: @@95623_2b3d68333e72d5b7f819a5a23cf2566c.png@@] untuk setiap bilangan real tidak negatif $a$ dan $b$.\n\n[pertanyaan]\n\nJika [gambar: @@95623_1f639009283bc5ed86ac5a6c5cf640d7.png@@] , tentukan Benar atau Salah pada setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "$a$merupakan kelipatan dari 3.",
+     "$a$merupakan bilangan prima.",
+     "[gambar: @@95623_b055d44b7afcb163ec2a707ef21766f7.png@@]"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "(a^2+b^2)/(a+b); a⊙2=5 -> a^2-5a-6=0 -> a=6 (kelipatan 3, bukan prima); a⊙0=a=6. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@91959_ac5da8c280a93bc1b22188b3947f463f.png@@]\n\n[pertanyaan]\n\nDaerah yang diarsir pada gambar tersebut merupakan himpunan penyelesaian dari sistem pertidaksamaan ....",
+   "options": {
+    "choices": [
+     "${\\{ }^{{}^{x\\, -\\, 2y\\, \\geq \\, -\\, 4}_{x\\, +\\, y\\, \\leq \\, 2\\, }}_{{}^{x\\, \\geq \\, 0}_{y\\, \\geq \\, 0}}$",
+     "${\\{ }^{{}^{x\\, -\\, 2y\\, \\geq \\, -4}_{x\\, +\\, y\\, \\leq \\, 2}}_{{}^{y\\, \\geq \\, 0}}$",
+     "${\\{ }^{{}^{x\\, -\\, 2y\\, \\geq \\, -4}_{x\\, +\\, y\\, \\geq \\, 2}}_{{}^{y\\, \\geq \\, 0}}\\}$",
+     "$\\{ {{}_{}}_{}{}^{{}^{2x\\, -\\, y\\, \\leq \\, 4}_{x\\, +\\, y\\, \\leq \\, 2}}_{{}^{y\\, \\geq \\, 0}}$",
+     "$\\{ {}^{{}^{2x\\, -\\, y\\, \\geq \\, 4}_{x\\, +\\, y\\, \\leq \\, 2}}_{{}^{x\\, \\geq \\, 0}_{y\\, \\geq \\, 0}}$"
+    ]
+   },
+   "correct_answer": "${\\{ }^{{}^{x\\, -\\, 2y\\, \\geq \\, -4}_{x\\, +\\, y\\, \\leq \\, 2}}_{{}^{y\\, \\geq \\, 0}}$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Segitiga dengan titik (-4,0), (0,2), (2,0): x-2y>=-4, x+y<=2, y>=0. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Perhatikan gambar berikut!\n\n[gambar: @@12234_36b722c7193a22a2f1fb15fe0568ee1e.png@@]\n\n[pertanyaan]\n\nBerdasarkan gambar tersebut, pasangan sudut manakah yang membentuk sudut 180^o?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "∠A dan ∠B",
+     "∠A dan ∠E",
+     "∠B dan ∠C",
+     "∠B dan ∠D",
+     "∠E dan ∠C"
+    ]
+   },
+   "correct_answer": [
+    "∠B dan ∠C",
+    "∠B dan ∠D",
+    "∠E dan ∠C"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sudut B=E (bertolak belakang), E+C=180 (sepihak), B+D=180 (berpelurus). PERIKSA: pasangan B dan C. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan gambar berikut!\n\n[gambar: @@14401_ad577987a31166011b00dd9fdb0a064f.png@@]\n\n[pertanyaan]\n\nDiketahui trapesium KLMN dan NMPO sebangun.\nBerdasarkan informasi tersebut, berapakah panjang sisi LM?",
+   "options": {
+    "choices": [
+     "$6\\sqrt {5\\, }\\, cm$",
+     "$8\\sqrt {5}\\, cm$",
+     "$9\\sqrt {5}\\, cm$",
+     "$10\\sqrt {5}\\, cm$",
+     "$14\\sqrt {5}\\, cm$"
+    ]
+   },
+   "correct_answer": "$8\\sqrt {5}\\, cm$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "NM^2 = 32 x 18 -> NM=24; selisih sejajar 8, KN=16: LM = akar(64+256) = 8 akar 5. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan gambar berikut.\n\n[gambar: @@29003_da603e459c05c9a9e1a14a557262716e.png@@]\n\n[pertanyaan]\n\nTitik B direfleksikan oleh garis y=1, kemudian dirotasi dengan pusat di O(0,0) sebesar 180º searah jarum jam. Titik B' pada gambar merupakan bayangan titik B hasil komposisi kedua transformasi tersebut. Gambar titik B yang sesuai adalah ....",
+   "options": {
+    "choices": [
+     "[gambar: @@29003_2aaa637e70e5f4a8812328d66a70acaa.png@@]",
+     "[gambar: @@29003_59eaa5162a06f8f7bc33ac216dac2f0e.png@@]",
+     "[gambar: @@29003_b70215aa26d67469cb220a90b813e35f.png@@]",
+     "[gambar: @@29003_a294ac1891bba760a35ad1c894d50a1b.png@@]",
+     "[gambar: @@29003_a0d231905be87e1b8df9986cba1f3173.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@29003_59eaa5162a06f8f7bc33ac216dac2f0e.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "B'(-4,1): balik rotasi 180 -> (4,-1); balik pencerminan y=1 -> (4,3). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan permasalahan dalam kotak berikut!\nPanjang salah satu diagonal suatu layang-layang adalah 20 cm.\n\n[gambar: @@59350_43c53b7b11969504259adbc792a4e868.png@@]\n\nBerapakah keliling layang-layang tersebut?\n\n[pertanyaan]\n\nPutuskan apakah pernyataan (1) dan pernyataan (2) berikut cukup untuk menjawab permasalahan dalam kotak tersebut!\n(1) Luas layang-layang adalah 160 cm^2.\n(2) Panjang salah satu sisi layang-layang adalah 10 cm.",
+   "options": {
+    "choices": [
+     "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+     "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+     "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup",
+     "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+     "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ]
+   },
+   "correct_answer": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "(1) diagonal lain 16 cm, belum cukup; (2) satu sisi, belum cukup; bersama: sisi 10 dengan setengah diagonal 8 -> 6 dan 14, keliling tertentu. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Perhatikan gambar berikut.\n\n[gambar: @@14962_012e984631e677fca2f6c544689d4ef7.png@@]\n\n[pertanyaan]\n\nJika diketahui nilai $\\cos {(a)\\, =\\, \\frac {3} {5}}$ tentukan Benar atau Salah terkait perbandingan trigonometri berikut!",
+   "options": {
+    "statements": [
+     "$\\sin {(\\beta )\\, =\\, \\frac {\\sqrt {7}} {4}}$",
+     "$\\cos {(\\beta )\\, =\\, \\frac {\\sqrt {7}} {5}}$",
+     "$\\tan {(\\beta )\\, =\\, }\\frac {3\\sqrt {7}} {7}$"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "AD=3, AC=5 (DC=4), BD = akar 7; sin beta = 3/4, cos beta = akar7/4, tan beta = 3 akar7/7. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah kantin sekolah mengadakan undian berhadiah.\n\n[gambar: @@61924_dd8a2e5d09f6c81b8f5837d25999cfa5.png@@]\n\nHanya kertas yang kosong yang akan selalu dikembalikan lagi ke dalam kotak meskipun terambil berkali-kali . Ani akan mengambil satu buah kertas dari kotak undian. Ani adalah orang kelima yang mengambil kertas undian.\n\n[pertanyaan]\n\nKertas apa sajakah yang mungkin sudah terambil oleh orang-orang sebelumnya sehingga peluang Ani memperoleh minuman atau makanan adalah $\\frac {2} {3}\\, ?$",
+   "options": {
+    "choices": [
+     "1 minuman gratis, 1 makanan gratis, dan 2 kertas kosong.",
+     "2 makanan gratis dan 2 minuman gratis.",
+     "2 minuman gratis dan 2 kertas kosong.",
+     "4 kertas kosong.",
+     "4 minuman gratis."
+    ]
+   },
+   "correct_answer": "4 kertas kosong.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "(10-k)/(15-k)=2/3 -> k=0: empat kertas kosong yang terambil. [Kunci buatan Claude.]"
+  }
+ ]
+}
