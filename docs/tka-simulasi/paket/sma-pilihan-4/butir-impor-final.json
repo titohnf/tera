@@ -1,0 +1,376 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Matematika Tingkat Lanjut SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/32924_a8edfab2768b756ccdf1fb08bf2d391b.png]",
+   "options": {
+    "choices": [
+     "9",
+     "8",
+     "5",
+     "-8",
+     "-20"
+    ]
+   },
+   "correct_answer": "8",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "P+Q = (3 7; -2 -2), determinan -6+14 = 8. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/87832_240a84ccfa4914a66d187e09b0d8f20c.png]",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/87832_6a864f531085bd8de454511f224ccbc5.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/87832_a545e591ab76f56357a52aab0bf894c8.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/87832_5c9354a99c20dfe7863822bd3f491ad0.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/87832_cafb4e1c0e38a97e09063408adf0725b.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/87832_10c6936d1c2b080400060fa300d6d0ba.png]"
+    ]
+   },
+   "correct_answer": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/87832_5c9354a99c20dfe7863822bd3f491ad0.png]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "3A-4B+C^T = (1 3; 1 2), determinan -1, invers (-2 3; 1 -1). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/88143_d3db8e09f0e5fafa82adae844028eb99.png]",
+   "options": {
+    "choices": [
+     "5",
+     "1",
+     "-1",
+     "-4",
+     "-7"
+    ]
+   },
+   "correct_answer": "-7",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "2A^T+B = C memberi x = -6, y = 1; x-y = -7. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Diketahui fungsi trigonometri f(x) = –3 sin (2x – 30^O) + 4. Periode fungsi f(x) adalah ....",
+   "options": {
+    "choices": [
+     "90°",
+     "120°",
+     "150°",
+     "180°",
+     "720°"
+    ]
+   },
+   "correct_answer": "180°",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Periode = 360/2 = 180 derajat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Di bawah ini yang merupakan grafik fungsi $y=sin\\, (2x)-\\frac {1} {2}$ adalah ....",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/78190_c970a6dfdf7222b64bda620c8955444b.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/78190_d6bcdcda605b823ea3e2bb59794ff8b0.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/78190_98bf748b4e43770feefa2a9798b57cd6.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/78190_00afee7c7d6bb625e40b91f5ed0197d7.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/78190_ae9e80dc0920be0b817d8b12d5797ee7.png]"
+    ]
+   },
+   "correct_answer": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/78190_ae9e80dc0920be0b817d8b12d5797ee7.png]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Maks 1/2 di 45, min -3/2 di 135, y=-1/2 di x=0 dan 90. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Suatu perahu akan menyeberangi sungai selebar 50 meter dari titik A di pinggir sungai. Kecepatan arus sungai 10 meter/menit sejajar dengan pinggiran sungai dengan arah ke hulu dan kecepatan perahu 20 meter/menit dengan arah tegak lurus dengan arah arus sungai. Jika B berada di seberang sungai dan berjarak terdekat dengan posisi A, jarak titik perahu pada saat sampai di seberang sungai dan titik B adalah … meter.",
+   "options": {
+    "choices": [
+     "10",
+     "15",
+     "20",
+     "25",
+     "30"
+    ]
+   },
+   "correct_answer": "25",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Waktu 50/20 = 2,5 menit; hanyut 10 x 2,5 = 25 m. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Diketahui persamaan lingkaran ${x}^{2}+{y}^{2}-6x-2y-26=0$. Di antara lima pernyataan berikut, tentukan pernyataan yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Lingkaran tersebut berpusat di (1, 3).",
+     "Panjang jari-jari lingkaran tersebut 6 satuan panjang.",
+     "Jarak pusat lingkaran dengan sumbu-$x$ adalah 3.",
+     "Jarak pusat lingkaran dengan sumbu-$y$ adalah 1.",
+     "Garis $y=0$ memotong lingkaran di dua titik."
+    ]
+   },
+   "correct_answer": [
+    "Panjang jari-jari lingkaran tersebut 6 satuan panjang.",
+    "Garis $y=0$ memotong lingkaran di dua titik."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pusat (3,1), r = 6; garis y=0 memotong di dua titik (diskriminan positif). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Bayangan dari kurva y = 2x^2 – 5 yang ditranslasikan oleh matriks $(\\frac {-3} {2})$ kemudian didilatasikan oleh (O, 2) dengan O merupakan titik koordinat (0,0) adalah .…",
+   "options": {
+    "choices": [
+     "$y=\\frac {1} {4}{x}^{2}+3x+\\frac {15} {2}$",
+     "$y=\\frac {1} {4}{x}^{2}+3x+\\frac {11} {2}$",
+     "$y={x}^{2}+12x+30$",
+     "$y={x}^{2}-12x+22$",
+     "$y=4{x}^{2}+12x+15$"
+    ]
+   },
+   "correct_answer": "$y={x}^{2}+12x+30$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Translasi lalu dilatasi 2: y = x^2 + 12x + 30. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/29890_10c8f7643de04a60b368681f2d869b8e.png]",
+   "options": {
+    "choices": [
+     "-18",
+     "-9",
+     "0",
+     "9",
+     "18"
+    ]
+   },
+   "correct_answer": "-18",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Merasionalkan penyebut: limit = -18. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/81866_8980b5c8c1cfa85ea5888beb34b8b949.png]",
+   "options": {
+    "choices": [
+     "$-\\frac {4} {3}\\sqrt {3}$",
+     "-2",
+     "0",
+     "2",
+     "$\\frac {4} {3}\\sqrt {3}$"
+    ]
+   },
+   "correct_answer": "2",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dikalikan sekawan: limit = 4/2 = 2. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/90514_7fb2007b8eeb6bf88d49968d0b3c468d.png]\n\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "p = 2 dan q =1",
+     "p = 3 dan q = 3",
+     "p = 4 dan q = 2",
+     "p = 5 dan q = 1",
+     "p = 6 dan q = 3"
+    ]
+   },
+   "correct_answer": [
+    "p = 2 dan q =1",
+    "p = 4 dan q = 2",
+    "p = 6 dan q = 3"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "pM^-1 = qN dengan p = 2q. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Seorang murid memperkirakan banyaknya penonton suatu video dalam ribuan yang dibuat oleh content creator A di media sosial mengikuti model [gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/64319_0ab438bf4a4fbf6db4247ceff39387f8.png] dengan t adalah banyaknya hari sejak video diunggah.\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Video tersebut hanya ditonton oleh 3.000 penonton setelah tepat 24 jam diunggah.",
+     "Banyaknya penonton video meningkat dua kali lipat dari hari sebelumnya untuk beberapa hari setelah diunggah.",
+     "Model banyaknya penonton ini tidak tepat untuk waktu yang cukup besar."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "f(1) = 6 ribu, bukan 3.000; berlipat dua tiap hari; eksponensial tidak realistis untuk t besar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Diketahui 𝒖,𝒗 dan 𝒘 merupakan tiga vektor dengan 𝒖 = (1,1,−1),𝒗 = (1, 𝑣1, 2) dan 𝒘 = (0,𝑤1,𝑤2). Berapakah nilai 𝑣1 dan 𝑤1 yang mungkin sehingga memenuhi 𝒘 = 𝒖−𝒗?\n\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "𝑣1=0 dan 𝑤1 =1.",
+     "𝑣1=1 dan 𝑤1 =0.",
+     "𝑣1=1 dan 𝑤1 =2.",
+     "𝑣1=2 dan 𝑤1 =−1.",
+     "𝑣1=2 dan 𝑤1 =2."
+    ]
+   },
+   "correct_answer": [
+    "𝑣1=0 dan 𝑤1 =1.",
+    "𝑣1=1 dan 𝑤1 =0.",
+    "𝑣1=2 dan 𝑤1 =−1."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "w = (0, 1-v1, -3), jadi w1 = 1-v1. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Segitiga PQR dengan titik P (-1,3), Q (3,3), dan R(1,-2) didilatasi dengan pusat titik (0,0) dan faktor skala 3. Luas segitiga tersebut setelah dilakukan dilatasi adalah … satuan luas.",
+   "options": {
+    "choices": [
+     "10",
+     "30",
+     "90",
+     "120",
+     "180"
+    ]
+   },
+   "correct_answer": "90",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Luas 10 x 9 = 90. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/24668_1464cced0b69c451376e3647ba4db8a4.png]",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/93581_8f7b393ba022bf0055d6a030cb9f19cc.png]",
+     "0",
+     "$\\frac {1} {3}$",
+     "1",
+     "3"
+    ]
+   },
+   "correct_answer": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/93581_8f7b393ba022bf0055d6a030cb9f19cc.png]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "sin(x-pi)/((pi-x)) -> -1; dibagi 3 cos 4pi: -1/3. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/36997_ec4151abe3c365046e9892ce30488ec3.png]",
+   "options": {
+    "choices": [
+     "(1, 2, 2, 3, 2, 3)",
+     "(2, 2, 3, 3, 3, 3)",
+     "(2, 3, 3, 3, 2, 2)",
+     "(2, 3, 3, 3, 2, 3)",
+     "(2, 3, 3, 4, 2, 4)"
+    ]
+   },
+   "correct_answer": [
+    "(2, 3, 3, 3, 2, 3)",
+    "(2, 3, 3, 4, 2, 4)"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "p=2, q=3, r=3, t=2, u=s. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/95268_39932075eb3711aad846a67059a1355a.png]\nBerdasarkan informasi tersebut, pilihlah semua pernyataan berikut yang benar. Jawaban benar lebih dari satu!",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/95268_72fb9e76aa330f92ea1a33fb358b189f.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/95268_e507ef24855b64ce9e0ee90a29f7d51f.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/95268_5ba38ae4af4710843f956c34ec4532bb.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/50734_4df6e784cea9fdd57e37541397d1cdff.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/50734_3c5b4c5239fcfb0e26fe8b364b5b1f86.png]"
+    ]
+   },
+   "correct_answer": [
+    "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/95268_72fb9e76aa330f92ea1a33fb358b189f.png]",
+    "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/95268_5ba38ae4af4710843f956c34ec4532bb.png]",
+    "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/50734_4df6e784cea9fdd57e37541397d1cdff.png]"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "a = 1, b = 2: f(0) = 2, f(2) = 20; f(-2) = 0 dan f(-3) = -10. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/14291_8e0230cc6ed3986c851ae85246fb2070.png]",
+   "options": {
+    "choices": [
+     "16",
+     "32",
+     "36",
+     "42",
+     "61"
+    ]
+   },
+   "correct_answer": "16",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "a = 1, b = 6 sehingga 10a + b = 16. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/17504_0df0b79133338046b0f866b354a3ed68.png]",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/17504_b4afbd5f3e8de227d1050c806def3b9d.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/17504_008246102042830a5238a7dc7439f605.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/17504_77bd2b1362f2b8fd0d2010de1d8ae903.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/17504_3263388fdc38ee75ab71207a307e04cf.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/17504_02769a25434bb91c236d5570834c70f0.png]"
+    ]
+   },
+   "correct_answer": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/17504_3263388fdc38ee75ab71207a307e04cf.png]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jari-jari kuadrat 25: x^2+y^2+4x-2y-20 = 0. [Kunci buatan Claude.]"
+  }
+ ]
+}
