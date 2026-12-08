@@ -31,7 +31,7 @@ def teks(h):
 def pecah(h):
     kiri = re.search(r'cont-soal[^>]*>(.*?)</div></div><div class="col-lg-6 isi-soal', h, re.S)
     i = h.find('isi-soal'); kanan = h[i:]; kanan = kanan[kanan.find('>') + 1:]
-    tb = kanan.find('<table')
+    fi = kanan.find('<input'); tb = kanan.rfind('<table', 0, fi) if fi > 0 else kanan.find('<table')  # tabel jawaban = yang memuat input pertama; tabel data tetap di soal
     return (kiri.group(1) if kiri else ''), (kanan[:tb] if tb > 0 else kanan), (kanan[tb:] if tb > 0 else '')
 butir = []; tinjau = []; lewati = K.get('lewati', {})
 for s in data['soal']:

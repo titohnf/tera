@@ -1,0 +1,425 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Biologi SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "statement_grid",
+   "prompt": "Malaria merupakan salah satu penyakit yang pernah menyerang jutaan penduduk di berbagai belahan dunia. Untuk mengatasi penyakit malaria, dilakukan beberapa tindakan yang terbukti berhasil, yaitu memberikan obat kina dan pembasmian nyamuk dengan menyemprotkan DDT. Tabel berikut merupakan hasil penelitian tentang efektivitas pemberian obat kina dan penyemprotan DDT dalam menurunkan angka penderita malaria di dua wilayah berbeda.\nMetode\nWilayah A (tanpa resistensi)\nWilayah B (dengan resistensi nyamuk)\nPemberian Kina 3 hari\n50% sembuh\n48% sembuh\nPemberian Kina 5 hari\n76% sembuh\n72% sembuh\nPemberian Kina 7 hari\n87% sembuh\n82% sembuh\nPenyemprotan DDT\n90% menurunkan infeksi\n60% menurunkan infeksi\n\nBerdasarkan data tersebut, strategi apa yang paling tepat untuk menurunkan jumlah penderita malaria di kedua wilayah? Tentukanlah apakah pernyataan-pernyataan berikut Tepat atau Tidak Tepat sesuai dengan hasil analisis data tersebut!",
+   "options": {
+    "statements": [
+     "Mengandalkan DDT di kedua wilayah, karena efektivitasnya paling tinggi dibandingkan obat kina.",
+     "Menggunakan DDT di wilayah A untuk hasil cepat, dan memperpanjang pemberian kina di wilayah B karena efektivitas DDT menurun akibat resistensi.",
+     "Mengutamakan kina 3 hari di wilayah A maupun B, karena tingkat kesembuhannya cukup tinggi dan tidak memerlukan waktu lama."
+    ],
+    "answer_labels": [
+     "Tepat",
+     "Tidak Tepat"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "DDT hanya 60% di wilayah B (kina 7 hari 82%); kina 3 hari hanya 50%. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Paus (Balaenoptera musculus) dan ikan hiu (Carcharodon carcharias) sama-sama hidup di laut, memiliki sirip dan ekor, serta bentuk tubuh yang lancip di ujung depan dan ujung belakang sehingga efisien untuk berenang. Namun, paus bernapas dengan paru-paru dan menyusui anaknya, sedangkan ikan hiu bernapas dengan insang dan sebagian besar bertelur. Meskipun memiliki bentuk luar yang mirip, dalam sistem klasifikasi keduanya ditempatkan pada kelompok yang berbeda.\n\nApa prinsip utama yang digunakan dalam pengelompokan tersebut?",
+   "options": {
+    "choices": [
+     "Kedua makhluk hidup tersebut hidup di ekosistem laut yang berbeda.",
+     "Mereka memiliki peran yang berbeda dalam rantai makanan.",
+     "Pengelompokan didasarkan pada habitat dan perilaku makan.",
+     "Klasifikasi didasarkan pada persamaan dan perbedaan ciri.",
+     "Paus dan ikan hiu memiliki massa tubuh yang berbeda secara alami."
+    ]
+   },
+   "correct_answer": "Klasifikasi didasarkan pada persamaan dan perbedaan ciri.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Klasifikasi berdasar persamaan dan perbedaan ciri. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Seorang wanita datang ke dokter spesialis kandungan berniat memasang IUD (Intra Uterine Device). Pemasangan IUD merupakan cara kontrasepsi jangka panjang. IUD berupa alat kecil terdiri dari bahan plastik yang lentur yang dimasukkan ke dalam rongga rahim, yang harus diganti jika sudah digunakan selama periode tertentu.\n\nTujuan penggunaan IUD ini adalah ....\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Mencegah terjadinya fertilisasi dengan mengganggu pergerakan sperma atau mencegah sperma mencapai sel telur.",
+     "Menghentikan kesuburan pada seorang wanita secara permanen sehingga tidak dapat hamil lagi.",
+     "Menghambat proses implantasi hasil pembuahan dengan menciptakan kondisi rahim yang kurang sesuai bagi embrio.",
+     "Menghalangi proses pembuahan dengan mencegah pelepasan sel telur di saluran reproduksi wanita.",
+     "Menurunkan kemampuan sperma dalam membuahi sel telur melalui pengaruh ion tembaga atau hormon pada alat tersebut."
+    ]
+   },
+   "correct_answer": [
+    "Mencegah terjadinya fertilisasi dengan mengganggu pergerakan sperma atau mencegah sperma mencapai sel telur.",
+    "Menghambat proses implantasi hasil pembuahan dengan menciptakan kondisi rahim yang kurang sesuai bagi embrio.",
+    "Menurunkan kemampuan sperma dalam membuahi sel telur melalui pengaruh ion tembaga atau hormon pada alat tersebut."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "IUD: ganggu sperma/pembuahan, hambat implantasi, ion tembaga atau hormon; bukan permanen. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Masalah gizi di Indonesia saat ini masih sangat kompleks, tidak hanya masalah kekurangan gizi, masalah kelebihan gizi juga menjadi persoalan yang harus ditangani secara serius. Pada anak-anak kondisi stunting (pendek) sering ditemukan disebabkan karena asupan gizi yang tidak sesuai dengan kebutuhan gizinya dalam waktu yang lama. Hal itu terjadi sejak di dalam kandungan dan akan terlihat pada anak berusia 2 tahun, mengakibatkan perkembangan fisik maupun kognitif tidak maksimal, mudah terserang penyakit, serta berdaya saing rendah.\n\nLangkah pertama untuk memecahkan permasalahan tersebut menggunakan metode ilmiah yang tepat adalah ....",
+   "options": {
+    "choices": [
+     "mengumpulkan informasi dari berbagai referensi terkait pengaruh faktor gizi terhadap pertumbuhan sebagai dasar untuk mengidentifikasi permasalahan",
+     "merumuskan masalah dengan memperjelas batasan permasalahan yang akan dipecahkan",
+     "melakukan pendataan bagi keluarga yang memiliki anak rendah gizi atau bergizi buruk",
+     "mengadakan sosialisasi program pentingnya makanan bergizi bagi ibu dan anak bagi masyarakat",
+     "pemberian makanan bergizi seimbang bagi seluruh anak balita dan usia anak sekolah dasar"
+    ]
+   },
+   "correct_answer": "merumuskan masalah dengan memperjelas batasan permasalahan yang akan dipecahkan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Langkah pertama: merumuskan masalah. PERIKSA: pilihan 1 (kumpul informasi) mirip. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Kecepatan pernapasan orang yang sedang berolahraga lebih tinggi dibandingkan dengan orang yang sedang duduk. Perbedaan kecepatan pernapasan ini disebabkan oleh ....",
+   "options": {
+    "choices": [
+     "orang yang sedang berolahraga membutuhkan energi lebih banyak daripada orang yang sedang duduk. Energi dihasilkan dari penguraian zat makanan dengan bantuan oksigen yang masuk melalui pernafasan",
+     "orang yang sedang berolahraga membutuhkan oksigen lebih sedikit dari pada orang yang sedang duduk. Energi dihasilkan dari penguraian zat makanan dengan bantuan oksigen dan menghasilkan karbondioksida lebih sedikit",
+     "orang yang sedang berolahraga membutuhkan energi lebih banyak dari pada orang yang sedang duduk. Energi dihasilkan dari penguraian zat makanan dengan bantuan karbondioksida",
+     "orang yang berolah raga membutuhkan oksigen lebih sedikit dari pada orang yang duduk, energi dihasilkan dari penguraian zat makanan dengan bantuan oksigen yang masuk melalui pernapasan",
+     "orang yang sedang berolahraga membutuhkan oksigen lebih sedikit dari pada orang yang sedang duduk, energi dihasilkan dari penguraian zat makanan dengan bantuan oksigen dan menghasilkan karbondioksida lebih banyak"
+    ]
+   },
+   "correct_answer": "orang yang sedang berolahraga membutuhkan energi lebih banyak daripada orang yang sedang duduk. Energi dihasilkan dari penguraian zat makanan dengan bantuan oksigen yang masuk melalui pernafasan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Olahraga butuh energi lebih banyak sehingga butuh oksigen lebih banyak. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Kelenjar tiroid menghasilkan tiroksin yang berperan ....",
+   "options": {
+    "choices": [
+     "mengatur metabolisme tubuh",
+     "menurunkan kadar kalsium dalam darah",
+     "meningkatkan kadar kalsium dalam darah",
+     "merangsang lepasnya kalsium dari tulang keras",
+     "mengatur metabolisme mineral dan glukosa"
+    ]
+   },
+   "correct_answer": "mengatur metabolisme tubuh",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tiroksin mengatur metabolisme tubuh. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Coba perhatikan gambar alat reproduksi laki-laki berikut!\n\n[gambar: @@23147_51eba1b92b7e1bb69f6f2764b924e1b9.png@@]\n\nPak Tono mengalami nyeri hebat di bagian alat reproduksinya. Setelah diperiksa oleh dokter, diketahui bahwa terjadi penyumbatan pada bagian X seperti yang ditunjukkan pada gambar. Berdasarkan kondisi tersebut, apa kemungkinan yang akan terjadi pada pembentukan atau penyaluran sperma Pak Tono?",
+   "options": {
+    "choices": [
+     "Produksi sperma tidak dapat terjadi karena fungsi reproduksi sepenuhnya terhenti.",
+     "Sel sperma yang telah diproduksi akan dikeluarkan bersamaan dengan urin.",
+     "Ejakulasi tidak dapat terjadi sama sekali meskipun sperma tetap dapat diproduksi.",
+     "Cairan semen ejakulasi tetap dikeluarkan, tetapi tidak mengandung sel-sel sperma.",
+     "Proses pematangan terganggu sehingga ekor sperma tidak terbentuk sempurna."
+    ]
+   },
+   "correct_answer": "Cairan semen ejakulasi tetap dikeluarkan, tetapi tidak mengandung sel-sel sperma.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "X = vas deferens: semen keluar tanpa sperma. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pada sebuah sel hewan, terdapat beberapa organel yang memiliki fungsi penting dalam mendukung kehidupan sel tersebut. Jika sebuah sel kekurangan mitokondria, maka manakah yang paling mungkin terjadi pada sel tersebut?",
+   "options": {
+    "choices": [
+     "Kekurangan energi untuk menjalankan proses metabolisme yang vital.",
+     "Tidak mampu mencerna zat asing sehingga limbah menumpuk di sel.",
+     "Mengalami hambatan pada sintesis protein dan pengeluaran zat dari sel.",
+     "Terganggu dalam penyimpanan dan pengaturan informasi genetik.",
+     "Kehilangan kemampuan dalam menjaga bentuk dan fungsi sel."
+    ]
+   },
+   "correct_answer": "Kekurangan energi untuk menjalankan proses metabolisme yang vital.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Mitokondria menghasilkan energi (ATP). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sudah 2 minggu Amir merasakan gangguan pada kesehatannya dengan gejala pucat, lesu, demam dan sering terjadi pendarahan pada hidungnya. Setelah diperiksa, dokter meminta Amir untuk melakukan uji darah di laboratorium dan diperoleh hasil seperti pada tabel berikut:\nPemeriksaan\nHasil\nNilai Rujukan\nSatuan\nHematologi Rutin\nTrombosit\n279\n150 – 440\nribu sel/µL\nHematokrit\n32,6\n35 – 47\n%\nHemoglobin\n12,4\n11,7 – 15,5\ng/dL\nEritrosit\n4,18\n3,8 – 5,2\njuta sel/µL\nLeukosit\n14,92\n3,6 – 11,0\nribu sel/µL\nJenis Leukosit\nNeutrofil\n76,5\n50 – 70\n%\nLimfosit\n6\n24 – 40\n%\nMonosit\n6,4\n2 – 8\n%\nEsinofil\n0,9\n2 - 4\n%\nManakah pernyataan yang tepat terkait hasil uji laboratorium klinis darah Amir tersebut?",
+   "options": {
+    "choices": [
+     "Amir mengalami gangguan fungsi jantung sehingga sel darah putih diproduksi dalam jumlah tinggi.",
+     "Amir mengalami kondisi produksi sel darah putih melebihi batas normal akibat gangguan pada sumsum tulang belakang.",
+     "Amir mengalami gangguan fungsi hati sehingga perombakan sel darah putih berlangsung lambat",
+     "Terjadi penyumbatan pada pembuluh darah dan terjadi hemolisis (pecah) sehingga sel darah putih aktif diproduksi.",
+     "Terjadi penghancuran sel-sel darah merah dalam hati yang terlalu cepat dan banyak sehingga beberapa jenis leukosit jumlahnya lebih banyak."
+    ]
+   },
+   "correct_answer": "Amir mengalami kondisi produksi sel darah putih melebihi batas normal akibat gangguan pada sumsum tulang belakang.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Leukosit meningkat melebihi batas normal akibat gangguan sumsum tulang. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sindrom Stevens-Johnson (SSJ) merupakan penyakit kulit dan mukosa yang berbahaya dan dapat mengakibatkan kematian. Sel-sel kulit bagian epidermis mengelupas dan memisahkan diri dari dermis, dengan gejala bercak kemerahan, perdarahan di bawah kulit, melepuh seperti luka bakar, sampai terkelupas. SSJ bukan merupakan penyakit menular, tetapi dipicu antara lain oleh hipersensitivitas terhadap obat tertentu.\n\nBagaimana mekanisme pertahanan tubuh pada penderita sindrom tersebut?\n\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Immunoglobulin G berperan dalam pertahanan tubuh sekunder terhadap antigen yang sama ketika masuk lagi ke dalam tubuh.",
+     "Immunoglobulin M mengikat antigen menjadi gumpalan atau di aglutinasi agar mudah di fagositosis oleh makrofag.",
+     "Imunoglobulin E yang menempel pada sel mast dan bereaksi dengan antigen sehingga memicu reaksi alergi pada jaringan tubuh.",
+     "Sel yang terinfeksi antigen menghasilkan sejenis protein yang akan berikatan dengan sel yang tidak terinfeksi untuk mencegah perbanyakan antigen.",
+     "Antibodi yang terbentuk dalam plasma bekerja sama dengan protein komplemen untuk melisis sel asing yang masuk ke tubuh."
+    ]
+   },
+   "correct_answer": [
+    "Immunoglobulin G berperan dalam pertahanan tubuh sekunder terhadap antigen yang sama ketika masuk lagi ke dalam tubuh.",
+    "Imunoglobulin E yang menempel pada sel mast dan bereaksi dengan antigen sehingga memicu reaksi alergi pada jaringan tubuh.",
+    "Antibodi yang terbentuk dalam plasma bekerja sama dengan protein komplemen untuk melisis sel asing yang masuk ke tubuh."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Imunoglobulin G, E (sel mast) dan antibodi plus komplemen. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam sebuah ekosistem laut, terdapat beberapa organisme berikut:\n\n[gambar: @@32130_6bf07069850b906f83bef099704339cf.png@@]\n\nJika populasi ikan kecil menurun drastis, maka manakah dampak yang paling mungkin terjadi dalam jaring-jaring makanan pada ekosistem laut tersebut?",
+   "options": {
+    "choices": [
+     "Jumlah fitoplankton akan meningkat.",
+     "Populasi paus biru akan menurun.",
+     "Anjing laut akan meningkat populasinya.",
+     "Ledakan populasi zooplankton.",
+     "Populasi penguin akan berkurang."
+    ]
+   },
+   "correct_answer": "Ledakan populasi zooplankton.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ikan kecil berkurang: mangsanya (zooplankton) naik. PERIKSA: tafsir jaring makanan. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Dalam sebuah penelitian mengenai penyakit pada sel, para ilmuwan menemukan bahwa pada beberapa sel tubuh pasien, retikulum endoplasma kasar (RE kasar) dan retikulum endoplasma halus (RE halus) mengalami kerusakan parah. Hal ini menghambat beberapa fungsi penting dalam sel tersebut.\n\nBerdasarkan peranan RE kasar dan RE halus, apa kemungkinan yang dapat terjadi pada sel-sel pasien tersebut?\n\nPilih semua jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Produksi protein terganggu, mengakibatkan sel tidak dapat melakukan fungsi-fungsi penting yang membutuhkan protein.",
+     "Sintesis lipid terhambat, sehingga kemampuan sel untuk memproduksi membran dan melakukan detoksifikasi berkurang.",
+     "Sel mengalami kesulitan dalam menyimpan kalsium, yang berpotensi mempengaruhi aktivitas seluler yang bergantung pada kalsium, seperti kontraksi otot.",
+     "Penurunan produksi ATP yang signifikan terjadi, karena sel tidak dapat menghasilkan energi dengan efisien.",
+     "Gangguan dalam pengangkutan protein dan sintesis lipid menyebabkan berbagai proses seluler terganggu."
+    ]
+   },
+   "correct_answer": [
+    "Produksi protein terganggu, mengakibatkan sel tidak dapat melakukan fungsi-fungsi penting yang membutuhkan protein.",
+    "Sintesis lipid terhambat, sehingga kemampuan sel untuk memproduksi membran dan melakukan detoksifikasi berkurang.",
+    "Sel mengalami kesulitan dalam menyimpan kalsium, yang berpotensi mempengaruhi aktivitas seluler yang bergantung pada kalsium, seperti kontraksi otot.",
+    "Gangguan dalam pengangkutan protein dan sintesis lipid menyebabkan berbagai proses seluler terganggu."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "RE kasar (protein), RE halus (lipid, kalsium, detoksifikasi); ATP urusan mitokondria. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Berikut adalah grafik data banyaknya kasus penderita Covid-19 sejak Maret 2020 hingga Mei 2025. Selama pandemi dilaksanakan pemberian vaksin kepada masyarakat. Vaksin primer diberikan mulai tanggal 13 Januari 2021 dan Vaksin booster 1 diberikan mulai Januari 2022. Terjadi tren penurunan kasus Covid 19 setelah dilaksanakannya vaksinasi. Data ini menunjukkan pentingnya vaksinasi dalam menurunkan resiko terinfeksi virus korona.\n\n[gambar: @@26825_2a593e0140eaca5b9df5150ed09bbce9.png@@]\n\nBerdasarkan data dan pengetahuanmu tentang sistem imun, manakah pernyataan berikut yang logis dan didukung data tersebut?\n\nPilih semua jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Penurunan jumlah kasus setelah Januari 2022 menunjukkan bahwa booster memiliki dampak besar terhadap kekebalan seseorang.",
+     "Jika vaksin booster tidak diberikan, kemungkinan jumlah kasus tetap menurun karena vaksin primer sudah cukup efektif.",
+     "Vaksin primer dan booster bekerja sama membentuk kekebalan kolektif, sehingga menurunkan jumlah kasus secara bertahap.",
+     "Penurunan jumlah kasus terjadi secara alami karena vaksin primer menyebabkan virus tidak terlalu ganas.",
+     "Vaksin booster sudah efektif menurunkan jumlah kasus, namun perlu vaksin booster lanjutan untuk imunitas jangka panjang."
+    ]
+   },
+   "correct_answer": [
+    "Penurunan jumlah kasus setelah Januari 2022 menunjukkan bahwa booster memiliki dampak besar terhadap kekebalan seseorang.",
+    "Vaksin primer dan booster bekerja sama membentuk kekebalan kolektif, sehingga menurunkan jumlah kasus secara bertahap."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kasus turun setelah booster; vaksin primer dan booster bekerja sama. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Seorang perempuan mengalami gangguan kehamilan yang cukup serius. Setelah dilakukan pemeriksaan, dokter menyatakan bahwa zigot tidak berkembang di dalam rahim, melainkan di luar rongga rahim. Kondisi ini dikenal dengan kehamilan ektopik (hamil di luar kandungan).\n\nDari kasus tersebut, tentukan Benar atau Salah untuk setiap peryataan berikut mengenai penjelasan paling logis yang dapat mendukung diagnosis dokter terkait penyebab kehamilan ektopik tersebut!",
+   "options": {
+    "statements": [
+     "Pembuahan tetap terjadi di tuba falopi, namun gangguan pada silia tuba menyebabkan zigot gagal mencapai rahim.",
+     "Zigot yang tertanam di tuba falopi menunjukkan adanya masalah pada mekanisme transportasi embrio menuju rahim.",
+     "Sel telur dan sel sperma bertemu di vagina sehingga zigot tidak dapat menuju rahim dan berkembang di vagina."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Silia tuba dan transportasi embrio; pembuahan bukan di vagina. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Seorang petani jagung membeli benih jagung sebanyak 1 kg di toko pertanian. Harga benih jagung tersebut ternyata beberapa kali lipat lebih mahal dari harga jagung di pasaran. Karena alasan mahalnya benih jagung di toko pertanian, pada saat panen petani tersebut memilih jagung yang kualitasnya bagus untuk dijadikan benih. Tetangganya yang sudah pernah menanam jagung dari benih hasil panen sendiri memberikan nasehat agar tidak melakukan hal itu karena hasil panennya tidak akan bagus. Penasaran dengan ungkapan tetangganya, petani tersebut ingin membuktikan ucapan tetangganya.\n\nTentukan kegiatan yang Tepat Dilakukan atau Tidak Tepat Dilakukan oleh petani untuk membuktikan ucapan tetangganya!",
+   "options": {
+    "statements": [
+     "Menguji satu benih toko dan satu benih hasil panen di lahan yang sama, lalu membandingkan hasilnya.",
+     "Melakukan penanaman beberapa benih toko dan beberapa benih hasil panen di lahan yang sama, tetapi diberi pupuk yang berbeda, lalu membandingkan hasilnya.",
+     "Menanam beberapa benih toko dan beberapa benih hasil panen di lahan yang sama, diberi pupuk yang sama, kemudian membandingkan hasilnya."
+    ],
+    "answer_labels": [
+     "Tepat Dilakukan",
+     "Tidak Tepat Dilakukan"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Perlu banyak sampel dan variabel lain sama (pupuk sama). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang murid mengikuti lomba membuat produk pangan fermentasi di sekolah, yaitu membuat yogurt. Murid tersebut bertanggung jawab untuk memastikan proses produksi berjalan dengan baik. Salah satu tahap penting dalam pembuatan yogurt adalah penambahan bakteri.\n\nApa langkah pertama yang perlu dilakukan untuk memastikan bakteri yang digunakan dalam fermentasi berfungsi dengan optimal?",
+   "options": {
+    "choices": [
+     "Menambahkan bakteri ke dalam susu sebelum proses pasteurisasi dilakukan.",
+     "Meningkatkan jumlah bakteri dalam campuran untuk mempercepat proses produksi.",
+     "Menggunakan bakteri yang dapat mengurangi kandungan protein dalam yogurt.",
+     "Mencampur banyak jenis bakteri untuk menambah rasa yang lebih manis pada yogurt.",
+     "Memasukkan bakteri pada saat susu memiliki suhu 40-45°C sehingga bakteri aktif."
+    ]
+   },
+   "correct_answer": "Memasukkan bakteri pada saat susu memiliki suhu 40-45°C sehingga bakteri aktif.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bakteri ditambahkan pada suhu 40-45 derajat C. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang atlet mengalami kelelahan otot setelah latihan intensif. Pelatihnya menjelaskan bahwa sel-sel otot sedang mengalami peningkatan aktivitas metabolik untuk memenuhi kebutuhan energi. Salah satu mekanisme utama yang terjadi dalam sel otot tersebut adalah proses katabolisme.\n\nBerdasarkan situasi tersebut, proses manakah yang paling tepat dikategorikan sebagai katabolisme?",
+   "options": {
+    "choices": [
+     "Penyusunan protein baru untuk memperbaiki kerusakan otot akibat latihan berat.",
+     "Penggabungan molekul glukosa menjadi glikogen untuk penyimpanan energi di otot.",
+     "Pemecahan glukosa menjadi asam piruvat untuk menghasilkan energi cepat.",
+     "Pembentukan lemak dari gliserol dan asam lemak untuk penyimpanan cadangan energi.",
+     "Sintesis ATP dari ADP dan fosfat sebagai hasil akhir reaksi metabolisme energi."
+    ]
+   },
+   "correct_answer": "Pemecahan glukosa menjadi asam piruvat untuk menghasilkan energi cepat.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Katabolisme: glukosa menjadi asam piruvat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Setelah berlari selama 30 menit tanpa henti, seorang murid merasa nafasnya menjadi lebih cepat dan dalam. Hal ini terjadi karena tubuhnya membutuhkan lebih banyak oksigen dan harus membuang karbon dioksida lebih cepat.\n\nUntuk membantu tubuh kembali ke kondisi normal dan mendukung proses pernapasan yang optimal, aktivitas apa saja yang sebaiknya dilakukan oleh pelari dalam situasi tersebut?\n\nTentukan Benar atau Salah pada setiap pernyataan berikut terkait aktivitas yang sebaiknya dilakukan pelari!",
+   "options": {
+    "statements": [
+     "Melakukan pendinginan dengan berjalan perlahan untuk menormalkan laju pernapasan.",
+     "Mengatur napas dengan teknik pernapasan dalam (deep breathing) secara perlahan.",
+     "Langsung duduk atau berbaring tanpa bergerak agar tubuh cepat beristirahat."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pendinginan dan napas dalam, bukan langsung diam. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Berdasarkan survei Ikatan Dokter Anak Indonesia, terjadi peningkatan kasus kerusakan ginjal pada anak usia 12-18 tahun di sepanjang tahun 2024. Penderita kerusakan ginjal yang parah perlu dibantu dengan cuci darah. Seorang murid bertanya, “Mengapa ginjalnya yang rusak, tetapi darahnya yang “dicuci?”.\n\nApa penjelasan ilmiah secara fisiologis yang paling tepat untuk menjawab pertanyaan murid tersebut?\n\nPilihlah jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Kerusakan ginjal mengganggu sirkulasi darah dan kemampuan sel darah merah dalam mengikat oksigen.",
+     "Ketika ginjal tidak berfungsi dengan baik, darah menjadi kotor karena adanya sel-sel darah yang mati.",
+     "Kegagalan ginjal dalam menyaring zat sisa pencernaan memungkinkan limbah tersebut masuk ke dalam pembuluh darah.",
+     "Terganggunya fungsi ginjal menyebabkan sisa metabolisme tidak dapat tersaring dan terbuang dalam urin.",
+     "Karena ginjal tidak mampu menyaring darah, maka zat-zat sisa seperti urea dan kreatinin tetap berada dalam darah."
+    ]
+   },
+   "correct_answer": [
+    "Terganggunya fungsi ginjal menyebabkan sisa metabolisme tidak dapat tersaring dan terbuang dalam urin.",
+    "Karena ginjal tidak mampu menyaring darah, maka zat-zat sisa seperti urea dan kreatinin tetap berada dalam darah."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Zat sisa metabolisme (urea, kreatinin) tertahan di darah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang anak merasa kesal karena kolam ikan hias di halaman rumahnya sering ada kecebong. Untuk menjaga agar katak tidak lagi bertelur di kolam ikan hiasnya, anak tersebut memindahkan katak ke selokan di belakang rumahnya. Sekalipun dia sudah sering memindahkan katak dari kolam, akan tetapi hampir setiap menjelang malam ada katak yang bernyanyi di tepi kolam. Hari ini, anak itu melakukan sesuatu yang belum pernah dilakukannya. Sebelum memindahkan katak dia menandai katak-katak tersebut dengan angka-angka.\n\nPertanyaan apa yang menurut kalian ingin diketahui anak tersebut?",
+   "options": {
+    "choices": [
+     "Siapakah yang datang ke kolam itu, katak jantan ataukah betina?",
+     "Katak manakah yang pertama kali datang ke arah kolam itu?",
+     "Apakah katak yang datang ke kolam itu adalah yang pernah dipindah?",
+     "Dengan cara apakah katak-katak itu datang menuju kolam?",
+     "Mengapa selalu ada katak yang datang ke kolam setiap waktu?"
+    ]
+   },
+   "correct_answer": "Apakah katak yang datang ke kolam itu adalah yang pernah dipindah?",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Katak ditandai untuk tahu apakah yang kembali yang pernah dipindah. [Kunci buatan Claude.]"
+  }
+ ]
+}

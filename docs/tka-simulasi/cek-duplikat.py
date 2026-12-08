@@ -5,7 +5,7 @@ slug = sys.argv[1]; akar = os.getcwd(); base = os.path.join(akar, 'docs/tka-simu
 d = json.load(open(f'{base}/mentah/simulasi2-{slug}.json')); os.makedirs(f'{base}/paket/{slug}', exist_ok=True)
 kunci = {}
 for s in d['soal']:
-    h = s['html']; i = h.find('isi-soal'); kanan = h[i:]; tb = kanan.find('<table')
+    h = s['html']; i = h.find('isi-soal'); kanan = h[i:]; fi = kanan.find('<input'); tb = kanan.rfind('<table', 0, fi) if fi > 0 else kanan.find('<table')
     tab = kanan[tb:] if tb > 0 else ''; baris = re.findall(r'<tr[^>]*>(.*?)</tr>', tab, re.S)
     if baris and 'name="pkk_"' in tab or (baris and 'name="pkk_' in tab): kunci[str(s['no'])] = [[True] * (len(baris) - 1), 0, 'sementara']
     else:
