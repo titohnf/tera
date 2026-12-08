@@ -1,0 +1,621 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Matematika SD Kelas 6 (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "$120\\% \\, -\\, 3\\, +\\, 2\\, \\times \\, 0,75\\, +\\, \\frac {2} {3}\\, =\\, ....$",
+   "options": {
+    "choices": [
+     "$\\frac {11} {30}$",
+     "$\\frac {49} {60}$",
+     "$\\frac {31} {30}$",
+     "$\\frac {98} {60}$"
+    ]
+   },
+   "correct_answer": "$\\frac {11} {30}$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "1,2-3+1,5+2/3 = 11/30. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Menjelang tahun ajaran baru, Toko Buku Ceria memberikan diskon 10% untuk semua jenis buku. Diketahui harga buku gambar adalah $\\frac {1} {2}$ dari harga buku komik. Harga buku tulis adalah 0,75 kali harga buku komik. Diketahui harga buku komik adalah Rp24.000,00.\n\n[pertanyaan]\n\nHarga buku gambar dan buku tulis setelah dikenakan diskon adalah ....",
+   "options": {
+    "choices": [
+     "Rp18.000,00",
+     "Rp24.000,00",
+     "Rp27.000,00",
+     "Rp30.000,00"
+    ]
+   },
+   "correct_answer": "Rp27.000,00",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar 12.000 + tulis 18.000 = 30.000; diskon 10% menjadi 27.000. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Pak Bondan seorang penjual susu kedelai. Suatu hari, Pak Bondan memproduksi susu kedelai sebanyak 7 wadah yang masing-masing berisi $6\\frac {1} {4}$ liter susu kedelai. Seluruh hasil produksi tersebut akan dituangkan ke dalam 50 botol besar dengan isi yang sama banyak dan ke dalam 15 botol kecil dengan isi setiap botolnya adalah setengah botol besar.\n\n[pertanyaan]\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut tentang hasil produksi susu kedelai Pak Bondan!",
+   "options": {
+    "statements": [
+     "Pada hari itu Pak Bondan memproduksi $43\\frac {3} {4}$liter susu kedelai.",
+     "Setiap botol besar diisi susu kedelai sebanyak $\\frac {35} {46}$liter.",
+     "Total susu kedelai yang dikemas dalam botol kecil adalah $\\frac {525} {46}$liter."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "43,75 L; tiap botol besar 35/46 L; botol kecil 525/92 L, bukan 525/46. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Mae bermain ular tangga menggunakan sebuah dadu. Diketahui bahwa jumlah titik pada setiap dua sisi berlawanan pada dadu adalah sama. Pada saat giliran Mae bermain, Mae melempar dadunya. Berikut adalah dadu hasil lemparan Mae.\n\n[gambar: @@31032_21c6872fb18c70275887eb7b88754365.png@@]\n\n[pertanyaan]\n\nPada dadu tersebut, banyak titik yang ada di sisi bawah adalah ….",
+   "options": {
+    "choices": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct_answer": "3",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sisi atas 4, jadi bawah 3 (pasangan berjumlah 7; sisi 1 dan 2 terlihat). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Setiap bulan Ramadan, SD Harapan mengadakan bakti sosial. Mereka membagi sembako yang berisi 3 kg beras, dua bungkus gula pasir dengan berat masing-masing kemasan 5 hg, dan lima bungkus mi instan dengan berat per bungkus 85 g.\n\n[pertanyaan]\n\nPilihlah pernyataan yang benar sesuai dengan informasi tersebut! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Total berat semua isi paket adalah 4.425 gram.",
+     "Berat mi instan dalam paket tersebut lebih dari 0,5 kilogram.",
+     "Satu kemasan gula pasir lebih berat dibandingkan seluruh mi instan."
+    ]
+   },
+   "correct_answer": [
+    "Total berat semua isi paket adalah 4.425 gram.",
+    "Satu kemasan gula pasir lebih berat dibandingkan seluruh mi instan."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Total 4.425 g; mi 425 g (<0,5 kg); gula 500 g > mi 425 g. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "SD Harapan baru saja meresmikan ruang perpustakaan untuk siswa. Bu Anita sedang mendata banyak siswa yang berkunjung ke perpustakaan tersebut pada lima hari pertama sejak diresmikan. Diagram berikut menggambarkan data yang diperoleh Bu Anita.\n\nData Pengunjung Perpustakaan SD Harapan\n[gambar: @@73109_ffe98e27da69e4bb210706baa1ce06e6.png@@]\n\n[pertanyaan]\n\nDeskripsi apakah yang tepat tentang data pada diagram tersebut?\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Banyak siswa yang mengunjungi perpustakaan pada hari Senin hanya $\\frac {3} {4}$dari pengunjung pada hari Rabu.",
+     "Total siswa pengunjung perpustakaan mulai dari hari Senin hingga hari Jumat adalah 100.",
+     "Perbedaan banyak pengunjung harian dengan hari sebelumnya tidak lebih dari 5 orang."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Data 15,18,20,24,20; total 97; selisih harian maks 4. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "SD Mutiara mengadakan program pekan literasi. Selama pekan literasi, para siswa ditugaskan untuk mencatat jumlah buku yang mereka baca di rumah. Rina, Dika, dan Siti mencatat buku yang mereka baca dalam bentuk piktogram seperti pada gambar berikut.\n\nPiktogram Data Jumlah Buku yang Dibaca\n[gambar: @@87885_83f732c2be712123bf3e202b2c7cfec5.png@@]\n\n[pertanyaan]\n\nBerdasarkan informasi dari piktogram tersebut, tentukan Benar atau Salah untuk setiap pernyataan berikut terkait jumlah buku yang dibaca oleh Rina, Dika, dan Siti!",
+   "options": {
+    "statements": [
+     "Rina membaca sepuluh buku.",
+     "Dika membaca buku lebih sedikit daripada Rina.",
+     "Siti membaca tiga buku."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Rina 10, Dika 8, Siti 6 buku (1 gambar = 2 buku). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pak Bakri mempunyai lahan seluas 3,5 hektar. Pada lahan tersebut, $\\frac {1} {5}$ bagiannya akan ditanami cabai merah, $\\frac {1} {3}$ bagiannya akan ditanami tomat, dan sisanya akan ditanami daun bawang.\n\n[pertanyaan]\n\nBerapakah luas lahan yang akan ditanami tomat dan daun bawang?",
+   "options": {
+    "choices": [
+     "1,63 hektar.",
+     "1,87 hektar.",
+     "2,33 hektar.",
+     "2,80 hektar."
+    ]
+   },
+   "correct_answer": "2,80 hektar.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "3,5 x (1-1/5) = 2,8 hektar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah bak berbentuk kubus memiliki volume sebesar $9\\, {m}^{3}$^ Bak tersebut akan diubah menjadi sebuah balok dengan panjangnya 2 kali dari ukuran bak sebelumnya, lebarnya $\\frac {1} {2}$ dari ukuran bak sebelumnya, dan tingginya sama dengan ukuran bak sebelumnya.\n\n[pertanyaan]\n\nVolume dari bak yang baru adalah ….",
+   "options": {
+    "choices": [
+     "4,5 m^3",
+     "9 m^3",
+     "18 m^3",
+     "22,5 m^3"
+    ]
+   },
+   "correct_answer": "9 m^3",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "s x s x s = 9; balok 2s x s/2 x s = s^3 = 9. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pak Bayu dan keluarganya tinggal di Kota Yogyakarta dan berencana untuk liburan ke Semarang. Diketahui jarak Yogyakarta-Semarang 140 km dan kecepatan rata-rata mobil Pak Bayu 80 km/jam. Pak Bayu dan keluarga berangkat dari rumah pukul 06.00.\n\n[pertanyaan]\n\nApabila di tengah perjalanan mereka berhenti selama 15 menit untuk membeli oleh-oleh, pukul berapakah Pak Bayu dan keluarga tiba di Semarang?",
+   "options": {
+    "choices": [
+     "07.45",
+     "08.00",
+     "08.45",
+     "09.00"
+    ]
+   },
+   "correct_answer": "08.00",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "140/80 = 1 jam 45 menit + 15 menit = 2 jam; tiba 08.00. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Lala berulang tahun setiap tanggal 14 Juni. Dia akan berusia 13 tahun pada bulan Juni tahun ini. Sekarang tanggal 30 April.\n\n[pertanyaan]\n\nBerdasarakan informasi tersebut, tentukan Benar atau Salah untuk setiap pernyataan berikut terkait ulang tahun Lala!",
+   "options": {
+    "statements": [
+     "Lala harus menunggu 45 hari lagi untuk merayakan ulang tahunnya.",
+     "Lala harus menunggu enam minggu dan tiga hari lagi untuk merayakan ulang tahunnya.",
+     "Lala harus menunggu dua bulan untuk merayakan ulang tahunnya."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "30 April ke 14 Juni = 45 hari = 6 minggu 3 hari, bukan 2 bulan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Ibu pergi ke pasar membeli 3 kg buah. Di dalam keranjang belanja ibu, terdapat dua buah alpukat mentega dengan berat 1,25 kg dan sisanya adalah tujuh buah mangga kweni.\n\n[pertanyaan]\n\nBerat satu buah mangga kweni adalah ….",
+   "options": {
+    "choices": [
+     "0,2 kg",
+     "0,25 kg",
+     "0,3 kg",
+     "0,35 kg"
+    ]
+   },
+   "correct_answer": "0,25 kg",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "(3-1,25)/7 = 0,25 kg. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Seorang petani memiliki tangki berisi air sebanyak 0,8 hektoliter. Air tersebut akan ditampung ke dalam bak penampungan yang nantinya akan digunakan untuk menyiram tanaman cabai. Bak penampungan dapat menampung 20 liter air.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Air di dalam tangki tersebut adalah 80 liter.",
+     "Petani dapat mengisi bak penampungan sebanyak lima kali hingga tangki kosong.",
+     "Jika satu baris tanaman cabai membutuhkan $40\\, dl$ air, sepuluh baris tanaman cabai dapat membuat volume air dalam tangki berkurang setengahnya."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "0,8 hl = 80 L; 80/20 = 4 kali; 10 baris x 4 L = 40 L = setengah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Bu Guru menugaskan Doni untuk membawa sebuah kotak yang dapat menampung 64 kubus satuan. Kubus satuan adalah kubus yang mempunyai rusuk 1 cm. Di rumah, Doni memiliki beberapa macam kotak dengan berbagai ukuran.\n\n[pertanyaan]\n\nDi antara pilihan berikut, kotak mana sajakah yang harus dibawa oleh Doni? Pilihlah jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Kotak berukuran 8 cm × 2 cm × 4 cm",
+     "Kotak berukuran 4 cm × 4 cm × 4 cm",
+     "Kotak berukuran 4 cm × 3 cm × 5 cm"
+    ]
+   },
+   "correct_answer": [
+    "Kotak berukuran 8 cm × 2 cm × 4 cm",
+    "Kotak berukuran 4 cm × 4 cm × 4 cm"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Volume 64: 8x2x4 dan 4x4x4. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Nisa sedang mengunjungi kebun binatang. Dia ingin melihat Capybara yang letaknya di bagian timur kebun binatang. Setelah Nisa melewati gerbang kebun binatang, dia melihat papan petunjuk jalan sebagai berikut.\n\n[gambar: @@37419_54c7662ad3efb88986fc7df6c96fc96f.png@@]\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Jarak kandang Zebra adalah 6.000 mm.",
+     "Jarak kandang Capybara dan Kanguru adalah 1.500 cm.",
+     "Jika Nisa melihat Jerapah, kemudian dia ingin melihat Kanguru, maka Nisa harus berjalan sejauh 0,11 km."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Zebra 60 m = 60.000 mm; Capybara-Kanguru 15 m = 1.500 cm; Jerapah ke Kanguru 75+35 = 110 m = 0,11 km (arah berlawanan). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dio sedang membantu ayah memotong batang rotan untuk dijadikan stik pewangi ruangan. Ayah mempunyai batang rotan dengan panjang 320 cm. Ayah ingin membuat stik pewangi ruangan sebanyak mungkin dengan panjang stik masing-masing 15 cm.\n\n[pertanyaan]\n\nSisa batang rotan yang tidak terpakai untuk membuat stik pewangi ruangan adalah sepanjang ….",
+   "options": {
+    "choices": [
+     "4 cm",
+     "5 cm",
+     "6 cm",
+     "7 cm"
+    ]
+   },
+   "correct_answer": "5 cm",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "320 = 21 x 15 + 5. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Murid-murid SD Cerdas, SD Pelita, dan SD Mentari melakukan kegiatan olahraga di lapangan bola yang sama. Jadwal mereka melakukan kegiatan olahraga tidak sama. Murid-murid SD Cerdas melakukan kegiatan olahraga setiap 2 minggu sekali. Murid-murid SD Pelita melakukan kegiatan olahraga setiap 3 minggu sekali. Murid-murid SD Mentari melakukan kegiatan olahraga setiap 4 minggu sekali. Hari ini ketiga SD tersebut melakukan kegiatan olahraga secara bersamaan.\n\n[pertanyaan]\n\nSetiap periode waktu berapakah murid ketiga SD tersebut akan bertemu dalam kegiatan olahraga di lapangan?",
+   "options": {
+    "choices": [
+     "4 minggu",
+     "6 minggu",
+     "12 minggu",
+     "18 minggu"
+    ]
+   },
+   "correct_answer": "12 minggu",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "KPK 2, 3, 4 = 12 minggu. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Misal $a\\, =\\, 5\\, -\\, \\frac {7} {2}$ dan $b\\, =\\, \\frac {3} {4}\\, -\\, \\frac {1} {2}$.\n\n[pertanyaan]\n\nMaka $a\\, -\\, 2b\\, =$.....",
+   "options": {
+    "choices": [
+     "1",
+     "$1\\frac {1} {4}$",
+     "2",
+     "$2\\frac {1} {4}$"
+    ]
+   },
+   "correct_answer": "1",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "a = 3/2, b = 1/4; a-2b = 1. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Desti mendapatkan hadiah satu loyang kue pada hari ulang tahunnya. Desti memotong kuenya menjadi beberapa bagian seperti yang terlihat pada gambar. Beberapa potong kue berwarna cokelat dan beberapa potong lainnya berwarna kuning.\n\n[gambar: @@57566_d25eb3d15a9695272348b45136457c91.png@@]\n\n[pertanyaan]\n\nBerapa bagiankah kue yang berwarna cokelat dari keseluruhan kue?",
+   "options": {
+    "choices": [
+     "$\\frac {1} {8}$",
+     "$\\frac {1} {4}$",
+     "$\\frac {1} {2}$",
+     "$\\frac {3} {4}$"
+    ]
+   },
+   "correct_answer": "$\\frac {1} {4}$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dua potong cokelat dari delapan = 1/4. PERIKSA: jumlah potongan dihitung dari gambar kecil. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pak Boni memiliki sebidang tanah berbentuk bangun sebagai berikut.\n\n[gambar: @@78224_c29fd511941563a631fbb6470eb5facb.png@@]\n\n[pertanyaan]\n\nBerapakah keliling bidang tanah Pak Boni?",
+   "options": {
+    "choices": [
+     "58 m",
+     "68 m",
+     "72 m",
+     "96 m"
+    ]
+   },
+   "correct_answer": "68 m",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sisi: 8+6+6+10+8+22+8 = 68 m (miring 10 dari segitiga 6-8-10). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Untuk meningkatkan minat membaca siswa, perpustakaan di SD Cahaya mengadakan kegiatan “Ayo Membaca Buku” untuk murid kelas 6. Jumlah peserta dari Kelas A sebanyak 28 siswa, dari Kelas B sebanyak 36 siswa, dan dari Kelas C sebanyak 32 siswa. Setiap siswa akan mendapatkan 3 buah buku bacaan.\n\n[pertanyaan]\n\nJika 1 dus berisi 24 buku, berapa dus buku yang dibutuhkan untuk kegiatan tersebut?",
+   "options": {
+    "choices": [
+     "8 dus",
+     "10 dus",
+     "12 dus",
+     "24 dus"
+    ]
+   },
+   "correct_answer": "12 dus",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "(28+36+32) x 3 = 288 buku; 288/24 = 12 dus. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pada hari Sabtu, Andi, Beni, Citra, dan Dika mengikuti kegiatan “Lari Sehat” di lapangan desa. Mereka semua menargetkan untuk menyelesaikan jarak lari yang sama, yaitu 10 km. Hingga pukul 08.00, diperoleh data sebagai berikut.\n\nAndi telah menempuh 0,4 bagian dari total jarak.\n\nBeni telah menempuh 60% dari total jarak.\n\nCitra telah menempuh $\\frac {1} {3}$ bagian dari total jarak.\n\nDika telah menempuh 5,5 km dari total jarak.\n\n[pertanyaan]\n\nSiapakah yang telah menempuh jarak lari sebesar $\\frac {3} {5}$ dari total jarak?",
+   "options": {
+    "choices": [
+     "Andi",
+     "Beni",
+     "Citra",
+     "Dika"
+    ]
+   },
+   "correct_answer": "Beni",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "3/5 = 60% = Beni. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah bangun datar memiliki sifat-sifat sebagai berikut:\n\nKeempat sisinya sama panjang.\n\nMemiliki dua pasang sisi sejajar.\n\nDiagonal-diagonalnya saling berpotongan tegak lurus.\n\nSudut-sudut yang berhadapan sama besar.\n\n[pertanyaan]\n\nBerdasarkan sifat-sifat di atas, apakah nama bangun datar tersebut?",
+   "options": {
+    "choices": [
+     "Persegi",
+     "Persegi panjang",
+     "Belah ketupat",
+     "Layang-layang"
+    ]
+   },
+   "correct_answer": "Belah ketupat",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Belah ketupat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pada hari Minggu, Rani mengikuti kegiatan belajar menari di sanggar seni.\n\nRani berangkat dari rumah pukul 07.25.\n\nPerjalanan menuju sanggar memerlukan waktu 45 menit.\n\nKegiatan belajar menari berlangsung selama 1 jam 35 menit.\n\nSetelah kegiatan selesai, Rani beristirahat di sanggar selama 20 menit sebelum pulang.\n\n[pertanyaan]\n\nPukul berapakah Rani meninggalkan sanggar untuk pulang?",
+   "options": {
+    "choices": [
+     "09.45",
+     "10.00",
+     "10.05",
+     "10.25"
+    ]
+   },
+   "correct_answer": "10.05",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "07.25+45 menit = 08.10; +1 j 35 = 09.45; +20 menit = 10.05. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "TAMAN KOTA\n\nTaman kota merupakan salah satu fasilitas hiburan yang sangat bermanfaat bagi warga sekitar. Di taman terdapat banyak pohon sehingga terasa sejuk dan segar. Berikut merupakan salah satu desain denah taman kota.\n\n[gambar: @@80459_1aeca2f53d435aef3287227b2ace6a8f.png@@]\n\n[pertanyaan]\n\nPerhatikan tempat parkir mobil di taman kota. Lebar jalan yang disediakan untuk parkir satu mobil adalah 2 meter. Satu mobil baru saja keluar dari parkiran. Berapa mobil lagi yang dapat diparkir di area tersebut sekarang?",
+   "options": {
+    "choices": [
+     "9",
+     "10",
+     "12",
+     "14"
+    ]
+   },
+   "correct_answer": "10",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Panjang 4+24 = 28 m, muat 14 mobil; 5 terlihat, satu keluar = 4; sisa 10. PERIKSA: tafsir jumlah mobil. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "TAMAN KOTA\n\nTaman kota merupakan salah satu fasilitas hiburan yang sangat bermanfaat bagi warga sekitar. Di taman terdapat banyak pohon sehingga terasa sejuk dan segar. Berikut merupakan salah satu desain denah taman kota.\n\n[gambar: @@80459_1aeca2f53d435aef3287227b2ace6a8f.png@@]\n\n[pertanyaan]\n\nLahan parkir motor ada di sekitar taman. Parkiran yang tersedia cukup luas.\nSatu motor membutuhkan lahan parkir seluas 2 .\nPada pukul 13.00, terdapat 12 motor yang memasuki area parkir dan dapat terparkir dengan rapi di lahan parkir.\nTernyata lahan parkir dapat menampung 1 motor lagi.\nTentukan Benar atau Salah pernyataan berikut terkait tempat parkir motor pada siang itu!",
+   "options": {
+    "statements": [
+     "Terdapat 4 motor yang sudah keluar dari lahan parkir sebelum pukul 13.00.",
+     "Sebelum 12 motor memasuki lahan parkir, lahan parkir sudah terisi oleh 8 motor.",
+     "Pada pukul 13.00 lahan parkir terisi oleh 20 motor."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kapasitas 40 m2/2 = 20 motor; sisa 1 berarti 19 terisi, sebelumnya 7. A tak dapat dibenarkan. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "HOBI MEMBACA BUKU\n\nDanu, Antok, dan Caca hobi membaca buku. Setiap minggu mereka akan membaca satu dari tiga buku berikut. Buku yang dibaca setiap anak berbeda-beda setiap minggunya.\n\n[gambar: @@49905_24dc4275ae08272b98043803422e1e21.png@@]\n\nPada minggu pertama, Danu membaca buku biru, Antok membaca buku hijau, dan Caca membaca buku merah. Setiap hari Kamis, mereka membandingkan banyak halaman yang sudah dibaca. Berikut ini gambar yang menginformasikan banyak bagian buku yang sudah dibaca oleh Danu, Antok, dan Caca sampai hari Kamis minggu pertama.\n\n[gambar: @@49905_1ca23a31881d89b31cbc417cdbadcb74.png@@]\n\n[pertanyaan]\n\nBerapa persen dari seluruh halaman buku yang sudah selesai dibaca oleh Caca?",
+   "options": {
+    "choices": [
+     "34%",
+     "50%",
+     "66%",
+     "75%"
+    ]
+   },
+   "correct_answer": "75%",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Caca membaca buku merah, 3/4 = 75%. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "HOBI MEMBACA BUKU\n\nDanu, Antok, dan Caca hobi membaca buku. Setiap minggu mereka akan membaca satu dari tiga buku berikut. Buku yang dibaca setiap anak berbeda-beda setiap minggunya.\n\n[gambar: @@49905_24dc4275ae08272b98043803422e1e21.png@@]\n\nPada minggu pertama, Danu membaca buku biru, Antok membaca buku hijau, dan Caca membaca buku merah. Setiap hari Kamis, mereka membandingkan banyak halaman yang sudah dibaca. Berikut ini gambar yang menginformasikan banyak bagian buku yang sudah dibaca oleh Danu, Antok, dan Caca sampai hari Kamis minggu pertama.\n\n[gambar: @@49905_1ca23a31881d89b31cbc417cdbadcb74.png@@]\n\n[pertanyaan]\n\nBerdasarkan informasi mengenai jumlah halaman buku dan banyak bagian buku yang sudah dibaca oleh Danu, Antok, dan Caca di minggu pertama, tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Danu sudah membaca 219 halaman.",
+     "Antok sudah membaca 170 halaman.",
+     "Caca sudah membaca 287 halaman."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "329x2/3 = 219,3; 340x50% = 170; 382x3/4 = 286,5 (dibulatkan 287). PERIKSA: pembulatan. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "LEMAK SEHAT UNTUK ANAK\n\nTahukah kamu bahwa lemak dan protein merupakan nutrisi penting untuk tubuh? Kebutuhan lemak dan protein harus terpenuhi agar kesehatan tubuh terjaga. Lemak dan protein sangat mudah ditemukan bahkan dalam satu jenis makanan, lho. Berikut ini informasi tentang makanan yang mengandung lemak dan protein.\n\n[gambar: @@96825_d0bc22f34a2bf781213209f6050af649.png@@]\n\n[pertanyaan]\n\nAnak berusia 10 - 12 tahun membutuhkan protein paling sedikit 55 gram dalam sehari. Jika disediakan makanan berikut dengan berat masing-masing 250 gram, tentukanlah makanan yang dapat memenuhi kebutuhan protein harian mereka! Pilihlah jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Daging sapi",
+     "Telur ayam",
+     "Ikan"
+    ]
+   },
+   "correct_answer": [
+    "Daging sapi",
+    "Ikan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sapi 26x2,5 = 65 g; ikan 22x2,5 = 55 g; telur 32,5 g. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "LEMAK SEHAT UNTUK ANAK\n\nTahukah kamu bahwa lemak dan protein merupakan nutrisi penting untuk tubuh? Kebutuhan lemak dan protein harus terpenuhi agar kesehatan tubuh terjaga. Lemak dan protein sangat mudah ditemukan bahkan dalam satu jenis makanan, lho. Berikut ini informasi tentang makanan yang mengandung lemak dan protein.\n\n[gambar: @@96825_d0bc22f34a2bf781213209f6050af649.png@@]\n\n[pertanyaan]\n\nMenurut Kementerian Kesehatan RI, ibu hamil harus mengonsumsi lebih banyak makanan yang mengandung protein dan lemak. Hal ini disarankan agar memastikan jaringan dan organ bayi dapat tumbuh dengan baik. Ibu hamil perlu mengonsumsi 70 hingga 100 gram protein setiap hari, sedangkan lemak dapat dikonsumsi sebanyak 62 hingga 67 gram dalam sehari.\nSuatu hari, seorang ibu hamil mencatat banyak lemak dan protein yang dikonsumsi sebagai berikut.\n\n[gambar: @@07803_76fb3de6685e5624d4054fc9bdd5d69e.png@@]\nBerdasarkan informasi tersebut, tentukanlah Benar atau Salah pernyataan berikut mengenai kebutuhan lemak dan protein seorang ibu hamil jika menambah konsumsi makanan!",
+   "options": {
+    "statements": [
+     "Ibu hamil dapat menambah konsumsi 50 gram ikan untuk memenuhi kebutuhan protein.",
+     "Ibu hamil dapat menambah konsumsi 50 gram keju untuk memenuhi kebutuhan lemak.",
+     "Ibu hamil dapat menambah konsumsi 50 gram daging sapi untuk memenuhi kebutuhan protein."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Protein 58: +ikan 11 = 69 (<70), +sapi 13 = 71; lemak 46 +keju 16,5 = 62,5. PERIKSA: nilai batang dibaca dari gambar. [Kunci buatan Claude; PERIKSA.]"
+  }
+ ]
+}

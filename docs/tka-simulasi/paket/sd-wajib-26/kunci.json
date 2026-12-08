@@ -1,0 +1,201 @@
+{
+ "judul": "Try Out TKA Matematika SD Kelas 6 (Simulasi Paket 1)",
+ "deskripsi": "Try out Matematika untuk kelas 6 SD: 30 soal contoh dari Simulasi TKA Pusmendik (Paket 1) tentang pecahan, persen, satuan, volume, waktu, KPK, bangun datar, diagram, dan data (pilihan ganda, pilihan ganda kompleks, dan tabel pernyataan).",
+ "kunci": {
+  "1": [
+   0,
+   0,
+   "1,2-3+1,5+2/3 = 11/30."
+  ],
+  "2": [
+   2,
+   0,
+   "Gambar 12.000 + tulis 18.000 = 30.000; diskon 10% menjadi 27.000."
+  ],
+  "3": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "43,75 L; tiap botol besar 35/46 L; botol kecil 525/92 L, bukan 525/46."
+  ],
+  "4": [
+   1,
+   0,
+   "Sisi atas 4, jadi bawah 3 (pasangan berjumlah 7; sisi 1 dan 2 terlihat)."
+  ],
+  "5": [
+   [
+    0,
+    2
+   ],
+   0,
+   "Total 4.425 g; mi 425 g (<0,5 kg); gula 500 g > mi 425 g."
+  ],
+  "6": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Data 15,18,20,24,20; total 97; selisih harian maks 4."
+  ],
+  "7": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Rina 10, Dika 8, Siti 6 buku (1 gambar = 2 buku)."
+  ],
+  "8": [
+   3,
+   0,
+   "3,5 x (1-1/5) = 2,8 hektar."
+  ],
+  "9": [
+   1,
+   0,
+   "s x s x s = 9; balok 2s x s/2 x s = s^3 = 9."
+  ],
+  "10": [
+   1,
+   0,
+   "140/80 = 1 jam 45 menit + 15 menit = 2 jam; tiba 08.00."
+  ],
+  "11": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "30 April ke 14 Juni = 45 hari = 6 minggu 3 hari, bukan 2 bulan."
+  ],
+  "12": [
+   1,
+   0,
+   "(3-1,25)/7 = 0,25 kg."
+  ],
+  "13": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "0,8 hl = 80 L; 80/20 = 4 kali; 10 baris x 4 L = 40 L = setengah."
+  ],
+  "14": [
+   [
+    0,
+    1
+   ],
+   0,
+   "Volume 64: 8x2x4 dan 4x4x4."
+  ],
+  "15": [
+   [
+    false,
+    true,
+    true
+   ],
+   0,
+   "Zebra 60 m = 60.000 mm; Capybara-Kanguru 15 m = 1.500 cm; Jerapah ke Kanguru 75+35 = 110 m = 0,11 km (arah berlawanan)."
+  ],
+  "16": [
+   1,
+   0,
+   "320 = 21 x 15 + 5."
+  ],
+  "17": [
+   2,
+   0,
+   "KPK 2, 3, 4 = 12 minggu."
+  ],
+  "18": [
+   0,
+   0,
+   "a = 3/2, b = 1/4; a-2b = 1."
+  ],
+  "19": [
+   1,
+   1,
+   "Dua potong cokelat dari delapan = 1/4. PERIKSA: jumlah potongan dihitung dari gambar kecil."
+  ],
+  "20": [
+   1,
+   0,
+   "Sisi: 8+6+6+10+8+22+8 = 68 m (miring 10 dari segitiga 6-8-10)."
+  ],
+  "21": [
+   2,
+   0,
+   "(28+36+32) x 3 = 288 buku; 288/24 = 12 dus."
+  ],
+  "22": [
+   1,
+   0,
+   "3/5 = 60% = Beni."
+  ],
+  "23": [
+   2,
+   0,
+   "Belah ketupat."
+  ],
+  "24": [
+   2,
+   0,
+   "07.25+45 menit = 08.10; +1 j 35 = 09.45; +20 menit = 10.05."
+  ],
+  "25": [
+   1,
+   1,
+   "Panjang 4+24 = 28 m, muat 14 mobil; 5 terlihat, satu keluar = 4; sisa 10. PERIKSA: tafsir jumlah mobil."
+  ],
+  "26": [
+   [
+    false,
+    false,
+    false
+   ],
+   1,
+   "Kapasitas 40 m2/2 = 20 motor; sisa 1 berarti 19 terisi, sebelumnya 7. A tak dapat dibenarkan. PERIKSA."
+  ],
+  "27": [
+   3,
+   0,
+   "Caca membaca buku merah, 3/4 = 75%."
+  ],
+  "28": [
+   [
+    true,
+    true,
+    true
+   ],
+   1,
+   "329x2/3 = 219,3; 340x50% = 170; 382x3/4 = 286,5 (dibulatkan 287). PERIKSA: pembulatan."
+  ],
+  "29": [
+   [
+    0,
+    2
+   ],
+   0,
+   "Sapi 26x2,5 = 65 g; ikan 22x2,5 = 55 g; telur 32,5 g."
+  ],
+  "30": [
+   [
+    false,
+    true,
+    true
+   ],
+   1,
+   "Protein 58: +ikan 11 = 69 (<70), +sapi 13 = 71; lemak 46 +keju 16,5 = 62,5. PERIKSA: nilai batang dibaca dari gambar."
+  ]
+ }
+}

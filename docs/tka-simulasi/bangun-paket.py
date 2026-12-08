@@ -57,7 +57,7 @@ for s in data['soal']:
         for r in baris:
             cel = re.findall(r'<td[^>]*>(.*?)</td>', r, re.S)
             if cel: pil.append(teks(cel[-1]))
-        assert len(pil) >= 4 and len(set(pil)) == len(pil), (n, pil)
+        assert len(pil) >= 3 and len(set(pil)) == len(pil), (n, pil)
         opt = {'choices': pil}
         if isinstance(jawab, list): tipe = 'mcq_multi'; benar = [pil[j] for j in jawab]; jw = benar
         else: tipe = 'mcq_single'; benar = pil[jawab]; jw = benar
