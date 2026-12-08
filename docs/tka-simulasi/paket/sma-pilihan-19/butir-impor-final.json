@@ -1,0 +1,209 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Bahasa Jepang SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "リカ : けんたさん、まいあさ なにを たべますか。けんた : を たべます。",
+   "options": {
+    "choices": [
+     "ジュース",
+     "たまご",
+     "おちゃ",
+     "ぎゅうにゅう",
+     "みず"
+    ]
+   },
+   "correct_answer": "たまご",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sarapan makan telur (たまご). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "まいあさ、５じ おきます。",
+   "options": {
+    "choices": [
+     "は",
+     "が",
+     "で",
+     "と",
+     "に"
+    ]
+   },
+   "correct_answer": "に",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Waktu: 5じ に おきます. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "です / じゅう / ねんせい / すみません / きょうしつ / は / の / どこ /か /\n\n[pertanyaan]\n\nSusunlah kosakata tersebut menjadi kalimat padu!",
+   "options": {
+    "choices": [
+     "すみません じゅうの きょうしつ ねんせいは どこですか。",
+     "すみません の きょうしつ じゅうねんせいは どこですか。",
+     "すみません じゅうねんせいの きょうしつは どこですか。",
+     "すみません どこ ねんせい じゅうの きょうしつは ですか。",
+     "すみません どこ じゅうねんせいの きょうしつは ですか。"
+    ]
+   },
+   "correct_answer": "すみません じゅうねんせいの きょうしつは どこですか。",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "すみません、じゅうねんせいの きょうしつは どこですか。 [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/44788_89da835920303aea3f6109f43bf7ec5b.png]\n\n[pertanyaan]\n\nBagaimana pernyataan yang tepat terkait ilustrasi gambar kalender tersebut?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Ashita wa suiyoubi desu.",
+     "Asatte wa yokka desu.",
+     "Kinou wa yasumi deshita."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kyou = 6 Mei (Selasa); besok Rabu; lusa tanggal 8, bukan yokka; kemarin 5 Mei libur. PERIKSA: letak penunjuk gambar. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Teks untuk soal nomor 5 dan 6!\n\nAkiko san wa maishuu nichiyoubi ni oyogimasu.\n\nKenta san wa maishuu kinyoubi ni badominton o shimasu.\n\nMaya san wa maishuu kinyoubi ni badominton o shimasu. Tokidoki oyogimasu.\n\nAnton san wa maishuu nichiyoubi ni sakkaa o shimasu. Tokidoki oyogimasu.\n\n[pertanyaan]\n\nBagaimana pernyataan kesimpulan yang tepat terkait teks tersebut?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Minna wa supootsu ga suki desu.",
+     "Akiko san wa nani mo dekimasen.",
+     "Maya san wa badominton ga suki desu."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Semua berolahraga; Akiko bisa berenang; Maya bulutangkis. PERIKSA: kesimpulan tafsiran. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Teks untuk soal nomor 5 dan 6!\n\nAkiko san wa maishuu nichiyoubi ni oyogimasu.\n\nKenta san wa maishuu kinyoubi ni badominton o shimasu.\n\nMaya san wa maishuu kinyoubi ni badominton o shimasu. Tokidoki oyogimasu.\n\nAnton san wa maishuu nichiyoubi ni sakkaa o shimasu. Tokidoki oyogimasu.\n\n[pertanyaan]\n\nMana saja informasi yang tepat terkait teks tersebut?\n\nPilihlah jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Akiko punya jadwal berenang setiap hari Minggu.",
+     "Kenta dan Maya bermain badminton pada hari Jumat.",
+     "Anton tidak suka bermain sepak bola.",
+     "Maya dan Anton kadang-kadang berenang."
+    ]
+   },
+   "correct_answer": [
+    "Akiko punya jadwal berenang setiap hari Minggu.",
+    "Kenta dan Maya bermain badminton pada hari Jumat.",
+    "Maya dan Anton kadang-kadang berenang."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Akiko berenang hari Minggu; Kenta dan Maya bulutangkis Jumat; Maya dan Anton kadang berenang. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/62569_84ca57162e96216dbed0c86e56672af9.png]\n\n[pertanyaan]",
+   "options": {
+    "choices": [
+     "かようび　でした",
+     "なんようび　でした",
+     "なんようび　です",
+     "なんにち　でした",
+     "なんにち　です"
+    ]
+   },
+   "correct_answer": "なんようび　でした",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jawaban 'かようび でした' berarti pertanyaan: なんようび でしたか. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Watashino gakkou wa hiroi desu. Sankai arimasu. Kouchoushitsu, shoukuinshitsu, hokenshitsu, jimushitsu wa ikkai ni arimasu.\n\nKyoushitsu to toshoushitsu wa nikai to sankai ni arimasu. Watashi wa yasumi jikan no toki ni yoku toshoshitsu ni imasu.\n\n[pertanyaan]\n\nToshoshitsu de __________. Toshoshitsu wa shizukana tokoro desu. Kono tokorowa daisuki desu.",
+   "options": {
+    "choices": [
+     "うたを　うたいます。",
+     "おんがくを　します。",
+     "スポーツを　します。",
+     "ほんを　よみます。",
+     "ダンスを　します。"
+    ]
+   },
+   "correct_answer": "ほんを　よみます。",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Perpustakaan: tempat tenang, membaca buku. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "わたしの　かぞくは　ごにんです。ちちと　ははと　あねが　います。ははは びょういんで　はたらいています。ちちは　りょうりが　とくいです。まいしゅう、かぞくで　こうえんに　いきます。\n\n[pertanyaan]\n\nおかあさんの　しごとは　なんですか。",
+   "options": {
+    "choices": [
+     "かいしゃいんです。",
+     "きょうしです。",
+     "かんごしです。",
+     "コックです。",
+     "しゅふです。"
+    ]
+   },
+   "correct_answer": "かんごしです。",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ibu bekerja di rumah sakit: perawat (かんごし). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "はじめまして。\n\nぼくは アミルです。パキスタンじんです。\n\nサッカーが すきです。まいにち れんしゅうします。\n\nよろしく おねがいします。\n\n[pertanyaan]\n\nアミルさんの　しゅみは　なんですか。",
+   "options": {
+    "choices": [
+     "サッカーです。",
+     "スキーです。",
+     "ダンスです。",
+     "ピアノです。",
+     "コンサートです。"
+    ]
+   },
+   "correct_answer": "サッカーです。",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hobi Amir: sepak bola. [Kunci buatan Claude.]"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "judul": "Try Out TKA Bahasa Jepang SMA (Simulasi Paket 1)",
+ "deskripsi": "Try out Bahasa Jepang SMA: soal contoh dari Simulasi TKA Pusmendik (Paket 1) tentang partikel, hari dan tanggal, olahraga, sekolah, keluarga, dan perkenalan.",
+ "kunci": {
+  "1": [
+   1,
+   0,
+   "Sarapan makan telur (たまご)."
+  ],
+  "2": [
+   4,
+   0,
+   "Waktu: 5じ に おきます."
+  ],
+  "3": [
+   2,
+   0,
+   "すみません、じゅうねんせいの きょうしつは どこですか。"
+  ],
+  "4": [
+   [
+    true,
+    false,
+    true
+   ],
+   1,
+   "Kyou = 6 Mei (Selasa); besok Rabu; lusa tanggal 8, bukan yokka; kemarin 5 Mei libur. PERIKSA: letak penunjuk gambar."
+  ],
+  "5": [
+   [
+    true,
+    false,
+    true
+   ],
+   1,
+   "Semua berolahraga; Akiko bisa berenang; Maya bulutangkis. PERIKSA: kesimpulan tafsiran."
+  ],
+  "6": [
+   [
+    0,
+    1,
+    3
+   ],
+   0,
+   "Akiko berenang hari Minggu; Kenta dan Maya bulutangkis Jumat; Maya dan Anton kadang berenang."
+  ],
+  "7": [
+   1,
+   0,
+   "Jawaban 'かようび でした' berarti pertanyaan: なんようび でしたか."
+  ],
+  "8": [
+   3,
+   0,
+   "Perpustakaan: tempat tenang, membaca buku."
+  ],
+  "9": [
+   2,
+   0,
+   "Ibu bekerja di rumah sakit: perawat (かんごし)."
+  ],
+  "10": [
+   0,
+   0,
+   "Hobi Amir: sepak bola."
+  ]
+ }
+}
