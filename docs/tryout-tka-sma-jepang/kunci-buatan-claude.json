@@ -1,0 +1,271 @@
+{
+ "catatan": "Kunci dikerjakan Claude; situs tidak menampilkan kunci.",
+ "kunci": {
+  "1": {
+   "indikator": 1,
+   "jenis": "mcq_single",
+   "jawaban": "こんにちは",
+   "alasan": "Eiko membalas sapaan Chiyo (こんにちは) sebelum menjawab kabar: こんにちは.",
+   "periksa": false
+  },
+  "2": {
+   "indikator": 3,
+   "jenis": "mcq_single",
+   "jawaban": "インドネシア",
+   "alasan": "Gambar: siswi memegang bendera merah putih; kalimat: Sari berasal dari ... (〜から きました) → インドネシア.",
+   "periksa": false
+  },
+  "3": {
+   "indikator": 2,
+   "jenis": "mcq_single",
+   "jawaban": "おやすみなさい",
+   "alasan": "Gambar: anak tidur larut malam (jam 02.30), ibu mengucapkan selamat tidur → おやすみなさい.",
+   "periksa": false
+  },
+  "4": {
+   "indikator": 4,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Yuki\n[gambar: @@g003.png@@]",
+    "Tania\n[gambar: @@g006.png@@]"
+   ],
+   "alasan": "Teks: Yuki dan Tania sering berbelanja (kaimono) dan kadang memasak bersama (ryouri). Pilihan Yuki berbelanja (A) dan Tania memasak (D) sesuai; piano dan karate hanya kesukaan (B dan C tidak sesuai pasangannya).",
+   "periksa": false
+  },
+  "5": {
+   "indikator": 5,
+   "jenis": "mcq_single",
+   "jawaban": "めぐみさんの　うちは　ちいさくて　せまいです。",
+   "alasan": "Bentuk-て untuk menggabungkan dua sifat: ちいさくて せまい (い-adjektiva: い → くて).",
+   "periksa": false
+  },
+  "6": {
+   "indikator": 6,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Saya setiap hari berolahraga.",
+    "Saya sering bermain sepak bola.",
+    "Saya memiliki minat di bidang olahraga."
+   ],
+   "alasan": "Mainichi sakkaa o shimasu → setiap hari berolahraga (A), sering bermain sepak bola (C), supootsu ga suki → berminat olahraga (D). Badminton dua kali seminggu (isshuukan ni nikai), bukan sekali (B salah). PERIKSA: C dapat dinilai \"sering\" sama dengan \"setiap hari\".",
+   "periksa": true
+  },
+  "7": {
+   "indikator": 7,
+   "jenis": "mcq_single",
+   "jawaban": "このへやに　ソファが　あります。",
+   "alasan": "Gambar ruangan: ada sofa, TV, jendela bertirai. Sofa あります (D) benar; tidak ada kipas, ruangan tidak tampak kotor/tua, TV ada sehingga C salah.",
+   "periksa": false
+  },
+  "8": {
+   "indikator": 8,
+   "jenis": "mcq_single",
+   "jawaban": "おんがくです。",
+   "alasan": "Hobi ayah: mendengarkan musik (おんがくを きく); ayah menyukai musik.",
+   "periksa": false
+  },
+  "9": {
+   "indikator": 9,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Ibu Rika suka memasak.",
+    "Adik perempuan Rika tidak melakukan bersih-bersih."
+   ],
+   "alasan": "Ibu selalu membuat makanan lezat (B benar); adik 4 tahun tidak membantu (D). Asatte = lusa = 15 Mei, jadi hari ini 13 Mei (A salah); ayah suka bunga (C salah).",
+   "periksa": false
+  },
+  "10": {
+   "indikator": 11,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "きんようび",
+    "どようび"
+   ],
+   "alasan": "Pada kalender Mei 2025, キャンプ pada tanggal 9 (Jumat, きんようび) dan 10 (Sabtu, どようび).",
+   "periksa": false
+  },
+  "11": {
+   "indikator": 14,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "しちじに　ばんごはんを　たべます",
+    "じゅうじに　ねます"
+   ],
+   "alasan": "Kaneko: 18.30 mandi, 19.00 makan malam (B benar), 20.00 belajar, 21.30 susu dan gosok gigi, 22.00 tidur (D benar). A (6 tepat) dan C (9 tepat) tidak cocok dengan 6.30 dan 9.30.",
+   "periksa": false
+  },
+  "12": {
+   "indikator": 23,
+   "jenis": "mcq_single",
+   "jawaban": "どようび　です。",
+   "alasan": "Tabel jadwal: raket bulu tangkis ada di kolom 土 (Sabtu): どようび.",
+   "periksa": false
+  },
+  "13": {
+   "indikator": 24,
+   "jenis": "mcq_single",
+   "jawaban": "11じから　13じまで　です。",
+   "alasan": "Tabel: かいもの di kolom 日 mulai baris 11.00; dari pilihan yang ada hanya E (11〜13) yang berawal 11.00. PERIKSA: blok pada gambar tampak berakhir pada 14.00; kunci E mengikuti pilihan terdekat.",
+   "periksa": true
+  },
+  "14": {
+   "indikator": 28,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "やすみは　ろくがつ　さんじゅうにち　から　です。",
+    "テストは　ろくがつ　じゅうさんにち　まで　です。"
+   ],
+   "alasan": "Pengumuman: テスト 2 Juni 〜 13 Juni (C benar); やすみ 30 Juni 〜 16 Juli (B benar, さんじゅうにち = tanggal 30).",
+   "periksa": false
+  },
+  "15": {
+   "indikator": 10,
+   "jenis": "mcq_single",
+   "jawaban": "じゅうににちでした",
+   "alasan": "Asatte (lusa) = 15 Mei, jadi hari ini 13 Mei dan kemarin (きのう) adalah 12: じゅうににちでした (lampau).",
+   "periksa": false
+  },
+  "16": {
+   "indikator": 12,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Salah",
+    "Benar"
+   ],
+   "alasan": "きょう = いつか (tanggal 5, Senin). Kemarin (4 Mei) Minggu: Benar. Lusa (7 Mei) Rabu, bukan Jumat: Salah. Kemarin lusa (3 Mei) みっか: Benar.",
+   "periksa": false
+  },
+  "17": {
+   "indikator": 16,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Salah",
+    "Benar"
+   ],
+   "alasan": "Hari ini Sabtu. Kemarin (Jumat) Hikari nonton film di bioskop: Benar. Sabtu ia amari (jarang) makan siang di mal, bukan selalu: Salah. Besok (Minggu) berenang di laut: Benar.",
+   "periksa": false
+  },
+  "18": {
+   "indikator": 18,
+   "jenis": "mcq_single",
+   "jawaban": "みました",
+   "alasan": "Pertanyaan lampau (みましたか), dijawab lampau afirmatif: みました.",
+   "periksa": false
+  },
+  "19": {
+   "indikator": 17,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "らいしゅうは　しけんが　あります。",
+    "こんしゅうの　きんようびは　やすみです。",
+    "がっこうの　しけんは　らいしゅうからです。"
+   ],
+   "alasan": "Pengumuman: minggu depan Senin ujian dimulai (B, D benar); minggu ini Kamis dan Jumat libur (C benar). A salah (bukan Kamis).",
+   "periksa": false
+  },
+  "20": {
+   "indikator": 19,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Suugaku to Nihongo wa getsuyoubi desu.",
+    "Nihongo wa suiyoubi no asa desu.",
+    "Nihongo wa isshuukan ni nikai desu."
+   ],
+   "alasan": "Nihongo: Senin 13.00 dan Rabu 10.00; Suugaku: Senin 15.00 dan Selasa 10.00. A (keduanya Senin), C (Nihongo Rabu pagi), D (dua kali seminggu) benar; B salah (Senin sore).",
+   "periksa": false
+  },
+  "21": {
+   "indikator": 20,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "このひとは　こうこうせいです。",
+    "このひとは　さんにん　きょうだいです。",
+    "おかあさんと おとうさんの　しごとは　おなじです。"
+   ],
+   "alasan": "じゅうねんせい = kelas 10 (SMA) (A); tiga bersaudara: penulis, kakak, adik (B); ayah dan ibu sama-sama dokter (D). C salah.",
+   "periksa": false
+  },
+  "22": {
+   "indikator": 22,
+   "jenis": "mcq_single",
+   "jawaban": "Upacara kelulusan diselenggarakan sebelum liburan sekolah.",
+   "alasan": "Pengumuman: pertandingan 17–20 Juni (4 hari), wisuda 24 Juni, libur 25 Juni–14 Juli. Upacara kelulusan sebelum libur (D).",
+   "periksa": false
+  },
+  "23": {
+   "indikator": 25,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "けんたさんは　かざまさんの　まえに　います。",
+    "ななこさんは　まさおさんの　まえに　います。"
+   ],
+   "alasan": "Denah: baris depan Nanako, Kenta, Shinosuke; baris belakang Masao, Kazama, Yoshinaga. Kenta di depan Kazama (A); Nanako di depan Masao (D). B dan C salah.",
+   "periksa": false
+  },
+  "24": {
+   "indikator": 26,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Benar",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "Dialog: pelajaran sejarah jam 10 sampai 12 (2 jam): Benar; hari ini dan lusa (dua kali): Benar; besok tidak ada: Salah. PERIKSA: \"dua kali seminggu\" ditafsirkan dari \"hari ini dan lusa\".",
+   "periksa": true
+  },
+  "25": {
+   "indikator": 27,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Salah",
+    "Benar",
+    "Salah"
+   ],
+   "alasan": "Tabel: Maya hadir Minggu, Rabu, Jumat (bukan いつも): Salah. Rama hanya Minggu (あまり): Benar. Mira setiap hari (いつも, bukan ときどき): Salah.",
+   "periksa": false
+  },
+  "26": {
+   "indikator": 29,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "おんがくは　さいごの　かもく　です。",
+    "ちりがくは　にじかん　かかります。"
+   ],
+   "alasan": "Jadwal: Musik 13.00–14.30 mata pelajaran terakhir (A); Geografi 09.30–11.30 = 2 jam (B). Matematika mulai 12.30 (C salah); olahraga pelajaran pertama (D salah).",
+   "periksa": false
+  },
+  "27": {
+   "indikator": 30,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Yukiko san wa itsukakan gakkou e ikimasu.",
+    "Yukiko san wa eiga o miru koto ga suki desu."
+   ],
+   "alasan": "Yukiko yang menulis surat kepada Dina (A salah). Ia bersekolah Senin sampai Jumat = 5 hari, itsukakan (B benar); ia suka menonton film setiap Sabtu (C benar). Sekolah Yukiko Senin–Jumat, bukan sampai Minggu (D salah). PERIKSA: B bergantung pada pemahaman itsukakan = lima hari.",
+   "periksa": true
+  },
+  "28": {
+   "indikator": 13,
+   "jenis": "mcq_single",
+   "jawaban": "ろくじ　に　おきます。それから、はちじ に　がっこう　へ　いきます。",
+   "alasan": "Tabel Taro: 6 bangun, 7 sarapan, 8 sekolah, 12 makan siang, 3 pulang, 10 tidur. ろくじに おきます → はちじに がっこうへ いきます urut dan tepat.",
+   "periksa": false
+  },
+  "29": {
+   "indikator": 15,
+   "jenis": "mcq_single",
+   "jawaban": "べんきょうします。それから、 ミルクを　のみます。",
+   "alasan": "Urutan Kaneko: mandi, makan malam, belajar, susu, tidur. Hanya D (belajar lalu susu) berurutan langsung. PERIKSA: B (makan malam lalu tidur) dan C (mandi lalu belajar) juga berurutan walau melewati kegiatan.",
+   "periksa": true
+  },
+  "30": {
+   "indikator": 21,
+   "jenis": "mcq_single",
+   "jawaban": "わたしは　まいにち　７じに　べんきょう　します。",
+   "alasan": "Urutan Jepang: わたしは まいにち ７じに べんきょう します (subjek は, keterangan waktu 〜に, objek, kata kerja).",
+   "periksa": false
+  }
+ }
+}

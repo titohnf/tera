@@ -1,0 +1,614 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try out TKA Bahasa Jepang SMA, 30 contoh soal resmi Pusat Asesmen Pendidikan (daya serap TKA 2025/2026, Bahasa Jepang SMA/SMK), urutan = urutan halaman daya serap. Kunci buatan Claude, perlu ditinjau penutur/guru Bahasa Jepang.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Bacalah dialog di bawah ini dan lengkapi bagian yang rumpang dengan jawaban yang tepat!\nちよ　：えいこさん、こんにちは。　おげんきですか。\nえいこ： ＿＿＿＿＿＿＿。はい、げんきです。",
+   "options": {
+    "choices": [
+     "おはよう",
+     "こんばんは",
+     "こんにちは",
+     "さようなら",
+     "じゃ、また"
+    ]
+   },
+   "correct_answer": "こんにちは",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Eiko membalas sapaan Chiyo (こんにちは) sebelum menjawab kabar: こんにちは. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan ilustrasi gambar dan tentukan jawaban yang sesuai!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g001.png]\n\nIlustrasi: Canva\n\n[pertanyaan]\n\nこんにちは。\nわたしは　サリです。 __________________から きました。\nどうぞ　よろしく　おねがいします。",
+   "options": {
+    "choices": [
+     "インド",
+     "ドイツ",
+     "イギリス",
+     "アメリカ",
+     "インドネシア"
+    ]
+   },
+   "correct_answer": "インドネシア",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar: siswi memegang bendera merah putih; kalimat: Sari berasal dari ... (〜から きました) → インドネシア. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan ilustrasi gambar dan tentukan jawaban yang sesuai!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g002.png]\n\n[pertanyaan]\n\nIlustrasi: Canva",
+   "options": {
+    "choices": [
+     "こんにちは",
+     "こんばんは",
+     "いただきます",
+     "おやすみなさい",
+     "おはようございます"
+    ]
+   },
+   "correct_answer": "おやすみなさい",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar: anak tidur larut malam (jam 02.30), ibu mengucapkan selamat tidur → おやすみなさい. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Yuki san to Tania san wa himana toki yoku kaimono shimasu.\nTokidoki isshoni ryouri o shimasu.\nTania san wa piano ga suki desuga Yuki san wa karate ga suki desu.\n\n[pertanyaan]\n\nYuki san to Tania san wa himana toki nani o shimasuka?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Yuki\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g003.png]",
+     "Yuki\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g004.png]",
+     "Tania\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g005.png]",
+     "Tania\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g006.png]"
+    ]
+   },
+   "correct_answer": [
+    "Yuki\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g003.png]",
+    "Tania\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g006.png]"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teks: Yuki dan Tania sering berbelanja (kaimono) dan kadang memasak bersama (ryouri). Pilihan Yuki berbelanja (A) dan Tania memasak (D) sesuai; piano dan karate hanya kesukaan (B dan C tidak sesuai pasangannya). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g007.png]\n\n[pertanyaan]\n\nめぐみさんの　うちは どう ですか。",
+   "options": {
+    "choices": [
+     "めぐみさんの　うちは　ちいさくて　せまいです。",
+     "めぐみさんの　うちは　ちいさいと　せまいです。",
+     "めぐみさんの　うちは　ちいさくって　せまいです。",
+     "めぐみさんの　うちは　ちいさいで　せまいです。",
+     "めぐみさんの　うちは　ちいさいですが　せまいです。"
+    ]
+   },
+   "correct_answer": "めぐみさんの　うちは　ちいさくて　せまいです。",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bentuk-て untuk menggabungkan dua sifat: ちいさくて せまい (い-adjektiva: い → くて). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Watashi wa supootsu ga suki desu.\nSakkaa to badominton ga dekimasu.\nMainichi sakkaa o shimasu.\nSore ni, isshuukan ni nikai gurai, tomodachi to badominton o shimasu.\n\n[pertanyaan]\n\nPilihlah pernyataan yang sesuai dengan teks!\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Saya setiap hari berolahraga.",
+     "Saya seminggu sekali bermain badminton.",
+     "Saya sering bermain sepak bola.",
+     "Saya memiliki minat di bidang olahraga."
+    ]
+   },
+   "correct_answer": [
+    "Saya setiap hari berolahraga.",
+    "Saya sering bermain sepak bola.",
+    "Saya memiliki minat di bidang olahraga."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Mainichi sakkaa o shimasu → setiap hari berolahraga (A), sering bermain sepak bola (C), supootsu ga suki → berminat olahraga (D). Badminton dua kali seminggu (isshuukan ni nikai), bukan sekali (B salah). PERIKSA: C dapat dinilai \"sering\" sama dengan \"setiap hari\". [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan gambar berikut lalu pilihlah pernyataan yang sesuai!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g008.png]\n\n[pertanyaan]\n\nIlustrasi: www.irasutoya.com",
+   "options": {
+    "choices": [
+     "このへやに　せんぷうきが　あります。",
+     "この　へやは　きたないです。",
+     "このへやに　テレビは　ありません。",
+     "このへやに　ソファが　あります。",
+     "このへやは　ふるいです。"
+    ]
+   },
+   "correct_answer": "このへやに　ソファが　あります。",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar ruangan: ada sofa, TV, jendela bertirai. Sofa あります (D) benar; tidak ada kipas, ruangan tidak tampak kotor/tua, TV ada sehingga C salah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "ちちの　しゅみは　おんがくを　きく　ことです。\nよく　ロックを　ききます。\nちちは　なにが　すきですか。",
+   "options": {
+    "choices": [
+     "おんがくです。",
+     "おかしです。",
+     "おかねです。",
+     "おさけです。",
+     "おにぎりです。"
+    ]
+   },
+   "correct_answer": "おんがくです。",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hobi ayah: mendengarkan musik (おんがくを きく); ayah menyukai musik. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Watashi no Kazoku\n\nHajimemashite, watashi wa Rika desu. Watashi no kazoku wa yo nin desu.\nChichi to haha to imouto to watashi desu.\nChichi wa hana ga suki desu. Haha wa itsumo oishii tabemono o tsukurimasu.\nAsatte wa haha no tanjoubi desu. 5 gatsu 15 nichi desu. Sono hi, haha wa nani mo shimasen.\nWatashi wa yoku souji wo shimasu. Imouto wa mada 4 sai desu kara, nani mo tetsudaimasen.\n\n[pertanyaan]\n\nManakah pernyataan yang sesuai dengan teks?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Hari ini tanggal 15 Mei.",
+     "Ibu Rika suka memasak.",
+     "Ayah Rika tidak suka bunga.",
+     "Adik perempuan Rika tidak melakukan bersih-bersih."
+    ]
+   },
+   "correct_answer": [
+    "Ibu Rika suka memasak.",
+    "Adik perempuan Rika tidak melakukan bersih-bersih."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ibu selalu membuat makanan lezat (B benar); adik 4 tahun tidak membantu (D). Asatte = lusa = 15 Mei, jadi hari ini 13 Mei (A salah); ayah suka bunga (C salah). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "カレンダー\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g009.png]\n\n[pertanyaan]\n\nHari apa perkemahan diadakan?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "きんようび",
+     "どようび",
+     "もくようび",
+     "すいようび"
+    ]
+   },
+   "correct_answer": [
+    "きんようび",
+    "どようび"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pada kalender Mei 2025, キャンプ pada tanggal 9 (Jumat, きんようび) dan 10 (Sabtu, どようび). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Kaneko san no Ichinichi\n\nKaneko san wa maiban gogo rokujihan ni mizu o abimasu.\nSorekara, shichi ji ni kazoku to ban gohan o tabemasu.\nHachi ji ni benkyoushimasu.\nKu ji han ni miruku o nonde, ha o migakimasu.\nSoshite, juuji ni nemasu.\n\n[pertanyaan]\n\nかねこさんは _______________。\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "ろくじに　みずを　あびます",
+     "しちじに　ばんごはんを　たべます",
+     "くじに　ミルクを　のみます",
+     "じゅうじに　ねます"
+    ]
+   },
+   "correct_answer": [
+    "しちじに　ばんごはんを　たべます",
+    "じゅうじに　ねます"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kaneko: 18.30 mandi, 19.00 makan malam (B benar), 20.00 belajar, 21.30 susu dan gosok gigi, 22.00 tidur (D benar). A (6 tepat) dan C (9 tepat) tidak cocok dengan 6.30 dan 9.30. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "アリさんの スケジュール\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g010.png]\n\n[pertanyaan]\n\nアリさんは　いつ　バドミントンを　しますか。",
+   "options": {
+    "choices": [
+     "すいようび　です。",
+     "もくようび　です。",
+     "きんようび　です。",
+     "どようび　です。",
+     "にちようび　です。"
+    ]
+   },
+   "correct_answer": "どようび　です。",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tabel jadwal: raket bulu tangkis ada di kolom 土 (Sabtu): どようび. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "アリさんの スケジュール\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g010.png]\n\n[pertanyaan]\n\nアリさんは　なんじから　なんじまで　かいものしますか。",
+   "options": {
+    "choices": [
+     "9じから　11じまで　です。",
+     "9じから　12じまで　です。",
+     "10じから　12じまで　です。",
+     "10じから　11じまで　です。",
+     "11じから　13じまで　です。"
+    ]
+   },
+   "correct_answer": "11じから　13じまで　です。",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tabel: かいもの di kolom 日 mulai baris 11.00; dari pilihan yang ada hanya E (11〜13) yang berawal 11.00. PERIKSA: blok pada gambar tampak berakhir pada 14.00; kunci E mengikuti pilihan terdekat. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g012.png]\n\n[pertanyaan]\n\nApa saja informasi yang tepat terkait wacana tersebut?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "やすみは　ろくがつ　じゅうさんにち　から　です。",
+     "やすみは　ろくがつ　さんじゅうにち　から　です。",
+     "テストは　ろくがつ　じゅうさんにち　まで　です。",
+     "テストは　しちがつ　　じゅうろくにち　まで　です。"
+    ]
+   },
+   "correct_answer": [
+    "やすみは　ろくがつ　さんじゅうにち　から　です。",
+    "テストは　ろくがつ　じゅうさんにち　まで　です。"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pengumuman: テスト 2 Juni 〜 13 Juni (C benar); やすみ 30 Juni 〜 16 Juli (B benar, さんじゅうにち = tanggal 30). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Watashi no Kazoku\n\nHajimemashite, watashi wa Rika desu. Watashi no kazoku wa yo nin desu.\nChichi to haha to imouto to watashi desu.\nChichi wa hana ga suki desu. Haha wa itsumo oishii tabemono o tsukurimasu.\nAsatte wa haha no tanjoubi desu. 5 gatsu 15 nichi desu. Sono hi, haha wa nani mo shimasen.\nWatashi wa yoku souji wo shimasu. Imouto wa mada 4 sai desu kara, nani mo tetsudaimasen.\n\n[pertanyaan]\n\nきのうは____________。",
+   "options": {
+    "choices": [
+     "じゅうににちです",
+     "じゅうににちでした",
+     "じゅうさんにちでした",
+     "じゅうよんにちです",
+     "じゅうごにちです"
+    ]
+   },
+   "correct_answer": "じゅうににちでした",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Asatte (lusa) = 15 Mei, jadi hari ini 13 Mei dan kemarin (きのう) adalah 12: じゅうににちでした (lampau). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "カレンダー\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g009.png]\n\n[pertanyaan]\n\nきょうは　いつかです。\nKlik pada pilihan Benar atau Salah untuk setiap pernyataan sesuai dengan wacana!",
+   "options": {
+    "statements": [
+     "きのうは　にちようび　でした。",
+     "あさっては　きんようび　でした。",
+     "おとといは　みっか　でした。"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "きょう = いつか (tanggal 5, Senin). Kemarin (4 Mei) Minggu: Benar. Lusa (7 Mei) Rabu, bukan Jumat: Salah. Kemarin lusa (3 Mei) みっか: Benar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Hajimemashite, watashi wa Hikari desu.\nKonshuu wa kinyoubi kara nichiyoubi made yasumi desu.\nKinou, watashi wa eigakan de eiga o mimashita.\nKyouwa doyoubi desu. Doyoubi wa itsumo mooru de kaimono shimasu.\nDemo, mooru de amari hirugohan o tabemasen.\nAshita wa umi de oyogimasu.\n\n[pertanyaan]\n\nBagaimana pernyataan terkait wacana tersebut?\nKlik pada pilihan Benar atau Salah untuk setiap pernyataan sesuai dengan wacana!",
+   "options": {
+    "statements": [
+     "Pada hari Jumat, Hikari nonton film di bioskop.",
+     "Pada hari Sabtu, Hikari selalu makan siang di mall.",
+     "Pada hari Minggu, Hikari berenang di laut."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hari ini Sabtu. Kemarin (Jumat) Hikari nonton film di bioskop: Benar. Sabtu ia amari (jarang) makan siang di mal, bukan selalu: Salah. Besok (Minggu) berenang di laut: Benar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "アジ：せんしゅう、なんじに　えいがを　みましたか。\n\n[pertanyaan]\n\nレレ：ごご　３じに _______________。",
+   "options": {
+    "choices": [
+     "みます",
+     "みません",
+     "みました",
+     "みませんでした",
+     "みましたか"
+    ]
+   },
+   "correct_answer": "みました",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pertanyaan lampau (みましたか), dijawab lampau afirmatif: みました. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g014.png]\n\n[pertanyaan]\n\nManakah pernyataan yang sesuai dengan wacana tersebut?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "しけんは　らいしゅうの　もくようびからです。",
+     "らいしゅうは　しけんが　あります。",
+     "こんしゅうの　きんようびは　やすみです。",
+     "がっこうの　しけんは　らいしゅうからです。"
+    ]
+   },
+   "correct_answer": [
+    "らいしゅうは　しけんが　あります。",
+    "こんしゅうの　きんようびは　やすみです。",
+    "がっこうの　しけんは　らいしゅうからです。"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pengumuman: minggu depan Senin ujian dimulai (B, D benar); minggu ini Kamis dan Jumat libur (C benar). A salah (bukan Kamis). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Riri san wa getsuyoubi no gogo 1-ji to suiyoubi no gozen 10-ji ni nihongo o benkyou shite imasu.\nSuugaku wa getsuyoubi no gogo 3-ji to kayoubi no gozen 10-ji desu.\nKamoku no naka de Riri san wa suugaku to Nihonggo ga suki desu.\n\n[pertanyaan]\n\nManakah pernyataan yang sesuai dengan wacana tersebut?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Suugaku to Nihongo wa getsuyoubi desu.",
+     "Suugaku wa getsuyoubi no asa desu.",
+     "Nihongo wa suiyoubi no asa desu.",
+     "Nihongo wa isshuukan ni nikai desu."
+    ]
+   },
+   "correct_answer": [
+    "Suugaku to Nihongo wa getsuyoubi desu.",
+    "Nihongo wa suiyoubi no asa desu.",
+    "Nihongo wa isshuukan ni nikai desu."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Nihongo: Senin 13.00 dan Rabu 10.00; Suugaku: Senin 15.00 dan Selasa 10.00. A (keduanya Senin), C (Nihongo Rabu pagi), D (dua kali seminggu) benar; B salah (Senin sore). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "わたしは　じゅうねんせいです。\nちちは　いしゃです。ははも　いしゃです。\nびょういんで　はたらいています。\nあねは　じゅうななさい　です。\nいもうとは　まだ　ごさいです。\n\n[pertanyaan]\n\nManakah pernyataan yang sesuai dengan wacana tersebut?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "このひとは　こうこうせいです。",
+     "このひとは　さんにん　きょうだいです。",
+     "いもうとさんと おねえさんが　いません。",
+     "おかあさんと おとうさんの　しごとは　おなじです。"
+    ]
+   },
+   "correct_answer": [
+    "このひとは　こうこうせいです。",
+    "このひとは　さんにん　きょうだいです。",
+    "おかあさんと おとうさんの　しごとは　おなじです。"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "じゅうねんせい = kelas 10 (SMA) (A); tiga bersaudara: penulis, kakak, adik (B); ayah dan ibu sama-sama dokter (D). C salah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g015.png]\n\n[pertanyaan]\n\nPilih pernyataan yang sesuai dengan wacana tersebut!",
+   "options": {
+    "choices": [
+     "Pertandingan olahraga berlangsung selama 1 minggu.",
+     "Pertandingan olahraga diselenggarakan saat libur sekolah.",
+     "Libur sekolah berlangsung selama 1 bulan.",
+     "Upacara kelulusan diselenggarakan sebelum liburan sekolah.",
+     "Sekolah tidak mengadakan kegiatan pertandingan olahraga."
+    ]
+   },
+   "correct_answer": "Upacara kelulusan diselenggarakan sebelum liburan sekolah.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pengumuman: pertandingan 17–20 Juni (4 hari), wisuda 24 Juni, libur 25 Juni–14 Juli. Upacara kelulusan sebelum libur (D). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g016.png]\n\nIlustrasi: Canva\n\n[pertanyaan]\n\nただしいぶんは　どれですか。\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "けんたさんは　かざまさんの　まえに　います。",
+     "まさおさんは　よしながさんの　うしろに　います。",
+     "よしながさんは　しのすけさんの　となりに　います。",
+     "ななこさんは　まさおさんの　まえに　います。"
+    ]
+   },
+   "correct_answer": [
+    "けんたさんは　かざまさんの　まえに　います。",
+    "ななこさんは　まさおさんの　まえに　います。"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Denah: baris depan Nanako, Kenta, Shinosuke; baris belakang Masao, Kazama, Yoshinaga. Kenta di depan Kazama (A); Nanako di depan Masao (D). B dan C salah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g017.png]\n\nIlustrasi: Canva\n\n[pertanyaan]\n\nBagaimana informasi pernyataan terkait dengan wacana tersebut?\nKlik pada pilihan Benar atau Salah untuk setiap pernyataan sesuai isi wacana!",
+   "options": {
+    "statements": [
+     "Pelajaran sejarah dipelajari sebanyak dua kali seminggu.",
+     "Belajar sejarah selama 2 jam dalam satu kali pertemuan.",
+     "Besok ada pelajaran sejarah."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dialog: pelajaran sejarah jam 10 sampai 12 (2 jam): Benar; hari ini dan lusa (dua kali): Benar; besok tidak ada: Salah. PERIKSA: \"dua kali seminggu\" ditafsirkan dari \"hari ini dan lusa\". [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g018.png]\n\n[pertanyaan]\n\nBagaimana informasi pernyataan terkait dengan tabel tersebut?\nKlik pada pilihan Benar atau Salah untuk setiap pernyataan sesuai isi tabel!",
+   "options": {
+    "statements": [
+     "マヤさんは　いつも　サッカーを　します。",
+     "ラマさんは　あまり　サッカーを　しません。",
+     "ミラさんは　ときどき　サッカーを　します。"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tabel: Maya hadir Minggu, Rabu, Jumat (bukan いつも): Salah. Rama hanya Minggu (あまり): Benar. Mira setiap hari (いつも, bukan ときどき): Salah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g019.png]\n\n[pertanyaan]\n\nApa saja informasi yang tepat terkait wacana tersebut?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "おんがくは　さいごの　かもく　です。",
+     "ちりがくは　にじかん　かかります。",
+     "すうがくは　じゅうじはん　から　です。",
+     "たいいくは　にじかんめの　かもく　です。"
+    ]
+   },
+   "correct_answer": [
+    "おんがくは　さいごの　かもく　です。",
+    "ちりがくは　にじかん　かかります。"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jadwal: Musik 13.00–14.30 mata pelajaran terakhir (A); Geografi 09.30–11.30 = 2 jam (B). Matematika mulai 12.30 (C salah); olahraga pelajaran pertama (D salah). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Dina san e,\nOgenki desuka. Watashi wa mainichi 6 ji goro okimasu. Gakkou wa getsuyoubi kara kinyoubi made desu. Douyoubi ni yoku tomodachi to eiga o mimasu. Tokidoki puuru de oyogimasu. Nichi youbi no asa itsumo sanposhimasu. Yoru uchi de terebi o mimasu. Dina san wa hima na toki nani o shimasuka. Oshietekudasai. Mata tegami o kakimasu.\n\n5月20日\nYukiko\n\n[pertanyaan]\n\nApa saja informasi yang tepat terkait wacana tersebut?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Dina san wa kono tegami o kakimasu.",
+     "Yukiko san wa itsukakan gakkou e ikimasu.",
+     "Yukiko san wa eiga o miru koto ga suki desu.",
+     "Dina san no gakkou wa getsuyoubi kara nichiyoubi made desu."
+    ]
+   },
+   "correct_answer": [
+    "Yukiko san wa itsukakan gakkou e ikimasu.",
+    "Yukiko san wa eiga o miru koto ga suki desu."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Yukiko yang menulis surat kepada Dina (A salah). Ia bersekolah Senin sampai Jumat = 5 hari, itsukakan (B benar); ia suka menonton film setiap Sabtu (C benar). Sekolah Yukiko Senin–Jumat, bukan sampai Minggu (D salah). PERIKSA: B bergantung pada pemahaman itsukakan = lima hari. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "たろうさんの　まいにちの　せいかつ\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jepang/g020.png]\n\n[pertanyaan]\n\nPilihlah pernyataan dengan urutan waktu dan kegiatan yang runtut dan tepat sesuai dengan tabel!",
+   "options": {
+    "choices": [
+     "ろくじ　に　あさごはん　を　たべます。それから、がっこう へ いきます。",
+     "しちじ　に　がっこう　へ　いきます。そして　あさごはん　を　たべます。",
+     "じゅうじ に　がっこう へ　いきます。それから、にじに　うちへ　かえります。",
+     "はちじ に　あさごはん を　たべます。それから、にじ に　うちへ　かえります。",
+     "ろくじ　に　おきます。それから、はちじ に　がっこう　へ　いきます。"
+    ]
+   },
+   "correct_answer": "ろくじ　に　おきます。それから、はちじ に　がっこう　へ　いきます。",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tabel Taro: 6 bangun, 7 sarapan, 8 sekolah, 12 makan siang, 3 pulang, 10 tidur. ろくじに おきます → はちじに がっこうへ いきます urut dan tepat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Kaneko san no Ichinichi\n\nKaneko san wa maiban gogo rokujihan ni mizu o abimasu.\nSorekara, shichi ji ni kazoku to ban gohan o tabemasu.\nHachi ji ni benkyoushimasu.\nKu ji han ni miruku o nonde, ha o migakimasu.\nSoshite, juuji ni nemasu.\n\n[pertanyaan]\n\nLengkapilah kalimat berikut sesuai dengan susunan kalimat yang benar berdasarkan wacana!\nかねこさんは　まいばん ________________",
+   "options": {
+    "choices": [
+     "ねます。それから 、みず を　あびます。",
+     "ばんごはんを　たべます。それから、ねます。",
+     "みず を　あびます。それから、べんきょうします。",
+     "べんきょうします。それから、 ミルクを　のみます。",
+     "ミルクを　のみます。それから、 ばんごはんを　たべます。"
+    ]
+   },
+   "correct_answer": "べんきょうします。それから、 ミルクを　のみます。",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan Kaneko: mandi, makan malam, belajar, susu, tidur. Hanya D (belajar lalu susu) berurutan langsung. PERIKSA: B (makan malam lalu tidur) dan C (mandi lalu belajar) juga berurutan walau melewati kegiatan. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Susunlah kosakata berikut menjadi kalimat padu!\nは／べんきょう／わたし／まいにち／７じ／に／します",
+   "options": {
+    "choices": [
+     "わたしは　まいにちに　７じ　べんきょう　します。",
+     "わたしは　７じ　べんきょうに　まいにち　します。",
+     "わたしは　まいにち　７じに　べんきょう　します。",
+     "わたしに　まいにち　べんきょうは　７じ　します。",
+     "わたしは　７じに　べんきょう　まいにち　します。"
+    ]
+   },
+   "correct_answer": "わたしは　まいにち　７じに　べんきょう　します。",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan Jepang: わたしは まいにち ７じに べんきょう します (subjek は, keterangan waktu 〜に, objek, kata kerja). [Kunci buatan Claude.]"
+  }
+ ]
+}

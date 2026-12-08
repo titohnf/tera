@@ -1,0 +1,602 @@
+{
+ "1": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "kompetensi": {
+   "nama": "Melengkapi teks yang dirumpangkan untuk menerapkan kosakata dan ungkapan komunikatif sesuai topik dari isi teks sederhana.",
+   "nasional": 45.11
+  },
+  "indikator": {
+   "nama": "Menentukan ungkapan salam yang tepat pada kalimat rumpang terkait topik salam.",
+   "nomor": 1,
+   "nasional": 52.91
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "2": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "kompetensi": {
+   "nama": "Melengkapi teks yang dirumpangkan untuk menerapkan kosakata dan ungkapan komunikatif sesuai topik dari isi teks sederhana.",
+   "nasional": 45.11
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi kosakata sesuai gambar terkait topik perkenalan.",
+   "nomor": 3,
+   "nasional": 37.32
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "3": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "kompetensi": {
+   "nama": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "nasional": 31.99
+  },
+  "indikator": {
+   "nama": "Mengidentifikasi ungkapan komunikatif sesuai gambar terkait topik salam.",
+   "nomor": 2,
+   "nasional": 46.46
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "4": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "kompetensi": {
+   "nama": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "nasional": 31.99
+  },
+  "indikator": {
+   "nama": "Menemukan informasi tersurat dari teks sederhana terkait topik waktu senggang.",
+   "nomor": 4,
+   "nasional": 31.63
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "5": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "kompetensi": {
+   "nama": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "nasional": 31.99
+  },
+  "indikator": {
+   "nama": "Menemukan informasi tersurat dari gambar atau wacana terkait topik rumah dengan menggunakan tata bahasa yang tepat.",
+   "nomor": 5,
+   "nasional": 18.71
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "6": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "kompetensi": {
+   "nama": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "nasional": 31.99
+  },
+  "indikator": {
+   "nama": "Menentukan informasi tersurat dari teks sederhana terkait topik kemampuan.",
+   "nomor": 6,
+   "nasional": 29.89
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "7": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "kompetensi": {
+   "nama": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "nasional": 31.99
+  },
+  "indikator": {
+   "nama": "Menentukan kalimat sederhana yang tepat sesuai dengan gambar ruangan dan kondisi ruangan terkait topik rumah.",
+   "nomor": 7,
+   "nasional": 25.93
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "8": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "kompetensi": {
+   "nama": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "nasional": 31.99
+  },
+  "indikator": {
+   "nama": "Menentukan informasi tersurat dari teks sederhana terkait topik hobi.",
+   "nomor": 8,
+   "nasional": 52.69
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "9": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "kompetensi": {
+   "nama": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "nasional": 31.99
+  },
+  "indikator": {
+   "nama": "Menentukan informasi tersurat dari wacana pendek terkait topik keluarga.",
+   "nomor": 9,
+   "nasional": 24.75
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "10": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "kompetensi": {
+   "nama": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "nasional": 31.99
+  },
+  "indikator": {
+   "nama": "Menentukan kosakata sesuai gambar kalender atau waktu tertentu yang berkaitan dengan topik kehidupan sehari-hari.",
+   "nomor": 11,
+   "nasional": 34.45
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "11": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "kompetensi": {
+   "nama": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "nasional": 31.99
+  },
+  "indikator": {
+   "nama": "Menemukan informasi tersurat dari teks sederhana kehidupan sehari-hari terkait topik waktu.",
+   "nomor": 14,
+   "nasional": 23.48
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "12": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "kompetensi": {
+   "nama": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "nasional": 31.99
+  },
+  "indikator": {
+   "nama": "Menentukan informasi tersurat (apa/siapa/kapan) dari tabel jadwal kegiatan terkait topik waktu",
+   "nomor": 23,
+   "nasional": 37.52
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "13": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "kompetensi": {
+   "nama": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "nasional": 31.99
+  },
+  "indikator": {
+   "nama": "Menentukan informasi tersurat (apa/siapa/kapan) dari tabel jadwal kegiatan terkait topik waktu.",
+   "nomor": 24,
+   "nasional": 35.51
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "14": {
+  "elemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "subelemen": {
+   "nama": "Pemahaman Literal",
+   "nasional": 33.87
+  },
+  "kompetensi": {
+   "nama": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "nasional": 31.99
+  },
+  "indikator": {
+   "nama": "Menentukan informasi tersurat dari teks pengumuman terkait topik kegiatan sekolah dan waktu kegiatannya.",
+   "nomor": 28,
+   "nasional": 22.88
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "15": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "kompetensi": {
+   "nama": "Mengaplikasikan penggunaan tata bahasa bentuk negasi, lampau, dan akan datang pada teks sederhana.",
+   "nasional": 46.08
+  },
+  "indikator": {
+   "nama": "Menyimpulkan informasi tersirat terkait topik keluarga dengan menggunakan tata bahasa kala waktu tertentu.",
+   "nomor": 10,
+   "nasional": 33.74
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "16": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "kompetensi": {
+   "nama": "Mengaplikasikan penggunaan tata bahasa bentuk negasi, lampau, dan akan datang pada teks sederhana.",
+   "nasional": 46.08
+  },
+  "indikator": {
+   "nama": "Mengaplikasikan kalimat yang menyatakan bentuk lampau sesuai gambar kalender atau waktu tertentu.",
+   "nomor": 12,
+   "nasional": 65.15
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "17": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "kompetensi": {
+   "nama": "Mengaplikasikan penggunaan tata bahasa bentuk negasi, lampau, dan akan datang pada teks sederhana.",
+   "nasional": 46.08
+  },
+  "indikator": {
+   "nama": "Mengaplikasikan kalimat dengan tata bahasa bentuk negasi atau kala waktu tertentu sesuai dengan teks sederhana terkait topik kegiatan waktu senggang.",
+   "nomor": 16,
+   "nasional": 59.51
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "18": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "kompetensi": {
+   "nama": "Mengaplikasikan penggunaan tata bahasa bentuk negasi, lampau, dan akan datang pada teks sederhana.",
+   "nasional": 46.08
+  },
+  "indikator": {
+   "nama": "Mengaplikasikan kalimat dengan tata bahasa bentuk lampau pada dialog sederhana terkait topik waktu.",
+   "nomor": 18,
+   "nasional": 25.93
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "19": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "kompetensi": {
+   "nama": "Menyimpulkan informasi tersirat dari teks sederhana.",
+   "nasional": 34.63
+  },
+  "indikator": {
+   "nama": "Menyimpulkan informasi tersirat dari teks pengumuman atau pesan singkat terkait topik kehidupan sekolah.",
+   "nomor": 17,
+   "nasional": 27.17
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "20": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "kompetensi": {
+   "nama": "Menyimpulkan informasi tersirat dari teks sederhana.",
+   "nasional": 34.63
+  },
+  "indikator": {
+   "nama": "Menyimpulkan isi wacana sederhana terkait topik kehidupan sekolah.",
+   "nomor": 19,
+   "nasional": 37.08
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "21": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "kompetensi": {
+   "nama": "Menyimpulkan informasi tersirat dari teks sederhana.",
+   "nasional": 34.63
+  },
+  "indikator": {
+   "nama": "Menyimpulkan isi wacana sederhana terkait topik keluarga.",
+   "nomor": 20,
+   "nasional": 26.35
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "22": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "kompetensi": {
+   "nama": "Menyimpulkan informasi tersirat dari teks sederhana.",
+   "nasional": 34.63
+  },
+  "indikator": {
+   "nama": "Menyimpulkan informasi tersirat dari teks pengumuman terkait topik kegiatan sekolah dan waktu kegiatannya",
+   "nomor": 22,
+   "nasional": 39.66
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "23": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "kompetensi": {
+   "nama": "Menyimpulkan informasi tersirat dari teks sederhana.",
+   "nasional": 34.63
+  },
+  "indikator": {
+   "nama": "Menyimpulkan posisi seseorang dari gambar letak tempat duduk murid terkait topik kehidupan sekolah.",
+   "nomor": 25,
+   "nasional": 25.22
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "24": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "kompetensi": {
+   "nama": "Menyimpulkan informasi tersirat dari teks sederhana.",
+   "nasional": 34.63
+  },
+  "indikator": {
+   "nama": "Menyimpulkan informasi tersirat pada teks percakapan terkait topik kehidupan sekolah.",
+   "nomor": 26,
+   "nasional": 62.82
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "25": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "kompetensi": {
+   "nama": "Menyimpulkan informasi tersirat dari teks sederhana.",
+   "nasional": 34.63
+  },
+  "indikator": {
+   "nama": "Menyimpulkan informasi tersirat dari tabel frekuensi kegiatan sehari-hari seseorang.",
+   "nomor": 27,
+   "nasional": 62.02
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "26": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "kompetensi": {
+   "nama": "Menyimpulkan informasi tersirat dari teks sederhana.",
+   "nasional": 34.63
+  },
+  "indikator": {
+   "nama": "Menyimpulkan informasi tersirat dari tabel jadwal pelajaran yang terkait topik waktu.",
+   "nomor": 29,
+   "nasional": 15.2
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "27": {
+  "elemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "subelemen": {
+   "nama": "Pemahaman Inferensial",
+   "nasional": 38.15
+  },
+  "kompetensi": {
+   "nama": "Menyimpulkan informasi tersirat dari teks sederhana.",
+   "nasional": 34.63
+  },
+  "indikator": {
+   "nama": "Menyimpulkan informasi tersirat dari teks sederhana berbentuk surat yang terkait topik waktu senggang.",
+   "nomor": 30,
+   "nasional": 16.14
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "28": {
+  "elemen": {
+   "nama": "Reorganisasi",
+   "nasional": 30.81
+  },
+  "subelemen": {
+   "nama": "Reorganisasi",
+   "nasional": 30.81
+  },
+  "kompetensi": {
+   "nama": "Menyusun kata-kata menjadi kalimat utuh sesuai struktur Bahasa Jepang.",
+   "nasional": 30.81
+  },
+  "indikator": {
+   "nama": "Mengurutkan beberapa kosakata terkait topik kegiatan sehari-hari ke dalam kalimat utuh sesuai tabel jadwal kegiatan sederhana.",
+   "nomor": 13,
+   "nasional": 35.68
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "29": {
+  "elemen": {
+   "nama": "Reorganisasi",
+   "nasional": 30.81
+  },
+  "subelemen": {
+   "nama": "Reorganisasi",
+   "nasional": 30.81
+  },
+  "kompetensi": {
+   "nama": "Menyusun kata-kata menjadi kalimat utuh sesuai struktur Bahasa Jepang.",
+   "nasional": 30.81
+  },
+  "indikator": {
+   "nama": "Mengurutkan beberapa kegiatan sesuai waktu terjadinya dari teks sederhana kehidupan sehari-hari.",
+   "nomor": 15,
+   "nasional": 31.8
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ },
+ "30": {
+  "elemen": {
+   "nama": "Reorganisasi",
+   "nasional": 30.81
+  },
+  "subelemen": {
+   "nama": "Reorganisasi",
+   "nasional": 30.81
+  },
+  "kompetensi": {
+   "nama": "Menyusun kata-kata menjadi kalimat utuh sesuai struktur Bahasa Jepang.",
+   "nasional": 30.81
+  },
+  "indikator": {
+   "nama": "Menyusun kosakata acak menjadi kalimat yang sesuai struktur tata bahasa terkait topik kehidupan sekolah.",
+   "nomor": 21,
+   "nasional": 24.96
+  },
+  "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SMA Bahasa Jepang 2025/2026 (nasional)"
+ }
+}

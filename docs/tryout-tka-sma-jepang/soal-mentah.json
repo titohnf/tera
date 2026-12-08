@@ -1,0 +1,1308 @@
+[
+ {
+  "urutan": 1,
+  "nomor": 1,
+  "nasional": 52.91,
+  "indikator": "Menentukan ungkapan salam yang tepat pada kalimat rumpang terkait topik salam.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Melengkapi teks yang dirumpangkan untuk menerapkan kosakata dan ungkapan komunikatif sesuai topik dari isi teks sederhana.",
+   "Indikator:": "Menentukan ungkapan salam yang tepat pada kalimat rumpang terkait topik salam. (1)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMALITJ02SA-000000-0538",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Bacalah dialog di bawah ini dan lengkapi bagian yang rumpang dengan jawaban yang tepat!\nちよ　：えいこさん、こんにちは。　おげんきですか。\nえいこ： ＿＿＿＿＿＿＿。はい、げんきです。",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "おはよう",
+      "imgs": []
+     },
+     {
+      "teks": "こんばんは",
+      "imgs": []
+     },
+     {
+      "teks": "こんにちは",
+      "imgs": []
+     },
+     {
+      "teks": "さようなら",
+      "imgs": []
+     },
+     {
+      "teks": "じゃ、また",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 2,
+  "nomor": 3,
+  "nasional": 37.32,
+  "indikator": "Mengidentifikasi kosakata sesuai gambar terkait topik perkenalan.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Melengkapi teks yang dirumpangkan untuk menerapkan kosakata dan ungkapan komunikatif sesuai topik dari isi teks sederhana.",
+   "Indikator:": "Mengidentifikasi kosakata sesuai gambar terkait topik perkenalan. (3)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMALITJ02SA-000000-1112",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Perhatikan ilustrasi gambar dan tentukan jawaban yang sesuai!\n\r\n[IMG0]\n\r\nIlustrasi: Canva\n\nこんにちは。\nわたしは　サリです。 __________________から きました。\nどうぞ　よろしく　おねがいします。",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/15377_d059720fd4f9466cda0cac28bdb501d1.png"
+    ],
+    "opsi": [
+     {
+      "teks": "インド",
+      "imgs": []
+     },
+     {
+      "teks": "ドイツ",
+      "imgs": []
+     },
+     {
+      "teks": "イギリス",
+      "imgs": []
+     },
+     {
+      "teks": "アメリカ",
+      "imgs": []
+     },
+     {
+      "teks": "インドネシア",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 3,
+  "nomor": 2,
+  "nasional": 46.46,
+  "indikator": "Mengidentifikasi ungkapan komunikatif sesuai gambar terkait topik salam.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "Indikator:": "Mengidentifikasi ungkapan komunikatif sesuai gambar terkait topik salam. (2)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMALITJ01SA-000000-0849",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Perhatikan ilustrasi gambar dan tentukan jawaban yang sesuai!\n\r\n[IMG0]\n\r\nIlustrasi: Canva",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/85180_342e85d182828cb91019dcd433858027.png"
+    ],
+    "opsi": [
+     {
+      "teks": "こんにちは",
+      "imgs": []
+     },
+     {
+      "teks": "こんばんは",
+      "imgs": []
+     },
+     {
+      "teks": "いただきます",
+      "imgs": []
+     },
+     {
+      "teks": "おやすみなさい",
+      "imgs": []
+     },
+     {
+      "teks": "おはようございます",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 4,
+  "nomor": 4,
+  "nasional": 31.63,
+  "indikator": "Menemukan informasi tersurat dari teks sederhana terkait topik waktu senggang.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "Indikator:": "Menemukan informasi tersurat dari teks sederhana terkait topik waktu senggang. (4)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMALITJ01SA-000000-0420",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Yuki san to Tania san wa himana toki yoku kaimono shimasu.\nTokidoki isshoni ryouri o shimasu.\nTania san wa piano ga suki desuga Yuki san wa karate ga suki desu.\n\nYuki san to Tania san wa himana toki nani o shimasuka?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Yuki\r\n[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/88803_91634545134fe766977e16c76cd839a3.png"
+      ]
+     },
+     {
+      "teks": "Yuki\r\n[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/88803_f246598def41afa31d09298b508d048f.png"
+      ]
+     },
+     {
+      "teks": "Tania\r\n[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/88803_c978560fcece19a01155cfe166ddc8cd.png"
+      ]
+     },
+     {
+      "teks": "Tania\r\n[IMG0]",
+      "imgs": [
+       "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/88803_3c1a61dcf70c1fd285255f85c8762e67.png"
+      ]
+     },
+     {
+      "teks": "",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 5,
+  "nomor": 5,
+  "nasional": 18.71,
+  "indikator": "Menemukan informasi tersurat dari gambar atau wacana terkait topik rumah dengan menggunakan tata bahasa yang tepat.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "Indikator:": "Menemukan informasi tersurat dari gambar atau wacana terkait topik rumah dengan menggunakan tata bahasa yang tepat. (5)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMALITJ01SA-000000-0730",
+    "bentuk": "Pilihan Ganda",
+    "stem": "[IMG0]\n\r\nめぐみさんの　うちは どう ですか。",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/85953_f00aa4b80ceff7bcd41a073763ca0839.png"
+    ],
+    "opsi": [
+     {
+      "teks": "めぐみさんの　うちは　ちいさくて　せまいです。",
+      "imgs": []
+     },
+     {
+      "teks": "めぐみさんの　うちは　ちいさいと　せまいです。",
+      "imgs": []
+     },
+     {
+      "teks": "めぐみさんの　うちは　ちいさくって　せまいです。",
+      "imgs": []
+     },
+     {
+      "teks": "めぐみさんの　うちは　ちいさいで　せまいです。",
+      "imgs": []
+     },
+     {
+      "teks": "めぐみさんの　うちは　ちいさいですが　せまいです。",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 6,
+  "nomor": 6,
+  "nasional": 29.89,
+  "indikator": "Menentukan informasi tersurat dari teks sederhana terkait topik kemampuan.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "Indikator:": "Menentukan informasi tersurat dari teks sederhana terkait topik kemampuan. (6)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMALITJ01SA-000000-1034",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Watashi wa supootsu ga suki desu.\nSakkaa to badominton ga dekimasu.\nMainichi sakkaa o shimasu.\n Sore ni, isshuukan ni nikai gurai, tomodachi to badominton o shimasu.\n\nPilihlah pernyataan yang sesuai dengan teks!\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Saya setiap hari berolahraga.",
+      "imgs": []
+     },
+     {
+      "teks": "Saya seminggu sekali bermain badminton.",
+      "imgs": []
+     },
+     {
+      "teks": "Saya sering bermain sepak bola.",
+      "imgs": []
+     },
+     {
+      "teks": "Saya memiliki minat di bidang olahraga.",
+      "imgs": []
+     },
+     {
+      "teks": "",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 7,
+  "nomor": 7,
+  "nasional": 25.93,
+  "indikator": "Menentukan kalimat sederhana yang tepat sesuai dengan gambar ruangan dan kondisi ruangan terkait topik rumah.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "Indikator:": "Menentukan kalimat sederhana yang tepat sesuai dengan gambar ruangan dan kondisi ruangan terkait topik rumah. (7)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMALITJ01SA-000000-0876",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Perhatikan gambar berikut lalu pilihlah pernyataan yang sesuai!\n\r\n[IMG0]\n\r\nIlustrasi: www.irasutoya.com",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/99456_e1feb79033a59d6486b3c3613690e841.png"
+    ],
+    "opsi": [
+     {
+      "teks": "このへやに　せんぷうきが　あります。",
+      "imgs": []
+     },
+     {
+      "teks": "この　へやは　きたないです。",
+      "imgs": []
+     },
+     {
+      "teks": "このへやに　テレビは　ありません。",
+      "imgs": []
+     },
+     {
+      "teks": "このへやに　ソファが　あります。",
+      "imgs": []
+     },
+     {
+      "teks": "このへやは　ふるいです。",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 8,
+  "nomor": 8,
+  "nasional": 52.69,
+  "indikator": "Menentukan informasi tersurat dari teks sederhana terkait topik hobi.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "Indikator:": "Menentukan informasi tersurat dari teks sederhana terkait topik hobi. (8)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMALITJ01SA-000000-1002",
+    "bentuk": "Pilihan Ganda",
+    "stem": "ちちの　しゅみは　おんがくを　きく　ことです。\nよく　ロックを　ききます。\nちちは　なにが　すきですか。",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "おんがくです。",
+      "imgs": []
+     },
+     {
+      "teks": "おかしです。",
+      "imgs": []
+     },
+     {
+      "teks": "おかねです。",
+      "imgs": []
+     },
+     {
+      "teks": "おさけです。",
+      "imgs": []
+     },
+     {
+      "teks": "おにぎりです。",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 9,
+  "nomor": 9,
+  "nasional": 24.75,
+  "indikator": "Menentukan informasi tersurat dari wacana pendek terkait topik keluarga.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "Indikator:": "Menentukan informasi tersurat dari wacana pendek terkait topik keluarga. (9)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMALITJ01SA-250136-1011",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Watashi no Kazoku\n\r\nHajimemashite, watashi wa Rika desu. Watashi no kazoku wa yo nin desu.\nChichi to haha to imouto to watashi desu.\nChichi wa hana ga suki desu. Haha wa itsumo oishii tabemono o tsukurimasu.\nAsatte wa haha no tanjoubi desu. 5 gatsu 15 nichi desu. Sono hi, haha wa nani mo shimasen.\nWatashi wa yoku souji wo shimasu. Imouto wa mada 4 sai desu kara, nani mo tetsudaimasen.\n\nManakah pernyataan yang sesuai dengan teks?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Hari ini tanggal 15 Mei.",
+      "imgs": []
+     },
+     {
+      "teks": "Ibu Rika suka memasak.",
+      "imgs": []
+     },
+     {
+      "teks": "Ayah Rika tidak suka bunga.",
+      "imgs": []
+     },
+     {
+      "teks": "Adik perempuan Rika tidak melakukan bersih-bersih.",
+      "imgs": []
+     },
+     {
+      "teks": "",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 10,
+  "nomor": 11,
+  "nasional": 34.45,
+  "indikator": "Menentukan kosakata sesuai gambar kalender atau waktu tertentu yang berkaitan dengan topik kehidupan sehari-hari.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "Indikator:": "Menentukan kosakata sesuai gambar kalender atau waktu tertentu yang berkaitan dengan topik kehidupan sehari-hari. (11)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMALITJ01SA-250020-0677",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "カレンダー\n\r\n[IMG0]\n\nHari apa perkemahan diadakan?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/78007_d65790810e6c8fbf6accf6dc31bc319d.png"
+    ],
+    "opsi": [
+     {
+      "teks": "きんようび",
+      "imgs": []
+     },
+     {
+      "teks": "どようび",
+      "imgs": []
+     },
+     {
+      "teks": "もくようび",
+      "imgs": []
+     },
+     {
+      "teks": "すいようび",
+      "imgs": []
+     },
+     {
+      "teks": "",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 11,
+  "nomor": 14,
+  "nasional": 23.48,
+  "indikator": "Menemukan informasi tersurat dari teks sederhana kehidupan sehari-hari terkait topik waktu.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "Indikator:": "Menemukan informasi tersurat dari teks sederhana kehidupan sehari-hari terkait topik waktu. (14)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMALITJ01SA-250006-0740",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Kaneko san no Ichinichi\n\r\nKaneko san wa maiban gogo rokujihan ni mizu o abimasu.\nSorekara, shichi ji ni kazoku to ban gohan o tabemasu.\nHachi ji ni benkyoushimasu.\nKu ji han ni miruku o nonde, ha o migakimasu.\nSoshite, juuji ni nemasu.\n\nかねこさんは _______________。\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "ろくじに　みずを　あびます",
+      "imgs": []
+     },
+     {
+      "teks": "しちじに　ばんごはんを　たべます",
+      "imgs": []
+     },
+     {
+      "teks": "くじに　ミルクを　のみます",
+      "imgs": []
+     },
+     {
+      "teks": "じゅうじに　ねます",
+      "imgs": []
+     },
+     {
+      "teks": "",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 12,
+  "nomor": 23,
+  "nasional": 37.52,
+  "indikator": "Menentukan informasi tersurat (apa/siapa/kapan) dari tabel jadwal kegiatan terkait topik waktu",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "Indikator:": "Menentukan informasi tersurat (apa/siapa/kapan) dari tabel jadwal kegiatan terkait topik waktu (23)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMALITJ01SA-250103-1058",
+    "bentuk": "Pilihan Ganda",
+    "stem": "アリさんの スケジュール\n\r\n[IMG0]\n\nアリさんは　いつ　バドミントンを　しますか。",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/96488_76904424038d5726edea445b5f8e05db.png"
+    ],
+    "opsi": [
+     {
+      "teks": "すいようび　です。",
+      "imgs": []
+     },
+     {
+      "teks": "もくようび　です。",
+      "imgs": []
+     },
+     {
+      "teks": "きんようび　です。",
+      "imgs": []
+     },
+     {
+      "teks": "どようび　です。",
+      "imgs": []
+     },
+     {
+      "teks": "にちようび　です。",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 13,
+  "nomor": 24,
+  "nasional": 35.51,
+  "indikator": "Menentukan informasi tersurat (apa/siapa/kapan) dari tabel jadwal kegiatan terkait topik waktu.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "Indikator:": "Menentukan informasi tersurat (apa/siapa/kapan) dari tabel jadwal kegiatan terkait topik waktu. (24)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMALITJ01SA-250103-1001",
+    "bentuk": "Pilihan Ganda",
+    "stem": "アリさんの スケジュール\n\r\n[IMG0]\n\nアリさんは　なんじから　なんじまで　かいものしますか。",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/54561_76904424038d5726edea445b5f8e05db.png"
+    ],
+    "opsi": [
+     {
+      "teks": "9じから　11じまで　です。",
+      "imgs": []
+     },
+     {
+      "teks": "9じから　12じまで　です。",
+      "imgs": []
+     },
+     {
+      "teks": "10じから　12じまで　です。",
+      "imgs": []
+     },
+     {
+      "teks": "10じから　11じまで　です。",
+      "imgs": []
+     },
+     {
+      "teks": "11じから　13じまで　です。",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 14,
+  "nomor": 28,
+  "nasional": 22.88,
+  "indikator": "Menentukan informasi tersurat dari teks pengumuman terkait topik kegiatan sekolah dan waktu kegiatannya.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Menemukan informasi tersurat dari gambar atau teks sederhana.",
+   "Indikator:": "Menentukan informasi tersurat dari teks pengumuman terkait topik kegiatan sekolah dan waktu kegiatannya. (28)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMALITJ01SA-000000-0823",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "[IMG0]\n\nApa saja informasi yang tepat terkait wacana tersebut?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/25789_2da7814ea54f31ef2479f698462c5c5a.png"
+    ],
+    "opsi": [
+     {
+      "teks": "やすみは　ろくがつ　じゅうさんにち　から　です。",
+      "imgs": []
+     },
+     {
+      "teks": "やすみは　ろくがつ　さんじゅうにち　から　です。",
+      "imgs": []
+     },
+     {
+      "teks": "テストは　ろくがつ　じゅうさんにち　まで　です。",
+      "imgs": []
+     },
+     {
+      "teks": "テストは　しちがつ　　じゅうろくにち　まで　です。",
+      "imgs": []
+     },
+     {
+      "teks": "",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 15,
+  "nomor": 10,
+  "nasional": 33.74,
+  "indikator": "Menyimpulkan informasi tersirat terkait topik keluarga dengan menggunakan tata bahasa kala waktu tertentu.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Mengaplikasikan penggunaan tata bahasa bentuk negasi, lampau, dan akan datang pada teks sederhana.",
+   "Indikator:": "Menyimpulkan informasi tersirat terkait topik keluarga dengan menggunakan tata bahasa kala waktu tertentu. (10)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMAINFJ05SA-250136-1015",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Watashi no Kazoku\n\r\nHajimemashite, watashi wa Rika desu. Watashi no kazoku wa yo nin desu.\nChichi to haha to imouto to watashi desu.\nChichi wa hana ga suki desu. Haha wa itsumo oishii tabemono o tsukurimasu.\nAsatte wa haha no tanjoubi desu. 5 gatsu 15 nichi desu. Sono hi, haha wa nani mo shimasen.\nWatashi wa yoku souji wo shimasu. Imouto wa mada 4 sai desu kara, nani mo tetsudaimasen.\n\nきのうは____________。",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "じゅうににちです",
+      "imgs": []
+     },
+     {
+      "teks": "じゅうににちでした",
+      "imgs": []
+     },
+     {
+      "teks": "じゅうさんにちでした",
+      "imgs": []
+     },
+     {
+      "teks": "じゅうよんにちです",
+      "imgs": []
+     },
+     {
+      "teks": "じゅうごにちです",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 16,
+  "nomor": 12,
+  "nasional": 65.15,
+  "indikator": "Mengaplikasikan kalimat yang menyatakan bentuk lampau sesuai gambar kalender atau waktu tertentu.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Mengaplikasikan penggunaan tata bahasa bentuk negasi, lampau, dan akan datang pada teks sederhana.",
+   "Indikator:": "Mengaplikasikan kalimat yang menyatakan bentuk lampau sesuai gambar kalender atau waktu tertentu. (12)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMAINFJ05SA-250020-0653",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "カレンダー\n\r\n[IMG0]\n\nきょうは　いつかです。\nKlik pada pilihan Benar atau Salah untuk setiap pernyataan sesuai dengan wacana!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/62750_d65790810e6c8fbf6accf6dc31bc319d.png"
+    ],
+    "opsi": [],
+    "tabel": "| Pernyataan | Benar | Salah |\n| きのうは　にちようび　でした。 |  |  |\n| あさっては　きんようび　でした。 |  |  |\n| おとといは　みっか　でした。 |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 17,
+  "nomor": 16,
+  "nasional": 59.51,
+  "indikator": "Mengaplikasikan kalimat dengan tata bahasa bentuk negasi atau kala waktu tertentu sesuai dengan teks sederhana terkait topik kegiatan waktu senggang.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Mengaplikasikan penggunaan tata bahasa bentuk negasi, lampau, dan akan datang pada teks sederhana.",
+   "Indikator:": "Mengaplikasikan kalimat dengan tata bahasa bentuk negasi atau kala waktu tertentu sesuai dengan teks sederhana terkait topik kegiatan waktu senggang. (16)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMAINFJ05SA-000000-0449",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "Hajimemashite, watashi wa Hikari desu.\nKonshuu wa kinyoubi kara nichiyoubi made yasumi desu.\nKinou, watashi wa eigakan de eiga o mimashita.\nKyouwa doyoubi desu. Doyoubi wa itsumo mooru de kaimono shimasu.\nDemo, mooru de amari hirugohan o tabemasen.\nAshita wa umi de oyogimasu.\n\n \n\r\nBagaimana pernyataan terkait wacana tersebut?\nKlik pada pilihan Benar atau Salah untuk setiap pernyataan sesuai dengan wacana!",
+    "imgs": [],
+    "opsi": [],
+    "tabel": "| Pernyataan | Benar | Salah |\n| Pada hari Jumat, Hikari nonton film di bioskop. |  |  |\n| Pada hari Sabtu, Hikari selalu makan siang di mall. |  |  |\n| Pada hari Minggu, Hikari berenang di laut. |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 18,
+  "nomor": 18,
+  "nasional": 25.93,
+  "indikator": "Mengaplikasikan kalimat dengan tata bahasa bentuk lampau pada dialog sederhana terkait topik waktu.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Mengaplikasikan penggunaan tata bahasa bentuk negasi, lampau, dan akan datang pada teks sederhana.",
+   "Indikator:": "Mengaplikasikan kalimat dengan tata bahasa bentuk lampau pada dialog sederhana terkait topik waktu. (18)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMAINFJ05SA-000000-0678",
+    "bentuk": "Pilihan Ganda",
+    "stem": "アジ：せんしゅう、なんじに　えいがを　みましたか。\n\r\nレレ：ごご　３じに _______________。",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "みます",
+      "imgs": []
+     },
+     {
+      "teks": "みません",
+      "imgs": []
+     },
+     {
+      "teks": "みました",
+      "imgs": []
+     },
+     {
+      "teks": "みませんでした",
+      "imgs": []
+     },
+     {
+      "teks": "みましたか",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 19,
+  "nomor": 17,
+  "nasional": 27.17,
+  "indikator": "Menyimpulkan informasi tersirat dari teks pengumuman atau pesan singkat terkait topik kehidupan sekolah.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan informasi tersirat dari teks sederhana.",
+   "Indikator:": "Menyimpulkan informasi tersirat dari teks pengumuman atau pesan singkat terkait topik kehidupan sekolah. (17)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMAINFJ04SA-000000-0689",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "[IMG0]\n\nManakah pernyataan yang sesuai dengan wacana tersebut?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30211_cc1033810cfc2bcd3ac9f903fd997325.png"
+    ],
+    "opsi": [
+     {
+      "teks": "しけんは　らいしゅうの　もくようびからです。",
+      "imgs": []
+     },
+     {
+      "teks": "らいしゅうは　しけんが　あります。",
+      "imgs": []
+     },
+     {
+      "teks": "こんしゅうの　きんようびは　やすみです。",
+      "imgs": []
+     },
+     {
+      "teks": "がっこうの　しけんは　らいしゅうからです。",
+      "imgs": []
+     },
+     {
+      "teks": "",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 20,
+  "nomor": 19,
+  "nasional": 37.08,
+  "indikator": "Menyimpulkan isi wacana sederhana terkait topik kehidupan sekolah.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan informasi tersirat dari teks sederhana.",
+   "Indikator:": "Menyimpulkan isi wacana sederhana terkait topik kehidupan sekolah. (19)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMAINFJ04SA-000000-0718",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Riri san wa getsuyoubi no gogo 1-ji to suiyoubi no gozen 10-ji ni nihongo o benkyou shite imasu.\nSuugaku wa getsuyoubi no gogo 3-ji to kayoubi no gozen 10-ji desu.\nKamoku no naka de Riri san wa suugaku to Nihonggo ga suki desu.\n\nManakah pernyataan yang sesuai dengan wacana tersebut?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Suugaku to Nihongo wa getsuyoubi desu.",
+      "imgs": []
+     },
+     {
+      "teks": "Suugaku wa getsuyoubi no asa desu.",
+      "imgs": []
+     },
+     {
+      "teks": "Nihongo wa suiyoubi no asa desu.",
+      "imgs": []
+     },
+     {
+      "teks": "Nihongo wa isshuukan ni nikai desu.",
+      "imgs": []
+     },
+     {
+      "teks": "",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 21,
+  "nomor": 20,
+  "nasional": 26.35,
+  "indikator": "Menyimpulkan isi wacana sederhana terkait topik keluarga.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan informasi tersirat dari teks sederhana.",
+   "Indikator:": "Menyimpulkan isi wacana sederhana terkait topik keluarga. (20)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMAINFJ04SA-000000-0425",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "わたしは　じゅうねんせいです。\nちちは　いしゃです。ははも　いしゃです。\nびょういんで　はたらいています。\nあねは　じゅうななさい　です。\nいもうとは　まだ　ごさいです。\n\nManakah pernyataan yang sesuai dengan wacana tersebut?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "このひとは　こうこうせいです。",
+      "imgs": []
+     },
+     {
+      "teks": "このひとは　さんにん　きょうだいです。",
+      "imgs": []
+     },
+     {
+      "teks": "いもうとさんと おねえさんが　いません。",
+      "imgs": []
+     },
+     {
+      "teks": "おかあさんと おとうさんの　しごとは　おなじです。",
+      "imgs": []
+     },
+     {
+      "teks": "",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 22,
+  "nomor": 22,
+  "nasional": 39.66,
+  "indikator": "Menyimpulkan informasi tersirat dari teks pengumuman terkait topik kegiatan sekolah dan waktu kegiatannya",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan informasi tersirat dari teks sederhana.",
+   "Indikator:": "Menyimpulkan informasi tersirat dari teks pengumuman terkait topik kegiatan sekolah dan waktu kegiatannya (22)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMAINFJ04SA-000000-1023",
+    "bentuk": "Pilihan Ganda",
+    "stem": "[IMG0]\n\nPilih pernyataan yang sesuai dengan wacana tersebut!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/61801_620a3c82c56c2cefe6ecb5fcdc0cd274.png"
+    ],
+    "opsi": [
+     {
+      "teks": "Pertandingan olahraga berlangsung selama 1 minggu.",
+      "imgs": []
+     },
+     {
+      "teks": "Pertandingan olahraga diselenggarakan saat libur sekolah.",
+      "imgs": []
+     },
+     {
+      "teks": "Libur sekolah berlangsung selama 1 bulan.",
+      "imgs": []
+     },
+     {
+      "teks": "Upacara kelulusan diselenggarakan sebelum liburan sekolah.",
+      "imgs": []
+     },
+     {
+      "teks": "Sekolah tidak mengadakan kegiatan pertandingan olahraga.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 23,
+  "nomor": 25,
+  "nasional": 25.22,
+  "indikator": "Menyimpulkan posisi seseorang dari gambar letak tempat duduk murid terkait topik kehidupan sekolah.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan informasi tersirat dari teks sederhana.",
+   "Indikator:": "Menyimpulkan posisi seseorang dari gambar letak tempat duduk murid terkait topik kehidupan sekolah. (25)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMAINFJ04SA-000000-0944",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "[IMG0]\n\r\nIlustrasi: Canva\n\nただしいぶんは　どれですか。\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/06359_fa4e42561043c022087a3edc542bda59.png"
+    ],
+    "opsi": [
+     {
+      "teks": "けんたさんは　かざまさんの　まえに　います。",
+      "imgs": []
+     },
+     {
+      "teks": "まさおさんは　よしながさんの　うしろに　います。",
+      "imgs": []
+     },
+     {
+      "teks": "よしながさんは　しのすけさんの　となりに　います。",
+      "imgs": []
+     },
+     {
+      "teks": "ななこさんは　まさおさんの　まえに　います。",
+      "imgs": []
+     },
+     {
+      "teks": "",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 24,
+  "nomor": 26,
+  "nasional": 62.82,
+  "indikator": "Menyimpulkan informasi tersirat pada teks percakapan terkait topik kehidupan sekolah.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan informasi tersirat dari teks sederhana.",
+   "Indikator:": "Menyimpulkan informasi tersirat pada teks percakapan terkait topik kehidupan sekolah. (26)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMAINFJ04SA-000000-1004",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "[IMG0]\n\r\nIlustrasi: Canva\n\nBagaimana informasi pernyataan terkait dengan wacana tersebut?\nKlik pada pilihan Benar atau Salah untuk setiap pernyataan sesuai isi wacana!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/89081_3e0b5043fd3430ec1264885c3a0a826c.png"
+    ],
+    "opsi": [],
+    "tabel": "| Pernyataan | Benar | Salah |\n| Pelajaran sejarah dipelajari sebanyak dua kali seminggu. |  |  |\n| Belajar sejarah selama 2 jam dalam satu kali pertemuan. |  |  |\n| Besok ada pelajaran sejarah. |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 25,
+  "nomor": 27,
+  "nasional": 62.02,
+  "indikator": "Menyimpulkan informasi tersirat dari tabel frekuensi kegiatan sehari-hari seseorang.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan informasi tersirat dari teks sederhana.",
+   "Indikator:": "Menyimpulkan informasi tersirat dari tabel frekuensi kegiatan sehari-hari seseorang. (27)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMAINFJ04SA-000000-0821",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "[IMG0]\n\nBagaimana informasi pernyataan terkait dengan tabel tersebut?\nKlik pada pilihan Benar atau Salah untuk setiap pernyataan sesuai isi tabel!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/47380_f4896cdc911c8e67c723702f2a830fdc.png"
+    ],
+    "opsi": [],
+    "tabel": "| Pernyataan | Benar | Salah |\n| マヤさんは　いつも　サッカーを　します。 |  |  |\n| ラマさんは　あまり　サッカーを　しません。 |  |  |\n| ミラさんは　ときどき　サッカーを　します。 |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 26,
+  "nomor": 29,
+  "nasional": 15.2,
+  "indikator": "Menyimpulkan informasi tersirat dari tabel jadwal pelajaran yang terkait topik waktu.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan informasi tersirat dari teks sederhana.",
+   "Indikator:": "Menyimpulkan informasi tersirat dari tabel jadwal pelajaran yang terkait topik waktu. (29)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMAINFJ04SA-000000-0845",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "[IMG0]\n\nApa saja informasi yang tepat terkait wacana tersebut?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/39243_7c838f4769afd4ee1c4c7791306a2d73.png"
+    ],
+    "opsi": [
+     {
+      "teks": "おんがくは　さいごの　かもく　です。",
+      "imgs": []
+     },
+     {
+      "teks": "ちりがくは　にじかん　かかります。",
+      "imgs": []
+     },
+     {
+      "teks": "すうがくは　じゅうじはん　から　です。",
+      "imgs": []
+     },
+     {
+      "teks": "たいいくは　にじかんめの　かもく　です。",
+      "imgs": []
+     },
+     {
+      "teks": "",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 27,
+  "nomor": 30,
+  "nasional": 16.14,
+  "indikator": "Menyimpulkan informasi tersirat dari teks sederhana berbentuk surat yang terkait topik waktu senggang.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan informasi tersirat dari teks sederhana.",
+   "Indikator:": "Menyimpulkan informasi tersirat dari teks sederhana berbentuk surat yang terkait topik waktu senggang. (30)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMAINFJ04SA-000000-0880",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "Dina san e,\n Ogenki desuka. Watashi wa mainichi 6 ji goro okimasu. Gakkou wa getsuyoubi kara kinyoubi made desu. Douyoubi ni yoku tomodachi to eiga o mimasu. Tokidoki puuru de oyogimasu. Nichi youbi no asa itsumo sanposhimasu. Yoru uchi de terebi o mimasu. Dina san wa hima na toki nani o shimasuka. Oshietekudasai. Mata tegami o kakimasu.\n\r\n5月20日\n Yukiko\n\nApa saja informasi yang tepat terkait wacana tersebut?\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "Dina san wa kono tegami o kakimasu.",
+      "imgs": []
+     },
+     {
+      "teks": "Yukiko san wa itsukakan gakkou e ikimasu.",
+      "imgs": []
+     },
+     {
+      "teks": "Yukiko san wa eiga o miru koto ga suki desu.",
+      "imgs": []
+     },
+     {
+      "teks": "Dina san no gakkou wa getsuyoubi kara nichiyoubi made desu.",
+      "imgs": []
+     },
+     {
+      "teks": "",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 28,
+  "nomor": 13,
+  "nasional": 35.68,
+  "indikator": "Mengurutkan beberapa kosakata terkait topik kegiatan sehari-hari ke dalam kalimat utuh sesuai tabel jadwal kegiatan sederhana.",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Menyusun kata-kata menjadi kalimat utuh sesuai struktur Bahasa Jepang.",
+   "Indikator:": "Mengurutkan beberapa kosakata terkait topik kegiatan sehari-hari ke dalam kalimat utuh sesuai tabel jadwal kegiatan sederhana. (13)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMAREOJ03SA-000000-0448",
+    "bentuk": "Pilihan Ganda",
+    "stem": "たろうさんの　まいにちの　せいかつ\n\r\n[IMG0]\n\n \n\r\nPilihlah pernyataan dengan urutan waktu dan kegiatan yang runtut dan tepat sesuai dengan tabel!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/11108_d30de57ebf86a7e5ed363420e25417e2.png"
+    ],
+    "opsi": [
+     {
+      "teks": "ろくじ　に　あさごはん　を　たべます。それから、がっこう へ いきます。",
+      "imgs": []
+     },
+     {
+      "teks": "しちじ　に　がっこう　へ　いきます。そして　あさごはん　を　たべます。",
+      "imgs": []
+     },
+     {
+      "teks": "じゅうじ に　がっこう へ　いきます。それから、にじに　うちへ　かえります。",
+      "imgs": []
+     },
+     {
+      "teks": "はちじ に　あさごはん を　たべます。それから、にじ に　うちへ　かえります。",
+      "imgs": []
+     },
+     {
+      "teks": "ろくじ　に　おきます。それから、はちじ に　がっこう　へ　いきます。",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 29,
+  "nomor": 15,
+  "nasional": 31.8,
+  "indikator": "Mengurutkan beberapa kegiatan sesuai waktu terjadinya dari teks sederhana kehidupan sehari-hari.",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Menyusun kata-kata menjadi kalimat utuh sesuai struktur Bahasa Jepang.",
+   "Indikator:": "Mengurutkan beberapa kegiatan sesuai waktu terjadinya dari teks sederhana kehidupan sehari-hari. (15)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMAREOJ03SA-250006-0786",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Kaneko san no Ichinichi\n\r\nKaneko san wa maiban gogo rokujihan ni mizu o abimasu.\nSorekara, shichi ji ni kazoku to ban gohan o tabemasu.\nHachi ji ni benkyoushimasu.\nKu ji han ni miruku o nonde, ha o migakimasu.\nSoshite, juuji ni nemasu.\n\nLengkapilah kalimat berikut sesuai dengan susunan kalimat yang benar berdasarkan wacana!\nかねこさんは　まいばん ________________",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "ねます。それから 、みず を　あびます。",
+      "imgs": []
+     },
+     {
+      "teks": "ばんごはんを　たべます。それから、ねます。",
+      "imgs": []
+     },
+     {
+      "teks": "みず を　あびます。それから、べんきょうします。",
+      "imgs": []
+     },
+     {
+      "teks": "べんきょうします。それから、 ミルクを　のみます。",
+      "imgs": []
+     },
+     {
+      "teks": "ミルクを　のみます。それから、 ばんごはんを　たべます。",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 30,
+  "nomor": 21,
+  "nasional": 24.96,
+  "indikator": "Menyusun kosakata acak menjadi kalimat yang sesuai struktur tata bahasa terkait topik kehidupan sekolah.",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Menyusun kata-kata menjadi kalimat utuh sesuai struktur Bahasa Jepang.",
+   "Indikator:": "Menyusun kosakata acak menjadi kalimat yang sesuai struktur tata bahasa terkait topik kehidupan sekolah. (21)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25JEPSMAREOJ03SA-000000-1012",
+    "bentuk": "Pilihan Ganda",
+    "stem": "Susunlah kosakata berikut menjadi kalimat padu!\nは／べんきょう／わたし／まいにち／７じ／に／します",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "わたしは　まいにちに　７じ　べんきょう　します。",
+      "imgs": []
+     },
+     {
+      "teks": "わたしは　７じ　べんきょうに　まいにち　します。",
+      "imgs": []
+     },
+     {
+      "teks": "わたしは　まいにち　７じに　べんきょう　します。",
+      "imgs": []
+     },
+     {
+      "teks": "わたしに　まいにち　べんきょうは　７じ　します。",
+      "imgs": []
+     },
+     {
+      "teks": "わたしは　７じに　べんきょう　まいにち　します。",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ }
+]
