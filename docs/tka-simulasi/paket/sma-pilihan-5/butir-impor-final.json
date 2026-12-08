@@ -1,0 +1,232 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Bahasa Indonesia Tingkat Lanjut SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "statement_grid",
+   "prompt": "PROPOSAL KEGIATAN\n\nPemanfaatan Teknologi Digital untuk Meningkatkan Daya Saing UKM Pangan Lokal\n\nDalam beberapa tahun terakhir, perkembangan teknologi digital telah membuka peluang besar bagi pelaku Usaha Kecil dan Menengah (UKM), khususnya di sektor pangan lokal. Namun, banyak UKM yang belum mampu memanfaatkan teknologi secara optimal karena keterbatasan akses informasi, pelatihan, dan pendanaan. Berdasarkan survei yang dilakukan oleh Dinas Koperasi dan UKM Provinsi Jawa Barat pada 2023, hanya 35% UKM pangan yang aktif menggunakan platform digital untuk pemasaran.\n\nSeiring dengan meningkatnya penggunaan internet dan perangkat digital, konsumen semakin bergeser ke transaksi daring sekitar 60% lebih. Fenomena ini menjadi peluang besar yang belum dimaksimalkan oleh UKM pangan lokal. Misalnya, banyak produk makanan olahan khas daerah memiliki potensi pasar nasional dan bahkan internasional, tetapi belum memiliki strategi pemasaran digital yang memadai. Di sisi lain, persaingan dengan produk pangan dari industri besar dan waralaba semakin ketat, sehingga inovasi digital menjadi kebutuhan mendesak.\n\nOleh karena itu, kami mengajukan program pelatihan bertema “Digitalisasi UKM Pangan Lokal” yang bertujuan untuk meningkatkan literasi digital, pemahaman e-commerce, serta keterampilan penggunaan dompet digital dan media sosial sebagai sarana promosi. Program ini dirancang untuk menjangkau 50% pelaku UKM di tiga kabupaten, dengan metode blended learning (daring dan luring), serta pendampingan usaha selama 3 bulan.\n\nProgram ini penting karena teknologi digital tidak hanya memperluas pasar, tetapi juga menekan biaya distribusi, meningkatkan efisiensi, dan mempercepat proses transaksi. Berdasarkan data Bank Indonesia, nilai transaksi e-commerce Indonesia pada 2022 mencapai Rp476 triliun, yang 60% didominasi oleh produk konsumsi rumah tangga, termasuk pangan. Data tersebut menunjukkan adanya kebutuhan akan peningkatan kapasitas pelaku UKM dalam mengakses ekosistem digital.\n\nDengan adanya pelatihan ini, diharapkan pelaku UKM pangan lokal dapat bersaing secara sehat di pasar digital yang terus berkembang. Usulan program ini akan disampaikan kepada Kementerian Koperasi dan UKM dengan anggaran sebesar Rp450 juta, yang mencakup biaya pelatihan, honor narasumber, pembuatan modul, serta pengembangan platform daring lokal. Program ini juga mendukung Tujuan Pembangunan Berkelanjutan (SDG's), khususnya poin 8 tentang pekerjaan layak dan pertumbuhan ekonomi, serta poin 9 tentang industri, inovasi, dan infrastruktur.\n\nSumber: www.pusedi.or.id/ecommerce-ukm2022 dengan penyesuaian oleh penulis soal\n\n[pertanyaan]\n\nDari pernyataan-pernyataan berikut, manakah pernyataan yang mengungkapkan kesesuaian antara usulan program dan data pendukung sesuai teks proposal tersebut?\n\nTentukan Sesuai atau Tidak Sesuai untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Usulan Program: Mengajukan program pelatihan digitalisasi bagi 100 pelaku UKM di tiga kabupaten. Data Pendukung: Hanya 35% UKM pangan aktif menggunakan platform digital.",
+     "Usulan Program: Mengusulkan pelatihan e commerce, promosi digital, dan penggunaan dompet digital. Data Pendukung: Nilai transaksi e-commerce nasional mencapai 476 triliun rupiah dan didominasi produk konsumsi termasuk pangan.",
+     "Usulan Program: Meminta Kementerian turun langsung ke lapangan sebelum menyetujui usulan. Data Pendukung: Data survei telah menunjukkan kebutuhan pelatihan tanpa menyebut perlunya kunjungan langsung oleh kementerian."
+    ],
+    "answer_labels": [
+     "Sesuai",
+     "Tidak Sesuai"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Proposal menjangkau 50% pelaku UKM (bukan 100); e-commerce Rp476 triliun sesuai; kunjungan kementerian tidak disebut. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "PROPOSAL KEGIATAN\n\nPemanfaatan Teknologi Digital untuk Meningkatkan Daya Saing UKM Pangan Lokal\n\nDalam beberapa tahun terakhir, perkembangan teknologi digital telah membuka peluang besar bagi pelaku Usaha Kecil dan Menengah (UKM), khususnya di sektor pangan lokal. Namun, banyak UKM yang belum mampu memanfaatkan teknologi secara optimal karena keterbatasan akses informasi, pelatihan, dan pendanaan. Berdasarkan survei yang dilakukan oleh Dinas Koperasi dan UKM Provinsi Jawa Barat pada 2023, hanya 35% UKM pangan yang aktif menggunakan platform digital untuk pemasaran.\n\nSeiring dengan meningkatnya penggunaan internet dan perangkat digital, konsumen semakin bergeser ke transaksi daring sekitar 60% lebih. Fenomena ini menjadi peluang besar yang belum dimaksimalkan oleh UKM pangan lokal. Misalnya, banyak produk makanan olahan khas daerah memiliki potensi pasar nasional dan bahkan internasional, tetapi belum memiliki strategi pemasaran digital yang memadai. Di sisi lain, persaingan dengan produk pangan dari industri besar dan waralaba semakin ketat, sehingga inovasi digital menjadi kebutuhan mendesak.\n\nOleh karena itu, kami mengajukan program pelatihan bertema “Digitalisasi UKM Pangan Lokal” yang bertujuan untuk meningkatkan literasi digital, pemahaman e-commerce, serta keterampilan penggunaan dompet digital dan media sosial sebagai sarana promosi. Program ini dirancang untuk menjangkau 50% pelaku UKM di tiga kabupaten, dengan metode blended learning (daring dan luring), serta pendampingan usaha selama 3 bulan.\n\nProgram ini penting karena teknologi digital tidak hanya memperluas pasar, tetapi juga menekan biaya distribusi, meningkatkan efisiensi, dan mempercepat proses transaksi. Berdasarkan data Bank Indonesia, nilai transaksi e-commerce Indonesia pada 2022 mencapai Rp476 triliun, yang 60% didominasi oleh produk konsumsi rumah tangga, termasuk pangan. Data tersebut menunjukkan adanya kebutuhan akan peningkatan kapasitas pelaku UKM dalam mengakses ekosistem digital.\n\nDengan adanya pelatihan ini, diharapkan pelaku UKM pangan lokal dapat bersaing secara sehat di pasar digital yang terus berkembang. Usulan program ini akan disampaikan kepada Kementerian Koperasi dan UKM dengan anggaran sebesar Rp450 juta, yang mencakup biaya pelatihan, honor narasumber, pembuatan modul, serta pengembangan platform daring lokal. Program ini juga mendukung Tujuan Pembangunan Berkelanjutan (SDG's), khususnya poin 8 tentang pekerjaan layak dan pertumbuhan ekonomi, serta poin 9 tentang industri, inovasi, dan infrastruktur.\n\nSumber: www.pusedi.or.id/ecommerce-ukm2022 dengan penyesuaian oleh penulis soal\n\n[pertanyaan]\n\nHubungan koherensi antara paragraf ke-2 dan ke-3 adalah ....",
+   "options": {
+    "choices": [
+     "alasan pengajuan proposal yang diperinci dengan contoh UKM",
+     "alasan pengajuan program pelatihan yang diperkuat tujuan",
+     "akibat dari maraknya fenomena digitalisasi UKM di daerah",
+     "akibat dari program literasi digital yang disertai tujuan",
+     "alasan pengajuan proposal program dengan persyaratan"
+    ]
+   },
+   "correct_answer": "alasan pengajuan program pelatihan yang diperkuat tujuan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Paragraf 2 memaparkan peluang dan persaingan; paragraf 3 mengajukan program dengan tujuan. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "PROPOSAL KEGIATAN\n\nPemanfaatan Teknologi Digital untuk Meningkatkan Daya Saing UKM Pangan Lokal\n\nDalam beberapa tahun terakhir, perkembangan teknologi digital telah membuka peluang besar bagi pelaku Usaha Kecil dan Menengah (UKM), khususnya di sektor pangan lokal. Namun, banyak UKM yang belum mampu memanfaatkan teknologi secara optimal karena keterbatasan akses informasi, pelatihan, dan pendanaan. Berdasarkan survei yang dilakukan oleh Dinas Koperasi dan UKM Provinsi Jawa Barat pada 2023, hanya 35% UKM pangan yang aktif menggunakan platform digital untuk pemasaran.\n\nSeiring dengan meningkatnya penggunaan internet dan perangkat digital, konsumen semakin bergeser ke transaksi daring sekitar 60% lebih. Fenomena ini menjadi peluang besar yang belum dimaksimalkan oleh UKM pangan lokal. Misalnya, banyak produk makanan olahan khas daerah memiliki potensi pasar nasional dan bahkan internasional, tetapi belum memiliki strategi pemasaran digital yang memadai. Di sisi lain, persaingan dengan produk pangan dari industri besar dan waralaba semakin ketat, sehingga inovasi digital menjadi kebutuhan mendesak.\n\nOleh karena itu, kami mengajukan program pelatihan bertema “Digitalisasi UKM Pangan Lokal” yang bertujuan untuk meningkatkan literasi digital, pemahaman e-commerce, serta keterampilan penggunaan dompet digital dan media sosial sebagai sarana promosi. Program ini dirancang untuk menjangkau 50% pelaku UKM di tiga kabupaten, dengan metode blended learning (daring dan luring), serta pendampingan usaha selama 3 bulan.\n\nProgram ini penting karena teknologi digital tidak hanya memperluas pasar, tetapi juga menekan biaya distribusi, meningkatkan efisiensi, dan mempercepat proses transaksi. Berdasarkan data Bank Indonesia, nilai transaksi e-commerce Indonesia pada 2022 mencapai Rp476 triliun, yang 60% didominasi oleh produk konsumsi rumah tangga, termasuk pangan. Data tersebut menunjukkan adanya kebutuhan akan peningkatan kapasitas pelaku UKM dalam mengakses ekosistem digital.\n\nDengan adanya pelatihan ini, diharapkan pelaku UKM pangan lokal dapat bersaing secara sehat di pasar digital yang terus berkembang. Usulan program ini akan disampaikan kepada Kementerian Koperasi dan UKM dengan anggaran sebesar Rp450 juta, yang mencakup biaya pelatihan, honor narasumber, pembuatan modul, serta pengembangan platform daring lokal. Program ini juga mendukung Tujuan Pembangunan Berkelanjutan (SDG's), khususnya poin 8 tentang pekerjaan layak dan pertumbuhan ekonomi, serta poin 9 tentang industri, inovasi, dan infrastruktur.\n\nSumber: www.pusedi.or.id/ecommerce-ukm2022 dengan penyesuaian oleh penulis soal\n\n[pertanyaan]\n\nBerdasarkan teks, manakah argumen yang logis dari pernyataan- pernyataan berikut?\n\nTentukan Logis atau Tidak Logis untuk setiap argumen berikut!",
+   "options": {
+    "statements": [
+     "Program pelatihan penting karena teknologi digital pasti memperluas jejaring.",
+     "Program pelatihan penting karena teknologi digital pasti memperluas jejaring.",
+     "Usulan program didasarkan pada data survei dan kebutuhan nyata di lapangan."
+    ],
+    "answer_labels": [
+     "Logis",
+     "Tidak Logi"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "'pasti memperluas' berlebihan; pernyataan A dan B di sumber identik. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Kutipan puisi untuk soal nomor 4 - 6!\nHuesca jiwa di dunia yang hilang\njiwa jiwa sayang,kenangan padamu\nadalah derita di sisiku\nbayangan yang bikin tinjauan beku\n\nangin bangkit ketika senja\nngingatkan musim gugur akan tiba\naku cemas bisa kehilangan kau\naku cemas pada kecemasanku sendiri\n\ndi batu penghabisan ke Huesca\nbatas terakhir dari kebanggaan kita\nkenanglah sayang, dengan mesra\nkau kubayangkan di sisiku ada\n\ndan jika untung malang menghamparkan\naku dalam kuburan dangkal\ningatlah sebisamu segala yang indah\ndan cintaku yang kekal\n\n(Puisi Huesca karya John Cornford diterjemahkan oleh Chairil Anwar)\n\n[pertanyaan]\n\ndi batu penghabisan ke Huesca\nbatas terakhir dari kebanggaan kita\n\nMakna kiasan batu penghabisan dan batas terakhir memperjelas kondisi yang dialami aku lirik (penyair) tentang ....",
+   "options": {
+    "choices": [
+     "perpisahan antara penyair dengan orang yang dikasihi",
+     "situasi kejiwaan yang penuh dinamika kehidupan",
+     "setiap perjumpaan akan dibatasi dengan perpisahan",
+     "semua ikhtiar harus dilakukan sampai batas kemampuan",
+     "apa pun hasil akhirnya harus disikapi dengan kebanggaan"
+    ]
+   },
+   "correct_answer": "perpisahan antara penyair dengan orang yang dikasihi",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Batu penghabisan = batas akhir, perpisahan dengan yang dikasihi. PERIKSA: pilihan 4 mirip. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Kutipan puisi untuk soal nomor 4 - 6!\nHuesca jiwa di dunia yang hilang\njiwa jiwa sayang,kenangan padamu\nadalah derita di sisiku\nbayangan yang bikin tinjauan beku\n\nangin bangkit ketika senja\nngingatkan musim gugur akan tiba\naku cemas bisa kehilangan kau\naku cemas pada kecemasanku sendiri\n\ndi batu penghabisan ke Huesca\nbatas terakhir dari kebanggaan kita\nkenanglah sayang, dengan mesra\nkau kubayangkan di sisiku ada\n\ndan jika untung malang menghamparkan\naku dalam kuburan dangkal\ningatlah sebisamu segala yang indah\ndan cintaku yang kekal\n\n(Puisi Huesca karya John Cornford diterjemahkan oleh Chairil Anwar)\n\n[pertanyaan]\n\nangin bangkit ketika senja\nngingatkan musim gugur akan tiba\n\nMakna citraan penglihatan ketika senja dan musim gugur mengkonkretkan gagasan penyair tentang ….",
+   "options": {
+    "choices": [
+     "pergantian hari dan musim",
+     "batas akhir aktivitas manusia",
+     "suasana kedukaan di ujung waktu",
+     "siap menghadapi perubahan waktu",
+     "kondisi menjelang akhir kehidupan"
+    ]
+   },
+   "correct_answer": "kondisi menjelang akhir kehidupan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Senja dan musim gugur melambangkan menjelang akhir kehidupan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Kutipan puisi untuk soal nomor 4 - 6!\nHuesca jiwa di dunia yang hilang\njiwa jiwa sayang,kenangan padamu\nadalah derita di sisiku\nbayangan yang bikin tinjauan beku\n\nangin bangkit ketika senja\nngingatkan musim gugur akan tiba\naku cemas bisa kehilangan kau\naku cemas pada kecemasanku sendiri\n\ndi batu penghabisan ke Huesca\nbatas terakhir dari kebanggaan kita\nkenanglah sayang, dengan mesra\nkau kubayangkan di sisiku ada\n\ndan jika untung malang menghamparkan\naku dalam kuburan dangkal\ningatlah sebisamu segala yang indah\ndan cintaku yang kekal\n\n(Puisi Huesca karya John Cornford diterjemahkan oleh Chairil Anwar)\n\n[pertanyaan]\n\nangin bangkit ketika senja\nngingatkan musim gugur akan tiba\naku cemas bisa kehilangan kau\naku cemas pada kecemasanku sendiri\n\nSuasana hati yang muncul setelah membaca bait puisi tersebut adalah ….",
+   "options": {
+    "choices": [
+     "keriangan hati saat musim gugur sudah tiba",
+     "kemuraman saat senja hari di musim gugur",
+     "keadaan gersang karena daun berguguran",
+     "kesedihan karena takut kehilangan orang terkasih",
+     "kebimbangan hati menunggu pergantian musim"
+    ]
+   },
+   "correct_answer": "kesedihan karena takut kehilangan orang terkasih",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kecemasan kehilangan kekasih: kesedihan karena takut kehilangan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Teks untuk soal nomor 7 s.d. 10!\nTeks Digital: Ulasan Pengunjung: Eksplorasi Budaya di Kampung Adat Ciptagelar\n\n⭐ 4.8/5 dari 87 ulasan\n\n👤 Rini Kartika – ★★★★★\n\nKunjungan: Agustus 2024\n\nPengalaman saya di Kampung Adat Ciptagelar sungguh luar biasa. Udara sejuk dan pemandangan hutan di kaki Gunung Halimun sangat menenangkan. Penduduknya sangat ramah dan terbuka terhadap tamu, tetapi tetap menjaga adat dan tata krama mereka. Saya merasa seperti kembali ke masa lalu, hidup dalam harmoni dengan alam. Sistem pertanian mereka yang masih tradisional sangat menarik untuk dipelajari. Tempat ini cocok untuk siapa pun yang ingin rehat dari hiruk-pikuk kota dan belajar budaya lokal.\n\n👤 Arif Nugroho – ★★★★☆\n\nKunjungan: Juli 2023\n\nSaya sangat mengapresiasi bagaimana masyarakat Ciptagelar menjaga nilai-nilai adat mereka. Tidak ada listrik atau televisi di rumah-rumah penduduk, tapi justru itu yang membuat suasananya begitu tenang dan damai. Namun, saya merasa beberapa informasi tentang aturan kunjungan dan transportasi masih kurang tersedia secara daring. Semoga ke depan bisa dibuat panduan digital agar lebih mudah bagi wisatawan.\n\n👤 Linda Mariana – ★★★★★\n\nKunjungan: Mei 2023\n\nKampung ini sungguh unik! Saya mengikuti tur budaya singkat dan berbincang dengan salah satu sesepuh adat. Beliau menjelaskan filosofi hidup mereka yang sangat dalam dan menyentuh hati. Foto-foto yang saya ambil tidak bisa menggambarkan sepenuhnya keindahan dan kedalaman makna yang saya rasakan. Tempat ini lebih dari sekadar wisata, ini adalah pengalaman spiritual dan edukatif.\n\n👤 Bagas Permana – ★★★★☆\n\nKunjungan: Desember 2022\n\nSaya menyukai artikel dan informasi yang saya baca sebelum ke sana, tetapi saat sampai, saya merasa ada sedikit perbedaan. Penulis artikel bilang “semua orang pasti jatuh cinta pada Ciptagelar”, tapi menurut saya itu terlalu berlebihan. Tempat ini memang menarik, tapi mungkin tidak semua orang nyaman dengan keterbatasan teknologi dan fasilitas. Namun, tetap patut dikunjungi jika ingin mengenal budaya Sunda secara mendalam.\n\n👤 Melati Dewi – ★★★★★\n\nKunjungan: Oktober 2023\n\nSangat merekomendasikan! Saya ke sana bersama komunitas pecinta budaya, dan kami benar-benar menikmati tiap detik. Bahkan saat tidak ada sinyal ponsel, kami bisa fokus sepenuhnya pada pengalaman. Saya senang karena penduduk memberi edukasi tentang larangan dan ritual adat secara terbuka. Jangan lupa datang saat ada upacara adat, karena itu momen paling berkesan!\nTeks Cetak: Eksplorasi Budaya yang Otentik di Kampung Adat Ciptagelar\n\nKampung Adat Ciptagelar, yang terletak di kawasan Gunung Halimun, Sukabumi, Jawa Barat, menjadi salah satu destinasi wisata budaya yang menyuguhkan pengalaman autentik dan reflektif bagi para pengunjung. Berada di ketinggian dengan udara yang sejuk serta lanskap hutan yang asri, kampung ini menawarkan kehidupan masyarakat adat Sunda yang masih memegang teguh nilai-nilai dan tata cara warisan leluhur.\n\nDalam ulasan dari berbagai pengunjung, kesan yang muncul begitu kuat adalah ketenangan dan kedalaman spiritual yang dirasakan selama berada di kampung tersebut. Rini Kartika, salah satu pengunjung, menggambarkan pengalamannya seperti “kembali ke masa lalu dan hidup dalam harmoni dengan alam.” Ia menyoroti keramahan warga serta sistem pertanian tradisional yang masih dijalankan tanpa bantuan teknologi modern. Suasana yang jauh dari kebisingan kota ini dianggap cocok bagi siapa pun yang ingin beristirahat sekaligus belajar dari kearifan lokal.\n\nHal serupa disampaikan oleh Arif Nugroho, yang mengapresiasi bagaimana masyarakat Ciptagelar menolak penggunaan listrik dan televisi sebagai bagian dari pelestarian adat. Namun, ia juga mencatat perlunya peningkatan informasi daring terkait aturan kunjungan agar wisatawan baru lebih siap dan nyaman. Kritik ini menjadi masukan berharga bagi pengelola wisata berbasis komunitas.\n\nSalah satu keunikan Ciptagelar terletak pada filosofi hidup warganya, sebagaimana diungkapkan oleh Linda Mariana. Ia mengikuti tur budaya yang dipandu oleh sesepuh adat, dan merasakan kedalaman nilai-nilai spiritual yang dijunjung tinggi oleh masyarakat. Dalam ulasannya, ia menegaskan bahwa tempat ini bukan sekadar destinasi, tetapi ruang untuk menyelami makna hidup yang sederhana namun bermakna.\n\nMeski mendapat pujian, tidak semua pengunjung sepenuhnya setuju dengan pandangan idealis tentang kampung ini. Bagas Permana, misalnya, menyampaikan bahwa kenyataan di lapangan tidak selalu sesuai dengan ekspektasi yang dibangun dari artikel promosi. Menurutnya, tidak semua orang akan nyaman dengan keterbatasan fasilitas dan teknologi. Namun ia tetap menyatakan bahwa Ciptagelar layak dikunjungi bagi siapa pun yang ingin mengenal budaya Sunda lebih dalam.\n\nRekomendasi datang dari Melati Dewi, yang menekankan pentingnya datang saat upacara adat seperti Seren Taun berlangsung. Ia dan komunitasnya merasa sangat dihargai sebagai tamu, dan menyatakan bahwa pengalaman berinteraksi langsung dengan masyarakat adat memberikan kesan yang sulit dilupakan.\n\nSecara keseluruhan, Kampung Adat Ciptagelar tidak hanya menghadirkan keindahan alam dan budaya, tetapi juga membuka ruang refleksi bagi siapa pun yang mengunjunginya. Ulasan-ulasan tersebut menunjukkan bahwa kekuatan desa ini bukan pada fasilitas wisata modern, melainkan pada kesederhanaan hidup yang penuh makna. Bagi pecinta budaya dan pelancong yang mencari kedalaman, Ciptagelar adalah destinasi yang layak untuk dijelajahi.\n\n[pertanyaan]\n\nManakah kalimat yang menyatakan evaluasi dalam teks ulasan cetak dan ulasan digital tersebut?\n\nPilihlah jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Saya merasa seperti kembali ke masa lalu, hidup dalam harmoni dengan alam.",
+     "Artikel ini menyajikan informasi lengkap tentang rute menuju Kampung Ciptagelar.",
+     "Menurut saya, pernyataan ‘semua orang pasti jatuh cinta’ terlalu menggeneralisasi.",
+     "Tokoh adat menjelaskan larangan penggunaan listrik di rumah-rumah warga.",
+     "Kekuatan desa ini bukan pada fasilitas wisata modern, melainkan pada kesederhanaan hidup yang penuh makna."
+    ]
+   },
+   "correct_answer": [
+    "Menurut saya, pernyataan ‘semua orang pasti jatuh cinta’ terlalu menggeneralisasi.",
+    "Kekuatan desa ini bukan pada fasilitas wisata modern, melainkan pada kesederhanaan hidup yang penuh makna."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kalimat penilaian: 'terlalu menggeneralisasi' dan 'kekuatan desa ini bukan pada...'. PERIKSA: pilihan 1. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Teks untuk soal nomor 7 s.d. 10!\nTeks Digital: Ulasan Pengunjung: Eksplorasi Budaya di Kampung Adat Ciptagelar\n\n⭐ 4.8/5 dari 87 ulasan\n\n👤 Rini Kartika – ★★★★★\n\nKunjungan: Agustus 2024\n\nPengalaman saya di Kampung Adat Ciptagelar sungguh luar biasa. Udara sejuk dan pemandangan hutan di kaki Gunung Halimun sangat menenangkan. Penduduknya sangat ramah dan terbuka terhadap tamu, tetapi tetap menjaga adat dan tata krama mereka. Saya merasa seperti kembali ke masa lalu, hidup dalam harmoni dengan alam. Sistem pertanian mereka yang masih tradisional sangat menarik untuk dipelajari. Tempat ini cocok untuk siapa pun yang ingin rehat dari hiruk-pikuk kota dan belajar budaya lokal.\n\n👤 Arif Nugroho – ★★★★☆\n\nKunjungan: Juli 2023\n\nSaya sangat mengapresiasi bagaimana masyarakat Ciptagelar menjaga nilai-nilai adat mereka. Tidak ada listrik atau televisi di rumah-rumah penduduk, tapi justru itu yang membuat suasananya begitu tenang dan damai. Namun, saya merasa beberapa informasi tentang aturan kunjungan dan transportasi masih kurang tersedia secara daring. Semoga ke depan bisa dibuat panduan digital agar lebih mudah bagi wisatawan.\n\n👤 Linda Mariana – ★★★★★\n\nKunjungan: Mei 2023\n\nKampung ini sungguh unik! Saya mengikuti tur budaya singkat dan berbincang dengan salah satu sesepuh adat. Beliau menjelaskan filosofi hidup mereka yang sangat dalam dan menyentuh hati. Foto-foto yang saya ambil tidak bisa menggambarkan sepenuhnya keindahan dan kedalaman makna yang saya rasakan. Tempat ini lebih dari sekadar wisata, ini adalah pengalaman spiritual dan edukatif.\n\n👤 Bagas Permana – ★★★★☆\n\nKunjungan: Desember 2022\n\nSaya menyukai artikel dan informasi yang saya baca sebelum ke sana, tetapi saat sampai, saya merasa ada sedikit perbedaan. Penulis artikel bilang “semua orang pasti jatuh cinta pada Ciptagelar”, tapi menurut saya itu terlalu berlebihan. Tempat ini memang menarik, tapi mungkin tidak semua orang nyaman dengan keterbatasan teknologi dan fasilitas. Namun, tetap patut dikunjungi jika ingin mengenal budaya Sunda secara mendalam.\n\n👤 Melati Dewi – ★★★★★\n\nKunjungan: Oktober 2023\n\nSangat merekomendasikan! Saya ke sana bersama komunitas pecinta budaya, dan kami benar-benar menikmati tiap detik. Bahkan saat tidak ada sinyal ponsel, kami bisa fokus sepenuhnya pada pengalaman. Saya senang karena penduduk memberi edukasi tentang larangan dan ritual adat secara terbuka. Jangan lupa datang saat ada upacara adat, karena itu momen paling berkesan!\nTeks Cetak: Eksplorasi Budaya yang Otentik di Kampung Adat Ciptagelar\n\nKampung Adat Ciptagelar, yang terletak di kawasan Gunung Halimun, Sukabumi, Jawa Barat, menjadi salah satu destinasi wisata budaya yang menyuguhkan pengalaman autentik dan reflektif bagi para pengunjung. Berada di ketinggian dengan udara yang sejuk serta lanskap hutan yang asri, kampung ini menawarkan kehidupan masyarakat adat Sunda yang masih memegang teguh nilai-nilai dan tata cara warisan leluhur.\n\nDalam ulasan dari berbagai pengunjung, kesan yang muncul begitu kuat adalah ketenangan dan kedalaman spiritual yang dirasakan selama berada di kampung tersebut. Rini Kartika, salah satu pengunjung, menggambarkan pengalamannya seperti “kembali ke masa lalu dan hidup dalam harmoni dengan alam.” Ia menyoroti keramahan warga serta sistem pertanian tradisional yang masih dijalankan tanpa bantuan teknologi modern. Suasana yang jauh dari kebisingan kota ini dianggap cocok bagi siapa pun yang ingin beristirahat sekaligus belajar dari kearifan lokal.\n\nHal serupa disampaikan oleh Arif Nugroho, yang mengapresiasi bagaimana masyarakat Ciptagelar menolak penggunaan listrik dan televisi sebagai bagian dari pelestarian adat. Namun, ia juga mencatat perlunya peningkatan informasi daring terkait aturan kunjungan agar wisatawan baru lebih siap dan nyaman. Kritik ini menjadi masukan berharga bagi pengelola wisata berbasis komunitas.\n\nSalah satu keunikan Ciptagelar terletak pada filosofi hidup warganya, sebagaimana diungkapkan oleh Linda Mariana. Ia mengikuti tur budaya yang dipandu oleh sesepuh adat, dan merasakan kedalaman nilai-nilai spiritual yang dijunjung tinggi oleh masyarakat. Dalam ulasannya, ia menegaskan bahwa tempat ini bukan sekadar destinasi, tetapi ruang untuk menyelami makna hidup yang sederhana namun bermakna.\n\nMeski mendapat pujian, tidak semua pengunjung sepenuhnya setuju dengan pandangan idealis tentang kampung ini. Bagas Permana, misalnya, menyampaikan bahwa kenyataan di lapangan tidak selalu sesuai dengan ekspektasi yang dibangun dari artikel promosi. Menurutnya, tidak semua orang akan nyaman dengan keterbatasan fasilitas dan teknologi. Namun ia tetap menyatakan bahwa Ciptagelar layak dikunjungi bagi siapa pun yang ingin mengenal budaya Sunda lebih dalam.\n\nRekomendasi datang dari Melati Dewi, yang menekankan pentingnya datang saat upacara adat seperti Seren Taun berlangsung. Ia dan komunitasnya merasa sangat dihargai sebagai tamu, dan menyatakan bahwa pengalaman berinteraksi langsung dengan masyarakat adat memberikan kesan yang sulit dilupakan.\n\nSecara keseluruhan, Kampung Adat Ciptagelar tidak hanya menghadirkan keindahan alam dan budaya, tetapi juga membuka ruang refleksi bagi siapa pun yang mengunjunginya. Ulasan-ulasan tersebut menunjukkan bahwa kekuatan desa ini bukan pada fasilitas wisata modern, melainkan pada kesederhanaan hidup yang penuh makna. Bagi pecinta budaya dan pelancong yang mencari kedalaman, Ciptagelar adalah destinasi yang layak untuk dijelajahi.\n\n[pertanyaan]\n\nManakah pilihan kata yang tepat untuk menggambarkan kesederhanaan Kampung Ciptagelar?\n\nTentukan Tepat atau Tidak Tepat pada setiap kalimat berikut!",
+   "options": {
+    "statements": [
+     "Suasana yang jauh dari kebisingan kota ini dianggap cocok bagi siapa pun yang ingin beristirahat sekaligus belajar dari kearifan lokal.",
+     "Tempat ini bukan sekadar destinasi, tetapi ruang untuk menyelami makna hidup yang sederhana namun bermakna.",
+     "Kampung ini menawarkan kehidupan masyarakat adat Sunda yang masih memegang teguh nilai-nilai dan tata cara warisan leluhur."
+    ],
+    "answer_labels": [
+     "Tepat",
+     "Tidak Tepat"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hanya B yang memakai kata 'sederhana' secara langsung. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Teks untuk soal nomor 7 s.d. 10!\nTeks Digital: Ulasan Pengunjung: Eksplorasi Budaya di Kampung Adat Ciptagelar\n\n⭐ 4.8/5 dari 87 ulasan\n\n👤 Rini Kartika – ★★★★★\n\nKunjungan: Agustus 2024\n\nPengalaman saya di Kampung Adat Ciptagelar sungguh luar biasa. Udara sejuk dan pemandangan hutan di kaki Gunung Halimun sangat menenangkan. Penduduknya sangat ramah dan terbuka terhadap tamu, tetapi tetap menjaga adat dan tata krama mereka. Saya merasa seperti kembali ke masa lalu, hidup dalam harmoni dengan alam. Sistem pertanian mereka yang masih tradisional sangat menarik untuk dipelajari. Tempat ini cocok untuk siapa pun yang ingin rehat dari hiruk-pikuk kota dan belajar budaya lokal.\n\n👤 Arif Nugroho – ★★★★☆\n\nKunjungan: Juli 2023\n\nSaya sangat mengapresiasi bagaimana masyarakat Ciptagelar menjaga nilai-nilai adat mereka. Tidak ada listrik atau televisi di rumah-rumah penduduk, tapi justru itu yang membuat suasananya begitu tenang dan damai. Namun, saya merasa beberapa informasi tentang aturan kunjungan dan transportasi masih kurang tersedia secara daring. Semoga ke depan bisa dibuat panduan digital agar lebih mudah bagi wisatawan.\n\n👤 Linda Mariana – ★★★★★\n\nKunjungan: Mei 2023\n\nKampung ini sungguh unik! Saya mengikuti tur budaya singkat dan berbincang dengan salah satu sesepuh adat. Beliau menjelaskan filosofi hidup mereka yang sangat dalam dan menyentuh hati. Foto-foto yang saya ambil tidak bisa menggambarkan sepenuhnya keindahan dan kedalaman makna yang saya rasakan. Tempat ini lebih dari sekadar wisata, ini adalah pengalaman spiritual dan edukatif.\n\n👤 Bagas Permana – ★★★★☆\n\nKunjungan: Desember 2022\n\nSaya menyukai artikel dan informasi yang saya baca sebelum ke sana, tetapi saat sampai, saya merasa ada sedikit perbedaan. Penulis artikel bilang “semua orang pasti jatuh cinta pada Ciptagelar”, tapi menurut saya itu terlalu berlebihan. Tempat ini memang menarik, tapi mungkin tidak semua orang nyaman dengan keterbatasan teknologi dan fasilitas. Namun, tetap patut dikunjungi jika ingin mengenal budaya Sunda secara mendalam.\n\n👤 Melati Dewi – ★★★★★\n\nKunjungan: Oktober 2023\n\nSangat merekomendasikan! Saya ke sana bersama komunitas pecinta budaya, dan kami benar-benar menikmati tiap detik. Bahkan saat tidak ada sinyal ponsel, kami bisa fokus sepenuhnya pada pengalaman. Saya senang karena penduduk memberi edukasi tentang larangan dan ritual adat secara terbuka. Jangan lupa datang saat ada upacara adat, karena itu momen paling berkesan!\nTeks Cetak: Eksplorasi Budaya yang Otentik di Kampung Adat Ciptagelar\n\nKampung Adat Ciptagelar, yang terletak di kawasan Gunung Halimun, Sukabumi, Jawa Barat, menjadi salah satu destinasi wisata budaya yang menyuguhkan pengalaman autentik dan reflektif bagi para pengunjung. Berada di ketinggian dengan udara yang sejuk serta lanskap hutan yang asri, kampung ini menawarkan kehidupan masyarakat adat Sunda yang masih memegang teguh nilai-nilai dan tata cara warisan leluhur.\n\nDalam ulasan dari berbagai pengunjung, kesan yang muncul begitu kuat adalah ketenangan dan kedalaman spiritual yang dirasakan selama berada di kampung tersebut. Rini Kartika, salah satu pengunjung, menggambarkan pengalamannya seperti “kembali ke masa lalu dan hidup dalam harmoni dengan alam.” Ia menyoroti keramahan warga serta sistem pertanian tradisional yang masih dijalankan tanpa bantuan teknologi modern. Suasana yang jauh dari kebisingan kota ini dianggap cocok bagi siapa pun yang ingin beristirahat sekaligus belajar dari kearifan lokal.\n\nHal serupa disampaikan oleh Arif Nugroho, yang mengapresiasi bagaimana masyarakat Ciptagelar menolak penggunaan listrik dan televisi sebagai bagian dari pelestarian adat. Namun, ia juga mencatat perlunya peningkatan informasi daring terkait aturan kunjungan agar wisatawan baru lebih siap dan nyaman. Kritik ini menjadi masukan berharga bagi pengelola wisata berbasis komunitas.\n\nSalah satu keunikan Ciptagelar terletak pada filosofi hidup warganya, sebagaimana diungkapkan oleh Linda Mariana. Ia mengikuti tur budaya yang dipandu oleh sesepuh adat, dan merasakan kedalaman nilai-nilai spiritual yang dijunjung tinggi oleh masyarakat. Dalam ulasannya, ia menegaskan bahwa tempat ini bukan sekadar destinasi, tetapi ruang untuk menyelami makna hidup yang sederhana namun bermakna.\n\nMeski mendapat pujian, tidak semua pengunjung sepenuhnya setuju dengan pandangan idealis tentang kampung ini. Bagas Permana, misalnya, menyampaikan bahwa kenyataan di lapangan tidak selalu sesuai dengan ekspektasi yang dibangun dari artikel promosi. Menurutnya, tidak semua orang akan nyaman dengan keterbatasan fasilitas dan teknologi. Namun ia tetap menyatakan bahwa Ciptagelar layak dikunjungi bagi siapa pun yang ingin mengenal budaya Sunda lebih dalam.\n\nRekomendasi datang dari Melati Dewi, yang menekankan pentingnya datang saat upacara adat seperti Seren Taun berlangsung. Ia dan komunitasnya merasa sangat dihargai sebagai tamu, dan menyatakan bahwa pengalaman berinteraksi langsung dengan masyarakat adat memberikan kesan yang sulit dilupakan.\n\nSecara keseluruhan, Kampung Adat Ciptagelar tidak hanya menghadirkan keindahan alam dan budaya, tetapi juga membuka ruang refleksi bagi siapa pun yang mengunjunginya. Ulasan-ulasan tersebut menunjukkan bahwa kekuatan desa ini bukan pada fasilitas wisata modern, melainkan pada kesederhanaan hidup yang penuh makna. Bagi pecinta budaya dan pelancong yang mencari kedalaman, Ciptagelar adalah destinasi yang layak untuk dijelajahi.\n\n[pertanyaan]\n\nManakah kalimat yang merupakan kalimat majemuk setara dalam teks ulasan digital dan cetak tersebut?\n\nPilihlah jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Suasana yang jauh dari kebisingan kota ini dianggap cocok bagi siapa pun yang ingin beristirahat sekaligus belajar dari kearifan lokal.",
+     "Namun, ia juga mencatat perlunya peningkatan informasi daring terkait aturan kunjungan agar wisatawan baru lebih siap dan nyaman.",
+     "Meski mendapat pujian, tidak semua pengunjung sepenuhnya setuju dengan pandangan idealis tentang kampung ini.",
+     "Kami merasa sangat dihargai sebagai tamu, dan pengalaman berinteraksi langsung dengan masyarakat adat memberikan kesan yang sulit dilupakan.",
+     "Ia mengikuti tur budaya yang dipandu oleh sesepuh adat dan merasakan kedalaman nilai-nilai spiritual yang dijunjung tinggi oleh masyarakat."
+    ]
+   },
+   "correct_answer": [
+    "Kami merasa sangat dihargai sebagai tamu, dan pengalaman berinteraksi langsung dengan masyarakat adat memberikan kesan yang sulit dilupakan.",
+    "Ia mengikuti tur budaya yang dipandu oleh sesepuh adat dan merasakan kedalaman nilai-nilai spiritual yang dijunjung tinggi oleh masyarakat."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kalimat setara: dua klausa sejajar dengan 'dan'. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Teks untuk soal nomor 7 s.d. 10!\nTeks Digital: Ulasan Pengunjung: Eksplorasi Budaya di Kampung Adat Ciptagelar\n\n⭐ 4.8/5 dari 87 ulasan\n\n👤 Rini Kartika – ★★★★★\n\nKunjungan: Agustus 2024\n\nPengalaman saya di Kampung Adat Ciptagelar sungguh luar biasa. Udara sejuk dan pemandangan hutan di kaki Gunung Halimun sangat menenangkan. Penduduknya sangat ramah dan terbuka terhadap tamu, tetapi tetap menjaga adat dan tata krama mereka. Saya merasa seperti kembali ke masa lalu, hidup dalam harmoni dengan alam. Sistem pertanian mereka yang masih tradisional sangat menarik untuk dipelajari. Tempat ini cocok untuk siapa pun yang ingin rehat dari hiruk-pikuk kota dan belajar budaya lokal.\n\n👤 Arif Nugroho – ★★★★☆\n\nKunjungan: Juli 2023\n\nSaya sangat mengapresiasi bagaimana masyarakat Ciptagelar menjaga nilai-nilai adat mereka. Tidak ada listrik atau televisi di rumah-rumah penduduk, tapi justru itu yang membuat suasananya begitu tenang dan damai. Namun, saya merasa beberapa informasi tentang aturan kunjungan dan transportasi masih kurang tersedia secara daring. Semoga ke depan bisa dibuat panduan digital agar lebih mudah bagi wisatawan.\n\n👤 Linda Mariana – ★★★★★\n\nKunjungan: Mei 2023\n\nKampung ini sungguh unik! Saya mengikuti tur budaya singkat dan berbincang dengan salah satu sesepuh adat. Beliau menjelaskan filosofi hidup mereka yang sangat dalam dan menyentuh hati. Foto-foto yang saya ambil tidak bisa menggambarkan sepenuhnya keindahan dan kedalaman makna yang saya rasakan. Tempat ini lebih dari sekadar wisata, ini adalah pengalaman spiritual dan edukatif.\n\n👤 Bagas Permana – ★★★★☆\n\nKunjungan: Desember 2022\n\nSaya menyukai artikel dan informasi yang saya baca sebelum ke sana, tetapi saat sampai, saya merasa ada sedikit perbedaan. Penulis artikel bilang “semua orang pasti jatuh cinta pada Ciptagelar”, tapi menurut saya itu terlalu berlebihan. Tempat ini memang menarik, tapi mungkin tidak semua orang nyaman dengan keterbatasan teknologi dan fasilitas. Namun, tetap patut dikunjungi jika ingin mengenal budaya Sunda secara mendalam.\n\n👤 Melati Dewi – ★★★★★\n\nKunjungan: Oktober 2023\n\nSangat merekomendasikan! Saya ke sana bersama komunitas pecinta budaya, dan kami benar-benar menikmati tiap detik. Bahkan saat tidak ada sinyal ponsel, kami bisa fokus sepenuhnya pada pengalaman. Saya senang karena penduduk memberi edukasi tentang larangan dan ritual adat secara terbuka. Jangan lupa datang saat ada upacara adat, karena itu momen paling berkesan!\nTeks Cetak: Eksplorasi Budaya yang Otentik di Kampung Adat Ciptagelar\n\nKampung Adat Ciptagelar, yang terletak di kawasan Gunung Halimun, Sukabumi, Jawa Barat, menjadi salah satu destinasi wisata budaya yang menyuguhkan pengalaman autentik dan reflektif bagi para pengunjung. Berada di ketinggian dengan udara yang sejuk serta lanskap hutan yang asri, kampung ini menawarkan kehidupan masyarakat adat Sunda yang masih memegang teguh nilai-nilai dan tata cara warisan leluhur.\n\nDalam ulasan dari berbagai pengunjung, kesan yang muncul begitu kuat adalah ketenangan dan kedalaman spiritual yang dirasakan selama berada di kampung tersebut. Rini Kartika, salah satu pengunjung, menggambarkan pengalamannya seperti “kembali ke masa lalu dan hidup dalam harmoni dengan alam.” Ia menyoroti keramahan warga serta sistem pertanian tradisional yang masih dijalankan tanpa bantuan teknologi modern. Suasana yang jauh dari kebisingan kota ini dianggap cocok bagi siapa pun yang ingin beristirahat sekaligus belajar dari kearifan lokal.\n\nHal serupa disampaikan oleh Arif Nugroho, yang mengapresiasi bagaimana masyarakat Ciptagelar menolak penggunaan listrik dan televisi sebagai bagian dari pelestarian adat. Namun, ia juga mencatat perlunya peningkatan informasi daring terkait aturan kunjungan agar wisatawan baru lebih siap dan nyaman. Kritik ini menjadi masukan berharga bagi pengelola wisata berbasis komunitas.\n\nSalah satu keunikan Ciptagelar terletak pada filosofi hidup warganya, sebagaimana diungkapkan oleh Linda Mariana. Ia mengikuti tur budaya yang dipandu oleh sesepuh adat, dan merasakan kedalaman nilai-nilai spiritual yang dijunjung tinggi oleh masyarakat. Dalam ulasannya, ia menegaskan bahwa tempat ini bukan sekadar destinasi, tetapi ruang untuk menyelami makna hidup yang sederhana namun bermakna.\n\nMeski mendapat pujian, tidak semua pengunjung sepenuhnya setuju dengan pandangan idealis tentang kampung ini. Bagas Permana, misalnya, menyampaikan bahwa kenyataan di lapangan tidak selalu sesuai dengan ekspektasi yang dibangun dari artikel promosi. Menurutnya, tidak semua orang akan nyaman dengan keterbatasan fasilitas dan teknologi. Namun ia tetap menyatakan bahwa Ciptagelar layak dikunjungi bagi siapa pun yang ingin mengenal budaya Sunda lebih dalam.\n\nRekomendasi datang dari Melati Dewi, yang menekankan pentingnya datang saat upacara adat seperti Seren Taun berlangsung. Ia dan komunitasnya merasa sangat dihargai sebagai tamu, dan menyatakan bahwa pengalaman berinteraksi langsung dengan masyarakat adat memberikan kesan yang sulit dilupakan.\n\nSecara keseluruhan, Kampung Adat Ciptagelar tidak hanya menghadirkan keindahan alam dan budaya, tetapi juga membuka ruang refleksi bagi siapa pun yang mengunjunginya. Ulasan-ulasan tersebut menunjukkan bahwa kekuatan desa ini bukan pada fasilitas wisata modern, melainkan pada kesederhanaan hidup yang penuh makna. Bagi pecinta budaya dan pelancong yang mencari kedalaman, Ciptagelar adalah destinasi yang layak untuk dijelajahi.\n\n[pertanyaan]\n\nManakah pernyataan yang mengungkapkan kesesuaian antara ulasan dan fakta dalam teks ulasan digital dan cetak tersebut?\n\nTentukan Sesuai atau Tidak Sesuai pada setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Ulasan:\nTempat ini cocok untuk siapa pun yang ingin rehat dari hiruk-pikuk kota.\n\nFakta:\nSuasana kampung yang tenang, sejuk, dan jauh dari kebisingan kota.",
+     "Ulasan:\nSemua orang pasti akan jatuh cinta pada keunikan Ciptagelar.\n\nFakta:\nTidak semua pengunjung merasa nyaman, seperti ulasan Bagas Permana.",
+     "Ulasan:\nSaya merasa seperti kembali ke masa lalu, hidup dalam harmoni dengan alam.\n\nFakta:\nKehidupan tradisional tanpa listrik, penuh nilai adat dan kesederhanaan."
+    ],
+    "answer_labels": [
+     "Sesuai",
+     "Tidak Sesuai"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "B bertentangan: ulasan 'semua orang' vs fakta tidak semua nyaman. [Kunci buatan Claude.]"
+  }
+ ]
+}
