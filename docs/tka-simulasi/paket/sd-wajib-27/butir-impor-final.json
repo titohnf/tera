@@ -1,0 +1,616 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Bahasa Indonesia SD Kelas 6 (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/02169_268ec71be3152eccb592e440fba94cd4.png]\n\n[pertanyaan]\n\nSiapa yang mengusulkan untuk meminta bantuan hewan yang cerdik?",
+   "options": {
+    "choices": [
+     "Bani.",
+     "Ucil.",
+     "Rino.",
+     "Hari."
+    ]
+   },
+   "correct_answer": "Hari.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hari si harimau mengusulkan meminta bantuan Ucil. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/02169_268ec71be3152eccb592e440fba94cd4.png]\n\n[pertanyaan]\n\n“Mereka diam seribu bahasa.”\nApa arti “diam seribu bahasa” pada teks fabel tersebut?",
+   "options": {
+    "choices": [
+     "Para binatang di hutan tidak mampu melakukan sesuatu.",
+     "Semua binatang di hutan menahan untuk tidak berkomentar.",
+     "Penghuni hutan tidak mau mendengarkan pendapat orang lain.",
+     "Binatang-binatang di hutan tidak mengetahui masalah yang terjadi."
+    ]
+   },
+   "correct_answer": "Semua binatang di hutan menahan untuk tidak berkomentar.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Diam seribu bahasa = menahan diri tidak berkomentar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/02169_268ec71be3152eccb592e440fba94cd4.png]\n\n[pertanyaan]\n\nApa contoh peristiwa yang dapat ditemukan dalam kehidupan sehari- hari berdasarkan kejadian yang dialami Ucil pada cerita tersebut?\nTentukan Sesuai atau Tidak Sesuai untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Tita memberi ide cemerlang yang dapat dilakukan oleh teman-teman di kelas.",
+     "Jani menghargai kepercayaan yang diberikan teman-teman sekelas kepada dirinya.",
+     "Nina bertanggung jawab dalam menjalankan tugas yang dipercayakan kepadanya."
+    ],
+    "answer_labels": [
+     "Sesuai",
+     "Tidak Sesuai"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ucil dipercaya dan menjalankan tugas dengan tanggung jawab; ide cemerlang bukan peristiwa Ucil. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Hewan Pemakan Daun, Apa Itu?\n\nHewan bisa dibagi menjadi tiga kelompok berdasarkan makanan mereka. Karnivora, hewan pemakan daging. Contoh hewan karnivora adalah singa. Selanjutnya herbivora, yaitu hewan pemakan tumbuhan. Sapi adalah contoh hewan herbivora. Terakhir, hewan omnivora, yaitu hewan pemakan daging dan tumbuhan, seperti beruang.\nDari kelompok herbivora, ada hewan yang hanya makan daun saja. Mereka disebut folivora. Hewan folivora hanya makan daun untuk hidup. Namun, daun itu susah untuk dicerna, apalagi kalau sudah tua. Kadang-kadang daun juga mengandung zat yang bisa berbahaya.\nAgar bisa mencerna daun, tubuh hewan folivora punya cara khusus. Mereka punya usus yang panjang agar makanan bisa diproses lebih lama. Tubuh hewan folivora bekerja lebih lambat, jadi tidak terlalu banyak bergerak. Di dalam perut hewan folivora juga ada bakteri baik yang membantu mencerna daun. Beberapa hewan folivora lebih suka daun muda karena lebih lembut dan mudah dimakan.\nAda beberapa contoh hewan folivora yang hidup di alam. Misalnya, panda yang makan daun bambu. Ada juga koala yang makan daun eukaliptus. Mereka tinggal di hutan dan sangat bergantung pada daun untuk makan. Karena itu, hutan tempat mereka tinggal harus dijaga supaya mereka bisa terus hidup.\n\nSumber: http://bobo.grid.id/read/084266052/bukan-herbivora-inilah-sebutan-untuk-hewan-pemakan-daun-tanaman?page=all (dengan penyesuaian)\n\n[pertanyaan]\n\nApa saja contoh hewan folivora berdasarkan informasi tersebut?\nKlik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Sapi.",
+     "Koala.",
+     "Panda."
+    ]
+   },
+   "correct_answer": [
+    "Koala.",
+    "Panda."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Panda dan koala; sapi herbivora biasa. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Hewan Pemakan Daun, Apa Itu?\n\nHewan bisa dibagi menjadi tiga kelompok berdasarkan makanan mereka. Karnivora, hewan pemakan daging. Contoh hewan karnivora adalah singa. Selanjutnya herbivora, yaitu hewan pemakan tumbuhan. Sapi adalah contoh hewan herbivora. Terakhir, hewan omnivora, yaitu hewan pemakan daging dan tumbuhan, seperti beruang.\nDari kelompok herbivora, ada hewan yang hanya makan daun saja. Mereka disebut folivora. Hewan folivora hanya makan daun untuk hidup. Namun, daun itu susah untuk dicerna, apalagi kalau sudah tua. Kadang-kadang daun juga mengandung zat yang bisa berbahaya.\nAgar bisa mencerna daun, tubuh hewan folivora punya cara khusus. Mereka punya usus yang panjang agar makanan bisa diproses lebih lama. Tubuh hewan folivora bekerja lebih lambat, jadi tidak terlalu banyak bergerak. Di dalam perut hewan folivora juga ada bakteri baik yang membantu mencerna daun. Beberapa hewan folivora lebih suka daun muda karena lebih lembut dan mudah dimakan.\nAda beberapa contoh hewan folivora yang hidup di alam. Misalnya, panda yang makan daun bambu. Ada juga koala yang makan daun eukaliptus. Mereka tinggal di hutan dan sangat bergantung pada daun untuk makan. Karena itu, hutan tempat mereka tinggal harus dijaga supaya mereka bisa terus hidup.\n\nSumber: http://bobo.grid.id/read/084266052/bukan-herbivora-inilah-sebutan-untuk-hewan-pemakan-daun-tanaman?page=all (dengan penyesuaian)\n\n[pertanyaan]\n\nBagan mana yang sesuai untuk menggambarkan informasi pada teks tersebut?",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/11859_30d5a86f3ec182f4f016b58537f59b2a.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/11859_bf36fb9bc0fcbb11330bde4a5ff318b8.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/11859_28bb3025230f602ee069b342057523de.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/11859_ab76ff523441f11fa1efdd7fc398b468.png]"
+    ]
+   },
+   "correct_answer": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/11859_ab76ff523441f11fa1efdd7fc398b468.png]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan teks: kelompok hewan, pengertian folivora, cara mencerna, contoh. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Hewan Pemakan Daun, Apa Itu?\n\nHewan bisa dibagi menjadi tiga kelompok berdasarkan makanan mereka. Karnivora, hewan pemakan daging. Contoh hewan karnivora adalah singa. Selanjutnya herbivora, yaitu hewan pemakan tumbuhan. Sapi adalah contoh hewan herbivora. Terakhir, hewan omnivora, yaitu hewan pemakan daging dan tumbuhan, seperti beruang.\nDari kelompok herbivora, ada hewan yang hanya makan daun saja. Mereka disebut folivora. Hewan folivora hanya makan daun untuk hidup. Namun, daun itu susah untuk dicerna, apalagi kalau sudah tua. Kadang-kadang daun juga mengandung zat yang bisa berbahaya.\nAgar bisa mencerna daun, tubuh hewan folivora punya cara khusus. Mereka punya usus yang panjang agar makanan bisa diproses lebih lama. Tubuh hewan folivora bekerja lebih lambat, jadi tidak terlalu banyak bergerak. Di dalam perut hewan folivora juga ada bakteri baik yang membantu mencerna daun. Beberapa hewan folivora lebih suka daun muda karena lebih lembut dan mudah dimakan.\nAda beberapa contoh hewan folivora yang hidup di alam. Misalnya, panda yang makan daun bambu. Ada juga koala yang makan daun eukaliptus. Mereka tinggal di hutan dan sangat bergantung pada daun untuk makan. Karena itu, hutan tempat mereka tinggal harus dijaga supaya mereka bisa terus hidup.\n\nSumber: http://bobo.grid.id/read/084266052/bukan-herbivora-inilah-sebutan-untuk-hewan-pemakan-daun-tanaman?page=all (dengan penyesuaian)\n\n[pertanyaan]\n\nApa gagasan utama yang disampaikan pada paragraf ketiga teks tersebut?",
+   "options": {
+    "choices": [
+     "Jenis daun yang cocok untuk hewan folivora.",
+     "Pembagian hewan berdasarkan makanan mereka.",
+     "Cara khusus tubuh hewan folivora mencerna daun.",
+     "Peranan penting hutan bagi kehidupan hewan folivora."
+    ]
+   },
+   "correct_answer": "Cara khusus tubuh hewan folivora mencerna daun.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Paragraf ketiga tentang cara khusus mencerna daun. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Kenthus yang Sombong\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/77508_36a10478fd8e0bf00c591f52d79766ba.png]\n\nDi tengah padang rumput terdapat kolam. Kolam itu dihuni banyak katak. Kenthus adalah anak katak yang paling besar dan kuat. Dia merasa tidak terkalahkan.\nSuatu pagi Kenthus melompat di padang rumput. Ada seekor anak lembu. Ia sedang bermain dan berlari-lari. Anak lembu itu menjulurkan lidahnya untuk makan. Lidahnya mengenai Kenthus.\nKenthus melompat. “Berani makhluk ini mengusikku!” kata Kenthus sembari menuju ke tepi kolam.\nKenthus sampai di tepi kolam.\n“Kenthus, mengapa kamu terengah-engah?” tanya Naka.\n“Wajahmu terlihat pucat,” kata Tata.\n“Lihatlah di padang rumput itu. Makhluk itu sangat sombong. Ia tadi hendak menelanku!” kata Kenthus dengan napas terengah-engah.\nKoko, kakak Kenthus, menjelaskan. “Makhluk itu anak lembu. Anak lembu tidak jahat. Lembu tidak makan katak. Ia hanya makan rumput.”\n“Aku tidak percaya. Tadi, aku dikejarnya dan hampir ditendang olehnya,” jawab Kenthus menggebu-gebu.\nKoko hanya diam mendengar adiknya berbicara.\n“Aku sebenarnya bisa melawannya dengan mengembungkan diriku,” lanjut Kenthus dengan bangga.\n“Kamu tidak akan dapat menandingi lembu itu. Perbuatan kamu berbahaya,” kata Koko.\nKenthus mengembungkan tubuhnya. Perutnya membesar secara berlebihan. Tiba-tiba ia jatuh lemas. Perutnya terasa sakit. Perlahan-lahan ia mengempiskan tubuhnya. Akhirnya tubuh Kenthus kembali ke ukuran semula.\n“Kenthus, kamu tidak apa-apa?” tanya Koko.\n“Aku baik-baik saja. Maafkan aku, Kak. Aku tidak mendengar kata-katamu,” kata Kenthus sembari menunduk.\n\nSumber teks: https://ceritaanak.org/cerita-anak-anak-katak-anak-lembu/ (dengan penyesuaian)\n\n[pertanyaan]\n\nApa yang dijelaskan Koko tentang anak lembu?\nKlik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Makhluk itu sangat sombong.",
+     "Anak lembu tidak jahat.",
+     "Lembu tidak makan katak."
+    ]
+   },
+   "correct_answer": [
+    "Anak lembu tidak jahat.",
+    "Lembu tidak makan katak."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Koko: anak lembu tidak jahat, lembu tidak makan katak. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Kenthus yang Sombong\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/77508_36a10478fd8e0bf00c591f52d79766ba.png]\n\nDi tengah padang rumput terdapat kolam. Kolam itu dihuni banyak katak. Kenthus adalah anak katak yang paling besar dan kuat. Dia merasa tidak terkalahkan.\nSuatu pagi Kenthus melompat di padang rumput. Ada seekor anak lembu. Ia sedang bermain dan berlari-lari. Anak lembu itu menjulurkan lidahnya untuk makan. Lidahnya mengenai Kenthus.\nKenthus melompat. “Berani makhluk ini mengusikku!” kata Kenthus sembari menuju ke tepi kolam.\nKenthus sampai di tepi kolam.\n“Kenthus, mengapa kamu terengah-engah?” tanya Naka.\n“Wajahmu terlihat pucat,” kata Tata.\n“Lihatlah di padang rumput itu. Makhluk itu sangat sombong. Ia tadi hendak menelanku!” kata Kenthus dengan napas terengah-engah.\nKoko, kakak Kenthus, menjelaskan. “Makhluk itu anak lembu. Anak lembu tidak jahat. Lembu tidak makan katak. Ia hanya makan rumput.”\n“Aku tidak percaya. Tadi, aku dikejarnya dan hampir ditendang olehnya,” jawab Kenthus menggebu-gebu.\nKoko hanya diam mendengar adiknya berbicara.\n“Aku sebenarnya bisa melawannya dengan mengembungkan diriku,” lanjut Kenthus dengan bangga.\n“Kamu tidak akan dapat menandingi lembu itu. Perbuatan kamu berbahaya,” kata Koko.\nKenthus mengembungkan tubuhnya. Perutnya membesar secara berlebihan. Tiba-tiba ia jatuh lemas. Perutnya terasa sakit. Perlahan-lahan ia mengempiskan tubuhnya. Akhirnya tubuh Kenthus kembali ke ukuran semula.\n“Kenthus, kamu tidak apa-apa?” tanya Koko.\n“Aku baik-baik saja. Maafkan aku, Kak. Aku tidak mendengar kata-katamu,” kata Kenthus sembari menunduk.\n\nSumber teks: https://ceritaanak.org/cerita-anak-anak-katak-anak-lembu/ (dengan penyesuaian)\n\n[pertanyaan]\n\nApa kejadian yang membuat Kenthus merasa menyesal?",
+   "options": {
+    "choices": [
+     "Kenthus hendak ditelan anak lembu di padang rumput.",
+     "Kenthus berlari ke tepi kolam hingga terengah-engah.",
+     "Kenthus mengembang terlalu besar hingga jatuh lemas.",
+     "Kenthus dimarahi Koko karena terlalu menggebu-gebu."
+    ]
+   },
+   "correct_answer": "Kenthus mengembang terlalu besar hingga jatuh lemas.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kenthus menyesal setelah mengembang hingga jatuh lemas. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Kenthus yang Sombong\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/77508_36a10478fd8e0bf00c591f52d79766ba.png]\n\nDi tengah padang rumput terdapat kolam. Kolam itu dihuni banyak katak. Kenthus adalah anak katak yang paling besar dan kuat. Dia merasa tidak terkalahkan.\nSuatu pagi Kenthus melompat di padang rumput. Ada seekor anak lembu. Ia sedang bermain dan berlari-lari. Anak lembu itu menjulurkan lidahnya untuk makan. Lidahnya mengenai Kenthus.\nKenthus melompat. “Berani makhluk ini mengusikku!” kata Kenthus sembari menuju ke tepi kolam.\nKenthus sampai di tepi kolam.\n“Kenthus, mengapa kamu terengah-engah?” tanya Naka.\n“Wajahmu terlihat pucat,” kata Tata.\n“Lihatlah di padang rumput itu. Makhluk itu sangat sombong. Ia tadi hendak menelanku!” kata Kenthus dengan napas terengah-engah.\nKoko, kakak Kenthus, menjelaskan. “Makhluk itu anak lembu. Anak lembu tidak jahat. Lembu tidak makan katak. Ia hanya makan rumput.”\n“Aku tidak percaya. Tadi, aku dikejarnya dan hampir ditendang olehnya,” jawab Kenthus menggebu-gebu.\nKoko hanya diam mendengar adiknya berbicara.\n“Aku sebenarnya bisa melawannya dengan mengembungkan diriku,” lanjut Kenthus dengan bangga.\n“Kamu tidak akan dapat menandingi lembu itu. Perbuatan kamu berbahaya,” kata Koko.\nKenthus mengembungkan tubuhnya. Perutnya membesar secara berlebihan. Tiba-tiba ia jatuh lemas. Perutnya terasa sakit. Perlahan-lahan ia mengempiskan tubuhnya. Akhirnya tubuh Kenthus kembali ke ukuran semula.\n“Kenthus, kamu tidak apa-apa?” tanya Koko.\n“Aku baik-baik saja. Maafkan aku, Kak. Aku tidak mendengar kata-katamu,” kata Kenthus sembari menunduk.\n\nSumber teks: https://ceritaanak.org/cerita-anak-anak-katak-anak-lembu/ (dengan penyesuaian)\n\n[pertanyaan]\n\nAmel telah membaca cerita tersebut. Ia merasakan beberapa reaksi saat membacanya. Bagaimana reaksi Amel saat membaca akhir cerita tersebut?\nKlik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+   "options": {
+    "statements": [
+     "Terharu karena Kenthus mau mengakui kesalahannya.",
+     "Bahagia karena Kenthus berbaikan dengan anak lembu.",
+     "Antusias karena Kenthus bisa membuktikan kekuatannya."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kenthus meminta maaf; tidak berbaikan dengan lembu, tidak membuktikan kekuatan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/59690_e53354f5ea4a8e4b6b8dd5ccee027c7d.png]\n\n[pertanyaan]\n\nDalam teks, terdapat kalimat “Hari-hari itu sangat menegangkan.”\nMakna kata menegangkan dalam kalimat tersebut adalah ….",
+   "options": {
+    "choices": [
+     "membuat orang terus waspada dalam bekerja",
+     "menyebabkan orang kehilangan fokus saat bekerja",
+     "membuat suasana menjadi serius dan penuh ketakutan",
+     "menimbulkan rasa khawatir karena situasi yang genting"
+    ]
+   },
+   "correct_answer": "menimbulkan rasa khawatir karena situasi yang genting",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Menegangkan = menimbulkan rasa khawatir karena situasi genting. PERIKSA: pilihan C mirip. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/59690_e53354f5ea4a8e4b6b8dd5ccee027c7d.png]\n\n[pertanyaan]\n\nSurat membahas peran kode komputer dalam misi Apollo 11. Manakah pernyataan yang mendukung ide utama tersebut?",
+   "options": {
+    "choices": [
+     "Kode komputer mengantar para manusia ke bulan dan Venus.",
+     "Kode komputer dibahas dalam rapat setelah misi utama selesai.",
+     "Kode komputer membuat astronaut dapat mendarat dengan aman.",
+     "Kode komputer mengirim pesan kesalahan saat proses pendaratan."
+    ]
+   },
+   "correct_answer": "Kode komputer membuat astronaut dapat mendarat dengan aman.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kode komputer membuat astronaut mendarat dengan aman. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/59690_e53354f5ea4a8e4b6b8dd5ccee027c7d.png]\n\n[pertanyaan]\n\nPengalaman Margaret Hamilton mengandung pelajaran hidup. Apa pelajaran penting yang dapat diambil dari suratnya?\nKlik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+   "options": {
+    "statements": [
+     "Ketelitian bekerja sangat penting agar tidak terjadi kesalahan.",
+     "Bekerja di proyek luar angkasa dapat memotivasi orang lain",
+     "Tanggung jawab terhadap tugas membuat seseorang tetap fokus."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ketelitian dan tanggung jawab; memotivasi orang lain tidak dinyatakan. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/82657_ddef01351a874a1b551355e9336f6558.png]\n\nSumber: https://www.idntimes.com/life/diy/5-ide-diy-magnet-kulkas-unik-dan-mudah-dibuat-01-rqg9b-txx8zf (dengan penyesuaian)\n\n[pertanyaan]\n\nBerdasarkan teks, benda yang umum digunakan dalam kerajinan adalah ….",
+   "options": {
+    "choices": [
+     "mainan plastik",
+     "cat semprot",
+     "magnet",
+     "gunting"
+    ]
+   },
+   "correct_answer": "gunting",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gunting atau cutter disebut sebagai alat. PERIKSA: pertanyaan umum. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/81885_ddef01351a874a1b551355e9336f6558.png]\n\nSumber: https://www.idntimes.com/life/diy/5-ide-diy-magnet-kulkas-unik-dan-mudah-dibuat-01-rqg9b-txx8zf (dengan penyesuaian)\n\n[pertanyaan]\n\nLangkah kedua mendukung tujuan utama teks karena ….\nKlik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "membuat permukaan mainan tertutup rapi",
+     "memudahkan anak mewarnai mainan hewan",
+     "menutup lubang agar magnet bisa menempel"
+    ]
+   },
+   "correct_answer": [
+    "membuat permukaan mainan tertutup rapi",
+    "menutup lubang agar magnet bisa menempel"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Langkah kedua mengisi lubang dengan tanah liat agar rata/rapi untuk magnet. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/81885_ddef01351a874a1b551355e9336f6558.png]\n\nSumber: https://www.idntimes.com/life/diy/5-ide-diy-magnet-kulkas-unik-dan-mudah-dibuat-01-rqg9b-txx8zf (dengan penyesuaian)\n\n[pertanyaan]\n\nMengapa mainan hewan dibagi menjadi dua bagian?",
+   "options": {
+    "choices": [
+     "Supaya ukuran mainan lebih besar dan menarik.",
+     "Agar mainan bisa menempel di permukaan kulkas.",
+     "Karena mainan perlu diwarnai menggunakan cat semprot.",
+     "Untuk memudahkan pemberian lem tembak pada mainan."
+    ]
+   },
+   "correct_answer": "Agar mainan bisa menempel di permukaan kulkas.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dua bagian agar ada bagian rata untuk menempelkan magnet. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Air Putih atau Air Mineral?\n\nAir adalah kebutuhan penting bagi kehidupan sehari-hari.\nSetiap orang pasti meminumnya setiap hari untuk tetap sehat.\nTernyata, air mineral dan air putih berbeda. Yuk, simak penjelasannya!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/15491_2d00fa21dd39ba472070c2015288572b.png]\n\nSumber: https://indonesiabaik.id/infografis/beda-air-putih-dan-air-mineral\n\n[pertanyaan]\n\nApa fungsi kandungan elektrolit yang dimiliki air mineral?",
+   "options": {
+    "choices": [
+     "Menjaga tekanan darah normal.",
+     "Meningkatkan fungsi jantung.",
+     "Membantu mencegah dehidrasi.",
+     "Mempermudah sistem metabolisme tubuh."
+    ]
+   },
+   "correct_answer": "Membantu mencegah dehidrasi.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Elektrolit mencegah dehidrasi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Air Putih atau Air Mineral?\n\nAir adalah kebutuhan penting bagi kehidupan sehari-hari.\nSetiap orang pasti meminumnya setiap hari untuk tetap sehat.\nTernyata, air mineral dan air putih berbeda. Yuk, simak penjelasannya!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/18602_2d00fa21dd39ba472070c2015288572b.png]\n\nSumber: https://indonesiabaik.id/infografis/beda-air-putih-dan-air-mineral\n\n[pertanyaan]\n\nMengapa air putih lebih cocok untuk dikonsumsi setiap saat?",
+   "options": {
+    "choices": [
+     "Sumber air putih mudah ditemukan.",
+     "Kandungan air putih sangat banyak.",
+     "Pengolahan air putih melalui proses alami.",
+     "Kandungan pH dalam air putih lebih tinggi."
+    ]
+   },
+   "correct_answer": "Sumber air putih mudah ditemukan.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Air putih dari sungai, danau, sumur, keran: mudah ditemukan. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Air Putih atau Air Mineral?\n\nAir adalah kebutuhan penting bagi kehidupan sehari-hari.\nSetiap orang pasti meminumnya setiap hari untuk tetap sehat.\nTernyata, air mineral dan air putih berbeda. Yuk, simak penjelasannya!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/39407_2d00fa21dd39ba472070c2015288572b.png]\n\nSumber: https://indonesiabaik.id/infografis/beda-air-putih-dan-air-mineral\n\n[pertanyaan]\n\nMengapa kata \"BEDA\" pada judul infografis berwarna oranye?\nKlik pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+   "options": {
+    "statements": [
+     "Menekankan pokok utama yang ingin disampaikan dalam infografis.",
+     "Menonjolkan informasi penting yang sedang dibahas dalam infografis.",
+     "Menyesuaikan warna yang mungkin akan disukai pembaca infografis."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Warna oranye menekankan pokok utama; bukan soal selera. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Antre, Dong!\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/51422_195231188cf69f10782ea8acd9f6fe5f.png]\nTia dan Devi sedang berada di Toko Buku Gemar. Mereka mencari buku pelajaran. Setelah menemukan buku yang dicari, mereka menuju ke kasir. Mereka menempati urutan kelima dan keenam. Tak lama kemudian, ada orang yang mengantre di belakang mereka. Mereka sabar menunggu giliran membayar di kasir.\nNamun, tiba-tiba seorang pemuda berjalan ke antrean paling depan. Tentu saja, orang-orang yang sudah mengantre lebih dulu memprotes.\n“Tolong, antre, Dik,” kata seorang ibu yang berada di belakangnya.\n“Maaf, Bu, saya harus cepat-cepat. Ini juga hanya satu buku, pasti tidak akan lama. Tidak akan sampai lima menit,” kata pemuda itu.\n“Tidak boleh seperti itu, Nak. Kita harus membudayakan antre. Jika kamu harus cepat-cepat, bolehkah saya tahu alasannya?” ucap ibu itu.\n“Iya, Kak, kita harus antre. Semua yang ada di sini juga ingin cepat dilayani. Apa Kakak tidak malu melihat seorang ibu-ibu saja bersedia mengantre? Kakak yang muda justru bertingkah sebaliknya,” sahut Tia. Devi terlihat hanya diam dan menggangguk.\nMendengar ada suara seperti keributan, Pak Satpam pun masuk. Dia menenangkan situasi. Pemuda itu harus tetap mengantre sesuai antrean.\n\n[pertanyaan]\n\nSiapakah tokoh yang menyelesaikan keributan dalam cerita tersebut?",
+   "options": {
+    "choices": [
+     "Tia.",
+     "Devi.",
+     "Kasir.",
+     "Pak Satpam."
+    ]
+   },
+   "correct_answer": "Pak Satpam.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pak Satpam menenangkan keributan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Antre, Dong!\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/86139_195231188cf69f10782ea8acd9f6fe5f.png]\nTia dan Devi sedang berada di Toko Buku Gemar. Mereka mencari buku pelajaran. Setelah menemukan buku yang dicari, mereka menuju ke kasir. Mereka menempati urutan kelima dan keenam. Tak lama kemudian, ada orang yang mengantre di belakang mereka. Mereka sabar menunggu giliran membayar di kasir.\nNamun, tiba-tiba seorang pemuda berjalan ke antrean paling depan. Tentu saja, orang-orang yang sudah mengantre lebih dulu memprotes.\n“Tolong, antre, Dik,” kata seorang ibu yang berada di belakangnya.\n“Maaf, Bu, saya harus cepat-cepat. Ini juga hanya satu buku, pasti tidak akan lama. Tidak akan sampai lima menit,” kata pemuda itu.\n“Tidak boleh seperti itu, Nak. Kita harus membudayakan antre. Jika kamu harus cepat-cepat, bolehkah saya tahu alasannya?” ucap ibu itu.\n“Iya, Kak, kita harus antre. Semua yang ada di sini juga ingin cepat dilayani. Apa Kakak tidak malu melihat seorang ibu-ibu saja bersedia mengantre? Kakak yang muda justru bertingkah sebaliknya,” sahut Tia. Devi terlihat hanya diam dan menggangguk.\nMendengar ada suara seperti keributan, Pak Satpam pun masuk. Dia menenangkan situasi. Pemuda itu harus tetap mengantre sesuai antrean.\n\n[pertanyaan]\n\nApa saja peristiwa yang dialami Tia dalam cerita?\nKlik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu!",
+   "options": {
+    "choices": [
+     "Mencari dan membeli buku bersama Devi.",
+     "Dinasihati oleh seorang ibu untuk antre.",
+     "Ikut menegur pemuda yang menyerobot antrean."
+    ]
+   },
+   "correct_answer": [
+    "Mencari dan membeli buku bersama Devi.",
+    "Ikut menegur pemuda yang menyerobot antrean."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tia membeli buku bersama Devi dan menegur pemuda; ibu menasihati pemuda. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Antre, Dong!\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/57888_195231188cf69f10782ea8acd9f6fe5f.png]\nTia dan Devi sedang berada di Toko Buku Gemar. Mereka mencari buku pelajaran. Setelah menemukan buku yang dicari, mereka menuju ke kasir. Mereka menempati urutan kelima dan keenam. Tak lama kemudian, ada orang yang mengantre di belakang mereka. Mereka sabar menunggu giliran membayar di kasir.\nNamun, tiba-tiba seorang pemuda berjalan ke antrean paling depan. Tentu saja, orang-orang yang sudah mengantre lebih dulu memprotes.\n“Tolong, antre, Dik,” kata seorang ibu yang berada di belakangnya.\n“Maaf, Bu, saya harus cepat-cepat. Ini juga hanya satu buku, pasti tidak akan lama. Tidak akan sampai lima menit,” kata pemuda itu.\n“Tidak boleh seperti itu, Nak. Kita harus membudayakan antre. Jika kamu harus cepat-cepat, bolehkah saya tahu alasannya?” ucap ibu itu.\n“Iya, Kak, kita harus antre. Semua yang ada di sini juga ingin cepat dilayani. Apa Kakak tidak malu melihat seorang ibu-ibu saja bersedia mengantre? Kakak yang muda justru bertingkah sebaliknya,” sahut Tia. Devi terlihat hanya diam dan menggangguk.\nMendengar ada suara seperti keributan, Pak Satpam pun masuk. Dia menenangkan situasi. Pemuda itu harus tetap mengantre sesuai antrean.\n\n[pertanyaan]\n\nDalam cerita, seorang pemuda mengatakan, “hanya satu buku, pasti tidak akan lama.”\nIntan telah membaca cerita tersebut. Menurutnya, perkataan tersebut tidak dapat dibenarkan. Apa alasan yang mendukung pendapat Intan berdasarkan isi cerita?\nKlik pilihan Mendukung atau Tidak Mendukung untuk setiap pernyataan berdasarkan isi teks!",
+   "options": {
+    "statements": [
+     "Semua orang yang mengantre juga ingin cepat dilayani.",
+     "Mengantre membutuhkan kesabaran setiap orang.",
+     "Aturan antrean harus dihormati oleh semua orang."
+    ],
+    "answer_labels": [
+     "Mendukung",
+     "Tidak Mendukung"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ketiganya mendukung ketidaksetujuan terhadap menyerobot. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Kenapa Kita Tidak Boleh Malas Menyikat Gigi?\n\nApakah kamu sering lupa menyikat gigi sebelum tidur?\nKenapa kita tidak boleh malas menyikat gigi?\nBayangkan jika kita tidak memiliki gigi.\nKita hanya bisa makan makanan lunak saja.\nMakanan yang tidak perlu digigit atau dikunyah.\nOleh karena itu, kita harus merawat gigi.\nFaktanya, gigi kita terdiri dari banyak lapisan, lho.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/57168_c12577e36b6c52779c963be1e0ec0a1a.png]\n\nBayangkan jika kita tidak menyikat gigi!\nBakteri jahat suka memakan sisa gula.\nMisalnya sisa kue, keripik, roti, permen, dan yang lainnya.\nMereka melepaskan asam yang membuat gigi kita berlubang. Mengerikan, ya!\nYuk, rajin menyikat gigi sebelum tidur.\nJangan lupa juga menyikat gigi setelah bangun tidur.\n\nSumber:\nhttps://bobo.grid.id/read/081276994/kenapa-kita-tidak-boleh-malas-menyikat-gigi-ayo-cari-tahu?page=all dengan penyesuaian.\n\n[pertanyaan]\n\nApa penyebab gigi berlubang?",
+   "options": {
+    "choices": [
+     "Rusaknya enamel pada gigi.",
+     "Enamel gigi tidak sekuat tulang.",
+     "Pembuluh darah dan saraf sensitif.",
+     "Bakteri melepaskan zat asam pada gigi."
+    ]
+   },
+   "correct_answer": "Bakteri melepaskan zat asam pada gigi.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bakteri melepaskan asam yang melubangi gigi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Kenapa Kita Tidak Boleh Malas Menyikat Gigi?\n\nApakah kamu sering lupa menyikat gigi sebelum tidur?\nKenapa kita tidak boleh malas menyikat gigi?\nBayangkan jika kita tidak memiliki gigi.\nKita hanya bisa makan makanan lunak saja.\nMakanan yang tidak perlu digigit atau dikunyah.\nOleh karena itu, kita harus merawat gigi.\nFaktanya, gigi kita terdiri dari banyak lapisan, lho.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/24199_c12577e36b6c52779c963be1e0ec0a1a.png]\n\nBayangkan jika kita tidak menyikat gigi!\nBakteri jahat suka memakan sisa gula.\nMisalnya sisa kue, keripik, roti, permen, dan yang lainnya.\nMereka melepaskan asam yang membuat gigi kita berlubang. Mengerikan, ya!\nYuk, rajin menyikat gigi sebelum tidur.\nJangan lupa juga menyikat gigi setelah bangun tidur.\n\nSumber:\nhttps://bobo.grid.id/read/081276994/kenapa-kita-tidak-boleh-malas-menyikat-gigi-ayo-cari-tahu?page=all dengan penyesuaian.\n\n[pertanyaan]\n\nApa yang terjadi pada gigi jika tidak dirawat dengan baik?\nKlik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Gigi akan menjadi rusak dan bolong.",
+     "Gigi akan mengunyah makanan lebih lama.",
+     "Gigi akan ditumbuhi oleh bakteri sisa makanan."
+    ]
+   },
+   "correct_answer": [
+    "Gigi akan menjadi rusak dan bolong.",
+    "Gigi akan ditumbuhi oleh bakteri sisa makanan."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gigi rusak bolong dan ditumbuhi bakteri. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Kenapa Kita Tidak Boleh Malas Menyikat Gigi?\n\nApakah kamu sering lupa menyikat gigi sebelum tidur?\nKenapa kita tidak boleh malas menyikat gigi?\nBayangkan jika kita tidak memiliki gigi.\nKita hanya bisa makan makanan lunak saja.\nMakanan yang tidak perlu digigit atau dikunyah.\nOleh karena itu, kita harus merawat gigi.\nFaktanya, gigi kita terdiri dari banyak lapisan, lho.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/01729_c12577e36b6c52779c963be1e0ec0a1a.png]\n\nBayangkan jika kita tidak menyikat gigi!\nBakteri jahat suka memakan sisa gula.\nMisalnya sisa kue, keripik, roti, permen, dan yang lainnya.\nMereka melepaskan asam yang membuat gigi kita berlubang. Mengerikan, ya!\nYuk, rajin menyikat gigi sebelum tidur.\nJangan lupa juga menyikat gigi setelah bangun tidur.\n\nSumber:\nhttps://bobo.grid.id/read/081276994/kenapa-kita-tidak-boleh-malas-menyikat-gigi-ayo-cari-tahu?page=all dengan penyesuaian.\n\n[pertanyaan]\n\nApa fungsi tanda panah pada gambar teks tersebut?\nKlik pada pilihan Benar atau Salah untuk setiap pertanyaan berdasarkan isi teks!",
+   "options": {
+    "statements": [
+     "Mempermudah melihat perbedaan kondisi gigi tiap orang.",
+     "Menunjukkan lapisan-lapisan gigi yang sedang dijelaskan.",
+     "Menggambarkan bentuk dan fungsi dari setiap gigi manusia."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Panah menunjuk lapisan-lapisan gigi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Surat untuk Sahabat\n\nSenyum itu enggan lepas dari bibirmu\nKetika kau melihat kedatanganku\nUluran tanganmu menyambutku\nUntuk selalu bersama dan saling berpegang erat\nMenghadapi segala suka maupun duka\n\nBila sesekali kau marah\nItu karena aku tak mau memahamimu\nBila sesekali aku berbuat salah\nMaafmu selalu terbuka untukku\n\nKata terima kasih kuanggap lebih manis daripada kata maaf\nuntuk segala keceriaan yang selalu kau bagi\nuntuk segala ketulusan hati yang selalu kau beri\ndan untuk kesetiaan yang tak akan pernah lekang oleh masa\n\nBila kita dewasa nanti\ndan jarak juga waktu memisahkan kita\nSatu harapku dalam hati\nKata persahabatan tidak akan pernah menjadi sebuah kenangan\n\nSumber: https://repositori.kemendikdasmen.go.id/16349/1/Surat%20Dari%20Samudra%20Antologi%20Puisi%20Anak%202018.pdf (dengan penyesuaian)\n\n[pertanyaan]\n\nLarik mana saja yang menunjukkan kerinduan?\nKlik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Senyum itu enggan lepas dari bibirmu.",
+     "Uluran tanganmu menyambutku.",
+     "Maafmu selalu terbuka untukku."
+    ]
+   },
+   "correct_answer": [
+    "Senyum itu enggan lepas dari bibirmu.",
+    "Uluran tanganmu menyambutku."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Larik penyambutan/kehangatan pertemuan; maaf bukan rindu. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Surat untuk Sahabat\n\nSenyum itu enggan lepas dari bibirmu\nKetika kau melihat kedatanganku\nUluran tanganmu menyambutku\nUntuk selalu bersama dan saling berpegang erat\nMenghadapi segala suka maupun duka\n\nBila sesekali kau marah\nItu karena aku tak mau memahamimu\nBila sesekali aku berbuat salah\nMaafmu selalu terbuka untukku\n\nKata terima kasih kuanggap lebih manis daripada kata maaf\nuntuk segala keceriaan yang selalu kau bagi\nuntuk segala ketulusan hati yang selalu kau beri\ndan untuk kesetiaan yang tak akan pernah lekang oleh masa\n\nBila kita dewasa nanti\ndan jarak juga waktu memisahkan kita\nSatu harapku dalam hati\nKata persahabatan tidak akan pernah menjadi sebuah kenangan\n\nSumber: https://repositori.kemendikdasmen.go.id/16349/1/Surat%20Dari%20Samudra%20Antologi%20Puisi%20Anak%202018.pdf (dengan penyesuaian)\n\n[pertanyaan]\n\n“kesetiaan yang tak akan pernah lekang oleh masa”\nMakna pada larik puisi tersebut adalah …",
+   "options": {
+    "choices": [
+     "Simbol penerimaan, dukungan, dan rasa aman dalam persahabatan.",
+     "Ungkapan kebahagiaan saat bertemu seseorang yang lama tidak bertemu.",
+     "Penghargaan dan rasa syukur sebagai hal yang berkesan dalam persahabatan.",
+     "Lambang hubungan abadi, tetap kuat meski waktu atau jarak memisahkan."
+    ]
+   },
+   "correct_answer": "Lambang hubungan abadi, tetap kuat meski waktu atau jarak memisahkan.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kesetiaan abadi meski waktu dan jarak. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Surat untuk Sahabat\n\nSenyum itu enggan lepas dari bibirmu\nKetika kau melihat kedatanganku\nUluran tanganmu menyambutku\nUntuk selalu bersama dan saling berpegang erat\nMenghadapi segala suka maupun duka\n\nBila sesekali kau marah\nItu karena aku tak mau memahamimu\nBila sesekali aku berbuat salah\nMaafmu selalu terbuka untukku\n\nKata terima kasih kuanggap lebih manis daripada kata maaf\nuntuk segala keceriaan yang selalu kau bagi\nuntuk segala ketulusan hati yang selalu kau beri\ndan untuk kesetiaan yang tak akan pernah lekang oleh masa\n\nBila kita dewasa nanti\ndan jarak juga waktu memisahkan kita\nSatu harapku dalam hati\nKata persahabatan tidak akan pernah menjadi sebuah kenangan\n\nSumber: https://repositori.kemendikdasmen.go.id/16349/1/Surat%20Dari%20Samudra%20Antologi%20Puisi%20Anak%202018.pdf (dengan penyesuaian)\n\n[pertanyaan]\n\nPesan apa yang ingin disampaikan dalam puisi tersebut?",
+   "options": {
+    "choices": [
+     "Persahabatan membuat seseorang harus mengalah demi menjaga hubungan.",
+     "Persahabatan harus selalu diutamakan di atas hubungan dengan keluarga.",
+     "Persahabatan membutuhkan pengertian, kesetiaan, dan saling menghargai.",
+     "Persahabatan sering diuji oleh konflik sehingga tidak selalu bertahan."
+    ]
+   },
+   "correct_answer": "Persahabatan membutuhkan pengertian, kesetiaan, dan saling menghargai.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pesan: pengertian, kesetiaan, saling menghargai. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/67775_8fa9060de0210a1af4faae40dca1e5ac.png]\n\nSumber:\nhttps://tirto.id/kriuk-renyah-dan-gurih-kerupuk-di-nusantara-gEb9 (dengan penyesuaian)\nhttps://historia.id/kultur/articles/kriuk-sejarah-kerupuk-DEZwd (dengan penyesuaian)\n\n[pertanyaan]\n\nApa nama kerupuk yang sudah dikonsumsi sejak lama?",
+   "options": {
+    "choices": [
+     "Rengginang.",
+     "Melarat.",
+     "Rambak.",
+     "Gendar."
+    ]
+   },
+   "correct_answer": "Rambak.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kerupuk paling tua: rambak. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/48970_8fa9060de0210a1af4faae40dca1e5ac.png]\n\nSumber:\nhttps://tirto.id/kriuk-renyah-dan-gurih-kerupuk-di-nusantara-gEb9 (dengan penyesuaian)\nhttps://historia.id/kultur/articles/kriuk-sejarah-kerupuk-DEZwd (dengan penyesuaian)\n\n[pertanyaan]\n\nMengapa kerupuk asal Indonesia semakin mendunia?\nKlik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+   "options": {
+    "statements": [
+     "Memiliki nilai jual ke luar negeri hingga puluhan juta dolar.",
+     "Sudah ada di Indonesia sejak abad ke-9 dan ke-10.",
+     "Dikirim ke luar negeri lebih dari 20 juta kilogram."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "35 juta dolar, abad ke-9/10, lebih dari 22 juta kg. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/72787_8fa9060de0210a1af4faae40dca1e5ac.png]\n\nSumber:\nhttps://tirto.id/kriuk-renyah-dan-gurih-kerupuk-di-nusantara-gEb9 (dengan penyesuaian)\nhttps://historia.id/kultur/articles/kriuk-sejarah-kerupuk-DEZwd (dengan penyesuaian)\n\n[pertanyaan]\n\nMengapa terdapat gambar berbagai jenis kerupuk pada teks tersebut?\nKlik pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+   "options": {
+    "statements": [
+     "Menggambarkan aneka ragam kerupuk yang terdapat di Indonesia.",
+     "Menginformasikan macam-macam kerupuk yang dikenal di Indonesia.",
+     "Memberikan informasi tentang bahan-bahan kerupuk di Indonesia."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar menunjukkan ragam jenis, bukan bahan. [Kunci buatan Claude.]"
+  }
+ ]
+}
