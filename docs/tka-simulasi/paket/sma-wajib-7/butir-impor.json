@@ -1,0 +1,901 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Matematika SMA Kelas 12 (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah hotel memiliki 30 kamar yang tersedia di lantai 5. Manajer operasional mencatat fasilitas kamar tersebut sebagai berikut.\n\n18 kamar memiliki pemandangan ke arah laut.\n\n10 kamar memiliki fasilitas tempat tidur Twin Bed.\n\n6 kamar di antaranya adalah kamar dengan pemandangan laut yang juga memiliki tempat tidur Twin Bed.\n\nSisanya adalah kamar standar yang tidak memiliki pemandangan laut maupun fasilitas Twin Bed.\n\n[pertanyaan]\n\nJika saat ini semua kamar di lantai tersebut kosong dan resepsionis memilih satu kamar secara acak untuk tamu yang baru datang, berapakah peluang tamu tersebut mendapatkan kamar dengan pemandangan laut atau tempat tidur Twin Bed?",
+   "options": {
+    "choices": [
+     "$\\frac {1} {5}$",
+     "$\\frac {8} {15}$",
+     "$\\frac {11} {15}$",
+     "$\\frac {12} {15}$",
+     "$\\frac {14} {15}$"
+    ]
+   },
+   "correct_answer": "$\\frac {11} {15}$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Laut atau twin bed = 18+10-6 = 22 dari 30 = 11/15. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Dalam sebuah konferensi teknologi, dipaparkan sejumlah data bahwa dalam satu kelompok data yaitu setiap 10 gadget ramah lingkungan yang diproduksi oleh perusahaan X, rata-rata jenisnya adalah sebagai berikut:\n\n4 unit ponsel pintar (smartphone);\n\n3 unit jam tangan pintar (smartwatch);\n\n2 unit komputer tablet; dan\n\nsisanya adalah unit pelacak lokasi (smart tag).\n\nSeorang petugas quality control memilih 1 unit gadget secara acak dari kelompok data tersebut untuk diuji efisiensi dayanya.\n\n[pertanyaan]\n\nMana saja pernyataan-pernyataan berikut yang benar terkait nilai peluang terpilihnya jenis gadget tersebut?\n\nPilihlah semua pernyataan yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Peluang terpilihnya ponsel pintar adalah 40%.",
+     "Peluang terpilihnya gadget bukan komputer tablet adalah 0,2.",
+     "Peluang terpilihnya unit pelacak lokasi adalah $\\frac {1} {5}$",
+     "Peluang terpilihnya gadget bukan jam tangan pintar adalah 70%."
+    ]
+   },
+   "correct_answer": [
+    "Peluang terpilihnya ponsel pintar adalah 40%.",
+    "Peluang terpilihnya gadget bukan jam tangan pintar adalah 70%."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ponsel 4/10=40%; bukan smartwatch 7/10=70%. Bukan tablet 0,8 dan smart tag 1/10 (bukan 0,2 atau 1/5). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Harga 3 buah buku dan 2 buah penggaris Rp18.000,00. Jika harga sebuah buku Rp1.000,00 lebih mahal dari sebuah penggaris, harga 2 buah buku dan 5 buah penggaris adalah ....",
+   "options": {
+    "choices": [
+     "Rp19.000,00",
+     "Rp23.000,00",
+     "Rp25.000,00",
+     "Rp27.000,00",
+     "Rp30.000,00"
+    ]
+   },
+   "correct_answer": "Rp23.000,00",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Penggaris Rp3.000, buku Rp4.000: 2 buku + 5 penggaris = 8.000+15.000 = Rp23.000. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pengusaha di Provinsi Jingga\n\nPemerintah Provinsi Jingga mendata banyaknya pengusaha yang ada di Provinsi Jingga. Terdapat 7 kota di Provinsi Jingga. Berikut disajikan data banyak pengusaha pada masing – masing kota di Provinsi Jingga pada tahun 2026:\n\n[gambar: @@05896_3ad4d2bbdad03e9487f6080ec1c06b63.png@@]\n\nInformasi mengenai banyaknya pengusaha di Kota E hilang, namun Pemerintah Provinsi Jingga sudah mengetahui jumlah total pengusaha di Provinsi Jingga sebanyak 25.000 orang.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, banyak pengusaha di Kota E adalah ….",
+   "options": {
+    "choices": [
+     "500 orang",
+     "1.500 orang",
+     "2.000 orang",
+     "2.500 orang",
+     "3.000 orang"
+    ]
+   },
+   "correct_answer": "1.500 orang",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Diagram: A65+B40+C25+D20+F35+G50 = 235 ratus = 23.500; E = 25.000-23.500 = 1.500. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan gambar berikut.\n\n[gambar: @@88819_6837a3202add4799943b1f2837c58003.png@@]\n\n[pertanyaan]\n\nDaerah yang memenuhi sistem pertidaksamaan linear [gambar: @@95089_d25340b2a7ed58e850e0298630c96c79.png@@] adalah ....",
+   "options": {
+    "choices": [
+     "I",
+     "II",
+     "III",
+     "IV",
+     "V"
+    ]
+   },
+   "correct_answer": "II",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Daerah di bawah x+y=4 dan di atas x+3y=6 di kuadran I: daerah II. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Rina mulai berinvestasi melalui aplikasi Bobin. Terdapat beberapa pilihan produk investasi yang ditawarkan di aplikasi Bobin. Rina memilih produk investasi tipe B2026 karena pada setiap akhir tahun, bunga yang diperoleh langsung ditambahkan ke tabungan. Berikut disajikan brosur mengenai produk investasi tipe B2026:\n[gambar: @@89491_620b7db474defbf5dbec6e442d36408a.png@@]\n\nRina membeli produk investasi B2026 sebesar Rp7.000.000,00 dan berencana menyimpannya sampai jatuh tempo.\n\n[pertanyaan]\n\nBerapakah uang yang diperoleh Rina setelah jatuh tempo?",
+   "options": {
+    "choices": [
+     "Rp8.470.000,00",
+     "Rp9.100.000,00",
+     "Rp9.240.000,00",
+     "Rp9.261.000,00",
+     "Rp9.317.000,00"
+    ]
+   },
+   "correct_answer": "Rp9.317.000,00",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bunga majemuk 10%/tahun 3 tahun: 7.000.000 x 1,331 = 9.317.000. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Diketahui fungsi f(x) = $\\sqrt {2x+\\, 3}$ , dengan $x\\, \\geq \\, -\\frac {3} {2}$ . Jika f ^–1(x) adalah invers dari fungsi f(x), nilai dari f ^–1(3) = ....",
+   "options": {
+    "choices": [
+     "$6$",
+     "$3$",
+     "$\\frac {3} {2}$",
+     "$-\\frac {1} {2}$",
+     "$-1$"
+    ]
+   },
+   "correct_answer": "$3$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "y=sqrt(2x+3) -> x=(y^2-3)/2, jadi f^-1(3)=3. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Fungsi f : R -> R dan g R -> R . Jika g(x) = x - 1 dan (f o g)(x) = x^3 – 4x, nilai dari f(2) = ….",
+   "options": {
+    "choices": [
+     "9",
+     "13",
+     "15",
+     "17",
+     "25"
+    ]
+   },
+   "correct_answer": "15",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "f(g(x))=x^3-4x, g(x)=x-1; f(2) saat x=3: 27-12=15. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang teknisi di bidang energi menghitung konsumsi energi sebuah alat listrik. Diketahui tegangan listrik sebesar [gambar: @@85516_5975721b148e4664bb3c600c729fd869.png@@] volt, arus listrik sebesar [gambar: @@85516_f0f5a94ba74a3089516e6e0e79e97e2b.png@@] ampere, dan waktu pemakaian selama [gambar: @@85516_59b0b45bb957f09c3d31ac68b8568046.png@@] detik. Energi listrik dirumuskan dengan E= V x I x t.\n\ndengan keterangan :\n\nE = energi listrik (Joule/J)\n\nV = tegangan listrik (Volt/V)\n\nI = kuat arus listrik (Ampere/A)\n\nt = waktu penggunaan listrik (detik)\n\n[pertanyaan]\n\nNamun, karena adanya rugi sistem sebesar energi bersih yang dihasilkan menjadi E bersih= [gambar: @@85516_ccaddfb64d7186332352e10eee87f6a5.png@@] . maka energi bersih sama dengan ...",
+   "options": {
+    "choices": [
+     "${2}^{8}\\times \\, {5}^{5}\\, J$",
+     "${2}^{4}\\, \\times \\, {5}^{3}\\, J$",
+     "$80\\, J$",
+     "$32\\, J$",
+     "$5\\, J$"
+    ]
+   },
+   "correct_answer": "$80\\, J$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "E = 2^4.5^2 x 2^-1.5^-1 x 2^3.5 = 2^6.5^2 = 1600; E bersih = 1600/(2^2.5) = 80 J. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sebuah piring besar akan ditata potongan buah dengan susunan melingkar seperti pada gambar berikut.\n\n[gambar: @@48351_dde5b9762f31a2a2adec2c56f1c35c8c.png@@]\n\nTatanan potongan buah tersebut belum selesai dan akan dilanjutkan.\n\n[pertanyaan]\n\nTentukan manakah banyak potongan buah yang mungkin pada susunan berikutnya?\n\nPilihlah semua jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "20 potongan buah",
+     "24 potongan buah",
+     "32 potongan buah",
+     "64 potongan buah"
+    ]
+   },
+   "correct_answer": [
+    "32 potongan buah",
+    "64 potongan buah"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pola potongan buah 4, 8, 16 (kelipatan dua): berikutnya 32, lalu 64. PERIKSA: apakah hanya susunan berikutnya (32) yang dimaksud. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Bentuk rasional dari [gambar: @@46140_227a812ca3946080be12cea54f468d36.png@@] adalah ....",
+   "options": {
+    "choices": [
+     "[gambar: @@46140_e05e54e63021c5df7d042b5103043b24.png@@]",
+     "[gambar: @@46140_3d8f86a790786d72aa0c7d0be42968e7.png@@]",
+     "[gambar: @@46140_ac6993f60b746cf4706754cee5e8f486.png@@]",
+     "[gambar: @@46140_c64c1b4dc3a6f9812651eb249719b026.png@@]",
+     "[gambar: @@46140_4a54a96213366d64dfeb0f0e87cf65e0.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@46140_3d8f86a790786d72aa0c7d0be42968e7.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "(2+sqrt2)/(sqrt6-sqrt2) x (sqrt6+sqrt2)/(sqrt6+sqrt2) = (sqrt6+sqrt2+sqrt3+1)/2. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang peneliti melakukan pengamatan terhadap bakteri tertentu. Setiap [gambar: @@67173_421b5ddd9a615c99017cadb0f23594f5.png@@] hari bakteri membelah diri menjadi dua. Pada awal pengamatan terdapat 2 bakteri. Jika setiap 2 hari [gambar: @@67173_7d34d2ec1b5adb5d52018be3dd4f536b.png@@] dari jumlah bakteri mati, banyaknya bakteri setelah tiga hari adalah....",
+   "options": {
+    "choices": [
+     "48 bakteri",
+     "64 bakteri",
+     "96 bakteri",
+     "128 bakteri",
+     "192 bakteri"
+    ]
+   },
+   "correct_answer": "96 bakteri",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Membelah tiap 1/2 hari: dua hari 4 kali membelah = 32; 1/4 mati = 24; sisa 1 hari 2 kali membelah = 96. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dari selembar karton berbentuk persegi yang berukuran sisi 30 cm akan dibuat kotak tanpa tutup, dengan cara menggunting empat persegi di setiap pojok karton, seperti pada gambar. Volume kotak terbesar yang dapat dibuat adalah ....\n\n[gambar: @@62193_925f43a370cc2bcce192c20158ee0776.png@@]",
+   "options": {
+    "choices": [
+     "2.000 cm³",
+     "3.000 cm³",
+     "4.000 cm³",
+     "5.000 cm³",
+     "6.000 cm³"
+    ]
+   },
+   "correct_answer": "2.000 cm³",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "V = x(30-2x)^2 maksimum pada x=5: 5 x 400 = 2.000 cm3. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan desain rak buku berikut!\n[gambar: @@77237_b3910350d0b2ab699ee398b3188cd24f.png@@]\n\nsumber gambar: https://www.ufurnish.com/en-gb/p/a/16953815/decorotika-pisagor-corner-bookcase-shelving-unit-black-oak\n\n[pertanyaan]\n\nManakah perbandingan yang sama dengan [gambar: @@77237_7996117de11f7ac86c535847971555ec.png@@]?",
+   "options": {
+    "choices": [
+     "$\\frac {AC} {AB}$",
+     "$\\frac {BC} {DE}$",
+     "$\\frac {BD} {CE}$",
+     "$\\frac {AD} {AE}$",
+     "$\\frac {AH} {HI}$"
+    ]
+   },
+   "correct_answer": "$\\frac {AD} {AE}$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Segitiga ABC, ADE, AFG, AHI sebangun: AB/AC = AD/AE. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang teknisi sedang menyambung beberapa pipa untuk membuat saluran air lurus. Setiap pipa yang disambungkan tidak menambah panjang penuh, karena sebagian ujung pipa masuk ke dalam sambungan pipa sebelumnya sehingga panjang saluran pipa mengalami penambahan tetap. Berikut gambar panjang 1 pipa, 2 pipa yang tersambung, dan 3 pipa yang tersambung.\n\n[gambar: @@18987_928b89a174eaca98e50e61a96cb57443.png@@]\n\n[pertanyaan]\n\nBerapa panjang pipa saluran air jika terdapat 8 pipa yang tersambung?",
+   "options": {
+    "choices": [
+     "3.200 cm",
+     "3.170 cm",
+     "3.165 cm",
+     "3.100 cm",
+     "2.770 cm"
+    ]
+   },
+   "correct_answer": "3.165 cm",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tiap sambungan menambah 395 cm: 400 + 7 x 395 = 3.165 cm. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Pak Budi ingin membuka cabang baru kafe dalam waktu 12 bulan. Modal awal yang ia miliki saat ini adalah Rp50.000.000,00. Total dana yang dibutuhkan untuk pembukaan cabang baru adalah Rp200.000.000,00.\n\nUntuk mencapai target tersebut, Pak Budi akan menyisihkan laba usahanya mulai bulan depan yaitu bulan Januari. Tabungan awal Pak Budi adalah Rp5.000.000,00. Karena bisnisnya sedang berkembang, ia berkomitmen untuk meningkatkan besar tabungannya secara tetap yaitu selalu bertambah sebesar Rp1.500.000,00 setiap bulannya. Berikut disajikan informasi mengenai hambatan yang dialami oleh Pak Budi:\n\nPada bulan ke-5 dan ke-9, Pak Budi harus mengeluarkan Rp5.000.000,00 dari tabungannya untuk biaya tak terduga.\n\nMulai bulan ke-7, kenaikan tabungan per bulan berkurang sebesar 20% dari kenaikan awal karena persaingan usaha.\n\nPak Budi hanya dapat membuka cabang baru jika total tabungan (termasuk modal awal) mencapai minimal Rp200.000.000,00 tanpa memperhitungkan uang yang sudah terpakai.\n\n[gambar: @@52132_2d7067e75b56c6829bcd92bb3c5d6085.png@@]\n\n[pertanyaan]\n\nKondisi seperti apakah yang dapat membuat Pak Budi membuka cabang baru kafe dalam waktu 12 bulan?\n\nTentukan benar atau salah pada setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Dengan kendala yang ada, Pak Budi tetap dapat membuka cabang baru.",
+     "Pak Budi dapat membuka cabang baru dan membayar semua pengeluaran tak terduga jika tidak ada persaingan usaha.",
+     "Dengan meningkatkan jumlah tabungan secara tetap yaitu menjadi selalu bertambah sebesar Rp1.700.000,00 per bulan maka Pak Budi dapat membuka cabang baru dan membayar semua pengeluaran tak terduganya."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tabungan: 5; 6,5; 8; 9,5; 11; 12,5; lalu 13,7 ... 19,7 (juta) = 152,7 + modal 50 = 202,7; dikurangi 10 = 192,7 (<200): A salah. Tanpa persaingan: 209-10=199 (<200): B salah. Tambah 1,7 jt: 222,2-10=212,2: C benar. PERIKSA: tafsir 'tanpa memperhitungkan uang yang sudah terpakai'. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang desainer percetakan digital diminta membuat kemasan souvenir berikut yang akan dicetak menggunakan kertas laminasi.\n[gambar: @@72299_db97533fa1e7b6a0094191e657d75c62.png@@]\n\nKemasan souvenir tersebut harus didesain pola bentuk (jaring-jaring) yang belum dirakit terlebih dahulu. Desainer bisa memodifikasi pola kemasan souvenir yang belum dirakit agar bisa dicetak tidak lebih dari 1 kertas untuk pola yang sama. Satu pola kemasan utuh yang belum dirakit hanya boleh dibuat posisi horizontal atau vertikal (tidak boleh diagonal). Tersedia pilihan kertas laminasi sebagai berikut.\nJenis Kertas\nUkuran (cm)\nHarga per lembar\nA3\n29,7 x 42\nRp6.000,00\nA3+\n32,9 x 48,3\nRp8.000,00\nPlano\n61 x 86\nRp15.000,00\n\n[pertanyaan]\n\nDengan anggaran maksimal Rp1.200.000,00 berapakah paling banyak kotak souvenir yang bisa dibuat?",
+   "options": {
+    "choices": [
+     "150 kotak kemasan.",
+     "160 kotak kemasan.",
+     "200 kotak kemasan.",
+     "300 kotak kemasan.",
+     "400 kotak kemasan."
+    ]
+   },
+   "correct_answer": "400 kotak kemasan.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jaring-jaring kotak sekitar 25 x 32 cm; kertas Plano (Rp15.000) memuat paling banyak 5 pola bila disusun rapat: 80 lembar x 5 = 400. PERIKSA: perkiraan susunan jaring-jaring, kunci belum pasti. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Diketahui sin A = $\\frac {1} {a}$ , A adalah sudut tumpul. Nilai cos A = ….",
+   "options": {
+    "choices": [
+     "$\\frac {a} {\\sqrt {{a}^{2\\, }+1}}$",
+     "$\\frac {1} {\\sqrt {{a}^{2}+1}}$",
+     "$\\frac {\\sqrt {{a}^{2}-1}} {a}$",
+     "$-\\frac {\\sqrt {{a}^{2}-1}} {a}$",
+     "$-\\frac {\\sqrt {{a}^{2}+1}} {a}$"
+    ]
+   },
+   "correct_answer": "$-\\frac {\\sqrt {{a}^{2}-1}} {a}$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "A tumpul: cos A negatif = -sqrt(a^2-1)/a. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Diagram batang berikut menunjukkan produksi pakaian yang dikelola Bu Rahmi selama tahun 2020 dari bulan Januari sampai bulan Desember.\n\n[gambar: @@20035_8290fb5c5d179db0ca8d6f0a8a445d0d.png@@]\n\nPeningkatan tertinggi jumlah produksi pakaian Bu Rahmi terjadi pada bulan ....",
+   "options": {
+    "choices": [
+     "April",
+     "Juni",
+     "Juli",
+     "September",
+     "November"
+    ]
+   },
+   "correct_answer": "November",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kenaikan terbesar: Nov (+66) dibanding Jun (+63). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Analisis Pembebanan Struktur Jembatan\n\nDalam proyek pembangunan jembatan layang, tim insinyur struktur melakukan uji beban bertahap pada rangkaian balok penyangga (girder). Uji beban ini dilakukan dengan menempatkan beban statis di sepanjang titik tumpuan secara berurutan untuk melihat respons lendutan material.\n\n[gambar: @@87028_e8135501b7e77cdf4d8c5124c5fb4cea.png@@]\n\n(sumber: https://sindomakassar.com/read/sulsel/4974/uji-beban-240-ton-fly-over-pt-bms-dinilai-layak-digunakan-1697033442)\n\nPada tiga titik tumpuan pertama, beban yang diaplikasikan secara berturut-turut adalah 500 kg, 1.000 kg, 2.000 kg. Tim ahli mencatat bahwa peningkatan beban di setiap titik tumpuan berikutnya direncanakan mengikuti pola tertentu untuk menguji batas elastisitas tertinggi dari beton pracetak yang digunakan.\n\n[pertanyaan]\n\nBerdasarkan pola berat beban yang diaplikasikan tersebut, beban pada titik tumpuan ke-4, 5, dan 6 berturut-turut adalah ....",
+   "options": {
+    "choices": [
+     "3.000, 4.000, 5.000",
+     "3.000, 6.000, 12.000",
+     "4.000, 6.000, 8.000",
+     "4.000, 6.000, 12.000",
+     "4.000, 8.000, 16.000"
+    ]
+   },
+   "correct_answer": "4.000, 8.000, 16.000",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Beban digandakan tiap titik: 500, 1.000, 2.000, 4.000, 8.000, 16.000. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Toko Jaya menjual alat tulis sekolah. Tiga murid SMK Merdeka yaitu Maya, Sella, dan Elang membeli alat tulis di Toko Jaya dengan rincian sebagai berikut:\n\n[gambar: @@91913_5dce045a546b929279ad74c2f5f37f66.png@@]\n\n[pertanyaan]\n\nApabila Nurul, murid dari sekolah yang sama ingin membeli ketiga alat tulis tersebut masing-masing 1 buah, maka banyaknya uang yang harus dibayarkan oleh Nurul adalah ...",
+   "options": {
+    "choices": [
+     "Rp9.000,00",
+     "Rp10.000,00",
+     "Rp10.500,00",
+     "Rp11.000,00",
+     "Rp12.000,00"
+    ]
+   },
+   "correct_answer": "Rp10.000,00",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Buku 3.000, bulpoin 4.000, pensil 3.000: Rp10.000. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "UMKM mendapatkan pesanan membuat alas piring untuk di meja makan seperti gambar berikut.\n\n[gambar: @@12490_c19935772156d9752ac0194f4dd74b01.png@@]\n\nUkuran diameter alas piring yang dibuat adalah 35 cm. Agar tampilan menjadi lebih menarik, di sekeliling alas tersebut akan dihiasi dengan pita berwarna emas.\n\n[pertanyaan]\n\nJika harga satu meter pita emas Rp5.000,00 dan UMKM tersebut akan memproduksi sebanyak 180 buah, biaya yang dibutuhkan untuk membeli pita emas adalah ....",
+   "options": {
+    "choices": [
+     "Rp6.930.000,00",
+     "Rp1.980.000,00",
+     "Rp1.000.000,00",
+     "Rp990.000,00",
+     "Rp900.000,00"
+    ]
+   },
+   "correct_answer": "Rp990.000,00",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Keliling 22/7 x 35 = 110 cm = 1,1 m; 180 x 1,1 x 5.000 = Rp990.000. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan data pada tabel nilai hasil ulangan matematika kelas XI SMA Z. Modus dari data tersebut adalah ....\n\n[gambar: @@17865_03efca3015969271cc01dd691c5df6f3.png@@]",
+   "options": {
+    "choices": [
+     "64,0",
+     "64,5",
+     "65,0",
+     "65,5",
+     "66,0"
+    ]
+   },
+   "correct_answer": "65,0",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Modus kelas 64-66: 63,5 + 3 x 3/(3+3) = 65,0. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Analisis Pembebanan Struktur Jembatan\n\nDalam proyek pembangunan jembatan layang, tim insinyur struktur melakukan uji beban bertahap pada rangkaian balok penyangga (girder). Uji beban ini dilakukan dengan menempatkan beban statis di sepanjang titik tumpuan secara berurutan untuk melihat respons lendutan material.\n\n[gambar: @@05322_e8135501b7e77cdf4d8c5124c5fb4cea.png@@]\n\n(sumber: https://sindomakassar.com/read/sulsel/4974/uji-beban-240-ton-fly-over-pt-bms-dinilai-layak-digunakan-1697033442)\n\nPada tiga titik tumpuan pertama, beban yang diaplikasikan secara berturut-turut adalah 500 kg, 1.000 kg, 2.000 kg. Tim ahli mencatat bahwa peningkatan beban di setiap titik tumpuan berikutnya direncanakan mengikuti pola tertentu untuk menguji batas elastisitas tertinggi dari beton pracetak yang digunakan.\n\n[pertanyaan]\n\nStandar Keamanan Bangunan menetapkan bahwa beton pracetak tersebut akan mengalami retak struktur jika diberi beban tunggal yang melampaui 128 ton pada satu titik. Pada titik tumpuan ke-berapakah beban yang diberikan untuk pertama kalinya mencapai batas keamanan struktur?",
+   "options": {
+    "choices": [
+     "Titik ke-7",
+     "Titik ke-8",
+     "Titik ke-9",
+     "Titik ke-10",
+     "Titik ke-11"
+    ]
+   },
+   "correct_answer": "Titik ke-9",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Beban ke-n = 500 x 2^(n-1) kg; 128 ton = 128.000 kg tercapai pada n=9. PERIKSA: 'melampaui' bisa berarti titik ke-10. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Sebuah perusahaan mebel \"Awet\" memproduksi dua jenis produk yaitu meja dan kursi. Mengenai kebutuhan bahan dan tenaga kerja kedua produk tersebut. Berikut ini disajikan informasi mengenai kebutuhan bahan baku (kayu) dan tenaga kerja untuk pembuatan 1 unit meja dan 1 unit kursi:\n\n[gambar: @@99632_c7e1264856316d53457c41f7dc820c36.png@@]\n\nTotal kayu yang tersedia setiap harinya terbatas, yaitu maksimal 20 m^2 per hari dan total waktu yang tersedia adalah maksimal 48 jam per hari. Keuntungan bersih dari penjualan 1 unit meja adalah Rp500.000,00 dan keuntungan bersih dari penjualan 1 unit kursi adalah Rp300.000,00.\n\n[pertanyaan]\n\nBerdasarkan kondisi tersebut, manakah pernyataan yang benar mengenai banyak meja dan kursi yang dapat diproduksi serta keuntungan yang diperoleh?\n\nPilihlah semua jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Mebel tidak dapat memproduksi 6 unit meja dan 5 unit kursi secara bersamaan.",
+     "Jika mebel hanya memproduksi kursi, jumlah maksimum yang dapat dihasilkan adalah 16 unit.",
+     "Memproduksi 2 meja dan 10 kursi menghasilkan keuntungan yang lebih besar daripada memproduksi 8 meja saja.",
+     "Keuntungan maksimum yang diperoleh adalah sebesar Rp5.400.00,00."
+    ]
+   },
+   "correct_answer": [
+    "Jika mebel hanya memproduksi kursi, jumlah maksimum yang dapat dihasilkan adalah 16 unit.",
+    "Keuntungan maksimum yang diperoleh adalah sebesar Rp5.400.00,00."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kendala 2x+y<=20 dan 4x+3y<=48. Hanya kursi: 16 unit. Titik (6,8) laba maksimum Rp5.400.000. 6 meja+5 kursi bisa; 2 meja+10 kursi sama dengan 8 meja (Rp4.000.000). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan kubus PQRS.TUVW berikut!\n[gambar: @@88970_012bf9a66a3f32ff58813cb9b14595a0.png@@]\n\nPanjang rusuk kubus tersebut 12 cm. Pada gambar terlihat bahwa titik O berada tepat pada perpotongan diagonal garis PR dan QS.\n\n[pertanyaan]\n\nJarak titik V ke O adalah ....",
+   "options": {
+    "choices": [
+     "$3\\sqrt {6}\\, cm$",
+     "$6\\sqrt {2}\\, cm$",
+     "$6\\sqrt {6}\\, cm$",
+     "$12\\sqrt {2}\\, cm$",
+     "$12\\sqrt {3}\\, cm$"
+    ]
+   },
+   "correct_answer": "$6\\sqrt {6}\\, cm$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "VO = sqrt(RV^2 + RO^2) = sqrt(144 + 72) = 6 sqrt6. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sekolah P akan mengirim 2 perwakilan grup band untuk Pentas Musik Nusantara pada peringatan Hari Sumpah Pemuda. Sekolah tersebut memiliki 6 grup band putra dan 4 grup band putri. Berdasarkan penilaian, kemampuan grup band tersebut merata sehingga penentuan kedua perwakilan grup band dilakukan dengan cara mengambil secara acak satu persatu. Peluang terambil grup band putra pada pengambilan pertama dan grup band putri pada pengambilan kedua adalah ....",
+   "options": {
+    "choices": [
+     "$\\frac {1} {5}$",
+     "$\\frac {6} {25}$",
+     "$\\frac {4} {15}$",
+     "$\\frac {2} {5}$",
+     "$\\frac {13} {25}$"
+    ]
+   },
+   "correct_answer": "$\\frac {4} {15}$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "6/10 x 4/9 = 4/15. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Pada tahun 2025, sebuah perusahaan keju memproduksi dua jenis keju kemasan berbentuk gabungan bangun ruang seperti pada gambar berikut.\n\n[gambar: @@16935_736554a8003d65af408a8ca39de98869.png@@]\n\nKarena permintaan pasar meningkat, manajer produksi mengusulkan aturan baru, yaitu:\n\n\"Mulai bulan Januari tahun depan, setiap kemasan akan diisi menjadi 75% volumenya tanpa mengubah ukuran kemasan\".\n\nPada bulan Maret 2026, sebuah supermarket memesan 150 keju kemasan A dan 200 keju kemasan B.\n\n[pertanyaan]\n\nApabila adonan keju yang tersedia adalah 220 liter, apakah usulan manajer produksi tersebut dapat diterapkan untuk memenuhi seluruh pesanan?",
+   "options": {
+    "choices": [
+     "Usulan tersebut tepat, karena meskipun aturan pengisian berubah, kebutuhan adonan tetap kurang dari 220 liter sehingga persediaan masih mencukupi.",
+     "Usulan tersebut tepat, karena penurunan volume hanya terjadi pada Keju Kemasan A sehingga tidak memengaruhi kecukupan persediaan secara keseluruhan.",
+     "Usulan tersebut kurang tepat, karena peningkatan aturan pengisian menyebabkan kebutuhan adonan bertambah, tetapi persediaan 220 liter masih mencukupi.",
+     "Usulan tersebut tidak tepat, karena peningkatan pengisian pada kedua jenis kemasan menyebabkan kebutuhan adonan melebihi 220 liter.",
+     "Usulan tersebut tidak tepat, karena perubahan aturan pengisian tidak memengaruhi kebutuhan adonan, melainkan hanya mengubah bentuk kemasan."
+    ]
+   },
+   "correct_answer": "Usulan tersebut tepat, karena meskipun aturan pengisian berubah, kebutuhan adonan tetap kurang dari 220 liter sehingga persediaan masih mencukupi.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Volume A = 192 pi, B = 768 cm3. Dengan pengisian 75%: 150 A + 200 B sekitar 183 liter (<220). PERIKSA: kalimat alasan pilihan A. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Analisis Pembebanan Struktur Jembatan\n\nDalam proyek pembangunan jembatan layang, tim insinyur struktur melakukan uji beban bertahap pada rangkaian balok penyangga (girder). Uji beban ini dilakukan dengan menempatkan beban statis di sepanjang titik tumpuan secara berurutan untuk melihat respons lendutan material.\n\n[gambar: @@29810_e8135501b7e77cdf4d8c5124c5fb4cea.png@@]\n\n(sumber: https://sindomakassar.com/read/sulsel/4974/uji-beban-240-ton-fly-over-pt-bms-dinilai-layak-digunakan-1697033442)\n\nPada tiga titik tumpuan pertama, beban yang diaplikasikan secara berturut-turut adalah 500 kg, 1.000 kg, 2.000 kg. Tim ahli mencatat bahwa peningkatan beban di setiap titik tumpuan berikutnya direncanakan mengikuti pola tertentu untuk menguji batas elastisitas tertinggi dari beton pracetak yang digunakan.\n\n[pertanyaan]\n\nKonsultan pengawas ingin menghitung total akumulasi beban (tonase total) yang ditahan oleh jembatan selama pengujian di 5 hingga 7 titik tumpuan pertama untuk memastikan kekuatan fondasi dasar. Tim logistik kemudian menyiapkan beban statis seberat 32 ton. Pilihlah semua pernyataan yang benar terkait dengan tonase total dan persediaan beban statis tersebut. Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Beban statis yang disediakan tim logistik cukup untuk pengujian tonase hingga titik tumpuan ke-6.",
+     "Diperlukan tambahan beban statis sebesar 30 ton apabila pengujian tonase dilakukan hingga titik tumpuan ke-7.",
+     "Terdapat sisa beban sebesar 15,5 ton setelah proses alokasi pengujian tonase hingga titik tumpuan ke-5 selesai.",
+     "Beton melewati batas beban setelah titik tumpuan ke-5 saat batas elastisitas kumulatif beton pracetak adalah 20 ton."
+    ]
+   },
+   "correct_answer": [
+    "Beban statis yang disediakan tim logistik cukup untuk pengujian tonase hingga titik tumpuan ke-6."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Beban kumulatif: sampai titik 5 = 15,5 ton; sampai titik 6 = 31,5 ton (cukup untuk 32 ton). Pernyataan lain tidak sesuai. PERIKSA: tafsir pernyataan B, C, D. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Manajer pemasaran sebuah biro perjalanan di Pulau Wisata Numerasi sedang merancang strategi promosi untuk periode berikutnya. Ia harus memastikan bahwa anggaran iklan yang terbatas dialokasikan pada target pasar yang memiliki potensi jumlah wisatawan paling besar. Manajer tersebut menggunakan dua data berikut.\n[gambar: @@92407_88954bddd7cd548d82e63fb1a1fcf3c9.png@@]\n\nTabel Aktivitas Favorit berdasarkan Negara Asal.\nNegara Asal\nAktivitas Favorit\nAustralia\n80% Wisata Budaya dan 20% Berselancar dan Pantai\nChina\n40% Belanja dan 60% Wisata Kuliner\nMalaysia\n90% Perawatan Tubuh dan 10% Wisata Budaya\nJepang\n70% Wisata Kuliner dan 30% Belanja\n\n[pertanyaan]\n\nBerdasarkan data yang diberikan, bagaimana potensi jumlah wisatawan pada biro perjalanan tersebut?\n\nTentukan Benar atau Salah pada setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Peningkatan iklan Berselancar untuk wisatawan Australia berpotensi mendatangkan volume wisatawan lebih besar daripada iklan Wisata Kuliner untuk wisatawan Jepang.",
+     "Target pasar wisatawan Perawatan Tubuh asal Malaysia lebih besar dibandingkan wisatawan Kuliner asal China.",
+     "Potensi wisatawan Belanja asal Jepang lebih kecil dibandingkan potensi wisatawan Belanja asal China."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Selancar Australia 24 ribu < kuliner Jepang 28 ribu; Perawatan Tubuh Malaysia 58,5 ribu > kuliner China 51 ribu; belanja Jepang 12 ribu < China 34 ribu. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perusahaan Kertas \"Mayang\" sedang merapikan data gaji bulanan karyawan tahun 2025 untuk bahan penyusunan laporan pajak. Namun, data pada salah satu rentang gaji tidak terbaca. Berikut data gaji bulanan karyawan di Perusahaan Kertas \"Mayang\":\n\n[gambar: @@80296_bde963b0a490040f5d41d735f15f2108.png@@]\n\nDiketahui bahwa modus gaji karyawan di Perusahaan Kertas “Mayang” adalah Rp15.750.000,00.\n\n[pertanyaan]\n\nBerapakah nilai data yang tidak terbaca tersebut?",
+   "options": {
+    "choices": [
+     "6",
+     "14",
+     "20",
+     "21",
+     "28"
+    ]
+   },
+   "correct_answer": "6",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Modus 15,75 jt di kelas 14-16: 13,5 + 3 x d1/(d1+6) = 15,75 -> d1=18, jadi frekuensi 6. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam sebuah acara pameran wisata internasional, panitia penyelenggara menyediakan doorprize untuk para pengunjung. Pengunjung yang berkesempatan mendapatkan hadiah doorprize adalah mereka yang termasuk 40 pengunjung pertama. Mereka akan diminta mengambil satu kupon secara acak. Apabila beruntung, kupon yang diperoleh bertuliskan salah satu jenis hadiah, sedangkan apabila belum beruntung maka akan memperoleh voucher kosong. Apabila kupon yang terambil adalah voucher kosong, maka kupon dimasukkan lagi ke dalam wadah.\n\nKupon doorprize yang disediakan adalah sebagai berikut:\n\n5 tiket gratis pp Jakarta-Kuala Lumpur\n\n5 tiket gratis pp Jakarta-Bangkok\n\n10 vouchermenginap 3 malam di hotel bintang lima\n\n10 voucher menginap 3 malam di hotel bintang empat\n\n10 voucherkosong\n\nAnto adalah orang ke-6 yang berkesempatan mengambil hadiah doorprize. Diketahui bahwa 1 tiket pp Jakarta-Kuala Lumpur, 1 tiket pp Jakarta-Bangkok, dan 2 voucher menginap di hotel bintang empat sudah terambil. Adapun satu orang lainnya gagal mendapatkan doorprize.\n\nSelanjutnya Anto yang berkesempatan mengambil satu hadiah secara acak.\n\n[pertanyaan]\n\nBerapa peluang Anto mendapatkan tiket gratis pp Jakarta-Kuala Lumpur?",
+   "options": {
+    "choices": [
+     "$\\frac {1} {10}$",
+     "$\\frac {1} {9}$",
+     "$\\frac {4} {35}$",
+     "$\\frac {5} {36}$",
+     "$\\frac {1} {7}$"
+    ]
+   },
+   "correct_answer": "$\\frac {1} {9}$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sisa kupon 36 (4 tiket Kuala Lumpur): 4/36 = 1/9. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Diketahui kubus ABCDEFGH seperti pada gambar.\n\n[gambar: @@31359_01a355f701338519cca03bb689b03427.png@@]\n\n[pertanyaan]\n\nBagaimana hubungan antara setiap rusuk atau setiap garis yang menghubungkan dua titik pada sudut tersebut?",
+   "options": {
+    "statements": [
+     "AD tegak lurus FG",
+     "BC sejajar EH",
+     "EF memotong CG"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "AD sejajar FG; BC sejajar EH; EF dan CG bersilangan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "$\\frac {1} {4}+\\, \\frac {7} {4}\\, \\times \\, \\frac {8} {21}\\, =\\, ....$",
+   "options": {
+    "choices": [
+     "$\\frac {8} {21}$",
+     "$\\frac {8} {11}$",
+     "$\\frac {11} {12}$",
+     "$\\frac {16} {21}$",
+     "$2\\frac {8} {21}$"
+    ]
+   },
+   "correct_answer": "$\\frac {11} {12}$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "1/4 + (7/4 x 8/21) = 1/4 + 2/3 = 11/12. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Amel memiliki toko bunga. Amel selalu mencatat hasil penjualannya. Hasil penjualannya digunakan untuk bahan evaluasi dan pertimbangan saat membeli bunga. Berikut disajikan data mengenai keuntungan dari penjualan bunga dari bulan Januari sampai Juli 2025:\n\n[gambar: @@45908_139c8958a1a3b453dee84e634a3e27d0.png@@]\n\n[pertanyaan]\n\nBerdasarkan data tersebut, keuntungan pada bulan manakah yang mengalami penurunan signifikan?",
+   "options": {
+    "choices": [
+     "Februari",
+     "Maret",
+     "April",
+     "Mei",
+     "Juni"
+    ]
+   },
+   "correct_answer": "Juni",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Penurunan terbesar: Mei ke Juni, 2.120.000 -> 1.509.000. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Mirna akan memproduksi dua jenis kue dengan modal Rp8.000.000,00. Biaya produksi kue bolu sebesar Rp15.000,00 per kotak dan dijual dengan laba 40%. Sedangkan biaya produksi kue brownies sebesar Rp20.000,00 per kotak dan dijual dengan laba 35%. Setiap harinya, Mirna dapat memproduksi paling banyak 500 kotak kue.\n\n[pertanyaan]\n\nApabila Mirna ingin memperoleh keuntungan maksimum, tentukan\nBenar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Mirna harus memproduksi 200 kotak kue bolu.",
+     "Mirna harus memproduksi kue brownies lebih banyak.",
+     "Keuntungan maksimum yang dapat diperoleh Mirna adalah Rp3.100.000,00."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Laba bolu 6.000, brownies 7.000 per kotak. Titik (400,100) memberi laba maksimum Rp3.100.000. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Desain jendela kaca dari sebuah komplek perumahan (cluster) yang akan segera dibangun beserta ukurannya diberikan pada gambar berikut\n\n[gambar: @@62210_455b29c0883de19eb39a076e22a81983.png@@]\n\nPihak pengembang konstruksi berencana akan membangun 20 rumah di dalam komplek tersebut. Setiap rumah memiliki satu desain jendela seperti pada gambar.\n\n[pertanyaan]\n\nBerdasarkan jumlah rumah dan desain jendela yang akan dibangun, maka total luas kebutuhan kaca yang harus dipersiapkan pihak pengembang adalah ....",
+   "options": {
+    "choices": [
+     "$11\\, {m}^{2}$",
+     "$14\\, {m}^{2}$",
+     "$140\\, {m}^{2}$",
+     "$220\\, {m}^{2}$",
+     "$280\\, {m}^{2}$"
+    ]
+   },
+   "correct_answer": "$220\\, {m}^{2}$",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Luas jendela = 4 x 2 + 1/2 x 4 x 1,5 = 11 m2; x 20 = 220 m2. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: @@65502_c1f1ffe270f76a3a1535bde803228b4d.png@@]\n\n[pertanyaan]\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut terkait dengan besar sudut pada trapesium 𝐴𝐵𝐶𝐷!",
+   "options": {
+    "statements": [
+     "[gambar: @@65502_3a1a1a2f9ce77db7f1cac78b777aeac3.png@@]",
+     "[gambar: @@65502_288dbf2e00b1bddebeddf4aa378cf706.png@@]",
+     "[gambar: @@65502_9f675a63ab39ad85502209c54a02a18f.png@@]"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Trapesium sama kaki: sudut B = 70, CBD = 40, BCD = 110; BDC = ABD = 30 (bukan 40). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@67107_be11e2276f265c5b6e2674d8ba2d2c3d.png@@]\n\n[pertanyaan]\n\nPutuskan apakah dengan tambahan informasi Pernyataan (1) dan\nPernyataan (2) berikut cukup untuk menjawab pertanyaan tersebut!\n(1) Luas trapesium ABCD = 24.\n(2) BC = 10 dan CD = 5.",
+   "options": {
+    "choices": [
+     "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi Pernyataan (2) SAJA tidak cukup.",
+     "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi Pernyataan (1) SAJA tidak cukup.",
+     "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+     "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan Pernyataan (2) SAJA cukup.",
+     "Pernyataan (1) dan Pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ]
+   },
+   "correct_answer": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi Pernyataan (1) SAJA tidak cukup.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pernyataan (2): CD=5, BC=10 -> BC-AD=4 -> AD=6, keliling 24 (<25) sehingga cukup. Pernyataan (1) saja tidak menentukan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Suatu tangga dengan panjang 6 meter disandarkan pada dinding vertikal. Sudut yang dibentuk tangga dengan lantai adalah 60°.\n\n[gambar: @@62066_59d3ef955657eaf8f5a160bbd6c2b198.png@@]\n\n[pertanyaan]\n\nTinggi dinding yang disentuh ujung atas tangga adalah ....",
+   "options": {
+    "choices": [
+     "3 meter",
+     "3√2 meter",
+     "3√3 meter",
+     "4√2 meter",
+     "4√3 meter"
+    ]
+   },
+   "correct_answer": "3√3 meter",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tinggi = 6 sin 60 = 3 sqrt3 m. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Rata-rata nilai ulangan 17 murid dari skala 100 adalah 83. Ada 3 murid yang mengikuti ujian susulan sehingga rata-rata nilai ulangan dari 20 murid menjadi 82.\n\n[pertanyaan]\n\nTentukan semua pernyataan berikut yang benar terkait dengan nilai ketiga murid yang mengikuti ujian susulan! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "Jumlah nilai ketiga murid yang mengikuti ujian susulan adalah 229.",
+     "Rata-rata nilai ketiga murid yang mengikuti ujian susulan lebih dari 70.",
+     "Nilai terendah dari ketiga murid yang mengikuti ujian susulan tidak kurang dari 29.",
+     "Nilai tertinggi dari ketiga murid yang mengikuti ujian susulan lebih dari 76.",
+     "Jangkauan data nilai ketiga murid yang mengikuti ujian susulan lebih dari dari 72."
+    ]
+   },
+   "correct_answer": [
+    "Jumlah nilai ketiga murid yang mengikuti ujian susulan adalah 229.",
+    "Rata-rata nilai ketiga murid yang mengikuti ujian susulan lebih dari 70.",
+    "Nilai terendah dari ketiga murid yang mengikuti ujian susulan tidak kurang dari 29.",
+    "Nilai tertinggi dari ketiga murid yang mengikuti ujian susulan lebih dari 76."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jumlah nilai tiga murid 1.640-1.411=229; rata-rata 76,3; terendah >=29; tertinggi >=76,3; jangkauan tidak pasti >72. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Fungsi didefinisikan oleh $f(x)\\, =\\, 4({x}^{2}-8x+12)$\n\n[pertanyaan]\n\nTentukan Benar atau Salah pada setiap pernyataan berikut yang terkait dengan grafik fungsi $f$!",
+   "options": {
+    "statements": [
+     "Grafik fungsi ƒ terbuka ke atas.",
+     "Grafik fungsi ƒ memotong garis [gambar: @@33292_8a3e9977ced1021279e2043ba90da806.png@@]",
+     "Grafik fungsi ƒ tidak melalui kuadran tiga."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Parabola terbuka ke atas, nilai minimum -16 (tidak mencapai -18), tidak melalui kuadran III. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Tagihan listrik bulanan di sebuah apartemen dihitung berdasarkan jumlah energi listrik (dalam kWh) yang digunakan. Apartemen tersebut masih menggunakan meteran listrik yang berbeda dari penggunaan token.\n\nBiaya tagihan listrik dihitung dengan rumus:$f(x)\\, =\\, 1.350x\\, +\\, 25.000$\n\nKeterangan:\n\n$f(x)$ : total tagihan listrik (dalam rupiah)\n\n$x$ : jumlah pemakaian energi listrik (kwh)\n\nAndi merupakan salah satu penghuni apartemen tersebut yang menerima tagihan pembayaran listrik seperti terlihat pada gambar berikut:\n\n[gambar: @@44044_e631f09a579b3dc314ca01f2f776555c.png@@]\n\nDia menyadari bahwa penggunaan listrik sebulan terakhir lebih dari penggunaan listrik biasanya.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, biasanya berapa besar penggunaan listrik di apartemen Andi?\n\nPilihlah jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "85 kWh",
+     "90 kWh",
+     "100 kWh",
+     "120 kWh",
+     "137 kWh"
+    ]
+   },
+   "correct_answer": [
+    "85 kWh",
+    "90 kWh"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tagihan Rp160.000 -> 100 kWh; penggunaan biasa lebih sedikit: 85 atau 90 kWh. PERIKSA: tafsir 'jawaban lebih dari satu'. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Pak Andi akan mempresentasikan desain gedung berukuran 60 cm × 60 cm menggunakan proyektor ke layar berukuran 2,4 meter × 1,8 meter yang dipasang di depan ruang rapat (orientasi horizontal). Proyektor menghasilkan pembesaran proporsional tergantung jaraknya dari layar.\n\nPak Andi menempatkan proyektor dengan jarak yang menghasilkan skala pembesaran seperti terlihat pada gambar berikut:\n\n[gambar: @@10404_f9c9ac794c654d40d2df88cf5ad4c586.png@@]\n\n[pertanyaan]\n\nBagaimanakah tampilan desain gedung di layar?\n\nTentukan Benar atau Salah pada setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Perbandingan ukuran tampilan desain di layar adalah 1 : 1.",
+     "Ukuran panjang dan lebar tampilan desain pada layar adalah lebih dari 1 meter.",
+     "Terdapat bagian gambar asli desain yang terpotong dalam tampilan pada layar."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Skala 0,6 x 3 = 1,8: gambar 108 cm x 108 cm (1,08 m), muat di layar 2,4 x 1,8 m. PERIKSA: arti 'perbandingan 1:1'. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Luki adalah panitia bazar di sekolahnya. Dia mendapat tugas dari ketua pelaksana untuk membuat kupon. Dia ingin di setiap kupon memiliki kode akses yang unik. Kode akses kupon bazar itu memiliki lima karakter dengan format sebagai berikut:\n\n[gambar: @@21232_49c208306a27969b494b0ae6af1cdaab.png@@]\n\n[pertanyaan]\n\ndengan A, B, dan C menyatakan huruf, serta X dan Y menyatakan angka. Tidak boleh ada angka dan huruf yang diulang. Berapakah berapa banyak kode akses berbeda yang dapat dibuat?",
+   "options": {
+    "choices": [
+     "1.263.600",
+     "1.352.000",
+     "1.404.000",
+     "1.423.656",
+     "1.757.600"
+    ]
+   },
+   "correct_answer": "1.404.000",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Huruf 26x25x24 = 15.600; angka 10x9 = 90; hasil 1.404.000. [Kunci buatan Claude.]"
+  }
+ ]
+}
