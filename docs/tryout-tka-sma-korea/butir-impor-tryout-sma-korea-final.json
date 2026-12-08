@@ -1,0 +1,611 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try out TKA Bahasa Korea SMA, 30 contoh soal resmi Pusat Asesmen Pendidikan (daya serap TKA 2025/2026, Bahasa Korea SMA/SMK), urutan = urutan halaman daya serap. Kunci buatan Claude, perlu ditinjau guru/penutur Bahasa Korea.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "그림을 보고 맞는 것을 고르십시오.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g001.png]\n\n[pertanyaan]\n\nIlustrasi: Canva",
+   "options": {
+    "choices": [
+     "안녕히 주무세요.",
+     "맛있게 드세요.",
+     "안녕히 가세요.",
+     "잘 먹겠습니다.",
+     "안녕하세요."
+    ]
+   },
+   "correct_answer": "안녕하세요.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar: dua perempuan saling melambai bertemu: sapaan 안녕하세요. PERIKSA: melambai juga dapat berarti perpisahan (안녕히 가세요). [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "대화를 읽고 맞는 것을 모두 고르십시오.\n\n아라시 : 안녕하세요.\n카리나 : 안녕하세요. 저는 카리나예요. 이름이 뭐예요?\n아라시 : 저.. 아라시예요. 만나서 반가워요. 저는 선생님이에요. 키리나 씨도 이 학교에서 일해요?\n카리나 : 아니에요. 저는 자전거 회사에서 일해요. 비서예요.\n매일 8시부터 5시까지 사장님을 도와 줘요.\n\n[pertanyaan]\n\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "카리나는 비서입니다.",
+     "아라시는 회사원입니다.",
+     "아라시는 선생님입니다.",
+     "카리나는 사장님입니다."
+    ]
+   },
+   "correct_answer": [
+    "카리나는 비서입니다.",
+    "아라시는 선생님입니다."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Karina sekretaris di perusahaan sepeda (A); Arashi guru (C). B dan D salah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "명함\n\n그림을 보고 질문에 답하십시오.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g002.png]\n\n[pertanyaan]\n\n그림을 보고 맞으면 O, 틀리면 X 답하십시오.\nKlik pada pilihan Benar (O) atau Salah (X) untuk setiap pernyataan sesuai ilustrasi gambar!",
+   "options": {
+    "statements": [
+     "주소",
+     "나이",
+     "전화 번호"
+    ],
+    "answer_labels": [
+     "O",
+     "X"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kartu nama: alamat 서울시 망우동 7-1 (O), usia tidak ada (X), nomor telepon 02-123-4567 (O). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "달력\n\n다음을 보고 물음에 답하십시오.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g003.png]\n\n[pertanyaan]\n\n십오일과 십팔일에 무엇을 해요?\n맞는 것을 모두 고르십시오.\nKlik pada setiap jawaban yang benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "십오일에 친구를 만나요.",
+     "십팔일에 영화를 봐요.",
+     "십팔일에 누나의 생일 파티를 해요.",
+     "십오일에 수학 시험을 봐요."
+    ]
+   },
+   "correct_answer": [
+    "십오일에 친구를 만나요.",
+    "십팔일에 누나의 생일 파티를 해요."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kalender: tanggal 15 bertemu teman (A); tanggal 18 pesta ulang tahun kakak perempuan (C). Film tanggal 4 dan ujian matematika tanggal 25. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "방학\n\n다음을 읽고 물음에 답하십시오.\n저는 지난 방학에 언니와 같이 발리에 여행을 갔어요. 우리가 게스트하우스에서 묵었어요. 아침마다 게스트하우스 아줌마가 아침밥으로 발리 음식을 줬어요. 참 맛있었어요. 그리고 오후마다 우리가 해변에 가서 코코넛을 마시고 일몰도 봤어요. 발리가 아주 아름다웠어요.\n\n[pertanyaan]\n\n이 사람이 발리에 여행을 갔을 때 어디에서 묵었습니까?",
+   "options": {
+    "choices": [
+     "기숙사",
+     "호텔",
+     "아파트",
+     "게스트하우스",
+     "빌라"
+    ]
+   },
+   "correct_answer": "게스트하우스",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teks: 게스트하우스에서 묵었어요 (menginap di guest house). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "다음을 읽고 맞는 것을 고르십시오.\n\n봄에는 등산이 좋아요.\n날씨가 따뜻하고 꽃도 많아요.\n그래서 사람들이 등산을 해요.\n하지만 저는 자전거를 더 좋아해요.\n저는 보통 공원에서 자전거를 타요.\n자전거를 타면 재미있어요.\n\n[pertanyaan]\n\n봄에 할 수 있는 활동은 무엇입니까?",
+   "options": {
+    "choices": [
+     "봄에는 꽃을 보러 가요.",
+     "따뜻한 날씨에 산책을 해요.",
+     "공원에서 자전거를 타요.",
+     "산에서 자전거를 타요.",
+     "공원에서 등산을 해요."
+    ]
+   },
+   "correct_answer": "공원에서 자전거를 타요.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teks menyebut kebiasaan: biasanya bersepeda di taman (공원에서 자전거를 타요). PERIKSA: pilihan lain tidak tertulis tegas; kunci C adalah fakta tersurat. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "그림을 보고 질문에 답하십시오.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g004.png]\n\n[pertanyaan]\n\n냉장고 가격이 얼마입니까?",
+   "options": {
+    "choices": [
+     "십만원",
+     "이십만원",
+     "이십오만원",
+     "삼십만원",
+     "삼십오만원"
+    ]
+   },
+   "correct_answer": "삼십만원",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar: kulkas ₩300.000 = 삼십만원. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "빈칸에 들어갈 알맞은 것을 고르십시오.\n\n[pertanyaan]\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g005.png]",
+   "options": {
+    "choices": [
+     "은",
+     "는",
+     "을",
+     "를",
+     "에"
+    ]
+   },
+   "correct_answer": "를",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kalimat: 학교에서 한국어 ___ 공부합니다: objek langsung memakai partikel 를. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "다음을 읽고 맞는 것을 고르십시오.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g006.png]\n\n[pertanyaan]\n\n민주 씨는 어디에서 살아요?",
+   "options": {
+    "choices": [
+     "한국",
+     "서울",
+     "혼자",
+     "미국",
+     "중국"
+    ]
+   },
+   "correct_answer": "서울",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teks: 서울에서 혼자 살아요: tinggal di Seoul. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "그림을 보고 맞는 것을 고르십시오.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g007.png]\n\n[pertanyaan]\n\n책이 어디에 있어요?",
+   "options": {
+    "choices": [
+     "책은 가방 아래에 있어요.",
+     "책은 가방 위에 있어요.",
+     "책은 가방 뒤에 있어요.",
+     "책은 가방 앞에 있어요.",
+     "책은 가방 안에 있어요."
+    ]
+   },
+   "correct_answer": [
+    "책은 가방 안에 있어요."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar: buku berada di dalam tas (가방 안에). PERIKSA: soal bertipe pilihan ganda kompleks, tetapi hanya 안 yang jelas sesuai gambar. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g008.png]\n\n[pertanyaan]\n\n그림을 보고 내용과 맞으면 O, 틀리면 X로 답하십시오.\nKlik pada pilihan Benar (O) atau Salah (X) untuk setiap pernyataan sesuai ilustrasi gambar!",
+   "options": {
+    "statements": [
+     "나빌은 스물 일곱살이에요.",
+     "바유는 스물 아홉살이에요.",
+     "유진은 스무살이에요."
+    ],
+    "answer_labels": [
+     "O",
+     "X"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar: Nabil 28 tahun (pernyataan 27: X); Bayu 29 (O); Yujin 20 = 스무살 (O). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "시간표\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g009.png]\n\n[pertanyaan]\n\n역사 수업은 무슨 요일에 듣습니까?",
+   "options": {
+    "choices": [
+     "월요일",
+     "화요일",
+     "수요일",
+     "목요일",
+     "금요일"
+    ]
+   },
+   "correct_answer": "수요일",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jadwal: 역사 (sejarah) pada hari Rabu (수요일). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "명함\n\n그림을 보고 질문에 답하십시오.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g002.png]\n\n[pertanyaan]\n\n이 사람에 대해 알 수 있는 내용은 무엇입니까?",
+   "options": {
+    "choices": [
+     "은행에서 일합니다.",
+     "병원에서 일합니다.",
+     "선생님입니다.",
+     "인도네시아 사람입니다.",
+     "일본 사람입니다."
+    ]
+   },
+   "correct_answer": "은행에서 일합니다.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kartu nama: Won은행 (bank): bekerja di bank. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "달력\n\n다음을 보고 물음에 답하십시오.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g003.png]\n\n[pertanyaan]\n\n그림을 보고 달력의 내용과 맞으면 O, 틀리면 X로 답하십시오.\nKlik pada pilihan Benar (O) atau Salah (X) pada setiap pernyataan sesuai ilustrasi gambar!",
+   "options": {
+    "statements": [
+     "내일 영화를 볼 겁니다.",
+     "십칠일에 누나의 생일 파티를 할 겁니다.",
+     "영어 시험은 금요일에 할 겁니다."
+    ],
+    "answer_labels": [
+     "O",
+     "X"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kalender: film tanggal 4, hari ini tanggal 2 (besok bukan: X); ulang tahun kakak tanggal 18 (bukan 17: X); ujian bahasa Inggris tanggal 26 (Jumat: O). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g012.png]\n\n[pertanyaan]\n\n그림을 보고 내용과 맞으면 O, 틀리면 X로 답하십시오.\nKlik pada pilihan Benar (O) atau Salah (X) pada setiap pernyataan sesuai ilustrasi gambar!",
+   "options": {
+    "statements": [
+     "저는 축구를 할 수 있어요.",
+     "오후 세 시에 친구를 만나요.",
+     "오후 일곱 시에 숙제를 해요."
+    ],
+    "answer_labels": [
+     "O",
+     "X"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar hari Minggu: sepak bola (O); bertemu teman pada jam 3 (jam menunjuk pukul 3) (O); jam 7 adalah makan malam, bukan mengerjakan PR (X). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "2학년 2반 학생들 아침 식사를 했는지 여부\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g013.png]\n\n[pertanyaan]\n\n그래프 내용으로 알맞은 문장을 고르십시오.",
+   "options": {
+    "choices": [
+     "전체 학생 수는 40명입니다.",
+     "아침을 먹지 않는 학생은 19명입니다.",
+     "아침 식사를 하는 학생은 11명입니다.",
+     "아침 식사를 하는 학생은 아침 식사를 하지 않는 학생보다 더 적습니다."
+    ]
+   },
+   "correct_answer": [
+    "아침을 먹지 않는 학생은 19명입니다.",
+    "아침 식사를 하는 학생은 11명입니다.",
+    "아침 식사를 하는 학생은 아침 식사를 하지 않는 학생보다 더 적습니다."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Grafik: sarapan 11 siswa, tidak sarapan 19 siswa, total 30. B, C, D benar; A (40) salah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "다음을 보고 맞는 것을 고르십시오.\n\n[pertanyaan]\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g014.png]",
+   "options": {
+    "choices": [
+     "메뉴 안에 만두가 있어요.",
+     "라면 가격이 가장 싸요.",
+     "어묵 가격이 삼천원이에요.",
+     "떡볶이와 라면 가격이 똑같아요.",
+     "1000원으로 어묵을 두개 받을 수 있어요."
+    ]
+   },
+   "correct_answer": "떡볶이와 라면 가격이 똑같아요.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Menu: 떡볶이 ₩2.500 dan 라면 ₩2.500 sama harganya. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "다음을 보고 맞는 것을 고르십시오.\n\n[pertanyaan]\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g015.png]",
+   "options": {
+    "choices": [
+     "버스 요금이 칠천원입니다.",
+     "함창에 열한 시에 도착할 겁니다.",
+     "일곱 시에 안동에서 출발할 겁니다.",
+     "이 사람이 함창으로 기차를 타고 갑니다.",
+     "이 사람이 오월 삼일에 함창에 갈 겁니다."
+    ]
+   },
+   "correct_answer": "이 사람이 오월 삼일에 함창에 갈 겁니다.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tiket bus 안동 08:00 → 함창 10:15, ₩8.000, 2025-05-03: E benar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "다음 그림을 보고 내용과 같은 것을 모두 고르십시오.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g016.png]\n\nIlustrasi: Canva\n\n[pertanyaan]\n\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "슈퍼마켓이 공원 건너편에 있어요.",
+     "우체국과 미용실은 공원 앞에 있어요.",
+     "병원 옆에는 우체국이에요.",
+     "병원 앞에는 미용실이 없어요."
+    ]
+   },
+   "correct_answer": [
+    "슈퍼마켓이 공원 건너편에 있어요.",
+    "병원 옆에는 우체국이에요."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Peta: supermarket di seberang taman (A); kantor pos di samping rumah sakit (C). Salon ada di seberang rumah sakit (D salah). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "다음을 읽고 맞는 것을 모두 고르십시오.\n\n영수: 토요일에 공원에 같이 갈래요?\n수빈: 토요일은 약속이 있어요.\n영수: 아, 어디 갈 거예요?\n수빈: 친구 생일 파티에 가야 해요.\n영수: 그렇군요. 일요일은 어때요?\n수빈: 글쎄요, 가족과 식사할지도 몰라요.\n\n[pertanyaan]\n\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "수빈 씨는 토요일에 시간이 없습니다.",
+     "수빈 씨는 일요일에 시간이 확실히 있습니다.",
+     "영수 씨는 수빈 씨와 공원에 가고 싶어합니다.",
+     "수빈 씨는 주말에 친구를 못 만날 겁니다."
+    ]
+   },
+   "correct_answer": [
+    "수빈 씨는 토요일에 시간이 없습니다.",
+    "영수 씨는 수빈 씨와 공원에 가고 싶어합니다."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Subin ada janji Sabtu (A); Youngsu ingin pergi ke taman bersama (C). Hari Minggu belum pasti (B salah); Subin bertemu teman pada pesta Sabtu (D salah). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "다음 대화를 읽고 내용과 같은 것을 고르십시오.\n\n[pertanyaan]\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g017.png]",
+   "options": {
+    "choices": [
+     "손님은 치마가 너무 비싸서 사지 않았어요.",
+     "점원은 3만 원으로 손님에게 치마를 팔았어요.",
+     "점원은 손님에게 다른 치마를 추천했어요.",
+     "손님은 만 5천 원에 치마를 샀어요.",
+     "손님은 두 개의 치마를 샀어요."
+    ]
+   },
+   "correct_answer": "손님은 만 5천 원에 치마를 샀어요.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dialog: harga diskon 20.000 won, ditawar menjadi 15.000 won, pembeli membeli satu rok seharga 15.000 won. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "다음을 읽고 맞는 것을 고르십시오.\n\n[pertanyaan]\n\n민수 씨는 사진 찍는 것을 좋아합니다. 그래서 연말에 1개월 동안 스위스에 여행을 갈 겁니다. 아름다운 풍경을 보고 사진을 많이 찍고 싶어 합니다. 민수 씨는 이번 여행을 아주 기대합니다.",
+   "options": {
+    "choices": [
+     "민수 씨는 여행을 기대하지 않습니다.",
+     "스위스에 친구와 여행을 갑니다.",
+     "이번 달에 스위스에 여행을 갑니다.",
+     "여행할 때 카메라를 가져갈 겁니다.",
+     "민수 씨는 스위스에서 일합니다."
+    ]
+   },
+   "correct_answer": "여행할 때 카메라를 가져갈 겁니다.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teks: Minsu suka foto dan akan ke Swiss pada akhir tahun; ia akan membawa kamera. PERIKSA: \"membawa kamera\" merupakan inferensi. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "다음 문장에서 문법적으로 틀린 것을 모두 고르십시오.\n\nㄱ. 저는 지난 달에 발리에 갔어요.\n\nㄴ. 동생은 매주 만화를 볼 거예요.\n\nㄷ. 내일 친구를 만났어요.\n\nㄹ. 지금 운동을 했어요.\n\n[pertanyaan]\n\nKlik pada setiap jawaban! Jawaban lebih dari satu.",
+   "options": {
+    "choices": [
+     "ㄱ",
+     "ㄴ",
+     "ㄷ",
+     "ㄹ"
+    ]
+   },
+   "correct_answer": [
+    "ㄷ",
+    "ㄹ"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "ㄷ (내일 + lampau) dan ㄹ (지금 + lampau) tidak sesuai kala. ㄱ benar. PERIKSA: ㄴ (매주 + 볼 거예요) bisa dinilai salah. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "다음을 읽고 맞으면 O, 틀리면 X로 답하십시오.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g018.png]\n\n[pertanyaan]\n\nKlik pada pilihan Benar (O) atau Salah (X) untuk setiap pernyataan sesuai tata bahasa!",
+   "options": {
+    "statements": [
+     "(1) '가볍다'의 현재형은 '가벼어요'입니다.",
+     "(2) '어렵다'는 과거형으로 '어려웠어요'를 씁니다.",
+     "(3) '맵다'의 현재형으로 '매워요' 를 씁니다."
+    ],
+    "answer_labels": [
+     "O",
+     "X"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "가볍다 → 가벼워요 (bukan 가벼어요): X; 어렵다 lampau 어려웠어요: O; 맵다 → 매워요: O. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "시간표\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g009.png]\n\n[pertanyaan]\n\n다음 중 시간표에 대한 내용으로 알 수 있는 것은 무엇입니까?",
+   "options": {
+    "choices": [
+     "생물과 화학은 같은 날에 있습니다.",
+     "체육 수업은 화요일 오후 1 시에 있습니다.",
+     "수요일은 유일하게 수업이 없습니다.",
+     "영어는 화요일에 배우는 유일한 과목입니다.",
+     "영어 수업이 있는 날에은 국어 수업이 없습니다."
+    ]
+   },
+   "correct_answer": "생물과 화학은 같은 날에 있습니다.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jadwal: 생물 dan 화학 sama-sama hari Senin (A benar). Olahraga hari Selasa pagi, Rabu ada sejarah, Selasa ada 체육 dan 음악, Jumat ada 영어 dan 국어. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "방학\n\n다음을 읽고 물음에 답하십시오.\n저는 지난 방학에 언니와 같이 발리에 여행을 갔어요. 우리가 게스트하우스에서 묵었어요. 아침마다 게스트하우스 아줌마가 아침밥으로 발리 음식을 줬어요. 참 맛있었어요. 그리고 오후마다 우리가 해변에 가서 코코넛을 마시고 일몰도 봤어요. 발리가 아주 아름다웠어요.\n\n[pertanyaan]\n\n내용과 같은 것을 고르십시오.",
+   "options": {
+    "choices": [
+     "해변에 간 다음에 차를 마셨습니다.",
+     "해변에 간 다음에 바로 게스트하우스에 갔습니다.",
+     "해변에 간 다음에 일몰을 봤습니다.",
+     "해변에 가기 전에 여행했습니다.",
+     "해변에 가기 전에 호텔에서 묵었습니다."
+    ]
+   },
+   "correct_answer": "해변에 간 다음에 일몰을 봤습니다.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teks: 해변에 가서 코코넛을 마시고 일몰도 봤어요: setelah ke pantai melihat matahari terbenam. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "다음을 읽고 질문을 답하십시오.\n---\n책 읽기 동아리 안내\n안녕하세요!\n우리 학교에 책 읽기 동아리가 있어요.\n친구들과 같이 책을 읽고 이야기를 나누어요.\n좋아하는 책을 추천하고 새로운 책을 발견해요.\n독서 퀴즈 대회도 해요.\n책을 좋아하는 친구들은 모두 환영해요!\n---\n\n[pertanyaan]\n\nApa jenis hobi yang diperkenalkan dalam wacana tersebut?",
+   "options": {
+    "choices": [
+     "등산",
+     "미술",
+     "퀴즈 대회",
+     "여행",
+     "독서"
+    ]
+   },
+   "correct_answer": "독서",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pengumuman klub membaca buku: hobi 독서. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "다음을 순서대로 맞게 배열한 것을 고르십시오.\nSusunlah kalimat berikut menjadi kalimat padu!\n\n[pertanyaan]\n\n(1) 그런데 이번 주말에 비가 많이 와서 자전거를 못 탔습니다.\n(2) 우리 오빠는 자전거 타는 것을 좋아합니다.\n(3) 그래서 오빠는 많이 슬펐습니다.\n(4) 그래서 주말마다 친구들과 같이 자전거를 타러 갑니다.",
+   "options": {
+    "choices": [
+     "2 - 4 - 3 - 1",
+     "3 - 4 - 1 - 2",
+     "3 - 4 - 2 - 1",
+     "2 - 4 - 1 - 3",
+     "1 - 4 - 2 - 3"
+    ]
+   },
+   "correct_answer": "2 - 4 - 1 - 3",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan: 2 (kakak suka bersepeda) - 4 (jadi tiap akhir pekan bersepeda dengan teman) - 1 (tetapi akhir pekan ini hujan sehingga tidak bisa) - 3 (jadi kakak sedih). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "2학년 2반 학생들 아침 식사를 했는지 여부\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g013.png]\n\n[pertanyaan]\n\n다음을 순서대로 맞게 배열한 것을 고르십시오.\n학생들이/ 식사를 / 많습니다 /아침 /하지 않는/ 더\n\nSusunlah kalimat tersebut menjadi kalimat padu!",
+   "options": {
+    "choices": [
+     "아침 학생들이 더 식사를 하지 않는 많습니다.",
+     "아침 식사를 하지 않는 학생들이 더 많습니다.",
+     "학생들이 더 아침 식사를 하지 않는 많습니다.",
+     "하지 않는 아침 식사를 학생들이 더 많습니다.",
+     "학생들이 식사를 하지 않는 더 아침 많습니다."
+    ]
+   },
+   "correct_answer": "아침 식사를 하지 않는 학생들이 더 많습니다.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kalimat baku: 아침 식사를 하지 않는 학생들이 더 많습니다. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "다음을 순서대로 맞게 배열한 것을 고르십시오.\nSusunlah kalimat berikut menjadi kalimat padu.\n\n[pertanyaan]\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-korea/g021.png]",
+   "options": {
+    "choices": [
+     "(라) - (가) - (나) - (다)",
+     "(다) - (나) - (라) - (가)",
+     "(가) - (나) - (라) - (다)",
+     "(다) - (라) - (나) - (가)",
+     "(가) - (라) - (나) - (다)"
+    ]
+   },
+   "correct_answer": "(라) - (가) - (나) - (다)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan: 라 (bangun jam 6) - 가 (mandi) - 나 (sarapan, ke sekolah) - 다 (belajar sampai jam 3). [Kunci buatan Claude.]"
+  }
+ ]
+}

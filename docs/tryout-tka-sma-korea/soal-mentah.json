@@ -1,0 +1,1265 @@
+[
+ {
+  "urutan": 1,
+  "nomor": 1,
+  "nasional": 36.74,
+  "indikator": "Menentukan ungkapan komunikatif sesuai gambar terkait topik salam.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Memahami fakta/informasi tersurat pada kalimat atau teks sederhana.",
+   "Indikator:": "Menentukan ungkapan komunikatif sesuai gambar terkait topik salam. (1)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMALITK02SA-000000-1012",
+    "bentuk": "Pilihan Ganda",
+    "stem": "그림을 보고 맞는 것을 고르십시오.\n\r\n[IMG0]\n\r\nIlustrasi: Canva",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/76979_a86d6a759df98968a7b3cff488f62862.png"
+    ],
+    "opsi": [
+     {
+      "teks": "안녕히 주무세요.",
+      "imgs": []
+     },
+     {
+      "teks": "맛있게 드세요.",
+      "imgs": []
+     },
+     {
+      "teks": "안녕히 가세요.",
+      "imgs": []
+     },
+     {
+      "teks": "잘 먹겠습니다.",
+      "imgs": []
+     },
+     {
+      "teks": "안녕하세요.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 2,
+  "nomor": 2,
+  "nasional": 24.16,
+  "indikator": "Menentukan informasi yang tepat terkait dialog perkenalan diri.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Memahami fakta/informasi tersurat pada kalimat atau teks sederhana.",
+   "Indikator:": "Menentukan informasi yang tepat terkait dialog perkenalan diri. (2)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMALITK02SA-000000-0760",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "대화를 읽고 맞는 것을 모두 고르십시오.\n\r\n아라시 : 안녕하세요.\n 카리나 : 안녕하세요. 저는 카리나예요. 이름이 뭐예요?\n 아라시 : 저.. 아라시예요. 만나서 반가워요. 저는 선생님이에요. 키리나 씨도 이 학교에서 일해요?\n 카리나 : 아니에요. 저는 자전거 회사에서 일해요. 비서예요.\n 매일 8시부터 5시까지 사장님을 도와 줘요.\n\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "카리나는 비서입니다.",
+      "imgs": []
+     },
+     {
+      "teks": "아라시는 회사원입니다.",
+      "imgs": []
+     },
+     {
+      "teks": "아라시는 선생님입니다.",
+      "imgs": []
+     },
+     {
+      "teks": "카리나는 사장님입니다.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 3,
+  "nomor": 5,
+  "nasional": 66.51,
+  "indikator": "Menentukan informasi tersurat pada gambar yang memuat identitas diri.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Memahami fakta/informasi tersurat pada kalimat atau teks sederhana.",
+   "Indikator:": "Menentukan informasi tersurat pada gambar yang memuat identitas diri. (5)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMALITK02SA-250114-1125",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "명함\n\r\n그림을 보고 질문에 답하십시오.\n\n\r\n[IMG0]\n\n그림을 보고 맞으면 O, 틀리면 X 답하십시오.\nKlik pada pilihan Benar (O) atau Salah (X) untuk setiap pernyataan sesuai ilustrasi gambar!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/33812_688af51e98dc59c6ee308e39c9b50b6e.png"
+    ],
+    "opsi": [],
+    "tabel": "| 정보 | O | X |\n| 주소 |  |  |\n| 나이 |  |  |\n| 전화 번호 |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 4,
+  "nomor": 7,
+  "nasional": 14.88,
+  "indikator": "Menentukan informasi tersurat pada gambar yang memuat jadwal kegiatan seseorang atau beberapa orang selama satu bulan.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Memahami fakta/informasi tersurat pada kalimat atau teks sederhana.",
+   "Indikator:": "Menentukan informasi tersurat pada gambar yang memuat jadwal kegiatan seseorang atau beberapa orang selama satu bulan. (7)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMALITK02SA-250115-0927",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "달력\n\r\n다음을 보고 물음에 답하십시오.\n\r\n[IMG0]\n\n십오일과 십팔일에 무엇을 해요?\n맞는 것을 모두 고르십시오.\nKlik pada setiap jawaban yang benar! Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/34217_63b07c9cb2fd078a47be62b529c12a58.png"
+    ],
+    "opsi": [
+     {
+      "teks": "십오일에 친구를 만나요.",
+      "imgs": []
+     },
+     {
+      "teks": "십팔일에 영화를 봐요.",
+      "imgs": []
+     },
+     {
+      "teks": "십팔일에 누나의 생일 파티를 해요.",
+      "imgs": []
+     },
+     {
+      "teks": "십오일에 수학 시험을 봐요.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 5,
+  "nomor": 10,
+  "nasional": 36.02,
+  "indikator": "Menentukan informasi tersurat pada teks terkait topik liburan akhir pekan.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Memahami fakta/informasi tersurat pada kalimat atau teks sederhana.",
+   "Indikator:": "Menentukan informasi tersurat pada teks terkait topik liburan akhir pekan. (10)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMALITK02SA-250134-1137",
+    "bentuk": "Pilihan Ganda",
+    "stem": "방학\n\r\n다음을 읽고 물음에 답하십시오.\n저는 지난 방학에 언니와 같이 발리에 여행을 갔어요. 우리가 게스트하우스에서 묵었어요. 아침마다 게스트하우스 아줌마가 아침밥으로 발리 음식을 줬어요. 참 맛있었어요. 그리고 오후마다 우리가 해변에 가서 코코넛을 마시고 일몰도 봤어요. 발리가 아주 아름다웠어요.\n\n이 사람이 발리에 여행을 갔을 때 어디에서 묵었습니까?",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "기숙사",
+      "imgs": []
+     },
+     {
+      "teks": "호텔",
+      "imgs": []
+     },
+     {
+      "teks": "아파트",
+      "imgs": []
+     },
+     {
+      "teks": "게스트하우스",
+      "imgs": []
+     },
+     {
+      "teks": "빌라",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 6,
+  "nomor": 13,
+  "nasional": 28.73,
+  "indikator": "Menentukan informasi tersurat pada teks terkait topik aktivitas pada musim tertentu.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Memahami fakta/informasi tersurat pada kalimat atau teks sederhana.",
+   "Indikator:": "Menentukan informasi tersurat pada teks terkait topik aktivitas pada musim tertentu. (13)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMALITK02SA-000000-0705",
+    "bentuk": "Pilihan Ganda",
+    "stem": "다음을 읽고 맞는 것을 고르십시오.\n\r\n봄에는 등산이 좋아요.\n 날씨가 따뜻하고 꽃도 많아요.\n 그래서 사람들이 등산을 해요.\n 하지만 저는 자전거를 더 좋아해요.\n 저는 보통 공원에서 자전거를 타요.\n 자전거를 타면 재미있어요.\n\n봄에 할 수 있는 활동은 무엇입니까?",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "봄에는 꽃을 보러 가요.",
+      "imgs": []
+     },
+     {
+      "teks": "따뜻한 날씨에 산책을 해요.",
+      "imgs": []
+     },
+     {
+      "teks": "공원에서 자전거를 타요.",
+      "imgs": []
+     },
+     {
+      "teks": "산에서 자전거를 타요.",
+      "imgs": []
+     },
+     {
+      "teks": "공원에서 등산을 해요.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 7,
+  "nomor": 23,
+  "nasional": 30.1,
+  "indikator": "Menentukan informasi tersurat pada gambar terkait topik angka.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Memahami fakta/informasi tersurat pada kalimat atau teks sederhana.",
+   "Indikator:": "Menentukan informasi tersurat pada gambar terkait topik angka. (23)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMALITK02SA-000000-0807",
+    "bentuk": "Pilihan Ganda",
+    "stem": "그림을 보고 질문에 답하십시오.\n\r\n[IMG0]\n\n냉장고 가격이 얼마입니까?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30725_1712a0bccc4b693b7e2fb5a11761f855.png"
+    ],
+    "opsi": [
+     {
+      "teks": "십만원",
+      "imgs": []
+     },
+     {
+      "teks": "이십만원",
+      "imgs": []
+     },
+     {
+      "teks": "이십오만원",
+      "imgs": []
+     },
+     {
+      "teks": "삼십만원",
+      "imgs": []
+     },
+     {
+      "teks": "삼십오만원",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 8,
+  "nomor": 3,
+  "nasional": 35.78,
+  "indikator": "Menentukan partikel yang tepat untuk melengkapi kalimat sesuai tata bahasa terkait topik kehidupan sehari-hari.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Memahami huruf Hangeul dan tata bahasa dasar pada kata, frasa, atau kalimat sederhana.",
+   "Indikator:": "Menentukan partikel yang tepat untuk melengkapi kalimat sesuai tata bahasa terkait topik kehidupan sehari-hari. (3)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMALITK01SA-000000-0819",
+    "bentuk": "Pilihan Ganda",
+    "stem": "빈칸에 들어갈 알맞은 것을 고르십시오.\n\r\n[IMG0]",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/19423_c684bffcf82b9de6807545ed82f5138a.png"
+    ],
+    "opsi": [
+     {
+      "teks": "은",
+      "imgs": []
+     },
+     {
+      "teks": "는",
+      "imgs": []
+     },
+     {
+      "teks": "을",
+      "imgs": []
+     },
+     {
+      "teks": "를",
+      "imgs": []
+     },
+     {
+      "teks": "에",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 9,
+  "nomor": 4,
+  "nasional": 32.85,
+  "indikator": "Menemukan informasi tersurat pada kalimat sederhana terkait topik perkenalan diri.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Memahami huruf Hangeul dan tata bahasa dasar pada kata, frasa, atau kalimat sederhana.",
+   "Indikator:": "Menemukan informasi tersurat pada kalimat sederhana terkait topik perkenalan diri. (4)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMALITK01SA-000000-0864",
+    "bentuk": "Pilihan Ganda",
+    "stem": "다음을 읽고 맞는 것을 고르십시오.\n\r\n[IMG0]\n\n민주 씨는 어디에서 살아요?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/30791_7824386254367553fb7c518b2cdae594.png"
+    ],
+    "opsi": [
+     {
+      "teks": "한국",
+      "imgs": []
+     },
+     {
+      "teks": "서울",
+      "imgs": []
+     },
+     {
+      "teks": "혼자",
+      "imgs": []
+     },
+     {
+      "teks": "미국",
+      "imgs": []
+     },
+     {
+      "teks": "중국",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 10,
+  "nomor": 9,
+  "nasional": 27.84,
+  "indikator": "Menentukan partikel terkait posisi pada gambar benda sesuai posisinya.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Memahami huruf Hangeul dan tata bahasa dasar pada kata, frasa, atau kalimat sederhana.",
+   "Indikator:": "Menentukan partikel terkait posisi pada gambar benda sesuai posisinya. (9)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMALITK01SA-000000-0922",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "그림을 보고 맞는 것을 고르십시오.\n\r\n[IMG0]\n\n책이 어디에 있어요?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/85501_30454028c237e4c53f1ddc7f0860530c.png"
+    ],
+    "opsi": [
+     {
+      "teks": "책은 가방 아래에 있어요.",
+      "imgs": []
+     },
+     {
+      "teks": "책은 가방 위에 있어요.",
+      "imgs": []
+     },
+     {
+      "teks": "책은 가방 뒤에 있어요.",
+      "imgs": []
+     },
+     {
+      "teks": "책은 가방 앞에 있어요.",
+      "imgs": []
+     },
+     {
+      "teks": "책은 가방 안에 있어요.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 11,
+  "nomor": 15,
+  "nasional": 56.94,
+  "indikator": "Menentukan informasi tersurat dari gambar yang terkait topik angka.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Memahami huruf Hangeul dan tata bahasa dasar pada kata, frasa, atau kalimat sederhana.",
+   "Indikator:": "Menentukan informasi tersurat dari gambar yang terkait topik angka. (15)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMALITK01SA-000000-0445",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "[IMG0]\n\n그림을 보고 내용과 맞으면 O, 틀리면 X로 답하십시오.\nKlik pada pilihan Benar (O) atau Salah (X) untuk setiap pernyataan sesuai ilustrasi gambar!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/00602_89134a365bd24c6552df4de5d971d365.png"
+    ],
+    "opsi": [],
+    "tabel": "| 내용 | O | X |\n| 나빌은 스물 일곱살이에요. |  |  |\n| 바유는 스물 아홉살이에요. |  |  |\n| 유진은 스무살이에요. |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 12,
+  "nomor": 21,
+  "nasional": 31.91,
+  "indikator": "Menentukan informasi tersurat pada tabel terkait topik kehidupan sekolah.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Literal",
+   "Subkompetensi:": "Memahami huruf Hangeul dan tata bahasa dasar pada kata, frasa, atau kalimat sederhana.",
+   "Indikator:": "Menentukan informasi tersurat pada tabel terkait topik kehidupan sekolah. (21)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMALITK01SA-250101-0906",
+    "bentuk": "Pilihan Ganda",
+    "stem": "시간표\n\r\n[IMG0]\n\n역사 수업은 무슨 요일에 듣습니까?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/45459_58981c7d285ac4502adca41c38a622af.png"
+    ],
+    "opsi": [
+     {
+      "teks": "월요일",
+      "imgs": []
+     },
+     {
+      "teks": "화요일",
+      "imgs": []
+     },
+     {
+      "teks": "수요일",
+      "imgs": []
+     },
+     {
+      "teks": "목요일",
+      "imgs": []
+     },
+     {
+      "teks": "금요일",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 13,
+  "nomor": 6,
+  "nasional": 30.49,
+  "indikator": "Menyimpulkan informasi tersirat pada gambar yang memuat identitas diri.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan fakta/informasi tersirat pada kalimat atau teks sederhana.",
+   "Indikator:": "Menyimpulkan informasi tersirat pada gambar yang memuat identitas diri. (6)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMAINFK05SA-250114-1126",
+    "bentuk": "Pilihan Ganda",
+    "stem": "명함\n\r\n그림을 보고 질문에 답하십시오.\n\r\n[IMG0]\n\n이 사람에 대해 알 수 있는 내용은 무엇입니까?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/07415_688af51e98dc59c6ee308e39c9b50b6e.png"
+    ],
+    "opsi": [
+     {
+      "teks": "은행에서 일합니다.",
+      "imgs": []
+     },
+     {
+      "teks": "병원에서 일합니다.",
+      "imgs": []
+     },
+     {
+      "teks": "선생님입니다.",
+      "imgs": []
+     },
+     {
+      "teks": "인도네시아 사람입니다.",
+      "imgs": []
+     },
+     {
+      "teks": "일본 사람입니다.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 14,
+  "nomor": 8,
+  "nasional": 61.74,
+  "indikator": "Menyimpulkan informasi tersirat pada gambar yang memuat jadwal kegiatan seseorang atau beberapa orang selama satu bulan.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan fakta/informasi tersirat pada kalimat atau teks sederhana.",
+   "Indikator:": "Menyimpulkan informasi tersirat pada gambar yang memuat jadwal kegiatan seseorang atau beberapa orang selama satu bulan. (8)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMAINFK05SA-250115-1133",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "달력\n\r\n다음을 보고 물음에 답하십시오.\n\r\n[IMG0]\n\n그림을 보고 달력의 내용과 맞으면 O, 틀리면 X로 답하십시오.\nKlik pada pilihan Benar (O) atau Salah (X) pada setiap pernyataan sesuai ilustrasi gambar!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/00756_63b07c9cb2fd078a47be62b529c12a58.png"
+    ],
+    "opsi": [],
+    "tabel": "| 내용 | O | X |\n| 내일 영화를 볼 겁니다. |  |  |\n| 십칠일에 누나의 생일 파티를 할 겁니다. |  |  |\n| 영어 시험은 금요일에 할 겁니다. |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 15,
+  "nomor": 12,
+  "nasional": 66.16,
+  "indikator": "Menyimpulkan informasi tersirat pada beberapa ilustrasi gambar kegiatan sehari-hari beserta keterangan waktunya.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan fakta/informasi tersirat pada kalimat atau teks sederhana.",
+   "Indikator:": "Menyimpulkan informasi tersirat pada beberapa ilustrasi gambar kegiatan sehari-hari beserta keterangan waktunya. (12)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMAINFK05SA-000000-0618",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "[IMG0]\n\n그림을 보고 내용과 맞으면 O, 틀리면 X로 답하십시오.\nKlik pada pilihan Benar (O) atau Salah (X) pada setiap pernyataan sesuai ilustrasi gambar!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/16021_313eaa891a8ba2c1c0c4ca42755d5b2f.png"
+    ],
+    "opsi": [],
+    "tabel": "| 내용 | O | X |\n| 저는 축구를 할 수 있어요. |  |  |\n| 오후 세 시에 친구를 만나요. |  |  |\n| 오후 일곱 시에 숙제를 해요. |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 16,
+  "nomor": 19,
+  "nasional": 33.08,
+  "indikator": "Menyimpulkan informasi tersirat pada grafik sederhana terkait topik kehidupan sekolah.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan fakta/informasi tersirat pada kalimat atau teks sederhana.",
+   "Indikator:": "Menyimpulkan informasi tersirat pada grafik sederhana terkait topik kehidupan sekolah. (19)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMAINFK05SA-250023-0765",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "2학년 2반 학생들 아침 식사를 했는지 여부\n\r\n[IMG0]\n\n그래프 내용으로 알맞은 문장을 고르십시오.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/60841_c1bb672a19c46578b218c564a69c328f.png"
+    ],
+    "opsi": [
+     {
+      "teks": "전체 학생 수는 40명입니다.",
+      "imgs": []
+     },
+     {
+      "teks": "아침을 먹지 않는 학생은 19명입니다.",
+      "imgs": []
+     },
+     {
+      "teks": "아침 식사를 하는 학생은 11명입니다.",
+      "imgs": []
+     },
+     {
+      "teks": "아침 식사를 하는 학생은 아침 식사를 하지 않는 학생보다 더 적습니다.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 17,
+  "nomor": 20,
+  "nasional": 24.0,
+  "indikator": "Menentukan informasi tersurat pada gambar terkait topik belanja.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan fakta/informasi tersirat pada kalimat atau teks sederhana.",
+   "Indikator:": "Menentukan informasi tersurat pada gambar terkait topik belanja. (20)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMAINFK05SA-000000-0813",
+    "bentuk": "Pilihan Ganda",
+    "stem": "다음을 보고 맞는 것을 고르십시오.\n\r\n[IMG0]",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/19453_7aff7f675ac34215a2a648552d96b264.png"
+    ],
+    "opsi": [
+     {
+      "teks": "메뉴 안에 만두가 있어요.",
+      "imgs": []
+     },
+     {
+      "teks": "라면 가격이 가장 싸요.",
+      "imgs": []
+     },
+     {
+      "teks": "어묵 가격이 삼천원이에요.",
+      "imgs": []
+     },
+     {
+      "teks": "떡볶이와 라면 가격이 똑같아요.",
+      "imgs": []
+     },
+     {
+      "teks": "1000원으로 어묵을 두개 받을 수 있어요.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 18,
+  "nomor": 25,
+  "nasional": 24.44,
+  "indikator": "Menyimpulkan informasi tersirat pada ilustrasi gambar terkait topik transportasi umum.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan fakta/informasi tersirat pada kalimat atau teks sederhana.",
+   "Indikator:": "Menyimpulkan informasi tersirat pada ilustrasi gambar terkait topik transportasi umum. (25)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMAINFK05SA-000000-0837",
+    "bentuk": "Pilihan Ganda",
+    "stem": "다음을 보고 맞는 것을 고르십시오.\n\r\n[IMG0]",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/83703_7f61753e2e9b32b8b20d357ea12de57a.png"
+    ],
+    "opsi": [
+     {
+      "teks": "버스 요금이 칠천원입니다.",
+      "imgs": []
+     },
+     {
+      "teks": "함창에 열한 시에 도착할 겁니다.",
+      "imgs": []
+     },
+     {
+      "teks": "일곱 시에 안동에서 출발할 겁니다.",
+      "imgs": []
+     },
+     {
+      "teks": "이 사람이 함창으로 기차를 타고 갑니다.",
+      "imgs": []
+     },
+     {
+      "teks": "이 사람이 오월 삼일에 함창에 갈 겁니다.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 19,
+  "nomor": 28,
+  "nasional": 14.56,
+  "indikator": "Menyimpulkan informasi tersirat pada ilustrasi denah atau peta sederhana.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan fakta/informasi tersirat pada kalimat atau teks sederhana.",
+   "Indikator:": "Menyimpulkan informasi tersirat pada ilustrasi denah atau peta sederhana. (28)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMAINFK05SA-000000-1086",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "다음 그림을 보고 내용과 같은 것을 모두 고르십시오.\n\r\n[IMG0]\n\r\nIlustrasi: Canva\n\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/46722_317dcf25cfef549b04ab35761cdb1baa.png"
+    ],
+    "opsi": [
+     {
+      "teks": "슈퍼마켓이 공원 건너편에 있어요.",
+      "imgs": []
+     },
+     {
+      "teks": "우체국과 미용실은 공원 앞에 있어요.",
+      "imgs": []
+     },
+     {
+      "teks": "병원 옆에는 우체국이에요.",
+      "imgs": []
+     },
+     {
+      "teks": "병원 앞에는 미용실이 없어요.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 20,
+  "nomor": 29,
+  "nasional": 15.31,
+  "indikator": "Menyimpulkan informasi tersirat pada dialog terkait topik kegiatan akhir pekan.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan fakta/informasi tersirat pada kalimat atau teks sederhana.",
+   "Indikator:": "Menyimpulkan informasi tersirat pada dialog terkait topik kegiatan akhir pekan. (29)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMAINFK05SA-000000-0899",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "다음을 읽고 맞는 것을 모두 고르십시오.\n\r\n영수: 토요일에 공원에 같이 갈래요?\n 수빈: 토요일은 약속이 있어요.\n 영수: 아, 어디 갈 거예요?\n 수빈: 친구 생일 파티에 가야 해요.\n 영수: 그렇군요. 일요일은 어때요?\n 수빈: 글쎄요, 가족과 식사할지도 몰라요.\n\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "수빈 씨는 토요일에 시간이 없습니다.",
+      "imgs": []
+     },
+     {
+      "teks": "수빈 씨는 일요일에 시간이 확실히 있습니다.",
+      "imgs": []
+     },
+     {
+      "teks": "영수 씨는 수빈 씨와 공원에 가고 싶어합니다.",
+      "imgs": []
+     },
+     {
+      "teks": "수빈 씨는 주말에 친구를 못 만날 겁니다.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 21,
+  "nomor": 30,
+  "nasional": 26.61,
+  "indikator": "Menyimpulkan informasi tersirat pada dialog terkait topik belanja.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan fakta/informasi tersirat pada kalimat atau teks sederhana.",
+   "Indikator:": "Menyimpulkan informasi tersirat pada dialog terkait topik belanja. (30)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMAINFK05SA-000000-1084",
+    "bentuk": "Pilihan Ganda",
+    "stem": "다음 대화를 읽고 내용과 같은 것을 고르십시오. \n\r\n[IMG0]",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/55243_4bda227a5f40794b4386fb24e2a60943.png"
+    ],
+    "opsi": [
+     {
+      "teks": "손님은 치마가 너무 비싸서 사지 않았어요.",
+      "imgs": []
+     },
+     {
+      "teks": "점원은 3만 원으로 손님에게 치마를 팔았어요.",
+      "imgs": []
+     },
+     {
+      "teks": "점원은 손님에게 다른 치마를 추천했어요.",
+      "imgs": []
+     },
+     {
+      "teks": "손님은 만 5천 원에 치마를 샀어요.",
+      "imgs": []
+     },
+     {
+      "teks": "손님은 두 개의 치마를 샀어요.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 22,
+  "nomor": 14,
+  "nasional": 28.24,
+  "indikator": "Mengaplikasikan tata bahasa kala tertentu pada teks terkait kegiatan sehari-hari.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Mengaplikasikan penggunaan tata bahasa bentuk negasi, kala kini, kala lampau, atau kala yang akan datang pada teks sederhana.",
+   "Indikator:": "Mengaplikasikan tata bahasa kala tertentu pada teks terkait kegiatan sehari-hari. (14)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMAINFK07SA-000000-0677",
+    "bentuk": "Pilihan Ganda",
+    "stem": "다음을 읽고 맞는 것을 고르십시오.\n\r\n민수 씨는 사진 찍는 것을 좋아합니다. 그래서 연말에 1개월 동안 스위스에 여행을 갈 겁니다. 아름다운 풍경을 보고 사진을 많이 찍고 싶어 합니다. 민수 씨는 이번 여행을 아주 기대합니다.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "민수 씨는 여행을 기대하지 않습니다.",
+      "imgs": []
+     },
+     {
+      "teks": "스위스에 친구와 여행을 갑니다.",
+      "imgs": []
+     },
+     {
+      "teks": "이번 달에 스위스에 여행을 갑니다.",
+      "imgs": []
+     },
+     {
+      "teks": "여행할 때 카메라를 가져갈 겁니다.",
+      "imgs": []
+     },
+     {
+      "teks": "민수 씨는 스위스에서 일합니다.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 23,
+  "nomor": 24,
+  "nasional": 10.79,
+  "indikator": "Menentukan ketidaksesuaian kalimat yang memuat tata bahasa yang tidak tepat pada kalimat terkait topik kehidupan sehari-hari.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Mengaplikasikan penggunaan tata bahasa bentuk negasi, kala kini, kala lampau, atau kala yang akan datang pada teks sederhana.",
+   "Indikator:": "Menentukan ketidaksesuaian kalimat yang memuat tata bahasa yang tidak tepat pada kalimat terkait topik kehidupan sehari-hari. (24)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - MCMA"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMAINFK07SA-000000-1032",
+    "bentuk": "Pilihan Ganda Kompleks - MCMA",
+    "stem": "다음 문장에서 문법적으로 틀린 것을 모두 고르십시오.\n\r\nㄱ. 저는 지난 달에 발리에 갔어요.\n\r\nㄴ. 동생은 매주 만화를 볼 거예요.\n\r\nㄷ. 내일 친구를 만났어요.\n\r\nㄹ. 지금 운동을 했어요.\n\n \n\r\nKlik pada setiap jawaban! Jawaban lebih dari satu.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "ㄱ",
+      "imgs": []
+     },
+     {
+      "teks": "ㄴ",
+      "imgs": []
+     },
+     {
+      "teks": "ㄷ",
+      "imgs": []
+     },
+     {
+      "teks": "ㄹ",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 24,
+  "nomor": 26,
+  "nasional": 53.02,
+  "indikator": "Mengaplikasikan kosakata kata kerja atau kata sifat beserta perubahannya sesuai tata bahasa.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Mengaplikasikan penggunaan tata bahasa bentuk negasi, kala kini, kala lampau, atau kala yang akan datang pada teks sederhana.",
+   "Indikator:": "Mengaplikasikan kosakata kata kerja atau kata sifat beserta perubahannya sesuai tata bahasa. (26)",
+   "Bentuk Soal :": "Pilihan Ganda Kompleks - Kategori"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMAINFK07SA-000000-1066",
+    "bentuk": "Pilihan Ganda Kompleks - Kategori",
+    "stem": "다음을 읽고 맞으면 O, 틀리면 X로 답하십시오.\n\r\n[IMG0]\n\nKlik pada pilihan Benar (O) atau Salah (X) untuk setiap pernyataan sesuai tata bahasa!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/26284_7387e6540732cdeaf5ddd83ae1f4fa26.png"
+    ],
+    "opsi": [],
+    "tabel": "| Pernyataan | O | X |\n| (1) '가볍다'의 현재형은 '가벼어요'입니다. |  |  |\n| (2) '어렵다'는 과거형으로 '어려웠어요'를 씁니다. |  |  |\n| (3) '맵다'의 현재형으로 '매워요' 를 씁니다. |  |  |",
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 25,
+  "nomor": 22,
+  "nasional": 21.79,
+  "indikator": "Menyimpulkan informasi tersirat pada tabel terkait topik kehidupan sekolah.",
+  "hier": {
+   "Kompetensi:": "Pemahaman Inferensial",
+   "Subkompetensi:": "Menyimpulkan hubungan sebab akibat atau perbandingan pada kalimat atau teks sederhana.",
+   "Indikator:": "Menyimpulkan informasi tersirat pada tabel terkait topik kehidupan sekolah. (22)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMAINFK06SA-250101-0901",
+    "bentuk": "Pilihan Ganda",
+    "stem": "시간표\n\r\n[IMG0]\n\n다음 중 시간표에 대한 내용으로 알 수 있는 것은 무엇입니까?",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/09270_58981c7d285ac4502adca41c38a622af.png"
+    ],
+    "opsi": [
+     {
+      "teks": "생물과 화학은 같은 날에 있습니다.",
+      "imgs": []
+     },
+     {
+      "teks": "체육 수업은 화요일 오후 1 시에 있습니다.",
+      "imgs": []
+     },
+     {
+      "teks": "수요일은 유일하게 수업이 없습니다.",
+      "imgs": []
+     },
+     {
+      "teks": "영어는 화요일에 배우는 유일한 과목입니다.",
+      "imgs": []
+     },
+     {
+      "teks": "영어 수업이 있는 날에은 국어 수업이 없습니다.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 26,
+  "nomor": 11,
+  "nasional": 34.66,
+  "indikator": "Mengurutkan beberapa aktivitas menjadi kalimat padu sesuai tata bahasa terkait topik liburan akhir pekan.",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Mengkategorikan fakta/informasi dari kalimat atau teks sederhana.",
+   "Indikator:": "Mengurutkan beberapa aktivitas menjadi kalimat padu sesuai tata bahasa terkait topik liburan akhir pekan. (11)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMAREOK04SA-250134-1127",
+    "bentuk": "Pilihan Ganda",
+    "stem": "방학\n\r\n다음을 읽고 물음에 답하십시오.\n저는 지난 방학에 언니와 같이 발리에 여행을 갔어요. 우리가 게스트하우스에서 묵었어요. 아침마다 게스트하우스 아줌마가 아침밥으로 발리 음식을 줬어요. 참 맛있었어요. 그리고 오후마다 우리가 해변에 가서 코코넛을 마시고 일몰도 봤어요. 발리가 아주 아름다웠어요.\n\n내용과 같은 것을 고르십시오.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "해변에 간 다음에 차를 마셨습니다.",
+      "imgs": []
+     },
+     {
+      "teks": "해변에 간 다음에 바로 게스트하우스에 갔습니다.",
+      "imgs": []
+     },
+     {
+      "teks": "해변에 간 다음에 일몰을 봤습니다.",
+      "imgs": []
+     },
+     {
+      "teks": "해변에 가기 전에 여행했습니다.",
+      "imgs": []
+     },
+     {
+      "teks": "해변에 가기 전에 호텔에서 묵었습니다.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 27,
+  "nomor": 17,
+  "nasional": 36.29,
+  "indikator": "Mengategorikan informasi pada teks pengumuman terkait hobi.",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Mengkategorikan fakta/informasi dari kalimat atau teks sederhana.",
+   "Indikator:": "Mengategorikan informasi pada teks pengumuman terkait hobi. (17)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMAREOK04SA-000000-0667",
+    "bentuk": "Pilihan Ganda",
+    "stem": "다음을 읽고 질문을 답하십시오.\n---\n책 읽기 동아리 안내\n안녕하세요!\n우리 학교에 책 읽기 동아리가 있어요.\n친구들과 같이 책을 읽고 이야기를 나누어요.\n좋아하는 책을 추천하고 새로운 책을 발견해요.\n독서 퀴즈 대회도 해요.\n책을 좋아하는 친구들은 모두 환영해요!\n---\n\nApa jenis hobi yang diperkenalkan dalam wacana tersebut?",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "등산",
+      "imgs": []
+     },
+     {
+      "teks": "미술",
+      "imgs": []
+     },
+     {
+      "teks": "퀴즈 대회",
+      "imgs": []
+     },
+     {
+      "teks": "여행",
+      "imgs": []
+     },
+     {
+      "teks": "독서",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 28,
+  "nomor": 16,
+  "nasional": 24.13,
+  "indikator": "Mengurutkan kalimat acak menjadi paragraf padu pada teks terkait topik kehidupan keluarga.",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Menyusun urutan kata atau kalimat pada kalimat atau teks sederhana.",
+   "Indikator:": "Mengurutkan kalimat acak menjadi paragraf padu pada teks terkait topik kehidupan keluarga. (16)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMAREOK03SA-000000-0408",
+    "bentuk": "Pilihan Ganda",
+    "stem": "다음을 순서대로 맞게 배열한 것을 고르십시오.\n Susunlah kalimat berikut menjadi kalimat padu!\n\r\n\r\n그런데 이번 주말에 비가 많이 와서 자전거를 못 탔습니다.\r\n우리 오빠는 자전거 타는 것을 좋아합니다.\r\n그래서 오빠는 많이 슬펐습니다.\r\n그래서 주말마다 친구들과 같이 자전거를 타러 갑니다.",
+    "imgs": [],
+    "opsi": [
+     {
+      "teks": "2 - 4 - 3 - 1",
+      "imgs": []
+     },
+     {
+      "teks": "3 - 4 - 1 - 2",
+      "imgs": []
+     },
+     {
+      "teks": "3 - 4 - 2 - 1",
+      "imgs": []
+     },
+     {
+      "teks": "2 - 4 - 1 - 3",
+      "imgs": []
+     },
+     {
+      "teks": "1 - 4 - 2 - 3",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 29,
+  "nomor": 18,
+  "nasional": 25.46,
+  "indikator": "Menyusun kosakata menjadi kalimat padu sesuai tata bahasa pada kalimat terkait topik kehidupan sekolah.",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Menyusun urutan kata atau kalimat pada kalimat atau teks sederhana.",
+   "Indikator:": "Menyusun kosakata menjadi kalimat padu sesuai tata bahasa pada kalimat terkait topik kehidupan sekolah. (18)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMAREOK03SA-250023-0561",
+    "bentuk": "Pilihan Ganda",
+    "stem": "2학년 2반 학생들 아침 식사를 했는지 여부\n\r\n[IMG0] \n\r\n다음을 순서대로 맞게 배열한 것을 고르십시오.\n학생들이/ 식사를 / 많습니다 /아침 /하지 않는/ 더\n\nSusunlah kalimat tersebut menjadi kalimat padu!",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/95299_c1bb672a19c46578b218c564a69c328f.png"
+    ],
+    "opsi": [
+     {
+      "teks": "아침 학생들이 더 식사를 하지 않는 많습니다.",
+      "imgs": []
+     },
+     {
+      "teks": "아침 식사를 하지 않는 학생들이 더 많습니다.",
+      "imgs": []
+     },
+     {
+      "teks": "학생들이 더 아침 식사를 하지 않는 많습니다.",
+      "imgs": []
+     },
+     {
+      "teks": "하지 않는 아침 식사를 학생들이 더 많습니다.",
+      "imgs": []
+     },
+     {
+      "teks": "학생들이 식사를 하지 않는 더 아침 많습니다.",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ },
+ {
+  "urutan": 30,
+  "nomor": 27,
+  "nasional": 31.85,
+  "indikator": "Mengurutkan kalimat acak menjadi paragraf padu pada teks terkait topik kehidupan sehari-hari.",
+  "hier": {
+   "Kompetensi:": "Reorganisasi",
+   "Subkompetensi:": "Menyusun urutan kata atau kalimat pada kalimat atau teks sederhana.",
+   "Indikator:": "Mengurutkan kalimat acak menjadi paragraf padu pada teks terkait topik kehidupan sehari-hari. (27)",
+   "Bentuk Soal :": "Pilihan Ganda"
+  },
+  "kartu": [
+   {
+    "kode": "25KORSMAREOK03SA-000000-0859",
+    "bentuk": "Pilihan Ganda",
+    "stem": "다음을 순서대로 맞게 배열한 것을 고르십시오.\n Susunlah kalimat berikut menjadi kalimat padu.\n\r\n[IMG0]",
+    "imgs": [
+     "https://pusmendik.kemendikdasmen.go.id/tka/cbt_images/33641_351b2d8d0eb41d35c43355ce0cfb1883.png"
+    ],
+    "opsi": [
+     {
+      "teks": "(라) - (가) - (나) - (다)",
+      "imgs": []
+     },
+     {
+      "teks": "(다) - (나) - (라) - (가)",
+      "imgs": []
+     },
+     {
+      "teks": "(가) - (나) - (라) - (다)",
+      "imgs": []
+     },
+     {
+      "teks": "(다) - (라) - (나) - (가)",
+      "imgs": []
+     },
+     {
+      "teks": "(가) - (라) - (나) - (다)",
+      "imgs": []
+     }
+    ],
+    "tabel": null,
+    "imgsTabel": [],
+    "video": false
+   }
+  ]
+ }
+]

@@ -1,0 +1,256 @@
+{
+ "catatan": "Kunci dikerjakan Claude; situs tidak menampilkan kunci.",
+ "kunci": {
+  "1": {
+   "indikator": 1,
+   "jenis": "mcq_single",
+   "jawaban": "안녕하세요.",
+   "alasan": "Gambar: dua perempuan saling melambai bertemu: sapaan 안녕하세요. PERIKSA: melambai juga dapat berarti perpisahan (안녕히 가세요).",
+   "periksa": true
+  },
+  "2": {
+   "indikator": 2,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "카리나는 비서입니다.",
+    "아라시는 선생님입니다."
+   ],
+   "alasan": "Karina sekretaris di perusahaan sepeda (A); Arashi guru (C). B dan D salah.",
+   "periksa": false
+  },
+  "3": {
+   "indikator": 5,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "O",
+    "X",
+    "O"
+   ],
+   "alasan": "Kartu nama: alamat 서울시 망우동 7-1 (O), usia tidak ada (X), nomor telepon 02-123-4567 (O).",
+   "periksa": false
+  },
+  "4": {
+   "indikator": 7,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "십오일에 친구를 만나요.",
+    "십팔일에 누나의 생일 파티를 해요."
+   ],
+   "alasan": "Kalender: tanggal 15 bertemu teman (A); tanggal 18 pesta ulang tahun kakak perempuan (C). Film tanggal 4 dan ujian matematika tanggal 25.",
+   "periksa": false
+  },
+  "5": {
+   "indikator": 10,
+   "jenis": "mcq_single",
+   "jawaban": "게스트하우스",
+   "alasan": "Teks: 게스트하우스에서 묵었어요 (menginap di guest house).",
+   "periksa": false
+  },
+  "6": {
+   "indikator": 13,
+   "jenis": "mcq_single",
+   "jawaban": "공원에서 자전거를 타요.",
+   "alasan": "Teks menyebut kebiasaan: biasanya bersepeda di taman (공원에서 자전거를 타요). PERIKSA: pilihan lain tidak tertulis tegas; kunci C adalah fakta tersurat.",
+   "periksa": true
+  },
+  "7": {
+   "indikator": 23,
+   "jenis": "mcq_single",
+   "jawaban": "삼십만원",
+   "alasan": "Gambar: kulkas ₩300.000 = 삼십만원.",
+   "periksa": false
+  },
+  "8": {
+   "indikator": 3,
+   "jenis": "mcq_single",
+   "jawaban": "를",
+   "alasan": "Kalimat: 학교에서 한국어 ___ 공부합니다: objek langsung memakai partikel 를.",
+   "periksa": false
+  },
+  "9": {
+   "indikator": 4,
+   "jenis": "mcq_single",
+   "jawaban": "서울",
+   "alasan": "Teks: 서울에서 혼자 살아요: tinggal di Seoul.",
+   "periksa": false
+  },
+  "10": {
+   "indikator": 9,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "책은 가방 안에 있어요."
+   ],
+   "alasan": "Gambar: buku berada di dalam tas (가방 안에). PERIKSA: soal bertipe pilihan ganda kompleks, tetapi hanya 안 yang jelas sesuai gambar.",
+   "periksa": true
+  },
+  "11": {
+   "indikator": 15,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "X",
+    "O",
+    "O"
+   ],
+   "alasan": "Gambar: Nabil 28 tahun (pernyataan 27: X); Bayu 29 (O); Yujin 20 = 스무살 (O).",
+   "periksa": false
+  },
+  "12": {
+   "indikator": 21,
+   "jenis": "mcq_single",
+   "jawaban": "수요일",
+   "alasan": "Jadwal: 역사 (sejarah) pada hari Rabu (수요일).",
+   "periksa": false
+  },
+  "13": {
+   "indikator": 6,
+   "jenis": "mcq_single",
+   "jawaban": "은행에서 일합니다.",
+   "alasan": "Kartu nama: Won은행 (bank): bekerja di bank.",
+   "periksa": false
+  },
+  "14": {
+   "indikator": 8,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "X",
+    "X",
+    "O"
+   ],
+   "alasan": "Kalender: film tanggal 4, hari ini tanggal 2 (besok bukan: X); ulang tahun kakak tanggal 18 (bukan 17: X); ujian bahasa Inggris tanggal 26 (Jumat: O).",
+   "periksa": false
+  },
+  "15": {
+   "indikator": 12,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "O",
+    "O",
+    "X"
+   ],
+   "alasan": "Gambar hari Minggu: sepak bola (O); bertemu teman pada jam 3 (jam menunjuk pukul 3) (O); jam 7 adalah makan malam, bukan mengerjakan PR (X).",
+   "periksa": false
+  },
+  "16": {
+   "indikator": 19,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "아침을 먹지 않는 학생은 19명입니다.",
+    "아침 식사를 하는 학생은 11명입니다.",
+    "아침 식사를 하는 학생은 아침 식사를 하지 않는 학생보다 더 적습니다."
+   ],
+   "alasan": "Grafik: sarapan 11 siswa, tidak sarapan 19 siswa, total 30. B, C, D benar; A (40) salah.",
+   "periksa": false
+  },
+  "17": {
+   "indikator": 20,
+   "jenis": "mcq_single",
+   "jawaban": "떡볶이와 라면 가격이 똑같아요.",
+   "alasan": "Menu: 떡볶이 ₩2.500 dan 라면 ₩2.500 sama harganya.",
+   "periksa": false
+  },
+  "18": {
+   "indikator": 25,
+   "jenis": "mcq_single",
+   "jawaban": "이 사람이 오월 삼일에 함창에 갈 겁니다.",
+   "alasan": "Tiket bus 안동 08:00 → 함창 10:15, ₩8.000, 2025-05-03: E benar.",
+   "periksa": false
+  },
+  "19": {
+   "indikator": 28,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "슈퍼마켓이 공원 건너편에 있어요.",
+    "병원 옆에는 우체국이에요."
+   ],
+   "alasan": "Peta: supermarket di seberang taman (A); kantor pos di samping rumah sakit (C). Salon ada di seberang rumah sakit (D salah).",
+   "periksa": false
+  },
+  "20": {
+   "indikator": 29,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "수빈 씨는 토요일에 시간이 없습니다.",
+    "영수 씨는 수빈 씨와 공원에 가고 싶어합니다."
+   ],
+   "alasan": "Subin ada janji Sabtu (A); Youngsu ingin pergi ke taman bersama (C). Hari Minggu belum pasti (B salah); Subin bertemu teman pada pesta Sabtu (D salah).",
+   "periksa": false
+  },
+  "21": {
+   "indikator": 30,
+   "jenis": "mcq_single",
+   "jawaban": "손님은 만 5천 원에 치마를 샀어요.",
+   "alasan": "Dialog: harga diskon 20.000 won, ditawar menjadi 15.000 won, pembeli membeli satu rok seharga 15.000 won.",
+   "periksa": false
+  },
+  "22": {
+   "indikator": 14,
+   "jenis": "mcq_single",
+   "jawaban": "여행할 때 카메라를 가져갈 겁니다.",
+   "alasan": "Teks: Minsu suka foto dan akan ke Swiss pada akhir tahun; ia akan membawa kamera. PERIKSA: \"membawa kamera\" merupakan inferensi.",
+   "periksa": true
+  },
+  "23": {
+   "indikator": 24,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "ㄷ",
+    "ㄹ"
+   ],
+   "alasan": "ㄷ (내일 + lampau) dan ㄹ (지금 + lampau) tidak sesuai kala. ㄱ benar. PERIKSA: ㄴ (매주 + 볼 거예요) bisa dinilai salah.",
+   "periksa": true
+  },
+  "24": {
+   "indikator": 26,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "X",
+    "O",
+    "O"
+   ],
+   "alasan": "가볍다 → 가벼워요 (bukan 가벼어요): X; 어렵다 lampau 어려웠어요: O; 맵다 → 매워요: O.",
+   "periksa": false
+  },
+  "25": {
+   "indikator": 22,
+   "jenis": "mcq_single",
+   "jawaban": "생물과 화학은 같은 날에 있습니다.",
+   "alasan": "Jadwal: 생물 dan 화학 sama-sama hari Senin (A benar). Olahraga hari Selasa pagi, Rabu ada sejarah, Selasa ada 체육 dan 음악, Jumat ada 영어 dan 국어.",
+   "periksa": false
+  },
+  "26": {
+   "indikator": 11,
+   "jenis": "mcq_single",
+   "jawaban": "해변에 간 다음에 일몰을 봤습니다.",
+   "alasan": "Teks: 해변에 가서 코코넛을 마시고 일몰도 봤어요: setelah ke pantai melihat matahari terbenam.",
+   "periksa": false
+  },
+  "27": {
+   "indikator": 17,
+   "jenis": "mcq_single",
+   "jawaban": "독서",
+   "alasan": "Pengumuman klub membaca buku: hobi 독서.",
+   "periksa": false
+  },
+  "28": {
+   "indikator": 16,
+   "jenis": "mcq_single",
+   "jawaban": "2 - 4 - 1 - 3",
+   "alasan": "Urutan: 2 (kakak suka bersepeda) - 4 (jadi tiap akhir pekan bersepeda dengan teman) - 1 (tetapi akhir pekan ini hujan sehingga tidak bisa) - 3 (jadi kakak sedih).",
+   "periksa": false
+  },
+  "29": {
+   "indikator": 18,
+   "jenis": "mcq_single",
+   "jawaban": "아침 식사를 하지 않는 학생들이 더 많습니다.",
+   "alasan": "Kalimat baku: 아침 식사를 하지 않는 학생들이 더 많습니다.",
+   "periksa": false
+  },
+  "30": {
+   "indikator": 27,
+   "jenis": "mcq_single",
+   "jawaban": "(라) - (가) - (나) - (다)",
+   "alasan": "Urutan: 라 (bangun jam 6) - 가 (mandi) - 나 (sarapan, ke sekolah) - 다 (belajar sampai jam 3).",
+   "periksa": false
+  }
+ }
+}
