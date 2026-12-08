@@ -1,0 +1,208 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Bahasa Inggris Tingkat Lanjut SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "statement_grid",
+   "prompt": "AI is increasingly used in various areas of life, including the workplace. While some support this development, others express concern. Below are arguments for and against the use of AI at work.\n\nSupporters present three main points. First, efficiency and productivity. AI can handle repetitive, monotonous tasks without fatigue, allowing employees to focus on more complex and creative work. This increases output and saves time. Second, better decision- making. AI can analyze vast amounts of data quickly, identifying patterns and trends that help managers make informed, data-driven decisions. This leads to more accurate forecasts, improved employee engagement, and better overall results. Third, learning and development. AI can enhance employee engagement by offering personalized training. AI systems can detect skill gaps and recommend tailored programs, helping employees grow. This benefits both workers—by boosting confidence and capability—and companies—by fostering more skilled, loyal, and satisfied staff.\n\nCritics, however, raise several concerns. First, job displacement. As AI takes over tasks once handled by humans, there’s growing fear of job loss, causing stress among workers. Second, lack of human touch. Despite its capabilities, AI cannot replicate the empathy, emotional intelligence, and connection offered by human leaders—essential in many roles. Third, ethical and privacy issues. Concerns about data use require clear policies to ensure fairness, transparency, and respect for privacy, maintaining employee trust.\n\nConclusion: AI should be used in the workplace, but with proper regulations to maximize benefits and minimize risks. A cautious, well- planned approach is essential for the future\n\n[gambar: @@63716_7f4857114f8f48821c5bcac58c3214c1.png@@]\n\n[pertanyaan]\n\nBased on the information given, Which industry sectors are heavily impacted by AI?\n\nClick the Yes or No option for each statement!",
+   "options": {
+    "statements": [
+     "Information and communication",
+     "Financial and insurance activities",
+     "Agriculture, Forestry and Fisheries"
+    ],
+    "answer_labels": [
+     "Yes",
+     "No"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Grafik: Information and Communication ~58%, Financial and Insurance ~55%, Agriculture ~1%. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "AI is increasingly used in various areas of life, including the workplace. While some support this development, others express concern. Below are arguments for and against the use of AI at work.\n\nSupporters present three main points. First, efficiency and productivity. AI can handle repetitive, monotonous tasks without fatigue, allowing employees to focus on more complex and creative work. This increases output and saves time. Second, better decision- making. AI can analyze vast amounts of data quickly, identifying patterns and trends that help managers make informed, data-driven decisions. This leads to more accurate forecasts, improved employee engagement, and better overall results. Third, learning and development. AI can enhance employee engagement by offering personalized training. AI systems can detect skill gaps and recommend tailored programs, helping employees grow. This benefits both workers—by boosting confidence and capability—and companies—by fostering more skilled, loyal, and satisfied staff.\n\nCritics, however, raise several concerns. First, job displacement. As AI takes over tasks once handled by humans, there’s growing fear of job loss, causing stress among workers. Second, lack of human touch. Despite its capabilities, AI cannot replicate the empathy, emotional intelligence, and connection offered by human leaders—essential in many roles. Third, ethical and privacy issues. Concerns about data use require clear policies to ensure fairness, transparency, and respect for privacy, maintaining employee trust.\n\nConclusion: AI should be used in the workplace, but with proper regulations to maximize benefits and minimize risks. A cautious, well- planned approach is essential for the future\n\n[gambar: @@63716_7f4857114f8f48821c5bcac58c3214c1.png@@]\n\n[pertanyaan]\n\nParagraph two mainly discussed AI as…",
+   "options": {
+    "choices": [
+     "a tool to enhance workplace productivity and employee growth.",
+     "the cause of job losses and emotional stress among workers.",
+     "a system that replaces human leaders in decision-making.",
+     "a machine incapable of human empathy and connection.",
+     "the threat to employee’s privacy and data security."
+    ]
+   },
+   "correct_answer": "a tool to enhance workplace productivity and employee growth.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Paragraf kedua membahas argumen pendukung: efisiensi, keputusan, pelatihan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "AI is increasingly used in various areas of life, including the workplace. While some support this development, others express concern. Below are arguments for and against the use of AI at work.\n\nSupporters present three main points. First, efficiency and productivity. AI can handle repetitive, monotonous tasks without fatigue, allowing employees to focus on more complex and creative work. This increases output and saves time. Second, better decision- making. AI can analyze vast amounts of data quickly, identifying patterns and trends that help managers make informed, data-driven decisions. This leads to more accurate forecasts, improved employee engagement, and better overall results. Third, learning and development. AI can enhance employee engagement by offering personalized training. AI systems can detect skill gaps and recommend tailored programs, helping employees grow. This benefits both workers—by boosting confidence and capability—and companies—by fostering more skilled, loyal, and satisfied staff.\n\nCritics, however, raise several concerns. First, job displacement. As AI takes over tasks once handled by humans, there’s growing fear of job loss, causing stress among workers. Second, lack of human touch. Despite its capabilities, AI cannot replicate the empathy, emotional intelligence, and connection offered by human leaders—essential in many roles. Third, ethical and privacy issues. Concerns about data use require clear policies to ensure fairness, transparency, and respect for privacy, maintaining employee trust.\n\nConclusion: AI should be used in the workplace, but with proper regulations to maximize benefits and minimize risks. A cautious, well- planned approach is essential for the future\n\n[gambar: @@63716_7f4857114f8f48821c5bcac58c3214c1.png@@]\n\n[pertanyaan]\n\nAccording to the text, as a student who will soon join the workforce, what should you do to compete with AI?\n\nThere is more than one correct answer. Click on every correct answer!",
+   "options": {
+    "choices": [
+     "Improve your emotional intelligence",
+     "Avoid industries where AI is widely applied",
+     "Undergo personalized training to close skill gaps",
+     "Switch to jobs with minimal technology involvement",
+     "Focus on tasks that require creativity and complex thinking"
+    ]
+   },
+   "correct_answer": [
+    "Improve your emotional intelligence",
+    "Undergo personalized training to close skill gaps",
+    "Focus on tasks that require creativity and complex thinking"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Asah kecerdasan emosional, pelatihan personal, fokus pada kreativitas dan pemikiran kompleks. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Teks untuk soal nomor 4 s.d. 6!\nIn recent years, the world has seen a big change in how people pay\nfor things. More and more people, especially young ones, prefer using\ndigital payment methods like e-wallets, mobile banking, and\ncontactless cards. This new trend has given rise to what many call the\n“cashless generation.”\nOne main reason for this shift is convenience. Paying with a phone or\ncard is faster and easier than carrying coins and bills. People can now\nbuy food, shop online, or even pay for public transport with just a tap.\nIt also helps reduce the risk of theft since there is no physical money\nto lose.\nAnother reason is the growth of technology. With smartphones\nbecoming common and the internet being more available, digital\npayments have become part of daily life. Many schools and cafes now\neven refuse to accept cash, encouraging young people to adapt to this\nmodern lifestyle.\nHowever, there are some concerns. Some people argue that going\ncashless can exclude older generations or those who do not have\naccess to smartphones or bank accounts. Others worry about privacy\nand security, as digital payments can be tracked and hacked.\nDespite these issues, the cashless trend continues to grow.\nGovernments and businesses are working to make digital payments\nmore secure and more available to everyone. It seems likely that the\nfuture will be even more digital.\nIn conclusion, the cashless generation represents a big change in how\nwe handle money. While there are both advantages and\ndisadvantages, it is clear that cashless payments offer many benefits\nin terms of speed and convenience. As long as we ensure that everyone\ncan join this movement, the cashless future could be a smart and\ninclusive one.\n\n[pertanyaan]\n\nAccording to the text, what are the main reasons why many people are going cashless?",
+   "options": {
+    "choices": [
+     "Digital payments are quicker and more practical",
+     "People want to save more by using e-wallets",
+     "Schools and cafes have started refusing cash",
+     "Using cards helps people earn extra income",
+     "Governments are banning physical money"
+    ]
+   },
+   "correct_answer": "Digital payments are quicker and more practical",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Alasan utama: kenyamanan, lebih cepat dan praktis. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Teks untuk soal nomor 4 s.d. 6!\nIn recent years, the world has seen a big change in how people pay\nfor things. More and more people, especially young ones, prefer using\ndigital payment methods like e-wallets, mobile banking, and\ncontactless cards. This new trend has given rise to what many call the\n“cashless generation.”\nOne main reason for this shift is convenience. Paying with a phone or\ncard is faster and easier than carrying coins and bills. People can now\nbuy food, shop online, or even pay for public transport with just a tap.\nIt also helps reduce the risk of theft since there is no physical money\nto lose.\nAnother reason is the growth of technology. With smartphones\nbecoming common and the internet being more available, digital\npayments have become part of daily life. Many schools and cafes now\neven refuse to accept cash, encouraging young people to adapt to this\nmodern lifestyle.\nHowever, there are some concerns. Some people argue that going\ncashless can exclude older generations or those who do not have\naccess to smartphones or bank accounts. Others worry about privacy\nand security, as digital payments can be tracked and hacked.\nDespite these issues, the cashless trend continues to grow.\nGovernments and businesses are working to make digital payments\nmore secure and more available to everyone. It seems likely that the\nfuture will be even more digital.\nIn conclusion, the cashless generation represents a big change in how\nwe handle money. While there are both advantages and\ndisadvantages, it is clear that cashless payments offer many benefits\nin terms of speed and convenience. As long as we ensure that everyone\ncan join this movement, the cashless future could be a smart and\ninclusive one.\n\n[pertanyaan]\n\nWho is the author writing this text for?",
+   "options": {
+    "choices": [
+     "Teenagers and young adults adapting to digital payment.",
+     "Government officials promoting cashless policies.",
+     "Bank staff working on mobile banking systems.",
+     "Students learning about modern lifestyles.",
+     "People unfamiliar with digital technology."
+    ]
+   },
+   "correct_answer": "Teenagers and young adults adapting to digital payment.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Penulis menyasar remaja dan dewasa muda yang beradaptasi dengan pembayaran digital. PERIKSA: pilihan 4 mirip. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Teks untuk soal nomor 4 s.d. 6!\nIn recent years, the world has seen a big change in how people pay\nfor things. More and more people, especially young ones, prefer using\ndigital payment methods like e-wallets, mobile banking, and\ncontactless cards. This new trend has given rise to what many call the\n“cashless generation.”\nOne main reason for this shift is convenience. Paying with a phone or\ncard is faster and easier than carrying coins and bills. People can now\nbuy food, shop online, or even pay for public transport with just a tap.\nIt also helps reduce the risk of theft since there is no physical money\nto lose.\nAnother reason is the growth of technology. With smartphones\nbecoming common and the internet being more available, digital\npayments have become part of daily life. Many schools and cafes now\neven refuse to accept cash, encouraging young people to adapt to this\nmodern lifestyle.\nHowever, there are some concerns. Some people argue that going\ncashless can exclude older generations or those who do not have\naccess to smartphones or bank accounts. Others worry about privacy\nand security, as digital payments can be tracked and hacked.\nDespite these issues, the cashless trend continues to grow.\nGovernments and businesses are working to make digital payments\nmore secure and more available to everyone. It seems likely that the\nfuture will be even more digital.\nIn conclusion, the cashless generation represents a big change in how\nwe handle money. While there are both advantages and\ndisadvantages, it is clear that cashless payments offer many benefits\nin terms of speed and convenience. As long as we ensure that everyone\ncan join this movement, the cashless future could be a smart and\ninclusive one.\n\n[pertanyaan]\n\nHow does the writer present different viewpoints about the topic?",
+   "options": {
+    "choices": [
+     "By showing only negative effects of a cashless society",
+     "By clearly supporting the idea of going fully digital",
+     "By including statistics from international research",
+     "By giving emotional opinions from young people",
+     "By mentioning pros and cons of going cashless"
+    ]
+   },
+   "correct_answer": "By mentioning pros and cons of going cashless",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Memaparkan sisi positif dan negatif. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Teks untuk soal nomor 7 s.d. 10!\n\nSmart Spending and Consumer Awareness\n\nIn today’s world, where people encounter many kinds of goods and services every day, it is important to learn how to spend money in a smart way. Smart spending means using money carefully and with a plan. This idea is part of something broader called financial literacy, which helps people make good decisions about their money.\n\nSmart spending starts with understanding the difference between needs and wants. Needs are things people must have to live, like food, water, and shelter. Wants are things people like to have but can live without, such as new clothes, phones, or eating out. People who understand this can manage their money more effectively.\n\nAnother aspect of smart spending is planning. Before buying something, it is helpful to make a list or create a budget. A budget is a simple plan that shows how much money comes in and how much goes out. It helps people avoid overspending or buying things they do not really need. This allows them to save money for the future or for something important, like education or housing.\n\nBeing a smart consumer also means being aware of how companies try to persuade people to buy more. Many stores use strategies such as big signs, sales, and colorful advertisements to make people feel they need to buy something. Sometimes, people buy things without thinking carefully. This is called impulse buying. A smart buyer will pause and think before making a purchase. They might ask, “Do I really need this? Is this the best price?”\n\nIn the academic context, students can practice smart spending in daily life—for example, when buying food at school, getting school supplies, or saving their allowance. Students who learn this skill early will be better prepared to manage their money as they grow up.\n\nIn short, smart spending and consumer awareness help people make better decisions with their money. With good habits and thoughtful planning, anyone can learn to use money wisely and avoid financial problems in the future.\n\n[pertanyaan]\n\nAccording to the text, the purpose of a budget is to ….",
+   "options": {
+    "choices": [
+     "help people buy more of the things they enjoy",
+     "make it easier to decide what to buy first",
+     "show how much money comes in and goes out",
+     "remind people of the products they want to buy",
+     "help people find better stores with lower prices"
+    ]
+   },
+   "correct_answer": "show how much money comes in and goes out",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Anggaran menunjukkan uang masuk dan keluar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Teks untuk soal nomor 7 s.d. 10!\n\nSmart Spending and Consumer Awareness\n\nIn today’s world, where people encounter many kinds of goods and services every day, it is important to learn how to spend money in a smart way. Smart spending means using money carefully and with a plan. This idea is part of something broader called financial literacy, which helps people make good decisions about their money.\n\nSmart spending starts with understanding the difference between needs and wants. Needs are things people must have to live, like food, water, and shelter. Wants are things people like to have but can live without, such as new clothes, phones, or eating out. People who understand this can manage their money more effectively.\n\nAnother aspect of smart spending is planning. Before buying something, it is helpful to make a list or create a budget. A budget is a simple plan that shows how much money comes in and how much goes out. It helps people avoid overspending or buying things they do not really need. This allows them to save money for the future or for something important, like education or housing.\n\nBeing a smart consumer also means being aware of how companies try to persuade people to buy more. Many stores use strategies such as big signs, sales, and colorful advertisements to make people feel they need to buy something. Sometimes, people buy things without thinking carefully. This is called impulse buying. A smart buyer will pause and think before making a purchase. They might ask, “Do I really need this? Is this the best price?”\n\nIn the academic context, students can practice smart spending in daily life—for example, when buying food at school, getting school supplies, or saving their allowance. Students who learn this skill early will be better prepared to manage their money as they grow up.\n\nIn short, smart spending and consumer awareness help people make better decisions with their money. With good habits and thoughtful planning, anyone can learn to use money wisely and avoid financial problems in the future.\n\n[pertanyaan]\n\nWhat is the best summary of the text?",
+   "options": {
+    "choices": [
+     "Financial literacy helps people plan their shopping and find the best prices.",
+     "Needs and wants are the same and should be treated equally when spending money.",
+     "A smart buyer thinks carefully before buying and considers needs over wants",
+     "Planning a budget is useful because it helps people spend more money on fun activities.",
+     "Smart spending and consumer awareness help people make better decisions with their money."
+    ]
+   },
+   "correct_answer": "Smart spending and consumer awareness help people make better decisions with their money.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ringkasan terbaik: smart spending dan kesadaran konsumen. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Teks untuk soal nomor 7 s.d. 10!\n\nSmart Spending and Consumer Awareness\n\nIn today’s world, where people encounter many kinds of goods and services every day, it is important to learn how to spend money in a smart way. Smart spending means using money carefully and with a plan. This idea is part of something broader called financial literacy, which helps people make good decisions about their money.\n\nSmart spending starts with understanding the difference between needs and wants. Needs are things people must have to live, like food, water, and shelter. Wants are things people like to have but can live without, such as new clothes, phones, or eating out. People who understand this can manage their money more effectively.\n\nAnother aspect of smart spending is planning. Before buying something, it is helpful to make a list or create a budget. A budget is a simple plan that shows how much money comes in and how much goes out. It helps people avoid overspending or buying things they do not really need. This allows them to save money for the future or for something important, like education or housing.\n\nBeing a smart consumer also means being aware of how companies try to persuade people to buy more. Many stores use strategies such as big signs, sales, and colorful advertisements to make people feel they need to buy something. Sometimes, people buy things without thinking carefully. This is called impulse buying. A smart buyer will pause and think before making a purchase. They might ask, “Do I really need this? Is this the best price?”\n\nIn the academic context, students can practice smart spending in daily life—for example, when buying food at school, getting school supplies, or saving their allowance. Students who learn this skill early will be better prepared to manage their money as they grow up.\n\nIn short, smart spending and consumer awareness help people make better decisions with their money. With good habits and thoughtful planning, anyone can learn to use money wisely and avoid financial problems in the future.\n\n[pertanyaan]\n\nWhich of the following opinions are supported by strong reasoning or examples in the text?\n\nThere is more than one correct answer. Click on every correct answer!",
+   "options": {
+    "choices": [
+     "Smart spending helps people avoid buying things they do not really need.",
+     "Buying new clothes or eating out is always a waste of money.",
+     "A budget can help people save money for their future needs.",
+     "People who spend without a plan are bad at handling money.",
+     "Students learning money skills will manage their money better as adults."
+    ]
+   },
+   "correct_answer": [
+    "Smart spending helps people avoid buying things they do not really need.",
+    "A budget can help people save money for their future needs.",
+    "Students learning money skills will manage their money better as adults."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pendapat yang didukung alasan; 'selalu pemborosan' dan 'buruk mengelola' berlebihan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Teks untuk soal nomor 7 s.d. 10!\n\nSmart Spending and Consumer Awareness\n\nIn today’s world, where people encounter many kinds of goods and services every day, it is important to learn how to spend money in a smart way. Smart spending means using money carefully and with a plan. This idea is part of something broader called financial literacy, which helps people make good decisions about their money.\n\nSmart spending starts with understanding the difference between needs and wants. Needs are things people must have to live, like food, water, and shelter. Wants are things people like to have but can live without, such as new clothes, phones, or eating out. People who understand this can manage their money more effectively.\n\nAnother aspect of smart spending is planning. Before buying something, it is helpful to make a list or create a budget. A budget is a simple plan that shows how much money comes in and how much goes out. It helps people avoid overspending or buying things they do not really need. This allows them to save money for the future or for something important, like education or housing.\n\nBeing a smart consumer also means being aware of how companies try to persuade people to buy more. Many stores use strategies such as big signs, sales, and colorful advertisements to make people feel they need to buy something. Sometimes, people buy things without thinking carefully. This is called impulse buying. A smart buyer will pause and think before making a purchase. They might ask, “Do I really need this? Is this the best price?”\n\nIn the academic context, students can practice smart spending in daily life—for example, when buying food at school, getting school supplies, or saving their allowance. Students who learn this skill early will be better prepared to manage their money as they grow up.\n\nIn short, smart spending and consumer awareness help people make better decisions with their money. With good habits and thoughtful planning, anyone can learn to use money wisely and avoid financial problems in the future.\n\n[pertanyaan]\n\nAfter reading the text, as a senior high school student, what can you do to be considered a smart shopper?\n\nThere is more than one correct answer. Click on every correct answer!",
+   "options": {
+    "choices": [
+     "Create a list before buying snacks in the supermarket.",
+     "Identify their personal needs versus wants.",
+     "Think carefully before purchasing school supplies.",
+     "Companies should not use signs and pictures to attract buyers.",
+     "Buying school supplies is not necessary if students have old ones."
+    ]
+   },
+   "correct_answer": [
+    "Create a list before buying snacks in the supermarket.",
+    "Identify their personal needs versus wants.",
+    "Think carefully before purchasing school supplies."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Membuat daftar, membedakan kebutuhan-keinginan, berpikir sebelum membeli. [Kunci buatan Claude.]"
+  }
+ ]
+}
