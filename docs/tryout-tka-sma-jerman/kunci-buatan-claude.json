@@ -1,0 +1,269 @@
+{
+ "catatan": "Kunci dikerjakan Claude; situs tidak menampilkan kunci.",
+ "kunci": {
+  "1": {
+   "indikator": 1,
+   "jenis": "mcq_single",
+   "jawaban": "Leni kommt aus Rostock.",
+   "alasan": "Tom berasal dari Rostock dan tinggal di Dresden; Leni menjawab \"Ich auch\" (juga dari Rostock) dan tinggal di Berlin: Leni kommt aus Rostock.",
+   "periksa": false
+  },
+  "2": {
+   "indikator": 4,
+   "jenis": "mcq_single",
+   "jawaban": "Getränke und Scnacks kaufen",
+   "alasan": "Poster: Snacks und Getränke werden in der Schule auch verkauft (E). Tiket gratis, jadi B salah.",
+   "periksa": false
+  },
+  "3": {
+   "indikator": 12,
+   "jenis": "mcq_single",
+   "jawaban": "Karten spielen",
+   "alasan": "Bersama keluarga: grillen dan Karten spielen (Karten spielen). Pilihan lain dilakukan kakek atau nenek.",
+   "periksa": false
+  },
+  "4": {
+   "indikator": 14,
+   "jenis": "mcq_single",
+   "jawaban": "Die Theater-AG",
+   "alasan": "Die Theater-AG trifft sich jeden Dienstag und Donnerstag (dua kali seminggu).",
+   "periksa": false
+  },
+  "5": {
+   "indikator": 17,
+   "jenis": "mcq_single",
+   "jawaban": "Schinkenbrot",
+   "alasan": "Menu: Schinkenbrot 1,90 € (Wurstbrot juga 1,90 € tetapi tidak ada di pilihan).",
+   "periksa": false
+  },
+  "6": {
+   "indikator": 2,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Falsch",
+    "Richtig",
+    "Richtig"
+   ],
+   "alasan": "07.45 adalah Viertel vor acht, bukan vor sieben: Falsch. 10.00 Zimmer aufräumen (Vormittag): Richtig. 20.00 lernen, 21.00 ins Bett: Richtig. (Pernyataan benar/salah diambil ulang dari situs karena tidak terbawa ekstraksi pertama.)",
+   "periksa": false
+  },
+  "7": {
+   "indikator": 6,
+   "jenis": "mcq_single",
+   "jawaban": "Am 15. Juni 2025",
+   "alasan": "Iklan: Neue Kurse ab 15. Juni 2025.",
+   "periksa": false
+  },
+  "8": {
+   "indikator": 10,
+   "jenis": "mcq_single",
+   "jawaban": "Deutschlehrer",
+   "alasan": "Unser Lehrer (Deutsch) ist lustig und erklärt alles gut: guru Bahasa Jerman.",
+   "periksa": false
+  },
+  "9": {
+   "indikator": 7,
+   "jenis": "mcq_single",
+   "jawaban": "Anfänger und Fortgeschrittene können an dem Kurs teilnehmen.",
+   "alasan": "Für Anfänger und Fortgeschrittene gut geeignet = pemula dan yang sudah mahir dapat ikut.",
+   "periksa": false
+  },
+  "10": {
+   "indikator": 15,
+   "jenis": "mcq_single",
+   "jawaban": "freiwillig",
+   "alasan": "Die Teilnahme ist nicht notwendig = freiwillig (sukarela).",
+   "periksa": false
+  },
+  "11": {
+   "indikator": 22,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Richtig",
+    "Falsch",
+    "Falsch"
+   ],
+   "alasan": "Metzgerei = toko daging: Fleisch und Wurst Richtig; Torte und Kuchen Falsch; Obst und Gemüse Falsch.",
+   "periksa": false
+  },
+  "12": {
+   "indikator": 3,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Gerda isst eine halbe Stunde zum Frühstück.",
+    "Vor dem Schlafen lernt Gerda für den Test."
+   ],
+   "alasan": "09.30 sarapan sampai 10.00 = setengah jam (A); sebelum tidur (21.00) Gerda belajar (20.00) (D). Ia menolong ibu memasak jam 17.15 (B salah); tidur setelah belajar (C salah).",
+   "periksa": false
+  },
+  "13": {
+   "indikator": 5,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Falsch",
+    "Richtig",
+    "Richtig"
+   ],
+   "alasan": "Emilio senang (tidak bosan): Falsch. Menginap di rumah bibi (kerabat): Richtig. Ada kata \"Leider\" saat liburan hampir berakhir (sedih): Richtig. PERIKSA: pernyataan 3 bergantung penafsiran \"Leider\". (Pernyataan diambil ulang dari situs.)",
+   "periksa": true
+  },
+  "14": {
+   "indikator": 9,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Die zweite Stunde ist Englisch.",
+    "Am Dienstag endet der Unterricht mit Sport."
+   ],
+   "alasan": "Jam kedua Inggris (Danach habe ich Englisch) (B) dan pelajaran terakhir olahraga (C). Pelajaran pertama Kimia (A salah); setelah istirahat pelajaran Jerman (D kurang tepat).",
+   "periksa": false
+  },
+  "15": {
+   "indikator": 13,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Benno und Heidi sind Geschwister.",
+    "Brigitta und Frederich sind die zweite Generation."
+   ],
+   "alasan": "Silsilah: Benno, Lea, Heidi anak Max dan Brigitta (Benno-Heidi bersaudara) (A); Brigitta dan Frederich generasi kedua (B). Ada tiga generasi (C salah); bukan keluarga campuran (D salah).",
+   "periksa": false
+  },
+  "16": {
+   "indikator": 16,
+   "jenis": "mcq_single",
+   "jawaban": "Fußball- oder Volleyball-AG ist für Sportfans.",
+   "alasan": "Fußball- oder Volleyball-AG: untuk yang suka olahraga (D).",
+   "periksa": false
+  },
+  "17": {
+   "indikator": 18,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Die Deutschen konsumieren täglich Fleisch und Getreideprodukte.",
+    "Die Deutschen essen jeden Tag nur wenig Obst."
+   ],
+   "alasan": "Statistik harian: daging 0,24 kg dan produk gandum 0,24 kg (A); buah 0,18 kg paling sedikit (D). PERIKSA: B dan C bergantung tafsir \"sedikit\".",
+   "periksa": true
+  },
+  "18": {
+   "indikator": 19,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Früchte, Spinat, Joghurt, Käse und Butter sind gesunde Lebensmittel.",
+    "Wer viel Fast Food isst, hat später probleme mit dem Herz."
+   ],
+   "alasan": "Buah, bayam, yoghurt, keju: makanan sehat (B); konsumsi fast food rutin dapat menyebabkan penyakit jantung (D). PERIKSA: mentega tidak disebut sebagai makanan sehat dalam teks.",
+   "periksa": true
+  },
+  "19": {
+   "indikator": 20,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Richtig",
+    "Falsch",
+    "Richtig",
+    "Falsch",
+    "Falsch",
+    "Richtig",
+    "Falsch",
+    "Richtig",
+    "Falsch"
+   ],
+   "alasan": "Laura: roti, selai, telur, teh (tanpa buah; manis). Lena: yoghurt dengan müsli dan buah. Cem: keju, telur, zaitun, teh (tanpa buah; asin). Pernyataan \"tanpa buah\": Laura dan Cem; \"asin\": Cem; \"sereal dengan produk susu\": Lena. PERIKSA: bentuk asli tabel tiga kolom orang diubah menjadi sembilan pernyataan Richtig/Falsch.",
+   "periksa": true
+  },
+  "20": {
+   "indikator": 23,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Mehr Leute mieteten eine Wohnung oder ein Haus.",
+    "Seit 2019 haben mehr Leute eine Wohnung."
+   ],
+   "alasan": "Grafik/teks: 37,5 juta menyewa, 14,7 juta di WG (B); sejak 2019 lebih banyak orang memiliki tempat tinggal sendiri (D).",
+   "periksa": false
+  },
+  "21": {
+   "indikator": 25,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Die Familie macht im Garten eine Geburtstagsparty.",
+    "Die ganze Familie kommt zusammen."
+   ],
+   "alasan": "Pesta untuk Oma Karlson di rumah, meja dan kursi di kebun (B); seluruh keluarga datang (C). A salah (nenek berulang tahun); D salah (nenek senang). PERIKSA: B dapat dinilai kurang tegas.",
+   "periksa": true
+  },
+  "22": {
+   "indikator": 28,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "Jeden Tag produziert der lokale Bauer frisches Brot.",
+    "Einmal pro Monat gibt es Rabatt für die Kunde."
+   ],
+   "alasan": "Iklan: produk segar dan roti dari daerah dijual setiap hari (A); diskon 10% setiap Sabtu pertama (sebulan sekali) (B). PERIKSA: A bergantung tafsir \"produziert\".",
+   "periksa": true
+  },
+  "23": {
+   "indikator": 29,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Falsch",
+    "Falsch",
+    "Richtig"
+   ],
+   "alasan": "Maja tidak punya kebun (Falsch); Tom tinggal dengan keluarga di rumah (Falsch); Sarah di lantai dua (bukan lantai dasar) (Richtig).",
+   "periksa": false
+  },
+  "24": {
+   "indikator": 30,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Anna",
+    "Jonas",
+    "Anna"
+   ],
+   "alasan": "Anna datang bersama temannya; ia mendengar konser klasik. Jonas sendirian tetapi berkenalan dengan banyak orang baik. Kolom: benar = Anna, salah = Jonas. PERIKSA: Jonas juga \"Musik gehört\" di luar ruangan.",
+   "periksa": true
+  },
+  "25": {
+   "indikator": 21,
+   "jenis": "mcq_single",
+   "jawaban": "Die Traumberufe von den Kindern in Deutschland",
+   "alasan": "Diagram: cita-cita anak Jerman usia 6-12 tahun: Traumberufe der Kinder.",
+   "periksa": false
+  },
+  "26": {
+   "indikator": 27,
+   "jenis": "mcq_single",
+   "jawaban": "Warum Schüler bestimmte Fächer mögen.",
+   "alasan": "Wawancara: tiap siswa menyebut pelajaran favorit dan alasannya: Warum Schüler bestimmte Fächer mögen.",
+   "periksa": false
+  },
+  "27": {
+   "indikator": 24,
+   "jenis": "mcq_single",
+   "jawaban": "Die Reise bietet Discount an.",
+   "alasan": "Poster: Rabatt 20% (E). Harga per orang, 3 hari, dengan pemandu termasuk (A-D salah).",
+   "periksa": false
+  },
+  "28": {
+   "indikator": 26,
+   "jenis": "mcq_single",
+   "jawaban": "freuen",
+   "alasan": "Wir freuen uns auf euch (kami menantikan kalian).",
+   "periksa": false
+  },
+  "29": {
+   "indikator": 8,
+   "jenis": "mcq_single",
+   "jawaban": "2 - 4 - 1 - 5 - 3",
+   "alasan": "Urutan iklan: 2 (pertanyaan pembuka) - 4 (belajar instrumen) - 1 (cocok untuk pemula dan mahir) - 5 (sendiri atau kelompok) - 3 (jam perkenalan gratis).",
+   "periksa": false
+  },
+  "30": {
+   "indikator": 11,
+   "jenis": "mcq_single",
+   "jawaban": "3-1-5-2-4",
+   "alasan": "Urutan wawancara: 3 (pembuka) - 1 (berenang) - 5 (juga suka film) - 2 (tapi tidak banyak dengan ponsel) - 4 (tidak suka chatting). PERIKSA: susunan 3-1-5-4-2 tidak ada pada pilihan; A paling runtut.",
+   "periksa": true
+  }
+ }
+}

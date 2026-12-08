@@ -1,0 +1,634 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try out TKA Bahasa Jerman SMA, 30 contoh soal resmi Pusat Asesmen Pendidikan (daya serap TKA 2025/2026, Bahasa Jerman SMA/SMK), urutan = urutan halaman daya serap. Kunci buatan Claude, perlu ditinjau guru Bahasa Jerman.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Lies den folgenden Dialog!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g001.png]\n\n[pertanyaan]\n\nWelche Aussage passt zu dem Dialog?\nKlicke auf die richtige Antwort!",
+   "options": {
+    "choices": [
+     "Leni kommt aus Berlin.",
+     "Leni wohnt in Rostock.",
+     "Leni kommt aus Rostock.",
+     "Tom wohnt in Rostock.",
+     "Tom kommt aus Dresden."
+    ]
+   },
+   "correct_answer": "Leni kommt aus Rostock.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tom berasal dari Rostock dan tinggal di Dresden; Leni menjawab \"Ich auch\" (juga dari Rostock) dan tinggal di Berlin: Leni kommt aus Rostock. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lies die folgende Anzeige!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g002.png]\n\n[pertanyaan]\n\nWas darf man bei dem Theaterstück machen?\nKlick auf die richtige Antwort!",
+   "options": {
+    "choices": [
+     "Spaß garantieren",
+     "Die Eintrittkarte kaufen",
+     "Den König besiegen",
+     "Sich auf die Schüler freuen",
+     "Getränke und Scnacks kaufen"
+    ]
+   },
+   "correct_answer": "Getränke und Scnacks kaufen",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Poster: Snacks und Getränke werden in der Schule auch verkauft (E). Tiket gratis, jadi B salah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lies den folgenden Text.\n\nMeine Großeltern heißen August und Sigrid. Sie wohnen in einem kleinen Dorf in Nordrhein-Westfalen, nicht weit von Düsseldorf. Mein Opa ist 78 Jahre alt. Er ist Rentner, aber er arbeitet gern im Garten. Er pflanzt gern Gemüse. Meine Oma ist 70 Jahre alt. Sie ist auch Rentnerin. Sie backt leckeren Kuchen sehr gern, besonders vor Weihnachten. Mein Opa und meine Oma gehen oft am Wochenende spazieren.\n\nIm Sommer besuchen wir unsere Großeltern und grillen zusammen im Garten. Auch spielen wir zusammen Karten oder ein Brettspiel. Unser Opa ist Profi-Spieler. Er gewinnt oft das Spiel. Wir lieben unsere Großeltern und vermissen sie immer.\n\n[pertanyaan]\n\nWas macht die Familie zusammen?\nKlick auf die richtige Antwort!",
+   "options": {
+    "choices": [
+     "Gemüse pflanzen",
+     "Im Garten arbeiten",
+     "Karten spielen",
+     "Kuchen backen",
+     "spazieren gehen"
+    ]
+   },
+   "correct_answer": "Karten spielen",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bersama keluarga: grillen dan Karten spielen (Karten spielen). Pilihan lain dilakukan kakek atau nenek. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Jimmy. S_Unsere Schul-AGs\n\nLies den folgenden Text!\n\nUnsere Schul-AGs\n\nAn unserer Schule gibt es viele interessante Arbeitsgemeinschaften (AGs). Die Theater-AG trifft sich jeden Dienstag und Donnerstag. Schüler*innen,die gern Sport machen, können die Fußball-AG oder die Volleyball-AG besuchen. Für Musikfans gibt es eine Band-AG, die sich einmal pro Woche trifft. Die Teilnahme an den AGs ist nicht notwendig aber viele Schüler*innen machen gern mit.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g003.png]\n\n[pertanyaan]\n\nWelche AG trifft sich zweimal pro Woche?\nKlick auf die richtige Antwort!",
+   "options": {
+    "choices": [
+     "Die Fußball-AG",
+     "Die Volleyball-AG",
+     "Die Theater-AG",
+     "Die Band-AG",
+     "Die Musik-AG"
+    ]
+   },
+   "correct_answer": "Die Theater-AG",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Die Theater-AG trifft sich jeden Dienstag und Donnerstag (dua kali seminggu). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lies das folgende Menü und den Dialog!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g004.png]\n\n[pertanyaan]\n\nWelche Speise kostet 1,90 €?\nKlick auf die richtige Antwort!",
+   "options": {
+    "choices": [
+     "Currywurst",
+     "Frikadelle",
+     "Hamburger",
+     "Pommes",
+     "Schinkenbrot"
+    ]
+   },
+   "correct_answer": "Schinkenbrot",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Menu: Schinkenbrot 1,90 € (Wurstbrot juga 1,90 € tetapi tidak ada di pilihan). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Gerdas Freizeitaktivitäten am Sonntag.\n\nLies den Freizeitplan von Gerda!\nDie Freizeitaktivitäten von Gerda am Sonntag.\n\n07:45 Uhr – aufstehen\n09:30 Uhr – mit Mama frühstücken\n10:00 Uhr – das Zimmer aufräumen\n11:30 Uhr – Mittagessen\n14:00 Uhr – in die Stadt gehen\n17:15 Uhr – Mama beim Kochen helfen\n18:00 Uhr – Hausaufgaben machen\n20:00 Uhr – für den Test morgen lernen\n21:00 Uhr – ins Bett gehen\n\n[pertanyaan]\n\nIst das richtig oder falsch?\nKlick auf Richtig oder Falsch!",
+   "options": {
+    "statements": [
+     "Gerda steht um Viertel vor sieben auf.",
+     "Am Vormittag muss Gerda ihr Zimmer putzen.",
+     "Vor dem Schlafen muss Gerda noch lernen."
+    ],
+    "answer_labels": [
+     "Richtig",
+     "Falsch"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "07.45 adalah Viertel vor acht, bukan vor sieben: Falsch. 10.00 Zimmer aufräumen (Vormittag): Richtig. 20.00 lernen, 21.00 ins Bett: Richtig. (Pernyataan benar/salah diambil ulang dari situs karena tidak terbawa ekstraksi pertama.) [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Der Musikkurs \"Doremi\"\n\nLies die folgende Anzeige!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g005.png]\n\n[pertanyaan]\n\nWann beginnen die neuen Kurse?\nKlick auf die richtige Antwort!",
+   "options": {
+    "choices": [
+     "Ab August 2025",
+     "Ab sofort",
+     "Am 10. Juni 2025",
+     "Am 15. Juni 2025",
+     "Jeden Montag"
+    ]
+   },
+   "correct_answer": "Am 15. Juni 2025",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Iklan: Neue Kurse ab 15. Juni 2025. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dienstag in der Schule\n\nLies den folgenden Text!\n\nDienstag in der Schule\nHallo, ich bin Saskia. Am Dienstag habe ich fünf Stunden in der Schule. Der Tag beginnt um sieben Uhr. Meine erste Stunde ist Chemie. Chemie finde ich schwer. Danach habe ich Englisch. Die Lehrerin ist sehr nett, aber die Grammatik ist manchmal schwer.\nIn der dritten Stunde habe ich Biologie. Ich lerne über Pflanzen und Blumen. Das ist interessant.\nNach der Pause haben wir Deutsch. Das ist mein Lieblingsfach! Ich mag die Sprache und wir machen oft Spiele oder Dialoge. Unser Lehrer ist lustig und erklärt alles gut. Die letzte Stunde ist Sport. Ich spiele gern Badminton oder machen Gymnastik.\n\n[pertanyaan]\n\nWer erklärt gut?\nKlick auf die richtige Antwort!",
+   "options": {
+    "choices": [
+     "Biologielehrer",
+     "Deutschlehrer",
+     "Chemielehrer",
+     "Sportlehrer",
+     "Englischlehrer"
+    ]
+   },
+   "correct_answer": "Deutschlehrer",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Unser Lehrer (Deutsch) ist lustig und erklärt alles gut: guru Bahasa Jerman. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Der Musikkurs \"Doremi\"\n\nLies die folgende Anzeige!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g005.png]\n\n[pertanyaan]\n\n\"Für Anfänger und Fortgeschrittene gut geeignet\". Was bedeutet das?\nKlicke auf die richtige Antwort!",
+   "options": {
+    "choices": [
+     "Anfänger und Erwachsene können an dem Kurs teilnehmen.",
+     "Anfänger und Fortgeschrittene können an dem Kurs teilnehmen.",
+     "Jugendliche und Erwachsene können an dem Kurs teilnehmen.",
+     "Kinder und Fortgeschrittene können an dem Kurs teilnehmen.",
+     "Kinder und Jugendliche können an dem Kurs teilnehmen."
+    ]
+   },
+   "correct_answer": "Anfänger und Fortgeschrittene können an dem Kurs teilnehmen.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Für Anfänger und Fortgeschrittene gut geeignet = pemula dan yang sudah mahir dapat ikut. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Jimmy. S_Unsere Schul-AGs\n\nLies den folgenden Text!\n\nUnsere Schul-AGs\n\nAn unserer Schule gibt es viele interessante Arbeitsgemeinschaften (AGs). Die Theater-AG trifft sich jeden Dienstag und Donnerstag. Schüler*innen,die gern Sport machen, können die Fußball-AG oder die Volleyball-AG besuchen. Für Musikfans gibt es eine Band-AG, die sich einmal pro Woche trifft. Die Teilnahme an den AGs ist nicht notwendig aber viele Schüler*innen machen gern mit.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g003.png]\n\n[pertanyaan]\n\nDie Teilnahme an den AGs ist ___, aber viele Schüler*innen machen gern mit.\nErgänz den Satz! Klick auf die richtige Antwort!",
+   "options": {
+    "choices": [
+     "notwendig",
+     "freiwillig",
+     "kostenlos",
+     "anstrengend",
+     "schwierig"
+    ]
+   },
+   "correct_answer": "freiwillig",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Die Teilnahme ist nicht notwendig = freiwillig (sukarela). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Lies den folgenden Dialog!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g008.png]\n\nWas muss Jonas in der Metzgerei kaufen?\n\n[pertanyaan]\n\nKlick auf richtig oder falsch!",
+   "options": {
+    "statements": [
+     "Fleisch und Wurst",
+     "Torte und Kuchen.",
+     "Obst und Gemüse"
+    ],
+    "answer_labels": [
+     "Richtig",
+     "Falsch"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Metzgerei = toko daging: Fleisch und Wurst Richtig; Torte und Kuchen Falsch; Obst und Gemüse Falsch. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Gerdas Freizeitaktivitäten am Sonntag.\n\nLies den Freizeitplan von Gerda!\nDie Freizeitaktivitäten von Gerda am Sonntag.\n\n07:45 Uhr – aufstehen\n09:30 Uhr – mit Mama frühstücken\n10:00 Uhr – das Zimmer aufräumen\n11:30 Uhr – Mittagessen\n14:00 Uhr – in die Stadt gehen\n17:15 Uhr – Mama beim Kochen helfen\n18:00 Uhr – Hausaufgaben machen\n20:00 Uhr – für den Test morgen lernen\n21:00 Uhr – ins Bett gehen\n\n[pertanyaan]\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlick auf zwei Antworten!",
+   "options": {
+    "choices": [
+     "Gerda isst eine halbe Stunde zum Frühstück.",
+     "Gerda hat keine Zeit, der Mutter zu helfen.",
+     "Gerda geht ins Bett vor dem Lernen.",
+     "Vor dem Schlafen lernt Gerda für den Test."
+    ]
+   },
+   "correct_answer": [
+    "Gerda isst eine halbe Stunde zum Frühstück.",
+    "Vor dem Schlafen lernt Gerda für den Test."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "09.30 sarapan sampai 10.00 = setengah jam (A); sebelum tidur (21.00) Gerda belajar (20.00) (D). Ia menolong ibu memasak jam 17.15 (B salah); tidur setelah belajar (C salah). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Lies den folgende Text!\n\nBetreff (Subjekt): Endlich Sonne und Strand!\nVon: emilio.meier@email.de\nAn: levi.schule@email.de\nHallo Tom,\nhurra…endlich Ferien! Ich bin mit meiner Cousine in Spanien– wir wohnen bei unserer Tante am Strand. Das Wetter ist so perfekt: jeden Tag Sonne, kein Regen! Morgens gehen wir oft an den Strand, laufen den Strand entlang oder nehmen wir ein Sonnenbad. Abends grillen wir Fisch oder spielen Karten. Gestern haben wir Meeresfrüchte gegessen. Das schmeckt total lecker. Dieser Ort ist wie ein Paradies, ganz unvergesslich.\n\nLeider sind nächste Woche die Schulferien zu Ende. So schnell vergeht ja die Zeit.\n\nViele Grüße\n\nEmilio\n\n[pertanyaan]\n\nIst das richtig oder falsch?\nKlick auf Richtig oder Falsch!",
+   "options": {
+    "statements": [
+     "Emilio ist gelangweilt in den Schulferien.",
+     "In den Ferien übernachtet Emilo bei Verwandten.",
+     "Emilio ist traurig, weil die Schule bald beginnt."
+    ],
+    "answer_labels": [
+     "Richtig",
+     "Falsch"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Emilio senang (tidak bosan): Falsch. Menginap di rumah bibi (kerabat): Richtig. Ada kata \"Leider\" saat liburan hampir berakhir (sedih): Richtig. PERIKSA: pernyataan 3 bergantung penafsiran \"Leider\". (Pernyataan diambil ulang dari situs.) [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Dienstag in der Schule\n\nLies den folgenden Text!\n\nDienstag in der Schule\n\nHallo, ich bin Saskia. Am Dienstag habe ich fünf Stunden in der Schule. Der Tag beginnt um sieben Uhr. Meine erste Stunde ist Chemie. Chemie finde ich schwer. Danach habe ich Englisch. Die Lehrerin ist sehr nett, aber die Grammatik ist manchmal schwer.\nIn der dritten Stunde habe ich Biologie. Ich lerne über Pflanzen und Blumen. Das ist interessant.\nNach der Pause haben wir Deutsch. Das ist mein Lieblingsfach! Ich mag die Sprache und wir machen oft Spiele oder Dialoge. Unser Lehrer ist lustig und erklärt alles gut. Die letzte Stunde ist Sport. Ich spiele gern Badminton oder machen Gymnastik.\n\n[pertanyaan]\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlick die richtigen Antworten!",
+   "options": {
+    "choices": [
+     "Zu Beginn ist Grammatikunterricht.",
+     "Die zweite Stunde ist Englisch.",
+     "Am Dienstag endet der Unterricht mit Sport.",
+     "Nach der Pause spielen die Schüler."
+    ]
+   },
+   "correct_answer": [
+    "Die zweite Stunde ist Englisch.",
+    "Am Dienstag endet der Unterricht mit Sport."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jam kedua Inggris (Danach habe ich Englisch) (B) dan pelajaran terakhir olahraga (C). Pelajaran pertama Kimia (A salah); setelah istirahat pelajaran Jerman (D kurang tepat). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Lies den folgenden Stammbaum!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g009.png]\n\n[pertanyaan]\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlicke auf die richtigen Antworten!",
+   "options": {
+    "choices": [
+     "Benno und Heidi sind Geschwister.",
+     "Brigitta und Frederich sind die zweite Generation.",
+     "Die Familie besteht aus zwei Generationen.",
+     "Die Familie ist eine Patchworkfamilie."
+    ]
+   },
+   "correct_answer": [
+    "Benno und Heidi sind Geschwister.",
+    "Brigitta und Frederich sind die zweite Generation."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Silsilah: Benno, Lea, Heidi anak Max dan Brigitta (Benno-Heidi bersaudara) (A); Brigitta dan Frederich generasi kedua (B). Ada tiga generasi (C salah); bukan keluarga campuran (D salah). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Jimmy. S_Unsere Schul-AGs\n\nLies den folgenden Text!\n\nUnsere Schul-AGs\n\nAn unserer Schule gibt es viele interessante Arbeitsgemeinschaften (AGs). Die Theater-AG trifft sich jeden Dienstag und Donnerstag. Schüler*innen,die gern Sport machen, können die Fußball-AG oder die Volleyball-AG besuchen. Für Musikfans gibt es eine Band-AG, die sich einmal pro Woche trifft. Die Teilnahme an den AGs ist nicht notwendig aber viele Schüler*innen machen gern mit.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g003.png]\n\n[pertanyaan]\n\nWelche Aussage passt zu dem Text?\nKlick auf die richtige Antwort!",
+   "options": {
+    "choices": [
+     "Die Theater-AG trifft sich einmal pro Woche.",
+     "Die Band-AG trifft sich jeden Dienstag.",
+     "Die Schul-AGs sind nur für Jugendlicher.",
+     "Fußball- oder Volleyball-AG ist für Sportfans.",
+     "Die Schüler*innen müssen mitmachen."
+    ]
+   },
+   "correct_answer": "Fußball- oder Volleyball-AG ist für Sportfans.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Fußball- oder Volleyball-AG: untuk yang suka olahraga (D). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Lies die folgende Statistik!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g011.png]\n\n[pertanyaan]\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlick auf die richtigen Antworten!",
+   "options": {
+    "choices": [
+     "Die Deutschen konsumieren täglich Fleisch und Getreideprodukte.",
+     "Viele Deutsche essen nur wenig Gemüse.",
+     "Die Deutschen trinken jeden Tag wenige Wasser.",
+     "Die Deutschen essen jeden Tag nur wenig Obst."
+    ]
+   },
+   "correct_answer": [
+    "Die Deutschen konsumieren täglich Fleisch und Getreideprodukte.",
+    "Die Deutschen essen jeden Tag nur wenig Obst."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Statistik harian: daging 0,24 kg dan produk gandum 0,24 kg (A); buah 0,18 kg paling sedikit (D). PERIKSA: B dan C bergantung tafsir \"sedikit\". [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Lies den folgenden Text!\n\nEin gesunder Körper braucht ausreichend Nährstoffe. Dazu zählen Obst, Gemüse, Vollkornprodukte, Milchprodukte und viel Wasser. Diese Lebensmittel sind reich an Vitaminen, Mineralstoffen und Ballaststoffen. Wer sich gesund ernähren möchte, sollte frische Lebensmittel zubereiten, nur natürliche Zutaten verwenden und Fast Food möglichst vermeiden. Fast Food ist lecker, aber nicht gesund. Es enthält in der Regel viel Fett, Zucker und Salz. Ein regelmäßiger Konsum von Fast Food kann zu Übergewicht, Diabetes oder Herzerkrankungen führen.\n\n[pertanyaan]\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlick auf die richtigen Antworten!",
+   "options": {
+    "choices": [
+     "Bananen, Äpfel, Spinat, Salat haben sehr wenig Vitaminen und Mineralstoffen.",
+     "Früchte, Spinat, Joghurt, Käse und Butter sind gesunde Lebensmittel.",
+     "Hamburger, Pizza und Döner Kebap sind lecker und gesund.",
+     "Wer viel Fast Food isst, hat später probleme mit dem Herz."
+    ]
+   },
+   "correct_answer": [
+    "Früchte, Spinat, Joghurt, Käse und Butter sind gesunde Lebensmittel.",
+    "Wer viel Fast Food isst, hat später probleme mit dem Herz."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Buah, bayam, yoghurt, keju: makanan sehat (B); konsumsi fast food rutin dapat menyebabkan penyakit jantung (D). PERIKSA: mentega tidak disebut sebagai makanan sehat dalam teks. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Lies den folgenden Text!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g012.png]\n\n[pertanyaan]\n\nWer sagt was?\nKlick für jede Aussage und jede Person auf Richtig oder Falsch!",
+   "options": {
+    "statements": [
+     "„Ich frühstücke normalerweise ohne Obst.“ – Laura",
+     "„Ich frühstücke normalerweise ohne Obst.“ – Lena",
+     "„Ich frühstücke normalerweise ohne Obst.“ – Cem",
+     "„Ich esse zum Frühstück eher salzig.“ – Laura",
+     "„Ich esse zum Frühstück eher salzig.“ – Lena",
+     "„Ich esse zum Frühstück eher salzig.“ – Cem",
+     "„Ich nehme oft Cerealien mit Milchprodukten.“ – Laura",
+     "„Ich nehme oft Cerealien mit Milchprodukten.“ – Lena",
+     "„Ich nehme oft Cerealien mit Milchprodukten.“ – Cem"
+    ],
+    "answer_labels": [
+     "Richtig",
+     "Falsch"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Laura: roti, selai, telur, teh (tanpa buah; manis). Lena: yoghurt dengan müsli dan buah. Cem: keju, telur, zaitun, teh (tanpa buah; asin). Pernyataan \"tanpa buah\": Laura dan Cem; \"asin\": Cem; \"sereal dengan produk susu\": Lena. PERIKSA: bentuk asli tabel tiga kolom orang diubah menjadi sembilan pernyataan Richtig/Falsch. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Lies bitte die folgende Grafik!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g013.png]\n\n[pertanyaan]\n\nWie war die Wohnsituation im Jahr 2024? Zwei Antworten sind richtig.\nKlick auf die richtgen Antworten!",
+   "options": {
+    "choices": [
+     "Mehr Leute lebten in der Wohngemeinschaft.",
+     "Mehr Leute mieteten eine Wohnung oder ein Haus.",
+     "Viele Leute hatten ein eigenes Haus im Jahr 2019.",
+     "Seit 2019 haben mehr Leute eine Wohnung."
+    ]
+   },
+   "correct_answer": [
+    "Mehr Leute mieteten eine Wohnung oder ein Haus.",
+    "Seit 2019 haben mehr Leute eine Wohnung."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Grafik/teks: 37,5 juta menyewa, 14,7 juta di WG (B); sejak 2019 lebih banyak orang memiliki tempat tinggal sendiri (D). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Lies den folgenden Text!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g014.png]\n\n[pertanyaan]\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlick auf die richtigen Antworten!",
+   "options": {
+    "choices": [
+     "Die Familie feiert Opa Karls Geburtstag.",
+     "Die Familie macht im Garten eine Geburtstagsparty.",
+     "Die ganze Familie kommt zusammen.",
+     "Oma mag die Geschenke nicht."
+    ]
+   },
+   "correct_answer": [
+    "Die Familie macht im Garten eine Geburtstagsparty.",
+    "Die ganze Familie kommt zusammen."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pesta untuk Oma Karlson di rumah, meja dan kursi di kebun (B); seluruh keluarga datang (C). A salah (nenek berulang tahun); D salah (nenek senang). PERIKSA: B dapat dinilai kurang tegas. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Lies die folgende Anzeige!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g015.png]\n\n[pertanyaan]\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlick auf die richtigen Antworten!",
+   "options": {
+    "choices": [
+     "Jeden Tag produziert der lokale Bauer frisches Brot.",
+     "Einmal pro Monat gibt es Rabatt für die Kunde.",
+     "Es gibt nur Rabatt auf Obst und Brot.",
+     "Jedes Wochenende kauft man billiger ein."
+    ]
+   },
+   "correct_answer": [
+    "Jeden Tag produziert der lokale Bauer frisches Brot.",
+    "Einmal pro Monat gibt es Rabatt für die Kunde."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Iklan: produk segar dan roti dari daerah dijual setiap hari (A); diskon 10% setiap Sabtu pertama (sebulan sekali) (B). PERIKSA: A bergantung tafsir \"produziert\". [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Lies die folgenden Aussagen!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g016.png]\n\n[pertanyaan]\n\nWelche Aussage passt zu dem text?\nKlick auf richtig oder falsch!",
+   "options": {
+    "statements": [
+     "Maja hat einen Garten hinter dem Haus.",
+     "Tom lebt allein in einer kleinen Wohnung.",
+     "Sarah wohnt nicht im Erdgeschoss."
+    ],
+    "answer_labels": [
+     "Richtig",
+     "Falsch"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Maja tidak punya kebun (Falsch); Tom tinggal dengan keluarga di rumah (Falsch); Sarah di lantai dua (bukan lantai dasar) (Richtig). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Lies die folgenden Texte!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g017.png]\n\n[pertanyaan]\n\nWer sagt was?\nKlick auf die richtige Person!",
+   "options": {
+    "statements": [
+     "Die Person war mit jemandem unterwegs.",
+     "Die Person hat neue Kontakte im Urlaub gemacht.",
+     "Die Person hat eine Musikveranstaltung besucht."
+    ],
+    "answer_labels": [
+     "Anna",
+     "Jonas"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Anna datang bersama temannya; ia mendengar konser klasik. Jonas sendirian tetapi berkenalan dengan banyak orang baik. Kolom: benar = Anna, salah = Jonas. PERIKSA: Jonas juga \"Musik gehört\" di luar ruangan. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lies die folgende Grafik!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g018.png]\n\n[pertanyaan]\n\nWorum geht es imText ?\nKlick auf die richtige Antwort!",
+   "options": {
+    "choices": [
+     "Die Berufe in Deutschland",
+     "Die Traumberufe von den Kindern in Deutschland",
+     "Die Berufe für die Jugendliche in Deutschland",
+     "Die Sommerferienjobs in Deutschland",
+     "Die Traumberufe in die ganzen Welt"
+    ]
+   },
+   "correct_answer": "Die Traumberufe von den Kindern in Deutschland",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Diagram: cita-cita anak Jerman usia 6-12 tahun: Traumberufe der Kinder. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g019.png]\n\n[pertanyaan]\n\nWorum geht es im Text?\nKlicke auf die richtige Antwort.",
+   "options": {
+    "choices": [
+     "Die besten Lehrerinnen und Lehrer.",
+     "Warum Schüler bestimmte Fächer mögen.",
+     "Warum Schüler Mathe nicht interessant finden.",
+     "Wie Schüler in der Schule täglich lernen.",
+     "Wie viele Fächer die Schüler lernen müssen."
+    ]
+   },
+   "correct_answer": "Warum Schüler bestimmte Fächer mögen.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Wawancara: tiap siswa menyebut pelajaran favorit dan alasannya: Warum Schüler bestimmte Fächer mögen. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lies das folgende Poster!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g020.png]\n\n[pertanyaan]\n\nWas ist richtig?\nKlick auf die richtige Antwort!",
+   "options": {
+    "choices": [
+     "Die Reise dauert nur zwei Tage.",
+     "Die Reise kostet 400.000 für zwei Personen.",
+     "Bei dieser Reise muss man selbst fotografieren.",
+     "Die Reiseleiter kostet extra.",
+     "Die Reise bietet Discount an."
+    ]
+   },
+   "correct_answer": "Die Reise bietet Discount an.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Poster: Rabatt 20% (E). Harga per orang, 3 hari, dengan pemandu termasuk (A-D salah). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lies die folgende Einladungskarte!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g021.png]\n\n[pertanyaan]\n\nEs fehlt noch: Wir____ uns auf euch.\nErgänz die Einladungskarte! Klick auf das richtige Wort!",
+   "options": {
+    "choices": [
+     "interessieren",
+     "treffen",
+     "beschäftigen",
+     "verabschieden",
+     "freuen"
+    ]
+   },
+   "correct_answer": "freuen",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Wir freuen uns auf euch (kami menantikan kalian). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Der Musikkurs \"Doremi\"\n\nLies die folgende Anzeige!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g005.png]\n\nWie soll die Anzeige aussehen?\nOrdne die folgenden Sätze in die richtige Reihenfolge.\n\n[pertanyaan]\n\nDer Kurs ist gut für Anfänger und Fortgeschrittene.\nIst Musik für dich wichtig?\nDu kannst auch eine freie Kennenlernstunde haben.\nBei uns kannst du einige Musikinstrumente lernen.\nMan kann allein oder in einer Gruppe Kurs machen.",
+   "options": {
+    "choices": [
+     "1 - 2 - 5 - 4 - 3",
+     "1 - 3 - 2 - 4 - 5",
+     "2 - 4 - 1 - 5 - 3",
+     "2 - 4 - 3 - 5 - 1",
+     "4 - 2 - 1 - 3 - 5"
+    ]
+   },
+   "correct_answer": "2 - 4 - 1 - 5 - 3",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan iklan: 2 (pertanyaan pembuka) - 4 (belajar instrumen) - 1 (cocok untuk pemula dan mahir) - 5 (sendiri atau kelompok) - 3 (jam perkenalan gratis). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lies das folgende Interview!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sma-jerman/g023.png]\n\nWas macht Nina Weber in der Freizeit?\nOrdne die folgenden Sätze in die richtige Reihenfolge!\n\n[pertanyaan]\n\nSie schwimmt gerne in ihrer Freizeit\nAber sie macht nicht so viel mit ihrem Handy.\nNina Weber spricht über ihre Freizietaktivitäten.\nSie mag nicht gern chatten.\nSie sieht auch gern Filme.",
+   "options": {
+    "choices": [
+     "3-1-5-2-4",
+     "3-1-4-2-5",
+     "3-2-1-5-4",
+     "3-4-5-2-1",
+     "3-5-1-2-4"
+    ]
+   },
+   "correct_answer": "3-1-5-2-4",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan wawancara: 3 (pembuka) - 1 (berenang) - 5 (juga suka film) - 2 (tapi tidak banyak dengan ponsel) - 4 (tidak suka chatting). PERIKSA: susunan 3-1-5-4-2 tidak ada pada pilihan; A paling runtut. [Kunci buatan Claude; PERIKSA.]"
+  }
+ ]
+}
