@@ -1,0 +1,230 @@
+{
+ "judul": "Try Out TKA Bahasa Indonesia SMP Kelas 9 (Simulasi Paket 2)",
+ "deskripsi": "Try out Bahasa Indonesia untuk kelas 9 SMP: 30 soal contoh dari Simulasi TKA Pusmendik (Paket 2) berupa berita robot, teks prosedur SCOBY dan bioplastik, teks eksposisi belanja bertanggung jawab, brosur, cerpen, puisi, dan cerita (pilihan ganda, pilihan ganda kompleks, dan tabel pernyataan).",
+ "kunci": {
+  "1": [
+   [
+    0,
+    2
+   ],
+   0,
+   "LiDAR = sistem pemindaian laser atau pendeteksi rintangan sekitar."
+  ],
+  "2": [
+   1,
+   0,
+   "Urutan teks: perancangan desain, perakitan komponen, sistem sensor dan pemrograman, uji coba."
+  ],
+  "3": [
+   [
+    true,
+    false,
+    true
+   ],
+   1,
+   "Teks disertai penjelasan istilah dan glosarium; banyak istilah asing sehingga bukan 'familiar'. PERIKSA."
+  ],
+  "4": [
+   [
+    0,
+    1
+   ],
+   0,
+   "Kombucha menguatkan imunitas dan sumber prebiotik."
+  ],
+  "5": [
+   0,
+   0,
+   "Kain kasa menjaga sirkulasi udara."
+  ],
+  "6": [
+   1,
+   1,
+   "Fermentasi memerlukan suhu hangat; tanpa itu SCOBY gagal terbentuk. PERIKSA: pilihan jawaban kurang jelas."
+  ],
+  "7": [
+   1,
+   1,
+   "Uji bertujuan mengetahui pengaruh larutan cuka terhadap biodegradasi bioplastik dibanding plastik konvensional. PERIKSA: pilihan D."
+  ],
+  "8": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Bioplastik lebih cepat terurai dalam cuka; polyethylene (plastik konvensional) justru sulit terurai."
+  ],
+  "9": [
+   [
+    false,
+    true,
+    true
+   ],
+   0,
+   "Warna infografis bukan penilaian bahasa; kalimat perintah sederhana dan rincian waktu menilai bahasa."
+  ],
+  "10": [
+   2,
+   0,
+   "Manfaat ekonomi: menghemat pengeluaran."
+  ],
+  "11": [
+   2,
+   0,
+   "Anak laki-laki membeli sepasang berkualitas sehingga pengeluarannya lebih hemat."
+  ],
+  "12": [
+   [
+    false,
+    true,
+    false
+   ],
+   0,
+   "Anak perempuan sedih karena kaos kaki cepat sobek; anak laki-laki senang menabung."
+  ],
+  "13": [
+   [
+    1,
+    3
+   ],
+   1,
+   "Brosur menginformasikan pengelolaan laut dan mengajak berperan melestarikan. PERIKSA."
+  ],
+  "14": [
+   3,
+   0,
+   "Taman konservasi maritim melindungi warisan budaya, kearifan lokal, dan situs sejarah."
+  ],
+  "15": [
+   [
+    true,
+    false,
+    false
+   ],
+   1,
+   "Peta menegaskan lokasi di Indonesia; tidak menunjukkan satu daerah atau letak spesifik. PERIKSA."
+  ],
+  "16": [
+   [
+    false,
+    true,
+    false
+   ],
+   0,
+   "Hukuman Seno tidak diketahui; tokoh aku tidak pernah bertemu lagi; mengambil ikan terjadi sebelum ditangkap."
+  ],
+  "17": [
+   [
+    0,
+    1,
+    2
+   ],
+   1,
+   "Jika Seno patuh ia tetap ikut Saun Ta'et dan menjadi nelayan di pulau. PERIKSA."
+  ],
+  "18": [
+   1,
+   0,
+   "Keserakahan merusak alam dan persahabatan."
+  ],
+  "19": [
+   [
+    1,
+    2
+   ],
+   0,
+   "Lobi tetap bekerja mengumpulkan nektar."
+  ],
+  "20": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Tawi rajin dan bijak, Lobi malas dan iri; Tawi ramping."
+  ],
+  "21": [
+   [
+    false,
+    true,
+    true
+   ],
+   0,
+   "Hati-hati dekat sarang; menanam bunga membantu lebah."
+  ],
+  "22": [
+   [
+    1,
+    2,
+    3
+   ],
+   0,
+   "Suara kalong, surya berlalu, suara bedug menggambarkan petang."
+  ],
+  "23": [
+   [
+    false,
+    true,
+    false
+   ],
+   1,
+   "Larik itu menggambarkan rindu yang gelisah namun indah. PERIKSA: pernyataan A."
+  ],
+  "24": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Pesan: alam menyimpan kenangan dan manusia merenung lewat suara dan gerak di sekitar."
+  ],
+  "25": [
+   3,
+   0,
+   "Air mata jatuh, gundukan tanah, menanam, emas berkilau."
+  ],
+  "26": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Jika adil: tidak sakit hati, tidak ada emas; menanam adalah kebiasaan nenek."
+  ],
+  "27": [
+   [
+    true,
+    true,
+    true
+   ],
+   1,
+   "Ketiganya sejalan dengan teks. PERIKSA."
+  ],
+  "28": [
+   3,
+   0,
+   "Zainal memahami ketupat boleh dimakan siapa saja."
+  ],
+  "29": [
+   [
+    0,
+    1
+   ],
+   0,
+   "Ketupat makanan khas dan disiapkan menyambut Lebaran."
+  ],
+  "30": [
+   [
+    0,
+    1
+   ],
+   0,
+   "Mereka memegang janur untuk membantu membuat ketupat bersama."
+  ]
+ }
+}
