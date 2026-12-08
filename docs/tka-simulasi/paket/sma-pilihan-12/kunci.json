@@ -1,0 +1,144 @@
+{
+ "judul": "Try Out TKA Ekonomi SMA (Simulasi Paket 1)",
+ "deskripsi": "Try out Ekonomi SMA: soal contoh dari Simulasi TKA Pusmendik (Paket 1) tentang permintaan-penawaran, pendapatan nasional, kebijakan moneter, perdagangan internasional, dan akuntansi dasar.",
+ "kunci": {
+  "1": [
+   [
+    0,
+    2
+   ],
+   0,
+   "Manfaat (lapangan kerja) sekaligus tantangan yang perlu dikelola."
+  ],
+  "2": [
+   4,
+   0,
+   "Permintaan lewat (1.000; 25.000) dan (1.500; 20.000): Qd = -0,1P + 3.500."
+  ],
+  "3": [
+   2,
+   0,
+   "Qd = 800 - 0,2(P-9000); Qs = 1000 + 0,2(P-9000); sama pada P = 8.500, Q = 900."
+  ],
+  "4": [
+   4,
+   0,
+   "Pendapatan per kapita Alengka tertinggi (10,17 juta; 10,54 juta pada 2023)."
+  ],
+  "5": [
+   1,
+   1,
+   "Waduk dan irigasi: ketahanan pangan. PERIKSA: pilihan E (pertanian dan infrastruktur) mirip."
+  ],
+  "6": [
+   1,
+   0,
+   "(8.000-7.800)/7.800 = 2,56%."
+  ],
+  "7": [
+   4,
+   1,
+   "Memperketat pemberian kredit mencegah kredit macet. PERIKSA: pilihan B (transparansi, audit, manajemen risiko) mirip."
+  ],
+  "8": [
+   [
+    0,
+    3,
+    4
+   ],
+   0,
+   "Mesin modern, pengelolaan bahan baku, pengawasan kualitas = manajemen produksi; pemasaran dan harga bukan."
+  ],
+  "9": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Proteksi dan mutu produk rendah menghambat; perdagangan bebas bukan hambatan."
+  ],
+  "10": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Sewa dibayar tunai menukar aset dengan aset (sewa dibayar di muka); tidak menambah kewajiban."
+  ],
+  "11": [
+   [
+    0,
+    1,
+    3
+   ],
+   0,
+   "Pembatasan tarif, edukasi, dan evaluasi berkala; fasilitas baru lambat dan mahal."
+  ],
+  "12": [
+   [
+    false,
+    true,
+    true
+   ],
+   0,
+   "Kenaikan upah bukan solusi pengangguran; investasi dan UMKM menambah lapangan kerja."
+  ],
+  "13": [
+   3,
+   0,
+   "Menaikkan BI Rate = kebijakan moneter."
+  ],
+  "14": [
+   1,
+   0,
+   "Ekspor manufaktur menambah ekspor tanpa mematikan impor."
+  ],
+  "15": [
+   2,
+   0,
+   "120 - 25 - 5 - 10 - 15 = 65 juta."
+  ],
+  "16": [
+   [
+    0,
+    2
+   ],
+   0,
+   "Harga turun, permintaan naik lebih banyak (elastis); penjualan naik."
+  ],
+  "17": [
+   2,
+   0,
+   "Inflasi 2023 = 5,36%; 2024 = 5,93%."
+  ],
+  "18": [
+   [
+    0,
+    2,
+    3
+   ],
+   1,
+   "Inflasi tinggi: kontraksi moneter (BI Rate naik, jual SBN) dan stabilkan rupiah. PERIKSA."
+  ],
+  "19": [
+   [
+    0,
+    2,
+    3
+   ],
+   0,
+   "Lapangan kerja, pemerataan, dan devisa ekspor."
+  ],
+  "20": [
+   [
+    0,
+    2,
+    3
+   ],
+   0,
+   "Modal, beban, dan pendapatan/HPP memengaruhi ekuitas; kredit dan utang tidak."
+  ]
+ }
+}
