@@ -1,0 +1,226 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA Bahasa Jerman SMA (Simulasi Paket 1). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_multi",
+   "prompt": "Teks untuk soal nomor 1 s.d. 3!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/62484_e7444e2b2bb8e4eff4053ea5b7cc9d2a.png]\n\n[pertanyaan]\n\nLies den folgenden Text!\n\nWelche Informationen hast du im Text gefunden? Ordne die folgenden Sätze in die richtige Reihenfolge.\n\nDie Klasse 7d hat Schule an fünf Tagen pro Woche.\n\nDie Klasse fängt um 8.30 mit dem Unterricht an.\n\nUlrike ist um 16.30 wieder zu Hause\n\nUlrike steht täglich um sechs Uhr dreißig auf und danach geht sie zur Schule.\n\nUlrike ist froh, weil sie Sinta eine E-Mail schreibt.\n\nSie geht in eine internationale Schule.",
+   "options": {
+    "choices": [
+     "1 - 2 - 3 - 4 - 5 - 6",
+     "2 - 3 - 4 - 5 - 6 - 1",
+     "3 - 4 - 5 - 6 - 1 - 2",
+     "4 - 5 - 1 - 2 - 3 - 6",
+     "5 - 6 - 1 - 4 - 2 - 3"
+    ]
+   },
+   "correct_answer": [
+    "5 - 6 - 1 - 4 - 2 - 3"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan sesuai email: senang menulis, sekolah internasional, kelas 7d, bangun 6.30, mulai 8.30, di rumah 16.30. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Teks untuk soal nomor 1 s.d. 3!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/64351_e7444e2b2bb8e4eff4053ea5b7cc9d2a.png]\n\n[pertanyaan]\n\nWelche Aussagen sind richtig?\n\nKlick zwei richtigen Antworten!",
+   "options": {
+    "choices": [
+     "Um vier Uhr nachmittags ist Ulrike schon zu Hause.",
+     "Um acht Uhr dreißig beginnt der Unterricht",
+     "Um 12 Uhr ist Ulrike noch in der",
+     "Ulrike hat keine Pause in der"
+    ]
+   },
+   "correct_answer": [
+    "Um acht Uhr dreißig beginnt der Unterricht",
+    "Um 12 Uhr ist Ulrike noch in der"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Unterricht mulai 8.30 dan sampai 12.40 masih di sekolah; 16.00 sekolah baru selesai. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Lies den folgenden Text!\n\nTeks untuk soal nomor 1 s.d. 3!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/13814_e7444e2b2bb8e4eff4053ea5b7cc9d2a.png]\n\n[pertanyaan]\n\nWelche Aussage passt zu dem Text?\n\nKlick auf Richtig (R) oder Falsch (F)!",
+   "options": {
+    "statements": [
+     "Ulrike geht jeden Tag um acht Uhr aus dem Haus.",
+     "Der Unterricht beginnt um neun Uhr.",
+     "Ulrike ist von Montag bis Samstag in der Schule."
+    ],
+    "answer_labels": [
+     "R",
+     "F"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Berangkat 7.15, kelas mulai 8.30, sekolah Senin-Jumat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Hier ist ein Foto von Familie Weber.\n\nHerr und Frau Weber haben zwei .\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/64940_1b9a60ca5555d9e2ae2962d68d1f444b.png]\n\n[pertanyaan]\n\nErgänz den Satz!",
+   "options": {
+    "choices": [
+     "Brüder",
+     "Cousinen",
+     "Geschwister",
+     "Kinder",
+     "Schwestern"
+    ]
+   },
+   "correct_answer": "Kinder",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Herr und Frau Weber haben zwei Kinder (foto: dua anak). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Lies das folgende Formular!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/62057_df382f6faa17b931096b2f682a4f7f54.png]\n\n[pertanyaan]\n\nWelche Aussagen sind richtig? Klick zwei richtigen Antworten!",
+   "options": {
+    "choices": [
+     "Tim ist in Bamberg",
+     "Tims Eltern leben in",
+     "Tim ist im Jahr 2017 geboren",
+     "Tim will in der privaten Grundschule in München"
+    ]
+   },
+   "correct_answer": [
+    "Tim ist in Bamberg",
+    "Tims Eltern leben in"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tim lahir di Bamberg; orang tua tinggal di Sonnefeld; 2017 hanya tahun masuk sekolah. PERIKSA: pilihan terpotong. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Lies den folgenden Dialog!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/79574_f1404fdba636b9dd05d7d1aad41c0f40.png]\n\n[pertanyaan]\n\nWelche Aussagen passen zu den Dialog?\n\nKlick auf Richtig (R) oder Falsch (F)!",
+   "options": {
+    "statements": [
+     "Der Gast bestellt eine Pizza Margherita zum Essen.",
+     "Der Kellner fragt, ob der Gast noch etwas möchte.",
+     "Der Gast möchte noch ein Dessert."
+    ],
+    "answer_labels": [
+     "R",
+     "F"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pizza Margherita; pelayan menawarkan tambahan; tamu menolak. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Lies den folgenden Stundenplan!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/41728_9e2b95eab13b693bd68f28b63fda8f37.png]\n\n[pertanyaan]\n\nIst das Richtig (R) oder Falsch (F)?",
+   "options": {
+    "statements": [
+     "Die Schüler lernen am Dienstag um 10.00 Uhr Englisch.",
+     "Die Schüler lernen am Montag um 12.00 Uhr Geographie.",
+     "Die Schüler lernen am Mittwoch um 10.50 Uhr Werken."
+    ],
+    "answer_labels": [
+     "R",
+     "F"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Selasa 10.00 Deutsch; Senin 12.00 Geo; Rabu 10.50 Werken. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lies den folgenden Text!\n\nLudwig geht jeden Tag um 7 Uhr aus dem Haus. Er fährt mit dem Rad zur Schule. Nach der Schule macht er seine Hausaufgaben und spielt mit seinen Freunden Basketball. Am Abend sieht er oft fern oder liest ein Buch.\n\nWas macht Ludwig den ganzen Tag?\n\n1) Er trifft seine Freunde\n\n2) Er sieht am Abend fern oder liest ein Buch.\n\n3) Ludwig geht morgens zur Schule.\n\n4) Er fährt Fahrrad.\n\n5) Er macht Hausaufgaben.\n\n[pertanyaan]\n\nOrdne die folgenden Sätze in die richtige Reihenfolge.",
+   "options": {
+    "choices": [
+     "1 - 2 - 3 - 4 - 5",
+     "2 - 3 - 4 - 5 - 1",
+     "3 - 4 - 5 - 1 - 2",
+     "4 - 5 - 1 - 2 - 3",
+     "5 - 1 - 2 - 3 - 4"
+    ]
+   },
+   "correct_answer": "3 - 4 - 5 - 1 - 2",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan cerita: sekolah, sepeda, PR, teman, malam. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Lies den folgenden Text!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/34460_b168b6c5550cd8be8bb8e9217c2afa45.png]\n\n[pertanyaan]\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\n\nIm Text geht es um _____.",
+   "options": {
+    "choices": [
+     "Tanzkursgebühr",
+     "Freizeitaktivität",
+     "Disco",
+     "Tanzkurs"
+    ]
+   },
+   "correct_answer": [
+    "Freizeitaktivität",
+    "Tanzkurs"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teks: kursus dansa pemula (Freizeitaktivität, Tanzkurs). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "Lies den folgenden Text!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/43459_054c13ed863316b28e24e52cfe4d8ab0.png] | Fernsehen ist schon seit mehr als 20 Jahren das liebste Hobby der Deutschen. Kein Wunder: Der Mensch ist ja bequem und liebt Unterhaltung. Das Internet ist natürlich ein Konkurrent für das Fernsehen, aber es gibt immer noch viele TV-Fans. Im Durchschnitt guckt jeder mindestens einmal pro Woche fern. (Quelle: https://ndla.no/r/tysk-2/was-machen-die-deutschen-in-ihrer-freizeit/820c2a3eff )\n\n[pertanyaan]\n\nWelche Aussagen sind richtig? Zwei Antworten sind möglich.\n\nDie Deutschen _____.",
+   "options": {
+    "choices": [
+     "sehen am liebsten fern",
+     "fühlen sich beim Fernsehen unangeneh",
+     "spielen lieber mit Internet als fernsehen",
+     "sehen nicht täglich fern"
+    ]
+   },
+   "correct_answer": [
+    "sehen am liebsten fern",
+    "sehen nicht täglich fern"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Menonton TV hobi favorit; tidak tiap hari. PERIKSA: teks pilihan terpotong. [Kunci buatan Claude; PERIKSA.]"
+  }
+ ]
+}
