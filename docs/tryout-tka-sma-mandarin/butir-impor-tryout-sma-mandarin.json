@@ -1,0 +1,574 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try out TKA Bahasa Mandarin SMA, 30 contoh soal resmi Pusat Asesmen Pendidikan (daya serap TKA 2025/2026, Bahasa Mandarin SMA/SMK), urutan = urutan halaman daya serap. Kunci buatan Claude, perlu ditinjau guru Bahasa Mandarin.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g001.png@@]",
+   "options": {
+    "choices": [
+     "[gambar: @@g002.png@@]",
+     "[gambar: @@g003.png@@]",
+     "[gambar: @@g004.png@@]",
+     "[gambar: @@g005.png@@]",
+     "[gambar: @@g006.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g003.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kalimat rumpang \"Women de ___ zai xuexiao li\": 书桌 (meja belajar) paling wajar berada di sekolah; 书本, 椅子, 东西 juga bisa. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g007.png@@]\n\n[gambar: @@g008.png@@]",
+   "options": {
+    "choices": [
+     "[gambar: @@g009.png@@]",
+     "[gambar: @@g010.png@@]",
+     "[gambar: @@g011.png@@]",
+     "[gambar: @@g012.png@@]",
+     "[gambar: @@g013.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g010.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar: teman-teman menonton TV bersama: 看电视. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g014.png@@]",
+   "options": {
+    "choices": [
+     "[gambar: @@g015.png@@]",
+     "[gambar: @@g016.png@@]",
+     "[gambar: @@g017.png@@]",
+     "[gambar: @@g018.png@@]",
+     "[gambar: @@g019.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g015.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kakak \"sangat senang\" pergi ke Beijing belajar bahasa Mandarin: 高兴. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g020.png@@]\n\n[gambar: @@g021.png@@]",
+   "options": {
+    "choices": [
+     "[gambar: @@g022.png@@]",
+     "[gambar: @@g023.png@@]",
+     "[gambar: @@g024.png@@]",
+     "[gambar: @@g025.png@@]",
+     "[gambar: @@g026.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g026.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar dokter: anak laki-lakinya juga dokter: 医生. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: @@g027.png@@]\n\n[pertanyaan]\n\nKosakata apa saja yang tepat untuk melengkapi percakapan tersebut?\n\nJawaban yang benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "[gambar: @@g028.png@@]",
+     "[gambar: @@g029.png@@]",
+     "[gambar: @@g030.png@@]",
+     "[gambar: @@g031.png@@]"
+    ]
+   },
+   "correct_answer": [
+    "[gambar: @@g028.png@@]",
+    "[gambar: @@g030.png@@]"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ibu tidak di rumah, dia pergi ke tempat: 饭店 atau 医院. 睡觉 bukan tempat. PERIKSA: 去睡觉 secara tata bahasa juga mungkin. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g032.png@@]\n\n[gambar: @@g033.png@@]",
+   "options": {
+    "choices": [
+     "[gambar: @@g034.png@@]",
+     "[gambar: @@g035.png@@]",
+     "[gambar: @@g036.png@@]",
+     "[gambar: @@g037.png@@]",
+     "[gambar: @@g038.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g034.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar siswi menulis di sekolah: 写汉字. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g039.png@@]\n\n[pertanyaan]\n\nTentukan Hanyu pinyin yang tepat dari Hanzi yang dicetak tebal!",
+   "options": {
+    "choices": [
+     "nà biān",
+     "nǎlǐ",
+     "nàlǐ",
+     "nàr",
+     "nǎr"
+    ]
+   },
+   "correct_answer": "nǎr",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "哪儿 dibaca nǎr. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g040.png@@]\n[gambar: @@g041.png@@]\n\n[gambar: @@g042.png@@]\n[gambar: @@g043.png@@]\n\n[pertanyaan]\n\nJumlah guratan dari Hanzi yang dicetak tebal adalah ....",
+   "options": {
+    "choices": [
+     "[gambar: @@g044.png@@]",
+     "[gambar: @@g045.png@@]",
+     "[gambar: @@g046.png@@]",
+     "[gambar: @@g047.png@@]",
+     "[gambar: @@g048.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g048.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "谢 (dalam 谢谢) berjumlah 12 goresan: shí'èr. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g049.png@@]\n\n[pertanyaan]\n\nTentukan Hanyu pinyin yang tepat dari Hanzi yang dicetak tebal!",
+   "options": {
+    "choices": [
+     "[gambar: @@g050.png@@]",
+     "[gambar: @@g051.png@@]",
+     "[gambar: @@g052.png@@]",
+     "[gambar: @@g053.png@@]",
+     "[gambar: @@g054.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g054.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "今年 dibaca jīnnián. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g055.png@@]",
+   "options": {
+    "choices": [
+     "[gambar: @@g056.png@@]",
+     "[gambar: @@g057.png@@]",
+     "[gambar: @@g058.png@@]",
+     "[gambar: @@g059.png@@]",
+     "[gambar: @@g060.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g058.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar: perempuan menonton televisi (berita): 看电视. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: @@g061.png@@]\n\n[gambar: @@g041.png@@]\n\n[gambar: @@g063.png@@]\n[gambar: @@g064.png@@]\n\n[pertanyaan]\n\nManakah pernyataan yang sesuai berdasarkan isi teks?\nJawaban yang benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "[gambar: @@g065.png@@]",
+     "[gambar: @@g066.png@@]",
+     "[gambar: @@g067.png@@]",
+     "[gambar: @@g068.png@@]"
+    ]
+   },
+   "correct_answer": [
+    "[gambar: @@g065.png@@]",
+    "[gambar: @@g067.png@@]"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teks: hari ini ada pelajaran Mandarin (A); siang makan bersama; sore mengerjakan PR bersama (C). B dan D bertentangan dengan teks. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g069.png@@]\n\n[gambar: @@g070.png@@]\n[gambar: @@g071.png@@]\n\n[gambar: @@g072.png@@]",
+   "options": {
+    "choices": [
+     "[gambar: @@g073.png@@]",
+     "[gambar: @@g074.png@@]",
+     "[gambar: @@g075.png@@]",
+     "[gambar: @@g076.png@@]",
+     "[gambar: @@g077.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g074.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Wang Fang mengatakan \"wǒ shì xuésheng\": dia siswa. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: @@g078.png@@]\n\n[pertanyaan]\n\nSusunlah kosakata tersebut menjadi kalimat padu!\nJawaban yang benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "[gambar: @@g079.png@@]",
+     "[gambar: @@g080.png@@]",
+     "[gambar: @@g081.png@@]",
+     "[gambar: @@g082.png@@]"
+    ]
+   },
+   "correct_answer": [
+    "[gambar: @@g079.png@@]",
+    "[gambar: @@g082.png@@]"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Keterangan waktu sebelum kata kerja: 昨天上午我买了一本书 / 我昨天上午买了一本书. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g083.png@@]\n\n[pertanyaan]\n\nSusunlah kosakata tersebut menjadi kalimat padu!",
+   "options": {
+    "choices": [
+     "[gambar: @@g084.png@@]",
+     "[gambar: @@g085.png@@]",
+     "[gambar: @@g086.png@@]",
+     "[gambar: @@g087.png@@]",
+     "[gambar: @@g088.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g084.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "我们天天在学校说汉语. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: @@g089.png@@]\n\n[gambar: @@g090.png@@]\n\n[pertanyaan]\n\nSusunlah kosakata tersebut menjadi kalimat padu!\nJawaban yang benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "[gambar: @@g091.png@@]",
+     "[gambar: @@g092.png@@]",
+     "[gambar: @@g093.png@@]",
+     "[gambar: @@g094.png@@]"
+    ]
+   },
+   "correct_answer": [
+    "[gambar: @@g092.png@@]",
+    "[gambar: @@g093.png@@]"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Keterangan waktu sebelum kata kerja: 同学们今天下午两点来学校开会 / 今天下午两点同学们来学校开会. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g095.png@@]\n\n[pertanyaan]\n\nSusunlah kosakata tersebut menjadi kalimat padu!",
+   "options": {
+    "choices": [
+     "[gambar: @@g096.png@@]",
+     "[gambar: @@g097.png@@]",
+     "[gambar: @@g098.png@@]",
+     "[gambar: @@g099.png@@]",
+     "[gambar: @@g100.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g100.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "中午玛丽去饭店吃饭. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g101.png@@]\n\n[pertanyaan]\n\nSusunlah kalimat tersebut menjadi paragraf padu!",
+   "options": {
+    "choices": [
+     "(3) – (1) – (2)",
+     "(2) – (3) – (1)",
+     "(1) – (3) – (2)",
+     "(3) – (2) – (1)",
+     "(2) – (1) – (3)"
+    ]
+   },
+   "correct_answer": "(1) – (3) – (2)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan: (1) Mali guru Mandarin, (2) bukan orang Amerika, (3) orang Indonesia. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g102.png@@]\n\n[pertanyaan]\n\nSusunlah kosakata tersebut menjadi kalimat padu!",
+   "options": {
+    "choices": [
+     "[gambar: @@g103.png@@]",
+     "[gambar: @@g104.png@@]",
+     "[gambar: @@g105.png@@]",
+     "[gambar: @@g106.png@@]",
+     "[gambar: @@g107.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g104.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "她要吃一点儿米饭. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "[gambar: @@g108.png@@]\n\n[pertanyaan]\n\nSusunlah kalimat tersebut menjadi paragraf padu!\nKlik pilihan Benar atau Salah pada setiap pernyataan!",
+   "options": {
+    "statements": [
+     "(1) – (2) – (3)",
+     "(2) – (1) – (3)",
+     "(3) – (1) – (2)"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Paragraf runtut: (3) Mali belajar Mandarin, (1) bahasa Mandarinnya bagus, (2) suka bicara dengan orang Tiongkok. Urutan lain dimulai dengan 她 tanpa acuan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g109.png@@]\n\n[pertanyaan]\n\nSusunlah kalimat tersebut menjadi paragraf padu!",
+   "options": {
+    "choices": [
+     "(1) – (3) – (2)",
+     "(3) – (1) – (2)",
+     "(3) – (2) – (1)",
+     "(2) – (1) – (3)",
+     "(2) – (3) – (1)"
+    ]
+   },
+   "correct_answer": "(2) – (3) – (1)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan: (2) ibu Mali dokter, (3) pagi pukul enam berangkat kerja, (1) malam pukul sepuluh pulang. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g110.png@@]",
+   "options": {
+    "choices": [
+     "[gambar: @@g111.png@@]",
+     "[gambar: @@g112.png@@]",
+     "[gambar: @@g113.png@@]",
+     "[gambar: @@g114.png@@]",
+     "[gambar: @@g115.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g115.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Mereka berangkat sekolah pukul 6.30 setelah bangun: 六点半起床. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: @@g116.png@@]\n\n[gambar: @@g117.png@@]\n\n[pertanyaan]\n\nApa yang dapat disimpulkan dari percakapan tersebut?\nJawaban yang benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "[gambar: @@g118.png@@]",
+     "[gambar: @@g119.png@@]",
+     "[gambar: @@g120.png@@]",
+     "[gambar: @@g121.png@@]"
+    ]
+   },
+   "correct_answer": [
+    "[gambar: @@g118.png@@]",
+    "[gambar: @@g119.png@@]"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Guru sudah datang (A); Wang Fang di kelas A (B). Wang Fang duduk di belakang Li Na (C salah); mereka mulai belajar (D salah). PERIKSA: A bersifat tersirat. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g122.png@@]\n\n[gambar: @@g123.png@@]",
+   "options": {
+    "choices": [
+     "[gambar: @@g124.png@@]",
+     "[gambar: @@g125.png@@]",
+     "[gambar: @@g126.png@@]",
+     "[gambar: @@g127.png@@]",
+     "[gambar: @@g128.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g125.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar: empat siswa belajar bersama buku Mandarin: 学习. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: @@g129.png@@]\n\n[pertanyaan]\n\nManakah pernyataan yang tepat berdasarkan isi percakapan tersebut?\nJawaban yang benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "[gambar: @@g130.png@@]",
+     "[gambar: @@g131.png@@]",
+     "[gambar: @@g132.png@@]",
+     "[gambar: @@g133.png@@]"
+    ]
+   },
+   "correct_answer": [
+    "[gambar: @@g130.png@@]",
+    "[gambar: @@g133.png@@]"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Mali siswa (belajar di sekolah) (A); David dokter (bekerja di rumah sakit) (D). PERIKSA: A dan D bersifat tersirat. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g134.png@@]\n\n[gambar: @@g135.png@@]",
+   "options": {
+    "choices": [
+     "[gambar: @@g136.png@@]",
+     "[gambar: @@g137.png@@]",
+     "[gambar: @@g138.png@@]",
+     "[gambar: @@g139.png@@]",
+     "[gambar: @@g140.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g138.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hari hujan, cuaca tidak bagus, mereka di rumah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: @@g141.png@@]\n\n[gambar: @@g142.png@@]\n\n[pertanyaan]\n\nApa yang dapat disimpulkan dari teks tersebut?\nJawaban yang benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "[gambar: @@g143.png@@]",
+     "[gambar: @@g144.png@@]",
+     "[gambar: @@g145.png@@]",
+     "[gambar: @@g146.png@@]"
+    ]
+   },
+   "correct_answer": [
+    "[gambar: @@g143.png@@]",
+    "[gambar: @@g146.png@@]"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ayah bekerja di rumah sakit, kemungkinan dokter (A); ibu bisa memasak (D). PERIKSA: A bersifat tersirat. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: @@g147.png@@]\n\n[pertanyaan]\n\nManakah pernyataan yang sesuai berdasarkan isi dialog tersebut?\nJawaban yang benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "[gambar: @@g148.png@@]",
+     "[gambar: @@g149.png@@]",
+     "[gambar: @@g150.png@@]",
+     "[gambar: @@g151.png@@]"
+    ]
+   },
+   "correct_answer": [
+    "[gambar: @@g148.png@@]",
+    "[gambar: @@g149.png@@]"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Xie Peng naik taksi ke sekolah (A); pelajaran Mandarin pukul 7 pagi (B). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g152.png@@]",
+   "options": {
+    "choices": [
+     "[gambar: @@g153.png@@]",
+     "[gambar: @@g154.png@@]",
+     "[gambar: @@g155.png@@]",
+     "[gambar: @@g156.png@@]",
+     "[gambar: @@g157.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g156.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ibu makan buah, ayah makan nasi: hari ini ibu tidak makan nasi. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: @@g158.png@@]\n\n[gambar: @@g159.png@@]",
+   "options": {
+    "choices": [
+     "[gambar: @@g160.png@@]",
+     "[gambar: @@g161.png@@]",
+     "[gambar: @@g162.png@@]",
+     "[gambar: @@g163.png@@]",
+     "[gambar: @@g164.png@@]"
+    ]
+   },
+   "correct_answer": "[gambar: @@g163.png@@]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Nenek, ayah, ibu, dua kakak laki-laki, adik perempuan, dan Mali = 7 orang. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "[gambar: @@g165.png@@]\n\n[pertanyaan]\n\nApa yang dapat disimpulkan dari teks tersebut?\nJawaban yang benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "[gambar: @@g166.png@@]",
+     "[gambar: @@g167.png@@]",
+     "[gambar: @@g168.png@@]",
+     "[gambar: @@g169.png@@]"
+    ]
+   },
+   "correct_answer": [
+    "[gambar: @@g166.png@@]",
+    "[gambar: @@g169.png@@]"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Putrinya tidak ke sekolah pada hari Minggu, jadi siswa (A); putrinya bilang masakan Tiongkok enak (D). PERIKSA: A tersirat. [Kunci buatan Claude; PERIKSA.]"
+  }
+ ]
+}

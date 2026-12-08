@@ -1,0 +1,246 @@
+{
+ "catatan": "Kunci dikerjakan Claude; situs tidak menampilkan kunci.",
+ "kunci": {
+  "1": {
+   "indikator": 1,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g003.png@@]",
+   "alasan": "Kalimat rumpang \"Women de ___ zai xuexiao li\": 书桌 (meja belajar) paling wajar berada di sekolah; 书本, 椅子, 东西 juga bisa. PERIKSA.",
+   "periksa": true
+  },
+  "2": {
+   "indikator": 2,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g010.png@@]",
+   "alasan": "Gambar: teman-teman menonton TV bersama: 看电视.",
+   "periksa": false
+  },
+  "3": {
+   "indikator": 3,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g015.png@@]",
+   "alasan": "Kakak \"sangat senang\" pergi ke Beijing belajar bahasa Mandarin: 高兴.",
+   "periksa": false
+  },
+  "4": {
+   "indikator": 5,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g026.png@@]",
+   "alasan": "Gambar dokter: anak laki-lakinya juga dokter: 医生.",
+   "periksa": false
+  },
+  "5": {
+   "indikator": 8,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "[gambar: @@g028.png@@]",
+    "[gambar: @@g030.png@@]"
+   ],
+   "alasan": "Ibu tidak di rumah, dia pergi ke tempat: 饭店 atau 医院. 睡觉 bukan tempat. PERIKSA: 去睡觉 secara tata bahasa juga mungkin.",
+   "periksa": true
+  },
+  "6": {
+   "indikator": 10,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g034.png@@]",
+   "alasan": "Gambar siswi menulis di sekolah: 写汉字.",
+   "periksa": false
+  },
+  "7": {
+   "indikator": 4,
+   "jenis": "mcq_single",
+   "jawaban": "nǎr",
+   "alasan": "哪儿 dibaca nǎr.",
+   "periksa": false
+  },
+  "8": {
+   "indikator": 7,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g048.png@@]",
+   "alasan": "谢 (dalam 谢谢) berjumlah 12 goresan: shí'èr.",
+   "periksa": false
+  },
+  "9": {
+   "indikator": 9,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g054.png@@]",
+   "alasan": "今年 dibaca jīnnián.",
+   "periksa": false
+  },
+  "10": {
+   "indikator": 11,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g058.png@@]",
+   "alasan": "Gambar: perempuan menonton televisi (berita): 看电视.",
+   "periksa": false
+  },
+  "11": {
+   "indikator": 6,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "[gambar: @@g065.png@@]",
+    "[gambar: @@g067.png@@]"
+   ],
+   "alasan": "Teks: hari ini ada pelajaran Mandarin (A); siang makan bersama; sore mengerjakan PR bersama (C). B dan D bertentangan dengan teks.",
+   "periksa": false
+  },
+  "12": {
+   "indikator": 21,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g074.png@@]",
+   "alasan": "Wang Fang mengatakan \"wǒ shì xuésheng\": dia siswa.",
+   "periksa": false
+  },
+  "13": {
+   "indikator": 12,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "[gambar: @@g079.png@@]",
+    "[gambar: @@g082.png@@]"
+   ],
+   "alasan": "Keterangan waktu sebelum kata kerja: 昨天上午我买了一本书 / 我昨天上午买了一本书.",
+   "periksa": false
+  },
+  "14": {
+   "indikator": 13,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g084.png@@]",
+   "alasan": "我们天天在学校说汉语.",
+   "periksa": false
+  },
+  "15": {
+   "indikator": 17,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "[gambar: @@g092.png@@]",
+    "[gambar: @@g093.png@@]"
+   ],
+   "alasan": "Keterangan waktu sebelum kata kerja: 同学们今天下午两点来学校开会 / 今天下午两点同学们来学校开会.",
+   "periksa": false
+  },
+  "16": {
+   "indikator": 18,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g100.png@@]",
+   "alasan": "中午玛丽去饭店吃饭.",
+   "periksa": false
+  },
+  "17": {
+   "indikator": 14,
+   "jenis": "mcq_single",
+   "jawaban": "(1) – (3) – (2)",
+   "alasan": "Urutan: (1) Mali guru Mandarin, (2) bukan orang Amerika, (3) orang Indonesia.",
+   "periksa": false
+  },
+  "18": {
+   "indikator": 15,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g104.png@@]",
+   "alasan": "她要吃一点儿米饭.",
+   "periksa": false
+  },
+  "19": {
+   "indikator": 16,
+   "jenis": "statement_grid",
+   "jawaban": [
+    "Salah",
+    "Salah",
+    "Benar"
+   ],
+   "alasan": "Paragraf runtut: (3) Mali belajar Mandarin, (1) bahasa Mandarinnya bagus, (2) suka bicara dengan orang Tiongkok. Urutan lain dimulai dengan 她 tanpa acuan.",
+   "periksa": false
+  },
+  "20": {
+   "indikator": 19,
+   "jenis": "mcq_single",
+   "jawaban": "(2) – (3) – (1)",
+   "alasan": "Urutan: (2) ibu Mali dokter, (3) pagi pukul enam berangkat kerja, (1) malam pukul sepuluh pulang.",
+   "periksa": false
+  },
+  "21": {
+   "indikator": 20,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g115.png@@]",
+   "alasan": "Mereka berangkat sekolah pukul 6.30 setelah bangun: 六点半起床.",
+   "periksa": false
+  },
+  "22": {
+   "indikator": 22,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "[gambar: @@g118.png@@]",
+    "[gambar: @@g119.png@@]"
+   ],
+   "alasan": "Guru sudah datang (A); Wang Fang di kelas A (B). Wang Fang duduk di belakang Li Na (C salah); mereka mulai belajar (D salah). PERIKSA: A bersifat tersirat.",
+   "periksa": true
+  },
+  "23": {
+   "indikator": 23,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g125.png@@]",
+   "alasan": "Gambar: empat siswa belajar bersama buku Mandarin: 学习.",
+   "periksa": false
+  },
+  "24": {
+   "indikator": 24,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "[gambar: @@g130.png@@]",
+    "[gambar: @@g133.png@@]"
+   ],
+   "alasan": "Mali siswa (belajar di sekolah) (A); David dokter (bekerja di rumah sakit) (D). PERIKSA: A dan D bersifat tersirat.",
+   "periksa": true
+  },
+  "25": {
+   "indikator": 25,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g138.png@@]",
+   "alasan": "Hari hujan, cuaca tidak bagus, mereka di rumah.",
+   "periksa": false
+  },
+  "26": {
+   "indikator": 26,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "[gambar: @@g143.png@@]",
+    "[gambar: @@g146.png@@]"
+   ],
+   "alasan": "Ayah bekerja di rumah sakit, kemungkinan dokter (A); ibu bisa memasak (D). PERIKSA: A bersifat tersirat.",
+   "periksa": true
+  },
+  "27": {
+   "indikator": 27,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "[gambar: @@g148.png@@]",
+    "[gambar: @@g149.png@@]"
+   ],
+   "alasan": "Xie Peng naik taksi ke sekolah (A); pelajaran Mandarin pukul 7 pagi (B).",
+   "periksa": false
+  },
+  "28": {
+   "indikator": 28,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g156.png@@]",
+   "alasan": "Ibu makan buah, ayah makan nasi: hari ini ibu tidak makan nasi. PERIKSA.",
+   "periksa": true
+  },
+  "29": {
+   "indikator": 29,
+   "jenis": "mcq_single",
+   "jawaban": "[gambar: @@g163.png@@]",
+   "alasan": "Nenek, ayah, ibu, dua kakak laki-laki, adik perempuan, dan Mali = 7 orang.",
+   "periksa": false
+  },
+  "30": {
+   "indikator": 30,
+   "jenis": "mcq_multi",
+   "jawaban": [
+    "[gambar: @@g166.png@@]",
+    "[gambar: @@g169.png@@]"
+   ],
+   "alasan": "Putrinya tidak ke sekolah pada hari Minggu, jadi siswa (A); putrinya bilang masakan Tiongkok enak (D). PERIKSA: A tersirat.",
+   "periksa": true
+  }
+ }
+}
