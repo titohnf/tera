@@ -6,7 +6,7 @@ import type { MateriTopik } from '@/lib/belajar/sematan'
 import { adalahVideo } from '@/lib/belajar/sematan'
 import BilahJawaban, { KeteranganJawaban } from './BilahJawaban'
 import { persenDari } from '@/lib/belajar/penilaian'
-import { muatPaket, muatTopik, mulaiPaket } from '@/app/belajar/actions'
+import { catatCoba, muatPaket, muatTopik, mulaiPaket } from '@/app/belajar/actions'
 import { ALL_GRADES } from '@/lib/curriculum-config'
 import IkonMapel from './IkonMapel'
 import { useJudulKepala, useTombolKembali } from './Kepala'
@@ -291,7 +291,7 @@ function TabTopik({
       <div className={tab === 'paket' || jumlahMateri === 0 ? '' : 'hidden'}>{paket}</div>
       {jumlahMateri > 0 && (
         <div className={tab === 'materi' ? '' : 'hidden'}>
-          <KonteksKeSoal.Provider value={{ keSoal: kerjakanSoal, sibuk, berikutnya }}>{materi}</KonteksKeSoal.Provider>
+          <KonteksKeSoal.Provider value={{ keSoal: kerjakanSoal, sibuk, berikutnya, catat: (k, q, p, b) => { void catatCoba(anak, kunci, k, q, p, b) } }}>{materi}</KonteksKeSoal.Provider>
         </div>
       )}
     </div>

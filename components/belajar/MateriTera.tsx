@@ -20,7 +20,7 @@ import { createContext, useContext, useEffect, useRef, useState, type ReactNode 
  * DIBERSIHKAN sebelum dipasang: skrip, bingkai, formulir, dan atribut `on*`
  * dibuang. Gayanya milik komponen ini (dibatasi pada `.materi-tera`).
  */
-export type TautanTopik = { keSoal: () => void; sibuk?: boolean; berikutnya: { judul: string; buka: () => void } | null }
+export type TautanTopik = { keSoal: () => void; sibuk?: boolean; catat?: (kartu: string, soal: string, pilihan: string, benar: boolean) => void; berikutnya: { judul: string; buka: () => void } | null }
 export const KonteksKeSoal = createContext<TautanTopik | null>(null)
 
 const GAYA = `
@@ -166,6 +166,7 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
   const tautan = useContext(KonteksKeSoal)
   const keSoal = tautan?.keSoal ?? null
   const sibukSoal = tautan?.sibuk ?? false
+  const catat = tautan?.catat ?? null
   const berikutnya = tautan?.berikutnya ?? null
   const [kartu, setKartu] = useState<{ html: string; judul: string; pendek?: boolean }[] | null>(null)
   const [gagal, setGagal] = useState(false)
@@ -292,6 +293,12 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
               if (x.getAttribute('data-benar') === '1') x.classList.add('benar')
             })
             if (!benar) tb.classList.add('salah')
+            // Soal "Coba jawab" dicatat (catatan belajar untuk tutor/keluarga); contoh soal .lx tidak.
+            if (blok.classList.contains('coba') && catat) {
+              const soalTeks = blok.querySelector('.mc-tanya')?.textContent ?? ''
+              const pilihanTeks = tb.querySelector('span')?.textContent ?? ''
+              catat((kartu[i]?.judul ?? '').replace(/^Coba: /, ''), soalTeks, pilihanTeks, benar)
+            }
             const u = blok.querySelector('.mc-umpan')
             if (u) {
               const kunci = blok.querySelector('button.opsi.benar span')?.textContent ?? ''

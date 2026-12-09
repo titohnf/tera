@@ -425,3 +425,33 @@ export async function catatNudge(
   })
   if (error) console.error('[belajar] gagal mencatat nudge:', error)
 }
+
+/**
+ * Mencatat satu jawaban "Coba jawab" di materi Tera (migrasi 275). Catatan belajar, bukan nilai:
+ * tidak memengaruhi penguasaan atau gerbang paket apa pun. Kegagalan ditelan — yang gagal cuma
+ * catatannya, dan siswa yang sudah dapat umpan baliknya tidak boleh melihat galat karenanya.
+ */
+export async function catatCoba(
+  anak: string | undefined,
+  groupId: string,
+  kartu: string,
+  soal: string,
+  pilihan: string,
+  benar: boolean,
+): Promise<void> {
+  try {
+    const { learnerId } = await belajarContext(anak)
+    const supabase = await createClient()
+    const { error } = await supabase.rpc('catat_jawaban_coba', {
+      p_learner_id: learnerId,
+      p_group_id: groupId,
+      p_kartu: kartu,
+      p_soal: soal,
+      p_pilihan: pilihan,
+      p_benar: benar,
+    })
+    if (error) console.error('[belajar] gagal mencatat jawaban coba:', error)
+  } catch (e) {
+    console.error('[belajar] gagal mencatat jawaban coba:', e)
+  }
+}
