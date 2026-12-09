@@ -1,0 +1,3842 @@
+[
+ {
+  "bank": "f5321a03-583f-4905-be60-8846a78e0bb4",
+  "gid": "84540dfe-2f1d-46a5-95e8-32b85d803eea",
+  "topik": "Gerak lokomotor dasar"
+ },
+ {
+  "bank": "cf3b03f6-233e-42ec-bdcd-8d8d126baf50",
+  "gid": "84540dfe-2f1d-46a5-95e8-32b85d803eea",
+  "topik": "Gerak lokomotor dasar"
+ },
+ {
+  "bank": "e7da97c8-70c6-4bd1-9f15-ac3f1b2fc3c6",
+  "gid": "84540dfe-2f1d-46a5-95e8-32b85d803eea",
+  "topik": "Gerak lokomotor dasar"
+ },
+ {
+  "bank": "eb448db8-a8aa-41fb-b7df-0c14063a1d16",
+  "gid": "84540dfe-2f1d-46a5-95e8-32b85d803eea",
+  "topik": "Gerak lokomotor dasar"
+ },
+ {
+  "bank": "c9711139-8615-4afb-a90e-50040be0b08d",
+  "gid": "c805d9f2-9026-4730-84c8-5e8d89978eee",
+  "topik": "Gerak non-lokomotor"
+ },
+ {
+  "bank": "6c329d78-4346-4c9d-9540-2df478590ac5",
+  "gid": "c805d9f2-9026-4730-84c8-5e8d89978eee",
+  "topik": "Gerak non-lokomotor"
+ },
+ {
+  "bank": "5f937f5e-2e04-4477-877a-8d3a4f41661b",
+  "gid": "c805d9f2-9026-4730-84c8-5e8d89978eee",
+  "topik": "Gerak non-lokomotor"
+ },
+ {
+  "bank": "4a036f6d-b4e4-4d5f-bd9e-c0ebb2140016",
+  "gid": "c805d9f2-9026-4730-84c8-5e8d89978eee",
+  "topik": "Gerak non-lokomotor"
+ },
+ {
+  "bank": "1b2c25ab-ed9c-4302-9d6a-5b6399880fdf",
+  "gid": "9971bc56-da6c-4071-822b-d7be81c81c28",
+  "topik": "Kebersihan diri"
+ },
+ {
+  "bank": "2fd6f617-9579-43b7-be98-6cea2ace8d8f",
+  "gid": "9971bc56-da6c-4071-822b-d7be81c81c28",
+  "topik": "Kebersihan diri"
+ },
+ {
+  "bank": "560b7274-a671-45f9-831d-42dc075934e4",
+  "gid": "9971bc56-da6c-4071-822b-d7be81c81c28",
+  "topik": "Kebersihan diri"
+ },
+ {
+  "bank": "6d2cf366-fc74-4b9a-8135-022df658a473",
+  "gid": "9971bc56-da6c-4071-822b-d7be81c81c28",
+  "topik": "Kebersihan diri"
+ },
+ {
+  "bank": "c7f220aa-73e6-43c0-b02e-a3fa4a2e5cb3",
+  "gid": "8d67804c-54f0-40b7-855c-3ac805d6103d",
+  "topik": "Permainan sederhana"
+ },
+ {
+  "bank": "04fd0741-94de-4173-8147-b26ff76a4d4b",
+  "gid": "8d67804c-54f0-40b7-855c-3ac805d6103d",
+  "topik": "Permainan sederhana"
+ },
+ {
+  "bank": "ae1dfcfa-ca50-4aec-8c86-fbd97d9f964b",
+  "gid": "8d67804c-54f0-40b7-855c-3ac805d6103d",
+  "topik": "Permainan sederhana"
+ },
+ {
+  "bank": "dcafd2c5-ed99-45c7-b6a1-4dda8faa336e",
+  "gid": "8d67804c-54f0-40b7-855c-3ac805d6103d",
+  "topik": "Permainan sederhana"
+ },
+ {
+  "bank": "44cb5df3-e1e8-4196-a135-9099b9b87f54",
+  "gid": "0e18f608-444a-45ff-9a05-cd6c98289a47",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "3d9fbe0b-c8f1-4ff9-bead-ed7f2ab6d17c",
+  "gid": "0e18f608-444a-45ff-9a05-cd6c98289a47",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "18a03f4a-2936-44b6-9a25-cfe75e3790e4",
+  "gid": "0e18f608-444a-45ff-9a05-cd6c98289a47",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "32d605ae-ee3a-4734-9118-58644f319f1a",
+  "gid": "0e18f608-444a-45ff-9a05-cd6c98289a47",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "82f84c3c-637b-4b9b-86cf-67be80724c65",
+  "gid": "ae274fab-7a64-4bde-aaaf-24071e94b9ec",
+  "topik": "Gerak manipulatif"
+ },
+ {
+  "bank": "99933e5f-808e-4d67-90d7-c720cfe66755",
+  "gid": "ae274fab-7a64-4bde-aaaf-24071e94b9ec",
+  "topik": "Gerak manipulatif"
+ },
+ {
+  "bank": "c62a6952-e6e2-4db0-9f56-504c325de1a2",
+  "gid": "ae274fab-7a64-4bde-aaaf-24071e94b9ec",
+  "topik": "Gerak manipulatif"
+ },
+ {
+  "bank": "df40e154-4cac-4228-8bad-9bc4a47882ab",
+  "gid": "ae274fab-7a64-4bde-aaaf-24071e94b9ec",
+  "topik": "Gerak manipulatif"
+ },
+ {
+  "bank": "306a1c62-578b-4a24-8175-46b3ca432ca8",
+  "gid": "5c3ba528-175f-484d-b7ca-1936f43677b7",
+  "topik": "Makanan sehat"
+ },
+ {
+  "bank": "76b4af6c-93ab-4e37-ba98-f58f05041ba0",
+  "gid": "5c3ba528-175f-484d-b7ca-1936f43677b7",
+  "topik": "Makanan sehat"
+ },
+ {
+  "bank": "9a37162f-7e5c-4501-a67d-02a53ffc1440",
+  "gid": "5c3ba528-175f-484d-b7ca-1936f43677b7",
+  "topik": "Makanan sehat"
+ },
+ {
+  "bank": "eeaa3284-f31b-44ad-904c-e8566e576217",
+  "gid": "5c3ba528-175f-484d-b7ca-1936f43677b7",
+  "topik": "Makanan sehat"
+ },
+ {
+  "bank": "3b6fc04d-a955-4841-bc24-b0a7c1f35f59",
+  "gid": "67c2b504-5694-42e1-a445-b3c8543fa82e",
+  "topik": "Senam lantai dasar"
+ },
+ {
+  "bank": "0d06b5ce-b141-4124-ad9d-c430397f332e",
+  "gid": "67c2b504-5694-42e1-a445-b3c8543fa82e",
+  "topik": "Senam lantai dasar"
+ },
+ {
+  "bank": "8c073c53-0c94-41e0-adbb-116595294468",
+  "gid": "67c2b504-5694-42e1-a445-b3c8543fa82e",
+  "topik": "Senam lantai dasar"
+ },
+ {
+  "bank": "351bd37e-9649-484a-93ad-aabbf3ed647c",
+  "gid": "67c2b504-5694-42e1-a445-b3c8543fa82e",
+  "topik": "Senam lantai dasar"
+ },
+ {
+  "bank": "1275cae2-7c86-43bd-8588-a68d8f80bb24",
+  "gid": "b0164327-a3cc-4458-9865-cad355af120c",
+  "topik": "Kebersihan lingkungan"
+ },
+ {
+  "bank": "29f2026b-2dc5-471d-918c-89947abf72e3",
+  "gid": "b0164327-a3cc-4458-9865-cad355af120c",
+  "topik": "Kebersihan lingkungan"
+ },
+ {
+  "bank": "ba0336da-0fe3-400d-903b-d851ee5ba795",
+  "gid": "b0164327-a3cc-4458-9865-cad355af120c",
+  "topik": "Kebersihan lingkungan"
+ },
+ {
+  "bank": "a0b05c5e-3b26-49d3-8a72-a415a52a44a1",
+  "gid": "b0164327-a3cc-4458-9865-cad355af120c",
+  "topik": "Kebersihan lingkungan"
+ },
+ {
+  "bank": "d07ef611-445f-4ac7-8696-4b5d5cb0bcad",
+  "gid": "b3fef957-1c11-4f7d-b6a3-026756cfc2d4",
+  "topik": "Permainan bola kecil"
+ },
+ {
+  "bank": "9f0f5d98-0238-4bf6-b6a6-60579c1e3763",
+  "gid": "b3fef957-1c11-4f7d-b6a3-026756cfc2d4",
+  "topik": "Permainan bola kecil"
+ },
+ {
+  "bank": "b4f82e44-190e-4760-8fdf-3252260d3be0",
+  "gid": "b3fef957-1c11-4f7d-b6a3-026756cfc2d4",
+  "topik": "Permainan bola kecil"
+ },
+ {
+  "bank": "a8052a29-41ae-4db4-ac2d-f53f4c197d0d",
+  "gid": "b3fef957-1c11-4f7d-b6a3-026756cfc2d4",
+  "topik": "Permainan bola kecil"
+ },
+ {
+  "bank": "73f48db2-b801-49e3-b931-24aeca384e4b",
+  "gid": "297beb20-d6e5-4423-a720-f3f6f5549aee",
+  "topik": "Senam irama"
+ },
+ {
+  "bank": "9bf1e0bf-a997-4bb1-b18c-7d38f056a85a",
+  "gid": "297beb20-d6e5-4423-a720-f3f6f5549aee",
+  "topik": "Senam irama"
+ },
+ {
+  "bank": "d6a74037-753c-467b-a833-c10fb7301908",
+  "gid": "297beb20-d6e5-4423-a720-f3f6f5549aee",
+  "topik": "Senam irama"
+ },
+ {
+  "bank": "c4acd842-5169-40a9-ad4d-e43dcc43306d",
+  "gid": "297beb20-d6e5-4423-a720-f3f6f5549aee",
+  "topik": "Senam irama"
+ },
+ {
+  "bank": "cdf12f31-5946-4945-800b-358bed267f10",
+  "gid": "fc9628bc-8ddb-4098-a4a8-e8d8c0daaa53",
+  "topik": "Variasi gerak dasar"
+ },
+ {
+  "bank": "2eedd75a-176c-48a0-a37b-3203c0a6b83e",
+  "gid": "fc9628bc-8ddb-4098-a4a8-e8d8c0daaa53",
+  "topik": "Variasi gerak dasar"
+ },
+ {
+  "bank": "d8140b2d-3d38-4c94-a769-d4fa190e90ff",
+  "gid": "fc9628bc-8ddb-4098-a4a8-e8d8c0daaa53",
+  "topik": "Variasi gerak dasar"
+ },
+ {
+  "bank": "26c2caed-d158-4689-a5e1-77a7cd8df6e0",
+  "gid": "fc9628bc-8ddb-4098-a4a8-e8d8c0daaa53",
+  "topik": "Variasi gerak dasar"
+ },
+ {
+  "bank": "c7e0c4b1-d89b-4a69-9393-598a70f9d2bb",
+  "gid": "2533236c-e72c-4336-aaa8-42dcdfd2c471",
+  "topik": "Aktivitas air dasar"
+ },
+ {
+  "bank": "7b193380-d89a-4977-bf55-3a53648f7a98",
+  "gid": "2533236c-e72c-4336-aaa8-42dcdfd2c471",
+  "topik": "Aktivitas air dasar"
+ },
+ {
+  "bank": "eb8c0ad1-1325-4b70-9247-570823c663ab",
+  "gid": "2533236c-e72c-4336-aaa8-42dcdfd2c471",
+  "topik": "Aktivitas air dasar"
+ },
+ {
+  "bank": "19404c88-d5bc-4015-aab3-eb25faa57fdd",
+  "gid": "2533236c-e72c-4336-aaa8-42dcdfd2c471",
+  "topik": "Aktivitas air dasar"
+ },
+ {
+  "bank": "445cfd4d-0687-4ef8-8ee7-fddba42fe591",
+  "gid": "c4d31d86-512f-47f3-9a46-d8c754e1a658",
+  "topik": "Hidup sehat"
+ },
+ {
+  "bank": "645c35e1-cfc4-403e-a653-242cb8f96647",
+  "gid": "c4d31d86-512f-47f3-9a46-d8c754e1a658",
+  "topik": "Hidup sehat"
+ },
+ {
+  "bank": "15da0492-0544-4a19-8afa-67cd861615dc",
+  "gid": "c4d31d86-512f-47f3-9a46-d8c754e1a658",
+  "topik": "Hidup sehat"
+ },
+ {
+  "bank": "bc546757-67f8-4dab-8be1-b2b384abfe64",
+  "gid": "c4d31d86-512f-47f3-9a46-d8c754e1a658",
+  "topik": "Hidup sehat"
+ },
+ {
+  "bank": "a71b6e66-519d-4a3d-bc1e-a2e0b3f23ce2",
+  "gid": "ff17e8c0-13ae-4551-8b33-739b356dc4b5",
+  "topik": "Kebugaran jasmani sederhana"
+ },
+ {
+  "bank": "495be349-71c5-4b43-91bc-f252bf4ad803",
+  "gid": "ff17e8c0-13ae-4551-8b33-739b356dc4b5",
+  "topik": "Kebugaran jasmani sederhana"
+ },
+ {
+  "bank": "f0e9316f-134e-4290-9393-ea09cef4ad13",
+  "gid": "ff17e8c0-13ae-4551-8b33-739b356dc4b5",
+  "topik": "Kebugaran jasmani sederhana"
+ },
+ {
+  "bank": "6c0d5da6-fdff-4152-8873-3305c5162b38",
+  "gid": "ff17e8c0-13ae-4551-8b33-739b356dc4b5",
+  "topik": "Kebugaran jasmani sederhana"
+ },
+ {
+  "bank": "3594fbc5-bd28-4313-9e37-4d79fd00e426",
+  "gid": "dc0b2e5a-1abd-423a-bc92-b9e42effc1b4",
+  "topik": "Permainan tradisional"
+ },
+ {
+  "bank": "c1b3ea5c-b778-49d1-88c7-ae6511e87b18",
+  "gid": "dc0b2e5a-1abd-423a-bc92-b9e42effc1b4",
+  "topik": "Permainan tradisional"
+ },
+ {
+  "bank": "78f8528b-f344-497a-b112-dc59b97065cb",
+  "gid": "dc0b2e5a-1abd-423a-bc92-b9e42effc1b4",
+  "topik": "Permainan tradisional"
+ },
+ {
+  "bank": "a53383c4-3e6e-44fb-aff2-f7ffcd3ac595",
+  "gid": "dc0b2e5a-1abd-423a-bc92-b9e42effc1b4",
+  "topik": "Permainan tradisional"
+ },
+ {
+  "bank": "149470a3-07f1-4cdf-bb38-a1dac12a7ddc",
+  "gid": "e5b6db68-353f-48a1-9695-d430fbf71223",
+  "topik": "Gerak dasar atletik"
+ },
+ {
+  "bank": "68d00bb0-e825-4ac0-b41f-addda294c287",
+  "gid": "e5b6db68-353f-48a1-9695-d430fbf71223",
+  "topik": "Gerak dasar atletik"
+ },
+ {
+  "bank": "dfbcf5fc-8fb1-4d33-adbc-c83349fbe1d8",
+  "gid": "e5b6db68-353f-48a1-9695-d430fbf71223",
+  "topik": "Gerak dasar atletik"
+ },
+ {
+  "bank": "3c6a46f5-97df-4a60-8f40-4bedfe7c944d",
+  "gid": "e5b6db68-353f-48a1-9695-d430fbf71223",
+  "topik": "Gerak dasar atletik"
+ },
+ {
+  "bank": "587cd8da-94ca-4a22-823e-7e220edea712",
+  "gid": "0bc9fa78-7e11-4213-bfca-aecf6d4a41e2",
+  "topik": "Kesehatan tubuh"
+ },
+ {
+  "bank": "f2938b7e-24fa-4512-87a8-79a31419d5af",
+  "gid": "0bc9fa78-7e11-4213-bfca-aecf6d4a41e2",
+  "topik": "Kesehatan tubuh"
+ },
+ {
+  "bank": "a7153b9a-e7dc-4ee5-b522-160a2576e6a2",
+  "gid": "0bc9fa78-7e11-4213-bfca-aecf6d4a41e2",
+  "topik": "Kesehatan tubuh"
+ },
+ {
+  "bank": "c2ea479d-4be1-48fb-b140-ba4badf5af5d",
+  "gid": "0bc9fa78-7e11-4213-bfca-aecf6d4a41e2",
+  "topik": "Kesehatan tubuh"
+ },
+ {
+  "bank": "0fbf6551-55fe-407d-89d9-ac65a86ab0c3",
+  "gid": "50a733fd-1a24-412e-b80d-11f9024e3bfa",
+  "topik": "Permainan bola besar sederhana"
+ },
+ {
+  "bank": "4b4e7915-cb59-428f-9ffe-fc3c65260dea",
+  "gid": "50a733fd-1a24-412e-b80d-11f9024e3bfa",
+  "topik": "Permainan bola besar sederhana"
+ },
+ {
+  "bank": "e85ac5d5-b7c3-43a5-977a-6e9d04f65bd5",
+  "gid": "50a733fd-1a24-412e-b80d-11f9024e3bfa",
+  "topik": "Permainan bola besar sederhana"
+ },
+ {
+  "bank": "c4584d68-7cb1-41a5-8157-a7230c3e0748",
+  "gid": "50a733fd-1a24-412e-b80d-11f9024e3bfa",
+  "topik": "Permainan bola besar sederhana"
+ },
+ {
+  "bank": "c9090165-46e1-4149-b0ed-75557a69940f",
+  "gid": "acfb8818-3cf9-47d5-b17c-46c3b4e1878e",
+  "topik": "Senam ketangkasan"
+ },
+ {
+  "bank": "cf386d74-a819-4925-83d2-43c5cd51d62b",
+  "gid": "acfb8818-3cf9-47d5-b17c-46c3b4e1878e",
+  "topik": "Senam ketangkasan"
+ },
+ {
+  "bank": "e9724198-daa9-47c0-a9e8-ca83d4be325a",
+  "gid": "acfb8818-3cf9-47d5-b17c-46c3b4e1878e",
+  "topik": "Senam ketangkasan"
+ },
+ {
+  "bank": "aa5de622-74ce-4205-948d-fa20e09548ec",
+  "gid": "acfb8818-3cf9-47d5-b17c-46c3b4e1878e",
+  "topik": "Senam ketangkasan"
+ },
+ {
+  "bank": "2fca7eb1-4e59-49b0-9ad9-bbcda32aad35",
+  "gid": "4800e3f5-8206-4b39-b9e5-86b51a5c067a",
+  "topik": "Gerak berirama"
+ },
+ {
+  "bank": "9253cea8-6d5f-46b8-9262-0cc5641c19ac",
+  "gid": "4800e3f5-8206-4b39-b9e5-86b51a5c067a",
+  "topik": "Gerak berirama"
+ },
+ {
+  "bank": "6750d6ef-10d7-45f5-8591-1bc34c70f5d0",
+  "gid": "4800e3f5-8206-4b39-b9e5-86b51a5c067a",
+  "topik": "Gerak berirama"
+ },
+ {
+  "bank": "cd398a81-adaf-4fbd-ad58-3ead08b9bc8f",
+  "gid": "4800e3f5-8206-4b39-b9e5-86b51a5c067a",
+  "topik": "Gerak berirama"
+ },
+ {
+  "bank": "2a13dff3-a7bc-4b7e-a566-bb41734abc80",
+  "gid": "e0d5cc7c-a42d-4782-b67c-b58a147e3d85",
+  "topik": "Kebugaran"
+ },
+ {
+  "bank": "dc5ddf81-0db2-424e-baa4-ea89acf35eb9",
+  "gid": "e0d5cc7c-a42d-4782-b67c-b58a147e3d85",
+  "topik": "Kebugaran"
+ },
+ {
+  "bank": "43aab09a-235a-4e1d-8a9d-70b5df400916",
+  "gid": "e0d5cc7c-a42d-4782-b67c-b58a147e3d85",
+  "topik": "Kebugaran"
+ },
+ {
+  "bank": "ef64be3c-6684-4b5d-b486-720bbe4fb80e",
+  "gid": "e0d5cc7c-a42d-4782-b67c-b58a147e3d85",
+  "topik": "Kebugaran"
+ },
+ {
+  "bank": "247025de-888b-4318-842f-d96c82a6a5f6",
+  "gid": "d6f8dfc6-3627-4d44-819c-52f475c28f6c",
+  "topik": "Pencegahan penyakit"
+ },
+ {
+  "bank": "da8b078d-66b3-4f37-84cd-62253543a89a",
+  "gid": "d6f8dfc6-3627-4d44-819c-52f475c28f6c",
+  "topik": "Pencegahan penyakit"
+ },
+ {
+  "bank": "6de005b7-625c-4c17-b4c4-c44d19502144",
+  "gid": "d6f8dfc6-3627-4d44-819c-52f475c28f6c",
+  "topik": "Pencegahan penyakit"
+ },
+ {
+  "bank": "7b3b0bfb-5b09-41fb-8c89-4490e07965a3",
+  "gid": "d6f8dfc6-3627-4d44-819c-52f475c28f6c",
+  "topik": "Pencegahan penyakit"
+ },
+ {
+  "bank": "96e35b87-2d24-417b-902c-8e5bf3ff2daa",
+  "gid": "de44afcc-d769-41bc-b50f-5e56944d21cc",
+  "topik": "Permainan tradisional"
+ },
+ {
+  "bank": "fb3e03b9-4c39-4d69-a62a-b73bacd46f1b",
+  "gid": "de44afcc-d769-41bc-b50f-5e56944d21cc",
+  "topik": "Permainan tradisional"
+ },
+ {
+  "bank": "ff8ec017-eb6e-4dcf-8984-b7cc4173aa20",
+  "gid": "de44afcc-d769-41bc-b50f-5e56944d21cc",
+  "topik": "Permainan tradisional"
+ },
+ {
+  "bank": "f3fefdc7-6943-41f9-b542-c7cd00e5030f",
+  "gid": "de44afcc-d769-41bc-b50f-5e56944d21cc",
+  "topik": "Permainan tradisional"
+ },
+ {
+  "bank": "03df6d40-4aa4-46c7-b8cc-e632bd098e33",
+  "gid": "51a07b95-979b-4188-8097-35f6c72e4005",
+  "topik": "Atletik: lari, lompat, lempar"
+ },
+ {
+  "bank": "e754732b-2b82-493c-b242-0d63fd2f7005",
+  "gid": "51a07b95-979b-4188-8097-35f6c72e4005",
+  "topik": "Atletik: lari, lompat, lempar"
+ },
+ {
+  "bank": "942dd2f6-e97f-471f-ab61-f05372b1e57d",
+  "gid": "51a07b95-979b-4188-8097-35f6c72e4005",
+  "topik": "Atletik: lari, lompat, lempar"
+ },
+ {
+  "bank": "deea8094-8acb-4d76-81a4-858838ac6976",
+  "gid": "51a07b95-979b-4188-8097-35f6c72e4005",
+  "topik": "Atletik: lari, lompat, lempar"
+ },
+ {
+  "bank": "b40d2737-3b11-4e24-9b92-8a0a9783ea6c",
+  "gid": "b0addb4c-2b58-4df4-ba23-fa783676def9",
+  "topik": "Bola besar: kombinasi"
+ },
+ {
+  "bank": "4a394e33-e879-4013-ae74-1e13d34d6d78",
+  "gid": "b0addb4c-2b58-4df4-ba23-fa783676def9",
+  "topik": "Bola besar: kombinasi"
+ },
+ {
+  "bank": "c31f0873-fdf1-4920-8beb-794e12aa0f4c",
+  "gid": "b0addb4c-2b58-4df4-ba23-fa783676def9",
+  "topik": "Bola besar: kombinasi"
+ },
+ {
+  "bank": "4389b17c-5eac-4036-a0cd-c4cb4a865ea0",
+  "gid": "b0addb4c-2b58-4df4-ba23-fa783676def9",
+  "topik": "Bola besar: kombinasi"
+ },
+ {
+  "bank": "61b284c8-bbe7-4309-85c1-1c2dbad3a6d4",
+  "gid": "00dce230-f7df-4a93-a7d2-a1d969dd2abf",
+  "topik": "Gizi seimbang"
+ },
+ {
+  "bank": "24e61d1d-4f77-4d0a-84dd-bd3b731d9c3a",
+  "gid": "00dce230-f7df-4a93-a7d2-a1d969dd2abf",
+  "topik": "Gizi seimbang"
+ },
+ {
+  "bank": "1d1a90ef-69d9-4749-97d4-3ddb25c5da0e",
+  "gid": "00dce230-f7df-4a93-a7d2-a1d969dd2abf",
+  "topik": "Gizi seimbang"
+ },
+ {
+  "bank": "fa66b136-713f-4053-99a3-ea626fd8d3ec",
+  "gid": "00dce230-f7df-4a93-a7d2-a1d969dd2abf",
+  "topik": "Gizi seimbang"
+ },
+ {
+  "bank": "7c168c9f-44f8-4783-979f-b54ff4e4cd11",
+  "gid": "05cadd03-25d2-48df-93c8-280b01e51081",
+  "topik": "Senam lantai"
+ },
+ {
+  "bank": "6902238f-8067-4710-bbbe-97f33b677897",
+  "gid": "05cadd03-25d2-48df-93c8-280b01e51081",
+  "topik": "Senam lantai"
+ },
+ {
+  "bank": "3deba728-4eb1-44fa-80ee-64ee1897a9f2",
+  "gid": "05cadd03-25d2-48df-93c8-280b01e51081",
+  "topik": "Senam lantai"
+ },
+ {
+  "bank": "c9e9e653-37c3-436d-8964-5018ea9e8504",
+  "gid": "05cadd03-25d2-48df-93c8-280b01e51081",
+  "topik": "Senam lantai"
+ },
+ {
+  "bank": "35c7c1df-d787-44d8-b331-4f5f715412c1",
+  "gid": "edada983-df1c-41b4-b821-6c166d11b8a3",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "728364cd-f1de-46af-9077-1ee84d122f11",
+  "gid": "edada983-df1c-41b4-b821-6c166d11b8a3",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "e09ce512-bbd2-45bf-a399-0a2b06de50e1",
+  "gid": "edada983-df1c-41b4-b821-6c166d11b8a3",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "fbb9dc59-1b41-42eb-9011-3ccf90ce8834",
+  "gid": "edada983-df1c-41b4-b821-6c166d11b8a3",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "ac484818-9574-4f6f-b3e0-435e60345e77",
+  "gid": "41f4579a-eb39-47e3-ada3-a28321fa7644",
+  "topik": "Kesehatan reproduksi dasar"
+ },
+ {
+  "bank": "00e21e78-e991-4361-83d9-51f471fb5b6c",
+  "gid": "41f4579a-eb39-47e3-ada3-a28321fa7644",
+  "topik": "Kesehatan reproduksi dasar"
+ },
+ {
+  "bank": "cb8cb859-183d-4d37-9519-e3e902d17ef4",
+  "gid": "41f4579a-eb39-47e3-ada3-a28321fa7644",
+  "topik": "Kesehatan reproduksi dasar"
+ },
+ {
+  "bank": "de81f87e-2c76-4493-9b67-21491521a049",
+  "gid": "41f4579a-eb39-47e3-ada3-a28321fa7644",
+  "topik": "Kesehatan reproduksi dasar"
+ },
+ {
+  "bank": "f3154fc4-04ce-4ef7-a76d-8ceaa526aa4b",
+  "gid": "d7c2fb0e-1ca1-4fde-bf4c-cc4248d28c04",
+  "topik": "Pencak silat dasar"
+ },
+ {
+  "bank": "667b65cb-0032-475b-8eae-c9211ba8d6be",
+  "gid": "d7c2fb0e-1ca1-4fde-bf4c-cc4248d28c04",
+  "topik": "Pencak silat dasar"
+ },
+ {
+  "bank": "d6e95a21-e95f-44e4-bdca-675de18c30b0",
+  "gid": "d7c2fb0e-1ca1-4fde-bf4c-cc4248d28c04",
+  "topik": "Pencak silat dasar"
+ },
+ {
+  "bank": "e7834993-ae88-4df3-9024-34a08fa227ac",
+  "gid": "d7c2fb0e-1ca1-4fde-bf4c-cc4248d28c04",
+  "topik": "Pencak silat dasar"
+ },
+ {
+  "bank": "4020a112-dc95-46fa-b8f7-56ee1e3396e1",
+  "gid": "cdfb1d9d-e34f-478f-968c-1fa3a046f107",
+  "topik": "Renang dasar"
+ },
+ {
+  "bank": "0d564089-4312-44bd-a0ae-2d382de1da96",
+  "gid": "cdfb1d9d-e34f-478f-968c-1fa3a046f107",
+  "topik": "Renang dasar"
+ },
+ {
+  "bank": "2205d61d-29d1-4d96-83b7-c9f9b6f20e4f",
+  "gid": "cdfb1d9d-e34f-478f-968c-1fa3a046f107",
+  "topik": "Renang dasar"
+ },
+ {
+  "bank": "c243630d-ad35-4e1f-b975-0b35dca6a1d8",
+  "gid": "cdfb1d9d-e34f-478f-968c-1fa3a046f107",
+  "topik": "Renang dasar"
+ },
+ {
+  "bank": "0eecb0c0-cb24-4cf9-983d-22c815362d33",
+  "gid": "388735d1-1df7-4efe-8f60-ceb501b76ebe",
+  "topik": "Atletik lanjutan"
+ },
+ {
+  "bank": "83a45be1-1e46-4c29-9781-caf591b4219c",
+  "gid": "388735d1-1df7-4efe-8f60-ceb501b76ebe",
+  "topik": "Atletik lanjutan"
+ },
+ {
+  "bank": "31d8c23e-4e98-4b30-a2fd-9b26436a0476",
+  "gid": "388735d1-1df7-4efe-8f60-ceb501b76ebe",
+  "topik": "Atletik lanjutan"
+ },
+ {
+  "bank": "da606965-f6b0-491b-b41e-72dbb1102575",
+  "gid": "388735d1-1df7-4efe-8f60-ceb501b76ebe",
+  "topik": "Atletik lanjutan"
+ },
+ {
+  "bank": "e71b2598-5bbc-4678-825c-320b30e4441d",
+  "gid": "0ed6c639-1f97-453c-88c2-2db62f4258b1",
+  "topik": "Kebugaran jasmani"
+ },
+ {
+  "bank": "4b3ce6fb-ddf1-403d-9f7f-c9ab7842f839",
+  "gid": "0ed6c639-1f97-453c-88c2-2db62f4258b1",
+  "topik": "Kebugaran jasmani"
+ },
+ {
+  "bank": "9341aa1d-1c4f-481f-af98-027da72e38e8",
+  "gid": "0ed6c639-1f97-453c-88c2-2db62f4258b1",
+  "topik": "Kebugaran jasmani"
+ },
+ {
+  "bank": "9d1a34d3-f9af-4a21-b1fb-4d3ac95dd42f",
+  "gid": "0ed6c639-1f97-453c-88c2-2db62f4258b1",
+  "topik": "Kebugaran jasmani"
+ },
+ {
+  "bank": "505d636c-7cfe-433f-8282-9600d1e4521b",
+  "gid": "2a4d8034-b721-4018-bc9b-54e6dfa07f7b",
+  "topik": "Permainan bola besar"
+ },
+ {
+  "bank": "09d78cc1-e1e8-4f88-a2ff-419e77454ea8",
+  "gid": "2a4d8034-b721-4018-bc9b-54e6dfa07f7b",
+  "topik": "Permainan bola besar"
+ },
+ {
+  "bank": "6fa672cb-b1e1-4522-b45d-82aea63aaf51",
+  "gid": "2a4d8034-b721-4018-bc9b-54e6dfa07f7b",
+  "topik": "Permainan bola besar"
+ },
+ {
+  "bank": "51684647-33fd-41b8-993e-7859f673d3f8",
+  "gid": "2a4d8034-b721-4018-bc9b-54e6dfa07f7b",
+  "topik": "Permainan bola besar"
+ },
+ {
+  "bank": "1d2e5d6e-69a4-42d7-9bcc-5cd2e2c411f9",
+  "gid": "e2a838f0-f515-4d87-9f32-6d7223504ec1",
+  "topik": "Senam ketangkasan"
+ },
+ {
+  "bank": "694aa505-28c0-49cf-a34f-b5025906546b",
+  "gid": "e2a838f0-f515-4d87-9f32-6d7223504ec1",
+  "topik": "Senam ketangkasan"
+ },
+ {
+  "bank": "1e1e3cce-7600-4f81-a12b-fdbcbac161f3",
+  "gid": "e2a838f0-f515-4d87-9f32-6d7223504ec1",
+  "topik": "Senam ketangkasan"
+ },
+ {
+  "bank": "ccf3cf16-56ea-4f38-bb8b-d6d9f3b5ca86",
+  "gid": "e2a838f0-f515-4d87-9f32-6d7223504ec1",
+  "topik": "Senam ketangkasan"
+ },
+ {
+  "bank": "cfbb89d6-fa15-419b-845c-9870b00fbbe5",
+  "gid": "477ea24d-4cfe-4f25-a522-ddbbbbdadd09",
+  "topik": "Aktivitas air"
+ },
+ {
+  "bank": "27cabca4-e3b9-4e4f-ab55-4615f25c0672",
+  "gid": "477ea24d-4cfe-4f25-a522-ddbbbbdadd09",
+  "topik": "Aktivitas air"
+ },
+ {
+  "bank": "890dd259-9fe4-454a-9633-bf5508b1ea4a",
+  "gid": "477ea24d-4cfe-4f25-a522-ddbbbbdadd09",
+  "topik": "Aktivitas air"
+ },
+ {
+  "bank": "00a6c5d5-9589-4f5f-8f46-ac9b3282dec2",
+  "gid": "477ea24d-4cfe-4f25-a522-ddbbbbdadd09",
+  "topik": "Aktivitas air"
+ },
+ {
+  "bank": "f84b9c95-032a-4d1e-ae55-6dea408cf7c4",
+  "gid": "0f34adea-ad3d-4e30-91a8-8badc3dfb3b3",
+  "topik": "Kesehatan dan penyakit"
+ },
+ {
+  "bank": "59383b41-6a65-4c4d-b826-5bf9e0064ca8",
+  "gid": "0f34adea-ad3d-4e30-91a8-8badc3dfb3b3",
+  "topik": "Kesehatan dan penyakit"
+ },
+ {
+  "bank": "cd14af75-281f-47d3-97fe-5e38da027d9a",
+  "gid": "0f34adea-ad3d-4e30-91a8-8badc3dfb3b3",
+  "topik": "Kesehatan dan penyakit"
+ },
+ {
+  "bank": "9d96d32c-debb-4115-b88c-47f5690d4772",
+  "gid": "0f34adea-ad3d-4e30-91a8-8badc3dfb3b3",
+  "topik": "Kesehatan dan penyakit"
+ },
+ {
+  "bank": "a3ec9d8e-b9ca-4a21-b03b-7df3906ab4de",
+  "gid": "2243fece-453c-4469-b9ab-c4e3c686e152",
+  "topik": "Pencak silat"
+ },
+ {
+  "bank": "278f29b6-acf7-405c-8517-35899dc829e4",
+  "gid": "2243fece-453c-4469-b9ab-c4e3c686e152",
+  "topik": "Pencak silat"
+ },
+ {
+  "bank": "1db7b722-a8e8-49f3-8b4b-24b5ebf1fed0",
+  "gid": "2243fece-453c-4469-b9ab-c4e3c686e152",
+  "topik": "Pencak silat"
+ },
+ {
+  "bank": "eefa2d0d-044c-4e66-bc94-5ed2ca69273e",
+  "gid": "2243fece-453c-4469-b9ab-c4e3c686e152",
+  "topik": "Pencak silat"
+ },
+ {
+  "bank": "aff669a7-3811-4b02-accf-69665b4167a2",
+  "gid": "7782639e-81a8-4d7b-a433-32bcca3afed1",
+  "topik": "Pertolongan pertama"
+ },
+ {
+  "bank": "0db7aa73-cf4b-4609-9793-827ad7bab042",
+  "gid": "7782639e-81a8-4d7b-a433-32bcca3afed1",
+  "topik": "Pertolongan pertama"
+ },
+ {
+  "bank": "7a54b265-7c9d-41e1-8c22-e7a0e411a6cb",
+  "gid": "7782639e-81a8-4d7b-a433-32bcca3afed1",
+  "topik": "Pertolongan pertama"
+ },
+ {
+  "bank": "c6b61cd2-8b5c-4597-aa30-ad55b940101e",
+  "gid": "7782639e-81a8-4d7b-a433-32bcca3afed1",
+  "topik": "Pertolongan pertama"
+ },
+ {
+  "bank": "235e3adb-63fa-40ce-bf73-4fd49c9c0dfd",
+  "gid": "c6c14aef-8029-47df-b2ff-47a48547f119",
+  "topik": "Atletik dan lomba"
+ },
+ {
+  "bank": "8f6e1beb-5a6a-43bc-ae01-ef1d4e36b7a9",
+  "gid": "c6c14aef-8029-47df-b2ff-47a48547f119",
+  "topik": "Atletik dan lomba"
+ },
+ {
+  "bank": "613fd702-c50f-4c33-b0c6-006277021af0",
+  "gid": "c6c14aef-8029-47df-b2ff-47a48547f119",
+  "topik": "Atletik dan lomba"
+ },
+ {
+  "bank": "1e485eca-80fc-4d1f-ae63-ace985055c42",
+  "gid": "c6c14aef-8029-47df-b2ff-47a48547f119",
+  "topik": "Atletik dan lomba"
+ },
+ {
+  "bank": "89b6f0d5-ce99-4a05-877d-64c8971db449",
+  "gid": "0f22bb49-27dc-4c15-958f-0cd4fb328500",
+  "topik": "Pola hidup sehat"
+ },
+ {
+  "bank": "209a6dd9-b7f8-4190-b77a-1b782d421cf3",
+  "gid": "0f22bb49-27dc-4c15-958f-0cd4fb328500",
+  "topik": "Pola hidup sehat"
+ },
+ {
+  "bank": "706243dc-2d1c-4034-bc6f-db036f5e2ef2",
+  "gid": "0f22bb49-27dc-4c15-958f-0cd4fb328500",
+  "topik": "Pola hidup sehat"
+ },
+ {
+  "bank": "78e15b40-3548-4bac-b535-ece0dbc06811",
+  "gid": "0f22bb49-27dc-4c15-958f-0cd4fb328500",
+  "topik": "Pola hidup sehat"
+ },
+ {
+  "bank": "22a5c886-6ed4-4baa-a6aa-0a2f0b71fbed",
+  "gid": "794b6d13-2579-41ba-88e0-abb552958be7",
+  "topik": "Senam irama"
+ },
+ {
+  "bank": "86790abc-4923-4c0a-b7f1-7bfb7ed87e48",
+  "gid": "794b6d13-2579-41ba-88e0-abb552958be7",
+  "topik": "Senam irama"
+ },
+ {
+  "bank": "74398b9f-8dc1-46fa-a7da-06f2dea66b58",
+  "gid": "794b6d13-2579-41ba-88e0-abb552958be7",
+  "topik": "Senam irama"
+ },
+ {
+  "bank": "cd3c9256-db9f-4860-b471-4445907d1035",
+  "gid": "794b6d13-2579-41ba-88e0-abb552958be7",
+  "topik": "Senam irama"
+ },
+ {
+  "bank": "ce82a182-d3e1-4aaf-a29e-8b80d1e5a900",
+  "gid": "31bf14a5-1b6e-4200-80ff-06854d2f0726",
+  "topik": "Strategi permainan bola"
+ },
+ {
+  "bank": "41555faa-7c7f-4499-b93b-dc3d60cc5781",
+  "gid": "31bf14a5-1b6e-4200-80ff-06854d2f0726",
+  "topik": "Strategi permainan bola"
+ },
+ {
+  "bank": "5d33805e-64ba-4852-b8ee-66fc3af7b545",
+  "gid": "31bf14a5-1b6e-4200-80ff-06854d2f0726",
+  "topik": "Strategi permainan bola"
+ },
+ {
+  "bank": "9706e315-9ff9-4d0d-ad27-3d753c72d7b6",
+  "gid": "31bf14a5-1b6e-4200-80ff-06854d2f0726",
+  "topik": "Strategi permainan bola"
+ },
+ {
+  "bank": "7f22cfd7-2b51-483a-8b7c-cb184d19fa10",
+  "gid": "709f793b-9e04-4542-afcf-56f250cbf5db",
+  "topik": "Aktivitas luar kelas"
+ },
+ {
+  "bank": "4a1cff53-9fcd-4238-8a4e-3f60357f1cb4",
+  "gid": "709f793b-9e04-4542-afcf-56f250cbf5db",
+  "topik": "Aktivitas luar kelas"
+ },
+ {
+  "bank": "0c5eb464-1b5b-4c46-990e-c62c4a4fa439",
+  "gid": "709f793b-9e04-4542-afcf-56f250cbf5db",
+  "topik": "Aktivitas luar kelas"
+ },
+ {
+  "bank": "cc3ba2ad-8d5c-4f2c-a0b1-530e29c2338f",
+  "gid": "709f793b-9e04-4542-afcf-56f250cbf5db",
+  "topik": "Aktivitas luar kelas"
+ },
+ {
+  "bank": "beab1b4c-958e-47be-a90b-1ffa199055a4",
+  "gid": "36bf5095-09c4-44f8-8458-90b03156bac8",
+  "topik": "Kebugaran jasmani terukur"
+ },
+ {
+  "bank": "9a0a677a-4978-4e7e-af8b-715f61d114db",
+  "gid": "36bf5095-09c4-44f8-8458-90b03156bac8",
+  "topik": "Kebugaran jasmani terukur"
+ },
+ {
+  "bank": "1c66697a-d37f-4d09-af88-0cfb3dc684d9",
+  "gid": "36bf5095-09c4-44f8-8458-90b03156bac8",
+  "topik": "Kebugaran jasmani terukur"
+ },
+ {
+  "bank": "fd304098-a8e1-48c5-bb5e-076cec37cd8c",
+  "gid": "36bf5095-09c4-44f8-8458-90b03156bac8",
+  "topik": "Kebugaran jasmani terukur"
+ },
+ {
+  "bank": "ad284b7f-b1d4-4dc4-8b80-a80fc0f61e86",
+  "gid": "2b913b99-501e-4929-8e2a-43dfd5eebaf7",
+  "topik": "Narkoba dan bahaya"
+ },
+ {
+  "bank": "042d5f4c-bd33-40cf-9af9-fcfa7a08488e",
+  "gid": "2b913b99-501e-4929-8e2a-43dfd5eebaf7",
+  "topik": "Narkoba dan bahaya"
+ },
+ {
+  "bank": "aa505375-1434-4a28-8a7e-32e2777d4150",
+  "gid": "2b913b99-501e-4929-8e2a-43dfd5eebaf7",
+  "topik": "Narkoba dan bahaya"
+ },
+ {
+  "bank": "51a87539-62ee-493e-9b46-e521f544a876",
+  "gid": "2b913b99-501e-4929-8e2a-43dfd5eebaf7",
+  "topik": "Narkoba dan bahaya"
+ },
+ {
+  "bank": "df52afee-e819-4d1f-9296-d7840f19b535",
+  "gid": "2fd8a699-8471-404d-bbde-517d8f2d5844",
+  "topik": "Pencak silat"
+ },
+ {
+  "bank": "b1236b8b-d9f9-4255-9a57-913ee5ab7aca",
+  "gid": "2fd8a699-8471-404d-bbde-517d8f2d5844",
+  "topik": "Pencak silat"
+ },
+ {
+  "bank": "a15cd86a-9a7b-46db-b523-35bcc3d0421f",
+  "gid": "2fd8a699-8471-404d-bbde-517d8f2d5844",
+  "topik": "Pencak silat"
+ },
+ {
+  "bank": "3556658d-f07f-4c24-99a8-5675b4b71655",
+  "gid": "2fd8a699-8471-404d-bbde-517d8f2d5844",
+  "topik": "Pencak silat"
+ },
+ {
+  "bank": "353c3bfe-227c-4acd-a7d3-b5ac05039788",
+  "gid": "e1d0e27d-7dc4-4b39-aacd-5894c6c83de9",
+  "topik": "Atletik"
+ },
+ {
+  "bank": "c0ae8a29-93ec-486f-9b73-ea1e1b04c4f8",
+  "gid": "e1d0e27d-7dc4-4b39-aacd-5894c6c83de9",
+  "topik": "Atletik"
+ },
+ {
+  "bank": "c662b433-3208-472f-a008-84755989e8ef",
+  "gid": "e1d0e27d-7dc4-4b39-aacd-5894c6c83de9",
+  "topik": "Atletik"
+ },
+ {
+  "bank": "5af54479-3323-45d5-b484-0f69b5ec2cfd",
+  "gid": "e1d0e27d-7dc4-4b39-aacd-5894c6c83de9",
+  "topik": "Atletik"
+ },
+ {
+  "bank": "2e4d3d6b-b0c6-4164-8b05-4615b8ec33e5",
+  "gid": "232842f8-6f7b-405f-89e4-ddeaaa3e51ac",
+  "topik": "Kebugaran jasmani"
+ },
+ {
+  "bank": "8061a70d-9492-4cf6-9e24-8f08798797ea",
+  "gid": "232842f8-6f7b-405f-89e4-ddeaaa3e51ac",
+  "topik": "Kebugaran jasmani"
+ },
+ {
+  "bank": "11062f48-6e93-45d8-8687-ab6cc2b7e479",
+  "gid": "232842f8-6f7b-405f-89e4-ddeaaa3e51ac",
+  "topik": "Kebugaran jasmani"
+ },
+ {
+  "bank": "1d559b21-af46-46f1-907f-2ea7c1d4acfc",
+  "gid": "232842f8-6f7b-405f-89e4-ddeaaa3e51ac",
+  "topik": "Kebugaran jasmani"
+ },
+ {
+  "bank": "4aa2ff47-6208-4131-afa3-bda26f18ecc7",
+  "gid": "c785e41b-bb41-41a3-97d5-f218982b6a37",
+  "topik": "Permainan bola besar"
+ },
+ {
+  "bank": "964f5603-9ebb-468e-9faf-569ff69991c6",
+  "gid": "c785e41b-bb41-41a3-97d5-f218982b6a37",
+  "topik": "Permainan bola besar"
+ },
+ {
+  "bank": "1b8bc904-39fe-4dbb-8c0d-4a1e9a8c8920",
+  "gid": "c785e41b-bb41-41a3-97d5-f218982b6a37",
+  "topik": "Permainan bola besar"
+ },
+ {
+  "bank": "acf1914f-6f8d-4825-aaaa-579e49a5942b",
+  "gid": "c785e41b-bb41-41a3-97d5-f218982b6a37",
+  "topik": "Permainan bola besar"
+ },
+ {
+  "bank": "c3c3718d-651d-46c2-9ffa-1157beee7b3f",
+  "gid": "ac22c25b-f45e-48ff-8638-85082c982ef4",
+  "topik": "Senam lantai"
+ },
+ {
+  "bank": "23aee967-9d75-4677-9e9b-8447e0a9af3d",
+  "gid": "ac22c25b-f45e-48ff-8638-85082c982ef4",
+  "topik": "Senam lantai"
+ },
+ {
+  "bank": "c73b8d98-b2d2-41a0-8808-4c7e35e0199c",
+  "gid": "ac22c25b-f45e-48ff-8638-85082c982ef4",
+  "topik": "Senam lantai"
+ },
+ {
+  "bank": "dacdcdf2-21bb-4c04-85a9-d604ebcc4f52",
+  "gid": "ac22c25b-f45e-48ff-8638-85082c982ef4",
+  "topik": "Senam lantai"
+ },
+ {
+  "bank": "295fce51-fc00-4722-b2d4-7f3be993964f",
+  "gid": "47868dfb-f9c9-4f31-93c9-cb00666f1a30",
+  "topik": "Aktivitas air"
+ },
+ {
+  "bank": "d9aeff72-3663-47ee-be9c-75512b14e8a4",
+  "gid": "47868dfb-f9c9-4f31-93c9-cb00666f1a30",
+  "topik": "Aktivitas air"
+ },
+ {
+  "bank": "3ffef633-7cda-4e42-b221-71fdfaf9196c",
+  "gid": "47868dfb-f9c9-4f31-93c9-cb00666f1a30",
+  "topik": "Aktivitas air"
+ },
+ {
+  "bank": "e1d9c987-153a-4055-b6ea-2d05aeffc340",
+  "gid": "47868dfb-f9c9-4f31-93c9-cb00666f1a30",
+  "topik": "Aktivitas air"
+ },
+ {
+  "bank": "5abc758d-1fd5-4cff-93d3-dfd851061a24",
+  "gid": "e2de0a51-0593-4838-8e8f-385078bd1332",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "5d85c12d-d62a-449f-8938-f15bc50adc2e",
+  "gid": "e2de0a51-0593-4838-8e8f-385078bd1332",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "f680ca65-4072-439a-b3d1-e2b2116ee53f",
+  "gid": "e2de0a51-0593-4838-8e8f-385078bd1332",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "ab98ae6d-28bc-4153-938b-7f2f22bb6024",
+  "gid": "e2de0a51-0593-4838-8e8f-385078bd1332",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "ae5c048d-709a-40bb-99ff-a7d766cb9083",
+  "gid": "7f808c9f-81b7-47bd-9271-161430b34487",
+  "topik": "Bela diri"
+ },
+ {
+  "bank": "a052ec9a-33e8-4aa0-bbff-16d4e5630d97",
+  "gid": "7f808c9f-81b7-47bd-9271-161430b34487",
+  "topik": "Bela diri"
+ },
+ {
+  "bank": "afa61908-d585-4170-8b20-aaf698593d0b",
+  "gid": "7f808c9f-81b7-47bd-9271-161430b34487",
+  "topik": "Bela diri"
+ },
+ {
+  "bank": "38428828-bc9e-4b9b-bebc-0bfea664921a",
+  "gid": "7f808c9f-81b7-47bd-9271-161430b34487",
+  "topik": "Bela diri"
+ },
+ {
+  "bank": "aa4b404f-83cf-4920-8361-2f59c1a4f0d6",
+  "gid": "0412a670-df61-43d4-878c-c9fdbb1c0890",
+  "topik": "Kesehatan reproduksi"
+ },
+ {
+  "bank": "1adfd9b5-2796-4884-bb5e-f4123f1acec9",
+  "gid": "0412a670-df61-43d4-878c-c9fdbb1c0890",
+  "topik": "Kesehatan reproduksi"
+ },
+ {
+  "bank": "1ec4b4f3-b6f7-46e8-affb-6845dec05fc8",
+  "gid": "0412a670-df61-43d4-878c-c9fdbb1c0890",
+  "topik": "Kesehatan reproduksi"
+ },
+ {
+  "bank": "6be5e243-4471-4456-8cbc-8f70920122e6",
+  "gid": "0412a670-df61-43d4-878c-c9fdbb1c0890",
+  "topik": "Kesehatan reproduksi"
+ },
+ {
+  "bank": "9e9ca4d8-abba-46d7-a2aa-3ef6f778f891",
+  "gid": "d118f60c-c88f-4eb7-a71e-071fce912275",
+  "topik": "Atletik lanjut"
+ },
+ {
+  "bank": "9e6103e6-eab0-46bf-bc56-5259044482a1",
+  "gid": "d118f60c-c88f-4eb7-a71e-071fce912275",
+  "topik": "Atletik lanjut"
+ },
+ {
+  "bank": "7099dbb5-6932-4e3b-8dd4-5b74145b86c3",
+  "gid": "d118f60c-c88f-4eb7-a71e-071fce912275",
+  "topik": "Atletik lanjut"
+ },
+ {
+  "bank": "bee3c6b6-cb24-46d2-85bd-1793950f65e0",
+  "gid": "d118f60c-c88f-4eb7-a71e-071fce912275",
+  "topik": "Atletik lanjut"
+ },
+ {
+  "bank": "7d49cdab-66ce-415a-b865-98ff2af52915",
+  "gid": "8c818869-29bc-4f3c-a9f5-73a2f4eeb410",
+  "topik": "Bola besar lanjut"
+ },
+ {
+  "bank": "8dd0c194-eac0-4a06-a6f5-03c10752bcb7",
+  "gid": "8c818869-29bc-4f3c-a9f5-73a2f4eeb410",
+  "topik": "Bola besar lanjut"
+ },
+ {
+  "bank": "052572ad-1459-45fe-9a27-2aadfaa7393f",
+  "gid": "8c818869-29bc-4f3c-a9f5-73a2f4eeb410",
+  "topik": "Bola besar lanjut"
+ },
+ {
+  "bank": "8a46c249-2f21-4e4f-a9e6-ef2dbb01e435",
+  "gid": "8c818869-29bc-4f3c-a9f5-73a2f4eeb410",
+  "topik": "Bola besar lanjut"
+ },
+ {
+  "bank": "f5a499de-b497-4e54-a18f-069030a85686",
+  "gid": "07377f66-2965-4ee8-a8e4-bfab730efc8b",
+  "topik": "Kebugaran"
+ },
+ {
+  "bank": "5325d20f-b9d2-4633-a827-3ad5eadcd280",
+  "gid": "07377f66-2965-4ee8-a8e4-bfab730efc8b",
+  "topik": "Kebugaran"
+ },
+ {
+  "bank": "9c87f4b5-00a5-4529-ae15-a4ba648834e4",
+  "gid": "07377f66-2965-4ee8-a8e4-bfab730efc8b",
+  "topik": "Kebugaran"
+ },
+ {
+  "bank": "49479644-bcbb-401a-9753-e39f586bf6b1",
+  "gid": "07377f66-2965-4ee8-a8e4-bfab730efc8b",
+  "topik": "Kebugaran"
+ },
+ {
+  "bank": "f73a1f28-68fe-460b-aa3f-c9bba0c36503",
+  "gid": "264bc6c3-fd3a-427e-93e9-075a09a0cd0a",
+  "topik": "Senam"
+ },
+ {
+  "bank": "363f8896-f472-4ab1-bc5a-e096442aa7b4",
+  "gid": "264bc6c3-fd3a-427e-93e9-075a09a0cd0a",
+  "topik": "Senam"
+ },
+ {
+  "bank": "de840c42-759c-454c-8dee-bc38bd3f61a4",
+  "gid": "264bc6c3-fd3a-427e-93e9-075a09a0cd0a",
+  "topik": "Senam"
+ },
+ {
+  "bank": "4327edad-2510-4d3a-ba61-be797a9c6ba6",
+  "gid": "264bc6c3-fd3a-427e-93e9-075a09a0cd0a",
+  "topik": "Senam"
+ },
+ {
+  "bank": "f3c7c224-ed74-4361-a165-fed754215d8f",
+  "gid": "0a2a2b01-7837-4691-862a-6867e6b44ab4",
+  "topik": "Aktivitas alam bebas"
+ },
+ {
+  "bank": "2246e1f0-08ea-4706-b1a2-9628d23b303c",
+  "gid": "0a2a2b01-7837-4691-862a-6867e6b44ab4",
+  "topik": "Aktivitas alam bebas"
+ },
+ {
+  "bank": "e3a86b6d-9f86-4a0a-84c4-7f38b2ca978d",
+  "gid": "0a2a2b01-7837-4691-862a-6867e6b44ab4",
+  "topik": "Aktivitas alam bebas"
+ },
+ {
+  "bank": "f4c874b2-58cf-492b-8f14-90228e1a3483",
+  "gid": "0a2a2b01-7837-4691-862a-6867e6b44ab4",
+  "topik": "Aktivitas alam bebas"
+ },
+ {
+  "bank": "e107d86a-c0cf-4070-a4d3-0404f6b4aa98",
+  "gid": "66a7ab25-28ff-4f62-baec-f0b23dfdb740",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "431eedfd-2e48-43ce-80c3-f2bd58335805",
+  "gid": "66a7ab25-28ff-4f62-baec-f0b23dfdb740",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "0e19da65-82f9-4612-9957-69d841e48203",
+  "gid": "66a7ab25-28ff-4f62-baec-f0b23dfdb740",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "7fc6b664-cf61-4494-b235-23610f6aede1",
+  "gid": "66a7ab25-28ff-4f62-baec-f0b23dfdb740",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "88413c8f-8304-4806-861b-b713877823e0",
+  "gid": "166300ac-2c6e-48b8-a5ac-3135732fc800",
+  "topik": "Bela diri"
+ },
+ {
+  "bank": "8bf7108a-1303-4688-a044-38aac403fecb",
+  "gid": "166300ac-2c6e-48b8-a5ac-3135732fc800",
+  "topik": "Bela diri"
+ },
+ {
+  "bank": "715d7fda-9997-4da3-a48d-679749942fb5",
+  "gid": "166300ac-2c6e-48b8-a5ac-3135732fc800",
+  "topik": "Bela diri"
+ },
+ {
+  "bank": "011dabe7-20f4-4ee4-ade3-58be0d3b048d",
+  "gid": "166300ac-2c6e-48b8-a5ac-3135732fc800",
+  "topik": "Bela diri"
+ },
+ {
+  "bank": "10c66416-9e8d-46ac-9c8e-b0b4e8700d96",
+  "gid": "715aefd2-2cc8-465e-a5c1-88be46f9e8dc",
+  "topik": "Gaya hidup sehat"
+ },
+ {
+  "bank": "471ee66f-7f3f-436a-877e-cf72c5546215",
+  "gid": "715aefd2-2cc8-465e-a5c1-88be46f9e8dc",
+  "topik": "Gaya hidup sehat"
+ },
+ {
+  "bank": "d2fc192b-4a04-4cd2-9b10-3f420b4097be",
+  "gid": "715aefd2-2cc8-465e-a5c1-88be46f9e8dc",
+  "topik": "Gaya hidup sehat"
+ },
+ {
+  "bank": "4a650a20-64a0-45f4-a2f1-38bf5fe117cb",
+  "gid": "715aefd2-2cc8-465e-a5c1-88be46f9e8dc",
+  "topik": "Gaya hidup sehat"
+ },
+ {
+  "bank": "914d3bd3-89b6-4c5b-81d8-2df0492e313d",
+  "gid": "3ce85e7f-dde2-42c4-8dcc-14c2f2225b25",
+  "topik": "Atletik"
+ },
+ {
+  "bank": "63bb1764-8c14-4011-aab0-d36b8798ff9d",
+  "gid": "3ce85e7f-dde2-42c4-8dcc-14c2f2225b25",
+  "topik": "Atletik"
+ },
+ {
+  "bank": "78a21125-1a77-497f-b965-6bae45d064f2",
+  "gid": "3ce85e7f-dde2-42c4-8dcc-14c2f2225b25",
+  "topik": "Atletik"
+ },
+ {
+  "bank": "f72cc596-94a6-4e5b-9fd8-3596848f0647",
+  "gid": "3ce85e7f-dde2-42c4-8dcc-14c2f2225b25",
+  "topik": "Atletik"
+ },
+ {
+  "bank": "ed78e2ce-3b8a-42f3-be1c-1f038a5369b6",
+  "gid": "ba5a2065-6281-4ded-9f56-a2fbff8ac1af",
+  "topik": "Perencanaan kebugaran"
+ },
+ {
+  "bank": "8920f68f-c892-4570-91e4-df6926d61001",
+  "gid": "ba5a2065-6281-4ded-9f56-a2fbff8ac1af",
+  "topik": "Perencanaan kebugaran"
+ },
+ {
+  "bank": "644f2961-a103-4fe1-8c0f-49b10399fe4a",
+  "gid": "ba5a2065-6281-4ded-9f56-a2fbff8ac1af",
+  "topik": "Perencanaan kebugaran"
+ },
+ {
+  "bank": "a4f271eb-1ad6-4efb-be0e-3c0c4325813a",
+  "gid": "ba5a2065-6281-4ded-9f56-a2fbff8ac1af",
+  "topik": "Perencanaan kebugaran"
+ },
+ {
+  "bank": "476033a4-4fe7-47a7-9f1f-dc9e593468d5",
+  "gid": "406b4b9c-5c32-4b48-9314-6136a1de014a",
+  "topik": "Permainan strategi"
+ },
+ {
+  "bank": "d90f8512-b19f-4871-b65b-b4905af09602",
+  "gid": "406b4b9c-5c32-4b48-9314-6136a1de014a",
+  "topik": "Permainan strategi"
+ },
+ {
+  "bank": "71e54803-5a34-4c65-9db5-25e688a0d95f",
+  "gid": "406b4b9c-5c32-4b48-9314-6136a1de014a",
+  "topik": "Permainan strategi"
+ },
+ {
+  "bank": "4deb1800-8978-4752-aab7-6b48a44e6c7c",
+  "gid": "406b4b9c-5c32-4b48-9314-6136a1de014a",
+  "topik": "Permainan strategi"
+ },
+ {
+  "bank": "6ae3cb86-19df-4eab-a6f5-a243e5de4262",
+  "gid": "99af3f59-0580-44ef-ba61-1b8ef52c791d",
+  "topik": "Senam"
+ },
+ {
+  "bank": "065fd0e3-be5f-4978-a374-ac85b8752b2d",
+  "gid": "99af3f59-0580-44ef-ba61-1b8ef52c791d",
+  "topik": "Senam"
+ },
+ {
+  "bank": "8c2595d7-3941-4efc-9479-a2c980d8255b",
+  "gid": "99af3f59-0580-44ef-ba61-1b8ef52c791d",
+  "topik": "Senam"
+ },
+ {
+  "bank": "d04fa82d-06e1-4d4f-a1b4-3ef6c8d649ef",
+  "gid": "99af3f59-0580-44ef-ba61-1b8ef52c791d",
+  "topik": "Senam"
+ },
+ {
+  "bank": "e1f7de35-1dcf-494d-87de-f3d33339392a",
+  "gid": "c72f6b45-2bf3-4b7f-9974-2f259181ced0",
+  "topik": "Aktivitas air"
+ },
+ {
+  "bank": "a3ce2c96-5023-4b5e-a8bb-4b67718bd5a2",
+  "gid": "c72f6b45-2bf3-4b7f-9974-2f259181ced0",
+  "topik": "Aktivitas air"
+ },
+ {
+  "bank": "da12f895-3584-4cbe-bbf0-f07c49cc751f",
+  "gid": "c72f6b45-2bf3-4b7f-9974-2f259181ced0",
+  "topik": "Aktivitas air"
+ },
+ {
+  "bank": "24cd6cbe-fc18-4a33-9158-2c50673b653e",
+  "gid": "c72f6b45-2bf3-4b7f-9974-2f259181ced0",
+  "topik": "Aktivitas air"
+ },
+ {
+  "bank": "a959ccd9-ab66-49a7-a622-fc61d075a0ed",
+  "gid": "f8eee836-ddb5-46a5-b4d2-9b2dce667d45",
+  "topik": "Aktivitas alam"
+ },
+ {
+  "bank": "6dcfc607-6bc1-4582-a0fa-2977a038cbfd",
+  "gid": "f8eee836-ddb5-46a5-b4d2-9b2dce667d45",
+  "topik": "Aktivitas alam"
+ },
+ {
+  "bank": "60a16939-9025-484a-bd9c-b49c9ead9e79",
+  "gid": "f8eee836-ddb5-46a5-b4d2-9b2dce667d45",
+  "topik": "Aktivitas alam"
+ },
+ {
+  "bank": "450fb7f3-252e-4056-80f0-26476598e263",
+  "gid": "f8eee836-ddb5-46a5-b4d2-9b2dce667d45",
+  "topik": "Aktivitas alam"
+ },
+ {
+  "bank": "805e7d32-6724-48e5-81ef-9d1bf5021b62",
+  "gid": "34eafb55-f9e1-46bc-981c-046b4d7c1793",
+  "topik": "Bela diri lanjutan"
+ },
+ {
+  "bank": "a2d20d1f-b15c-46ff-ae59-81a6421afdeb",
+  "gid": "34eafb55-f9e1-46bc-981c-046b4d7c1793",
+  "topik": "Bela diri lanjutan"
+ },
+ {
+  "bank": "0c43a240-30fb-4d53-a32a-0086ca05e12e",
+  "gid": "34eafb55-f9e1-46bc-981c-046b4d7c1793",
+  "topik": "Bela diri lanjutan"
+ },
+ {
+  "bank": "bcd1921b-6aaa-40e3-bfc9-a1323b34c4e2",
+  "gid": "34eafb55-f9e1-46bc-981c-046b4d7c1793",
+  "topik": "Bela diri lanjutan"
+ },
+ {
+  "bank": "69e5cbf5-17c6-4cb7-b140-4f6391e9dc6c",
+  "gid": "11d6d29f-04eb-48b7-a5a2-2ea00b95b106",
+  "topik": "Kesehatan dan keselamatan"
+ },
+ {
+  "bank": "8b319bef-91c8-40ef-9530-b3042e0db8bb",
+  "gid": "11d6d29f-04eb-48b7-a5a2-2ea00b95b106",
+  "topik": "Kesehatan dan keselamatan"
+ },
+ {
+  "bank": "4496e331-e59f-4ed5-ba4a-58dbf4998d92",
+  "gid": "11d6d29f-04eb-48b7-a5a2-2ea00b95b106",
+  "topik": "Kesehatan dan keselamatan"
+ },
+ {
+  "bank": "b700031c-43f8-4f2d-af15-69460d660d22",
+  "gid": "11d6d29f-04eb-48b7-a5a2-2ea00b95b106",
+  "topik": "Kesehatan dan keselamatan"
+ },
+ {
+  "bank": "a50e9857-f06e-4259-9dc9-7e7ab0919748",
+  "gid": "89154283-9f4e-47f0-a5de-f8e12468d3cd",
+  "topik": "Atletik"
+ },
+ {
+  "bank": "b7dfa72b-354b-403d-95d8-3d1ec0275444",
+  "gid": "89154283-9f4e-47f0-a5de-f8e12468d3cd",
+  "topik": "Atletik"
+ },
+ {
+  "bank": "bf6d2bc8-a024-4912-904e-a7d503c2bdb1",
+  "gid": "89154283-9f4e-47f0-a5de-f8e12468d3cd",
+  "topik": "Atletik"
+ },
+ {
+  "bank": "7b9a08c0-e1a1-48ea-b853-7550a61b620b",
+  "gid": "89154283-9f4e-47f0-a5de-f8e12468d3cd",
+  "topik": "Atletik"
+ },
+ {
+  "bank": "01ca0528-ee76-4af9-a181-678afea1066e",
+  "gid": "b71c3684-c439-438a-bc52-56709411b7ec",
+  "topik": "Kebugaran jasmani"
+ },
+ {
+  "bank": "78f1728c-2eca-4f85-9407-d4ef1406324b",
+  "gid": "b71c3684-c439-438a-bc52-56709411b7ec",
+  "topik": "Kebugaran jasmani"
+ },
+ {
+  "bank": "8d6ed4f7-4121-4944-b9bf-6280120ef914",
+  "gid": "b71c3684-c439-438a-bc52-56709411b7ec",
+  "topik": "Kebugaran jasmani"
+ },
+ {
+  "bank": "f5c9d263-ee0b-4374-beb8-5e0beb74a343",
+  "gid": "b71c3684-c439-438a-bc52-56709411b7ec",
+  "topik": "Kebugaran jasmani"
+ },
+ {
+  "bank": "09d628a6-fd14-45fe-a3d9-00068d6eaa97",
+  "gid": "4f3abed0-9dd3-4667-b4db-9e4a9a25eae8",
+  "topik": "Permainan bola besar"
+ },
+ {
+  "bank": "b73ba2f5-3df2-4c50-963f-710c6976bcc8",
+  "gid": "4f3abed0-9dd3-4667-b4db-9e4a9a25eae8",
+  "topik": "Permainan bola besar"
+ },
+ {
+  "bank": "4697e156-638b-479a-9ca6-e14fe1cbe710",
+  "gid": "4f3abed0-9dd3-4667-b4db-9e4a9a25eae8",
+  "topik": "Permainan bola besar"
+ },
+ {
+  "bank": "83683286-48c3-43e9-848e-084009b11814",
+  "gid": "4f3abed0-9dd3-4667-b4db-9e4a9a25eae8",
+  "topik": "Permainan bola besar"
+ },
+ {
+  "bank": "ddb0c809-8dd8-47e0-8c9c-50226df8024d",
+  "gid": "09bb3f33-12c7-4400-9397-bb0446f482a4",
+  "topik": "Senam"
+ },
+ {
+  "bank": "c504d35a-0a27-4905-8a19-ab992efc5ea7",
+  "gid": "09bb3f33-12c7-4400-9397-bb0446f482a4",
+  "topik": "Senam"
+ },
+ {
+  "bank": "463b8b14-50f2-4f87-9e41-1b46d023cb83",
+  "gid": "09bb3f33-12c7-4400-9397-bb0446f482a4",
+  "topik": "Senam"
+ },
+ {
+  "bank": "0a8af4a4-b90e-43c1-9b8b-d287f179b316",
+  "gid": "09bb3f33-12c7-4400-9397-bb0446f482a4",
+  "topik": "Senam"
+ },
+ {
+  "bank": "f4d91f8b-a7b5-4a62-b984-296b56ddc3aa",
+  "gid": "3623484d-b35d-4e3b-83b4-85427ccae600",
+  "topik": "Aktivitas air"
+ },
+ {
+  "bank": "b7ad3ea4-ec09-4678-85be-be9bc7c09eda",
+  "gid": "3623484d-b35d-4e3b-83b4-85427ccae600",
+  "topik": "Aktivitas air"
+ },
+ {
+  "bank": "fd2f30fd-fe5f-486a-9521-92fb88827ac2",
+  "gid": "3623484d-b35d-4e3b-83b4-85427ccae600",
+  "topik": "Aktivitas air"
+ },
+ {
+  "bank": "a874e08d-3018-4732-8d61-2101c76637e6",
+  "gid": "3623484d-b35d-4e3b-83b4-85427ccae600",
+  "topik": "Aktivitas air"
+ },
+ {
+  "bank": "b88ce68e-3e6c-459d-b1a9-88b55894e4ee",
+  "gid": "f53a2fdb-280e-4b98-a651-633835c9461b",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "c1c1952f-36aa-4326-a749-c1a763153ddd",
+  "gid": "f53a2fdb-280e-4b98-a651-633835c9461b",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "ef94cc33-a527-47ae-b15d-172c1c14317f",
+  "gid": "f53a2fdb-280e-4b98-a651-633835c9461b",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "ee742313-bfa3-4cc9-8501-dbc51edb545f",
+  "gid": "f53a2fdb-280e-4b98-a651-633835c9461b",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "bank": "9e617872-dc02-45ea-9054-02bf91d5dc3f",
+  "gid": "59ca2315-6336-4b52-98e7-b63f4e302789",
+  "topik": "Bela diri"
+ },
+ {
+  "bank": "63a2f0d3-6d22-4217-920c-e48cdbc04ca6",
+  "gid": "59ca2315-6336-4b52-98e7-b63f4e302789",
+  "topik": "Bela diri"
+ },
+ {
+  "bank": "f04169e8-4e42-475e-8f91-68ed343d27af",
+  "gid": "59ca2315-6336-4b52-98e7-b63f4e302789",
+  "topik": "Bela diri"
+ },
+ {
+  "bank": "45ffe60b-03ae-4b15-9a60-5980d680058e",
+  "gid": "59ca2315-6336-4b52-98e7-b63f4e302789",
+  "topik": "Bela diri"
+ },
+ {
+  "bank": "657604ac-ac22-44ff-adfc-269660ba9083",
+  "gid": "0380ca37-2458-4fb8-83d6-4db89e95d83a",
+  "topik": "Kesehatan dan gaya hidup"
+ },
+ {
+  "bank": "ac434cc9-7e9b-4c92-8a99-a77111565923",
+  "gid": "0380ca37-2458-4fb8-83d6-4db89e95d83a",
+  "topik": "Kesehatan dan gaya hidup"
+ },
+ {
+  "bank": "77943e51-c4f8-44b1-8ae6-5901e6df97eb",
+  "gid": "0380ca37-2458-4fb8-83d6-4db89e95d83a",
+  "topik": "Kesehatan dan gaya hidup"
+ },
+ {
+  "bank": "9bcb157f-f3e0-49ea-beb8-6751c0f2d647",
+  "gid": "0380ca37-2458-4fb8-83d6-4db89e95d83a",
+  "topik": "Kesehatan dan gaya hidup"
+ },
+ {
+  "bank": "43c0204a-dda3-46c5-aa25-44e073fdc05d",
+  "gid": "690c07a7-9b23-40d8-aca8-d7296aa576ed",
+  "topik": "Atletik"
+ },
+ {
+  "bank": "52326afc-792c-4582-98d9-318cc39c889e",
+  "gid": "690c07a7-9b23-40d8-aca8-d7296aa576ed",
+  "topik": "Atletik"
+ },
+ {
+  "bank": "1dbddb1d-7195-4ea9-a16b-e1aab0a4b417",
+  "gid": "690c07a7-9b23-40d8-aca8-d7296aa576ed",
+  "topik": "Atletik"
+ },
+ {
+  "bank": "a4120c55-2a94-4061-810b-a6fd60759748",
+  "gid": "690c07a7-9b23-40d8-aca8-d7296aa576ed",
+  "topik": "Atletik"
+ },
+ {
+  "bank": "44d604b8-7c87-40d2-85cd-0d4e6936fa06",
+  "gid": "cfe3d460-1399-4200-bde9-9e8b107b389b",
+  "topik": "Program kebugaran"
+ },
+ {
+  "bank": "61548f05-1b94-447a-ac9d-8fb288497229",
+  "gid": "cfe3d460-1399-4200-bde9-9e8b107b389b",
+  "topik": "Program kebugaran"
+ },
+ {
+  "bank": "d352c00a-721d-4e2b-bc0c-1752626ce565",
+  "gid": "cfe3d460-1399-4200-bde9-9e8b107b389b",
+  "topik": "Program kebugaran"
+ },
+ {
+  "bank": "d4acc867-e4f0-445b-8a47-3a9ce85fa869",
+  "gid": "cfe3d460-1399-4200-bde9-9e8b107b389b",
+  "topik": "Program kebugaran"
+ },
+ {
+  "bank": "14bf9cf3-458c-46ab-ad32-8c3b3b2abc63",
+  "gid": "eb088683-edf7-4c5a-825a-948a13ca14fb",
+  "topik": "Senam"
+ },
+ {
+  "bank": "f27cda33-a3cc-49da-a78b-fef34a49a169",
+  "gid": "eb088683-edf7-4c5a-825a-948a13ca14fb",
+  "topik": "Senam"
+ },
+ {
+  "bank": "97a62715-3ef1-4a77-b42c-ed9346ba36b9",
+  "gid": "eb088683-edf7-4c5a-825a-948a13ca14fb",
+  "topik": "Senam"
+ },
+ {
+  "bank": "7c511e54-c62f-4481-842c-a22b60884d5f",
+  "gid": "eb088683-edf7-4c5a-825a-948a13ca14fb",
+  "topik": "Senam"
+ },
+ {
+  "bank": "80cf1a85-4d12-4132-b92c-761d8ecacc0f",
+  "gid": "4ee3c822-6350-4cd7-ada3-f160aca0384d",
+  "topik": "Strategi permainan"
+ },
+ {
+  "bank": "794b4e1b-deb7-4da3-821a-f59b86fbe2b2",
+  "gid": "4ee3c822-6350-4cd7-ada3-f160aca0384d",
+  "topik": "Strategi permainan"
+ },
+ {
+  "bank": "ab201231-8bbb-4f89-863b-94c3709e8066",
+  "gid": "4ee3c822-6350-4cd7-ada3-f160aca0384d",
+  "topik": "Strategi permainan"
+ },
+ {
+  "bank": "35912387-838f-43b2-bf57-a35c0859d4b7",
+  "gid": "4ee3c822-6350-4cd7-ada3-f160aca0384d",
+  "topik": "Strategi permainan"
+ },
+ {
+  "bank": "d43d3065-0667-4133-a7a4-042b6099ba73",
+  "gid": "ef6de67a-49f6-41f2-8d40-c6c97bf52c70",
+  "topik": "Aktivitas alam"
+ },
+ {
+  "bank": "49c1c9f4-ca5b-4104-beca-3786a3f53f03",
+  "gid": "ef6de67a-49f6-41f2-8d40-c6c97bf52c70",
+  "topik": "Aktivitas alam"
+ },
+ {
+  "bank": "ed6bba76-1eca-4d8c-bcba-6d67e034510c",
+  "gid": "ef6de67a-49f6-41f2-8d40-c6c97bf52c70",
+  "topik": "Aktivitas alam"
+ },
+ {
+  "bank": "7a8b7123-1ae8-48e8-846c-4fd13a973e55",
+  "gid": "ef6de67a-49f6-41f2-8d40-c6c97bf52c70",
+  "topik": "Aktivitas alam"
+ },
+ {
+  "bank": "f6d3a069-d4bd-401a-a4c8-b6d5529003c6",
+  "gid": "fb19468e-0083-404c-81df-f2b520c9ba45",
+  "topik": "Aktivitas ritmik lanjut"
+ },
+ {
+  "bank": "60d15232-a85c-4936-bf1c-05f7d8f2c773",
+  "gid": "fb19468e-0083-404c-81df-f2b520c9ba45",
+  "topik": "Aktivitas ritmik lanjut"
+ },
+ {
+  "bank": "32fedb99-cc72-4215-83f9-296d557a8657",
+  "gid": "fb19468e-0083-404c-81df-f2b520c9ba45",
+  "topik": "Aktivitas ritmik lanjut"
+ },
+ {
+  "bank": "b83747ab-f6ac-42d1-b011-3559552082f6",
+  "gid": "fb19468e-0083-404c-81df-f2b520c9ba45",
+  "topik": "Aktivitas ritmik lanjut"
+ },
+ {
+  "bank": "366612cd-074e-4f9d-89e4-7dc4fd8a8d2a",
+  "gid": "49292ef6-ba7e-4bcc-bd5f-86715474ccd6",
+  "topik": "Bela diri"
+ },
+ {
+  "bank": "3528b5de-7a2b-475e-9ee5-c04c63325e0f",
+  "gid": "49292ef6-ba7e-4bcc-bd5f-86715474ccd6",
+  "topik": "Bela diri"
+ },
+ {
+  "bank": "8c9e61e4-bd29-4fbe-93f0-6e6732389f50",
+  "gid": "49292ef6-ba7e-4bcc-bd5f-86715474ccd6",
+  "topik": "Bela diri"
+ },
+ {
+  "bank": "a8146897-3665-4258-bf53-1c57ffad4ca0",
+  "gid": "49292ef6-ba7e-4bcc-bd5f-86715474ccd6",
+  "topik": "Bela diri"
+ },
+ {
+  "bank": "0355547a-e6a8-4b73-a9a0-41b357f767ae",
+  "gid": "ff668cca-f26f-4d8e-8c44-c9b43a19fde3",
+  "topik": "Pertolongan pertama"
+ },
+ {
+  "bank": "de35ab42-a01a-4185-aa3e-3d891c734c2c",
+  "gid": "ff668cca-f26f-4d8e-8c44-c9b43a19fde3",
+  "topik": "Pertolongan pertama"
+ },
+ {
+  "bank": "f8d211db-5ca2-484b-9fc8-c8d80a3703e2",
+  "gid": "ff668cca-f26f-4d8e-8c44-c9b43a19fde3",
+  "topik": "Pertolongan pertama"
+ },
+ {
+  "bank": "9d8557a9-f5a1-43b1-bf1b-d083727aa494",
+  "gid": "ff668cca-f26f-4d8e-8c44-c9b43a19fde3",
+  "topik": "Pertolongan pertama"
+ },
+ {
+  "bank": "55a96853-4633-4f2a-9c48-d130cd7eb3be",
+  "gid": "656669da-8836-424e-8479-29d88d82e5a2",
+  "topik": "Kebugaran pribadi"
+ },
+ {
+  "bank": "608957f2-9990-40dc-b7dc-d96d85b6f31b",
+  "gid": "656669da-8836-424e-8479-29d88d82e5a2",
+  "topik": "Kebugaran pribadi"
+ },
+ {
+  "bank": "38f2ba50-3e72-4263-a167-b5b88cf3fe80",
+  "gid": "656669da-8836-424e-8479-29d88d82e5a2",
+  "topik": "Kebugaran pribadi"
+ },
+ {
+  "bank": "7bdb2be2-ad44-4313-a75c-69f63de82e76",
+  "gid": "656669da-8836-424e-8479-29d88d82e5a2",
+  "topik": "Kebugaran pribadi"
+ },
+ {
+  "bank": "0ecdb299-03c1-49e9-b3c6-8da655601a44",
+  "gid": "38a78e3c-bfdd-4b19-ad26-c4c55baf9df5",
+  "topik": "Kesehatan mental"
+ },
+ {
+  "bank": "86b3e22d-3acc-402e-9d12-5b70ffe54847",
+  "gid": "38a78e3c-bfdd-4b19-ad26-c4c55baf9df5",
+  "topik": "Kesehatan mental"
+ },
+ {
+  "bank": "f553d675-a163-49fa-af1e-b5316e3fa808",
+  "gid": "38a78e3c-bfdd-4b19-ad26-c4c55baf9df5",
+  "topik": "Kesehatan mental"
+ },
+ {
+  "bank": "0114134f-2533-4019-9ff5-72c93e461564",
+  "gid": "38a78e3c-bfdd-4b19-ad26-c4c55baf9df5",
+  "topik": "Kesehatan mental"
+ },
+ {
+  "bank": "6403c106-6334-4649-bb85-edc565bd5400",
+  "gid": "365d58a2-976e-42c9-9420-ac2abaa93205",
+  "topik": "Permainan dan pertandingan"
+ },
+ {
+  "bank": "e1c52e67-4c8b-4d59-b969-b9b146045c66",
+  "gid": "365d58a2-976e-42c9-9420-ac2abaa93205",
+  "topik": "Permainan dan pertandingan"
+ },
+ {
+  "bank": "1d4e36cc-7cf1-4d42-88a7-12cf6619613d",
+  "gid": "365d58a2-976e-42c9-9420-ac2abaa93205",
+  "topik": "Permainan dan pertandingan"
+ },
+ {
+  "bank": "a15b8170-e9d4-4335-a738-e97dd1f411c3",
+  "gid": "365d58a2-976e-42c9-9420-ac2abaa93205",
+  "topik": "Permainan dan pertandingan"
+ },
+ {
+  "bank": "6ea1632e-7905-4b53-be76-76e7f131c031",
+  "gid": "6790b907-4807-49ee-92d2-4ea27a09a848",
+  "topik": "Senam"
+ },
+ {
+  "bank": "4c29af95-cf09-4741-b489-b8c8952eb531",
+  "gid": "6790b907-4807-49ee-92d2-4ea27a09a848",
+  "topik": "Senam"
+ },
+ {
+  "bank": "0e186fde-4fa7-4aa3-8f30-e3477b8ac1fd",
+  "gid": "6790b907-4807-49ee-92d2-4ea27a09a848",
+  "topik": "Senam"
+ },
+ {
+  "bank": "eb3427b0-26f1-4b40-908f-67895e28d53d",
+  "gid": "6790b907-4807-49ee-92d2-4ea27a09a848",
+  "topik": "Senam"
+ },
+ {
+  "bank": "1a8e51fc-a4e8-4a27-9f0c-7ed5a93eebdb",
+  "gid": "0ed7dc14-5a9f-452f-94ff-a9a297aa41d1",
+  "topik": "Aktivitas luar ruang"
+ },
+ {
+  "bank": "fc4905ec-d476-42f8-9fb8-3a176b783aec",
+  "gid": "0ed7dc14-5a9f-452f-94ff-a9a297aa41d1",
+  "topik": "Aktivitas luar ruang"
+ },
+ {
+  "bank": "445ea446-856c-422f-8c4c-62516517cc80",
+  "gid": "0ed7dc14-5a9f-452f-94ff-a9a297aa41d1",
+  "topik": "Aktivitas luar ruang"
+ },
+ {
+  "bank": "c3158acf-5ebc-449e-b866-783b198cf9ca",
+  "gid": "0ed7dc14-5a9f-452f-94ff-a9a297aa41d1",
+  "topik": "Aktivitas luar ruang"
+ },
+ {
+  "bank": "2ca2c000-98c4-4c12-a52e-77640c5b3c52",
+  "gid": "5d50ffc9-144b-4975-929b-f8dafcf66e6d",
+  "topik": "Gaya hidup aktif"
+ },
+ {
+  "bank": "4c8ff09b-1176-4925-b3d7-62293896f080",
+  "gid": "5d50ffc9-144b-4975-929b-f8dafcf66e6d",
+  "topik": "Gaya hidup aktif"
+ },
+ {
+  "bank": "7d9bc552-c631-4b3e-8e85-b5217ed98f35",
+  "gid": "5d50ffc9-144b-4975-929b-f8dafcf66e6d",
+  "topik": "Gaya hidup aktif"
+ },
+ {
+  "bank": "bb5b2bce-ef1d-4943-9706-8044b7d4929e",
+  "gid": "5d50ffc9-144b-4975-929b-f8dafcf66e6d",
+  "topik": "Gaya hidup aktif"
+ },
+ {
+  "bank": "f45bd52b-e874-4c8c-82df-b70a2be9be0a",
+  "gid": "71b0dc52-b85d-43af-831f-a18e7f30f9cc",
+  "topik": "Karier olahraga"
+ },
+ {
+  "bank": "3558fabb-9eea-4182-8d2f-13709e5d4809",
+  "gid": "71b0dc52-b85d-43af-831f-a18e7f30f9cc",
+  "topik": "Karier olahraga"
+ },
+ {
+  "bank": "0ad15cb2-1568-48d1-ad44-ebdea6dbc9c3",
+  "gid": "71b0dc52-b85d-43af-831f-a18e7f30f9cc",
+  "topik": "Karier olahraga"
+ },
+ {
+  "bank": "ad963878-24da-452c-9470-41481c544399",
+  "gid": "71b0dc52-b85d-43af-831f-a18e7f30f9cc",
+  "topik": "Karier olahraga"
+ },
+ {
+  "bank": "3391c195-c511-4cec-afb6-1204c0dc5555",
+  "gid": "aebf05c4-b054-489f-ba51-8db86bbf2991",
+  "topik": "Olahraga rekreasi"
+ },
+ {
+  "bank": "9cc519f6-7a94-43ae-8f13-9fbf2d57ca26",
+  "gid": "aebf05c4-b054-489f-ba51-8db86bbf2991",
+  "topik": "Olahraga rekreasi"
+ },
+ {
+  "bank": "16fb6f98-93a8-4994-a448-47c869b0fb31",
+  "gid": "aebf05c4-b054-489f-ba51-8db86bbf2991",
+  "topik": "Olahraga rekreasi"
+ },
+ {
+  "bank": "75984fa2-63e9-4a0b-baf0-83a734d0d71d",
+  "gid": "aebf05c4-b054-489f-ba51-8db86bbf2991",
+  "topik": "Olahraga rekreasi"
+ },
+ {
+  "bank": "acacf63d-ddee-41d0-b71a-d8f0b6b0febe",
+  "gid": "593f225f-5992-4637-afa2-9225f5c08c65",
+  "topik": "Bercerita seni"
+ },
+ {
+  "bank": "76aa0c8a-b139-44e9-9d19-6d6df72f6707",
+  "gid": "593f225f-5992-4637-afa2-9225f5c08c65",
+  "topik": "Bercerita seni"
+ },
+ {
+  "bank": "912eeeac-2dbd-41c9-8a57-afe347d11dba",
+  "gid": "593f225f-5992-4637-afa2-9225f5c08c65",
+  "topik": "Bercerita seni"
+ },
+ {
+  "bank": "f110d7f7-b729-487b-bcbc-a7fd28563593",
+  "gid": "593f225f-5992-4637-afa2-9225f5c08c65",
+  "topik": "Bercerita seni"
+ },
+ {
+  "bank": "8ef8944a-180d-4c72-b690-8556eda98f01",
+  "gid": "6f0d67f1-dc38-4230-882d-3df735ac39ea",
+  "topik": "Gerak tari sederhana"
+ },
+ {
+  "bank": "b4c74acb-f2da-40aa-9e78-beb7c77cd574",
+  "gid": "6f0d67f1-dc38-4230-882d-3df735ac39ea",
+  "topik": "Gerak tari sederhana"
+ },
+ {
+  "bank": "bf525f92-2c41-4c10-9e40-93edb40362e9",
+  "gid": "6f0d67f1-dc38-4230-882d-3df735ac39ea",
+  "topik": "Gerak tari sederhana"
+ },
+ {
+  "bank": "f0e77831-5585-4180-a986-dec300012aa3",
+  "gid": "6f0d67f1-dc38-4230-882d-3df735ac39ea",
+  "topik": "Gerak tari sederhana"
+ },
+ {
+  "bank": "890c7bc7-326e-4823-aa18-ad9a6fd26cfe",
+  "gid": "f6f2bcb9-3e33-4dcb-ac9b-800ef4f16908",
+  "topik": "Menggambar bebas"
+ },
+ {
+  "bank": "5dde3801-f835-4a5d-ac43-c373fcb54941",
+  "gid": "f6f2bcb9-3e33-4dcb-ac9b-800ef4f16908",
+  "topik": "Menggambar bebas"
+ },
+ {
+  "bank": "e397c74f-3c83-4c4d-8665-2911341677ca",
+  "gid": "f6f2bcb9-3e33-4dcb-ac9b-800ef4f16908",
+  "topik": "Menggambar bebas"
+ },
+ {
+  "bank": "029b0a3e-72ba-421d-bb85-cb9f6b0bd2ea",
+  "gid": "f6f2bcb9-3e33-4dcb-ac9b-800ef4f16908",
+  "topik": "Menggambar bebas"
+ },
+ {
+  "bank": "e71cb72d-43b3-4b28-bbc4-f1ac5ca00746",
+  "gid": "abb29f40-6467-44ab-b6d8-444585cbbb7a",
+  "topik": "Menyanyi lagu anak"
+ },
+ {
+  "bank": "d3815a4b-08bb-449e-8a9a-309e30a668a2",
+  "gid": "abb29f40-6467-44ab-b6d8-444585cbbb7a",
+  "topik": "Menyanyi lagu anak"
+ },
+ {
+  "bank": "63c89154-6a75-4d8e-8ac3-c04faa1bd29f",
+  "gid": "abb29f40-6467-44ab-b6d8-444585cbbb7a",
+  "topik": "Menyanyi lagu anak"
+ },
+ {
+  "bank": "4d8813db-2a6e-4901-88fe-7525d1394ff8",
+  "gid": "abb29f40-6467-44ab-b6d8-444585cbbb7a",
+  "topik": "Menyanyi lagu anak"
+ },
+ {
+  "bank": "9aaa34be-c29e-4257-be9e-8ec3a1e90b21",
+  "gid": "153e2a49-6bb3-402c-9247-f7a30a42253f",
+  "topik": "Gerak kreatif"
+ },
+ {
+  "bank": "346f1f90-2621-460e-96e3-463def29bb9b",
+  "gid": "153e2a49-6bb3-402c-9247-f7a30a42253f",
+  "topik": "Gerak kreatif"
+ },
+ {
+  "bank": "2b6ba6e6-af3d-48ca-b2c8-ff4a06f0f18f",
+  "gid": "153e2a49-6bb3-402c-9247-f7a30a42253f",
+  "topik": "Gerak kreatif"
+ },
+ {
+  "bank": "5b1ecd55-f222-47a9-ae4d-358d1eb4d4ac",
+  "gid": "153e2a49-6bb3-402c-9247-f7a30a42253f",
+  "topik": "Gerak kreatif"
+ },
+ {
+  "bank": "47606734-bcfb-4c07-b1e0-b647adef72cc",
+  "gid": "9f51c867-0017-4e99-a33e-25bed4680e18",
+  "topik": "Kerajinan sederhana"
+ },
+ {
+  "bank": "2ca28dd9-b698-4bea-82c3-0c7dcbbffff9",
+  "gid": "9f51c867-0017-4e99-a33e-25bed4680e18",
+  "topik": "Kerajinan sederhana"
+ },
+ {
+  "bank": "268ad5a2-df78-4154-a51f-f60668389130",
+  "gid": "9f51c867-0017-4e99-a33e-25bed4680e18",
+  "topik": "Kerajinan sederhana"
+ },
+ {
+  "bank": "dfcdd61b-db55-4949-8281-685373f4e441",
+  "gid": "9f51c867-0017-4e99-a33e-25bed4680e18",
+  "topik": "Kerajinan sederhana"
+ },
+ {
+  "bank": "15ab3cb2-3cbf-4c19-936d-8aba4240cea2",
+  "gid": "3c5191fd-6f6c-47c3-a7a4-6d65f383d9f0",
+  "topik": "Pola ritme"
+ },
+ {
+  "bank": "1ba988ba-cc8b-492d-80bf-6c86188874e6",
+  "gid": "3c5191fd-6f6c-47c3-a7a4-6d65f383d9f0",
+  "topik": "Pola ritme"
+ },
+ {
+  "bank": "2d6eb3d7-95f0-4fab-803a-49db28a279c9",
+  "gid": "3c5191fd-6f6c-47c3-a7a4-6d65f383d9f0",
+  "topik": "Pola ritme"
+ },
+ {
+  "bank": "e7fd68c3-0cc4-4db0-82fe-bcd5f8439716",
+  "gid": "3c5191fd-6f6c-47c3-a7a4-6d65f383d9f0",
+  "topik": "Pola ritme"
+ },
+ {
+  "bank": "32cf8261-0ee6-4524-af6e-d868212c82b0",
+  "gid": "0975d32d-119c-4b3f-8cba-c9b76373fe61",
+  "topik": "Warna dan bentuk"
+ },
+ {
+  "bank": "4668b8fe-5d90-432d-ae52-93e16743a9f2",
+  "gid": "0975d32d-119c-4b3f-8cba-c9b76373fe61",
+  "topik": "Warna dan bentuk"
+ },
+ {
+  "bank": "a132f74e-8ee2-40d8-841e-3906147ce6ba",
+  "gid": "0975d32d-119c-4b3f-8cba-c9b76373fe61",
+  "topik": "Warna dan bentuk"
+ },
+ {
+  "bank": "7f1b53b8-69ff-41a7-8338-da4202ef7204",
+  "gid": "0975d32d-119c-4b3f-8cba-c9b76373fe61",
+  "topik": "Warna dan bentuk"
+ },
+ {
+  "bank": "19f027fb-b51b-48d5-a4f8-8794d01fee94",
+  "gid": "ff166347-70f6-4bfb-9069-5c359d64706e",
+  "topik": "Cerita rakyat"
+ },
+ {
+  "bank": "9b40023b-501b-47f6-bc77-cc14bb1ebbed",
+  "gid": "ff166347-70f6-4bfb-9069-5c359d64706e",
+  "topik": "Cerita rakyat"
+ },
+ {
+  "bank": "504e320a-e1dc-46e3-baa5-0f8f34b21ea4",
+  "gid": "ff166347-70f6-4bfb-9069-5c359d64706e",
+  "topik": "Cerita rakyat"
+ },
+ {
+  "bank": "e0337853-174b-49b1-b407-9c0c92281ed2",
+  "gid": "ff166347-70f6-4bfb-9069-5c359d64706e",
+  "topik": "Cerita rakyat"
+ },
+ {
+  "bank": "16306384-2f55-4c1a-a3f3-a48d7b973667",
+  "gid": "b3d8fb52-7e13-4530-b4e7-1092be822b47",
+  "topik": "Lagu daerah"
+ },
+ {
+  "bank": "3543518b-39b9-4fde-802f-f2c5576aa854",
+  "gid": "b3d8fb52-7e13-4530-b4e7-1092be822b47",
+  "topik": "Lagu daerah"
+ },
+ {
+  "bank": "5d30409c-9929-49e0-818f-e8e3f3403fc5",
+  "gid": "b3d8fb52-7e13-4530-b4e7-1092be822b47",
+  "topik": "Lagu daerah"
+ },
+ {
+  "bank": "a23a38af-4531-46b0-8b73-f0df6ecdd3e7",
+  "gid": "b3d8fb52-7e13-4530-b4e7-1092be822b47",
+  "topik": "Lagu daerah"
+ },
+ {
+  "bank": "8da8f4d6-dcd3-4a3c-a66e-5969fedca6f5",
+  "gid": "2db6081d-3786-47d9-83c5-a7c61b5e2a35",
+  "topik": "Menggambar objek"
+ },
+ {
+  "bank": "7076b525-5b85-4037-aafe-9a64506cf3e4",
+  "gid": "2db6081d-3786-47d9-83c5-a7c61b5e2a35",
+  "topik": "Menggambar objek"
+ },
+ {
+  "bank": "31a946be-c5dd-4649-9bbb-0ca150f91358",
+  "gid": "2db6081d-3786-47d9-83c5-a7c61b5e2a35",
+  "topik": "Menggambar objek"
+ },
+ {
+  "bank": "b448da79-fb71-492c-99e9-82e1c3501721",
+  "gid": "2db6081d-3786-47d9-83c5-a7c61b5e2a35",
+  "topik": "Menggambar objek"
+ },
+ {
+  "bank": "253c28dd-c849-472a-8ae4-db44a158d330",
+  "gid": "09911da5-5cdc-47a3-b55e-f83562aa6fb2",
+  "topik": "Tari anak"
+ },
+ {
+  "bank": "7d5caf86-562e-4a2e-8676-902befd31855",
+  "gid": "09911da5-5cdc-47a3-b55e-f83562aa6fb2",
+  "topik": "Tari anak"
+ },
+ {
+  "bank": "6486216d-6eb7-4f03-8db6-6c55d6f0e7bb",
+  "gid": "09911da5-5cdc-47a3-b55e-f83562aa6fb2",
+  "topik": "Tari anak"
+ },
+ {
+  "bank": "4ef07d14-547b-4fa7-a9dc-b7152670af81",
+  "gid": "09911da5-5cdc-47a3-b55e-f83562aa6fb2",
+  "topik": "Tari anak"
+ },
+ {
+  "bank": "b71983fa-eb39-4b27-a6c3-ef540db11a82",
+  "gid": "400936de-6345-4b9c-90ce-423a23b4e7dd",
+  "topik": "Alat musik sederhana"
+ },
+ {
+  "bank": "bf8c2045-b6b7-4976-b026-a3d559eaf93e",
+  "gid": "400936de-6345-4b9c-90ce-423a23b4e7dd",
+  "topik": "Alat musik sederhana"
+ },
+ {
+  "bank": "f8c9ca0c-1ed4-435f-b8bf-9de65e9b57dc",
+  "gid": "400936de-6345-4b9c-90ce-423a23b4e7dd",
+  "topik": "Alat musik sederhana"
+ },
+ {
+  "bank": "bec40629-ddbd-4675-8494-432c2ed255bd",
+  "gid": "400936de-6345-4b9c-90ce-423a23b4e7dd",
+  "topik": "Alat musik sederhana"
+ },
+ {
+  "bank": "a5918bdf-4953-4b0d-89a0-c21187d7f422",
+  "gid": "2c283442-5715-4ce1-814d-f454fb644750",
+  "topik": "Drama singkat"
+ },
+ {
+  "bank": "22278969-876b-4be9-9b1f-31f3a60485bf",
+  "gid": "2c283442-5715-4ce1-814d-f454fb644750",
+  "topik": "Drama singkat"
+ },
+ {
+  "bank": "299363af-2d9e-4c46-996b-a7fbf6bae050",
+  "gid": "2c283442-5715-4ce1-814d-f454fb644750",
+  "topik": "Drama singkat"
+ },
+ {
+  "bank": "87e8aac5-acbd-4bb4-b1d6-99db8afe2c18",
+  "gid": "2c283442-5715-4ce1-814d-f454fb644750",
+  "topik": "Drama singkat"
+ },
+ {
+  "bank": "303d0b3b-33c7-4d04-8eda-60dfcb40653e",
+  "gid": "5e956242-4484-42a1-9010-5780eba1a6f3",
+  "topik": "Gerak berirama"
+ },
+ {
+  "bank": "809548e3-2c80-4b08-8b9b-556590d54b05",
+  "gid": "5e956242-4484-42a1-9010-5780eba1a6f3",
+  "topik": "Gerak berirama"
+ },
+ {
+  "bank": "f2391b79-4883-44e1-a7d6-56f1b8292ed0",
+  "gid": "5e956242-4484-42a1-9010-5780eba1a6f3",
+  "topik": "Gerak berirama"
+ },
+ {
+  "bank": "88e8cc50-ced9-4a6a-8e4b-e8b16a3d762f",
+  "gid": "5e956242-4484-42a1-9010-5780eba1a6f3",
+  "topik": "Gerak berirama"
+ },
+ {
+  "bank": "fef76688-3e51-4ce3-854e-faa3bfc99820",
+  "gid": "4d695e68-4099-4bab-98c7-a89230d42861",
+  "topik": "Kolase"
+ },
+ {
+  "bank": "9fb85956-96e2-4d2a-975c-87b126f07b08",
+  "gid": "4d695e68-4099-4bab-98c7-a89230d42861",
+  "topik": "Kolase"
+ },
+ {
+  "bank": "60be9c9b-628e-455c-aead-703a3198b0b1",
+  "gid": "4d695e68-4099-4bab-98c7-a89230d42861",
+  "topik": "Kolase"
+ },
+ {
+  "bank": "e2bb0b18-54d7-4a39-9c0a-fd2d2c667d09",
+  "gid": "4d695e68-4099-4bab-98c7-a89230d42861",
+  "topik": "Kolase"
+ },
+ {
+  "bank": "75dea350-6d1e-459b-8233-505d0e7db6f6",
+  "gid": "8e37ba1b-8da3-4798-aa53-891630c84bf4",
+  "topik": "Kerajinan daun"
+ },
+ {
+  "bank": "d6cf12dc-ea7d-4f8e-b703-710fd01ed7a2",
+  "gid": "8e37ba1b-8da3-4798-aa53-891630c84bf4",
+  "topik": "Kerajinan daun"
+ },
+ {
+  "bank": "73dd6500-3748-44e2-bf10-45643b01013c",
+  "gid": "8e37ba1b-8da3-4798-aa53-891630c84bf4",
+  "topik": "Kerajinan daun"
+ },
+ {
+  "bank": "110f3224-1ba4-4dfc-91e4-c5d74f12e84b",
+  "gid": "8e37ba1b-8da3-4798-aa53-891630c84bf4",
+  "topik": "Kerajinan daun"
+ },
+ {
+  "bank": "78ad3720-9403-4088-abe4-3ef9247a6e58",
+  "gid": "16c7c125-9cc5-4abe-ab22-35f2c43381d6",
+  "topik": "Lagu nasional"
+ },
+ {
+  "bank": "ef01288d-0459-4857-9dd2-c6f6e8dc4bdd",
+  "gid": "16c7c125-9cc5-4abe-ab22-35f2c43381d6",
+  "topik": "Lagu nasional"
+ },
+ {
+  "bank": "c5a6907e-8eb2-4deb-8a60-48090d5e0920",
+  "gid": "16c7c125-9cc5-4abe-ab22-35f2c43381d6",
+  "topik": "Lagu nasional"
+ },
+ {
+  "bank": "0086fb2b-131f-4454-a16c-dc37884cf1d0",
+  "gid": "16c7c125-9cc5-4abe-ab22-35f2c43381d6",
+  "topik": "Lagu nasional"
+ },
+ {
+  "bank": "dd5cf37b-1efc-41b8-ba34-289e27adcb92",
+  "gid": "c0ac5deb-c44c-49a5-87b1-d425ae98e0aa",
+  "topik": "Menggambar ekspresi"
+ },
+ {
+  "bank": "f6075e2e-b960-402c-a07f-b2d4dab8e2c5",
+  "gid": "c0ac5deb-c44c-49a5-87b1-d425ae98e0aa",
+  "topik": "Menggambar ekspresi"
+ },
+ {
+  "bank": "2c90bf20-f4b9-4fac-9cdf-2e617db44cbe",
+  "gid": "c0ac5deb-c44c-49a5-87b1-d425ae98e0aa",
+  "topik": "Menggambar ekspresi"
+ },
+ {
+  "bank": "a30271c3-7d0e-4d38-bffb-0198027559da",
+  "gid": "c0ac5deb-c44c-49a5-87b1-d425ae98e0aa",
+  "topik": "Menggambar ekspresi"
+ },
+ {
+  "bank": "15352af5-d9e0-413b-8c8d-588279cd955a",
+  "gid": "32dc2839-531c-48b2-9e59-c552b7f0969a",
+  "topik": "Tari daerah"
+ },
+ {
+  "bank": "7cb36946-5e88-4d38-af08-66d9cc6faf9e",
+  "gid": "32dc2839-531c-48b2-9e59-c552b7f0969a",
+  "topik": "Tari daerah"
+ },
+ {
+  "bank": "fa587b98-10f6-4943-8b11-86e48ba06bb3",
+  "gid": "32dc2839-531c-48b2-9e59-c552b7f0969a",
+  "topik": "Tari daerah"
+ },
+ {
+  "bank": "a4394fe6-14f2-42f4-a78e-db2631439be6",
+  "gid": "32dc2839-531c-48b2-9e59-c552b7f0969a",
+  "topik": "Tari daerah"
+ },
+ {
+  "bank": "a23a8126-7b45-403c-b4ac-a5a33cdc8ec5",
+  "gid": "c10ff7a1-7e8b-44d7-b992-88942a6b09c2",
+  "topik": "Drama"
+ },
+ {
+  "bank": "b797acf2-7067-4464-9cbc-1307d29c0459",
+  "gid": "c10ff7a1-7e8b-44d7-b992-88942a6b09c2",
+  "topik": "Drama"
+ },
+ {
+  "bank": "6d85c34c-d7e2-42b5-b193-3c40364d4b2e",
+  "gid": "c10ff7a1-7e8b-44d7-b992-88942a6b09c2",
+  "topik": "Drama"
+ },
+ {
+  "bank": "fbf28d3d-e33f-4e69-be77-2fa640d9e2cb",
+  "gid": "c10ff7a1-7e8b-44d7-b992-88942a6b09c2",
+  "topik": "Drama"
+ },
+ {
+  "bank": "b7ccbbf8-a6f2-4077-9ddc-bcb4dd2980fb",
+  "gid": "54e7beef-573d-403f-b37f-761fcc0d1583",
+  "topik": "Notasi angka sederhana"
+ },
+ {
+  "bank": "e8582a8c-6419-43bd-8b01-8b9ada4e2682",
+  "gid": "54e7beef-573d-403f-b37f-761fcc0d1583",
+  "topik": "Notasi angka sederhana"
+ },
+ {
+  "bank": "8f3cdccd-e848-48a9-abb5-243d85f1b133",
+  "gid": "54e7beef-573d-403f-b37f-761fcc0d1583",
+  "topik": "Notasi angka sederhana"
+ },
+ {
+  "bank": "bb3c9311-5875-4bf4-aa98-3e3ea8f53469",
+  "gid": "54e7beef-573d-403f-b37f-761fcc0d1583",
+  "topik": "Notasi angka sederhana"
+ },
+ {
+  "bank": "f41347e2-1752-4e39-a41c-3ade6ce7a4ad",
+  "gid": "fa207abf-cb12-4098-bcf5-5174797cfccc",
+  "topik": "Pameran kelas"
+ },
+ {
+  "bank": "2d0b8192-5dfa-417a-a9ce-c8cd8b07638f",
+  "gid": "fa207abf-cb12-4098-bcf5-5174797cfccc",
+  "topik": "Pameran kelas"
+ },
+ {
+  "bank": "d9dd20d6-c986-4575-960e-cae902114de5",
+  "gid": "fa207abf-cb12-4098-bcf5-5174797cfccc",
+  "topik": "Pameran kelas"
+ },
+ {
+  "bank": "273f938e-7b17-4386-8181-39865941fcde",
+  "gid": "fa207abf-cb12-4098-bcf5-5174797cfccc",
+  "topik": "Pameran kelas"
+ },
+ {
+  "bank": "8583433b-0b15-40c3-9efd-34a77d9dec05",
+  "gid": "14668b54-cba5-434f-9997-9af5c99cb3de",
+  "topik": "Seni rupa 2D"
+ },
+ {
+  "bank": "34167300-b94f-4b50-911f-9860a04a747b",
+  "gid": "14668b54-cba5-434f-9997-9af5c99cb3de",
+  "topik": "Seni rupa 2D"
+ },
+ {
+  "bank": "256f1302-e227-4cbc-9e5e-26e5b845eed9",
+  "gid": "14668b54-cba5-434f-9997-9af5c99cb3de",
+  "topik": "Seni rupa 2D"
+ },
+ {
+  "bank": "de93550f-a635-4b40-86fd-12d8281b71a1",
+  "gid": "14668b54-cba5-434f-9997-9af5c99cb3de",
+  "topik": "Seni rupa 2D"
+ },
+ {
+  "bank": "b51e2dc6-09aa-4808-be95-bdcedf1b26b0",
+  "gid": "e5ad3dd0-260e-4d31-add7-a35e044a8a1e",
+  "topik": "Nada dan irama"
+ },
+ {
+  "bank": "d844c2ea-7397-42dc-b612-832b349ef92a",
+  "gid": "e5ad3dd0-260e-4d31-add7-a35e044a8a1e",
+  "topik": "Nada dan irama"
+ },
+ {
+  "bank": "33272ec2-e0de-4dc4-96db-5c667defa309",
+  "gid": "e5ad3dd0-260e-4d31-add7-a35e044a8a1e",
+  "topik": "Nada dan irama"
+ },
+ {
+  "bank": "2dd037cd-ea68-4758-a389-2cb168e8bb0e",
+  "gid": "e5ad3dd0-260e-4d31-add7-a35e044a8a1e",
+  "topik": "Nada dan irama"
+ },
+ {
+  "bank": "2b9575dc-7a7d-4444-b019-55ac60d615a0",
+  "gid": "67c3525c-1790-4a30-91a1-6759b63963f1",
+  "topik": "Seni rupa 3D"
+ },
+ {
+  "bank": "197f2f8c-d278-4e39-ac4f-1239d4e52cf8",
+  "gid": "67c3525c-1790-4a30-91a1-6759b63963f1",
+  "topik": "Seni rupa 3D"
+ },
+ {
+  "bank": "8ab3dbf5-b51e-471b-b86a-d6834feb0c60",
+  "gid": "67c3525c-1790-4a30-91a1-6759b63963f1",
+  "topik": "Seni rupa 3D"
+ },
+ {
+  "bank": "418fb7a1-84de-42d8-96c4-2bd9800bdf4c",
+  "gid": "67c3525c-1790-4a30-91a1-6759b63963f1",
+  "topik": "Seni rupa 3D"
+ },
+ {
+  "bank": "61104253-28f6-428e-b804-429fb7032bb7",
+  "gid": "79145026-26c8-4db6-95b6-5ba26ac3dfb4",
+  "topik": "Tari kreasi"
+ },
+ {
+  "bank": "68124886-8fbd-4cb8-b312-264d137e62f7",
+  "gid": "79145026-26c8-4db6-95b6-5ba26ac3dfb4",
+  "topik": "Tari kreasi"
+ },
+ {
+  "bank": "cdd58a1f-26ed-4654-afaf-a0799ddc3616",
+  "gid": "79145026-26c8-4db6-95b6-5ba26ac3dfb4",
+  "topik": "Tari kreasi"
+ },
+ {
+  "bank": "f0bb01ce-98ac-4e6b-9df2-610b93cdddde",
+  "gid": "79145026-26c8-4db6-95b6-5ba26ac3dfb4",
+  "topik": "Tari kreasi"
+ },
+ {
+  "bank": "e9f3462b-b35e-4bd5-85cd-212791de44ec",
+  "gid": "5479662d-efb0-4790-8302-84014cfc9504",
+  "topik": "Teater boneka"
+ },
+ {
+  "bank": "a7be6525-5550-4b50-a7ad-45c01ef6dd57",
+  "gid": "5479662d-efb0-4790-8302-84014cfc9504",
+  "topik": "Teater boneka"
+ },
+ {
+  "bank": "10c92e70-d6cc-416a-a908-79135aa4fcdb",
+  "gid": "5479662d-efb0-4790-8302-84014cfc9504",
+  "topik": "Teater boneka"
+ },
+ {
+  "bank": "31c725db-2c1f-41fd-a59e-eee1fd340d8c",
+  "gid": "5479662d-efb0-4790-8302-84014cfc9504",
+  "topik": "Teater boneka"
+ },
+ {
+  "bank": "df40f1c9-2a74-4cda-a8f7-fee07fa8063d",
+  "gid": "5531d229-4996-42d0-9ae3-f0b657da12a0",
+  "topik": "Kolase"
+ },
+ {
+  "bank": "ffbbba12-609e-4f47-9d73-d101ed6d1505",
+  "gid": "5531d229-4996-42d0-9ae3-f0b657da12a0",
+  "topik": "Kolase"
+ },
+ {
+  "bank": "65f05a85-101c-44c6-865f-3ff45496ef2e",
+  "gid": "5531d229-4996-42d0-9ae3-f0b657da12a0",
+  "topik": "Kolase"
+ },
+ {
+  "bank": "d5e5cd7f-b946-459b-a081-06465705de55",
+  "gid": "5531d229-4996-42d0-9ae3-f0b657da12a0",
+  "topik": "Kolase"
+ },
+ {
+  "bank": "96ce3caf-6445-4195-986e-14de4a4c05d3",
+  "gid": "75b4dfd7-b3d6-4a1f-a857-30c8985820b6",
+  "topik": "Lagu daerah dan nasional"
+ },
+ {
+  "bank": "5a3eb912-44fc-4ca5-af04-7dc711e4f23e",
+  "gid": "75b4dfd7-b3d6-4a1f-a857-30c8985820b6",
+  "topik": "Lagu daerah dan nasional"
+ },
+ {
+  "bank": "2cb2da62-5fee-49bb-bc4b-fb52e33699aa",
+  "gid": "75b4dfd7-b3d6-4a1f-a857-30c8985820b6",
+  "topik": "Lagu daerah dan nasional"
+ },
+ {
+  "bank": "186ad4be-732e-4b8e-b034-8c9a0829ccef",
+  "gid": "75b4dfd7-b3d6-4a1f-a857-30c8985820b6",
+  "topik": "Lagu daerah dan nasional"
+ },
+ {
+  "bank": "4fcf2b57-6a40-4d02-a447-9f41ac6758bf",
+  "gid": "56eb72f4-e405-4d43-b98d-285ded14ed81",
+  "topik": "Pentas kelas"
+ },
+ {
+  "bank": "79c89ab2-0563-4713-af98-08d203485fe8",
+  "gid": "56eb72f4-e405-4d43-b98d-285ded14ed81",
+  "topik": "Pentas kelas"
+ },
+ {
+  "bank": "d2dc2419-d2c4-41ef-b13d-94fba38f7cfc",
+  "gid": "56eb72f4-e405-4d43-b98d-285ded14ed81",
+  "topik": "Pentas kelas"
+ },
+ {
+  "bank": "e79daed4-819c-4b11-9f85-ecf677ed7c73",
+  "gid": "56eb72f4-e405-4d43-b98d-285ded14ed81",
+  "topik": "Pentas kelas"
+ },
+ {
+  "bank": "ac9a3741-0650-4444-9d2b-a75ade3e402e",
+  "gid": "fca18a7e-ddd4-4782-b411-2e0e1357799a",
+  "topik": "Tari tradisional"
+ },
+ {
+  "bank": "76757fdd-c47f-49a9-835a-42fc325a1542",
+  "gid": "fca18a7e-ddd4-4782-b411-2e0e1357799a",
+  "topik": "Tari tradisional"
+ },
+ {
+  "bank": "09741065-b0cf-4b88-8ff5-09444c12a82a",
+  "gid": "fca18a7e-ddd4-4782-b411-2e0e1357799a",
+  "topik": "Tari tradisional"
+ },
+ {
+  "bank": "d6b6085b-dbe9-4b7e-8029-30acd7acf2e0",
+  "gid": "fca18a7e-ddd4-4782-b411-2e0e1357799a",
+  "topik": "Tari tradisional"
+ },
+ {
+  "bank": "e8831c3f-e08c-4394-a360-bf08762d5ae3",
+  "gid": "746eefea-b27d-42e5-9963-576164bf6439",
+  "topik": "Alat musik daerah"
+ },
+ {
+  "bank": "3ab14f5c-ee7c-4da6-808d-4c8084070429",
+  "gid": "746eefea-b27d-42e5-9963-576164bf6439",
+  "topik": "Alat musik daerah"
+ },
+ {
+  "bank": "244a7ab0-10e2-4f16-86a1-91a715b6d1bf",
+  "gid": "746eefea-b27d-42e5-9963-576164bf6439",
+  "topik": "Alat musik daerah"
+ },
+ {
+  "bank": "d2816d4a-d99b-48c0-989e-6a493e7dec2f",
+  "gid": "746eefea-b27d-42e5-9963-576164bf6439",
+  "topik": "Alat musik daerah"
+ },
+ {
+  "bank": "ff6dda2c-15fb-4438-bc11-64e8d4208b03",
+  "gid": "0f3da521-7f37-4e0b-ad2c-7af00a914a7c",
+  "topik": "Gambar perspektif"
+ },
+ {
+  "bank": "fb365b49-091f-4c96-9790-7d2276183e87",
+  "gid": "0f3da521-7f37-4e0b-ad2c-7af00a914a7c",
+  "topik": "Gambar perspektif"
+ },
+ {
+  "bank": "0c71e848-53d0-4e4d-93df-53b7784e3b5a",
+  "gid": "0f3da521-7f37-4e0b-ad2c-7af00a914a7c",
+  "topik": "Gambar perspektif"
+ },
+ {
+  "bank": "c76a2c1a-098f-40d0-bb06-762f638c0653",
+  "gid": "0f3da521-7f37-4e0b-ad2c-7af00a914a7c",
+  "topik": "Gambar perspektif"
+ },
+ {
+  "bank": "4e49dc37-27e8-4391-a928-d861cff0057b",
+  "gid": "b6e1f473-e1ba-4272-8a7b-b15f620b7d0b",
+  "topik": "Naskah drama"
+ },
+ {
+  "bank": "b938b7d2-ebcc-4b7b-a262-d524ff57bcbc",
+  "gid": "b6e1f473-e1ba-4272-8a7b-b15f620b7d0b",
+  "topik": "Naskah drama"
+ },
+ {
+  "bank": "c81b942d-577c-4dff-bb1e-a4c080580e08",
+  "gid": "b6e1f473-e1ba-4272-8a7b-b15f620b7d0b",
+  "topik": "Naskah drama"
+ },
+ {
+  "bank": "ae4c5888-d5e4-4733-8145-7c08541af0c5",
+  "gid": "b6e1f473-e1ba-4272-8a7b-b15f620b7d0b",
+  "topik": "Naskah drama"
+ },
+ {
+  "bank": "1a1be6aa-0fc9-43c5-bd7e-8de582aa6d30",
+  "gid": "c7cbdee6-1bc8-4a11-9261-f8d5a9fa76e6",
+  "topik": "Tari kreasi"
+ },
+ {
+  "bank": "c4eeb471-b0ca-4d63-98ab-63aa5246ab47",
+  "gid": "c7cbdee6-1bc8-4a11-9261-f8d5a9fa76e6",
+  "topik": "Tari kreasi"
+ },
+ {
+  "bank": "d4ef9204-06d1-4c21-ae16-f9bb4fbe6c57",
+  "gid": "c7cbdee6-1bc8-4a11-9261-f8d5a9fa76e6",
+  "topik": "Tari kreasi"
+ },
+ {
+  "bank": "4bdf87eb-8c3a-4dbe-8b5c-90e0a7ccbc24",
+  "gid": "c7cbdee6-1bc8-4a11-9261-f8d5a9fa76e6",
+  "topik": "Tari kreasi"
+ },
+ {
+  "bank": "5b8addc4-c383-4650-93ca-b7d17c66a788",
+  "gid": "3bb4893b-a049-4f09-a31f-0c071a194529",
+  "topik": "Paduan suara"
+ },
+ {
+  "bank": "8a5e22ee-24bb-4d50-8134-b5b2003edf26",
+  "gid": "3bb4893b-a049-4f09-a31f-0c071a194529",
+  "topik": "Paduan suara"
+ },
+ {
+  "bank": "4ba84bb8-8ea3-47d3-9d6d-ddd4c3f28704",
+  "gid": "3bb4893b-a049-4f09-a31f-0c071a194529",
+  "topik": "Paduan suara"
+ },
+ {
+  "bank": "cfb241bc-71af-4e6a-a7fb-5ba9dd11cc14",
+  "gid": "3bb4893b-a049-4f09-a31f-0c071a194529",
+  "topik": "Paduan suara"
+ },
+ {
+  "bank": "1e4d7257-5a2e-4a1b-9463-981a77cd569f",
+  "gid": "7a91c2de-b123-4239-baaf-8cbfee8d0aff",
+  "topik": "Pementasan"
+ },
+ {
+  "bank": "d203e14d-525c-4f2a-b65d-dc0eb192162a",
+  "gid": "7a91c2de-b123-4239-baaf-8cbfee8d0aff",
+  "topik": "Pementasan"
+ },
+ {
+  "bank": "92205984-4265-44b6-a3b3-61c400a422b8",
+  "gid": "7a91c2de-b123-4239-baaf-8cbfee8d0aff",
+  "topik": "Pementasan"
+ },
+ {
+  "bank": "877a9e01-efe1-48b2-89cd-bf24594629ee",
+  "gid": "7a91c2de-b123-4239-baaf-8cbfee8d0aff",
+  "topik": "Pementasan"
+ },
+ {
+  "bank": "58a4c1f4-3b93-4c94-9338-1d13dc5bceea",
+  "gid": "a7a64d9d-1253-4c3a-bcc5-1be11193aff1",
+  "topik": "Poster dan kaligrafi"
+ },
+ {
+  "bank": "395a3dbf-44a9-4ec6-b854-dc28fe3a4107",
+  "gid": "a7a64d9d-1253-4c3a-bcc5-1be11193aff1",
+  "topik": "Poster dan kaligrafi"
+ },
+ {
+  "bank": "88222436-61d4-411c-88e4-e9ce46524e25",
+  "gid": "a7a64d9d-1253-4c3a-bcc5-1be11193aff1",
+  "topik": "Poster dan kaligrafi"
+ },
+ {
+  "bank": "de0256a4-ffa5-4606-81fb-6dcd0396658d",
+  "gid": "a7a64d9d-1253-4c3a-bcc5-1be11193aff1",
+  "topik": "Poster dan kaligrafi"
+ },
+ {
+  "bank": "cf8be583-3ffc-4d9e-8c78-5e2d75572a16",
+  "gid": "7729181c-4038-4580-acf3-970375fdf86f",
+  "topik": "Tari nusantara"
+ },
+ {
+  "bank": "4cd6a45d-d7fc-4584-8e27-ebea2489c639",
+  "gid": "7729181c-4038-4580-acf3-970375fdf86f",
+  "topik": "Tari nusantara"
+ },
+ {
+  "bank": "1cb15692-f9ee-44f6-8834-e43185b96e8b",
+  "gid": "7729181c-4038-4580-acf3-970375fdf86f",
+  "topik": "Tari nusantara"
+ },
+ {
+  "bank": "0b5897a8-8297-4da5-b0a5-a2bc68f4b40c",
+  "gid": "7729181c-4038-4580-acf3-970375fdf86f",
+  "topik": "Tari nusantara"
+ },
+ {
+  "bank": "c859bf87-c3b5-4695-9f21-0ca3493d7893",
+  "gid": "fc99ea1b-7e5d-4031-840e-197d0a90705c",
+  "topik": "Karya rupa kreatif"
+ },
+ {
+  "bank": "ce98b4dd-7df3-4804-a880-dc54a48e1885",
+  "gid": "fc99ea1b-7e5d-4031-840e-197d0a90705c",
+  "topik": "Karya rupa kreatif"
+ },
+ {
+  "bank": "29e9bcb8-45be-4ea2-b4be-6032c3f18f9c",
+  "gid": "fc99ea1b-7e5d-4031-840e-197d0a90705c",
+  "topik": "Karya rupa kreatif"
+ },
+ {
+  "bank": "472c4781-a701-43e8-b00b-93bf4d6f3d8c",
+  "gid": "fc99ea1b-7e5d-4031-840e-197d0a90705c",
+  "topik": "Karya rupa kreatif"
+ },
+ {
+  "bank": "a082e92e-c936-4e85-919d-e8248acff183",
+  "gid": "4f775bc2-d92e-4a41-b3e3-71b87c4fc0f1",
+  "topik": "Notasi balok"
+ },
+ {
+  "bank": "a4dc28c8-5cae-47db-a01d-ca8d14e0c3db",
+  "gid": "4f775bc2-d92e-4a41-b3e3-71b87c4fc0f1",
+  "topik": "Notasi balok"
+ },
+ {
+  "bank": "b218aac1-a577-4af0-aa62-e8693a659d8f",
+  "gid": "4f775bc2-d92e-4a41-b3e3-71b87c4fc0f1",
+  "topik": "Notasi balok"
+ },
+ {
+  "bank": "89062019-c451-462a-bdab-458edd942475",
+  "gid": "4f775bc2-d92e-4a41-b3e3-71b87c4fc0f1",
+  "topik": "Notasi balok"
+ },
+ {
+  "bank": "51af36ff-7df7-4744-9247-4973629dc1f3",
+  "gid": "cb2041e0-d4e5-4dc8-b2e2-dcc4c2a08124",
+  "topik": "Tari kelompok"
+ },
+ {
+  "bank": "a8b6c86a-d859-4376-9eb8-d6db20e72764",
+  "gid": "cb2041e0-d4e5-4dc8-b2e2-dcc4c2a08124",
+  "topik": "Tari kelompok"
+ },
+ {
+  "bank": "badc31bc-da19-4490-912c-c8d7f2868e89",
+  "gid": "cb2041e0-d4e5-4dc8-b2e2-dcc4c2a08124",
+  "topik": "Tari kelompok"
+ },
+ {
+  "bank": "ce82d40f-5926-417f-8ab8-222d272a4884",
+  "gid": "cb2041e0-d4e5-4dc8-b2e2-dcc4c2a08124",
+  "topik": "Tari kelompok"
+ },
+ {
+  "bank": "93eb4b74-f2cc-4362-abd0-d7bb83d1531d",
+  "gid": "efa89868-0a03-4577-aeff-c8301cfcb4c9",
+  "topik": "Teater tradisional"
+ },
+ {
+  "bank": "72095701-ceca-4a69-91c2-7f02b013b9b6",
+  "gid": "efa89868-0a03-4577-aeff-c8301cfcb4c9",
+  "topik": "Teater tradisional"
+ },
+ {
+  "bank": "3285b6ed-7a3d-4bb3-ab47-4718545375a0",
+  "gid": "efa89868-0a03-4577-aeff-c8301cfcb4c9",
+  "topik": "Teater tradisional"
+ },
+ {
+  "bank": "1385f26e-460d-452b-b140-f3aef6914f1f",
+  "gid": "efa89868-0a03-4577-aeff-c8301cfcb4c9",
+  "topik": "Teater tradisional"
+ },
+ {
+  "bank": "2024f931-2a94-40ee-b7d3-850e880b50e1",
+  "gid": "e492fac7-1041-45d2-b3a3-7faa64488c82",
+  "topik": "Koreografi"
+ },
+ {
+  "bank": "24e0a158-372a-42d0-8d6c-0d7d0fa9d7d9",
+  "gid": "e492fac7-1041-45d2-b3a3-7faa64488c82",
+  "topik": "Koreografi"
+ },
+ {
+  "bank": "7d69f9aa-a833-4afa-a627-7f53c4edf06f",
+  "gid": "e492fac7-1041-45d2-b3a3-7faa64488c82",
+  "topik": "Koreografi"
+ },
+ {
+  "bank": "5799d58a-ccde-4737-a036-42536831e2de",
+  "gid": "e492fac7-1041-45d2-b3a3-7faa64488c82",
+  "topik": "Koreografi"
+ },
+ {
+  "bank": "671136cb-9ece-4dab-b7c7-b47009d1fbb5",
+  "gid": "45e564e0-113e-456a-aafd-9d3fb759c982",
+  "topik": "Musik ansambel"
+ },
+ {
+  "bank": "023dffdc-f0ee-4e06-97d8-119a2fc3513f",
+  "gid": "45e564e0-113e-456a-aafd-9d3fb759c982",
+  "topik": "Musik ansambel"
+ },
+ {
+  "bank": "0197e27f-6c90-4eba-9d75-f33e2a3f5efd",
+  "gid": "45e564e0-113e-456a-aafd-9d3fb759c982",
+  "topik": "Musik ansambel"
+ },
+ {
+  "bank": "0893f932-e708-43bd-84f3-3e5b7ed6861e",
+  "gid": "45e564e0-113e-456a-aafd-9d3fb759c982",
+  "topik": "Musik ansambel"
+ },
+ {
+  "bank": "3c4562f6-583d-4863-bd3d-95db66c318b7",
+  "gid": "037494bf-b170-48c7-8a0e-11f79bac768e",
+  "topik": "Pameran karya"
+ },
+ {
+  "bank": "7d4ba2ab-6489-4cf4-9613-acf4dd1fbba6",
+  "gid": "037494bf-b170-48c7-8a0e-11f79bac768e",
+  "topik": "Pameran karya"
+ },
+ {
+  "bank": "e9c467e2-c9a4-412c-9b17-b61a2c49c0bc",
+  "gid": "037494bf-b170-48c7-8a0e-11f79bac768e",
+  "topik": "Pameran karya"
+ },
+ {
+  "bank": "281ee1f4-3da0-4cd7-9fb3-76c1d0dd4b4a",
+  "gid": "037494bf-b170-48c7-8a0e-11f79bac768e",
+  "topik": "Pameran karya"
+ },
+ {
+  "bank": "478b269f-3cfa-4d21-870d-6a49dcb5211d",
+  "gid": "797e7f44-db64-4ccb-832d-c9b95cfda9a9",
+  "topik": "Pementasan akhir"
+ },
+ {
+  "bank": "4dd819cd-43fa-49a9-b0e0-59c0c1843b74",
+  "gid": "797e7f44-db64-4ccb-832d-c9b95cfda9a9",
+  "topik": "Pementasan akhir"
+ },
+ {
+  "bank": "144dffe4-068f-4752-8d87-908fe97b6d7d",
+  "gid": "797e7f44-db64-4ccb-832d-c9b95cfda9a9",
+  "topik": "Pementasan akhir"
+ },
+ {
+  "bank": "10fc4d78-a961-4c9f-9164-788de04a89bb",
+  "gid": "797e7f44-db64-4ccb-832d-c9b95cfda9a9",
+  "topik": "Pementasan akhir"
+ },
+ {
+  "bank": "77a52171-eaeb-4c1a-a8e2-fc0b149bc226",
+  "gid": "e2a6c8bb-7e68-4412-b352-28b3f11a2da3",
+  "topik": "Gerak tari"
+ },
+ {
+  "bank": "55c21f0e-ce05-4929-a539-dbbe6631b83e",
+  "gid": "e2a6c8bb-7e68-4412-b352-28b3f11a2da3",
+  "topik": "Gerak tari"
+ },
+ {
+  "bank": "fec8bd3d-22b7-43b2-8f1b-a61bd424cd87",
+  "gid": "e2a6c8bb-7e68-4412-b352-28b3f11a2da3",
+  "topik": "Gerak tari"
+ },
+ {
+  "bank": "6bf26d37-ac62-4353-b296-c99b970d1575",
+  "gid": "e2a6c8bb-7e68-4412-b352-28b3f11a2da3",
+  "topik": "Gerak tari"
+ },
+ {
+  "bank": "884ee358-69da-44ef-9f3d-b5b5e9043517",
+  "gid": "ba5bdf4d-1ed8-41d3-b36a-df92b5af4fc5",
+  "topik": "Naskah teater"
+ },
+ {
+  "bank": "9c8b51ab-ea9e-48ac-b850-d7562d6e95b8",
+  "gid": "ba5bdf4d-1ed8-41d3-b36a-df92b5af4fc5",
+  "topik": "Naskah teater"
+ },
+ {
+  "bank": "8db81d9a-88d7-476f-8494-0423564c9292",
+  "gid": "ba5bdf4d-1ed8-41d3-b36a-df92b5af4fc5",
+  "topik": "Naskah teater"
+ },
+ {
+  "bank": "abdfbbc5-5ebe-47bd-9a5d-8c3bcf34384b",
+  "gid": "ba5bdf4d-1ed8-41d3-b36a-df92b5af4fc5",
+  "topik": "Naskah teater"
+ },
+ {
+  "bank": "1517c179-5ce3-478e-8a0c-f196d80405f2",
+  "gid": "6b322adc-eca5-4492-8c8e-842c6d6f2b2e",
+  "topik": "Unsur musik"
+ },
+ {
+  "bank": "f40294e3-849a-4205-ab51-4c9cdb69cca4",
+  "gid": "6b322adc-eca5-4492-8c8e-842c6d6f2b2e",
+  "topik": "Unsur musik"
+ },
+ {
+  "bank": "eb2b341c-4bf6-405d-aa03-914361a431dc",
+  "gid": "6b322adc-eca5-4492-8c8e-842c6d6f2b2e",
+  "topik": "Unsur musik"
+ },
+ {
+  "bank": "ba1bd98b-da5b-4b6d-8f87-6e543488195f",
+  "gid": "6b322adc-eca5-4492-8c8e-842c6d6f2b2e",
+  "topik": "Unsur musik"
+ },
+ {
+  "bank": "6740340f-3ea7-4252-81db-2a725f86b0a6",
+  "gid": "83bce7c9-68f6-444c-8f93-6b194dc7791c",
+  "topik": "Unsur seni rupa"
+ },
+ {
+  "bank": "4ade8295-d2d9-46ac-9184-5d76c03aafd1",
+  "gid": "83bce7c9-68f6-444c-8f93-6b194dc7791c",
+  "topik": "Unsur seni rupa"
+ },
+ {
+  "bank": "7085ac67-86da-4791-aab7-794e73c24c9a",
+  "gid": "83bce7c9-68f6-444c-8f93-6b194dc7791c",
+  "topik": "Unsur seni rupa"
+ },
+ {
+  "bank": "7a8acaa6-537a-42c9-9592-b921c3c521b9",
+  "gid": "83bce7c9-68f6-444c-8f93-6b194dc7791c",
+  "topik": "Unsur seni rupa"
+ },
+ {
+  "bank": "68699e87-b72d-4f44-84c8-1d5eac91a83f",
+  "gid": "c17e5798-69a2-45d8-8c92-a066d1b038a5",
+  "topik": "Gambar bentuk"
+ },
+ {
+  "bank": "a4d38f27-9b18-449f-8149-45d09cb014fa",
+  "gid": "c17e5798-69a2-45d8-8c92-a066d1b038a5",
+  "topik": "Gambar bentuk"
+ },
+ {
+  "bank": "7c716ea2-b3e0-4725-86c3-1c0fe431dab8",
+  "gid": "c17e5798-69a2-45d8-8c92-a066d1b038a5",
+  "topik": "Gambar bentuk"
+ },
+ {
+  "bank": "6af9f182-afb7-4315-87be-d3d8b53863e5",
+  "gid": "c17e5798-69a2-45d8-8c92-a066d1b038a5",
+  "topik": "Gambar bentuk"
+ },
+ {
+  "bank": "755135e7-e0e6-4037-8c4d-de62c52380ee",
+  "gid": "aa1b9997-6e19-4e95-8197-7bab31e6ce58",
+  "topik": "Menyanyi unisono"
+ },
+ {
+  "bank": "549e8401-814e-4146-b268-c7411afabcfe",
+  "gid": "aa1b9997-6e19-4e95-8197-7bab31e6ce58",
+  "topik": "Menyanyi unisono"
+ },
+ {
+  "bank": "5d2b7cea-b089-4af9-82e2-93a6040e7182",
+  "gid": "aa1b9997-6e19-4e95-8197-7bab31e6ce58",
+  "topik": "Menyanyi unisono"
+ },
+ {
+  "bank": "c9220f55-eaaf-41f6-a426-0c18731ce6bd",
+  "gid": "aa1b9997-6e19-4e95-8197-7bab31e6ce58",
+  "topik": "Menyanyi unisono"
+ },
+ {
+  "bank": "c5ac455f-0898-403e-bfbf-9c84a517dc4f",
+  "gid": "a5e1dd34-d922-4b26-8d37-b207e4eb6c97",
+  "topik": "Pementasan sederhana"
+ },
+ {
+  "bank": "b07f4d74-6426-4cf8-91e0-2a7f78003533",
+  "gid": "a5e1dd34-d922-4b26-8d37-b207e4eb6c97",
+  "topik": "Pementasan sederhana"
+ },
+ {
+  "bank": "51e869f4-2a20-4957-b8ce-84968c3ded8f",
+  "gid": "a5e1dd34-d922-4b26-8d37-b207e4eb6c97",
+  "topik": "Pementasan sederhana"
+ },
+ {
+  "bank": "46fd998f-6bb3-49ae-bdd8-8381794b6dae",
+  "gid": "a5e1dd34-d922-4b26-8d37-b207e4eb6c97",
+  "topik": "Pementasan sederhana"
+ },
+ {
+  "bank": "ff32f39b-16aa-45d0-8195-e120b0c8b8dc",
+  "gid": "463a7e5d-482e-4c3d-807a-0759427216dd",
+  "topik": "Tari tradisional"
+ },
+ {
+  "bank": "e85b2a6b-d7a6-4006-bae1-763bcd276306",
+  "gid": "463a7e5d-482e-4c3d-807a-0759427216dd",
+  "topik": "Tari tradisional"
+ },
+ {
+  "bank": "7af38854-10d0-408d-9c6c-7f95b514dce4",
+  "gid": "463a7e5d-482e-4c3d-807a-0759427216dd",
+  "topik": "Tari tradisional"
+ },
+ {
+  "bank": "3a5af08f-61ce-42ec-a740-823f32af78f3",
+  "gid": "463a7e5d-482e-4c3d-807a-0759427216dd",
+  "topik": "Tari tradisional"
+ },
+ {
+  "bank": "30e7975c-ce84-4fd5-8a3b-a95e4ee003de",
+  "gid": "21fbc2d7-5971-4adf-a773-1a7ca848a708",
+  "topik": "Musik ansambel"
+ },
+ {
+  "bank": "4160b04b-9707-45f1-bc35-aca944b1b92e",
+  "gid": "21fbc2d7-5971-4adf-a773-1a7ca848a708",
+  "topik": "Musik ansambel"
+ },
+ {
+  "bank": "ae9a874f-3c0d-4900-9957-966232b45c8a",
+  "gid": "21fbc2d7-5971-4adf-a773-1a7ca848a708",
+  "topik": "Musik ansambel"
+ },
+ {
+  "bank": "e742c12f-e557-4477-9a55-8dae7f98f401",
+  "gid": "21fbc2d7-5971-4adf-a773-1a7ca848a708",
+  "topik": "Musik ansambel"
+ },
+ {
+  "bank": "15d7467c-3401-460d-880e-767052bfe391",
+  "gid": "77294954-94f7-4329-97c0-1c5a28caaf14",
+  "topik": "Seni rupa dua dimensi"
+ },
+ {
+  "bank": "59b6698f-6ddc-4af5-ad4b-64fe46933ffc",
+  "gid": "77294954-94f7-4329-97c0-1c5a28caaf14",
+  "topik": "Seni rupa dua dimensi"
+ },
+ {
+  "bank": "4fd0621a-b306-486c-8314-36778889e353",
+  "gid": "77294954-94f7-4329-97c0-1c5a28caaf14",
+  "topik": "Seni rupa dua dimensi"
+ },
+ {
+  "bank": "c5340096-5ecf-4fc1-9300-5d95cd063ce4",
+  "gid": "77294954-94f7-4329-97c0-1c5a28caaf14",
+  "topik": "Seni rupa dua dimensi"
+ },
+ {
+  "bank": "90721ddc-3fe3-407f-b0d8-c264ca246fab",
+  "gid": "1ace1eb1-6960-4f07-94cf-51f0be2d6b14",
+  "topik": "Tari kreasi"
+ },
+ {
+  "bank": "38a7c301-c0d9-440b-9204-2ec9c6cbc8c6",
+  "gid": "1ace1eb1-6960-4f07-94cf-51f0be2d6b14",
+  "topik": "Tari kreasi"
+ },
+ {
+  "bank": "f8567553-bb22-46d8-9672-17c5d601aaf4",
+  "gid": "1ace1eb1-6960-4f07-94cf-51f0be2d6b14",
+  "topik": "Tari kreasi"
+ },
+ {
+  "bank": "3236285c-6efd-4410-a465-f00a6dd01eca",
+  "gid": "1ace1eb1-6960-4f07-94cf-51f0be2d6b14",
+  "topik": "Tari kreasi"
+ },
+ {
+  "bank": "b0921788-e4a5-4888-b157-6a907cc9e54c",
+  "gid": "52a0c751-d176-4cac-afed-c212ea0d2024",
+  "topik": "Teater modern"
+ },
+ {
+  "bank": "23f80854-04bb-4ad7-b61c-b7efbcecb236",
+  "gid": "52a0c751-d176-4cac-afed-c212ea0d2024",
+  "topik": "Teater modern"
+ },
+ {
+  "bank": "2c8486fc-469b-4e97-ab89-0402cc92b333",
+  "gid": "52a0c751-d176-4cac-afed-c212ea0d2024",
+  "topik": "Teater modern"
+ },
+ {
+  "bank": "5317dff5-2546-44f8-beae-73f31034aebe",
+  "gid": "52a0c751-d176-4cac-afed-c212ea0d2024",
+  "topik": "Teater modern"
+ },
+ {
+  "bank": "e9a3c7e2-5e63-44e2-98e4-09a3176ad03f",
+  "gid": "ef210d77-46a4-49d6-ba26-01cb1996937a",
+  "topik": "Lagu daerah"
+ },
+ {
+  "bank": "a5b1c9ae-1f09-4aa2-95ab-5a38e6634601",
+  "gid": "ef210d77-46a4-49d6-ba26-01cb1996937a",
+  "topik": "Lagu daerah"
+ },
+ {
+  "bank": "36b0ef08-18a3-4e7d-84a4-ed1d9a28225c",
+  "gid": "ef210d77-46a4-49d6-ba26-01cb1996937a",
+  "topik": "Lagu daerah"
+ },
+ {
+  "bank": "cba72041-ead7-451d-8261-74211c4e7424",
+  "gid": "ef210d77-46a4-49d6-ba26-01cb1996937a",
+  "topik": "Lagu daerah"
+ },
+ {
+  "bank": "e481caa6-0145-400d-adf0-73e1f2c23298",
+  "gid": "a0de9ea9-f957-4d6f-bc30-cfb56c31e470",
+  "topik": "Pementasan"
+ },
+ {
+  "bank": "b85016f8-a131-444b-bd28-7dd3f067abc6",
+  "gid": "a0de9ea9-f957-4d6f-bc30-cfb56c31e470",
+  "topik": "Pementasan"
+ },
+ {
+  "bank": "1f163def-e951-435e-8deb-68383a392610",
+  "gid": "a0de9ea9-f957-4d6f-bc30-cfb56c31e470",
+  "topik": "Pementasan"
+ },
+ {
+  "bank": "e776a201-377e-4d0e-899b-a8f5f691bf31",
+  "gid": "a0de9ea9-f957-4d6f-bc30-cfb56c31e470",
+  "topik": "Pementasan"
+ },
+ {
+  "bank": "7b5f4b39-b807-497e-b959-4f0c9c917327",
+  "gid": "8e3254f1-bc09-4a72-8214-bc0583d2d37a",
+  "topik": "Seni rupa tiga dimensi"
+ },
+ {
+  "bank": "fef737a9-7db9-4446-bca8-c70f0c336fcf",
+  "gid": "8e3254f1-bc09-4a72-8214-bc0583d2d37a",
+  "topik": "Seni rupa tiga dimensi"
+ },
+ {
+  "bank": "a0c54fd7-3ee0-42ec-acd1-6cbcc59f70ac",
+  "gid": "8e3254f1-bc09-4a72-8214-bc0583d2d37a",
+  "topik": "Seni rupa tiga dimensi"
+ },
+ {
+  "bank": "7264b415-1c35-4493-9b76-4e6bdd5fed37",
+  "gid": "8e3254f1-bc09-4a72-8214-bc0583d2d37a",
+  "topik": "Seni rupa tiga dimensi"
+ },
+ {
+  "bank": "9ff11838-bd11-4919-8450-da75c7e246fa",
+  "gid": "97846fbd-b983-4ae5-bee3-ddd46bace91d",
+  "topik": "Tari berkelompok"
+ },
+ {
+  "bank": "09d19e20-0014-45b9-9979-d5e49f9ac549",
+  "gid": "97846fbd-b983-4ae5-bee3-ddd46bace91d",
+  "topik": "Tari berkelompok"
+ },
+ {
+  "bank": "67fc8edf-bfe3-49a9-9226-8f11302f8d2e",
+  "gid": "97846fbd-b983-4ae5-bee3-ddd46bace91d",
+  "topik": "Tari berkelompok"
+ },
+ {
+  "bank": "e616be70-8ad4-44f0-a279-cde4227c4d22",
+  "gid": "97846fbd-b983-4ae5-bee3-ddd46bace91d",
+  "topik": "Tari berkelompok"
+ },
+ {
+  "bank": "54f16079-31d0-4a1e-905d-c6e6e1a4960c",
+  "gid": "edbf8c74-23d8-4eb6-ad31-ec2823bcde24",
+  "topik": "Aransemen"
+ },
+ {
+  "bank": "805e9a79-0e86-4786-b8e3-45167523b64e",
+  "gid": "edbf8c74-23d8-4eb6-ad31-ec2823bcde24",
+  "topik": "Aransemen"
+ },
+ {
+  "bank": "bd21faaf-475f-4b34-9c74-7f8fa697ad59",
+  "gid": "edbf8c74-23d8-4eb6-ad31-ec2823bcde24",
+  "topik": "Aransemen"
+ },
+ {
+  "bank": "5c8c110c-0ae8-4dc3-bfcc-e583335bec9f",
+  "gid": "edbf8c74-23d8-4eb6-ad31-ec2823bcde24",
+  "topik": "Aransemen"
+ },
+ {
+  "bank": "2aa7e6e0-b4e1-40e0-8ca7-8b21eeff3421",
+  "gid": "02a8f230-3bdc-4780-8c33-695d28ce12ed",
+  "topik": "Desain grafis sederhana"
+ },
+ {
+  "bank": "dde56372-4000-404e-87b7-b5b59b0f5023",
+  "gid": "02a8f230-3bdc-4780-8c33-695d28ce12ed",
+  "topik": "Desain grafis sederhana"
+ },
+ {
+  "bank": "5481381b-2e29-47fe-850d-820292a2c3f4",
+  "gid": "02a8f230-3bdc-4780-8c33-695d28ce12ed",
+  "topik": "Desain grafis sederhana"
+ },
+ {
+  "bank": "7b5a2d4c-b159-42e6-a197-21c12792876b",
+  "gid": "02a8f230-3bdc-4780-8c33-695d28ce12ed",
+  "topik": "Desain grafis sederhana"
+ },
+ {
+  "bank": "2997140b-3e72-4db0-870f-7bc053950940",
+  "gid": "39e8a71d-ddc0-43ab-a97d-12c53b811e95",
+  "topik": "Koreografi"
+ },
+ {
+  "bank": "763c8703-1ad5-4ac6-8ec0-abe28510b663",
+  "gid": "39e8a71d-ddc0-43ab-a97d-12c53b811e95",
+  "topik": "Koreografi"
+ },
+ {
+  "bank": "47cd91c6-79e8-4f28-946d-4c6c179c65dc",
+  "gid": "39e8a71d-ddc0-43ab-a97d-12c53b811e95",
+  "topik": "Koreografi"
+ },
+ {
+  "bank": "096f8faa-9e6c-47e5-a924-7a9476d98da4",
+  "gid": "39e8a71d-ddc0-43ab-a97d-12c53b811e95",
+  "topik": "Koreografi"
+ },
+ {
+  "bank": "2f837a0c-4674-40c5-860d-d5549909fabe",
+  "gid": "4601a770-35be-4559-8e37-4b405679ca51",
+  "topik": "Teater tradisional"
+ },
+ {
+  "bank": "540502ec-0a14-4e28-9421-4a41fb65a282",
+  "gid": "4601a770-35be-4559-8e37-4b405679ca51",
+  "topik": "Teater tradisional"
+ },
+ {
+  "bank": "4783d8b2-6ee7-463e-899a-8fbc4fc7d01c",
+  "gid": "4601a770-35be-4559-8e37-4b405679ca51",
+  "topik": "Teater tradisional"
+ },
+ {
+  "bank": "2fe233c2-2a28-4ba0-bbcb-8dcfb5f2092b",
+  "gid": "4601a770-35be-4559-8e37-4b405679ca51",
+  "topik": "Teater tradisional"
+ },
+ {
+  "bank": "60aef357-6c48-4580-8636-ab67068614ae",
+  "gid": "acf69541-2290-4f03-b045-64b82601d65a",
+  "topik": "Musik kontemporer"
+ },
+ {
+  "bank": "02056acf-50cc-451f-8e16-d6d3adc4737e",
+  "gid": "acf69541-2290-4f03-b045-64b82601d65a",
+  "topik": "Musik kontemporer"
+ },
+ {
+  "bank": "84bd136c-5596-416e-afda-8727e1f6b0af",
+  "gid": "acf69541-2290-4f03-b045-64b82601d65a",
+  "topik": "Musik kontemporer"
+ },
+ {
+  "bank": "95bc504e-0f21-4caa-82e0-ea455bbdc293",
+  "gid": "acf69541-2290-4f03-b045-64b82601d65a",
+  "topik": "Musik kontemporer"
+ },
+ {
+  "bank": "965ffff9-e33c-4f90-b1cf-1eea332bdd03",
+  "gid": "fe7a1547-95e4-4af9-a01c-4fc291c710d3",
+  "topik": "Pameran"
+ },
+ {
+  "bank": "afc1f5ff-ea7c-4434-926c-971e503e4c3d",
+  "gid": "fe7a1547-95e4-4af9-a01c-4fc291c710d3",
+  "topik": "Pameran"
+ },
+ {
+  "bank": "47f5346b-da82-430c-aeaf-03ba6251c9c0",
+  "gid": "fe7a1547-95e4-4af9-a01c-4fc291c710d3",
+  "topik": "Pameran"
+ },
+ {
+  "bank": "ce56f5a6-8ca6-407d-b246-797e810f7bbe",
+  "gid": "fe7a1547-95e4-4af9-a01c-4fc291c710d3",
+  "topik": "Pameran"
+ },
+ {
+  "bank": "4a6a7ee7-1f2b-4b28-b934-c1e766f78677",
+  "gid": "b7f29052-24e0-4e83-9864-b48a0f1ccd11",
+  "topik": "Pementasan akhir"
+ },
+ {
+  "bank": "cf6010b2-cae2-422d-8a2f-94681c60db12",
+  "gid": "b7f29052-24e0-4e83-9864-b48a0f1ccd11",
+  "topik": "Pementasan akhir"
+ },
+ {
+  "bank": "9fa26830-717a-4c6b-bb84-1c1c8238715a",
+  "gid": "b7f29052-24e0-4e83-9864-b48a0f1ccd11",
+  "topik": "Pementasan akhir"
+ },
+ {
+  "bank": "91782e8d-bc11-4e31-917b-588d1095132f",
+  "gid": "b7f29052-24e0-4e83-9864-b48a0f1ccd11",
+  "topik": "Pementasan akhir"
+ },
+ {
+  "bank": "a65c9289-46b8-4951-9bf6-8148dfa9b873",
+  "gid": "ae53f675-fd97-41ad-a64a-e215c5e49403",
+  "topik": "Tari kontemporer"
+ },
+ {
+  "bank": "e4951f1f-024a-43da-b5d3-c18f03c60e9b",
+  "gid": "ae53f675-fd97-41ad-a64a-e215c5e49403",
+  "topik": "Tari kontemporer"
+ },
+ {
+  "bank": "1fdd0381-3ded-4c40-8e07-43f13bc31d40",
+  "gid": "ae53f675-fd97-41ad-a64a-e215c5e49403",
+  "topik": "Tari kontemporer"
+ },
+ {
+  "bank": "f2329a53-9290-402c-9539-163db0b968a9",
+  "gid": "ae53f675-fd97-41ad-a64a-e215c5e49403",
+  "topik": "Tari kontemporer"
+ },
+ {
+  "bank": "397d9e97-3eea-4910-90e0-eb26c130af36",
+  "gid": "898beae8-0bf2-4a19-bebd-39bcffafc8f5",
+  "topik": "Apresiasi musik"
+ },
+ {
+  "bank": "27effdb2-b2e5-4df2-b7e6-dc76f16b918e",
+  "gid": "898beae8-0bf2-4a19-bebd-39bcffafc8f5",
+  "topik": "Apresiasi musik"
+ },
+ {
+  "bank": "ed9055fd-c468-4fb3-8fbe-6b86ca9d1179",
+  "gid": "898beae8-0bf2-4a19-bebd-39bcffafc8f5",
+  "topik": "Apresiasi musik"
+ },
+ {
+  "bank": "fdcbf02b-96c9-49a8-848c-d5c19fb435b1",
+  "gid": "898beae8-0bf2-4a19-bebd-39bcffafc8f5",
+  "topik": "Apresiasi musik"
+ },
+ {
+  "bank": "4377d163-66be-4687-ba99-acc592d3f738",
+  "gid": "148c812f-8f8f-4237-ba44-2eca9b898c4c",
+  "topik": "Apresiasi tari"
+ },
+ {
+  "bank": "eed1a398-2101-481a-9b76-2a5a4d165639",
+  "gid": "148c812f-8f8f-4237-ba44-2eca9b898c4c",
+  "topik": "Apresiasi tari"
+ },
+ {
+  "bank": "d7705028-5a3e-4481-95b7-898176b7f53f",
+  "gid": "148c812f-8f8f-4237-ba44-2eca9b898c4c",
+  "topik": "Apresiasi tari"
+ },
+ {
+  "bank": "5fdd2fe8-6535-4cb9-955c-1f3c1854058e",
+  "gid": "148c812f-8f8f-4237-ba44-2eca9b898c4c",
+  "topik": "Apresiasi tari"
+ },
+ {
+  "bank": "d8ece2d7-abef-41ca-b41b-28a18ccc2248",
+  "gid": "c92b8fa4-e2f3-4946-9c65-560a796023d1",
+  "topik": "Apresiasi teater"
+ },
+ {
+  "bank": "6febbcb9-bd63-43fd-b430-959e49e15887",
+  "gid": "c92b8fa4-e2f3-4946-9c65-560a796023d1",
+  "topik": "Apresiasi teater"
+ },
+ {
+  "bank": "6f652c15-d954-4f0d-be9e-dbb8bb97ba87",
+  "gid": "c92b8fa4-e2f3-4946-9c65-560a796023d1",
+  "topik": "Apresiasi teater"
+ },
+ {
+  "bank": "1ed407f0-69c1-4c36-9752-6cad466d3b30",
+  "gid": "c92b8fa4-e2f3-4946-9c65-560a796023d1",
+  "topik": "Apresiasi teater"
+ },
+ {
+  "bank": "2711df1e-ef42-41cb-a85f-00d5a196a0b3",
+  "gid": "8f96d6bf-708f-475d-80b2-c0cb52360c41",
+  "topik": "Desain visual"
+ },
+ {
+  "bank": "17bbf00e-0bcf-4ec6-aeb6-1bacb6fd167b",
+  "gid": "8f96d6bf-708f-475d-80b2-c0cb52360c41",
+  "topik": "Desain visual"
+ },
+ {
+  "bank": "50a53e36-85d2-4b7c-aaa0-2adf01bbbdb0",
+  "gid": "8f96d6bf-708f-475d-80b2-c0cb52360c41",
+  "topik": "Desain visual"
+ },
+ {
+  "bank": "479eda8f-9eb5-46d0-9a1e-b1027c93fd39",
+  "gid": "8f96d6bf-708f-475d-80b2-c0cb52360c41",
+  "topik": "Desain visual"
+ },
+ {
+  "bank": "046ff588-a32f-48f5-a0f0-2bc1f3be2fba",
+  "gid": "fc9809c6-9bd9-4322-b842-55f4e4afebf1",
+  "topik": "Karya rupa"
+ },
+ {
+  "bank": "ab5d8457-eef2-43f7-b79f-2747023d592a",
+  "gid": "fc9809c6-9bd9-4322-b842-55f4e4afebf1",
+  "topik": "Karya rupa"
+ },
+ {
+  "bank": "6fd1dad5-2101-4526-abc6-3de81ecc8e52",
+  "gid": "fc9809c6-9bd9-4322-b842-55f4e4afebf1",
+  "topik": "Karya rupa"
+ },
+ {
+  "bank": "22e29544-9108-4e0a-9493-55b32aa75f0c",
+  "gid": "fc9809c6-9bd9-4322-b842-55f4e4afebf1",
+  "topik": "Karya rupa"
+ },
+ {
+  "bank": "30672e01-d8e9-44c2-92e5-fa635573ddc4",
+  "gid": "c0db62b1-0292-4028-bcaa-3a2e037a773e",
+  "topik": "Praktik musik"
+ },
+ {
+  "bank": "1948bca6-283f-4fa1-acee-3b854857919b",
+  "gid": "c0db62b1-0292-4028-bcaa-3a2e037a773e",
+  "topik": "Praktik musik"
+ },
+ {
+  "bank": "e46af1f1-5b18-4af4-ade6-16711125383f",
+  "gid": "c0db62b1-0292-4028-bcaa-3a2e037a773e",
+  "topik": "Praktik musik"
+ },
+ {
+  "bank": "081314cf-89db-4495-87bc-0ebb72588294",
+  "gid": "c0db62b1-0292-4028-bcaa-3a2e037a773e",
+  "topik": "Praktik musik"
+ },
+ {
+  "bank": "eeb459cb-e978-42e3-ab5b-3c5a67a6004b",
+  "gid": "04d30001-c2db-43bb-8643-f8e2e663bfe1",
+  "topik": "Praktik tari"
+ },
+ {
+  "bank": "442276ac-29ad-4020-b7aa-b55c503762f3",
+  "gid": "04d30001-c2db-43bb-8643-f8e2e663bfe1",
+  "topik": "Praktik tari"
+ },
+ {
+  "bank": "d215bce5-301b-47b8-a6c5-47398b00984f",
+  "gid": "04d30001-c2db-43bb-8643-f8e2e663bfe1",
+  "topik": "Praktik tari"
+ },
+ {
+  "bank": "d8fe9ea8-e45e-4b31-9cff-b1816cf44155",
+  "gid": "04d30001-c2db-43bb-8643-f8e2e663bfe1",
+  "topik": "Praktik tari"
+ },
+ {
+  "bank": "d37fb56c-f804-4f26-b94e-15770169c628",
+  "gid": "72d0776b-dc39-4f97-84de-575fc9abbf9d",
+  "topik": "Praktik teater"
+ },
+ {
+  "bank": "eb9e85d2-6c60-4bf5-926e-af281786b062",
+  "gid": "72d0776b-dc39-4f97-84de-575fc9abbf9d",
+  "topik": "Praktik teater"
+ },
+ {
+  "bank": "451de369-8358-4f1f-a344-3b9fcc6a1cae",
+  "gid": "72d0776b-dc39-4f97-84de-575fc9abbf9d",
+  "topik": "Praktik teater"
+ },
+ {
+  "bank": "f278ed23-32a2-4f88-b607-7a917b0677a2",
+  "gid": "72d0776b-dc39-4f97-84de-575fc9abbf9d",
+  "topik": "Praktik teater"
+ },
+ {
+  "bank": "50811d0f-8a95-412f-af45-577a50461db7",
+  "gid": "689fb1c7-8488-42d6-b1f5-e8c635d48f77",
+  "topik": "Musik nusantara"
+ },
+ {
+  "bank": "e677f75a-9faa-4ec6-95df-465a9edfeb13",
+  "gid": "689fb1c7-8488-42d6-b1f5-e8c635d48f77",
+  "topik": "Musik nusantara"
+ },
+ {
+  "bank": "28b5d361-7acd-4e1c-aea3-2c5dfb67d924",
+  "gid": "689fb1c7-8488-42d6-b1f5-e8c635d48f77",
+  "topik": "Musik nusantara"
+ },
+ {
+  "bank": "4dcfe92a-f3be-49f4-8aca-edb86a22a0d3",
+  "gid": "689fb1c7-8488-42d6-b1f5-e8c635d48f77",
+  "topik": "Musik nusantara"
+ },
+ {
+  "bank": "fb124e74-8b42-4416-b0a1-2369b7efe9c5",
+  "gid": "bac279f8-7ce2-4fc6-a3f6-3be3fcde0de0",
+  "topik": "Seni rupa nusantara"
+ },
+ {
+  "bank": "44e09c1e-3f5d-476e-a57c-1625fa0295f4",
+  "gid": "bac279f8-7ce2-4fc6-a3f6-3be3fcde0de0",
+  "topik": "Seni rupa nusantara"
+ },
+ {
+  "bank": "b908ed2c-816c-4268-8bd9-eccc4a5f5e1c",
+  "gid": "bac279f8-7ce2-4fc6-a3f6-3be3fcde0de0",
+  "topik": "Seni rupa nusantara"
+ },
+ {
+  "bank": "44295cbe-78a4-4088-beb8-9092d68d8eef",
+  "gid": "bac279f8-7ce2-4fc6-a3f6-3be3fcde0de0",
+  "topik": "Seni rupa nusantara"
+ },
+ {
+  "bank": "c19f06ac-6989-4ef0-b94c-d0ae765fc02e",
+  "gid": "12019f3e-cb01-448f-838c-d8eaf2f49e8a",
+  "topik": "Tari nusantara"
+ },
+ {
+  "bank": "178b6323-7c66-4a3d-b8bd-df7726d2fe07",
+  "gid": "12019f3e-cb01-448f-838c-d8eaf2f49e8a",
+  "topik": "Tari nusantara"
+ },
+ {
+  "bank": "eec5ae7b-311e-4c07-9bab-916e8824ff22",
+  "gid": "12019f3e-cb01-448f-838c-d8eaf2f49e8a",
+  "topik": "Tari nusantara"
+ },
+ {
+  "bank": "59472357-6fc0-418b-8db7-1953bfe1ab1b",
+  "gid": "12019f3e-cb01-448f-838c-d8eaf2f49e8a",
+  "topik": "Tari nusantara"
+ },
+ {
+  "bank": "7854ec0f-fd63-4fa6-9992-96edf5da0571",
+  "gid": "d64ca55f-b155-4296-a62b-939faf0012c9",
+  "topik": "Teater nusantara"
+ },
+ {
+  "bank": "a3fb8677-8d51-4b22-a581-2c2ea0c52473",
+  "gid": "d64ca55f-b155-4296-a62b-939faf0012c9",
+  "topik": "Teater nusantara"
+ },
+ {
+  "bank": "47951472-01c4-4230-b066-2353d90b6ea9",
+  "gid": "d64ca55f-b155-4296-a62b-939faf0012c9",
+  "topik": "Teater nusantara"
+ },
+ {
+  "bank": "df3e0b78-02ef-438d-8191-2ebba4baef55",
+  "gid": "d64ca55f-b155-4296-a62b-939faf0012c9",
+  "topik": "Teater nusantara"
+ },
+ {
+  "bank": "919ba0b7-994e-41f4-b6fa-bde360d675ff",
+  "gid": "c62510b0-9f17-41ce-b276-bb549bc0a91a",
+  "topik": "Aransemen musik"
+ },
+ {
+  "bank": "0372996b-63ca-47e2-933d-0327a1cace89",
+  "gid": "c62510b0-9f17-41ce-b276-bb549bc0a91a",
+  "topik": "Aransemen musik"
+ },
+ {
+  "bank": "97bd80a9-fdcc-44a1-b879-a3aecf2cb146",
+  "gid": "c62510b0-9f17-41ce-b276-bb549bc0a91a",
+  "topik": "Aransemen musik"
+ },
+ {
+  "bank": "ad4a719b-901d-4f21-bc22-c9e984e52753",
+  "gid": "c62510b0-9f17-41ce-b276-bb549bc0a91a",
+  "topik": "Aransemen musik"
+ },
+ {
+  "bank": "bd50792a-6628-4eb9-bf79-80d6280acf23",
+  "gid": "77ebdce3-98a9-4ef5-96b9-13d3eb0200c4",
+  "topik": "Desain dan media baru"
+ },
+ {
+  "bank": "c07ac001-4118-4b71-8b65-60967f186aa2",
+  "gid": "77ebdce3-98a9-4ef5-96b9-13d3eb0200c4",
+  "topik": "Desain dan media baru"
+ },
+ {
+  "bank": "b0c2132c-3125-4e55-83bd-ef882f750613",
+  "gid": "77ebdce3-98a9-4ef5-96b9-13d3eb0200c4",
+  "topik": "Desain dan media baru"
+ },
+ {
+  "bank": "6e8516b7-bbac-4367-a16a-a15c149e0f2c",
+  "gid": "77ebdce3-98a9-4ef5-96b9-13d3eb0200c4",
+  "topik": "Desain dan media baru"
+ },
+ {
+  "bank": "2ee4580f-f0cd-4da1-9dbd-323704a2a68f",
+  "gid": "795a5315-1bfb-49a0-8797-412996361a87",
+  "topik": "Koreografi"
+ },
+ {
+  "bank": "a5c7b6cc-f6ba-4bb6-bc30-920e4469b7e3",
+  "gid": "795a5315-1bfb-49a0-8797-412996361a87",
+  "topik": "Koreografi"
+ },
+ {
+  "bank": "2a05eca9-b5a3-4ea7-a2ac-d1498607bdad",
+  "gid": "795a5315-1bfb-49a0-8797-412996361a87",
+  "topik": "Koreografi"
+ },
+ {
+  "bank": "0806c5c9-bc9c-4994-8e75-936fbfb3d810",
+  "gid": "795a5315-1bfb-49a0-8797-412996361a87",
+  "topik": "Koreografi"
+ },
+ {
+  "bank": "cbdc5603-123e-4f58-af19-5b693efb8b20",
+  "gid": "764aad79-553d-40f6-b33c-7b4b7868ba9b",
+  "topik": "Penyutradaraan"
+ },
+ {
+  "bank": "7f6b1b1d-d275-4ef4-a14f-307dde590300",
+  "gid": "764aad79-553d-40f6-b33c-7b4b7868ba9b",
+  "topik": "Penyutradaraan"
+ },
+ {
+  "bank": "40c9c41d-761d-4ffc-ada8-49c1902941fe",
+  "gid": "764aad79-553d-40f6-b33c-7b4b7868ba9b",
+  "topik": "Penyutradaraan"
+ },
+ {
+  "bank": "37014b2c-912f-4954-bc11-ac41188d5aad",
+  "gid": "764aad79-553d-40f6-b33c-7b4b7868ba9b",
+  "topik": "Penyutradaraan"
+ },
+ {
+  "bank": "15723b53-9b8f-40ad-9668-30f8da36c11f",
+  "gid": "aee25963-dde7-4381-a0ba-db7d19a18ab5",
+  "topik": "Proyek seni musik"
+ },
+ {
+  "bank": "0895d14d-f8df-4346-8ea4-fca2ffae9ce2",
+  "gid": "aee25963-dde7-4381-a0ba-db7d19a18ab5",
+  "topik": "Proyek seni musik"
+ },
+ {
+  "bank": "4a243e70-75fc-4b9f-b5d5-dc57f51e3f6f",
+  "gid": "aee25963-dde7-4381-a0ba-db7d19a18ab5",
+  "topik": "Proyek seni musik"
+ },
+ {
+  "bank": "5851b1cd-badb-4c0d-b4cb-f6617a324f6a",
+  "gid": "aee25963-dde7-4381-a0ba-db7d19a18ab5",
+  "topik": "Proyek seni musik"
+ },
+ {
+  "bank": "cf8b88c0-4bec-4307-a4a3-69d564680138",
+  "gid": "a0be940f-8f92-4bb4-9b9d-f935d5352673",
+  "topik": "Proyek seni rupa"
+ },
+ {
+  "bank": "0b340399-25d0-451b-ad11-f8d8cea73756",
+  "gid": "a0be940f-8f92-4bb4-9b9d-f935d5352673",
+  "topik": "Proyek seni rupa"
+ },
+ {
+  "bank": "2e4cfeeb-1143-422b-9a54-9698c2af1d26",
+  "gid": "a0be940f-8f92-4bb4-9b9d-f935d5352673",
+  "topik": "Proyek seni rupa"
+ },
+ {
+  "bank": "c002fcad-74c7-4518-92cb-ae5124cde226",
+  "gid": "a0be940f-8f92-4bb4-9b9d-f935d5352673",
+  "topik": "Proyek seni rupa"
+ },
+ {
+  "bank": "bbf58d5e-cf4f-4071-92aa-9d08d316ff86",
+  "gid": "359c0786-2587-4cef-807e-0f65e2a267e1",
+  "topik": "Proyek seni tari"
+ },
+ {
+  "bank": "7e30b816-da95-49ad-8485-e506f7c46de0",
+  "gid": "359c0786-2587-4cef-807e-0f65e2a267e1",
+  "topik": "Proyek seni tari"
+ },
+ {
+  "bank": "3d8509d4-b4c2-4862-860f-bd0dd851784d",
+  "gid": "359c0786-2587-4cef-807e-0f65e2a267e1",
+  "topik": "Proyek seni tari"
+ },
+ {
+  "bank": "f4e2cd32-5f7a-419d-a9f0-12cf874c1b56",
+  "gid": "359c0786-2587-4cef-807e-0f65e2a267e1",
+  "topik": "Proyek seni tari"
+ },
+ {
+  "bank": "6f0bb9a5-d5d1-4093-80e5-d4c7f816dca1",
+  "gid": "4dc6de2f-8854-4bc6-8baf-d168907bd044",
+  "topik": "Proyek teater"
+ },
+ {
+  "bank": "c564739a-c10e-4ade-bb53-a11a607e80a7",
+  "gid": "4dc6de2f-8854-4bc6-8baf-d168907bd044",
+  "topik": "Proyek teater"
+ },
+ {
+  "bank": "fadfa4c0-1ff1-4dd1-810c-b2f087e4da7d",
+  "gid": "4dc6de2f-8854-4bc6-8baf-d168907bd044",
+  "topik": "Proyek teater"
+ },
+ {
+  "bank": "48de5b01-0ab9-4884-9fb2-6cdd82d7b913",
+  "gid": "4dc6de2f-8854-4bc6-8baf-d168907bd044",
+  "topik": "Proyek teater"
+ },
+ {
+  "bank": "730dabd5-2d9b-4388-a6f4-bcdbcb888164",
+  "gid": "4f7f3101-fe73-44b7-bc1a-05f09dd9654e",
+  "topik": "Kritik seni"
+ },
+ {
+  "bank": "2f17f2cd-b54f-4901-9b79-97efe040090e",
+  "gid": "4f7f3101-fe73-44b7-bc1a-05f09dd9654e",
+  "topik": "Kritik seni"
+ },
+ {
+  "bank": "0ff42ef5-9574-45d5-997b-97db522a2352",
+  "gid": "4f7f3101-fe73-44b7-bc1a-05f09dd9654e",
+  "topik": "Kritik seni"
+ },
+ {
+  "bank": "648ac71e-0c88-4593-940c-74743de0b5aa",
+  "gid": "4f7f3101-fe73-44b7-bc1a-05f09dd9654e",
+  "topik": "Kritik seni"
+ },
+ {
+  "bank": "84abbbf6-94cb-4acf-8da5-6e59789f9567",
+  "gid": "0666428f-aabf-4b77-8cdd-27d5106e4ae0",
+  "topik": "Manajemen seni"
+ },
+ {
+  "bank": "6ef84f4a-4498-4b68-8ba2-24c22b88b0af",
+  "gid": "0666428f-aabf-4b77-8cdd-27d5106e4ae0",
+  "topik": "Manajemen seni"
+ },
+ {
+  "bank": "c02c9aa8-a078-48f0-8c74-df95f1fe9cbd",
+  "gid": "0666428f-aabf-4b77-8cdd-27d5106e4ae0",
+  "topik": "Manajemen seni"
+ },
+ {
+  "bank": "db15eee9-a00d-4732-8258-7768204db4b3",
+  "gid": "0666428f-aabf-4b77-8cdd-27d5106e4ae0",
+  "topik": "Manajemen seni"
+ },
+ {
+  "bank": "498a7b31-c73a-4395-9a49-65257d216689",
+  "gid": "1f551de2-05c0-49ad-ac4d-beb22067f1e0",
+  "topik": "Pameran dan pertunjukan"
+ },
+ {
+  "bank": "c8085c34-88cf-4af5-a72d-f22a3f5e15ac",
+  "gid": "1f551de2-05c0-49ad-ac4d-beb22067f1e0",
+  "topik": "Pameran dan pertunjukan"
+ },
+ {
+  "bank": "e16d33a3-43e2-4421-93f6-7f3bdb154c87",
+  "gid": "1f551de2-05c0-49ad-ac4d-beb22067f1e0",
+  "topik": "Pameran dan pertunjukan"
+ },
+ {
+  "bank": "401fd87a-6f05-4e7d-b388-d29969a4e0a3",
+  "gid": "1f551de2-05c0-49ad-ac4d-beb22067f1e0",
+  "topik": "Pameran dan pertunjukan"
+ },
+ {
+  "bank": "2371b644-5e42-4d03-8a76-0509d47aee2e",
+  "gid": "cb95c17c-f728-43e8-b644-46cc9ab9f258",
+  "topik": "Portofolio"
+ },
+ {
+  "bank": "a418a4de-d388-427e-9451-f992888b8998",
+  "gid": "cb95c17c-f728-43e8-b644-46cc9ab9f258",
+  "topik": "Portofolio"
+ },
+ {
+  "bank": "a76d564d-d723-4171-a598-9d7cfbe0db49",
+  "gid": "cb95c17c-f728-43e8-b644-46cc9ab9f258",
+  "topik": "Portofolio"
+ },
+ {
+  "bank": "7d620d96-6e07-418e-83b4-0d13a97405b0",
+  "gid": "cb95c17c-f728-43e8-b644-46cc9ab9f258",
+  "topik": "Portofolio"
+ }
+]
