@@ -1,0 +1,516 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA SMK Kesehatan dan Pekerjaan Sosial (Simulasi). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Layanan Kesehatan)\n\nPetugas kesehatan menanyakan alasan utama pasien mencari pertolongan medis melalui wawancara awal (anamnesis) dalam proses penerimaan pasien di fasilitas pelayanan kesehatan. Informasi tersebut dicatat pada bagian awal rekam medis sebagai dasar penentuan prioritas pelayanan.\n\n[pertanyaan]\n\nApa istilah yang digunakan untuk data tersebut?",
+   "options": {
+    "choices": [
+     "Riwayat Kesehatan Keluarga",
+     "Riwayat Kesehatan Masa Lalu",
+     "Keluhan Utama",
+     "Identitas Pasien",
+     "Tinjauan Sistem"
+    ]
+   },
+   "correct_answer": "Keluhan Utama",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Keluhan utama. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Layanan Kesehatan)\n\nPetugas kesehatan menerima seorang pasien korban kecelakaan di Instalasi Gawat Darurat (IGD) dengan kondisi luka robek besar pada paha yang mengalami perdarahan aktif, sumbatan jalan napas akibat lendir/darah yang menyebabkan pasien tampak sesak, serta keluhan nyeri pada area luka.\n\n[pertanyaan]\n\nBerdasarkan skala prioritas, bagaimanakah urutan rencana tindakan yang paling tepat untuk diterapkan?",
+   "options": {
+    "choices": [
+     "Membalut luka, lalu membersihkan jalan napas.",
+     "Membersihkan jalan napas, menghentikan perdarahan pada paha, baru kemudian mengatasi nyeri.",
+     "Mengatasi nyeri terlebih dahulu agar pasien tenang, lalu membersihkan jalan napas.",
+     "Menjahit luka robek di paha, memberikan oksigen, lalu mendokumentasikan kegiatan.",
+     "Menanyakan identitas keluarga pasien, membersihkan jalan napas, lalu menghentikan perdarahan."
+    ]
+   },
+   "correct_answer": "Membersihkan jalan napas, menghentikan perdarahan pada paha, baru kemudian mengatasi nyeri.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Prioritas ABC: jalan napas, perdarahan, lalu nyeri. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Layanan Kesehatan)\n\nMobilitas manusia merupakan hasil integrasi yang kompleks antara sistem rangka, otot, dan saraf (indera).\n\nManakah pernyataan berikut yang benar mengenai fungsi dan mekanisme komponen tersebut adalah … (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Sendi peluru merupakan jenis persendian yang memungkinkan gerakan ke segala arah, seperti pada hubungan tulang lengan atas dan bahu.",
+     "Kontraksi otot terjadi ketika filamen aktin dan miosin saling bergeser (sliding filament theory) yang dipicu oleh pelepasan kalsium.",
+     "Reseptor indera peraba (meissner dan paccini) di kulit berfungsi mendeteksi rangsangan mekanik untuk membantu koordinasi gerak.",
+     "Tulang rawan (kartilago) pada orang dewasa berfungsi sebagai tempat utama pembentukan sel darah merah (hematopoiesis).",
+     "Ligamen adalah jaringan ikat yang menghubungkan antara otot dengan tulang agar tulang dapat tertarik saat otot berkontraksi."
+    ]
+   },
+   "correct_answer": [
+    "Sendi peluru merupakan jenis persendian yang memungkinkan gerakan ke segala arah, seperti pada hubungan tulang lengan atas dan bahu.",
+    "Kontraksi otot terjadi ketika filamen aktin dan miosin saling bergeser (sliding filament theory) yang dipicu oleh pelepasan kalsium.",
+    "Reseptor indera peraba (meissner dan paccini) di kulit berfungsi mendeteksi rangsangan mekanik untuk membantu koordinasi gerak."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sendi peluru, sliding filament, reseptor peraba; ligamen menghubungkan tulang ke tulang dan sumsum merah membentuk darah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Layanan Kesehatan)\n\nPernyataan berikut adalah analisis keterkaitan antara kerja organ pencernaan dan sistem kekebalan tubuh. Tentukan apakah analisis tersebut Benar atau Salah sesuai dengan prinsip fisiologi manusia!",
+   "options": {
+    "statements": [
+     "Pola makan tinggi gula dan lemak tanpa serat yang cukup dapat mengganggu keseimbangan bakteri baik di usus, yang kemudian membuat dinding usus lebih mudah ditembus. Kondisi ini pada akhirnya dapat memicu respons kekebalan tubuh yang berlebihan dan peradangan kronis.",
+     "Stres yang berkepanjangan pada pasien dapat meningkatkan produksi hormon kortisol, yang secara langsung mempercepat proses pencernaan dan penyerapan semua jenis nutrisi di usus halus, sehingga tubuh menjadi lebih bertenaga.",
+     "Peradangan di usus akibat kebiasaan makan yang buruk akan merusak struktur vili usus, sehingga menghambat penyerapan zat gizi penting. Namun, hal ini justru akan mengaktifkan sel-sel imun khusus di usus untuk bekerja lebih keras dan meningkatkan daya tahan tubuh secara keseluruhan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pola makan buruk mengganggu mikrobiota; kortisol tidak mempercepat penyerapan; peradangan tidak meningkatkan daya tahan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Layanan Kesehatan)\n\nTentukan apakah tindakan tenaga kesehatan dalam skenario berikut ini benar atau salah, sesuai dengan 8 (delapan) prinsip etik keperawatan!",
+   "options": {
+    "statements": [
+     "Perawat memasang pengaman tempat tidur (side rail) pada pasien yang gelisah untuk mencegah jatuh adalah penerapan prinsip Non-maleficence",
+     "Seorang perawat memberikan perawatan yang lebih istimewa kepada pasien di ruang VIP dibandingkan pasien di bangsal umum karena perbedaan biaya adalah penerapan prinsip Justice",
+     "Perawat segera kembali ke kamar pasien tepat waktu sesuai janji sebelumnya untuk membantu pasien duduk di kursi roda adalah penerapan prinsip Fidelity"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Side rail = non-maleficence; membedakan layanan berdasar biaya melanggar justice; menepati janji = fidelity. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Layanan Kesehatan)\n\nSeorang laki-laki berusia 22 tahun baru saja lulus kuliah dan sedang menjalani bulan pertama bekerja di sebuah perusahaan. Ia merasa sangat tertekan dengan beban kerja yang tinggi dan merasa terasing karena belum memiliki teman di lingkungan kantor. Kondisi ini membuatnya ragu apakah ia mampu bertahan di jalur karier tersebut.\n\n[pertanyaan]\n\nManakah dari strategi penerapan berikut yang paling sesuai untuk mendukung tercapainya kematangan emosional dan adaptasi peran sosial pada fase tersebut? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Mengembangkan teknik manajemen stres (seperti latihan pernapasan) untuk menjaga regulasi emosi saat menghadapi tenggat waktu kerja.",
+     "Membatasi seluruh interaksi sosial di kantor untuk menghindari konflik interpersonal yang dapat mengganggu konsentrasi kerja.",
+     "Mencari figur mentor di tempat kerja atau senior yang lebih berpengalaman untuk berdiskusi mengenai strategi pemecahan masalah secara logis.",
+     "Melatih keterampilan komunikasi asertif dan empati untuk mulai membangun jejaring profesional yang sehat.",
+     "Menyerahkan seluruh pengambilan keputusan terkait karier kepada orang tua guna meminimalisir risiko kegagalan pribadi."
+    ]
+   },
+   "correct_answer": [
+    "Mengembangkan teknik manajemen stres (seperti latihan pernapasan) untuk menjaga regulasi emosi saat menghadapi tenggat waktu kerja.",
+    "Mencari figur mentor di tempat kerja atau senior yang lebih berpengalaman untuk berdiskusi mengenai strategi pemecahan masalah secara logis.",
+    "Melatih keterampilan komunikasi asertif dan empati untuk mulai membangun jejaring profesional yang sehat."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Manajemen stres, mentor, komunikasi asertif; bukan menarik diri. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Laboratorium Medik)\n\nSeorang pasien datang dengan keluhan demam tinggi selama 4 hari dan bintik merah di kulit. Dokter mencurigai adanya infeksi virus dengue dan meminta pemeriksaan darah lengkap serta hitung jenis. Berdasarkan alur pelayanan laboratorium, jenis layanan laboratorium apa yang paling tepat untuk menangani pemeriksaan tersebut adalah….",
+   "options": {
+    "choices": [
+     "Toksikologi",
+     "Mikrobiologi",
+     "Kimia klinik",
+     "Hematologi",
+     "Imunologi"
+    ]
+   },
+   "correct_answer": "Hematologi",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Darah lengkap dan hitung jenis: hematologi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Laboratorium Medik)\n\nSeorang murid sedang melakukan praktikum pewarnaan gram. Tiba-tiba, botol berisi larutan alkohol tumpah di atas meja praktikum yang dekat dengan pembakar spiritus. Simbol bahaya yang harus diwaspadai dalam situasi ini adalah….",
+   "options": {
+    "choices": [
+     "Corrosive",
+     "Explosive",
+     "Toxic",
+     "Flammable",
+     "Biohazard"
+    ]
+   },
+   "correct_answer": "Flammable",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Alkohol dekat api: flammable. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Laboratorium Medik)\n\nSeorang laboran sedang mengamati preparat darah tepi menggunakan mikroskop. Objek tampak sangat kecil dan tidak detail. Langkah apa yang paling tepat dilakukan untuk mendapatkan perbesaran yang lebih kuat dan jelas….",
+   "options": {
+    "choices": [
+     "Memutar revolver untuk menggunakan lensa objektif 100x dengan menambahkan minyak imersi.",
+     "Memutar makrometer dengan cepat sehingga objek terlihat jelas.",
+     "Mengganti lensa okuler dengan perbesaran lebih kecil.",
+     "Menurunkan kondensor serendah mungkin agar cahaya redup.",
+     "Menggeser preparat ke arah kiri jika ingin melihat bagian kanan objek."
+    ]
+   },
+   "correct_answer": "Memutar revolver untuk menggunakan lensa objektif 100x dengan menambahkan minyak imersi.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Objektif 100x dengan minyak imersi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Laboratorium Medik)\n\nSeorang pasien mengalami gejala sering kencing, berat badan turun drastis, atau lelah ekstrem. Dokter meminta melakukan pemeriksaan glukosa puasa pada pasien. Prosedur persiapan pasien yang benar di bawah ini adalah…. (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Pasien harus menginformasikan obat-obatan yang sedang dikonsumsi kepada petugas.",
+     "Pasien harus berpuasa makan selama 10-12 jam sebelum pengambilan darah.",
+     "Pasien dilarang melakukan aktivitas fisik berat atau olahraga sebelum pengambilan sampel.",
+     "Pasien dilarang minum air putih selama masa puasa.",
+     "Pasien diperbolehkan minum teh manis agar tidak lemas saat puasa."
+    ]
+   },
+   "correct_answer": [
+    "Pasien harus menginformasikan obat-obatan yang sedang dikonsumsi kepada petugas.",
+    "Pasien harus berpuasa makan selama 10-12 jam sebelum pengambilan darah.",
+    "Pasien dilarang melakukan aktivitas fisik berat atau olahraga sebelum pengambilan sampel."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Beri tahu obat, puasa 10-12 jam, tanpa olahraga berat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Laboratorium Medik)\n\nSeorang murid melakukan pengukuran larutan menggunakan gelas ukur yang diletakkan pada meja datar. Saat membaca skala, murid tetap berdiri sehingga posisi matanya berada jauh di atas permukaan cairan (meniskus). Hasil yang diperoleh menunjukkan volume lebih kecil dibandingkan volume sebenarnya. Murid beberapa kali mengulang pengukuran, hasilnya tetap konsisten lebih rendah. Berdasarkan situasi tersebut, penyebab paling logis dari kesalahan pengukuran yang terjadi adalah ….",
+   "options": {
+    "choices": [
+     "Adanya cacat pada gelas ukur yang menyebabkan skala tidak akurat sehingga hasil selalu lebih kecil",
+     "Posisi gelas ukur sedikit miring sehingga distribusi cairan tidak merata dan mempengaruhi pembacaan volume",
+     "Terjadinya kesalahan paralaks akibat posisi mata tidak sejajar dengan meniskus sehingga pembacaan volume menjadi bias",
+     "Konsentrasi larutan yang terlalu pekat sehingga meniskus sulit diamati dengan tepat",
+     "Perbedaan suhu ruangan yang menyebabkan perubahan volume cairan secara signifikan dalam waktu singkat"
+    ]
+   },
+   "correct_answer": "Terjadinya kesalahan paralaks akibat posisi mata tidak sejajar dengan meniskus sehingga pembacaan volume menjadi bias",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kesalahan paralaks. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Laboratorium Medik)\n\nSeorang analis laboratorium menerima beberapa permintaan pemeriksaan dari dokter untuk pasien yang berbeda. Namun, karena keterbatasan waktu, beberapa sampel dikirim tidak sesuai dengan jenis pemeriksaan yang diminta. Analis harus mengevaluasi apakah jenis sampel yang digunakan sudah tepat atau berpotensi menyebabkan hasil yang tidak valid.\n\n[pertanyaan]\n\nBerdasarkan kondisi tersebut, tentukan apakah pernyataan berikut Benar atau Salah!",
+   "options": {
+    "statements": [
+     "Pemeriksaan golongan darah menggunakan sampel darah dengan tabung EDTA",
+     "Pemeriksaan kultur urin menggunakan sampel urin yang telah disimpan pada suhu ruang",
+     "Pemeriksaan hematologi lengkap menggunakan darah dengan antikoagulan EDTA"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kultur urin butuh sampel segar/steril; golongan darah dan hematologi memakai EDTA. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknologi Farmasi)\n\nSeorang siswa akan membuat sediaan suspensi menggunakan metode dispersi. Saat proses berlangsung, serbuk zat aktif sulit terdispersi dalam medium cair karena cenderung mengapung dan menggumpal. Tindakan yang paling tepat dilakukan sesuai prinsip (Good Laboratory Practice) dan teknik pembuatan suspensi adalah ....",
+   "options": {
+    "choices": [
+     "Langsung menambahkan air dalam jumlah besar agar serbuk cepat larut",
+     "Menambahkan zat pembasah (wetting agent) sebelum pencampuran dengan medium cair",
+     "Memanaskan campuran agar partikel cepat menyatu dengan pelarut",
+     "Mengganti seluruh pelarut dengan pelarut organik agar zat aktif larut sempurna",
+     "Menyaring kembali suspensi untuk menghilangkan partikel tidak larut"
+    ]
+   },
+   "correct_answer": "Menambahkan zat pembasah (wetting agent) sebelum pencampuran dengan medium cair",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Wetting agent. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknologi Farmasi)\n\nSebuah perusahaan farmasi memiliki produk obat antidiabetes \"Dia-X\" yang telah dipasarkan selama 18 tahun. Saat ini, grafik penjualan menunjukkan kurva yang mulai melandai, meskipun dokter yang meresepkan merek ini masih tinggi. Diketahui bahwa masa paten produk akan habis dalam 1 tahun ke depan, dan beberapa industri farmasi lain sudah mulai mendaftarkan obat generik dengan zat aktif yang sama ke BPOM. Manakah pernyataan yang paling tepat untuk menganalisis kondisi produk tersebut berdasarkan siklus hidupnya? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Produk \"Dia-X\" saat ini berada pada tahap kematangan (Maturity).",
+     "Strategi yang paling tepat dilakukan adalah meningkatkan biaya promosi secara besar-besaran untuk edukasi dasar indikasi obat.",
+     "Perusahaan harus mulai merencanakan strategi \"brand extension\" atau reformulasi (misalnya menjadi sediaan extended release) untuk mempertahankan pangsa pasar.",
+     "Penurunan laba dalam waktu dekat kemungkinan besar disebabkan oleh munculnya kompetitor generik yang menawarkan harga jauh lebih murah.",
+     "Produk tersebut sedang berada pada tahap pertumbuhan (Growth) karena jumlah pengguna sudah mencapai maksimal."
+    ]
+   },
+   "correct_answer": [
+    "Produk \"Dia-X\" saat ini berada pada tahap kematangan (Maturity).",
+    "Perusahaan harus mulai merencanakan strategi \"brand extension\" atau reformulasi (misalnya menjadi sediaan extended release) untuk mempertahankan pangsa pasar.",
+    "Penurunan laba dalam waktu dekat kemungkinan besar disebabkan oleh munculnya kompetitor generik yang menawarkan harga jauh lebih murah."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Fase kematangan; reformulasi; kompetitor generik. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknologi Farmasi)\n\nPerhatikan uraian tugas berikut:\nSeorang tenaga kesehatan bertugas menyiapkan obat berdasarkan resep dokter, melakukan pengecekan kesesuaian obat, serta memberikan informasi penggunaan obat kepada pasien di bawah pengawasan apoteker\n\n[pertanyaan]\n\nBerdasarkan uraian tugas tersebut, lembaga yang paling sesuai dengan uraian tugas tersebut adalah ....",
+   "options": {
+    "choices": [
+     "Laboratorium uji bagian in process control yang memeriksa sampel produk antara",
+     "Apotek yang memberikan pelayanan kefarmasian langsung kepada pasien",
+     "Industri farmasi yang melakukan proses produksi obat dalam skala besar",
+     "Perusahaan distribusi farmasi yang menyalurkan obat ke fasilitas kesehatan",
+     "Instansi pemerintahan yang melakukan pengawasan pada peredaran obat"
+    ]
+   },
+   "correct_answer": "Apotek yang memberikan pelayanan kefarmasian langsung kepada pasien",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Apotek. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknologi Farmasi)\n\nSeorang lulusan SMK Farmasi memperoleh berbagai informasi selama pembelajaran, antara lain: meningkatnya tren gaya hidup sehat, berkembangnya produk berbasis bahan alam, serta pentingnya inovasi dan pemahaman kebutuhan pasar dalam menjalankan usaha di bidang kesehatan. Ia memiliki keterbatasan modal, tetapi memiliki keterampilan dasar dalam pengolahan bahan herbal dan pengetahuan tentang produk farmasi. Berdasarkan kondisi tersebut, keputusan yang paling tepat dalam menerapkan informasi peluang usaha adalah ....",
+   "options": {
+    "choices": [
+     "Memulai usaha di bidang kesehatan dengan meniru produk yang sudah ada tanpa melakukan penyesuaian",
+     "Menunda memulai usaha hingga memiliki modal besar agar dapat bersaing dengan usaha lain",
+     "Memulai usaha skala kecil dengan memanfaatkan keahlian diri serta menyesuaikan kebutuhan pasar",
+     "Memilih bekerja di bidang lain terlebih dahulu tanpa memanfaatkan peluang usaha farmasi",
+     "Menjalankan usaha secara sederhana tanpa memperhatikan tren dan kebutuhan konsumen"
+    ]
+   },
+   "correct_answer": "Memulai usaha skala kecil dengan memanfaatkan keahlian diri serta menyesuaikan kebutuhan pasar",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Usaha skala kecil sesuai keahlian dan pasar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknologi Farmasi)\n\nPerhatikan pernyataan berikut terkait prinsip Cara Pembuatan Obat Tradisional yang Baik (CPOTB).\nTentukan Benar atau Salah pernyataan-pernyataan berikut.",
+   "options": {
+    "statements": [
+     "CPOTB bertujuan untuk menjamin mutu, keamanan, dan khasiat produk obat tradisional melalui pengendalian proses produksi",
+     "Farmakope Herbal Indonesia digunakan sebagai acuan dalam menetapkan standar mutu bahan baku dan produk obat tradisional",
+     "Penerapan CPOTB lebih menekankan pada proses produksi, sedangkan aspek pengawasan mutu dilakukan secara terpisah dari sistem tersebut"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "CPOTB mencakup pengawasan mutu. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknologi Farmasi)\n\nSeorang tenaga kefarmasian akan membuat simplisia kering dari rimpang tanaman obat. Setelah dilakukan pencucian, bahan langsung dijemur di bawah sinar matahari dengan irisan yang cukup tebal. Setelah kering, bahan dikemas dalam wadah terbuka dan disimpan di ruang lembab. Berdasarkan prosedur tersebut, pernyataan yang sesuai dengan prinsip pembuatan simplisia yang benar adalah .... (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Pencucian menggunakan air bersih bertujuan menghilangkan kotoran yang menempel pada bahan",
+     "Pengeringan dengan irisan tebal dapat mempercepat proses pengeringan simplisia",
+     "Pengeringan bertujuan menurunkan kadar air untuk mencegah pertumbuhan mikroorganisme",
+     "Pengemasan simplisia sebaiknya menggunakan wadah tertutup untuk melindungi dari kelembaban dan udara",
+     "Penyimpanan simplisia di tempat lembab dapat mempertahankan kandungan dan stabilitas zat aktif"
+    ]
+   },
+   "correct_answer": [
+    "Pencucian menggunakan air bersih bertujuan menghilangkan kotoran yang menempel pada bahan",
+    "Pengeringan bertujuan menurunkan kadar air untuk mencegah pertumbuhan mikroorganisme",
+    "Pengemasan simplisia sebaiknya menggunakan wadah tertutup untuk melindungi dari kelembaban dan udara"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Cuci, keringkan, wadah tertutup; irisan tebal dan tempat lembab keliru. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Pekerjaan Sosial)\n\nPerhatikan kasus berikut!\nSeorang pekerja sosial membantu ibu tunggal dengan merancang program pelatihan kerja, menetapkan tujuan peningkatan ekonomi, menggunakan teknik konseling, dan bekerja sama dengan lembaga pelatihan. Tentukan Benar atau Salah dari pernyataan berikut.",
+   "options": {
+    "statements": [
+     "Tujuan intervensi telah ditentukan dengan jelas",
+     "Metode, teknik, dan sistem sumber digunakan secara terpadu.",
+     "Intervensi bersifat fleksibel agar proses pendampingan dapat menyesuaikan dinamika harian klien."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tujuan jelas dan metode terpadu. PERIKSA: pernyataan C. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Pekerjaan Sosial)\n\nSeorang pekerja sosial sedang melakukan layanan konseling kepada seorang remaja yang mengalami kesulitan beradaptasi di sekolah. Ia menggunakan komunikasi verbal untuk memberikan dukungan dan membangun kepercayaan remaja tersebut. Praktik dasar layanan sosial melalui komunikasi verbal yang paling tepat diterapkan pada situasi tersebut adalah….",
+   "options": {
+    "choices": [
+     "Menggunakan bahasa teknis untuk menunjukkan profesionalitas.",
+     "Memberikan empati dengan mendengarkan aktif dan mengakui perasaan remaja.",
+     "Memberikan instruksi langsung agar remaja segera mengubah perilakunya.",
+     "Memberikan nasihat dan menceritakan pengalaman pribadi sebagai motivasi",
+     "Menyampaikan kritik keras agar remaja merasa termotivasi untuk berubah."
+    ]
+   },
+   "correct_answer": "Memberikan empati dengan mendengarkan aktif dan mengakui perasaan remaja.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Empati dan mendengarkan aktif. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Pekerjaan Sosial)\n\nSeorang pekerja sosial telah melakukan intervensi dan merujuk klien ke lembaga pelatihan. Dalam menyusun laporan layanan sosial, yang harus dilakukan pekerja sosial adalah…",
+   "options": {
+    "choices": [
+     "Menjelaskan proses intervensi dan rujukan",
+     "Menyajikan data hasil evaluasi klien",
+     "Memberikan rekomendasi tindak lanjut",
+     "Menuliskan opini pribadi pekerja sosial agar lebih lengkap",
+     "Mengintegrasikan data dari berbagai sumber"
+    ]
+   },
+   "correct_answer": [
+    "Menjelaskan proses intervensi dan rujukan",
+    "Menyajikan data hasil evaluasi klien",
+    "Memberikan rekomendasi tindak lanjut",
+    "Mengintegrasikan data dari berbagai sumber"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Laporan: proses, hasil evaluasi, rekomendasi, data terintegrasi; bukan opini pribadi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Pekerjaan Sosial)\n\nSeorang pekerja sosial di sebuah lembaga melakukan intervensi terhadap klien remaja yang mengalami masalah penyesuaian sosial akibat konflik keluarga. Setelah beberapa sesi konseling dan pendampingan, klien menunjukkan perubahan positif dalam komunikasi, namun masih mengalami kesulitan dalam pengendalian emosi dan belum mampu kembali berfungsi optimal di lingkungan sekolah.\n\n[pertanyaan]\n\nBerdasarkan kasus tersebut, langkah profesional yang paling tepat dilakukan pekerja sosial pada tahap akhir layanan adalah ….",
+   "options": {
+    "choices": [
+     "Menghentikan layanan karena klien sudah menunjukkan perubahan perilaku positif dan dianggap cukup mandiri",
+     "Melanjutkan intervensi tanpa evaluasi ulang karena proses pendampingan masih berjalan",
+     "Melakukan evaluasi menyeluruh, menyusun laporan layanan sosial, serta merujuk klien ke layanan lanjutan yang lebih sesuai",
+     "Langsung merujuk klien ke lembaga lain tanpa melakukan evaluasi agar proses lebih cepat",
+     "Memfokuskan kembali intervensi hanya pada aspek komunikasi tanpa mempertimbangkan hasil evaluasi lain"
+    ]
+   },
+   "correct_answer": "Melakukan evaluasi menyeluruh, menyusun laporan layanan sosial, serta merujuk klien ke layanan lanjutan yang lebih sesuai",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Evaluasi menyeluruh, laporan, rujukan lanjutan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Pekerjaan Sosial)\n\nSeorang pekerja sosial menangani klien yang mengalami kesulitan ekonomi dan membutuhkan layanan yang tidak dapat disediakan oleh lembaga saat ini. Pekerja sosial kemudian mempertimbangkan melakukan rujukan ke lembaga lain. Manakah tindakan berikut yang tepat terkait proses rujukan pada kasus di atas? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Klien dirujuk ke lembaga lain yang memiliki layanan sesuai kebutuhannya",
+     "Pekerja sosial menghentikan seluruh proses tanpa tindak lanjut untuk menghemat biaya",
+     "Pekerja sosial menghubungi lembaga tujuan untuk memastikan ketersediaan layanan",
+     "Pekerja sosial memberikan penjelasan kepada klien tanpa perlu koordinasi dengan lembaga lain",
+     "Langsung mengirimkan data dan berkas klien ke lembaga lain demi mempercepat proses bantuan"
+    ]
+   },
+   "correct_answer": [
+    "Klien dirujuk ke lembaga lain yang memiliki layanan sesuai kebutuhannya",
+    "Pekerja sosial menghubungi lembaga tujuan untuk memastikan ketersediaan layanan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Rujuk sesuai kebutuhan dan koordinasi dengan lembaga tujuan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Pekerjaan Sosial)\n\nSeorang ibu tunggal mengalami kesulitan ekonomi setelah kehilangan pekerjaan. Ia merasa tertekan karena harus memenuhi kebutuhan anak-anaknya, sementara dukungan keluarga sangat terbatas. Sebagai pekerja sosial, metode intervensi apa yang paling tepat diterapkan untuk membantu klien dalam kasus ini?",
+   "options": {
+    "choices": [
+     "Konseling psikososial",
+     "Mediasi keluarga",
+     "Advokasi pekerjaan",
+     "Pendampingan akses layanan",
+     "Pelatihan keterampilan kerja"
+    ]
+   },
+   "correct_answer": "Konseling psikososial",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tekanan psikologis akibat kehilangan pekerjaan: konseling psikososial. PERIKSA: pelatihan kerja/pendampingan juga mungkin. [Kunci buatan Claude; PERIKSA.]"
+  }
+ ]
+}

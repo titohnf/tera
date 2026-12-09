@@ -1,0 +1,174 @@
+{
+ "judul": "Try Out TKA SMK Kesehatan dan Pekerjaan Sosial (Simulasi)",
+ "deskripsi": "Try out SMK rumpun Layanan Kesehatan, Laboratorium Medik, Farmasi, dan Pekerjaan Sosial: soal contoh dari Simulasi TKA Pusmendik.",
+ "kunci": {
+  "1": [
+   2,
+   0,
+   "Keluhan utama."
+  ],
+  "2": [
+   1,
+   0,
+   "Prioritas ABC: jalan napas, perdarahan, lalu nyeri."
+  ],
+  "3": [
+   [
+    0,
+    1,
+    2
+   ],
+   0,
+   "Sendi peluru, sliding filament, reseptor peraba; ligamen menghubungkan tulang ke tulang dan sumsum merah membentuk darah."
+  ],
+  "4": [
+   [
+    true,
+    false,
+    false
+   ],
+   0,
+   "Pola makan buruk mengganggu mikrobiota; kortisol tidak mempercepat penyerapan; peradangan tidak meningkatkan daya tahan."
+  ],
+  "5": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Side rail = non-maleficence; membedakan layanan berdasar biaya melanggar justice; menepati janji = fidelity."
+  ],
+  "6": [
+   [
+    0,
+    2,
+    3
+   ],
+   0,
+   "Manajemen stres, mentor, komunikasi asertif; bukan menarik diri."
+  ],
+  "7": [
+   3,
+   0,
+   "Darah lengkap dan hitung jenis: hematologi."
+  ],
+  "8": [
+   3,
+   0,
+   "Alkohol dekat api: flammable."
+  ],
+  "9": [
+   0,
+   0,
+   "Objektif 100x dengan minyak imersi."
+  ],
+  "10": [
+   [
+    0,
+    1,
+    2
+   ],
+   0,
+   "Beri tahu obat, puasa 10-12 jam, tanpa olahraga berat."
+  ],
+  "11": [
+   2,
+   0,
+   "Kesalahan paralaks."
+  ],
+  "12": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Kultur urin butuh sampel segar/steril; golongan darah dan hematologi memakai EDTA."
+  ],
+  "13": [
+   1,
+   0,
+   "Wetting agent."
+  ],
+  "14": [
+   [
+    0,
+    2,
+    3
+   ],
+   0,
+   "Fase kematangan; reformulasi; kompetitor generik."
+  ],
+  "15": [
+   1,
+   0,
+   "Apotek."
+  ],
+  "16": [
+   2,
+   0,
+   "Usaha skala kecil sesuai keahlian dan pasar."
+  ],
+  "17": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "CPOTB mencakup pengawasan mutu."
+  ],
+  "18": [
+   [
+    0,
+    2,
+    3
+   ],
+   0,
+   "Cuci, keringkan, wadah tertutup; irisan tebal dan tempat lembab keliru."
+  ],
+  "19": [
+   [
+    true,
+    true,
+    false
+   ],
+   1,
+   "Tujuan jelas dan metode terpadu. PERIKSA: pernyataan C."
+  ],
+  "20": [
+   1,
+   0,
+   "Empati dan mendengarkan aktif."
+  ],
+  "21": [
+   [
+    0,
+    1,
+    2,
+    4
+   ],
+   0,
+   "Laporan: proses, hasil evaluasi, rekomendasi, data terintegrasi; bukan opini pribadi."
+  ],
+  "22": [
+   2,
+   0,
+   "Evaluasi menyeluruh, laporan, rujukan lanjutan."
+  ],
+  "23": [
+   [
+    0,
+    2
+   ],
+   0,
+   "Rujuk sesuai kebutuhan dan koordinasi dengan lembaga tujuan."
+  ],
+  "24": [
+   0,
+   1,
+   "Tekanan psikologis akibat kehilangan pekerjaan: konseling psikososial. PERIKSA: pelatihan kerja/pendampingan juga mungkin."
+  ]
+ }
+}
