@@ -29,7 +29,7 @@ def _t(x, y, teks, ukuran=12, tebal=False, warna='#1f2937', anchor='middle'):
 
 def _kotak(x, y, w, h, teks, warna, ukuran=12, tebal=True, r=10, emoji=None):
     f, st = WARNA[warna]; ukuran = max(ukuran, 13)
-    n = emo(teks) if emoji is None else emoji
+    n = ''  # ikon hiasan dimatikan; diagram hanya memuat teks
     o = f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{r}" fill="{f}" stroke="{st}" stroke-width="2"/>'
     if n and h >= 60:
         o += ikon(n, x + w / 2, y + h * .33, 30)

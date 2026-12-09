@@ -66,4 +66,6 @@ def pasang(materi):
         for (kelas, topik, idx), gambar in G.items():
             if m['kelas'] == kelas and m['topik'] == topik and idx < len(m['konsep']):
                 j, h = m['konsep'][idx]
+                # Petak ikon (kisi) hanya hiasan: dilewati. Diagram alur, jaringan, lapisan, dll. tetap dipakai.
+                if 'r="34"' in gambar: continue
                 if 'class="gambar"' not in h: m['konsep'][idx] = (j, gambar + h)
