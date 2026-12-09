@@ -1,0 +1,681 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA SMK Kimia, Pertambangan dan Geospasial (Simulasi). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Kimia Analisis)\n\nSeorang murid akan melakukan standarisasi larutan HCl menggunakan boraks (Na₂B₄O₇·10H₂O) sebagai standar primer. Sebanyak 0,381 gram boraks ditimbang dengan teliti, kemudian dilarutkan dalam 100 ml akuades, dipipet 10 ml dan dititrasi dengan larutan HCl menggunakan indikator metil merah. Volume HCl yang diperlukan untuk mencapai titik akhir titrasi adalah 20,00 mL. Jika diketahui Mr (Na₂B₄O₇·10H₂O) = 381 g/mol, maka konsentrasi HCl yang diperoleh sebesar….",
+   "options": {
+    "choices": [
+     "0,050 M",
+     "0,075 M",
+     "0,100 M",
+     "0,150 M",
+     "0,200 M"
+    ]
+   },
+   "correct_answer": "0,100 M",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tanpa memperhitungkan pengenceran 1/10, 0,381 g (0,001 mol) boraks + 2 HCl / 20 mL = 0,100 M. PERIKSA: dengan aliquot 10 mL hasilnya 0,010 M (tak ada pilihan). [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Kimia Analisis)\n\nSeorang murid tidak sengaja menjatuhkan botol berisi asam sulfat pekat (H_2SO_4) hingga tumpah di meja praktikum. Berdasarkan prinsip K3 (Kesehatan dan Keselamatan Kerja), manakah tindakan yang benar untuk menangani tumpahan tersebut? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Langsung mengelap tumpahan dengan kain lap basah.",
+     "Menetralkan tumpahan dengan serbuk natrium bikarbonat",
+     "Membilas tumpahan dengan air mengalir setelah dinetralkan.",
+     "Menyiram langsung dengan air dalam jumlah banyak tanpa bahan penetral.",
+     "Melapisi sisa tumpahan dengan pasir atau adsorben, lalu membersihkannya."
+    ]
+   },
+   "correct_answer": [
+    "Menetralkan tumpahan dengan serbuk natrium bikarbonat",
+    "Membilas tumpahan dengan air mengalir setelah dinetralkan.",
+    "Melapisi sisa tumpahan dengan pasir atau adsorben, lalu membersihkannya."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Netralkan, bilas setelah netral, adsorben; jangan air langsung. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Kimia Analisis)\n\nMurid secara berkelompok praktik analisis kualitatif lemak. Analisis kualitatif yang dilakukan meliputi uji kertas buram, uji kelarutan lemak dalam pelarut organik, uji sudan III/sudan IV, uji emulsi dengan etanol, uji brom untuk uji ketidakjenuhan lemak. Hasil pengamatan dicatat di lembar pengamatan, kemudian dianalisis untuk menentukan apakah sampel yang diuji positif mengandung lemak atau tidak. Pernyataan mana saja yang menunjukkan hasil positif pada analisis kualitatif lemak? Pilihlah jawaban yang benar! (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Hasil uji noda lemak yang positif mengandung lemak adalah pada kertas buram terdapat noda transparan yang tidak hilang.",
+     "Hasil uji kelarutan pada pelarut nonpolar yang positif mengandung lemak yaitu lemak dapat larut dalam pelarut nonpolar",
+     "Hasil uji pewarna sudan yang positif mengandung lemak yaitu terbentuk warna putih pada lemak.",
+     "Hasil uji emulsi yang positif mengandung lemak yaitu terbentuk emulsi berwarna coklat saat dicampur alkohol dan air",
+     "Hasil uji brom yang positif mengandung lemak yaitu warna brom memudar menandakan lemak tak jenuh."
+    ]
+   },
+   "correct_answer": [
+    "Hasil uji noda lemak yang positif mengandung lemak adalah pada kertas buram terdapat noda transparan yang tidak hilang.",
+    "Hasil uji kelarutan pada pelarut nonpolar yang positif mengandung lemak yaitu lemak dapat larut dalam pelarut nonpolar",
+    "Hasil uji brom yang positif mengandung lemak yaitu warna brom memudar menandakan lemak tak jenuh."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Noda transparan, larut pelarut nonpolar, brom memudar = lemak tak jenuh; Sudan memberi warna merah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Kimia Analisis)\n\nDisajikan data hasil jumlah koloni metode total plate count secara duplo pada sampel air.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/20930_b73526de1377eb3b502d00d8e78d7183.png]\n\n[pertanyaan]\n\nBerdasarkan data tersebut maka jumlah koloni mikroba pada sampel yang dilaporkan sesuai standar plate count adalah …",
+   "options": {
+    "choices": [
+     "1,4 x 10^3",
+     "1,5 x 10^3",
+     "2,0 x 10^3",
+     "4,2 x 10^3",
+     "4,8 x 10^3"
+    ]
+   },
+   "correct_answer": "1,5 x 10^3",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Cawan countable (30-300) pada pengenceran 10^-1: rata-rata 150 -> 1,5 x 10^3. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Kimia Analisis)\n\nMurid secara berkelompok praktek membuat media nutrient agar. Prosedur yang dilakukan yaitu murid menimbang media nutrient agar kemudian dilarutkan dengan akuades. Kemudian didihkan, dilanjutkan sterilisasi dengan autoklaf. Setelah dimasukkan ke cawan petri, terjadi masalah yaitu media nutrient agar tidak bisa padat. Pernyataan mana saja yang menunjukkan penyebab media nutrient agar tidak dapat berbentuk padat? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "waktu proses preparasi yang singkat.",
+     "Terjadi kesalahan dapat menimbang agar.",
+     "Derajat keasaman media yang tinggi.",
+     "Proses pelarutan agar yang tidak sempurna.",
+     "Pengadukan larutan agar yang tidak homogen."
+    ]
+   },
+   "correct_answer": [
+    "Terjadi kesalahan dapat menimbang agar.",
+    "Derajat keasaman media yang tinggi.",
+    "Proses pelarutan agar yang tidak sempurna."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Salah timbang, pH terlalu rendah/asam, pelarutan tak sempurna. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Kimia Analisis)\n\nSeorang murid melakukan praktikum analisis Cu secara elektrogravimetri. Dalam prosedur praktikum tersebut digunakan larutan sampel berupa larutan CuSO4. Sebanyak 100 mL larutan sampel dielektrolisis dengan menggunakan elektroda platina sebagai elektroda anoda dan elektroda Nikel sebagai elektroda katoda dengan berat 14,1230 gram. Setelah dilakukan elektrolisis diperoleh berat katoda + Cu adalah 14,1360 gram. Berdasarkan prosedur dan data-data yang ada, tentukan Benar atau Salah pernyataan-pernyataan berikut.",
+   "options": {
+    "statements": [
+     "Elektroda Nikel dihubungkan dengan kutub negatif pada sumber arus yang digunakan.",
+     "Selama proses elektrolisis terbentuk gelembung-gelembung gas di anoda. Gas tersebut merupakan gas H_2",
+     "Konsentrasi Cu dalam larutan sampel adalah 130 mg/L"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Katoda negatif; anoda menghasilkan O2; Cu 13,0 mg/100 mL = 130 mg/L. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Kimia Industri)\n\nDalam industri manufaktur pembuatan amonia (NH_3), seluruh tahapan produksi harus disusun secara sistematis guna menjamin efisiensi proses dan kualitas produk akhir. Manakah urutan berikut yang paling tepat dalam menggambarkan alur proses bisnis produksi pada industri kimia tersebut?",
+   "options": {
+    "choices": [
+     "Pemasaran → Pengadaan bahan baku → Reaksi sintesis → Pengemasan",
+     "Persiapan bahan baku → Reaksi sintesis → Pemisahan/Pemurnian → Penyimpanan & Distribusi",
+     "Pemurnian produk → Pengadaan katalis → Penjualan → Penanganan limbah",
+     "Reaksi kimia → Pembersihan area kerja → Persiapan bahan baku → Distribusi",
+     "Pengemasan → Reaksi sintesis → Pengadaan bahan baku → Pemasaran"
+    ]
+   },
+   "correct_answer": "Persiapan bahan baku → Reaksi sintesis → Pemisahan/Pemurnian → Penyimpanan & Distribusi",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bahan baku -> reaksi -> pemurnian -> distribusi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Kimia Industri)\n\nSebuah perusahaan industri kimia sedang melakukan pengembangan produk kemasan plastik berbasis polimer baru. Dalam analisis Life Cycle Assessment (LCA) atau siklus hidup produk, ditemukan bahwa tahap ekstraksi bahan baku fosil dan tahap akhir masa pakai (end-of-life) melalui pembakaran sampah (incineration) memberikan kontribusi emisi karbon terbesar yang memperburuk perubahan iklim.\n\n[pertanyaan]\n\nBerdasarkan isu tersebut, manakah strategi pengembangan produk yang paling tepat untuk meminimalkan dampak terhadap perubahan iklim di sepanjang siklus hidupnya?",
+   "options": {
+    "choices": [
+     "Meningkatkan volume produksi pada tahap pertumbuhan (growth) untuk menurunkan harga jual tanpa mengubah komposisi bahan baku.",
+     "Mengalihkan bahan baku fosil ke polimer berbasis biomassa (bio-based) dan merancang produk agar dapat didaur ulang secara mekanik maupun kimia.",
+     "Memperpanjang tahap kedewasaan (maturity) produk dengan menambah varian warna pada kemasan plastik yang sulit dipisahkan saat proses daur ulang.",
+     "Mengurangi penggunaan energi pada tahap distribusi, namun proses manufaktur tetap menggunakan energi tinggi dari batubara.",
+     "Menghentikan pengembangan produk baru dan beralih menggunakan kemasan kertas sekali pakai sehingga tidak perlu mempertimbangkan jejak air dalam proses produksinya."
+    ]
+   },
+   "correct_answer": "Mengalihkan bahan baku fosil ke polimer berbasis biomassa (bio-based) dan merancang produk agar dapat didaur ulang secara mekanik maupun kimia.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Biomassa dan desain daur ulang. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Kimia Industri)\n\nDalam persiapan pembuatan media Skim Milk Agar (SMA) di laboratorium, seorang praktikan harus menyiapkan alat dan bahan secara sistematis. Prosedur dimulai dengan mencuci bersih peralatan gelas, menyiapkan larutan susu skim secara terpisah dari larutan agar, serta menentukan metode sterilisasi yang tidak merusak kandungan nutrisi. Mengingat sifat protein susu yang termolabil (sensitif terhadap panas), kesalahan dalam pemilihan teknik sterilisasi dapat menyebabkan koagulasi (penggumpalan) atau caramelization.\n\n[pertanyaan]\n\nBerdasarkan prosedur penyiapan tersebut, tentukan apakah pernyataan mengenai teknik sterilisasi berikut ini Benar atau Salah!",
+   "options": {
+    "statements": [
+     "Teknik Tyndalisasi (pemanasan uap 100°C selama 30 menit dalam 3 hari berturut-turut) dapat diaplikasikan pada media susu untuk membunuh sel vegetatif dan spora tanpa merusak struktur protein secara ekstrem.",
+     "Sterilisasi alat gelas (erlenmeyer dan cawan petri) yang digunakan dalam pembuatan media ini paling tepat dilakukan menggunakan oven pada suhu 170°C selama 2 jam sebelum media dimasukkan.",
+     "Penggunaan autoklaf pada suhu 121°C selama 15 menit adalah metode tercepat dan paling aman untuk mensterilkan larutan susu karena tekanan tinggi dapat mencegah terjadinya denaturasi protein."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Autoklaf merusak protein susu; tyndalisasi dan oven 170 C untuk alat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Kimia Industri)\n\nDalam praktikum mikrobiologi industri, seorang murid melakukan isolasi bakteri menggunakan metode tuang (pour plate). Setelah proses sterilisasi media menggunakan autoklaf, siswa tersebut langsung menuangkan media agar ke dalam cawan petri yang telah berisi sampel (inokulum) saat suhu media masih berada di atas 60°C.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, tentukan apakah pernyataan-pernyataan berikut Benar atau Salah terkait kemungkinan hasil yang akan diperoleh.",
+   "options": {
+    "statements": [
+     "Jumlah koloni yang tumbuh akan sangat sedikit atau bahkan tidak ada karena sel bakteri mengalami kematian akibat paparan suhu yang terlalu tinggi.",
+     "Bakteri akan tumbuh lebih cepat dan membentuk koloni yang lebih besar karena suhu media yang hangat menstimulasi metabolisme mikroba secara ekstrem.",
+     "Media agar tetap akan memadat saat mencapai suhu ruang, namun efektivitas isolasi bakteri tersebut dianggap gagal karena faktor biotik yang rusak."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Suhu >60 C mematikan sel. PERIKSA: pernyataan C. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Kimia Industri)\n\nSebuah pabrik asam sulfat (H_2SO_4) menggunakan metode Proses Kontak dengan bahan baku belerang (S) murni. Dalam operasionalnya, pabrik tersebut menghadapi beberapa tantangan teknis: unit pembakaran belerang menghasilkan gas buang yang berbau menyengat, terjadi penurunan efisiensi pada reaktor oksidasi katalitik V_2O_5 akibat suhu yang tidak terkontrol, serta adanya laporan warga mengenai fenomena korosi yang lebih cepat pada bangunan seng di sekitar pabrik setelah turun hujan. Tim lingkungan hidup perusahaan juga sedang meninjau sistem penyerapan (absorber) untuk memastikan gas SO_3 terserap sempurna ke dalam H_2SO_4 pekat. Berdasarkan studi kasus tersebut, manakah analisis yang tepat mengenai proses kimia dan dampaknya bagi lingkungan? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Bau menyengat dari gas buang merupakan indikasi adanya gas Belerang Dioksida (SO_2) yang terlepas ke udara, yang secara kimiawi dapat bereaksi dengan uap air di atmosfer membentuk hujan asam.",
+     "Kerusakan bangunan seng di sekitar pabrik disebabkan oleh reaksi antara logam seng dengan air hujan yang bersifat asam, menghasilkan garam sulfat dan gas hidrogen melalui proses korosi.",
+     "Gas SO_3 hasil oksidasi harus diserap langsung ke dalam air murni (bukan asam pekat) untuk mencegah terbentuknya kabut asam sulfat yang sulit dikondensasi dan berbahaya bagi kesehatan pernapasan.",
+     "Penurunan efisiensi pada reaktor oksidasi dapat memicu peningkatan emisi gas SO_2 ke lingkungan karena reaksi pembentukan SO_3 bersifat eksoterm yang memerlukan kontrol suhu agar kesetimbangan tidak bergeser ke arah reaktan.",
+     "Gas Karbon Monoksida (CO) adalah produk sampingan utama dari proses pembakaran belerang yang menyebabkan pengikatan hemoglobin dalam darah pekerja di area reaktor."
+    ]
+   },
+   "correct_answer": [
+    "Bau menyengat dari gas buang merupakan indikasi adanya gas Belerang Dioksida (SO_2) yang terlepas ke udara, yang secara kimiawi dapat bereaksi dengan uap air di atmosfer membentuk hujan asam.",
+    "Kerusakan bangunan seng di sekitar pabrik disebabkan oleh reaksi antara logam seng dengan air hujan yang bersifat asam, menghasilkan garam sulfat dan gas hidrogen melalui proses korosi.",
+    "Penurunan efisiensi pada reaktor oksidasi dapat memicu peningkatan emisi gas SO_2 ke lingkungan karena reaksi pembentukan SO_3 bersifat eksoterm yang memerlukan kontrol suhu agar kesetimbangan tidak bergeser ke arah reaktan."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "SO2 -> hujan asam; seng terkorosi; kontrol suhu reaktor; SO3 diserap ke asam pekat; CO bukan produk. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Kimia Industri)\n\nDalam sebuah unit pemurnian logam di industri, sebuah sel elektrolisis digunakan untuk memurnikan tembaga kotor (anode) menjadi tembaga murni (katode) menggunakan larutan CuSO_4. Di dalam tembaga kotor tersebut, terdapat pengotor berupa logam Perak (Ag) dan Besi (Fe).\n\nData Potensial Reduksi Standar (E°):\n\nFe^2+(aq) + 2e- → Fe(s) E°=-0,44 V\n\nCu^2+(aq) + 2e- → Cu(s) E°=+0,34 V\n\nAg+(aq) + e- → Ag(s) E°=+0,80 V\n\nAgar proses pemurnian berjalan efisien dan menghasilkan tembaga dengan kemurnian tinggi di katode, analisislah pernyataan-pernyataan berikut dan pilihlah semua jawaban yang benar! (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Logam Besi (Fe) dari tembaga kotor akan ikut teroksidasi menjadi ion Fe^2+ di anode karena memiliki potensial reduksi yang lebih negatif daripada tembaga.",
+     "Logam Perak (Ag) akan teroksidasi di anode dan mengotori lapisan tembaga murni di katode jika tegangan sel dinaikkan terlalu tinggi",
+     "Lumpur anode yang mengendap di dasar sel kemungkinan besar mengandung logam Perak (Ag) karena Perak lebih sulit teroksidasi dibandingkan Tembaga.",
+     "Ion Fe^2+ yang berada di dalam larutan tidak akan mengendap di katode selama konsentrasi ion Cu^2+ masih mencukupi, karena Cu2+ lebih mudah tereduksi.",
+     "Untuk meningkatkan efisiensi energi, tegangan luar yang diberikan harus diatur serendah mungkin namun tetap berada di atas ambang batas oksidasi tembaga dan besi secara bersamaan."
+    ]
+   },
+   "correct_answer": [
+    "Logam Besi (Fe) dari tembaga kotor akan ikut teroksidasi menjadi ion Fe^2+ di anode karena memiliki potensial reduksi yang lebih negatif daripada tembaga.",
+    "Lumpur anode yang mengendap di dasar sel kemungkinan besar mengandung logam Perak (Ag) karena Perak lebih sulit teroksidasi dibandingkan Tembaga.",
+    "Ion Fe^2+ yang berada di dalam larutan tidak akan mengendap di katode selama konsentrasi ion Cu^2+ masih mencukupi, karena Cu2+ lebih mudah tereduksi."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Fe teroksidasi; lumpur anoda berisi Ag; Fe2+ tak mengendap di katoda. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Geospasial)\n\nSebuah tim diminta membuat peta situasi sederhana untuk penataan fasilitas sekolah. Produk akhir yang diminta adalah peta sederhana dan laporan singkat. Urutan alur layanan geospasial yang paling tepat adalah …",
+   "options": {
+    "choices": [
+     "Pengolahan data → pengumpulan data lapangan → perencanaan → pelaporan → QA/QC",
+     "Perencanaan → survei lapangan → pengolahan data → QA/QC → penyajian peta",
+     "Perencanaan → pengolahan data → penyajian peta → survei lapangan → pelaporan",
+     "Survei lapangan → perencanaan → QA/QC → pengolahan data → penyajian peta",
+     "Perencanaan → survei lapangan → penyajian peta → pengolahan data → QA/QC"
+    ]
+   },
+   "correct_answer": "Perencanaan → survei lapangan → pengolahan data → QA/QC → penyajian peta",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Perencanaan, survei, pengolahan, QA/QC, penyajian. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Geospasial)\n\nManakah pernyataan yang PALING TEPAT mengenai fungsi GNSS, Total Station (TS), Drone, dan GIS/CAD dalam proyek pengukuran topografi?",
+   "options": {
+    "choices": [
+     "GNSS untuk detil, TS untuk titik kontrol area terbuka, Drone untuk data citra, GIS/CAD untuk atribut spasial",
+     "GNSS untuk data koordinat, TS untuk data beda tinggi saja, Drone untuk foro udara, GIS/CAD untuk data ketinggian",
+     "GNSS untuk data ketinggian, TS untuk data koordinat, Drone untuk analisis spasial, GIS/CAD untuk penyajian peta",
+     "GNSS untuk titik kontrol terbuka, TS untuk detail tertutup, Drone untuk DEM luas, GIS/CAD untuk analisis desain",
+     "GNSS untuk data ketinggian, TS untuk titik kontrol area terbuka, Drone untuk koordinat, GIS/CAD untuk analisis desain"
+    ]
+   },
+   "correct_answer": "GNSS untuk titik kontrol terbuka, TS untuk detail tertutup, Drone untuk DEM luas, GIS/CAD untuk analisis desain",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "GNSS kontrol, TS detail tertutup, drone DEM, GIS/CAD analisis. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Geospasial)\n\nDalam proyek pengukuran topografi untuk pembangunan jalan tol, tim surveyor membuat tabel koordinat (x, y, z) dari beberapa titik ikat. Salah satu titik memiliki koordinat (x = 250 m, y = 150 m, z = 45 m). Pada saat akan memasang rambu-rambu keselamatan di lokasi titik tersebut, seorang teknisi baru harus memahami letak titik berdasarkan koordinat tersebut. Berdasarkan koordinat yang diberikan, di manakah posisi titik tersebut di lapangan?",
+   "options": {
+    "choices": [
+     "250 meter ke arah timur, 150 meter ke arah utara, dan 45 meter di atas permukaan tanah (elevasi)",
+     "250 meter ke arah barat, 150 meter ke arah selatan, dan 45 meter di bawah permukaan tanah",
+     "150 meter ke arah timur, 250 meter ke arah utara, dan 45 meter ke arah barat",
+     "45 meter ke arah utara, 250 meter ke arah timur, dan 150 meter ke arah selatan",
+     "250 meter ke arah selatan, 150 meter ke arah barat, dan 45 meter sebagai sudut kemiringan"
+    ]
+   },
+   "correct_answer": "250 meter ke arah timur, 150 meter ke arah utara, dan 45 meter di atas permukaan tanah (elevasi)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "x timur, y utara, z elevasi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Geospasial)\n\nSebuah sekolah meminta dibuatkan peta situasi sederhana untuk penataan fasilitas dan jalur evakuasi internal. Area yang dipetakan relatif kecil, banyak pepohonan rindang (tajuk rapat), ada beberapa bangunan bertingkat, dan terdapat lorong sempit yang tidak mudah terlihat dari atas. Waktu pengerjaan terbatas, dan peta digunakan untuk perencanaan internal (bukan penetapan batas legal). Tim mempertimbangkan beberapa opsi: GNSS genggam, total station/alat terestris, drone, serta memanfaatkan denah lama yang tersedia.\n\n[pertanyaan]\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Pada area kecil dengan banyak halangan (tajuk pohon/bangunan), metode terestris seperti total station lebih layak dipertimbangkan daripada hanya mengandalkan GNSS genggam untuk seluruh titik.",
+     "Oleh karena ini pekerjaan pemetaan, maka drone wajib digunakan agar hasil dianggap benar, meskipun ada lorong sempit dan area tertutup tajuk pohon.",
+     "Oleh karena output hanya untuk pelaporan/perencanaan internal, pemilihan alat/metode harus mempertimbangkan kecukupan hasil, efisiensi waktu, serta kondisi lapangan, tidak selalu harus memakai metode dengan tuntutan presisi paling tinggi."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Drone tak wajib di area tertutup tajuk. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Geospasial)\n\nTim kecil melakukan pemetaan sederhana area sekolah untuk pelaporan internal. Tim terdiri dari surveyor lapangan, operator GIS, drafter/CAD, dan petugas QC. Data yang tersedia: (1) tabel rekap hasil ukur jarak dan koordinat titik, (2) sketsa lapangan kasar, (3) draf peta sederhana yang akan dicetak. Saat ditinjau, ditemukan: satuan jarak pada tabel tidak tertulis, arah utara pada sketsa belum ada, dan pada peta belum ada legenda.\n\n[pertanyaan]\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Operator GIS bertanggung jawab menyusun layout peta dengan komponen minimum (judul, legenda, skala, arah utara), sedangkan surveyor memastikan data lapangan (tabel/sketsa) lengkap dan konsisten untuk diolah.",
+     "Tabel rekap tidak perlu memuat satuan/identitas titik karena sudah tertera di peta sehingga pembaca dapat memahaminya berdasarkan konteks peta.",
+     "Petugas QC seharusnya meminta perbaikan berupa penambahan satuan pada tabel, arah utara pada sketsa, dan legenda pada peta, karena ketiganya mempengaruhi keterbacaan dan konsistensi pelaporan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Satuan dan legenda diperlukan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Geospasial)\n\nSeorang siswa melakukan pengukuran jarak A–B sebanyak 4 kali. Rekap hasil pengukuran sebagai berikut:\n- Ulangan 1 = 25,30 m\n- Ulangan 2 = 25,35 m\n- Ulangan 3 = 25,28 m\n- Ulangan 4 = 27,10 m\n\n[pertanyaan]\n\nBerdasarkan rekap tersebut, pernyataan yang benar adalah … (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Ulangan ke-4 patut dicurigai sebagai data menyimpang karena jauh berbeda dibanding ulangan 1-3",
+     "Rata-rata ulangan 1-3 adalah sekitar 25,31 m (pembulatan dua desimal)",
+     "Nilai akhir paling tepat adalah rata-rata ulangan 1-4 karena jumlah ulangan sudah cukup, tanpa perlu pengecekan ulang",
+     "Selisih relative ulangan ke-4 terhadap rata-rata ulangan 1-3 lebih dari 5%, sehingga perlu verifikasi/ukur ulang sebelum digunakan dalam laporan",
+     "Ulangan ke-2 termasuk data menyimpang karena nilainya paling besar dibanding ulangan 1-3"
+    ]
+   },
+   "correct_answer": [
+    "Ulangan ke-4 patut dicurigai sebagai data menyimpang karena jauh berbeda dibanding ulangan 1-3",
+    "Rata-rata ulangan 1-3 adalah sekitar 25,31 m (pembulatan dua desimal)",
+    "Selisih relative ulangan ke-4 terhadap rata-rata ulangan 1-3 lebih dari 5%, sehingga perlu verifikasi/ukur ulang sebelum digunakan dalam laporan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Rata-rata 1-3 = 25,31; ulangan 4 menyimpang >5%. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Geologi Pertambangan)\n\nDi sebuah tambang terbuka nikel, alat berat ekskavator tiba-tiba mengeruk lapisan batuan yang kadar mineralnya meragukan, diduga waste atau batuan limbah, bukan bijih nikel ekonomis. Operator alat berat segera menghentikan aktivitas pemuatan ke truk untuk menghindari kontaminasi kadar tambang. Berdasarkan struktur organisasi aktivitas kerja di bidang pertambangan, profesi/jabatan manakah yang paling berwenang untuk datang ke lokasi pit guna melakukan pengecekan kadar (sampling cepat) dan memutuskan apakah penggalian boleh dilanjutkan?",
+   "options": {
+    "choices": [
+     "Mine Plan Engineer (Insinyur Perencanaan Tambang)",
+     "Grade Controller Geologist (Geologis Pengontrol Kadar)",
+     "Safety Officer (Pengawas Keselamatan Kerja)",
+     "Surveyor Tambang (Juru Ukur Batas Tambang)",
+     "Mine Shift Supervisor (Pengawas Operasional/Supervisor Produksi)"
+    ]
+   },
+   "correct_answer": "Grade Controller Geologist (Geologis Pengontrol Kadar)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Grade controller geologist. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Geologi Pertambangan)\n\nDalam sebuah kegiatan pemetaan area prospek tambang emas, seorang murid magang diminta mengukur jarak rencana jalur jalan angkut (haul road) antara titik bor A dan titik bor B pada peta topografi. Setelah diukur menggunakan penggaris, jarak kedua titik tersebut di peta adalah 6 cm. Diketahui peta topografi yang digunakan memiliki skala angka 1:50.000. Berapa jarak sebenarnya antara titik bor A dan titik bor B?",
+   "options": {
+    "choices": [
+     "300 m",
+     "600 m",
+     "1.500 m",
+     "3.000 m",
+     "6.000 m"
+    ]
+   },
+   "correct_answer": "3.000 m",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "6 cm x 50.000 = 3.000 m. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Geologi Pertambangan)\n\nSebuah komponen digambar menggunakan proyeksi orthogonal. Hasil pengamatan pada ketiga pandangan utama adalah sebagai berikut:\n\nPandangan Atas: Menunjukkan sebuah persegi besar dengan dua buah lingkaran konsentris (sepusat) di tengahnya. Lingkaran besar digambar dengan garis tebal kontinu, sedangkan lingkaran kecil digambar dengan garis putus-putus.\n\nPandangan Depan: Menunjukkan persegi panjang horizontal. Di bagian tengahnya terdapat dua garis putus-putus vertikal yang tidak menembus sampai bawah, melainkan berhenti pada sebuah garis horizontal putus-putus lainnya.\n\nPandangan Samping: Identik dengan pandangan depan.\n\n[pertanyaan]\n\nBerdasarkan hasil analisis proyeksi tersebut, manakah pernyataan yang tepat mengenai karakteristik fisik benda tersebut? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Benda tersebut memiliki lubang berbentuk silinder yang tidak tembus (blind hole) pada bagian dalamnya.",
+     "Terdapat fitur silindris (seperti bos atau poros) yang menonjol ke luar di permukaan atas benda.",
+     "Garis horizontal putus-putus pada pandangan depan menunjukkan kedalaman atau dasar dari lubang silinder tersebut.",
+     "Diameter luar dari fitur silindris tersebut lebih kecil dibandingkan lebar keseluruhan benda jika dilihat dari atas.",
+     "Seluruh fitur lingkaran pada benda tersebut akan terlihat sebagai garis kontinu jika benda dilihat dari arah bawah."
+    ]
+   },
+   "correct_answer": [
+    "Benda tersebut memiliki lubang berbentuk silinder yang tidak tembus (blind hole) pada bagian dalamnya.",
+    "Garis horizontal putus-putus pada pandangan depan menunjukkan kedalaman atau dasar dari lubang silinder tersebut.",
+    "Diameter luar dari fitur silindris tersebut lebih kecil dibandingkan lebar keseluruhan benda jika dilihat dari atas."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Lubang tak tembus; garis horizontal putus-putus = dasar lubang; diameter lebih kecil dari lebar benda. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Geologi Pertambangan)\n\nPerhatikan peta kontur berikut!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/73759_51d02c560cada204e9e5c7e17b78cd51.png]\n\n[pertanyaan]\n\nBerdasarkan peta kontur tersebut, tentukan Benar atau Salah pernyataan berikut.",
+   "options": {
+    "statements": [
+     "Daerah utara memiliki lereng curam",
+     "Aliran sungai mengarah ke utara",
+     "Interval kontur adalah 25 meter"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kontur rapat di utara; sungai mengalir ke selatan; interval 25 m. PERIKSA: gambar. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Geologi Pertambangan)\n\nSeorang geologist akan melakukan pengamatan singkapan batuan. Berdasarkan prosedur kerja geologi lapangan, tentukan apakah urutan prosedur berikut Benar atau Salah.",
+   "options": {
+    "statements": [
+     "Mencatat koordinat lokasi dengan GPS dilakukan sebelum membersihkan singkapan",
+     "Mengukur jurus dan kemiringan lapisan dilakukan sebelum mendeskripsikan ciri fisik batuan",
+     "Mendeskripsikan ciri fisik batuan dilakukan setelah mengambil sampel batuan"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan: koordinat, deskripsi, lalu ukur jurus/kemiringan dan sampel. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Geologi Pertambangan)\n\nPerhatikan tiga skenario endapan bahan galian berikut:\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/71815_268568baee68b3e72403cf08720b6ac0.png]\n\n[pertanyaan]\n\nBerdasarkan karakteristik tersebut, manakah pernyataan yang BENAR mengenai metode penambangan yang paling tepat untuk masing-masing skenario? (Jawaban Lebih dari satu)",
+   "options": {
+    "choices": [
+     "Skenario 1 paling tepat ditambang dengan metode tambang terbuka (open pit) karena endapan dekat permukaan dan menyebar luas.",
+     "Skenario 2 paling tepat ditambang dengan metode tambang bawah tanah karena kedalaman >200 m dan rasio pengupasan tinggi.",
+     "Skenario 3 paling tepat ditambang dengan metode tambang terbuka (quarry) karena kedalaman masih memungkinkan untuk open pit.",
+     "Skenario 1 dan 2 sama-sama cocok ditambang dengan metode tambang bawah tanah karena bentuk endapannya tidak teratur.",
+     "Skenario 2 dan 3 lebih ekonomis jika ditambang dengan metode tambang terbuka karena rasio pengupasan masih di bawah 10:1."
+    ]
+   },
+   "correct_answer": [
+    "Skenario 1 paling tepat ditambang dengan metode tambang terbuka (open pit) karena endapan dekat permukaan dan menyebar luas.",
+    "Skenario 2 paling tepat ditambang dengan metode tambang bawah tanah karena kedalaman >200 m dan rasio pengupasan tinggi."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Nikel dangkal open pit; batubara dalam rasio 10:1 bawah tanah; urat sempit sulit open pit. PERIKSA no. C. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Perminyakan)\n\nSebuah usaha jasa perawatan pompa dan tangki penyimpanan BBM di industri migas mengalami persaingan yang ketat. Beberapa pelanggan mulai berpindah ke perusahaan lain karena keterlambatan pekerjaan dan kurangnya penerapan prosedur keselamatan kerja. Pemilik usaha kemudian menyusun strategi baru agar usahanya tetap berkembang dan mampu bersaing.\n\n[pertanyaan]\n\nTentukan apakah pernyataan berikut Benar atau Salah berdasarkan prinsip kewirausahaan di bidang usaha pengolahan minyak bumi!",
+   "options": {
+    "statements": [
+     "Melakukan pelatihan kompetensi tenaga kerja dan meningkatkan disiplin K3 dapat membantu meningkatkan kualitas layanan usaha jasa migas.",
+     "Mengurangi biaya perawatan alat keselamatan kerja merupakan keputusan yang tepat agar keuntungan usaha meningkat lebih cepat.",
+     "Menjaga kualitas pekerjaan, ketepatan waktu, dan kepercayaan pelanggan merupakan faktor penting dalam keberhasilan usaha jasa perawatan peralatan migas."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "K3 dan kualitas layanan; jangan mengurangi biaya APD. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Perminyakan)\n\nSeorang pekerja melakukan kegiatan pengelasan di area fasilitas produksi minyak yang memiliki risiko tinggi seperti percikan api, suhu tinggi, radiasi cahaya las, dan paparan asap las yang dapat mengganggu kesehatan pernapasan. Berdasarkan hasil inspeksi, area kerja tidak memiliki tingkat kebisingan tinggi sehingga risiko gangguan pendengaran tergolong rendah.\n\n[pertanyaan]\n\nBerdasarkan situasi tersebut, untuk mencegah kecelakaan kerja dan melindungi pekerja sesuai SOP keselamatan kerja migas, maka APD yang wajib digunakan adalah….\n(Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Safety helmet",
+     "Pelindung wajah",
+     "Ear plug",
+     "Kacamata biasa",
+     "Respirator"
+    ]
+   },
+   "correct_answer": [
+    "Safety helmet",
+    "Pelindung wajah",
+    "Respirator"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Helm, pelindung wajah, respirator. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Perminyakan)\n\nSebuah rig pemboran akan dipindahkan dari lokasi sumur lama ke lokasi sumur baru dalam satu area lapangan. Proses moving rig harus dilakukan secara sistematis sesuai SOP agar perpindahan peralatan berjalan aman, efisien, dan tidak mengganggu operasi pengeboran berikutnya.\n\n[pertanyaan]\n\nTentukan Benar atau Salah pada setiap pernyataan berikut yang berkaitan dengan tahapan proses moving rig!",
+   "options": {
+    "statements": [
+     "Rig-down peralatan pengeboran sebelumnya merupakan bagian dari tahapan moving rig",
+     "Instalasi tubing dan wellhead merupakan bagian utama dari tahapan moving rig.",
+     "Rig-up dan pemasangan kembali peralatan di lokasi baru termasuk tahapan proses moving rig."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Rig-down dan rig-up bagian moving rig; tubing/wellhead bukan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Perminyakan)\n\nSebuah sumur minyak memiliki tekanan reservoir yang masih cukup besar sehingga fluida dapat mengalir secara alami ke permukaan tanpa memerlukan bantuan alat pengangkatan buatan. Kondisi tersebut menunjukkan bahwa energi alami reservoir masih mampu mengalirkan fluida secara mandiri. Metode produksi yang paling sesuai untuk kondisi tersebut adalah …",
+   "options": {
+    "choices": [
+     "Gas lift",
+     "Artificial lift dengan pompa angguk",
+     "Natural flow (sembur alam)",
+     "Electric submersible pump (ESP)",
+     "Hydraulic pumping"
+    ]
+   },
+   "correct_answer": "Natural flow (sembur alam)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Natural flow. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Perminyakan)\n\nSebuah tangki penyimpanan minyak berada pada kondisi tertutup dan bertekanan tinggi. Untuk menjaga keselamatan kerja, operator tidak diperbolehkan membuka tangki, namun tetap harus mengetahui ketinggian cairan secara akurat untuk keperluan operasi produksi.\n\n[pertanyaan]\n\nBerdasarkan kondisi tersebut, diperlukan alat ukur level yang mampu bekerja pada sistem tertutup bertekanan tanpa kontak langsung dengan atmosfer luar.\nAlat ukur level yang paling sesuai untuk kondisi tersebut adalah …",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/40644_a7258c79cfe9e7a3f7c4f4d7e6b476f0.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/40644_81f98e9963145203652eac26ba6ad5c2.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/40644_b435f63fc27bdfa6fa5e5746079b2fa3.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/40644_acb5a07dd974ab39ed01d97c5f1ed3f6.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/40644_1777f1100bbddb7be4121b414599bd8d.png]"
+    ]
+   },
+   "correct_answer": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/40644_acb5a07dd974ab39ed01d97c5f1ed3f6.png]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pressure transmitter untuk tangki tertutup. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Perminyakan)\n\nSebuah kilang minyak memiliki berbagai sistem utilitas untuk mendukung kelancaran proses produksi, seperti penyediaan energi, pendinginan, dan sistem pendukung lainnya. Utilitas ini tidak secara langsung menghasilkan produk, tetapi sangat penting untuk menjaga operasi tetap berjalan stabil dan aman.\n\n[pertanyaan]\n\nSebagai teknisi, Anda diminta untuk mengidentifikasi apakah pernyataan berikut termasuk sistem utilitas atau bukan. Tentukan setiap pernyataan dengan memilih Benar (B) atau Salah (S)!",
+   "options": {
+    "statements": [
+     "Sistem udara tekan digunakan untuk mengoperasikan peralatan pneumatik",
+     "Sistem nitrogen digunakan untuk inerting pada peralatan",
+     "Pompa transfer digunakan sebagai sistem utilitas utama dalam proses produksi"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Udara tekan dan nitrogen utilitas; pompa transfer bukan. [Kunci buatan Claude.]"
+  }
+ ]
+}

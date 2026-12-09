@@ -1,0 +1,231 @@
+{
+ "judul": "Try Out TKA SMK Kimia, Pertambangan dan Geospasial (Simulasi)",
+ "deskripsi": "Try out SMK rumpun Kimia Analisis, Kimia Industri, Geospasial, Geologi Pertambangan, dan Perminyakan: soal contoh dari Simulasi TKA Pusmendik.",
+ "kunci": {
+  "1": [
+   2,
+   1,
+   "Tanpa memperhitungkan pengenceran 1/10, 0,381 g (0,001 mol) boraks + 2 HCl / 20 mL = 0,100 M. PERIKSA: dengan aliquot 10 mL hasilnya 0,010 M (tak ada pilihan)."
+  ],
+  "2": [
+   [
+    1,
+    2,
+    4
+   ],
+   0,
+   "Netralkan, bilas setelah netral, adsorben; jangan air langsung."
+  ],
+  "3": [
+   [
+    0,
+    1,
+    4
+   ],
+   0,
+   "Noda transparan, larut pelarut nonpolar, brom memudar = lemak tak jenuh; Sudan memberi warna merah."
+  ],
+  "4": [
+   1,
+   0,
+   "Cawan countable (30-300) pada pengenceran 10^-1: rata-rata 150 -> 1,5 x 10^3."
+  ],
+  "5": [
+   [
+    1,
+    2,
+    3
+   ],
+   1,
+   "Salah timbang, pH terlalu rendah/asam, pelarutan tak sempurna. PERIKSA."
+  ],
+  "6": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Katoda negatif; anoda menghasilkan O2; Cu 13,0 mg/100 mL = 130 mg/L."
+  ],
+  "7": [
+   1,
+   0,
+   "Bahan baku -> reaksi -> pemurnian -> distribusi."
+  ],
+  "8": [
+   1,
+   0,
+   "Biomassa dan desain daur ulang."
+  ],
+  "9": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Autoklaf merusak protein susu; tyndalisasi dan oven 170 C untuk alat."
+  ],
+  "10": [
+   [
+    true,
+    false,
+    true
+   ],
+   1,
+   "Suhu >60 C mematikan sel. PERIKSA: pernyataan C."
+  ],
+  "11": [
+   [
+    0,
+    1,
+    3
+   ],
+   0,
+   "SO2 -> hujan asam; seng terkorosi; kontrol suhu reaktor; SO3 diserap ke asam pekat; CO bukan produk."
+  ],
+  "12": [
+   [
+    0,
+    2,
+    3
+   ],
+   1,
+   "Fe teroksidasi; lumpur anoda berisi Ag; Fe2+ tak mengendap di katoda. PERIKSA."
+  ],
+  "13": [
+   1,
+   0,
+   "Perencanaan, survei, pengolahan, QA/QC, penyajian."
+  ],
+  "14": [
+   3,
+   0,
+   "GNSS kontrol, TS detail tertutup, drone DEM, GIS/CAD analisis."
+  ],
+  "15": [
+   0,
+   0,
+   "x timur, y utara, z elevasi."
+  ],
+  "16": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Drone tak wajib di area tertutup tajuk."
+  ],
+  "17": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Satuan dan legenda diperlukan."
+  ],
+  "18": [
+   [
+    0,
+    1,
+    3
+   ],
+   0,
+   "Rata-rata 1-3 = 25,31; ulangan 4 menyimpang >5%."
+  ],
+  "19": [
+   1,
+   0,
+   "Grade controller geologist."
+  ],
+  "20": [
+   3,
+   0,
+   "6 cm x 50.000 = 3.000 m."
+  ],
+  "21": [
+   [
+    0,
+    2,
+    3
+   ],
+   0,
+   "Lubang tak tembus; garis horizontal putus-putus = dasar lubang; diameter lebih kecil dari lebar benda."
+  ],
+  "22": [
+   [
+    true,
+    false,
+    true
+   ],
+   1,
+   "Kontur rapat di utara; sungai mengalir ke selatan; interval 25 m. PERIKSA: gambar."
+  ],
+  "23": [
+   [
+    true,
+    false,
+    false
+   ],
+   1,
+   "Urutan: koordinat, deskripsi, lalu ukur jurus/kemiringan dan sampel. PERIKSA."
+  ],
+  "24": [
+   [
+    0,
+    1
+   ],
+   1,
+   "Nikel dangkal open pit; batubara dalam rasio 10:1 bawah tanah; urat sempit sulit open pit. PERIKSA no. C."
+  ],
+  "25": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "K3 dan kualitas layanan; jangan mengurangi biaya APD."
+  ],
+  "26": [
+   [
+    0,
+    1,
+    4
+   ],
+   0,
+   "Helm, pelindung wajah, respirator."
+  ],
+  "27": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Rig-down dan rig-up bagian moving rig; tubing/wellhead bukan."
+  ],
+  "28": [
+   2,
+   0,
+   "Natural flow."
+  ],
+  "29": [
+   3,
+   0,
+   "Pressure transmitter untuk tangki tertutup."
+  ],
+  "30": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Udara tekan dan nitrogen utilitas; pompa transfer bukan."
+  ]
+ }
+}
