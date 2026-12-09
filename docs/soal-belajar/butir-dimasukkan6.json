@@ -1,0 +1,2802 @@
+[
+ {
+  "bank": "9efd533d-e7ec-4d27-ada5-0c9ed788346e",
+  "gid": "77d8ac4a-759b-4908-a0e8-b45509181556",
+  "topik": "Berpikir komputasional"
+ },
+ {
+  "bank": "6978d41e-f088-47a3-a41e-13228f2fdfd0",
+  "gid": "77d8ac4a-759b-4908-a0e8-b45509181556",
+  "topik": "Berpikir komputasional"
+ },
+ {
+  "bank": "20b91a0a-d205-494a-9057-8dd1ad8431f3",
+  "gid": "77d8ac4a-759b-4908-a0e8-b45509181556",
+  "topik": "Berpikir komputasional"
+ },
+ {
+  "bank": "0d5814fc-f217-430e-99f5-183134085dc0",
+  "gid": "77d8ac4a-759b-4908-a0e8-b45509181556",
+  "topik": "Berpikir komputasional"
+ },
+ {
+  "bank": "3d963b7d-fbaa-4c0f-8062-d2575b600d14",
+  "gid": "8f25fd4c-c625-4275-a460-bc644150ffbb",
+  "topik": "Jaringan dan internet"
+ },
+ {
+  "bank": "c580011d-d2c3-4e0b-9c2a-aafc0b939b72",
+  "gid": "8f25fd4c-c625-4275-a460-bc644150ffbb",
+  "topik": "Jaringan dan internet"
+ },
+ {
+  "bank": "5be1d0a1-090c-45c3-8386-2a34d7c03df8",
+  "gid": "8f25fd4c-c625-4275-a460-bc644150ffbb",
+  "topik": "Jaringan dan internet"
+ },
+ {
+  "bank": "8083159f-7411-4c3e-8171-1470c4f7d6dc",
+  "gid": "8f25fd4c-c625-4275-a460-bc644150ffbb",
+  "topik": "Jaringan dan internet"
+ },
+ {
+  "bank": "82a38c8a-a809-41eb-85d9-c624a37babc0",
+  "gid": "9776cd4b-1a41-451c-810e-e161ab67f78b",
+  "topik": "Keamanan digital"
+ },
+ {
+  "bank": "9bf8d07f-7105-4ebf-9231-0b242e8e45cc",
+  "gid": "9776cd4b-1a41-451c-810e-e161ab67f78b",
+  "topik": "Keamanan digital"
+ },
+ {
+  "bank": "b01f7b2c-def4-495c-83f7-782fd1dc554d",
+  "gid": "9776cd4b-1a41-451c-810e-e161ab67f78b",
+  "topik": "Keamanan digital"
+ },
+ {
+  "bank": "517648bd-b347-4f2e-aa74-fd62343ab343",
+  "gid": "9776cd4b-1a41-451c-810e-e161ab67f78b",
+  "topik": "Keamanan digital"
+ },
+ {
+  "bank": "5eef262c-8868-43bd-9406-e5a12f375ed5",
+  "gid": "cc0089ab-8713-436d-a5a3-1049f3ad23a5",
+  "topik": "Sistem komputer"
+ },
+ {
+  "bank": "56f3c001-295f-4e9a-a27b-c360da89e995",
+  "gid": "cc0089ab-8713-436d-a5a3-1049f3ad23a5",
+  "topik": "Sistem komputer"
+ },
+ {
+  "bank": "32f4d358-f2af-4448-8526-e1abcc501911",
+  "gid": "cc0089ab-8713-436d-a5a3-1049f3ad23a5",
+  "topik": "Sistem komputer"
+ },
+ {
+  "bank": "9c1ac84e-5144-479e-9980-b89ea1471a77",
+  "gid": "cc0089ab-8713-436d-a5a3-1049f3ad23a5",
+  "topik": "Sistem komputer"
+ },
+ {
+  "bank": "789e2643-ff21-4faa-828d-25666f86fe02",
+  "gid": "1b50b747-0f68-47c1-90d1-646ec114eb58",
+  "topik": "Algoritma dan pemrograman dasar"
+ },
+ {
+  "bank": "55c9db01-c4a2-4b42-a767-c05e1543e418",
+  "gid": "1b50b747-0f68-47c1-90d1-646ec114eb58",
+  "topik": "Algoritma dan pemrograman dasar"
+ },
+ {
+  "bank": "76854e99-ae8e-4d3e-88b5-d279f4f35ba3",
+  "gid": "1b50b747-0f68-47c1-90d1-646ec114eb58",
+  "topik": "Algoritma dan pemrograman dasar"
+ },
+ {
+  "bank": "6b49f593-147f-410d-b7b5-36255eee59bc",
+  "gid": "1b50b747-0f68-47c1-90d1-646ec114eb58",
+  "topik": "Algoritma dan pemrograman dasar"
+ },
+ {
+  "bank": "d6b00202-9a94-4bad-9bd1-89392c0acea2",
+  "gid": "1291945d-1e16-456a-82a8-fa38ee6a0d45",
+  "topik": "Analisis data sederhana"
+ },
+ {
+  "bank": "d6d2e86b-c4b5-4a8b-9d3d-72e1fc32570d",
+  "gid": "1291945d-1e16-456a-82a8-fa38ee6a0d45",
+  "topik": "Analisis data sederhana"
+ },
+ {
+  "bank": "b2445ecb-50ce-4f49-981d-ce3c94021fac",
+  "gid": "1291945d-1e16-456a-82a8-fa38ee6a0d45",
+  "topik": "Analisis data sederhana"
+ },
+ {
+  "bank": "dcbfb0fb-0dc8-4c24-8535-fcd54ef1e339",
+  "gid": "1291945d-1e16-456a-82a8-fa38ee6a0d45",
+  "topik": "Analisis data sederhana"
+ },
+ {
+  "bank": "56886b2a-b3ec-47b6-8b03-2d891d1ecad3",
+  "gid": "9d207605-e01a-4a2b-bc92-817700fa24c4",
+  "topik": "Dampak sosial informatika"
+ },
+ {
+  "bank": "9e862916-18f5-4f9d-b585-9ab83e953952",
+  "gid": "9d207605-e01a-4a2b-bc92-817700fa24c4",
+  "topik": "Dampak sosial informatika"
+ },
+ {
+  "bank": "87621817-6b53-44ec-abf2-1ae156bba633",
+  "gid": "9d207605-e01a-4a2b-bc92-817700fa24c4",
+  "topik": "Dampak sosial informatika"
+ },
+ {
+  "bank": "1bea9793-e2cd-4143-91d2-d665f551ce6c",
+  "gid": "9d207605-e01a-4a2b-bc92-817700fa24c4",
+  "topik": "Dampak sosial informatika"
+ },
+ {
+  "bank": "b8e1f9ce-25df-4a91-ae6b-84d2c2b743bd",
+  "gid": "f68d177a-85d9-4728-b24e-3daedf36b9d4",
+  "topik": "Praktik lintas bidang"
+ },
+ {
+  "bank": "945aca05-b47e-460e-b116-4679f047b9a1",
+  "gid": "f68d177a-85d9-4728-b24e-3daedf36b9d4",
+  "topik": "Praktik lintas bidang"
+ },
+ {
+  "bank": "ada1bfe5-65fd-4f91-b933-fe975832bb52",
+  "gid": "f68d177a-85d9-4728-b24e-3daedf36b9d4",
+  "topik": "Praktik lintas bidang"
+ },
+ {
+  "bank": "f7f7d82f-8fab-4c50-810d-252c21dd4067",
+  "gid": "f68d177a-85d9-4728-b24e-3daedf36b9d4",
+  "topik": "Praktik lintas bidang"
+ },
+ {
+  "bank": "24f1c312-8482-432c-9926-de3fb5f0e0ac",
+  "gid": "7ab50b11-5c62-44c6-93e7-e354fce12ad6",
+  "topik": "Algoritma percabangan dan perulangan"
+ },
+ {
+  "bank": "e03ed178-b612-49f6-9d4d-97cad9eff543",
+  "gid": "7ab50b11-5c62-44c6-93e7-e354fce12ad6",
+  "topik": "Algoritma percabangan dan perulangan"
+ },
+ {
+  "bank": "5da77c73-56d5-4dae-989c-d9edf844ed2c",
+  "gid": "7ab50b11-5c62-44c6-93e7-e354fce12ad6",
+  "topik": "Algoritma percabangan dan perulangan"
+ },
+ {
+  "bank": "1ac1b870-8b24-465c-bb69-25b7b9bdd383",
+  "gid": "7ab50b11-5c62-44c6-93e7-e354fce12ad6",
+  "topik": "Algoritma percabangan dan perulangan"
+ },
+ {
+  "bank": "1e43c36a-376f-4380-b382-ccc0433ffb94",
+  "gid": "65a0c5ff-3dcf-4044-a9c0-9b9f0dc2424f",
+  "topik": "Analisis data"
+ },
+ {
+  "bank": "aea428d8-f204-4426-aace-f6f227230020",
+  "gid": "65a0c5ff-3dcf-4044-a9c0-9b9f0dc2424f",
+  "topik": "Analisis data"
+ },
+ {
+  "bank": "effc6c09-5130-428c-8472-4c4b44440df9",
+  "gid": "65a0c5ff-3dcf-4044-a9c0-9b9f0dc2424f",
+  "topik": "Analisis data"
+ },
+ {
+  "bank": "7e626b43-ff0d-4541-9b3e-2bae530e138f",
+  "gid": "65a0c5ff-3dcf-4044-a9c0-9b9f0dc2424f",
+  "topik": "Analisis data"
+ },
+ {
+  "bank": "153d005e-41c7-42c2-b3ab-5dcfcbe1d28a",
+  "gid": "3ae1302d-9647-4929-b530-1c95b7fd1ed0",
+  "topik": "Dekomposisi dan pola"
+ },
+ {
+  "bank": "1f7368c1-f563-4bd1-809c-246fb486a475",
+  "gid": "3ae1302d-9647-4929-b530-1c95b7fd1ed0",
+  "topik": "Dekomposisi dan pola"
+ },
+ {
+  "bank": "4d5ca5d8-97c2-40c4-a0c4-ebfe9974a159",
+  "gid": "3ae1302d-9647-4929-b530-1c95b7fd1ed0",
+  "topik": "Dekomposisi dan pola"
+ },
+ {
+  "bank": "22be3752-a79e-4225-826c-e24f72d7908e",
+  "gid": "3ae1302d-9647-4929-b530-1c95b7fd1ed0",
+  "topik": "Dekomposisi dan pola"
+ },
+ {
+  "bank": "74b226e9-59a5-4e8f-b298-0b3f3df0ead1",
+  "gid": "a3dfd3e2-f728-4072-8daa-394d271cd415",
+  "topik": "Jejak digital"
+ },
+ {
+  "bank": "78066573-fcaf-4b23-a8c3-09ff09cdd723",
+  "gid": "a3dfd3e2-f728-4072-8daa-394d271cd415",
+  "topik": "Jejak digital"
+ },
+ {
+  "bank": "1e244078-edc5-4ac0-bf38-8439da07e311",
+  "gid": "a3dfd3e2-f728-4072-8daa-394d271cd415",
+  "topik": "Jejak digital"
+ },
+ {
+  "bank": "761795fe-591c-40bb-85d0-71b187a6bd65",
+  "gid": "a3dfd3e2-f728-4072-8daa-394d271cd415",
+  "topik": "Jejak digital"
+ },
+ {
+  "bank": "ab28f947-3553-4170-a7e8-9ca756d6b0f9",
+  "gid": "2b2602ef-4793-473a-986f-097374ccffd9",
+  "topik": "Dampak teknologi"
+ },
+ {
+  "bank": "ae38ec36-9f8a-43cb-9a2c-e4144f01da67",
+  "gid": "2b2602ef-4793-473a-986f-097374ccffd9",
+  "topik": "Dampak teknologi"
+ },
+ {
+  "bank": "6ef357a6-6dd2-43b2-a1b9-c4b747805678",
+  "gid": "2b2602ef-4793-473a-986f-097374ccffd9",
+  "topik": "Dampak teknologi"
+ },
+ {
+  "bank": "198c057f-74af-4397-8074-c4f87fa8488a",
+  "gid": "2b2602ef-4793-473a-986f-097374ccffd9",
+  "topik": "Dampak teknologi"
+ },
+ {
+  "bank": "6fced2fa-9776-4272-8bf4-3b3dafc7a992",
+  "gid": "fe815286-c591-42a9-88ba-7d1f627ef22d",
+  "topik": "Jaringan komputer"
+ },
+ {
+  "bank": "ba4a93d3-e422-4397-9212-c71e678e25fc",
+  "gid": "fe815286-c591-42a9-88ba-7d1f627ef22d",
+  "topik": "Jaringan komputer"
+ },
+ {
+  "bank": "0aa91734-4b4f-4c5c-a8f2-62f1b1dd9988",
+  "gid": "fe815286-c591-42a9-88ba-7d1f627ef22d",
+  "topik": "Jaringan komputer"
+ },
+ {
+  "bank": "1a8eee02-ff63-41e6-ad01-a399d590108b",
+  "gid": "fe815286-c591-42a9-88ba-7d1f627ef22d",
+  "topik": "Jaringan komputer"
+ },
+ {
+  "bank": "21f7472c-19cd-4d12-bed0-3d9185244a90",
+  "gid": "4a1db531-d719-408a-bb39-6a6432f00f78",
+  "topik": "Pemrograman blok/teks"
+ },
+ {
+  "bank": "7dd3c04f-c362-49a7-9304-b4221273869b",
+  "gid": "4a1db531-d719-408a-bb39-6a6432f00f78",
+  "topik": "Pemrograman blok/teks"
+ },
+ {
+  "bank": "12ad2f30-7cf0-4baf-9cda-fb7324e05387",
+  "gid": "4a1db531-d719-408a-bb39-6a6432f00f78",
+  "topik": "Pemrograman blok/teks"
+ },
+ {
+  "bank": "feb7b5c2-eef4-4fd5-9ab7-abb9884f0f5e",
+  "gid": "4a1db531-d719-408a-bb39-6a6432f00f78",
+  "topik": "Pemrograman blok/teks"
+ },
+ {
+  "bank": "03efde19-481b-46d0-ab20-34be157d7cba",
+  "gid": "11fdb3db-38b6-495a-a484-ff19efadcac2",
+  "topik": "Praktik lintas bidang"
+ },
+ {
+  "bank": "a3984b16-06bc-4254-8c5b-a91ce2b7318b",
+  "gid": "11fdb3db-38b6-495a-a484-ff19efadcac2",
+  "topik": "Praktik lintas bidang"
+ },
+ {
+  "bank": "5c00cd9a-1784-400e-a072-6cfe25b72dd4",
+  "gid": "11fdb3db-38b6-495a-a484-ff19efadcac2",
+  "topik": "Praktik lintas bidang"
+ },
+ {
+  "bank": "3f3421db-9846-400d-a214-f157624e71c2",
+  "gid": "11fdb3db-38b6-495a-a484-ff19efadcac2",
+  "topik": "Praktik lintas bidang"
+ },
+ {
+  "bank": "4d753f21-ff94-455b-a8ed-51aed0d883cf",
+  "gid": "cff10204-02ad-40c1-9b5c-fc43682c5682",
+  "topik": "Abstraksi dan algoritma"
+ },
+ {
+  "bank": "f7ddd651-da1a-47f2-a71d-382005e788d4",
+  "gid": "cff10204-02ad-40c1-9b5c-fc43682c5682",
+  "topik": "Abstraksi dan algoritma"
+ },
+ {
+  "bank": "b6aace79-3a32-4afb-8fec-14ad7e8657ba",
+  "gid": "cff10204-02ad-40c1-9b5c-fc43682c5682",
+  "topik": "Abstraksi dan algoritma"
+ },
+ {
+  "bank": "0f4f7a99-ff6a-446d-b063-a088cf4c7d33",
+  "gid": "cff10204-02ad-40c1-9b5c-fc43682c5682",
+  "topik": "Abstraksi dan algoritma"
+ },
+ {
+  "bank": "1afaf796-5d7c-47ed-9f7a-676e63a04374",
+  "gid": "c1dce433-332c-4d3a-8f6d-9f1b69bdb632",
+  "topik": "Basis data sederhana"
+ },
+ {
+  "bank": "1a9e889d-2891-4d5a-9876-c61a2b467206",
+  "gid": "c1dce433-332c-4d3a-8f6d-9f1b69bdb632",
+  "topik": "Basis data sederhana"
+ },
+ {
+  "bank": "bbc21c42-e733-420c-92a2-2f3c7530ff70",
+  "gid": "c1dce433-332c-4d3a-8f6d-9f1b69bdb632",
+  "topik": "Basis data sederhana"
+ },
+ {
+  "bank": "497a29c7-7827-4ee5-9778-faec80b99774",
+  "gid": "c1dce433-332c-4d3a-8f6d-9f1b69bdb632",
+  "topik": "Basis data sederhana"
+ },
+ {
+  "bank": "1b759cab-c82d-4839-abff-d549cbf46e47",
+  "gid": "aa026455-172d-4ce7-ad27-f08bda9c0654",
+  "topik": "Etika dan keamanan digital"
+ },
+ {
+  "bank": "fd99d25b-842e-4b63-a2ee-1a97a574531c",
+  "gid": "aa026455-172d-4ce7-ad27-f08bda9c0654",
+  "topik": "Etika dan keamanan digital"
+ },
+ {
+  "bank": "2ea07da9-a0f6-4f63-87ad-823f26fa5618",
+  "gid": "aa026455-172d-4ce7-ad27-f08bda9c0654",
+  "topik": "Etika dan keamanan digital"
+ },
+ {
+  "bank": "4bbf17d6-6665-467f-b469-dd8ea0713cb2",
+  "gid": "aa026455-172d-4ce7-ad27-f08bda9c0654",
+  "topik": "Etika dan keamanan digital"
+ },
+ {
+  "bank": "35f9aeb7-ed10-48c8-8f9c-557488e4aeaf",
+  "gid": "c7481d56-c5d3-4fc1-b3db-d98870203bb1",
+  "topik": "Pemrograman lanjutan"
+ },
+ {
+  "bank": "5e45ca40-c865-4d90-97cb-af9c4ea48335",
+  "gid": "c7481d56-c5d3-4fc1-b3db-d98870203bb1",
+  "topik": "Pemrograman lanjutan"
+ },
+ {
+  "bank": "f96bf845-692a-4dbf-953a-a48bd7f263bc",
+  "gid": "c7481d56-c5d3-4fc1-b3db-d98870203bb1",
+  "topik": "Pemrograman lanjutan"
+ },
+ {
+  "bank": "ef83ac70-4aef-4ce1-b210-3a8aa04f889e",
+  "gid": "c7481d56-c5d3-4fc1-b3db-d98870203bb1",
+  "topik": "Pemrograman lanjutan"
+ },
+ {
+  "bank": "adaabbde-bc4c-42fb-a6c9-da545ab84376",
+  "gid": "89d3d522-92ee-4b6d-afb7-69aa0e84ab70",
+  "topik": "Analisis data dan visualisasi"
+ },
+ {
+  "bank": "ff08d592-18f9-4f25-9d68-4fa92b5425a5",
+  "gid": "89d3d522-92ee-4b6d-afb7-69aa0e84ab70",
+  "topik": "Analisis data dan visualisasi"
+ },
+ {
+  "bank": "da9365fd-26fe-47a2-88c7-f466cad77f84",
+  "gid": "89d3d522-92ee-4b6d-afb7-69aa0e84ab70",
+  "topik": "Analisis data dan visualisasi"
+ },
+ {
+  "bank": "b5e078ae-64d1-4c2c-934a-e3d6d620c371",
+  "gid": "89d3d522-92ee-4b6d-afb7-69aa0e84ab70",
+  "topik": "Analisis data dan visualisasi"
+ },
+ {
+  "bank": "9d5a0721-f3cc-4de9-9f2e-548b7a2eecf1",
+  "gid": "82c831b5-f4ae-4210-8d34-020294823d0e",
+  "topik": "Kecerdasan artifisial pengantar"
+ },
+ {
+  "bank": "fdb1dbda-ad67-4cbe-b114-429d72029f28",
+  "gid": "82c831b5-f4ae-4210-8d34-020294823d0e",
+  "topik": "Kecerdasan artifisial pengantar"
+ },
+ {
+  "bank": "39da550b-b20e-457e-93ba-1623d464d1ac",
+  "gid": "82c831b5-f4ae-4210-8d34-020294823d0e",
+  "topik": "Kecerdasan artifisial pengantar"
+ },
+ {
+  "bank": "4c856c8c-bfa7-4f56-85f5-e260785ef37e",
+  "gid": "82c831b5-f4ae-4210-8d34-020294823d0e",
+  "topik": "Kecerdasan artifisial pengantar"
+ },
+ {
+  "bank": "159cc2ff-78b1-414c-baab-5054f76748f0",
+  "gid": "ac097a08-2a71-429d-86f3-932c700185e1",
+  "topik": "Proyek kolaborasi"
+ },
+ {
+  "bank": "7129be1e-6420-4ee1-9764-b4f1bc8af36d",
+  "gid": "ac097a08-2a71-429d-86f3-932c700185e1",
+  "topik": "Proyek kolaborasi"
+ },
+ {
+  "bank": "84b3869e-5668-40ed-b132-3476f8233ee2",
+  "gid": "ac097a08-2a71-429d-86f3-932c700185e1",
+  "topik": "Proyek kolaborasi"
+ },
+ {
+  "bank": "acde018c-ce37-494a-b18b-9b695b3cde62",
+  "gid": "ac097a08-2a71-429d-86f3-932c700185e1",
+  "topik": "Proyek kolaborasi"
+ },
+ {
+  "bank": "a31579c1-faba-4ff9-bc84-11b5a75f51f6",
+  "gid": "a2499eed-f777-4254-b16b-f98de3f983b5",
+  "topik": "Analisis data"
+ },
+ {
+  "bank": "051c8773-0fe2-48f5-9c4a-791c216c3b09",
+  "gid": "a2499eed-f777-4254-b16b-f98de3f983b5",
+  "topik": "Analisis data"
+ },
+ {
+  "bank": "c19a807f-502e-4f0f-b96f-a68d7668cbd5",
+  "gid": "a2499eed-f777-4254-b16b-f98de3f983b5",
+  "topik": "Analisis data"
+ },
+ {
+  "bank": "2805b7af-f8ab-46b2-bae4-05d9683e67b2",
+  "gid": "a2499eed-f777-4254-b16b-f98de3f983b5",
+  "topik": "Analisis data"
+ },
+ {
+  "bank": "77ae8322-839f-4679-8223-c66922a4bf4a",
+  "gid": "43137c2c-fe17-4113-bd2a-452e9bfbd1ae",
+  "topik": "Berpikir komputasional"
+ },
+ {
+  "bank": "2ddb5f7e-0bdd-405c-8a8e-b769664f0c02",
+  "gid": "43137c2c-fe17-4113-bd2a-452e9bfbd1ae",
+  "topik": "Berpikir komputasional"
+ },
+ {
+  "bank": "36261fa8-a0b6-49a0-9b16-a8efdcb98310",
+  "gid": "43137c2c-fe17-4113-bd2a-452e9bfbd1ae",
+  "topik": "Berpikir komputasional"
+ },
+ {
+  "bank": "b3879c84-96e5-461d-b37a-fbb331eccc3e",
+  "gid": "43137c2c-fe17-4113-bd2a-452e9bfbd1ae",
+  "topik": "Berpikir komputasional"
+ },
+ {
+  "bank": "6429b9c0-dc89-435c-9952-8ecabe18f3f6",
+  "gid": "a2dba4bc-a098-4c30-8c8e-c01943d03505",
+  "topik": "Jaringan dan internet"
+ },
+ {
+  "bank": "bfad5057-5dbb-4877-9148-bd813dbd44b3",
+  "gid": "a2dba4bc-a098-4c30-8c8e-c01943d03505",
+  "topik": "Jaringan dan internet"
+ },
+ {
+  "bank": "68282da7-358c-495c-bf8e-0c0183564264",
+  "gid": "a2dba4bc-a098-4c30-8c8e-c01943d03505",
+  "topik": "Jaringan dan internet"
+ },
+ {
+  "bank": "67ae8f19-2349-4c12-94bd-03d9d762fbe0",
+  "gid": "a2dba4bc-a098-4c30-8c8e-c01943d03505",
+  "topik": "Jaringan dan internet"
+ },
+ {
+  "bank": "5fda6f7e-29c6-4e53-a66f-7d4c5d5b5382",
+  "gid": "b1b20958-6ec6-453c-af17-7add48ea717c",
+  "topik": "Sistem komputer dan sistem operasi"
+ },
+ {
+  "bank": "581b3ba5-88ee-41b1-83c4-d609e2ab1458",
+  "gid": "b1b20958-6ec6-453c-af17-7add48ea717c",
+  "topik": "Sistem komputer dan sistem operasi"
+ },
+ {
+  "bank": "8c310368-82f8-4d8f-bed6-4c1a65893428",
+  "gid": "b1b20958-6ec6-453c-af17-7add48ea717c",
+  "topik": "Sistem komputer dan sistem operasi"
+ },
+ {
+  "bank": "7616bf3b-f2bc-4ad3-90e3-f09213847238",
+  "gid": "b1b20958-6ec6-453c-af17-7add48ea717c",
+  "topik": "Sistem komputer dan sistem operasi"
+ },
+ {
+  "bank": "f87a6d7f-44f7-4195-a67c-b6c46059da00",
+  "gid": "42893a9f-1074-4b99-abd4-464dd36254b6",
+  "topik": "Algoritma dan pemrograman"
+ },
+ {
+  "bank": "ad7826c0-5b86-445d-9be9-d66ed88a5256",
+  "gid": "42893a9f-1074-4b99-abd4-464dd36254b6",
+  "topik": "Algoritma dan pemrograman"
+ },
+ {
+  "bank": "a195ccf9-4635-4615-b077-e858fc0b7a22",
+  "gid": "42893a9f-1074-4b99-abd4-464dd36254b6",
+  "topik": "Algoritma dan pemrograman"
+ },
+ {
+  "bank": "8b4e5075-1a3c-4471-8845-6a6458f4b326",
+  "gid": "42893a9f-1074-4b99-abd4-464dd36254b6",
+  "topik": "Algoritma dan pemrograman"
+ },
+ {
+  "bank": "45dfb215-a8a7-4933-9499-17d606b1583f",
+  "gid": "45f36aad-2013-495a-8e90-2016d14fc16c",
+  "topik": "Dampak sosial informatika"
+ },
+ {
+  "bank": "2cf990e2-dd0d-4436-95a1-856567503a26",
+  "gid": "45f36aad-2013-495a-8e90-2016d14fc16c",
+  "topik": "Dampak sosial informatika"
+ },
+ {
+  "bank": "e0e80845-e44a-47bf-9c9a-80c1744c29dc",
+  "gid": "45f36aad-2013-495a-8e90-2016d14fc16c",
+  "topik": "Dampak sosial informatika"
+ },
+ {
+  "bank": "7b76423b-8e35-4a84-bb3a-b85b8d446d34",
+  "gid": "45f36aad-2013-495a-8e90-2016d14fc16c",
+  "topik": "Dampak sosial informatika"
+ },
+ {
+  "bank": "ad7f1ddd-0ff4-4698-b1f4-de98d2908d4a",
+  "gid": "f5f73dea-4dd9-4739-838a-384ff588b540",
+  "topik": "Praktik lintas bidang"
+ },
+ {
+  "bank": "6ef94117-8fb3-40a8-98d3-149b32647335",
+  "gid": "f5f73dea-4dd9-4739-838a-384ff588b540",
+  "topik": "Praktik lintas bidang"
+ },
+ {
+  "bank": "92e96c83-68b6-4527-80c7-009abcab1416",
+  "gid": "f5f73dea-4dd9-4739-838a-384ff588b540",
+  "topik": "Praktik lintas bidang"
+ },
+ {
+  "bank": "b77f7d82-186d-461a-8b10-09d875b500ac",
+  "gid": "f5f73dea-4dd9-4739-838a-384ff588b540",
+  "topik": "Praktik lintas bidang"
+ },
+ {
+  "bank": "a52ebb3d-1c75-472a-8a2c-4924c65643e7",
+  "gid": "45f6114c-490f-43d1-9458-944ab1c6d156",
+  "topik": "Proyek informatika"
+ },
+ {
+  "bank": "bebd6400-e819-47fa-9281-ccc077799b45",
+  "gid": "45f6114c-490f-43d1-9458-944ab1c6d156",
+  "topik": "Proyek informatika"
+ },
+ {
+  "bank": "8aa40a83-b4b2-4ad6-a89d-f942a021db53",
+  "gid": "45f6114c-490f-43d1-9458-944ab1c6d156",
+  "topik": "Proyek informatika"
+ },
+ {
+  "bank": "c340b20b-c946-4140-9ac7-9e802dcff917",
+  "gid": "45f6114c-490f-43d1-9458-944ab1c6d156",
+  "topik": "Proyek informatika"
+ },
+ {
+  "bank": "7aa87882-a4e5-4d15-bdf5-30073def5564",
+  "gid": "5ee7bc22-a3f6-4e0c-b061-12938b3283e7",
+  "topik": "Algoritma lanjut"
+ },
+ {
+  "bank": "7a1c6021-8f91-4207-a148-07bf1e7d7e62",
+  "gid": "5ee7bc22-a3f6-4e0c-b061-12938b3283e7",
+  "topik": "Algoritma lanjut"
+ },
+ {
+  "bank": "a7f8f948-ac1e-46cc-8f93-7938db99a369",
+  "gid": "5ee7bc22-a3f6-4e0c-b061-12938b3283e7",
+  "topik": "Algoritma lanjut"
+ },
+ {
+  "bank": "0ad1309e-37af-487d-9fde-8814aba04cea",
+  "gid": "5ee7bc22-a3f6-4e0c-b061-12938b3283e7",
+  "topik": "Algoritma lanjut"
+ },
+ {
+  "bank": "5e6730f7-b23e-4522-8363-b6cd7cf9fe18",
+  "gid": "5daa82a3-850e-463b-9425-86509cbb7957",
+  "topik": "Basis data"
+ },
+ {
+  "bank": "39340928-dfa3-45a5-875b-ee6406397f5d",
+  "gid": "5daa82a3-850e-463b-9425-86509cbb7957",
+  "topik": "Basis data"
+ },
+ {
+  "bank": "243b88b6-143d-4d5d-8965-ad8de9bb868c",
+  "gid": "5daa82a3-850e-463b-9425-86509cbb7957",
+  "topik": "Basis data"
+ },
+ {
+  "bank": "00951f2c-8dbd-48c2-bfe8-0401a715da14",
+  "gid": "5daa82a3-850e-463b-9425-86509cbb7957",
+  "topik": "Basis data"
+ },
+ {
+  "bank": "a0352461-0e37-448a-8de4-9fd304d4814d",
+  "gid": "5a66f669-9052-4f1e-8902-2e7245a22800",
+  "topik": "Keamanan jaringan"
+ },
+ {
+  "bank": "70c91d28-1160-4216-b6a3-2b5706b6897e",
+  "gid": "5a66f669-9052-4f1e-8902-2e7245a22800",
+  "topik": "Keamanan jaringan"
+ },
+ {
+  "bank": "c089332a-3a19-4334-b3bb-2cb5d4a697dc",
+  "gid": "5a66f669-9052-4f1e-8902-2e7245a22800",
+  "topik": "Keamanan jaringan"
+ },
+ {
+  "bank": "3d1c9a44-fb95-4231-ba78-f1085bfafb92",
+  "gid": "5a66f669-9052-4f1e-8902-2e7245a22800",
+  "topik": "Keamanan jaringan"
+ },
+ {
+  "bank": "d2ca9af5-6a13-4e19-981c-c2e1f3911eda",
+  "gid": "fa391b8f-5e4e-4b54-a5a4-e7e30f0b04bd",
+  "topik": "Struktur data"
+ },
+ {
+  "bank": "e0d1c2ea-ae62-4867-86b5-71fcc4efadd0",
+  "gid": "fa391b8f-5e4e-4b54-a5a4-e7e30f0b04bd",
+  "topik": "Struktur data"
+ },
+ {
+  "bank": "33a81bc4-b1e7-45b5-a1ea-6ebfb29820e3",
+  "gid": "fa391b8f-5e4e-4b54-a5a4-e7e30f0b04bd",
+  "topik": "Struktur data"
+ },
+ {
+  "bank": "f4d00023-4cf0-4a52-91eb-4d477457e411",
+  "gid": "fa391b8f-5e4e-4b54-a5a4-e7e30f0b04bd",
+  "topik": "Struktur data"
+ },
+ {
+  "bank": "ac463f3a-7fb8-4e71-88da-9b1c0522a4fb",
+  "gid": "7267a275-f807-4507-ba5a-4c8f575a9b53",
+  "topik": "Kecerdasan artifisial"
+ },
+ {
+  "bank": "26140dae-ad42-4d1e-a766-24281255adce",
+  "gid": "7267a275-f807-4507-ba5a-4c8f575a9b53",
+  "topik": "Kecerdasan artifisial"
+ },
+ {
+  "bank": "29654579-b1d9-4120-8212-5da0a7b98e54",
+  "gid": "7267a275-f807-4507-ba5a-4c8f575a9b53",
+  "topik": "Kecerdasan artifisial"
+ },
+ {
+  "bank": "e124628a-164a-4267-adf6-46d09b808f75",
+  "gid": "7267a275-f807-4507-ba5a-4c8f575a9b53",
+  "topik": "Kecerdasan artifisial"
+ },
+ {
+  "bank": "a49cebe2-67c0-4edf-827e-d1ef12a0a114",
+  "gid": "35376747-7e69-4f56-82db-4a8b40cb20a2",
+  "topik": "Pemrograman berorientasi objek"
+ },
+ {
+  "bank": "291a02df-7de5-48e8-9c7e-17cf9deccaf8",
+  "gid": "35376747-7e69-4f56-82db-4a8b40cb20a2",
+  "topik": "Pemrograman berorientasi objek"
+ },
+ {
+  "bank": "aeebf62e-1d2b-49eb-86f5-ff40d05c47fc",
+  "gid": "35376747-7e69-4f56-82db-4a8b40cb20a2",
+  "topik": "Pemrograman berorientasi objek"
+ },
+ {
+  "bank": "313aeebb-e447-4c9a-8fa3-a0b7ab405b25",
+  "gid": "35376747-7e69-4f56-82db-4a8b40cb20a2",
+  "topik": "Pemrograman berorientasi objek"
+ },
+ {
+  "bank": "31ec697b-adaf-4192-96e6-2f6fe9ce0cf2",
+  "gid": "787fb0af-c52b-40ea-9473-0a548c2ebe14",
+  "topik": "Pengembangan aplikasi web"
+ },
+ {
+  "bank": "140898bb-a040-47ac-b6af-1fab7109b445",
+  "gid": "787fb0af-c52b-40ea-9473-0a548c2ebe14",
+  "topik": "Pengembangan aplikasi web"
+ },
+ {
+  "bank": "337429b5-344e-43f3-9294-639885cb050d",
+  "gid": "787fb0af-c52b-40ea-9473-0a548c2ebe14",
+  "topik": "Pengembangan aplikasi web"
+ },
+ {
+  "bank": "6e7c8788-4ae4-43fc-9ae0-1b4393167133",
+  "gid": "787fb0af-c52b-40ea-9473-0a548c2ebe14",
+  "topik": "Pengembangan aplikasi web"
+ },
+ {
+  "bank": "f5f1c1a3-2d9e-45ab-bc42-951596bdec50",
+  "gid": "0a568ee5-601b-4790-ba34-cff43b018540",
+  "topik": "Proyek"
+ },
+ {
+  "bank": "3fd2ee7f-1cd8-4639-9b61-a40cc3d32b0a",
+  "gid": "0a568ee5-601b-4790-ba34-cff43b018540",
+  "topik": "Proyek"
+ },
+ {
+  "bank": "559b1f4f-6299-484c-b79f-ab672f7a9407",
+  "gid": "0a568ee5-601b-4790-ba34-cff43b018540",
+  "topik": "Proyek"
+ },
+ {
+  "bank": "9d50e838-e029-4d4f-8944-25ec95590773",
+  "gid": "0a568ee5-601b-4790-ba34-cff43b018540",
+  "topik": "Proyek"
+ },
+ {
+  "bank": "0a996f8f-245f-41b8-b16b-23a18f99a632",
+  "gid": "b9c64991-69d1-4ab2-987e-710950e09622",
+  "topik": "Analisis data besar"
+ },
+ {
+  "bank": "84fc4a5d-2cf3-4409-a865-9709e9a0eedf",
+  "gid": "b9c64991-69d1-4ab2-987e-710950e09622",
+  "topik": "Analisis data besar"
+ },
+ {
+  "bank": "b05c8a28-5681-4981-9f18-678ff525c56c",
+  "gid": "b9c64991-69d1-4ab2-987e-710950e09622",
+  "topik": "Analisis data besar"
+ },
+ {
+  "bank": "8a366a1b-bd40-4708-9efd-ac4364aa4fb5",
+  "gid": "b9c64991-69d1-4ab2-987e-710950e09622",
+  "topik": "Analisis data besar"
+ },
+ {
+  "bank": "bbde962d-aa00-4fa6-9b67-bee5d26ca665",
+  "gid": "dcb5dee6-5d52-41c8-8edc-7f3eba3899b3",
+  "topik": "Etika dan hukum teknologi"
+ },
+ {
+  "bank": "90e9466b-0108-4713-a909-3cd29e0ec0c8",
+  "gid": "dcb5dee6-5d52-41c8-8edc-7f3eba3899b3",
+  "topik": "Etika dan hukum teknologi"
+ },
+ {
+  "bank": "a471107c-11bf-4b1c-bbe2-e7fc40d99896",
+  "gid": "dcb5dee6-5d52-41c8-8edc-7f3eba3899b3",
+  "topik": "Etika dan hukum teknologi"
+ },
+ {
+  "bank": "64fdd1c8-4a97-4843-a525-35ea2b7ad828",
+  "gid": "dcb5dee6-5d52-41c8-8edc-7f3eba3899b3",
+  "topik": "Etika dan hukum teknologi"
+ },
+ {
+  "bank": "5e3acd07-c52e-4efc-8d76-157a0f68b07c",
+  "gid": "9ee08a16-088a-4817-847d-5afa37e35848",
+  "topik": "Kecerdasan artifisial lanjutan"
+ },
+ {
+  "bank": "5e57e55a-bf52-4c8c-b750-213aab9b8673",
+  "gid": "9ee08a16-088a-4817-847d-5afa37e35848",
+  "topik": "Kecerdasan artifisial lanjutan"
+ },
+ {
+  "bank": "37206314-debe-4887-843a-c9cff8331be3",
+  "gid": "9ee08a16-088a-4817-847d-5afa37e35848",
+  "topik": "Kecerdasan artifisial lanjutan"
+ },
+ {
+  "bank": "a03f943b-aed3-4670-bd4d-949675fadf86",
+  "gid": "9ee08a16-088a-4817-847d-5afa37e35848",
+  "topik": "Kecerdasan artifisial lanjutan"
+ },
+ {
+  "bank": "d2f9892b-e4e7-4de4-8b7f-7f1982fde5e4",
+  "gid": "1dcc3585-bdf2-4f45-9743-a3d9f6541350",
+  "topik": "Proyek lanjutan"
+ },
+ {
+  "bank": "de437905-4821-4c19-812f-9a3b084e47b4",
+  "gid": "1dcc3585-bdf2-4f45-9743-a3d9f6541350",
+  "topik": "Proyek lanjutan"
+ },
+ {
+  "bank": "f61bdaae-9460-4c2e-a454-87ba9e0075c8",
+  "gid": "1dcc3585-bdf2-4f45-9743-a3d9f6541350",
+  "topik": "Proyek lanjutan"
+ },
+ {
+  "bank": "f697b487-7402-42a2-824f-a98c2abab2c8",
+  "gid": "1dcc3585-bdf2-4f45-9743-a3d9f6541350",
+  "topik": "Proyek lanjutan"
+ },
+ {
+  "bank": "9ddd0eff-4340-44a2-a64b-3c9e4342ea8c",
+  "gid": "e6fa897b-c6e5-4ed7-a751-d11010e0705e",
+  "topik": "Karier bidang teknologi"
+ },
+ {
+  "bank": "2046b31d-072e-4fbd-a97b-293f9c6102a4",
+  "gid": "e6fa897b-c6e5-4ed7-a751-d11010e0705e",
+  "topik": "Karier bidang teknologi"
+ },
+ {
+  "bank": "9f7da04c-e3d5-45cf-9508-3a6c8c5158d0",
+  "gid": "e6fa897b-c6e5-4ed7-a751-d11010e0705e",
+  "topik": "Karier bidang teknologi"
+ },
+ {
+  "bank": "41aaccf7-4598-46c6-b6e9-eecf999829a3",
+  "gid": "e6fa897b-c6e5-4ed7-a751-d11010e0705e",
+  "topik": "Karier bidang teknologi"
+ },
+ {
+  "bank": "b82de041-1dae-4b5a-a8d1-578078482118",
+  "gid": "7fde707a-791b-4b23-9bda-c382959b2d24",
+  "topik": "Pengembangan aplikasi"
+ },
+ {
+  "bank": "df88aeab-b899-460e-bc7b-abfee4ea55df",
+  "gid": "7fde707a-791b-4b23-9bda-c382959b2d24",
+  "topik": "Pengembangan aplikasi"
+ },
+ {
+  "bank": "f2b1fedb-85f9-489d-aafb-665b75ef1bde",
+  "gid": "7fde707a-791b-4b23-9bda-c382959b2d24",
+  "topik": "Pengembangan aplikasi"
+ },
+ {
+  "bank": "4cc11d54-fa8c-4885-a2ac-f75b7eed297d",
+  "gid": "7fde707a-791b-4b23-9bda-c382959b2d24",
+  "topik": "Pengembangan aplikasi"
+ },
+ {
+  "bank": "6db2c024-02cb-4ced-aa42-961e2cbdd1df",
+  "gid": "bcf80608-327f-4261-bab0-1fd480048955",
+  "topik": "Portofolio proyek"
+ },
+ {
+  "bank": "24613168-b735-4f66-a831-1d1dfc57ae0e",
+  "gid": "bcf80608-327f-4261-bab0-1fd480048955",
+  "topik": "Portofolio proyek"
+ },
+ {
+  "bank": "597c542b-4b00-426a-a6b6-cfbf547a2aa4",
+  "gid": "bcf80608-327f-4261-bab0-1fd480048955",
+  "topik": "Portofolio proyek"
+ },
+ {
+  "bank": "bb5fbab3-d6db-4bb2-b362-720f1bee6bb6",
+  "gid": "bcf80608-327f-4261-bab0-1fd480048955",
+  "topik": "Portofolio proyek"
+ },
+ {
+  "bank": "0f6ed6e0-7492-4137-a07b-51b7173053bd",
+  "gid": "3ec03681-498d-488f-a8e7-399f881d823e",
+  "topik": "Aturan di rumah dan sekolah"
+ },
+ {
+  "bank": "14759e7b-71af-43c7-8602-3a220d7576ff",
+  "gid": "3ec03681-498d-488f-a8e7-399f881d823e",
+  "topik": "Aturan di rumah dan sekolah"
+ },
+ {
+  "bank": "afe1ae6b-8855-4a2d-acc9-cc40da25bbfb",
+  "gid": "3ec03681-498d-488f-a8e7-399f881d823e",
+  "topik": "Aturan di rumah dan sekolah"
+ },
+ {
+  "bank": "19a81ba3-182c-4319-a82e-f976b853ddb0",
+  "gid": "3ec03681-498d-488f-a8e7-399f881d823e",
+  "topik": "Aturan di rumah dan sekolah"
+ },
+ {
+  "bank": "333c72e1-1329-45c6-bc3f-3847acb85347",
+  "gid": "eb934704-9d8a-4e5d-b486-70bcc5eaac67",
+  "topik": "Hidup rukun"
+ },
+ {
+  "bank": "20201a82-0269-4db5-8ffe-1c9903e85cdb",
+  "gid": "eb934704-9d8a-4e5d-b486-70bcc5eaac67",
+  "topik": "Hidup rukun"
+ },
+ {
+  "bank": "8c1203b4-3e28-4917-8e8c-45c1750a7604",
+  "gid": "eb934704-9d8a-4e5d-b486-70bcc5eaac67",
+  "topik": "Hidup rukun"
+ },
+ {
+  "bank": "7ab55e93-0675-4b87-a74f-d1d5ae27fd51",
+  "gid": "eb934704-9d8a-4e5d-b486-70bcc5eaac67",
+  "topik": "Hidup rukun"
+ },
+ {
+  "bank": "9f2cb9c8-4bb1-484f-8162-cc50a2b6194e",
+  "gid": "1022a8f5-26c6-4267-8642-7aaef6c08b92",
+  "topik": "Mengenal diri dan keluarga"
+ },
+ {
+  "bank": "ed4839d0-e840-4771-a487-464af3195d6c",
+  "gid": "1022a8f5-26c6-4267-8642-7aaef6c08b92",
+  "topik": "Mengenal diri dan keluarga"
+ },
+ {
+  "bank": "5a07977b-c22b-47e4-b357-020a79a5cff0",
+  "gid": "1022a8f5-26c6-4267-8642-7aaef6c08b92",
+  "topik": "Mengenal diri dan keluarga"
+ },
+ {
+  "bank": "30cce15c-1723-44d1-a222-2cc43ed1c109",
+  "gid": "1022a8f5-26c6-4267-8642-7aaef6c08b92",
+  "topik": "Mengenal diri dan keluarga"
+ },
+ {
+  "bank": "3a34d47f-5b01-4fec-a5d2-d17182fdead5",
+  "gid": "24509bf1-89d3-4fa9-9760-0f6ac44706bc",
+  "topik": "Simbol Pancasila (sila 1-2)"
+ },
+ {
+  "bank": "b1415aee-3947-4331-a281-f3f98521ccb9",
+  "gid": "24509bf1-89d3-4fa9-9760-0f6ac44706bc",
+  "topik": "Simbol Pancasila (sila 1-2)"
+ },
+ {
+  "bank": "037c5c52-2b31-4521-8327-5e75bb893485",
+  "gid": "24509bf1-89d3-4fa9-9760-0f6ac44706bc",
+  "topik": "Simbol Pancasila (sila 1-2)"
+ },
+ {
+  "bank": "af47f2cb-d541-40e6-94b1-ee4fc8e0a9b6",
+  "gid": "24509bf1-89d3-4fa9-9760-0f6ac44706bc",
+  "topik": "Simbol Pancasila (sila 1-2)"
+ },
+ {
+  "bank": "4aea5957-03cc-42ec-ad8f-6713e1909c16",
+  "gid": "23e26aaa-023f-46f6-ba67-1aba574094f6",
+  "topik": "Gotong royong"
+ },
+ {
+  "bank": "f318bd2a-9264-437d-84ab-575456a497a3",
+  "gid": "23e26aaa-023f-46f6-ba67-1aba574094f6",
+  "topik": "Gotong royong"
+ },
+ {
+  "bank": "f7e79ff7-0c2b-4cf6-a35f-04fc0c796f1c",
+  "gid": "23e26aaa-023f-46f6-ba67-1aba574094f6",
+  "topik": "Gotong royong"
+ },
+ {
+  "bank": "e29697de-c980-4de4-9d62-eaa60ef24da3",
+  "gid": "23e26aaa-023f-46f6-ba67-1aba574094f6",
+  "topik": "Gotong royong"
+ },
+ {
+  "bank": "8b122850-12d4-4a1b-9ba2-b5df0474d8ea",
+  "gid": "65166a68-c074-4f65-822c-2284727fea28",
+  "topik": "Hak dan kewajiban di sekolah"
+ },
+ {
+  "bank": "db6c3975-811a-4770-98a3-ba855cbb2607",
+  "gid": "65166a68-c074-4f65-822c-2284727fea28",
+  "topik": "Hak dan kewajiban di sekolah"
+ },
+ {
+  "bank": "ad6ef80c-6d4f-4aec-826a-74197df2b3bc",
+  "gid": "65166a68-c074-4f65-822c-2284727fea28",
+  "topik": "Hak dan kewajiban di sekolah"
+ },
+ {
+  "bank": "0fdcfb9f-71a0-4759-a782-c4921447e672",
+  "gid": "65166a68-c074-4f65-822c-2284727fea28",
+  "topik": "Hak dan kewajiban di sekolah"
+ },
+ {
+  "bank": "0997d6dc-67d3-42f1-b26a-433b9523558c",
+  "gid": "46edd2eb-afee-4f4d-a0bb-7aa66942521b",
+  "topik": "Keberagaman teman"
+ },
+ {
+  "bank": "1f8b3476-25b7-4cb5-8532-db6f2df0b06a",
+  "gid": "46edd2eb-afee-4f4d-a0bb-7aa66942521b",
+  "topik": "Keberagaman teman"
+ },
+ {
+  "bank": "9203cbf8-5cb7-43a5-823d-af2b3b29c93e",
+  "gid": "46edd2eb-afee-4f4d-a0bb-7aa66942521b",
+  "topik": "Keberagaman teman"
+ },
+ {
+  "bank": "d3b0537c-3034-480f-ab15-6af54bea9491",
+  "gid": "46edd2eb-afee-4f4d-a0bb-7aa66942521b",
+  "topik": "Keberagaman teman"
+ },
+ {
+  "bank": "3f7f7abd-2627-44b4-8932-9293384b33d2",
+  "gid": "f17a6707-e390-400a-9013-f9c39d199280",
+  "topik": "Simbol Pancasila (sila 3-5)"
+ },
+ {
+  "bank": "d6b294fa-ca3f-41d7-a39c-b15b1c193c45",
+  "gid": "f17a6707-e390-400a-9013-f9c39d199280",
+  "topik": "Simbol Pancasila (sila 3-5)"
+ },
+ {
+  "bank": "93ac7bab-7cac-4c9b-b5bf-55634d01b392",
+  "gid": "f17a6707-e390-400a-9013-f9c39d199280",
+  "topik": "Simbol Pancasila (sila 3-5)"
+ },
+ {
+  "bank": "0af09227-d365-40b7-a420-521292f64df8",
+  "gid": "f17a6707-e390-400a-9013-f9c39d199280",
+  "topik": "Simbol Pancasila (sila 3-5)"
+ },
+ {
+  "bank": "dc9fc98c-9095-4b5c-b202-c9585f79cc47",
+  "gid": "a18d68cb-e145-41ab-93ac-42ce8402e28b",
+  "topik": "Bhinneka Tunggal Ika"
+ },
+ {
+  "bank": "69332c0b-c853-4316-99ad-f4af8ece2add",
+  "gid": "a18d68cb-e145-41ab-93ac-42ce8402e28b",
+  "topik": "Bhinneka Tunggal Ika"
+ },
+ {
+  "bank": "a96e449c-247f-42c7-afe2-733d1263bb1d",
+  "gid": "a18d68cb-e145-41ab-93ac-42ce8402e28b",
+  "topik": "Bhinneka Tunggal Ika"
+ },
+ {
+  "bank": "ab7c59bd-730b-4ffd-b036-dc59f903502b",
+  "gid": "a18d68cb-e145-41ab-93ac-42ce8402e28b",
+  "topik": "Bhinneka Tunggal Ika"
+ },
+ {
+  "bank": "8ae11f20-c7c3-49e7-ac78-4ff35c4965f2",
+  "gid": "b38d80a4-6422-4db9-83cf-d44cd51679eb",
+  "topik": "Musyawarah sederhana"
+ },
+ {
+  "bank": "b2394da8-ecb5-4ed7-a309-9b2a88ae0a9d",
+  "gid": "b38d80a4-6422-4db9-83cf-d44cd51679eb",
+  "topik": "Musyawarah sederhana"
+ },
+ {
+  "bank": "910ed12d-888d-4a9a-a12c-935c43bfd6fe",
+  "gid": "b38d80a4-6422-4db9-83cf-d44cd51679eb",
+  "topik": "Musyawarah sederhana"
+ },
+ {
+  "bank": "53192849-75db-4898-ac94-5af9659ffe44",
+  "gid": "b38d80a4-6422-4db9-83cf-d44cd51679eb",
+  "topik": "Musyawarah sederhana"
+ },
+ {
+  "bank": "372deb2d-4523-45a8-8913-8b8444a4c45e",
+  "gid": "92d82a5e-6975-43fd-a084-fc7e4f44690a",
+  "topik": "Norma di rumah dan sekolah"
+ },
+ {
+  "bank": "e1fed511-a533-476d-b227-8d8b49e89754",
+  "gid": "92d82a5e-6975-43fd-a084-fc7e4f44690a",
+  "topik": "Norma di rumah dan sekolah"
+ },
+ {
+  "bank": "0d99e9e7-f13e-458f-9f2d-dc15d7042002",
+  "gid": "92d82a5e-6975-43fd-a084-fc7e4f44690a",
+  "topik": "Norma di rumah dan sekolah"
+ },
+ {
+  "bank": "39a291d5-2d59-4c0b-afa8-7256720b1645",
+  "gid": "92d82a5e-6975-43fd-a084-fc7e4f44690a",
+  "topik": "Norma di rumah dan sekolah"
+ },
+ {
+  "bank": "ecca6da0-17ec-4102-beba-3014ef14fb5f",
+  "gid": "fcb77716-80cf-437a-a934-78e42848240f",
+  "topik": "Sila Pancasila dalam kehidupan sehari-hari"
+ },
+ {
+  "bank": "a2476574-90b6-430e-9b28-8e1cc88ceba0",
+  "gid": "fcb77716-80cf-437a-a934-78e42848240f",
+  "topik": "Sila Pancasila dalam kehidupan sehari-hari"
+ },
+ {
+  "bank": "2d6331f3-d474-47fe-b0ba-544a4e1ebbfe",
+  "gid": "fcb77716-80cf-437a-a934-78e42848240f",
+  "topik": "Sila Pancasila dalam kehidupan sehari-hari"
+ },
+ {
+  "bank": "f78efd0c-2620-4e43-8fa8-cd47a622f988",
+  "gid": "fcb77716-80cf-437a-a934-78e42848240f",
+  "topik": "Sila Pancasila dalam kehidupan sehari-hari"
+ },
+ {
+  "bank": "74afc2a1-95f1-4170-b63f-10c1170691c9",
+  "gid": "fd527709-ccbe-4045-8d70-b8de088ece80",
+  "topik": "Hak dan kewajiban warga sekolah"
+ },
+ {
+  "bank": "abde9b52-a146-46ad-b323-a661a6514bff",
+  "gid": "fd527709-ccbe-4045-8d70-b8de088ece80",
+  "topik": "Hak dan kewajiban warga sekolah"
+ },
+ {
+  "bank": "962d2d84-d76a-4983-826a-7571b0403f2a",
+  "gid": "fd527709-ccbe-4045-8d70-b8de088ece80",
+  "topik": "Hak dan kewajiban warga sekolah"
+ },
+ {
+  "bank": "d1335b0e-9120-40d0-bf46-5760d5352760",
+  "gid": "fd527709-ccbe-4045-8d70-b8de088ece80",
+  "topik": "Hak dan kewajiban warga sekolah"
+ },
+ {
+  "bank": "ae67a4d6-dadf-471a-9a65-7311d89fa42b",
+  "gid": "42cf67a6-a881-4c62-bac0-eed7b7feacc5",
+  "topik": "Menghargai perbedaan"
+ },
+ {
+  "bank": "9c133012-64a4-4c19-a8fc-49606452660e",
+  "gid": "42cf67a6-a881-4c62-bac0-eed7b7feacc5",
+  "topik": "Menghargai perbedaan"
+ },
+ {
+  "bank": "c48cdb9d-d44c-4d64-8937-45a4d6d59616",
+  "gid": "42cf67a6-a881-4c62-bac0-eed7b7feacc5",
+  "topik": "Menghargai perbedaan"
+ },
+ {
+  "bank": "0f66426b-7861-498f-b59d-020464654b4f",
+  "gid": "42cf67a6-a881-4c62-bac0-eed7b7feacc5",
+  "topik": "Menghargai perbedaan"
+ },
+ {
+  "bank": "08bce3ba-295f-48de-ada7-c1c30b954d32",
+  "gid": "afb47780-9873-45a9-af30-3820eb3c2e2d",
+  "topik": "Persatuan di lingkungan"
+ },
+ {
+  "bank": "47a0496c-2d3a-4153-af94-ba93e4de6f51",
+  "gid": "afb47780-9873-45a9-af30-3820eb3c2e2d",
+  "topik": "Persatuan di lingkungan"
+ },
+ {
+  "bank": "74d8de20-250a-43fb-8c0f-a32612f33958",
+  "gid": "afb47780-9873-45a9-af30-3820eb3c2e2d",
+  "topik": "Persatuan di lingkungan"
+ },
+ {
+  "bank": "54573b84-9e7b-4fae-afd1-d2c267e67185",
+  "gid": "afb47780-9873-45a9-af30-3820eb3c2e2d",
+  "topik": "Persatuan di lingkungan"
+ },
+ {
+  "bank": "1353201e-46eb-472e-8dab-1e33deae7eb6",
+  "gid": "b3cd9532-7625-44b8-b632-9a8a6f3e8068",
+  "topik": "Tertib di jalan"
+ },
+ {
+  "bank": "552ab6c4-5ec1-4a3a-b8cd-4828c98cf9e6",
+  "gid": "b3cd9532-7625-44b8-b632-9a8a6f3e8068",
+  "topik": "Tertib di jalan"
+ },
+ {
+  "bank": "5e58e55c-7472-4807-838c-97dce6b87c78",
+  "gid": "b3cd9532-7625-44b8-b632-9a8a6f3e8068",
+  "topik": "Tertib di jalan"
+ },
+ {
+  "bank": "7bb5c55c-b6bc-4b1d-8469-56baf8bbb819",
+  "gid": "b3cd9532-7625-44b8-b632-9a8a6f3e8068",
+  "topik": "Tertib di jalan"
+ },
+ {
+  "bank": "a2fdefed-24b5-46b2-a26b-d9530c5ea661",
+  "gid": "5cb59324-877c-420e-9a65-f2e75637cc2d",
+  "topik": "Hak dan kewajiban anak"
+ },
+ {
+  "bank": "e1072616-f9c7-454e-818e-576e7b2e8a7a",
+  "gid": "5cb59324-877c-420e-9a65-f2e75637cc2d",
+  "topik": "Hak dan kewajiban anak"
+ },
+ {
+  "bank": "145e7d72-5e9b-4721-9bb1-961c50967c12",
+  "gid": "5cb59324-877c-420e-9a65-f2e75637cc2d",
+  "topik": "Hak dan kewajiban anak"
+ },
+ {
+  "bank": "e608272d-3f57-47d2-88d0-e41c6d848883",
+  "gid": "5cb59324-877c-420e-9a65-f2e75637cc2d",
+  "topik": "Hak dan kewajiban anak"
+ },
+ {
+  "bank": "829fd487-49fe-4fac-86a4-73b53d0b641e",
+  "gid": "f293dee4-c092-44b9-ac91-35560db09161",
+  "topik": "Keberagaman suku dan agama"
+ },
+ {
+  "bank": "36b53b83-968e-499e-95a4-a1c7b56d74e7",
+  "gid": "f293dee4-c092-44b9-ac91-35560db09161",
+  "topik": "Keberagaman suku dan agama"
+ },
+ {
+  "bank": "a41ab6db-08cc-4578-be99-f190bb9fbc34",
+  "gid": "f293dee4-c092-44b9-ac91-35560db09161",
+  "topik": "Keberagaman suku dan agama"
+ },
+ {
+  "bank": "68de1a43-273e-4b08-8344-1dc8f5911fe2",
+  "gid": "f293dee4-c092-44b9-ac91-35560db09161",
+  "topik": "Keberagaman suku dan agama"
+ },
+ {
+  "bank": "01d83df4-355f-4cad-8b37-ce30bdb96858",
+  "gid": "836890e6-82d2-4dd5-88ea-171bc4bd01b6",
+  "topik": "Norma dan aturan"
+ },
+ {
+  "bank": "97108936-9d58-4804-80e8-e3e886574fe9",
+  "gid": "836890e6-82d2-4dd5-88ea-171bc4bd01b6",
+  "topik": "Norma dan aturan"
+ },
+ {
+  "bank": "2295aaab-5df6-4312-9cd2-d4b8a1f61da2",
+  "gid": "836890e6-82d2-4dd5-88ea-171bc4bd01b6",
+  "topik": "Norma dan aturan"
+ },
+ {
+  "bank": "d88ee48c-5994-43b2-873e-7e408f58b752",
+  "gid": "836890e6-82d2-4dd5-88ea-171bc4bd01b6",
+  "topik": "Norma dan aturan"
+ },
+ {
+  "bank": "f61b18f9-3d17-4893-85ba-78fabdb2920d",
+  "gid": "f5bcbdcd-d1fd-49f9-9671-63c9df37b4ee",
+  "topik": "Pancasila dasar negara"
+ },
+ {
+  "bank": "551a80bd-5861-43fc-8beb-a958e82bdfa9",
+  "gid": "f5bcbdcd-d1fd-49f9-9671-63c9df37b4ee",
+  "topik": "Pancasila dasar negara"
+ },
+ {
+  "bank": "6cf08111-efc3-4f69-888b-f09c83679842",
+  "gid": "f5bcbdcd-d1fd-49f9-9671-63c9df37b4ee",
+  "topik": "Pancasila dasar negara"
+ },
+ {
+  "bank": "407a027d-2443-4fd8-a5f9-5fee2b8d0ac6",
+  "gid": "f5bcbdcd-d1fd-49f9-9671-63c9df37b4ee",
+  "topik": "Pancasila dasar negara"
+ },
+ {
+  "bank": "c7e6d78d-d252-46b8-9b6f-33df8b5c481b",
+  "gid": "4255ec03-cbf1-41f5-ba72-5451ab648515",
+  "topik": "Bhinneka Tunggal Ika di lingkungan"
+ },
+ {
+  "bank": "6fd71773-bcae-4907-b86d-2da8c0976a15",
+  "gid": "4255ec03-cbf1-41f5-ba72-5451ab648515",
+  "topik": "Bhinneka Tunggal Ika di lingkungan"
+ },
+ {
+  "bank": "15e6c29e-d269-4f45-81c6-7b1ee467201d",
+  "gid": "4255ec03-cbf1-41f5-ba72-5451ab648515",
+  "topik": "Bhinneka Tunggal Ika di lingkungan"
+ },
+ {
+  "bank": "01fdd73f-0e42-4a47-baea-4f888babe8d9",
+  "gid": "4255ec03-cbf1-41f5-ba72-5451ab648515",
+  "topik": "Bhinneka Tunggal Ika di lingkungan"
+ },
+ {
+  "bank": "56fb2c9a-5fde-4243-80b8-78d70935dfe0",
+  "gid": "54fed39c-774f-49c8-9b11-242fd0e08b41",
+  "topik": "Cinta tanah air"
+ },
+ {
+  "bank": "a5ddab95-3340-4944-8ffa-581d0c9e7608",
+  "gid": "54fed39c-774f-49c8-9b11-242fd0e08b41",
+  "topik": "Cinta tanah air"
+ },
+ {
+  "bank": "3e4bae74-cfec-4c9d-9429-b25cd130effe",
+  "gid": "54fed39c-774f-49c8-9b11-242fd0e08b41",
+  "topik": "Cinta tanah air"
+ },
+ {
+  "bank": "b1198711-e9d9-4666-94a2-69e62353ca68",
+  "gid": "54fed39c-774f-49c8-9b11-242fd0e08b41",
+  "topik": "Cinta tanah air"
+ },
+ {
+  "bank": "8f1f40f2-df02-4b77-a893-07981df58502",
+  "gid": "520b3abd-e703-4d9a-ab49-43402e9347a8",
+  "topik": "Gotong royong di masyarakat"
+ },
+ {
+  "bank": "3c829b26-b309-46e7-af86-6eddb39e9e89",
+  "gid": "520b3abd-e703-4d9a-ab49-43402e9347a8",
+  "topik": "Gotong royong di masyarakat"
+ },
+ {
+  "bank": "fd3a9c41-a04e-44a6-bc59-f0c9b9c80c4e",
+  "gid": "520b3abd-e703-4d9a-ab49-43402e9347a8",
+  "topik": "Gotong royong di masyarakat"
+ },
+ {
+  "bank": "58bd23ab-3a21-423e-95c9-c2e59d628d33",
+  "gid": "520b3abd-e703-4d9a-ab49-43402e9347a8",
+  "topik": "Gotong royong di masyarakat"
+ },
+ {
+  "bank": "bc97c522-5b4e-44bb-b4bc-4d12c2d13e82",
+  "gid": "0a4059d2-baf3-486d-9b8e-480591eff3f6",
+  "topik": "Peraturan daerah"
+ },
+ {
+  "bank": "987f5aab-7871-44c6-bd69-94556e0bc8bf",
+  "gid": "0a4059d2-baf3-486d-9b8e-480591eff3f6",
+  "topik": "Peraturan daerah"
+ },
+ {
+  "bank": "9aefef40-2116-4429-9f77-6339601c0ef0",
+  "gid": "0a4059d2-baf3-486d-9b8e-480591eff3f6",
+  "topik": "Peraturan daerah"
+ },
+ {
+  "bank": "3604af73-4ce4-49ee-8775-90ab3efdf40c",
+  "gid": "0a4059d2-baf3-486d-9b8e-480591eff3f6",
+  "topik": "Peraturan daerah"
+ },
+ {
+  "bank": "c07e48b2-bec1-4da6-9e2b-919d72efa57a",
+  "gid": "1a13606f-9b3b-4eca-9f9e-777c6263448a",
+  "topik": "Hak dan kewajiban warga"
+ },
+ {
+  "bank": "88192f4b-c702-4798-99b8-8e672305f5a5",
+  "gid": "1a13606f-9b3b-4eca-9f9e-777c6263448a",
+  "topik": "Hak dan kewajiban warga"
+ },
+ {
+  "bank": "5a577bc3-9553-4026-b007-567d7b0b77cf",
+  "gid": "1a13606f-9b3b-4eca-9f9e-777c6263448a",
+  "topik": "Hak dan kewajiban warga"
+ },
+ {
+  "bank": "5a0e8251-9bfd-46aa-95b0-48f06e808bf4",
+  "gid": "1a13606f-9b3b-4eca-9f9e-777c6263448a",
+  "topik": "Hak dan kewajiban warga"
+ },
+ {
+  "bank": "5e2a2a1a-cde9-405a-8331-331feaadbfea",
+  "gid": "84d326ac-2f8b-46ab-8f51-330f96dfe880",
+  "topik": "Identitas diri dan bangsa"
+ },
+ {
+  "bank": "8b218140-55bf-4870-a4da-80b98edc7f7a",
+  "gid": "84d326ac-2f8b-46ab-8f51-330f96dfe880",
+  "topik": "Identitas diri dan bangsa"
+ },
+ {
+  "bank": "5b214d7a-80d8-452c-9079-389e4c9a5898",
+  "gid": "84d326ac-2f8b-46ab-8f51-330f96dfe880",
+  "topik": "Identitas diri dan bangsa"
+ },
+ {
+  "bank": "9d89aaee-9a54-4a0b-9c96-9cc70117b1bf",
+  "gid": "84d326ac-2f8b-46ab-8f51-330f96dfe880",
+  "topik": "Identitas diri dan bangsa"
+ },
+ {
+  "bank": "e57b5042-2b0e-4dff-abaf-4072549e67dc",
+  "gid": "a28c115b-0bcd-4c15-a585-ddc9d108307e",
+  "topik": "Nilai Pancasila dalam kehidupan"
+ },
+ {
+  "bank": "e0b3f662-5825-4786-ae1c-d3ebfe071251",
+  "gid": "a28c115b-0bcd-4c15-a585-ddc9d108307e",
+  "topik": "Nilai Pancasila dalam kehidupan"
+ },
+ {
+  "bank": "281b39c3-014b-4f5b-936b-013ce17975d1",
+  "gid": "a28c115b-0bcd-4c15-a585-ddc9d108307e",
+  "topik": "Nilai Pancasila dalam kehidupan"
+ },
+ {
+  "bank": "2633c76a-2f9b-40bd-9ab7-c17e0caff60c",
+  "gid": "a28c115b-0bcd-4c15-a585-ddc9d108307e",
+  "topik": "Nilai Pancasila dalam kehidupan"
+ },
+ {
+  "bank": "e6edcf1f-9346-4b5a-a1d0-de97d6286d42",
+  "gid": "20be012e-28b9-4447-97fe-610003aeda95",
+  "topik": "Norma kesopanan dan hukum"
+ },
+ {
+  "bank": "e0515b33-2a6f-4a05-a19d-2788d4868964",
+  "gid": "20be012e-28b9-4447-97fe-610003aeda95",
+  "topik": "Norma kesopanan dan hukum"
+ },
+ {
+  "bank": "c43a98ae-1a43-4c8f-a21b-6369f511bfec",
+  "gid": "20be012e-28b9-4447-97fe-610003aeda95",
+  "topik": "Norma kesopanan dan hukum"
+ },
+ {
+  "bank": "462a68d6-04a7-4fbc-80c9-9cb4b825ee57",
+  "gid": "20be012e-28b9-4447-97fe-610003aeda95",
+  "topik": "Norma kesopanan dan hukum"
+ },
+ {
+  "bank": "2f6b165b-2378-4660-a633-2ef09d692f2b",
+  "gid": "d8dab188-12b4-456f-ad0f-42c3300ca48e",
+  "topik": "Keberagaman budaya daerah"
+ },
+ {
+  "bank": "7b5641b8-ef8e-4a76-99a9-9486cd3f7e47",
+  "gid": "d8dab188-12b4-456f-ad0f-42c3300ca48e",
+  "topik": "Keberagaman budaya daerah"
+ },
+ {
+  "bank": "d6e6449e-e0bd-42be-95c7-cd55d3931d45",
+  "gid": "d8dab188-12b4-456f-ad0f-42c3300ca48e",
+  "topik": "Keberagaman budaya daerah"
+ },
+ {
+  "bank": "ab59d837-d1b5-4067-a63e-7129a44a5f69",
+  "gid": "d8dab188-12b4-456f-ad0f-42c3300ca48e",
+  "topik": "Keberagaman budaya daerah"
+ },
+ {
+  "bank": "4ca20240-c45a-48b1-a798-be2d80d44ee1",
+  "gid": "7d1911ca-6e42-48fa-9eae-ea300d42e499",
+  "topik": "Lambang negara"
+ },
+ {
+  "bank": "c2f53a3e-0175-4dc9-8c32-b974d01c98da",
+  "gid": "7d1911ca-6e42-48fa-9eae-ea300d42e499",
+  "topik": "Lambang negara"
+ },
+ {
+  "bank": "c831b3fc-02a2-4f43-af69-9d3ce9cecea3",
+  "gid": "7d1911ca-6e42-48fa-9eae-ea300d42e499",
+  "topik": "Lambang negara"
+ },
+ {
+  "bank": "8f304e75-23cb-41c9-bc14-1ea230404fec",
+  "gid": "7d1911ca-6e42-48fa-9eae-ea300d42e499",
+  "topik": "Lambang negara"
+ },
+ {
+  "bank": "c65df7fd-0860-4e98-88d7-6ca7564eaf27",
+  "gid": "e9ee9b70-aa24-4362-ae86-86e4c448085f",
+  "topik": "Peran serta dalam kegiatan sosial"
+ },
+ {
+  "bank": "f0949556-5d92-4e8e-8e71-5309e4ce4beb",
+  "gid": "e9ee9b70-aa24-4362-ae86-86e4c448085f",
+  "topik": "Peran serta dalam kegiatan sosial"
+ },
+ {
+  "bank": "e03a9315-52c0-4cf1-83af-408e146f730f",
+  "gid": "e9ee9b70-aa24-4362-ae86-86e4c448085f",
+  "topik": "Peran serta dalam kegiatan sosial"
+ },
+ {
+  "bank": "94360d60-09bc-448c-b412-78bfeb4a60db",
+  "gid": "e9ee9b70-aa24-4362-ae86-86e4c448085f",
+  "topik": "Peran serta dalam kegiatan sosial"
+ },
+ {
+  "bank": "8eccdf2c-c2df-434e-aee6-2d4d23e09a40",
+  "gid": "7277cf10-5abb-4ba1-9c1b-48483dfde44e",
+  "topik": "Persatuan dalam keberagaman"
+ },
+ {
+  "bank": "2e52c0b4-2b85-4432-b80f-1842f350b0c2",
+  "gid": "7277cf10-5abb-4ba1-9c1b-48483dfde44e",
+  "topik": "Persatuan dalam keberagaman"
+ },
+ {
+  "bank": "36734cf8-c324-4ff4-8aef-84798cf58e18",
+  "gid": "7277cf10-5abb-4ba1-9c1b-48483dfde44e",
+  "topik": "Persatuan dalam keberagaman"
+ },
+ {
+  "bank": "f500820e-eac2-4b9f-9ac0-9fc22e17eff6",
+  "gid": "7277cf10-5abb-4ba1-9c1b-48483dfde44e",
+  "topik": "Persatuan dalam keberagaman"
+ },
+ {
+  "bank": "e9a80805-e72e-4af4-a200-af0e6cd421fb",
+  "gid": "2654e839-41d1-42aa-8a4c-04411300ca28",
+  "topik": "Hak, kewajiban, dan tanggung jawab"
+ },
+ {
+  "bank": "3b035c48-2758-4e8d-8cdb-e617d72e9db8",
+  "gid": "2654e839-41d1-42aa-8a4c-04411300ca28",
+  "topik": "Hak, kewajiban, dan tanggung jawab"
+ },
+ {
+  "bank": "3811124d-6944-4fcc-8653-1930b341ee46",
+  "gid": "2654e839-41d1-42aa-8a4c-04411300ca28",
+  "topik": "Hak, kewajiban, dan tanggung jawab"
+ },
+ {
+  "bank": "54863dab-1a06-45d0-bd77-22497472ce4c",
+  "gid": "2654e839-41d1-42aa-8a4c-04411300ca28",
+  "topik": "Hak, kewajiban, dan tanggung jawab"
+ },
+ {
+  "bank": "00fef71d-a0da-4ef3-aea8-f3bdc6054de4",
+  "gid": "7a30163b-fa9f-4c8e-9628-442823cda09d",
+  "topik": "Nilai sila-sila Pancasila"
+ },
+ {
+  "bank": "9eda229f-c59e-45d9-b3ec-bd1e585a8f05",
+  "gid": "7a30163b-fa9f-4c8e-9628-442823cda09d",
+  "topik": "Nilai sila-sila Pancasila"
+ },
+ {
+  "bank": "5bc1f9ab-1ef6-4c69-a51d-6c8a48c823b5",
+  "gid": "7a30163b-fa9f-4c8e-9628-442823cda09d",
+  "topik": "Nilai sila-sila Pancasila"
+ },
+ {
+  "bank": "f9738895-9a42-4772-88f1-2655a64b13d6",
+  "gid": "7a30163b-fa9f-4c8e-9628-442823cda09d",
+  "topik": "Nilai sila-sila Pancasila"
+ },
+ {
+  "bank": "7835851c-814a-416b-ad79-c2b7ca54b9a1",
+  "gid": "b331c934-3f16-4303-8a06-04cf58d223e7",
+  "topik": "Sejarah perumusan Pancasila"
+ },
+ {
+  "bank": "8ea05988-3bfc-40a5-a033-e8f67837bc16",
+  "gid": "b331c934-3f16-4303-8a06-04cf58d223e7",
+  "topik": "Sejarah perumusan Pancasila"
+ },
+ {
+  "bank": "af3bec9c-e43c-4b76-8ae7-732b14ddc994",
+  "gid": "b331c934-3f16-4303-8a06-04cf58d223e7",
+  "topik": "Sejarah perumusan Pancasila"
+ },
+ {
+  "bank": "4aa7498a-3832-4e67-864b-88a3b4e590fb",
+  "gid": "b331c934-3f16-4303-8a06-04cf58d223e7",
+  "topik": "Sejarah perumusan Pancasila"
+ },
+ {
+  "bank": "b998ea27-d252-4ff6-80f2-306e95325dfd",
+  "gid": "d4a11814-fd90-418a-93ac-b8d7050a50c5",
+  "topik": "Tata tertib dan aturan"
+ },
+ {
+  "bank": "3022b1ef-e8a3-4712-aad2-f7bb01da0c7c",
+  "gid": "d4a11814-fd90-418a-93ac-b8d7050a50c5",
+  "topik": "Tata tertib dan aturan"
+ },
+ {
+  "bank": "580b3ff2-ff35-4903-aac3-38fde2940711",
+  "gid": "d4a11814-fd90-418a-93ac-b8d7050a50c5",
+  "topik": "Tata tertib dan aturan"
+ },
+ {
+  "bank": "c6ffd22b-ae59-4d18-b13b-1b56d68784ed",
+  "gid": "d4a11814-fd90-418a-93ac-b8d7050a50c5",
+  "topik": "Tata tertib dan aturan"
+ },
+ {
+  "bank": "95d368f2-57fd-4d3f-afd6-5d7e2c370460",
+  "gid": "bb50cc82-472d-41a8-9f1c-e4b7fb8d88a9",
+  "topik": "Bhinneka Tunggal Ika dan toleransi"
+ },
+ {
+  "bank": "8513c5bb-4eb6-4244-926f-0250cbd5cc0e",
+  "gid": "bb50cc82-472d-41a8-9f1c-e4b7fb8d88a9",
+  "topik": "Bhinneka Tunggal Ika dan toleransi"
+ },
+ {
+  "bank": "0020ef61-64b4-42e0-bde6-e89ac6d3e2d3",
+  "gid": "bb50cc82-472d-41a8-9f1c-e4b7fb8d88a9",
+  "topik": "Bhinneka Tunggal Ika dan toleransi"
+ },
+ {
+  "bank": "dca6a7b3-0287-41fa-b4c3-45012f6a2f60",
+  "gid": "bb50cc82-472d-41a8-9f1c-e4b7fb8d88a9",
+  "topik": "Bhinneka Tunggal Ika dan toleransi"
+ },
+ {
+  "bank": "67b661b6-2119-49dd-9c58-cb42204e60ff",
+  "gid": "3eeeeba8-ce97-487d-aef7-ea7fa892db26",
+  "topik": "Musyawarah dan kesepakatan"
+ },
+ {
+  "bank": "5a0f6557-6ad0-4472-a3bb-08adeddddd93",
+  "gid": "3eeeeba8-ce97-487d-aef7-ea7fa892db26",
+  "topik": "Musyawarah dan kesepakatan"
+ },
+ {
+  "bank": "dfbffce5-1d5f-40e2-a2e7-6c75ae41a899",
+  "gid": "3eeeeba8-ce97-487d-aef7-ea7fa892db26",
+  "topik": "Musyawarah dan kesepakatan"
+ },
+ {
+  "bank": "ce41421c-edcd-4fa3-8084-ee264946c540",
+  "gid": "3eeeeba8-ce97-487d-aef7-ea7fa892db26",
+  "topik": "Musyawarah dan kesepakatan"
+ },
+ {
+  "bank": "4abf0ca7-01c9-4d6e-9d68-7d5ba283768e",
+  "gid": "8ab87e63-e52b-4b11-881d-2699561839e7",
+  "topik": "Peran Indonesia di ASEAN"
+ },
+ {
+  "bank": "781da2fc-6458-4445-ab09-f7ac8e8d6452",
+  "gid": "8ab87e63-e52b-4b11-881d-2699561839e7",
+  "topik": "Peran Indonesia di ASEAN"
+ },
+ {
+  "bank": "dc592200-56dc-4107-a894-6d9fe14300ea",
+  "gid": "8ab87e63-e52b-4b11-881d-2699561839e7",
+  "topik": "Peran Indonesia di ASEAN"
+ },
+ {
+  "bank": "8e647d6e-4168-4a26-bfd3-a6adf486c935",
+  "gid": "8ab87e63-e52b-4b11-881d-2699561839e7",
+  "topik": "Peran Indonesia di ASEAN"
+ },
+ {
+  "bank": "36723206-dbeb-425b-b800-69d2f02d4605",
+  "gid": "a45b2c3a-3fc4-4a42-9595-9044db847fc6",
+  "topik": "Wilayah NKRI"
+ },
+ {
+  "bank": "9caa8b4f-84d2-4812-994d-444e1b1b9ad9",
+  "gid": "a45b2c3a-3fc4-4a42-9595-9044db847fc6",
+  "topik": "Wilayah NKRI"
+ },
+ {
+  "bank": "883dd375-6ff8-407b-981c-147597bd872f",
+  "gid": "a45b2c3a-3fc4-4a42-9595-9044db847fc6",
+  "topik": "Wilayah NKRI"
+ },
+ {
+  "bank": "123f93fa-ea2f-4e22-99ce-5cc414099b07",
+  "gid": "a45b2c3a-3fc4-4a42-9595-9044db847fc6",
+  "topik": "Wilayah NKRI"
+ },
+ {
+  "bank": "07ec7a5e-161b-4e96-9378-ff1916faf2a6",
+  "gid": "0b5902fa-26ab-4248-a368-65edb4410dd9",
+  "topik": "Hukum dan peraturan"
+ },
+ {
+  "bank": "25387062-882e-487d-8537-b0f507dddc1b",
+  "gid": "0b5902fa-26ab-4248-a368-65edb4410dd9",
+  "topik": "Hukum dan peraturan"
+ },
+ {
+  "bank": "321612b1-2146-420e-85cb-90bfec6a1a17",
+  "gid": "0b5902fa-26ab-4248-a368-65edb4410dd9",
+  "topik": "Hukum dan peraturan"
+ },
+ {
+  "bank": "34f84568-0dcf-4527-b96b-09c5c7e89528",
+  "gid": "0b5902fa-26ab-4248-a368-65edb4410dd9",
+  "topik": "Hukum dan peraturan"
+ },
+ {
+  "bank": "d7b550c6-290f-4f48-8724-7ec6741aca4f",
+  "gid": "e1fd9d75-2580-4f1b-b8ee-8662eea0b3e8",
+  "topik": "Pancasila sebagai dasar dan ideologi"
+ },
+ {
+  "bank": "e9b20249-7ac3-48f3-99e1-227074c9bd87",
+  "gid": "e1fd9d75-2580-4f1b-b8ee-8662eea0b3e8",
+  "topik": "Pancasila sebagai dasar dan ideologi"
+ },
+ {
+  "bank": "e563659b-fdb8-42e9-bd86-59487b273feb",
+  "gid": "e1fd9d75-2580-4f1b-b8ee-8662eea0b3e8",
+  "topik": "Pancasila sebagai dasar dan ideologi"
+ },
+ {
+  "bank": "846741f7-8bc0-4231-8574-826bd0dea632",
+  "gid": "e1fd9d75-2580-4f1b-b8ee-8662eea0b3e8",
+  "topik": "Pancasila sebagai dasar dan ideologi"
+ },
+ {
+  "bank": "adf4671b-97a8-4cbd-8606-c3fd1c5f9aef",
+  "gid": "1dcb352a-3dca-46e0-8988-c9b9f6b85a90",
+  "topik": "Sistem pemerintahan sederhana"
+ },
+ {
+  "bank": "8f7b80db-b027-43bc-ad00-c3db30926933",
+  "gid": "1dcb352a-3dca-46e0-8988-c9b9f6b85a90",
+  "topik": "Sistem pemerintahan sederhana"
+ },
+ {
+  "bank": "28809f43-816d-4326-a3d2-0dbdcd23054f",
+  "gid": "1dcb352a-3dca-46e0-8988-c9b9f6b85a90",
+  "topik": "Sistem pemerintahan sederhana"
+ },
+ {
+  "bank": "2456c518-a9f1-4dad-b74d-9f1ec80dc934",
+  "gid": "1dcb352a-3dca-46e0-8988-c9b9f6b85a90",
+  "topik": "Sistem pemerintahan sederhana"
+ },
+ {
+  "bank": "df9e9bc6-a567-4e96-823b-bca748e61ade",
+  "gid": "35fae7e7-2e6f-4bbe-814b-aa4939e8f246",
+  "topik": "UUD NRI 1945 dasar"
+ },
+ {
+  "bank": "8802fd3a-cce0-439a-88ec-9d401c925b85",
+  "gid": "35fae7e7-2e6f-4bbe-814b-aa4939e8f246",
+  "topik": "UUD NRI 1945 dasar"
+ },
+ {
+  "bank": "d9d7ee33-7265-4687-b93e-acb5e01a8b91",
+  "gid": "35fae7e7-2e6f-4bbe-814b-aa4939e8f246",
+  "topik": "UUD NRI 1945 dasar"
+ },
+ {
+  "bank": "c64577b5-3ff4-4fc8-a6a9-520ebfd8710f",
+  "gid": "35fae7e7-2e6f-4bbe-814b-aa4939e8f246",
+  "topik": "UUD NRI 1945 dasar"
+ },
+ {
+  "bank": "cafc84b5-1805-46d5-8856-6701746cae49",
+  "gid": "0e588362-b34b-481c-94aa-dc60199eae54",
+  "topik": "Hak asasi dan kewajiban asasi"
+ },
+ {
+  "bank": "25e208d3-83ff-4f72-bf8a-aba97bfd0c5a",
+  "gid": "0e588362-b34b-481c-94aa-dc60199eae54",
+  "topik": "Hak asasi dan kewajiban asasi"
+ },
+ {
+  "bank": "c7884d31-0aa0-47b6-9dde-eaa33aed42c7",
+  "gid": "0e588362-b34b-481c-94aa-dc60199eae54",
+  "topik": "Hak asasi dan kewajiban asasi"
+ },
+ {
+  "bank": "d6e1aa71-4677-4cc7-9748-53b74748ecc3",
+  "gid": "0e588362-b34b-481c-94aa-dc60199eae54",
+  "topik": "Hak asasi dan kewajiban asasi"
+ },
+ {
+  "bank": "fd1f9c65-607d-4cca-91cf-09bec1f83366",
+  "gid": "47678765-2726-41ff-afdb-dd145ebcdab0",
+  "topik": "Kerja sama internasional"
+ },
+ {
+  "bank": "8b771ca1-d01d-4587-8dac-393744bb91da",
+  "gid": "47678765-2726-41ff-afdb-dd145ebcdab0",
+  "topik": "Kerja sama internasional"
+ },
+ {
+  "bank": "b6c8a809-7175-4c66-9d77-c579e3626353",
+  "gid": "47678765-2726-41ff-afdb-dd145ebcdab0",
+  "topik": "Kerja sama internasional"
+ },
+ {
+  "bank": "fe3cc1bb-c87b-41ff-b09a-b5dc9c5630a3",
+  "gid": "47678765-2726-41ff-afdb-dd145ebcdab0",
+  "topik": "Kerja sama internasional"
+ },
+ {
+  "bank": "5e0c1f22-9088-4a52-9b57-5ff6c5ac875c",
+  "gid": "44022b67-41ef-4d16-a19f-cdd843cd96b5",
+  "topik": "NKRI dan ancaman persatuan"
+ },
+ {
+  "bank": "a6605100-30d4-40ef-bfa2-de307be4baec",
+  "gid": "44022b67-41ef-4d16-a19f-cdd843cd96b5",
+  "topik": "NKRI dan ancaman persatuan"
+ },
+ {
+  "bank": "6de9e255-305a-4a3c-9ea0-8d934c07bf69",
+  "gid": "44022b67-41ef-4d16-a19f-cdd843cd96b5",
+  "topik": "NKRI dan ancaman persatuan"
+ },
+ {
+  "bank": "62664bb7-31ef-4927-820e-6b2bf7eb6bb7",
+  "gid": "44022b67-41ef-4d16-a19f-cdd843cd96b5",
+  "topik": "NKRI dan ancaman persatuan"
+ },
+ {
+  "bank": "936a01f7-1c2e-440f-a03b-ae14e255dd71",
+  "gid": "dffea5e1-69ef-427c-8a8d-5c785855d658",
+  "topik": "Warga negara yang baik"
+ },
+ {
+  "bank": "01277d4c-44f0-4386-bed9-b6ab6eb55a11",
+  "gid": "dffea5e1-69ef-427c-8a8d-5c785855d658",
+  "topik": "Warga negara yang baik"
+ },
+ {
+  "bank": "2f46979f-1daf-46da-af65-84a77341482e",
+  "gid": "dffea5e1-69ef-427c-8a8d-5c785855d658",
+  "topik": "Warga negara yang baik"
+ },
+ {
+  "bank": "55cd8680-a662-4f69-9047-1a78a449bfb9",
+  "gid": "dffea5e1-69ef-427c-8a8d-5c785855d658",
+  "topik": "Warga negara yang baik"
+ },
+ {
+  "bank": "349736f7-a64b-4c6d-9677-91e2adb4782e",
+  "gid": "cc93a649-a937-4875-bb94-a9785016667e",
+  "topik": "Hak dan kewajiban warga negara"
+ },
+ {
+  "bank": "eddae037-4b65-4bc7-ab29-0407668219d3",
+  "gid": "cc93a649-a937-4875-bb94-a9785016667e",
+  "topik": "Hak dan kewajiban warga negara"
+ },
+ {
+  "bank": "7359c5e7-8ffb-497f-ae1d-3694a4c77d57",
+  "gid": "cc93a649-a937-4875-bb94-a9785016667e",
+  "topik": "Hak dan kewajiban warga negara"
+ },
+ {
+  "bank": "e6725b63-bf0f-4fa5-91f1-ec62f37c078d",
+  "gid": "cc93a649-a937-4875-bb94-a9785016667e",
+  "topik": "Hak dan kewajiban warga negara"
+ },
+ {
+  "bank": "ef4d06f5-3588-4310-add4-f08500ea4d8f",
+  "gid": "4b02d17e-8f7c-4895-a8d9-7b6adf27589d",
+  "topik": "Norma dan hukum"
+ },
+ {
+  "bank": "d24d27ab-e13b-44f4-a638-5f56bb44c243",
+  "gid": "4b02d17e-8f7c-4895-a8d9-7b6adf27589d",
+  "topik": "Norma dan hukum"
+ },
+ {
+  "bank": "e3d0bb5c-ed32-49ed-a40d-f5bdc7d3888c",
+  "gid": "4b02d17e-8f7c-4895-a8d9-7b6adf27589d",
+  "topik": "Norma dan hukum"
+ },
+ {
+  "bank": "0243ad12-34ea-43df-8932-0ee1ce84e082",
+  "gid": "4b02d17e-8f7c-4895-a8d9-7b6adf27589d",
+  "topik": "Norma dan hukum"
+ },
+ {
+  "bank": "0ca7df1f-1298-4c26-ada5-2f0b9ed9b227",
+  "gid": "816dbec2-7c8f-41af-8dc5-7fa74d8e5691",
+  "topik": "Pancasila sebagai dasar negara"
+ },
+ {
+  "bank": "727e6722-8167-46d1-b718-4301d0ac9374",
+  "gid": "816dbec2-7c8f-41af-8dc5-7fa74d8e5691",
+  "topik": "Pancasila sebagai dasar negara"
+ },
+ {
+  "bank": "27a987a5-8f22-4e71-b93e-c682885a8fde",
+  "gid": "816dbec2-7c8f-41af-8dc5-7fa74d8e5691",
+  "topik": "Pancasila sebagai dasar negara"
+ },
+ {
+  "bank": "b0c46c5f-6d1b-4d22-b395-c337cf14d7c0",
+  "gid": "816dbec2-7c8f-41af-8dc5-7fa74d8e5691",
+  "topik": "Pancasila sebagai dasar negara"
+ },
+ {
+  "bank": "9583e589-87a8-4fe7-9ef5-9a4198176862",
+  "gid": "90e79f89-6888-4022-9a53-d34a0e424790",
+  "topik": "Sejarah perumusan UUD NRI 1945"
+ },
+ {
+  "bank": "53914b01-621b-4daa-aa75-81ca900b2964",
+  "gid": "90e79f89-6888-4022-9a53-d34a0e424790",
+  "topik": "Sejarah perumusan UUD NRI 1945"
+ },
+ {
+  "bank": "fbbc1b36-6a63-4ef0-a8a4-b75bd53506b6",
+  "gid": "90e79f89-6888-4022-9a53-d34a0e424790",
+  "topik": "Sejarah perumusan UUD NRI 1945"
+ },
+ {
+  "bank": "21bd072c-3fba-4749-8a2d-ce8c724a4439",
+  "gid": "90e79f89-6888-4022-9a53-d34a0e424790",
+  "topik": "Sejarah perumusan UUD NRI 1945"
+ },
+ {
+  "bank": "1efc0659-3211-48f4-b6c0-173da7e7256d",
+  "gid": "22155270-ed6c-424a-ad5c-40975a6083a4",
+  "topik": "Bela negara"
+ },
+ {
+  "bank": "50c24c88-fdfc-428e-aaf1-27996f740984",
+  "gid": "22155270-ed6c-424a-ad5c-40975a6083a4",
+  "topik": "Bela negara"
+ },
+ {
+  "bank": "8166064d-b95f-44d8-a1bc-effe1fa4eaaf",
+  "gid": "22155270-ed6c-424a-ad5c-40975a6083a4",
+  "topik": "Bela negara"
+ },
+ {
+  "bank": "557914ee-2983-4d7f-a2ab-3eb4f3f93414",
+  "gid": "22155270-ed6c-424a-ad5c-40975a6083a4",
+  "topik": "Bela negara"
+ },
+ {
+  "bank": "6b966e52-1b62-4c4d-b637-8d1dab141c7f",
+  "gid": "af139aab-806b-4e45-8feb-a83877d39aef",
+  "topik": "Keberagaman dan kebinekaan"
+ },
+ {
+  "bank": "cdb8f6bf-6895-4154-88a0-183624509e2b",
+  "gid": "af139aab-806b-4e45-8feb-a83877d39aef",
+  "topik": "Keberagaman dan kebinekaan"
+ },
+ {
+  "bank": "5393ac06-715b-4797-87aa-0c86d1e2ed55",
+  "gid": "af139aab-806b-4e45-8feb-a83877d39aef",
+  "topik": "Keberagaman dan kebinekaan"
+ },
+ {
+  "bank": "f28720e0-efb9-4212-a643-8cef336a3951",
+  "gid": "af139aab-806b-4e45-8feb-a83877d39aef",
+  "topik": "Keberagaman dan kebinekaan"
+ },
+ {
+  "bank": "6e35b6ed-f99b-4009-a397-fe980b36b12f",
+  "gid": "214b8fce-9c32-4d3d-9ab8-399d00b522b0",
+  "topik": "Partisipasi dalam kehidupan bermasyarakat"
+ },
+ {
+  "bank": "b8050ccd-b626-469e-beef-3a3664a31f56",
+  "gid": "214b8fce-9c32-4d3d-9ab8-399d00b522b0",
+  "topik": "Partisipasi dalam kehidupan bermasyarakat"
+ },
+ {
+  "bank": "acf35e9d-2d48-4961-9de6-9ba8b91b0ebb",
+  "gid": "214b8fce-9c32-4d3d-9ab8-399d00b522b0",
+  "topik": "Partisipasi dalam kehidupan bermasyarakat"
+ },
+ {
+  "bank": "f763cf5c-bf84-4b55-9eaa-b44a0ed2fa8f",
+  "gid": "214b8fce-9c32-4d3d-9ab8-399d00b522b0",
+  "topik": "Partisipasi dalam kehidupan bermasyarakat"
+ },
+ {
+  "bank": "09264d41-5574-4d9f-b03b-156f4278a5b6",
+  "gid": "2df93db2-f3f7-4625-93f8-c22cf0030d30",
+  "topik": "Wilayah dan kedaulatan NKRI"
+ },
+ {
+  "bank": "e9d3f864-6a6d-4b17-a7d7-6972912e7a81",
+  "gid": "2df93db2-f3f7-4625-93f8-c22cf0030d30",
+  "topik": "Wilayah dan kedaulatan NKRI"
+ },
+ {
+  "bank": "48094489-6491-451c-87c8-6ccd678ca897",
+  "gid": "2df93db2-f3f7-4625-93f8-c22cf0030d30",
+  "topik": "Wilayah dan kedaulatan NKRI"
+ },
+ {
+  "bank": "3c6ab147-a946-4d73-8ed3-978d10f82d17",
+  "gid": "2df93db2-f3f7-4625-93f8-c22cf0030d30",
+  "topik": "Wilayah dan kedaulatan NKRI"
+ },
+ {
+  "bank": "2dfa0f8e-3fcb-4547-bae3-2153d7659629",
+  "gid": "45dadee7-eb90-43fc-a1db-07b218b84264",
+  "topik": "Hak asasi manusia"
+ },
+ {
+  "bank": "c7c553ea-0217-4bfe-89c8-8a61f2047bf5",
+  "gid": "45dadee7-eb90-43fc-a1db-07b218b84264",
+  "topik": "Hak asasi manusia"
+ },
+ {
+  "bank": "6d569463-2420-483b-a249-c90a627f5800",
+  "gid": "45dadee7-eb90-43fc-a1db-07b218b84264",
+  "topik": "Hak asasi manusia"
+ },
+ {
+  "bank": "711b2888-a643-4173-8faf-15897107283a",
+  "gid": "45dadee7-eb90-43fc-a1db-07b218b84264",
+  "topik": "Hak asasi manusia"
+ },
+ {
+  "bank": "43dfaef1-e648-4b42-859b-150e4a4fdf39",
+  "gid": "01c1a0bd-fff2-4b8c-a6c3-03be79acc56d",
+  "topik": "Pancasila dan kehidupan bernegara"
+ },
+ {
+  "bank": "19822da0-38fd-4f6a-8ff0-b7cfff838be6",
+  "gid": "01c1a0bd-fff2-4b8c-a6c3-03be79acc56d",
+  "topik": "Pancasila dan kehidupan bernegara"
+ },
+ {
+  "bank": "25a8e094-9f70-484e-90f1-03ff226980c9",
+  "gid": "01c1a0bd-fff2-4b8c-a6c3-03be79acc56d",
+  "topik": "Pancasila dan kehidupan bernegara"
+ },
+ {
+  "bank": "982769e7-a438-4ef6-9cc7-27aa2e449370",
+  "gid": "01c1a0bd-fff2-4b8c-a6c3-03be79acc56d",
+  "topik": "Pancasila dan kehidupan bernegara"
+ },
+ {
+  "bank": "61239f51-ed22-45ae-a359-9a0aee2d2e1c",
+  "gid": "bdf1be65-dca5-495b-9f97-6034334f48b0",
+  "topik": "Peraturan perundang-undangan"
+ },
+ {
+  "bank": "83258085-dc17-4a37-86f7-bfc99ca7286e",
+  "gid": "bdf1be65-dca5-495b-9f97-6034334f48b0",
+  "topik": "Peraturan perundang-undangan"
+ },
+ {
+  "bank": "30bbaebd-e9a0-4f87-81f0-b38f08c59072",
+  "gid": "bdf1be65-dca5-495b-9f97-6034334f48b0",
+  "topik": "Peraturan perundang-undangan"
+ },
+ {
+  "bank": "a39d9d92-0402-4465-a19a-f9aec1f99c4a",
+  "gid": "bdf1be65-dca5-495b-9f97-6034334f48b0",
+  "topik": "Peraturan perundang-undangan"
+ },
+ {
+  "bank": "dd38358d-2544-4e50-88fd-811145ea86e4",
+  "gid": "124fdb2b-ff9d-4120-81da-37a134e3ce4f",
+  "topik": "UUD NRI 1945 dan lembaga negara"
+ },
+ {
+  "bank": "85ab0ac3-3ca5-4999-b3e0-530780fd7333",
+  "gid": "124fdb2b-ff9d-4120-81da-37a134e3ce4f",
+  "topik": "UUD NRI 1945 dan lembaga negara"
+ },
+ {
+  "bank": "06951f11-4492-4c9a-8af1-aca390e6b5cb",
+  "gid": "124fdb2b-ff9d-4120-81da-37a134e3ce4f",
+  "topik": "UUD NRI 1945 dan lembaga negara"
+ },
+ {
+  "bank": "e78c636d-c703-4424-85be-4f87d2de3eab",
+  "gid": "124fdb2b-ff9d-4120-81da-37a134e3ce4f",
+  "topik": "UUD NRI 1945 dan lembaga negara"
+ },
+ {
+  "bank": "95427aee-0c94-45f4-8650-235d10caa2d8",
+  "gid": "6e6471d1-c1ce-4bfb-8b06-e66d6bc0cc5e",
+  "topik": "Demokrasi dan pemilu"
+ },
+ {
+  "bank": "4cc40e89-b16e-4984-aef1-05e612c66e56",
+  "gid": "6e6471d1-c1ce-4bfb-8b06-e66d6bc0cc5e",
+  "topik": "Demokrasi dan pemilu"
+ },
+ {
+  "bank": "6c6b2617-6c29-4a7e-b512-4a7ddcb3f9cd",
+  "gid": "6e6471d1-c1ce-4bfb-8b06-e66d6bc0cc5e",
+  "topik": "Demokrasi dan pemilu"
+ },
+ {
+  "bank": "fa9b494a-6edb-4011-9549-0594a098d614",
+  "gid": "6e6471d1-c1ce-4bfb-8b06-e66d6bc0cc5e",
+  "topik": "Demokrasi dan pemilu"
+ },
+ {
+  "bank": "bbaff20c-9098-43ca-99da-4bacb3eaf9b7",
+  "gid": "10eaaa37-f182-4951-8981-873b392c2921",
+  "topik": "Ketahanan nasional"
+ },
+ {
+  "bank": "04a206c9-6ab9-4c22-87ad-9f8bb9b2a9bd",
+  "gid": "10eaaa37-f182-4951-8981-873b392c2921",
+  "topik": "Ketahanan nasional"
+ },
+ {
+  "bank": "908bb274-c1f9-4174-ae7c-9c931803d6e9",
+  "gid": "10eaaa37-f182-4951-8981-873b392c2921",
+  "topik": "Ketahanan nasional"
+ },
+ {
+  "bank": "22914891-0919-4d86-8a8c-506dc21dc450",
+  "gid": "10eaaa37-f182-4951-8981-873b392c2921",
+  "topik": "Ketahanan nasional"
+ },
+ {
+  "bank": "2d04b365-7816-4bb4-b3e9-f4ae564d79c2",
+  "gid": "2b963dcc-e779-45ba-aea4-c10a14771f5d",
+  "topik": "Persatuan dalam keberagaman"
+ },
+ {
+  "bank": "cd5e3f4b-b154-417c-97e4-71297961abf1",
+  "gid": "2b963dcc-e779-45ba-aea4-c10a14771f5d",
+  "topik": "Persatuan dalam keberagaman"
+ },
+ {
+  "bank": "36188ee9-1f2c-4853-93f5-ff376559448a",
+  "gid": "2b963dcc-e779-45ba-aea4-c10a14771f5d",
+  "topik": "Persatuan dalam keberagaman"
+ },
+ {
+  "bank": "7b5df2d6-b178-4ff5-a972-cf4e0f420863",
+  "gid": "2b963dcc-e779-45ba-aea4-c10a14771f5d",
+  "topik": "Persatuan dalam keberagaman"
+ },
+ {
+  "bank": "ec83b56f-5bb3-47a4-820b-ab2b55f71842",
+  "gid": "25ee677f-7acb-49f7-8ee7-de7bf35d6a0a",
+  "topik": "Sistem pemerintahan Indonesia"
+ },
+ {
+  "bank": "b317c426-a108-4683-a123-17ec7aac7f4f",
+  "gid": "25ee677f-7acb-49f7-8ee7-de7bf35d6a0a",
+  "topik": "Sistem pemerintahan Indonesia"
+ },
+ {
+  "bank": "cde22b84-e19b-4c39-8fd9-5c721e76d2e7",
+  "gid": "25ee677f-7acb-49f7-8ee7-de7bf35d6a0a",
+  "topik": "Sistem pemerintahan Indonesia"
+ },
+ {
+  "bank": "57a4fd60-5d04-4c3e-a0a9-302bc8e96c6f",
+  "gid": "25ee677f-7acb-49f7-8ee7-de7bf35d6a0a",
+  "topik": "Sistem pemerintahan Indonesia"
+ },
+ {
+  "bank": "3dedcf35-6265-4c26-bac8-bbb78fda1d7a",
+  "gid": "500edb46-97dd-4b5f-b064-41c5d17af42f",
+  "topik": "Hak dan kewajiban dalam demokrasi"
+ },
+ {
+  "bank": "e5e43b01-8716-45b8-aa80-bc6f85063361",
+  "gid": "500edb46-97dd-4b5f-b064-41c5d17af42f",
+  "topik": "Hak dan kewajiban dalam demokrasi"
+ },
+ {
+  "bank": "84cc5ed6-ba15-4fac-a3e6-8359cff6017a",
+  "gid": "500edb46-97dd-4b5f-b064-41c5d17af42f",
+  "topik": "Hak dan kewajiban dalam demokrasi"
+ },
+ {
+  "bank": "2515bb43-a85d-43c0-b198-68c39736b93d",
+  "gid": "500edb46-97dd-4b5f-b064-41c5d17af42f",
+  "topik": "Hak dan kewajiban dalam demokrasi"
+ },
+ {
+  "bank": "32e2fef1-3733-4036-8334-223a276f9f3e",
+  "gid": "0ed10df7-7192-4d30-9136-a76d3e662177",
+  "topik": "Hukum dan keadilan"
+ },
+ {
+  "bank": "85e62022-5e0f-49ce-97db-67dada94ff70",
+  "gid": "0ed10df7-7192-4d30-9136-a76d3e662177",
+  "topik": "Hukum dan keadilan"
+ },
+ {
+  "bank": "b7c6f07d-36a8-4627-9005-1ce2d48a2340",
+  "gid": "0ed10df7-7192-4d30-9136-a76d3e662177",
+  "topik": "Hukum dan keadilan"
+ },
+ {
+  "bank": "0839e65e-1204-4dfe-996b-69c11b322cc9",
+  "gid": "0ed10df7-7192-4d30-9136-a76d3e662177",
+  "topik": "Hukum dan keadilan"
+ },
+ {
+  "bank": "b305294f-72e2-48c3-a57a-f6276ba93850",
+  "gid": "bc4129c4-f582-44d3-bada-0313b6f36dcb",
+  "topik": "Konstitusi dan perubahannya"
+ },
+ {
+  "bank": "79a48a70-880b-4c7c-9b03-bccd7bbcf8b5",
+  "gid": "bc4129c4-f582-44d3-bada-0313b6f36dcb",
+  "topik": "Konstitusi dan perubahannya"
+ },
+ {
+  "bank": "b1ded162-df70-408d-9f93-659bf90ff633",
+  "gid": "bc4129c4-f582-44d3-bada-0313b6f36dcb",
+  "topik": "Konstitusi dan perubahannya"
+ },
+ {
+  "bank": "c6a1beca-ed94-4db2-b125-bbe0f224ee8d",
+  "gid": "bc4129c4-f582-44d3-bada-0313b6f36dcb",
+  "topik": "Konstitusi dan perubahannya"
+ },
+ {
+  "bank": "b1ee45c6-7c42-4d4f-bed2-ed9a4e347314",
+  "gid": "a79b7232-5a12-4feb-9e87-718d12657d50",
+  "topik": "Pancasila sebagai ideologi terbuka"
+ },
+ {
+  "bank": "306b6ee8-55b2-4d45-bb67-cba28b96a8b9",
+  "gid": "a79b7232-5a12-4feb-9e87-718d12657d50",
+  "topik": "Pancasila sebagai ideologi terbuka"
+ },
+ {
+  "bank": "744a24b9-0650-47ed-900a-5e87a51ec870",
+  "gid": "a79b7232-5a12-4feb-9e87-718d12657d50",
+  "topik": "Pancasila sebagai ideologi terbuka"
+ },
+ {
+  "bank": "5639e327-52d5-4514-88f2-80b9177e4c7e",
+  "gid": "a79b7232-5a12-4feb-9e87-718d12657d50",
+  "topik": "Pancasila sebagai ideologi terbuka"
+ },
+ {
+  "bank": "41175980-5d1d-469c-8516-2878ec004154",
+  "gid": "6af04214-024a-4648-9d88-c0555174dcbc",
+  "topik": "Indonesia di tatanan global"
+ },
+ {
+  "bank": "4662179f-825a-4521-bcae-23932e2c7227",
+  "gid": "6af04214-024a-4648-9d88-c0555174dcbc",
+  "topik": "Indonesia di tatanan global"
+ },
+ {
+  "bank": "df06075d-d314-4306-b90e-8f2e6fc11757",
+  "gid": "6af04214-024a-4648-9d88-c0555174dcbc",
+  "topik": "Indonesia di tatanan global"
+ },
+ {
+  "bank": "8a61620b-56eb-414e-b5c7-0f155b3789f5",
+  "gid": "6af04214-024a-4648-9d88-c0555174dcbc",
+  "topik": "Indonesia di tatanan global"
+ },
+ {
+  "bank": "41b3315f-fc13-4236-a3a6-56a555908417",
+  "gid": "e94f8df0-27db-4885-afe1-4bc245a6f6c5",
+  "topik": "Kewajiban membela negara"
+ },
+ {
+  "bank": "3321e1ff-28f8-42d7-aa96-b09b2913e218",
+  "gid": "e94f8df0-27db-4885-afe1-4bc245a6f6c5",
+  "topik": "Kewajiban membela negara"
+ },
+ {
+  "bank": "d2376e44-9db4-4133-8952-e19ab853a6fc",
+  "gid": "e94f8df0-27db-4885-afe1-4bc245a6f6c5",
+  "topik": "Kewajiban membela negara"
+ },
+ {
+  "bank": "8bd556c7-11fb-4217-bb49-2f31030bdd0b",
+  "gid": "e94f8df0-27db-4885-afe1-4bc245a6f6c5",
+  "topik": "Kewajiban membela negara"
+ },
+ {
+  "bank": "a421427b-59ab-4c4e-9ed2-931206359515",
+  "gid": "cc2bf6f7-2104-464b-8183-a1ccea18a684",
+  "topik": "Tantangan globalisasi"
+ },
+ {
+  "bank": "3afa35f2-a88b-44e5-bc79-6005b3e9b075",
+  "gid": "cc2bf6f7-2104-464b-8183-a1ccea18a684",
+  "topik": "Tantangan globalisasi"
+ },
+ {
+  "bank": "bb13854f-fa88-4ecd-acb0-a5f70379996a",
+  "gid": "cc2bf6f7-2104-464b-8183-a1ccea18a684",
+  "topik": "Tantangan globalisasi"
+ },
+ {
+  "bank": "86a6ce3d-ebd0-49f3-9f94-f0bb4cdc3a32",
+  "gid": "cc2bf6f7-2104-464b-8183-a1ccea18a684",
+  "topik": "Tantangan globalisasi"
+ },
+ {
+  "bank": "290d549b-484d-4157-9157-0a3f7e2f49c5",
+  "gid": "d18e4152-14da-4e5e-bf8d-9cd330a2613e",
+  "topik": "Hak asasi manusia"
+ },
+ {
+  "bank": "0a461cb2-0100-4995-9adb-c641350e3d4a",
+  "gid": "d18e4152-14da-4e5e-bf8d-9cd330a2613e",
+  "topik": "Hak asasi manusia"
+ },
+ {
+  "bank": "c1e5dc8c-a4aa-483d-8158-11c47fac4be0",
+  "gid": "d18e4152-14da-4e5e-bf8d-9cd330a2613e",
+  "topik": "Hak asasi manusia"
+ },
+ {
+  "bank": "d5e80135-3183-413d-85ac-e0957d6b437f",
+  "gid": "d18e4152-14da-4e5e-bf8d-9cd330a2613e",
+  "topik": "Hak asasi manusia"
+ },
+ {
+  "bank": "24dfccff-294d-4fa8-987b-f7605560c353",
+  "gid": "b170216e-41d1-4a71-9e1d-32ac78e94d18",
+  "topik": "Pancasila dalam ideologi dunia"
+ },
+ {
+  "bank": "b1488122-bd7c-4b73-94cb-9ab62992a922",
+  "gid": "b170216e-41d1-4a71-9e1d-32ac78e94d18",
+  "topik": "Pancasila dalam ideologi dunia"
+ },
+ {
+  "bank": "1fc029e3-33f3-4c3e-a195-7cbdaee69a8a",
+  "gid": "b170216e-41d1-4a71-9e1d-32ac78e94d18",
+  "topik": "Pancasila dalam ideologi dunia"
+ },
+ {
+  "bank": "eff55626-40ce-49cc-801f-b6991793fceb",
+  "gid": "b170216e-41d1-4a71-9e1d-32ac78e94d18",
+  "topik": "Pancasila dalam ideologi dunia"
+ },
+ {
+  "bank": "e24ba443-e2a3-4ecc-80ea-9342f85e7ae5",
+  "gid": "61cf4d8f-a139-425c-be3a-645ddfc8e89c",
+  "topik": "Sistem hukum dan peradilan"
+ },
+ {
+  "bank": "94a5d956-27df-43a2-a0f3-38e5b95dc909",
+  "gid": "61cf4d8f-a139-425c-be3a-645ddfc8e89c",
+  "topik": "Sistem hukum dan peradilan"
+ },
+ {
+  "bank": "ab648975-e8ac-4081-8471-ab88cc446371",
+  "gid": "61cf4d8f-a139-425c-be3a-645ddfc8e89c",
+  "topik": "Sistem hukum dan peradilan"
+ },
+ {
+  "bank": "b4f18531-6db8-4ed0-afc6-cc582298a0a2",
+  "gid": "61cf4d8f-a139-425c-be3a-645ddfc8e89c",
+  "topik": "Sistem hukum dan peradilan"
+ },
+ {
+  "bank": "1c6b2746-665a-4be4-8d80-ec91f1800789",
+  "gid": "18a2029f-2755-4162-a3db-b47c4f7fd15f",
+  "topik": "UUD NRI 1945 dan konstitusi"
+ },
+ {
+  "bank": "7a42a89e-7354-41c2-9731-2bc958051d22",
+  "gid": "18a2029f-2755-4162-a3db-b47c4f7fd15f",
+  "topik": "UUD NRI 1945 dan konstitusi"
+ },
+ {
+  "bank": "d1d896f0-87ef-413a-801f-489218888179",
+  "gid": "18a2029f-2755-4162-a3db-b47c4f7fd15f",
+  "topik": "UUD NRI 1945 dan konstitusi"
+ },
+ {
+  "bank": "408e836f-e7c4-4337-93dd-25ca48f037f4",
+  "gid": "18a2029f-2755-4162-a3db-b47c4f7fd15f",
+  "topik": "UUD NRI 1945 dan konstitusi"
+ },
+ {
+  "bank": "828e1d42-57c5-4d70-a34e-c10ff29f00ac",
+  "gid": "6ed3a7fd-c237-4b9c-830b-9404a5bb8e52",
+  "topik": "Demokrasi dan pemilu"
+ },
+ {
+  "bank": "dc0dca1d-f0d4-48ce-b2e9-f4037dd445cd",
+  "gid": "6ed3a7fd-c237-4b9c-830b-9404a5bb8e52",
+  "topik": "Demokrasi dan pemilu"
+ },
+ {
+  "bank": "c8d3c83d-ad60-4927-93e9-a2610ba5abd6",
+  "gid": "6ed3a7fd-c237-4b9c-830b-9404a5bb8e52",
+  "topik": "Demokrasi dan pemilu"
+ },
+ {
+  "bank": "1e7f4a08-9ae2-4cfc-a1ac-35f443bd2eaa",
+  "gid": "6ed3a7fd-c237-4b9c-830b-9404a5bb8e52",
+  "topik": "Demokrasi dan pemilu"
+ },
+ {
+  "bank": "2a53a120-6013-42b7-bf86-4db27f2454d6",
+  "gid": "b1b1af1d-4197-4cf0-b04d-e0da42195f0b",
+  "topik": "Keberagaman dan persatuan"
+ },
+ {
+  "bank": "7e42de1c-e0d3-4f7a-a617-12857197a79f",
+  "gid": "b1b1af1d-4197-4cf0-b04d-e0da42195f0b",
+  "topik": "Keberagaman dan persatuan"
+ },
+ {
+  "bank": "0abbd11a-45af-434f-9bdb-46ca1a43f2dc",
+  "gid": "b1b1af1d-4197-4cf0-b04d-e0da42195f0b",
+  "topik": "Keberagaman dan persatuan"
+ },
+ {
+  "bank": "657558aa-1b79-4069-8d2e-fd7f14534242",
+  "gid": "b1b1af1d-4197-4cf0-b04d-e0da42195f0b",
+  "topik": "Keberagaman dan persatuan"
+ },
+ {
+  "bank": "58e343fc-5ec6-4b06-a0ae-f0e0a4de001d",
+  "gid": "f52e9ffb-a4d2-4c0d-86d9-f5ef94504db7",
+  "topik": "Ketahanan nasional"
+ },
+ {
+  "bank": "ecfd4e72-06c7-4e03-b3cc-8002278c428a",
+  "gid": "f52e9ffb-a4d2-4c0d-86d9-f5ef94504db7",
+  "topik": "Ketahanan nasional"
+ },
+ {
+  "bank": "59a77902-5f24-4a51-b842-9b0c5715de1e",
+  "gid": "f52e9ffb-a4d2-4c0d-86d9-f5ef94504db7",
+  "topik": "Ketahanan nasional"
+ },
+ {
+  "bank": "4d19ccd1-e9e4-4590-b981-ff34fe51a8d6",
+  "gid": "f52e9ffb-a4d2-4c0d-86d9-f5ef94504db7",
+  "topik": "Ketahanan nasional"
+ },
+ {
+  "bank": "2a5dd6f6-9f3b-4ec6-8168-d739fd5c7fa7",
+  "gid": "fb65dae3-2fd1-472d-9280-62cc1bb9d985",
+  "topik": "Wilayah dan geopolitik Indonesia"
+ },
+ {
+  "bank": "ace37c3a-feda-4af5-ad0b-4cbeded97a03",
+  "gid": "fb65dae3-2fd1-472d-9280-62cc1bb9d985",
+  "topik": "Wilayah dan geopolitik Indonesia"
+ },
+ {
+  "bank": "f5064850-37f7-47b1-abae-1e522fae0df1",
+  "gid": "fb65dae3-2fd1-472d-9280-62cc1bb9d985",
+  "topik": "Wilayah dan geopolitik Indonesia"
+ },
+ {
+  "bank": "a709251b-c4ce-435c-9ae1-28bdb854cd06",
+  "gid": "fb65dae3-2fd1-472d-9280-62cc1bb9d985",
+  "topik": "Wilayah dan geopolitik Indonesia"
+ },
+ {
+  "bank": "aab317ba-23f4-49ad-b4df-26cc84d91e20",
+  "gid": "0ff24c2e-290e-4ee5-b6a6-1250cd08ed88",
+  "topik": "Dinamika kehidupan berbangsa"
+ },
+ {
+  "bank": "5163fc75-d99a-405d-9177-fe394a62b6d5",
+  "gid": "0ff24c2e-290e-4ee5-b6a6-1250cd08ed88",
+  "topik": "Dinamika kehidupan berbangsa"
+ },
+ {
+  "bank": "c4b55bce-3ba0-4a3b-b66d-77c063c3a71e",
+  "gid": "0ff24c2e-290e-4ee5-b6a6-1250cd08ed88",
+  "topik": "Dinamika kehidupan berbangsa"
+ },
+ {
+  "bank": "4ab6bc31-b963-4a5c-b128-7f1aa584a07c",
+  "gid": "0ff24c2e-290e-4ee5-b6a6-1250cd08ed88",
+  "topik": "Dinamika kehidupan berbangsa"
+ },
+ {
+  "bank": "f108f6f6-c283-4e1d-82c0-e563399838d9",
+  "gid": "8af2126e-67c0-4f5f-af43-73c0051335f4",
+  "topik": "Hukum dan ketertiban"
+ },
+ {
+  "bank": "f9721b94-2f1f-4b2b-b120-36b65fd94d6f",
+  "gid": "8af2126e-67c0-4f5f-af43-73c0051335f4",
+  "topik": "Hukum dan ketertiban"
+ },
+ {
+  "bank": "0a109bca-2812-4bcd-bdb8-41a74b91c42b",
+  "gid": "8af2126e-67c0-4f5f-af43-73c0051335f4",
+  "topik": "Hukum dan ketertiban"
+ },
+ {
+  "bank": "d516f645-b591-4ab7-aa6e-1a30e2e46c65",
+  "gid": "8af2126e-67c0-4f5f-af43-73c0051335f4",
+  "topik": "Hukum dan ketertiban"
+ },
+ {
+  "bank": "2a2b5403-1aed-4799-ac7e-5326ab62d294",
+  "gid": "692e61fe-fc82-4508-af66-7394352b95c8",
+  "topik": "Peran masyarakat dalam kebijakan publik"
+ },
+ {
+  "bank": "33a1bbad-6e23-41cc-9ad7-835fa3d736fe",
+  "gid": "692e61fe-fc82-4508-af66-7394352b95c8",
+  "topik": "Peran masyarakat dalam kebijakan publik"
+ },
+ {
+  "bank": "690a0878-51a1-47e6-aba7-b1d04fd11e07",
+  "gid": "692e61fe-fc82-4508-af66-7394352b95c8",
+  "topik": "Peran masyarakat dalam kebijakan publik"
+ },
+ {
+  "bank": "7735f77a-d91d-40e4-b9d3-1d72ac8106c5",
+  "gid": "692e61fe-fc82-4508-af66-7394352b95c8",
+  "topik": "Peran masyarakat dalam kebijakan publik"
+ },
+ {
+  "bank": "0c757f13-55ad-42a3-857b-e32c77704c33",
+  "gid": "b49d684a-8e71-49db-9551-7812ac29bf27",
+  "topik": "Sistem politik dan budaya demokrasi"
+ },
+ {
+  "bank": "1537e70f-c2b9-41b0-835c-79f7b9ea2072",
+  "gid": "b49d684a-8e71-49db-9551-7812ac29bf27",
+  "topik": "Sistem politik dan budaya demokrasi"
+ },
+ {
+  "bank": "b0888033-b613-4432-8f50-653b503e8ac6",
+  "gid": "b49d684a-8e71-49db-9551-7812ac29bf27",
+  "topik": "Sistem politik dan budaya demokrasi"
+ },
+ {
+  "bank": "3f0de463-3240-49fb-9066-48cec28e0f0d",
+  "gid": "b49d684a-8e71-49db-9551-7812ac29bf27",
+  "topik": "Sistem politik dan budaya demokrasi"
+ },
+ {
+  "bank": "e17a72c5-e97b-42a3-9cac-4c0f35ee9f5b",
+  "gid": "8700d71d-af82-40e4-b655-96767dd6c7ec",
+  "topik": "Integrasi nasional"
+ },
+ {
+  "bank": "c863c0f0-c281-4bf8-b2cc-5bda8953a560",
+  "gid": "8700d71d-af82-40e4-b655-96767dd6c7ec",
+  "topik": "Integrasi nasional"
+ },
+ {
+  "bank": "0db7524c-8dd7-49d7-8a2e-8954d0430284",
+  "gid": "8700d71d-af82-40e4-b655-96767dd6c7ec",
+  "topik": "Integrasi nasional"
+ },
+ {
+  "bank": "35f7905b-2968-4dee-9076-ab7e6769c9f4",
+  "gid": "8700d71d-af82-40e4-b655-96767dd6c7ec",
+  "topik": "Integrasi nasional"
+ },
+ {
+  "bank": "1460de79-1dd6-471c-a013-9e25f7b44df0",
+  "gid": "4ce146ba-f82d-43fb-b2d7-cf3924cef281",
+  "topik": "Kerja sama internasional"
+ },
+ {
+  "bank": "ce0e44e4-d2f3-4c5e-811c-8b679d7ee04d",
+  "gid": "4ce146ba-f82d-43fb-b2d7-cf3924cef281",
+  "topik": "Kerja sama internasional"
+ },
+ {
+  "bank": "8bb7abd4-05b0-493b-952f-8b2901c79e3a",
+  "gid": "4ce146ba-f82d-43fb-b2d7-cf3924cef281",
+  "topik": "Kerja sama internasional"
+ },
+ {
+  "bank": "91029749-e49a-466b-8f7a-37f3f26b8da5",
+  "gid": "4ce146ba-f82d-43fb-b2d7-cf3924cef281",
+  "topik": "Kerja sama internasional"
+ },
+ {
+  "bank": "3cbe8c73-6f09-4702-8f83-dfcc52049d1a",
+  "gid": "22c4006a-e9ea-4702-b163-8d79c3cb67ac",
+  "topik": "Tantangan globalisasi"
+ },
+ {
+  "bank": "b60a8feb-2b02-415b-9d09-c4d9b3b34307",
+  "gid": "22c4006a-e9ea-4702-b163-8d79c3cb67ac",
+  "topik": "Tantangan globalisasi"
+ },
+ {
+  "bank": "a0966fe4-bbaa-429b-ac55-a8ea3815f87c",
+  "gid": "22c4006a-e9ea-4702-b163-8d79c3cb67ac",
+  "topik": "Tantangan globalisasi"
+ },
+ {
+  "bank": "62c6e0e9-fcbc-4cba-b0a7-26c7ec8ef6d3",
+  "gid": "22c4006a-e9ea-4702-b163-8d79c3cb67ac",
+  "topik": "Tantangan globalisasi"
+ },
+ {
+  "bank": "3ae73cc1-9707-431b-99dc-b051d7ff510a",
+  "gid": "6cdca543-af69-4ec0-bcd4-87bd1aa81168",
+  "topik": "Wawasan nusantara"
+ },
+ {
+  "bank": "9553fb71-a45e-4036-9a59-86242106a437",
+  "gid": "6cdca543-af69-4ec0-bcd4-87bd1aa81168",
+  "topik": "Wawasan nusantara"
+ },
+ {
+  "bank": "718f5b5e-c167-4ee2-bfad-fb7d518cb2b0",
+  "gid": "6cdca543-af69-4ec0-bcd4-87bd1aa81168",
+  "topik": "Wawasan nusantara"
+ },
+ {
+  "bank": "3d826828-d863-4a8b-b19d-561c540a484c",
+  "gid": "6cdca543-af69-4ec0-bcd4-87bd1aa81168",
+  "topik": "Wawasan nusantara"
+ },
+ {
+  "bank": "a1c74e40-0f88-4b5d-8aee-9f23efe5abe0",
+  "gid": "15ec945c-2d9b-4446-b4f0-a5b6de0f61d4",
+  "topik": "Ideologi dan kebijakan publik"
+ },
+ {
+  "bank": "faf6b7fb-2742-4a7c-ba9e-6920dffe4642",
+  "gid": "15ec945c-2d9b-4446-b4f0-a5b6de0f61d4",
+  "topik": "Ideologi dan kebijakan publik"
+ },
+ {
+  "bank": "c387f2b8-67c0-4464-8bd1-de6714953ef3",
+  "gid": "15ec945c-2d9b-4446-b4f0-a5b6de0f61d4",
+  "topik": "Ideologi dan kebijakan publik"
+ },
+ {
+  "bank": "357599d3-acca-4ba9-8abc-f75a25647da9",
+  "gid": "15ec945c-2d9b-4446-b4f0-a5b6de0f61d4",
+  "topik": "Ideologi dan kebijakan publik"
+ },
+ {
+  "bank": "50683a95-8ba9-4fab-8a88-66e556aea476",
+  "gid": "b8676e58-a57d-4e2b-8fa1-16aabc217c5e",
+  "topik": "Konstitusi dan amandemen"
+ },
+ {
+  "bank": "e6f271e9-3e82-4468-a6ad-53b2f10531ba",
+  "gid": "b8676e58-a57d-4e2b-8fa1-16aabc217c5e",
+  "topik": "Konstitusi dan amandemen"
+ },
+ {
+  "bank": "21fd930b-25bd-4e95-a5a7-9782e6e23b9e",
+  "gid": "b8676e58-a57d-4e2b-8fa1-16aabc217c5e",
+  "topik": "Konstitusi dan amandemen"
+ },
+ {
+  "bank": "7dae756b-d702-4c58-886e-2e010130519a",
+  "gid": "b8676e58-a57d-4e2b-8fa1-16aabc217c5e",
+  "topik": "Konstitusi dan amandemen"
+ },
+ {
+  "bank": "446c76b3-364a-4917-b95f-77ab5d32970e",
+  "gid": "1b6fa190-054b-4279-8ac7-0c6c9b8e6ecd",
+  "topik": "Penegakan HAM"
+ },
+ {
+  "bank": "e13ee1da-5a79-44ac-a5f7-9307cc7607d6",
+  "gid": "1b6fa190-054b-4279-8ac7-0c6c9b8e6ecd",
+  "topik": "Penegakan HAM"
+ },
+ {
+  "bank": "f4098fd3-45a8-434f-a2c5-869ada9d6e2e",
+  "gid": "1b6fa190-054b-4279-8ac7-0c6c9b8e6ecd",
+  "topik": "Penegakan HAM"
+ },
+ {
+  "bank": "869d44dd-a5c8-4a9b-84b6-ad720b2468e2",
+  "gid": "1b6fa190-054b-4279-8ac7-0c6c9b8e6ecd",
+  "topik": "Penegakan HAM"
+ },
+ {
+  "bank": "13acf1e8-074e-4b68-9ec5-229d7d73279e",
+  "gid": "f6011312-e467-4327-b123-1acc440b8c7a",
+  "topik": "Peran Indonesia dalam politik global"
+ },
+ {
+  "bank": "d96ea21a-2a97-4ed7-adc0-9306d8df3e09",
+  "gid": "f6011312-e467-4327-b123-1acc440b8c7a",
+  "topik": "Peran Indonesia dalam politik global"
+ },
+ {
+  "bank": "bc104453-16c1-4d55-9568-2f3dae208688",
+  "gid": "f6011312-e467-4327-b123-1acc440b8c7a",
+  "topik": "Peran Indonesia dalam politik global"
+ },
+ {
+  "bank": "b8c3b0b4-dbcc-4919-8a3a-fdf0a0036a91",
+  "gid": "f6011312-e467-4327-b123-1acc440b8c7a",
+  "topik": "Peran Indonesia dalam politik global"
+ },
+ {
+  "bank": "e7ec1431-5a62-457f-8594-40a1d644d6cb",
+  "gid": "52fba4da-ef13-4015-b598-eabc9277bdf3",
+  "topik": "Etika bernegara"
+ },
+ {
+  "bank": "b24c8eb8-fecd-4bdf-a28e-f495e4cf6783",
+  "gid": "52fba4da-ef13-4015-b598-eabc9277bdf3",
+  "topik": "Etika bernegara"
+ },
+ {
+  "bank": "fd633858-dda6-41f5-ab30-b2308f5df4a0",
+  "gid": "52fba4da-ef13-4015-b598-eabc9277bdf3",
+  "topik": "Etika bernegara"
+ },
+ {
+  "bank": "dff89ec9-ddb5-4baf-aecf-49a060c84e4d",
+  "gid": "52fba4da-ef13-4015-b598-eabc9277bdf3",
+  "topik": "Etika bernegara"
+ },
+ {
+  "bank": "b84abce2-667a-4936-bbf0-5e6b45184114",
+  "gid": "19c3282a-9dd8-4704-8ffa-c1e969062c08",
+  "topik": "Isu kontemporer kewargaan"
+ },
+ {
+  "bank": "ab18c3c8-5538-4298-8cb7-c201e7c30239",
+  "gid": "19c3282a-9dd8-4704-8ffa-c1e969062c08",
+  "topik": "Isu kontemporer kewargaan"
+ },
+ {
+  "bank": "2a6f6a04-ff3e-40f4-825a-73720b38b98c",
+  "gid": "19c3282a-9dd8-4704-8ffa-c1e969062c08",
+  "topik": "Isu kontemporer kewargaan"
+ },
+ {
+  "bank": "8ddd9fa0-a557-404d-b04b-b6f928268404",
+  "gid": "19c3282a-9dd8-4704-8ffa-c1e969062c08",
+  "topik": "Isu kontemporer kewargaan"
+ },
+ {
+  "bank": "35faafda-7c20-46bd-a103-5e276200110e",
+  "gid": "f0e3f732-2bdb-4c24-ad6f-951b0bce0882",
+  "topik": "Partisipasi digital"
+ },
+ {
+  "bank": "9b02ff93-e94b-449c-8952-878874c3bb59",
+  "gid": "f0e3f732-2bdb-4c24-ad6f-951b0bce0882",
+  "topik": "Partisipasi digital"
+ },
+ {
+  "bank": "478b5735-1cf0-462a-be04-63831c8eda51",
+  "gid": "f0e3f732-2bdb-4c24-ad6f-951b0bce0882",
+  "topik": "Partisipasi digital"
+ },
+ {
+  "bank": "78bfdc92-7d75-4f55-8676-7161201c1640",
+  "gid": "f0e3f732-2bdb-4c24-ad6f-951b0bce0882",
+  "topik": "Partisipasi digital"
+ }
+]

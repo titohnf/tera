@@ -1,0 +1,32 @@
+from dasar import *
+OUT={}
+def T(key,rows):
+    r=rng(key*59+37); o=[]
+    for p,a,w in rows:
+        try: o.append(Q(r,p,a,w))
+        except AssertionError: print("RUSAK",key,p,a,w)
+    OUT[key]=o
+# generik per kategori
+LOK=[("Gerak lokomotor adalah gerak yang ...","berpindah tempat",["di tempat","tidak bergerak","hanya tangan"]),("Contoh gerak lokomotor ...","berlari",["menekuk badan di tempat","memutar badan di tempat","meregangkan lengan"]),("Gerak melompat termasuk ...","gerak lokomotor",["non-lokomotor","manipulatif","statis"]),("Sebelum olahraga kita perlu ...","pemanasan",["tidur","makan banyak","berhenti"])]
+NON=[("Gerak non-lokomotor adalah gerak ...","di tempat",["berpindah tempat","berlari","melompat jauh"]),("Contoh gerak non-lokomotor ...","menekuk badan",["berlari","melompat","berjalan"]),("Gerak memutar badan di tempat termasuk ...","non-lokomotor",["lokomotor","manipulatif","statis"]),("Pemanasan dilakukan ...","sebelum olahraga",["sesudah olahraga","tidak perlu","saat tidur"])]
+SEH=[("Menjaga kebersihan diri ...","mandi dua kali sehari",["tidak mandi","jarang mandi","mandi seminggu sekali"]),("Mencuci tangan dilakukan ...","sebelum makan",["sesudah tidur","tanpa sabun","tidak perlu"]),("Menyikat gigi dilakukan ...","pagi dan malam",["sekali seminggu","tidak perlu","hanya saat sakit"]),("Kuku sebaiknya ...","dipotong pendek",["dibiarkan panjang","digigit","dicat"])]
+BOLA=[("Permainan bola besar contohnya ...","sepak bola",["kasti","bulu tangkis","tenis meja"]),("Bola basket dimainkan dengan ...","tangan",["kaki","kepala","siku"]),("Bola voli dimainkan dengan ...","memukul bola di atas net",["menendang","melempar saja","menangkap"]),("Sikap yang baik saat bermain ...","sportif",["curang","kasar","egois"])]
+SENAM=[("Senam lantai dilakukan di atas ...","matras",["pasir","rumput","kolam"]),("Guling depan melatih ...","kelenturan dan keberanian",["kekuatan lengan saja","kecepatan","ketepatan"]),("Sebelum senam kita perlu ...","pemanasan",["makan banyak","tidur","berhenti"]),("Sikap awal guling depan ...","jongkok",["berdiri","tidur","duduk"])]
+KUGAR=[("Kebugaran jasmani adalah ...","kemampuan tubuh melakukan aktivitas tanpa lelah berlebihan",["kemampuan tidur","kemampuan makan","kemampuan duduk"]),("Unsur kebugaran ...","kekuatan dan daya tahan",["warna","ukuran","bentuk"]),("Latihan kebugaran dilakukan ...","teratur",["sesekali","tidak pernah","berlebihan"]),("Istirahat cukup ...","mendukung kebugaran",["menghambat kebugaran","tidak berpengaruh","membuat lemah"])]
+ATL=[("Nomor atletik ...","lari, lompat, lempar",["renang","senam","bulu tangkis"]),("Start lari jarak pendek ...","start jongkok",["berdiri","duduk","berbaring"]),("Lompat jauh menggunakan ...","tolakan satu kaki",["dua tangan","kepala","punggung"]),("Alat lempar lembing ...","lembing",["bola basket","cakram","tolak"])]
+AIR=[("Pertolongan saat tenggelam ...","minta bantuan",["menenggelamkan","diam","menjauh"]),("Gaya renang dasar ...","gaya bebas",["gaya kupu-kupu saja","gaya burung","gaya ikan"]),("Sebelum berenang ...","pemanasan",["makan banyak","tidur","berhenti"]),("Keselamatan di air ...","didampingi orang dewasa",["sendirian","tanpa pengawas","tanpa pelampung"])]
+IRAMA=[("Gerak berirama dilakukan mengikuti ...","musik",["diam","suara berisik","angin"]),("Senam irama dilakukan dengan ...","iringan musik",["tanpa musik","dalam diam","di air"]),("Ketukan dalam irama ...","hitungan",["warna","bentuk","ukuran"]),("Gerak ritmik melatih ...","koordinasi",["tidur","makan","berhenti"])]
+BELA=[("Pencak silat berasal dari ...","Indonesia",["Jepang","Cina","Korea"]),("Sikap pasang pencak silat ...","kuda-kuda",["duduk","tidur","berbaring"]),("Bela diri melatih ...","pengendalian diri",["kekerasan","amarah","kesombongan"]),("Etika bela diri ...","hormat dan sportif",["sombong","kasar","curang"])]
+KES=[("Hidup sehat ...","makan bergizi dan olahraga",["makan sembarangan","begadang","tidak olahraga"]),("Gizi seimbang ...","empat sehat lima sempurna",["makan manis","makan lemak","makan instan"]),("Istirahat cukup anak ...","8-10 jam",["3 jam","5 jam","12 jam"]),("Narkoba ...","merusak kesehatan",["menyehatkan","menguatkan","bermanfaat"])]
+ALAM=[("Kegiatan alam bebas contohnya ...","berkemah",["bermain gim","menonton TV","tidur"]),("Pramuka mengajarkan ...","kemandirian dan kerja sama",["kemalasan","persaingan","kecurangan"]),("Peralatan berkemah ...","tenda",["televisi","komputer","kulkas"]),("Etika di alam ...","tidak merusak lingkungan",["merusak","membakar","mencoret"])]
+PP=[("Pertolongan pertama pada luka ...","membersihkan luka",["membiarkan","menutup tanpa dibersihkan","menggaruk"]),("P3K singkatan ...","Pertolongan Pertama Pada Kecelakaan",["Pertolongan Pertama Penyakit Kronis","Pencegahan Penyakit","Pelayanan Kesehatan"]),("Pertolongan pada pingsan ...","membaringkan dan melonggarkan pakaian",["mengguncang","mencubit","menyiram"]),("Isi kotak P3K ...","plester dan antiseptik",["buku","pensil","mainan"])]
+STRAT=[("Strategi permainan ...","rencana untuk menang secara sportif",["rencana curang","rencana asal","rencana acak"]),("Kerja sama tim ...","komunikasi dan saling percaya",["egois","menyalahkan","diam"]),("Posisi dalam sepak bola ...","penjaga gawang",["perenang","pelari","pesenam"]),("Sportivitas ...","menerima kalah dan menang dengan lapang dada",["curang","marah","sombong"])]
+KEJU=[("Karier olahraga ...","atlet dan pelatih",["petani","nelayan","pedagang"]),("Olahraga rekreasi ...","dilakukan untuk bersenang-senang",["untuk lomba saja","untuk uang","untuk hukuman"]),("Gaya hidup aktif ...","rutin berolahraga",["malas gerak","begadang","makan berlebihan"]),("Kesehatan mental ...","mengelola stres dengan baik",["menghindar","menumpuk masalah","tidak peduli"])]
+import json,re
+TG=json.load(open('target6.json'))
+def kat(t):
+    t=t.lower()
+    for k,v in [('non-lokomotor',NON),('lokomotor',LOK),('atletik',ATL),('lari',ATL),('irama',IRAMA),('ritmik',IRAMA),('berirama',IRAMA),('senam',SENAM),('air',AIR),('renang',AIR),('silat',BELA),('bela diri',BELA),('alam',ALAM),('luar',ALAM),('pertolongan',PP),('bola',BOLA),('permainan',STRAT),('strategi',STRAT),('kebugaran',KUGAR),('karier',KEJU),('rekreasi',KEJU),('gaya hidup aktif',KEJU),('mental',KEJU),('kebersihan',SEH),('makanan',KES),('gizi',KES),('sehat',KES),('kesehatan',KES),('penyakit',KES),('narkoba',KES),('reproduksi',KES),('keselamatan',KES)]:
+        if k in t: return v
+    return LOK
+for i in range(203,299): T(i,kat(TG[i]['topik']))

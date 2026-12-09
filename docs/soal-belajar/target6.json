@@ -1,0 +1,3970 @@
+[
+ {
+  "gid": "77d8ac4a-759b-4908-a0e8-b45509181556",
+  "mapel": "Informatika",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Berpikir komputasional"
+ },
+ {
+  "gid": "8f25fd4c-c625-4275-a460-bc644150ffbb",
+  "mapel": "Informatika",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Jaringan dan internet"
+ },
+ {
+  "gid": "9776cd4b-1a41-451c-810e-e161ab67f78b",
+  "mapel": "Informatika",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Keamanan digital"
+ },
+ {
+  "gid": "cc0089ab-8713-436d-a5a3-1049f3ad23a5",
+  "mapel": "Informatika",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Sistem komputer"
+ },
+ {
+  "gid": "1b50b747-0f68-47c1-90d1-646ec114eb58",
+  "mapel": "Informatika",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Algoritma dan pemrograman dasar"
+ },
+ {
+  "gid": "1291945d-1e16-456a-82a8-fa38ee6a0d45",
+  "mapel": "Informatika",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Analisis data sederhana"
+ },
+ {
+  "gid": "9d207605-e01a-4a2b-bc92-817700fa24c4",
+  "mapel": "Informatika",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Dampak sosial informatika"
+ },
+ {
+  "gid": "f68d177a-85d9-4728-b24e-3daedf36b9d4",
+  "mapel": "Informatika",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Praktik lintas bidang"
+ },
+ {
+  "gid": "7ab50b11-5c62-44c6-93e7-e354fce12ad6",
+  "mapel": "Informatika",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Algoritma percabangan dan perulangan"
+ },
+ {
+  "gid": "65a0c5ff-3dcf-4044-a9c0-9b9f0dc2424f",
+  "mapel": "Informatika",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Analisis data"
+ },
+ {
+  "gid": "3ae1302d-9647-4929-b530-1c95b7fd1ed0",
+  "mapel": "Informatika",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Dekomposisi dan pola"
+ },
+ {
+  "gid": "a3dfd3e2-f728-4072-8daa-394d271cd415",
+  "mapel": "Informatika",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Jejak digital"
+ },
+ {
+  "gid": "2b2602ef-4793-473a-986f-097374ccffd9",
+  "mapel": "Informatika",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Dampak teknologi"
+ },
+ {
+  "gid": "fe815286-c591-42a9-88ba-7d1f627ef22d",
+  "mapel": "Informatika",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Jaringan komputer"
+ },
+ {
+  "gid": "4a1db531-d719-408a-bb39-6a6432f00f78",
+  "mapel": "Informatika",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Pemrograman blok/teks"
+ },
+ {
+  "gid": "11fdb3db-38b6-495a-a484-ff19efadcac2",
+  "mapel": "Informatika",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Praktik lintas bidang"
+ },
+ {
+  "gid": "cff10204-02ad-40c1-9b5c-fc43682c5682",
+  "mapel": "Informatika",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Abstraksi dan algoritma"
+ },
+ {
+  "gid": "c1dce433-332c-4d3a-8f6d-9f1b69bdb632",
+  "mapel": "Informatika",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Basis data sederhana"
+ },
+ {
+  "gid": "aa026455-172d-4ce7-ad27-f08bda9c0654",
+  "mapel": "Informatika",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Etika dan keamanan digital"
+ },
+ {
+  "gid": "c7481d56-c5d3-4fc1-b3db-d98870203bb1",
+  "mapel": "Informatika",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Pemrograman lanjutan"
+ },
+ {
+  "gid": "89d3d522-92ee-4b6d-afb7-69aa0e84ab70",
+  "mapel": "Informatika",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Analisis data dan visualisasi"
+ },
+ {
+  "gid": "82c831b5-f4ae-4210-8d34-020294823d0e",
+  "mapel": "Informatika",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Kecerdasan artifisial pengantar"
+ },
+ {
+  "gid": "ac097a08-2a71-429d-86f3-932c700185e1",
+  "mapel": "Informatika",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Proyek kolaborasi"
+ },
+ {
+  "gid": "a2499eed-f777-4254-b16b-f98de3f983b5",
+  "mapel": "Informatika",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Analisis data"
+ },
+ {
+  "gid": "43137c2c-fe17-4113-bd2a-452e9bfbd1ae",
+  "mapel": "Informatika",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Berpikir komputasional"
+ },
+ {
+  "gid": "a2dba4bc-a098-4c30-8c8e-c01943d03505",
+  "mapel": "Informatika",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Jaringan dan internet"
+ },
+ {
+  "gid": "b1b20958-6ec6-453c-af17-7add48ea717c",
+  "mapel": "Informatika",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Sistem komputer dan sistem operasi"
+ },
+ {
+  "gid": "42893a9f-1074-4b99-abd4-464dd36254b6",
+  "mapel": "Informatika",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Algoritma dan pemrograman"
+ },
+ {
+  "gid": "45f36aad-2013-495a-8e90-2016d14fc16c",
+  "mapel": "Informatika",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Dampak sosial informatika"
+ },
+ {
+  "gid": "f5f73dea-4dd9-4739-838a-384ff588b540",
+  "mapel": "Informatika",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Praktik lintas bidang"
+ },
+ {
+  "gid": "45f6114c-490f-43d1-9458-944ab1c6d156",
+  "mapel": "Informatika",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Proyek informatika"
+ },
+ {
+  "gid": "5ee7bc22-a3f6-4e0c-b061-12938b3283e7",
+  "mapel": "Informatika",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Algoritma lanjut"
+ },
+ {
+  "gid": "5daa82a3-850e-463b-9425-86509cbb7957",
+  "mapel": "Informatika",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Basis data"
+ },
+ {
+  "gid": "5a66f669-9052-4f1e-8902-2e7245a22800",
+  "mapel": "Informatika",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Keamanan jaringan"
+ },
+ {
+  "gid": "fa391b8f-5e4e-4b54-a5a4-e7e30f0b04bd",
+  "mapel": "Informatika",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Struktur data"
+ },
+ {
+  "gid": "7267a275-f807-4507-ba5a-4c8f575a9b53",
+  "mapel": "Informatika",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Kecerdasan artifisial"
+ },
+ {
+  "gid": "35376747-7e69-4f56-82db-4a8b40cb20a2",
+  "mapel": "Informatika",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Pemrograman berorientasi objek"
+ },
+ {
+  "gid": "787fb0af-c52b-40ea-9473-0a548c2ebe14",
+  "mapel": "Informatika",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Pengembangan aplikasi web"
+ },
+ {
+  "gid": "0a568ee5-601b-4790-ba34-cff43b018540",
+  "mapel": "Informatika",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Proyek"
+ },
+ {
+  "gid": "b9c64991-69d1-4ab2-987e-710950e09622",
+  "mapel": "Informatika",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Analisis data besar"
+ },
+ {
+  "gid": "dcb5dee6-5d52-41c8-8edc-7f3eba3899b3",
+  "mapel": "Informatika",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Etika dan hukum teknologi"
+ },
+ {
+  "gid": "9ee08a16-088a-4817-847d-5afa37e35848",
+  "mapel": "Informatika",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Kecerdasan artifisial lanjutan"
+ },
+ {
+  "gid": "1dcc3585-bdf2-4f45-9743-a3d9f6541350",
+  "mapel": "Informatika",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Proyek lanjutan"
+ },
+ {
+  "gid": "e6fa897b-c6e5-4ed7-a751-d11010e0705e",
+  "mapel": "Informatika",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Karier bidang teknologi"
+ },
+ {
+  "gid": "7fde707a-791b-4b23-9bda-c382959b2d24",
+  "mapel": "Informatika",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Pengembangan aplikasi"
+ },
+ {
+  "gid": "bcf80608-327f-4261-bab0-1fd480048955",
+  "mapel": "Informatika",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Portofolio proyek"
+ },
+ {
+  "gid": "01a4d824-109e-41db-bf55-619bebd04dbc",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "AC-04 · Pola bukan bilangan (gambar, warna, suara)"
+ },
+ {
+  "gid": "685be3bb-6333-4ea9-9783-5f2c7eea830b",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "AC-11 · Isi nilai belum diketahui (pre-aljabar)"
+ },
+ {
+  "gid": "f5af5229-d0e7-4dac-9fd3-299f4bfde123",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "AC-12 · Pola gambar/bilangan sederhana (+/− sampai 100)"
+ },
+ {
+  "gid": "708c4cca-af48-48fa-a64d-c2124109b1d4",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "AC-24 · Persamaan sederhana operasi hitung (representasi visual/simbol)"
+ },
+ {
+  "gid": "14866bd6-e3ef-4faf-9e65-30e4083a24a3",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "D-07 · Aljabar: bentuk aljabar & sifat operasi"
+ },
+ {
+  "gid": "3f723780-a331-45e2-b11f-1f862516c7f3",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "D-09 · Aljabar: PLSV & pertidaksamaan linear satu variabel"
+ },
+ {
+  "gid": "bbd14611-635c-4ddc-947e-776ee9fb89cc",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "D-13 · Aljabar: relasi, fungsi, koordinat kartesius"
+ },
+ {
+  "gid": "900a8602-b244-46ae-834e-6ed2e3961f33",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "D-14 · Aljabar: Sistem Persamaan Linear Dua Variabel (SPLDV)"
+ },
+ {
+  "gid": "da203c93-d168-45e5-9389-88e76d517c61",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "D-15 · Aljabar: barisan dan deret"
+ },
+ {
+  "gid": "5d26da81-226b-4753-b9a8-75333b5da318",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "EF-02 · Fungsi invers, komposisi fungsi"
+ },
+ {
+  "gid": "456c8385-f7f0-49c1-9559-bb6568f7dafa",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "EF-03 · Transformasi fungsi (linear, kuadrat, eksponensial)"
+ },
+ {
+  "gid": "f7567d29-0ad8-438d-8456-940811b5ae67",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "EF-07 · Sistem pertidaksamaan/persamaan linear multivariabel (maks 3 variabel)"
+ },
+ {
+  "gid": "4e5cc1e6-4496-4855-98c6-268bc852c441",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "EF-08 · Barisan-deret aritmatika (lanjutan)"
+ },
+ {
+  "gid": "a26b2dc1-076a-4a65-b273-d69265836ffa",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "EF-09 · Barisan-deret geometri"
+ },
+ {
+  "gid": "4ec1df68-b53e-45eb-b7a2-3a9c79a87c3e",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "EF-17 · Trigonometri lanjut, limit, dasar kalkulus, vektor/matriks"
+ },
+ {
+  "gid": "798bd029-5242-4d80-b178-f93287114694",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Atas: Desimal",
+  "topik": "Penjumlahan & Pengurangan Bilangan Desimal"
+ },
+ {
+  "gid": "dc663751-1480-49c5-94f1-e89234076967",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Atas: Desimal",
+  "topik": "Perkalian & Pembagian Bilangan Desimal"
+ },
+ {
+  "gid": "7d594e67-62af-4913-8a04-2fd43ac5ed2b",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Atas: Konversi",
+  "topik": "Fraksi, Desimal, & Persentase"
+ },
+ {
+  "gid": "39df1cd5-a403-4dd5-a06d-44b336ed1144",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Atas: Rasio",
+  "topik": "Perhitungan Proporsi Numerik"
+ },
+ {
+  "gid": "e2ef2b08-81bc-4c06-b005-eb448f0b3905",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "AC-03 · Operasi tambah-kurang bilangan cacah sampai 20"
+ },
+ {
+  "gid": "a0168809-396d-4906-b4fa-da6fdeaaace1",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "AC-05 · Pecahan setengah & seperempat (konkret)"
+ },
+ {
+  "gid": "5fc4aae9-685e-47c8-a2d2-095b72974ad6",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "AC-08 · Bilangan cacah sampai 10.000"
+ },
+ {
+  "gid": "cdf4a17c-5c3a-4b7e-9814-0b24e3c2c2e3",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "AC-09 · Operasi tambah-kurang bilangan cacah sampai 1.000"
+ },
+ {
+  "gid": "2f40aed7-93b4-452e-8230-db7e12af977d",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "AC-10 · Operasi kali-bagi bilangan cacah"
+ },
+ {
+  "gid": "529570ec-b465-4904-8b16-46d4f2e9fb6a",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "AC-17 · Kelipatan dan faktor"
+ },
+ {
+  "gid": "a0e5b710-8818-45c3-b512-37a053ae60cd",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "AC-18 · Bandingkan & urutkan pecahan; pecahan senilai"
+ },
+ {
+  "gid": "79e16d7f-823e-4b51-8dd0-70f66a8f2275",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "AC-19 · Representasi pecahan dari bagian objek utuh (presisi tinggi)"
+ },
+ {
+  "gid": "f7c001d2-5eea-4ee9-bfc9-e12903686802",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "AC-20 · Mengurutkan bilangan bentuk berbeda (cacah, pecahan, desimal, persentase)"
+ },
+ {
+  "gid": "b8077ab0-2c41-4d4b-bdb5-1be4d391de61",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "AC-21 · Faktor & bilangan prima; KPK dan FPB"
+ },
+ {
+  "gid": "661fe25c-05c1-419c-b21f-47cc893bdc70",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "AC-22 · Operasi +,−,×,÷ bilangan cacah (maks 4 angka) & estimasi"
+ },
+ {
+  "gid": "4954bf02-a3e1-4db6-a329-a347248e7215",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "AC-23 · Operasi hitung campuran (pecahan + bilangan asli)"
+ },
+ {
+  "gid": "7d1c0455-7217-4086-84ba-4b967bb85b9a",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "AC-25 · Pangkat dua/tiga, akar pangkat dua/tiga"
+ },
+ {
+  "gid": "91807c57-c856-4ae2-adbb-2ed8fec46b6c",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "D-01 · Bilangan Bulat: operasi & sifat dasar"
+ },
+ {
+  "gid": "1a8200f5-d8f4-4ea2-8c3f-7155fb7075aa",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "D-02 · Bilangan Rasional: pecahan, desimal, persen, urutan bilangan"
+ },
+ {
+  "gid": "3ff5f7b5-8ad4-45b6-85d1-331e3f170324",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "D-03 · Rasio, proporsi, perbandingan senilai/berbalik nilai"
+ },
+ {
+  "gid": "d9b40f9c-0db1-4b23-97d6-aca0f011237b",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "D-08 · Bilangan: bilangan berpangkat, bentuk akar, notasi ilmiah"
+ },
+ {
+  "gid": "a3e901cd-1360-45c6-911f-34b550e5c263",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "EF-01 · Bunga majemuk & anuitas (model pinjaman/investasi)"
+ },
+ {
+  "gid": "1dc5fec3-57b6-4e24-b096-69173ef91f84",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "EF-05 · Gabungan/irisan himpunan bilangan; klasifikasi sifat bilangan lanjut"
+ },
+ {
+  "gid": "3b0e3b13-e7c3-4271-8bd1-c34a86351f0f",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "EF-06 · Sifat operasi bilangan real pada bentuk kompleks"
+ },
+ {
+  "gid": "e882f6cd-e796-4323-a8ed-397a2c773021",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Dasar: Pengurangan",
+  "topik": "Pengurangan Dasar & Kompleks (1-2 Angka)"
+ },
+ {
+  "gid": "d3b827a6-cd1c-4c26-81a2-759f6157c0c2",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Dasar: Penjumlahan",
+  "topik": "Penjumlahan Dasar & Kompleks (1-2 Angka)"
+ },
+ {
+  "gid": "56d15cb1-41fa-4e1c-a1cd-f28ae6d443b9",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Data dan Peluang",
+  "topik": "AC-07 · Urutkan, sortir, kelompokkan, sajikan data (piktogram)"
+ },
+ {
+  "gid": "b6134425-266e-48c6-99e9-1282f707d855",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Data dan Peluang",
+  "topik": "AC-16 · Interpretasi & identifikasi kesalahan diagram batang"
+ },
+ {
+  "gid": "b90253b2-36b8-41da-a5dc-dd4cd4c32b6d",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Data dan Peluang",
+  "topik": "AC-31 · Menyajikan, menganalisis, menginterpretasi data untuk masalah"
+ },
+ {
+  "gid": "e65f93a8-9ef7-4dd5-b09a-28c63d364ea0",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Data dan Peluang",
+  "topik": "D-04 · Data: perumusan pertanyaan, penyajian & interpretasi dasar"
+ },
+ {
+  "gid": "03e17f16-5ba7-4a3b-a1ac-3c6c448516fe",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Data dan Peluang",
+  "topik": "D-05 · Data: mean, median, modus, jangkauan"
+ },
+ {
+  "gid": "61651b92-3084-4178-b647-05480436496f",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Data dan Peluang",
+  "topik": "D-18 · Data: perbandingan pemusatan/penyebaran antar kelompok"
+ },
+ {
+  "gid": "4a8633e3-ea17-4e81-9a24-5c257654eaf1",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Data dan Peluang",
+  "topik": "D-19 · Data: peluang & frekuensi relatif kejadian tunggal"
+ },
+ {
+  "gid": "0ae337b9-0715-4b42-b8e0-842eac60bc91",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Data dan Peluang",
+  "topik": "EF-13 · Interpretasi diagram garis; pencacahan (aturan penjumlahan/perkalian)"
+ },
+ {
+  "gid": "b1e95522-5726-4b30-add3-3621cc1f51b3",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Data dan Peluang",
+  "topik": "EF-14 · Ukuran pemusatan/sebaran untuk melengkapi data"
+ },
+ {
+  "gid": "38211482-5995-45ae-8288-eea9c59694b9",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Data dan Peluang",
+  "topik": "EF-15 · Peluang kejadian tunggal (kontekstual kompleks, lanjut)"
+ },
+ {
+  "gid": "07d440d7-e24a-472f-a4b0-1bcacad9890e",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Data dan Peluang",
+  "topik": "EF-16 · Peluang kejadian majemuk"
+ },
+ {
+  "gid": "0053f4e2-27b2-4b1d-9fbe-c7cd5797efdc",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "AC-02 · Bangun datar/ruang dasar; posisi benda"
+ },
+ {
+  "gid": "585b3d08-876a-4b82-8c43-328980552b98",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "AC-06 · Bandingkan panjang/berat/durasi (satuan tidak baku)"
+ },
+ {
+  "gid": "e169b517-b67d-42eb-b8a3-bffe1c6b179e",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "AC-13 · Ciri-ciri bangun datar/ruang"
+ },
+ {
+  "gid": "8e02d2d0-bf96-4fb8-9680-ff66f8b21b4e",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "AC-14 · Konstruksi bangun ruang & visualisasi spasial"
+ },
+ {
+  "gid": "b05d6e5b-cbcc-4a04-b2a5-44953ceddf26",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "AC-15 · Satuan baku panjang/volume/berat"
+ },
+ {
+  "gid": "fb51f67d-99be-4f28-a51c-2107975794fb",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "AC-26 · Keliling & luas bangun datar segi banyak (gabungan segitiga)"
+ },
+ {
+  "gid": "807fab8b-e52e-4068-8777-0d66f8c09bb2",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "AC-27 · Menentukan panjang dari luas (kebalikan, satuan tepat)"
+ },
+ {
+  "gid": "13aec7a6-289c-441a-8722-ef1d3a9864af",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "AC-28 · Luas permukaan & volume kubus/balok dan gabungannya"
+ },
+ {
+  "gid": "fbb6bf6e-caed-4b00-8e34-218297bd2e88",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "AC-29 · Besar sudut dari masalah kontekstual"
+ },
+ {
+  "gid": "5f0a3c98-540a-4b31-accc-bd1666c183a3",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "AC-30 · Durasi aktivitas dari keterangan waktu (jam)"
+ },
+ {
+  "gid": "217cb881-991e-4ae7-9942-84029b4b05cd",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "D-06 · Geometri: hubungan antar-sudut"
+ },
+ {
+  "gid": "5990cc7d-249b-4406-836e-eb7ae0cc5844",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "D-10 · Geometri: kekongruenan & kesebangunan"
+ },
+ {
+  "gid": "ee91f831-21fd-4a6b-a0ce-e6cd6c4641f5",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "D-11 · Geometri: jaring-jaring bangun ruang"
+ },
+ {
+  "gid": "d762da60-0122-47de-af3c-fe78f07f3338",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "D-12 · Geometri: Teorema Pythagoras"
+ },
+ {
+  "gid": "3f6c0bb5-e383-40e6-9237-02f2abd30b4e",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "D-16 · Geometri: transformasi tunggal"
+ },
+ {
+  "gid": "0ef05e08-cc2b-4d2d-9a2f-97df794101b4",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "D-17 · Geometri: luas/keliling kompleks, volume gabungan, luas juring"
+ },
+ {
+  "gid": "6adf49d1-c5b8-48f4-b892-6b7697c41969",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "EF-04 · Teorema lingkaran; trigonometri segitiga siku-siku"
+ },
+ {
+  "gid": "8ae8dc15-a6a4-44af-80ac-8f1f8f815ed5",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "EF-10 · Hubungan antar garis/bidang & kesebangunan (bangun ruang, lanjut)"
+ },
+ {
+  "gid": "b74182b0-850e-46a1-b7dc-217104ef4979",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "EF-11 · Transformasi geometri komposisi (gabungan ≥2 transformasi)"
+ },
+ {
+  "gid": "af4639c1-35f5-4eb7-9732-9c9d5218ca2d",
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "EF-12 · Jarak dua titik & volume/luas permukaan bangun ruang gabungan (sisi lengkung)"
+ },
+ {
+  "gid": "ffdaf94b-0352-406a-99e9-a659b37fb638",
+  "mapel": "Matematika",
+  "kelas": "Kelas 1",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "Pengenalan Pola Bilangan"
+ },
+ {
+  "gid": "b0ddd66a-526c-41b9-8a21-7d6c9ddada42",
+  "mapel": "Matematika",
+  "kelas": "Kelas 1",
+  "sem": 1,
+  "tema": "Analisis Data",
+  "topik": "Pengenalan konsep, Pengumpulan dan Penyajian Data"
+ },
+ {
+  "gid": "7303a54b-d66a-4607-84ea-ddcf56981322",
+  "mapel": "Matematika",
+  "kelas": "Kelas 1",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "Bilangan cacah sampai 100 (mengenal bilangan secara konkret dan simbol)"
+ },
+ {
+  "gid": "42dc9a87-f3d0-48f1-8568-f46e116c5f98",
+  "mapel": "Matematika",
+  "kelas": "Kelas 1",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "Nilai tempat (satuan, puluhan, dan ratusan)"
+ },
+ {
+  "gid": "36550f97-3a10-425c-8215-de0651d7f0a8",
+  "mapel": "Matematika",
+  "kelas": "Kelas 1",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "Operasi hitung bilangan (Penjumlahan dan Pengurangan)"
+ },
+ {
+  "gid": "bd49c3e9-57b5-4b80-8311-479f3fcbe8a8",
+  "mapel": "Matematika",
+  "kelas": "Kelas 1",
+  "sem": 1,
+  "tema": "Geometri",
+  "topik": "Mengenal bangun 2 dimensi (segiempat, segibanyak, dan lingkaran)"
+ },
+ {
+  "gid": "6bb26d88-1b64-44df-8ceb-18ace62b25c3",
+  "mapel": "Matematika",
+  "kelas": "Kelas 1",
+  "sem": 1,
+  "tema": "Pengukuran",
+  "topik": "Mengenal konsep pengukuran panjang, berat dan waktu"
+ },
+ {
+  "gid": "6d81758c-df94-4676-bd75-5481202a7c40",
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "Pengenalan Pola Bilangan"
+ },
+ {
+  "gid": "9b4e629d-5a14-4369-9a63-4af252e2685a",
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Analisis Data",
+  "topik": "Pengumpulan dan Penyajian Data"
+ },
+ {
+  "gid": "d9a0fdb5-12f4-441e-9aca-917f49c83e10",
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Geometri",
+  "topik": "Mengenal bangun 2 dan 3 dimensi (sifat dan klasifikasi)"
+ },
+ {
+  "gid": "3feaf911-9432-4c60-a57d-3b6d3f301832",
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Pengukuran",
+  "topik": "Pengukuran Berat"
+ },
+ {
+  "gid": "a0f67c6a-ee7f-4864-9b3e-a7174f9f745d",
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Penjumlahan dan Pengurangan Bilangan",
+  "topik": "Pengurangan Bilangan"
+ },
+ {
+  "gid": "af9ba0e6-7f58-4e31-ad98-fae330ea6fa4",
+  "mapel": "Matematika",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Analisi Data dan Peluang",
+  "topik": "Peluang (percobaan sederhana)"
+ },
+ {
+  "gid": "cf3e8883-6dcd-466f-ad97-0836fdb5fb46",
+  "mapel": "Matematika",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Analisi Data dan Peluang",
+  "topik": "Pengumpulan dan Penyajian Data"
+ },
+ {
+  "gid": "84e86a22-a238-4b8c-a54b-9ab4a7d1a314",
+  "mapel": "Matematika",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "Pecahan (mengenal, membandingkan, dan operasi dasar)"
+ },
+ {
+  "gid": "203632eb-33ee-42c1-bcc6-cf099862c78f",
+  "mapel": "Matematika",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "Penjumlahan dan pengurangan hingga 1.000"
+ },
+ {
+  "gid": "ee17577d-e59e-482a-84b4-93aaa3cde3de",
+  "mapel": "Matematika",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "Perkalian dan pembagian (konsep, sifat, dan strategi)"
+ },
+ {
+  "gid": "1a8d02bf-6029-4239-a936-6d79a8f381af",
+  "mapel": "Matematika",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "Pola aritmetika dan struktur bilangan"
+ },
+ {
+  "gid": "706964a1-20be-4387-b2a6-384a90b92e1d",
+  "mapel": "Matematika",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Geometri",
+  "topik": "Bangun datar dan pengubinan"
+ },
+ {
+  "gid": "1c860e96-cacc-4dde-bfc4-3dbb5b904b1c",
+  "mapel": "Matematika",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Geometri",
+  "topik": "Sudut (pengertian, rotasi, dan jenis)"
+ },
+ {
+  "gid": "ca077dd2-090c-417a-aa0f-8e2ec86f010b",
+  "mapel": "Matematika",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Pengukuran",
+  "topik": "Pengukuran panjang dan luas"
+ },
+ {
+  "gid": "b8d9fda0-9884-4bef-9120-8299c96b8154",
+  "mapel": "Matematika",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Pengukuran",
+  "topik": "Volume dan isi bangun"
+ },
+ {
+  "gid": "61a3ba0f-d248-4946-9068-5bfd00825953",
+  "mapel": "Matematika",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "Perkalian dan pembagian (termasuk bilangan prima dan faktor)"
+ },
+ {
+  "gid": "8e924683-c5b6-4c3b-9f10-dfb4c68b5aa3",
+  "mapel": "Matematika",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "Pola bilangan (angka dan bentuk)"
+ },
+ {
+  "gid": "6f4d69f6-4841-4cb0-9d03-21c5d7ee1cc2",
+  "mapel": "Matematika",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Pengukuran",
+  "topik": "Volume dan isi bangun"
+ },
+ {
+  "gid": "9fdfa898-f286-45a5-b222-a594d9ad56a5",
+  "mapel": "Matematika",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "Hubungan antar operasi hitung"
+ },
+ {
+  "gid": "3038896e-e4f1-4f1f-81b7-fa07d8d3f148",
+  "mapel": "Matematika",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Analisis Data dan Peluang",
+  "topik": "Pengumpulan, Pengurutan dan Penyajian Data"
+ },
+ {
+  "gid": "07d106c5-a8c5-4452-808b-9b23bc725a80",
+  "mapel": "Matematika",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "Intuisi Bilangan & Nilai Tempat sampai 1.000.000"
+ },
+ {
+  "gid": "14b55345-f6a1-4ed6-a426-b7d29cfbe6bc",
+  "mapel": "Matematika",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "Kelipatan Persekutuan Terkecil (KPK) & Faktor Persekutuan Terbesar (FPB)"
+ },
+ {
+  "gid": "5a1ee5fa-6321-49ab-8348-d508faa4ba15",
+  "mapel": "Matematika",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "Operasi Hitung sampai 100.000 & Masalah Finansial (Uang)"
+ },
+ {
+  "gid": "9ddb3460-ee4b-40e2-ae92-2428758c6021",
+  "mapel": "Matematika",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "Perkalian dan pembagian (2 digit × 2 digit)"
+ },
+ {
+  "gid": "d35b769b-cca7-43cb-8927-ed82d2932aad",
+  "mapel": "Matematika",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Geometri",
+  "topik": "Bangun ruang (mengenal dan membuat)"
+ },
+ {
+  "gid": "f016ae33-7bfa-478c-a753-b8d325c44f39",
+  "mapel": "Matematika",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Geometri",
+  "topik": "Denah dan sistem koordinat"
+ },
+ {
+  "gid": "eea9283c-d212-419f-9a95-0e78115c03bb",
+  "mapel": "Matematika",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Pengukuran",
+  "topik": "Keliling & Luas Bangun Gabungan"
+ },
+ {
+  "gid": "6690b3ba-d74c-4793-8c65-09fb2232fbfb",
+  "mapel": "Matematika",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Pengukuran",
+  "topik": "Keliling dan luas bangun datar"
+ },
+ {
+  "gid": "1688b543-ff27-442b-ac08-5f07d34f60d3",
+  "mapel": "Matematika",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Pengukuran",
+  "topik": "Pengukuran Besar Sudut"
+ },
+ {
+  "gid": "e61bba70-195b-4e60-afce-3320878a9f53",
+  "mapel": "Matematika",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Pengukuran",
+  "topik": "Pengukuran Durasi Waktu"
+ },
+ {
+  "gid": "12f4e361-69ac-43b4-b996-041e04ea0a0b",
+  "mapel": "Matematika",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Pengukuran",
+  "topik": "Satuan dan durasi waktu"
+ },
+ {
+  "gid": "34336f2b-e6e4-4bab-ab2f-d2eae4488b1c",
+  "mapel": "Matematika",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Pengukuran",
+  "topik": "Sudut (konsep dan jenis-jenis)"
+ },
+ {
+  "gid": "444c2d30-c978-4384-8bd8-de083ef3d22f",
+  "mapel": "Matematika",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "Rasio, proporsi, dan perbandingan"
+ },
+ {
+  "gid": "3a293654-041c-4dcf-901e-eb432f7d8a8b",
+  "mapel": "Matematika",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Analisis Data dan Peluang",
+  "topik": "Peluang kejadian"
+ },
+ {
+  "gid": "b3b0d94e-0d3e-44db-8cae-28dd0f451763",
+  "mapel": "Matematika",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "Bilangan cacah besar (hingga ratusan ribu)"
+ },
+ {
+  "gid": "8245db80-669b-4aa8-b730-81438eb6f429",
+  "mapel": "Matematika",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Data dan Ketidakpastian",
+  "topik": "Penyajian dan Penggunaan Data"
+ },
+ {
+  "gid": "c7c411dc-bfa0-44b9-aab8-9a6917f72fc0",
+  "mapel": "Matematika",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Geometri",
+  "topik": "Bangun datar dan bangun ruang (perbandingan sifat)"
+ },
+ {
+  "gid": "ecbfa11c-fe04-4657-bbf3-a9de7bf4c1cb",
+  "mapel": "Matematika",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Geometri",
+  "topik": "Denah dan sistem koordinat"
+ },
+ {
+  "gid": "0d8ae8fe-899d-43e0-9917-da5652a5f4e9",
+  "mapel": "Matematika",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "Pengukuran"
+ },
+ {
+  "gid": "1212c6f5-c4a1-4fcc-b561-d29f99d01c4b",
+  "mapel": "Matematika",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Pengukuran",
+  "topik": "Keliling dan luas bangun datar"
+ },
+ {
+  "gid": "2eea2dfc-171c-49d5-a51f-39d30f16dbdf",
+  "mapel": "Matematika",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Pengukuran",
+  "topik": "Waktu dan sudut"
+ },
+ {
+  "gid": "13b54c6f-7a6a-4c6a-8b57-26dce43d898d",
+  "mapel": "Matematika",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Rasio",
+  "topik": "Pengertian Perbandingan"
+ },
+ {
+  "gid": "e0930119-ecd6-497b-af77-beb793fc954e",
+  "mapel": "Matematika",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Bilangan Berpangkat",
+  "topik": "Bilangan Berpangkat Bilangan Bulat"
+ },
+ {
+  "gid": "b1e3f3f5-4aad-4548-bdb5-1f3355a6ce93",
+  "mapel": "Matematika",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Persamaan dan Pertidaksamaan Linear Satu Variabel",
+  "topik": "Menyelesaikan Masalah Terkait Pertidaksamaan Linear Satu Variabel"
+ },
+ {
+  "gid": "7e393a2f-06d0-4ac6-9222-70b4e02670e7",
+  "mapel": "Matematika",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Relasi dan Fungsi",
+  "topik": "Relasi dan Fungsi"
+ },
+ {
+  "gid": "7955b1ba-d941-4888-88ef-780f3c6ee7ee",
+  "mapel": "Matematika",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Teorema Pythagoras",
+  "topik": "Segitiga Istimewa"
+ },
+ {
+  "gid": "ef656371-f3c2-4088-a965-e5d22f136c70",
+  "mapel": "Matematika",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Teorema Pythagoras",
+  "topik": "Tripel Pythagoras"
+ },
+ {
+  "gid": "350022dd-070f-4ded-80df-9bece007738e",
+  "mapel": "Matematika",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "Barisan dan Deret"
+ },
+ {
+  "gid": "fe1f1aaa-f630-4f36-bd10-40e9434bddfe",
+  "mapel": "Matematika",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Data dan Peluang",
+  "topik": "Data"
+ },
+ {
+  "gid": "8f6b31f7-5cd1-4e2f-a8cc-5c579f60c106",
+  "mapel": "Matematika",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Data dan Peluang",
+  "topik": "Peluang"
+ },
+ {
+  "gid": "6999f08b-96b4-4bb5-92f4-67ba814acfe5",
+  "mapel": "Matematika",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "Objek Geometri"
+ },
+ {
+  "gid": "1949505d-4a79-4a00-81e6-0d2713d02840",
+  "mapel": "Matematika",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "Pengukuran"
+ },
+ {
+  "gid": "0e093da8-48e5-480f-89f5-4372fc5328bc",
+  "mapel": "Matematika",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "Transformasi Geometri"
+ },
+ {
+  "gid": "df9704cc-d3d6-459e-891f-e8b4927b8903",
+  "mapel": "Matematika",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Eksponen dan Logaritma",
+  "topik": "Fungsi Eksponen"
+ },
+ {
+  "gid": "6d391527-0424-450f-b25f-fc23521dc583",
+  "mapel": "Matematika",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Sistem Persamaan Linear",
+  "topik": "Pemecahan Masalah SPLTV"
+ },
+ {
+  "gid": "a08f510a-782a-473e-9c0a-03cb6e0f88cb",
+  "mapel": "Matematika",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Barisan dan Deret",
+  "topik": "Barisan dan Deret Aritmetika"
+ },
+ {
+  "gid": "3203d294-193b-4770-8ffb-0f8958ae3190",
+  "mapel": "Matematika",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Barisan dan Deret",
+  "topik": "Barisan dan Deret Geometri"
+ },
+ {
+  "gid": "0a05d9a0-b9a9-4a7c-a781-af6fa2df3ea2",
+  "mapel": "Matematika",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Barisan dan Deret",
+  "topik": "Konsep Dasar Barisan dan Deret"
+ },
+ {
+  "gid": "2ead32c8-13c3-4d06-bd55-0bf7fbdd89f0",
+  "mapel": "Matematika",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Barisan dan Deret",
+  "topik": "Masalah yang Melibatkan Barisan dan Deret"
+ },
+ {
+  "gid": "5539fe99-ae66-4d28-924f-d6981f6f17d7",
+  "mapel": "Matematika",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fungsi Invers dan Komposisi",
+  "topik": "Fungsi Invers"
+ },
+ {
+  "gid": "0d936d55-1f6a-43c2-9272-54acb1369e44",
+  "mapel": "Matematika",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Matematika Keuangan",
+  "topik": "Konsep Dasar Anuitas"
+ },
+ {
+  "gid": "9f7ef9a8-9ca1-4b99-b686-38c853bc955c",
+  "mapel": "Matematika",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "Barisan dan Deret"
+ },
+ {
+  "gid": "78b41cf0-c1e2-4ab4-badf-0f90b3d44ac6",
+  "mapel": "Matematika",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "Fungsi"
+ },
+ {
+  "gid": "d2f0721a-2e5a-4d7e-b321-a740e6602600",
+  "mapel": "Matematika",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Aljabar",
+  "topik": "Persamaan dan Pertidaksamaan Linear"
+ },
+ {
+  "gid": "ee423865-a0a5-468a-984e-c527841e0eb7",
+  "mapel": "Matematika",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Bilangan",
+  "topik": "Bilangan Real"
+ },
+ {
+  "gid": "40cbf58d-7000-4cea-971e-07c62f5397a2",
+  "mapel": "Matematika",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Data dan Peluang",
+  "topik": "Data"
+ },
+ {
+  "gid": "5a0947e8-62a7-44d5-b4cc-f8fd7bc84d5d",
+  "mapel": "Matematika",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "Objek Geometri"
+ },
+ {
+  "gid": "faaf0e21-3d46-4eb1-9730-c19d5b7745db",
+  "mapel": "Matematika",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "Pengukuran"
+ },
+ {
+  "gid": "32b69d9d-6051-434e-821d-0866dce92b6d",
+  "mapel": "Matematika",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Geometri dan Pengukuran",
+  "topik": "Transformasi Geometri"
+ },
+ {
+  "gid": "0829f39b-c53e-407b-93fb-ed398b19909e",
+  "mapel": "Math",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Chapter 1",
+  "topik": "Place Value & Larger Numbers"
+ },
+ {
+  "gid": "d97244f9-6eea-409c-a363-78fc220aa315",
+  "mapel": "Math",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Chapter 4",
+  "topik": "Converting & Intervals of Time"
+ },
+ {
+  "gid": "492d962f-41d7-463c-b87d-2190a22aabde",
+  "mapel": "Math",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Chapter 4",
+  "topik": "Telling Time & Timetables"
+ },
+ {
+  "gid": "e7e392d6-58ac-43d7-ab91-a8e28cc3bc7c",
+  "mapel": "Math",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Chapter 7",
+  "topik": "Area of 2D Shapes"
+ },
+ {
+  "gid": "2357eb18-0195-4bc2-84ee-0d849c2e57cd",
+  "mapel": "Math",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Chapter 7",
+  "topik": "Grids, Rules & Irregular Shapes"
+ },
+ {
+  "gid": "5ac09a89-2e40-4c6a-aa69-28b5b4675283",
+  "mapel": "Math",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Chapter 8",
+  "topik": "Addition & Subtraction Rules"
+ },
+ {
+  "gid": "a27b4081-38f6-40d0-80b9-9727a23ab656",
+  "mapel": "Math",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Chapter 8",
+  "topik": "Addition of 3-Digit Numbers"
+ },
+ {
+  "gid": "a6287160-20e2-4bff-98bd-e79ee3a8a302",
+  "mapel": "Math",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Chapter 8",
+  "topik": "Subtraction of 3-Digit Numbers"
+ },
+ {
+  "gid": "a9c512c4-6121-4087-bde4-497eaba54549",
+  "mapel": "Math",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Chapter 8",
+  "topik": "Unknown Numbers"
+ },
+ {
+  "gid": "84540dfe-2f1d-46a5-95e8-32b85d803eea",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 1",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Gerak lokomotor dasar"
+ },
+ {
+  "gid": "c805d9f2-9026-4730-84c8-5e8d89978eee",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 1",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Gerak non-lokomotor"
+ },
+ {
+  "gid": "9971bc56-da6c-4071-822b-d7be81c81c28",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 1",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Kebersihan diri"
+ },
+ {
+  "gid": "8d67804c-54f0-40b7-855c-3ac805d6103d",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 1",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Permainan sederhana"
+ },
+ {
+  "gid": "0e18f608-444a-45ff-9a05-cd6c98289a47",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 1",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "gid": "ae274fab-7a64-4bde-aaaf-24071e94b9ec",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 1",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Gerak manipulatif"
+ },
+ {
+  "gid": "5c3ba528-175f-484d-b7ca-1936f43677b7",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 1",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Makanan sehat"
+ },
+ {
+  "gid": "67c2b504-5694-42e1-a445-b3c8543fa82e",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 1",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Senam lantai dasar"
+ },
+ {
+  "gid": "b0164327-a3cc-4458-9865-cad355af120c",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Kebersihan lingkungan"
+ },
+ {
+  "gid": "b3fef957-1c11-4f7d-b6a3-026756cfc2d4",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Permainan bola kecil"
+ },
+ {
+  "gid": "297beb20-d6e5-4423-a720-f3f6f5549aee",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Senam irama"
+ },
+ {
+  "gid": "fc9628bc-8ddb-4098-a4a8-e8d8c0daaa53",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Variasi gerak dasar"
+ },
+ {
+  "gid": "2533236c-e72c-4336-aaa8-42dcdfd2c471",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 2",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Aktivitas air dasar"
+ },
+ {
+  "gid": "c4d31d86-512f-47f3-9a46-d8c754e1a658",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 2",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Hidup sehat"
+ },
+ {
+  "gid": "ff17e8c0-13ae-4551-8b33-739b356dc4b5",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 2",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Kebugaran jasmani sederhana"
+ },
+ {
+  "gid": "dc0b2e5a-1abd-423a-bc92-b9e42effc1b4",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 2",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Permainan tradisional"
+ },
+ {
+  "gid": "e5b6db68-353f-48a1-9695-d430fbf71223",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Gerak dasar atletik"
+ },
+ {
+  "gid": "0bc9fa78-7e11-4213-bfca-aecf6d4a41e2",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Kesehatan tubuh"
+ },
+ {
+  "gid": "50a733fd-1a24-412e-b80d-11f9024e3bfa",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Permainan bola besar sederhana"
+ },
+ {
+  "gid": "acfb8818-3cf9-47d5-b17c-46c3b4e1878e",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Senam ketangkasan"
+ },
+ {
+  "gid": "4800e3f5-8206-4b39-b9e5-86b51a5c067a",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 3",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Gerak berirama"
+ },
+ {
+  "gid": "e0d5cc7c-a42d-4782-b67c-b58a147e3d85",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 3",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Kebugaran"
+ },
+ {
+  "gid": "d6f8dfc6-3627-4d44-819c-52f475c28f6c",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 3",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Pencegahan penyakit"
+ },
+ {
+  "gid": "de44afcc-d769-41bc-b50f-5e56944d21cc",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 3",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Permainan tradisional"
+ },
+ {
+  "gid": "51a07b95-979b-4188-8097-35f6c72e4005",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Atletik: lari, lompat, lempar"
+ },
+ {
+  "gid": "b0addb4c-2b58-4df4-ba23-fa783676def9",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Bola besar: kombinasi"
+ },
+ {
+  "gid": "00dce230-f7df-4a93-a7d2-a1d969dd2abf",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Gizi seimbang"
+ },
+ {
+  "gid": "05cadd03-25d2-48df-93c8-280b01e51081",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Senam lantai"
+ },
+ {
+  "gid": "edada983-df1c-41b4-b821-6c166d11b8a3",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 4",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "gid": "41f4579a-eb39-47e3-ada3-a28321fa7644",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 4",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Kesehatan reproduksi dasar"
+ },
+ {
+  "gid": "d7c2fb0e-1ca1-4fde-bf4c-cc4248d28c04",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 4",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Pencak silat dasar"
+ },
+ {
+  "gid": "cdfb1d9d-e34f-478f-968c-1fa3a046f107",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 4",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Renang dasar"
+ },
+ {
+  "gid": "388735d1-1df7-4efe-8f60-ceb501b76ebe",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Atletik lanjutan"
+ },
+ {
+  "gid": "0ed6c639-1f97-453c-88c2-2db62f4258b1",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Kebugaran jasmani"
+ },
+ {
+  "gid": "2a4d8034-b721-4018-bc9b-54e6dfa07f7b",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Permainan bola besar"
+ },
+ {
+  "gid": "e2a838f0-f515-4d87-9f32-6d7223504ec1",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Senam ketangkasan"
+ },
+ {
+  "gid": "477ea24d-4cfe-4f25-a522-ddbbbbdadd09",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 5",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Aktivitas air"
+ },
+ {
+  "gid": "0f34adea-ad3d-4e30-91a8-8badc3dfb3b3",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 5",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Kesehatan dan penyakit"
+ },
+ {
+  "gid": "2243fece-453c-4469-b9ab-c4e3c686e152",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 5",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Pencak silat"
+ },
+ {
+  "gid": "7782639e-81a8-4d7b-a433-32bcca3afed1",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 5",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Pertolongan pertama"
+ },
+ {
+  "gid": "c6c14aef-8029-47df-b2ff-47a48547f119",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Atletik dan lomba"
+ },
+ {
+  "gid": "0f22bb49-27dc-4c15-958f-0cd4fb328500",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Pola hidup sehat"
+ },
+ {
+  "gid": "794b6d13-2579-41ba-88e0-abb552958be7",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Senam irama"
+ },
+ {
+  "gid": "31bf14a5-1b6e-4200-80ff-06854d2f0726",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Strategi permainan bola"
+ },
+ {
+  "gid": "709f793b-9e04-4542-afcf-56f250cbf5db",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 6",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Aktivitas luar kelas"
+ },
+ {
+  "gid": "36bf5095-09c4-44f8-8458-90b03156bac8",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 6",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Kebugaran jasmani terukur"
+ },
+ {
+  "gid": "2b913b99-501e-4929-8e2a-43dfd5eebaf7",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 6",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Narkoba dan bahaya"
+ },
+ {
+  "gid": "2fd8a699-8471-404d-bbde-517d8f2d5844",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 6",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Pencak silat"
+ },
+ {
+  "gid": "e1d0e27d-7dc4-4b39-aacd-5894c6c83de9",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Atletik"
+ },
+ {
+  "gid": "232842f8-6f7b-405f-89e4-ddeaaa3e51ac",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Kebugaran jasmani"
+ },
+ {
+  "gid": "c785e41b-bb41-41a3-97d5-f218982b6a37",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Permainan bola besar"
+ },
+ {
+  "gid": "ac22c25b-f45e-48ff-8638-85082c982ef4",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Senam lantai"
+ },
+ {
+  "gid": "47868dfb-f9c9-4f31-93c9-cb00666f1a30",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Aktivitas air"
+ },
+ {
+  "gid": "e2de0a51-0593-4838-8e8f-385078bd1332",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "gid": "7f808c9f-81b7-47bd-9271-161430b34487",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Bela diri"
+ },
+ {
+  "gid": "0412a670-df61-43d4-878c-c9fdbb1c0890",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Kesehatan reproduksi"
+ },
+ {
+  "gid": "d118f60c-c88f-4eb7-a71e-071fce912275",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Atletik lanjut"
+ },
+ {
+  "gid": "8c818869-29bc-4f3c-a9f5-73a2f4eeb410",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Bola besar lanjut"
+ },
+ {
+  "gid": "07377f66-2965-4ee8-a8e4-bfab730efc8b",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Kebugaran"
+ },
+ {
+  "gid": "264bc6c3-fd3a-427e-93e9-075a09a0cd0a",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Senam"
+ },
+ {
+  "gid": "0a2a2b01-7837-4691-862a-6867e6b44ab4",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Aktivitas alam bebas"
+ },
+ {
+  "gid": "66a7ab25-28ff-4f62-baec-f0b23dfdb740",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "gid": "166300ac-2c6e-48b8-a5ac-3135732fc800",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Bela diri"
+ },
+ {
+  "gid": "715aefd2-2cc8-465e-a5c1-88be46f9e8dc",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Gaya hidup sehat"
+ },
+ {
+  "gid": "3ce85e7f-dde2-42c4-8dcc-14c2f2225b25",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Atletik"
+ },
+ {
+  "gid": "ba5a2065-6281-4ded-9f56-a2fbff8ac1af",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Perencanaan kebugaran"
+ },
+ {
+  "gid": "406b4b9c-5c32-4b48-9314-6136a1de014a",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Permainan strategi"
+ },
+ {
+  "gid": "99af3f59-0580-44ef-ba61-1b8ef52c791d",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Senam"
+ },
+ {
+  "gid": "c72f6b45-2bf3-4b7f-9974-2f259181ced0",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Aktivitas air"
+ },
+ {
+  "gid": "f8eee836-ddb5-46a5-b4d2-9b2dce667d45",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Aktivitas alam"
+ },
+ {
+  "gid": "34eafb55-f9e1-46bc-981c-046b4d7c1793",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Bela diri lanjutan"
+ },
+ {
+  "gid": "11d6d29f-04eb-48b7-a5a2-2ea00b95b106",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Kesehatan dan keselamatan"
+ },
+ {
+  "gid": "89154283-9f4e-47f0-a5de-f8e12468d3cd",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Atletik"
+ },
+ {
+  "gid": "b71c3684-c439-438a-bc52-56709411b7ec",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Kebugaran jasmani"
+ },
+ {
+  "gid": "4f3abed0-9dd3-4667-b4db-9e4a9a25eae8",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Permainan bola besar"
+ },
+ {
+  "gid": "09bb3f33-12c7-4400-9397-bb0446f482a4",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Senam"
+ },
+ {
+  "gid": "3623484d-b35d-4e3b-83b4-85427ccae600",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Aktivitas air"
+ },
+ {
+  "gid": "f53a2fdb-280e-4b98-a651-633835c9461b",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Aktivitas ritmik"
+ },
+ {
+  "gid": "59ca2315-6336-4b52-98e7-b63f4e302789",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Bela diri"
+ },
+ {
+  "gid": "0380ca37-2458-4fb8-83d6-4db89e95d83a",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Kesehatan dan gaya hidup"
+ },
+ {
+  "gid": "690c07a7-9b23-40d8-aca8-d7296aa576ed",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Atletik"
+ },
+ {
+  "gid": "cfe3d460-1399-4200-bde9-9e8b107b389b",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Program kebugaran"
+ },
+ {
+  "gid": "eb088683-edf7-4c5a-825a-948a13ca14fb",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Senam"
+ },
+ {
+  "gid": "4ee3c822-6350-4cd7-ada3-f160aca0384d",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Strategi permainan"
+ },
+ {
+  "gid": "ef6de67a-49f6-41f2-8d40-c6c97bf52c70",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Aktivitas alam"
+ },
+ {
+  "gid": "fb19468e-0083-404c-81df-f2b520c9ba45",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Aktivitas ritmik lanjut"
+ },
+ {
+  "gid": "49292ef6-ba7e-4bcc-bd5f-86715474ccd6",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Bela diri"
+ },
+ {
+  "gid": "ff668cca-f26f-4d8e-8c44-c9b43a19fde3",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Pertolongan pertama"
+ },
+ {
+  "gid": "656669da-8836-424e-8479-29d88d82e5a2",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Kebugaran pribadi"
+ },
+ {
+  "gid": "38a78e3c-bfdd-4b19-ad26-c4c55baf9df5",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Kesehatan mental"
+ },
+ {
+  "gid": "365d58a2-976e-42c9-9420-ac2abaa93205",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Permainan dan pertandingan"
+ },
+ {
+  "gid": "6790b907-4807-49ee-92d2-4ea27a09a848",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Senam"
+ },
+ {
+  "gid": "0ed7dc14-5a9f-452f-94ff-a9a297aa41d1",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Aktivitas luar ruang"
+ },
+ {
+  "gid": "5d50ffc9-144b-4975-929b-f8dafcf66e6d",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Gaya hidup aktif"
+ },
+ {
+  "gid": "71b0dc52-b85d-43af-831f-a18e7f30f9cc",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Karier olahraga"
+ },
+ {
+  "gid": "aebf05c4-b054-489f-ba51-8db86bbf2991",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Olahraga rekreasi"
+ },
+ {
+  "gid": "3ec03681-498d-488f-a8e7-399f881d823e",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 1",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Aturan di rumah dan sekolah"
+ },
+ {
+  "gid": "eb934704-9d8a-4e5d-b486-70bcc5eaac67",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 1",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Hidup rukun"
+ },
+ {
+  "gid": "1022a8f5-26c6-4267-8642-7aaef6c08b92",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 1",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Mengenal diri dan keluarga"
+ },
+ {
+  "gid": "24509bf1-89d3-4fa9-9760-0f6ac44706bc",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 1",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Simbol Pancasila (sila 1-2)"
+ },
+ {
+  "gid": "23e26aaa-023f-46f6-ba67-1aba574094f6",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 1",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Gotong royong"
+ },
+ {
+  "gid": "65166a68-c074-4f65-822c-2284727fea28",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 1",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Hak dan kewajiban di sekolah"
+ },
+ {
+  "gid": "46edd2eb-afee-4f4d-a0bb-7aa66942521b",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 1",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Keberagaman teman"
+ },
+ {
+  "gid": "f17a6707-e390-400a-9013-f9c39d199280",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 1",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Simbol Pancasila (sila 3-5)"
+ },
+ {
+  "gid": "a18d68cb-e145-41ab-93ac-42ce8402e28b",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Bhinneka Tunggal Ika"
+ },
+ {
+  "gid": "b38d80a4-6422-4db9-83cf-d44cd51679eb",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Musyawarah sederhana"
+ },
+ {
+  "gid": "92d82a5e-6975-43fd-a084-fc7e4f44690a",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Norma di rumah dan sekolah"
+ },
+ {
+  "gid": "fcb77716-80cf-437a-a934-78e42848240f",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Sila Pancasila dalam kehidupan sehari-hari"
+ },
+ {
+  "gid": "fd527709-ccbe-4045-8d70-b8de088ece80",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 2",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Hak dan kewajiban warga sekolah"
+ },
+ {
+  "gid": "42cf67a6-a881-4c62-bac0-eed7b7feacc5",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 2",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Menghargai perbedaan"
+ },
+ {
+  "gid": "afb47780-9873-45a9-af30-3820eb3c2e2d",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 2",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Persatuan di lingkungan"
+ },
+ {
+  "gid": "b3cd9532-7625-44b8-b632-9a8a6f3e8068",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 2",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Tertib di jalan"
+ },
+ {
+  "gid": "5cb59324-877c-420e-9a65-f2e75637cc2d",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Hak dan kewajiban anak"
+ },
+ {
+  "gid": "f293dee4-c092-44b9-ac91-35560db09161",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Keberagaman suku dan agama"
+ },
+ {
+  "gid": "836890e6-82d2-4dd5-88ea-171bc4bd01b6",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Norma dan aturan"
+ },
+ {
+  "gid": "f5bcbdcd-d1fd-49f9-9671-63c9df37b4ee",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Pancasila dasar negara"
+ },
+ {
+  "gid": "4255ec03-cbf1-41f5-ba72-5451ab648515",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 3",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Bhinneka Tunggal Ika di lingkungan"
+ },
+ {
+  "gid": "54fed39c-774f-49c8-9b11-242fd0e08b41",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 3",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Cinta tanah air"
+ },
+ {
+  "gid": "520b3abd-e703-4d9a-ab49-43402e9347a8",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 3",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Gotong royong di masyarakat"
+ },
+ {
+  "gid": "0a4059d2-baf3-486d-9b8e-480591eff3f6",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 3",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Peraturan daerah"
+ },
+ {
+  "gid": "1a13606f-9b3b-4eca-9f9e-777c6263448a",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Hak dan kewajiban warga"
+ },
+ {
+  "gid": "84d326ac-2f8b-46ab-8f51-330f96dfe880",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Identitas diri dan bangsa"
+ },
+ {
+  "gid": "a28c115b-0bcd-4c15-a585-ddc9d108307e",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Nilai Pancasila dalam kehidupan"
+ },
+ {
+  "gid": "20be012e-28b9-4447-97fe-610003aeda95",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Norma kesopanan dan hukum"
+ },
+ {
+  "gid": "d8dab188-12b4-456f-ad0f-42c3300ca48e",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 4",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Keberagaman budaya daerah"
+ },
+ {
+  "gid": "7d1911ca-6e42-48fa-9eae-ea300d42e499",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 4",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Lambang negara"
+ },
+ {
+  "gid": "e9ee9b70-aa24-4362-ae86-86e4c448085f",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 4",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Peran serta dalam kegiatan sosial"
+ },
+ {
+  "gid": "7277cf10-5abb-4ba1-9c1b-48483dfde44e",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 4",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Persatuan dalam keberagaman"
+ },
+ {
+  "gid": "2654e839-41d1-42aa-8a4c-04411300ca28",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Hak, kewajiban, dan tanggung jawab"
+ },
+ {
+  "gid": "7a30163b-fa9f-4c8e-9628-442823cda09d",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Nilai sila-sila Pancasila"
+ },
+ {
+  "gid": "b331c934-3f16-4303-8a06-04cf58d223e7",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Sejarah perumusan Pancasila"
+ },
+ {
+  "gid": "d4a11814-fd90-418a-93ac-b8d7050a50c5",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Tata tertib dan aturan"
+ },
+ {
+  "gid": "bb50cc82-472d-41a8-9f1c-e4b7fb8d88a9",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 5",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Bhinneka Tunggal Ika dan toleransi"
+ },
+ {
+  "gid": "3eeeeba8-ce97-487d-aef7-ea7fa892db26",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 5",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Musyawarah dan kesepakatan"
+ },
+ {
+  "gid": "8ab87e63-e52b-4b11-881d-2699561839e7",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 5",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Peran Indonesia di ASEAN"
+ },
+ {
+  "gid": "a45b2c3a-3fc4-4a42-9595-9044db847fc6",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 5",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Wilayah NKRI"
+ },
+ {
+  "gid": "0b5902fa-26ab-4248-a368-65edb4410dd9",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Hukum dan peraturan"
+ },
+ {
+  "gid": "e1fd9d75-2580-4f1b-b8ee-8662eea0b3e8",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Pancasila sebagai dasar dan ideologi"
+ },
+ {
+  "gid": "1dcb352a-3dca-46e0-8988-c9b9f6b85a90",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Sistem pemerintahan sederhana"
+ },
+ {
+  "gid": "35fae7e7-2e6f-4bbe-814b-aa4939e8f246",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "UUD NRI 1945 dasar"
+ },
+ {
+  "gid": "0e588362-b34b-481c-94aa-dc60199eae54",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 6",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Hak asasi dan kewajiban asasi"
+ },
+ {
+  "gid": "47678765-2726-41ff-afdb-dd145ebcdab0",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 6",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Kerja sama internasional"
+ },
+ {
+  "gid": "44022b67-41ef-4d16-a19f-cdd843cd96b5",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 6",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "NKRI dan ancaman persatuan"
+ },
+ {
+  "gid": "dffea5e1-69ef-427c-8a8d-5c785855d658",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 6",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Warga negara yang baik"
+ },
+ {
+  "gid": "cc93a649-a937-4875-bb94-a9785016667e",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Hak dan kewajiban warga negara"
+ },
+ {
+  "gid": "4b02d17e-8f7c-4895-a8d9-7b6adf27589d",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Norma dan hukum"
+ },
+ {
+  "gid": "816dbec2-7c8f-41af-8dc5-7fa74d8e5691",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Pancasila sebagai dasar negara"
+ },
+ {
+  "gid": "90e79f89-6888-4022-9a53-d34a0e424790",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Sejarah perumusan UUD NRI 1945"
+ },
+ {
+  "gid": "22155270-ed6c-424a-ad5c-40975a6083a4",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Bela negara"
+ },
+ {
+  "gid": "af139aab-806b-4e45-8feb-a83877d39aef",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Keberagaman dan kebinekaan"
+ },
+ {
+  "gid": "214b8fce-9c32-4d3d-9ab8-399d00b522b0",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Partisipasi dalam kehidupan bermasyarakat"
+ },
+ {
+  "gid": "2df93db2-f3f7-4625-93f8-c22cf0030d30",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Wilayah dan kedaulatan NKRI"
+ },
+ {
+  "gid": "45dadee7-eb90-43fc-a1db-07b218b84264",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Hak asasi manusia"
+ },
+ {
+  "gid": "01c1a0bd-fff2-4b8c-a6c3-03be79acc56d",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Pancasila dan kehidupan bernegara"
+ },
+ {
+  "gid": "bdf1be65-dca5-495b-9f97-6034334f48b0",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Peraturan perundang-undangan"
+ },
+ {
+  "gid": "124fdb2b-ff9d-4120-81da-37a134e3ce4f",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "UUD NRI 1945 dan lembaga negara"
+ },
+ {
+  "gid": "6e6471d1-c1ce-4bfb-8b06-e66d6bc0cc5e",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Demokrasi dan pemilu"
+ },
+ {
+  "gid": "10eaaa37-f182-4951-8981-873b392c2921",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Ketahanan nasional"
+ },
+ {
+  "gid": "2b963dcc-e779-45ba-aea4-c10a14771f5d",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Persatuan dalam keberagaman"
+ },
+ {
+  "gid": "25ee677f-7acb-49f7-8ee7-de7bf35d6a0a",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Sistem pemerintahan Indonesia"
+ },
+ {
+  "gid": "500edb46-97dd-4b5f-b064-41c5d17af42f",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Hak dan kewajiban dalam demokrasi"
+ },
+ {
+  "gid": "0ed10df7-7192-4d30-9136-a76d3e662177",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Hukum dan keadilan"
+ },
+ {
+  "gid": "bc4129c4-f582-44d3-bada-0313b6f36dcb",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Konstitusi dan perubahannya"
+ },
+ {
+  "gid": "a79b7232-5a12-4feb-9e87-718d12657d50",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Pancasila sebagai ideologi terbuka"
+ },
+ {
+  "gid": "6af04214-024a-4648-9d88-c0555174dcbc",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Indonesia di tatanan global"
+ },
+ {
+  "gid": "e94f8df0-27db-4885-afe1-4bc245a6f6c5",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Kewajiban membela negara"
+ },
+ {
+  "gid": "cc2bf6f7-2104-464b-8183-a1ccea18a684",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Tantangan globalisasi"
+ },
+ {
+  "gid": "d18e4152-14da-4e5e-bf8d-9cd330a2613e",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Hak asasi manusia"
+ },
+ {
+  "gid": "b170216e-41d1-4a71-9e1d-32ac78e94d18",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Pancasila dalam ideologi dunia"
+ },
+ {
+  "gid": "61cf4d8f-a139-425c-be3a-645ddfc8e89c",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Sistem hukum dan peradilan"
+ },
+ {
+  "gid": "18a2029f-2755-4162-a3db-b47c4f7fd15f",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "UUD NRI 1945 dan konstitusi"
+ },
+ {
+  "gid": "6ed3a7fd-c237-4b9c-830b-9404a5bb8e52",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Demokrasi dan pemilu"
+ },
+ {
+  "gid": "b1b1af1d-4197-4cf0-b04d-e0da42195f0b",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Keberagaman dan persatuan"
+ },
+ {
+  "gid": "f52e9ffb-a4d2-4c0d-86d9-f5ef94504db7",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Ketahanan nasional"
+ },
+ {
+  "gid": "fb65dae3-2fd1-472d-9280-62cc1bb9d985",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Wilayah dan geopolitik Indonesia"
+ },
+ {
+  "gid": "0ff24c2e-290e-4ee5-b6a6-1250cd08ed88",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Dinamika kehidupan berbangsa"
+ },
+ {
+  "gid": "8af2126e-67c0-4f5f-af43-73c0051335f4",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Hukum dan ketertiban"
+ },
+ {
+  "gid": "692e61fe-fc82-4508-af66-7394352b95c8",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Peran masyarakat dalam kebijakan publik"
+ },
+ {
+  "gid": "b49d684a-8e71-49db-9551-7812ac29bf27",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Sistem politik dan budaya demokrasi"
+ },
+ {
+  "gid": "8700d71d-af82-40e4-b655-96767dd6c7ec",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Integrasi nasional"
+ },
+ {
+  "gid": "4ce146ba-f82d-43fb-b2d7-cf3924cef281",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Kerja sama internasional"
+ },
+ {
+  "gid": "22c4006a-e9ea-4702-b163-8d79c3cb67ac",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Tantangan globalisasi"
+ },
+ {
+  "gid": "6cdca543-af69-4ec0-bcd4-87bd1aa81168",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Wawasan nusantara"
+ },
+ {
+  "gid": "15ec945c-2d9b-4446-b4f0-a5b6de0f61d4",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Ideologi dan kebijakan publik"
+ },
+ {
+  "gid": "b8676e58-a57d-4e2b-8fa1-16aabc217c5e",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Konstitusi dan amandemen"
+ },
+ {
+  "gid": "1b6fa190-054b-4279-8ac7-0c6c9b8e6ecd",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Penegakan HAM"
+ },
+ {
+  "gid": "f6011312-e467-4327-b123-1acc440b8c7a",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Peran Indonesia dalam politik global"
+ },
+ {
+  "gid": "52fba4da-ef13-4015-b598-eabc9277bdf3",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Etika bernegara"
+ },
+ {
+  "gid": "19c3282a-9dd8-4704-8ffa-c1e969062c08",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Isu kontemporer kewargaan"
+ },
+ {
+  "gid": "f0e3f732-2bdb-4c24-ad6f-951b0bce0882",
+  "mapel": "Pendidikan Pancasila",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Partisipasi digital"
+ },
+ {
+  "gid": "7b6b8241-30be-4339-981d-a222769e3291",
+  "mapel": "Science",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Bones and Muscles",
+  "topik": "Bones in Your Hand & How Do My Arm Muscles Work?"
+ },
+ {
+  "gid": "7abf0462-6a4d-4fe6-be64-da1bc7052189",
+  "mapel": "Science",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Diseases",
+  "topik": "Who Caught the Germs? & Measure It Right!"
+ },
+ {
+  "gid": "bc5316ca-d2c2-49e6-bb8c-7e257bcb303b",
+  "mapel": "Science",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Electrical Circuits",
+  "topik": "Make Your Own Paper Clip Switch & What Happens to the Lamp?"
+ },
+ {
+  "gid": "c54e535b-06ec-46ef-ab23-373edf1bca14",
+  "mapel": "Science",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Materials, Substances and Particles",
+  "topik": "Make Your Own Slushies! & Fizzing Lemon"
+ },
+ {
+  "gid": "85002414-bad4-434b-80b0-78142686ee01",
+  "mapel": "Science",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Structure of the Earth",
+  "topik": "Layers of the Earth"
+ },
+ {
+  "gid": "8be6ee4d-4e74-4bb2-a534-ff274bcad716",
+  "mapel": "Science",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Structure of the Earth",
+  "topik": "The Volcano Model & It's an Earthquake!"
+ },
+ {
+  "gid": "e83a28cc-b1a0-4d65-833c-2d7541173434",
+  "mapel": "Science",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "The Solar System",
+  "topik": "My Solar System"
+ },
+ {
+  "gid": "593f225f-5992-4637-afa2-9225f5c08c65",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 1",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Bercerita seni"
+ },
+ {
+  "gid": "6f0d67f1-dc38-4230-882d-3df735ac39ea",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 1",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Gerak tari sederhana"
+ },
+ {
+  "gid": "f6f2bcb9-3e33-4dcb-ac9b-800ef4f16908",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 1",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Menggambar bebas"
+ },
+ {
+  "gid": "abb29f40-6467-44ab-b6d8-444585cbbb7a",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 1",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Menyanyi lagu anak"
+ },
+ {
+  "gid": "153e2a49-6bb3-402c-9247-f7a30a42253f",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 1",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Gerak kreatif"
+ },
+ {
+  "gid": "9f51c867-0017-4e99-a33e-25bed4680e18",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 1",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Kerajinan sederhana"
+ },
+ {
+  "gid": "3c5191fd-6f6c-47c3-a7a4-6d65f383d9f0",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 1",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Pola ritme"
+ },
+ {
+  "gid": "0975d32d-119c-4b3f-8cba-c9b76373fe61",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 1",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Warna dan bentuk"
+ },
+ {
+  "gid": "ff166347-70f6-4bfb-9069-5c359d64706e",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Cerita rakyat"
+ },
+ {
+  "gid": "b3d8fb52-7e13-4530-b4e7-1092be822b47",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Lagu daerah"
+ },
+ {
+  "gid": "2db6081d-3786-47d9-83c5-a7c61b5e2a35",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Menggambar objek"
+ },
+ {
+  "gid": "09911da5-5cdc-47a3-b55e-f83562aa6fb2",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Fase A - Semester 1",
+  "topik": "Tari anak"
+ },
+ {
+  "gid": "400936de-6345-4b9c-90ce-423a23b4e7dd",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 2",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Alat musik sederhana"
+ },
+ {
+  "gid": "2c283442-5715-4ce1-814d-f454fb644750",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 2",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Drama singkat"
+ },
+ {
+  "gid": "5e956242-4484-42a1-9010-5780eba1a6f3",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 2",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Gerak berirama"
+ },
+ {
+  "gid": "4d695e68-4099-4bab-98c7-a89230d42861",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 2",
+  "sem": 2,
+  "tema": "Fase A - Semester 2",
+  "topik": "Kolase"
+ },
+ {
+  "gid": "8e37ba1b-8da3-4798-aa53-891630c84bf4",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Kerajinan daun"
+ },
+ {
+  "gid": "16c7c125-9cc5-4abe-ab22-35f2c43381d6",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Lagu nasional"
+ },
+ {
+  "gid": "c0ac5deb-c44c-49a5-87b1-d425ae98e0aa",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Menggambar ekspresi"
+ },
+ {
+  "gid": "32dc2839-531c-48b2-9e59-c552b7f0969a",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Tari daerah"
+ },
+ {
+  "gid": "c10ff7a1-7e8b-44d7-b992-88942a6b09c2",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 3",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Drama"
+ },
+ {
+  "gid": "54e7beef-573d-403f-b37f-761fcc0d1583",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 3",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Notasi angka sederhana"
+ },
+ {
+  "gid": "fa207abf-cb12-4098-bcf5-5174797cfccc",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 3",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Pameran kelas"
+ },
+ {
+  "gid": "14668b54-cba5-434f-9997-9af5c99cb3de",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 3",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Seni rupa 2D"
+ },
+ {
+  "gid": "e5ad3dd0-260e-4d31-add7-a35e044a8a1e",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Nada dan irama"
+ },
+ {
+  "gid": "67c3525c-1790-4a30-91a1-6759b63963f1",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Seni rupa 3D"
+ },
+ {
+  "gid": "79145026-26c8-4db6-95b6-5ba26ac3dfb4",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Tari kreasi"
+ },
+ {
+  "gid": "5479662d-efb0-4790-8302-84014cfc9504",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Fase B - Semester 1",
+  "topik": "Teater boneka"
+ },
+ {
+  "gid": "5531d229-4996-42d0-9ae3-f0b657da12a0",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 4",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Kolase"
+ },
+ {
+  "gid": "75b4dfd7-b3d6-4a1f-a857-30c8985820b6",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 4",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Lagu daerah dan nasional"
+ },
+ {
+  "gid": "56eb72f4-e405-4d43-b98d-285ded14ed81",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 4",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Pentas kelas"
+ },
+ {
+  "gid": "fca18a7e-ddd4-4782-b411-2e0e1357799a",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 4",
+  "sem": 2,
+  "tema": "Fase B - Semester 2",
+  "topik": "Tari tradisional"
+ },
+ {
+  "gid": "746eefea-b27d-42e5-9963-576164bf6439",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Alat musik daerah"
+ },
+ {
+  "gid": "0f3da521-7f37-4e0b-ad2c-7af00a914a7c",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Gambar perspektif"
+ },
+ {
+  "gid": "b6e1f473-e1ba-4272-8a7b-b15f620b7d0b",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Naskah drama"
+ },
+ {
+  "gid": "c7cbdee6-1bc8-4a11-9261-f8d5a9fa76e6",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Tari kreasi"
+ },
+ {
+  "gid": "3bb4893b-a049-4f09-a31f-0c071a194529",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 5",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Paduan suara"
+ },
+ {
+  "gid": "7a91c2de-b123-4239-baaf-8cbfee8d0aff",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 5",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Pementasan"
+ },
+ {
+  "gid": "a7a64d9d-1253-4c3a-bcc5-1be11193aff1",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 5",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Poster dan kaligrafi"
+ },
+ {
+  "gid": "7729181c-4038-4580-acf3-970375fdf86f",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 5",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Tari nusantara"
+ },
+ {
+  "gid": "fc99ea1b-7e5d-4031-840e-197d0a90705c",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Karya rupa kreatif"
+ },
+ {
+  "gid": "4f775bc2-d92e-4a41-b3e3-71b87c4fc0f1",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Notasi balok"
+ },
+ {
+  "gid": "cb2041e0-d4e5-4dc8-b2e2-dcc4c2a08124",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Tari kelompok"
+ },
+ {
+  "gid": "efa89868-0a03-4577-aeff-c8301cfcb4c9",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 6",
+  "sem": 1,
+  "tema": "Fase C - Semester 1",
+  "topik": "Teater tradisional"
+ },
+ {
+  "gid": "e492fac7-1041-45d2-b3a3-7faa64488c82",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 6",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Koreografi"
+ },
+ {
+  "gid": "45e564e0-113e-456a-aafd-9d3fb759c982",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 6",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Musik ansambel"
+ },
+ {
+  "gid": "037494bf-b170-48c7-8a0e-11f79bac768e",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 6",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Pameran karya"
+ },
+ {
+  "gid": "797e7f44-db64-4ccb-832d-c9b95cfda9a9",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 6",
+  "sem": 2,
+  "tema": "Fase C - Semester 2",
+  "topik": "Pementasan akhir"
+ },
+ {
+  "gid": "e2a6c8bb-7e68-4412-b352-28b3f11a2da3",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Gerak tari"
+ },
+ {
+  "gid": "ba5bdf4d-1ed8-41d3-b36a-df92b5af4fc5",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Naskah teater"
+ },
+ {
+  "gid": "6b322adc-eca5-4492-8c8e-842c6d6f2b2e",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Unsur musik"
+ },
+ {
+  "gid": "83bce7c9-68f6-444c-8f93-6b194dc7791c",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Unsur seni rupa"
+ },
+ {
+  "gid": "c17e5798-69a2-45d8-8c92-a066d1b038a5",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Gambar bentuk"
+ },
+ {
+  "gid": "aa1b9997-6e19-4e95-8197-7bab31e6ce58",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Menyanyi unisono"
+ },
+ {
+  "gid": "a5e1dd34-d922-4b26-8d37-b207e4eb6c97",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Pementasan sederhana"
+ },
+ {
+  "gid": "463a7e5d-482e-4c3d-807a-0759427216dd",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Tari tradisional"
+ },
+ {
+  "gid": "21fbc2d7-5971-4adf-a773-1a7ca848a708",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Musik ansambel"
+ },
+ {
+  "gid": "77294954-94f7-4329-97c0-1c5a28caaf14",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Seni rupa dua dimensi"
+ },
+ {
+  "gid": "1ace1eb1-6960-4f07-94cf-51f0be2d6b14",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Tari kreasi"
+ },
+ {
+  "gid": "52a0c751-d176-4cac-afed-c212ea0d2024",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Teater modern"
+ },
+ {
+  "gid": "ef210d77-46a4-49d6-ba26-01cb1996937a",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Lagu daerah"
+ },
+ {
+  "gid": "a0de9ea9-f957-4d6f-bc30-cfb56c31e470",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Pementasan"
+ },
+ {
+  "gid": "8e3254f1-bc09-4a72-8214-bc0583d2d37a",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Seni rupa tiga dimensi"
+ },
+ {
+  "gid": "97846fbd-b983-4ae5-bee3-ddd46bace91d",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Tari berkelompok"
+ },
+ {
+  "gid": "edbf8c74-23d8-4eb6-ad31-ec2823bcde24",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Aransemen"
+ },
+ {
+  "gid": "02a8f230-3bdc-4780-8c33-695d28ce12ed",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Desain grafis sederhana"
+ },
+ {
+  "gid": "39e8a71d-ddc0-43ab-a97d-12c53b811e95",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Koreografi"
+ },
+ {
+  "gid": "4601a770-35be-4559-8e37-4b405679ca51",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Teater tradisional"
+ },
+ {
+  "gid": "acf69541-2290-4f03-b045-64b82601d65a",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Musik kontemporer"
+ },
+ {
+  "gid": "fe7a1547-95e4-4af9-a01c-4fc291c710d3",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Pameran"
+ },
+ {
+  "gid": "b7f29052-24e0-4e83-9864-b48a0f1ccd11",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Pementasan akhir"
+ },
+ {
+  "gid": "ae53f675-fd97-41ad-a64a-e215c5e49403",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Tari kontemporer"
+ },
+ {
+  "gid": "898beae8-0bf2-4a19-bebd-39bcffafc8f5",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Apresiasi musik"
+ },
+ {
+  "gid": "148c812f-8f8f-4237-ba44-2eca9b898c4c",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Apresiasi tari"
+ },
+ {
+  "gid": "c92b8fa4-e2f3-4946-9c65-560a796023d1",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Apresiasi teater"
+ },
+ {
+  "gid": "8f96d6bf-708f-475d-80b2-c0cb52360c41",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Desain visual"
+ },
+ {
+  "gid": "fc9809c6-9bd9-4322-b842-55f4e4afebf1",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Karya rupa"
+ },
+ {
+  "gid": "c0db62b1-0292-4028-bcaa-3a2e037a773e",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Praktik musik"
+ },
+ {
+  "gid": "04d30001-c2db-43bb-8643-f8e2e663bfe1",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Praktik tari"
+ },
+ {
+  "gid": "72d0776b-dc39-4f97-84de-575fc9abbf9d",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Praktik teater"
+ },
+ {
+  "gid": "689fb1c7-8488-42d6-b1f5-e8c635d48f77",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Musik nusantara"
+ },
+ {
+  "gid": "bac279f8-7ce2-4fc6-a3f6-3be3fcde0de0",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Seni rupa nusantara"
+ },
+ {
+  "gid": "12019f3e-cb01-448f-838c-d8eaf2f49e8a",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Tari nusantara"
+ },
+ {
+  "gid": "d64ca55f-b155-4296-a62b-939faf0012c9",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Teater nusantara"
+ },
+ {
+  "gid": "c62510b0-9f17-41ce-b276-bb549bc0a91a",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Aransemen musik"
+ },
+ {
+  "gid": "77ebdce3-98a9-4ef5-96b9-13d3eb0200c4",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Desain dan media baru"
+ },
+ {
+  "gid": "795a5315-1bfb-49a0-8797-412996361a87",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Koreografi"
+ },
+ {
+  "gid": "764aad79-553d-40f6-b33c-7b4b7868ba9b",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Penyutradaraan"
+ },
+ {
+  "gid": "aee25963-dde7-4381-a0ba-db7d19a18ab5",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Proyek seni musik"
+ },
+ {
+  "gid": "a0be940f-8f92-4bb4-9b9d-f935d5352673",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Proyek seni rupa"
+ },
+ {
+  "gid": "359c0786-2587-4cef-807e-0f65e2a267e1",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Proyek seni tari"
+ },
+ {
+  "gid": "4dc6de2f-8854-4bc6-8baf-d168907bd044",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Proyek teater"
+ },
+ {
+  "gid": "4f7f3101-fe73-44b7-bc1a-05f09dd9654e",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Kritik seni"
+ },
+ {
+  "gid": "0666428f-aabf-4b77-8cdd-27d5106e4ae0",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Manajemen seni"
+ },
+ {
+  "gid": "1f551de2-05c0-49ad-ac4d-beb22067f1e0",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Pameran dan pertunjukan"
+ },
+ {
+  "gid": "cb95c17c-f728-43e8-b644-46cc9ab9f258",
+  "mapel": "Seni Budaya",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Portofolio"
+ }
+]
