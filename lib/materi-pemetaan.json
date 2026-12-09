@@ -313,5 +313,210 @@
     "jalur": "Science/Kelas 4/Materials, Substances and Particles",
     "kode": "t-572653",
     "topik": "Materials, Substances and Particles / Making Models of Solids and Liquids"
+  },
+  {
+    "jalur": "IPAS/Kelas 2 SD/Lingkungan Sekolah yang Sehat dan tidak Sehat",
+    "kode": "t-dfb65f",
+    "topik": "Lingkungan Sekolahku / Hidup Sehat & Lingkungan Sekolah yang Sehat dan tidak Sehat"
+  },
+  {
+    "jalur": "IPAS/Kelas 5 SD/Menelusuri Masa Lalu dan Kekayaan Budaya Daerah",
+    "kode": "t-6b3352",
+    "topik": "Sejarah Lokal / Menelusuri Masa Lalu Daerah"
+  },
+  {
+    "jalur": "Science/Kelas 4/Energy (Where Will the Heat Go? & Review",
+    "kode": "t-d2f532",
+    "topik": "Energy / Where Will the Heat Go? & Review"
+  },
+  {
+    "jalur": "Math/Kelas 4/Perimeter and Area of Shapes",
+    "kode": "t-435034",
+    "topik": "Chapter 7 / Perimeter of 2D Shapes"
+  },
+  {
+    "jalur": "Bahasa Indonesia/Kelas 6/Menyimpulkan Perubahan Sederhana Pada Objek Dalam Teks",
+    "kode": "t-bc6c33",
+    "topik": "Pemahaman Inferensial / Menyimpulkan perubahan sederhana pada objek, karakter, dan/atau latar dalam teks fiksi atau nonfiksi"
+  },
+  {
+    "jalur": "Bahasa Indonesia/Kelas 6/Menyimpulkan Peristiwa dalam Teks (Inferensi Kejadian)",
+    "kode": "t-af4c7c",
+    "topik": "Pemahaman Inferensial / Menyimpulkan ide pokok, gagasan pendukung, amanat, tokoh, peristiwa, dan/atau nilai-nilai dalam teks"
+  },
+  {
+    "jalur": "Bahasa Indonesia/Kelas 6/Menyimpulkan Amanat, Tokoh, dan Nilai-Nilai Dalam Teks",
+    "kode": "t-af4c7c",
+    "topik": "Pemahaman Inferensial / Menyimpulkan ide pokok, gagasan pendukung, amanat, tokoh, peristiwa, dan/atau nilai-nilai dalam teks"
+  },
+  {
+    "jalur": "Bahasa Indonesia/Kelas 6/Menyimpulkan Ide Pokok & Gagasan Pendukung Dalam Teks",
+    "kode": "t-af4c7c",
+    "topik": "Pemahaman Inferensial / Menyimpulkan ide pokok, gagasan pendukung, amanat, tokoh, peristiwa, dan/atau nilai-nilai dalam teks"
+  },
+  {
+    "jalur": "Bahasa Indonesia/Kelas 6/Menjelaskan Makna Ungkapan/Peribahasa dalam Teks (Lanjutan)",
+    "kode": "t-e15f25",
+    "topik": "Pemahaman Inferensial / Menjelaskan makna ungkapan yang digunakan dalam teks"
+  },
+  {
+    "jalur": "Bahasa Indonesia/Kelas 2/Keberagaman Keluarga",
+    "kode": "t-c6523c",
+    "topik": "Keluargaku Unik / Membaca: Keberagaman Keluarga"
+  },
+  {
+    "jalur": "Bahasa Indonesia/Kelas 9/Membandingkan Informasi Antar Teks",
+    "kode": "t-23cf92",
+    "topik": "Evaluasi dan Apresiasi / Menilai kesesuaian/keakuratan unsur kebahasaan dan isi antarteks"
+  },
+  {
+    "jalur": "Bahasa Indonesia/Kelas 9/Menilai Relevansi & Keakuratan Informasi",
+    "kode": "t-23cf92",
+    "topik": "Evaluasi dan Apresiasi / Menilai kesesuaian/keakuratan unsur kebahasaan dan isi antarteks"
+  },
+  {
+    "jalur": "Ekonomi/Kelas 11/Kurva Lorenz",
+    "kode": "t-499f7f",
+    "topik": "Dinamika Ekonomi & Tantangannya / Kemiskinan & Kesenjangan Ekonomi"
+  },
+  {
+    "jalur": "Ekonomi/Kelas 11/Konsep Ketenagakerjaan & Sistem Upah",
+    "kode": "t-ea8bc1",
+    "topik": "Permasalahan Ketenagakerjaan / Konsep Ketenagakerjaan"
+  },
+  {
+    "jalur": "Ekonomi/Kelas 11/Review Materi Semester 1",
+    "kode": "t-11b5b0",
+    "topik": "Persiapan AAS / Review Komprehensif Semester 1"
+  },
+  {
+    "jalur": "IPA/Kelas 8/Review Materi Semester 1",
+    "kode": "t-29dab6",
+    "topik": "Persiapan AAS / Review Komprehensif Semester 1"
+  },
+  {
+    "jalur": "IPA/Kelas 8/Jaringan Hewan dan Tumbuhan",
+    "kode": "t-b42d9b",
+    "topik": "Sistem Organisasi Kehidupan / Jaringan pada Tumbuhan dan Hewan"
+  },
+  {
+    "jalur": "IPA/Kelas 8/Ekologi & Perubahan Iklim",
+    "kode": "t-85218b",
+    "topik": "Pengayaan / Studi Kasus Terpadu: Ekologi & Perubahan Iklim"
+  },
+  {
+    "jalur": "IPA/Kelas 8/Review Struktur dan Fungsi Tubuh Makhluk Hidup",
+    "kode": "t-f9deb0",
+    "topik": "Evaluasi Tema Struktur dan Fungsi Tubuh Makhluk Hidup / Latihan Soal Tema Struktur dan Fungsi Tubuh Makhluk Hidup"
+  },
+  {
+    "jalur": "IPA/Kelas 7/Hukum I & II Newton",
+    "kode": "t-175d2f",
+    "topik": "Gerak dan Gaya dalam Kehidupan / Menyelisik Hukum I & II Newton"
+  },
+  {
+    "jalur": "Bahasa Inggris/Kelas 11/Reporting verbs (active/passive)",
+    "kode": "t-9a55ff",
+    "topik": "Reporting Verbs, Articles, & Relative Clauses / Reporting verbs (active/passive); articles (a/an/the/zero); relative clauses."
+  },
+  {
+    "jalur": "Bahasa Inggris/Kelas 11/Second & Third Conditionals",
+    "kode": "t-9fadc9",
+    "topik": "Unreal Conditionals & Wishes / Second, third, and mixed conditionals; wish and if only."
+  },
+  {
+    "jalur": "Bahasa Inggris/Kelas 11/Zero & First Conditionals",
+    "kode": "t-669edd",
+    "topik": "Real Conditionals & Past Habits / Zero & first conditionals; time linkers; usually, used to, would, be used to, get used to."
+  },
+  {
+    "jalur": "Bahasa Inggris/Kelas 11/Gerund and To Infinitive",
+    "kode": "t-0dbef9",
+    "topik": "Negative/Question Forms & Verb Patterns / Negative forms; question forms; verb + infinitive / -ing."
+  },
+  {
+    "jalur": "Bahasa Inggris/Kelas 5/Past Tense Verbs in Retelling Story",
+    "kode": "t-72864f",
+    "topik": "Storytelling (Bercerita) / Retelling a Story"
+  },
+  {
+    "jalur": "Bahasa Inggris/Kelas 5/Past Tense Verbs (Irreguler Verbs)",
+    "kode": "t-cda746",
+    "topik": "Past Tense (Kejadian Masa Lampau) / Introduction to Past Tense"
+  },
+  {
+    "jalur": "Matematika/Kelas 9/Kesebangunan & Kekongruenan",
+    "kode": "t-f4296c",
+    "topik": "Geometri dan Pengukuran / Kesebangunan dan Kekongruenan"
+  },
+  {
+    "jalur": "Matematika/Kelas 9/Relasi dan Fungsi",
+    "kode": "t-ab2f55",
+    "topik": "Aljabar / Fungsi"
+  },
+  {
+    "jalur": "Matematika/Kelas 9/Mental Math 4_Konsep Perkalian dan Trik Cepat",
+    "kode": "t-d5add9",
+    "topik": "Asesmen & Diagnostik / Mental Math"
+  },
+  {
+    "jalur": "Matematika/Kelas 9/Mental Math 3_Dekomposisi Penjumlahan dan Pengurangan",
+    "kode": "t-d5add9",
+    "topik": "Asesmen & Diagnostik / Mental Math"
+  },
+  {
+    "jalur": "Matematika/Kelas 9/Mental Math 2_Trik Pengurangan",
+    "kode": "t-d5add9",
+    "topik": "Asesmen & Diagnostik / Mental Math"
+  },
+  {
+    "jalur": "Matematika/Kelas 9/Mental Math 1_Teman 10 dan Trik Penjumlahan",
+    "kode": "t-d5add9",
+    "topik": "Asesmen & Diagnostik / Mental Math"
+  },
+  {
+    "jalur": "Matematika/Kelas 10/Ringkasan Materi Asesmen Akhir Semester (AAS)",
+    "kode": "t-95a341",
+    "topik": "Persiapan AAS / Simulasi Asesmen Akhir Semester (AAS)"
+  },
+  {
+    "jalur": "Matematika/Kelas 10/Sistem Persamaan Linear Tiga Variabel (SPLTV)",
+    "kode": "t-d1772b",
+    "topik": "Sistem Persamaan Linear / Sistem Persamaan Linear Tiga Variabel (SPLTV) - Konsep"
+  },
+  {
+    "jalur": "Matematika/Kelas 11/Operasi Perkalian dan Pembagian Fungsi",
+    "kode": "t-1dceed",
+    "topik": "Fungsi Invers dan Komposisi / Operasi Aljabar Fungsi"
+  },
+  {
+    "jalur": "Matematika/Kelas 4/Pengukuran Luas dan Volume",
+    "kode": "t-e5f45f",
+    "topik": "Pengukuran / Pengukuran panjang dan luas"
+  },
+  {
+    "jalur": "Matematika/Kelas 2/Review Materi Asesmen Akhir Semester",
+    "kode": "t-555380",
+    "topik": "Persiapan AAS / Review & Simulasi Asesmen Akhir Semester (AAS)"
+  },
+  {
+    "jalur": "Matematika/Kelas 2/Penjumlahan dan Pengurangan Bilangan Cacah sampai 1000",
+    "kode": "t-b67ed2",
+    "topik": "Bilangan Sampai 1000 / Penjumlahan dan Pengurangan Bilangan sampai 1000"
+  },
+  {
+    "jalur": "Matematika/Kelas 2/Memahami Bilangan Cacah Sampai 1.000",
+    "kode": "t-6aeb9f",
+    "topik": "Bilangan Sampai 1000 / Mengenal, Membandingkan dan Mengurutkan Bilangan Cacah sampai 1000"
+  },
+  {
+    "jalur": "Fisika/Kelas 10/Lanjutan Dimensi",
+    "kode": "t-2527cd",
+    "topik": "Hakikat Fisika, Besaran, Satuan dan Dimensi / Besaran, Satuan, dan Dimensi"
+  },
+  {
+    "jalur": "Fondasi Berhitung/Pembagian Dasar & Sisa Bagi",
+    "kode": "t-9d5a12",
+    "topik": "Menengah: Pembagian / Pembagian Dasar & Sisa Bagi"
   }
 ]
