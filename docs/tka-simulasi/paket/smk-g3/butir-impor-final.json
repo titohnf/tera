@@ -1,0 +1,637 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA SMK Teknik Elektro dan Komputer (Simulasi). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Elektronika)\n\nDalam industri elektronika, pengendalian limbah (waste control) merupakan bagian penting dari industri. Manakah pernyataan berikut yang paling tepat menjelaskan konsep pengendalian limbah dalam industri elektronika?",
+   "options": {
+    "choices": [
+     "Proses menghitung nilai limbah elektronik dalam kegiatan pengelolaan lingkungan.",
+     "Upaya mengurangi, mengelola, dan memproses limbah agar tidak mencemari lingkungan.",
+     "Kegiatan mempercepat pembuangan limbah agar tidak mengganggu proses produksi.",
+     "Proses merancang alat elektronik dengan biaya produksi dan hasil limbah yang paling rendah.",
+     "Upaya meningkatkan jumlah limbah elektronik dalam rangka efisiensi dan optimalisasi produksi."
+    ]
+   },
+   "correct_answer": "Upaya mengurangi, mengelola, dan memproses limbah agar tidak mencemari lingkungan.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pengendalian limbah: kurangi, kelola, proses agar tak mencemari. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Elektronika)\n\nSebuah resistor memiliki kode warna: Merah – Ungu – Coklat – Emas.\n\nBerdasarkan kode warna tersebut, nilai hambatan resistor adalah…",
+   "options": {
+    "choices": [
+     "27 Ω ±5%",
+     "270 Ω ±5%",
+     "2,7 kΩ ±5%",
+     "2700 Ω ±10%",
+     "27 kΩ ±10%"
+    ]
+   },
+   "correct_answer": "270 Ω ±5%",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Merah 2, ungu 7, coklat x10: 270 Ω ±5%. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Elektronika)\n\nDalam kegiatan praktik perakitan rangkaian penguat audio di bengkel elektronika, terdapat serangkaian tindakan penataan area kerja yang perlu dilakukan sebelum meninggalkan ruangan.\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Menyortir dan memisahkan alat yang masih digunakan dan tidak digunakan merupakan bagian dari prinsip Ringkas",
+     "Menumpuk komponen elektronika di atas meja agar mudah diambil termasuk prinsip Rapi",
+     "Membersihkan area kerja setelah praktik merupakan bagian dari prinsip Resik"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ringkas = sortir; menumpuk bukan Rapi; membersihkan = Resik. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Elektronika)\n\nSeorang teknisi sedang memperbaiki sebuah pemanas listrik sederhana. Ia mengukur resistansi elemen pemanas dan mendapatkan nilai 10 Ω. Kemudian ia mengalirkan arus sebesar 2 A melalui elemen pemanas tersebut dilanjutkan dengan melakukan pengukuran tegangan. Berdasarkan Hukum Ohm, berapakah tegangan yang seharusnya muncul pada elemen pemanas?",
+   "options": {
+    "choices": [
+     "5 V",
+     "10 V",
+     "20 V",
+     "30 V",
+     "40 V"
+    ]
+   },
+   "correct_answer": "20 V",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "V = I R = 2 x 10 = 20 V. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Elektronika)\n\nSeorang murid mengukur frekuensi mengukur sinyal AC menggunakan osiloskop, namun tampilan gelombang terlihat tidak stabil dan terus bergerak ke samping, kemungkinan penyebabnya adalah… (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menyesuaikan pengaturan trigger agar sinkron dengan sinyal",
+     "Pengaturan posisi hold off pada bagian trigger kurang tepat",
+     "Mengubah pengaturan level trigger hingga tampilan stabil",
+     "Mengaktifkan mode sweep/time base dengan benar",
+     "Pemilihan sumber sinkronisasi trigger internal yang keliru"
+    ]
+   },
+   "correct_answer": [
+    "Pengaturan posisi hold off pada bagian trigger kurang tepat",
+    "Pemilihan sumber sinkronisasi trigger internal yang keliru"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Penyebab: hold off kurang tepat dan sumber trigger keliru; lainnya berupa tindakan perbaikan. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Elektronika)\n\nSebuah sistem alarm rumah menggunakan dua sensor, yaitu sensor pintu (A) dan sensor jendela (B). Alarm akan berbunyi jika salah satu atau kedua sensor aktif.\nPernyataan yang sesuai dengan sistem tersebut adalah…\n(Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menggunakan gerbang OR",
+     "Menggunakan gerbang AND",
+     "Jika A = 1 atau B = 0, Output = 0",
+     "Jika A = 1 atau B = 1, Output = 1",
+     "Jika A = 0 dan B = 0, Output = 0"
+    ]
+   },
+   "correct_answer": [
+    "Menggunakan gerbang OR",
+    "Jika A = 1 atau B = 1, Output = 1",
+    "Jika A = 0 dan B = 0, Output = 0"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Alarm salah satu atau keduanya aktif: OR. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Ketenagalistrikan)\n\nPerhatikan diagram alur sistem tenaga listrik berikut!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/84809_a7f389201b5f611a714c5b4c7fd5ab59.png]\n\n[pertanyaan]\n\nKomponen yang tepat untuk mengisi bagian [?] pada gambar tersebut sehingga sistem tenaga listrik dapat menyalurkan energi ke konsumen adalah ....",
+   "options": {
+    "choices": [
+     "Generator sinkron yang mengubah energi mekanik menjadi energi listrik",
+     "Gardu Induk (GI) dengan transformator step-down 500 kV/20 kV",
+     "Saluran Udara Tegangan Menengah (SUTM) 20 kV",
+     "Kapasitor bank untuk perbaikan faktor daya",
+     "Panel distribusi tegangan rendah 380 V"
+    ]
+   },
+   "correct_answer": "Gardu Induk (GI) dengan transformator step-down 500 kV/20 kV",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tidak ada pilihan 'saluran transmisi' persis; GI paling dekat. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Ketenagalistrikan)\n\nSebuah perusahaan distribusi listrik sedang merancang sistem smart grid untuk meningkatkan efisiensi pengelolaan energi. Tim teknis mempertimbangkan penggunaan berbagai teknologi Industri 4.0. Berdasarkan konsep smart grid dan Industri 4.0, tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "SCADA (Supervisory Control and Data Acquisition) digunakan untuk pemantauan dan kendali sistem distribusi listrik secara real-time dari pusat kendali.",
+     "IoT (Internet of Things) pada smart grid memungkinkan perangkat listrik pelanggan terhubung dan berkomunikasi dengan sistem distribusi untuk pengelolaan beban.",
+     "Smart meter hanya berfungsi sebagai pengganti kWh meter konvensional tanpa kemampuan komunikasi dua arah dengan perusahaan listrik."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Smart meter berkomunikasi dua arah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Ketenagalistrikan)\n\nSebuah rangkaian DC terdiri dari sumber tegangan 12 V, R₁ = 4 Ω yang tersusun seri, serta R₂ = 6 Ω dan R₃ = 6 Ω yang tersusun paralel satu sama lain (dan keduanya seri terhadap R₁).\n\nManakah pernyataan-pernyataan berikut yang tepat mengenai rangkaian tersebut? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Hambatan pengganti R₂ dan R₃ yang tersusun paralel adalah 3 Ω",
+     "Hambatan total rangkaian adalah 7 Ω",
+     "Arus total yang mengalir dari sumber adalah ± 1,71 A",
+     "Tegangan pada R₂ lebih besar dari tegangan pada R₁",
+     "Arus yang mengalir melalui R₂ dan R₃ adalah sama besar"
+    ]
+   },
+   "correct_answer": [
+    "Hambatan pengganti R₂ dan R₃ yang tersusun paralel adalah 3 Ω",
+    "Hambatan total rangkaian adalah 7 Ω",
+    "Arus total yang mengalir dari sumber adalah ± 1,71 A",
+    "Arus yang mengalir melalui R₂ dan R₃ adalah sama besar"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "R paralel 3 Ω; total 7 Ω; I = 12/7 = 1,71 A; arus R2 = R3; tegangan R2 lebih kecil dari R1. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Ketenagalistrikan)\n\nSebuah rangkaian seri AC terdiri dari resistor R = 30 Ω dan reaktansi induktif XL = 40 Ω. Rangkaian tersebut dihubungkan ke sumber tegangan AC 220 V, 50 Hz.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/27468_352427bee3a9a2acbaa527eff674c935.png]\n\n[pertanyaan]\n\nBesar impedansi total (Z) rangkaian tersebut adalah ....",
+   "options": {
+    "choices": [
+     "10 Ω",
+     "35 Ω",
+     "50 Ω",
+     "70 Ω",
+     "100 Ω"
+    ]
+   },
+   "correct_answer": "50 Ω",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Z = akar(30² + 40²) = 50 Ω. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Ketenagalistrikan)\n\nSeorang teknisi akan mengukur hambatan tanah untuk menguji sistem grounding pada instalasi listrik. Alat ukur yang digunakan teknisi tersebut adalah …",
+   "options": {
+    "choices": [
+     "Mega Ohm meter",
+     "Multimeter",
+     "clamp meter",
+     "insulation tester",
+     "earth tester"
+    ]
+   },
+   "correct_answer": "earth tester",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hambatan tanah: earth tester. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Ketenagalistrikan)\n\nPerhatikan gambar.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/67575_7ed0bafe0d5fa33eab5899da47b9750c.png]\n\nGambar diatas adalah diagram garis tunggal, pada gambar tersebut terdapat beberapa beban listrik berupa lampu pijar. Lampu yang terpasang paralel memiliki daya berbeda, lampu 1 mempunyai daya lebih besar dibanding lampu 2. Terdapat 3 bagian sisi kabel yang ditandai huruf A, B, dan C. Jika kondisi semua lampu menyala, maka dapat diuraikan beberapa pernyataan, yaitu :\n\nKabel bagian A akan terlewati arus dari penjumlahan B dan C\n\nKabel bagian C melewatkan arus lebih kecil daripada bagian A dan B\n\nKabel bagian B memiliki besar arus yang sama dengan bagian A\n\nKedua lampu tidak dapat dimatikan dari sebuah saklar tunggal\n\n[pertanyaan]\n\nPernyataan yang tepat berdasarkan penjelasan dan gambar yang disajikan adalah ....",
+   "options": {
+    "choices": [
+     "1 dan 2",
+     "2 dan 3",
+     "1 dan 3",
+     "3 dan 4",
+     "1 dan 4"
+    ]
+   },
+   "correct_answer": "1 dan 2",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Arus terbesar di A (cabang total), terkecil di C. PERIKSA: gambar diagram sulit. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Energi Terbarukan)\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/65582_f5927d5b0dc47b719c8465290458579d.png]\n\nPerhatikan gambar berikut yang menunjukkan komponen dan alur kerja sistem Pembangkit Listrik Tenaga Surya (PLTS).\n\n[pertanyaan]\n\nBerdasarkan gambar komponen dan alur kerja pembangkit energi terbarukan tersebut, tahapan proses produksi energi listrik yang paling tepat pada sistem PLTS adalah ....",
+   "options": {
+    "choices": [
+     "Panel surya menyerap panas matahari → energi diubah menjadi energi mekanik → listrik disalurkan ke jaringan.",
+     "Panel surya menangkap radiasi matahari → diubah menjadi listrik arus searah (DC) → inverter mengubah menjadi arus bolak-balik (AC) → listrik digunakan oleh beban atau disimpan dalam baterai.",
+     "Panel surya menghasilkan energi panas → turbin berputar → generator menghasilkan listrik.",
+     "Panel surya mengubah energi matahari menjadi energi kimia → baterai mengubahnya menjadi listrik AC.",
+     "Panel surya menangkap cahaya → energi disimpan langsung dalam baterai tanpa proses konversi listrik."
+    ]
+   },
+   "correct_answer": "Panel surya menangkap radiasi matahari → diubah menjadi listrik arus searah (DC) → inverter mengubah menjadi arus bolak-balik (AC) → listrik digunakan oleh beban atau disimpan dalam baterai.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "PLTS: radiasi -> DC -> inverter AC. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Energi Terbarukan)\n\nSebuah rumah menggunakan sistem Pembangkit Listrik Tenaga Surya (PLTS) dengan data berikut:\n\nDaya panel : 500 Wp\n\nLama penyinaran matahari : 5 jam per hari\n\nEfisiensi sistem : 75%\n\nEnergi yang dihasilkan digunakan untuk menyalakan beberapa peralatan berikut:\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/31715_8098c9d26b5c2673ea4fb4b0193e3e54.png]\n\n[pertanyaan]\n\nBerdasarkan data tersebut kesimpulan yang paling tepat adalah …",
+   "options": {
+    "choices": [
+     "Energi listrik yang dihasilkan PLTS tidak cukup karena kebutuhan energi lebih besar daripada energi yang dihasilkan panel surya.",
+     "Energi listrik yang dihasilkan PLTS cukup karena energi yang dihasilkan lebih besar daripada total kebutuhan energi peralatan",
+     "Energi listrik yang dihasilkan PLTS mencukupi karena semua peralatan tidak digunakan secara bersama-sama",
+     "Energi listrik yang dihasilkan PLTS tetap stabil meskipun intensitas cahaya matahari berubah-ubah",
+     "Energi listrik yang dihasilkan PLTS hanya dipengaruhi oleh jumlah peralatan yang digunakan tanpa memperhatikan efisiensi sistem"
+    ]
+   },
+   "correct_answer": "Energi listrik yang dihasilkan PLTS cukup karena energi yang dihasilkan lebih besar daripada total kebutuhan energi peralatan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Produksi 500 x 5 x 0,75 = 1.875 Wh; kebutuhan 1.080 Wh. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Energi Terbarukan)\n\nSebuah Pembangkit Listrik Tenaga Bayu (PLTB) memiliki turbin angin dengan keluaran rata-rata daya 800 W. Turbin beroperasi selama 6 jam efektif setiap hari dengan efisiensi sistem 75%.\nEnergi listrik PLTB digunakan untuk beberapa peralatan:\n\nLampu LED sebanyak 6 buah memiliki daya masing-masing sebesar 10 watt dinyalakan selama 8 jam\n\nKipas angin sebanyak 1 buah memiliki daya sebesar 45 watt dinyalakan selama 8 jam\n\nPenanak nasi sebanyak 1 buah memiliki daya 300 watt dinyalakan selama 2 jam\n\n[pertanyaan]\n\nBerdasarkan data tersebut, maka pernyataan yang benar adalah …. (jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Energi listrik yang dihasilkan turbin sebelum memperhitungkan efisiensi adalah 4800 W",
+     "Energi efektif yang dihasilkan turbin sebesar 3600 Wh",
+     "Energi total yang dibutuhkan peralatan sebesar 1400 Wh",
+     "Energi yang dihasilkan turbin angin tidak dapat memenuhi total kebutuhan energi peralatan",
+     "Energi yang dihasilkan turbin angin masih tersisa ketika semua peralatan digunakan"
+    ]
+   },
+   "correct_answer": [
+    "Energi efektif yang dihasilkan turbin sebesar 3600 Wh",
+    "Energi yang dihasilkan turbin angin masih tersisa ketika semua peralatan digunakan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Energi efektif 3.600 Wh; kebutuhan 1.440 Wh; masih tersisa. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Energi Terbarukan)\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/59622_2eee020ba471c39f8ae5796a5af4eb1c.png]\n\n[pertanyaan]\n\nBerdasar gambar yang disajikan, peralatan gambar yang relevan diperlukan untuk menggambar teknik adalah….. (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Gambar 1",
+     "Gambar 2",
+     "Gambar 3",
+     "Gambar 4",
+     "Gambar 5"
+    ]
+   },
+   "correct_answer": [
+    "Gambar 1",
+    "Gambar 2",
+    "Gambar 3"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Penggaris segitiga, jangka, pensil teknik. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Energi Terbarukan)\n\nSebuah desa wisata menggunakan dua sumber energi terbarukan, yaitu Pembangkit Listrik Tenaga Surya (PLTS) dan Pembangkit Listrik Tenaga Mikrohidro (PLTMH), untuk memenuhi kebutuhan listrik area penginapan dan penerangan jalan. Pada musim hujan, debit air sungai meningkat sehingga PLTMH dapat menghasilkan listrik lebih besar. Namun, pada saat yang sama intensitas cahaya matahari menurun sehingga produksi listrik dari PLTS berkurang. Pengelola desa kemudian melakukan pengaturan penggunaan kedua sistem agar pasokan listrik tetap stabil.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, tentukan pernyataan berikut Benar atau Salah.",
+   "options": {
+    "statements": [
+     "Penurunan intensitas cahaya matahari saat musim hujan secara langsung mengurangi laju konversi foton menjadi energi listrik arus searah pada panel surya",
+     "Generator pada sistem PLTMH berfungsi mengubah energi kimia yang terkandung dalam aliran air sungai menjadi energi listrik melalui proses elektromagnetik",
+     "Pengelola desa melakukan optimalisasi beban dengan menjadikan PLTMH sebagai penopang utama pasokan listrik saat efisiensi PLTS menurun akibat faktor cuaca"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Generator mengubah energi kinetik air, bukan kimia. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Energi Terbarukan)\n\nSeorang teknisi pemula sedang mempelajari prosedur dasar pengoperasian Pembangkit Listrik Tenaga Air (PLTA) di sebuah pembangkit skala kecil. Ia harus mengikuti daftar langkah kerja sebelum dan saat pengoperasian turbin dan generator.\nBerdasar situasi tersebut, tentukan Benar atau Salah pernyataan berikut terkait prosedur pengoperasian PLTA dengan prinsip K3LH.",
+   "options": {
+    "statements": [
+     "Membuka pintu air secara tiba-tiba agar turbin berputar lebih cepat dan menghasilkan listrik lebih besar.",
+     "Memastikan tidak ada kebocoran oli atau limbah yang dapat mencemari lingkungan sekitar pembangkit.",
+     "Memeriksa kondisi turbin, generator, dan panel kontrol sebelum sistem dioperasikan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pintu air jangan dibuka tiba-tiba. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Pengembangan Perangkat Lunak dan Gim)\n\nDalam sebuah tim pengembangan perangkat lunak terdapat beberapa profesi dengan tugas yang berbeda. Tugas utama dari UI/UX Designer dalam proses pengembangan aplikasi adalah …",
+   "options": {
+    "choices": [
+     "mengelola server agar aplikasi dapat berjalan stabil",
+     "merancang tampilan antarmuka dan pengalaman pengguna aplikasi",
+     "menulis kode program untuk memproses data pada sisi server",
+     "melakukan pengujian keamanan terhadap sistem aplikasi",
+     "mengatur proses distribusi aplikasi ke pengguna"
+    ]
+   },
+   "correct_answer": "merancang tampilan antarmuka dan pengalaman pengguna aplikasi",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "UI/UX: antarmuka dan pengalaman pengguna. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Pengembangan Perangkat Lunak dan Gim)\n\nSeorang pengembang aplikasi web sedang menyiapkan proyek pada server lokal untuk keperluan pengujian. Saat aplikasi diakses melalui browser, muncul pesan kesalahan berikut:\n\nPermission denied: /var/www/html/index.php\n\nAgar aplikasi web dapat diakses dengan normal, tindakan yang paling tepat adalah ....",
+   "options": {
+    "choices": [
+     "mengaktifkan layanan web server agar dapat memproses file PHP",
+     "mengubah hak akses pada file atau direktori proyek",
+     "memasang bahasa pemrograman PHP pada sistem server",
+     "mengatur ulang port yang digunakan oleh web server",
+     "memindahkan file aplikasi ke direktori lain pada sistem"
+    ]
+   },
+   "correct_answer": "mengubah hak akses pada file atau direktori proyek",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Permission denied: ubah hak akses. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Pengembangan Perangkat Lunak dan Gim)\n\nPerhatikan koding berikut!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/07428_bd115f860f3461d2dc87ae8a354ab822.png]\n\n[pertanyaan]\n\nAgar output program menghasilkan angka 11, maka kode yang harus dilengkapi pada baris 8 adalah …",
+   "options": {
+    "choices": [
+     "nilai = proses(3)",
+     "nilai = hitung(5,6)",
+     "nilai = proses(11)",
+     "nilai = proses(hitung(3,0))",
+     "nilai = hitung(11,0)"
+    ]
+   },
+   "correct_answer": "nilai = proses(3)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "hitung(x,x+1)-x = 3x+2 = 11 untuk x = 3: proses(3). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Pengembangan Perangkat Lunak dan Gim)\n\nCermati topologi berikut!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/55291_b1db424a8c545b589af2448ad3987d71.png]\n\nTopologi tersebut menggambarkan infrastruktur aplikasi web yang terdiri dari server aplikasi, file storage, dan database server.\n\n[pertanyaan]\n\nAgar database server dapat berkomunikasi dengan server aplikasi, alamat IP yang paling tepat digunakan pada titik A adalah …",
+   "options": {
+    "choices": [
+     "192.168.10.100/24",
+     "192.168.100.1/24",
+     "192.168.10.20/24",
+     "192.168.100.100/24",
+     "192.168.100.300/24"
+    ]
+   },
+   "correct_answer": "192.168.100.100/24",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jaringan 192.168.100.x: .100 valid; .300 tidak valid. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Pengembangan Perangkat Lunak dan Gim)\n\nPerhatikan potongan program berikut.\n\nnilai = [70, 85, 60, 90]\n\njumlah_lulus = 0\n\nfor n in nilai:\n\nif n >= 75:\n\njumlah_lulus += 1\n\nprint(jumlah_lulus)\n\n[pertanyaan]\n\nTentukan Benar atau Salah setiap pernyataan berikut berdasarkan program tersebut.",
+   "options": {
+    "statements": [
+     "Perulangan digunakan untuk memeriksa setiap nilai dalam daftar nilai.",
+     "Nilai 75 masuk kategori Lulus",
+     "Pada akhir program, isi variabel jumlah_lulus adalah 3"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Lulus >= 75: dua nilai (85, 90). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Pengembangan Perangkat Lunak dan Gim)\n\nPerhatikan potongan program berikut.\n\nclass A:\n\ndef xxx(self):\n\nreturn \"\"A\"\"\n\nclass B(A):\n\ndef xxx(self):\n\nreturn \"\"B\"\"\n\nclass C(A):\n\ndef xxx(self):\n\nreturn \"\"C\"\"\n\ndef proses(obj):\n\nreturn obj.xxx()\n\ndata = [A(), B(), C()]\n\nfor item in data:\n\nprint(proses(item))\n\n[pertanyaan]\n\nTentukan pernyataan yang benar terkait penerapan konsep polymorphism pada program tersebut! (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Method xxx() pada class B dan C merupakan bentuk method overriding dari class A.",
+     "Fungsi proses() dapat menerima objek dari class yang berbeda selama memiliki method xxx().",
+     "Output program akan selalu sama untuk setiap objek karena menggunakan fungsi yang sama.",
+     "Pemanggilan obj.xxx() akan menyesuaikan dengan class dari objek yang diproses.",
+     "Polymorphism pada program hanya dapat terjadi jika semua objek memiliki nilai atribut yang sama."
+    ]
+   },
+   "correct_answer": [
+    "Method xxx() pada class B dan C merupakan bentuk method overriding dari class A.",
+    "Fungsi proses() dapat menerima objek dari class yang berbeda selama memiliki method xxx().",
+    "Pemanggilan obj.xxx() akan menyesuaikan dengan class dari objek yang diproses."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Overriding dan polymorphism. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Jaringan Komputer dan Telekomunikasi)\n\nKasus:\nPada sebuah proyek pembangunan jaringan Fiber to the Home (FTTH), terdapat seorang personel yang bertugas merancang topologi jaringan, menentukan jalur kabel fiber optik, menghitung kebutuhan perangkat jaringan, serta membuat desain jaringan sebelum proses instalasi dilakukan. Berdasarkan skenario tugas tersebut, jenis profesi yang paling sesuai adalah …",
+   "options": {
+    "choices": [
+     "Teknisi instalasi fiber optik",
+     "Network planner / perencana jaringan",
+     "Teknisi pemeliharaan jaringan",
+     "Customer service layanan jaringan",
+     "Teknisi pengujian jaringan"
+    ]
+   },
+   "correct_answer": "Network planner / perencana jaringan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Network planner merancang jaringan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Jaringan Komputer dan Telekomunikasi)\n\nSaat melakukan praktik instalasi sistem operasi Linux di VirtualBox, seorang siswa tidak sengaja mengatur alokasi dengan ukuran harddisk virtual yang sangat kecil. Akibatnya, proses instalasi gagal di tengah jalan karena muncul peringatan \"Installation failed: Insufficient disk space\" (Kapasitas media penyimpanan tidak mencukupi).\n\n[pertanyaan]\n\nLangkah penanganan yang paling tepat untuk diterapkan oleh siswa tersebut agar dapat mengulang proses instalasi dengan sukses adalah...",
+   "options": {
+    "choices": [
+     "Menghapus mesin virtual lalu membuat ulang mesin virtual baru dengan memperbesar alokasi kapasitas harddisk virtualnya.",
+     "Mengubah pengaturan jenis jaringan (Network Adapter) dari mode NAT menjadi Bridged Adapter.",
+     "Memilih menu Settings kemudian System, lalu menaikkan alokasi jumlah Core Processor (CPU) menjadi maksimal.",
+     "Mengubah format file installer Linux yang semula .iso menjadi file .exe melalui sistem operasi utama.",
+     "Mengklik tombol \"Refresh\" secara berulang-ulang pada jendela instalasi Linux sampai proses melompati peringatan tersebut."
+    ]
+   },
+   "correct_answer": "Menghapus mesin virtual lalu membuat ulang mesin virtual baru dengan memperbesar alokasi kapasitas harddisk virtualnya.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Buat ulang mesin virtual dengan disk lebih besar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Jaringan Komputer dan Telekomunikasi)\n\nDalam pekerjaan instalasi jaringan di ruangan tertutup, kabel-kabel berserakan di lantai dan peralatan tidak tertata sehingga berpotensi menyebabkan tersandung dan kecelakaan kerja. Berdasarkan kondisi tersebut, tentukan pernyataan berikut Benar atau Salah.",
+   "options": {
+    "statements": [
+     "Menata kabel menggunakan cable management agar tidak berserakan di area kerja",
+     "Melepas kabel dan menyeting ulang kabel dengan yang baru",
+     "Menjaga area kerja tetap rapi untuk mengurangi risiko kecelakaan"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tata kabel dan jaga area rapi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Jaringan Komputer dan Telekomunikasi)\n\nSeorang teknisi jaringan melakukan pengujian kualitas jaringan menggunakan Optical Time Domain Reflectometer (OTDR) pada jaringan yang digunakan untuk menghubungkan kantor pusat dengan beberapa gedung lain yang berjarak beberapa kilometer. Media transmisi yang digunakan pada jaringan tersebut adalah fiber optik.\n\n[pertanyaan]\n\nPenjelasan yang tepat mengenai karakteristik media transmisi fiber optik adalah …",
+   "options": {
+    "choices": [
+     "Menggunakan sinyal listrik melalui kabel tembaga dan memiliki jarak transmisi yang pendek",
+     "Menggunakan gelombang radio di udara sehingga mudah terpengaruh interferensi elektromagnetik",
+     "Menggunakan cahaya sebagai media transmisi data sehingga mampu mentransmisikan data berkecepatan tinggi dan jarak jauh",
+     "Menggunakan kabel koaksial dengan bandwidth terbatas untuk jaringan lokal",
+     "Menggunakan sinyal analog yang mudah terpengaruh gangguan listrik dari lingkungan sekitar"
+    ]
+   },
+   "correct_answer": "Menggunakan cahaya sebagai media transmisi data sehingga mampu mentransmisikan data berkecepatan tinggi dan jarak jauh",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Fiber optik memakai cahaya, jauh dan cepat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Jaringan Komputer dan Telekomunikasi)\n\nPada kegiatan pengujian jaringan fiber optik menggunakan Optical Power Meter (OPM) dan Light Source, teknisi memperoleh hasil pengukuran daya optik yang berubah-ubah dan tidak stabil, serta tidak sesuai dengan spesifikasi desain link budget.\nKondisi lapangan menunjukkan:\n\nJalur fiber sudah tersambung dengan benar\n\nPengukuran dilakukan tanpa pembersihan konektor\n\nTidak ada verifikasi panjang gelombang Light Source\n\nKoneksi antar perangkat dilakukan secara cepat tanpa pengecekan ulang\n\n[pertanyaan]\n\nSesuai prosedur kerja (SOP) pengukuran daya optik, tindakan yang harus diterapkan untuk memperoleh hasil pengukuran yang akurat adalah … (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Memastikan konektor dibersihkan sebelum pengukuran dilakukan.",
+     "Menggunakan Light Source dengan panjang gelombang sesuai standar pengujian.",
+     "Mengabaikan kondisi konektor karena tidak mempengaruhi hasil.",
+     "Menghubungkan OPM tanpa kalibrasi awal.",
+     "Memastikan koneksi antar perangkat terpasang dengan baik."
+    ]
+   },
+   "correct_answer": [
+    "Memastikan konektor dibersihkan sebelum pengukuran dilakukan.",
+    "Menggunakan Light Source dengan panjang gelombang sesuai standar pengujian.",
+    "Memastikan koneksi antar perangkat terpasang dengan baik."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bersihkan konektor, panjang gelombang sesuai, koneksi baik. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Jaringan Komputer dan Telekomunikasi)\n\nPada proyek instalasi jaringan FTTH di area perumahan, teknisi melakukan penarikan kabel dari ODP ke rumah pelanggan melalui jalur udara. Kondisi lapangan menunjukkan:\n\nJalur melewati tiang dengan ketinggian ±6–8 meter\n\nCuaca panas dan berangin\n\nTeknisi harus melakukan penarikan kabel dan pengikatan di tiang\n\nTerdapat risiko jatuh dan kerusakan kabel akibat penanganan yang tidak sesuai\n\n[pertanyaan]\n\nSesuai standar instalasi FTTH dan keselamatan kerja (K3LH), tindakan yang harus diterapkan agar instalasi aman dan hasil jaringan optimal adalah … (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menggunakan kabel drop fiber single-mode sesuai standar FTTH",
+     "Menggunakan APD berupa helm, safety harness, dan sepatu safety",
+     "Menarik kabel tanpa memperhatikan standar radius bending",
+     "Menggunakan kabel indoor untuk instalasi luar ruangan",
+     "Menggunakan sarung tangan kerja saat handling kabel"
+    ]
+   },
+   "correct_answer": [
+    "Menggunakan kabel drop fiber single-mode sesuai standar FTTH",
+    "Menggunakan APD berupa helm, safety harness, dan sepatu safety",
+    "Menggunakan sarung tangan kerja saat handling kabel"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kabel drop outdoor, APD, sarung tangan. [Kunci buatan Claude.]"
+  }
+ ]
+}
