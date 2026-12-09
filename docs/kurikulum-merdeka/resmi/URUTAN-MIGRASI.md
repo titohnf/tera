@@ -1,3 +1,7 @@
 
 ## Migrasi 249 (9 Des 2026) — melengkapi kurikulum
 `249_topik_pai_ipas_biologi_lengkapi.sql` (140 topik, hanya menambah, aman diulang): Pendidikan Agama Islam kelas 1-12 (120 topik, 5 unsur CP per semester), IPAS kelas 5 sem 2 + kelas 6 (12), Biologi 10.1 + 12.1 (8). Dibuat oleh `docs/kurikulum-merdeka/migrasi_249.py`. Jalankan di SQL Editor setelah 248.
+
+## Migrasi 250-251 (9 Des 2026)
+- `250_topik_matematika_lengkapi.sql`: 65 topik Matematika (semester 2 kelas 1-12 + unsur kelas 7 sem 1), CP resmi per unsur.
+- `251_topik_agama_lain.sql`: membuat 5 mapel agama (Kristen, Katolik, Hindu, Buddha, Khonghucu) + 252 topik tingkat unsur dari CP resmi. Jalankan setelah 249.
