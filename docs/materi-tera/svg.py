@@ -133,3 +133,31 @@ def pohon(akar, anak, label):
     for i, t in enumerate(anak):
         cx = 8 + w * (i + .5); o += f'<line x1="160" y1="36" x2="{cx:.1f}" y2="70" stroke="#94a3b8" stroke-width="2"/>' + _kotak(cx - w / 2 + 3, 70, w - 6, 32, t, SIKLUS[(i + 1) % 5], 11)
     return svg(o, 112, label)
+
+
+def garis_bilangan(baris, a, b, label='Garis bilangan'):
+    """baris: [(teks, titik, tertutup, arah('kanan'|'kiri'), bulat=[...])]. Lingkaran kosong/penuh + arah arsiran."""
+    x0, x1 = 22, 298; st = (x1 - x0) / (b - a); px = lambda v: x0 + (v - a) * st
+    kel = 1 if b - a <= 12 else 2; tinggi = 76; o = ''
+    for r, (teks, t, tutup, arah, *sisa) in enumerate(baris):
+        y = r * tinggi; ya = y + 44; w, c = WARNA['biru']
+        o += _t(10, y + 12, teks, 16, True, '#1d3f91', 'start')
+        o += f'<line x1="{x0 - 8}" y1="{ya}" x2="{x1 + 8}" y2="{ya}" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/>'
+        for v in range(int(a), int(b) + 1):
+            o += f'<line x1="{px(v):.1f}" y1="{ya - 5}" x2="{px(v):.1f}" y2="{ya + 5}" stroke="#334155" stroke-width="2"/>'
+            if (v - a) % kel == 0: o += _t(px(v), ya + 19, str(v), 12, False, '#475569')
+        ujung = x1 + 8 if arah == 'kanan' else x0 - 8
+        o += f'<line x1="{px(t):.1f}" y1="{ya}" x2="{ujung}" y2="{ya}" stroke="#3b6fd8" stroke-width="7" stroke-linecap="round" opacity=".75"/>'
+        for v in (sisa[0] if sisa else []): o += f'<circle cx="{px(v):.1f}" cy="{ya}" r="5" fill="#2e9e5b" stroke="#fff" stroke-width="1.5"/>'
+        o += f'<circle cx="{px(t):.1f}" cy="{ya}" r="8" fill="{"#3b6fd8" if tutup else "#fff"}" stroke="#3b6fd8" stroke-width="3"/>'
+    return svg(o, len(baris) * tinggi + 4, label)
+
+def peta_simbol(items, label='Simbol dan artinya'):
+    """items: [(simbol, kata)] dalam dua kolom: simbol besar di kotak warna + keterangan."""
+    w = (W - 10) / 2; o = ''; baris = -(-len(items) // 2)
+    for i, (sim, kata) in enumerate(items):
+        x = 2 + (i % 2) * (w + 6); y = 4 + (i // 2) * 64; f, c = WARNA[SIKLUS[i % 5]]
+        o += f'<rect x="{x:.1f}" y="{y}" width="52" height="52" rx="14" fill="{f}" stroke="{c}" stroke-width="2.5"/>' + _t(x + 26, y + 26, sim, 26, True, c)
+        import textwrap
+        o += _t(x + 62, y + 26, '\n'.join(textwrap.wrap(kata, 14)[:3]), 13, False, '#1f2937', 'start')
+    return svg(o, 8 + baris * 64, label)

@@ -52,7 +52,7 @@ def halaman(m, judul_mapel, kelas):
     topik_ikon = istilah_ikon(semua, 4)
     o = [f"<!DOCTYPE html><html lang=\"id\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>{e(m['topik'])}</title><style>{CSS}</style></head><body><main>",
          f"<span class=\"lencana\">{e(judul_mapel)} · {e(kelas)}</span><h1>{e(m['topik'])}</h1>",
-         "<section><h2>Tujuan belajar</h2>" + (__import__('hero').hero(kelas, m['topik']) or adegan('tujuan', '', len(m['tujuan']))) + "<p>Setelah belajar, kamu dapat:</p><ul class=\"langkah\">" + ''.join(f"<li>{e(t)}</li>" for t in m['tujuan']) + "</ul></section>"]
+         "<section><h2>Tujuan belajar</h2>" + (m.get('hero') or __import__('hero').hero(kelas, m['topik']) or adegan('tujuan', '', len(m['tujuan']))) + "<p>Setelah belajar, kamu dapat:</p><ul class=\"langkah\">" + ''.join(f"<li>{e(t)}</li>" for t in m['tujuan']) + "</ul></section>"]
     for j, isi in m['konsep']:
         if 'class="gambar"' not in isi: isi = adegan('konsep', isi, topik_ikon=topik_ikon) + isi
         o.append(f"<section><h2>{e(j)}</h2>{isi}</section>")
