@@ -1,0 +1,3477 @@
+{
+"0": [
+{
+"prompt": "Bentuk pecahan campuran dari 7/3 adalah ...",
+"choices": [
+"2 1/3",
+"2 2/3",
+"1 4/3",
+"3 1/2"
+],
+"answer": "2 1/3",
+"why": ""
+},
+{
+"prompt": "Bentuk pecahan biasa dari 3 1/4 adalah ...",
+"choices": [
+"13/4",
+"31/4",
+"12/4",
+"7/4"
+],
+"answer": "13/4",
+"why": ""
+},
+{
+"prompt": "2/7 + 3/7 = ...",
+"choices": [
+"1/7",
+"5/7",
+"5/14",
+"6/7"
+],
+"answer": "5/7",
+"why": ""
+},
+{
+"prompt": "9/10 - 4/10 = ...",
+"choices": [
+"13/10",
+"5/20",
+"4/10",
+"1/2"
+],
+"answer": "1/2",
+"why": ""
+},
+{
+"prompt": "1 1/2 + 2 1/2 = ...",
+"choices": [
+"3 1/2",
+"4 1/2",
+"4",
+"3 2/4"
+],
+"answer": "4",
+"why": ""
+},
+{
+"prompt": "3 × 2/5 = ...",
+"choices": [
+"2/15",
+"6/15",
+"6/5",
+"5/6"
+],
+"answer": "6/5",
+"why": ""
+},
+{
+"prompt": "Ibu membeli 2 1/2 kg gula dan 1 1/2 kg tepung. Berat belanjaan Ibu adalah ... kg",
+"choices": [
+"4 1/2",
+"3 1/2",
+"4",
+"3"
+],
+"answer": "4",
+"why": ""
+},
+{
+"prompt": "Pecahan yang lebih besar dari 1 adalah ...",
+"choices": [
+"5/4",
+"2/3",
+"4/5",
+"3/4"
+],
+"answer": "5/4",
+"why": ""
+},
+{
+"prompt": "Pecahan campuran 2 3/5 sama dengan ...",
+"choices": [
+"11/5",
+"6/5",
+"13/5",
+"23/5"
+],
+"answer": "13/5",
+"why": ""
+}
+],
+"1": [
+{
+"prompt": "Bentuk desimal dari 3/4 adalah ...",
+"choices": [
+"0,75",
+"3,4",
+"0,25",
+"0,34"
+],
+"answer": "0,75",
+"why": ""
+},
+{
+"prompt": "Bentuk persen dari 2/5 adalah ...",
+"choices": [
+"25%",
+"20%",
+"40%",
+"52%"
+],
+"answer": "40%",
+"why": ""
+},
+{
+"prompt": "Bentuk pecahan dari 0,6 adalah ...",
+"choices": [
+"3/5",
+"1/6",
+"2/5",
+"6/100"
+],
+"answer": "3/5",
+"why": ""
+},
+{
+"prompt": "Bentuk pecahan paling sederhana dari 45% adalah ...",
+"choices": [
+"9/20",
+"4/5",
+"1/45",
+"45/10"
+],
+"answer": "9/20",
+"why": ""
+},
+{
+"prompt": "1/2 + 1/4 = ...",
+"choices": [
+"2/4",
+"1/6",
+"2/6",
+"3/4"
+],
+"answer": "3/4",
+"why": ""
+},
+{
+"prompt": "3/4 - 1/2 = ...",
+"choices": [
+"2/4",
+"1/2",
+"1/4",
+"2/2"
+],
+"answer": "1/4",
+"why": ""
+},
+{
+"prompt": "2/3 × 3/4 = ...",
+"choices": [
+"5/12",
+"5/7",
+"1/2",
+"6/7"
+],
+"answer": "1/2",
+"why": ""
+},
+{
+"prompt": "3/5 : 1/5 = ...",
+"choices": [
+"15",
+"3/25",
+"3",
+"3/10"
+],
+"answer": "3",
+"why": ""
+},
+{
+"prompt": "Urutan dari yang terkecil: 0,5; 1/4; 60%; 3/10",
+"choices": [
+"60%, 0,5, 3/10, 1/4",
+"3/10, 1/4, 0,5, 60%",
+"1/4, 3/10, 0,5, 60%",
+"1/4, 0,5, 3/10, 60%"
+],
+"answer": "1/4, 3/10, 0,5, 60%",
+"why": ""
+}
+],
+"3": [
+{
+"prompt": "Pola: 10, 20, 30, 40, ... Bilangan berikutnya ...",
+"choices": [
+"45",
+"50",
+"60",
+"41"
+],
+"answer": "50",
+"why": ""
+},
+{
+"prompt": "Pola: 3, 6, 9, 12, ... Bilangan berikutnya ...",
+"choices": [
+"14",
+"18",
+"16",
+"15"
+],
+"answer": "15",
+"why": ""
+},
+{
+"prompt": "Pola: 90, 80, 70, 60, ... Bilangan berikutnya ...",
+"choices": [
+"50",
+"55",
+"40",
+"65"
+],
+"answer": "50",
+"why": ""
+},
+{
+"prompt": "Bilangan yang kurang 7 dari 50 adalah ...",
+"choices": [
+"47",
+"53",
+"57",
+"43"
+],
+"answer": "43",
+"why": ""
+},
+{
+"prompt": "Dua bilangan jumlahnya 100. Satu bilangan 65. Bilangan lainnya ...",
+"choices": [
+"25",
+"165",
+"35",
+"45"
+],
+"answer": "35",
+"why": ""
+},
+{
+"prompt": "Ani mengumpulkan 45 kerang, Budi 38 kerang. Berapa jumlah kerang mereka?",
+"choices": [
+"7",
+"73",
+"93",
+"83"
+],
+"answer": "83",
+"why": ""
+},
+{
+"prompt": "Bilangan genap terbesar kurang dari 100 adalah ...",
+"choices": [
+"98",
+"96",
+"100",
+"99"
+],
+"answer": "98",
+"why": ""
+},
+{
+"prompt": "Ada 5 kantong berisi masing-masing 10 permen. Seluruhnya ... permen",
+"choices": [
+"50",
+"55",
+"5",
+"15"
+],
+"answer": "50",
+"why": ""
+}
+],
+"7": [
+{
+"prompt": "Rudi punya 65 kelereng. Ia memberi 28 kelereng ke Toni. Sisa kelereng Rudi ...",
+"choices": [
+"37",
+"27",
+"47",
+"93"
+],
+"answer": "37",
+"why": ""
+},
+{
+"prompt": "Di kebun ada 48 pohon mangga dan 37 pohon jambu. Jumlah pohon ...",
+"choices": [
+"75",
+"85",
+"11",
+"95"
+],
+"answer": "85",
+"why": ""
+},
+{
+"prompt": "Bilangan yang ditambah 26 menjadi 70 adalah ...",
+"choices": [
+"96",
+"44",
+"54",
+"34"
+],
+"answer": "44",
+"why": ""
+},
+{
+"prompt": "Bilangan yang dikurangi 15 menjadi 40 adalah ...",
+"choices": [
+"65",
+"55",
+"25",
+"45"
+],
+"answer": "55",
+"why": ""
+},
+{
+"prompt": "Bilangan yang tepat: 46 + ... = 100",
+"choices": [
+"44",
+"54",
+"64",
+"46"
+],
+"answer": "54",
+"why": ""
+},
+{
+"prompt": "Sari membaca 23 halaman pagi, 29 halaman sore. Jumlah halaman ...",
+"choices": [
+"62",
+"52",
+"42",
+"6"
+],
+"answer": "52",
+"why": ""
+},
+{
+"prompt": "Toko punya 90 buku. Terjual 34, datang lagi 20. Buku sekarang ...",
+"choices": [
+"36",
+"76",
+"144",
+"56"
+],
+"answer": "76",
+"why": ""
+},
+{
+"prompt": "Hasil 57 - 19 + 12 adalah ...",
+"choices": [
+"88",
+"50",
+"38",
+"26"
+],
+"answer": "50",
+"why": ""
+}
+],
+"5": [
+{
+"prompt": "Bilangan 56 dapat diuraikan menjadi ...",
+"choices": [
+"5 + 6",
+"50 + 6",
+"40 + 16 + 6",
+"500 + 6"
+],
+"answer": "50 + 6",
+"why": ""
+},
+{
+"prompt": "70 + 8 = ...",
+"choices": [
+"15",
+"87",
+"708",
+"78"
+],
+"answer": "78",
+"why": ""
+},
+{
+"prompt": "Bilangan 83 terdiri atas ... puluhan dan ... satuan",
+"choices": [
+"8 satuan dan 3 ratusan",
+"3 puluhan dan 8 satuan",
+"8 puluhan dan 3 satuan",
+"83 puluhan dan 0 satuan"
+],
+"answer": "8 puluhan dan 3 satuan",
+"why": ""
+},
+{
+"prompt": "60 + 25 = ...",
+"choices": [
+"86",
+"805",
+"85",
+"65"
+],
+"answer": "85",
+"why": ""
+},
+{
+"prompt": "Penguraian lain dari 45 adalah ...",
+"choices": [
+"50 + 5",
+"30 + 15",
+"40 + 4",
+"35 + 5"
+],
+"answer": "30 + 15",
+"why": ""
+},
+{
+"prompt": "Bilangan sebelum 100 adalah ...",
+"choices": [
+"99",
+"101",
+"90",
+"98"
+],
+"answer": "99",
+"why": ""
+},
+{
+"prompt": "Bilangan yang terdiri dari 9 puluhan dan 9 satuan adalah ...",
+"choices": [
+"909",
+"99",
+"18",
+"90"
+],
+"answer": "99",
+"why": ""
+},
+{
+"prompt": "Bilangan 100 terdiri dari ... puluhan",
+"choices": [
+"10",
+"0",
+"100",
+"1"
+],
+"answer": "10",
+"why": ""
+}
+],
+"6": [
+{
+"prompt": "48 : 6 = ...",
+"choices": [
+"7",
+"9",
+"8",
+"10"
+],
+"answer": "8",
+"why": ""
+},
+{
+"prompt": "56 : 7 = ...",
+"choices": [
+"7",
+"10",
+"9",
+"8"
+],
+"answer": "8",
+"why": ""
+},
+{
+"prompt": "81 : 9 = ...",
+"choices": [
+"9",
+"8",
+"11",
+"10"
+],
+"answer": "9",
+"why": ""
+},
+{
+"prompt": "17 : 5 = 3 sisa ...",
+"choices": [
+"2",
+"5",
+"3",
+"4"
+],
+"answer": "2",
+"why": ""
+},
+{
+"prompt": "29 : 4 = 7 sisa ...",
+"choices": [
+"1",
+"3",
+"4",
+"2"
+],
+"answer": "1",
+"why": ""
+},
+{
+"prompt": "50 : 7 = 7 sisa ...",
+"choices": [
+"1",
+"2",
+"3",
+"7"
+],
+"answer": "1",
+"why": ""
+},
+{
+"prompt": "36 permen dibagi sama banyak untuk 4 anak. Tiap anak mendapat ... permen",
+"choices": [
+"32",
+"40",
+"9",
+"8"
+],
+"answer": "9",
+"why": ""
+},
+{
+"prompt": "Sisa pembagian selalu lebih ... daripada pembagi",
+"choices": [
+"kecil",
+"tidak tentu",
+"besar",
+"sama"
+],
+"answer": "kecil",
+"why": ""
+}
+],
+"10": [
+{
+"prompt": "Bentuk baku dari 3.500 adalah ...",
+"choices": [
+"35 × 10^2",
+"3,5 × 10^3",
+"0,35 × 10^4",
+"3,5 × 10^2"
+],
+"answer": "3,5 × 10^3",
+"why": ""
+},
+{
+"prompt": "Bentuk baku dari 0,0042 adalah ...",
+"choices": [
+"4,2 × 10^-3",
+"42 × 10^-4",
+"4,2 × 10^3",
+"4,2 × 10^-2"
+],
+"answer": "4,2 × 10^-3",
+"why": ""
+},
+{
+"prompt": "Bentuk baku dari 720.000 adalah ...",
+"choices": [
+"7,2 × 10^6",
+"72 × 10^4",
+"7,2 × 10^4",
+"7,2 × 10^5"
+],
+"answer": "7,2 × 10^5",
+"why": ""
+},
+{
+"prompt": "Bentuk biasa dari 5 × 10^4 adalah ...",
+"choices": [
+"5.000",
+"50.000",
+"54",
+"500.000"
+],
+"answer": "50.000",
+"why": ""
+},
+{
+"prompt": "Bentuk biasa dari 2,5 × 10^-2 adalah ...",
+"choices": [
+"0,25",
+"0,0025",
+"250",
+"0,025"
+],
+"answer": "0,025",
+"why": ""
+},
+{
+"prompt": "Bentuk baku dari 150 juta (150.000.000) adalah ...",
+"choices": [
+"1,5 × 10^7",
+"1,5 × 10^8",
+"1,5 × 10^9",
+"15 × 10^7"
+],
+"answer": "1,5 × 10^8",
+"why": ""
+},
+{
+"prompt": "Bentuk baku harus berbentuk a × 10^n dengan ...",
+"choices": [
+"0 < a < 1",
+"1 ≤ a < 10",
+"a ≥ 10",
+"a bilangan bulat negatif"
+],
+"answer": "1 ≤ a < 10",
+"why": ""
+},
+{
+"prompt": "Manakah yang merupakan bentuk baku?",
+"choices": [
+"6,1 × 10^5",
+"610 × 10^3",
+"61 × 10^4",
+"0,61 × 10^6"
+],
+"answer": "6,1 × 10^5",
+"why": ""
+}
+],
+"11": [
+{
+"prompt": "Jika f(x) = 2x + 3 dan g(x) = x - 1, maka (f∘g)(x) = ...",
+"choices": [
+"2x + 1",
+"2x - 1",
+"2x + 4",
+"2x + 2"
+],
+"answer": "2x + 1",
+"why": ""
+},
+{
+"prompt": "Jika f(x) = 2x + 3 dan g(x) = x - 1, maka (g∘f)(x) = ...",
+"choices": [
+"2x + 2",
+"2x - 4",
+"x + 2",
+"2x + 1"
+],
+"answer": "2x + 2",
+"why": ""
+},
+{
+"prompt": "Jika f(x) = 3x - 6, maka f^-1(x) = ...",
+"choices": [
+"x/3 - 6",
+"(x + 6)/3",
+"3x + 6",
+"(x - 6)/3"
+],
+"answer": "(x + 6)/3",
+"why": ""
+},
+{
+"prompt": "Jika f(x) = x + 5 dan g(x) = 2x, maka (f∘g)(3) = ...",
+"choices": [
+"16",
+"11",
+"8",
+"21"
+],
+"answer": "11",
+"why": ""
+},
+{
+"prompt": "Jika f(x) = x^2 dan g(x) = x + 1, maka (g∘f)(2) = ...",
+"choices": [
+"5",
+"6",
+"4",
+"9"
+],
+"answer": "5",
+"why": ""
+},
+{
+"prompt": "Jika f(x) = 4x, maka f^-1(8) = ...",
+"choices": [
+"2",
+"12",
+"32",
+"4"
+],
+"answer": "2",
+"why": ""
+},
+{
+"prompt": "Harga tiket Rp(x). Setelah diskon Rp5.000 lalu dikali 2 untuk dua orang. Fungsi yang tepat ...",
+"choices": [
+"x - 10.000 saja",
+"2x - 5.000",
+"2(x - 5.000)",
+"2x + 5.000"
+],
+"answer": "2(x - 5.000)",
+"why": ""
+},
+{
+"prompt": "Jika f(f^-1(x)) dihitung, hasilnya adalah ...",
+"choices": [
+"1",
+"f(x)",
+"x",
+"0"
+],
+"answer": "x",
+"why": ""
+}
+],
+"13": [
+{
+"prompt": "Tangga 5 m bersandar di dinding. Jarak kaki tangga ke dinding 3 m. Tinggi tangga mencapai dinding ... m",
+"choices": [
+"5",
+"2",
+"8",
+"4"
+],
+"answer": "4",
+"why": ""
+},
+{
+"prompt": "Layang-layang tali 13 m, jarak mendatar 5 m. Tinggi layang-layang ... m",
+"choices": [
+"10",
+"18",
+"8",
+"12"
+],
+"answer": "12",
+"why": ""
+},
+{
+"prompt": "Diagonal persegi panjang 6 cm × 8 cm adalah ... cm",
+"choices": [
+"12",
+"10",
+"9",
+"14"
+],
+"answer": "10",
+"why": ""
+},
+{
+"prompt": "Jarak antara (0,0) dan (6,8) adalah ...",
+"choices": [
+"7",
+"2",
+"14",
+"10"
+],
+"answer": "10",
+"why": ""
+},
+{
+"prompt": "Segitiga siku-siku sisi 9 dan 12. Sisi miringnya ...",
+"choices": [
+"15",
+"10",
+"21",
+"13"
+],
+"answer": "15",
+"why": ""
+},
+{
+"prompt": "Sisi tegak 24 dan miring 25. Sisi alasnya ...",
+"choices": [
+"7",
+"17",
+"1",
+"49"
+],
+"answer": "7",
+"why": ""
+},
+{
+"prompt": "Bagas jalan 30 m ke timur lalu 40 m ke utara. Jarak lurus dari titik awal ... m",
+"choices": [
+"10",
+"70",
+"50",
+"35"
+],
+"answer": "50",
+"why": ""
+},
+{
+"prompt": "Panjang diagonal persegi sisi 10 cm adalah ...",
+"choices": [
+"10 cm",
+"10√2 cm",
+"20 cm",
+"5√2 cm"
+],
+"answer": "10√2 cm",
+"why": ""
+}
+],
+"15": [
+{
+"prompt": "Sudut siku-siku besarnya ...",
+"choices": [
+"45°",
+"60°",
+"90°",
+"180°"
+],
+"answer": "90°",
+"why": ""
+},
+{
+"prompt": "Sudut lancip besarnya ...",
+"choices": [
+"180°",
+"lebih dari 90°",
+"tepat 90°",
+"kurang dari 90°"
+],
+"answer": "kurang dari 90°",
+"why": ""
+},
+{
+"prompt": "Sudut tumpul besarnya ...",
+"choices": [
+"antara 90° dan 180°",
+"kurang dari 90°",
+"360°",
+"tepat 90°"
+],
+"answer": "antara 90° dan 180°",
+"why": ""
+},
+{
+"prompt": "Alat untuk mengukur sudut adalah ...",
+"choices": [
+"penggaris",
+"jangka",
+"busur derajat",
+"timbangan"
+],
+"answer": "busur derajat",
+"why": ""
+},
+{
+"prompt": "Sudut 120° termasuk sudut ...",
+"choices": [
+"siku-siku",
+"lurus",
+"tumpul",
+"lancip"
+],
+"answer": "tumpul",
+"why": ""
+},
+{
+"prompt": "Sudut 35° termasuk sudut ...",
+"choices": [
+"siku-siku",
+"lancip",
+"lurus",
+"tumpul"
+],
+"answer": "lancip",
+"why": ""
+},
+{
+"prompt": "Sudut lurus besarnya ...",
+"choices": [
+"45°",
+"360°",
+"180°",
+"90°"
+],
+"answer": "180°",
+"why": ""
+},
+{
+"prompt": "Sudut pada pojok buku tulis berbentuk sudut ...",
+"choices": [
+"tumpul",
+"lurus",
+"siku-siku",
+"lancip"
+],
+"answer": "siku-siku",
+"why": ""
+}
+],
+"16": [
+{
+"prompt": "Bilangan 436 terdiri dari ... ratusan, ... puluhan, ... satuan",
+"choices": [
+"3, 4, 6",
+"4, 6, 3",
+"4, 3, 6",
+"6, 3, 4"
+],
+"answer": "4, 3, 6",
+"why": ""
+},
+{
+"prompt": "Bilangan setelah 599 adalah ...",
+"choices": [
+"600",
+"590",
+"609",
+"598"
+],
+"answer": "600",
+"why": ""
+},
+{
+"prompt": "Bilangan sebelum 700 adalah ...",
+"choices": [
+"699",
+"690",
+"600",
+"701"
+],
+"answer": "699",
+"why": ""
+},
+{
+"prompt": "Tanda yang tepat: 458 ... 485",
+"choices": [
+">",
+"<",
+"=",
+"+"
+],
+"answer": "<",
+"why": ""
+},
+{
+"prompt": "Bilangan terbesar dari 624, 642, 264, 246 adalah ...",
+"choices": [
+"264",
+"624",
+"642",
+"246"
+],
+"answer": "642",
+"why": ""
+},
+{
+"prompt": "Urutan dari terkecil: 305, 350, 53, 503",
+"choices": [
+"53, 350, 305, 503",
+"53, 305, 350, 503",
+"305, 53, 350, 503",
+"503, 350, 305, 53"
+],
+"answer": "53, 305, 350, 503",
+"why": ""
+},
+{
+"prompt": "Bilangan \"enam ratus dua puluh tiga\" ditulis ...",
+"choices": [
+"263",
+"6023",
+"632",
+"623"
+],
+"answer": "623",
+"why": ""
+},
+{
+"prompt": "Ditulis dengan angka, 800 + 50 + 4 = ...",
+"choices": [
+"854",
+"584",
+"845",
+"8504"
+],
+"answer": "854",
+"why": ""
+}
+],
+"19": [
+{
+"prompt": "Tanda yang tepat: 23 ... 32",
+"choices": [
+"+",
+"=",
+"<",
+">"
+],
+"answer": "<",
+"why": ""
+},
+{
+"prompt": "Tanda yang tepat: 48 ... 41",
+"choices": [
+"<",
+"=",
+"+",
+">"
+],
+"answer": ">",
+"why": ""
+},
+{
+"prompt": "Tanda yang tepat: 19 ... 29",
+"choices": [
+">",
+"+",
+"<",
+"="
+],
+"answer": "<",
+"why": ""
+},
+{
+"prompt": "Bilangan terbesar dari 12, 21, 18, 28 adalah ...",
+"choices": [
+"18",
+"12",
+"28",
+"21"
+],
+"answer": "28",
+"why": ""
+},
+{
+"prompt": "Bilangan terkecil dari 33, 13, 31, 23 adalah ...",
+"choices": [
+"23",
+"31",
+"33",
+"13"
+],
+"answer": "13",
+"why": ""
+},
+{
+"prompt": "Urutan dari terkecil: 25, 15, 45, 35",
+"choices": [
+"45, 35, 25, 15",
+"15, 25, 35, 45",
+"15, 35, 25, 45",
+"25, 15, 35, 45"
+],
+"answer": "15, 25, 35, 45",
+"why": ""
+},
+{
+"prompt": "Urutan dari terbesar: 9, 19, 49, 29",
+"choices": [
+"9, 19, 29, 49",
+"29, 49, 19, 9",
+"49, 29, 19, 9",
+"49, 19, 29, 9"
+],
+"answer": "49, 29, 19, 9",
+"why": ""
+},
+{
+"prompt": "Bilangan di antara 24 dan 26 adalah ...",
+"choices": [
+"27",
+"23",
+"25",
+"24"
+],
+"answer": "25",
+"why": ""
+}
+],
+"18": [
+{
+"prompt": "23 × 12 = ...",
+"choices": [
+"266",
+"276",
+"376",
+"286"
+],
+"answer": "276",
+"why": ""
+},
+{
+"prompt": "45 × 13 = ...",
+"choices": [
+"685",
+"585",
+"595",
+"575"
+],
+"answer": "585",
+"why": ""
+},
+{
+"prompt": "36 × 24 = ...",
+"choices": [
+"964",
+"864",
+"874",
+"854"
+],
+"answer": "864",
+"why": ""
+},
+{
+"prompt": "52 × 31 = ...",
+"choices": [
+"1.612",
+"1.622",
+"1.602",
+"1.712"
+],
+"answer": "1.612",
+"why": ""
+},
+{
+"prompt": "124 × 12 = ...",
+"choices": [
+"1.588",
+"1.488",
+"1.478",
+"1.498"
+],
+"answer": "1.488",
+"why": ""
+},
+{
+"prompt": "213 × 32 = ...",
+"choices": [
+"6.916",
+"6.816",
+"6.806",
+"6.826"
+],
+"answer": "6.816",
+"why": ""
+},
+{
+"prompt": "Satu kotak berisi 24 pensil. Ada 15 kotak. Jumlah pensil ...",
+"choices": [
+"260",
+"360",
+"39",
+"350"
+],
+"answer": "360",
+"why": ""
+},
+{
+"prompt": "Satu rak berisi 35 buku. Ada 12 rak. Jumlah buku ...",
+"choices": [
+"320",
+"47",
+"410",
+"420"
+],
+"answer": "420",
+"why": ""
+}
+],
+"25": [
+{
+"prompt": "125 × 12 = ...",
+"choices": [
+"1.490",
+"1.600",
+"1.500",
+"1.510"
+],
+"answer": "1.500",
+"why": ""
+},
+{
+"prompt": "240 × 15 = ...",
+"choices": [
+"3.590",
+"3.600",
+"3.700",
+"3.610"
+],
+"answer": "3.600",
+"why": ""
+},
+{
+"prompt": "312 × 21 = ...",
+"choices": [
+"6.562",
+"6.552",
+"6.652",
+"6.542"
+],
+"answer": "6.552",
+"why": ""
+},
+{
+"prompt": "624 : 12 = ...",
+"choices": [
+"53",
+"62",
+"51",
+"52"
+],
+"answer": "52",
+"why": ""
+},
+{
+"prompt": "900 : 15 = ...",
+"choices": [
+"60",
+"61",
+"59",
+"70"
+],
+"answer": "60",
+"why": ""
+},
+{
+"prompt": "756 : 21 = ...",
+"choices": [
+"46",
+"35",
+"37",
+"36"
+],
+"answer": "36",
+"why": ""
+},
+{
+"prompt": "Sebuah pabrik membuat 125 botol tiap jam. Dalam 12 jam dibuat ... botol",
+"choices": [
+"1.200",
+"1.500",
+"1.250",
+"137"
+],
+"answer": "1.500",
+"why": ""
+}
+],
+"26": [
+{
+"prompt": "2 1/3 + 1 1/3 = ...",
+"choices": [
+"4",
+"3 1/3",
+"3 2/6",
+"3 2/3"
+],
+"answer": "3 2/3",
+"why": ""
+},
+{
+"prompt": "1 3/4 + 2 1/4 = ...",
+"choices": [
+"4 1/4",
+"4",
+"3 1/2",
+"3 4/8"
+],
+"answer": "4",
+"why": ""
+},
+{
+"prompt": "1/2 + 1/3 = ...",
+"choices": [
+"2/6",
+"5/6",
+"2/5",
+"1/5"
+],
+"answer": "5/6",
+"why": ""
+},
+{
+"prompt": "3/4 + 1/8 = ...",
+"choices": [
+"1/2",
+"7/8",
+"4/8",
+"4/12"
+],
+"answer": "7/8",
+"why": ""
+},
+{
+"prompt": "Pecahan senilai dengan 3/5 adalah ...",
+"choices": [
+"5/3",
+"3/10",
+"6/10",
+"6/5"
+],
+"answer": "6/10",
+"why": ""
+},
+{
+"prompt": "Pecahan senilai dengan 2/3 adalah ...",
+"choices": [
+"3/2",
+"8/12",
+"8/9",
+"2/6"
+],
+"answer": "8/12",
+"why": ""
+},
+{
+"prompt": "2 1/2 + 3 1/4 = ...",
+"choices": [
+"6 1/4",
+"5 3/4",
+"5 2/6",
+"5 1/2"
+],
+"answer": "5 3/4",
+"why": ""
+},
+{
+"prompt": "Doni minum 1 1/2 liter air pagi dan 1 1/2 liter siang. Total ...",
+"choices": [
+"3 liter",
+"3 1/2 liter",
+"2 liter",
+"2 1/2 liter"
+],
+"answer": "3 liter",
+"why": ""
+}
+],
+"32": [
+{
+"prompt": "3/4 × 2/5 = ...",
+"choices": [
+"3/9",
+"5/9",
+"3/10",
+"2/9"
+],
+"answer": "3/10",
+"why": ""
+},
+{
+"prompt": "2 1/2 × 2 = ...",
+"choices": [
+"4 1/2",
+"4",
+"5 1/2",
+"5"
+],
+"answer": "5",
+"why": ""
+},
+{
+"prompt": "1 1/2 × 1 1/2 = ...",
+"choices": [
+"2",
+"3",
+"2 1/4",
+"1 1/4"
+],
+"answer": "2 1/4",
+"why": ""
+},
+{
+"prompt": "Pecahan senilai 4/6 adalah ...",
+"choices": [
+"2/3",
+"4/8",
+"6/4",
+"3/2"
+],
+"answer": "2/3",
+"why": ""
+},
+{
+"prompt": "3/5 dari 40 adalah ...",
+"choices": [
+"15",
+"24",
+"200",
+"8"
+],
+"answer": "24",
+"why": ""
+},
+{
+"prompt": "2/3 dari 18 adalah ...",
+"choices": [
+"27",
+"6",
+"12",
+"9"
+],
+"answer": "12",
+"why": ""
+},
+{
+"prompt": "Bentuk campuran dari 11/4 adalah ...",
+"choices": [
+"2 3/4",
+"1 7/4",
+"2 1/4",
+"3 1/4"
+],
+"answer": "2 3/4",
+"why": ""
+},
+{
+"prompt": "1 2/3 + 2 2/3 = ...",
+"choices": [
+"3 4/6",
+"4 1/3",
+"4 4/6",
+"3 4/3"
+],
+"answer": "4 1/3",
+"why": ""
+}
+],
+"33": [
+{
+"prompt": "Bentuk paling sederhana dari 4/8 adalah ...",
+"choices": [
+"1/2",
+"1/3",
+"2/2",
+"2/4"
+],
+"answer": "1/2",
+"why": ""
+},
+{
+"prompt": "Bentuk paling sederhana dari 6/9 adalah ...",
+"choices": [
+"2/3",
+"3/3",
+"4/6",
+"2/4"
+],
+"answer": "2/3",
+"why": ""
+},
+{
+"prompt": "Bentuk paling sederhana dari 10/15 adalah ...",
+"choices": [
+"3/3",
+"4/6",
+"2/4",
+"2/3"
+],
+"answer": "2/3",
+"why": ""
+},
+{
+"prompt": "Bentuk paling sederhana dari 12/16 adalah ...",
+"choices": [
+"3/4",
+"4/4",
+"6/8",
+"3/5"
+],
+"answer": "3/4",
+"why": ""
+},
+{
+"prompt": "Bentuk paling sederhana dari 15/20 adalah ...",
+"choices": [
+"4/4",
+"6/8",
+"3/4",
+"3/5"
+],
+"answer": "3/4",
+"why": ""
+},
+{
+"prompt": "Bentuk paling sederhana dari 18/24 adalah ...",
+"choices": [
+"3/4",
+"4/4",
+"3/5",
+"6/8"
+],
+"answer": "3/4",
+"why": ""
+},
+{
+"prompt": "Pecahan yang senilai dengan 1/2 adalah ...",
+"choices": [
+"1/4",
+"3/5",
+"3/6",
+"2/3"
+],
+"answer": "3/6",
+"why": ""
+},
+{
+"prompt": "Pecahan yang senilai dengan 3/4 adalah ...",
+"choices": [
+"3/8",
+"4/3",
+"9/12",
+"6/9"
+],
+"answer": "9/12",
+"why": ""
+}
+],
+"36": [
+{
+"prompt": "FPB dari 18 dan 24 adalah ...",
+"choices": [
+"12",
+"6",
+"7",
+"72"
+],
+"answer": "6",
+"why": ""
+},
+{
+"prompt": "FPB dari 30 dan 45 adalah ...",
+"choices": [
+"16",
+"15",
+"30",
+"90"
+],
+"answer": "15",
+"why": ""
+},
+{
+"prompt": "FPB dari 16 dan 40 adalah ...",
+"choices": [
+"16",
+"8",
+"9",
+"80"
+],
+"answer": "8",
+"why": ""
+},
+{
+"prompt": "KPK dari 9 dan 12 adalah ...",
+"choices": [
+"36",
+"72",
+"3",
+"108"
+],
+"answer": "36",
+"why": ""
+},
+{
+"prompt": "KPK dari 10 dan 15 adalah ...",
+"choices": [
+"150",
+"5",
+"60",
+"30"
+],
+"answer": "30",
+"why": ""
+},
+{
+"prompt": "KPK dari 14 dan 21 adalah ...",
+"choices": [
+"294",
+"7",
+"84",
+"42"
+],
+"answer": "42",
+"why": ""
+},
+{
+"prompt": "Faktorisasi prima 60 adalah ...",
+"choices": [
+"2^2 × 3 × 5",
+"2 × 30",
+"3 × 20",
+"2^3 × 5"
+],
+"answer": "2^2 × 3 × 5",
+"why": ""
+},
+{
+"prompt": "Bus A berangkat tiap 15 menit, bus B tiap 20 menit. Berangkat bersama tiap ... menit",
+"choices": [
+"30",
+"60",
+"5",
+"300"
+],
+"answer": "60",
+"why": ""
+}
+],
+"27": [
+{
+"prompt": "(12 + 8) × 3 = ...",
+"choices": [
+"36",
+"24",
+"44",
+"60"
+],
+"answer": "60",
+"why": ""
+},
+{
+"prompt": "12 + 8 × 3 = ...",
+"choices": [
+"44",
+"60",
+"26",
+"36"
+],
+"answer": "36",
+"why": ""
+},
+{
+"prompt": "50 - (10 + 15) = ...",
+"choices": [
+"75",
+"25",
+"45",
+"55"
+],
+"answer": "25",
+"why": ""
+},
+{
+"prompt": "(40 - 10) : 5 = ...",
+"choices": [
+"6",
+"8",
+"30",
+"38"
+],
+"answer": "6",
+"why": ""
+},
+{
+"prompt": "6 × (4 + 3) - 2 = ...",
+"choices": [
+"28",
+"44",
+"40",
+"26"
+],
+"answer": "40",
+"why": ""
+},
+{
+"prompt": "100 : (5 × 4) + 7 = ...",
+"choices": [
+"27",
+"12",
+"22",
+"107"
+],
+"answer": "12",
+"why": ""
+},
+{
+"prompt": "(18 : 3) + (4 × 5) = ...",
+"choices": [
+"11",
+"29",
+"26",
+"60"
+],
+"answer": "26",
+"why": ""
+},
+{
+"prompt": "Urutan pengerjaan yang benar: ...",
+"choices": [
+"kali, kurung, tambah",
+"kurung, kali/bagi, tambah/kurang",
+"tambah, kali, kurung",
+"kurang, bagi, kurung"
+],
+"answer": "kurung, kali/bagi, tambah/kurang",
+"why": ""
+}
+],
+"31": [
+{
+"prompt": "356 + 245 = ...",
+"choices": [
+"701",
+"601",
+"611",
+"591"
+],
+"answer": "601",
+"why": ""
+},
+{
+"prompt": "478 + 319 = ...",
+"choices": [
+"787",
+"797",
+"807",
+"897"
+],
+"answer": "797",
+"why": ""
+},
+{
+"prompt": "264 + 537 = ...",
+"choices": [
+"791",
+"811",
+"801",
+"901"
+],
+"answer": "801",
+"why": ""
+},
+{
+"prompt": "812 - 347 = ...",
+"choices": [
+"475",
+"565",
+"455",
+"465"
+],
+"answer": "465",
+"why": ""
+},
+{
+"prompt": "500 - 276 = ...",
+"choices": [
+"224",
+"324",
+"214",
+"234"
+],
+"answer": "224",
+"why": ""
+},
+{
+"prompt": "940 - 365 = ...",
+"choices": [
+"585",
+"575",
+"565",
+"675"
+],
+"answer": "575",
+"why": ""
+},
+{
+"prompt": "Ada 450 siswa putra dan 375 siswa putri. Jumlah siswa ...",
+"choices": [
+"925",
+"825",
+"725",
+"75"
+],
+"answer": "825",
+"why": ""
+},
+{
+"prompt": "Toko punya 600 telur, terjual 285 telur. Sisa ...",
+"choices": [
+"325",
+"315",
+"415",
+"885"
+],
+"answer": "315",
+"why": ""
+}
+],
+"29": [
+{
+"prompt": "Peluang muncul sisi gambar pada satu koin adalah ...",
+"choices": [
+"2",
+"1",
+"1/2",
+"1/4"
+],
+"answer": "1/2",
+"why": ""
+},
+{
+"prompt": "Satu dadu dilempar. Peluang muncul angka 6 adalah ...",
+"choices": [
+"6",
+"1/6",
+"1/3",
+"1/2"
+],
+"answer": "1/6",
+"why": ""
+},
+{
+"prompt": "Satu dadu dilempar. Peluang muncul angka genap adalah ...",
+"choices": [
+"1/6",
+"2/3",
+"1/3",
+"1/2"
+],
+"answer": "1/2",
+"why": ""
+},
+{
+"prompt": "Kantong berisi 3 bola merah dan 1 bola biru. Peluang terambil merah adalah ...",
+"choices": [
+"3/4",
+"1/3",
+"3",
+"1/4"
+],
+"answer": "3/4",
+"why": ""
+},
+{
+"prompt": "Peluang kejadian yang pasti terjadi adalah ...",
+"choices": [
+"1/2",
+"2",
+"1",
+"0"
+],
+"answer": "1",
+"why": ""
+},
+{
+"prompt": "Peluang kejadian yang mustahil adalah ...",
+"choices": [
+"1",
+"1/2",
+"0",
+"-1"
+],
+"answer": "0",
+"why": ""
+},
+{
+"prompt": "Satu dadu dilempar. Peluang muncul angka 7 adalah ...",
+"choices": [
+"7/6",
+"1",
+"0",
+"1/6"
+],
+"answer": "0",
+"why": ""
+},
+{
+"prompt": "Dalam kotak ada 5 kelereng hijau dan 5 kelereng kuning. Peluang terambil hijau ...",
+"choices": [
+"5",
+"1/10",
+"1/5",
+"1/2"
+],
+"answer": "1/2",
+"why": ""
+}
+],
+"20": [
+{
+"prompt": "Tabel: apel 8, jeruk 5, mangga 12, pisang 7. Buah paling banyak adalah ...",
+"choices": [
+"jeruk",
+"pisang",
+"mangga",
+"apel"
+],
+"answer": "mangga",
+"why": ""
+},
+{
+"prompt": "Tabel: apel 8, jeruk 5, mangga 12, pisang 7. Jumlah seluruh buah ...",
+"choices": [
+"12",
+"35",
+"27",
+"32"
+],
+"answer": "32",
+"why": ""
+},
+{
+"prompt": "Tabel: apel 8, jeruk 5, mangga 12, pisang 7. Selisih mangga dan jeruk ...",
+"choices": [
+"7",
+"5",
+"12",
+"17"
+],
+"answer": "7",
+"why": ""
+},
+{
+"prompt": "Diagram batang digunakan untuk ...",
+"choices": [
+"menghitung luas",
+"membandingkan data",
+"menggambar peta",
+"mengukur sudut"
+],
+"answer": "membandingkan data",
+"why": ""
+},
+{
+"prompt": "Frekuensi artinya ...",
+"choices": [
+"nama data",
+"nilai terbesar",
+"jumlah semua data",
+"banyaknya data yang muncul"
+],
+"answer": "banyaknya data yang muncul",
+"why": ""
+},
+{
+"prompt": "Data nilai: 7, 8, 8, 9, 8, 7. Nilai yang paling sering muncul adalah ...",
+"choices": [
+"6",
+"7",
+"8",
+"9"
+],
+"answer": "8",
+"why": ""
+},
+{
+"prompt": "Data tinggi: 120, 125, 130. Selisih tertinggi dan terendah ...",
+"choices": [
+"375",
+"10",
+"5",
+"15"
+],
+"answer": "10",
+"why": ""
+},
+{
+"prompt": "Tabel frekuensi menggunakan ... untuk menghitung data",
+"choices": [
+"busur",
+"turus (tally)",
+"jangka",
+"rumus luas"
+],
+"answer": "turus (tally)",
+"why": ""
+}
+],
+"23": [
+{
+"prompt": "Garis sejajar adalah garis yang ...",
+"choices": [
+"saling bersilang",
+"melengkung",
+"berpotongan siku-siku",
+"tidak pernah berpotongan"
+],
+"answer": "tidak pernah berpotongan",
+"why": ""
+},
+{
+"prompt": "Garis siku-siku membentuk sudut ...",
+"choices": [
+"180°",
+"90°",
+"45°",
+"60°"
+],
+"answer": "90°",
+"why": ""
+},
+{
+"prompt": "Persegi panjang memiliki ... pasang sisi sejajar",
+"choices": [
+"4",
+"3",
+"1",
+"2"
+],
+"answer": "2",
+"why": ""
+},
+{
+"prompt": "Bangun datar yang tidak memiliki sisi sejajar adalah ...",
+"choices": [
+"persegi",
+"jajar genjang",
+"segitiga sembarang",
+"persegi panjang"
+],
+"answer": "segitiga sembarang",
+"why": ""
+},
+{
+"prompt": "Bangun yang semua sudutnya siku-siku adalah ...",
+"choices": [
+"persegi panjang",
+"trapesium sembarang",
+"layang-layang",
+"jajar genjang"
+],
+"answer": "persegi panjang",
+"why": ""
+},
+{
+"prompt": "Trapesium memiliki ... pasang sisi sejajar",
+"choices": [
+"3",
+"2",
+"1",
+"0"
+],
+"answer": "1",
+"why": ""
+},
+{
+"prompt": "Persegi memiliki ... sisi sama panjang",
+"choices": [
+"3",
+"2",
+"4",
+"1"
+],
+"answer": "4",
+"why": ""
+},
+{
+"prompt": "Segitiga siku-siku memiliki ... sudut siku-siku",
+"choices": [
+"2",
+"0",
+"3",
+"1"
+],
+"answer": "1",
+"why": ""
+}
+],
+"30": [
+{
+"prompt": "Penyelesaian 2x + 3 > 11 adalah ...",
+"choices": [
+"x > 4",
+"x > 7",
+"x < 4",
+"x > 14"
+],
+"answer": "x > 4",
+"why": ""
+},
+{
+"prompt": "Penyelesaian x - 5 ≤ 3 adalah ...",
+"choices": [
+"x ≤ -2",
+"x ≥ 8",
+"x ≤ 8",
+"x ≤ 2"
+],
+"answer": "x ≤ 8",
+"why": ""
+},
+{
+"prompt": "Penyelesaian -2x < 10 adalah ...",
+"choices": [
+"x > -5",
+"x < 5",
+"x > 5",
+"x < -5"
+],
+"answer": "x > -5",
+"why": ""
+},
+{
+"prompt": "Penyelesaian 3x - 4 ≥ 8 adalah ...",
+"choices": [
+"x ≥ 12",
+"x ≥ 4",
+"x ≥ 3",
+"x ≤ 4"
+],
+"answer": "x ≥ 4",
+"why": ""
+},
+{
+"prompt": "Nilai x bulat terkecil yang memenuhi x > 3 adalah ...",
+"choices": [
+"5",
+"4",
+"2",
+"3"
+],
+"answer": "4",
+"why": ""
+},
+{
+"prompt": "Bilangan bulat terbesar yang memenuhi x < 7 adalah ...",
+"choices": [
+"8",
+"7",
+"6",
+"5"
+],
+"answer": "6",
+"why": ""
+},
+{
+"prompt": "Jika kedua ruas dikali bilangan negatif, tanda pertidaksamaan ...",
+"choices": [
+"hilang",
+"menjadi sama dengan",
+"berbalik",
+"tetap"
+],
+"answer": "berbalik",
+"why": ""
+},
+{
+"prompt": "Umur Ali (x) lebih dari 12 tahun. Model yang tepat adalah ...",
+"choices": [
+"x > 12",
+"x = 12",
+"x < 12",
+"x ≤ 12"
+],
+"answer": "x > 12",
+"why": ""
+}
+],
+"21": [
+{
+"prompt": "Anuitas terdiri dari ...",
+"choices": [
+"pokok saja",
+"bunga saja",
+"pajak + bunga",
+"angsuran pokok + bunga"
+],
+"answer": "angsuran pokok + bunga",
+"why": ""
+},
+{
+"prompt": "Pinjaman Rp2.000.000, bunga 10% per tahun, anuitas Rp500.000. Bunga tahun ke-1 adalah ...",
+"choices": [
+"Rp100.000",
+"Rp200.000",
+"Rp300.000",
+"Rp500.000"
+],
+"answer": "Rp200.000",
+"why": ""
+},
+{
+"prompt": "Pinjaman Rp2.000.000, bunga 10%, anuitas Rp500.000. Angsuran pokok tahun ke-1 adalah ...",
+"choices": [
+"Rp700.000",
+"Rp300.000",
+"Rp200.000",
+"Rp500.000"
+],
+"answer": "Rp300.000",
+"why": ""
+},
+{
+"prompt": "Pinjaman Rp2.000.000, bunga 10%, anuitas Rp500.000. Sisa pinjaman setelah tahun ke-1 adalah ...",
+"choices": [
+"Rp1.800.000",
+"Rp1.500.000",
+"Rp1.700.000",
+"Rp2.200.000"
+],
+"answer": "Rp1.700.000",
+"why": ""
+},
+{
+"prompt": "Sisa pinjaman Rp1.700.000, bunga 10%. Bunga tahun ke-2 adalah ...",
+"choices": [
+"Rp17.000",
+"Rp340.000",
+"Rp170.000",
+"Rp200.000"
+],
+"answer": "Rp170.000",
+"why": ""
+},
+{
+"prompt": "Pada anuitas, besar angsuran pokok dari tahun ke tahun cenderung ...",
+"choices": [
+"naik",
+"tetap sama",
+"turun",
+"sama dengan bunga"
+],
+"answer": "naik",
+"why": ""
+},
+{
+"prompt": "Pada anuitas, besar bunga dari tahun ke tahun cenderung ...",
+"choices": [
+"tetap sama",
+"nol",
+"turun",
+"naik"
+],
+"answer": "turun",
+"why": ""
+},
+{
+"prompt": "Jumlah angsuran pokok seluruh periode sama dengan ...",
+"choices": [
+"anuitas",
+"besar pinjaman",
+"sisa pinjaman",
+"total bunga"
+],
+"answer": "besar pinjaman",
+"why": ""
+}
+],
+"28": [
+{
+"prompt": "Rumus anuitas yang benar adalah ...",
+"choices": [
+"pinjaman × faktor anuitas",
+"pinjaman - bunga",
+"bunga × n",
+"pinjaman + bunga"
+],
+"answer": "pinjaman × faktor anuitas",
+"why": ""
+},
+{
+"prompt": "Pinjaman Rp10.000.000 dengan faktor anuitas 0,25. Anuitas tiap periode ...",
+"choices": [
+"Rp25.000.000",
+"Rp2.500.000",
+"Rp4.000.000",
+"Rp250.000"
+],
+"answer": "Rp2.500.000",
+"why": ""
+},
+{
+"prompt": "Pinjaman Rp8.000.000 dengan faktor anuitas 0,5. Anuitas ...",
+"choices": [
+"Rp4.000.000",
+"Rp400.000",
+"Rp8.500.000",
+"Rp16.000.000"
+],
+"answer": "Rp4.000.000",
+"why": ""
+},
+{
+"prompt": "Anuitas Rp1.000.000 selama 5 periode (tanpa bunga). Total pembayaran ...",
+"choices": [
+"Rp1.000.000",
+"Rp6.000.000",
+"Rp5.000.000",
+"Rp500.000"
+],
+"answer": "Rp5.000.000",
+"why": ""
+},
+{
+"prompt": "Anuitas ditentukan oleh ...",
+"choices": [
+"warna uang",
+"jenis kelamin",
+"jumlah anggota keluarga",
+"besar pinjaman, bunga, dan jangka waktu"
+],
+"answer": "besar pinjaman, bunga, dan jangka waktu",
+"why": ""
+},
+{
+"prompt": "Pada pembayaran anuitas, jumlah yang dibayar setiap periode adalah ...",
+"choices": [
+"acak",
+"makin besar",
+"makin kecil",
+"sama besar"
+],
+"answer": "sama besar",
+"why": ""
+},
+{
+"prompt": "Semakin lama jangka waktu, anuitas tiap periode cenderung ...",
+"choices": [
+"lebih kecil",
+"tidak berubah",
+"sama dengan pinjaman",
+"lebih besar"
+],
+"answer": "lebih kecil",
+"why": ""
+},
+{
+"prompt": "Semakin besar bunga, anuitas tiap periode ...",
+"choices": [
+"semakin besar",
+"nol",
+"semakin kecil",
+"tidak berubah"
+],
+"answer": "semakin besar",
+"why": ""
+}
+],
+"37": [
+{
+"prompt": "Jumlah sudut dalam segitiga adalah ...",
+"choices": [
+"360°",
+"90°",
+"270°",
+"180°"
+],
+"answer": "180°",
+"why": ""
+},
+{
+"prompt": "Jumlah sudut dalam segiempat adalah ...",
+"choices": [
+"180°",
+"540°",
+"360°",
+"270°"
+],
+"answer": "360°",
+"why": ""
+},
+{
+"prompt": "Luas persegi panjang p = 8 cm, l = 5 cm adalah ... cm²",
+"choices": [
+"26",
+"40",
+"13",
+"80"
+],
+"answer": "40",
+"why": ""
+},
+{
+"prompt": "Keliling persegi sisi 9 cm adalah ... cm",
+"choices": [
+"36",
+"18",
+"81",
+"27"
+],
+"answer": "36",
+"why": ""
+},
+{
+"prompt": "Luas segitiga alas 10 cm tinggi 6 cm adalah ... cm²",
+"choices": [
+"30",
+"60",
+"16",
+"32"
+],
+"answer": "30",
+"why": ""
+},
+{
+"prompt": "Luas lingkaran jari-jari 7 cm (π = 22/7) adalah ... cm²",
+"choices": [
+"154",
+"308",
+"49",
+"44"
+],
+"answer": "154",
+"why": ""
+},
+{
+"prompt": "Volume kubus rusuk 5 cm adalah ... cm³",
+"choices": [
+"25",
+"75",
+"15",
+"125"
+],
+"answer": "125",
+"why": ""
+},
+{
+"prompt": "Volume balok 6 × 4 × 3 cm adalah ... cm³",
+"choices": [
+"72",
+"48",
+"36",
+"13"
+],
+"answer": "72",
+"why": ""
+}
+],
+"2": [
+{
+"prompt": "Agar tubuh sehat, kita harus makan makanan ...",
+"choices": [
+"bergizi seimbang",
+"berminyak saja",
+"manis saja",
+"pedas saja"
+],
+"answer": "bergizi seimbang",
+"why": ""
+},
+{
+"prompt": "Kita mencuci tangan dengan ...",
+"choices": [
+"minyak",
+"air kotor",
+"sabun dan air bersih",
+"pasir"
+],
+"answer": "sabun dan air bersih",
+"why": ""
+},
+{
+"prompt": "Menggosok gigi sebaiknya dilakukan ...",
+"choices": [
+"hanya sekali seminggu",
+"tidak perlu",
+"setelah makan permen saja",
+"pagi dan malam sebelum tidur"
+],
+"answer": "pagi dan malam sebelum tidur",
+"why": ""
+},
+{
+"prompt": "Gigi yang sehat tidak ...",
+"choices": [
+"berlubang",
+"bersih",
+"putih",
+"kuat"
+],
+"answer": "berlubang",
+"why": ""
+},
+{
+"prompt": "Mandi dilakukan ... agar badan bersih",
+"choices": [
+"dua kali sehari",
+"seminggu sekali",
+"tidak pernah",
+"sebulan sekali"
+],
+"answer": "dua kali sehari",
+"why": ""
+},
+{
+"prompt": "Kuku yang panjang dan kotor dapat membawa ...",
+"choices": [
+"vitamin",
+"tenaga",
+"kuman",
+"obat"
+],
+"answer": "kuman",
+"why": ""
+},
+{
+"prompt": "Anak yang sakit perlu ...",
+"choices": [
+"begadang",
+"makan permen banyak",
+"beristirahat dan berobat",
+"bermain di hujan"
+],
+"answer": "beristirahat dan berobat",
+"why": ""
+},
+{
+"prompt": "Informasi kesehatan diri biasanya ada di ...",
+"choices": [
+"kamus bahasa",
+"buku kesehatan atau poster puskesmas",
+"peta",
+"komik lucu"
+],
+"answer": "buku kesehatan atau poster puskesmas",
+"why": ""
+}
+],
+"9": [
+{
+"prompt": "Agar mata sehat, jangan ...",
+"choices": [
+"tidur cukup",
+"membaca di tempat terang",
+"makan wortel",
+"mengucek mata dengan tangan kotor"
+],
+"answer": "mengucek mata dengan tangan kotor",
+"why": ""
+},
+{
+"prompt": "Telinga dibersihkan dengan cara ...",
+"choices": [
+"dibersihkan dengan hati-hati bagian luarnya",
+"dimasuki kertas",
+"disiram air panas",
+"dimasuki lidi keras"
+],
+"answer": "dibersihkan dengan hati-hati bagian luarnya",
+"why": ""
+},
+{
+"prompt": "Hidung dilindungi saat ada debu dengan memakai ...",
+"choices": [
+"kacamata",
+"masker",
+"topi",
+"sarung tangan"
+],
+"answer": "masker",
+"why": ""
+},
+{
+"prompt": "Lidah sehat saat kita ...",
+"choices": [
+"makan sangat panas",
+"makan es terus",
+"menggosok gigi dan menjaga mulut bersih",
+"tidak minum"
+],
+"answer": "menggosok gigi dan menjaga mulut bersih",
+"why": ""
+},
+{
+"prompt": "Kulit dijaga dengan ...",
+"choices": [
+"memakai baju kotor",
+"mandi teratur",
+"bermain lumpur lama",
+"tidak mandi"
+],
+"answer": "mandi teratur",
+"why": ""
+},
+{
+"prompt": "Mendengarkan musik terlalu keras dapat merusak ...",
+"choices": [
+"kuku",
+"telinga",
+"lutut",
+"rambut"
+],
+"answer": "telinga",
+"why": ""
+},
+{
+"prompt": "Membaca sambil berbaring dapat membuat ... lelah",
+"choices": [
+"mata",
+"gigi",
+"kaki",
+"tangan"
+],
+"answer": "mata",
+"why": ""
+},
+{
+"prompt": "Makanan yang baik untuk mata adalah ...",
+"choices": [
+"permen",
+"es krim",
+"keripik",
+"wortel"
+],
+"answer": "wortel",
+"why": ""
+}
+],
+"12": [
+{
+"prompt": "Lingkungan sekolah yang sehat adalah ...",
+"choices": [
+"banyak genangan",
+"bersih dan rapi",
+"penuh sampah",
+"kotor dan bau"
+],
+"answer": "bersih dan rapi",
+"why": ""
+},
+{
+"prompt": "Sampah sebaiknya dibuang ke ...",
+"choices": [
+"kolong meja",
+"halaman kelas",
+"selokan",
+"tempat sampah"
+],
+"answer": "tempat sampah",
+"why": ""
+},
+{
+"prompt": "Kebiasaan hidup sehat di sekolah adalah ...",
+"choices": [
+"jajan sembarangan",
+"mencuci tangan sebelum makan",
+"tidak piket",
+"membuang sampah di laci"
+],
+"answer": "mencuci tangan sebelum makan",
+"why": ""
+},
+{
+"prompt": "Piket kelas bertujuan ...",
+"choices": [
+"tidur",
+"membuat kelas kotor",
+"menjaga kelas tetap bersih",
+"bermain"
+],
+"answer": "menjaga kelas tetap bersih",
+"why": ""
+},
+{
+"prompt": "Lingkungan yang tidak sehat dapat menyebabkan ...",
+"choices": [
+"kuat",
+"pintar",
+"penyakit",
+"gembira"
+],
+"answer": "penyakit",
+"why": ""
+},
+{
+"prompt": "Genangan air dapat menjadi tempat ... nyamuk",
+"choices": [
+"tidur",
+"bermain",
+"makan roti",
+"berkembang biak"
+],
+"answer": "berkembang biak",
+"why": ""
+},
+{
+"prompt": "Tanaman di sekolah membuat udara menjadi ...",
+"choices": [
+"panas",
+"bau",
+"segar",
+"berdebu"
+],
+"answer": "segar",
+"why": ""
+},
+{
+"prompt": "Kantin sehat menjual makanan yang ...",
+"choices": [
+"penuh lalat",
+"berpewarna sembarangan",
+"bersih dan bergizi",
+"basi"
+],
+"answer": "bersih dan bergizi",
+"why": ""
+}
+],
+"4": [
+{
+"prompt": "Pelaku ekonomi utama dalam diagram aliran sederhana (dua sektor) adalah ...",
+"choices": [
+"bank dan koperasi saja",
+"petani dan nelayan saja",
+"pemerintah dan luar negeri saja",
+"rumah tangga dan perusahaan"
+],
+"answer": "rumah tangga dan perusahaan",
+"why": ""
+},
+{
+"prompt": "Rumah tangga menyediakan faktor produksi kepada perusahaan dan menerima ...",
+"choices": [
+"pajak",
+"utang negara",
+"pendapatan (upah, sewa, bunga, laba)",
+"subsidi saja"
+],
+"answer": "pendapatan (upah, sewa, bunga, laba)",
+"why": ""
+},
+{
+"prompt": "Perusahaan menghasilkan ... bagi rumah tangga",
+"choices": [
+"modal",
+"tenaga kerja",
+"barang dan jasa",
+"upah"
+],
+"answer": "barang dan jasa",
+"why": ""
+},
+{
+"prompt": "Pasar tempat faktor produksi diperjualbelikan disebut pasar ...",
+"choices": [
+"valuta asing",
+"uang saja",
+"faktor produksi",
+"barang"
+],
+"answer": "faktor produksi",
+"why": ""
+},
+{
+"prompt": "Pasar tempat barang dan jasa dijual disebut pasar ...",
+"choices": [
+"faktor produksi",
+"tenaga kerja",
+"modal",
+"barang dan jasa"
+],
+"answer": "barang dan jasa",
+"why": ""
+},
+{
+"prompt": "Pengeluaran rumah tangga untuk membeli barang menjadi ... bagi perusahaan",
+"choices": [
+"penerimaan",
+"biaya",
+"pajak",
+"tabungan"
+],
+"answer": "penerimaan",
+"why": ""
+},
+{
+"prompt": "Kebocoran (leakage) dalam aliran pendapatan antara lain ...",
+"choices": [
+"ekspor dan investasi",
+"tabungan, pajak, dan impor",
+"upah dan sewa",
+"konsumsi dan investasi"
+],
+"answer": "tabungan, pajak, dan impor",
+"why": ""
+},
+{
+"prompt": "Suntikan (injection) dalam aliran pendapatan antara lain ...",
+"choices": [
+"impor",
+"tabungan dan pajak",
+"simpanan",
+"investasi, pengeluaran pemerintah, dan ekspor"
+],
+"answer": "investasi, pengeluaran pemerintah, dan ekspor",
+"why": ""
+},
+{
+"prompt": "Dalam model empat sektor, sektor tambahan dibanding dua sektor adalah ...",
+"choices": [
+"koperasi dan bank",
+"pasar dan toko",
+"pemerintah dan luar negeri",
+"petani dan guru"
+],
+"answer": "pemerintah dan luar negeri",
+"why": ""
+}
+],
+"14": [
+{
+"prompt": "Pendapatan per kapita dihitung dengan ...",
+"choices": [
+"pendapatan nasional dibagi jumlah penduduk",
+"PDB dikurangi penduduk",
+"pajak dibagi penduduk",
+"pendapatan nasional dikali penduduk"
+],
+"answer": "pendapatan nasional dibagi jumlah penduduk",
+"why": ""
+},
+{
+"prompt": "PDB suatu negara Rp1.000 triliun, penduduk 250 juta. Pendapatan per kapita ...",
+"choices": [
+"Rp40 juta",
+"Rp400 ribu",
+"Rp4 juta",
+"Rp250 juta"
+],
+"answer": "Rp4 juta",
+"why": ""
+},
+{
+"prompt": "Pendapatan per kapita sering dipakai sebagai ukuran ...",
+"choices": [
+"tingkat kesejahteraan rata-rata",
+"utang luar negeri",
+"jumlah perusahaan",
+"jumlah pajak"
+],
+"answer": "tingkat kesejahteraan rata-rata",
+"why": ""
+},
+{
+"prompt": "Jika PDB tetap dan penduduk bertambah, pendapatan per kapita cenderung ...",
+"choices": [
+"turun",
+"tetap",
+"nol",
+"naik"
+],
+"answer": "turun",
+"why": ""
+},
+{
+"prompt": "Kelemahan pendapatan per kapita adalah ...",
+"choices": [
+"terlalu rinci",
+"tidak ada rumusnya",
+"selalu salah",
+"tidak menunjukkan pemerataan"
+],
+"answer": "tidak menunjukkan pemerataan",
+"why": ""
+},
+{
+"prompt": "PDB Rp600 miliar, penduduk 3 juta. Pendapatan per kapita ...",
+"choices": [
+"Rp2.000.000",
+"Rp180.000",
+"Rp200.000",
+"Rp20.000"
+],
+"answer": "Rp200.000",
+"why": ""
+},
+{
+"prompt": "Negara dengan pendapatan per kapita tinggi umumnya ...",
+"choices": [
+"tidak punya pajak",
+"tidak punya penduduk",
+"rata-rata penduduknya lebih sejahtera",
+"tidak punya utang"
+],
+"answer": "rata-rata penduduknya lebih sejahtera",
+"why": ""
+},
+{
+"prompt": "Dasar perhitungan pendapatan per kapita adalah ...",
+"choices": [
+"harga BBM",
+"jumlah sekolah",
+"PDB/PNB dan jumlah penduduk pertengahan tahun",
+"jumlah mobil"
+],
+"answer": "PDB/PNB dan jumlah penduduk pertengahan tahun",
+"why": ""
+}
+],
+"17": [
+{
+"prompt": "Kalimat diawali dengan huruf ...",
+"choices": [
+"kapital",
+"titik",
+"angka",
+"kecil"
+],
+"answer": "kapital",
+"why": ""
+},
+{
+"prompt": "Nama orang ditulis dengan huruf awal ...",
+"choices": [
+"tebal",
+"kecil",
+"miring",
+"kapital"
+],
+"answer": "kapital",
+"why": ""
+},
+{
+"prompt": "Kalimat yang benar penulisannya adalah ...",
+"choices": [
+"Ibu Pergi Ke Pasar.",
+"Ibu pergi ke pasar.",
+"Ibu pergi ke pasar",
+"ibu pergi ke pasar."
+],
+"answer": "Ibu pergi ke pasar.",
+"why": ""
+},
+{
+"prompt": "Tanda yang dipakai di akhir kalimat berita adalah ...",
+"choices": [
+"koma (,)",
+"tanda seru (!)",
+"tanda tanya (?)",
+"tanda titik (.)"
+],
+"answer": "tanda titik (.)",
+"why": ""
+},
+{
+"prompt": "Nama kota yang ditulis benar adalah ...",
+"choices": [
+"Surabaya",
+"surabAYA",
+"SuRabaya",
+"surabaya"
+],
+"answer": "Surabaya",
+"why": ""
+},
+{
+"prompt": "Penulisan nama hari yang benar adalah ...",
+"choices": [
+"senin",
+"Senin",
+"sENIN",
+"SENin"
+],
+"answer": "Senin",
+"why": ""
+},
+{
+"prompt": "Kalimat \"aku senang\" yang benar ditulis ...",
+"choices": [
+"Aku senang.",
+"aku senang",
+"aku senang.",
+"Aku Senang"
+],
+"answer": "Aku senang.",
+"why": ""
+},
+{
+"prompt": "Huruf kapital digunakan pada awal ... orang",
+"choices": [
+"kata kerja",
+"kata sifat",
+"kata sambung",
+"nama"
+],
+"answer": "nama",
+"why": ""
+}
+],
+"22": [
+{
+"prompt": "Kebiasaan sehat adalah ...",
+"choices": [
+"tidur sambil makan",
+"jajan sembarangan",
+"mencuci tangan sebelum makan",
+"tidak mandi"
+],
+"answer": "mencuci tangan sebelum makan",
+"why": ""
+},
+{
+"prompt": "Kebiasaan tidak sehat adalah ...",
+"choices": [
+"berolahraga",
+"tidur cukup",
+"makan sayur",
+"begadang setiap malam"
+],
+"answer": "begadang setiap malam",
+"why": ""
+},
+{
+"prompt": "Berdiskusi berarti ...",
+"choices": [
+"bermain sendiri",
+"berlomba lari",
+"bertukar pendapat",
+"menyalin tulisan"
+],
+"answer": "bertukar pendapat",
+"why": ""
+},
+{
+"prompt": "Saat berdiskusi kita harus ...",
+"choices": [
+"mengejek",
+"berteriak",
+"mendengarkan teman bicara",
+"memotong pembicaraan"
+],
+"answer": "mendengarkan teman bicara",
+"why": ""
+},
+{
+"prompt": "Makan buah dan sayur adalah kebiasaan ...",
+"choices": [
+"berbahaya",
+"sehat",
+"buruk",
+"tidak sehat"
+],
+"answer": "sehat",
+"why": ""
+},
+{
+"prompt": "Minum minuman manis berlebihan merupakan kebiasaan ...",
+"choices": [
+"wajib",
+"sehat",
+"bergizi",
+"tidak sehat"
+],
+"answer": "tidak sehat",
+"why": ""
+},
+{
+"prompt": "Kata yang sopan untuk menyampaikan pendapat adalah ...",
+"choices": [
+"Menurut saya ...",
+"Diam!",
+"Pokoknya kamu salah!",
+"Terserah!"
+],
+"answer": "Menurut saya ...",
+"why": ""
+},
+{
+"prompt": "Berolahraga teratur membuat badan ...",
+"choices": [
+"kurang tenaga",
+"sakit",
+"lemas",
+"bugar"
+],
+"answer": "bugar",
+"why": ""
+}
+],
+"24": [
+{
+"prompt": "Keluarga inti terdiri dari ...",
+"choices": [
+"tetangga",
+"ayah, ibu, dan anak",
+"kakek dan nenek saja",
+"teman sekelas"
+],
+"answer": "ayah, ibu, dan anak",
+"why": ""
+},
+{
+"prompt": "Setiap keluarga ...",
+"choices": [
+"harus sama",
+"unik dan berbeda-beda",
+"tidak ada",
+"semua besar"
+],
+"answer": "unik dan berbeda-beda",
+"why": ""
+},
+{
+"prompt": "Ada keluarga yang tinggal bersama kakek dan nenek. Keluarga ini disebut keluarga ...",
+"choices": [
+"besar",
+"kosong",
+"kecil",
+"tamu"
+],
+"answer": "besar",
+"why": ""
+},
+{
+"prompt": "Sikap yang baik terhadap perbedaan keluarga adalah ...",
+"choices": [
+"membandingkan buruk",
+"menjauhi",
+"menghargai",
+"mengejek"
+],
+"answer": "menghargai",
+"why": ""
+},
+{
+"prompt": "Anak dalam keluarga wajib ...",
+"choices": [
+"meninggalkan rumah",
+"mengejek adik",
+"menghormati orang tua",
+"membantah selalu"
+],
+"answer": "menghormati orang tua",
+"why": ""
+},
+{
+"prompt": "Kakak dan adik disebut ... dalam keluarga",
+"choices": [
+"tamu",
+"teman",
+"saudara kandung",
+"tetangga"
+],
+"answer": "saudara kandung",
+"why": ""
+},
+{
+"prompt": "Tugas anak di rumah, misalnya ...",
+"choices": [
+"merusak barang",
+"tidak makan",
+"membantu membereskan kamar",
+"bertengkar"
+],
+"answer": "membantu membereskan kamar",
+"why": ""
+},
+{
+"prompt": "Keberagaman keluarga adalah ...",
+"choices": [
+"hanya soal rumah",
+"semua keluarga sama",
+"hanya soal harta",
+"perbedaan jumlah anggota, budaya, dan kebiasaan"
+],
+"answer": "perbedaan jumlah anggota, budaya, dan kebiasaan",
+"why": ""
+}
+],
+"34": [
+{
+"prompt": "Kata baku adalah ...",
+"choices": [
+"kata daerah saja",
+"kata asing saja",
+"kata gaul",
+"kata yang sesuai kaidah bahasa Indonesia"
+],
+"answer": "kata yang sesuai kaidah bahasa Indonesia",
+"why": ""
+},
+{
+"prompt": "Bentuk baku dari \"apotik\" adalah ...",
+"choices": [
+"apotex",
+"apotek",
+"aphotek",
+"apotik"
+],
+"answer": "apotek",
+"why": ""
+},
+{
+"prompt": "Bentuk baku dari \"nasehat\" adalah ...",
+"choices": [
+"nasihat",
+"nasiat",
+"nasehat",
+"nasihad"
+],
+"answer": "nasihat",
+"why": ""
+},
+{
+"prompt": "Bentuk baku dari \"resiko\" adalah ...",
+"choices": [
+"rizico",
+"risiko",
+"riesiko",
+"resiko"
+],
+"answer": "risiko",
+"why": ""
+},
+{
+"prompt": "Kalimat efektif adalah kalimat yang ...",
+"choices": [
+"tanpa subjek",
+"singkat, jelas, dan tidak berbelit",
+"penuh kata asing",
+"panjang dan berulang"
+],
+"answer": "singkat, jelas, dan tidak berbelit",
+"why": ""
+},
+{
+"prompt": "Penulisan yang benar adalah ...",
+"choices": [
+"di sekolah (kata depan dipisah)",
+"dsekolah",
+"di-sekolah",
+"disekolah"
+],
+"answer": "di sekolah (kata depan dipisah)",
+"why": ""
+},
+{
+"prompt": "Kata \"dimakan\" memakai awalan di- sebagai ...",
+"choices": [
+"kata sambung",
+"kata tanya",
+"imbuhan (ditulis serangkai)",
+"kata depan"
+],
+"answer": "imbuhan (ditulis serangkai)",
+"why": ""
+},
+{
+"prompt": "Kalimat yang memiliki subjek dan predikat disebut kalimat ...",
+"choices": [
+"seru saja",
+"lengkap",
+"tanya saja",
+"fragmen"
+],
+"answer": "lengkap",
+"why": ""
+},
+{
+"prompt": "Tanda koma digunakan untuk ...",
+"choices": [
+"menunjukkan seruan",
+"memisahkan unsur dalam perincian",
+"menutup paragraf",
+"mengakhiri kalimat"
+],
+"answer": "memisahkan unsur dalam perincian",
+"why": ""
+}
+],
+"8": [
+{
+"prompt": "Yesterday, I ___ to the market.",
+"choices": [
+"goes",
+"going",
+"went",
+"go"
+],
+"answer": "went",
+"why": ""
+},
+{
+"prompt": "They ___ playing football when it started to rain.",
+"choices": [
+"is",
+"was",
+"are",
+"were"
+],
+"answer": "were",
+"why": ""
+},
+{
+"prompt": "While she was cooking, the phone ___.",
+"choices": [
+"rings",
+"has rung",
+"ringing",
+"rang"
+],
+"answer": "rang",
+"why": ""
+},
+{
+"prompt": "The window ___ by the boy yesterday.",
+"choices": [
+"was broken",
+"is broke",
+"broke",
+"has breaking"
+],
+"answer": "was broken",
+"why": ""
+},
+{
+"prompt": "The cake ___ by my mother every Sunday.",
+"choices": [
+"is making",
+"makes",
+"is made",
+"made by"
+],
+"answer": "is made",
+"why": ""
+},
+{
+"prompt": "Passive of \"The teacher wrote the letter\" is ...",
+"choices": [
+"The teacher was written the letter.",
+"The letter was written by the teacher.",
+"The letter is wrote by the teacher.",
+"The letter written the teacher."
+],
+"answer": "The letter was written by the teacher.",
+"why": ""
+},
+{
+"prompt": "By the time we arrived, the film ___.",
+"choices": [
+"has start",
+"start",
+"starts",
+"had started"
+],
+"answer": "had started",
+"why": ""
+},
+{
+"prompt": "The passive uses be + ...",
+"choices": [
+"base form",
+"past participle",
+"infinitive",
+"gerund only"
+],
+"answer": "past participle",
+"why": ""
+},
+{
+"prompt": "Narrative past tenses are used to ...",
+"choices": [
+"give orders",
+"ask the time",
+"describe habits now",
+"tell a story in the past"
+],
+"answer": "tell a story in the past",
+"why": ""
+}
+],
+"35": [
+{
+"prompt": "Zero conditional: If you heat ice, it ___.",
+"choices": [
+"melts",
+"will melt",
+"melted",
+"would melt"
+],
+"answer": "melts",
+"why": ""
+},
+{
+"prompt": "First conditional: If it rains, we ___ at home.",
+"choices": [
+"will stay",
+"stay (kejadian lampau)",
+"would stay",
+"stayed"
+],
+"answer": "will stay",
+"why": ""
+},
+{
+"prompt": "If you mix red and blue, you ___ purple.",
+"choices": [
+"getting",
+"got",
+"will got",
+"get"
+],
+"answer": "get",
+"why": ""
+},
+{
+"prompt": "When I was a child, I ___ play in the river.",
+"choices": [
+"used to",
+"am used to",
+"use to",
+"would used"
+],
+"answer": "used to",
+"why": ""
+},
+{
+"prompt": "She ___ get up early every day. (kebiasaan lampau)",
+"choices": [
+"has",
+"is",
+"will",
+"would"
+],
+"answer": "would",
+"why": ""
+},
+{
+"prompt": "I'm used to ___ early.",
+"choices": [
+"gets up",
+"got up",
+"get up",
+"getting up"
+],
+"answer": "getting up",
+"why": ""
+},
+{
+"prompt": "Linker waktu: ___ I finish my homework, I will watch TV.",
+"choices": [
+"Despite",
+"As soon as",
+"Although",
+"Because of"
+],
+"answer": "As soon as",
+"why": ""
+},
+{
+"prompt": "If he studies hard, he ___ the exam.",
+"choices": [
+"will pass",
+"passes yesterday",
+"passing",
+"would passed"
+],
+"answer": "will pass",
+"why": ""
+},
+{
+"prompt": "He usually ___ to school by bike.",
+"choices": [
+"went",
+"goes",
+"going",
+"gone"
+],
+"answer": "goes",
+"why": ""
+}
+]
+}

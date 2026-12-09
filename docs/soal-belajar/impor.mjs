@@ -4,7 +4,8 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { createClient } from '@supabase/supabase-js'
 const db = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.SUPABASE_SERVICE_ROLE_KEY, { auth: { persistSession: false } })
 const d = new URL('.', import.meta.url).pathname
-const target = JSON.parse(readFileSync(d + 'target.json', 'utf8')); const soal = JSON.parse(readFileSync(d + 'soal.json', 'utf8'))
+const arg = n => process.argv.find(a => a.startsWith('--' + n + '='))?.split('=')[1]
+const target = JSON.parse(readFileSync(d + (arg('target') ?? 'target.json'), 'utf8')); const soal = JSON.parse(readFileSync(d + (arg('soal') ?? 'soal.json'), 'utf8'))
 const tulis = process.argv.includes('--tulis')
 const { data: admin } = await db.from('profiles').select('id').eq('role', 'admin').order('created_at').limit(1)
 const peta = []; let galat = 0
@@ -30,5 +31,5 @@ for (const [idx, daftar] of Object.entries(soal)) {
   if (e2) { console.error('tag gagal', idx, e2.message); process.exit(1) }
   masuk.forEach(m => peta.push({ bank: m.id, gid: t.gid, topik: t.topik }))
 }
-if (tulis && !galat) { writeFileSync(d + 'butir-dimasukkan.json', JSON.stringify(peta, null, 1)); console.log('masuk bank (aktif):', peta.length) }
+if (tulis && !galat) { writeFileSync(d + (arg('keluar') ?? 'butir-dimasukkan.json'), JSON.stringify(peta, null, 1)); console.log('masuk bank (aktif):', peta.length) }
 if (galat) { console.error(galat, 'masalah; tidak ada yang ditulis penuh'); process.exit(1) }

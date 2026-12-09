@@ -1,0 +1,382 @@
+[
+ {
+  "gid": "aff97b16-348a-4e91-be93-6891dc2de9fa",
+  "n": 4,
+  "mapel": "Matematika",
+  "kelas": "Kelas 4",
+  "tema": "Bilangan",
+  "topik": "Pecahan biasa dan campuran (operasi dan perkalian)",
+  "cp": "Penjumlahan dan pengurangan pecahan biasa dan campuran dengan penyebut yang sama atau berbeda",
+  "soal": 0
+ },
+ {
+  "gid": "829706bf-4786-4468-bad7-c5ae118bedf0",
+  "n": 4,
+  "mapel": "Matematika",
+  "kelas": "Kelas 6",
+  "tema": "Bilangan",
+  "topik": "Bilangan Rasional",
+  "cp": "Pecahan senilai menggunakan gambar dan simbol matematika",
+  "soal": 0
+ },
+ {
+  "gid": "c3a97f2c-c510-4c21-9763-d9d007a8c3d3",
+  "n": 2,
+  "mapel": "Bahasa Indonesia",
+  "kelas": "Kelas 2",
+  "tema": "Menjaga Kesehatan",
+  "topik": "Membaca: Informasi Kesehatan Diri",
+  "cp": "Siswa dapat menggali informasi dari teks bacaan tentang cara menjaga kesehatan tubuh dan kebersihan lingkungan sekitar.",
+  "soal": 0
+ },
+ {
+  "gid": "9d20b360-f138-4dac-95d4-c97d7a43486f",
+  "n": 2,
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "tema": "Pengayaan",
+  "topik": "Penguatan Nalar & Pemecahan Masalah Bilangan sampai 100",
+  "cp": "Siswa dapat menyelesaikan variasi soal tantangan pada materi Bilangan sampai 100.",
+  "soal": 0
+ },
+ {
+  "gid": "37f43147-030d-4bba-bf20-c3b2bfcac6e0",
+  "n": 2,
+  "mapel": "Ekonomi",
+  "kelas": "Kelas 11",
+  "tema": "Pendapatan Nasional",
+  "topik": "Siklus Aliran Pendapatan & Interaksi Antarpasar",
+  "cp": "Siswa dapat menganalisis siklus aliran pendapatan (circular flow model) dan menalar bagaimana interaksi antarpasar membentuk struktur perekonomian makro.",
+  "soal": 0
+ },
+ {
+  "gid": "d85af620-892b-4b9c-9ea7-8553553a9eda",
+  "n": 2,
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "tema": "Bilangan",
+  "topik": "AC-01 · Bilangan cacah sampai 100; komposisi/dekomposisi",
+  "cp": "Siswa dapat memahami dan menyelesaikan soal tentang bilangan cacah sampai 100; komposisi/dekomposisi.",
+  "soal": 0
+ },
+ {
+  "gid": "9d5a121a-7da6-47f8-a962-219034264c47",
+  "n": 2,
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "tema": "Menengah: Pembagian",
+  "topik": "Pembagian Dasar & Sisa Bagi",
+  "cp": "Siswa dapat menghitung hasil bagi dan menentukan sisa pada pembagian bilangan 1 dan 2 angka secara langsung.",
+  "soal": 0
+ },
+ {
+  "gid": "4dbd1b12-b419-4f76-bb92-57b21b559860",
+  "n": 2,
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "tema": "Pengayaan",
+  "topik": "Penguatan Nalar & Pemecahan Masalah Penjumlahan dan Pengurangan Bilangan",
+  "cp": "Siswa dapat menguasai strategi cepat dan tepat dalam menyelesaikan soal cerita penjumlahan dan pengurangan.",
+  "soal": 0
+ },
+ {
+  "gid": "4e36f050-77ed-4ffb-968f-588671d63b61",
+  "n": 1,
+  "mapel": "Bahasa Inggris",
+  "kelas": "Kelas 11",
+  "tema": "Narrative Tenses & The Passive",
+  "topik": "Narrative past tenses; the passive.",
+  "cp": "Siswa dapat menyusun kalimat menggunakan narrative past tenses untuk bercerita runtut dan menerapkan bentuk kalimat pasif (the passive) secara tepat.",
+  "soal": 0
+ },
+ {
+  "gid": "8c35db30-2984-4476-b41e-662eca8facee",
+  "n": 1,
+  "mapel": "IPAS",
+  "kelas": "Kelas 2",
+  "tema": "Pancaindra",
+  "topik": "Merawat Pancaindra",
+  "cp": "Siswa dapat menjelaskan dan mempraktikkan cara-cara merawat kebersihan serta kesehatan pancaindra secara mandiri.",
+  "soal": 0
+ },
+ {
+  "gid": "1642c0d8-5893-4d7c-b0a3-222dd300d981",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 8",
+  "tema": "Bilangan Berpangkat",
+  "topik": "Penulisan Bentuk Baku",
+  "cp": "Siswa dapat menerapkan logika pergeseran nilai tempat untuk menuliskan bilangan yang sangat besar atau sangat kecil ke dalam bentuk baku.",
+  "soal": 0
+ },
+ {
+  "gid": "698e3374-17d2-42c2-8dfe-98ca1d11c40a",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 11",
+  "tema": "Fungsi Invers dan Komposisi",
+  "topik": "Menyelesaikan Masalah yang Melibatkan Operasi Invers dan Komposisi Fungsi",
+  "cp": "Siswa dapat memecahkan persoalan kontekstual yang memadukan konsep fungsi invers dan komposisi fungsi.",
+  "soal": 0
+ },
+ {
+  "gid": "dfb65faa-a733-42aa-8487-1c25d4373ed5",
+  "n": 1,
+  "mapel": "IPAS",
+  "kelas": "Kelas 2",
+  "tema": "Lingkungan Sekolahku",
+  "topik": "Hidup Sehat & Lingkungan Sekolah yang Sehat dan tidak Sehat",
+  "cp": "Siswa dapat membedakan ciri-ciri lingkungan sekolah yang sehat dan tidak sehat serta menerapkan perilaku kebiasaan hidup sehat.",
+  "soal": 0
+ },
+ {
+  "gid": "13e5f258-7bbc-4acd-ba50-b8cc872f6f36",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 8",
+  "tema": "Teorema Pythagoras",
+  "topik": "Penerapan Teorema Pythagoras",
+  "cp": "Siswa dapat memodelkan masalah spasial dalam kehidupan sehari-hari (seperti jarak terpendek atau tinggi bangunan) dan menyelesaikannya menggunakan konsep Pythagoras.",
+  "soal": 0
+ },
+ {
+  "gid": "fa8bbd17-a923-45fa-99e1-18a9fb7dbe62",
+  "n": 1,
+  "mapel": "Ekonomi",
+  "kelas": "Kelas 11",
+  "tema": "Pendapatan Nasional",
+  "topik": "Pendapatan Per Kapita",
+  "cp": "Siswa dapat menganalisis data pendapatan per kapita secara kritis untuk mengevaluasi tingkat kesejahteraan dan produktivitas suatu negara.",
+  "soal": 0
+ },
+ {
+  "gid": "d5681176-3f04-4b18-9977-3571acf75bc0",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 4",
+  "tema": "Geometri",
+  "topik": "Sudut (pengukuran dan jenis)",
+  "cp": "Membuat sudut dengan ukuran tertentu",
+  "soal": 0
+ },
+ {
+  "gid": "6aeb9fb1-d1d4-4e99-95af-f2c7976f4944",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "tema": "Bilangan Sampai 1000",
+  "topik": "Mengenal, Membandingkan dan Mengurutkan Bilangan Cacah sampai 1000",
+  "cp": "Siswa dapat membaca, menulis, menentukan nilai tempat, membandingkan dua bilangan hingga 1000 serta menyusun urutannya secara akurat.",
+  "soal": 0
+ },
+ {
+  "gid": "b4cc3653-b4c4-4127-a4f3-129f74febf9b",
+  "n": 1,
+  "mapel": "Bahasa Indonesia",
+  "kelas": "Kelas 2",
+  "tema": "Mengenal Perasaan",
+  "topik": "Tata Bahasa: Huruf Kapital & Tanda Titik",
+  "cp": "Siswa dapat menerapkan penggunaan huruf kapital di awal kalimat dan tanda titik di akhir kalimat dengan tepat.",
+  "soal": 0
+ },
+ {
+  "gid": "28dae39b-63c3-4f40-850b-02567be09cad",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "tema": "Menengah: Perkalian",
+  "topik": "Perkalian Kompleks (Bersusun)",
+  "cp": "Siswa dapat menghitung perkalian bilangan multi-digit (puluhan hingga ratusan) menggunakan teknik perkalian bersusun ke bawah secara akurat.",
+  "soal": 0
+ },
+ {
+  "gid": "eaf38afe-8d58-46f5-a809-0301274b3d4b",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "tema": "Bilangan sampai 50",
+  "topik": "Membandingkan dan Mengurutkan Bilangan sampai 50",
+  "cp": "Siswa dapat membandingkan nilai dua bilangan sampai 50 serta mengurutkannya dari yang terkecil atau terbesar.",
+  "soal": 0
+ },
+ {
+  "gid": "fcdcd84d-1dfc-4044-b49e-bfc54bb56475",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 4",
+  "tema": "Analisis Data dan Peluang",
+  "topik": "Penyajian data (diagram batang, tabel frekuensi)",
+  "cp": "Menyelesaikan masalah dengan tabel frekuensi, diagram batang, piktograf, dan diagram garis",
+  "soal": 0
+ },
+ {
+  "gid": "f7aa1234-d2da-4131-a404-48ffb15f104f",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 11",
+  "tema": "Matematika Keuangan",
+  "topik": "Tabel Pelunasan Anuitas",
+  "cp": "Siswa dapat menyusun rincian tabel pelunasan berkala untuk memisahkan porsi angsuran pokok dan beban bunga pinjaman.",
+  "soal": 0
+ },
+ {
+  "gid": "fe5fae57-26e4-4236-8f6c-26bc32a34ee0",
+  "n": 1,
+  "mapel": "Bahasa Indonesia",
+  "kelas": "Kelas 2",
+  "tema": "Menjaga Kesehatan",
+  "topik": "Berdiskusi: Kebiasaan Sehat vs Tidak Sehat",
+  "cp": "Siswa dapat menalar dan membedakan kebiasaan sehat dan tidak sehat, serta menyampaikannya secara lisan dalam diskusi.",
+  "soal": 0
+ },
+ {
+  "gid": "554e584f-5718-441b-bdd1-e9b4216c7268",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 4",
+  "tema": "Geometri",
+  "topik": "Klasifikasi bangun datar (garis sejajar dan siku-siku)",
+  "cp": "Mengklasifikasikan bangun datar berdasarkan ciri garis yang sejajar dan garis tegak lurus atau besar dari sudut pembentuknya",
+  "soal": 0
+ },
+ {
+  "gid": "c6523c28-1874-422d-8d7f-0f3dece82924",
+  "n": 1,
+  "mapel": "Bahasa Indonesia",
+  "kelas": "Kelas 2",
+  "tema": "Keluargaku Unik",
+  "topik": "Membaca: Keberagaman Keluarga",
+  "cp": "Siswa dapat menyimak dan menceritakan kembali isi teks mengenai berbagai kebiasaan dan keunikan struktur keluarga.",
+  "soal": 0
+ },
+ {
+  "gid": "460f9ab9-3dcc-4001-885f-ec1459c0eec3",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 6",
+  "tema": "Bilangan",
+  "topik": "Perkalian dan pembagian (3 digit × 2 digit)",
+  "cp": "Peserta didik dapat melakukkan perkalian dan pembagian(3-digit dengan 2-digit)",
+  "soal": 0
+ },
+ {
+  "gid": "c623668f-53bf-4072-9ba7-f8565a5aa30c",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 5",
+  "tema": "Bilangan",
+  "topik": "Pecahan campuran dan senilai (operasi penjumlahan)",
+  "cp": "Peserta didik dapat menggunakan garis bilangan atau fraction chart untuk membandingkan dan mengurutkan pecahan",
+  "soal": 0
+ },
+ {
+  "gid": "e2c69af9-9fd3-4823-981d-f7762777e183",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "tema": "Menengah: Operasi Campuran",
+  "topik": "Hierarki Operasi Hitung Kompleks (Dengan Kurung)",
+  "cp": "Siswa dapat menghitung hasil operasi hitung campuran yang lebih kompleks dengan menguasai prioritas mutlak pengerjaan komputasi untuk angka di dalam tanda kurung.",
+  "soal": 0
+ },
+ {
+  "gid": "4284ed0c-7fa2-4783-b2e8-5c738d7c95cb",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 11",
+  "tema": "Matematika Keuangan",
+  "topik": "Menghitung Nilai Anuitas",
+  "cp": "Siswa dapat menghitung besar cicilan anuitas secara presisi berdasarkan suku bunga dan jangka waktu pinjaman.",
+  "soal": 0
+ },
+ {
+  "gid": "e9357191-0abc-42fc-ba2e-c52b53f7bfb4",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 4",
+  "tema": "Analisis Data dan Peluang",
+  "topik": "Peluang (probabilitas 0 sampai 1)",
+  "cp": "Memahami probabilitas ditunjukan dengan angka antara 0 dan 1,0 untuk menunjukan tidak mungkin, sekitar 1/2 mungkin dan mendekati 1 kemungkinan besar",
+  "soal": 0
+ },
+ {
+  "gid": "efb753a8-bd41-4ff1-a196-5528b4de97ef",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 9",
+  "tema": "Aljabar",
+  "topik": "Pertidaksamaan Linear Satu Variabel",
+  "cp": "Peserta didik dapat memodelkan situasi kontekstual ke dalam bentuk pertidaksamaan linear satu variabel dan menentukan himpunan penyelesaiannya menggunakan sifat-sifat ketaksamaan secara tepat.",
+  "soal": 0
+ },
+ {
+  "gid": "b67ed2e1-67b7-4756-9b3f-c182d4079bd5",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "tema": "Bilangan Sampai 1000",
+  "topik": "Penjumlahan dan Pengurangan Bilangan sampai 1000",
+  "cp": "Siswa dapat melakukan operasi hitung penjumlahan dan pengurangan bilangan cacah hingga 1000 menggunakan metode nilai tempat (menyimpan/meminjam) serta menyelesaikan soal cerita kontekstual yang relevan dengan akurat.",
+  "soal": 0
+ },
+ {
+  "gid": "022dbb5c-07ea-45ce-94e6-f95a5ec25e9a",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 6",
+  "tema": "Bilangan",
+  "topik": "Pecahan (campuran, senilai, dan perkalian)",
+  "cp": "Peserta didik dapat menggunakan pecahan senilai(persepuluhan dan perseratuasan)untuk mengubah pecahan biasa atau campuran ke pecahan desimal",
+  "soal": 0
+ },
+ {
+  "gid": "55066133-bbfa-448b-bdc6-bd58a77d96fb",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "tema": "Menengah: Pecahan",
+  "topik": "Pecahan Senilai & Penyederhanaan",
+  "cp": "Siswa dapat menghitung nilai pecahan yang setara dan membagi pembilang serta penyebut menggunakan angka FPB hingga bentuk pecahan paling sederhana.",
+  "soal": 0
+ },
+ {
+  "gid": "1cb9c8e7-b903-4605-ad5d-d9fea035abb2",
+  "n": 1,
+  "mapel": "Bahasa Indonesia",
+  "kelas": "Kelas 9",
+  "tema": "Latihan Soal Intensif",
+  "topik": "Latihan Intensif: Kaidah Kebahasaan",
+  "cp": "Paket soal ejaan, kalimat efektif, paragraf",
+  "soal": 0
+ },
+ {
+  "gid": "669eddc8-aa52-4290-af2c-088d76aaa666",
+  "n": 1,
+  "mapel": "Bahasa Inggris",
+  "kelas": "Kelas 11",
+  "tema": "Real Conditionals & Past Habits",
+  "topik": "Zero & first conditionals; time linkers; usually, used to, would, be used to, get used to.",
+  "cp": "Siswa dapat menyusun kalimat pengandaian (zero & first) serta mengekspresikan kebiasaan masa lalu dan masa kini melalui pola used to dan would.",
+  "soal": 0
+ },
+ {
+  "gid": "d9a3dfe8-d2a0-445b-8304-7a4f0440d41a",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 6",
+  "tema": "Bilangan",
+  "topik": "FPB dan KPK",
+  "cp": "Peserta didik dapat memahami bahwa kelipatan persekutuan terbesar adalah kelipatan yang sama dari dua bilangan atau lebih yang nilainya paling kecil",
+  "soal": 0
+ },
+ {
+  "gid": "9170cc4c-6482-4faf-a445-4e14680d90ac",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 6",
+  "tema": "Geometri dan Pengukuran",
+  "topik": "Objek Geometri",
+  "cp": "Bentuk bangun datar",
+  "soal": 0
+ }
+]
