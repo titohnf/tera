@@ -30,6 +30,21 @@ def _contoh(s, p):
     if not ps: return f"<h3>{html.escape(s)}</h3>{p}"
     return f"<h3>{html.escape(s)}</h3>" + ps[0].replace('<p>', '<p class="tanya">', 1) + ''.join(x.replace('<p>', '<p class="jawab">', 1) for x in ps[1:])
 
+def _cek(m, kelas, e):
+    """Pilihan ganda bila pengecoh tersedia (cek_opsi.py); selain itu daftar buka-jawaban lama."""
+    try:
+        import cek_opsi; T = cek_opsi.tabel()
+    except Exception: T = {}
+    o = []
+    for i, (q, a) in enumerate(m['cek']):
+        v = T.get((kelas, m['topik'], q))
+        if not v: o.append(f"<details><summary>{i+1}. {e(q)}</summary><p>{a}</p></details>"); continue
+        q2, pengecoh, idx = v
+        benar = re.sub(r'<[^>]+>', '', a).strip().rstrip('.')
+        pil = [x.rstrip('.') for x in pengecoh]; pos = (idx * 7 + 1) % 4; pil.insert(pos, benar)
+        o.append(f'<div class="mc"><p class="mc-tanya">{i+1}. {e(q2)}</p>' + ''.join(f'<button type="button" class="opsi" data-benar="{1 if k == pos else 0}"><b>{"ABCD"[k]}</b><span>{e(t)}</span></button>' for k, t in enumerate(pil)) + '<p class="mc-umpan" hidden></p></div>')
+    return ''.join(o)
+
 def halaman(m, judul_mapel, kelas):
     e = html.escape
     from adegan import adegan, istilah_ikon, _teks
@@ -44,8 +59,8 @@ def halaman(m, judul_mapel, kelas):
     if m.get('contoh'):
         o.append("<section><h2>Contoh</h2>" + adegan('contoh', ' '.join(s + p for s, p in m['contoh']), topik_ikon=topik_ikon) + ''.join(_contoh(s, p) for s, p in m['contoh']) + "</section>")
     o.append("<section><h2>Rangkuman</h2>" + adegan('rangkuman', ' '.join(m['rangkuman']), topik_ikon=topik_ikon) + "<ul class=\"centang\">" + ''.join(f"<li>{t}</li>" for t in m['rangkuman']) + "</ul></section>")
-    o.append("<section><h2>Cek pemahaman</h2>" + adegan('cek', '') + "<p>Tulis jawabanmu, lalu cocokkan dengan jawaban Tera.</p>" + ''.join(f"<details><summary>{i+1}. {e(q)}</summary><p>{a}</p></details>" for i, (q, a) in enumerate(m['cek'])) + "</section>")
-    o.append("<p class=\"catatan\">Materi ringkas dari Tera. Angka pada contoh bersifat ilustrasi; untuk aturan yang bisa berubah (misalnya tarif pajak), periksa ketentuan terbaru.</p></main></body></html>")
+    o.append("<section><h2>Cek pemahaman</h2>" + adegan('cek', '') + "<p>Pilih jawaban yang paling tepat.</p>" + _cek(m, kelas, e) + "</section>")
+    o.append("</main></body></html>")
     return ''.join(o)
 
 def q(s): return "'" + s.replace("'", "''") + "'"
