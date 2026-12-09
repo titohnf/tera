@@ -370,15 +370,54 @@ const ATURAN_ELEMEN: Record<string, [string, RegExp][]> = {
     ['Seni Musik', /musik|nada|irama|ritme|lagu|vokal|aransemen|instrumen|notasi|ansambel|paduan|menyanyi|melodi|tempo|bunyi|berirama/],
     ['Seni Rupa', /.*/],
   ],
+  // Elemen Informatika di CP 046/2025.
+  Informatika: [
+    ['Berpikir Komputasional', /komputasional|dekomposisi|pola|abstraksi/],
+    ['Jaringan Komputer dan Internet', /jaringan|internet/],
+    ['Sistem Komputer', /sistem komputer|sistem operasi|perangkat/],
+    ['Analisis Data', /data|visualisasi/],
+    ['Algoritma dan Pemrograman', /algoritma|pemrograman|program|struktur data|objek|aplikasi|web/],
+    ['Dampak Sosial Informatika', /dampak|etika|jejak|keamanan|kecerdasan|artifisial|hak cipta/],
+    ['Praktik Lintas Bidang', /.*/],
+  ],
+  // Lingkup Pemahaman IPA di CP 046/2025.
+  IPA: [
+    ['Gelombang', /gelombang|bunyi|cahaya|getaran|optik|akustik|lensa|cermin/],
+    ['Bumi dan Antariksa', /\bbumi\b|tata surya|antariksa|bulan|planet|atmosfer|batuan|gempa|gunung|cuaca|iklim|lempeng|bencana/],
+    ['Energi dan Perubahannya', /energi|listrik|magnet|gaya|gerak|usaha|kalor|suhu|panas|tekanan|pesawat|pemuaian/],
+    ['Zat dan Sifatnya', /zat|materi|atom|unsur|senyawa|campuran|asam|basa|larutan|reaksi|molekul|partikel|massa jenis|wujud|hakikat|pengukuran|besaran|satuan/],
+    ['Makhluk Hidup dan Lingkungannya', /.*/],
+  ],
+  // Lingkup Pemahaman IPS (selaras IPAS bagian sosial di CP 046/2025).
+  IPS: [
+    ['Perilaku Ekonomi dan Kesejahteraan', /ekonomi|keuangan|perdagangan|produksi|konsumsi|pasar|koperasi|kesejahteraan|pekerjaan/],
+    ['Institusi Sosial', /lembaga|keluarga|institusi|norma|pranata|nilai sosial/],
+    ['Konektivitas Ruang dan Waktu', /geografi|peta|ruang|sejarah|kerajaan|kolonial|wilayah|letak|bentang|migrasi|transportasi|penjajah|kemerdekaan|proklamasi/],
+    ['Perubahan dan Keberlanjutan', /perubahan|keberlanjutan|lingkungan|globalisasi|bencana|sumber daya/],
+    ['Interaksi, Komunikasi, dan Sosialisasi', /.*/],
+  ],
+  // Unsur Pendidikan Agama Islam dan Budi Pekerti di CP 046/2025.
+  'Pendidikan Agama Islam': [
+    ['Al-Qur’an Hadis', /qur|surah|surat|ayat|hadis|hijaiah|fatihah/],
+    ['Akidah', /iman|asmaulhusna|sifat-sifat|qada|qadar|takdir|akidah|moderasi|kitab/],
+    ['Sejarah Peradaban Islam', /kisah|nabi|dakwah|hijrah|bani|abbasiyah|umayyah|fatimiyah|usmani|syafawi|mughal|khulafa|abu bakar|utsman|ali bin|peradaban|ulama|organisasi|penyebaran|madinah|makkah|nusantara|sains/],
+    ['Fikih', /salat|puasa|zakat|wudu|bersuci|tayamum|haji|umrah|jenazah|kurban|akikah|sujud|azan|halal|taklif|balig|hukum|muamalah|ekonomi|wakaf|infak|sedekah|nikah|waris|syahadatain|rukun islam|filantropi|penyembelihan/],
+    ['Akhlak', /.*/],
+  ],
 }
 /** Urutan tampil = urutan di CP resmi, bukan urutan pencocokan di atas. */
 const URUTAN_ELEMEN: Record<string, string[]> = {
   'Pendidikan Pancasila': ['Pancasila', 'Undang-Undang Dasar 1945', 'Bhinneka Tunggal Ika', 'Negara Kesatuan Republik Indonesia'],
   'Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)': ['Terampil Bergerak', 'Belajar Melalui Gerak', 'Bergaya Hidup Aktif', 'Memilih Hidup yang Menyehatkan'],
   'Seni Budaya': ['Seni Musik', 'Seni Rupa', 'Seni Tari', 'Seni Teater'],
+  Informatika: ['Berpikir Komputasional', 'Sistem Komputer', 'Jaringan Komputer dan Internet', 'Analisis Data', 'Algoritma dan Pemrograman', 'Dampak Sosial Informatika', 'Praktik Lintas Bidang'],
+  IPA: ['Makhluk Hidup dan Lingkungannya', 'Zat dan Sifatnya', 'Energi dan Perubahannya', 'Gelombang', 'Bumi dan Antariksa'],
+  IPS: ['Interaksi, Komunikasi, dan Sosialisasi', 'Konektivitas Ruang dan Waktu', 'Institusi Sosial', 'Perilaku Ekonomi dan Kesejahteraan', 'Perubahan dan Keberlanjutan'],
+  'Pendidikan Agama Islam': ['Al-Qur’an Hadis', 'Akidah', 'Akhlak', 'Fikih', 'Sejarah Peradaban Islam'],
 }
-function elemenDariAturan(aturan: [string, RegExp][], topik: string | null): string {
-  const t = (topik ?? '').toLowerCase()
+function elemenDariAturan(aturan: [string, RegExp][], topik: string | null, tema: string | null): string {
+  // Tema bawaan migrasi ATP ("Fase D - Semester 1") tak berisi makna; tema bab dari Drive ikut dicocokkan.
+  const t = `${topik ?? ''} ${tema && !/^fase /i.test(tema) ? tema : ''}`.toLowerCase()
   for (const [nama, pola] of aturan) if (pola.test(t)) return nama
   return aturan[aturan.length - 1][0]
 }
@@ -1234,7 +1273,7 @@ export default function PemilihLatihan({
         : temaEvaluasi(t.theme)
           ? 'Evaluasi dan Persiapan'
           : aturanMapel
-            ? elemenDariAturan(aturanMapel, t.topic)
+            ? elemenDariAturan(aturanMapel, t.topic, t.theme)
             : bing
             ? elemenBahasaInggris(t.topic)
             : bin
