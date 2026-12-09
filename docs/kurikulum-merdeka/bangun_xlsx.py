@@ -34,7 +34,7 @@ ws=wb.active; ws.title='Baca saya'
 for l in ['Peta kurikulum Merdeka untuk menu Belajar Tera (DRAF, disusun 9 Des 2026)','',
  'STATUS: tab "CP Resmi 046-2025" = kutipan LANGSUNG dari PDF resmi Kepka BSKAP 046/H/KR/2025 (diunduh dari kurikulum.kemendikdasmen.go.id), BELUM memuat perubahan Kepka BKPDM 020/2026 (PDF pindaian, butuh OCR). Tab "CP per Fase" = versi lama buatan Claude, JANGAN dipakai; BELUM DIVERIFIKASI. Disusun Claude dari pengetahuan umum Kurikulum Merdeka; situs resmi kurikulum.kemdikbud.go.id/kemendikdasmen.go.id tidak bisa dibaca dari komputer ini (daftar CP dimuat lewat JavaScript). Mohon cocokkan dengan Keputusan Kepala BSKAP 046/H/KR/2025 (atau 032/H/KR/2024) sebelum dijadikan topik di Tera.',
  'CATATAN PENTING: CP resmi dirumuskan PER FASE (A=kelas 1-2, B=3-4, C=5-6, D=7-9, E=10, F=11-12), bukan per kelas atau semester. Pembagian tema/topik per kelas-semester adalah Alur Tujuan Pembelajaran (ATP) yang disusun sekolah/penerbit, jadi tidak ada satu versi resmi.',
- '','Tab:','- CP per Fase: ringkasan CP per mapel, fase, elemen (perlu verifikasi).','- Matriks Mapel-Kelas: mapel apa yang semestinya ada di tiap kelas, dibanding isi Tera sekarang (jumlah topik inti / bermateri / bersoal >=5).','- Topik di Tera: semua topik yang sudah ada di Tera sekarang beserta semester, tema, dan jumlah materi/soal.','- Usulan ATP: DIISI TAHAP BERIKUTNYA setelah CP diverifikasi (tema/topik/CP per kelas-semester).']: ws.append([l])
+ '','Tab:','- CP per Fase: ringkasan CP per mapel, fase, elemen (perlu verifikasi).','- Matriks Mapel-Kelas: mapel apa yang semestinya ada di tiap kelas, dibanding isi Tera sekarang (jumlah topik inti / bermateri / bersoal >=5).','- Topik di Tera: semua topik yang sudah ada di Tera sekarang beserta semester, tema, dan jumlah materi/soal.','- Usulan ATP: usulan Tera (BUKAN resmi; tidak ada ATP nasional) untuk B.Indonesia, B.Inggris, IPAS, IPA, IPS, disusun dari CP resmi per fase.']: ws.append([l])
 ws.column_dimensions['A'].width=140
 for r in ws.iter_rows():
     for c in r: c.alignment=Alignment(wrap_text=True,vertical='top')
@@ -89,5 +89,16 @@ rows=[]
 for x in sorted(g,key=lambda x:(sub[x['subject_id']],kls(x['grade_level']),x['semester'] or 0,x['theme'] or '',x['topic'])):
     rows.append([sub[x['subject_id']],x['grade_level'],x['semester'],x['theme'],x['topic'],'meta/evaluasi' if meta.search((x['theme'] or '')+x['topic']) else 'inti',mat[x['id']],tg[x['id']]])
 sheet(wb.create_sheet('Topik di Tera'),['Mapel','Kelas','Semester','Tema','Topik','Jenis','Materi (siap baca)','Soal aktif'],rows,[20,12,9,38,70,12,12,10])
-wb.create_sheet('Usulan ATP').append(['Diisi tahap berikutnya, setelah CP per Fase diverifikasi.'])
+import difflib
+from atp_inti import A as ATP, FASE
+tk={}
+for r in rows: tk.setdefault((r[0],kls(r[1])),[]).append(r[4])
+ar=[]
+for m,d in ATP.items():
+    for (k,sm),txt in sorted(d.items()):
+        for t in [x.strip() for x in txt.split(';')]:
+            cand=tk.get((m,k),[]); best=difflib.get_close_matches(t,cand,1,0.45)
+            ar.append([m,k,sm,FASE[k],t,best[0] if best else '(belum ada di Tera)','USULAN Tera, bukan resmi'])
+sheet(wb.create_sheet('Usulan ATP'),['Mapel','Kelas','Semester','Fase CP resmi','Topik usulan','Padanan di Tera (perkiraan)','Status'],ar,[20,7,9,10,60,60,24])
+print('atp',len(ar),sum(1 for r in ar if r[5].startswith('(belum')))
 wb.save('docs/kurikulum-merdeka/peta-kurikulum-merdeka.xlsx'); print('ok',len(rows))
