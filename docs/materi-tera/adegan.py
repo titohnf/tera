@@ -7,20 +7,26 @@ from ikon import ikon
 def _teks(h): return re.sub(r'<[^>]+>', ' ', re.sub(r'<svg.*?</svg>', ' ', h, flags=re.S)).lower()
 
 def istilah_ikon(teks, maks=4, terpakai=()):
-    """Cari istilah berikon di teks, urut kemunculan, tanpa ikon kembar."""
+    """Istilah berikon di teks: kata konkret lebih dulu daripada kata umum, urut kemunculan, tanpa ikon kembar."""
     t = teks.lower(); hit = []
     for k, n in IKON.items():
         m = re.search(r'(?<![a-z])' + re.escape(k) + r'(?![a-z])', t)
-        if m and n not in [h[2] for h in hit] and n not in terpakai: hit.append((m.start(), k, n))
-    hit.sort(); return [(k, n) for _, k, n in hit[:maks]]
+        if m and n not in terpakai: hit.append((m.start(), k, n))
+    umum = {'input', 'output', 'proses', 'data', 'analisis', 'visual', 'olah', 'simpan', 'masukan', 'keluaran', 'belajar', 'model', 'penyimpanan'}
+    hit.sort(key=lambda h: (h[1] in umum, h[0]))
+    pilih = []
+    for h in hit:
+        if h[2] not in [x[2] for x in pilih]: pilih.append(h)
+    return [(k, n) for _, k, n in sorted(pilih[:maks])]
 
 def deret(items, label):
     """Ikon besar di lingkaran lembut dengan nama istilah. Tanpa kotak bersarang."""
+    if len(items) > 3 and any(len(k) > 9 for k, _ in items): items = items[:3]
     n = len(items); w = (W - 8) / n; o = ''
     for i, (k, nm) in enumerate(items):
         f, st = WARNA[SIKLUS[i % 5]]; cx = 4 + i * w + w / 2
         o += f'<circle cx="{cx:.1f}" cy="40" r="34" fill="{f}"/>' + ikon(nm, cx, 40, 50)
-        o += _t(cx, 90, k.capitalize() if len(k) > 3 else k.upper(), 14 if len(k) <= 9 else 12, True)
+        o += _t(cx, 90, k.capitalize() if len(k) > 3 else k.upper(), 14 if len(k) <= 9 else 13, True)
     return svg(o, 104, label)
 
 def tangga(n, label):

@@ -62,7 +62,7 @@ def alur(items, label, warna=None, tinggi=104, ukuran=12):
 
 def kisi(items, label, kolom=2, tinggi_sel=58, ukuran=12):
     """Ikon besar di lingkaran lembut, nama tebal, keterangan kecil. Tanpa kotak bersarang."""
-    kolom = min(kolom, 3); sel = 128; gap = 6; w = (W - gap * (kolom - 1)) / kolom; baris = -(-len(items) // kolom); o = ''
+    kolom = min(kolom, 3); sel = 132; gap = 6; w = (W - gap * (kolom - 1)) / kolom; baris = -(-len(items) // kolom); o = ''
     for i, (j, k) in enumerate(items):
         cx = i % kolom * (w + gap) + w / 2; y = 4 + i // kolom * sel
         f, st = WARNA[SIKLUS[i % 5]]; n = emo(j)
@@ -70,11 +70,9 @@ def kisi(items, label, kolom=2, tinggi_sel=58, ukuran=12):
         o += ikon(n, cx, y + 34, 50) if n else _t(cx, y + 34, j[:1].upper(), 28, True, st)
         o += _t(cx, y + 80, j, 15, True)
         if k:
-            k1 = k.replace('\n', ' ')
-            if len(k1) > 15 and kolom == 3:
-                a, b = k1.split(' ', 1) if ' ' in k1 else (k1, '')
-                k1 = a + '\n' + b
-            o += _t(cx, y + (111 if '\n' in k1 else 102), k1, 12, False, '#475569')
+            import textwrap
+            ls = textwrap.wrap(k.replace('\n', ' '), 15)[:2]
+            o += _t(cx, y + 102 + (6 if len(ls) > 1 else 0), '\n'.join(ls), 12, False, '#475569')
     return svg(o, 4 + baris * sel, label)
 
 def bintang(pusat, anak, label, tinggi=196):
