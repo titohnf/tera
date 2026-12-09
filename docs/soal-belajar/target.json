@@ -1,0 +1,696 @@
+[
+ {
+  "gid": "054f28b6-4a9f-4ad9-8482-5ad5d5800e75",
+  "n": 3,
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "tema": "Bilangan sampai 100",
+  "topik": "Mengenal Bilangan Cacah sampai 100",
+  "cp": "Siswa dapat membaca, menulis, dan menentukan nilai tempat bilangan cacah hingga 100.",
+  "materi": [
+   "Materi_2 SD_Matematika_Bilangan sampai 100",
+   "Materi_2 SD_Matematika_Pengayaan Mengenal Nilai Tempat dengan Balok"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "b007e2ce-3acb-469b-9560-b5e2d43a04e9",
+  "n": 2,
+  "mapel": "IPAS",
+  "kelas": "Kelas 2",
+  "tema": "Pancaindra",
+  "topik": "Pancaindra dan Fungsinya",
+  "cp": "Siswa dapat mengidentifikasi kelima pancaindra manusia beserta fungsi spesifiknya dalam kehidupan sehari-hari.",
+  "materi": [
+   "Pancaindra dan fungsinya "
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "d95dc19e-ae7f-4fee-bd5e-a86e26e379ee",
+  "n": 2,
+  "mapel": "Matematika",
+  "kelas": "Kelas 4",
+  "tema": "Bilangan",
+  "topik": "Bilangan desimal (notasi, membaca, dan operasi)",
+  "cp": "Membaca dan menulis desimal hingga 1 dan 2 angka di belakang koma",
+  "materi": [
+   "Materi Bilangan Desimal, Pecahan, dan Persen"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "50afd2ba-3e31-42a5-937b-20a1328460fc",
+  "n": 2,
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "tema": "Bilangan sampai 100",
+  "topik": "Membandingkan dan Mengurutkan Bilangan sampai 100",
+  "cp": "Siswa dapat membandingkan dua bilangan hingga 100 serta menyusun urutannya secara akurat.",
+  "materi": [
+   "Membandingkan Bilangan"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "63a68685-da8c-499a-9d27-fd04d842d6a5",
+  "n": 2,
+  "mapel": "Bahasa Inggris",
+  "kelas": "Kelas 2",
+  "tema": "Let's be happy at home",
+  "topik": "Hobbies Part 2",
+  "cp": "Peserta didik mampu mengidentifikasi, menyebutkan, dan merespons kosakata serta ungkapan sederhana tentang jenis-jenis hobi dalam bahasa Inggris secara lisan.",
+  "materi": [
+   "Materi_2 SD_Bahasa Inggris_Hobbies"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "64fc62a3-1130-4f02-a116-fd86a5fa4370",
+  "n": 2,
+  "mapel": "IPA",
+  "kelas": "Kelas 7",
+  "tema": "Hakikat Sains dan Percobaan dalam IPA",
+  "topik": "Sains, Metode Ilmiah & Keterampilan Proses",
+  "cp": "Siswa dapat memahami hakikat sains, menalar tahapan metode ilmiah beserta keterampilan proses sains, serta memecahkan soal literasi dari teks penemuan tokoh ilmuwan.",
+  "materi": [
+   "Pengukuran Dasar 1 : Besaran Pokok & Satuan baku",
+   "Hakikat Ilmu Sains dan Metode Penelitian"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "d23a22b1-9f0d-45ad-af6c-90352e068e86",
+  "n": 2,
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "tema": "Pecahan",
+  "topik": "Pecahan Sederhana",
+  "cp": "Siswa dapat menuliskan dan merepresentasikan bentuk pecahan sederhana dalam kehidupan sehari-hari.",
+  "materi": [
+   "Materi_2 SD_Matematika_Pecahan Sederhana"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "1d47db8b-887e-4299-a7f6-6a48068d32c0",
+  "n": 2,
+  "mapel": "IPA",
+  "kelas": "Kelas 7",
+  "tema": "Hakikat Sains dan Percobaan dalam IPA",
+  "topik": "Pengukuran Dasar 2: Besaran Turunan & Ketelitian Alat",
+  "cp": "Siswa dapat menalar konsep besaran turunan (mengukur volume benda tak beraturan), membedakan tingkat ketelitian alat ukur, dan membedah teks literasi berupa data manual instrumen laboratorium.",
+  "materi": [
+   "Pengukuran dasar II (Besaran Turunan & Ketelitian Alat)",
+   "Materi IPA_7 SMP_Pengukuran Dasar 2 (Besaran turunan & Ketelitian Alat"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "7903e6f9-3988-4637-9af2-3afd5e1b5021",
+  "n": 2,
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "tema": "Pecahan",
+  "topik": "Mengenal Pecahan",
+  "cp": "Siswa dapat mengenal konsep dasar pecahan sederhana (seperti setengah atau seperempat) melalui pembagian benda konkret.",
+  "materi": [
+   "Materi_2 SD_Matematika_Mengenal Pecahan"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "89241af9-1977-4517-a8b7-b560a3483bb5",
+  "n": 2,
+  "mapel": "Matematika",
+  "kelas": "Kelas 5",
+  "tema": "Bilangan",
+  "topik": "Konsep, Bentuk, dan Operasi Pecahan Dasar",
+  "cp": "Siswa dapat membandingkan dan mengurutkan berbagai pecahan (termasuk pecahan campuran), serta mengubah bentuk pecahan ke bentuk lain dengan memvisualisasikan proporsinya.",
+  "materi": [
+   "Materi_5 SD_Matematika_Konsep, Bentuk, dan Operasi Pecahan Dasar"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "ba58e482-874d-4c67-bb5b-4c80847ef8e4",
+  "n": 2,
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "tema": "Penjumlahan dan Pengurangan Bilangan",
+  "topik": "Penjumlahan Bilangan",
+  "cp": "Siswa dapat melakukan operasi penjumlahan dua angka dengan berbagai strategi berhitung konkret.",
+  "materi": [
+   "9/10. Materi_2 SD_Matematika_Penjumlahan Bilangan"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "0d771297-ccc9-4507-aa63-0790b5fcf562",
+  "n": 2,
+  "mapel": "Matematika",
+  "kelas": "Kelas 10",
+  "tema": "Sistem Persamaan Linear",
+  "topik": "Grafik Daerah Penyelesaian SPtLDV",
+  "cp": "Siswa dapat memvisualisasikan irisan daerah penyelesaian dari beberapa pertidaksamaan secara akurat tanpa sekadar bergantung pada hafalan uji titik.",
+  "materi": [
+   "Materi_10 SMA_Matematika_Sistem Pertidaksamaan Linear Dua Variabel (SPtLDV)"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "7585fa68-5cea-4fa2-8534-9d0ed57a5e05",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 7",
+  "tema": "Bilangan Bulat",
+  "topik": "Perkalian, Pembagian, Pangkat, & Bilangan Prima",
+  "cp": "Siswa dapat menalar pola kelipatan, konsep eksponen, dan bilangan prima, serta membahas soal literasi yang berkaitan dengan pembagian logistik atau pola penyebaran.",
+  "materi": [
+   "Materi Bilangan Buat 2 - Perkalian, Pembagian, Pangkat, & Bilangan Prima"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "7758532c-a970-4426-aa4f-511f925a6766",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 7",
+  "tema": "Bilangan Bulat",
+  "topik": "Pengertian, Penjumlahan, dan Pengurangan",
+  "cp": "Siswa dapat membangun intuisi bilangan bulat, menalar operasi tambah/kurang sebagai \"selisih jarak\", serta memecahkan soal literasi terkait pergerakan suhu atau kedalaman benda.",
+  "materi": [
+   "Materi Bilangan Bulat Positif dan Negatif serta Operasinya"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "d63054a1-3bb1-4298-b780-b37f8ff68a7d",
+  "n": 1,
+  "mapel": "Bahasa Inggris",
+  "kelas": "Kelas 2",
+  "tema": "Welcome to the Rise and Shine Explorers Club",
+  "topik": "School Items & Demonstrative Pronouns",
+  "cp": "Siswa dapat mengidentifikasi benda-benda sekolah dan menalar penggunaan What's this/that? serta kepemilikan (my/your) dalam konteks percakapan.",
+  "materi": [
+   "What's in My Classroom",
+   "My and Your"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "d825010a-2da9-4cd2-9027-7dd3ef718d16",
+  "n": 1,
+  "mapel": "Bahasa Inggris",
+  "kelas": "Kelas 2",
+  "tema": "Introduction",
+  "topik": "Greetings & Introducing Oneself",
+  "cp": "Siswa dapat menyapa, memperkenalkan diri sendiri (nama dan umur), serta mempraktikkan dialog literasi interpersonal sederhana (seperti Hello, my name is... dan Nice to meet you) dengan teman sebaya.",
+  "materi": [
+   "Introduction"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "b77d34b0-ff6d-441b-90d9-f9678cfef444",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "tema": "Bilangan sampai 50",
+  "topik": "Mengenal Bilangan sampai 50",
+  "cp": "Siswa dapat membangun pemahaman nilai tempat dan menghitung jumlah benda konkret hingga 50.",
+  "materi": [
+   "Materi Mengenal Bilangan 1 Sampai 50"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "abc28e16-4b57-498a-94f6-2b9246c0ce5a",
+  "n": 1,
+  "mapel": "Bahasa Inggris",
+  "kelas": "Kelas 2",
+  "tema": "Welcome to the Rise and Shine Explorers Club",
+  "topik": "Numbers, Days of the Week & Weather",
+  "cp": "Siswa dapat mengenali angka 11-20, nama hari, dan merespons pertanyaan literasi sederhana terkait cuaca dan hari (contoh: It's Monday, It's rainy).",
+  "materi": [
+   "Numbers, Days of the week, and Weather"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "38daded1-ab7c-4fa1-8cbd-481ac5ea061a",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 7",
+  "tema": "Bilangan Bulat",
+  "topik": "Pengayaan Terpadu",
+  "cp": "Siswa dapat membahas dan memecahkan soal literasi tingkat lanjut (AKM) terkait analisis grafik, serta mengeksplorasi matriks bilangan dan sifat bilangan untuk fondasi ujian.",
+  "materi": [
+   "Pengayaan Bilangan Bulat, KPK, dan FPB"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "06b4d34b-6dfb-457c-aca6-ea4ac1536c36",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "tema": "Dasar: Penjumlahan",
+  "topik": "Penjumlahan Dasar & Kompleks (3-4 Angka)",
+  "cp": "Siswa dapat menghitung penjumlahan bilangan dasar dengan cepat serta menyelesaikan penjumlahan besar hingga 4 angka menggunakan cara bersusun dengan teknik menyimpan.",
+  "materi": [
+   "PENJUMLAHAN DASAR & KOMPLEKS (3-4 ANGKA)"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "d290a302-2163-47cd-a26d-03b7cc249232",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Semua Kelas",
+  "tema": "Dasar: Pengurangan",
+  "topik": "Pengurangan Dasar & Kompleks (3-4 Angka)",
+  "cp": "Siswa dapat menghitung pengurangan secara langsung untuk angka kecil serta menggunakan cara bersusun ke bawah dengan teknik meminjam secara presisi untuk angka hingga ribuan.",
+  "materi": [
+   "Materi Pengurangan dasar dan Kompleks"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "b6403883-b1cf-41e1-ad6c-057d1a5e806e",
+  "n": 1,
+  "mapel": "Ekonomi",
+  "kelas": "Kelas 11",
+  "tema": "Pendapatan Nasional",
+  "topik": "Konsep Pendapatan Nasional",
+  "cp": "Siswa dapat membedah berbagai pendekatan dalam konsep pendapatan nasional dan menghitung komponennya secara logis tanpa sekadar menghafal rumus.",
+  "materi": [
+   "Materi Pendapatan Nasional dan Pendapitan perkapita"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "b0c017d6-e4a1-4b8b-9b3f-f32b93d30a52",
+  "n": 1,
+  "mapel": "Bahasa Indonesia",
+  "kelas": "Kelas 9",
+  "tema": "Pemahaman Tekstual",
+  "topik": "Mengidentifikasi objek/latar dari kosakata (fiksi/nonfiksi)",
+  "cp": "Peserta didik mampu mengenali objek, tokoh, dan latar yang dirujuk oleh pilihan kosakata dalam teks, pada teks fiksi maupun nonfiksi.",
+  "materi": [
+   "Struktur dan Jenis Teks"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "7a421e49-0947-406d-900e-c4e5dd09b3db",
+  "n": 1,
+  "mapel": "Bahasa Indonesia",
+  "kelas": "Kelas 2",
+  "tema": "Berhati-hati di Mana Saja",
+  "topik": "Mengamati: Mengenal Rambu dan Simbol",
+  "cp": "Siswa dapat menginterpretasikan makna simbol, rambu lalu lintas, atau petunjuk keselamatan sederhana di lingkungan sekitar.",
+  "materi": [
+   "Materi_2 SD_Bahasa Indonesia_Mengenal Rambu dan Simbol"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "f6b03586-2b37-4c19-a6c1-d096b24485f6",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 10",
+  "tema": "Eksponen dan Logaritma",
+  "topik": "Bilangan Pangkat (Eksponen)",
+  "cp": "Siswa dapat menalar sifat-sifat operasi eksponen melalui pembuktian pola perkalian berulang dan menggunakannya untuk menyederhanakan ekspresi aljabar.",
+  "materi": [
+   "Pangkat "
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "3c73c971-6f6c-4862-8737-375e171c78f2",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 4",
+  "tema": "Bilangan",
+  "topik": "Nilai tempat dan pembulatan bilangan",
+  "cp": "Membaca dan menulis bilangan bulat menggunakan perpuluhan, penyebutan angka dan dalam bentuk terurai(con : 521 = 5  ratus + 1 satuan)",
+  "materi": [
+   "Materi Pembulatan Bilangan Cacah"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "3ede5185-d7e4-4834-9a03-12ef26cc1c0e",
+  "n": 1,
+  "mapel": "Bahasa Indonesia",
+  "kelas": "Kelas 2",
+  "tema": "Berhati-hati di Mana Saja",
+  "topik": "Tata Bahasa: Kalimat Perintah & Larangan",
+  "cp": "Siswa dapat menggunakan dan membedakan kalimat perintah serta kalimat larangan menggunakan tanda seru secara tepat.",
+  "materi": [
+   "Materi_2 SD_Bahasa Indonesia_Kalimat Perintah & Larangan"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "cdc36f53-5968-4489-b885-f602ed5b1ce5",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "tema": "Pengukuran",
+  "topik": "Pengukuran Panjang",
+  "cp": "Siswa dapat mengukur, mengestimasi, dan membandingkan panjang benda menggunakan alat ukur baku (cm, m) serta menyelesaikan masalah matematika terkait panjang dalam situasi sehari-hari.",
+  "materi": [
+   "Materi_2 SD_Matematika_Pengukuran Panjang"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "b6a08e84-2aa4-4a37-9ad0-341193558817",
+  "n": 1,
+  "mapel": "Math",
+  "kelas": "Kelas 4",
+  "tema": "Chapter 5",
+  "topik": "Symmetry & Reflection",
+  "cp": "Menemukan garis simetri dan merefleksikan bangun datar.",
+  "materi": [
+   "Summary_Math(Cambridge)_Grade 4_ Symmetry & Reflection"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "4cfe0ee6-1635-4046-b568-6fb15faaecd8",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 7",
+  "tema": "Bilangan Bulat",
+  "topik": "Faktor (FPB) dan Kelipatan (KPK)",
+  "cp": "Siswa dapat menemukan FPB dan KPK melalui pemahaman pembagi bersama, serta menyelesaikan soal literasi tentang penjadwalan berkala atau pembagian paket bantuan.",
+  "materi": [
+   "KPK dan FPB"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "a0bf6674-c353-41d8-8ec6-abb0c80af548",
+  "n": 1,
+  "mapel": "Bahasa Indonesia",
+  "kelas": "Kelas 2",
+  "tema": "Menjaga Kesehatan",
+  "topik": "Menulis: Rutinitas Hidup Sehat",
+  "cp": "Siswa dapat menuliskan paragraf pendek mengenai rutinitas kesehatan harian dengan struktur kalimat yang runtut.",
+  "materi": [
+   "Materi_2 SD_Bahasa Indonesia_Rutinitas Hidup Sehat"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "c7e247f9-c832-42c9-be8e-847c8b95a3e6",
+  "n": 1,
+  "mapel": "Bahasa Inggris",
+  "kelas": "Kelas 2",
+  "tema": "Let's explore together",
+  "topik": "Global Citizenship: Our Local Heroes",
+  "cp": "Siswa dapat menggali informasi dari teks literasi visual mengenai profesi pahlawan lokal (builder, chef, explorer, teacher) di lingkungan sekitar.",
+  "materi": [
+   "Materi_2 SD_Bahasa Inggris_Global Citizenship Our Local Heroes (Profession)"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "63906138-84db-4219-8d71-10d3a3b0f3fa",
+  "n": 1,
+  "mapel": "Math",
+  "kelas": "Kelas 4",
+  "tema": "Chapter 5",
+  "topik": "2D Shapes & Tessellation",
+  "cp": "Menggabungkan bangun datar dan membuat pola teselasi.",
+  "materi": [
+   "Summary_Math(Cambridge)_Grade 4_ Shapes & Tessellation"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "166f92c6-d5c7-479e-a239-0d80149a4453",
+  "n": 1,
+  "mapel": "IPAS",
+  "kelas": "Kelas 2",
+  "tema": "Benda di Sekitar Kita",
+  "topik": "Perubahan Bentuk Benda",
+  "cp": "Siswa dapat menalar dan mendemonstrasikan proses perubahan bentuk benda melalui pengamatan sederhana secara langsung.",
+  "materi": [
+   "Materi_IPAS_2 SD_Perubahan Bentuk Benda"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "718d687e-6d65-4851-979d-b2072f1c32a8",
+  "n": 1,
+  "mapel": "Bahasa Inggris",
+  "kelas": "Kelas 2",
+  "tema": "Let's explore nature",
+  "topik": "Global Citizenship: The Five Senses",
+  "cp": "Siswa dapat menghubungkan kosakata pancaindera (hear, see, smell, taste, touch) dengan pengalaman nyata melalui teks literasi sains sederhana.",
+  "materi": [
+   "Materi_2 SD_Bahasa Inggris_The Five Senses"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "43c49a03-9e4e-4cca-b091-8376fa1a5e5f",
+  "n": 1,
+  "mapel": "Bahasa Indonesia",
+  "kelas": "Kelas 2",
+  "tema": "Berhati-hati di Mana Saja",
+  "topik": "Membaca: Cerita Keselamatan",
+  "cp": "Siswa dapat memahami isi cerita tentang pentingnya menjaga keselamatan diri di rumah maupun di tempat umum.",
+  "materi": [
+   "Materi_2 SD_Bahasa Indonesia_Cerita Keselamatan"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "a1eb088d-3f84-4a3f-96ed-8d7c97c0ee4a",
+  "n": 1,
+  "mapel": "Bahasa Indonesia",
+  "kelas": "Kelas 9",
+  "tema": "Pemahaman Tekstual",
+  "topik": "Menyusun kerangka/bagan dari bagian penting teks",
+  "cp": "Peserta didik mampu menata bagian-bagian penting teks menjadi kerangka atau bagan yang memperlihatkan hubungan antargagasan beserta urutan penyajiannya.",
+  "materi": [
+   "Materi_TKA_9 SMP_B.Indonesia_Menyusun Kerangka_Bagan dari Teks"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "b7983902-9512-4e33-a928-d086ffafbe61",
+  "n": 1,
+  "mapel": "Bahasa Inggris",
+  "kelas": "Kelas 2",
+  "tema": "Let's explore nature",
+  "topik": "Grammar: There's / There isn't & Preposition (behind)",
+  "cp": "Siswa dapat menyusun kalimat untuk menyatakan keberadaan suatu benda (There's/There isn't) dan menggunakan preposisi behind untuk menjawab letak objek.",
+  "materi": [
+   "Materi_2 SD_Bahasa Inggris_There is and There isn't"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "39a16ccd-72db-4e84-9c49-b66d9b6830d7",
+  "n": 1,
+  "mapel": "Bahasa Indonesia",
+  "kelas": "Kelas 2",
+  "tema": "Menjaga Kesehatan",
+  "topik": "Tata Bahasa: Kalimat Tanya",
+  "cp": "Siswa dapat menyusun kalimat tanya menggunakan kata tanya (apa, siapa, di mana, kapan, mengapa, bagaimana) beserta tanda tanya.",
+  "materi": [
+   "Materi_2 SD_Bahasa Indonesia_Kalimat Tanya"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "d0e094d8-b7bf-4fc7-9b36-f7852b203ed0",
+  "n": 1,
+  "mapel": "Bahasa Indonesia",
+  "kelas": "Kelas 9",
+  "tema": "Pemahaman Tekstual",
+  "topik": "Mengidentifikasi informasi tersurat",
+  "cp": "Peserta didik mampu menemukan informasi yang dinyatakan langsung dalam teks, termasuk informasi yang tersebar di beberapa bagian atau disajikan lewat tabel, grafik, dan gambar.",
+  "materi": [
+   "Materi_TKA_9 SMP_B.Indonesia_Menemukan Informasi Tersurat"
+  ],
+  "soal": 2
+ },
+ {
+  "gid": "4244472e-d8a9-4983-8427-7b1c800c1dd4",
+  "n": 1,
+  "mapel": "Bahasa Inggris",
+  "kelas": "Kelas 2",
+  "tema": "Let's be happy at home",
+  "topik": "Vocabulary: House & Furniture",
+  "cp": "Siswa dapat mengidentifikasi ruangan di dalam rumah (bedroom, kitchen, dll) serta perabotan (bed, couch, dll) dari sebuah teks bergambar.",
+  "materi": [
+   "Materi_2 SD_Bahasa Inggris_Vocabulary House & Furniture"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "bea26fc3-54f3-402c-a6b7-75dbdaf0297b",
+  "n": 1,
+  "mapel": "Bahasa Inggris",
+  "kelas": "Kelas 2",
+  "tema": "Let's be happy at home",
+  "topik": "Grammar: Where's...? & Prepositions of Place",
+  "cp": "Siswa dapat menentukan letak benda atau orang menggunakan kata depan in, on, next to berdasarkan pertanyaan Where's...? dalam sebuah cerita pendek.",
+  "materi": [
+   "Materi_2 SD_Bahasa Inggris_Prepositions of Place"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "b894a6cf-2996-4988-aa10-3bb55529bf84",
+  "n": 1,
+  "mapel": "Bahasa Inggris",
+  "kelas": "Kelas 2",
+  "tema": "Let's explore nature",
+  "topik": "Vocabulary: Farm Animals & Outdoors",
+  "cp": "Siswa dapat mengklasifikasikan hewan ternak (chicken, cow, dll) dan objek luar ruangan (bush, fence, dll) dari sebuah observasi gambar atau cerita.",
+  "materi": [
+   "Materi_2 SD_Bahasa Inggris_Vocabulary Farm Animals and Outdoors"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "3ed6baf9-f99d-48f6-a82b-65e51436d5c0",
+  "n": 1,
+  "mapel": "Bahasa Indonesia",
+  "kelas": "Kelas 2",
+  "tema": "Berhati-hati di Mana Saja",
+  "topik": "Menulis: Panduan Keamanan",
+  "cp": "Siswa dapat menyusun daftar aturan keselamatan sederhana untuk diterapkan saat bermain atau menyeberang jalan.",
+  "materi": [
+   "Materi_2 SD_Bahasa Indonesia_Menulis Panduan Keamanan"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "4808a0d7-40ba-4896-93ea-36d5c48db2b8",
+  "n": 1,
+  "mapel": "Bahasa Inggris",
+  "kelas": "Kelas 2",
+  "tema": "Let's explore together",
+  "topik": "Like and Dislike",
+  "cp": "Peserta didik mampu menggunakan ungkapan sederhana secara lisan dan tertulis untuk menyatakan serta menanyakan hal yang disukai (like) dan tidak disukai (dislike) dalam lingkup situasi sosial dan kelas.",
+  "materi": [
+   "Materi_2 SD_Bahasa Inggris_Like and Dislike"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "c1a07f7e-7725-4a9b-a5b2-03024c904405",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "tema": "Pengayaan",
+  "topik": "Penguatan Nalar & Pemecahan Masalah Bilangan sampai 50",
+  "cp": "Siswa dapat mengasah kembali kemampuan berpikir kritis melalui soal pengayaan lanjutan materi Bilangan sampai 50.",
+  "materi": [
+   "Penguatan Nalar & Pemecahan Masalah Bilangan sampai 50",
+   "Materi_2 SD_Matematika_Penguatan Nalar & Pemecahan Masalah Bilangan sampai 50"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "274f090a-2dda-4d5e-9233-59076ecaf123",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "tema": "Penjumlahan dan Pengurangan Bilangan",
+  "topik": "Operasi Hitung Campuran / Soal Cerita Penjumlahan & Pengurangan",
+  "cp": "Siswa dapat memecahkan soal cerita kontekstual yang melibatkan operasi penjumlahan dan pengurangan bilangan.",
+  "materi": [
+   "Materi_2 SD_Matematika_Soal Cerita Penjumlahan dan Pengurangan"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "fdd58003-0938-4bea-bfb9-328dd2638d81",
+  "n": 1,
+  "mapel": "IPAS",
+  "kelas": "Kelas 2",
+  "tema": "Benda di Sekitar Kita",
+  "topik": "Ciri-Ciri Benda",
+  "cp": "Siswa dapat mengamati, mendeskripsikan, dan mengklasifikasikan ciri-ciri benda yang ada di lingkungan sekitarnya.",
+  "materi": [
+   "Materi_IPAS_2 SD_Mengenal Ciri-Ciri Benda"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "ed4cfef2-08a2-4b71-b61a-989d3b8cb922",
+  "n": 1,
+  "mapel": "Math",
+  "kelas": "Kelas 4",
+  "tema": "Chapter 6",
+  "topik": "Nets of 3D Shapes",
+  "cp": "Membuat jaring-jaring bangun ruang.",
+  "materi": [
+   "Summary_Math(Cambridge)_Grade 4_ Nets of 3D Shapes"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "41fcb038-644f-4c50-88ee-be455a84ba4d",
+  "n": 1,
+  "mapel": "Bahasa Inggris",
+  "kelas": "Kelas 2",
+  "tema": "Let's Talk",
+  "topik": "Daily Activity",
+  "cp": "Peserta didik mampu memahami dan menggunakan kosakata serta ungkapan sederhana bahasa Inggris untuk menyebutkan dan menceritakan kegiatan sehari-hari (daily activities) melalui interaksi lisan dan tulisan yang dibantu dengan gambar atau media visual.",
+  "materi": [
+   "Materi_2 SD_Bahasa Inggris_Daily Activities"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "bfda7246-8038-4495-ac77-7b9420cd9ece",
+  "n": 1,
+  "mapel": "Bahasa Inggris",
+  "kelas": "Kelas 2",
+  "tema": "Let's Talk",
+  "topik": "All About Me",
+  "cp": "Siswa mampu memperkenalkan diri dan merespons pertanyaan interaktif sederhana mengenai identitas, preferensi, serta keseharian mereka menggunakan bahasa Inggris lisan yang kontekstual dan percaya diri.",
+  "materi": [
+   "Materi_2 SD_Bahasa Inggris_All About Me"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "f001e27a-27c3-43a3-8e30-a4be8d776717",
+  "n": 1,
+  "mapel": "Matematika",
+  "kelas": "Kelas 2",
+  "tema": "Pengukuran",
+  "topik": "Pengukuran Waktu",
+  "cp": "Siswa dapat membaca dan menentukan tanda waktu (jam dan menit), menghitung durasi waktu atau selang waktu dalam kehidupan sehari-hari, serta mengenal satuan baku waktu secara tepat.",
+  "materi": [
+   "Materi_2 SD_Matematika_Pengukuran Waktu"
+  ],
+  "soal": 0
+ },
+ {
+  "gid": "c2687e6d-bcc2-4646-865c-2775886b3262",
+  "n": 1,
+  "mapel": "Math",
+  "kelas": "Kelas 4",
+  "tema": "Chapter 6",
+  "topik": "3D Shapes",
+  "cp": "Mengidentifikasi sisi (faces) bangun datar pada bangun ruang.",
+  "materi": [
+   "Summary_Math(Cambridge)_Grade 4_ 3D Shapes"
+  ],
+  "soal": 0
+ }
+]
