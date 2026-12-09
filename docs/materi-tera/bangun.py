@@ -51,12 +51,12 @@ def halaman(m, judul_mapel, kelas):
     import adegan as _ad
     from adegan import istilah_ikon, _teks
     # Ikon otomatis memakai kosakata teknologi: hanya untuk Informatika. Tujuan/Cek tetap bisa memakai gambar umum.
-    adegan = (lambda jenis, isi, n=3, topik_ikon=(): '')  # gambar hiasan dimatikan: hanya gambar yang menjelaskan isi yang dipakai
+    adegan = (lambda jenis, isi, n=3, topik_ikon=(): _ad.adegan(jenis, isi, n, topik_ikon) if (judul_mapel == 'Informatika' or jenis == 'tujuan') else '')
     semua = _teks(' '.join(str(x) for x in (m['tujuan'], [h for _, h in m['konsep']], [s + p for s, p in m.get('contoh', [])], m['rangkuman'])))
     topik_ikon = istilah_ikon(semua, 4)
     o = [f"<!DOCTYPE html><html lang=\"id\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>{e(m['topik'])}</title><style>{CSS}</style></head><body><main>",
          f"<span class=\"lencana\">{e(judul_mapel)} · {e(kelas)}</span><h1>{e(m['topik'])}</h1>",
-         "<section>" + (m.get('hero') or '') + "<h2>Tujuan belajar</h2><p>Setelah belajar, kamu dapat:</p><ul class=\"langkah\">" + ''.join(f"<li>{e(t)}</li>" for t in m['tujuan']) + "</ul></section>"]
+         "<section>" + (m.get('hero') or __import__('hero').hero(kelas, m['topik']) or adegan('tujuan', '', len(m['tujuan']))) + "<h2>Tujuan belajar</h2><p>Setelah belajar, kamu dapat:</p><ul class=\"langkah\">" + ''.join(f"<li>{e(t)}</li>" for t in m['tujuan']) + "</ul></section>"]
     for j, isi in m['konsep']:
         if 'class="gambar"' not in isi: isi = adegan('konsep', isi, topik_ikon=topik_ikon) + isi
         o.append(f"<section><h2>{e(j)}</h2>{isi}</section>")
