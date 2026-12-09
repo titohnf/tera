@@ -12,3 +12,6 @@
 
 ## Migrasi 254
 `254_topik_cambridge_math_science.sql`: Math dan Science kelas 1-6 (kurikulum Cambridge, ±100 topik).
+
+## Migrasi 255 (9 Des 2026)
+`255_topik_elemen_bin_bing.sql`: 96 topik Bahasa Indonesia (Menyimak, Berbicara, Menulis) + 96 topik Bahasa Inggris (Listening-Speaking, Writing) kelas 1-12; tema = nama elemen CP, teks CP dari CP 046/2025. Dibuat oleh migrasi_255.py.

@@ -319,6 +319,10 @@ function tanpaKurung(tema: string | null): string {
  */
 function elemenBahasaIndonesia(topik: string | null): string {
   const t = (topik ?? '').toLowerCase()
+  // Judul berawalan "Menyimak:", "Berbicara:", "Menulis:" sudah menyatakan elemennya.
+  if (/^menyimak\b/.test(t)) return 'Menyimak'
+  if (/^berbicara\b/.test(t)) return 'Berbicara dan Mempresentasikan'
+  if (/^menulis\b/.test(t)) return 'Menulis'
   if (/menyimak|simak|mendengar/.test(t)) return 'Menyimak'
   if (/menulis|penulisan|\btulis\b|\bsurat\b|proposal|laporan|\bcv\b|karangan|kerangka|bagan|ikhtisar/.test(t)) return 'Menulis'
   if (/berbicara|presentasi|pidato|debat|diskusi|berdiskusi|bercerita|wawancara|bertanya|menjawab|menceritakan|menanggapi/.test(t)) return 'Berbicara dan Mempresentasikan'
@@ -333,6 +337,8 @@ function elemenBahasaIndonesia(topik: string | null): string {
  */
 function elemenBahasaInggris(topik: string | null): string {
   const t = (topik ?? '').toLowerCase()
+  if (/^(listening|speaking)\b/.test(t)) return 'Menyimak - Berbicara'
+  if (/^writing\b/.test(t)) return 'Menulis - Mempresentasikan'
   if (/writing|\bwrite\b|letter|paragraph|e-?mail|essay|diary|poster|invitation|announcement|menulis/.test(t)) return 'Menulis - Mempresentasikan'
   if (/listening|speaking|dialog|conversation|greeting|introducing|self-introduction|asking (and|for)|giving|interview|debate|storytelling|retelling|presentation|role.?play|menyimak|berbicara|percakapan|bercerita/.test(t)) return 'Menyimak - Berbicara'
   return 'Membaca - Memirsa'
