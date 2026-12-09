@@ -56,7 +56,7 @@ const GAYA = `
 `
 
 /** Pecah halaman materi menjadi kartu: judul + tujuan di kartu pertama, tiap bagian berikutnya satu kartu. */
-function bersihkan(html: string): string[] {
+function bersihkan(html: string): { html: string; judul: string }[] {
   const doc = new DOMParser().parseFromString(html, 'text/html')
   const isi = doc.querySelector('main') ?? doc.body
   isi.querySelectorAll('script,iframe,object,embed,form,link,style,base,meta').forEach((e) => e.remove())
@@ -69,10 +69,13 @@ function bersihkan(html: string): string[] {
   const catatan = isi.querySelector('.catatan')?.outerHTML ?? ''
   isi.querySelector('.catatan')?.remove()
   const awal = ['.lencana', 'h1'].map((q) => isi.querySelector(q)?.outerHTML ?? '').join('')
-  const bagian = Array.from(isi.querySelectorAll(':scope > section')).map((e) => e.outerHTML)
-  if (bagian.length === 0) return [isi.innerHTML]
-  bagian[0] = awal + bagian[0]
-  bagian[bagian.length - 1] += catatan
+  const bagian = Array.from(isi.querySelectorAll(':scope > section')).map((e) => ({
+    html: e.outerHTML,
+    judul: e.querySelector('h2')?.textContent?.trim() || 'Materi',
+  }))
+  if (bagian.length === 0) return [{ html: isi.innerHTML, judul: 'Materi' }]
+  bagian[0].html = awal + bagian[0].html
+  bagian[bagian.length - 1].html += catatan
   return bagian
 }
 
@@ -81,9 +84,10 @@ const LAYAR = 'fixed inset-x-0 bottom-0 top-14 z-20 bg-slate-100'
 
 export default function MateriTera({ id, judul, akhir }: { id: string; judul: string; akhir?: ReactNode }) {
   const keSoal = useContext(KonteksKeSoal)
-  const [kartu, setKartu] = useState<string[] | null>(null)
+  const [kartu, setKartu] = useState<{ html: string; judul: string }[] | null>(null)
   const [gagal, setGagal] = useState(false)
   const [i, setI] = useState(0)
+  const [daftar, setDaftar] = useState(false)
   const [arah, setArah] = useState<'maju' | 'mundur'>('maju')
   const sentuh = useRef<{ x: number; y: number; t: number } | null>(null)
 
@@ -126,31 +130,15 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
     <div className={LAYAR}>
       <style>{GAYA}</style>
       <div
-        className="mx-auto flex h-full w-full max-w-xl select-none flex-col px-4 pb-3 sm:px-6"
+        className="relative mx-auto flex h-full w-full max-w-xl select-none flex-col px-4 pb-1 pt-3 sm:px-6"
         tabIndex={0}
         onKeyDown={(e) => {
           if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { e.preventDefault(); ke(i + 1) }
           if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); ke(i - 1) }
         }}
       >
-        {/* Titik posisi (bukan garis: garis terkesan berpindah sendiri). Ketuk titik untuk lompat. */}
-        <div className="flex items-center justify-center gap-1 py-2" role="group" aria-label={`Kartu ${i + 1} dari ${total}`}>
-          {Array.from({ length: total }, (_, k) => (
-            <button
-              key={k}
-              type="button"
-              aria-label={`Ke kartu ${k + 1}`}
-              aria-current={k === i}
-              onClick={() => ke(k)}
-              className="flex h-5 w-4 items-center justify-center"
-            >
-              <span className={`block rounded-full transition-all ${k === i ? 'h-2.5 w-2.5 bg-blue-600' : 'h-2 w-2 bg-slate-300'}`} />
-            </button>
-          ))}
-        </div>
-
-        {/* Ketuk sisi kiri (±35%) = mundur, sisi kanan = lanjut; geser kiri/kanan juga.
-            Ketukan pada kendali di dalam kartu (ketuk jawaban, tombol, tautan) bukan perintah pindah. */}
+        {/* Berpindah kartu HANYA dengan geseran (kiri = lanjut, kanan = mundur), titik, atau Daftar —
+            bukan ketukan, supaya menyentuh layar tidak memindahkan kartu tanpa sengaja. */}
         <div
           key={i}
           style={{ touchAction: 'pan-y' }}
@@ -168,21 +156,16 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
               ke(dx < 0 ? i + 1 : i - 1)
               return
             }
-            if (Math.abs(dx) < 10 && Math.abs(dy) < 10 && Date.now() - a.t < 600) {
-              if (el.closest('summary,details,button,a,input')) return
-              const r = e.currentTarget.getBoundingClientRect()
-              ke((e.clientX - r.left) / r.width < 0.35 ? i - 1 : i + 1)
-            }
           }}
         >
           {i < kartu.length ? (
             <>
               <div className="flex min-h-full flex-col p-5">
-                <article className="materi-tera my-auto" dangerouslySetInnerHTML={{ __html: kartu[i] }} />
+                <article className="materi-tera my-auto" dangerouslySetInnerHTML={{ __html: kartu[i].html }} />
               </div>
               {i === 0 && (
                 <div className="pointer-events-none sticky bottom-0 bg-gradient-to-t from-white to-transparent px-5 pb-3 pt-6 text-center text-xs font-semibold text-gray-400">
-                  Ketuk sisi kanan layar atau geser untuk lanjut →
+                  ← Geser untuk lanjut
                 </div>
               )}
             </>
@@ -211,6 +194,77 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
             </div>
           )}
         </div>
+
+        {/* Bilah bawah: Daftar (kiri), titik posisi (tengah), Soal (kanan) — satu baris. */}
+        <div className="flex h-14 shrink-0 items-center gap-2">
+          <button
+            type="button"
+            onClick={() => setDaftar(true)}
+            className="flex h-10 items-center gap-1.5 rounded-full bg-white px-3 text-sm font-semibold text-gray-700 shadow-kartu transition hover:bg-slate-50"
+          >
+            <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" aria-hidden><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+            Daftar
+          </button>
+          <div className="flex min-w-0 flex-1 items-center justify-center" role="group" aria-label={`Kartu ${i + 1} dari ${total}`}>
+            {Array.from({ length: total }, (_, k) => (
+              <button
+                key={k}
+                type="button"
+                aria-label={`Ke kartu ${k + 1}`}
+                aria-current={k === i}
+                onClick={() => ke(k)}
+                className="flex h-8 w-3.5 items-center justify-center"
+              >
+                <span className={`block rounded-full transition-all ${k === i ? 'h-2.5 w-2.5 bg-blue-600' : 'h-2 w-2 bg-slate-300'}`} />
+              </button>
+            ))}
+          </div>
+          {keSoal ? (
+            <button
+              type="button"
+              onClick={keSoal}
+              className="flex h-10 items-center gap-1 rounded-full bg-blue-600 px-4 text-sm font-semibold text-white shadow-kartu transition hover:bg-blue-700"
+            >
+              Soal
+              <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={2.2} strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="m9 6 6 6-6 6" /></svg>
+            </button>
+          ) : <span className="w-[76px]" />}
+        </div>
+
+        {daftar && (
+          <div className="absolute inset-0 z-10 flex items-end bg-slate-900/40" onClick={() => setDaftar(false)}>
+            <div
+              className="max-h-[75%] w-full overflow-y-auto rounded-t-2xl bg-white p-4 shadow-xl"
+              onClick={(e) => e.stopPropagation()}
+              role="dialog"
+              aria-label="Daftar bagian materi"
+            >
+              <div className="mb-2 flex items-center justify-between">
+                <h2 className="text-base font-bold text-slate-900">Bagian materi</h2>
+                <button type="button" onClick={() => setDaftar(false)} className="rounded-lg px-2 py-1 text-sm font-semibold text-gray-500 hover:bg-slate-100">Tutup</button>
+              </div>
+              <ol className="space-y-1">
+                {[...kartu.map((x) => x.judul), 'Selesai'].map((j, k) => (
+                  <li key={k}>
+                    <button
+                      type="button"
+                      onClick={() => { ke(k); setDaftar(false) }}
+                      className={`flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left text-sm font-medium transition ${k === i ? 'bg-blue-50 text-blue-700' : 'text-gray-800 hover:bg-slate-50'}`}
+                    >
+                      <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold ${k === i ? 'bg-blue-600 text-white' : 'bg-slate-100 text-gray-500'}`}>{k + 1}</span>
+                      {j}
+                    </button>
+                  </li>
+                ))}
+              </ol>
+              {keSoal && (
+                <button type="button" onClick={keSoal} className="mt-3 h-11 w-full rounded-xl bg-blue-600 text-sm font-semibold text-white transition hover:bg-blue-700">
+                  Kerjakan Paket Soal
+                </button>
+              )}
+            </div>
+          </div>
+        )}
       </div>
     </div>
   )
