@@ -305,6 +305,39 @@ function unsurMatematika(tema: string | null): string {
   return tema ?? ''
 }
 
+/**
+ * `sort_order` berulang dari 1 di tiap tema, jadi setelah beberapa tema dilipat jadi
+ * satu, urutannya bercampur ("sampai 1000" di atas "sampai 50"). Di sini: tema
+ * diurutkan menurut kemunculan pertamanya, kecuali yang hanya beda angka
+ * ("sampai 50/100/1000") yang diurutkan menurut angkanya; tema evaluasi dan
+ * pengayaan di akhir. Di dalam satu tema urutan aslinya dipertahankan.
+ */
+function urutkanDalamUnsur(isi: TopikLatihan[]): TopikLatihan[] {
+  const akhir = /evaluasi|persiapan|pengayaan|ujian|asesmen|diagnostik|latihan|simulasi|pemantapan/i
+  const dasar = (t: string | null) => (t ?? '').toLowerCase().replace(/[\d.]+/g, '#')
+  const angka = (t: string | null) => Number(((t ?? '').match(/\d[\d.]*/)?.[0] ?? '0').replace(/\./g, ''))
+  const pertama = new Map<string, number>()
+  isi.forEach((t, i) => {
+    const d = dasar(t.theme)
+    if (!pertama.has(d)) pertama.set(d, i)
+  })
+  return isi
+    .map((t, i) => ({ t, i }))
+    .sort((a, b) => {
+      const ea = akhir.test(a.t.theme ?? '') ? 1 : 0
+      const eb = akhir.test(b.t.theme ?? '') ? 1 : 0
+      if (ea !== eb) return ea - eb
+      const ra = pertama.get(dasar(a.t.theme)) ?? 0
+      const rb = pertama.get(dasar(b.t.theme)) ?? 0
+      if (ra !== rb) return ra - rb
+      const na = angka(a.t.theme)
+      const nb = angka(b.t.theme)
+      if (na !== nb) return na - nb
+      return a.i - b.i
+    })
+    .map(x => x.t)
+}
+
 /** Penanda "sedang diambil", untuk kartu mapel yang barusan diketuk. */
 function Pemutar({ className = '' }: { className?: string }) {
   return (
@@ -1104,8 +1137,9 @@ export default function PemilihLatihan({
       if (isi) isi.push(t)
       else tema.set(kunci, [t])
     }
+    if (matematika) for (const [k, isi] of tema) tema.set(k, urutkanDalamUnsur(isi))
     if (tema.size <= 1) {
-      return <div className="flex flex-col gap-2">{daftar.map(t => barisTopik(t, false, true))}</div>
+      return <div className="flex flex-col gap-2">{(matematika ? urutkanDalamUnsur(daftar) : daftar).map(t => barisTopik(t, false, true))}</div>
     }
     return (
       <div className="space-y-5">
