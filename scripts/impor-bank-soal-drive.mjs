@@ -34,6 +34,9 @@ import { google } from 'googleapis'
 import { createClient } from '@supabase/supabase-js'
 
 const TULIS = process.argv.includes('--tulis')
+// Berkas JSON {idBerkasSoal: groupId}: topik untuk pasangan yang ditautkan tutor sebagai "custom" (dipetakan manual lewat judul).
+const iPC = process.argv.indexOf('--peta-custom')
+const PETA_CUSTOM = iPC > 0 ? JSON.parse(readFileSync(process.argv[iPC + 1], 'utf8')) : {}
 // Mengisi `paket_kunci` ("doc:<id berkas soal>") pada butir yang SUDAH ada, dicocokkan lewat kalimat soal.
 const ISI_KUNCI = process.argv.includes('--isi-paket-kunci')
 // Memulihkan urutan butir yang sudah ada (semuanya ber-`created_at` sama, jadi tampil acak): urutan dokumen.
@@ -626,12 +629,12 @@ const hasilSemua = []
 const kerja = []
 
 for (const p of unik.values()) {
-  const groupId = grupSah.has(p.kunciTopik) ? p.kunciTopik : cpKeGrup.get(p.kunciTopik) ?? null
+  const groupId = grupSah.has(p.kunciTopik) ? p.kunciTopik : cpKeGrup.get(p.kunciTopik) ?? PETA_CUSTOM[p.soalId] ?? null
   const asal = perId.get(p.soalId)
   const nama = asal?.jalur ?? p.soalId
   if (JALUR && !nama.includes(JALUR)) continue
   ringkas.pasangan++
-  if (!groupId) { console.log(`LEWAT    ${nama}: kunci topik "${p.kunciTopik.slice(0, 12)}" bukan topik kurikulum`); ringkas.pasanganLewat++; continue }
+  if (!groupId) { console.log(`LEWAT    ${nama}: kunci topik "${p.kunciTopik.slice(0, 12)}" bukan topik kurikulum [soal=${p.soalId}]`); ringkas.pasanganLewat++; continue }
   let soalDocx = asal?.mimeType === DOCX || asal?.mimeType === GDOC ? asal : asal?.name.toLowerCase().endsWith('.pdf') ? saudaraDocx(asal) : null
   // Berkas di luar folder bimbel: tanyakan tipenya langsung (galat = belum dibagikan ke akun layanan).
   if (!asal && TANPA_PEMBAHASAN) {
