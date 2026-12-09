@@ -404,6 +404,78 @@ const ATURAN_ELEMEN: Record<string, [string, RegExp][]> = {
     ['Fikih', /salat|puasa|zakat|wudu|bersuci|tayamum|haji|umrah|jenazah|kurban|akikah|sujud|azan|halal|taklif|balig|hukum|muamalah|ekonomi|wakaf|infak|sedekah|nikah|waris|syahadatain|rukun islam|filantropi|penyembelihan/],
     ['Akhlak', /.*/],
   ],
+  // Mapel pilihan SMA: CP 046/2025 hanya punya elemen "Pemahaman" dan "Keterampilan Proses";
+  // folder mengikuti lingkup materi yang disebut di CP Pemahaman (keterampilan proses/penelitian
+  // dikumpulkan di folder sendiri).
+  Fisika: [
+    ['Evaluasi dan Persiapan', /persiapan|try out|simulasi|review komprehensif/],
+    ['Hakikat Fisika dan Pengukuran', /hakikat|besaran|satuan|notasi|pengukuran|kesalahan|metode ilmiah/],
+    ['Fisika Digital', /digital/],
+    ['Fisika Modern', /relativitas|modern|kuantum|inti atom|radioaktif/],
+    ['Elektromagnetik', /magnet|induksi/],
+    ['Listrik dan Rangkaian', /listrik|rangkaian|arus/],
+    ['Gelombang', /gelombang|bunyi|cahaya/],
+    ['Kalor dan Termodinamika', /suhu|kalor|termodinamika/],
+    ['Fluida', /fluida/],
+    ['Gerak dan Gaya', /.*/],
+  ],
+  Kimia: [
+    ['Evaluasi dan Persiapan', /persiapan|try out|simulasi|review komprehensif/],
+    ['Hakikat dan Peran Ilmu Kimia', /ilmu kimia|keselamatan|kimia hijau|nanotek|pendahuluan|kimia lingkungan/],
+    ['Senyawa Karbon dan Makromolekul', /hidrokarbon|minyak bumi|organik|polimer|biomolekul|benzena|gugus fungsi/],
+    ['Redoks dan Elektrokimia', /redoks|elektrokimia/],
+    ['Kesetimbangan Kimia dan Penerapannya', /kesetimbangan|asam-basa|\basam\b|\bbasa\b|penyangga|hidrolisis|kelarutan|ksp/],
+    ['Larutan dan Sifat Koligatif', /elektrolit|koligatif|koloid|larutan/],
+    ['Laju Reaksi', /laju/],
+    ['Termokimia', /termokimia|entalpi/],
+    ['Ikatan Kimia dan Molekul', /ikatan|kovalen|\bion\b|molekul/],
+    ['Struktur Atom dan Sistem Periodik', /.*/],
+  ],
+  Biologi: [
+    ['Evaluasi dan Persiapan', /persiapan|try out|simulasi|review komprehensif/],
+    ['Bioteknologi', /bioteknologi/],
+    ['Pewarisan Sifat dan Evolusi', /pewarisan|genetika|mutasi|evolusi/],
+    ['Pertumbuhan dan Perkembangan', /pertumbuhan/],
+    ['Sel dan Bioproses', /\bsel\b|membran|metabolisme|enzim|molekuler|bioproses/],
+    ['Sistem Organ', /pencernaan|pernapasan|peredaran|ekskresi|saraf|hormon|imun|reproduksi|sistem gerak|jaringan|organ/],
+    ['Ekosistem dan Lingkungan', /ekosistem|lingkungan|peran manusia/],
+    ['Keanekaragaman Hayati dan Klasifikasi', /.*/],
+  ],
+  Ekonomi: [
+    ['Evaluasi dan Persiapan', /persiapan|try out|simulasi|review komprehensif/],
+    ['Akuntansi Keuangan', /akuntansi|laporan keuangan/],
+    ['Ekonomi Internasional', /internasional|globalisasi/],
+    ['Ketenagakerjaan', /ketenagakerjaan|upah|pengangguran/],
+    ['Pendapatan Nasional, Pertumbuhan, dan Pembangunan', /pendapatan|pertumbuhan|kemiskinan|kesenjangan|pembangunan|berkelanjutan|disrupsi/],
+    ['Uang, Lembaga Keuangan, dan Investasi', /uang|bank|lembaga keuangan|pasar modal|investasi|moneter|inflasi|literasi keuangan|digital/],
+    ['Konsep Dasar Ekonomi', /.*/],
+  ],
+  Geografi: [
+    ['Evaluasi dan Persiapan', /persiapan|try out|simulasi|review komprehensif/],
+    ['Konsep Dasar, Peta, dan SIG', /konsep dasar|\bpeta\b|pemetaan|pengindraan|penginderaan|\bsig\b|sistem informasi|penelitian/],
+    ['Penduduk dan Keruangan', /penduduk|migrasi|desa-kota|keruangan/],
+    ['Iklim, Bencana, dan Lingkungan Hidup', /iklim|bencana|mitigasi|lingkungan hidup/],
+    ['Alam Indonesia dan Sumber Daya', /litosfer|atmosfer|hidrosfer|biosfer|antroposfer|sumber daya/],
+    ['Kewilayahan, Pembangunan, dan Kerja Sama', /.*/],
+  ],
+  Sosiologi: [
+    ['Evaluasi dan Persiapan', /persiapan|try out|simulasi|review komprehensif/],
+    ['Penelitian Sosial', /penelitian|metode|etika|penyajian data/],
+    ['Hakikat dan Teori Sosiologi', /hakikat|teori/],
+    ['Keragaman, Konflik, dan Integrasi', /keragaman|integrasi|konflik/],
+    ['Pemberdayaan dan Kebijakan Sosial', /kebijakan|gerakan|pemberdayaan/],
+    ['Perubahan dan Masalah Sosial', /masalah|perubahan|modernisasi|kesenjangan|kemiskinan|globalisasi|digital|isu/],
+    ['Interaksi, Sosialisasi, dan Struktur Sosial', /.*/],
+  ],
+  Sejarah: [
+    ['Evaluasi dan Persiapan', /persiapan|try out|simulasi|review komprehensif/],
+    ['Berpikir dan Penelitian Sejarah', /konsep dasar|penelitian|penulisan|sejarah lokal/],
+    ['Masa Penjajahan dan Perlawanan', /kolonial|perlawanan/],
+    ['Pergerakan Nasional dan Kemerdekaan', /pergerakan|jepang|proklamasi|revolusi|mempertahankan/],
+    ['Masa Sukarno, Suharto, dan Reformasi', /demokrasi|orde|integrasi nasional|reformasi/],
+    ['Sejarah Dunia', /dunia modern|perang dunia|hubungan internasional/],
+    ['Masa Praaksara dan Kerajaan', /.*/],
+  ],
 }
 /** Urutan tampil = urutan di CP resmi, bukan urutan pencocokan di atas. */
 const URUTAN_ELEMEN: Record<string, string[]> = {
@@ -414,6 +486,13 @@ const URUTAN_ELEMEN: Record<string, string[]> = {
   IPA: ['Makhluk Hidup dan Lingkungannya', 'Zat dan Sifatnya', 'Energi dan Perubahannya', 'Gelombang', 'Bumi dan Antariksa'],
   IPS: ['Interaksi, Komunikasi, dan Sosialisasi', 'Konektivitas Ruang dan Waktu', 'Institusi Sosial', 'Perilaku Ekonomi dan Kesejahteraan', 'Perubahan dan Keberlanjutan'],
   'Pendidikan Agama Islam': ['Al-Qur’an Hadis', 'Akidah', 'Akhlak', 'Fikih', 'Sejarah Peradaban Islam'],
+  Fisika: ['Hakikat Fisika dan Pengukuran', 'Gerak dan Gaya', 'Fluida', 'Kalor dan Termodinamika', 'Gelombang', 'Listrik dan Rangkaian', 'Elektromagnetik', 'Fisika Modern', 'Fisika Digital'],
+  Kimia: ['Hakikat dan Peran Ilmu Kimia', 'Struktur Atom dan Sistem Periodik', 'Ikatan Kimia dan Molekul', 'Termokimia', 'Laju Reaksi', 'Kesetimbangan Kimia dan Penerapannya', 'Larutan dan Sifat Koligatif', 'Redoks dan Elektrokimia', 'Senyawa Karbon dan Makromolekul'],
+  Biologi: ['Keanekaragaman Hayati dan Klasifikasi', 'Ekosistem dan Lingkungan', 'Sel dan Bioproses', 'Sistem Organ', 'Pewarisan Sifat dan Evolusi', 'Pertumbuhan dan Perkembangan', 'Bioteknologi'],
+  Ekonomi: ['Konsep Dasar Ekonomi', 'Pendapatan Nasional, Pertumbuhan, dan Pembangunan', 'Ketenagakerjaan', 'Uang, Lembaga Keuangan, dan Investasi', 'Akuntansi Keuangan', 'Ekonomi Internasional'],
+  Geografi: ['Konsep Dasar, Peta, dan SIG', 'Alam Indonesia dan Sumber Daya', 'Penduduk dan Keruangan', 'Iklim, Bencana, dan Lingkungan Hidup', 'Kewilayahan, Pembangunan, dan Kerja Sama'],
+  Sosiologi: ['Hakikat dan Teori Sosiologi', 'Interaksi, Sosialisasi, dan Struktur Sosial', 'Keragaman, Konflik, dan Integrasi', 'Pemberdayaan dan Kebijakan Sosial', 'Perubahan dan Masalah Sosial', 'Penelitian Sosial'],
+  Sejarah: ['Berpikir dan Penelitian Sejarah', 'Masa Praaksara dan Kerajaan', 'Masa Penjajahan dan Perlawanan', 'Pergerakan Nasional dan Kemerdekaan', 'Masa Sukarno, Suharto, dan Reformasi', 'Sejarah Dunia'],
 }
 function elemenDariAturan(aturan: [string, RegExp][], topik: string | null, tema: string | null): string {
   // Tema bawaan migrasi ATP ("Fase D - Semester 1") tak berisi makna; tema bab dari Drive ikut dicocokkan.
