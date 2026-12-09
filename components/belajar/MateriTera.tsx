@@ -184,8 +184,7 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
   }, [id])
 
   // Jumlah kartu = bagian materi + satu kartu penutup.
-  // Kartu penutup hanya ada bila topik punya bahan lain (`akhir`); tanpa itu, kartu terakhir langsung mengajak mengerjakan soal.
-  const total = (kartu?.length ?? 0) + (akhir ? 1 : 0)
+  const total = (kartu?.length ?? 0) + 1
   function ke(k: number) {
     if (k < 0 || k >= total || k === i) return
     setArah(k > i ? 'maju' : 'mundur')
@@ -221,7 +220,7 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
     }
     bagianDaftar.push({ label: x.judul, dari: k, sampai: k })
   })
-  if (akhir) bagianDaftar.push({ label: 'Bahan lain', dari: kartu.length, sampai: kartu.length })
+  bagianDaftar.push({ label: 'Selesai', dari: kartu.length, sampai: kartu.length })
 
   return (
     <div className={LAYAR}>
@@ -313,16 +312,6 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
               <div className="flex min-h-full flex-col p-5">
                 <div className="my-auto">
                   <article className="materi-tera" dangerouslySetInnerHTML={{ __html: kartu[i].html }} />
-                  {i === kartu.length - 1 && keSoal && (
-                    <button
-                      type="button"
-                      onClick={keSoal}
-                      disabled={sibukSoal}
-                      className="mt-5 h-12 w-full rounded-xl bg-blue-600 text-base font-semibold text-white shadow-kartu transition hover:bg-blue-700 disabled:opacity-60"
-                    >
-                      {sibukSoal ? 'Membuka soal…' : 'Kerjakan Paket Soal'}
-                    </button>
-                  )}
                 </div>
               </div>
               {i === 0 && (
@@ -340,9 +329,10 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
                 <button
                   type="button"
                   onClick={keSoal}
-                  className="mt-4 h-12 w-full rounded-xl bg-blue-600 text-base font-semibold text-white shadow-kartu transition hover:bg-blue-700"
+                  disabled={sibukSoal}
+                  className="mt-4 h-12 w-full rounded-xl bg-blue-600 text-base font-semibold text-white shadow-kartu transition hover:bg-blue-700 disabled:opacity-60"
                 >
-                  Kerjakan Paket Soal
+                  {sibukSoal ? 'Membuka soal…' : 'Kerjakan Paket Soal'}
                 </button>
               )}
               {berikutnya && (
