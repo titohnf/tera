@@ -10,9 +10,9 @@ def istilah(*pasang): return tb(['Istilah','Artinya'],*[(a,b) for a,b in pasang]
 def R(k,sem,topik,tujuan,konsep,contoh,rang,cek):
     return dict(topik=topik,kelas='Kelas '+str(k),semester=sem,tujuan=tujuan,konsep=konsep,contoh=contoh,rangkuman=rang,cek=cek)
 
-def lx(soal, opsi, benar, langkah, akhir):
+def lx(soal, opsi, benar, langkah, akhir, sumber=None):
     """Contoh soal interaktif: siswa memilih jawaban dulu; langkah penyelesaian dibuka bila perlu."""
-    return ('<div class="lx"><p class="tanya">' + soal + '</p>'
+    return ('<div class="lx">' + (f'<p class="sumber"><b>ⓘ</b><span>{sumber}</span></p>' if sumber else '') + '<p class="tanya">' + soal + '</p>'
             + ''.join(f'<button type="button" class="opsi" data-benar="{1 if k == benar else 0}"><b>{"ABCD"[k]}</b><span>{t}</span></button>' for k, t in enumerate(opsi))
             + '<p class="mc-umpan" hidden></p><ol class="lx-daftar">'
             + ''.join('<li class="lx-l"><span>' + x + '</span></li>' for x in langkah) + '<li class="lx-l lx-akhir"><span>' + akhir + '</span></li></ol>'

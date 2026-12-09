@@ -69,6 +69,8 @@ const GAYA = `
 .materi-tera li.lx-l::before{content:counter(s);flex:none;width:1.5rem;height:1.5rem;border-radius:999px;background:#d49a00;color:#fff;font-weight:700;display:grid;place-items:center;font-size:.8rem;margin-top:.1rem}
 .materi-tera li.lx-akhir{background:#e8f7ee;border-color:#c7e8d3}
 .materi-tera li.lx-akhir::before{content:'✓';background:#2e9e5b}
+.materi-tera .sumber{display:flex;align-items:center;gap:.5rem;margin:0 0 .6rem;padding:8px 12px;border-radius:12px;background:#e8f0fe;border:1px solid #c5d6fa;color:#1d3f91;font-size:.85rem;font-weight:600}
+.materi-tera .sumber b{font-size:1rem}
 .materi-tera button.lx-lanjut{display:block;margin:.8rem 0 0 auto;background:#2e9e5b;color:#fff;font-weight:700;border:0;border-radius:999px;padding:10px 22px;font-size:1rem}
 .materi-tera button.lx-btn{margin-top:.4rem;background:#3b6fd8;color:#fff;font-weight:600;border:0;border-radius:999px;padding:8px 18px;font-size:.95rem}
 .materi-tera .mc{margin:.9rem 0}
@@ -299,7 +301,7 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
                 </div>
               </div>
               {i === 0 && (
-                <div className="pointer-events-none sticky bottom-0 bg-gradient-to-t from-white to-transparent px-5 pb-3 pt-6 text-center text-xs font-semibold text-gray-400">
+                <div className="pointer-events-none sticky bottom-0 -mt-12 flex h-12 items-end justify-center bg-gradient-to-t from-white via-white/90 to-transparent px-5 pb-2 text-center text-sm font-semibold text-slate-500">
                   ← Geser untuk lanjut
                 </div>
               )}
