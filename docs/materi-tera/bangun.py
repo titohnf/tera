@@ -59,7 +59,8 @@ def halaman(m, judul_mapel, kelas):
          "<section>" + (m.get('hero') or __import__('hero').hero(kelas, m['topik']) or adegan('tujuan', '', len(m['tujuan']))) + "<h2>Tujuan belajar</h2><p>Setelah belajar, kamu dapat:</p><ul class=\"langkah\">" + ''.join(f"<li>{e(t)}</li>" for t in m['tujuan']) + "</ul></section>"]
     for j, isi in m['konsep']:
         if 'class="gambar"' not in isi: isi = adegan('konsep', isi, topik_ikon=topik_ikon) + isi
-        o.append(f"<section><h2>{e(j)}</h2>{isi}</section>")
+        peta = m.get('peta', {}).get(j)  # awalan soal bank yang diuji bagian ini (untuk tautan "Baca lagi" di halaman hasil)
+        o.append(f"<section{(' data-soal=' + chr(34) + e('|'.join(peta)) + chr(34)) if peta else ''}><h2>{e(j)}</h2>{isi}</section>")
     if m.get('contoh'):
         if all('class="lx"' in p for _, p in m['contoh']):  # satu soal satu kartu, agar siswa fokus
             for s_, p_ in m['contoh']: o.append("<section><h2>" + s_ + "</h2>" + p_ + "</section>")

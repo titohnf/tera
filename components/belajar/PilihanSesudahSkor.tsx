@@ -173,16 +173,31 @@ export default function PilihanSesudahSkor({
         </div>
       )}
 
+      {/* Masih ada soal yang salah: membaca ulang materinya lebih dulu, lanjut ke materi berikutnya jadi pilihan kedua.
+          Semua soal sudah benar: sebaliknya. */}
+      {materi && sisa > 0 && (
+        <Link
+          href={materi}
+          className="flex min-h-11 items-center justify-center rounded-xl bg-blue-600 px-4 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-blue-700"
+        >
+          Baca ulang materinya
+        </Link>
+      )}
+
       {materiLanjut && (
         <Link
           href={materiLanjut.href}
-          className="flex min-h-11 items-center justify-center rounded-xl bg-blue-600 px-4 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-blue-700"
+          className={
+            sisa > 0
+              ? 'flex min-h-11 items-center justify-center rounded-xl bg-white px-4 py-2.5 text-center text-sm font-semibold text-gray-800 ring-1 ring-slate-200 transition hover:bg-slate-50'
+              : 'flex min-h-11 items-center justify-center rounded-xl bg-blue-600 px-4 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-blue-700'
+          }
         >
           Materi berikutnya: {materiLanjut.judul}
         </Link>
       )}
 
-      {materi && (
+      {materi && sisa === 0 && (
         <p className="pt-1 text-center">
           <Link href={materi} className="text-sm font-medium text-blue-600">
             Baca materinya dulu

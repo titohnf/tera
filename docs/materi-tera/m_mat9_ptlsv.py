@@ -75,3 +75,14 @@ _pisah(MATERI[0])
 
 # Dua soal TKA asli sudah ada di Paket Soal topik ini (bank, aktif), jadi kartu Contoh tidak ditampilkan lagi.
 MATERI[0]['contoh'] = []
+
+# Soal bank (awalan prompt) -> bagian materi yang menjelaskannya; dipakai halaman hasil untuk "Baca lagi".
+MATERI[0]['peta'] = {
+    'Boleh menambah, mengurangi, mengalikan, membagi': ['Penyelesaian x - 5'],
+    'Awas: bilangan negatif membalik tanda': ['Penyelesaian -2x < 10', 'Jika kedua ruas dikali bilangan neg'],
+    'Langkah menyelesaikan': ['Penyelesaian 3x - 4', 'Penyelesaian 2x + 3 > 11'],
+    'Bilangan bulat terkecil dan terbesar': ['Bilangan bulat terbesar yang memenu', 'Nilai x bulat terkecil'],
+    'Variabel di kedua ruas': ['Diketahui pertidaksamaan sebagai berikut'],
+    'Dari cerita ke pertidaksamaan': ['Umur Ali (x) lebih dari 12'],
+    'Soal cerita: dari model sampai jawaban': ['Sebuah jasa pengantaran'],
+}

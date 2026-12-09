@@ -192,6 +192,28 @@ export default async function HasilSesi({
     }
   }
 
+  // "Baca lagi": bagian materi yang menjelaskan soal-soal yang salah. Materi Tera menandai tiap bagiannya
+  // dengan `data-soal` (awalan prompt soal bank yang diuji bagian itu). Yang ditampilkan cuma NAMA bagiannya
+  // dan tautannya, bukan kunci: ini peta apa yang perlu dibaca, bukan jawabannya.
+  const bacaUlang: { judul: string; href: string }[] = []
+  if (ulangi && topikTadi) {
+    const brsTera = (await materiTopik([topikTadi])).find(m => m.tera)
+    if (brsTera) {
+      const { data: baris } = await supabase.from('curriculum_resources').select('konten_html').eq('id', brsTera.id).maybeSingle()
+      const html = (baris?.konten_html as string | null) ?? ''
+      const urai = (t: string) => t.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&amp;/g, '&')
+      const bagian = Array.from(html.matchAll(/<section data-soal="([^"]*)"[^>]*>\s*<h2>([^<]*)<\/h2>/g)).map(m => ({
+        awalan: urai(m[1]).split('|'),
+        judul: urai(m[2]),
+      }))
+      for (const t of soal) {
+        if (hasilSoal(t.skor, t.skorMaks, t.sudahDijawab) === 'benar') continue
+        const b = bagian.find(x => x.awalan.some(a => a && t.prompt.startsWith(a)))
+        if (b && !bacaUlang.some(x => x.judul === b.judul)) bacaUlang.push({ judul: b.judul, href: `${ulangi}#bagian=${encodeURIComponent(b.judul)}` })
+      }
+    }
+  }
+
   // Tiga tampilan, satu rute — dan yang membedakannya BUKAN kerapian melainkan
   // urutan belajar:
   //
@@ -574,6 +596,21 @@ export default async function HasilSesi({
               </div>
             )
           })}
+        </div>
+      )}
+
+      {bacaUlang.length > 0 && (
+        <div className="rounded-xl bg-white p-4 shadow-kartu">
+          <p className="text-sm font-semibold text-gray-900">Baca lagi bagian ini</p>
+          <p className="mt-0.5 text-xs text-gray-500">Soal yang masih salah berhubungan dengan bagian materi berikut.</p>
+          <div className="mt-2 divide-y divide-gray-100">
+            {bacaUlang.map(b => (
+              <Link key={b.judul} href={b.href} className="flex items-center justify-between gap-3 py-2.5 text-sm font-medium text-blue-600">
+                <span>{b.judul}</span>
+                <span aria-hidden>→</span>
+              </Link>
+            ))}
+          </div>
         </div>
       )}
 

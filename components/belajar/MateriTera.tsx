@@ -178,7 +178,15 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
     let batal = false
     fetch(`/api/materi/${id}`)
       .then((r) => (r.ok ? r.text() : Promise.reject(new Error(String(r.status)))))
-      .then((t) => { if (!batal) { setKartu(bersihkan(t)); setI(0) } })
+      .then((t) => {
+        if (batal) return
+        const k = bersihkan(t)
+        setKartu(k)
+        // Tautan "Baca lagi" dari halaman hasil membuka bagian tertentu: #bagian=<judul>.
+        const m = /bagian=([^&]*)/.exec(window.location.hash)
+        const dituju = m ? k.findIndex((x) => x.judul === decodeURIComponent(m[1])) : -1
+        setI(dituju > 0 ? dituju : 0)
+      })
       .catch(() => { if (!batal) setGagal(true) })
     return () => { batal = true }
   }, [id])
