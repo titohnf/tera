@@ -1,0 +1,168 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA SMA Fisika Simulasi Paket 2. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah kapal bergerak dari pulau A menuju pulau B dengan jarak 10 km. Pulau B berada tepat di sebelah timur pulau A. Diketahui kapal berangkat dari pulau A pada pukul 08.00.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/92524_686894c4738c77f5fdac15eabf17096a.png]\n\n[pertanyaan]\n\nJika saat itu arus air laut bergerak dari arah barat ke timur dengan kecepatan 2 km.jam^-1 dan kapal harus sampai tepat pukul 09.00, strategi apa yang harus diterapkan agar kapal datang tepat waktu?",
+   "options": {
+    "choices": [
+     "Bergerak ke arah timur dengan kecepatan 12 km.jam^-1",
+     "Bergerak ke arah tenggara dengan kecepatan 10 km.jam^-1.",
+     "Bergerak ke arah barat dengan kecepatan 10 km.jam^-1.",
+     "Bergerak ke arah timur laut dengan kecepatan 10 km.jam^-1",
+     "Bergerak ke arah timur dengan kecepatan 8 km.jam^-1."
+    ]
+   },
+   "correct_answer": "Bergerak ke arah timur dengan kecepatan 8 km.jam^-1.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Resultan 10 km/jam ke timur; kapal 8 km/jam ke timur + arus 2. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sekelompok murid menerbangkan 2 buah roket air lurus ke atas pada waktu yang bersamaan dari lapangan dengan kecepatan awal yang berbeda seperti pada gambar berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/30415_aae1671c958deecb5a11eafc5f049552.png]\n\nPercepatan gravitasi Bumi 10 m.s^-2.\n\n[pertanyaan]\n\nBerapakah perbedaan ketinggian kedua roket air setelah 3 detik diluncurkan?",
+   "options": {
+    "choices": [
+     "30 m",
+     "50 m",
+     "75 m",
+     "105 m",
+     "180 m"
+    ]
+   },
+   "correct_answer": "30 m",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "h_A = 120-45 = 75 m; h_B = 150-45 = 105 m; selisih 30 m. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dua benda A dan B bergerak melingkar beraturan pada lintasan yang berbeda, seperti pada gambar berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/25698_e8ebf6ac1add2abb5568052f8287c26d.png]\n\n[pertanyaan]\n\nApabila kecepatan sudut benda A ditingkatkan menjadi 6 rad.s^-1, sementara kecepatan sudut benda B tetap, apa kemungkinan paling logis yang akan terjadi pada kedua benda tersebut?",
+   "options": {
+    "choices": [
+     "Kecepatan linear benda A menjadi empat kali kecepatan linear benda B.",
+     "Waktu tempuh satu putaran benda B menjadi empat kali waktu tempuh benda A.",
+     "Banyaknya rotasi per sekon benda A tetap lebih kecil dari benda B.",
+     "Percepatan sentripetal benda A menjadi empat kali percepatan sentripetal benda B.",
+     "Gaya sentripetal benda A dan B tetap sama jika massa kedua benda dijaga sama."
+    ]
+   },
+   "correct_answer": "Kecepatan linear benda A menjadi empat kali kecepatan linear benda B.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "v_A = 6x4 = 24, v_B = 3x2 = 6 m/s: empat kali. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang nelayan tradisional menggunakan perahu motor untuk melaut di perairan yang terkenal dengan arus lautnya yang kuat. Perahu nelayan bergerak dengan kecepatan konstan 6 m.s^-1 ke arah utara menuju lokasi penangkapan ikan. Tiba-tiba, arus laut yang kuat dari arah barat memberikan gaya horizontal sebesar 300 N selama 4 detik ke arah timur. Massa perahu beserta muatannya adalah 150 kg. Selama gaya arus bekerja, mesin perahu tetap memberikan gaya dorong konstan ke utara sehingga kecepatan ke utara tetap 6 m.s^-1.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/25178_6ce9236eeade35150243d75f43de841b.png]\n\n[pertanyaan]\n\nSetelah 4 detik gaya arus bekerja, kondisi gerak perahu adalah... .",
+   "options": {
+    "choices": [
+     "kecepatan resultannya 10 m.s^-1 dengan arah 53° ke timur dari utara, kemudian bergerak lurus dengan kecepatan konstan",
+     "kecepatan resultannya 8 m.s^-1 dengan arah 45° ke timur dari utara, kemudian bergerak lurus dengan percepatan tetap",
+     "kecepatan resultannya 10 m.s^-1 dengan arah 37° ke timur dari utara, kemudian bergerak lurus dan mengalami perlambatan",
+     "kecepatan resultannya 12 m.s^-1 dengan arah 37° ke timur dari utara, kemudian bergerak lurus dengan percepatan konstan",
+     "kecepatan resultannya 6 m.s^-1 dengan arah 45° ke timur dari utara, kemudian bergerak lurus dengan percepatan tetap"
+    ]
+   },
+   "correct_answer": "kecepatan resultannya 10 m.s^-1 dengan arah 53° ke timur dari utara, kemudian bergerak lurus dengan kecepatan konstan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "a = 2 m/s2 selama 4 s -> 8 m/s timur; resultan 10 m/s, 53 derajat dari utara; lalu konstan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah kunci pas digunakan untuk memutar baut dengan tujuan mengencangkan atau mengendorkan baut seperti gambar.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/57493_1b9a09c8a1f58addc3eac6018acfd9ad.png]\n\n[pertanyaan]\n\nAgar kunci pas dapat berfungsi optimal untuk mengencangkan baut, maka diperlukan gaya F = 15 N membentuk sudut 37^o terhadap posisi horizontal kunci pas yang panjangnya 20 cm. Berapakah percepatan sudut yang dihasilkan oleh gaya F tersebut jika kunci pas dianggap batang homogen bermassa 500 gram?\n(sin 37^o = 0,6 dan cos 37^o = 0,8)",
+   "options": {
+    "choices": [
+     "180 rad.s^-2",
+     "270 rad.s^-2",
+     "360 rad.s^-2",
+     "1080 rad.s^-2",
+     "1440 rad.s^-2"
+    ]
+   },
+   "correct_answer": "270 rad.s^-2",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Torsi = 15 x 0,6 x 0,2 = 1,8 N m; I = 1/3 m L^2 = 0,00667 -> 270 rad/s2 (poros di ujung). PERIKSA: jika poros di pusat hasilnya 1080. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sebuah kapal selam sedang berada di dasar laut seperti gambar.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/09432_48492f2fc9815998b60791a0d2d648d4.png]\n\nKapal selam memiliki komponen tangki ballast. Tangki ballast berisi air yang volumenya dapat ditambah atau dikurangi. Hal ini membuat volume kapal selam berubah. Saat di dasar laut, kapal selam bermassa 200.000 kg memiliki massa jenis 1.250 kg.m^-3.\n\n[pertanyaan]\n\nAgar kapal selam dapat terapung mendekati permukaan laut (asumsikan massa jenis air laut 1.000 kg.m^-3), perubahan volume yang dilakukan pada tangki ballast kapal selam adalah ….",
+   "options": {
+    "choices": [
+     "40 m^3",
+     "160 m^3",
+     "200 m^3",
+     "240 m^3",
+     "360 m^3"
+    ]
+   },
+   "correct_answer": "40 m^3",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "V = 200000/1250 = 160 m3; agar 1000 kg/m3 perlu 200 m3: tambah 40 m3. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang siswa melakukan percobaan membuat alat musik sederhana dari pipa PVC yang diisi air. Ia memukul bagian atas pipa untuk menghasilkan bunyi. Panjang pipa adalah 80 cm dan sebagian diisi air sehingga hanya tersisa kolom udara setinggi 40 cm yang berfungsi sebagai kolom udara terbuka di salah satu ujungnya. Diketahui bahwa cepat rambat bunyi di udara adalah 340 m.s^-1.\n\n[pertanyaan]\n\nJika pada saat itu pipa menghasilkan nada dasar (harmonik pertama), berapa frekuensi bunyi yang dihasilkan oleh pipa tersebut?",
+   "options": {
+    "choices": [
+     "212,5 Hz",
+     "425,0 Hz",
+     "637,5 Hz",
+     "850 Hz",
+     "1062,5 Hz"
+    ]
+   },
+   "correct_answer": "212,5 Hz",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pipa tertutup satu ujung: f = v/4L = 340/1,6 = 212,5 Hz. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Adrian dan Bisma merupakan tim olah raga basket di sekolahnya. Saat latihan basket, Adrian dan Bisma melakukan lemparan melompat (jump shot) dari titik yang sama 3 m dari ring basket. Keduanya melepaskan bola pada sudut 50° dari horizontal dan dari ketinggian 2 m. Tinggi ring basket adalah 3,05 m. Pada percobaan pertama keduanya menembakkan bola dengan kecepatan awal 7,5 m.s^-1 sehingga bola masuk ke ring.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/20845_77e4054d19242e3a5394f133efd7bf7f.png]\n\nPada percobaan kedua, Adrian tetap menembakkan bola dengan kecepatan 7,5 m.s^-1, sedangkan Bisma menembakkan bola dengan menurunkan kecepatan menjadi 6,5 m.s^-1 dengan sudut tetap.\n\n[pertanyaan]\n\nBerdasarkan perubahan tersebut, kondisi apa yang akan terjadi pada hasil tembakan bola Bisma jika dibandingkan dengan bola Adrian? (Diketahui sin (50) = 0.766 dan cos (50) = 0.643)",
+   "options": {
+    "choices": [
+     "Kedua bola tetap masuk ke ring karena sudut dan tinggi awalnya tidak berubah.",
+     "Bola Bisma dipastikan masih dapat masuk ke dalam ring karena sudutnya besar.",
+     "Bola Bisma jatuh lebih cepat dan gagal masuk karena kecepatannya lebih kecil.",
+     "Bola Bisma akan melengkung lebih tinggi sehingga justru lebih mudah masuk.",
+     "Bola Adrian diperkirakan akan melewati ring karena kecepatannya terlalu besar."
+    ]
+   },
+   "correct_answer": "Bola Bisma jatuh lebih cepat dan gagal masuk karena kecepatannya lebih kecil.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hitung: bola Bisma tiba di x=3 m pada y sekitar 3,0 m, di bawah ring 3,05 m. PERIKSA: bola Adrian menurut hitung sekitar 3,6 m. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Gas ideal di dalam tabung memiliki volume awal 2 liter, suhu 300 kelvin dan tekanan 1 atmosfer. Jika gas dimampatkan hingga volumenya menjadi 1 liter dengan suhu dinaikkan 2 kali semula, maka tekanan akhirnya adalah ....",
+   "options": {
+    "choices": [
+     "0,5 atmosfer",
+     "1 atmosfer",
+     "2 atmosfer",
+     "4 atmosfer",
+     "6 atmosfer"
+    ]
+   },
+   "correct_answer": "4 atmosfer",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "P2 = 1 x (2/1) x 2 = 4 atm. [Kunci buatan Claude.]"
+  }
+ ]
+}

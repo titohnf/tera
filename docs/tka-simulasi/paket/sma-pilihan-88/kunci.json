@@ -1,0 +1,68 @@
+{
+ "judul": "Try Out TKA SMA Fisika Simulasi Paket 2",
+ "deskripsi": "Soal baru Fisika dari Simulasi TKA Pusmendik Paket 2 (SMA).",
+ "lewati": {
+  "2": "duplikat bank soal",
+  "3": "duplikat bank soal",
+  "6": "duplikat bank soal",
+  "8": "duplikat bank soal",
+  "10": "duplikat bank soal",
+  "12": "duplikat bank soal",
+  "14": "duplikat bank soal",
+  "16": "duplikat bank soal",
+  "17": "duplikat bank soal",
+  "18": "duplikat bank soal",
+  "20": "duplikat bank soal",
+  "21": "duplikat bank soal",
+  "22": "duplikat bank soal",
+  "23": "duplikat bank soal",
+  "24": "duplikat bank soal"
+ },
+ "kunci": {
+  "1": [
+   4,
+   0,
+   "Resultan 10 km/jam ke timur; kapal 8 km/jam ke timur + arus 2."
+  ],
+  "4": [
+   0,
+   0,
+   "h_A = 120-45 = 75 m; h_B = 150-45 = 105 m; selisih 30 m."
+  ],
+  "5": [
+   0,
+   0,
+   "v_A = 6x4 = 24, v_B = 3x2 = 6 m/s: empat kali."
+  ],
+  "7": [
+   0,
+   0,
+   "a = 2 m/s2 selama 4 s -> 8 m/s timur; resultan 10 m/s, 53 derajat dari utara; lalu konstan."
+  ],
+  "9": [
+   1,
+   1,
+   "Torsi = 15 x 0,6 x 0,2 = 1,8 N m; I = 1/3 m L^2 = 0,00667 -> 270 rad/s2 (poros di ujung). PERIKSA: jika poros di pusat hasilnya 1080."
+  ],
+  "11": [
+   0,
+   0,
+   "V = 200000/1250 = 160 m3; agar 1000 kg/m3 perlu 200 m3: tambah 40 m3."
+  ],
+  "13": [
+   0,
+   0,
+   "Pipa tertutup satu ujung: f = v/4L = 340/1,6 = 212,5 Hz."
+  ],
+  "15": [
+   2,
+   1,
+   "Hitung: bola Bisma tiba di x=3 m pada y sekitar 3,0 m, di bawah ring 3,05 m. PERIKSA: bola Adrian menurut hitung sekitar 3,6 m."
+  ],
+  "19": [
+   3,
+   0,
+   "P2 = 1 x (2/1) x 2 = 4 atm."
+  ]
+ }
+}
