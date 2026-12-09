@@ -305,9 +305,25 @@ function unsurMatematika(tema: string | null): string {
   return tema ?? ''
 }
 
+/** "Past Tense (Kejadian Masa Lampau)" dan "Past Tense" adalah satu folder: keterangan dalam kurung dibuang dari kunci. */
+function tanpaKurung(tema: string | null): string {
+  const t = (tema ?? '').replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim()
+  return t || (tema ?? '')
+}
+
+/** IPAS memuat puluhan tema sempit per kelas; dilipat ke lima kelompok untuk tampilan. */
+function kelompokIpas(tema: string | null): string {
+  const t = (tema ?? '').toLowerCase()
+  if (/ekonomi|finansial|geografi|kebudayaan|budaya|sejarah|masyarakat|suku|kerajaan|perdagangan|negara/.test(t)) return 'Manusia, Masyarakat, dan Budaya'
+  if (/pencernaan|pernapasan|peredaran|gerak|pubertas|reproduksi|organ|kesehatan|tubuh/.test(t)) return 'Tubuh Manusia dan Kesehatan'
+  if (/ekosistem|lingkungan|hidrologi|tumbuhan|hewan|makhluk|habitat|siklus|bencana/.test(t)) return 'Makhluk Hidup dan Lingkungan'
+  if (/akustik|optik|bunyi|cahaya|energi|gaya|listrik|panas|magnet|wujud|benda|bumi|cuaca/.test(t)) return 'Energi, Gaya, dan Bumi'
+  return tema ?? ''
+}
+
 /** Tema ulangan/persiapan ("Evaluasi Tema X", "Persiapan ATS", ...) dikumpulkan jadi satu folder di akhir. */
 function temaEvaluasi(tema: string | null): boolean {
-  return /^(evaluasi|persiapan|pengayaan|ujian|asesmen|latihan soal|simulasi|pemantapan|uts|uas|ats|aas)\b/i.test((tema ?? '').trim())
+  return /^(evaluasi|persiapan|pengayaan|ujian|asesmen|latihan soal|simulasi|pemantapan|review|uts|uas|ats|aas)\b/i.test((tema ?? '').trim())
 }
 
 /**
@@ -1136,8 +1152,15 @@ export default function PemilihLatihan({
   function bagianTema(daftar: TopikLatihan[]) {
     const tema = new Map<string, TopikLatihan[]>()
     const matematika = dipilih?.subject_name === 'Matematika'
+    const ipas = dipilih?.subject_name === 'IPAS'
     for (const t of daftar) {
-      const kunci = matematika ? unsurMatematika(t.theme) : temaEvaluasi(t.theme) ? 'Evaluasi dan Persiapan' : (t.theme ?? '')
+      const kunci = matematika
+        ? unsurMatematika(t.theme)
+        : temaEvaluasi(t.theme)
+          ? 'Evaluasi dan Persiapan'
+          : ipas
+            ? kelompokIpas(t.theme)
+            : tanpaKurung(t.theme)
       const isi = tema.get(kunci)
       if (isi) isi.push(t)
       else tema.set(kunci, [t])
