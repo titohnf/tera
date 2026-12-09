@@ -64,6 +64,18 @@ Cara memeriksa (wajib, dikerjakan setelah soal masuk bank):
 7. Hasil audit (tabel dan celah yang ditutup) disimpan di `docs/materi-tera/audit/<topik>.md`.
 Bila soal resmi tidak bisa didukung materi (di luar cakupan topik), pindahkan tag soalnya ke topik yang tepat atau catat di registri. Jangan memaksa memasukkannya.
 
+### 1.5b Jalan pintas (trik cepat) untuk soal TKA
+Soal TKA dibatasi waktu, jadi materi melampirkan **jalan pintas** yang benar, setelah konsepnya diajarkan.
+Aturan:
+1. **Konsep dulu, trik sesudahnya.** Kartu trik berjudul "Jalan pintas: ..." dan ditaruh setelah kartu konsep yang mendasarinya.
+2. **Benar secara matematis.** Setiap trik diperiksa: mengapa ia selalu benar, dan **kapan gagal**. Tulis syarat berlakunya dan satu contoh ketika trik tidak boleh dipakai. Trik yang hanya kebetulan benar pada beberapa soal tidak dimasukkan.
+3. **Terbukti dari soal.** Tunjukkan trik itu pada soal nyata di paket (resmi/TKA), dengan perbandingan langkah panjang vs jalan pintas.
+4. **Ada Coba jawab** yang melatih trik, dan bila mungkin satu Coba jawab jebakan ketika trik tidak berlaku.
+5. Satu kartu satu trik, bahasa ringan ("Biar cepat…"). Bukan pengganti pembahasan: pembahasan soal tetap menjelaskan jalan penuh, dan boleh menambahkan baris "Jalan pintas: ...".
+6. Trik adalah isi pedagogi buatan sendiri, bukan kutipan sumber. Tidak diberi label sumber resmi, dan diperiksa oleh penyusun dengan menghitung ulang pada contoh uji.
+Contoh pada PtLSV: uji pilihan jawaban dengan substitusi nilai batas; tebak tanda dari kata kunci ("paling sedikit" = ≥, "kurang dari" = <); periksa kebenaran jawaban dengan satu nilai uji (mis. 0); bulatan penuh/kosong menentukan sama dengan atau tidak; pada pilihan garis bilangan, tentukan dulu titik batas, baru arah.
+Hasil audit cakupan (1.5a) memuat kolom "ada trik?" untuk tiap jenis soal.
+
 ### 1.6 Pipeline teknis
 ```
 # data materi: docs/materi-tera/m_<mapel>_<topik>.py  (helper: h2.py, svg.py)
@@ -117,6 +129,7 @@ Aman diulang: topik yang sudah punya materi Tera diperbarui isinya. Jangan menja
 - [ ] Rujukan resmi terdaftar di `docs/rujukan-resmi-belajar.md` (baris topik terisi).
 - [ ] Materi: kartu satu gagasan, ada visual, minimal satu Coba jawab per 2–3 kartu, ada kartu kesalahan umum dan soal cerita bila relevan.
 - [ ] Peta kartu → soal terisi, tidak ada soal tanpa kartu.
+- [ ] Jalan pintas (1.5b): tiap jenis soal utama punya trik yang sudah diperiksa, beserta syarat dan kapan gagal.
 - [ ] **Audit cakupan (1.5a)** selesai: tiap soal paket punya kartu yang mengajarkan kebutuhannya, celah sudah ditutup, tabel audit tersimpan.
 - [ ] Semua soal resmi yang tersedia di rujukan sudah masuk (teks **dan** bergambar), atau alasan dilewati tercatat.
 - [ ] Setiap soal: pembahasan ada, kunci dihitung ulang, `sumber_soal` terisi, tanpa duplikat prompt.
