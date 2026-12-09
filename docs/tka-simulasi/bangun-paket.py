@@ -49,6 +49,7 @@ for s in data['soal']:
     grid = bool(baris) and 'name="pkk_' in tab
     stem_k = teks(kiri); stem_t = teks(kanan)
     prompt = ((stem_k + '\n\n[pertanyaan]\n\n' + stem_t) if stem_k else stem_t).strip()
+    if s.get('asal'): prompt = '(Program keahlian: ' + s['asal'] + ')\n\n' + prompt
     jawab, periksa, alasan = K['kunci'][n]
     if grid:
         pern = []

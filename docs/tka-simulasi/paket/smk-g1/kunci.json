@@ -1,0 +1,159 @@
+{
+ "judul": "Try Out TKA SMK Teknik Bangunan (Simulasi)",
+ "deskripsi": "Try out SMK rumpun Teknik Bangunan (perawatan gedung, konstruksi sipil, konstruksi perumahan, BIM): soal contoh dari Simulasi TKA Pusmendik.",
+ "kunci": {
+  "1": [
+   1,
+   0,
+   "Awal perawatan: identifikasi dan analisis kerusakan."
+  ],
+  "2": [
+   [
+    0,
+    1,
+    3
+   ],
+   0,
+   "SOP: konsistensi mutu dan K3, kepatuhan prosedur, acuan evaluasi."
+  ],
+  "3": [
+   1,
+   0,
+   "Tespen memastikan tak ada arus, lalu obeng melepas sekrup."
+  ],
+  "4": [
+   1,
+   0,
+   "Bekerja di ketinggian: full body harness."
+  ],
+  "5": [
+   2,
+   0,
+   "Modifikasi Shitsuke dengan pendekatan partisipatif."
+  ],
+  "6": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "5S harus memadukan keselamatan dalam disiplin."
+  ],
+  "7": [
+   2,
+   0,
+   "Quantity Surveyor: volume, material, biaya."
+  ],
+  "8": [
+   2,
+   0,
+   "Tanah lunak dan beban dinamis: bore pile."
+  ],
+  "9": [
+   0,
+   1,
+   "Urutan benar 3-6-2-5-1-4; tidak ada pilihan yang persis, A paling dekat. PERIKSA."
+  ],
+  "10": [
+   [
+    0,
+    2,
+    4
+   ],
+   0,
+   "Q=200 kg; RB=100 kg; Mmaks=125 kg.m."
+  ],
+  "11": [
+   4,
+   0,
+   "Rata-rata 25 MPa memenuhi fc 25."
+  ],
+  "12": [
+   [
+    true,
+    false,
+    true
+   ],
+   1,
+   "Tulangan rapat dan tinggi jatuh >1,5 m menyebabkan segregasi; over-vibration tidak khas honeycomb. PERIKSA."
+  ],
+  "13": [
+   1,
+   0,
+   "Pembersihan lahan dan pengukuran: pekerjaan persiapan."
+  ],
+  "14": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Energi lebih banyak menaikkan jejak karbon."
+  ],
+  "15": [
+   2,
+   0,
+   "Pastikan perancah stabil dan aman."
+  ],
+  "16": [
+   1,
+   0,
+   "Keseimbangan: 8 N ke kiri."
+  ],
+  "17": [
+   2,
+   0,
+   "Roster/plafon tinggi dan cat cerah cocok untuk iklim tropis."
+  ],
+  "18": [
+   [
+    0,
+    1,
+    3,
+    4
+   ],
+   0,
+   "Baja ringan, bata, kayu kusen, semen; pasir bukan bahan utama balok."
+  ],
+  "19": [
+   2,
+   0,
+   "Theodolite mengukur sudut horizontal dan vertikal."
+  ],
+  "20": [
+   [
+    false,
+    true,
+    false
+   ],
+   0,
+   "Vibrator memadatkan; modular/prefab benar; excavator bukan pengangkut beton."
+  ],
+  "21": [
+   1,
+   0,
+   "Setel sekrup dan tripod hingga nivo seimbang."
+  ],
+  "22": [
+   2,
+   0,
+   "4D mengaitkan volume dengan waktu untuk arus kas."
+  ],
+  "23": [
+   2,
+   0,
+   "JSA: cegah longsor dan jaga bangunan sekitar."
+  ],
+  "24": [
+   [
+    1,
+    3,
+    4
+   ],
+   0,
+   "Clash detection, estimasi material, simulasi 4D."
+  ]
+ }
+}

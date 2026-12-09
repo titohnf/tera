@@ -1,0 +1,495 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA SMK Teknik Bangunan (Simulasi). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Perawatan Gedung)\n\nSeorang teknisi perawatan gedung menerima laporan adanya beberapa kerusakan pada fasilitas gedung, seperti kebocoran atap, retak dinding, dan kerusakan instalasi listrik ringan. Berdasarkan kondisi tersebut, Kegiatan awal yang paling tepat dilakukan sebelum pekerjaan perawatan dimulai adalah …",
+   "options": {
+    "choices": [
+     "Melakukan pembayaran jasa kepada pihak terkait",
+     "Mengidentifikasi dan menganalisis kondisi serta jenis kerusakan bangunan",
+     "Mengganti seluruh komponen bangunan yang mengalami kerusakan",
+     "Menyiapkan alat dan bahan pekerjaan yang akan digunakan",
+     "Membersihkan area kerja sebelum melakukan pemeriksaan awal"
+    ]
+   },
+   "correct_answer": "Mengidentifikasi dan menganalisis kondisi serta jenis kerusakan bangunan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Awal perawatan: identifikasi dan analisis kerusakan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Perawatan Gedung)\n\nSekelompok tim teknisi perawatan gedung menangani berbagai pekerjaan rutin dan darurat. Dalam beberapa kasus sebelumnya, ditemukan perbedaan cara kerja antar teknisi yang menyebabkan hasil pekerjaan tidak konsisten dan berpotensi menimbulkan risiko keselamatan.\n\nUntuk mengatasi permasalahan tersebut, manajemen gedung memutuskan untuk menyusun dan menerapkan SOP (Standard Operating Procedure) secara lebih sistematis.\n\n[pertanyaan]\n\nBerdasarkan kasus tersebut, manakah pernyataan berikut yang merupakan alasan utama pentingnya penyusunan SOP dalam proses bisnis teknik perawatan gedung? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menjamin konsistensi kualitas pekerjaan dan keselamatan kerja teknisi",
+     "Memastikan cara kerja teknisi sesuai prosedur yang ditetapkan",
+     "Memastikan setiap pekerjaan dilakukan tanpa perlu pengawasan",
+     "Menjadi acuan standar dalam pelaksanaan dan evaluasi pekerjaan perawatan",
+     "Berfungsi sebagai dokumen administratif untuk kepentingan laporan"
+    ]
+   },
+   "correct_answer": [
+    "Menjamin konsistensi kualitas pekerjaan dan keselamatan kerja teknisi",
+    "Memastikan cara kerja teknisi sesuai prosedur yang ditetapkan",
+    "Menjadi acuan standar dalam pelaksanaan dan evaluasi pekerjaan perawatan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "SOP: konsistensi mutu dan K3, kepatuhan prosedur, acuan evaluasi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Perawatan Gedung)\n\nSeorang teknisi bertugas mengganti saklar lampu yang rusak di area koridor gedung. Setelah mematikan aliran listrik pada MCB, urutan penggunaan peralatan yang paling tepat untuk menyelesaikan tugas tersebut adalah...",
+   "options": {
+    "choices": [
+     "Menggunakan palu untuk membuka penutup saklar dan tang kombinasi untuk memotong kabel.",
+     "Menggunakan obeng tespen untuk memastikan tidak ada arus, lalu obeng plus/minus untuk melepas sekrup saklar.",
+     "Menggunakan obeng plus untuk membuka tutup saklar dan isolasi hitam untuk membungkus seluruh bagian saklar.",
+     "Menggunakan bor listrik untuk melubangi tembok baru dan tang potong untuk menyambung kabel tanpa isolasi.",
+     "Menggunakan obeng plus untuk membuka skrup pada tutup saklar, dan tang kombinasi untuk memotong kabel"
+    ]
+   },
+   "correct_answer": "Menggunakan obeng tespen untuk memastikan tidak ada arus, lalu obeng plus/minus untuk melepas sekrup saklar.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tespen memastikan tak ada arus, lalu obeng melepas sekrup. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Perawatan Gedung)\n\nSeorang teknisi gedung diminta untuk memperbaiki kebocoran atap pada area void lantai tiga. Berdasarkan standar K3LH, perlengkapan keselamatan tambahan apa yang wajib digunakan teknisi tersebut selain helm dan sepatu keselamatan?",
+   "options": {
+    "choices": [
+     "Masker respirator dan kacamata debu (goggles).",
+     "Sabuk pengaman seluruh tubuh (full body harness) yang dikaitkan ke titik tambat (anchor).",
+     "Sarung tangan karet isolasi listrik agar tidak terkena sambaran petir.",
+     "Jas hujan plastik agar pakaian tidak basah saat mencari sumber kebocoran.",
+     "Tangga lipat aluminium dengan alas karet yang lebar agar tidak licin."
+    ]
+   },
+   "correct_answer": "Sabuk pengaman seluruh tubuh (full body harness) yang dikaitkan ke titik tambat (anchor).",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bekerja di ketinggian: full body harness. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Perawatan Gedung)\n\nSeorang konsultan manajemen mengevaluasi dua perusahaan dengan karakteristik berbeda. Perusahaan pertama adalah industri manufaktur yang telah menerapkan budaya kerja 5S (Seiri, Seiton, Seiso, Seiketsu, Shitsuke) secara ketat, namun mulai muncul keluhan dari karyawan terkait tekanan kerja akibat disiplin yang terlalu kaku.\nSementara itu, perusahaan kedua adalah startup teknologi yang menerapkan budaya kerja Agile, yang fleksibel dan cepat, namun sering mengalami kendala dalam dokumentasi pekerjaan dan inkonsistensi prosedur. Konsultan tersebut diminta memberikan rekomendasi berbasis perbandingan yang tepat untuk meningkatkan produktivitas kedua perusahaan tanpa mengabaikan aspek budaya kerja masing-masing.\n\n[pertanyaan]\n\nBerdasarkan kondisi tersebut, langkah pembandingan dan analisis yang paling tepat adalah …",
+   "options": {
+    "choices": [
+     "Menyarankan perusahaan manufaktur untuk mengganti pemberlakuan sistem 5S secara menyeluruh dengan sistem Agile agar tidak meningkatkan stres pada karyawan",
+     "Menyarankan perusahaan startup untuk lebih mementingkan kecepatan kerja dibanding keteraturan prosedur",
+     "Menyarankan perusahaan manufaktur untuk memodifikasi penerapan Shitsuke (disiplin) dengan pendekatan partisipatif agar standar tetap terjaga tanpa membebani karyawan",
+     "Menyarankan perusahaan startup teknologi untuk menerapkan prinsip 5S secara ketat dan masif layaknya perusahaan industri manufaktur demi penyeragaman standar kerja",
+     "Menyarankan kepada kedua perusahaan untuk tetap menggunakan budaya kerjanya masing-masing"
+    ]
+   },
+   "correct_answer": "Menyarankan perusahaan manufaktur untuk memodifikasi penerapan Shitsuke (disiplin) dengan pendekatan partisipatif agar standar tetap terjaga tanpa membebani karyawan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Modifikasi Shitsuke dengan pendekatan partisipatif. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Perawatan Gedung)\n\nPada proyek perawatan gedung, tim teknisi telah menerapkan budaya kerja 5S. Area kerja terlihat rapi dan bersih, namun masih ditemukan pekerja yang tidak menggunakan APD serta mengabaikan batas beban kerja. Hal ini menunjukkan bahwa penerapan budaya kerja belum sepenuhnya adaptif terhadap aspek keselamatan kerja.\n\n[pertanyaan]\n\nBerdasarkan kondisi tersebut, tentukan Benar atau Salah pernyataan berikut.",
+   "options": {
+    "statements": [
+     "Kegagalan penerapan 5S menunjukkan bahwa unsur Shitsuke (disiplin) belum terbentuk sepenuhnya mencakup kepatuhan terhadap keselamatan kerja.",
+     "Penerapan Seiri, Seiton, dan Seiso yang baik sudah cukup menjamin lingkungan kerja aman tanpa perlu memperhatikan prosedur keselamatan tambahan.",
+     "Budaya kerja 5S yang adaptif seharusnya mengintegrasikan aspek keselamatan kerja ke dalam kebiasaan disiplin (Shitsuke)."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "5S harus memadukan keselamatan dalam disiplin. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Konstruksi dan Perawatan Bangunan Sipil)\n\nSeorang tenaga teknis bertugas melakukan evaluasi terhadap volume pekerjaan yang telah terealisasi, menghitung kebutuhan material untuk progres minggu depan, serta menyusun laporan progres biaya (cost control) kepada Project Manager.\n\n[pertanyaan]\n\nBerdasarkan deskripsi tersebut, posisi yang paling tepat untuk staf tersebut adalah...",
+   "options": {
+    "choices": [
+     "Site Engineer",
+     "Quality Control",
+     "Quantity Surveyor",
+     "Logistic Officer",
+     "Drafter"
+    ]
+   },
+   "correct_answer": "Quantity Surveyor",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Quantity Surveyor: volume, material, biaya. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Konstruksi dan Perawatan Bangunan Sipil)\n\nSebuah menara telekomunikasi akan dibangun di daerah pesisir dengan kondisi tanah lunak hingga kedalaman 20 meter untuk struktur bawahnya. Beban menara bersifat dinamis akibat angin kencang.\n\n[pertanyaan]\n\nJenis pondasi yang paling direkomendasikan adalah...",
+   "options": {
+    "choices": [
+     "Pondasi Telapak (Foot plate)",
+     "Pondasi Jalur",
+     "Pondasi Bore Pile",
+     "Pondasi Sumuran",
+     "Pondasi Rakit (Raft Foundation)"
+    ]
+   },
+   "correct_answer": "Pondasi Bore Pile",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tanah lunak dan beban dinamis: bore pile. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Konstruksi dan Perawatan Bangunan Sipil)\n\nUntuk memastikan kualitas beton di lapangan, dilakukan pengujian nilai slump. Berikut adalah langkah-langkah acaknya:\n1. Mengangkat kerucut abrams secara tegak lurus ke atas.\n2. Mengisi kerucut dengan beton dalam 3 lapis, masing-masing ditusuk 25 kali.\n3. Membersihkan alas dan membasahi kerucut abrams.\n4. Mengukur penurunan puncak beton menggunakan mistar.\n5. Meratakan bagian atas beton.\n6. Meletakan kerucut abrams dengan posisi terbalik di dekat benda uji beton segar\n\n[pertanyaan]\n\nUrutan prosedur pengujian slump yang benar adalah...",
+   "options": {
+    "choices": [
+     "3-2-5-1-6-4",
+     "3-5-2-1-4-6",
+     "1-2-3-4-5-6",
+     "2-3-5-1-4-6",
+     "3-2-1-5-4-6"
+    ]
+   },
+   "correct_answer": "3-2-5-1-6-4",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan benar 3-6-2-5-1-4; tidak ada pilihan yang persis, A paling dekat. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Konstruksi dan Perawatan Bangunan Sipil)\n\nSebuah balok dengan tumpuan sendi-rol, memiliki bentang panjang (L) 5.00 m dengan beban merata (q) 40 kg/m di sepanjang bentang. Manakah pernyataan berikut yang tepat terkait dari data diatas. (jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Q = q x L = 40 kg/m x 5.00 m = 200 kg",
+     "RA = ½ x (Q xL) = ½ x (200kg x 5.00m) = 500 kg.m",
+     "RB = ½ x (q xL) = ½ x (40kg/m x 5.00m) = 100 kg",
+     "Mmaks = ⅛ x (Q x L^2) = ⅛ x (200 kg x 25.m^2) = 625 kg.m^2",
+     "Mmaks = ⅛ x (q x L^2) = ⅛ x (40 kg/m x 25 m^2) = 125 kg.m"
+    ]
+   },
+   "correct_answer": [
+    "Q = q x L = 40 kg/m x 5.00 m = 200 kg",
+    "RB = ½ x (q xL) = ½ x (40kg/m x 5.00m) = 100 kg",
+    "Mmaks = ⅛ x (q x L^2) = ⅛ x (40 kg/m x 25 m^2) = 125 kg.m"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Q=200 kg; RB=100 kg; Mmaks=125 kg.m. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Konstruksi dan Perawatan Bangunan Sipil)\n\nSebuah proyek mensyaratkan beton mutu fc=25 MPa. Setelah dilakukan uji tekan pada umur 28 hari terhadap 3 sampel silinder, didapatkan hasil: Sampel 1 (24 MPa), Sampel 2 (26 MPa), dan Sampel 3 (25 MPa).\n\n[pertanyaan]\n\nAnalisis yang paling tepat terhadap hasil campuran beton tersebut adalah ...",
+   "options": {
+    "choices": [
+     "Campuran beton sudah memenuhi syarat karena rata-ratanya 24 MPa.",
+     "Beton ditolak karena terdapat sampel yang nilainya di bawah 25 MPa.",
+     "Perlu dilakukan uji non-destruktif (UPV test) karena fluktuasi hasil terlalu tinggi.",
+     "Beton diterima dengan catatan penambahan additive pada pengecoran berikutnya.",
+     "Beton dianggap memenuhi syarat jika rata-rata dari 3 sampel minimal fc 25"
+    ]
+   },
+   "correct_answer": "Beton dianggap memenuhi syarat jika rata-rata dari 3 sampel minimal fc 25",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Rata-rata 25 MPa memenuhi fc 25. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Konstruksi dan Perawatan Bangunan Sipil)\n\nPada kolom lantai 1 sebuah gedung pasca pengecoran, ditemukan cacat berupa keropos (honeycomb) yang cukup parah akibat segregasi sehingga tulangan utama terlihat seperti pada gambar.\n\n[gambar: @@52470_93e8c0e6c6b8f46e74d876052b089cb4.png@@]\nsumber: dokumen pribadi\n\nAda beberapa faktor penyebab yang mengakibatkan kerusakan seperti tersebut.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, tentukan Benar atau Salah untuk setiap pernyataan dari faktor penyebab kerusakan berikut!",
+   "options": {
+    "statements": [
+     "Jarak antar tulangan terlalu rapat sehingga agregat kasar tertahan.",
+     "Penggunaan vibrator yang terlalu lama (over-vibration) pada satu titik.",
+     "Tinggi jatuh pengecoran beton melebihi 1,5 meter tanpa menggunakan tremi."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tulangan rapat dan tinggi jatuh >1,5 m menyebabkan segregasi; over-vibration tidak khas honeycomb. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Konstruksi dan Perumahan)\n\nPada pelaksanaan pembangunan rumah, tim pelaksana melakukan serangkaian kegiatan di lokasi proyek. Area yang sebelumnya berupa lahan kosong tidak terawat ditata dengan cara membersihkan semak belukar, meratakan sebagian permukaan tanah, serta menyingkirkan material yang dapat mengganggu proses pembangunan.\nSetelah itu, dilakukan pengukuran lokasi untuk menentukan batas-batas bangunan sesuai gambar rencana. Beberapa patok dipasang sebagai penanda titik-titik penting, dan benang ditarik untuk membantu menentukan posisi bangunan. Selain itu, peralatan kerja yang diperlukan mulai dipersiapkan agar proses pembangunan dapat berjalan lancar.\n\n[pertanyaan]\n\nDari deskripsi di atas tahapan yang dilakukan dalam pembangunan rumah tersebut adalah ….",
+   "options": {
+    "choices": [
+     "Pekerjaan Dinding",
+     "Pekerjaan Persiapan",
+     "Pekerjaan Atap",
+     "Pekerjaan Struktur",
+     "Pekerjaan Perapian"
+    ]
+   },
+   "correct_answer": "Pekerjaan Persiapan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pembersihan lahan dan pengukuran: pekerjaan persiapan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Konstruksi dan Perumahan)\n\nPada proyek pembangunan perumahan sederhana, berbagai aktivitas konstruksi dilakukan seperti pengangkutan material menggunakan kendaraan bermotor, penggunaan alat berat berbahan bakar fosil, serta pemanfaatan bahan bangunan dalam jumlah besar. Aktivitas tersebut dapat memberikan dampak terhadap lingkungan, terutama berkaitan dengan emisi karbon dan penggunaan sumber daya alam.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, tentukan pernyataan berikut Benar atau Salah terkait dampak aktivitas pembangunan terhadap lingkungan.",
+   "options": {
+    "statements": [
+     "Penggunaan kendaraan pengangkut material yang menggunakan bahan bakar fosil dapat meningkatkan emisi karbon di lingkungan.",
+     "Pemilihan material bangunan dari sumber yang berkelanjutan dapat membantu mengurangi dampak lingkungan dari kegiatan konstruksi.",
+     "Semakin banyak penggunaan energi dalam proses pembangunan, semakin kecil kemungkinan terjadinya peningkatan jejak karbon (carbon footprint)"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Energi lebih banyak menaikkan jejak karbon. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Konstruksi dan Perumahan)\n\nPada saat pekerjaan pemasangan rangka atap rumah sederhana, beberapa pekerja harus bekerja pada ketinggian menggunakan perancah sederhana. Salah satu pekerja terlihat berdiri di atas papan perancah yang tidak terpasang dengan stabil. Jika kondisi tersebut dibiarkan, risiko kecelakaan kerja dapat meningkat.\n\n[pertanyaan]\n\nTindakan yang paling tepat dilakukan untuk mencegah terjadinya kecelakaan kerja pada situasi tersebut adalah ....",
+   "options": {
+    "choices": [
+     "Meminta pekerja menggunakan helm proyek sebelum melanjutkan pekerjaan",
+     "Mengurangi jumlah material yang dibawa pekerja ke atas perancah",
+     "Memastikan perancah terpasang stabil dan aman sebelum pekerjaan dilanjutkan",
+     "Mengingatkan pekerja agar lebih berhati-hati saat bekerja di atas perancah",
+     "Menambahkan tali pengaman pada area sekitar pekerjaan"
+    ]
+   },
+   "correct_answer": "Memastikan perancah terpasang stabil dan aman sebelum pekerjaan dilanjutkan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pastikan perancah stabil dan aman. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Konstruksi dan Perumahan)\n\nPada sebuah rumah sederhana, terdapat rangka kanopi yang dipasang menonjol dari dinding untuk melindungi area teras. Rangka tersebut terbuat dari baja ringan dan dirancang agar mampu menahan beban penutup atap serta pengaruh lingkungan. Saat terjadi angin kencang dari arah samping, rangka kanopi menerima gaya horizontal sebesar 8 N ke arah kanan. Jika tidak ada gaya penyeimbang, rangka dapat mengalami pergeseran yang berpotensi merusak sambungan pada dinding. Untuk menjaga kestabilan struktur, diperlukan gaya lain yang bekerja pada arah horizontal. Berdasarkan kondisi tersebut, gaya yang harus bekerja agar struktur tetap seimbang adalah ....",
+   "options": {
+    "choices": [
+     "8 N ke bawah",
+     "8 N ke kiri",
+     "8 N ke atas",
+     "16 N ke kanan",
+     "16 N ke Atas"
+    ]
+   },
+   "correct_answer": "8 N ke kiri",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Keseimbangan: 8 N ke kiri. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Konstruksi dan Perumahan)\n\nSebuah pengembang perumahan di daerah pesisir yang panas ingin membangun unit rumah tipe 45 dengan konsep Green Building. Namun, pengembang memiliki keterbatasan anggaran. Tim perencana dihadapkan pada beberapa pilihan teknis sebagai berikut:\n\nMemasang jendela kaca besar yang permanen (tidak bisa dibuka) agar tampilan rumah mewah.\n\nMenggunakan plafon tinggi dan roster (lubang angin) pada dinding untuk sirkulasi udara silang.\n\nMenutup seluruh sisa lahan halaman dengan semen agar rumah terlihat bersih dan rapi.\n\nMenggunakan cat dinding berwarna cerah (putih/krem) untuk eksterior bangunan.\n\nMengimpor marmer dari luar negeri untuk lantai agar suhu ruangan terasa dingin.\n\n[pertanyaan]\n\nBerdasarkan prinsip Green Building yang paling tepat dan efisien untuk iklim tropis, kombinasi strategi yang harus dipilih oleh tim perencana adalah ....",
+   "options": {
+    "choices": [
+     "1 dan 3",
+     "1 dan 5",
+     "2 dan 4",
+     "2 dan 5",
+     "3 dan 4"
+    ]
+   },
+   "correct_answer": "2 dan 4",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Roster/plafon tinggi dan cat cerah cocok untuk iklim tropis. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Konstruksi dan Perumahan)\n\nDalam pembangunan sebuah rumah tinggal, tim pelaksana proyek mempertimbangkan beberapa alternatif bahan bangunan agar material yang digunakan sesuai dengan fungsi elemen bangunan serta kondisi pelaksanaannya di lapangan. Pemilihan bahan dilakukan dengan memperhatikan sifat kekuatan, kemudahan pengerjaan, serta fungsi material dalam konstruksi.\n\n[pertanyaan]\n\nUsulan penggunaan bahan bangunan yang sesuai dengan karakteristik materialnya dalam konstruksi bangunan adalah…. (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menggunakan baja ringan sebagai rangka atap karena memiliki kekuatan yang cukup baik terhadap gaya tarik serta bobot yang relatif ringan.",
+     "Menggunakan batu bata sebagai bahan penyusun dinding karena memiliki kekuatan tekan yang cukup baik untuk menahan beban sendiri.",
+     "Menggunakan pasir sebagai bahan utama pembentuk elemen struktur balok karena memiliki ukuran butiran yang halus.",
+     "Menggunakan kayu sebagai bahan kusen pintu dan jendela karena mudah dipotong serta dapat dibentuk sesuai ukuran bukaan.",
+     "Menggunakan semen sebagai bahan pengikat dalam campuran mortar pasangan bata."
+    ]
+   },
+   "correct_answer": [
+    "Menggunakan baja ringan sebagai rangka atap karena memiliki kekuatan yang cukup baik terhadap gaya tarik serta bobot yang relatif ringan.",
+    "Menggunakan batu bata sebagai bahan penyusun dinding karena memiliki kekuatan tekan yang cukup baik untuk menahan beban sendiri.",
+    "Menggunakan kayu sebagai bahan kusen pintu dan jendela karena mudah dipotong serta dapat dibentuk sesuai ukuran bukaan.",
+    "Menggunakan semen sebagai bahan pengikat dalam campuran mortar pasangan bata."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Baja ringan, bata, kayu kusen, semen; pasir bukan bahan utama balok. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Desain Pemodelan dan Informasi Bangunan)\n\nSebuah perusahaan konstruksi akan membangun gedung perkantoran baru di atas sebidang tanah kosong. Sebelum desain arsitektur difinalisasi, tim survei pemetaan (surveyor) perlu menentukan batas-batas tanah secara presisi, menentukan posisi koordinat (x,y) untuk sudut-sudut bidang tanah, serta mengukur beda tinggi tanah. Surveyor memerlukan data sudut horizontal untuk menentukan arah batas tanah (azimuth) dan data sudut vertikal untuk menghitung jarak datar yang akurat dari jarak miring pada lahan berbukit.\n\n[pertanyaan]\n\nAlat optik yang digunakan untuk mengukur sudut horizontal dan sudut vertikal dalam penentuan posisi koordinat (x,y) adalah...",
+   "options": {
+    "choices": [
+     "Waterpass",
+     "Pita ukur",
+     "Theodolite",
+     "Barometer",
+     "Rambu ukur"
+    ]
+   },
+   "correct_answer": "Theodolite",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Theodolite mengukur sudut horizontal dan vertikal. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Desain Pemodelan dan Informasi Bangunan)\n\nDalam dunia konstruksi modern, pemilihan metode, teknologi, dan alat berat sangat krusial untuk memastikan kualitas struktur, efisiensi waktu, dan efektivitas biaya. Kesalahan prosedur pada tahap teknis (seperti pengecoran) atau kesalahan pemilihan metode (seperti modular vs konvensional) dapat berdampak fatal pada lifecycle bangunan dan membengkaknya anggaran.\n\n[pertanyaan]\n\nBerdasarkan informasi diatas terkait penggunaan teknologi pada pekerjaan konstruksi, tentukan pernyataan berikut Benar atau Salah!",
+   "options": {
+    "statements": [
+     "Concrete Vibrator digunakan pada pekerjaan pengecoran beton untuk menghaluskan permukaan akhir beton agar mengkilap.",
+     "Teknologi Modular dan Prefabrikasi diterapkan untuk mempercepat waktu pengerjaan bangunan dengan membuat komponen struktur di pabrik, bukan di lokasi proyek.",
+     "Excavator digunakan untuk mengangkut dan menjaga campuran beton agar campuran beton tidak mengeras sebelum digunakan pada proses pengecoran konstruksi."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Vibrator memadatkan; modular/prefab benar; excavator bukan pengangkut beton. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Desain Pemodelan dan Informasi Bangunan)\n\nPada saat melakukan pengukuran menggunakan waterpass, seorang petugas menemukan bahwa gelembung nivo belum berada tepat di tengah meskipun alat sudah dipasang di tripod. Jika pengukuran tetap dilakukan tanpa penyetelan ulang, hasil pengukuran dapat menjadi tidak akurat. Tindakan yang paling tepat dilakukan petugas tersebut adalah ....",
+   "options": {
+    "choices": [
+     "Mengubah posisi rambu ukur agar garis bidik lebih mudah terlihat",
+     "Menyetel sekrup pengatur dan kaki tripod hingga gelembung nivo berada di posisi seimbang",
+     "Memindahkan alat ukur ke titik lain yang permukaannya lebih rata",
+     "Mengurangi jarak pengamatan agar kesalahan pembacaan dapat diperkecil",
+     "Mengulangi pembacaan rambu ukur tanpa melakukan penyetelan alat"
+    ]
+   },
+   "correct_answer": "Menyetel sekrup pengatur dan kaki tripod hingga gelembung nivo berada di posisi seimbang",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Setel sekrup dan tripod hingga nivo seimbang. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Desain Pemodelan dan Informasi Bangunan)\n\nSeorang estimator menggunakan perangkat lunak BIM seperti Autodesk Navisworks/Revit untuk menghitung estimasi proyek pembangunan gedung perkantoran 3 lantai. Estimator tersebut telah memiliki : Model 3D yang detail (Struktur & Arsitektur), Jadwal kerja 4D (Time Scheduling) yang terhubung dengan elemen model dan Database AHSP (Analisis Harga Satuan Pekerjaan) SNI terbaru.\n\n[pertanyaan]\n\nApa fungsi utama mengintegrasikan jadwal 4D (scheduling) dengan model 3D dalam penyusunan estimasi proyek tersebut?",
+   "options": {
+    "choices": [
+     "Memastikan estimasi proyek hanya menghitung material yang terpasang saja.",
+     "Menyesuaikan harga satuan bahan berdasarkan inflasi waktu.",
+     "Mengaitkan volume pekerjaan dengan waktu pelaksanaan untuk estimasi arus kas (cash flow).",
+     "Mempercepat proses modeling 3D.",
+     "Menentukan jenis material yang digunakan."
+    ]
+   },
+   "correct_answer": "Mengaitkan volume pekerjaan dengan waktu pelaksanaan untuk estimasi arus kas (cash flow).",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "4D mengaitkan volume dengan waktu untuk arus kas. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Desain Pemodelan dan Informasi Bangunan)\n\nPerhatikan tabel penggalan dokumen Job Safety Analysis (JSA) pekerjaan galian tanah untuk pondasi bangunan berikut:\n\n[gambar: @@58517_b7fb7fc79991864b45bdd14f775d8eb1.png@@]\n\n[pertanyaan]\n\nBerdasarkan tabel JSA di atas, manakah analisis yang paling tepat mengenai fungsi dokumen tersebut dalam menjaga mutu dan keselamatan konstruksi?",
+   "options": {
+    "choices": [
+     "Menjamin pekerjaan selesai lebih cepat dan mengurangi biaya pembelian APD (Alat Pelindung Diri).",
+     "Mengidentifikasi potensi bahaya tanah longsor dan memastikan pekerja menggunakan helm proyek agar tidak cedera.",
+     "Mencegah risiko kecelakaan kerja berupa tanah longsor serta memastikan galian tidak merusak struktur bangunan di sekitarnya.",
+     "Sebagai dokumen administratif untuk memenuhi syarat tender proyek agar lolos verifikasi.",
+     "Mengatur jumlah tenaga kerja agar tidak terlalu banyak di lapangan sehingga efisien."
+    ]
+   },
+   "correct_answer": "Mencegah risiko kecelakaan kerja berupa tanah longsor serta memastikan galian tidak merusak struktur bangunan di sekitarnya.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "JSA: cegah longsor dan jaga bangunan sekitar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Desain Pemodelan dan Informasi Bangunan)\n\nSebuah perusahaan kontraktor sedang mengerjakan proyek gedung bertingkat yang kompleks dan sering mengalami keterlambatan serta pemborosan material akibat ketidakcocokan desain antara struktur dan sistem MEP (Mechanical, Electrical, and Plumbing) di lapangan. Berdasarkan berdasarkan kasus di atas, langkah penerapan BIM yang paling tepat untuk mengatasi masalah tersebut adalah... (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menggunakan BIM untuk membuat visualisasi 3D yang indah bagi investor",
+     "Menggunakan fitur Clash Detection pada model BIM untuk mendeteksi bentrokan antar elemen struktur dan MEP sebelum konstruksi fisik",
+     "Mengabaikan model BIM dan kembali ke metode gambar 2D manual untuk mempercepat pekerjaan",
+     "Mengintegrasikan data model BIM untuk melakukan estimasi kebutuhan material secara presisi guna mengurangi limbah",
+     "Menggunakan data simulasi waktu (4D BIM) untuk merencanakan urutan kerja lapangan agar tidak terjadi pengerjaan ulang"
+    ]
+   },
+   "correct_answer": [
+    "Menggunakan fitur Clash Detection pada model BIM untuk mendeteksi bentrokan antar elemen struktur dan MEP sebelum konstruksi fisik",
+    "Mengintegrasikan data model BIM untuk melakukan estimasi kebutuhan material secara presisi guna mengurangi limbah",
+    "Menggunakan data simulasi waktu (4D BIM) untuk merencanakan urutan kerja lapangan agar tidak terjadi pengerjaan ulang"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Clash detection, estimasi material, simulasi 4D. [Kunci buatan Claude.]"
+  }
+ ]
+}
