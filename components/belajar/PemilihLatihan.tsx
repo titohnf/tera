@@ -344,6 +344,39 @@ function elemenBahasaInggris(topik: string | null): string {
   return 'Membaca - Memirsa'
 }
 
+/**
+ * Elemen/cabang resmi (CP 046/2025) untuk mapel yang topiknya tidak menyimpan elemen.
+ * Pancasila: Pancasila, UUD 1945, Bhinneka Tunggal Ika, NKRI. PJOK: Terampil Bergerak,
+ * Belajar Melalui Gerak, Bergaya Hidup Aktif, Memilih Hidup yang Menyehatkan. Seni
+ * Budaya: Musik, Rupa, Tari, Teater. Aturan diperiksa berurutan; yang terakhir adalah
+ * bawaan bila tak ada kata kunci yang cocok. Ditebak dari judul topik.
+ */
+const ATURAN_ELEMEN: Record<string, [string, RegExp][]> = {
+  'Pendidikan Pancasila': [
+    ['Bhinneka Tunggal Ika', /bhinneka|keberagaman|beragam|toleransi|suku|budaya|kebinekaan|gotong|kerukunan|perbedaan/],
+    ['Negara Kesatuan Republik Indonesia', /nkri|negara kesatuan|kemerdekaan|proklamasi|wilayah|bela negara|membela|nasional|geopolitik|ketahanan|wawasan|global|tatanan|tanah air|identitas|lambang|bendera|kedaulatan|bangsa|internasional/],
+    ['Undang-Undang Dasar 1945', /uud|undang|konstitusi|hukum|norma|aturan|hak|kewajiban|demokrasi|pemilu|lembaga|warga|keadilan|pemerintah|korupsi|musyawarah/],
+    ['Pancasila', /.*/],
+  ],
+  'Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)': [
+    ['Memilih Hidup yang Menyehatkan', /sehat|kesehatan|gizi|makanan|bersih|narkoba|pubertas|reproduksi|penyakit|tidur|istirahat|p3k|cedera|rokok|higiene|mental|stres/],
+    ['Belajar Melalui Gerak', /strategi|taktik|kerja sama|sportivitas|fair play|kooperatif|kepemimpinan/],
+    ['Bergaya Hidup Aktif', /kebugaran|bugar|aktivitas|kesegaran|ritmik|rekreasi|outdoor|perkemahan|olahraga|daya tahan/],
+    ['Terampil Bergerak', /.*/],
+  ],
+  'Seni Budaya': [
+    ['Seni Teater', /teater|drama|naskah|monolog|boneka|pentas|lakon|akting|pantomim|panggung/],
+    ['Seni Tari', /\btari\b|penari|koreografi|gerak tari|gerak kreatif/],
+    ['Seni Musik', /musik|nada|irama|ritme|lagu|vokal|aransemen|instrumen|notasi|ansambel|paduan|menyanyi|melodi|tempo|bunyi|berirama/],
+    ['Seni Rupa', /.*/],
+  ],
+}
+function elemenDariAturan(aturan: [string, RegExp][], topik: string | null): string {
+  const t = (topik ?? '').toLowerCase()
+  for (const [nama, pola] of aturan) if (pola.test(t)) return nama
+  return aturan[aturan.length - 1][0]
+}
+
 /** IPAS memuat puluhan tema sempit per kelas; dilipat ke lima kelompok untuk tampilan. */
 function kelompokIpas(tema: string | null): string {
   const t = (tema ?? '').toLowerCase()
@@ -1188,12 +1221,15 @@ export default function PemilihLatihan({
     const ipas = dipilih?.subject_name === 'IPAS'
     const bin = dipilih?.subject_name === 'Bahasa Indonesia'
     const bing = dipilih?.subject_name === 'Bahasa Inggris'
+    const aturanMapel = ATURAN_ELEMEN[dipilih?.subject_name ?? '']
     for (const t of daftar) {
       const kunci = matematika
         ? unsurMatematika(t.theme)
         : temaEvaluasi(t.theme)
           ? 'Evaluasi dan Persiapan'
-          : bing
+          : aturanMapel
+            ? elemenDariAturan(aturanMapel, t.topic)
+            : bing
             ? elemenBahasaInggris(t.topic)
             : bin
             ? elemenBahasaIndonesia(t.topic)
@@ -1205,6 +1241,13 @@ export default function PemilihLatihan({
       else tema.set(kunci, [t])
     }
     for (const [k, isi] of tema) if (matematika || k === 'Evaluasi dan Persiapan') tema.set(k, urutkanDalamUnsur(isi))
+    if (aturanMapel) {
+      const urut = aturanMapel.map(a => a[0])
+      const rank = (k: string) => (urut.indexOf(k) === -1 ? urut.length : urut.indexOf(k))
+      const terurut = [...tema.entries()].sort((a, b) => rank(a[0]) - rank(b[0]))
+      tema.clear()
+      for (const [k, v] of terurut) tema.set(k, v)
+    }
     if (bin || bing) {
       const urut = bin
         ? ['Menyimak', 'Membaca dan Memirsa', 'Berbicara dan Mempresentasikan', 'Menulis']
