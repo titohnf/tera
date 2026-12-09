@@ -79,7 +79,14 @@ const GAYA = `
 .materi-tera button.opsi.benar b{background:#2e9e5b;color:#fff}
 .materi-tera button.opsi.salah{background:#fdecec;border-color:#d64545}
 .materi-tera button.opsi.salah b{background:#d64545;color:#fff}
-.materi-tera .mc-umpan{margin:.3rem 0 0;font-size:.95rem;font-weight:600}
+.materi-tera .mc-umpan{margin:.4rem 0 0;font-size:.95rem;font-weight:500;line-height:1.55}
+.materi-tera .mc.coba{background:#faf8ff;border:1px solid #e4d9f8;border-radius:16px;padding:12px;margin:.9rem 0}
+.materi-tera .mc-tag{display:inline-block;margin:0 0 .3rem;padding:1px 10px;border-radius:999px;background:#7c4dcc;color:#fff;font-size:.75rem;font-weight:700}
+.materi-tera .sb{margin:.55rem 0;border-radius:14px;overflow:hidden;border:1px solid #e5e7ef}
+.materi-tera .sb p{display:flex;gap:.6rem;align-items:flex-start;margin:0;padding:8px 12px}
+.materi-tera .sb-s{background:#fdecec}.materi-tera .sb-b{background:#e8f7ee}
+.materi-tera .sb p>b{flex:none;width:1.4rem;height:1.4rem;border-radius:999px;color:#fff;display:grid;place-items:center;font-size:.8rem;margin-top:.1rem}
+.materi-tera .sb-s>b{background:#d64545}.materi-tera .sb-b>b{background:#2e9e5b}
 .materi-tera .mc-umpan.ya{color:#1f7a45}.materi-tera .mc-umpan.tidak{color:#b23a3a}
 .materi-tera details{border:1px solid #d9deea;border-radius:12px;padding:8px 12px;margin:.5rem 0;background:#fafbff}
 .materi-tera summary{cursor:pointer;font-weight:600}
@@ -240,7 +247,8 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
             const u = blok.querySelector('.mc-umpan')
             if (u) {
               const kunci = blok.querySelector('button.opsi.benar span')?.textContent ?? ''
-              u.textContent = benar ? 'Benar! 🎉' : `Belum tepat. Jawaban yang benar: ${kunci}`
+              const jelas = blok.getAttribute('data-jelas')
+              u.textContent = jelas ? `${benar ? 'Benar! ' : 'Belum tepat. '}${jelas}` : benar ? 'Benar! 🎉' : `Belum tepat. Jawaban yang benar: ${kunci}`
               u.className = `mc-umpan ${benar ? 'ya' : 'tidak'}`
               u.removeAttribute('hidden')
             }

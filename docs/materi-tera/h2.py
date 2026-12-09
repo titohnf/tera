@@ -17,3 +17,14 @@ def lx(soal, opsi, benar, langkah, akhir):
             + '<p class="mc-umpan" hidden></p><ol class="lx-daftar">'
             + ''.join('<li class="lx-l"><span>' + x + '</span></li>' for x in langkah) + '<li class="lx-l lx-akhir"><span>' + akhir + '</span></li></ol>'
             + '<button type="button" class="lx-btn">Belum tahu? Lihat langkah 1</button></div>')
+
+def coba(soal, opsi, benar, jelas):
+    """Soal 'Coba jawab' di dalam slide: pilih jawaban, langsung dapat umpan balik beserta alasan."""
+    from html import escape
+    return ('<div class="mc coba" data-jelas="' + escape(jelas, quote=True) + '"><p class="mc-tag">Coba jawab</p><p class="mc-tanya">' + soal + '</p>'
+            + ''.join(f'<button type="button" class="opsi" data-benar="{1 if k == benar else 0}"><b>{"ABCD"[k]}</b><span>{t}</span></button>' for k, t in enumerate(opsi))
+            + '<p class="mc-umpan" hidden></p></div>')
+
+def salah_benar(*pasang):
+    """Kartu 'kesalahan yang sering terjadi': (salah, benar)."""
+    return ''.join('<div class="sb"><p class="sb-s"><b>✗</b><span>' + a + '</span></p><p class="sb-b"><b>✓</b><span>' + b + '</span></p></div>' for a, b in pasang)
