@@ -1,0 +1,204 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA SMA Bahasa Mandarin Simulasi Paket 2. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/43597_b9d2ff4dc36cda2567be12003bfaf81f.png]\n\n[pertanyaan]\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/43597_e8f5a6289431041ca3792337650382b1.png]",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/43597_318ee8d3d0ca3907b65ae07af34612f9.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/43597_119748ffea27501bb5f5a55f6748da9c.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/43597_09af28cf1ee76d8a19a7a33598c75417.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/43597_47457f2c0ec0235086ca5334e377ddba.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/43597_079323527f889afcfe7fac0b84b6034f.png]"
+    ]
+   },
+   "correct_answer": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/43597_119748ffea27501bb5f5a55f6748da9c.png]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar menonton TV: 看电视. PERIKSA: pilihan 看电脑/听音乐 juga mungkin. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/24481_660bcbefcb3f239c38ed6e17c16742c0.png]",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/24481_ecc5e862f4c56b28d43427bed008bff6.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/24481_c5dc16b341388ac5ea18b64fe53ccdb2.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/24481_7458bf1c8f7297747a9334291cbb0913.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/24481_cf7103c9bd6d9e5604ec41f010b87c07.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/24481_827168862dad4723745ca150de155682.png]"
+    ]
+   },
+   "correct_answer": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/24481_ecc5e862f4c56b28d43427bed008bff6.png]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "姐姐很高兴去北京学习汉语。 [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/10420_e2d3782df37243644c94982dadca9e79.png]\n\n[pertanyaan]\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/10420_b3d0219a27f42086853ca34633083d2f.png]",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/10420_d42422c6c167dc1a99736a90e04502c3.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/10420_4aea6d84f1a9037ff292da7af7ca0abd.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/10420_ee4905361e9822bdeb206d029e646172.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/10420_39cfab0361831c23dd68c8e7825a065d.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/10420_a277e93c0b76cf23c631278082ef53c8.png]"
+    ]
+   },
+   "correct_answer": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/10420_a277e93c0b76cf23c631278082ef53c8.png]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar dokter: 医生. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/60950_61deaf0a64095e1999f5e86e372b06dc.png]\n\n[pertanyaan]\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/60950_0d4f554f0fec6637d4eeb68bdad0409a.png]",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/60950_9e177fc454733c91a803b08b1025aa1f.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/60950_077638a7f2510e6aafa36deba81e428e.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/60950_58a1e0fc9a70919a44ed4fe3364b94ca.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/60950_6b8a16223627f097a463808e205afcea.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/60950_afb486b07b83612b6dc1ec73a25e3360.png]"
+    ]
+   },
+   "correct_answer": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/60950_9e177fc454733c91a803b08b1025aa1f.png]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "写汉字. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/52862_052a50497e585d119d4ab2f8cb94543d.png]\n\n[pertanyaan]",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/52862_f06a28018b5d3af754553c63a64d8560.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/52862_c12588059c9c61a48f2db22612998a3b.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/52862_d2dc9b31673d45259ccc2c0729f5f31e.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/52862_46a8ce36045c40468de20cd4f916c9f3.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/52862_42b18da8fe8ac08c793758ce81eef749.png]"
+    ]
+   },
+   "correct_answer": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/52862_d2dc9b31673d45259ccc2c0729f5f31e.png]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar menonton TV berita: 看电视; teks soal berupa gambar tanpa pertanyaan. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/01618_61ca025c7dc6f65ac1a33cd305f435f8.png]\n\n[pertanyaan]",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/01618_fd6d222ae7e834775253d08f73b89614.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/01618_6b3799c9be9dde1afc2710c8d98f24b4.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/01618_33ca362b939ffbf5f0720205a5ba9cc9.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/01618_e7426700cde14dd0ec51c18c0f3ed4e1.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/01618_d9f9730fcc3596cad4c6fc2c82f76835.png]"
+    ]
+   },
+   "correct_answer": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/01618_e7426700cde14dd0ec51c18c0f3ed4e1.png]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dialog: pagi pergi ke sekolah. PERIKSA (teks pertanyaan hilang). [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/85993_9720de0910a5472a1e2eea0004cb513c.png]\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/85993_2e43048f68f512d15b96e99cd7d0ee38.png]\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/85993_f79daa40384db010876c53f4bb9121ad.png]\n\n[pertanyaan]\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/85993_c4876ca102a6edd0129230f3708034d6.png]",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/85993_cb0740487c36c45c6aef3efb8342ea61.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/85993_d9f992fb6cc2d0bf81d4f22004560bed.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/85993_86bef9f100ab162aac06ace720f1f647.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/85993_90b1d6d579b600ddd3f2a2db913f2fc4.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/85993_60b11cc9c8d607038be1f834caaca362.png]"
+    ]
+   },
+   "correct_answer": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/85993_d9f992fb6cc2d0bf81d4f22004560bed.png]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "王方是学生. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/58947_3a131604bccc38ee1268a1c4496057d0.png]\n\n[pertanyaan]\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/58947_aab0f19d99adeca5a851b288ddf2b93b.png]",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/58947_4f46377240c346de4947aa03cc9da511.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/58947_5175b6d18c383e37e2d7e9fd823d9318.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/58947_04e29d950ac834b0dee920294c269f7f.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/58947_2e9e5d860104d1b26d81540dea1aaccf.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/58947_5bd3e76fc1386cc67fec0ce5212bd264.png]"
+    ]
+   },
+   "correct_answer": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/58947_04e29d950ac834b0dee920294c269f7f.png]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar belajar bersama: 他们在学习. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/76437_a594b24f231ba8d1f0cec6b6fc612971.png]\n\n[pertanyaan]\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/76437_1a9aada61c963111c3f7d2700ed598e8.png]",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/76437_9b6f59d00e284ca8b1c4912c3e24878f.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/76437_95c4eb3f11991aa1f0e1338df07a4384.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/76437_15d19c88cb892f8d9f64fc8bd50241ae.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/76437_9535d2c4b09307b62e3ad7473137943f.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/76437_f98aeb6d358df20d6003ea35e97e5e1e.png]"
+    ]
+   },
+   "correct_answer": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/76437_9535d2c4b09307b62e3ad7473137943f.png]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hujan: 今天的天气不好. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/18612_8e710d793e2a95e3510dcca19e2337a2.png]",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/18612_cb95af694f6e860e62b60704ac10ced8.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/18612_fd2e983caa45a5bd1695156b0ff8cb18.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/18612_b6e4be0edba5130fed08414bfc4fd2a3.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/18612_f852547bfcffd44910ee15f34674f06d.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/18612_342162f746b13068a3f736342675a903.png]"
+    ]
+   },
+   "correct_answer": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/18612_cb95af694f6e860e62b60704ac10ced8.png]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teks tak menyebut jumlah; pilihan lain jelas salah. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/03302_b351209822cdef68f2961a53c3b96c76.png]\n\n[pertanyaan]\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/03302_96617311b5495bcc3bb43683175eeca6.png]",
+   "options": {
+    "choices": [
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/03302_dc35ef87ac5bf9562220f2ea2b7aabaf.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/03302_a6f9992619f5a93dbbf886a4c45d72c7.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/03302_07bc42cbe6ec1cd4d0c03a7e91db6b18.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/03302_434166ebe7452cfa9a4ccf0dc1600804.png]",
+     "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/03302_1c2f8ab46c2acf30accf29a5af86ce0a.png]"
+    ]
+   },
+   "correct_answer": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/03302_1c2f8ab46c2acf30accf29a5af86ce0a.png]",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Nenek, ayah, ibu, dua kakak, adik, saya = 8 orang. [Kunci buatan Claude.]"
+  }
+ ]
+}
