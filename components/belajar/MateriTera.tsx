@@ -208,6 +208,19 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
     )
   }
 
+  // Daftar ringkas: soal "Coba:" ikut bagian induknya, dan "Contoh n" digabung jadi satu entri.
+  const bagianDaftar: { label: string; dari: number; sampai: number }[] = []
+  kartu.forEach((x, k) => {
+    const akhirE = bagianDaftar[bagianDaftar.length - 1]
+    if (/^Coba: /.test(x.judul) && akhirE) { akhirE.sampai = k; return }
+    if (/^Contoh \d+$/.test(x.judul)) {
+      if (akhirE?.label === 'Contoh soal') { akhirE.sampai = k; return }
+      bagianDaftar.push({ label: 'Contoh soal', dari: k, sampai: k }); return
+    }
+    bagianDaftar.push({ label: x.judul, dari: k, sampai: k })
+  })
+  bagianDaftar.push({ label: 'Selesai', dari: kartu.length, sampai: kartu.length })
+
   return (
     <div className={LAYAR}>
       <style>{GAYA}</style>
@@ -401,18 +414,21 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
                 <button type="button" onClick={() => setDaftar(false)} className="rounded-lg px-2 py-1 text-sm font-semibold text-gray-500 hover:bg-slate-100">Tutup</button>
               </div>
               <ol className="space-y-1">
-                {[...kartu.map((x) => x.judul), 'Selesai'].map((j, k) => (
-                  <li key={k}>
-                    <button
-                      type="button"
-                      onClick={() => { ke(k); setDaftar(false) }}
-                      className={`flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left text-sm font-medium transition ${k === i ? 'bg-blue-50 text-blue-700' : 'text-gray-800 hover:bg-slate-50'}`}
-                    >
-                      <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold ${k === i ? 'bg-blue-600 text-white' : 'bg-slate-100 text-gray-500'}`}>{k + 1}</span>
-                      {j}
-                    </button>
-                  </li>
-                ))}
+                {bagianDaftar.map((e, n) => {
+                  const aktif = i >= e.dari && i <= e.sampai
+                  return (
+                    <li key={n}>
+                      <button
+                        type="button"
+                        onClick={() => { ke(e.dari); setDaftar(false) }}
+                        className={`flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left text-sm font-medium transition ${aktif ? 'bg-blue-50 text-blue-700' : 'text-gray-800 hover:bg-slate-50'}`}
+                      >
+                        <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold ${aktif ? 'bg-blue-600 text-white' : 'bg-slate-100 text-gray-500'}`}>{n + 1}</span>
+                        {e.label}
+                      </button>
+                    </li>
+                  )
+                })}
               </ol>
               {berikutnya && (
                 <button type="button" onClick={berikutnya.buka} className="mt-3 h-11 w-full rounded-xl bg-blue-600 px-3 text-sm font-semibold text-white transition hover:bg-blue-700">
