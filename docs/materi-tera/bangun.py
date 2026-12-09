@@ -61,7 +61,10 @@ def halaman(m, judul_mapel, kelas):
         if 'class="gambar"' not in isi: isi = adegan('konsep', isi, topik_ikon=topik_ikon) + isi
         o.append(f"<section><h2>{e(j)}</h2>{isi}</section>")
     if m.get('contoh'):
-        o.append("<section><h2>Contoh</h2>" + adegan('contoh', ' '.join(s + p for s, p in m['contoh']), topik_ikon=topik_ikon) + ''.join(_contoh(s, p) for s, p in m['contoh']) + "</section>")
+        if all('class="lx"' in p for _, p in m['contoh']):  # satu soal satu kartu, agar siswa fokus
+            for s_, p_ in m['contoh']: o.append("<section><h2>" + s_ + "</h2>" + p_ + "</section>")
+        else:
+            o.append("<section><h2>Contoh</h2>" + adegan('contoh', ' '.join(s + p for s, p in m['contoh']), topik_ikon=topik_ikon) + ''.join(_contoh(s, p) for s, p in m['contoh']) + "</section>")
     o.append("<section><h2>Rangkuman</h2>" + adegan('rangkuman', ' '.join(m['rangkuman']), topik_ikon=topik_ikon) + "<ul class=\"centang\">" + ''.join(f"<li>{t}</li>" for t in m['rangkuman']) + "</ul></section>")
     # Cek pemahaman dihilangkan: latihan ada di Paket Soal.
     o.append("</main></body></html>")

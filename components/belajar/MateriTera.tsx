@@ -69,6 +69,7 @@ const GAYA = `
 .materi-tera li.lx-l::before{content:counter(s);flex:none;width:1.5rem;height:1.5rem;border-radius:999px;background:#d49a00;color:#fff;font-weight:700;display:grid;place-items:center;font-size:.8rem;margin-top:.1rem}
 .materi-tera li.lx-akhir{background:#e8f7ee;border-color:#c7e8d3}
 .materi-tera li.lx-akhir::before{content:'✓';background:#2e9e5b}
+.materi-tera button.lx-lanjut{display:block;margin:.8rem 0 0 auto;background:#2e9e5b;color:#fff;font-weight:700;border:0;border-radius:999px;padding:10px 22px;font-size:1rem}
 .materi-tera button.lx-btn{margin-top:.4rem;background:#3b6fd8;color:#fff;font-weight:600;border:0;border-radius:999px;padding:8px 18px;font-size:.95rem}
 .materi-tera .mc{margin:.9rem 0}
 .materi-tera .mc-tanya{font-weight:600;margin:0 0 .4rem}
@@ -234,7 +235,30 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
               else lb.textContent = tinggal === 1 ? 'Lihat jawaban' : `Lihat langkah ${(lx?.querySelectorAll('.lx-l.tampil').length ?? 0) + 1}`
               return
             }
+            const lj = (e.target as HTMLElement).closest('button.lx-lanjut')
+            if (lj) { ke(i + 1); return }
             const tb = (e.target as HTMLElement).closest('button.opsi') as HTMLElement | null
+            const lxb = tb?.closest('.lx') as HTMLElement | null
+            if (tb && lxb && !lxb.classList.contains('selesai')) {
+              // Contoh soal: salah boleh mencoba lagi; benar baru membuka tombol Lanjut.
+              const u0 = lxb.querySelector('.mc-umpan') as HTMLElement | null
+              if (tb.getAttribute('data-benar') !== '1') {
+                tb.classList.add('salah'); tb.setAttribute('disabled', '')
+                if (u0) { u0.textContent = 'Belum tepat. Coba pilihan lain, atau lihat langkahnya dulu.'; u0.className = 'mc-umpan tidak'; u0.removeAttribute('hidden') }
+                return
+              }
+              lxb.classList.add('selesai')
+              lxb.querySelectorAll('button.opsi').forEach((x) => x.setAttribute('disabled', ''))
+              tb.classList.add('benar')
+              lxb.querySelectorAll('.lx-l').forEach((x) => x.classList.add('tampil'))
+              lxb.querySelector('button.lx-btn')?.remove()
+              if (u0) { u0.textContent = 'Benar! 🎉'; u0.className = 'mc-umpan ya'; u0.removeAttribute('hidden') }
+              if (i < total - 1) {
+                const b = document.createElement('button'); b.type = 'button'; b.className = 'lx-lanjut'; b.textContent = 'Lanjut →'
+                lxb.appendChild(b)
+              }
+              return
+            }
             const blok = tb?.closest('.mc, .lx')
             if (!tb || !blok || blok.classList.contains('selesai')) return
             blok.classList.add('selesai')
