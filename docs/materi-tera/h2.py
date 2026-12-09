@@ -9,3 +9,9 @@ def kode(t): return '<pre style="background:#0f172a;color:#e2e8f0;padding:10px 1
 def istilah(*pasang): return tb(['Istilah','Artinya'],*[(a,b) for a,b in pasang])
 def R(k,sem,topik,tujuan,konsep,contoh,rang,cek):
     return dict(topik=topik,kelas='Kelas '+str(k),semester=sem,tujuan=tujuan,konsep=konsep,contoh=contoh,rangkuman=rang,cek=cek)
+
+def lx(soal, langkah, akhir):
+    """Contoh soal interaktif: langkah dibuka satu per satu oleh siswa."""
+    return ('<div class="lx"><p class="tanya">' + soal + '</p><p class="lx-ajak">Coba kerjakan dulu di kertas, lalu buka langkahnya satu per satu.</p><ol class="lx-daftar">'
+            + ''.join('<li class="lx-l"><span>' + x + '</span></li>' for x in langkah) + '<li class="lx-l lx-akhir"><span>' + akhir + '</span></li></ol>'
+            + '<button type="button" class="lx-btn">Lihat langkah 1</button></div>')

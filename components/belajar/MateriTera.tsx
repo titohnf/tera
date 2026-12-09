@@ -24,7 +24,7 @@ export type TautanTopik = { keSoal: () => void; berikutnya: { judul: string; buk
 export const KonteksKeSoal = createContext<TautanTopik | null>(null)
 
 const GAYA = `
-.materi-tera{color:#1f2937;font-size:17px;line-height:1.7}
+.materi-tera{color:#1f2937;font-size:17px;line-height:1.7;font-feature-settings:'calt' 0,'liga' 0;font-variant-ligatures:none}
 .materi-tera .lencana{display:inline-block;font-size:.8rem;background:#e3ebff;color:#1d3f91;border-radius:999px;padding:2px 10px;margin-bottom:6px}
 .materi-tera h1{font-size:1.5rem;line-height:1.3;margin:.2rem 0 .6rem;color:#0f2a5f;font-weight:700}
 .materi-tera section{background:#fff;border-radius:12px;padding:14px 18px;margin:12px 0;box-shadow:0 1px 2px rgba(15,23,42,.06),0 0 0 1px rgba(15,23,42,.04)}
@@ -62,6 +62,15 @@ const GAYA = `
 .materi-tera p.jawab{background:#e8f7ee;border:1px solid #c7e8d3;border-radius:16px 16px 4px 16px;padding:10px 14px;margin:.4rem 0 .4rem 2rem}
 .materi-tera figure.kecil{margin:0 0 .4rem;text-align:left}
 .materi-tera figure.kecil svg{width:44px;height:44px}
+.materi-tera .lx{margin:.7rem 0 1.1rem}
+.materi-tera .lx-ajak{font-size:.85rem;color:#64748b;margin:.1rem 0 .5rem}
+.materi-tera ol.lx-daftar{list-style:none;padding:0;margin:0;counter-reset:s}
+.materi-tera li.lx-l{display:none;counter-increment:s;gap:.65rem;align-items:flex-start;background:#fffaf0;border:1px solid #f1dfae;border-radius:12px;padding:8px 12px;margin:.35rem 0}
+.materi-tera li.lx-l.tampil{display:flex;animation:munculNaik .35s ease-out both}
+.materi-tera li.lx-l::before{content:counter(s);flex:none;width:1.5rem;height:1.5rem;border-radius:999px;background:#d49a00;color:#fff;font-weight:700;display:grid;place-items:center;font-size:.8rem;margin-top:.1rem}
+.materi-tera li.lx-akhir{background:#e8f7ee;border-color:#c7e8d3}
+.materi-tera li.lx-akhir::before{content:'✓';background:#2e9e5b}
+.materi-tera button.lx-btn{margin-top:.4rem;background:#3b6fd8;color:#fff;font-weight:600;border:0;border-radius:999px;padding:8px 18px;font-size:.95rem}
 .materi-tera .mc{margin:.9rem 0}
 .materi-tera .mc-tanya{font-weight:600;margin:0 0 .4rem}
 .materi-tera button.opsi{display:flex;width:100%;gap:.65rem;align-items:center;text-align:left;background:#fff;border:2px solid #dccdf6;border-radius:12px;padding:8px 12px;margin:.3rem 0;font:inherit;color:inherit}
@@ -209,6 +218,16 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
           className={`relative min-h-0 flex-1 overflow-y-auto rounded-2xl bg-white shadow-kartu ${arah === 'maju' ? 'kartu-maju' : 'kartu-mundur'}`}
           onPointerDown={(e) => { sentuh.current = { x: e.clientX, y: e.clientY, t: Date.now() } }}
           onClick={(e) => {
+            const lb = (e.target as HTMLElement).closest('button.lx-btn') as HTMLElement | null
+            if (lb) {
+              const lx = lb.closest('.lx')
+              const sisa = Array.from(lx?.querySelectorAll('.lx-l:not(.tampil)') ?? [])
+              sisa[0]?.classList.add('tampil')
+              const tinggal = sisa.length - 1
+              if (tinggal <= 0) lb.remove()
+              else lb.textContent = tinggal === 1 ? 'Lihat jawaban' : `Lihat langkah ${(lx?.querySelectorAll('.lx-l.tampil').length ?? 0) + 1}`
+              return
+            }
             const tb = (e.target as HTMLElement).closest('button.opsi') as HTMLElement | null
             const blok = tb?.closest('.mc')
             if (!tb || !blok || blok.classList.contains('selesai')) return

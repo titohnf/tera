@@ -29,9 +29,10 @@ R(9,1,'Pertidaksamaan Linear Satu Variabel',
   ('Dari cerita ke pertidaksamaan',
    fig(peta_simbol([('>','lebih dari'),('<','kurang dari'),('≥','paling sedikit, minimal'),('≤','paling banyak, maksimal')],'Kata kunci soal cerita'))+
    p('Misalkan umur Ali = x. “Umur Ali <b>lebih dari</b> 12 tahun” ditulis <b>x &gt; 12</b>.'))],
- [('Soal 1: dua langkah',p('Selesaikan 2x + 3 &gt; 11.')+p('2x &gt; 11 − 3 = 8, lalu x &gt; 8 ÷ 2. Jadi <b>x &gt; 4</b>.')),
-  ('Soal 2: dibagi negatif',p('Selesaikan −2x &lt; 10.')+p('Bagi kedua ruas dengan −2, <b>tanda berbalik</b>: x &gt; 10 ÷ (−2). Jadi <b>x &gt; −5</b>. Cek x = 0: −0 &lt; 10 benar dan 0 &gt; −5 benar.')),
-  ('Soal 3: bilangan bulat',p('Bilangan bulat terbesar yang memenuhi x &lt; 7?')+p('Angka 7 tidak ikut, jadi <b>6</b>. Dan bilangan bulat terkecil yang memenuhi x &gt; 3 adalah <b>4</b>.'))],
+ [('Soal 1: dua langkah',lx('Selesaikan 2x + 3 &gt; 11.',['Pindahkan +3 ke ruas kanan, tandanya jadi −3: <b>2x &gt; 11 − 3</b>.','Hitung ruas kanan: <b>2x &gt; 8</b>.','Bagi kedua ruas dengan 2 (positif, tanda tetap): <b>x &gt; 4</b>.'],'Jadi penyelesaiannya <b>x &gt; 4</b>.')),
+  ('Soal 2: dibagi negatif',lx('Selesaikan −2x &lt; 10.',['Bagi kedua ruas dengan <b>−2</b>.','Karena dibagi bilangan negatif, tanda <b>&lt;</b> berbalik menjadi <b>&gt;</b>.','Hitung: x &gt; 10 ÷ (−2) = <b>−5</b>.'],'Jadi <b>x &gt; −5</b>. Cek x = 0: 0 &gt; −5 benar, dan −2(0) = 0 &lt; 10 benar.')),
+  ('Soal 3: bilangan bulat',lx('Bilangan bulat terbesar yang memenuhi x &lt; 7 adalah?',['Tandanya &lt; (bukan ≤), jadi angka <b>7 tidak ikut</b>.','Bilangan bulat tepat di bawah 7 adalah <b>6</b>.'],'Jawabannya <b>6</b>.')),
+  ('Soal 4: soal cerita',lx('Umur Ali (x) lebih dari 12 tahun. Tulis modelnya, lalu tentukan umur bulat terkecilnya.',['“Lebih dari” berarti tanda <b>&gt;</b>, jadi modelnya <b>x &gt; 12</b>.','Angka 12 tidak ikut, jadi bilangan bulat terkecil setelahnya adalah <b>13</b>.'],'Model: <b>x &gt; 12</b>; umur bulat terkecil: <b>13 tahun</b>.'))],
  ['Pertidaksamaan memakai &lt;, &gt;, ≤, ≥; penyelesaiannya banyak nilai.','Lingkaran kosong untuk &lt; dan &gt;; lingkaran penuh untuk ≤ dan ≥.','Tambah, kurang, kali, bagi bilangan positif: tanda tetap.','Kali atau bagi bilangan negatif: tanda berbalik.','Bilangan bulat batas: periksa apakah batasnya ikut atau tidak.'],
  []),
 ]

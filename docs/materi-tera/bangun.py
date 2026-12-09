@@ -26,6 +26,7 @@ summary{cursor:pointer;font-weight:600}
 """
 
 def _contoh(s, p):
+    if 'class="lx"' in p: return f"<h3>{html.escape(s)}</h3>{p}"
     ps = re.findall(r'<p>.*?</p>', p, re.S)
     if not ps: return f"<h3>{html.escape(s)}</h3>{p}"
     return f"<h3>{html.escape(s)}</h3>" + ps[0].replace('<p>', '<p class="tanya">', 1) + ''.join(x.replace('<p>', '<p class="jawab">', 1) for x in ps[1:])
@@ -47,7 +48,10 @@ def _cek(m, kelas, e):
 
 def halaman(m, judul_mapel, kelas):
     e = html.escape
-    from adegan import adegan, istilah_ikon, _teks
+    import adegan as _ad
+    from adegan import istilah_ikon, _teks
+    # Ikon otomatis memakai kosakata teknologi: hanya untuk Informatika. Tujuan/Cek tetap bisa memakai gambar umum.
+    adegan = (lambda jenis, isi, n=3, topik_ikon=(): _ad.adegan(jenis, isi, n, topik_ikon) if (judul_mapel == 'Informatika' or jenis == 'tujuan') else '')
     semua = _teks(' '.join(str(x) for x in (m['tujuan'], [h for _, h in m['konsep']], [s + p for s, p in m.get('contoh', [])], m['rangkuman'])))
     topik_ikon = istilah_ikon(semua, 4)
     o = [f"<!DOCTYPE html><html lang=\"id\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>{e(m['topik'])}</title><style>{CSS}</style></head><body><main>",
