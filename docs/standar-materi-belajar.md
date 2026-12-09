@@ -76,6 +76,16 @@ Aturan:
 Contoh pada PtLSV: uji pilihan jawaban dengan substitusi nilai batas; tebak tanda dari kata kunci ("paling sedikit" = ≥, "kurang dari" = <); periksa kebenaran jawaban dengan satu nilai uji (mis. 0); bulatan penuh/kosong menentukan sama dengan atau tidak; pada pilihan garis bilangan, tentukan dulu titik batas, baru arah.
 Hasil audit cakupan (1.5a) memuat kolom "ada trik?" untuk tiap jenis soal.
 
+### 1.5c Taksonomi: Bloom untuk soal, SOLO untuk urutan kartu
+- **Bloom (label soal).** Setiap soal di tabel audit (1.5a) diberi level kognitif Bloom revisi: C1 mengingat, C2 memahami, C3 menerapkan, C4 menganalisis, C5 mengevaluasi, C6 mencipta. Kolom ini wajib di tabel audit.
+  - Coba jawab di kartu harus **setingkat** soal paket yang dituju (kartu C3 untuk soal C3, bukan hanya C1).
+  - Soal TKA umumnya C3–C4. Paket tidak boleh hanya berisi C1–C2.
+  - Paket Sora (Bank Soal) disusun naik dari C2–C3 ke C4. Soal resmi **tidak diubah urutannya**, hanya dilabeli.
+  - Target sebaran per paket ditetapkan dari hasil audit topik (lihat sebaran soal resminya dulu), bukan dari angka teori.
+- **SOLO (pedoman urutan kartu).** Kartu disusun naik: satu fakta (unistruktural) → beberapa langkah dirangkai (multistruktural) → menghubungkan konsep dan alasan, mis. mengapa tanda berbalik, kaitan model, garis bilangan, dan rumus (relasional) → soal cerita baru dan menjelaskan sendiri (abstrak yang diperluas).
+  - Kartu "Kesalahan yang sering terjadi" membedakan siswa yang tahu langkah tetapi belum paham alasannya (multistruktural) dari yang paham (relasional).
+- **Tidak ada kolom baru di database** untuk taksonomi saat ini. `paket_topik.level_bloom` milik Misi tetap seperti adanya. Kolom di bank soal ditambahkan hanya bila label di tabel audit terbukti terpakai.
+
 ### 1.6 Pipeline teknis
 ```
 # data materi: docs/materi-tera/m_<mapel>_<topik>.py  (helper: h2.py, svg.py)
@@ -129,6 +139,7 @@ Aman diulang: topik yang sudah punya materi Tera diperbarui isinya. Jangan menja
 - [ ] Rujukan resmi terdaftar di `docs/rujukan-resmi-belajar.md` (baris topik terisi).
 - [ ] Materi: kartu satu gagasan, ada visual, minimal satu Coba jawab per 2–3 kartu, ada kartu kesalahan umum dan soal cerita bila relevan.
 - [ ] Peta kartu → soal terisi, tidak ada soal tanpa kartu.
+- [ ] Taksonomi (1.5c): tiap soal berlevel Bloom di tabel audit, Coba jawab setingkat soal paket, urutan kartu naik menurut SOLO.
 - [ ] Jalan pintas (1.5b): tiap jenis soal utama punya trik yang sudah diperiksa, beserta syarat dan kapan gagal.
 - [ ] **Audit cakupan (1.5a)** selesai: tiap soal paket punya kartu yang mengajarkan kebutuhannya, celah sudah ditutup, tabel audit tersimpan.
 - [ ] Semua soal resmi yang tersedia di rujukan sudah masuk (teks **dan** bergambar), atau alasan dilewati tercatat.
