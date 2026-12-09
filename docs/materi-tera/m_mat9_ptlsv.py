@@ -130,3 +130,18 @@ MATERI[0]['peta'] = {
     'Dari cerita ke pertidaksamaan': ['Umur Ali (x) lebih dari 12'],
     'Soal cerita: dari model sampai jawaban': ['Sebuah jasa pengantaran'],
 }
+
+# Soal resmi pemerintah (scripts/tambah-soal-ptlsv-resmi.mjs) -> kartu penjelasnya. Satu soal dipetakan ke satu kartu.
+def _tambah(kartu, *awalan):
+    MATERI[0]['peta'].setdefault(kartu, []).extend(awalan)
+_tambah('Mengecek dengan mencoba nilai', 'Di antara nilai berikut yang merupakan', 'Manakah pertidaksamaan berikut yang salah')
+_tambah('Langkah menyelesaikan', 'Himpunan selesaian dari pertidaksamaan 2x', 'Penyelesaian dari (7x', 'Penyelesaian dari 8x − (5x', 'Penyelesaian dari ½x')
+_tambah('Awas: bilangan negatif membalik tanda', 'Jika −(3y')
+_tambah('Variabel di kedua ruas', 'Penyelesaian dari 2x − 6')
+_tambah('Menulis himpunan penyelesaian', 'Himpunan penyelesaian dari 3 − 6x')
+_tambah('Menyelesaikan pertidaksamaan ganda', 'Himpunan penyelesaian dari 6 < 2')
+_tambah('Dari cerita ke pertidaksamaan', 'Dua kali suatu bilangan x lebih besar')
+_tambah('Soal bangun datar', 'Panjang suatu persegi panjang 4 cm', 'Tanah berbentuk persegi panjang berukuran panjang 20', 'Tanah seluas minimal', 'Tanah berbentuk persegi panjang berukuran panjang 30', 'Panjang diagonal belah ketupat')
+_tambah('Soal rata-rata nilai', 'Andri mendapat gaji')
+_tambah('Enam langkah soal cerita', 'Alif memiliki uang', 'Seekor paus', 'Mobil box (sekali jalan paling banyak')
+_tambah('Soal cerita: dari model sampai jawaban', 'Kelas membuka stan', 'Kamu memiliki Rp180.000', 'Mobil box dapat mengangkut', 'Mobil box berdaya angkut', 'Pak Fredy (60 kg)')
