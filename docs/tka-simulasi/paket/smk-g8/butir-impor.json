@@ -1,0 +1,649 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA SMK Bisnis dan Pariwisata (Simulasi). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Pemasaran)\n\nPerhatikan ilustrasi berikut.\nSebuah usaha makanan ringan melakukan survei kepada 150 konsumen. Hasilnya menunjukkan bahwa 70% responden lebih menyukai kemasan praktis dan ukuran kecil dengan harga terjangkau. Berdasarkan hasil tersebut, perusahaan meluncurkan varian kemasan kecil dan menyesuaikan harga agar sesuai dengan daya beli mayoritas konsumen.\nTentukan Benar atau Salah untuk setiap pernyataan berikut.",
+   "options": {
+    "statements": [
+     "Keputusan perusahaan didasarkan pada data hasil survei konsumen",
+     "Perusahaan meluncurkan varian baru karena jumlah responden survei dinilai sudah mewakili seluruh populasi.",
+     "Penyesuaian ukuran dan harga menunjukkan penerapan strategi segmentasi pasar"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Keputusan berdasar survei; sampel 150 tak otomatis mewakili; segmentasi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Pemasaran)\n\nSebuah perusahaan kosmetik berencana meluncurkan produk perawatan wajah untuk remaja. Sebelum menentukan formula, desain kemasan, dan kisaran harga, perusahaan melakukan survei dan wawancara kepada calon konsumen untuk mengetahui kebiasaan penggunaan produk, masalah kulit yang sering dialami, serta kisaran harga yang dianggap sesuai.\n\n[pertanyaan]\n\nTujuan utama perusahaan melakukan kegiatan tersebut adalah untuk …",
+   "options": {
+    "choices": [
+     "Memperkirakan jumlah pesaing yang akan muncul di pasar",
+     "Menentukan strategi promosi yang paling murah",
+     "Mengidentifikasi kebutuhan dan karakteristik calon konsumen",
+     "Menghitung proyeksi keuntungan setelah produk diluncurkan",
+     "Menyusun rencana distribusi ke berbagai daerah"
+    ]
+   },
+   "correct_answer": "Mengidentifikasi kebutuhan dan karakteristik calon konsumen",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Mengenali kebutuhan konsumen. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Pemasaran)\n\nSebuah perusahaan minuman melakukan riset pasar terhadap tiga varian produk (A, B, dan C) di dua segmen usia. Hasilnya ditunjukkan pada tabel berikut:\n\n[gambar: @@99336_cf9ed34a8b225533f62127647aaf9fad.png@@]\n\n[pertanyaan]\n\nData menunjukkan persentase minat beli pada masing-masing segmen usia. Berdasarkan data tersebut, keputusan pemasaran yang tepat adalah … (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Memfokuskan promosi varian A pada segmen usia 15–20 tahun",
+     "Mengurangi produksi varian B karena kurang diminati usia 15–20 tahun",
+     "Meningkatkan distribusi varian B pada segmen usia 21–30 tahun",
+     "Menyamakan strategi promosi semua varian pada kedua segmen usia",
+     "Menjadikan varian C sebagai produk utama di semua segmen usia"
+    ]
+   },
+   "correct_answer": [
+    "Memfokuskan promosi varian A pada segmen usia 15–20 tahun",
+    "Meningkatkan distribusi varian B pada segmen usia 21–30 tahun"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "A unggul di 15-20; B unggul di 21-30. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Pemasaran)\n\nDi area penjualan, kabel promosi elektronik ditata dan direkatkan ke lantai agar tidak menjadi sumber tersandung bagi pelanggan.\nTindakan tersebut merupakan penerapan prinsip …",
+   "options": {
+    "choices": [
+     "kesehatan kerja",
+     "keselamatan kerja",
+     "keamanan kerja",
+     "pengendalian mutu kerja",
+     "efisiensi operasional"
+    ]
+   },
+   "correct_answer": "keselamatan kerja",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Keselamatan kerja. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Pemasaran)\n\nSebuah toko ritel pakaian di kota X menambahkan koleksi produk dari berbagai merek baru. Konsumen yang datang ke toko tersebut melihat-lihat produk, membandingkan harga dan kualitas, serta bertanya kepada teman melalui chat sebelum memutuskan membeli. Setelah pembelian, beberapa konsumen memberikan ulasan di marketplace toko tersebut.\nTentukan Benar atau Salah pada setiap pernyataan berikut.",
+   "options": {
+    "statements": [
+     "Membandingkan harga dan kualitas menunjukkan tahap evaluasi alternatif dalam keputusan pembelian",
+     "Bertanya kepada teman melalui chat termasuk faktor psikologis dalam perilaku konsumen",
+     "Memberikan ulasan setelah pembelian merupakan bagian dari perilaku pasca pembelian"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Evaluasi alternatif, faktor sosial/psikologis, pasca beli. PERIKSA ringan: B bisa dianggap faktor sosial. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Pemasaran)\n\nSebuah brand tas kerja menargetkan perempuan profesional usia 25–35 tahun yang aktif, menghargai efisiensi, dan mengutamakan kesan elegan dalam berpenampilan. Tim pemasaran membuat konten promosi berikut:\n“Diskon besar-besaran! Tas murah untuk semua kalangan! Buruan beli sekarang sebelum kehabisan!”\n\n[pertanyaan]\n\nBerdasarkan kasus tersebut, pernyataan yang tepat adalah …\n(Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Bahasa promosi belum sepenuhnya mencerminkan karakter profesional dan elegan sesuai buyer persona.",
+     "Pesan promosi sudah tepat karena menekankan harga murah yang selalu menjadi pertimbangan utama semua konsumen.",
+     "Kalimat “Buruan beli sekarang” menunjukkan unsur Action dalam konsep AIDA",
+     "Promosi telah membangun Desire karena menjelaskan manfaat produk secara spesifik.",
+     "Fokus pada “tas murah untuk semua kalangan” kurang sesuai dengan segmentasi yang dituju."
+    ]
+   },
+   "correct_answer": [
+    "Bahasa promosi belum sepenuhnya mencerminkan karakter profesional dan elegan sesuai buyer persona.",
+    "Kalimat “Buruan beli sekarang” menunjukkan unsur Action dalam konsep AIDA",
+    "Fokus pada “tas murah untuk semua kalangan” kurang sesuai dengan segmentasi yang dituju."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bahasa kurang elegan, Action pada AIDA, murah semua kalangan tak sesuai segmen. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Manajemen Perkantoran dan Layanan Bisnis)\n\nPerhatikan dokumen administrasi berikut ini!\nPT Maju Jaya\nTanggal : 10 Februari 2026\nKepada : Toko Sinar Abadi\nBarang : 50 dus air mineral\nHarga : Rp2.500.000\n\n[pertanyaan]\n\nBerdasarkan dokumen di atas, jenis dokumen administrasi yang dimaksud adalah …",
+   "options": {
+    "choices": [
+     "Nota pembelian",
+     "Faktur penjualan",
+     "Kwitansi Pembayaran",
+     "Bukti kas masuk",
+     "Laporan penjualan"
+    ]
+   },
+   "correct_answer": "Faktur penjualan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Faktur penjualan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Manajemen Perkantoran dan Layanan Bisnis)\n\nPerhatikan karakteristik suatu badan usaha berikut ini.\n\nModal usaha berasal dari satu sumber dan dikelola sendiri oleh pemiliknya.\n\nKeuntungan dan kerugian usaha sepenuhnya menjadi tanggung jawab pemilik, termasuk harta pribadi jika usaha merugi.\n\nPengambilan keputusan dilakukan secara cepat tanpa harus bermusyawarah dengan pihak lain.\n\nTidak memerlukan akta pendirian resmi dari notaris untuk memulai usaha.\n\nKelangsungan usaha sangat bergantung pada kemampuan dan kondisi pemiliknya.\n\n[pertanyaan]\n\nBerdasarkan kombinasi karakteristik di atas, jenis badan usaha yang paling sesuai adalah ....",
+   "options": {
+    "choices": [
+     "Firma",
+     "CV",
+     "Perusahaan perseorangan",
+     "Koperasi",
+     "PT"
+    ]
+   },
+   "correct_answer": "Perusahaan perseorangan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Perusahaan perseorangan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Manajemen Perkantoran dan Layanan Bisnis)\n\nSebuah usaha pakaian 'Butik Nusantara' menjual produknya melalui berbagai cara kepada berbagai jenis pembeli. Tentukan bentuk pasar pada pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Pembeli datang langsung ke toko, mencoba pakaian, dan membayar di kasir.",
+     "Pembeli memesan pakaian melalui aplikasi dan melakukan pembayaran via transfer bank.",
+     "Pembeli mengirim pesan melalui aplikasi chatting untuk memesan pakaian, kemudian mengambil dan membayar langsung di toko."
+    ],
+    "answer_labels": [
+     "Pasar Konvensional",
+     "e-commerce"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "A konvensional, B e-commerce; C pesan via chat tapi transaksi di toko. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Manajemen Perkantoran dan Layanan Bisnis)\n\nAnda adalah anggota tim K3 di sebuah organisasi perkantoran. Dalam dua bulan terakhir, sebagian besar staf administrasi mengeluhkan gejala yang sama: rasa kesemutan, mati rasa, dan nyeri pada pergelangan tangan hingga jari-jari, terutama setelah jam kerja. Dokter perusahaan mendiagnosis kondisi tersebut sebagai Carpal Tunnel Syndrome (CTS) gangguan akibat tekanan berlebihan pada saraf di pergelangan tangan.\n\n[pertanyaan]\n\nSebagai tim K3, langkah inspeksi pertama yang paling tepat untuk mengidentifikasi akar penyebab dan mencegah gejala semakin memburuk adalah ....",
+   "options": {
+    "choices": [
+     "Menginspeksi posisi dan teknik mengetik staf administrasi saat bekerja, termasuk sudut pergelangan tangan dan tumpuan saat menekan tombol keyboard.",
+     "Menginspeksi cara staf administrasi menggunakan mouse komputer, termasuk posisi genggaman dan seberapa sering pergelangan ditekuk saat menggerakkan mouse.",
+     "Menginspeksi posisi duduk dan penyesuaian tinggi kursi staf administrasi untuk memastikan postur tubuh ergonomis saat bekerja.",
+     "Menginspeksi pengaturan kecerahan dan posisi layar monitor staf administrasi untuk mengurangi ketegangan visual.",
+     "Menginspeksi cara staf administrasi menggunakan telepon, termasuk apakah mereka menjepit gagang telepon di antara bahu dan telinga saat bekerja."
+    ]
+   },
+   "correct_answer": "Menginspeksi posisi dan teknik mengetik staf administrasi saat bekerja, termasuk sudut pergelangan tangan dan tumpuan saat menekan tombol keyboard.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Staf admin: mengetik dan mouse sama masuk akal; dikunci mengetik. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Manajemen Perkantoran dan Layanan Bisnis)\n\nPerhatikan informasi surat bisnis berikut!\n\nSurat dikirim oleh PT Mitra Sentosa.\n\nIsi surat: permintaan konfirmasi pembayaran tagihan perangkat jaringan.\n\nPada buku register, nomor PT Mitra Sentosa adalah 47.\n\nSurat ini merupakan surat ke-23 dari PT Mitra Sentosa.\n\nNomor folder yang digunakan adalah 40 (karena laci 40–49 dikelompokkan dalam folder 40).\n\nSeorang petugas arsip memberi nomor: 47.40.23 dan menempatkan surat tersebut pada kelompok 47 sebagai nomor laci utama dalam sistem terminal digit.\n\n[pertanyaan]\n\nBerdasarkan informasi di atas, manakah pernyataan yang benar! (Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Penomoran sudah benar karena 47 adalah nomor register perusahaan yang menjadi laci utama.",
+     "Kode laci 47 seharusnya dipindahkan ke posisi pertama dalam urutan terminal digit.",
+     "Nomor folder 40 seharusnya ditempatkan di posisi pertama sebagai nomor urut surat.",
+     "Nomor urut surat 23 seharusnya ditempatkan di posisi pertama dalam urutan terminal digit.",
+     "Urutan yang benar seharusnya: 23.40.47."
+    ]
+   },
+   "correct_answer": [
+    "Nomor urut surat 23 seharusnya ditempatkan di posisi pertama dalam urutan terminal digit.",
+    "Urutan yang benar seharusnya: 23.40.47."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Terminal digit: 23.40.47. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Manajemen Perkantoran dan Layanan Bisnis)\n\nPerhatikan pesan komplain berikut yang diterima melalui email resmi perusahaan logistik XYZ!\n\"Kepada Tim XYZ, saya mengirimkan dokumen penting pada 14 April 2026 dengan nomor resi XYZ-00912. Hingga hari ini (21 April) dokumen belum sampai, padahal estimasi pengiriman hanya 3 hari kerja. Saya sudah menghubungi call center namun tidak ada respons. Dokumen ini sangat mendesak untuk keperluan legal perusahaan saya. Mohon segera ditindaklanjuti. Bpk. Hendra, PT Maju Bersama\"\n\n[pertanyaan]\n\nSebagai staf administrasi senior yang bertugas menangani komplain digital, manakah tindakan yang paling tepat sesuai konsep pelayanan prima!",
+   "options": {
+    "choices": [
+     "Membalas email dengan menjelaskan keterlambatan disebabkan oleh kendala operasional eksternal di lapangan dan meminta pelanggan memantau secara mandiri lewat fitur tracking secara berkala.",
+     "Membalas email dalam waktu maksimal 1×24 jam dengan menyampaikan permohonan maaf, mengonfirmasi nomor resi yang diterima, dan memberikan estimasi waktu penyelesaian yang jelas.",
+     "Meneruskan email komplain tersebut kepada manajer operasional dan bagian kurir agar mereka segera melakukan investigasi internal terlebih dahulu sebelum membalas email pelanggan.",
+     "Melacak status pengiriman resi XYZ-00912 pada sistem internal dan menyampaikan informasi terkini kepada pelanggan melalui email yang sama.",
+     "Meminta pelanggan mengirimkan dokumen kelengkapan administrasi tambahan sebagai bukti formal pengaduan agar laporan dapat diproses ke sistem antrean komplain utama."
+    ]
+   },
+   "correct_answer": [
+    "Membalas email dalam waktu maksimal 1×24 jam dengan menyampaikan permohonan maaf, mengonfirmasi nomor resi yang diterima, dan memberikan estimasi waktu penyelesaian yang jelas.",
+    "Melacak status pengiriman resi XYZ-00912 pada sistem internal dan menyampaikan informasi terkini kepada pelanggan melalui email yang sama."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Balas cepat dengan maaf dan estimasi; lacak resi. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Akuntansi dan Keuangan Lembaga)\n\nSeorang manajer menggunakan laporan akuntansi untuk merencanakan dan mengendalikan kegiatan operasional perusahaan, serta laporan tersebut disusun secara konsisten dari tahun ke tahun. Pernyataan tersebut menunjukkan penerapan cabang akuntansi dan prinsip dasar akuntansi yaitu …",
+   "options": {
+    "choices": [
+     "Akuntansi keuangan dan prinsip objektivitas",
+     "Akuntansi manajemen dan prinsip konsistensi",
+     "Akuntansi pemerintahan dan prinsip periode akuntansi",
+     "Akuntansi biaya dan prinsip konservatisme",
+     "Akuntansi perpajakan dan prinsip materialitas"
+    ]
+   },
+   "correct_answer": "Akuntansi manajemen dan prinsip konsistensi",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Akuntansi manajemen dan konsistensi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Akuntansi dan Keuangan Lembaga)\n\nPerhatikan data laporan keuangan perusahaan jasa laundry “Ghanim Clean” per 31 Desember 2025 berikut:\n\nPendapatan jasa : Rp15.000.000\n\nBeban gaji : Rp5.000.000\n\nBeban sewa : Rp2.000.000\n\nBeban listrik : Rp1.000.000\n\nModal awal : Rp10.000.000\n\nPrive : Rp2.000.00\n\n[pertanyaan]\n\nBerdasarkan data tersebut, tentukan pernyataan yang benar berikut ini! (Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Laba bersih perusahaan sebesar Rp7.000.000",
+     "Total beban perusahaan sebesar Rp8.000.000",
+     "Modal akhir perusahaan sebesar Rp17.000.000",
+     "Laba bersih dihitung dari pendapatan dikurangi prive",
+     "Modal akhir = modal awal + laba bersih – prive"
+    ]
+   },
+   "correct_answer": [
+    "Laba bersih perusahaan sebesar Rp7.000.000",
+    "Total beban perusahaan sebesar Rp8.000.000",
+    "Modal akhir = modal awal + laba bersih – prive"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Laba 7 juta; beban 8 juta; modal akhir = awal + laba - prive. Prive di soal ditulis Rp2.000.00 (salah ketik). PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Akuntansi dan Keuangan Lembaga)\n\nDalam etika profesi akuntansi, objektivitas merupakan salah satu prinsip yang harus dimiliki oleh seorang karyawan. Objektivitas dalam pengambilan keputusan berarti ….",
+   "options": {
+    "choices": [
+     "Tidak memihak dan bebas dari konflik kepentingan",
+     "Bersikap jujur, tegas, dan berani dalam bertindak",
+     "Menjaga kerahasiaan data dan informasi klien",
+     "Menjamin kualitas pekerjaan dan kepercayaan publik",
+     "Mempertahankan pengetahuan dan keahlian profesional"
+    ]
+   },
+   "correct_answer": "Tidak memihak dan bebas dari konflik kepentingan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Objektivitas = tidak memihak. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Akuntansi dan Keuangan Lembaga)\n\nKelangkaan minyak goreng bersubsidi di Indonesia disebabkan oleh tingginya permintaan masyarakat karena harganya terjangkau sementara pasokan terhambat akibat adanya penurunan kuota Domestic Market Obligation (DMO).\nBerdasarkan wacana di atas, tentukan Benar atau Salah dari pernyataan berikut:",
+   "options": {
+    "statements": [
+     "Tergerusnya daya beli masyarakat, khususnya bagi pelaku UMKM kuliner yang biaya produksinya meningkat tajam",
+     "Rantai distribusi menjadi lebih pendek dan efisien karena produsen langsung menjual ke konsumen akhir untuk menghindari biaya biaya perantara",
+     "Terjadinya praktik spekulan dan penimbunan barang oleh oknum distributor untuk mendapatkan keuntungan lebih besar saat harga barang naik"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kelangkaan: daya beli turun, penimbunan; rantai tidak jadi pendek. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Akuntansi dan Keuangan Lembaga)\n\nBank Sejahtera Mandiri melihat adanya tren kebutuhan modal kerja yang tinggi dari sektor UMKM di daerahnya. Di sisi lain, Masyarakat sekitar memiliki Tingkat simpanan yang tinggi tapi belum maksimal dalam berinvestasi. Bank Sejahtera Mandiri kemudian menghimpun dana melalui produk “Deposito Berjangka” dan “Tabungan Pendidikan” dengan bunga yang menarik. Dana yang dihimpun tersebut akan disalurkan Kembali dalam bentuk “Kredit Usaha Rakyat (KUR)” kepada UMKM sektor produktif untuk meningkatkan kapasitas produksi mereka.\n\n[pertanyaan]\n\nBerdasarkan kasus diatas, tentukan pernyataan di bawah ini BENAR atau SALAH dengan menganalisis peran Bank Sejahtera Mandiri.",
+   "options": {
+    "statements": [
+     "Penerbitan produk “Tabungan Pendidikan” dan “Deposito Berjangka” oleh Bank Sejahtera Mandiri merupakan fungsi utama bank dalam menciptakan uang giral secara primer untuk meningkatkan jumlah uang beredar di Masyarakat.",
+     "Tindakan Bank Sejahtera Mandiri menghimpun dana dari masyarakat (tabungan/deposito) dan menyalurkan kembali sebagai kredit (KUR) menunjukkan peran bank sebagai lembaga perantara (financial intermediary) yang mengatasi mismatch kebutuhan antara unit surplus dan unit defisit",
+     "Bank Sejahtera Mandiri bertindak sebagai asymmetric information manager dengan meminimumkan risiko bagi penabung (nasabah) dan mengambil risiko kredit dari UMKM, yang merupakan fungsi intermediasi berisiko"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Intermediasi; A keliru. PERIKSA C. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Akuntansi dan Keuangan Lembaga)\n\nPerhatikan tabel berikut pada program pengolah angka berikut ini: (misalnya Excel):\n\n[gambar: @@86854_cf6622515e62e76c234745561c74b82e.png@@]\n\n[pertanyaan]\n\nTentukan pernyataan yang BENAR untuk menghitung sel D2! (Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "=B2*C2",
+     "=PRODUCT(B2,C2)",
+     "=B2+C2",
+     "=SUM(B2:C2)",
+     "=C2*B2"
+    ]
+   },
+   "correct_answer": [
+    "=B2*C2",
+    "=PRODUCT(B2,C2)",
+    "=C2*B2"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Perkalian. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Usaha Layanan Pariwisata)\n\nDalam pengelolaan destinasi wisata modern, pemanfaatan teknologi digital menjadi bagian penting untuk meningkatkan daya saing dan kualitas layanan wisatawan. Sebuah destinasi ingin mempermudah akses informasi, pemesanan layanan wisata, serta meningkatkan interaksi dengan wisatawan secara real-time. Bagaimana cara penerapan pemanfaatan teknologi digital menjadi bagian penting untuk meningkatkan daya saing dan kualitas layanan wisatawan?",
+   "options": {
+    "choices": [
+     "Menyediakan komputer pencarian informasi statis yang diletakkan di area lobi utama destinasi.",
+     "Membuat grup diskusi di aplikasi pesan singkat untuk menyebarkan brosur digital kepada calon pengunjung.",
+     "Mengintegrasikan platform digital untuk promosi, reservasi, dan interaksi wisatawan secara langsung.",
+     "Memasang layar monitor digital di beberapa titik strategis untuk menampilkan peta dan jadwal pertunjukan.",
+     "Menggunakan sistem basis data internal komputer di kantor pengelola untuk mencatat data kunjungan wisatawan."
+    ]
+   },
+   "correct_answer": "Mengintegrasikan platform digital untuk promosi, reservasi, dan interaksi wisatawan secara langsung.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Platform terintegrasi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Usaha Layanan Pariwisata)\n\nKeberhasilan industri pariwisata sangat bergantung pada kolaborasi berbagai profesi yang mampu mengintegrasikan etika kerja, profesionalisme, dan pelayanan prima (excellent service). Tentukan Benar atau Salah untuk setiap pernyataan berikut mengenai profesi di industri pariwisata dan penerapan sikap profesional!",
+   "options": {
+    "statements": [
+     "Seorang Tour Guide yang secara jujur menyampaikan informasi sejarah suatu destinasi tanpa memanipulasi fakta telah menerapkan etika kerja.",
+     "Petugas Front Office yang tetap tersenyum dan menyapa tamu dengan sopan meskipun sedang kelelahan mencerminkan penerapan pelayanan prima.",
+     "Penerapan etika kerja dan pelayanan prima wajib dilakukan oleh profesi pariwisata yang hanya berinteraksi langsung dengan wisatawan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Etika berlaku bagi semua profesi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Usaha Layanan Pariwisata)\n\nSebuah biro perjalanan mengelola paket wisata 4 hari 3 malam untuk rombongan perusahaan. Pada hari pertama peserta terlambat tiba di destinasi karena koordinasi kendaraan kurang baik. Hari kedua peserta mengeluhkan hotel terlalu jauh sehingga waktu istirahat berkurang. Hari ketiga beberapa peserta tidak mengikuti agenda karena jadwal makan berubah tanpa informasi yang jelas. Karena anggaran perbaikan terbatas, manajer operasional meminta staf memilih komponen yang paling berdampak langsung terhadap kualitas pengalaman wisatawan dan kelancaran operasional untuk paket berikutnya.\n\n[pertanyaan]\n\nTentukan komponen yang benar berikut! (Jawaban benar lebih dari satu.)",
+   "options": {
+    "choices": [
+     "Sistem transportasi dan koordinasi perpindahan peserta",
+     "Pemilihan akomodasi yang dekat dengan pusat kegiatan",
+     "Perencanaan konsumsi dan komunikasi jadwal makan",
+     "Pemberian kompensasi berupa voucher potongan harga",
+     "Penggantian armada bus wisata dengan fasilitas hiburan"
+    ]
+   },
+   "correct_answer": [
+    "Sistem transportasi dan koordinasi perpindahan peserta",
+    "Pemilihan akomodasi yang dekat dengan pusat kegiatan",
+    "Perencanaan konsumsi dan komunikasi jadwal makan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Transportasi, akomodasi, konsumsi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Usaha Layanan Pariwisata)\n\nSeorang staf biro perjalanan wisata sedang menyusun paket perjalanan 3 hari 2 malam untuk 40 peserta tur. Dalam perencanaan tersebut, staf harus menghitung total biaya perjalanan berdasarkan beberapa komponen yang telah ditentukan. Rincian biaya yang digunakan adalah sebagai berikut: biaya sewa bus pariwisata sebesar Rp5.000.000 per hari, biaya hotel sebesar Rp350.000 per orang per malam, biaya makan sebesar Rp 250.000 per orang untuk lima kali makan, tiket masuk tujuh objek wisata sebesar Rp.200.000 per orang, tip supir Rp. 250.000 per hari, serta jasa pemandu wisata sebesar Rp500.000 per hari.\n\n[pertanyaan]\n\nBerdasarkan data di atas, maka jumlah biaya variabel/biaya perorangan setiap peserta adalah …",
+   "options": {
+    "choices": [
+     "Rp 810.000",
+     "Rp1.150.000",
+     "Rp11.500.000",
+     "Rp5.750.000",
+     "Rp1.160.000"
+    ]
+   },
+   "correct_answer": "Rp1.150.000",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "700.000 + 250.000 + 200.000 = 1.150.000. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Usaha Layanan Pariwisata)\n\nDalam sebuah perjalanan wisata ke kawasan hutan tropis, rombongan menghadapi situasi sulit:\n\nSeorang wisatawan mengalami luka cukup serius akibat tergelincir.\n\nJalur utama tertutup karena pohon tumbang, sehingga rombongan harus mencari jalur alternatif.\n\nTerdapat laporan suara hewan liar di sekitar jalur alternatif.\n\nBeberapa wisatawan mulai panik dan kehilangan fokus.\n\nPemandu wisata harus segera mengambil keputusan yang tepat dengan tetap mengacu pada prosedur K3 agar keselamatan, kesehatan, dan keamanan wisatawan terjaga.\n\n[pertanyaan]\n\nBerdasarkan narasi di atas, tindakan manakah yang paling tepat mencerminkan penerapan prosedur K3 secara profesional? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Memberikan pertolongan pertama kepada wisatawan yang terluka dan segera menghubungi pihak medis/evakuasi",
+     "Membagi rombongan menjadi dua kelompok kecil untuk mencari jalan keluar masing-masing agar evakuasi lebih cepat.",
+     "Menenangkan wisatawan yang panik dengan komunikasi efektif dan instruksi jelas",
+     "Memastikan jalur alternatif aman dari risiko hewan liar sebelum diputuskan sebagai rute baru",
+     "Melanjutkan perjalanan melalui jalur utama dengan meminta wisatawan bergotong-royong memindahkan pohon yang tumbang."
+    ]
+   },
+   "correct_answer": [
+    "Memberikan pertolongan pertama kepada wisatawan yang terluka dan segera menghubungi pihak medis/evakuasi",
+    "Menenangkan wisatawan yang panik dengan komunikasi efektif dan instruksi jelas",
+    "Memastikan jalur alternatif aman dari risiko hewan liar sebelum diputuskan sebagai rute baru"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "P3K, tenangkan, pastikan jalur aman. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Usaha Layanan Pariwisata)\n\nSeorang wisatawan dijadwalkan berangkat ke bandara pukul 10.00 untuk penerbangan pukul 13.00. Pada pagi hari terjadi kemacetan lalu lintas di jalur utama menuju bandara. Sebagai petugas transfer out, tindakan paling tepat yang harus dilakukan agar wisatawan tetap dapat berangkat sesuai prosedur adalah ....",
+   "options": {
+    "choices": [
+     "Menunda waktu keberangkatan ke bandara sambil menunggu kemacetan di jalur utama mereda agar perjalanan wisatawan lebih nyaman.",
+     "Menyarankan wisatawan untuk menggunakan moda transportasi umum seperti kereta bandara (railink) secara mandiri agar bebas macet.",
+     "Segera menghubungi wisatawan, menyesuaikan waktu keberangkatan lebih awal, dan memilih rute alternatif menuju bandara",
+     "Tetap berangkat sesuai jadwal semula (pukul 10.00) dan mengandalkan reputasi sopir yang berpengalaman untuk mencari jalan tikus.",
+     "Menghubungi pihak maskapai penerbangan untuk meminta kompensasi pengunduran jadwal keberangkatan pesawat karena alasan kahar (force majeure)."
+    ]
+   },
+   "correct_answer": "Segera menghubungi wisatawan, menyesuaikan waktu keberangkatan lebih awal, dan memilih rute alternatif menuju bandara",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hubungi, berangkat lebih awal, rute alternatif. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Perhotelan)\n\nIndustri perhotelan memiliki karakteristik khusus di mana produk yang dijual tidak hanya berupa fasilitas fisik seperti kamar, tetapi juga melibatkan interaksi langsung dan semangat melayani untuk memberikan kepuasan bagi tamu. Konsep industri perhotelan yang paling tepat untuk menggambarkan karakteristik tersebut yaitu ….",
+   "options": {
+    "choices": [
+     "Hospitality mindset",
+     "Product Tangibility",
+     "Operational Efficiency",
+     "Labor Intensiveness",
+     "Business Seasonality"
+    ]
+   },
+   "correct_answer": "Hospitality mindset",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hospitality mindset. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Perhotelan)\n\nKecelakaan kerja seringkali disebabkan oleh dua faktor utama, yaitu kondisi atau lingkungan tidak aman (unsafe condition) dan perilaku tidak aman (unsafe act). Perilaku tidak aman merupakan tindakan atau kesalahan manusia yang dapat memicu terjadinya insiden. Dari pilihan berikut, hal yang termasuk ke dalam kondisi tersebut yaitu ...",
+   "options": {
+    "choices": [
+     "Alat Pelindung Diri (APD) yang tersedia dalam kondisi tidak layak pakai.",
+     "Pencahayaan di area kerja yang redup dan ventilasi udara yang buruk.",
+     "Prosedur Operasional Standar (SOP) diabaikan saat bekerja.",
+     "Mesin produksi mengalami kerusakan mendadak tanpa peringatan.",
+     "Tidak adanya rambu peringatan bahaya di area kerja yang berisiko tinggi."
+    ]
+   },
+   "correct_answer": "Prosedur Operasional Standar (SOP) diabaikan saat bekerja.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Unsafe act: SOP diabaikan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Perhotelan)\n\nPada saat high occupancy, terjadi beberapa kondisi secara bersamaan di sebuah hotel: Area lobi licin karena tumpahan minuman, sementara tamu tetap berlalu-lalang; Staf housekeeping menemukan kabel vacuum cleaner yang terkelupas, tetapi pekerjaan harus segera selesai; Seorang staf baru diminta membantu memindahkan linen dalam jumlah besar ke gudang., dan Supervisor tidak berada di tempat, sehingga staf harus mengambil keputusan cepat secara mandiri.\n\n[pertanyaan]\n\nSebagai staf yang memahami prinsip K3, tindakan yang menjadi prioritas keselamatan untuk mencegah kecelakaan kerja dan risiko bagi tamu adalah …. (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Segera memasang tanda “Wet Floor” dan mengamankan area sebelum melanjutkan aktivitas lain.",
+     "Melapisi kabel vacuum cleaner yang terkelupas dengan lakban hitam untuk sementara waktu agar pembersihan karpet area lobi dapat segera diselesaikan.",
+     "Menunda pekerjaan pembersihan lain untuk melaporkan dan tidak menggunakan peralatan listrik yang rusak.",
+     "Meminta bantuan rekan kerja dan menggunakan teknik angkat yang benar (bertumpu pada kaki) saat memindahkan linen",
+     "Menyelesaikan pemindahan linen ke gudang secara cepat, kemudian segera menghubungi departemen housekeeping untuk membersihkan tumpahan di lobi."
+    ]
+   },
+   "correct_answer": [
+    "Segera memasang tanda “Wet Floor” dan mengamankan area sebelum melanjutkan aktivitas lain.",
+    "Menunda pekerjaan pembersihan lain untuk melaporkan dan tidak menggunakan peralatan listrik yang rusak.",
+    "Meminta bantuan rekan kerja dan menggunakan teknik angkat yang benar (bertumpu pada kaki) saat memindahkan linen"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Wet floor, laporkan alat rusak, teknik angkat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Perhotelan)\n\nSebuah hotel bintang empat mencatat produksi sampah plastik yang sangat tinggi dan sebagian besar berasal dari botol air mineral kemasan di 300 kamar tamu. Manajemen ingin menerapkan kebijakan baru yang selaras dengan tren sustainable hospitality tanpa mengurangi kenyamanan tamu dalam mendapatkan air minum. Tentukan Benar atau Salah untuk setiap rencana penerapan solusi berikut!",
+   "options": {
+    "statements": [
+     "Menyediakan botol kaca (glass pitcher) di setiap kamar dan memasang mesin filter air berteknologi tinggi di setiap lantai untuk pengisian ulang.",
+     "Mengganti botol air mineral plastik dengan kemasan karton sekali pakai di setiap kamar.",
+     "Menginformasikan lokasi titik pengisian air minum melalui kode QR di dalam kamar yang terhubung langsung ke peta digital hotel."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kemasan sekali pakai bukan solusi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Perhotelan)\n\nSeorang staf dapur hotel bekerja dalam kondisi sibuk saat jam makan malam. Ia terburu-buru menyelesaikan pesanan sehingga tidak menggunakan sarung tangan tahan panas saat mengambil loyang dari oven. Di saat yang sama, kondisi dapur cukup panas dan ventilasi kurang optimal. Akibatnya, staf tersebut mengalami luka bakar pada tangannya. Unsafe act pada kondisi tersebut yaitu ....",
+   "options": {
+    "choices": [
+     "Mengabaikan prosedur kerja (SOP) yang telah ditetapkan",
+     "Menggunakan Alat Pelindung Diri (APD) yang sudah rusak",
+     "Ruang kerja dengan pencahayaan yang redup dan tidak memadai",
+     "Kondisi mesin yang tidak dilengkapi dengan pelindung pengaman",
+     "Lingkungan kerja dengan ventilasi udara yang buruk"
+    ]
+   },
+   "correct_answer": "Mengabaikan prosedur kerja (SOP) yang telah ditetapkan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Mengabaikan SOP/tanpa sarung tangan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Perhotelan)\n\nSeorang murid SMK yang sedang melaksanakan PKL di departemen Front Office sebuah hotel bintang empat mendapati seorang tamu warga negara asing melakukan check-in. Tamu tersebut datang bersama seorang remaja lokal yang terlihat sangat gugup, tidak membawa identitas resmi, dan tamu tersebut terus menjawab setiap pertanyaan yang diajukan staf hotel kepada si remaja. Tamu tersebut memberikan uang tips yang sangat besar kepada murid PKL agar proses check-in dipercepat tanpa harus menanyakan identitas remaja lebih lanjut.\n\n[pertanyaan]\n\nManakah analisis tindakan yang paling tepat dalam situasi ini?",
+   "options": {
+    "choices": [
+     "Hal tersebut bukan merupakan eksploitasi selama remaja tersebut tidak menangis atau tidak ada kekerasan fisik yang terlihat secara langsung di lobi hotel.",
+     "Situasi tersebut adalah hal yang wajar dalam industri hospitality karena tamu berhak membawa kerabat dan memberikan tips besar sebagai bentuk apresiasi layanan prima.",
+     "Memberikan dispensasi kepada tamu tersebut karena kepuasan pelanggan adalah prioritas utama dan remaja tersebut dianggap sudah cukup umur untuk bekerja.",
+     "Keadaan tersebut berpotensi menjadi bentuk eksploitasi jika terdapat pelibatan remaja (di bawah 18 tahun) dalam aktivitas komersial seksual, terlepas dari ada atau tidaknya unsur kekerasan atau persetujuan remaja tersebut.",
+     "Kejadian tersebut hanya bisa dikategorikan eksploitasi jika remaja tersebut dipaksa bekerja di bagian dapur atau kebersihan hotel secara ilegal tanpa upah."
+    ]
+   },
+   "correct_answer": "Keadaan tersebut berpotensi menjadi bentuk eksploitasi jika terdapat pelibatan remaja (di bawah 18 tahun) dalam aktivitas komersial seksual, terlepas dari ada atau tidaknya unsur kekerasan atau persetujuan remaja tersebut.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Potensi eksploitasi anak. [Kunci buatan Claude.]"
+  }
+ ]
+}

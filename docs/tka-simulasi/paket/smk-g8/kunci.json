@@ -1,0 +1,217 @@
+{
+ "judul": "Try Out TKA SMK Bisnis dan Pariwisata (Simulasi)",
+ "deskripsi": "Try out SMK rumpun Pemasaran, Manajemen Perkantoran, Akuntansi, Perbankan, dan Perhotelan/Pariwisata: soal contoh dari Simulasi TKA Pusmendik.",
+ "kunci": {
+  "1": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Keputusan berdasar survei; sampel 150 tak otomatis mewakili; segmentasi."
+  ],
+  "2": [
+   2,
+   0,
+   "Mengenali kebutuhan konsumen."
+  ],
+  "3": [
+   [
+    0,
+    2
+   ],
+   0,
+   "A unggul di 15-20; B unggul di 21-30."
+  ],
+  "4": [
+   1,
+   0,
+   "Keselamatan kerja."
+  ],
+  "5": [
+   [
+    true,
+    true,
+    true
+   ],
+   0,
+   "Evaluasi alternatif, faktor sosial/psikologis, pasca beli. PERIKSA ringan: B bisa dianggap faktor sosial."
+  ],
+  "6": [
+   [
+    0,
+    2,
+    4
+   ],
+   0,
+   "Bahasa kurang elegan, Action pada AIDA, murah semua kalangan tak sesuai segmen."
+  ],
+  "7": [
+   1,
+   0,
+   "Faktur penjualan."
+  ],
+  "8": [
+   2,
+   0,
+   "Perusahaan perseorangan."
+  ],
+  "9": [
+   [
+    true,
+    false,
+    true
+   ],
+   1,
+   "A konvensional, B e-commerce; C pesan via chat tapi transaksi di toko. PERIKSA."
+  ],
+  "10": [
+   0,
+   1,
+   "Staf admin: mengetik dan mouse sama masuk akal; dikunci mengetik. PERIKSA."
+  ],
+  "11": [
+   [
+    3,
+    4
+   ],
+   0,
+   "Terminal digit: 23.40.47."
+  ],
+  "12": [
+   [
+    1,
+    3
+   ],
+   1,
+   "Balas cepat dengan maaf dan estimasi; lacak resi. PERIKSA."
+  ],
+  "13": [
+   1,
+   0,
+   "Akuntansi manajemen dan konsistensi."
+  ],
+  "14": [
+   [
+    0,
+    1,
+    4
+   ],
+   1,
+   "Laba 7 juta; beban 8 juta; modal akhir = awal + laba - prive. Prive di soal ditulis Rp2.000.00 (salah ketik). PERIKSA."
+  ],
+  "15": [
+   0,
+   0,
+   "Objektivitas = tidak memihak."
+  ],
+  "16": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Kelangkaan: daya beli turun, penimbunan; rantai tidak jadi pendek."
+  ],
+  "17": [
+   [
+    false,
+    true,
+    true
+   ],
+   1,
+   "Intermediasi; A keliru. PERIKSA C."
+  ],
+  "18": [
+   [
+    0,
+    1,
+    4
+   ],
+   0,
+   "Perkalian."
+  ],
+  "19": [
+   2,
+   0,
+   "Platform terintegrasi."
+  ],
+  "20": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Etika berlaku bagi semua profesi."
+  ],
+  "21": [
+   [
+    0,
+    1,
+    2
+   ],
+   0,
+   "Transportasi, akomodasi, konsumsi."
+  ],
+  "22": [
+   1,
+   0,
+   "700.000 + 250.000 + 200.000 = 1.150.000."
+  ],
+  "23": [
+   [
+    0,
+    2,
+    3
+   ],
+   0,
+   "P3K, tenangkan, pastikan jalur aman."
+  ],
+  "24": [
+   2,
+   0,
+   "Hubungi, berangkat lebih awal, rute alternatif."
+  ],
+  "25": [
+   0,
+   0,
+   "Hospitality mindset."
+  ],
+  "26": [
+   2,
+   0,
+   "Unsafe act: SOP diabaikan."
+  ],
+  "27": [
+   [
+    0,
+    2,
+    3
+   ],
+   0,
+   "Wet floor, laporkan alat rusak, teknik angkat."
+  ],
+  "28": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Kemasan sekali pakai bukan solusi."
+  ],
+  "29": [
+   0,
+   0,
+   "Mengabaikan SOP/tanpa sarung tangan."
+  ],
+  "30": [
+   3,
+   0,
+   "Potensi eksploitasi anak."
+  ]
+ }
+}
