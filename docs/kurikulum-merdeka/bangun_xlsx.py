@@ -32,14 +32,19 @@ def sheet(ws,head,rows,widths):
 # 1 Baca-saya
 ws=wb.active; ws.title='Baca saya'
 for l in ['Peta kurikulum Merdeka untuk menu Belajar Tera (DRAF, disusun 9 Des 2026)','',
- 'STATUS: SEMUA ISI DI TAB "CP per Fase" BELUM DIVERIFIKASI. Disusun Claude dari pengetahuan umum Kurikulum Merdeka; situs resmi kurikulum.kemdikbud.go.id/kemendikdasmen.go.id tidak bisa dibaca dari komputer ini (daftar CP dimuat lewat JavaScript). Mohon cocokkan dengan Keputusan Kepala BSKAP 046/H/KR/2025 (atau 032/H/KR/2024) sebelum dijadikan topik di Tera.',
+ 'STATUS: tab "CP Resmi 046-2025" = kutipan LANGSUNG dari PDF resmi Kepka BSKAP 046/H/KR/2025 (diunduh dari kurikulum.kemendikdasmen.go.id), BELUM memuat perubahan Kepka BKPDM 020/2026 (PDF pindaian, butuh OCR). Tab "CP per Fase" = versi lama buatan Claude, JANGAN dipakai; BELUM DIVERIFIKASI. Disusun Claude dari pengetahuan umum Kurikulum Merdeka; situs resmi kurikulum.kemdikbud.go.id/kemendikdasmen.go.id tidak bisa dibaca dari komputer ini (daftar CP dimuat lewat JavaScript). Mohon cocokkan dengan Keputusan Kepala BSKAP 046/H/KR/2025 (atau 032/H/KR/2024) sebelum dijadikan topik di Tera.',
  'CATATAN PENTING: CP resmi dirumuskan PER FASE (A=kelas 1-2, B=3-4, C=5-6, D=7-9, E=10, F=11-12), bukan per kelas atau semester. Pembagian tema/topik per kelas-semester adalah Alur Tujuan Pembelajaran (ATP) yang disusun sekolah/penerbit, jadi tidak ada satu versi resmi.',
  '','Tab:','- CP per Fase: ringkasan CP per mapel, fase, elemen (perlu verifikasi).','- Matriks Mapel-Kelas: mapel apa yang semestinya ada di tiap kelas, dibanding isi Tera sekarang (jumlah topik inti / bermateri / bersoal >=5).','- Topik di Tera: semua topik yang sudah ada di Tera sekarang beserta semester, tema, dan jumlah materi/soal.','- Usulan ATP: DIISI TAHAP BERIKUTNYA setelah CP diverifikasi (tema/topik/CP per kelas-semester).']: ws.append([l])
 ws.column_dimensions['A'].width=140
 for r in ws.iter_rows():
     for c in r: c.alignment=Alignment(wrap_text=True,vertical='top')
 # 2 CP per fase
-sheet(wb.create_sheet('CP per Fase'),['Mapel','Fase','Kelas','Elemen','Ringkasan CP (parafrase)','Status'],[[m,f,k,e,c,'PERLU VERIFIKASI'] for m,f,k,e,c in R],[22,7,9,34,110,18])
+res=json.load(open('docs/kurikulum-merdeka/resmi/cp-umum-046-2025.json'))
+pil=json.load(open('docs/kurikulum-merdeka/resmi/cp-pilihan-fase-f-046-2025.json'))
+rr=[[m,f,ks,e,t[:32000],'Resmi 046/H/KR/2025 (sebelum perubahan 020/2026)'] for m,f,ks,e,t in res]
+rr+=[[x['mapel'],'F','Kelas XI-XII SMA/MA','(seluruh elemen)',x['teks'][:32000],'Resmi 046/H/KR/2025; potongan otomatis, cek bila terpotong'] for x in pil]
+sheet(wb.create_sheet('CP Resmi 046-2025'),['Mapel','Fase','Kelas','Elemen','Teks CP (kutipan resmi)','Sumber'],rr,[28,7,28,16,120,34])
+sheet(wb.create_sheet('CP lama (jangan pakai)'),['Mapel','Fase','Kelas','Elemen','Ringkasan CP (parafrase)','Status'],[[m,f,k,e,c,'PERLU VERIFIKASI'] for m,f,k,e,c in R],[22,7,9,34,110,18])
 # 3 matriks
 SD=[1,2,3,4,5,6];SMP=[7,8,9]
 exp={}
