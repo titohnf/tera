@@ -60,9 +60,14 @@ const GAYA = `
 .materi-tera ul.centang li::before{content:'✓';flex:none;width:1.6rem;height:1.6rem;border-radius:999px;background:#2e9e5b;color:#fff;font-weight:700;display:grid;place-items:center;font-size:.9rem}
 .materi-tera p.tanya{background:#f1eafc;border:1px solid #dccdf6;border-radius:16px 16px 16px 4px;padding:10px 14px;margin:.5rem 2rem .4rem 0}
 .materi-tera p.jawab{background:#e8f7ee;border:1px solid #c7e8d3;border-radius:16px 16px 4px 16px;padding:10px 14px;margin:.4rem 0 .4rem 2rem}
-.materi-tera details{border:1px solid #dccdf6;border-radius:14px;padding:10px 14px;margin:.5rem 0;background:#faf7ff}
-.materi-tera details[open]{background:#f1eafc}
-.materi-tera details p{margin:.5rem 0 0;padding-top:.5rem;border-top:1px dashed #cdbbef}
+.materi-tera figure.kecil{margin:0 0 .4rem;text-align:left}
+.materi-tera figure.kecil svg{width:44px;height:44px}
+.materi-tera .cek{background:#faf7ff;border:1px solid #dccdf6;border-radius:14px;padding:12px;margin:.6rem 0}
+.materi-tera .cek-tanya{font-weight:600;margin:0 0 .5rem}
+.materi-tera .cek textarea{width:100%;border:1.5px solid #cdbbef;border-radius:10px;padding:8px 10px;font:inherit;background:#fff;resize:none;user-select:text;-webkit-user-select:text}
+.materi-tera .cek textarea:focus{outline:none;border-color:#7c4dcc}
+.materi-tera .cek button{margin-top:.5rem;background:#7c4dcc;color:#fff;font-weight:600;border:0;border-radius:999px;padding:7px 16px;font-size:.9rem}
+.materi-tera .cek-kunci{margin-top:.6rem;background:#e8f7ee;border:1px solid #c7e8d3;border-radius:10px;padding:8px 12px}
 .materi-tera .baris{background:#f4f7ff;border-radius:12px;padding:10px 12px;margin:.5rem 0}
 .materi-tera .baris-judul{font-weight:700;color:#1d3f91;margin-bottom:.15rem}
 .materi-tera .baris-isi{display:grid;grid-template-columns:auto 1fr;column-gap:.6rem;row-gap:.1rem;font-size:.95em}
@@ -116,6 +121,16 @@ function bersihkan(html: string): { html: string; judul: string; pendek?: boolea
     }
   })
   tabelJadiKartu(isi, doc)
+  // Cek pemahaman: pertanyaan dengan kotak isian; jawaban baru tampil setelah siswa menjawab.
+  isi.querySelectorAll('details').forEach((d) => {
+    const tanya = d.querySelector('summary')?.textContent?.trim() ?? ''
+    const kunci = Array.from(d.children).filter((c) => c.tagName !== 'SUMMARY').map((c) => c.innerHTML).join('<br>')
+    const blok = doc.createElement('div')
+    blok.className = 'cek'
+    blok.innerHTML = `<p class="cek-tanya"></p><textarea rows="2" placeholder="Tulis jawabanmu di sini..." aria-label="Jawabanmu"></textarea><button type="button" data-lihat>Cocokkan dengan jawaban</button><div class="cek-kunci" hidden><b>Jawaban:</b> ${kunci}</div>`
+    blok.querySelector('.cek-tanya')!.textContent = tanya
+    d.replaceWith(blok)
+  })
   const catatan = isi.querySelector('.catatan')?.outerHTML ?? ''
   isi.querySelector('.catatan')?.remove()
   const awal = ['.lencana', 'h1'].map((q) => isi.querySelector(q)?.outerHTML ?? '').join('')
@@ -186,6 +201,7 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
         className="relative mx-auto flex h-full w-full max-w-xl select-none flex-col px-4 pb-1 pt-3 sm:px-6"
         tabIndex={0}
         onKeyDown={(e) => {
+          if ((e.target as HTMLElement).tagName === 'TEXTAREA') return
           if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { e.preventDefault(); ke(i + 1) }
           if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); ke(i - 1) }
         }}
@@ -197,6 +213,14 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
           style={{ touchAction: 'pan-y' }}
           className={`relative min-h-0 flex-1 overflow-y-auto rounded-2xl bg-white shadow-kartu ${arah === 'maju' ? 'kartu-maju' : 'kartu-mundur'}`}
           onPointerDown={(e) => { sentuh.current = { x: e.clientX, y: e.clientY, t: Date.now() } }}
+          onClick={(e) => {
+            const tb = (e.target as HTMLElement).closest('[data-lihat]') as HTMLElement | null
+            if (!tb) return
+            const blok = tb.closest('.cek')
+            blok?.querySelector('.cek-kunci')?.removeAttribute('hidden')
+            blok?.querySelector('textarea')?.setAttribute('readonly', '')
+            tb.remove()
+          }}
           onPointerCancel={() => { sentuh.current = null }}
           onPointerUp={(e) => {
             const a = sentuh.current; sentuh.current = null
@@ -205,7 +229,7 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
             const el = e.target as HTMLElement
             if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) {
               // Tabel lebar bergulir ke samping sendiri; geserannya bukan perintah pindah.
-              if (el.closest('pre')) return
+              if (el.closest('pre,textarea')) return
               ke(dx < 0 ? i + 1 : i - 1)
               return
             }

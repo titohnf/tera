@@ -41,16 +41,14 @@ def tangga(n, label):
     return svg(o, 116, label)
 
 def tanya(label):
-    """Dua gelembung percakapan: pertanyaan dan jawaban."""
-    o = '<rect x="30" y="8" width="170" height="40" rx="16" fill="#eadffb" stroke="#7c4dcc" stroke-width="2"/><path d="M60 48 l-8 14 l24 -14 z" fill="#eadffb" stroke="#7c4dcc" stroke-width="2" stroke-linejoin="round"/>'
-    o += _t(115, 28, '?', 26, True, '#7c4dcc')
-    o += '<rect x="120" y="58" width="170" height="40" rx="16" fill="#d9f3e3" stroke="#2e9e5b" stroke-width="2"/><path d="M262 98 l8 14 l-24 -14 z" fill="#d9f3e3" stroke="#2e9e5b" stroke-width="2" stroke-linejoin="round"/>'
-    o += '<path d="M185 78 l10 10 l22 -24" fill="none" stroke="#2e9e5b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
-    return svg(o, 118, label)
+    """Satu gelembung tanya kecil dan sederhana."""
+    o = '<rect x="3" y="4" width="54" height="34" rx="12" fill="#eadffb" stroke="#7c4dcc" stroke-width="2.5"/><path d="M16 38 l-4 9 l15 -9 z" fill="#eadffb" stroke="#7c4dcc" stroke-width="2.5" stroke-linejoin="round"/>'
+    o += '<text x="30" y="30" font-size="26" font-weight="700" text-anchor="middle" fill="#7c4dcc">?</text>'
+    return f'<svg viewBox="0 0 60 50" role="img" aria-label="{label}" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif">{o}</svg>'
 
 def adegan(jenis, html_isi, n=3, topik_ikon=()):
     ik = istilah_ikon(_teks(html_isi)) or [(k, nm) for k, nm in topik_ikon][:3]
     if jenis == 'tujuan': return fig(tangga(n, 'Tangga tujuan belajar'))
-    if jenis == 'cek': return fig(tanya('Pertanyaan dan jawaban'))
+    if jenis == 'cek': return '<figure class="gambar kecil">' + tanya('Pertanyaan') + '</figure>'
     if ik: return fig(deret(ik, 'Istilah pada bagian ini'))
     return ''

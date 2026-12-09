@@ -44,7 +44,7 @@ def halaman(m, judul_mapel, kelas):
     if m.get('contoh'):
         o.append("<section><h2>Contoh</h2>" + adegan('contoh', ' '.join(s + p for s, p in m['contoh']), topik_ikon=topik_ikon) + ''.join(_contoh(s, p) for s, p in m['contoh']) + "</section>")
     o.append("<section><h2>Rangkuman</h2>" + adegan('rangkuman', ' '.join(m['rangkuman']), topik_ikon=topik_ikon) + "<ul class=\"centang\">" + ''.join(f"<li>{t}</li>" for t in m['rangkuman']) + "</ul></section>")
-    o.append("<section><h2>Cek pemahaman</h2>" + adegan('cek', '') + "<p>Jawab dulu di kepalamu, lalu ketuk untuk melihat jawabannya.</p>" + ''.join(f"<details><summary>{i+1}. {e(q)}</summary><p>{a}</p></details>" for i, (q, a) in enumerate(m['cek'])) + "</section>")
+    o.append("<section><h2>Cek pemahaman</h2>" + adegan('cek', '') + "<p>Tulis jawabanmu, lalu cocokkan dengan jawaban Tera.</p>" + ''.join(f"<details><summary>{i+1}. {e(q)}</summary><p>{a}</p></details>" for i, (q, a) in enumerate(m['cek'])) + "</section>")
     o.append("<p class=\"catatan\">Materi ringkas dari Tera. Angka pada contoh bersifat ilustrasi; untuk aturan yang bisa berubah (misalnya tarif pajak), periksa ketentuan terbaru.</p></main></body></html>")
     return ''.join(o)
 
