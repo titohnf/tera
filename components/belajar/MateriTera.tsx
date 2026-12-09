@@ -52,19 +52,48 @@ const GAYA = `
 @keyframes munculNaik{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .materi-tera>*{animation:munculNaik .45s ease-out both}
 .materi-tera>*:nth-child(2){animation-delay:.08s}.materi-tera>*:nth-child(3){animation-delay:.16s}.materi-tera>*:nth-child(4){animation-delay:.24s}.materi-tera>*:nth-child(n+5){animation-delay:.32s}
-.materi-tera li,.materi-tera tr,.materi-tera details{animation:munculNaik .4s ease-out both}
-.materi-tera li:nth-child(1),.materi-tera tr:nth-child(1){animation-delay:.15s}.materi-tera li:nth-child(2),.materi-tera tr:nth-child(2){animation-delay:.28s}.materi-tera li:nth-child(3),.materi-tera tr:nth-child(3){animation-delay:.41s}.materi-tera li:nth-child(4),.materi-tera tr:nth-child(4){animation-delay:.54s}.materi-tera li:nth-child(n+5),.materi-tera tr:nth-child(n+5){animation-delay:.67s}
-.materi-tera figure.gambar{margin:0 0 .9rem;text-align:center}
-.materi-tera figure.gambar svg{width:100%;height:auto;max-height:230px}
-.materi-tera figure.gambar figcaption{font-size:.8rem;color:#6b7280;margin-top:.25rem}
+.materi-tera .baris{background:#f4f7ff;border-radius:12px;padding:10px 12px;margin:.5rem 0}
+.materi-tera .baris-judul{font-weight:700;color:#1d3f91;margin-bottom:.15rem}
+.materi-tera .baris-isi{display:grid;grid-template-columns:auto 1fr;column-gap:.6rem;row-gap:.1rem;font-size:.95em}
+.materi-tera .baris-isi .lbl{color:#64748b}
 .materi-besar{font-size:19px;line-height:1.75}
 .materi-besar h2{font-size:1.5rem}
 @keyframes dariKanan{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
 @keyframes dariKiri{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
 .kartu-maju{animation:dariKanan .2s ease-out}
 .kartu-mundur{animation:dariKiri .2s ease-out}
-@media (prefers-reduced-motion:reduce){.kartu-maju,.kartu-mundur,.materi-tera>*,.materi-tera li,.materi-tera tr,.materi-tera details{animation:none}}
+@media (prefers-reduced-motion:reduce){.kartu-maju,.kartu-mundur,.materi-tera>*{animation:none}}
 `
+
+/** Tabel diubah menjadi daftar kartu per baris: tabel berat dirender (dan menggulir ke samping) di ponsel. */
+function tabelJadiKartu(isi: Element, doc: Document) {
+  isi.querySelectorAll('table').forEach((t) => {
+    const baris = Array.from(t.querySelectorAll('tr'))
+    if (baris.length === 0) { t.remove(); return }
+    const kepala = Array.from(baris[0].children).map((c) => c.textContent?.trim() ?? '')
+    const adaKepala = baris[0].querySelector('th') !== null
+    const badan = adaKepala ? baris.slice(1) : baris
+    const wadah = doc.createElement('div')
+    for (const r of badan) {
+      const sel = Array.from(r.children).map((c) => c.textContent?.trim() ?? '')
+      if (sel.length === 0) continue
+      const kartu = doc.createElement('div'); kartu.className = 'baris'
+      const judul = doc.createElement('div'); judul.className = 'baris-judul'; judul.textContent = sel[0]
+      kartu.appendChild(judul)
+      if (sel.length > 1) {
+        const isiK = doc.createElement('div'); isiK.className = 'baris-isi'
+        sel.slice(1).forEach((v, k) => {
+          const l = doc.createElement('span'); l.className = 'lbl'; l.textContent = (adaKepala ? kepala[k + 1] : '') + (adaKepala ? ':' : '•')
+          const n = doc.createElement('span'); n.textContent = v
+          isiK.append(l, n)
+        })
+        kartu.appendChild(isiK)
+      }
+      wadah.appendChild(kartu)
+    }
+    t.replaceWith(wadah)
+  })
+}
 
 /** Pecah halaman materi menjadi kartu: judul + tujuan di kartu pertama, tiap bagian berikutnya satu kartu. */
 function bersihkan(html: string): { html: string; judul: string; pendek?: boolean }[] {
@@ -77,6 +106,7 @@ function bersihkan(html: string): { html: string; judul: string; pendek?: boolea
       if (n.startsWith('on') || ((n === 'href' || n === 'src') && /^\s*javascript:/i.test(a.value))) e.removeAttribute(a.name)
     }
   })
+  tabelJadiKartu(isi, doc)
   const catatan = isi.querySelector('.catatan')?.outerHTML ?? ''
   isi.querySelector('.catatan')?.remove()
   const awal = ['.lencana', 'h1'].map((q) => isi.querySelector(q)?.outerHTML ?? '').join('')
@@ -166,7 +196,7 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
             const el = e.target as HTMLElement
             if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) {
               // Tabel lebar bergulir ke samping sendiri; geserannya bukan perintah pindah.
-              if (el.closest('table,pre')) return
+              if (el.closest('pre')) return
               ke(dx < 0 ? i + 1 : i - 1)
               return
             }
