@@ -1,3 +1,4 @@
+import re
 """Pustaka ilustrasi SVG statis untuk kartu materi (tanpa <style>/skrip; hanya atribut, lolos pembersih)."""
 from html import escape as e
 W = 320
@@ -5,14 +6,37 @@ WARNA = {'biru': ('#dbe7ff', '#3b6fd8'), 'hijau': ('#d9f3e3', '#2e9e5b'), 'kunin
          'merah': ('#fde0e0', '#d64545'), 'ungu': ('#eadffb', '#7c4dcc'), 'abu': ('#eef1f6', '#64748b')}
 SIKLUS = ['biru', 'hijau', 'kuning', 'ungu', 'merah']
 
+
+
+from ikon import ikon, PETA
+IKON = {
+ 'input':'keyboard','keyboard':'keyboard','masukan':'keyboard','output':'monitor','monitor':'monitor','keluaran':'monitor','visual':'chart','batang':'chart','garis':'chart','lingkaran':'chart','analis data':'chart','analisis':'chart','olah':'gear',
+ 'proses':'cpu','cpu':'cpu','model':'cpu','belajar':'cpu','penyimpanan':'ssd','simpan':'ssd','tentukan':'bulb','kumpul':'folder','pc':'tower','hardware':'tower','perangkat keras':'tower','laptop':'laptop',
+ 'printer':'printer','switch':'router','wi-fi':'router','jaringan':'router','server':'db','basis data':'db','tabel':'db','data':'db','internet':'cloud','github':'cloud','kata sandi':'lock','kunci utama':'lock','kunci asing':'lock','enkripsi':'lock',
+ 'firewall':'shield','antivirus':'shield','akun aman':'shield','keamanan siber':'shield','software':'app','aplikasi':'app','ui':'app','ux':'app','brainware':'person','pengguna':'person','tamu':'person','pengembang':'person','bagi tugas':'person',
+ 'sistem operasi':'gear','otomatisasi':'gear','pelaksanaan':'gear','bangun':'gear','abstraksi':'bulb','simpul':'bulb','gagasan':'bulb','algoritma':'file','dokumentasi':'file','dokumen bersama':'file','srs':'file','kebutuhan':'file','karya':'file',
+ 'presentasi':'mic','speaker':'speaker','flashdisk':'flashdisk','dekomposisi':'folder','hki':'file','e-commerce':'laptop',
+}
+def emo(teks):
+    t = teks.lower().replace('\n', ' ')
+    cocok = [k for k in IKON if re.search(r'(?<![a-z])' + re.escape(k) + r'(?![a-z])', t)]
+    return IKON[max(cocok, key=len)] if cocok else ''
+
 def _t(x, y, teks, ukuran=12, tebal=False, warna='#1f2937', anchor='middle'):
     baris = teks.split('\n'); h = ukuran * 1.25
     y0 = y - (len(baris) - 1) * h / 2
     return ''.join(f'<text x="{x}" y="{y0 + i * h + ukuran * .35:.1f}" font-size="{ukuran}" text-anchor="{anchor}" fill="{warna}"' + (' font-weight="700"' if tebal else '') + f'>{e(b)}</text>' for i, b in enumerate(baris))
 
-def _kotak(x, y, w, h, teks, warna, ukuran=12, tebal=True, r=10):
-    f, s = WARNA[warna]
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{r}" fill="{f}" stroke="{s}" stroke-width="2"/>' + _t(x + w / 2, y + h / 2, teks, ukuran, tebal)
+def _kotak(x, y, w, h, teks, warna, ukuran=12, tebal=True, r=10, emoji=None):
+    f, st = WARNA[warna]
+    n = emo(teks) if emoji is None else emoji
+    o = f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{r}" fill="{f}" stroke="{st}" stroke-width="2"/>'
+    if n and h >= 60:
+        o += ikon(n, x + w / 2, y + h * .33, 30)
+        o += _t(x + w / 2, y + h * .75, teks, ukuran, tebal)
+    else:
+        o += _t(x + w / 2, y + h / 2, teks, ukuran, tebal)
+    return o
 
 def _panah(x1, y1, x2, y2, warna='#64748b'):
     import math
@@ -27,23 +51,27 @@ def svg(isi, tinggi, label):
 def fig(isi_svg, ket=''):
     return '<figure class="gambar">' + isi_svg + (f'<figcaption>{e(ket)}</figcaption>' if ket else '') + '</figure>'
 
-def alur(items, label, warna=None, tinggi=84, ukuran=12):
+def alur(items, label, warna=None, tinggi=104, ukuran=12):
     """Kotak berurutan dengan panah, mendatar. items: ['Input','Proses',...]"""
     n = len(items); gap = 22; w = (W - 16 - gap * (n - 1)) / n; o = ''
     for i, t in enumerate(items):
         x = 8 + i * (w + gap)
-        o += _kotak(x, (tinggi - 52) / 2, w, 52, t, (warna or SIKLUS)[i % len(warna or SIKLUS)] if isinstance(warna, list) else (warna or SIKLUS[i % 5]), ukuran)
+        o += _kotak(x, (tinggi - 70) / 2, w, 70, t, (warna or SIKLUS)[i % len(warna or SIKLUS)] if isinstance(warna, list) else (warna or SIKLUS[i % 5]), ukuran)
         if i < n - 1: o += _panah(x + w + 3, tinggi / 2, x + w + gap - 3, tinggi / 2)
     return svg(o, tinggi, label)
 
 def kisi(items, label, kolom=2, tinggi_sel=58, ukuran=12):
-    """Petak berwarna. items: [('Judul','keterangan'), ...]"""
+    """Petak berwarna dengan emoji yang sesuai istilahnya. items: [('Judul','keterangan'), ...]"""
+    tinggi_sel += 16
     gap = 10; w = (W - 16 - gap * (kolom - 1)) / kolom; baris = -(-len(items) // kolom); o = ''
     for i, (j, k) in enumerate(items):
         x = 8 + (i % kolom) * (w + gap); y = 6 + (i // kolom) * (tinggi_sel + gap)
         f, s = WARNA[SIKLUS[i % 5]]
+        e0 = emo(j)
         o += f'<rect x="{x:.1f}" y="{y}" width="{w:.1f}" height="{tinggi_sel}" rx="10" fill="{f}" stroke="{s}" stroke-width="2"/>'
-        o += _t(x + w / 2, y + (tinggi_sel * .36 if k else tinggi_sel / 2), j, ukuran + 1, True) + (_t(x + w / 2, y + tinggi_sel * .70, k, ukuran - 2, False, '#475569') if k else '')
+        if e0: o += ikon(e0, x + w / 2, y + 24, 30)
+        o += _t(x + w / 2, y + (tinggi_sel * .60 if k else tinggi_sel * .70), j, ukuran + 1, True)
+        if k: o += _t(x + w / 2, y + tinggi_sel * .86 - (len(k.split('\n')) - 1) * 5, k, ukuran - 2, False, '#475569')
     return svg(o, 12 + baris * (tinggi_sel + gap) - gap, label)
 
 def bintang(pusat, anak, label, tinggi=196):
@@ -55,7 +83,7 @@ def bintang(pusat, anak, label, tinggi=196):
         a = -math.pi / 2 + 2 * math.pi * i / n
         pos.append((cx + 108 * math.cos(a), cy + 70 * math.sin(a)))
     for (x, y) in pos: o += f'<line x1="{cx}" y1="{cy}" x2="{x:.1f}" y2="{y:.1f}" stroke="#94a3b8" stroke-width="2"/>'
-    for i, ((x, y), t) in enumerate(zip(pos, anak)): o += _kotak(x - 34, y - 15, 68, 30, t, SIKLUS[(i + 1) % 5], 10)
+    for i, ((x, y), t) in enumerate(zip(pos, anak)): o += _kotak(x - 38, y - 15, 76, 30, t, SIKLUS[(i + 1) % 5], 10)
     o += f'<circle cx="{cx}" cy="{cy}" r="26" fill="#dbe7ff" stroke="#3b6fd8" stroke-width="2"/>' + _t(cx, cy, pusat, 11, True)
     return svg(o, tinggi, label)
 

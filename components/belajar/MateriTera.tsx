@@ -24,11 +24,11 @@ export type TautanTopik = { keSoal: () => void; berikutnya: { judul: string; buk
 export const KonteksKeSoal = createContext<TautanTopik | null>(null)
 
 const GAYA = `
-.materi-tera{color:#1f2937;font-size:16px;line-height:1.7}
+.materi-tera{color:#1f2937;font-size:17px;line-height:1.7}
 .materi-tera .lencana{display:inline-block;font-size:.8rem;background:#e3ebff;color:#1d3f91;border-radius:999px;padding:2px 10px;margin-bottom:6px}
 .materi-tera h1{font-size:1.5rem;line-height:1.3;margin:.2rem 0 .6rem;color:#0f2a5f;font-weight:700}
 .materi-tera section{background:#fff;border-radius:12px;padding:14px 18px;margin:12px 0;box-shadow:0 1px 2px rgba(15,23,42,.06),0 0 0 1px rgba(15,23,42,.04)}
-.materi-tera h2{font-size:1.1rem;margin:.1rem 0 .5rem;color:#1d3f91;font-weight:700}
+.materi-tera h2{font-size:1.25rem;margin:.1rem 0 .5rem;color:#1d3f91;font-weight:700}
 .materi-tera h3{font-size:1rem;margin:.9rem 0 .3rem;font-weight:600}
 .materi-tera p{margin:.4rem 0}
 .materi-tera ul{list-style:disc;padding-left:1.25rem;margin:.4rem 0}
@@ -46,20 +46,17 @@ const GAYA = `
 .materi-tera summary{cursor:pointer;font-weight:600}
 .materi-tera .catatan{font-size:.85rem;color:#6b7280;margin-top:1rem}
 
-.materi-tera{font-size:17px}
 .materi-tera section{box-shadow:none;padding:0;margin:0;background:transparent}
-.materi-tera h2{font-size:1.3rem}
 @keyframes munculNaik{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .materi-tera>*{animation:munculNaik .45s ease-out both}
 .materi-tera>*:nth-child(2){animation-delay:.08s}.materi-tera>*:nth-child(3){animation-delay:.16s}.materi-tera>*:nth-child(4){animation-delay:.24s}.materi-tera>*:nth-child(n+5){animation-delay:.32s}
+.materi-tera figure.gambar{margin:0 0 1rem;text-align:center}
+.materi-tera figure.gambar svg{width:100%;height:auto;max-height:240px}
+.materi-tera figure.gambar figcaption{font-size:.8rem;color:#6b7280;margin-top:.25rem}
 .materi-tera .baris{background:#f4f7ff;border-radius:12px;padding:10px 12px;margin:.5rem 0}
 .materi-tera .baris-judul{font-weight:700;color:#1d3f91;margin-bottom:.15rem}
 .materi-tera .baris-isi{display:grid;grid-template-columns:auto 1fr;column-gap:.6rem;row-gap:.1rem;font-size:.95em}
 .materi-tera .baris-isi .lbl{color:#64748b}
-.materi-besar{font-size:19px;line-height:1.75}
-.materi-besar h2{font-size:1.5rem}
-.materi-besar2{font-size:22px;line-height:1.7}
-.materi-besar2 h2{font-size:1.7rem}
 @keyframes dariKanan{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
 @keyframes dariKiri{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
 .kartu-maju{animation:dariKanan .2s ease-out}
@@ -98,7 +95,7 @@ function tabelJadiKartu(isi: Element, doc: Document) {
 }
 
 /** Pecah halaman materi menjadi kartu: judul + tujuan di kartu pertama, tiap bagian berikutnya satu kartu. */
-function bersihkan(html: string): { html: string; judul: string; pendek?: boolean; sangatPendek?: boolean }[] {
+function bersihkan(html: string): { html: string; judul: string; pendek?: boolean }[] {
   const doc = new DOMParser().parseFromString(html, 'text/html')
   const isi = doc.querySelector('main') ?? doc.body
   isi.querySelectorAll('script,iframe,object,embed,form,link,style,base,meta').forEach((e) => e.remove())
@@ -116,72 +113,11 @@ function bersihkan(html: string): { html: string; judul: string; pendek?: boolea
     html: e.outerHTML,
     judul: e.querySelector('h2')?.textContent?.trim() || 'Materi',
     pendek: (e.textContent?.length ?? 0) < 380,
-    sangatPendek: (e.textContent?.length ?? 0) < 200,
   }))
   if (bagian.length === 0) return [{ html: isi.innerHTML, judul: 'Materi', pendek: false }]
   bagian[0].html = awal + bagian[0].html
   bagian[bagian.length - 1].html += catatan
   return bagian
-}
-
-/** Ilustrasi tema (statis) untuk kartu yang belum punya gambar khusus, menurut jenis kartunya. */
-function SeniKartu({ judul, k }: { judul: string; k: number }) {
-  const j = judul.toLowerCase()
-  const jenis = k === 0 || j.includes('tujuan') ? 'tujuan' : j.includes('contoh') ? 'contoh' : j.includes('rangkuman') ? 'rangkuman' : j.includes('cek') ? 'cek' : 'konsep'
-  const bingkai = { viewBox: '0 0 200 110', role: 'img', xmlns: 'http://www.w3.org/2000/svg', className: 'mx-auto mb-3 h-auto w-full max-w-[230px]' } as const
-  if (jenis === 'tujuan')
-    return (
-      <svg {...bingkai} aria-label="Sasaran belajar">
-        <circle cx="100" cy="58" r="44" fill="#dbe7ff" stroke="#3b6fd8" strokeWidth="3" />
-        <circle cx="100" cy="58" r="30" fill="#fff" stroke="#3b6fd8" strokeWidth="3" />
-        <circle cx="100" cy="58" r="16" fill="#fde0e0" stroke="#d64545" strokeWidth="3" />
-        <circle cx="100" cy="58" r="5" fill="#d64545" />
-        <line x1="100" y1="58" x2="152" y2="14" stroke="#7c4dcc" strokeWidth="4" strokeLinecap="round" />
-        <polygon points="152,14 138,16 150,28" fill="#7c4dcc" />
-        <path d="M156 10l12-4M156 10l4 12" stroke="#7c4dcc" strokeWidth="3" strokeLinecap="round" />
-      </svg>
-    )
-  if (jenis === 'contoh')
-    return (
-      <svg {...bingkai} aria-label="Contoh soal">
-        <rect x="46" y="12" width="84" height="88" rx="10" fill="#fff1c9" stroke="#d49a00" strokeWidth="3" />
-        <path d="M60 36h56M60 52h56M60 68h36" stroke="#d49a00" strokeWidth="4" strokeLinecap="round" />
-        <g transform="rotate(35 140 60)"><rect x="128" y="22" width="16" height="64" rx="3" fill="#7c4dcc" /><polygon points="128,86 144,86 136,102" fill="#f4c28a" /><rect x="128" y="22" width="16" height="10" fill="#d64545" /></g>
-      </svg>
-    )
-  if (jenis === 'rangkuman')
-    return (
-      <svg {...bingkai} aria-label="Daftar rangkuman">
-        <rect x="52" y="8" width="96" height="94" rx="10" fill="#fff" stroke="#d64545" strokeWidth="3" />
-        {[28, 52, 76].map((y) => (
-          <g key={y}>
-            <rect x="64" y={y - 8} width="16" height="16" rx="4" fill="#d9f3e3" stroke="#2e9e5b" strokeWidth="2.5" />
-            <path d={`M67 ${y}l4 4 7-8`} stroke="#2e9e5b" strokeWidth="3" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-            <path d={`M90 ${y}h46`} stroke="#94a3b8" strokeWidth="4" strokeLinecap="round" />
-          </g>
-        ))}
-      </svg>
-    )
-  if (jenis === 'cek')
-    return (
-      <svg {...bingkai} aria-label="Pertanyaan">
-        <rect x="24" y="16" width="86" height="50" rx="14" fill="#eadffb" stroke="#7c4dcc" strokeWidth="3" />
-        <polygon points="46,66 62,66 48,82" fill="#eadffb" stroke="#7c4dcc" strokeWidth="3" strokeLinejoin="round" />
-        <text x="67" y="52" fontSize="34" fontWeight="700" textAnchor="middle" fill="#7c4dcc">?</text>
-        <rect x="96" y="46" width="80" height="46" rx="14" fill="#d9f3e3" stroke="#2e9e5b" strokeWidth="3" />
-        <polygon points="150,92 164,92 158,104" fill="#d9f3e3" stroke="#2e9e5b" strokeWidth="3" strokeLinejoin="round" />
-        <path d="M120 70l10 10 18-22" stroke="#2e9e5b" strokeWidth="5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-      </svg>
-    )
-  return (
-    <svg {...bingkai} aria-label="Gagasan">
-      <circle cx="100" cy="46" r="30" fill="#fff1c9" stroke="#d49a00" strokeWidth="3" />
-      <rect x="86" y="74" width="28" height="16" rx="4" fill="#eef1f6" stroke="#64748b" strokeWidth="3" />
-      <path d="M90 96h20" stroke="#64748b" strokeWidth="4" strokeLinecap="round" />
-      <path d="M90 46c0-8 20-8 20 0s-8 6-10 16" stroke="#d49a00" strokeWidth="3" fill="none" strokeLinecap="round" />
-      <path d="M100 8v-6M62 20l-5-4M138 20l5-4M52 48h-7M148 48h7" stroke="#d49a00" strokeWidth="3" strokeLinecap="round" />
-    </svg>
-  )
 }
 
 /** Pembungkus layar penuh di bawah header — dipakai juga saat memuat, supaya hero topik tak sempat tampak. */
@@ -191,7 +127,7 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
   const tautan = useContext(KonteksKeSoal)
   const keSoal = tautan?.keSoal ?? null
   const berikutnya = tautan?.berikutnya ?? null
-  const [kartu, setKartu] = useState<{ html: string; judul: string; pendek?: boolean; sangatPendek?: boolean }[] | null>(null)
+  const [kartu, setKartu] = useState<{ html: string; judul: string; pendek?: boolean }[] | null>(null)
   const [gagal, setGagal] = useState(false)
   const [i, setI] = useState(0)
   const [daftar, setDaftar] = useState(false)
@@ -269,8 +205,7 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
             <>
               <div className="flex min-h-full flex-col p-5">
                 <div className="my-auto">
-                  {!kartu[i].html.includes('class="gambar"') && kartu[i].pendek && <SeniKartu judul={kartu[i].judul} k={i} />}
-                  <article className={`materi-tera ${kartu[i].sangatPendek ? 'materi-besar2' : kartu[i].pendek ? 'materi-besar' : ''}`} dangerouslySetInnerHTML={{ __html: kartu[i].html }} />
+                  <article className="materi-tera" dangerouslySetInnerHTML={{ __html: kartu[i].html }} />
                 </div>
               </div>
               {i === 0 && (
