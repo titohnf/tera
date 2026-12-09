@@ -130,7 +130,8 @@ function bersihkan(html: string): { html: string; judul: string; pendek?: boolea
   tabelJadiKartu(isi, doc)
   isi.querySelector('.catatan')?.remove()
   const awal = ['.lencana', 'h1'].map((q) => isi.querySelector(q)?.outerHTML ?? '').join('')
-  const bagian = Array.from(isi.querySelectorAll(':scope > section')).map((e) => ({
+  // Cek pemahaman tidak ditampilkan: latihannya ada di Paket Soal.
+  const bagian = Array.from(isi.querySelectorAll(':scope > section')).filter((e) => e.querySelector('h2')?.textContent?.trim() !== 'Cek pemahaman').map((e) => ({
     html: e.outerHTML,
     judul: e.querySelector('h2')?.textContent?.trim() || 'Materi',
     pendek: (e.textContent?.length ?? 0) < 380,

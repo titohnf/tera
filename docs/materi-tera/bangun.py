@@ -59,7 +59,7 @@ def halaman(m, judul_mapel, kelas):
     if m.get('contoh'):
         o.append("<section><h2>Contoh</h2>" + adegan('contoh', ' '.join(s + p for s, p in m['contoh']), topik_ikon=topik_ikon) + ''.join(_contoh(s, p) for s, p in m['contoh']) + "</section>")
     o.append("<section><h2>Rangkuman</h2>" + adegan('rangkuman', ' '.join(m['rangkuman']), topik_ikon=topik_ikon) + "<ul class=\"centang\">" + ''.join(f"<li>{t}</li>" for t in m['rangkuman']) + "</ul></section>")
-    o.append("<section><h2>Cek pemahaman</h2>" + adegan('cek', '') + "<p>Pilih jawaban yang paling tepat.</p>" + _cek(m, kelas, e) + "</section>")
+    # Cek pemahaman dihilangkan: latihan ada di Paket Soal.
     o.append("</main></body></html>")
     return ''.join(o)
 
