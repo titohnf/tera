@@ -10,7 +10,7 @@ SIKLUS = ['biru', 'hijau', 'kuning', 'ungu', 'merah']
 
 from ikon import ikon, PETA
 IKON = {
- 'input':'keyboard','keyboard':'keyboard','masukan':'keyboard','output':'monitor','monitor':'monitor','keluaran':'monitor','visual':'chart','batang':'chart','garis':'chart','lingkaran':'chart','analis data':'chart','analisis':'chart','olah':'gear',
+ 'input':'keyboard','keyboard':'keyboard','masukan':'keyboard','output':'monitor','monitor':'monitor','keluaran':'monitor','visual':'chart','batang':'chart','garis':'chart','lingkaran':'chart','analis data':'chart','analisis':'chart','olah':'gear','pola':'gear','efisien':'bulb','fungsi':'gear',
  'proses':'cpu','cpu':'cpu','model':'cpu','belajar':'cpu','penyimpanan':'ssd','simpan':'ssd','tentukan':'bulb','kumpul':'folder','pc':'tower','hardware':'tower','perangkat keras':'tower','laptop':'laptop',
  'printer':'printer','switch':'router','wi-fi':'router','jaringan':'router','server':'db','basis data':'db','tabel':'db','data':'db','internet':'cloud','github':'cloud','kata sandi':'lock','kunci utama':'lock','kunci asing':'lock','enkripsi':'lock',
  'firewall':'shield','antivirus':'shield','akun aman':'shield','keamanan siber':'shield','software':'app','aplikasi':'app','ui':'app','ux':'app','brainware':'person','pengguna':'person','tamu':'person','pengembang':'person','bagi tugas':'person',
@@ -28,7 +28,7 @@ def _t(x, y, teks, ukuran=12, tebal=False, warna='#1f2937', anchor='middle'):
     return ''.join(f'<text x="{x}" y="{y0 + i * h + ukuran * .35:.1f}" font-size="{ukuran}" text-anchor="{anchor}" fill="{warna}"' + (' font-weight="700"' if tebal else '') + f'>{e(b)}</text>' for i, b in enumerate(baris))
 
 def _kotak(x, y, w, h, teks, warna, ukuran=12, tebal=True, r=10, emoji=None):
-    f, st = WARNA[warna]
+    f, st = WARNA[warna]; ukuran = max(ukuran, 13)
     n = emo(teks) if emoji is None else emoji
     o = f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{r}" fill="{f}" stroke="{st}" stroke-width="2"/>'
     if n and h >= 60:
@@ -61,18 +61,21 @@ def alur(items, label, warna=None, tinggi=104, ukuran=12):
     return svg(o, tinggi, label)
 
 def kisi(items, label, kolom=2, tinggi_sel=58, ukuran=12):
-    """Petak berwarna dengan emoji yang sesuai istilahnya. items: [('Judul','keterangan'), ...]"""
-    tinggi_sel += 16
-    gap = 10; w = (W - 16 - gap * (kolom - 1)) / kolom; baris = -(-len(items) // kolom); o = ''
+    """Ikon besar di lingkaran lembut, nama tebal, keterangan kecil. Tanpa kotak bersarang."""
+    kolom = min(kolom, 3); sel = 128; gap = 6; w = (W - gap * (kolom - 1)) / kolom; baris = -(-len(items) // kolom); o = ''
     for i, (j, k) in enumerate(items):
-        x = 8 + (i % kolom) * (w + gap); y = 6 + (i // kolom) * (tinggi_sel + gap)
-        f, s = WARNA[SIKLUS[i % 5]]
-        e0 = emo(j)
-        o += f'<rect x="{x:.1f}" y="{y}" width="{w:.1f}" height="{tinggi_sel}" rx="10" fill="{f}" stroke="{s}" stroke-width="2"/>'
-        if e0: o += ikon(e0, x + w / 2, y + 24, 30)
-        o += _t(x + w / 2, y + (tinggi_sel * .60 if k else tinggi_sel * .70), j, ukuran + 1, True)
-        if k: o += _t(x + w / 2, y + tinggi_sel * .86 - (len(k.split('\n')) - 1) * 5, k, ukuran - 2, False, '#475569')
-    return svg(o, 12 + baris * (tinggi_sel + gap) - gap, label)
+        cx = i % kolom * (w + gap) + w / 2; y = 4 + i // kolom * sel
+        f, st = WARNA[SIKLUS[i % 5]]; n = emo(j)
+        o += f'<circle cx="{cx:.1f}" cy="{y + 34}" r="34" fill="{f}"/>'
+        o += ikon(n, cx, y + 34, 50) if n else _t(cx, y + 34, j[:1].upper(), 28, True, st)
+        o += _t(cx, y + 80, j, 15, True)
+        if k:
+            k1 = k.replace('\n', ' ')
+            if len(k1) > 15 and kolom == 3:
+                a, b = k1.split(' ', 1) if ' ' in k1 else (k1, '')
+                k1 = a + '\n' + b
+            o += _t(cx, y + (111 if '\n' in k1 else 102), k1, 12, False, '#475569')
+    return svg(o, 4 + baris * sel, label)
 
 def bintang(pusat, anak, label, tinggi=196):
     """Topologi bintang: satu pusat, simpul di sekeliling."""

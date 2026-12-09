@@ -15,14 +15,13 @@ def istilah_ikon(teks, maks=4, terpakai=()):
     hit.sort(); return [(k, n) for _, k, n in hit[:maks]]
 
 def deret(items, label):
-    """Barisan ubin berikon dengan nama istilahnya."""
-    n = len(items); gap = 12; w = min(86, (W - 16 - gap * (n - 1)) / n); tot = n * w + (n - 1) * gap; x0 = (W - tot) / 2; o = ''
+    """Ikon besar di lingkaran lembut dengan nama istilah. Tanpa kotak bersarang."""
+    n = len(items); w = (W - 8) / n; o = ''
     for i, (k, nm) in enumerate(items):
-        f, s = WARNA[SIKLUS[i % 5]]; x = x0 + i * (w + gap)
-        o += f'<rect x="{x:.1f}" y="6" width="{w:.1f}" height="84" rx="14" fill="{f}" stroke="{s}" stroke-width="2"/>'
-        o += ikon(nm, x + w / 2, 38, 44)
-        o += _t(x + w / 2, 77, k.capitalize() if len(k) > 3 else k.upper(), 11 if len(k) <= 9 else 9, True)
-    return svg(o, 96, label)
+        f, st = WARNA[SIKLUS[i % 5]]; cx = 4 + i * w + w / 2
+        o += f'<circle cx="{cx:.1f}" cy="40" r="34" fill="{f}"/>' + ikon(nm, cx, 40, 50)
+        o += _t(cx, 90, k.capitalize() if len(k) > 3 else k.upper(), 14 if len(k) <= 9 else 12, True)
+    return svg(o, 104, label)
 
 def tangga(n, label):
     """Tangga menuju bendera: tiap anak tangga = satu tujuan belajar."""

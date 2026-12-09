@@ -49,8 +49,8 @@ const GAYA = `
 @keyframes munculNaik{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .materi-tera>*{animation:munculNaik .45s ease-out both}
 .materi-tera>*:nth-child(2){animation-delay:.08s}.materi-tera>*:nth-child(3){animation-delay:.16s}.materi-tera>*:nth-child(4){animation-delay:.24s}.materi-tera>*:nth-child(n+5){animation-delay:.32s}
-.materi-tera figure.gambar{margin:0 0 1rem;padding:14px 10px 10px;border-radius:18px;background:linear-gradient(180deg,#eef4ff 0%,#f8faff 100%);border:1px solid #dbe5fb;text-align:center}
-.materi-tera figure.gambar svg{width:100%;height:auto;max-height:230px}
+.materi-tera figure.gambar{margin:0 0 1.1rem;text-align:center}
+.materi-tera figure.gambar svg{width:100%;height:auto;max-height:260px}
 .materi-tera figure.gambar figcaption{font-size:.8rem;color:#64748b;margin-top:.35rem}
 .materi-tera ul.langkah{list-style:none;padding:0;margin:.5rem 0;counter-reset:l}
 .materi-tera ul.langkah li{counter-increment:l;display:flex;gap:.7rem;align-items:flex-start;background:#f5f8ff;border:1px solid #dbe5fb;border-radius:14px;padding:10px 12px;margin:.45rem 0}
