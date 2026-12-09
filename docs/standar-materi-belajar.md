@@ -1,18 +1,37 @@
 # Standar materi dan soal menu Belajar
 
+**Versi 2 — 10 Des 2026** (revisi setelah tinjauan dewan penasihat). Setiap baris registri topik (`docs/rujukan-resmi-belajar.md`) mencatat versi standar yang dipakai. Perubahan standar tidak otomatis menimpa topik lama: topik lama diperbarui bila ada waktu, dan versinya tetap tercatat.
+- v1 (9 Des 2026): rancangan awal dari pilot PtLSV.
+- v2 (10 Des 2026): inti vs pelengkap; pemeriksa kunci independen tiga lapis dan kebijakan tayang; kriteria lulus beroda angka; jalur koreksi pasca-tayang; kamus istilah dan peta berkas; ketentuan bila rujukan resmi tidak ada.
+
 Standar ini dirumuskan dari topik pilot **Matematika 9 · Pertidaksamaan Linear Satu Variabel (PtLSV)**. Topik lain wajib setara kualitasnya.
 Rujukan sumber: lihat `docs/rujukan-resmi-belajar.md` (hanya sumber resmi pemerintah).
 
 Tujuan: siswa memahami konsep dari rujukan resmi **dan** mampu mengerjakan soal TKA yang sesuai.
 
-## 0. Prinsip
+## 0. Inti dan pelengkap
+
+Urutan risiko menentukan urutan kerja. **Inti** wajib dan dijaga ketat; **pelengkap** dikerjakan bila ada waktu dan tidak menahan topik.
+
+| Inti (wajib, risiko tinggi bila salah) | Pelengkap (bagus bila ada) |
+|---|---|
+| Rujukan resmi + registri | Label Bloom per soal (1.5c) |
+| Kunci benar: pemeriksa independen (2.3) | Urutan kartu menurut SOLO (1.5c) |
+| Pembahasan dan label sumber di setiap soal | Jalan pintas / trik cepat (1.5b), khusus mapel hitungan |
+| Peta kartu → soal dan audit cakupan (1.5a) | Kartu penyegar prasyarat |
+| Alur uji siswa dan gerbang kualitas (4) | Tabel audit berformat data (JSON) untuk diagnosis di masa depan |
+
+Target waktu: satu topik selesai dalam 1–2 sesi kerja. Bila lebih dari itu, pangkas pelengkap, jangan inti.
+
+## 0b. Prinsip
 
 1. **Hanya sumber resmi pemerintah** untuk konsep, urutan, dan soal.
 2. **Satu topik tuntas dulu** (materi + soal + pemeriksaan) sebelum pindah topik.
-3. **Kunci jawaban dihitung ulang**, tidak disalin dari buku.
+3. **Kunci jawaban diperiksa oleh pemeriksa independen** (2.3), bukan hanya "dihitung ulang" oleh pembuatnya. Label "Resmi" menyatakan asal soal, bukan jaminan kunci benar: sumber resmi pun bisa salah cetak.
 4. **Soal yang bergantung gambar tidak boleh ditulis dari teks PDF.** Render halaman, lihat gambarnya, lalu potong atau gambar ulang dengan SVG.
 5. **Jangan menulis "dibuat dengan bantuan AI"** di label atau layar siswa. Asal pembuatan hanya di kolom admin `sumber_pembuatan`.
-6. **Tulis ke produksi, unduh berkas, dan push hanya dengan izin pemilik.** Migrasi SQL dijalankan manual lewat SQL Editor (Browser 2, cek ref proyek `fkieereilqfiqtjmpher` dulu).
+6. **Lisensi:** keputusan pemilik (10 Des 2026): soal/gambar dari dokumen resmi pemerintah boleh dipakai ulang dengan label sumber, dan bank tidak hanya bertumpu pada satu sumber. Tidak ada pemeriksaan hukum tambahan per topik.
+7. **Tulis ke produksi, unduh berkas, dan push hanya dengan izin pemilik.** Minta izin unduh **sekaligus untuk daftar berkas** satu topik (nama, sumber, ukuran), bukan satu-satu, tetapi tetap tiap berkas disebut. Migrasi SQL dijalankan manual lewat SQL Editor (Browser 2, cek ref proyek `fkieereilqfiqtjmpher` dulu).
 
 ## 1. Materi
 
@@ -64,7 +83,8 @@ Cara memeriksa (wajib, dikerjakan setelah soal masuk bank):
 7. Hasil audit (tabel dan celah yang ditutup) disimpan di `docs/materi-tera/audit/<topik>.md`.
 Bila soal resmi tidak bisa didukung materi (di luar cakupan topik), pindahkan tag soalnya ke topik yang tepat atau catat di registri. Jangan memaksa memasukkannya.
 
-### 1.5b Jalan pintas (trik cepat) untuk soal TKA
+### 1.5b Jalan pintas (trik cepat) untuk soal TKA — pelengkap
+Berlaku untuk mapel hitungan. Untuk mapel hafalan/bacaan (Sejarah, PPKn, Bahasa) diganti dengan *strategi menjawab* yang setara (mis. cara mencari kata kunci di bacaan, mengeliminasi pengecoh), atau dilewati.
 Soal TKA dibatasi waktu, jadi materi melampirkan **jalan pintas** yang benar, setelah konsepnya diajarkan.
 Aturan:
 1. **Konsep dulu, trik sesudahnya.** Kartu trik berjudul "Jalan pintas: ..." dan ditaruh setelah kartu konsep yang mendasarinya.
@@ -76,7 +96,7 @@ Aturan:
 Contoh pada PtLSV: uji pilihan jawaban dengan substitusi nilai batas; tebak tanda dari kata kunci ("paling sedikit" = ≥, "kurang dari" = <); periksa kebenaran jawaban dengan satu nilai uji (mis. 0); bulatan penuh/kosong menentukan sama dengan atau tidak; pada pilihan garis bilangan, tentukan dulu titik batas, baru arah.
 Hasil audit cakupan (1.5a) memuat kolom "ada trik?" untuk tiap jenis soal.
 
-### 1.5c Taksonomi: Bloom untuk soal, SOLO untuk urutan kartu
+### 1.5c Taksonomi: Bloom untuk soal, SOLO untuk urutan kartu — pelengkap
 - **Bloom (label soal).** Setiap soal di tabel audit (1.5a) diberi level kognitif Bloom revisi: C1 mengingat, C2 memahami, C3 menerapkan, C4 menganalisis, C5 mengevaluasi, C6 mencipta. Kolom ini wajib di tabel audit.
   - Coba jawab di kartu harus **setingkat** soal paket yang dituju (kartu C3 untuk soal C3, bukan hanya C1).
   - Soal TKA umumnya C3–C4. Paket tidak boleh hanya berisi C1–C2.
@@ -98,7 +118,9 @@ Aman diulang: topik yang sudah punya materi Tera diperbarui isinya. Jangan menja
 ## 2. Soal (bank Belajar)
 
 ### 2.1 Isi minimum per topik
-- Soal **resmi** sebanyak yang tersedia di rujukan (bukan jumlah tetap), dilengkapi soal Sora hanya untuk menutup celah konsep.
+- Soal **resmi** sebanyak yang tersedia di rujukan (bukan jumlah tetap), dilengkapi soal Sora untuk menutup celah konsep.
+- **Minimum 20 soal aktif per topik** (dua paket penuh). Bila soal resmi kurang, tambahkan soal Sora (Bank Soal) yang kuncinya lolos 2.3. Paket terakhir boleh kurang dari 10 soal, tetapi tidak kurang dari 5; bila kurang, gabungkan ke paket sebelumnya dengan menambah soal Sora.
+- **Bila rujukan resmi untuk topik tidak ada** (buku/modul tak memuatnya): susun dari capaian pembelajaran Kurikulum Merdeka dan kisi-kisi TKA (keduanya resmi), catat "tidak ada buku/modul resmi" di registri, lanjutkan kerja, dan tanyakan pemilik hanya di laporan akhir. Jangan berhenti menunggu, dan jangan mengganti dengan sumber non-resmi.
 - **Urutan paket**: resmi buku/modul → TKA / Simulasi → Sora (Bank Soal). Paket Soal dibentuk otomatis dari urutan `created_at`, 10 per paket.
 - Jenis: pilihan ganda, pilih semua yang benar, dan bentuk lain yang didukung bank. Variasikan posisi kunci.
 - Setiap soal **punya pembahasan** yang menjelaskan jalan penyelesaian dan salah kaprah pada pengecoh bila relevan. Pembahasan tidak menyebut posisi pilihan ("pilihan pertama"), karena pilihan bisa diacak.
@@ -110,10 +132,21 @@ Aman diulang: topik yang sudah punya materi Tera diperbarui isinya. Jangan menja
 4. Tag ke grup topik lewat `question_curriculum_tags`. `status_verifikasi = 'aktif'`, `sumber_pembuatan = 'manual'`, `created_by` = akun pembuat bank.
 5. Soal yang ambigu atau salah cetak di rujukan: **jangan dimasukkan**, catat di registri.
 
-### 2.3 Pemeriksaan kunci
-- Hitung ulang setiap soal secara mandiri. Untuk soal bergambar, baca gambarnya dulu.
-- `kunci_ditinjau = false` sampai ditinjau manusia (tutor/pemilik). Kunci buatan Claude tetap "belum ditinjau", meski soalnya resmi.
-- Laporkan soal yang kuncinya bergantung pada tafsir gambar supaya ditinjau tutor.
+### 2.3 Pemeriksa kunci independen (inti) dan kebijakan tayang
+
+Pembuat kunci tidak boleh menjadi satu-satunya pemeriksa: galat model yang sama saling berkorelasi, dan buku resmi pun bisa salah cetak. Tiga lapis, dijalankan **sebelum soal diaktifkan** (`status_verifikasi = 'aktif'`):
+
+1. **Lapis kode (soal hitungan).** `scripts/periksa-kunci/kode-ptlsv.mjs` (pustaka `lib.mjs`): kondisi pada teks soal diuji pada ribuan nilai (grid) lalu dicocokkan dengan tiap pilihan. Tidak menurunkan rumus, jadi tidak membawa galat penalaran pembuat. Syarat lulus: **tepat satu** pilihan benar dan itu adalah kunci. Hasil "dua pilihan benar" atau "tak ada yang benar" = soal cacat (pada pilot, soal Alif punya dua pilihan ekuivalen, diperbaiki).
+2. **Lapis penyelesai buta (soal bergambar, model, bacaan, apa pun yang tak tercakup kode).** `scripts/periksa-kunci/buta.mjs ekspor` mengekspor soal **tanpa kunci dan pembahasan** (gambar diunduh lokal). **Dua penyelesai independen** (agen tanpa konteks, tidak boleh membuka berkas lain atau jawaban satu sama lain) menjawab sendiri; `buta.mjs bandingkan` mencocokkan dengan kunci. Syarat lulus: **kedua penyelesai sama dengan kunci**. Penyelesai juga mencatat soal ambigu atau berjawaban ganda.
+   **Bila ada penyelesai yang berbeda:** jangan langsung menganggap kunci salah atau penyelesai benar. Selesaikan dengan penengah, yaitu hitungan kode atau penalaran tertulis langkah demi langkah yang dicatat di registri. Pada pilot, penyelesai kedua keliru di soal almari buku (lupa menjumlahkan dua jenis buku); hitungan kode menetapkan kunci benar.
+3. **Antrean tinjau manusia (tidak wajib, bonus).** Soal yang gagal lapis 1 atau 2 dan tidak bisa diperbaiki dibuang atau ditahan sebagai draf. Tutor boleh meninjau kapan saja, dengan prioritas pada soal yang paling banyak dikerjakan.
+
+Kebijakan tayang dan kolom `kunci_ditinjau`:
+- **Lulus lapis yang berlaku → boleh aktif**, dan `kunci_ditinjau = true`. Arti `true` sekarang: "kunci sudah diperiksa pemeriksa independen". Itu bukan klaim tinjauan manusia; tinjauan tutor dicatat terpisah di registri bila terjadi.
+- **Gagal atau ambigu → jangan aktifkan.** Perbaiki soalnya (mis. ganti pengecoh yang ekuivalen), periksa ulang, atau tahan sebagai draf.
+- Soal yang kuncinya bergantung pada tafsir gambar yang tidak jelas (mis. bulatan penuh atau kosong tak terbaca) dilaporkan di laporan akhir.
+- Setiap topik menyimpan hasil pemeriksaan (jumlah SAMA/BEDA per lapis) di baris registri.
+- Kunci hanya dianggap lulus untuk versi soal yang diperiksa. Mengubah pilihan atau teks soal berarti periksa ulang.
 
 ## 3. Label sumber
 
@@ -139,19 +172,52 @@ Aman diulang: topik yang sudah punya materi Tera diperbarui isinya. Jangan menja
 - [ ] Rujukan resmi terdaftar di `docs/rujukan-resmi-belajar.md` (baris topik terisi).
 - [ ] Materi: kartu satu gagasan, ada visual, minimal satu Coba jawab per 2–3 kartu, ada kartu kesalahan umum dan soal cerita bila relevan.
 - [ ] Peta kartu → soal terisi, tidak ada soal tanpa kartu.
-- [ ] Taksonomi (1.5c): tiap soal berlevel Bloom di tabel audit, Coba jawab setingkat soal paket, urutan kartu naik menurut SOLO.
-- [ ] Jalan pintas (1.5b): tiap jenis soal utama punya trik yang sudah diperiksa, beserta syarat dan kapan gagal.
+- [ ] (Pelengkap, tidak menahan selesai) Bloom/SOLO (1.5c) dan jalan pintas (1.5b) bila waktu ada.
 - [ ] **Audit cakupan (1.5a)** selesai: tiap soal paket punya kartu yang mengajarkan kebutuhannya, celah sudah ditutup, tabel audit tersimpan.
 - [ ] Semua soal resmi yang tersedia di rujukan sudah masuk (teks **dan** bergambar), atau alasan dilewati tercatat.
-- [ ] Setiap soal: pembahasan ada, kunci dihitung ulang, `sumber_soal` terisi, tanpa duplikat prompt.
+- [ ] Setiap soal: pembahasan ada (tanpa menyebut posisi pilihan), `sumber_soal` terisi, tanpa duplikat prompt, **kunci lolos pemeriksa independen (2.3)**, `kunci_ditinjau = true`.
 - [ ] Urutan paket benar (resmi → TKA → Sora), tidak ada paket yang kosong atau terlalu kecil.
 - [ ] Tes alur penuh dengan akun siswa: baca materi, Coba jawab (catatan `jawaban_coba`), kerjakan paket, halaman hasil, "Baca lagi".
 - [ ] Gambar dan pilihan bergambar tampil benar di layar.
+- [ ] **Kriteria lulus beroda angka:** (a) 100% soal aktif lolos pemeriksa kunci; (b) 100% soal punya pembahasan dan label sumber; (c) 0 soal tanpa kartu di peta (atau dikecualikan dengan alasan); (d) tiap soal aktif tercakup audit 1.5a tanpa celah terbuka; (e) minimal 20 soal aktif; (f) Coba jawab minimal 1 per 3 kartu konsep. Gagal satu saja = belum selesai.
+- [ ] **Kriteria berhenti:** bila pemeriksa kunci menemukan lebih dari 10% soal salah pada satu topik, hentikan produksi topik berikutnya dan perbaiki cara pembuatannya dulu.
 - [ ] Laporan akhir ke pemilik: apa yang dikerjakan, apa yang dilewati dan mengapa, soal yang perlu ditinjau tutor, apa yang belum di-push/deploy.
 
-## 5. Yang belum dibakukan (menunggu tahap berikutnya)
+## 5. Setelah tayang: koreksi, versi, peluncuran
 
-- Tampilan label dan banner TKA di layar soal dan pembahasan.
-- Penamaan skrip generik (`tambah-soal-resmi.mjs <berkas-data>`) menggantikan templat khusus PtLSV.
+- **Jalur koreksi (belum dibangun, wajib dirancang):** siswa dan tutor perlu tombol "laporkan soal/kunci salah" di layar soal dan pembahasan. Laporan masuk antrean admin; soal yang dilaporkan lebih dari satu kali ditarik otomatis menjadi `draf` sampai diperiksa ulang.
+- **Kebijakan koreksi label:** bila soal "Resmi" ternyata salah cetak di sumbernya, soal diperbaiki atau dikeluarkan, dan hal itu dicatat di registri (bukan disembunyikan).
+- **Penarikan massal:** bila pemeriksa menemukan galat sistematis pada satu cara pembuatan, tarik seluruh soal dari cara itu (`status_verifikasi = 'draf'`) lalu periksa ulang.
+- **Peluncuran bertahap:** topik baru diaktifkan setelah lulus gerbang. Impor materi bersifat menimpa isi topik, jadi simpan salinan JSON sebelumnya di `docs/materi-tera/hasil/` (sudah di git) dan jangan mengimpor ulang tanpa alasan.
+- **Versi standar:** lihat bagian atas dokumen.
+
+## 6. Kamus istilah dan peta berkas
+
+| Istilah | Arti |
+|---|---|
+| Sora | aplikasi latihan (repo `form`) dan nama label sumber; berbagi basis data dengan Tera |
+| Misi | fitur latihan bertingkat (`paket_topik`, `paket_topik_item`) |
+| Topik / grup topik | satu baris `curriculum_topic_groups`; kunci tautan soal (`question_curriculum_tags.group_id`) |
+| Bank soal | tabel `question_bank_items`; Paket Soal dibentuk otomatis 10 per paket dari `created_at` |
+| Kartu | satu slide materi; `konsep` di berkas data (judul, HTML) |
+| Coba jawab | soal interaktif di dalam kartu (`coba(...)`, tabel `jawaban_coba`) |
+| Peta | `MATERI[0]['peta']`: judul kartu → awalan prompt soal; dipakai "Baca lagi" |
+| Browser 2 | Chrome yang masuk ke akun Supabase proyek ini (Browser 1 = akun lain, jangan jalankan SQL di sana) |
+
+Peta berkas (contoh lengkap: topik pilot PtLSV):
+- `docs/materi-tera/m_mat9_ptlsv.py` — data materi (contoh berkas data lengkap); helper `h2.py` (`R`, `p`, `ul`, `coba`, `lx`, `salah_benar`), generator gambar `svg.py`.
+- `docs/materi-tera/bangun.py` — berkas data → `docs/materi-tera/hasil/<nama>.json`.
+- `scripts/impor-materi-tera.mjs` — JSON → basis data (periksa, lalu `--tulis`).
+- `scripts/tambah-soal-ptlsv-resmi.mjs`, `scripts/tambah-soal-ptlsv-bergambar.mjs` — templat memasukkan soal resmi (teks/bergambar).
+- `scripts/periksa-kunci/` — `lib.mjs`, `kode-ptlsv.mjs`, `buta.mjs` (pemeriksa kunci 2.3).
+- `scripts/isi-sumber-soal.mjs`, `scripts/rapikan-soal-ptlsv.mjs` — label sumber dan penataan paket.
+- Alat PDF sementara (di folder job, bukan repo): `ekstrak.swift` (teks PDF), `render.swift` dan `crop.swift` (halaman/potongan gambar).
+- Audit cakupan: `docs/materi-tera/audit/<topik>.md`.
+
+## 7. Yang belum dibakukan
+
+- Tampilan label dan banner TKA di layar soal dan pembahasan; tombol lapor soal (bagian 5).
+- Skrip generik (`tambah-soal-resmi.mjs <berkas-data>`, `kode-<mapel>.mjs`) menggantikan templat khusus PtLSV; pemeriksa kode untuk mapel lain (Fisika, Kimia, dst.).
 - Pembahasan untuk soal bank lama yang kosong (Misi, dll.) dan label soal Try Out (`questions`).
-- Skill Claude Code `materi-belajar`: ditulis setelah standar ini diuji pada topik kedua (disarankan mapel/jenjang lain, mis. Bahasa Indonesia atau IPA).
+- Skill Claude Code `materi-belajar`: ditulis setelah standar v2 diuji pada topik kedua dari mapel non-matematika (Bahasa Indonesia atau IPA) dengan kriteria lulus di atas. Hasil uji menentukan apakah standar perlu v3.
+- Ukuran hasil belajar nyata: pasang metrik dari `jawaban_coba` dan skor paket pada pilot, dan uji ke beberapa siswa dan satu tutor bila memungkinkan.
