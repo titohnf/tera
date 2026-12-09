@@ -63,8 +63,7 @@ const GAYA = `
 .materi-tera figure.kecil{margin:0 0 .4rem;text-align:left}
 .materi-tera figure.kecil svg{width:44px;height:44px}
 .materi-tera .lx{margin:.7rem 0 1.1rem}
-.materi-tera .lx-ajak{font-size:.85rem;color:#64748b;margin:.1rem 0 .5rem}
-.materi-tera ol.lx-daftar{list-style:none;padding:0;margin:0;counter-reset:s}
+.materi-tera ol.lx-daftar{list-style:none;padding:0;margin:.4rem 0 0;counter-reset:s}
 .materi-tera li.lx-l{display:none;counter-increment:s;gap:.65rem;align-items:flex-start;background:#fffaf0;border:1px solid #f1dfae;border-radius:12px;padding:8px 12px;margin:.35rem 0}
 .materi-tera li.lx-l.tampil{display:flex;animation:munculNaik .35s ease-out both}
 .materi-tera li.lx-l::before{content:counter(s);flex:none;width:1.5rem;height:1.5rem;border-radius:999px;background:#d49a00;color:#fff;font-weight:700;display:grid;place-items:center;font-size:.8rem;margin-top:.1rem}
@@ -229,7 +228,7 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
               return
             }
             const tb = (e.target as HTMLElement).closest('button.opsi') as HTMLElement | null
-            const blok = tb?.closest('.mc')
+            const blok = tb?.closest('.mc, .lx')
             if (!tb || !blok || blok.classList.contains('selesai')) return
             blok.classList.add('selesai')
             const benar = tb.getAttribute('data-benar') === '1'
