@@ -1,6 +1,7 @@
 import { anakOrRedirect } from '@/lib/keluarga'
 import { learnerAnak } from '@/lib/belajar/sesi'
 import IsiPenguasaan from '@/components/keluarga/IsiPenguasaan'
+import KartuJawabanCoba from '@/components/keluarga/KartuJawabanCoba'
 
 /**
  * Penguasaan per topik untuk satu anak. Seluruh isinya ada di `IsiPenguasaan`,
@@ -19,5 +20,10 @@ export default async function PenguasaanPage({
   // halaman penguasaannya kebetulan dibuka, padahal ia belum pernah berlatih.
   const learnerId = await learnerAnak(studentId)
 
-  return <IsiPenguasaan studentId={studentId} learnerId={learnerId} />
+  return (
+    <div className="space-y-4">
+      <IsiPenguasaan studentId={studentId} learnerId={learnerId} />
+      <KartuJawabanCoba learnerId={learnerId} />
+    </div>
+  )
 }

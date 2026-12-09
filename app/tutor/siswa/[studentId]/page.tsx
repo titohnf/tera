@@ -2,6 +2,7 @@ import { createAdminClient } from '@/lib/supabase/server-admin'
 import { getUser } from '@/lib/supabase/get-user'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
+import KartuJawabanCoba from '@/components/keluarga/KartuJawabanCoba'
 import { KKM, severityOf, SEVERITY_LABEL, SEVERITY_BADGE_CLASS } from '@/lib/academic-status'
 
 type SessionMeta = { id: string; class_id: string; scheduled_at: string; subjects: { name: string } | null }
@@ -137,6 +138,10 @@ export default async function TutorStudentDetailPage({
 
   const displayName = student.nickname?.trim() || student.full_name
 
+  // Catatan "Coba jawab" siswa ini (migrasi 275). Id pelajarnya dicari lewat service role, tetapi
+  // isinya dibaca lewat sesi tutor di dalam komponennya, supaya gerbang `practice_actor` yang menimbang.
+  const { data: pelajar } = await admin.from('learners').select('id').eq('profile_id', studentId).limit(1).maybeSingle() as unknown as { data: { id: string } | null }
+
   return (
     <div className="space-y-5">
       <Link href="/tutor" className="inline-flex items-center gap-1 text-sm text-gray-500 hover:text-gray-700">
@@ -163,6 +168,8 @@ export default async function TutorStudentDetailPage({
           </p>
         </div>
       </div>
+
+      <KartuJawabanCoba learnerId={pelajar?.id ?? null} />
 
       {[...classGroups.values()].map(group => {
         const total = group.scoreRows.length
