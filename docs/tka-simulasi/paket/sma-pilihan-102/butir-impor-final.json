@@ -1,0 +1,280 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA SMA Bahasa Arab Simulasi Paket 2. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": ".تُحِبُّ عَائِشَةُ قِرَاءَةَ كُتُبِ التَّارِيْخِ وَالْمَجَلَّاتِ\n\n[pertanyaan]\n\nمَا مَعْنىَ الْكَلِمَة الَّتِي تَحْتَهَا خَطٌّ؟",
+   "options": {
+    "choices": [
+     "Memasak",
+     "Membawa",
+     "Menulis",
+     "Melukis",
+     "Membaca"
+    ]
+   },
+   "correct_answer": "Membaca",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "تقرأ = membaca. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": ".فِيْ مَحَطَّةِ القِطَارِ، يَشْتَرِي الْمُـسَافِرُ تَذْكِرَةً لِرِحْلَتِهِ\n\n[pertanyaan]\n\nمَا مَعْنَى الْكَلِمَةِ التَِّى تَحْتَهَا خَطٌّ؟",
+   "options": {
+    "choices": [
+     "Menjual",
+     "Membawa",
+     "Membeli",
+     "Meminta",
+     "Berjalan"
+    ]
+   },
+   "correct_answer": "Membeli",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "يشتري = membeli. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": ".وَضَعَ أَحْمَدُ حَقِيْبَتَهُ عَلَى الطَّاوِلَةِ\n\n[pertanyaan]\n\n...مُرادِفُ الكَلِمَةِ الَّتِي تَحْتَهَا خَطٌّ هُوَ",
+   "options": {
+    "choices": [
+     "كُرْسِيٌّ",
+     "خِزَانَةٌ",
+     "نَافِذَةٌ",
+     "جِدَارٌ",
+     "مَكْتَبٌ"
+    ]
+   },
+   "correct_answer": "مَكْتَبٌ",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kata bergaris bawah hilang di sumber; dianggap الطاولة (meja), sinonim مكتب. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "المَكْتَبَةُ\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/67266_9e8e12fe1694aaf83250d68cfb57b118.png]\n\nفِي مَدْرَسَتِي مَكْتَبَةٌ وَاسِعَةٌ. تَقَعُ الْمَكْتَبَةُ بَيْنَ غُرْفَةِ الْمُدَرِّسِيْنَ وَمَخْبَرَةِ الْعُلُومِ الطَّبِيعِيَّةِ. فِيهَا كُتُبٌ كَثِيرَةٌ مُتَنَوِّعَةٌ وَصُحُفٌ مِنَ الرُّفُوْفِ الَّتِي تُوْضَعُ عَلَيْهَا كُتُبٌ دِرَاسِيَّةٌ وَكُتُبٌ أُخْرَى تَحْتَوِيْ مَعْلُوْمَاتٍ نَافِعَةٍ .قَرِيْبَةٌ مِنَ الرُّفُوْفِ طَاوِلَاتٌ مُرَتَّبَةٌ بِكَرَاسِيْهَا تَسْهِيْلًا لِطَالِبٍ يُرِيْدُ أَنْ يَقْرَأَ فِيْهَا. هُنَاكَ خَزَائِنُ تُوْضَعُ فِيْهَا الْكُتُبُ المَوْسُوْعَةُ الْمُتَنَوِّعَةُ مَوْضُوْعُهَا\n\n[pertanyaan]\n\nمَا ضِدُّ ٱلْكَلِمَةِ الَّتِيْ تَحْتَهَا خَطٌّ فِي ٱلْجُمْلَةِ ؟",
+   "options": {
+    "choices": [
+     "مُرَتَّبَةٌ",
+     "مُتَنَوِّعَةٌ",
+     "بَعِيْدَةٌ",
+     "خَفِيْفَةٌ",
+     "ثَقِيْلَةٌ"
+    ]
+   },
+   "correct_answer": "بَعِيْدَةٌ",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Garis bawah hilang; dianggap قريبة, lawan بعيدة. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": ".!رَتِّبْ هَذِهِ الْكَلِمَاتِ لِتَكُوْنَ جُمْلَةً مُفِيْدَةً\n\n(Susunlah kata-kata berikut menjadi kalimat yang benar!)\n\n.الغُرْفَةَ / يُنَظِّفُ / أَحْمَدُ / صَبَاحًا\n.!اِخْتَرِ الصَّحِيْحَ أَوِ الْخَطَأَ لِكُلِّ عِبَارَةٍ\n\n(Klik pilihan Benar atau Salah pada setiap pernyataan!)",
+   "options": {
+    "statements": [
+     "يُنَظِّفُ أَحْمَدُ الغُرْفَةَ صَبَاحًا",
+     "أَحْمَدُ يُنَظِّفُ صَبَاحًا الغُرْفَةَ",
+     "يُنَظِّفُ الغُرْفَةَ أَحْمَدُ صَبَاحًا"
+    ],
+    "answer_labels": [
+     "الصَّحِيْحُ",
+     "الْخَطَأُ"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Susunan kalimat verbal baku. PERIKSA B. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": ".!رَتِّبْ هَذِهِ الْكَلِمَاتِ لِتَكُوْنَ جُمْلَةً مُفِيْدَةً\n\n(Susunlah kata-kata berikut menjadi kalimat yang benar!)\n\n.الأَحَدِ / يَزُوْرُ / بَيْتَ / يَزِيْدُ / جَدِّهِ / يَوْمَ\n.!اِخْتَرِ الصَّحِيْحَ أَوِ الْخَطَأَ لِكُلِّ عِبَارَةٍ\n\n(Klik pilihan Benar atau Salah pada setiap pernyataan!)",
+   "options": {
+    "statements": [
+     "يَزِيْدُ يَزُوْرُ الأَحَدِ بَيْتَ يَوْمَ جَدِّهِ",
+     "يَزُوْرُ يَزِيْدُ بَيْتَ يَوْمَ الأَحَدِ جَدِّهِ",
+     "يَزُوْرُ يَزِيْدُ بَيْتَ جَدِّهِ يَوْمَ الأَحَدِ"
+    ],
+    "answer_labels": [
+     "الصَّحِيْحُ",
+     "الْخَطَأُ"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Verba, subjek, objek, keterangan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "!رَتِّبِ الْجُمَلَ الْآتِيَةَ لِتُكَوِّنَ فَقْرَةً مُتَنَاسِقَةً\n\n(Susunlah kalimat berikut menjadi paragraf padu!)\n\n۱). هِيَ تَعْمَلُ فِي الْمُسْتَشْفَى الْعَامِّ\n۲). أُمِّيْ طَبِيْبَةٌ\n۳). لِأَنَّهَا مُوَظَّفَةٌ عَامَّةٌ فِيْهَا",
+   "options": {
+    "choices": [
+     "٣-٢-١",
+     "٢-٣-١",
+     "٣-١-٢",
+     "١-٣-٢",
+     "١-٢-٣"
+    ]
+   },
+   "correct_answer": "٣-١-٢",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan benar 2-1-3; angka Arab pada pilihan tampil terbalik (RTL), cocok pilihan ٣-١-٢. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "!رَتِّبْ هَذِهِ الْكَلِمَاتِ لِتَكُونَ جُمْلَةً مُفِيْدَةً\n\n(Susunlah kata-kata berikut menjadi kalimat yang benar!)\n\nيُنَظِّفُ /الحَدِيْقَةَ / كُلَّ / صَبَاحٍ / الْعَامِلُ",
+   "options": {
+    "choices": [
+     "يُنَظِّفُ الْعَامِلُ الحَدِيْقَةَ كُلَّ صَبَاحٍ",
+     "العَامِلُ كُلَّ يُنَظِّفُ صَبَاحٍ الحَدِيقَةَ",
+     "العَامِلُ الحَدِيقَةَ كُلَّ يُنَظِّفُ صَبَاحٍ",
+     "صَبَاحٍ العَامِلُ الحَدِيقَةَ كُلَّ يُنَظِّفُ",
+     "كُلَّ صَبَاحٍ العَامِلُ الحَدِيقَةَ يُنَظِّفُ"
+    ]
+   },
+   "correct_answer": "يُنَظِّفُ الْعَامِلُ الحَدِيْقَةَ كُلَّ صَبَاحٍ",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Verba lebih dulu. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "!رَتِّبِ الْجُمَلَ الْآتِيَةَ لِتُكَوِّنَ فَقْرَةً مُتَنَاسِقَةً\n\n(Susunlah kalimat berikut menjadi paragraf padu!)\n\n۱). لِأَنَّهَا تُعَلِّمُنِي التَّعَاوُنَ\n۲). أُحِبُّ لَعِبَ كُرَةِ الْقَدَمِ مَعَ أَصْدِقَائِي فِي الْمَلْعَبِ\n۳). وَأَلْعَبُ كُرَةَ الْقَدَمِ كُلَّ يَوْمِ جُمُعَةٍ بَعْدَ الدِّرَاسَةِ",
+   "options": {
+    "choices": [
+     "١-٣-٢",
+     "٢-١-٣",
+     "٣-١-٢",
+     "٣-٢-١",
+     "١-٢- ٣"
+    ]
+   },
+   "correct_answer": "١-٣-٢",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan benar 2-3-1 (angka tampil terbalik pada pilihan ١-٣-٢). PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "!رَتِّبْ هَذِهِ الْكَلِمَاتِ لِتَكُونَ جُمْلَةً مُفِيْدَةً\n\n(Susunlah kata-kata berikut menjadi kalimat yang benar!)\n\n.الْمُمَرِّضُ / يَفْحَصُ / وَيُسَاعِدُهُ / الطَّبِيْبُ / اَلْمَرِيْضَ\n!اِخْتَرِ الصَحِيْحُ أَوِ الْخَطَأَ لِكُلِّ عِبَارَةٍ\n\n(Klik pilihan Benar atau Salah pada setiap pernyataan!)",
+   "options": {
+    "statements": [
+     "الْمُمَرِّضُ يَفْحَصُ الطَّبِيْبُ وَيُسَاعِدُهُ الْمَرِيْضَ",
+     "الطَّبِيْبُ يَفْحَصُ الْمَرِيْضَ وَيُسَاعِدُهُ الْمُمَرِّضُ",
+     "يَفْحَصُ الطَّبِيْبُ الْمَرِيْضَ وَيُسَاعِدُهُ الْمُمَرِّضُ"
+    ],
+    "answer_labels": [
+     "الصَحِيْحُ",
+     "الخَطَأُ"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Susunan benar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "!رَتِّبِ الْجُمَلَ الْآتِيَةَ لِتُكَوِّنَ فَقْرَةً مُتَنَاسِقَةً\n\n(Susunlah kalimat berikut menjadi paragraf padu!)\n\n۱). وَهُوَ يَبْنِي الْمَبَانِيَ وَالْجُسُوْرَ\n۲). لِمَصْلَحَةِ الْمُجْتَمَعِ الْعَامِّ\n۳). فَاضِلُ مُهَنْدِسٌ فِي الشِرْكَةِ",
+   "options": {
+    "choices": [
+     "١-٣-٢",
+     "٢-٣-١",
+     "١-٢-٣",
+     "٢-١-٣",
+     "٣-٢-١"
+    ]
+   },
+   "correct_answer": "٢-١-٣",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan benar 3-1-2 (pilihan ٢-١-٣, tampil terbalik). PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "!رَتِّبْ هَذِهِ الْكَلِمَاتِ لِتَكُوْنَ جُمْلَةً مُفِيْدَةً\n\n(Susunlah kata-kata berikut menjadi kalimat yang benar!)\n\nحَدِيْقَةِ / الْحَيَوَانَاتِ / تَمَشَّى / مُحَمَّدٌ / إِلَى\n!اِخْتَرِ الصَّحِيْحَ أَوِ الْخَطَأَ لِكُلِّ عِبَارَةٍ\n\n(Klik pilihan Benar atau Salah pada setiap pernyataan!)",
+   "options": {
+    "statements": [
+     "تَمَشَّى الْحَيَوَانَاتِ إِلَى حَدِيْقَةِ مُحَمَّدٌ",
+     "تَمَشَّى مُحَمَّدٌ إِلَى حَدِيْقَةِ الْحَيَوَانَاتِ",
+     "مُحَمَّدٌ تَمَشَّى إِلَى حَدِيْقَةِ الْحَيَوَانَاتِ"
+    ],
+    "answer_labels": [
+     "الصَّحِيْحُ",
+     "الْخَطَأُ"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Susunan benar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "!رَتِّبِ الْجُمَلَ الْآتِيَةَ لِتُكَوِّنَ فَقْرَةً مُتَنَاسِقَةً\n\n(Susunlah kalimat berikut menjadi paragraf padu!)\n\n۱). اِسْتَعَرْتُ كِتَابًا عَنْ الْعُلُوْمِ\n۲). قَرَأْتُ أسْمَاءَ الْكُتُبِ فِيْ الرَّفِّ\n۳). ذَهَبْتُ إِلَى الْمَكْتَبَةِ بَعْدَ الدِّرَاسَةِ",
+   "options": {
+    "choices": [
+     "٢-٣-١",
+     "٣-١-٢",
+     "١-٣-٢",
+     "٢-١-٣",
+     "١-٢-٣"
+    ]
+   },
+   "correct_answer": "١-٢-٣",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan benar 3-2-1 (pilihan ١-٢-٣, tampil terbalik). PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  }
+ ]
+}
