@@ -133,20 +133,20 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
           if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); ke(i - 1) }
         }}
       >
-        {/* Bilah progres ala Story: ketuk segmen untuk lompat. */}
-        <div className="flex items-center gap-2 py-2.5" aria-label={`Kartu ${i + 1} dari ${total}`}>
-          <div className="flex flex-1 gap-1">
-            {Array.from({ length: total }, (_, k) => (
-              <button
-                key={k}
-                type="button"
-                aria-label={`Ke kartu ${k + 1}`}
-                onClick={() => ke(k)}
-                className={`h-1.5 flex-1 rounded-full transition-colors ${k <= i ? 'bg-blue-600' : 'bg-slate-300'}`}
-              />
-            ))}
-          </div>
-          <span className="text-xs font-medium tabular-nums text-gray-500">{i + 1}/{total}</span>
+        {/* Titik posisi (bukan garis: garis terkesan berpindah sendiri). Ketuk titik untuk lompat. */}
+        <div className="flex items-center justify-center gap-1 py-2" role="group" aria-label={`Kartu ${i + 1} dari ${total}`}>
+          {Array.from({ length: total }, (_, k) => (
+            <button
+              key={k}
+              type="button"
+              aria-label={`Ke kartu ${k + 1}`}
+              aria-current={k === i}
+              onClick={() => ke(k)}
+              className="flex h-5 w-4 items-center justify-center"
+            >
+              <span className={`block rounded-full transition-all ${k === i ? 'h-2.5 w-2.5 bg-blue-600' : 'h-2 w-2 bg-slate-300'}`} />
+            </button>
+          ))}
         </div>
 
         {/* Ketuk sisi kiri (±35%) = mundur, sisi kanan = lanjut; geser kiri/kanan juga.
