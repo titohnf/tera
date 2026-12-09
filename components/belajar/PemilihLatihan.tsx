@@ -799,19 +799,10 @@ export default function PemilihLatihan({
     }
   }, [terpilih, dipilih, lingkupKelas, ganti])
   useTombolKembali(terpilih || dipilih ? kembali : null)
-  // Topik terbuka dan halaman sudah digulir melewati kartu topiknya: header
-  // memakai nama TOPIK, supaya anak yang membaca materi panjang tidak kehilangan
-  // konteks. Di puncak halaman, header tetap nama mapel seperti sebelumnya.
-  const [tergulir, setTergulir] = useState(false)
-  useEffect(() => {
-    if (!terpilih) { setTergulir(false); return }
-    const cek = () => setTergulir(window.scrollY > 90)
-    cek()
-    window.addEventListener('scroll', cek, { passive: true })
-    return () => window.removeEventListener('scroll', cek)
-  }, [terpilih])
+  // Topik terbuka: header langsung memakai nama TOPIK (bukan mapel), supaya
+  // konteksnya jelas sejak layar pertama, termasuk saat membaca materi.
   useJudulKepala(
-    terpilih && tergulir
+    terpilih
       ? terpilih.topic
       : dipilih ? (lingkupKelas && labelKelas ? `${dipilih.subject_name} ${labelKelas}` : dipilih.subject_name) : null
   )

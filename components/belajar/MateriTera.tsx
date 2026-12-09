@@ -223,12 +223,12 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
             <button
               type="button"
               onClick={keSoal}
-              className="flex h-10 items-center gap-1 rounded-full bg-blue-600 px-4 text-sm font-semibold text-white shadow-kartu transition hover:bg-blue-700"
+              className="flex h-10 items-center gap-1 rounded-full bg-white px-3 text-sm font-semibold text-gray-700 shadow-kartu transition hover:bg-slate-50"
             >
               Soal
               <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={2.2} strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="m9 6 6 6-6 6" /></svg>
             </button>
-          ) : <span className="w-[76px]" />}
+          ) : <span className="w-[72px]" />}
         </div>
 
         {daftar && (
