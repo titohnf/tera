@@ -153,6 +153,8 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
   const [daftar, setDaftar] = useState(false)
   const [arah, setArah] = useState<'maju' | 'mundur'>('maju')
   const sentuh = useRef<{ x: number; y: number; t: number } | null>(null)
+  const iTerkini = useRef(0)
+  iTerkini.current = i
 
   useEffect(() => {
     let batal = false
@@ -224,6 +226,12 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
               u.textContent = benar ? 'Benar! 🎉' : `Belum tepat. Jawaban yang benar: ${kunci}`
               u.className = `mc-umpan ${benar ? 'ya' : 'tidak'}`
               u.removeAttribute('hidden')
+            }
+            // Semua pertanyaan di kartu ini sudah dijawab: pindah sendiri ke kartu berikutnya.
+            const kartuIni = i
+            const kartuEl = tb.closest('.materi-tera')
+            if (kartuEl && kartuEl.querySelectorAll('.mc:not(.selesai)').length === 0) {
+              window.setTimeout(() => { if (iTerkini.current === kartuIni) ke(kartuIni + 1) }, 1800)
             }
           }}
           onPointerCancel={() => { sentuh.current = null }}
