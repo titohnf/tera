@@ -1,0 +1,668 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA SMK Kehutanan, Agro-terpadu dan Pelayaran (Simulasi). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Usaha Pertanian Terpadu)\n\nSeorang petani muda mengembangkan usaha dengan mengintegrasikan budidaya padi dengan memelihara ikan dalam satu lahan yang saling mendukung dan berkelanjutan, sehingga dapat meningkatkan produktivitas usaha pertanian. Sistem usaha pertanian terpadu tersebut dikenal dengan istilah…",
+   "options": {
+    "choices": [
+     "Sistem silvikultur",
+     "Sistem tanam tumpang sari",
+     "Sistem agroforestri",
+     "Sistem mina padi",
+     "Sistem strip cropping"
+    ]
+   },
+   "correct_answer": "Sistem mina padi",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Mina padi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Usaha Pertanian Terpadu)\n\nProduksi pangan melalui proses pengolahan (processing) bertujuan meningkatkan nilai tambah melalui perubahan bentuk, rasa, daya simpan, dan nilai ekonomi. Berikut yang termasuk proses pengolahan (processing) pangan adalah…",
+   "options": {
+    "choices": [
+     "Pengolahan singkong menjadi keripik melalui pengirisan dan penggorengan",
+     "Pengolahan beras melalui proses penyimpanan di gudang untuk menjaga kualitas",
+     "Pengolahan kedelai melalui proses pengangkutan dari gudang ke pasar tradisional",
+     "Penanganan pisang melalui proses pencucian, sortasi, dan penggolongan (grading)",
+     "Pengolahan hasil pertanian dilakukan proses penimbangan sebelum dijual dipasar"
+    ]
+   },
+   "correct_answer": "Pengolahan singkong menjadi keripik melalui pengirisan dan penggorengan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Keripik singkong = pengolahan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Usaha Pertanian Terpadu)\n\nSeorang teknisi menemukan bahwa sistem biogas tidak bekerja dengan baik yang disertai dengan penurunan produksi gas. Untuk mengatasi permasalahan tersebut, teknisi perlu melakukan langkah perbaikan yang tepat sesuai prosedur K3LH. Langkah paling tepat yang perlu dilakukan adalah…",
+   "options": {
+    "choices": [
+     "mengganti seluruh instalasi biogas dengan komponen yang baru",
+     "melakukan pembongkaran total pada bagian reaktor digester",
+     "menggunakan APD lengkap dan memeriksa seluruh sistem sesuai prosedur",
+     "menambahkan zat aktivator pengurai ke dalam reaktor digester",
+     "meningkatkan kuantitas input bahan baku (kotoran) dalam digester"
+    ]
+   },
+   "correct_answer": "menggunakan APD lengkap dan memeriksa seluruh sistem sesuai prosedur",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "APD dan periksa sistem sesuai K3LH. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Usaha Pertanian Terpadu)\n\nElisa membuat pestisida organik cair menggunakan limbah batok kelapa dengan proses pirolisis. Langkah yang harus dilakukan Elisa untuk mendapat pestisida organik cair secara optimal adalah… (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Memastikan suhu pirolisis berada pada suhu optimal yaitu 300℃",
+     "Melakukan pirolisis selama 2 jam, setelah suhu optimal tercapai",
+     "Membakar batok kelapa menggunakan oksigen yang ada di udara agar suhu cepat meningkat",
+     "Melakukan proses pendinginan agar proses kondensasi asap terjadi secara optimal",
+     "Memastikan pipa kondensor yang tersambung dengan reaktor pirolisis tidak bocor"
+    ]
+   },
+   "correct_answer": [
+    "Memastikan suhu pirolisis berada pada suhu optimal yaitu 300℃",
+    "Melakukan pirolisis selama 2 jam, setelah suhu optimal tercapai",
+    "Melakukan proses pendinginan agar proses kondensasi asap terjadi secara optimal",
+    "Memastikan pipa kondensor yang tersambung dengan reaktor pirolisis tidak bocor"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pirolisis tanpa oksigen, 300 C, kondensasi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Usaha Pertanian Terpadu)\n\n[gambar: @@46085_d846588f7dadd02f92746e6448000b46.png@@]\n\n[pertanyaan]\n\nPerhatikan gambar ilustrasi pengolahan limbah diatas diatas. Tentukan semua pernyataan berikut yang tepat mengenai usaha pertanian terpadu berdasarkan gambar tersebut. (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Hasil samping dari biogas dapat digunakan untuk memupuk tanaman dan menghemat biaya produksi",
+     "Untuk dapat menyediakan pakan secara kontinyu, manajemen budidaya tanaman perlu dilakukan",
+     "Biogas dapat digunakan sebagai fertilizer untuk menyuburkan tanaman, sehingga menekan biaya produksi",
+     "Untuk meningkatkan efisiensi sistem perlu dibuat mekanisme penyimpanan biogas",
+     "Sistem pertanian terpadu dapat mencapai zero waste apabila setiap bidang usaha saling terhubung dan mendukung secara berkelanjutan"
+    ]
+   },
+   "correct_answer": [
+    "Hasil samping dari biogas dapat digunakan untuk memupuk tanaman dan menghemat biaya produksi",
+    "Untuk dapat menyediakan pakan secara kontinyu, manajemen budidaya tanaman perlu dilakukan",
+    "Untuk meningkatkan efisiensi sistem perlu dibuat mekanisme penyimpanan biogas",
+    "Sistem pertanian terpadu dapat mencapai zero waste apabila setiap bidang usaha saling terhubung dan mendukung secara berkelanjutan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Biogas itu gas; pupuk berasal dari ampas/slurry, jadi C kurang tepat. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Usaha Pertanian Terpadu)\n\nSeorang siswa membuat pestisida organik untuk mengendalikan hama pada tanaman bawang menggunakan campuran daun mimba, cabai, dan bawang putih. Setelah diaplikasikan, hama masih menyerang tanaman sehingga pestisida yang dibuat kurang efektif. Tentukan Tepat atau Tidak Tepat pada pernyataan-pernyataan terkait penyebab ketidak efektifkan pestisida organik berikut.",
+   "options": {
+    "statements": [
+     "Konsentrasi bahan aktif pestisida organik terlalu rendah sehingga hama tidak bisa mati",
+     "Waktu fermentasi atau perendaman bahan belum optimal sehingga produk yang dihasilkan untuk membuat pestisida organik tidak sesuai sesuai dengan standar industri",
+     "Pestisida organik selalu bekerja lebih cepat dibanding pestisida kimia karena pestisida organik pembuatannya menggunakan bahan alami dari alam sehingga hama cepat mati"
+    ],
+    "answer_labels": [
+     "Tepat",
+     "Tidak Tepat"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Konsentrasi dan fermentasi; organik tak selalu lebih cepat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Agriteknologi Pengolahan Hasil Pertanian)\n\nDalam produksi minyak cengkeh untuk bahan baku flavor makanan, seorang teknolog pangan menggunakan teknik ekstraksi dan destilasi. Berikut ini pernyataan yang benar mengenai aplikasi kedua teknik tersebut dalam pengolahan pangan adalah …\n\n(Pilih lebih dari satu jawaban)",
+   "options": {
+    "choices": [
+     "Destilasi uap cocok untuk memisahkan minyak atsiri dari daun cengkeh karena minyak atsiri tidak larut air dan mudah menguap bersama uap air.",
+     "Ekstraksi sokletasi dengan n-heksana dapat digunakan untuk mengambil oleoresin cengkeh, tetapi tidak cocok untuk senyawa yang sangat termolabil.",
+     "Destilasi fraksinasi vakum digunakan untuk memisahkan eugenol (titik didih 253°C) dari minyak cengkeh tanpa dekomposisi.",
+     "Maserasi dengan air panas pada suhu 90°C adalah metode terbaik untuk mengekstrak senyawa antioksidan dari cengkeh.",
+     "Ekstraksi cair-cair dengan etanol dapat digunakan untuk memisahkan eugenol dari air hasil kondensasi destilasi uap."
+    ]
+   },
+   "correct_answer": [
+    "Destilasi uap cocok untuk memisahkan minyak atsiri dari daun cengkeh karena minyak atsiri tidak larut air dan mudah menguap bersama uap air.",
+    "Ekstraksi sokletasi dengan n-heksana dapat digunakan untuk mengambil oleoresin cengkeh, tetapi tidak cocok untuk senyawa yang sangat termolabil.",
+    "Destilasi fraksinasi vakum digunakan untuk memisahkan eugenol (titik didih 253°C) dari minyak cengkeh tanpa dekomposisi."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Destilasi uap, sokletasi, fraksinasi vakum; maserasi air panas dan etanol-air keliru. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Agriteknologi Pengolahan Hasil Pertanian)\n\nDalam proses pembuatan mayones, seorang chef mencampurkan minyak, kuning telur, cuka, dan mustard. Beberapa pernyataan berikut ini benar mengenai teknik emulsifikasi yang terjadi. Tentukan Benar atau Salah pada pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Kuning telur berfungsi sebagai emulsifier karena mengandung lesitin yang menstabilkan emulsi minyak dalam air.",
+     "Penambahan cuka secara bertahap sambil terus diaduk bertujuan untuk membentuk emulsi tipe air dalam minyak (A/M).",
+     "Jika minyak ditambahkan terlalu cepat dan pengadukan berhenti, emulsi dapat pecah (separation) karena lapisan film emulsifier rusak."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Lesitin emulsifier; mayones tipe M/A; emulsi pecah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Agriteknologi Pengolahan Hasil Pertanian)\n\nDalam produksi sate ayam, seorang pengolah pangan melakukan teknik deboning pada paha ayam untuk menghasilkan daging tanpa tulang. Setelah proses, ia menemukan bahwa masih terdapat potongan tulang rawan kecil dan sebagian tendon yang tertinggal pada daging. Apabila dilihat dari aspek analisis hasil teknik deboning, Tindakan yang paling tepat untuk memperbaiki kualitas produk adalah....",
+   "options": {
+    "choices": [
+     "Meningkatkan suhu pemanggangan guna memaksimalkan pelunakan tekstur tulang rawan yang tersisa.",
+     "Melakukan deboning ulang secara manual guna memastikan hasil daging benar-benar bebas tulang/tendon.",
+     "Mengalihkan seluruh bahan baku menjadi produk giling guna menyamarkan tekstur tulang yang tertinggal .",
+     "Menambahkan enzim proteolitik dalam marinasi guna mendegradasi seluruh struktur sisa jaringan keras .",
+     "Memvalidasi hasil rendemen tersebut karena dianggap telah memenuhi ambang batas toleransi produksi massal."
+    ]
+   },
+   "correct_answer": "Melakukan deboning ulang secara manual guna memastikan hasil daging benar-benar bebas tulang/tendon.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Deboning ulang. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Agriteknologi Pengolahan Hasil Pertanian)\n\nSeorang pemilik usaha perikanan sedang merancang prosedur penggaraman (salting) untuk mengawetkan fillet ikan tuna agar mendapatkan daya simpan optimal namun tetap mempertahankan tekstur yang tidak terlalu keras akibat dehidrasi berlebih.\n\n[pertanyaan]\n\nBerdasarkan prinsip difusi dan osmosis, manakah langkah-langkah perancangan yang tepat untuk mencapai tujuan tersebut? (Pilih lebih dari satu jawaban)",
+   "options": {
+    "choices": [
+     "Menggunakan metode brining (penggaraman basah) dengan konsentrasi garam yang dikontrol untuk mengatur laju perpindahan air dari dalam sel ikan secara bertahap.",
+     "Menambahkan gula (sukrosa) ke dalam larutan garam untuk menyeimbangkan tekanan osmotik sehingga tekstur ikan tetap kenyal.",
+     "Menggunakan garam dengan tingkat kemurnian rendah (banyak mengandung kalsium dan magnesium) agar proses penetrasi garam ke dalam jaringan ikan lebih cepat terjadi.",
+     "Mengatur suhu larutan penggaraman tetap dingin selama proses berlangsung untuk memperlambat denaturasi protein berlebih dan menghambat pertumbuhan bakteri halofilik.",
+     "Melakukan penggaraman dengan metode dry salting (penggaraman kering) secara langsung dengan dosis garam berlebih untuk memastikan air keluar sepenuhnya dari jaringan dalam waktu singkat."
+    ]
+   },
+   "correct_answer": [
+    "Menggunakan metode brining (penggaraman basah) dengan konsentrasi garam yang dikontrol untuk mengatur laju perpindahan air dari dalam sel ikan secara bertahap.",
+    "Mengatur suhu larutan penggaraman tetap dingin selama proses berlangsung untuk memperlambat denaturasi protein berlebih dan menghambat pertumbuhan bakteri halofilik."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Brining terkontrol dan suhu dingin. PERIKSA: opsi gula. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Agriteknologi Pengolahan Hasil Pertanian)\n\nPengawetan makanan secara kimiawi dilakukan dengan menambahkan zat kimia tertentu ke dalam makanan untuk menghambat pertumbuhan mikroorganisme penyebab kebusukan. Beberapa zat kimia yang umum digunakan antara lain: asam benzoat, asam asetat, garam dapur (NaCl), gula, natrium nitrit, dan natrium metabisulfit. Setiap zat memiliki mekanisme kerja dan target mikroorganisme yang berbeda. Tentukan benar atau salah pada pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Penambahan asam cuka (asam asetat) pada acar sayuran menciptakan lingkungan asam yang menghambat pertumbuhan bakteri pembusuk.",
+     "Garam dapur (NaCl) dalam konsentrasi tinggi mengawetkan ikan asin dengan cara mendenaturasi protein sel mikroba dan menyebabkan plasmolisis",
+     "Natrium metabisulfit pada udang segar dapat menghambat pertumbuhan jamur dan bakteri, serta tidak memengaruhi enzim pencoklatan alami pada udang."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Cuka dan garam benar; metabisulfit menghambat pencoklatan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Agriteknologi Pengolahan Hasil Pertanian)\n\nPada rangkaian alur penanganan pasca panen, komoditas hasil pertanian sering kali melalui tahap sortasi dan grading sebelum dikemas. Pernyataan berikut yang paling tepat menjelaskan perbedaan antara kedua prosedur tersebut adalah …",
+   "options": {
+    "choices": [
+     "Sortasi berfokus pada pengelompokan mutu, sedangkan grading memisahkan kotoran fisik.",
+     "Sortasi bertujuan meningkatkan harga jual, sedangkan grading memperpanjang daya simpan.",
+     "Sortasi pemisahan bahan berdasarkan kondisi fisik, sedangkan grading mengelompokkan mutu.",
+     "Sortasi dilakukan khusus di pabrik pengolahan, sedangkan grading dilakukan di lahan tani.",
+     "Sortasi hanya diterapkan pada komoditas hewani, sedangkan grading pada komoditas nabati."
+    ]
+   },
+   "correct_answer": "Sortasi pemisahan bahan berdasarkan kondisi fisik, sedangkan grading mengelompokkan mutu.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sortasi fisik, grading mutu. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Kehutanan)\n\nHutan yang tumbuh dan berkembang secara alami tanpa campur tangan manusia dalam proses penanamannya dikategorikan sebagai…",
+   "options": {
+    "choices": [
+     "Hutan Tanaman",
+     "Hutan Alam",
+     "Hutan Rakyat",
+     "Hutan Produksi",
+     "Hutan Lindung"
+    ]
+   },
+   "correct_answer": "Hutan Alam",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hutan alam. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Kehutanan)\n\nPeningkatan suhu rata-rata atmosfer, laut, dan daratan Bumi secara drastis, terutama diakibatkan oleh efek rumah kaca dari aktivitas manusia seperti pembakaran bahan bakar fosil dan deforestasi. Mengapa kegagalan dalam menjaga simpanan karbon di hutan dapat memperburuk kualitas hidup manusia secara global?",
+   "options": {
+    "choices": [
+     "Karena deforestasi tidak berdampak pada iklim secara global",
+     "Karena lepasnya karbon ke atmosfer meningkatkan efek rumah kaca yang memicu bencana iklim ekstrim",
+     "Karena hutan yang ditebang akan tumbuh kembali dalam 1-2 tahun sehingga jumlah CO₂ di atmosfer tetap stabil.",
+     "Kerusakan hutan tidak berpengaruh langsung terhadap kualitas hidup manusia.",
+     "Karena karbon dari hutan dapat langsung diserap oleh atmosfer"
+    ]
+   },
+   "correct_answer": "Karena lepasnya karbon ke atmosfer meningkatkan efek rumah kaca yang memicu bencana iklim ekstrim",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Karbon lepas ke atmosfer. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Kehutanan)\n\nSebuah perusahaan kehutanan ingin melakukan inventarisasi pada hutan tanaman yang memiliki tegakan sangat seragam (homogen) untuk efisiensi waktu dan biaya. Manakah teknik sampling yang paling tepat dan umum diterapkan untuk kondisi tersebut? (jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Sampling Acak Sederhana (Simple Random Sampling)",
+     "Sampling Sistematik (Systematic Sampling)",
+     "Sensus 100% (Seluruh pohon dihitung satu per satu)",
+     "Sampling Luas (Area Sampling) dengan petak ukur lingkaran",
+     "Sampling Tanpa Plot (Bitterlich) untuk pohon langka"
+    ]
+   },
+   "correct_answer": [
+    "Sampling Acak Sederhana (Simple Random Sampling)",
+    "Sampling Sistematik (Systematic Sampling)",
+    "Sampling Luas (Area Sampling) dengan petak ukur lingkaran"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Acak, sistematik, petak ukur untuk tegakan homogen. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Kehutanan)\n\nHutan berperan sebagai penyerap karbon (carbon sink). Unsur karbon tersebut oleh pepohonan paling banyak disimpan dalam bentuk …",
+   "options": {
+    "choices": [
+     "Oksigen di daun",
+     "Biomassa (batang, cabang, akar)",
+     "Unsur hara di tanah",
+     "Air di dalam jaringan kayu",
+     "Gas di sekitar tajuk pohon"
+    ]
+   },
+   "correct_answer": "Biomassa (batang, cabang, akar)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Biomassa. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Kehutanan)\n\nManakah di antara tanaman berikut yang termasuk dalam kategori tanaman hutan komersial penghasil kayu pertukangan?",
+   "options": {
+    "choices": [
+     "Jati (Tectona grandis)",
+     "Meranti (Shorea sp.)",
+     "Kayu manis (Cinnamomum verum)",
+     "Sengon (Falcataria moluccana)",
+     "Coklat (Theobroma cacao)"
+    ]
+   },
+   "correct_answer": [
+    "Jati (Tectona grandis)",
+    "Meranti (Shorea sp.)",
+    "Sengon (Falcataria moluccana)"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jati, meranti, sengon. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Kehutanan)\n\nDalam kegiatan praktikum pengenalan jenis di hutan alam, seorang murid mengamati sebuah pohon dengan ciri-ciri: batang memiliki banir (akar papan), kulit pecah-pecah memanjang, dan mengeluarkan getah berwarna merah jika dilukai. Manakah pernyataan identifikasi yang tepat terkait pohon tersebut?",
+   "options": {
+    "statements": [
+     "Pengamatan getah dan banir merupakan teknik identifikasi secara morfologi (fisik).",
+     "Pohon dengan ciri getah merah dan berbanir tersebut adalah jenis Bambu.",
+     "Identifikasi jenis pohon penyusun hutan penting untuk menentukan komposisi tegakan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Banir dan getah merah bukan bambu. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknika Kapal Niaga)\n\nSebuah kapal milik perusahaan Indonesia mengalami kerusakan pada konstruksi lambung saat berada di pelabuhan. Untuk memastikan kapal tersebut tetap memiliki kelaiklautan secara teknis dan tetap diakui asuransinya sebelum melanjutkan pelayaran, lembaga manakah yang memiliki otoritas untuk melakukan survei teknis dan mengeluarkan sertifikat klasifikasi?",
+   "options": {
+    "choices": [
+     "International Maritime Organization (IMO)",
+     "Biro Klasifikasi Indonesia (BKI)",
+     "Kesyahbandaran dan Otoritas Pelabuhan (KSOP)",
+     "Pelabuhan Indonesia (Pelindo)",
+     "Kementerian Kelautan dan Perikanan (KKP)"
+    ]
+   },
+   "correct_answer": "Biro Klasifikasi Indonesia (BKI)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "BKI. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknika Kapal Niaga)\n\nTerjadi percikan api akibat kebocoran pipa bahan bakar di atas mesin bantu (Auxiliary Engine). Sebagai personil mesin yang bertugas, tindakan manakah yang paling tepat dan alat keselamatan mana yang harus segera digunakan? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Segera memadamkan api menggunakan media air bertekanan tinggi",
+     "Menutup katup suplai bahan bakar (Quick Closing Valve) untuk memutus sumber api",
+     "Menggunakan APAR jenis CO2 atau Foam (Busa) untuk memadamkan api",
+     "Memakai sarung tangan tahan panas dan pelindung wajah sebelum mendekati area",
+     "Membuka pintu ruang mesin selebar mungkin agar asap cepat keluar"
+    ]
+   },
+   "correct_answer": [
+    "Menutup katup suplai bahan bakar (Quick Closing Valve) untuk memutus sumber api",
+    "Menggunakan APAR jenis CO2 atau Foam (Busa) untuk memadamkan api",
+    "Memakai sarung tangan tahan panas dan pelindung wajah sebelum mendekati area"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tutup katup bahan bakar, APAR CO2/foam, APD; bukan air. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknika Kapal Niaga)\n\nKapal mengalami kebakaran di ruang mesin yang menyebabkan mesin induk mati total (Blackout) di tengah cuaca buruk. Tentukan apakah langkah mitigasi berikut Sesuai atau Tidak Sesuai untuk menghadapi situasi darurat ganda tersebut!",
+   "options": {
+    "statements": [
+     "Segera mengaktifkan Emergency Generator untuk memastikan pasokan listrik pada sistem kemudi dan alat navigasi",
+     "Menutup seluruh pintu kedap air dan ventilasi ruang mesin",
+     "Memprioritaskan pengaktifan mesin induk saat api di kamar mesin belum padam"
+    ],
+    "answer_labels": [
+     "Sesuai",
+     "Tidak Sesuai"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Generator darurat dan sekat api. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknika Kapal Niaga)\n\nPerhatikan gambar berikut!\n\n[gambar: @@38395_1ac02d6dae08c446a7110f507df8a46e.png@@]\n\n[pertanyaan]\n\nBerdasarkan gambar tersebut, jenis bentuk haluan (bow) yang ditampilkan adalah...",
+   "options": {
+    "choices": [
+     "Raked Bow",
+     "Bulbous Bow",
+     "Spoon Bow",
+     "Maier Bow",
+     "Axe Bow"
+    ]
+   },
+   "correct_answer": "Bulbous Bow",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bulbous bow. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknika Kapal Niaga)\n\nSeorang Masinis di atas kapal akan menjalankan Air Compressor (kompresor udara) untuk mengisi botol angin. Manakah pernyataan di bawah ini yang merupakan prosedur pengoperasian yang benar sesuai standar operasional? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Memeriksa level minyak pelumas pada bak engkol (crankcase) kompresor",
+     "Memastikan katup udara keluar (discharge valve) menuju botol angin dalam posisi terbuka",
+     "Membuka katup pembuangan air/kondensat (drain valve) pada intercooler saat pemanasan",
+     "Memeriksa kekencangan tali kipas (V-belt) penggerak dan sistem pendinginan air",
+     "Menutup rapat semua katup drain segera setelah mesin dinyalakan tanpa melakukan purging"
+    ]
+   },
+   "correct_answer": [
+    "Memeriksa level minyak pelumas pada bak engkol (crankcase) kompresor",
+    "Memastikan katup udara keluar (discharge valve) menuju botol angin dalam posisi terbuka",
+    "Membuka katup pembuangan air/kondensat (drain valve) pada intercooler saat pemanasan",
+    "Memeriksa kekencangan tali kipas (V-belt) penggerak dan sistem pendinginan air"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Cek oli, buka discharge, drain, V-belt. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknika Kapal Niaga)\n\nTerjadi kecelakaan kerja di kapal kargo di mana seorang Oiler terpeleset di kamar mesin yang berminyak, menyebabkan cedera serius. Hasil investigasi menunjukkan bahwa kebocoran pipa minyak sudah terjadi selama 3 hari namun tidak segera diperbaiki, dan tidak ada tanda peringatan (warning sign) yang dipasang di area tersebut.\n\n[pertanyaan]\n\nBerdasarkan fungsi Controlling (Pengawasan) dalam manajemen keselamatan, tentukan apakah pernyataan berikut merupakan tindakan korektif yang benar untuk mencegah kejadian serupa:",
+   "options": {
+    "statements": [
+     "Memberikan sanksi teguran tertulis kepada Oiler sebagai langkah utama untuk memastikan kepatuhan terhadap keselamatan kerja.",
+     "Mengevaluasi jadwal inspeksi rutin kamar mesin karena kegagalan deteksi dini terhadap kebocoran pipa",
+     "Memastikan pemasangan rambu peringatan dan prosedur pembersihan tumpahan minyak melalui audit internal"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Evaluasi inspeksi dan rambu; bukan sanksi utama. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Nautika Kapal Niaga)\n\nSebuah perusahaan logistik akan mengirimkan komoditas muatan curah seperti gandum, bijih besi, dan semen dalam jumlah besar. Muatan tersebut dimuat langsung ke dalam palka kapal tanpa menggunakan kemasan atau peti, serta memerlukan sistem bongkar muat curah. Jenis kapal yang paling tepat digunakan adalah …",
+   "options": {
+    "choices": [
+     "General cargo",
+     "Tanker",
+     "Container",
+     "Bulk carrier",
+     "Ro-Ro"
+    ]
+   },
+   "correct_answer": "Bulk carrier",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bulk carrier. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Nautika Kapal Niaga)\n\nPada saat kapal berlayar di malam hari, seorang awak kapal terjatuh ke laut (man overboard). Cuaca berangin dengan gelombang sedang dan jarak pandang terbatas. Awak kapal yang melakukan dinas jaga di dek melihat kejadian tersebut dan harus segera bertindak sesuai prosedur keselamatan dalam penanganan korban jatuh ke laut.\n\n[pertanyaan]\n\nJika prosedur dilakukan dengan benar dalam penanganan korban jatuh ke laut, tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Awak kapal segera berteriak “Man Overboard”, menunjuk ke arah korban, dan melempar lifebuoy yang dilengkapi lampu",
+     "Awak kapal fokus menyiapkan sekoci tanpa melaporkan kejadian ke anjungan agar proses evakuasi lebih cepat",
+     "Awak kapal menjaga kontak visual dengan korban dan membantu penandaan posisi sambil menunggu kapal berolah gerak ke posisi korban"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Laporkan ke anjungan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Nautika Kapal Niaga)\n\nSeorang pelaut Indonesia akan bekerja di kapal berbendera asing. Saat pemeriksaan oleh otoritas pelabuhan, pelaut tersebut diminta menunjukkan dokumen yang sesuai dengan ketentuan STCW 78 amandemen 2010 sebelum bekerja di atas kapal. Berdasarkan kondisi tersebut, tindakan yang tepat untuk memenuhi persyaratan STCW 78 amandemen 2010 adalah...\n(Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menunjukkan Certificate of Competency (CoC) sesuai jabatan di kapal",
+     "Menunjukkan Certificate of Endorsement (CoE) dari negara bendera kapal",
+     "Menunjukkan Buku Pelaut sebagai bukti utama kompetensi",
+     "Menunjukkan sertifikat Basic Safety Training (BST) yang masih berlaku",
+     "Menggantikan CoC dengan surat pengalaman kerja"
+    ]
+   },
+   "correct_answer": [
+    "Menunjukkan Certificate of Competency (CoC) sesuai jabatan di kapal",
+    "Menunjukkan Certificate of Endorsement (CoE) dari negara bendera kapal",
+    "Menunjukkan sertifikat Basic Safety Training (BST) yang masih berlaku"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "CoC, CoE, BST. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Nautika Kapal Niaga)\n\nDalam operasional kapal, terdapat berbagai sumber pencemaran yang dapat berdampak terhadap lingkungan laut. Untuk memahami hal tersebut, perhatikan pernyataan berikut!\nTentukan Benar atau Salah pada setiap pernyataan di bawah ini!",
+   "options": {
+    "statements": [
+     "Tumpahan minyak dari kapal termasuk salah satu sumber pencemaran laut",
+     "Pembuangan limbah oli ke laut diperbolehkan jika jumlahnya sedikit",
+     "Pembuangan limbah makanan dari kapal dapat menjadi sumber pencemaran laut jika tidak sesuai aturan"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Oli tak boleh dibuang. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Nautika Kapal Niaga)\n\nPerhatikan gambar ukuran panjang kapal berikut!\n\n[gambar: @@67429_efd375730b5e3ebcdfb180add5903db2.png@@]\n\nPada gambar ditunjukkan tiga garis ukuran kapal yang diberi label A, B, dan C, serta ditandai posisi FP (Fore Perpendicular) dan AP (After Perpendicular).\n\n[pertanyaan]\n\nBerdasarkan analisis gambar diatas, pernyataan yang TEPAT adalah… (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Garis A menunjukkan Length Over All (LOA) karena diukur dari ujung haluan hingga buritan kapal",
+     "Garis B menunjukkan Length Between Perpendicular (LBP) karena diukur antara FP dan AP",
+     "Garis C menunjukkan Length Water Line (LWL) karena berada pada garis air kapal",
+     "Garis A menunjukkan ukuran panjang kapal yang dibatasi secara vertikal oleh posisi Fore Perpendicular dan After Perpendicular.",
+     "Garis C menunjukkan Length Between Perpendicular (LBP) karena diukur berdasarkan tinggi syarat air kapal saat bermuatan penuh."
+    ]
+   },
+   "correct_answer": [
+    "Garis A menunjukkan Length Over All (LOA) karena diukur dari ujung haluan hingga buritan kapal",
+    "Garis B menunjukkan Length Between Perpendicular (LBP) karena diukur antara FP dan AP",
+    "Garis C menunjukkan Length Water Line (LWL) karena berada pada garis air kapal"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "A=LOA, B=LBP, C=LWL. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Nautika Kapal Niaga)\n\nSeorang Second Officer / mualim 2 sedang melaksanakan dinas jaga pada pukul 00.00–04.00 di anjungan kapal. Pada saat itu kondisi cuaca berkabut tebal dan lalu lintas kapal cukup padat. Radar menunjukkan adanya kapal lain yang mendekat dengan CPA (Closest Point of Approach) yang kecil.\n\n[pertanyaan]\n\nSebagai Officer on Watch (OOW) / perwira jaga, tindakan yang PALING tepat dilakukan adalah...",
+   "options": {
+    "choices": [
+     "Mengubah haluan kapal ke arah kiri secepatnya untuk menjauh dari kapal yang mendekat tersebut.",
+     "Segera memanggil nakhoda, meningkatkan kewaspadaan, dan mengambil tindakan sesuai COLREG 72.",
+     "Mempertahankan kecepatan dan haluan sambil memantau pergerakan kapal lain pada layar radar hingga jarak aman terlewati.",
+     "Menghubungi kapal lain melalui radio VHF untuk bernegosiasi mengenai arah olah gerak menghindari tubrukan.",
+     "Menyalakan seluruh lampu dek kapal agar kapal Anda lebih terlihat oleh kapal lain yang mendekat."
+    ]
+   },
+   "correct_answer": "Segera memanggil nakhoda, meningkatkan kewaspadaan, dan mengambil tindakan sesuai COLREG 72.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Panggil nakhoda dan ikuti COLREG. [Kunci buatan Claude.]"
+  }
+ ]
+}
