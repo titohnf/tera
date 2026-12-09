@@ -277,23 +277,23 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
               <p className="text-3xl" aria-hidden>🎉</p>
               <h2 className="mt-2 text-xl font-bold text-slate-900">Selesai membaca!</h2>
               <p className="mt-1 text-gray-600">Sekarang coba kerjakan soalnya.</p>
-              {berikutnya && (
-                <button
-                  type="button"
-                  onClick={berikutnya.buka}
-                  className="mt-4 flex min-h-12 w-full flex-col items-center justify-center rounded-xl bg-blue-600 px-3 py-2 text-white shadow-kartu transition hover:bg-blue-700"
-                >
-                  <span className="text-xs font-medium opacity-80">Materi berikutnya</span>
-                  <span className="text-base font-semibold leading-tight">{berikutnya.judul} →</span>
-                </button>
-              )}
               {keSoal && (
                 <button
                   type="button"
                   onClick={keSoal}
-                  className={`mt-2 h-12 w-full rounded-xl text-base font-semibold shadow-kartu transition ${berikutnya ? 'bg-white text-gray-800 ring-1 ring-slate-200 hover:bg-slate-50' : 'mt-4 bg-blue-600 text-white hover:bg-blue-700'}`}
+                  className="mt-4 h-12 w-full rounded-xl bg-blue-600 text-base font-semibold text-white shadow-kartu transition hover:bg-blue-700"
                 >
                   Kerjakan Paket Soal
+                </button>
+              )}
+              {berikutnya && (
+                <button
+                  type="button"
+                  onClick={berikutnya.buka}
+                  className={`${keSoal ? 'mt-2' : 'mt-4'} flex min-h-12 w-full flex-col items-center justify-center rounded-xl bg-white px-3 py-2 text-gray-800 shadow-kartu ring-1 ring-slate-200 transition hover:bg-slate-50`}
+                >
+                  <span className="text-xs font-medium text-gray-500">Materi berikutnya</span>
+                  <span className="text-base font-semibold leading-tight">{berikutnya.judul} →</span>
                 </button>
               )}
               <button
