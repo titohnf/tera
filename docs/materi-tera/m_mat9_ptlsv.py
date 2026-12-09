@@ -76,3 +76,6 @@ def _pisah(m):
         baru.append((j, h[:k])); baru.append(('Coba: ' + j, '<p>Uji dirimu dulu sebelum lanjut.</p>' + h[k:]))
     m['konsep'] = baru
 _pisah(MATERI[0])
+
+# Contoh soal khusus tidak ditampilkan: tiap gagasan sudah punya "Coba jawab", dan latihannya ada di Paket Soal.
+MATERI[0]['contoh'] = []
