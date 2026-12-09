@@ -89,6 +89,12 @@ rows=[]
 for x in sorted(g,key=lambda x:(sub[x['subject_id']],kls(x['grade_level']),x['semester'] or 0,x['theme'] or '',x['topic'])):
     rows.append([sub[x['subject_id']],x['grade_level'],x['semester'],x['theme'],x['topic'],'meta/evaluasi' if meta.search((x['theme'] or '')+x['topic']) else 'inti',mat[x['id']],tg[x['id']]])
 sheet(wb.create_sheet('Topik di Tera'),['Mapel','Kelas','Semester','Tema','Topik','Jenis','Materi (siap baca)','Soal aktif'],rows,[20,12,9,38,70,12,12,10])
+bd=json.load(open('docs/kurikulum-merdeka/banding-cp.json'))
+sheet(wb.create_sheet('Banding CP Resmi'),['Mapel','Fase','Kelas yang ada di Tera','Butir CP resmi (046/H/KR/2025)','Jml topik Tera cocok','Contoh topik Tera','Status (perkiraan kata kunci)'],bd,[20,6,14,60,12,70,30])
+wsb=wb['Banding CP Resmi']
+for row in wsb.iter_rows(min_row=2):
+    v=row[6].value or ''
+    row[6].fill=PatternFill('solid',fgColor='C6E0B4' if v=='ADA' else 'FFE699' if v=='SEBAGIAN' else 'F8CBAD')
 import difflib
 from atp_inti import A as ATP, FASE
 from atp_lain import A as ATP2
