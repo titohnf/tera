@@ -18,15 +18,18 @@ R(9,1,'Pertidaksamaan Linear Satu Variabel',
   ('Cara membaca tanda',
    fig(peta_simbol([('<','kurang dari'),('>','lebih dari'),('≤','kurang dari atau sama dengan'),('≥','lebih dari atau sama dengan')],'Empat tanda pertidaksamaan'))+
    p('Garis di bawah tanda ≤ dan ≥ artinya “<b>atau sama dengan</b>”. Jadi nilai batasnya <b>ikut</b> menjadi penyelesaian. Pada &lt; dan &gt;, nilai batasnya <b>tidak ikut</b>.')+
-   coba('Nilai x = 5 memenuhi pertidaksamaan yang mana?',['x &lt; 5','x &gt; 5','x ≤ 5','x &gt; 6'],2,'Tanda ≤ berarti "kurang dari atau sama dengan", sehingga 5 ikut. Pada x < 5 dan x > 5, angka 5 tidak ikut; pada x > 6, 5 terlalu kecil.')),
+   coba('Nilai x = 5 memenuhi pertidaksamaan yang mana?',['x &lt; 5','x &gt; 5','x ≤ 5','x &gt; 6'],2,'Tanda ≤ berarti "kurang dari atau sama dengan", sehingga 5 ikut. Pada x < 5 dan x > 5, angka 5 tidak ikut; pada x > 6, 5 terlalu kecil.')+
+   coba('Pertidaksamaan −4 ≤ x sama artinya dengan ...',['x ≤ −4','x ≥ −4','x &lt; −4','x &gt; −4'],1,'Bacalah dari sisi x: “−4 kurang dari atau sama dengan x” berarti x lebih besar atau sama dengan −4. Jadi x ≥ −4.')),
   ('Menggambar pada garis bilangan',
    fig(garis_bilangan([('x > 3',3,False,'kanan'),('x ≥ 3',3,True,'kanan'),('x < 3',3,False,'kiri'),('x ≤ 3',3,True,'kiri')],0,6,'Empat bentuk penyelesaian pada garis bilangan'))+
    p('<b>Lingkaran kosong</b>: batas tidak ikut (&lt; atau &gt;). <b>Lingkaran penuh</b>: batas ikut (≤ atau ≥). Arsiran ke <b>kanan</b> untuk nilai lebih besar, ke <b>kiri</b> untuk nilai lebih kecil.')+
    coba('Garis bilangan memiliki lingkaran penuh di 3 dengan arsiran ke kiri. Pertidaksamaannya?',['x &gt; 3','x ≥ 3','x &lt; 3','x ≤ 3'],3,'Lingkaran penuh berarti batas ikut (≤ atau ≥), dan arsiran ke kiri berarti nilai lebih kecil. Jadi x ≤ 3.')),
   ('Menulis himpunan penyelesaian',
    p('Penyelesaian pertidaksamaan ditulis sebagai <b>himpunan penyelesaian (HP)</b>. Contoh: <b>HP = {x | x &lt; 3, x ∈ R}</b>. Dibaca: “himpunan semua x sedemikian sehingga x kurang dari 3, dengan x bilangan real”.')+
+   p('Cara lain adalah <b>notasi interval</b>: x ≤ 3 ditulis <b>(−∞, 3]</b>. Kurung biasa “(” berarti batas tidak ikut, kurung siku “]” berarti batas ikut.')+
    p('<b>Bilangan real</b> adalah semua bilangan pada garis bilangan, termasuk pecahan dan desimal. Bila soal meminta x <b>bilangan bulat</b>, HP berupa daftar bilangan bulat saja, misalnya {…, 0, 1, 2}.')+
-   coba('Penyelesaian x ≥ 2 untuk x bilangan real ditulis ...',['HP = {x | x &gt; 2, x ∈ R}','HP = {x | x ≥ 2, x ∈ R}','HP = {x | x ≤ 2, x ∈ R}','HP = {2}'],1,'Tanda ≥ memuat 2, jadi x ≥ 2. Pada HP = {x | x > 2} angka 2 tidak ikut, dan {2} hanya memuat satu angka.')),
+   coba('Penyelesaian x ≥ 2 untuk x bilangan real ditulis ...',['HP = {x | x &gt; 2, x ∈ R}','HP = {x | x ≥ 2, x ∈ R}','HP = {x | x ≤ 2, x ∈ R}','HP = {2}'],1,'Tanda ≥ memuat 2, jadi x ≥ 2. Pada HP = {x | x > 2} angka 2 tidak ikut, dan {2} hanya memuat satu angka.')+
+   coba('Notasi interval (−∞, 3] berarti ...',['x &lt; 3','x ≤ 3','x ≥ 3','x &gt; 3'],1,'Tanda (−∞ berarti tak terbatas ke kiri, dan 3] berarti 3 ikut. Jadi semua x yang kurang dari atau sama dengan 3.')),
   ('Mengecek dengan mencoba nilai',
    p('Cara paling mudah memeriksa jawaban: <b>masukkan nilai x</b> ke pertidaksamaan. Jika hasilnya benar, nilai itu penyelesaian.')+
    p('Contoh: apakah x = 4 memenuhi <b>3x − 2 ≥ 10</b>? Hitung 3(4) − 2 = 10, dan 10 ≥ 10 benar. Jadi <b>ya</b>, x = 4 memenuhi (karena tanda ≥ memuat “sama dengan”).')+
@@ -60,12 +63,18 @@ R(9,1,'Pertidaksamaan Linear Satu Variabel',
    p('Bila kalimatnya “<b>paling sedikit</b> 55 dan <b>paling banyak</b> 60”, kedua batas ikut: <b>55 ≤ b ≤ 60</b>.')+
    coba('Usia pendaftar harus antara 25 dan 30 tahun. Model yang tepat untuk usia u adalah ...',['25 &lt; u &lt; 30','25 ≤ u ≤ 30','u &gt; 25','u &lt; 30'],0,'"Antara" tidak memuat batasnya, dan ada dua batas sekaligus. Jadi 25 < u < 30.')+
    coba('Tinggi anak t paling sedikit 150 cm dan paling banyak 170 cm. Modelnya ...',['150 &lt; t &lt; 170','150 ≤ t ≤ 170','t ≥ 170','150 ≤ t &lt; 170'],1,'"Paling sedikit" dan "paling banyak" memuat batasnya, sehingga kedua tandanya ≤ : 150 ≤ t ≤ 170.')),
+  ('Menyelesaikan pertidaksamaan ganda',
+   p('Pertidaksamaan ganda seperti <b>1 &lt; 2x + 3 &lt; 9</b> punya <b>tiga bagian</b>. Kerjakan ketiganya <b>sekaligus</b>: operasi yang sama untuk kiri, tengah, dan kanan.')+
+   fig(langkah_aljabar([('1 < 2x + 3 < 9','kurangi 3 di ketiga bagian'),('−2 < 2x < 6','bagi 2 (positif, tanda tetap)'),('−1 < x < 3',None)],'Menyelesaikan 1 < 2x + 3 < 9'))+
+   p('Bila dikali atau dibagi bilangan <b>negatif</b>, kedua tanda berbalik <b>dan urutan bagian ikut tertukar</b>.')+
+   coba('Penyelesaian 3 ≤ 5 − x &lt; 7 adalah ...',['−2 &lt; x ≤ 2','−2 ≤ x &lt; 2','2 ≤ x &lt; −2','−2 &lt; x &lt; 2'],0,'Kurangi 5: −2 ≤ −x < 2. Kalikan −1: tanda berbalik dan urutan tertukar, sehingga 2 ≥ x > −2, yaitu −2 < x ≤ 2. Cek: x = 2 memberi 5 − 2 = 3 (memenuhi ≤ 3), sedangkan x = −2 memberi 7 (tidak memenuhi < 7).')),
   ('Dari cerita ke pertidaksamaan',
    fig(baris_kata([('lebih dari 12','x > 12','biru'),('kurang dari 12','x < 12','hijau'),('paling sedikit 12','x ≥ 12','kuning'),('tidak kurang dari 12','x ≥ 12','kuning'),('paling banyak 12','x ≤ 12','ungu'),('tidak lebih dari 12','x ≤ 12','ungu')],'Kata kunci soal cerita'))+
    p('Kata lain: <b>minimal</b> = paling sedikit, <b>maksimal</b> = paling banyak. Ingat: “tidak lebih dari” berarti boleh <b>sama</b>, jadi tandanya ≤.')+
    p('Langkah: <b>(1)</b> beri nama pada yang dicari, misal umur Ali = x. <b>(2)</b> cari kata kunci. <b>(3)</b> tulis pertidaksamaannya.')+
    coba('Umur Ali (x) lebih dari 12 tahun. Model yang tepat adalah ...',['x &gt; 12','x = 12','x &lt; 12','x ≤ 12'],0,'"Lebih dari" berarti >, dan 12 tidak ikut. Jadi x > 12. Itu artinya Ali sudah 13 tahun atau lebih.')+
-   coba('Tinggi badan (t) penumpang paling sedikit 150 cm. Model yang tepat adalah ...',['t &gt; 150','t &lt; 150','t ≥ 150','t ≤ 150'],2,'"Paling sedikit" berarti boleh 150 cm atau lebih, sehingga t ≥ 150.')),
+   coba('Tinggi badan (t) penumpang paling sedikit 150 cm. Model yang tepat adalah ...',['t &gt; 150','t &lt; 150','t ≥ 150','t ≤ 150'],2,'"Paling sedikit" berarti boleh 150 cm atau lebih, sehingga t ≥ 150.')+
+   coba('Syarat menjadi pramuka: usia kurang dari 18 tahun. Bila x adalah usiamu sekarang, 4 tahun lagi kamu masih memenuhi syarat. Modelnya ...',['x + 4 &gt; 18','x + 4 ≥ 18','x + 4 &lt; 18','x − 4 &lt; 18'],2,'“4 tahun lagi” berarti usiamu menjadi x + 4. Syaratnya kurang dari 18, jadi x + 4 < 18.')),
   ('Enam langkah soal cerita',
    p('Soal cerita lebih mudah bila dikerjakan <b>berurutan</b>:')+
    ul('<b>Catat</b> yang diketahui dan ditanya, lalu beri nama pada yang dicari.','<b>Buat model</b>: ubah kata kunci menjadi tanda.','<b>Selesaikan</b> pertidaksamaannya.','<b>Tafsirkan</b> hasilnya sesuai cerita. Bila yang dihitung benda utuh (orang, buku), pakai bilangan <b>bulat</b>.','<b>Cek</b> dengan memasukkan nilai batas ke model.','<b>Simpulkan</b> dalam kalimat jawaban.')+
@@ -74,12 +83,22 @@ R(9,1,'Pertidaksamaan Linear Satu Variabel',
    p('Tarif taksi <b>Rp8.000 (tetap)</b> ditambah <b>Rp3.000 per km</b>. Uang Rina Rp35.000. Berapa km terjauh? Misal jarak = k km. Biaya tetap dibayar <b>sekali</b>, hanya tarif per km yang dikali k.')+
    fig(langkah_aljabar([('8.000 + 3.000k ≤ 35.000','kurangi 8.000'),('3.000k ≤ 27.000','bagi 3.000'),('k ≤ 9  →  9 km',None)],'Soal cerita dengan biaya tetap'))+
    p('<b>Tafsirkan:</b> jarak boleh 9 km atau kurang, jadi yang terjauh 9 km. <b>Cek:</b> k = 9 memberi 8.000 + 27.000 = 35.000, tepat sama dengan uang Rina (benar untuk ≤). <b>Simpulkan:</b> Rina dapat naik taksi paling jauh <b>9 km</b>.')+
-   coba('Pensil seharga Rp2.000 per buah. Uang Budi Rp9.000. Paling banyak pensil yang bisa dibeli adalah ...',['4','5','4,5','3'],0,'Model: 2.000p ≤ 9.000, sehingga p ≤ 4,5. Jumlah pensil harus bulat, jadi paling banyak 4.')),
+   coba('Pensil seharga Rp2.000 per buah. Uang Budi Rp9.000. Paling banyak pensil yang bisa dibeli adalah ...',['4','5','4,5','3'],0,'Model: 2.000p ≤ 9.000, sehingga p ≤ 4,5. Jumlah pensil harus bulat, jadi paling banyak 4.')+
+   coba('Mobil box berdaya angkut tidak lebih dari 1.000 kg. Berat sopir 70 kg dan tiap kotak 30 kg. Paling banyak kotak yang bisa diangkut adalah ...',['30','31','32','33'],1,'Sopir ikut dihitung: 30k + 70 ≤ 1.000, jadi 30k ≤ 930 dan k ≤ 31. Jawaban 33 muncul bila berat sopir lupa dikurangkan (1.000 ÷ 30).')),
+  ('Soal rata-rata nilai',
+   p('Rata-rata = jumlah nilai ÷ banyak nilai. Bila yang dibatasi adalah rata-rata, tulis <b>(jumlah nilai) ÷ banyak ≥ target</b>, lalu cari nilai yang masih kurang.')+
+   fig(langkah_aljabar([('(80+85+90+75+x) / 5 ≥ 85','jumlah nilai: 330 + x'),('330 + x ≥ 425','kali 5, lalu kurangi 330'),('x ≥ 95',None)],'Nilai ke-5 agar rata-rata paling sedikit 85'))+
+   coba('Empat nilai Dina: 70, 80, 90, 80. Agar rata-rata lima nilainya paling sedikit 82, nilai kelima minimal ...',['80','82','90','92'],2,'Jumlah empat nilai = 320. Model: (320 + x) ÷ 5 ≥ 82, jadi 320 + x ≥ 410 (karena 82 × 5 = 410) dan x ≥ 90. Dengan nilai 90 rata-ratanya tepat 82.')),
+  ('Soal bangun datar',
+   p('Panjang sisi dalam soal bangun sering berbentuk <b>(2x − 1)</b>. Rumus luas atau keliling dijadikan pertidaksamaan, dan ingat: <b>ukuran harus positif</b>, jadi 2x − 1 &gt; 0.')+
+   fig(langkah_aljabar([('½ · (2x − 1) · 6 ≤ 33','sederhanakan: 3(2x − 1) ≤ 33'),('6x − 3 ≤ 33','tambah 3, bagi 6'),('x ≤ 6',None)],'Luas segitiga tidak lebih dari 33 cm²'))+
+   p('Alas harus positif: 2x − 1 &gt; 0, sehingga x &gt; ½. Jadi penyelesaian lengkapnya <b>½ &lt; x ≤ 6</b>.')+
+   coba('Persegi panjang berukuran 8 cm × (2x − 3) cm, luasnya tidak lebih dari 40 cm². Nilai x yang mungkin ...',['x ≤ 4','x ≥ 4','1,5 &lt; x ≤ 4','x &gt; 1,5'],2,'Luas: 8(2x − 3) ≤ 40, jadi 2x − 3 ≤ 5 dan x ≤ 4. Lebar harus positif: 2x − 3 > 0, jadi x > 1,5. Gabungan: 1,5 < x ≤ 4.')),
  ],
 [('Contoh 1',lx('Diketahui pertidaksamaan 3x + 17 ≤ 7 − 2x. Pernyataan yang menunjukkan himpunan penyelesaiannya adalah ...',['Lingkaran penuh di −2, arsiran ke kiri (x ≤ −2)','Lingkaran kosong di −2, arsiran ke kiri (x &lt; −2)','Lingkaran penuh di −2, arsiran ke kanan (x ≥ −2)','Lingkaran penuh di 2, arsiran ke kiri (x ≤ 2)'],0,['Pindahkan suku x ke kiri dan bilangan ke kanan. Tambah 2x di kedua ruas: <b>5x + 17 ≤ 7</b>.','Kurangi 17: <b>5x ≤ −10</b>.','Bagi 5 (positif, tanda tetap): <b>x ≤ −2</b>.'],'Tanda ≤ berarti −2 ikut (<b>lingkaran penuh</b>) dan nilainya lebih kecil (<b>arsiran ke kiri</b>).',sumber='Soal TKA · pilihan gambar ditulis ulang')),
   ('Contoh 2',lx('Biaya jasa antar: Rp12.000 (tetap) + Rp4.000 per km. Anggaran pelanggan tidak lebih dari Rp40.000. Bila x adalah jarak (km), model dan jarak maksimumnya adalah ...',['4.000x + 12.000 ≤ 40.000; maksimum 7 km','4.000x + 12.000 ≥ 40.000; minimum 7 km','4.000x + 12.000 ≤ 40.000; maksimum 10 km','16.000x ≤ 40.000; maksimum 2,5 km'],0,['“Tidak lebih dari” berarti ≤. Modelnya: <b>4.000x + 12.000 ≤ 40.000</b>.','Kurangi 12.000: <b>4.000x ≤ 28.000</b>.','Bagi 4.000: <b>x ≤ 7</b>.'],'Jarak maksimum <b>7 km</b>. Jika 8 km, biayanya Rp44.000 dan melebihi anggaran.',sumber='Soal TKA · Simulasi Pusmendik, dijadikan satu jawaban')),
  ],
- ['Pertidaksamaan memakai &lt;, &gt;, ≤, ≥; penyelesaiannya banyak nilai.','Lingkaran kosong untuk &lt; dan &gt;; lingkaran penuh untuk ≤ dan ≥.','Tambah, kurang, kali, bagi bilangan positif: tanda tetap.','Kali atau bagi bilangan negatif: tanda berbalik.','Bilangan bulat batas: periksa apakah batasnya ikut atau tidak.','HP ditulis {x | x &lt; a, x ∈ R}; “antara a dan b” berarti a &lt; x &lt; b.','Soal cerita: catat, buat model, selesaikan, tafsirkan, cek, simpulkan.'],
+ ['Pertidaksamaan memakai &lt;, &gt;, ≤, ≥; penyelesaiannya banyak nilai.','Lingkaran kosong untuk &lt; dan &gt;; lingkaran penuh untuk ≤ dan ≥.','Tambah, kurang, kali, bagi bilangan positif: tanda tetap.','Kali atau bagi bilangan negatif: tanda berbalik.','Bilangan bulat batas: periksa apakah batasnya ikut atau tidak.','HP ditulis {x | x &lt; a, x ∈ R} atau (−∞, a); “antara a dan b” berarti a &lt; x &lt; b.','Ukuran bangun harus positif; rata-rata: jumlah ÷ banyak.','Soal cerita: catat, buat model, selesaikan, tafsirkan, cek, simpulkan.'],
  []),
 ]
 MATERI[0]['hero']=fig(garis_bilangan([('x ≥ 2',2,True,'kanan'),('x < 5',5,False,'kiri')],0,7,'Pertidaksamaan pada garis bilangan'))
