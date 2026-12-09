@@ -1,30 +1,30 @@
-# Tinjauan kunci: Kimia Paket 2
+# Tinjauan kunci: Try Out TKA SMA Kimia Simulasi Paket 2
 
 Kunci dibuat Claude (situs sumber tidak menampilkan kunci). Tinjau yang bertanda **PERIKSA**.
 
 | No | Jenis | Kunci | Alasan | |
 |---|---|---|---|---|
-| 1 | mcq_single | 7,87 % | sementara |  |
-| 2 | mcq_single | 8 L | sementara |  |
-| 3 | mcq_single | 2,95 × 10^17 molekul | sementara |  |
-| 4 | mcq_single | 16 gram | sementara |  |
-| 5 | statement_grid | Benar, Benar, Benar | sementara |  |
-| 6 | mcq_multi | Senyawa Q dimanfaatkan sebagai bahan bakar kendaraan bermotor., Senyawa R dapat digunakan sebagai minyak pelumas. | sementara |  |
-| 7 | statement_grid | Benar, Benar, Benar | sementara |  |
-| 8 | statement_grid | Benar, Benar, Benar | sementara |  |
-| 9 | mcq_single | NH_4^+dan H_2O | sementara |  |
-| 10 | mcq_single | [gambar: @@78957_ce54fc4e4fabea249844ef2b670d24f7.png@@] | sementara |  |
-| 11 | mcq_single | Kadar NaOH di bawah yang tercantum pada label, yaitu mengandung 0,04% NaOH. | sementara |  |
-| 12 | mcq_single | Senyawa X adalah Na_2S_2O_3 dan senyawa Y adalah KI. | sementara |  |
-| 13 | mcq_single | Mengandung dekstrometorfan HBr sebesar 2%, sudah tidak aman untuk digunakan. | sementara |  |
-| 14 | mcq_single | Terbentuk endapan CaSO_4 karena Ksp lebih kecil dari harga Q. | sementara |  |
-| 15 | mcq_single | Titik H menunjukkan titik didih H₂O pada tekanan 1 atm. | sementara |  |
-| 16 | mcq_single | Tekanan uap larutan A < Larutan C < Larutan B karena jumlah partikel NaCl> CH_3OH >C_12H_22O_11 | sementara |  |
-| 17 | mcq_single | 10,16 atm. | sementara |  |
-| 18 | mcq_single | Ya, karena titik beku larutan tersebut mencapai –18,6^oC. | sementara |  |
-| 19 | mcq_single | NO dan H_2O | sementara |  |
-| 20 | mcq_single | n-pentana karena menghasilkan CO₂ paling sedikit per energi yang sama. | sementara |  |
-| 21 | mcq_single | Menurunkan suhu hingga mendekati suhu kamar +25 ^oC karena reaksinya bersifat eksoterm, sehingga nilai K_c akan berkurang (K_c < 0,9). | sementara |  |
-| 22 | mcq_single | Kesetimbangan reaksi bergeser ke kiri karena jumlah mol produk lebih kecil. | sementara |  |
-| 23 | mcq_single | Cd | sementara |  |
-| 24 | mcq_single | Elektroda X mengalami oksidasi, X(s) → X_2^+(aq) + 2e. | sementara |  |
+| 16 | mcq_single | Tekanan uap larutan A < Larutan C < Larutan B karena jumlah partikel NaCl> CH_3OH >C_12H_22O_11 | Dari jarum manometer A<C<B; partikel NaCl terbanyak. PERIKSA. | **PERIKSA** |
+| 2 | mcq_single | 26 L | x+y=10, 3x+4y=36 -> etana 4 L, propana 6 L; CO2 = 8+18 = 26 L. |  |
+| 3 | mcq_single | 2,95 × 10^17 molekul | 6 L x 0,0002% = 1,2e-5 L -> 4,9e-7 mol -> 2,95e17 molekul. |  |
+| 4 | mcq_single | 31,75 gram | CuO 0,5 mol pereaksi pembatas; Cu 0,5 x 63,5 = 31,75 g. |  |
+| 5 | statement_grid | Salah, Benar, Benar | KCl 0,4 mol; B: 0,4 mol HCl vs 0,6 KOH -> 0,4; C: 0,4 vs 0,5 -> 0,4; A hanya 0,2. |  |
+| 7 | statement_grid | Benar, Benar, Salah | C4H10 n-butana; titik didih n-butana lebih tinggi dari isobutana. |  |
+| 8 | statement_grid | Benar, Benar, Salah | Hc 1-butena lebih besar; 2-metilpropena lebih stabil; hasil CO2 sp. |  |
+| 9 | mcq_single | NH_4^+ dan NH_3 | Pasangan konjugasi NH4+/NH3. |  |
+| 14 | mcq_single | Terbentuk endapan CaSO_4 karena Ksp lebih kecil dari harga Q. | Q = 5e-3 x 1e-2 = 5e-5 > Ksp: mengendap. |  |
+| 17 | mcq_single | 9,84 atm. | pi = 0,2 x 0,082 x 300 x 2 = 9,84 atm. |  |
+| 18 | mcq_single | Ya, karena titik beku larutan tersebut mencapai –27,9^oC. | 15 molal x 1,86 = 27,9; titik beku -27,9 C. |  |
+| 20 | mcq_single | n-pentana karena menghasilkan CO₂ paling sedikit per energi yang sama. | CO2 per kJ paling sedikit pada n-pentana. |  |
+| 21 | mcq_single | Menurunkan suhu dengan kisaran: 400 ^oC > T > 300 ^oC karena reaksinya bersifat eksoterm, sehingga nilai K_c meningkat (K_c > 0,9). | 500 C: C2H4 tersisa lebih banyak, jadi reaksi eksoterm; turunkan suhu sedikit. |  |
+| 23 | mcq_single | Cd | Cd dioksidasi: reduktor. |  |
+| 1 | dilewati | | duplikat bank soal | |
+| 6 | dilewati | | duplikat bank soal | |
+| 10 | dilewati | | duplikat bank soal | |
+| 11 | dilewati | | duplikat bank soal | |
+| 12 | dilewati | | duplikat bank soal | |
+| 13 | dilewati | | duplikat bank soal | |
+| 15 | dilewati | | duplikat bank soal | |
+| 19 | dilewati | | duplikat bank soal | |
+| 22 | dilewati | | duplikat bank soal | |
+| 24 | dilewati | | duplikat bank soal | |

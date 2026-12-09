@@ -4,7 +4,7 @@
  "butir": [
   {
    "type": "statement_grid",
-   "prompt": "Gerdas Freizeitaktivitäten am Sonntag.\n\nLies den Freizeitplan von Gerda!\nDie Freizeitaktivitäten von Gerda am Sonntag.\n07:45 Uhr – aufstehen\n09:30 Uhr – mit Mama frühstücken\n10:00 Uhr – das Zimmer aufräumen\n11:30 Uhr – Mittagessen\n14:00 Uhr – in die Stadt gehen\n17:15 Uhr – Mama beim Kochen helfen\n18:00 Uhr – Hausaufgaben machen\n20:00 Uhr – für den Test morgen lernen\n21:00 Uhr – ins Bett gehen\n\n[pertanyaan]\n\nIst das richtig oder falsch?\nKlick auf Richtig oder Falsch!",
+   "prompt": "Gerdas Freizeitaktivitäten am Sonntag.\n\nLies den Freizeitplan von Gerda!\nDie Freizeitaktivitäten von Gerda am Sonntag.\n\n07:45 Uhr – aufstehen 09:30 Uhr – mit Mama frühstücken 10:00 Uhr – das Zimmer aufräumen 11:30 Uhr – Mittagessen 14:00 Uhr – in die Stadt gehen 17:15 Uhr – Mama beim Kochen helfen 18:00 Uhr – Hausaufgaben machen 20:00 Uhr – für den Test morgen lernen 21:00 Uhr – ins Bett gehen\n\n[pertanyaan]\n\nIst das richtig oder falsch?\nKlick auf Richtig oder Falsch!",
    "options": {
     "statements": [
      "Gerda steht um Viertel vor sieben auf.",
@@ -32,7 +32,7 @@
   },
   {
    "type": "mcq_single",
-   "prompt": "Gerdas Freizeitaktivitäten am Sonntag.\n\nLies den Freizeitplan von Gerda!\nDie Freizeitaktivitäten von Gerda am Sonntag.\n07:45 Uhr – aufstehen\n09:30 Uhr – mit Mama frühstücken\n10:00 Uhr – das Zimmer aufräumen\n11:30 Uhr – Mittagessen\n14:00 Uhr – in die Stadt gehen\n17:15 Uhr – Mama beim Kochen helfen\n18:00 Uhr – Hausaufgaben machen\n20:00 Uhr – für den Test morgen lernen\n21:00 Uhr – ins Bett gehen\n\n[pertanyaan]\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlick auf zwei Antworten!",
+   "prompt": "Gerdas Freizeitaktivitäten am Sonntag.\n\nLies den Freizeitplan von Gerda!\nDie Freizeitaktivitäten von Gerda am Sonntag.\n\n07:45 Uhr – aufstehen 09:30 Uhr – mit Mama frühstücken 10:00 Uhr – das Zimmer aufräumen 11:30 Uhr – Mittagessen 14:00 Uhr – in die Stadt gehen 17:15 Uhr – Mama beim Kochen helfen 18:00 Uhr – Hausaufgaben machen 20:00 Uhr – für den Test morgen lernen 21:00 Uhr – ins Bett gehen\n\n[pertanyaan]\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlick auf zwei Antworten!",
    "options": {
     "choices": [
      "Gerda isst eine halbe Stunde zum Frühstück.",
@@ -67,7 +67,7 @@
   },
   {
    "type": "statement_grid",
-   "prompt": "Lies den folgende Text!\nBetreff (Subjekt): Endlich Sonne und Strand!\nVon: emilio.meier@email.de\nAn: levi.schule@email.de\nHallo Tom,\nhurra…endlich Ferien! Ich bin mit meiner Cousine in Spanien– wir wohnen bei unserer Tante am Strand. Das Wetter ist so perfekt: jeden Tag Sonne, kein Regen! Morgens gehen wir oft an den Strand, laufen den Strand entlang oder nehmen wir ein Sonnenbad. Abends grillen wir Fisch oder spielen Karten. Gestern haben wir Meeresfrüchte gegessen. Das schmeckt total lecker. Dieser Ort ist wie ein Paradies, ganz unvergesslich.\n\nLeider sind nächste Woche die Schulferien zu Ende. So schnell vergeht ja die Zeit.\n\nViele Grüße\n\nEmilio\n\n[pertanyaan]\n\nIst das richtig oder falsch?\nKlick auf Richtig oder Falsch!",
+   "prompt": "Lies den folgende Text!\n\nBetreff (Subjekt): Endlich Sonne und Strand! Von: emilio.meier@email.de An: levi.schule@email.de Hallo Tom, hurra…endlich Ferien! Ich bin mit meiner Cousine in Spanien– wir wohnen bei unserer Tante am Strand. Das Wetter ist so perfekt: jeden Tag Sonne, kein Regen! Morgens gehen wir oft an den Strand, laufen den Strand entlang oder nehmen wir ein Sonnenbad. Abends grillen wir Fisch oder spielen Karten. Gestern haben wir Meeresfrüchte gegessen. Das schmeckt total lecker. Dieser Ort ist wie ein Paradies, ganz unvergesslich. Leider sind nächste Woche die Schulferien zu Ende. So schnell vergeht ja die Zeit. Viele Grüße Emilio\n\n[pertanyaan]\n\nIst das richtig oder falsch?\nKlick auf Richtig oder Falsch!",
    "options": {
     "statements": [
      "Emilio ist gelangweilt in den Schulferien.",
@@ -149,7 +149,7 @@
   },
   {
    "type": "mcq_single",
-   "prompt": "Dienstag in der Schule\n\nLies den folgenden Text!\nDienstag in der Schule\n\nHallo, ich bin Saskia. Am Dienstag habe ich fünf Stunden in der Schule. Der Tag beginnt um sieben Uhr. Meine erste Stunde ist Chemie. Chemie finde ich schwer. Danach habe ich Englisch. Die Lehrerin ist sehr nett, aber die Grammatik ist manchmal schwer.\nIn der dritten Stunde habe ich Biologie. Ich lerne über Pflanzen und Blumen. Das ist interessant.\nNach der Pause haben wir Deutsch. Das ist mein Lieblingsfach! Ich mag die Sprache und wir machen oft Spiele oder Dialoge. Unser Lehrer ist lustig und erklärt alles gut. Die letzte Stunde ist Sport. Ich spiele gern Badminton oder machen Gymnastik.\n\n[pertanyaan]\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlick die richtigen Antworten!",
+   "prompt": "Dienstag in der Schule\n\nLies den folgenden Text!\n\nDienstag in der Schule Hallo, ich bin Saskia. Am Dienstag habe ich fünf Stunden in der Schule. Der Tag beginnt um sieben Uhr. Meine erste Stunde ist Chemie. Chemie finde ich schwer. Danach habe ich Englisch. Die Lehrerin ist sehr nett, aber die Grammatik ist manchmal schwer. In der dritten Stunde habe ich Biologie. Ich lerne über Pflanzen und Blumen. Das ist interessant. Nach der Pause haben wir Deutsch. Das ist mein Lieblingsfach! Ich mag die Sprache und wir machen oft Spiele oder Dialoge. Unser Lehrer ist lustig und erklärt alles gut. Die letzte Stunde ist Sport. Ich spiele gern Badminton oder machen Gymnastik.\n\n[pertanyaan]\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlick die richtigen Antworten!",
    "options": {
     "choices": [
      "Zu Beginn ist Grammatikunterricht.",
@@ -166,7 +166,7 @@
   },
   {
    "type": "mcq_single",
-   "prompt": "Dienstag in der Schule\n\nLies den folgenden Text!\nDienstag in der Schule\nHallo, ich bin Saskia. Am Dienstag habe ich fünf Stunden in der Schule. Der Tag beginnt um sieben Uhr. Meine erste Stunde ist Chemie. Chemie finde ich schwer. Danach habe ich Englisch. Die Lehrerin ist sehr nett, aber die Grammatik ist manchmal schwer.\nIn der dritten Stunde habe ich Biologie. Ich lerne über Pflanzen und Blumen. Das ist interessant.\nNach der Pause haben wir Deutsch. Das ist mein Lieblingsfach! Ich mag die Sprache und wir machen oft Spiele oder Dialoge. Unser Lehrer ist lustig und erklärt alles gut. Die letzte Stunde ist Sport. Ich spiele gern Badminton oder machen Gymnastik.\n\n[pertanyaan]\n\nWer erklärt gut?\nKlick auf die richtige Antwort!",
+   "prompt": "Dienstag in der Schule\n\nLies den folgenden Text!\n\nDienstag in der Schule Hallo, ich bin Saskia. Am Dienstag habe ich fünf Stunden in der Schule. Der Tag beginnt um sieben Uhr. Meine erste Stunde ist Chemie. Chemie finde ich schwer. Danach habe ich Englisch. Die Lehrerin ist sehr nett, aber die Grammatik ist manchmal schwer. In der dritten Stunde habe ich Biologie. Ich lerne über Pflanzen und Blumen. Das ist interessant. Nach der Pause haben wir Deutsch. Das ist mein Lieblingsfach! Ich mag die Sprache und wir machen oft Spiele oder Dialoge. Unser Lehrer ist lustig und erklärt alles gut. Die letzte Stunde ist Sport. Ich spiele gern Badminton oder machen Gymnastik.\n\n[pertanyaan]\n\nWer erklärt gut?\nKlick auf die richtige Antwort!",
    "options": {
     "choices": [
      "Biologielehrer",
@@ -202,7 +202,7 @@
   },
   {
    "type": "mcq_single",
-   "prompt": "Lies den folgenden Text.\nMeine Großeltern heißen August und Sigrid. Sie wohnen in einem kleinen Dorf in Nordrhein-Westfalen, nicht weit von Düsseldorf. Mein Opa ist 78 Jahre alt. Er ist Rentner, aber er arbeitet gern im Garten. Er pflanzt gern Gemüse. Meine Oma ist 70 Jahre alt. Sie ist auch Rentnerin. Sie backt leckeren Kuchen sehr gern, besonders vor Weihnachten. Mein Opa und meine Oma gehen oft am Wochenende spazieren.\n\nIm Sommer besuchen wir unsere Großeltern und grillen zusammen im Garten. Auch spielen wir zusammen Karten oder ein Brettspiel. Unser Opa ist Profi-Spieler. Er gewinnt oft das Spiel. Wir lieben unsere Großeltern und vermissen sie immer.\n\n[pertanyaan]\n\nWas macht die Familie zusammen?\nKlick auf die richtige Antwort!",
+   "prompt": "Lies den folgenden Text.\n\nMeine Großeltern heißen August und Sigrid. Sie wohnen in einem kleinen Dorf in Nordrhein-Westfalen, nicht weit von Düsseldorf. Mein Opa ist 78 Jahre alt. Er ist Rentner, aber er arbeitet gern im Garten. Er pflanzt gern Gemüse. Meine Oma ist 70 Jahre alt. Sie ist auch Rentnerin. Sie backt leckeren Kuchen sehr gern, besonders vor Weihnachten. Mein Opa und meine Oma gehen oft am Wochenende spazieren. Im Sommer besuchen wir unsere Großeltern und grillen zusammen im Garten. Auch spielen wir zusammen Karten oder ein Brettspiel. Unser Opa ist Profi-Spieler. Er gewinnt oft das Spiel. Wir lieben unsere Großeltern und vermissen sie immer.\n\n[pertanyaan]\n\nWas macht die Familie zusammen?\nKlick auf die richtige Antwort!",
    "options": {
     "choices": [
      "Gemüse pflanzen",
@@ -237,7 +237,7 @@
   },
   {
    "type": "mcq_single",
-   "prompt": "Jimmy. S_Unsere Schul-AGs\n\nLies den folgenden Text!\nUnsere Schul-AGs\n\nAn unserer Schule gibt es viele interessante Arbeitsgemeinschaften (AGs). Die Theater-AG trifft sich jeden Dienstag und Donnerstag. Schüler*innen,die gern Sport machen, können die Fußball-AG oder die Volleyball-AG besuchen. Für Musikfans gibt es eine Band-AG, die sich einmal pro Woche trifft. Die Teilnahme an den AGs ist nicht notwendig aber viele Schüler*innen machen gern mit.\n\n[gambar: @@46698_3a9b332dfe1ad0e4ba31a6aaf60c4eec.png@@]\n\n[pertanyaan]\n\nWelche AG trifft sich zweimal pro Woche?\nKlick auf die richtige Antwort!",
+   "prompt": "Jimmy. S_Unsere Schul-AGs\n\nLies den folgenden Text!\n\nUnsere Schul-AGs An unserer Schule gibt es viele interessante Arbeitsgemeinschaften (AGs). Die Theater-AG trifft sich jeden Dienstag und Donnerstag. Schüler*innen,die gern Sport machen, können die Fußball-AG oder die Volleyball-AG besuchen. Für Musikfans gibt es eine Band-AG, die sich einmal pro Woche trifft. Die Teilnahme an den AGs ist nicht notwendig aber viele Schüler*innen machen gern mit. [gambar: @@46698_3a9b332dfe1ad0e4ba31a6aaf60c4eec.png@@]\n\n[pertanyaan]\n\nWelche AG trifft sich zweimal pro Woche?\nKlick auf die richtige Antwort!",
    "options": {
     "choices": [
      "Die Fußball-AG",
@@ -255,7 +255,7 @@
   },
   {
    "type": "mcq_single",
-   "prompt": "Jimmy. S_Unsere Schul-AGs\n\nLies den folgenden Text!\nUnsere Schul-AGs\n\nAn unserer Schule gibt es viele interessante Arbeitsgemeinschaften (AGs). Die Theater-AG trifft sich jeden Dienstag und Donnerstag. Schüler*innen,die gern Sport machen, können die Fußball-AG oder die Volleyball-AG besuchen. Für Musikfans gibt es eine Band-AG, die sich einmal pro Woche trifft. Die Teilnahme an den AGs ist nicht notwendig aber viele Schüler*innen machen gern mit.\n\n[gambar: @@48644_3a9b332dfe1ad0e4ba31a6aaf60c4eec.png@@]\n\n[pertanyaan]\n\nDie Teilnahme an den AGs ist ___, aber viele Schüler*innen machen gern mit.\nErgänz den Satz! Klick auf die richtige Antwort!",
+   "prompt": "Jimmy. S_Unsere Schul-AGs\n\nLies den folgenden Text!\n\nUnsere Schul-AGs An unserer Schule gibt es viele interessante Arbeitsgemeinschaften (AGs). Die Theater-AG trifft sich jeden Dienstag und Donnerstag. Schüler*innen,die gern Sport machen, können die Fußball-AG oder die Volleyball-AG besuchen. Für Musikfans gibt es eine Band-AG, die sich einmal pro Woche trifft. Die Teilnahme an den AGs ist nicht notwendig aber viele Schüler*innen machen gern mit. [gambar: @@48644_3a9b332dfe1ad0e4ba31a6aaf60c4eec.png@@]\n\n[pertanyaan]\n\nDie Teilnahme an den AGs ist ___, aber viele Schüler*innen machen gern mit.\nErgänz den Satz! Klick auf die richtige Antwort!",
    "options": {
     "choices": [
      "notwendig",
@@ -273,7 +273,7 @@
   },
   {
    "type": "mcq_single",
-   "prompt": "Jimmy. S_Unsere Schul-AGs\n\nLies den folgenden Text!\nUnsere Schul-AGs\n\nAn unserer Schule gibt es viele interessante Arbeitsgemeinschaften (AGs). Die Theater-AG trifft sich jeden Dienstag und Donnerstag. Schüler*innen,die gern Sport machen, können die Fußball-AG oder die Volleyball-AG besuchen. Für Musikfans gibt es eine Band-AG, die sich einmal pro Woche trifft. Die Teilnahme an den AGs ist nicht notwendig aber viele Schüler*innen machen gern mit.\n\n[gambar: @@16386_3a9b332dfe1ad0e4ba31a6aaf60c4eec.png@@]\n\n[pertanyaan]\n\nWelche Aussage passt zu dem Text?\nKlick auf die richtige Antwort!",
+   "prompt": "Jimmy. S_Unsere Schul-AGs\n\nLies den folgenden Text!\n\nUnsere Schul-AGs An unserer Schule gibt es viele interessante Arbeitsgemeinschaften (AGs). Die Theater-AG trifft sich jeden Dienstag und Donnerstag. Schüler*innen,die gern Sport machen, können die Fußball-AG oder die Volleyball-AG besuchen. Für Musikfans gibt es eine Band-AG, die sich einmal pro Woche trifft. Die Teilnahme an den AGs ist nicht notwendig aber viele Schüler*innen machen gern mit. [gambar: @@16386_3a9b332dfe1ad0e4ba31a6aaf60c4eec.png@@]\n\n[pertanyaan]\n\nWelche Aussage passt zu dem Text?\nKlick auf die richtige Antwort!",
    "options": {
     "choices": [
      "Die Theater-AG trifft sich einmal pro Woche.",
@@ -326,7 +326,7 @@
   },
   {
    "type": "mcq_single",
-   "prompt": "Lies den folgenden Text!\nEin gesunder Körper braucht ausreichend Nährstoffe. Dazu zählen Obst, Gemüse, Vollkornprodukte, Milchprodukte und viel Wasser. Diese Lebensmittel sind reich an Vitaminen, Mineralstoffen und Ballaststoffen. Wer sich gesund ernähren möchte, sollte frische Lebensmittel zubereiten, nur natürliche Zutaten verwenden und Fast Food möglichst vermeiden. Fast Food ist lecker, aber nicht gesund. Es enthält in der Regel viel Fett, Zucker und Salz. Ein regelmäßiger Konsum von Fast Food kann zu Übergewicht, Diabetes oder Herzerkrankungen führen.\n\n[pertanyaan]\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlick auf die richtigen Antworten!",
+   "prompt": "Lies den folgenden Text!\n\nEin gesunder Körper braucht ausreichend Nährstoffe. Dazu zählen Obst, Gemüse, Vollkornprodukte, Milchprodukte und viel Wasser. Diese Lebensmittel sind reich an Vitaminen, Mineralstoffen und Ballaststoffen. Wer sich gesund ernähren möchte, sollte frische Lebensmittel zubereiten, nur natürliche Zutaten verwenden und Fast Food möglichst vermeiden. Fast Food ist lecker, aber nicht gesund. Es enthält in der Regel viel Fett, Zucker und Salz. Ein regelmäßiger Konsum von Fast Food kann zu Übergewicht, Diabetes oder Herzerkrankungen führen.\n\n[pertanyaan]\n\nWelche Aussagen sind richtig? Zwei Antworten sind richtig.\nKlick auf die richtigen Antworten!",
    "options": {
     "choices": [
      "Bananen, Äpfel, Spinat, Salat haben sehr wenig Vitaminen und Mineralstoffen.",

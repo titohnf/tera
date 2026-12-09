@@ -1,0 +1,100 @@
+{
+ "judul": "Try Out TKA SMA Kimia Simulasi Paket 2",
+ "deskripsi": "Soal baru Kimia dari Simulasi TKA Pusmendik Paket 2 (SMA).",
+ "kunci": {
+  "2": [
+   3,
+   0,
+   "x+y=10, 3x+4y=36 -> etana 4 L, propana 6 L; CO2 = 8+18 = 26 L."
+  ],
+  "3": [
+   0,
+   0,
+   "6 L x 0,0002% = 1,2e-5 L -> 4,9e-7 mol -> 2,95e17 molekul."
+  ],
+  "4": [
+   3,
+   0,
+   "CuO 0,5 mol pereaksi pembatas; Cu 0,5 x 63,5 = 31,75 g."
+  ],
+  "5": [
+   [
+    false,
+    true,
+    true
+   ],
+   0,
+   "KCl 0,4 mol; B: 0,4 mol HCl vs 0,6 KOH -> 0,4; C: 0,4 vs 0,5 -> 0,4; A hanya 0,2."
+  ],
+  "7": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "C4H10 n-butana; titik didih n-butana lebih tinggi dari isobutana."
+  ],
+  "8": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Hc 1-butena lebih besar; 2-metilpropena lebih stabil; hasil CO2 sp."
+  ],
+  "9": [
+   4,
+   0,
+   "Pasangan konjugasi NH4+/NH3."
+  ],
+  "14": [
+   0,
+   0,
+   "Q = 5e-3 x 1e-2 = 5e-5 > Ksp: mengendap."
+  ],
+  "16": [
+   0,
+   1,
+   "Dari jarum manometer A<C<B; partikel NaCl terbanyak. PERIKSA."
+  ],
+  "17": [
+   1,
+   0,
+   "pi = 0,2 x 0,082 x 300 x 2 = 9,84 atm."
+  ],
+  "18": [
+   2,
+   0,
+   "15 molal x 1,86 = 27,9; titik beku -27,9 C."
+  ],
+  "20": [
+   0,
+   0,
+   "CO2 per kJ paling sedikit pada n-pentana."
+  ],
+  "21": [
+   1,
+   0,
+   "500 C: C2H4 tersisa lebih banyak, jadi reaksi eksoterm; turunkan suhu sedikit."
+  ],
+  "23": [
+   0,
+   0,
+   "Cd dioksidasi: reduktor."
+  ]
+ },
+ "lewati": {
+  "1": "duplikat bank soal",
+  "6": "duplikat bank soal",
+  "10": "duplikat bank soal",
+  "11": "duplikat bank soal",
+  "12": "duplikat bank soal",
+  "13": "duplikat bank soal",
+  "15": "duplikat bank soal",
+  "19": "duplikat bank soal",
+  "22": "duplikat bank soal",
+  "24": "duplikat bank soal"
+ }
+}

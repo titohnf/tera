@@ -1,25 +1,7 @@
 {
  "format": "tera/butir-impor@1",
- "catatan": "Kimia Paket 2. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "catatan": "Try Out TKA SMA Kimia Simulasi Paket 2. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
  "butir": [
-  {
-   "type": "mcq_single",
-   "prompt": "Alanin merupakan monomer salah satu asam amino esensial pembentuk protein. Protein sangat penting dalam tubuh karena berperan sebagai enzim, hormon, dan pembangun jaringan. Dalam industri farmasi dan makanan, alanin dapat diproduksi secara sintetik atau melalui fermentasi. Berikut merupakan struktur alanin:\n\n[gambar: @@40319_69c9db5cbbb753da8ad88420b7b3af03.png@@]\n\n[pertanyaan]\n\nBerdasarkan struktur alanin, berapa persentase massa karbon dalam molekul alanin?\n(Diketahui Ar : C=12, H=1, N=14, O=16)",
-   "options": {
-    "choices": [
-     "7,87 %",
-     "15,73 %",
-     "35,96 %",
-     "40,45 %",
-     "40,90 %"
-    ]
-   },
-   "correct_answer": "7,87 %",
-   "weight": 1,
-   "sumber_pembuatan": "manual",
-   "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
-  },
   {
    "type": "mcq_single",
    "prompt": "Penggunaan gas etana dan propana sebagai bahan bakar alternatif semakin meningkat di kawasan industri. Meski pembakarannya berlangsung sempurna, gas rumah kaca berupa CO_2 tetap dihasilkan yang berkontribusi terhadap pemanasan global.\nDalam suatu percobaan, campuran 10 liter etana (C_2H_6) dan propana (C_3H_8) dibakar sempurna menghasilkan gas karbon dioksida dan 36 L air. Reaksi pembakaran masing-masing gas sebagai berikut:\n\nC_2H_6 (g) + O_2 (g) → CO_2 (g) + H_2O (g) (belum setara)\nC_3H_8 (g) + O_2 (g) → CO_2 (g) + H_2O (g) (belum setara)\n\n[pertanyaan]\n\nBerapakah volume total gas CO_2 yang dihasilkan dari pembakaran campuran tersebut jika semua gas diukur pada suhu dan tekanan yang sama?",
@@ -32,11 +14,11 @@
      "44 L"
     ]
    },
-   "correct_answer": "8 L",
+   "correct_answer": "26 L",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "x+y=10, 3x+4y=36 -> etana 4 L, propana 6 L; CO2 = 8+18 = 26 L. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -54,7 +36,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "6 L x 0,0002% = 1,2e-5 L -> 4,9e-7 mol -> 2,95e17 molekul. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -68,11 +50,11 @@
      "47,62 gram"
     ]
    },
-   "correct_answer": "16 gram",
+   "correct_answer": "31,75 gram",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "CuO 0,5 mol pereaksi pembatas; Cu 0,5 x 63,5 = 31,75 g. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -91,7 +73,7 @@
    },
    "correct_answer": {
     "answers": [
-     true,
+     false,
      true,
      true
     ],
@@ -100,28 +82,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
-  },
-  {
-   "type": "mcq_multi",
-   "prompt": "Minyak bumi merupakan campuran berbagai macam zat organik dengan komponen pokok senyawa hidrokarbon. Pemisahan minyak mentah dilakukan dalam kilang minyak melalui proses destilasi bertingkat berdasarkan perbedaan titik didih. Beberapa fraksi minyak bumi antara lain: senyawa P, senyawa Q , senyawa R , dan senyawa S memiliki kegunaan yang berbeda.\n\nBerikut disajikan grafik hubungan bobot molekul senyawa hidrokarbon P, Q, R, dan S dengan titik didihnya:\n\n[gambar: @@05748_56827b0f099f5b93f83567362a4219a1.png@@]\n\n[pertanyaan]\n\nBerdasarkan grafik, tentukan pasangan senyawa hidrokarbon dengan potensi pemanfaatannya yang benar! Pilih semua jawaban benar. Jawaban benar lebih dari satu.",
-   "options": {
-    "choices": [
-     "Senyawa Q dimanfaatkan sebagai bahan bakar kendaraan bermotor.",
-     "Senyawa R dapat digunakan sebagai minyak pelumas.",
-     "Senyawa P bermanfaat sebagai bahan bakar pesawat terbang.",
-     "Senyawa S dapat digunakan sebagai bahan pembuatan lilin.",
-     "Senyawa P dapat dimanfaatkan sebagai pelarut."
-    ]
-   },
-   "correct_answer": [
-    "Senyawa Q dimanfaatkan sebagai bahan bakar kendaraan bermotor.",
-    "Senyawa R dapat digunakan sebagai minyak pelumas."
-   ],
-   "weight": 1,
-   "sumber_pembuatan": "manual",
-   "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "KCl 0,4 mol; B: 0,4 mol HCl vs 0,6 KOH -> 0,4; C: 0,4 vs 0,5 -> 0,4; A hanya 0,2. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -142,14 +103,14 @@
     "answers": [
      true,
      true,
-     true
+     false
     ],
     "grading_mode": "proportional"
    },
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "C4H10 n-butana; titik didih n-butana lebih tinggi dari isobutana. [Kunci buatan Claude.]"
   },
   {
    "type": "statement_grid",
@@ -170,14 +131,14 @@
     "answers": [
      true,
      true,
-     true
+     false
     ],
     "grading_mode": "proportional"
    },
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Hc 1-butena lebih besar; 2-metilpropena lebih stabil; hasil CO2 sp. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -191,83 +152,11 @@
      "NH_4^+ dan NH_3"
     ]
    },
-   "correct_answer": "NH_4^+dan H_2O",
+   "correct_answer": "NH_4^+ dan NH_3",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
-  },
-  {
-   "type": "mcq_single",
-   "prompt": "Seorang peneliti lingkungan mengambil 5 sampel air limbah cair dari industri peternakan yang diduga mengandung spesi asam/basa. Peneliti melakukan analisis pada 5 sampel tersebut untuk membuktikan apakah benar pada masing-masing sampel mengandung spesi asam/basa sesuai dengan yang digunakan industri tersebut. Penelitian dilakukan dengan menggunakan indikator fenolftalein yang memiliki trayek pH 8,0-10,0 dengan perubahan warna dari tidak berwarna menjadi merah muda (merah) pada rentang pH tersebut.\n\nBerikut adalah tabel data kandungan senyawa pada sampel limbah berdasarkan dugaan peneliti:\n\n[gambar: @@78957_e7f75bbf6f5b059216d9ac44eb176e84.png@@]\n\n[pertanyaan]\n\nBerdasarkan data tersebut, dugaan peneliti kemungkinan benar jika sampel tersebut ditetesi indikator fenolftalein menunjukkan warna ….",
-   "options": {
-    "choices": [
-     "[gambar: @@78957_ce54fc4e4fabea249844ef2b670d24f7.png@@]",
-     "[gambar: @@78957_2a645e5a0dbc31caf2309955a6dd547c.png@@]",
-     "[gambar: @@78957_2c655e7c7f7292a39b1708af39cd06b8.png@@]",
-     "[gambar: @@78957_0cebef875570f442d86071a35dc2b8c4.png@@]",
-     "[gambar: @@78957_5163839fc76eb1de837992743c9f9e7a.png@@]"
-    ]
-   },
-   "correct_answer": "[gambar: @@78957_ce54fc4e4fabea249844ef2b670d24f7.png@@]",
-   "weight": 1,
-   "sumber_pembuatan": "manual",
-   "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
-  },
-  {
-   "type": "mcq_single",
-   "prompt": "Deterjen cair memiliki beberapa keunggulan dibandingkan deterjen bubuk, terutama dalam hal kelarutan, kemudahan penggunaan, dan potensi residu pada pakaian dan mesin cuci. Deterjen cair juga relatif lebih aman bagi kulit sensitif. Annisa memeriksa komposisi deterjen cair di rumahnya dan menemukan senyawa basa Natrium hidroksida (NaOH) dengan kadar 0,1%, sesuai kadar alkali bebas maksimal yang ditentukan BSN. Annisa ingin menguji deterjen tersebut di laboratorium kimia sekolah. Ia mengambil 10 mL sampel deterjen lalu diencerkan dengan akuades sampai 100 mL. Kemudian 20 mL larutan encer dititrasi dengan larutan asam klorida HCl 0,1 M. Titrasi dilakukan tiga kali dan diperoleh data sebagai berikut:\n\n[gambar: @@27006_f3f7b4d34c3ead2af7a1ebcf56a6c731.png@@]\n\n[pertanyaan]\n\nBerdasarkan hasil titrasi yang dilakukan, manakah pernyataan yang tepat mengenai kadar NaOH dalam deterjen cair tersebut?\n(Ar Na= 23, O= 16, H=1)",
-   "options": {
-    "choices": [
-     "Kadar NaOH di bawah yang tercantum pada label, yaitu mengandung 0,04% NaOH.",
-     "Kadar NaOH sesuai dengan yang tercantum pada label, yaitu mengandung 0,1% NaOH.",
-     "Kadar NaOH melebihi yang tercantum pada label, yaitu mengandung 0,4% NaOH.",
-     "Kadar NaOH melebihi yang tercantum pada label, yaitu mengandung 0,16% NaOH.",
-     "Kadar NaOH melebihi yang tercantum pada label, yaitu mengandung 1,6% NaOH."
-    ]
-   },
-   "correct_answer": "Kadar NaOH di bawah yang tercantum pada label, yaitu mengandung 0,04% NaOH.",
-   "weight": 1,
-   "sumber_pembuatan": "manual",
-   "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
-  },
-  {
-   "type": "mcq_single",
-   "prompt": "Sekelompok siswa sedang melakukan praktikum untuk menguji daya hantar listrik larutan yang belum diketahui. Tiga senyawa yang belum diketahui (X, Y, dan Z) diuji daya hantar listriknya menggunakan indikator lampu. Hasil yang diperoleh dapat dilihat pada tabel pengamatan berikut.\n\n[gambar: @@35804_257d6d3b5fb3a2222f3006d2cda97519.png@@]\n\n[pertanyaan]\n\nBerdasarkan data hasil percobaan, manakah kemungkinan pasangan zat/senyawa yang sesuai dengan hasil percobaan?",
-   "options": {
-    "choices": [
-     "Senyawa X adalah Na_2S_2O_3 dan senyawa Y adalah KI.",
-     "Senyawa X adalah Na_2S_2O_3 dan senyawa Y adalah CH_3COOH.",
-     "Senyawa X adalah KI dan senyawa Z adalah CH_3COOH.",
-     "Senyawa Y adalah CH_3COOH dan senyawa Z adalah Na_2S_2O_3.",
-     "Senyawa Y adalah HCl dan senyawa Z adalah Na_2S_2O_3."
-    ]
-   },
-   "correct_answer": "Senyawa X adalah Na_2S_2O_3 dan senyawa Y adalah KI.",
-   "weight": 1,
-   "sumber_pembuatan": "manual",
-   "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
-  },
-  {
-   "type": "mcq_single",
-   "prompt": "Sebuah pabrik farmasi memproduksi sirup obat batuk untuk anak-anak. Berdasarkan formulasi, kandungan zat aktif dan bahan tambahan per botol (isi 50 ml) adalah sebagai berikut:\n\n[gambar: @@06113_3808bb5a55fc3788b8762170278c3f6e.png@@]\n\nMenurut pedoman keamanan obat untuk anak-anak, standar mutu aman (dalam persen massa per 100 mL) adalah:\n- Dekstrometorfan HBr maksimal 1% (untuk mencegah overdosis)\n- Gula (sukrosa) maksimal 15% (untuk mencegah kadar gula berlebih)\n- Perisa buah sintetis maksimal 0,3% (agar rasa tidak berlebihan)\n\n[pertanyaan]\n\nPernyataan manakah yang paling tepat mengenai komposisi sirup tersebut? (Diketahui massa jenis sirup adalah 1 g/ml).",
-   "options": {
-    "choices": [
-     "Mengandung dekstrometorfan HBr sebesar 2%, sudah tidak aman untuk digunakan.",
-     "Mengandung gula sebesar 20%, sudah melebihi batas aman untuk anak-anak.",
-     "Mengandung perisa buah sintetis sebesar 0,2% masih pada batas aman.",
-     "Semua kandungan zat aktif dan bahan tambahan berada pada batas aman sesuai standar mutu.",
-     "Kandungan dekstrometorfan HBr dan perisa buah masih berada pada batas aman untuk anak-anak."
-    ]
-   },
-   "correct_answer": "Mengandung dekstrometorfan HBr sebesar 2%, sudah tidak aman untuk digunakan.",
-   "weight": 1,
-   "sumber_pembuatan": "manual",
-   "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Pasangan konjugasi NH4+/NH3. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -285,25 +174,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
-  },
-  {
-   "type": "mcq_single",
-   "prompt": "Perhatikan diagram P-T pelarut murni (H₂O) dan larutan KBr berikut.\n\n[gambar: @@09730_61a5e64ef23614b98cbe97a6123dddb5.png@@]\n\n[pertanyaan]\n\nPernyataan yang tepat terkait diagram P-T pelarut murni (H₂O) dan KBr adalah …",
-   "options": {
-    "choices": [
-     "Titik H menunjukkan titik didih H₂O pada tekanan 1 atm.",
-     "Titik X merupakan titik tripel pelarut murni (H₂O).",
-     "Garis E–F menunjukkan kenaikan titik didih KBr.",
-     "Garis G–H kedua zat berada dalam fase padat pada tekanan 1 atm.",
-     "Titik S menunjukkan tekanan uap KBr pada suatu suhu."
-    ]
-   },
-   "correct_answer": "Titik H menunjukkan titik didih H₂O pada tekanan 1 atm.",
-   "weight": 1,
-   "sumber_pembuatan": "manual",
-   "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Q = 5e-3 x 1e-2 = 5e-5 > Ksp: mengendap. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -321,7 +192,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Dari jarum manometer A<C<B; partikel NaCl terbanyak. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
   },
   {
    "type": "mcq_single",
@@ -335,11 +206,11 @@
      "0,44 atm."
     ]
    },
-   "correct_answer": "10,16 atm.",
+   "correct_answer": "9,84 atm.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "pi = 0,2 x 0,082 x 300 x 2 = 9,84 atm. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -353,29 +224,11 @@
      "Tidak, karena titik beku larutan tersebut hanya 27,9^oC"
     ]
    },
-   "correct_answer": "Ya, karena titik beku larutan tersebut mencapai –18,6^oC.",
+   "correct_answer": "Ya, karena titik beku larutan tersebut mencapai –27,9^oC.",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
-  },
-  {
-   "type": "mcq_single",
-   "prompt": "Perhatikan grafik yang menggambarkan konsep laju reaksi dari suatu reaksi berikut.\n\n[gambar: @@01889_f6705a3c4d862787d8652eed6ed9d55d.png@@]\n\n[pertanyaan]\n\nBerdasarkan grafik tersebut, reaktan dari reaksi tersebut adalah ….",
-   "options": {
-    "choices": [
-     "NO dan H_2O",
-     "NH_3 dan NO",
-     "NH_3 dan O_2",
-     "NH_3 dan H_2O",
-     "H_2O dan O_2"
-    ]
-   },
-   "correct_answer": "NO dan H_2O",
-   "weight": 1,
-   "sumber_pembuatan": "manual",
-   "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "15 molal x 1,86 = 27,9; titik beku -27,9 C. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -393,7 +246,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "CO2 per kJ paling sedikit pada n-pentana. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -407,29 +260,11 @@
      "Meningkatkan suhu dengan kisaran: 500 ^oC > T > 400 ^oC karena reaksinya bersifat eksoterm, sehingga nilai K_c berkurang (K_c < 0,9)."
     ]
    },
-   "correct_answer": "Menurunkan suhu hingga mendekati suhu kamar +25 ^oC karena reaksinya bersifat eksoterm, sehingga nilai K_c akan berkurang (K_c < 0,9).",
+   "correct_answer": "Menurunkan suhu dengan kisaran: 400 ^oC > T > 300 ^oC karena reaksinya bersifat eksoterm, sehingga nilai K_c meningkat (K_c > 0,9).",
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
-  },
-  {
-   "type": "mcq_single",
-   "prompt": "Seorang peneliti sedang melakukan studi reaksi kesetimbangan gas buang kendaraan di atmosfer. Reaksi kesetimbangan tersebut disajikan pada grafik berikut:\n\n[gambar: @@14069_7911233a9559e3a2b4cd08acc6bd4b60.png@@]\n\n[pertanyaan]\n\nBerdasarkan grafik reaksi kesetimbangan tersebut, apakah yang terjadi jika tekanan wadah dinaikkan dua kali lipat?",
-   "options": {
-    "choices": [
-     "Kesetimbangan reaksi bergeser ke kiri karena jumlah mol produk lebih kecil.",
-     "Kesetimbangan reaksi bergeser ke kiri karena jumlah mol reaktan lebih besar.",
-     "Kesetimbangan reaksi bergeser ke kanan karena jumlah mol produk lebih kecil.",
-     "Kesetimbangan tidak akan bergeser, karena semua zat berwujud gas.",
-     "Kesetimbangan akan bergeser ke kanan, karena konsentrasi semua zat meningkat."
-    ]
-   },
-   "correct_answer": "Kesetimbangan reaksi bergeser ke kiri karena jumlah mol produk lebih kecil.",
-   "weight": 1,
-   "sumber_pembuatan": "manual",
-   "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "500 C: C2H4 tersisa lebih banyak, jadi reaksi eksoterm; turunkan suhu sedikit. [Kunci buatan Claude.]"
   },
   {
    "type": "mcq_single",
@@ -447,25 +282,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
-  },
-  {
-   "type": "mcq_single",
-   "prompt": "Sebuah sel volta disusun menggunakan dua logam, X dan Y, yang dicelupkan ke dalam larutan berisi ion dari masing-masing logam. Rangkaian lengkapnya dapat dilihat pada gambar di bawah ini.\n\n[gambar: @@80472_e070ed493286771fafe614b4a5dc79ea.png@@]\n\n[pertanyaan]\n\nDari informasi dan skema yang diberikan, manakah pernyataan berikut yang tepat mengenai reaksi reduksi dan oksidasi pada sel volta tersebut?",
-   "options": {
-    "choices": [
-     "Elektroda X mengalami oksidasi, X(s) → X_2^+(aq) + 2e.",
-     "Massa logam Y berkurang seiring waktu disebabkan Y mengalami oksidasi.",
-     "Konsentrasi ion Y^2+ berkurang seiring waktu sebab ion ini mengalami reduksi.",
-     "Elektroda Y berperan sebagai katoda, tempat terjadinya reaksi reduksi.",
-     "Konsentrasi ion X^2+ bertambah seiring waktu karena oksidasi logam X."
-    ]
-   },
-   "correct_answer": "Elektroda X mengalami oksidasi, X(s) → X_2^+(aq) + 2e.",
-   "weight": 1,
-   "sumber_pembuatan": "manual",
-   "status_verifikasi": "draf",
-   "explanation": "sementara [Kunci buatan Claude.]"
+   "explanation": "Cd dioksidasi: reduktor. [Kunci buatan Claude.]"
   }
  ]
 }

@@ -1,0 +1,288 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA SMA Kimia Simulasi Paket 2. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Penggunaan gas etana dan propana sebagai bahan bakar alternatif semakin meningkat di kawasan industri. Meski pembakarannya berlangsung sempurna, gas rumah kaca berupa CO_2 tetap dihasilkan yang berkontribusi terhadap pemanasan global.\nDalam suatu percobaan, campuran 10 liter etana (C_2H_6) dan propana (C_3H_8) dibakar sempurna menghasilkan gas karbon dioksida dan 36 L air. Reaksi pembakaran masing-masing gas sebagai berikut:\n\nC_2H_6 (g) + O_2 (g) → CO_2 (g) + H_2O (g) (belum setara)\nC_3H_8 (g) + O_2 (g) → CO_2 (g) + H_2O (g) (belum setara)\n\n[pertanyaan]\n\nBerapakah volume total gas CO_2 yang dihasilkan dari pembakaran campuran tersebut jika semua gas diukur pada suhu dan tekanan yang sama?",
+   "options": {
+    "choices": [
+     "8 L",
+     "18 L",
+     "20 L",
+     "26 L",
+     "44 L"
+    ]
+   },
+   "correct_answer": "26 L",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "x+y=10, 3x+4y=36 -> etana 4 L, propana 6 L; CO2 = 8+18 = 26 L. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sulfur dioksida (SO_2) merupakan polutan udara berbahaya yang dihasilkan dari pembakaran bahan bakar fosil dan aktivitas industri. Gas SO_2 dapat menyebabkan hujan asam dan masalah pernapasan. Sebuah stasiun pemantau kualitas udara mengambil sampel udara di area industri sebanyak 6 liter pada suhu 25°C dan tekanan 1 atm. Hasil pengukuran menunjukkan konsentrasi sulfur dioksida di area industri sebanyak 0,0002% volume. Berapakah jumlah molekul SO_2 yang terdeteksi dalam sampel?\n(Diketahui: Bilangan Avogadro: 6,02×10^23 molekul/mol)",
+   "options": {
+    "choices": [
+     "2,95 × 10^17 molekul",
+     "12,02 x 10^17 molekul",
+     "3,23 ×10^18 molekul",
+     "1,51 × 10^23 molekul",
+     "2,41 × 10^24 molekul"
+    ]
+   },
+   "correct_answer": "2,95 × 10^17 molekul",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "6 L x 0,0002% = 1,2e-5 L -> 4,9e-7 mol -> 2,95e17 molekul. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Tembaga (Cu) banyak dimanfaatkan dalam industri kelistrikan seperti pembuatan kabel, kumparan motor, dan komponen elektronik, karena memiliki konduktivitas listrik yang sangat tinggi. Salah satu cara mendapatkan tembaga murni adalah dengan mereduksi CuO menggunakan karbon. Reaksi berlangsung sebagai berikut:\n\n2CuO(s) + C(s) → 2Cu(s) + CO_2(g)\n\n[pertanyaan]\n\nDi laboratorium sekolah seorang murid mereaksikan 39,75 gram CuO dan 3,0 gram karbon, berapa gram tembaga murni (Cu) maksimum yang dapat diperoleh?\n(Diketahui: Ar: Cu = 63,5; O = 16; C = 12)",
+   "options": {
+    "choices": [
+     "16 gram",
+     "23,8 gram",
+     "25,4 gram",
+     "31,75 gram",
+     "47,62 gram"
+    ]
+   },
+   "correct_answer": "31,75 gram",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "CuO 0,5 mol pereaksi pembatas; Cu 0,5 x 63,5 = 31,75 g. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Kristal kalium klorida (KCl) merupakan garam penting yang memiliki banyak kegunaan, misalnya sebagai sumber suplemen kalium untuk mengatasi hipokalemia dan hipertensi, atau di bidang pertanian sebagai pupuk tanaman. Seorang peneliti bidang pertanian ingin membuat kristal kalium klorida (KCl) dari kalium hidroksida dan asam klorida. Persamaan reaksi yang terjadi:\n\nKOH(aq) + HCl(aq) → KCl(aq) + H_2O(l)\n\nTahapan reaksi mencakup reaksi netralisasi diikuti dengan pemisahan dan pemurnian produk dengan cara rekristalisasi.\nLarutan yang tersedia di laboratorium adalah sebagai berikut\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/04607_abb5b191455bea5ff8ba5879da74cfda.png]\n\n(Diketahui Ar K = 39, Cl = 35,5)\n\n[pertanyaan]\n\nSecara teori, manakah komposisi berikut yang jika direaksikan akan menghasilkan tepat 29,8 gram kristal KCl? Tentukan Benar atau Salah pada setiap pernyataan!",
+   "options": {
+    "statements": [
+     "300 mL larutan dari botol B + 200 mL larutan dari botol C.",
+     "200 mL larutan dari botol B + 300 mL larutan dari botol D.",
+     "400 mL larutan dari botol A + 500 mL larutan dari botol C."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "KCl 0,4 mol; B: 0,4 mol HCl vs 0,6 KOH -> 0,4; C: 0,4 vs 0,5 -> 0,4; A hanya 0,2. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Suatu hidrokarbon pada suhu kamar berbentuk gas dan tidak berwarna, digunakan sebagai komponen utama LPG dan kompor portabel. Hasil pembakaran sempurna terhadap 2 mol hidrokarbon tersebut menghasilkan 8 mol CO_2 dan 10 mol H_2O.\nSenyawa hidrokarbon tersebut memiliki:\n\n2 atom C primer\n\n2 atom C sekunder\n\n[pertanyaan]\n\nBagaimana hasil analisis terhadap senyawa hidrokarbon tersebut? Tentukan Benar atau Salah untuk setiap pernyataan berikut ini terkait senyawa hidrokarbon tersebut!",
+   "options": {
+    "statements": [
+     "Rumus kimia hidrokarbon tersebut adalah C_4H_10.",
+     "Struktur hidrokarbon tersebut adalah:\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/07572_6d97d660a605004f2851b90283857858.png]",
+     "Hidrokarbon tersebut diperkirakan memiliki titik didih lebih rendah dibandingkan pasangan isomernya."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "C4H10 n-butana; titik didih n-butana lebih tinggi dari isobutana. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "Suatu perusahaan energi sedang meneliti dua senyawa hidrokarbon, yaitu 1-butena dan 2-metil 1-propena, untuk digunakan sebagai bahan bakar tambahan dalam campuran bensin ramah lingkungan.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/52972_6d473de358f2583acb895a47a4f554ae.png]\n\nTim peneliti ingin mengetahui senyawa mana yang memberikan energi pembakaran lebih besar per mol untuk meningkatkan efisiensi bahan bakar dengan cara membandingkan struktur kedua senyawa dan menganalisis reaksi pembakaran dari masing-masing isomer.\nSaat keduanya dibakar sempurna diperoleh data perubahan entalpi pembakaran (ΔH_c) masing-masing sebagai berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/34072_667948e323c11bbeecffe06fc515b14e.png]\n\n[pertanyaan]\n\nBagaimana hasil analisis terhadap kedua isomer tersebut? Tentukan Benar atau Salah pada setiap pernyataan berikut ini mengenai kedua isomer!",
+   "options": {
+    "statements": [
+     "1-butena memberikan efisiensi pembakaran yang lebih baik dibandingkan 2-metil 1-propena.",
+     "Secara termodinamika 2-metil 1-propena lebih stabil dan memiliki tingkat energi lebih rendah dibandingkan 1-butena.",
+     "Hibridisasi senyawa karbon hasil pembakaran adalah sp^3."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hc 1-butena lebih besar; 2-metilpropena lebih stabil; hasil CO2 sp. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam sebuah artikel ilmiah, dinyatakan bahwa \"Penggunaan pupuk amonium berlebih dalam pertanian dapat meningkatkan keasaman tanah. Ion amonium (NH_4^+) yang terhidrolisis akan menghasilkan ion hidronium (H_3O^+), yang dapat menurunkan pH tanah dan memengaruhi ketersediaan unsur hara bagi tanaman.\"\nTertarik dengan fenomena ini, Hayyan dan temannya mempelajari lebih lanjut. Dari hasil studi pustaka, mereka menemukan bahwa salah satu reaksi yang terjadi dalam tanah adalah:\n\nNH_4^+ + H_2O $\\rightleftarrows$ NH_3 + H_3O^+\n\n[pertanyaan]\n\nBerdasarkan reaksi dan teori Bronsted-Lowry, manakah yang merupakan pasangan asam-basa konjugasi yang tepat?",
+   "options": {
+    "choices": [
+     "NH_4^+dan H_2O",
+     "NH_3 dan H_3O^+",
+     "_3O^+ dan NH_4^+",
+     "NH_3 dan H_2O",
+     "NH_4^+ dan NH_3"
+    ]
+   },
+   "correct_answer": "NH_4^+ dan NH_3",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pasangan konjugasi NH4+/NH3. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam upaya mempelajari proses pengolahan limbah rumah tangga, Anisa dan Kristin melakukan simulasi sederhana di laboratorium. Anisa dan Kristin melakukan percobaan dengan mencampurkan 100 mL CaBr_2 0,01 M dengan 100 mL Na_2SO_4 0,02 M.\n\nIon Ca^2+ dan SO_4^2— dapat membentuk endapan CaSO_4 yang sukar larut, sehingga dimanfaatkan untuk mengisolasi ion sulfat pada air limbah rumah tangga.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, manakah pernyataan yang tepat mengenai kemungkinan terbentuknya endapan CaSO_4 pada percobaan yang dilakukan? (Diketahui K_sp CaSO_4 = 2,4 x 10^— ^6)",
+   "options": {
+    "choices": [
+     "Terbentuk endapan CaSO_4 karena Ksp lebih kecil dari harga Q.",
+     "Garam CaSO_4 akan terus larut karena Ksp lebih besar dari harga Q.",
+     "Larutan CaSO_4 tepat jenuh karena Ksp sama dengan harga Q.",
+     "Terbentuk endapan CaSO_4 karena Ksp lebih besar dari harga Q.",
+     "Garam CaSO_4 akan larut karena harga Q lebih besar dari Ksp."
+    ]
+   },
+   "correct_answer": "Terbentuk endapan CaSO_4 karena Ksp lebih kecil dari harga Q.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Q = 5e-3 x 1e-2 = 5e-5 > Ksp: mengendap. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Natrium klorida (NaCl), sukrosa (C_12H_22O_11), dan metanol (CH_3OH) memiliki peran yang berbeda dalam industri. Natrium klorida digunakan dalam proses produksi klorin dan soda kaustik. Metanol sebagai pelarut dan bahan baku untuk berbagai produk kimia dan industri, sedangkan sukrosa digunakan dalam industri makanan dan minuman. Natrium klorida (NaCl), sukrosa (C_12H_22O_11), dan metanol (CH_3OH) dalam jumlah sama dilarutkan dalam air dengan volume sama. Berikut disajikan ilustrasi ketiga larutan dengan komposisi dan nilai tekanan uapnya.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/74416_3d4a33b394aa1b986af3bc27c16f9850.png]\n\n[pertanyaan]\n\nBerdasarkan wacana, pernyataan berikut yang benar terkait tekanan uap dari ketiga larutan adalah ....",
+   "options": {
+    "choices": [
+     "Tekanan uap larutan A < Larutan C < Larutan B karena jumlah partikel NaCl> CH_3OH >C_12H_22O_11",
+     "Larutan C memiliki tekanan uap tinggi karena metanol memperbesar kecenderungan molekul meninggalkan fase cair.",
+     "Larutan A memiliki tekanan uap lebih rendah karena penambahan NaCl menyebabkan lebih banyak air yang diubah menjadi uap air.",
+     "Tekanan uap larutan C lebih tinggi dari larutan B karena jumlah partikel metanol lebih banyak meskipun jumlah molnya sama.",
+     "Penambahan sukrosa pada larutan B menyebabkan tekanan uap turun karena sukrosa merupakan partikel ionik."
+    ]
+   },
+   "correct_answer": "Tekanan uap larutan A < Larutan C < Larutan B karena jumlah partikel NaCl> CH_3OH >C_12H_22O_11",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dari jarum manometer A<C<B; partikel NaCl terbanyak. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Tekanan osmotik memiliki beberapa aplikasi penting dalam bidang kesehatan, salah satu diantaranya adalah pembatas cairan infus dan proses dialisis. Kalium klorida adalah obat yang digunakan dalam pada pasien dengan gangguan elektrolit yang berat (kadar kalium darah dangat rendah) yang sering digunakan dokter ketika memberikan obat lain yang dapat menurunkan kadar kalium dalam darah. Ani, seorang peneliti di laboratorium farmasi membuat cairan infus yang diukur pada suhu 27^oC. Ia mengambil sebanyak 14,9 g KCl (Mr = 74,5) dan melarutkannya ke dalam 1000 mL air. Berapakah tekanan osmotik larutan KCl tersebut?\n(Diketahui: R = 0,082 L atm mol^− K^−)",
+   "options": {
+    "choices": [
+     "10,16 atm.",
+     "9,84 atm.",
+     "4,92 atm.",
+     "0,88 atm.",
+     "0,44 atm."
+    ]
+   },
+   "correct_answer": "9,84 atm.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "pi = 0,2 x 0,082 x 300 x 2 = 9,84 atm. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Larutan antibeku yang mengandung propilen glikol (C_3H_8O_2) digunakan dalam pencairan es untuk menghilangkan salju, es, atau embun beku yang menempel pada permukaan pesawat seperti sayap dan ekor sebelum lepas landas yang dapat membahayakan penerbangan. Larutan antibeku ini juga digunakan untuk mencegah pembentukan es pada permukaan pesawat selama kondisi cuaca dingin yang disebut anti-icing. Sebelum pesawat lepas landas disemprotkan larutan antibeku yang mengandung 1140 g propilen glikol dalam 1 liter air.\n\n[pertanyaan]\n\nBerdasarkan wacana, apakah larutan antibeku tersebut dapat mencegah pembentukan es ketika pesawat terbang di daerah dengan suhu –22,3^oC?\n(Diketahui Ar C = 12, H = 1, O =16, K_f air = 1,86^oC/molal)",
+   "options": {
+    "choices": [
+     "Ya, karena titik beku larutan tersebut mencapai –18,6^oC.",
+     "Ya, karena titik beku larutan tersebut mencapai –22,3^oC.",
+     "Ya, karena titik beku larutan tersebut mencapai –27,9^oC.",
+     "Tidak, karena titik beku larutan tersebut hanya 18,6^oC.",
+     "Tidak, karena titik beku larutan tersebut hanya 27,9^oC"
+    ]
+   },
+   "correct_answer": "Ya, karena titik beku larutan tersebut mencapai –27,9^oC.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "15 molal x 1,86 = 27,9; titik beku -27,9 C. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Rania mencari informasi mengenai senyawa hidrokarbon yang memiliki 5 atom karbon. Hidrokarbon dengan atom karbon rendah banyak digunakan sebagai sumber bahan bakar. Berikut ini data entalpi pembakaran standar (ΔH_c°) yang diperoleh Rania dari berbagai sumber:\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/88261_60798043b897ca38f8e7b80719bb47d1.png]\n\n[pertanyaan]\n\nBerdasarkan data yang diperoleh, senyawa yang dapat dijadikan sebagai bahan bakar yang paling ramah lingkungan adalah …",
+   "options": {
+    "choices": [
+     "n-pentana karena menghasilkan CO₂ paling sedikit per energi yang sama.",
+     "1-pentena karena memiliki ikatan rangkap sehingga pembakaran lebih mudah.",
+     "Siklopentana karena menghasilkan energi paling besar untuk setiap mol pembakaran.",
+     "Semua sama karena masing-masing menghasilkan 5 mol CO₂ per mol.",
+     "1-pentena karena menghasilkan H₂O lebih banyak dibandingkan n pentana dan siklopentana."
+    ]
+   },
+   "correct_answer": "n-pentana karena menghasilkan CO₂ paling sedikit per energi yang sama.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "CO2 per kJ paling sedikit pada n-pentana. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Dalam industri bahan bakar ramah lingkungan, salah satu proses penting yaitu pengubahan etena (C_2H_4) menjadi etanol (C_2H_5OH) melalui reaksi kesetimbangan berikut:\n\nC_2H_4(g) + H_2O (g) $\\rightleftarrows$ C_2H_5OH (g)\n\nReaksi tersebut dilakukan pada kondisi suhu dan tekanan tinggi dalam suatu reaktor. Operator ingin menentukan suhu optimal untuk memaksimalkan produksi etanol. Hasil pengamatan terhadap konsentrasi C_2H_4 selama reaksi pada dua suhu (T) berbeda disajikan dalam grafik berikut:\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/37016_79be7e10234fd045aece4818d3f3eb5b.png]\n\n[pertanyaan]\n\nOperator tersebut menggunakan reaktor yang sama pada suhu = 400 ^oC, ia memperoleh nilai K_c pada suhu tersebut = 0,9. Agar gas etanol yang dihasilkan meningkat, upaya terbaik yang dapat dilakukan selain menambah lebih banyak C_2H_4 (reaktan) ke dalam reaktor adalah ...",
+   "options": {
+    "choices": [
+     "Menurunkan suhu hingga mendekati suhu kamar +25 ^oC karena reaksinya bersifat eksoterm, sehingga nilai K_c akan berkurang (K_c < 0,9).",
+     "Menurunkan suhu dengan kisaran: 400 ^oC > T > 300 ^oC karena reaksinya bersifat eksoterm, sehingga nilai K_c meningkat (K_c > 0,9).",
+     "Menurunkan suhu dengan kisaran: 400 ^oC > T > 25 ^oC karena reaksinya bersifat eksoterm, sehingga nilai K_c meningkat (K_c > 0,9).",
+     "Meningkatkan suhu dengan kisaran 500 ^oC > T > 400 ^oC karena reaksinya bersifat endoterm, sehingga nilai K_c meningkat (K_c > 0,9).",
+     "Meningkatkan suhu dengan kisaran: 500 ^oC > T > 400 ^oC karena reaksinya bersifat eksoterm, sehingga nilai K_c berkurang (K_c < 0,9)."
+    ]
+   },
+   "correct_answer": "Menurunkan suhu dengan kisaran: 400 ^oC > T > 300 ^oC karena reaksinya bersifat eksoterm, sehingga nilai K_c meningkat (K_c > 0,9).",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "500 C: C2H4 tersisa lebih banyak, jadi reaksi eksoterm; turunkan suhu sedikit. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Sel Volta (sel galvanik) merupakan dasar konsep baterai, termasuk sel kering seperti baterai Leclanche. Jenis-jenis baterai meliputi baterai alkalin, baterai biasa, dan baterai nikel-kadmium yang menggunakan nikel dan kadmium sebagai bahan aktif.\n\nKelebihannya: cepat diisi ulang dan tahan suhu ekstrem.\n\nKelemahannya: kapasitas menurun setelah siklus isi-ulang berulang.\n\nBaterai ini umum digunakan pada perangkat portabel seperti kamera, ponsel, dan laptop. Berikut reaksi pada baterai nikel-kadmium:\nCd(s) + NiO_2(s) + 2H_2O(l) → Cd(OH)_2(s) + Ni(OH)_2(s)\n\n[pertanyaan]\n\nZat apakah yang berperan sebagai reduktor dalam reaksi pada baterai nikel-kadmium?",
+   "options": {
+    "choices": [
+     "Cd",
+     "NiO_2",
+     "H_2O",
+     "Cd(OH)_2",
+     "Ni(OH)_2"
+    ]
+   },
+   "correct_answer": "Cd",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Cd dioksidasi: reduktor. [Kunci buatan Claude.]"
+  }
+ ]
+}
