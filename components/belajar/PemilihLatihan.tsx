@@ -311,6 +311,20 @@ function tanpaKurung(tema: string | null): string {
   return t || (tema ?? '')
 }
 
+/**
+ * Bahasa Indonesia dikelompokkan menurut empat elemen CP resmi (046/2025): Menyimak,
+ * Membaca dan Memirsa, Berbicara dan Mempresentasikan, Menulis. Topiknya tidak
+ * menyimpan elemen, jadi ditebak dari kata kunci judul; yang tak berciri keempatnya
+ * jatuh ke Membaca dan Memirsa (mayoritas topik teks).
+ */
+function elemenBahasaIndonesia(topik: string | null): string {
+  const t = (topik ?? '').toLowerCase()
+  if (/menyimak|simak|mendengar/.test(t)) return 'Menyimak'
+  if (/menulis|penulisan|\btulis\b|\bsurat\b|proposal|laporan|\bcv\b|karangan|kerangka|bagan|ikhtisar/.test(t)) return 'Menulis'
+  if (/berbicara|presentasi|pidato|debat|diskusi|berdiskusi|bercerita|wawancara|bertanya|menjawab|menceritakan|menanggapi/.test(t)) return 'Berbicara dan Mempresentasikan'
+  return 'Membaca dan Memirsa'
+}
+
 /** IPAS memuat puluhan tema sempit per kelas; dilipat ke lima kelompok untuk tampilan. */
 function kelompokIpas(tema: string | null): string {
   const t = (tema ?? '').toLowerCase()
@@ -1153,19 +1167,29 @@ export default function PemilihLatihan({
     const tema = new Map<string, TopikLatihan[]>()
     const matematika = dipilih?.subject_name === 'Matematika'
     const ipas = dipilih?.subject_name === 'IPAS'
+    const bin = dipilih?.subject_name === 'Bahasa Indonesia'
     for (const t of daftar) {
       const kunci = matematika
         ? unsurMatematika(t.theme)
         : temaEvaluasi(t.theme)
           ? 'Evaluasi dan Persiapan'
-          : ipas
-            ? kelompokIpas(t.theme)
-            : tanpaKurung(t.theme)
+          : bin
+            ? elemenBahasaIndonesia(t.topic)
+            : ipas
+              ? kelompokIpas(t.theme)
+              : tanpaKurung(t.theme)
       const isi = tema.get(kunci)
       if (isi) isi.push(t)
       else tema.set(kunci, [t])
     }
     for (const [k, isi] of tema) if (matematika || k === 'Evaluasi dan Persiapan') tema.set(k, urutkanDalamUnsur(isi))
+    if (bin) {
+      const urut = ['Menyimak', 'Membaca dan Memirsa', 'Berbicara dan Mempresentasikan', 'Menulis']
+      const rank = (k: string) => (urut.indexOf(k) === -1 ? urut.length : urut.indexOf(k))
+      const terurut = [...tema.entries()].sort((a, b) => rank(a[0]) - rank(b[0]))
+      tema.clear()
+      for (const [k, v] of terurut) tema.set(k, v)
+    }
     // Folder evaluasi selalu terakhir, apa pun mapelnya.
     if (tema.has('Evaluasi dan Persiapan') && tema.size > 1) {
       const ev = tema.get('Evaluasi dan Persiapan')!
