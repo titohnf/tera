@@ -11,7 +11,7 @@ import { ALL_GRADES } from '@/lib/curriculum-config'
 import IkonMapel from './IkonMapel'
 import { useJudulKepala, useTombolKembali } from './Kepala'
 import Materi from './Materi'
-import { KonteksKeSoal } from './MateriTera'
+import { KonteksKeSoal, type TautanTopik } from './MateriTera'
 import DaftarPaket from './DaftarPaket'
 
 /**
@@ -220,12 +220,14 @@ function TabTopik({
   kunci,
   jumlahPaket,
   jumlahMateri,
+  berikutnya,
   paket,
   materi,
 }: {
   kunci: string
   jumlahPaket: number
   jumlahMateri: number
+  berikutnya: TautanTopik['berikutnya']
   paket: React.ReactNode
   materi: React.ReactNode
 }) {
@@ -267,7 +269,7 @@ function TabTopik({
       <div className={tab === 'paket' || jumlahMateri === 0 ? '' : 'hidden'}>{paket}</div>
       {jumlahMateri > 0 && (
         <div className={tab === 'materi' ? '' : 'hidden'}>
-          <KonteksKeSoal.Provider value={() => { setTab('paket'); window.scrollTo({ top: 0 }) }}>{materi}</KonteksKeSoal.Provider>
+          <KonteksKeSoal.Provider value={{ keSoal: () => { setTab('paket'); window.scrollTo({ top: 0 }) }, berikutnya }}>{materi}</KonteksKeSoal.Provider>
         </div>
       )}
     </div>
@@ -1163,6 +1165,17 @@ export default function PemilihLatihan({
   // menumpahkan seluruh bahan mapel ke layar bukan menolong siapa pun.
   if (terpilih) {
     const materiTopik = materi.filter(m => m.group_id === terpilih.group_id)
+    // Topik berikutnya di jenjang yang sama dan yang bermateri Tera, menurut urutan daftar.
+    const posisi = daftarTopik.findIndex(t => t.group_id === terpilih.group_id)
+    const lanjut =
+      posisi < 0
+        ? undefined
+        : daftarTopik.slice(posisi + 1).find(
+            t => t.grade_level === terpilih.grade_level && materi.some(m => m.group_id === t.group_id && m.tera)
+          )
+    const berikutnya: TautanTopik['berikutnya'] = lanjut
+      ? { judul: lanjut.topic, buka: () => { pilihTopik(lanjut); window.scrollTo({ top: 0 }) } }
+      : null
     return (
       <div className="space-y-4">
         <div className="overflow-hidden rounded-lg bg-white shadow-kartu">
@@ -1206,6 +1219,7 @@ export default function PemilihLatihan({
           jumlahSoal={terpilih.question_count}
         />
           }
+          berikutnya={berikutnya}
           materi={<Materi materi={materiTopik} />}
         />
       </div>

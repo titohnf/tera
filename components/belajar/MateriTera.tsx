@@ -20,7 +20,8 @@ import { createContext, useContext, useEffect, useRef, useState, type ReactNode 
  * DIBERSIHKAN sebelum dipasang: skrip, bingkai, formulir, dan atribut `on*`
  * dibuang. Gayanya milik komponen ini (dibatasi pada `.materi-tera`).
  */
-export const KonteksKeSoal = createContext<(() => void) | null>(null)
+export type TautanTopik = { keSoal: () => void; berikutnya: { judul: string; buka: () => void } | null }
+export const KonteksKeSoal = createContext<TautanTopik | null>(null)
 
 const GAYA = `
 .materi-tera{color:#1f2937;font-size:16px;line-height:1.7}
@@ -48,15 +49,24 @@ const GAYA = `
 .materi-tera{font-size:17px}
 .materi-tera section{box-shadow:none;padding:0;margin:0;background:transparent}
 .materi-tera h2{font-size:1.3rem}
+@keyframes munculNaik{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes melayang{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.materi-tera>*{animation:munculNaik .45s ease-out both}
+.materi-tera>*:nth-child(2){animation-delay:.08s}.materi-tera>*:nth-child(3){animation-delay:.16s}.materi-tera>*:nth-child(4){animation-delay:.24s}.materi-tera>*:nth-child(n+5){animation-delay:.32s}
+.materi-tera li,.materi-tera tr,.materi-tera details{animation:munculNaik .4s ease-out both}
+.materi-tera li:nth-child(1),.materi-tera tr:nth-child(1){animation-delay:.15s}.materi-tera li:nth-child(2),.materi-tera tr:nth-child(2){animation-delay:.28s}.materi-tera li:nth-child(3),.materi-tera tr:nth-child(3){animation-delay:.41s}.materi-tera li:nth-child(4),.materi-tera tr:nth-child(4){animation-delay:.54s}.materi-tera li:nth-child(n+5),.materi-tera tr:nth-child(n+5){animation-delay:.67s}
+.ikon-kartu{animation:melayang 2.6s ease-in-out infinite}
+.materi-besar{font-size:19px;line-height:1.75}
+.materi-besar h2{font-size:1.5rem}
 @keyframes dariKanan{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
 @keyframes dariKiri{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
 .kartu-maju{animation:dariKanan .2s ease-out}
 .kartu-mundur{animation:dariKiri .2s ease-out}
-@media (prefers-reduced-motion:reduce){.kartu-maju,.kartu-mundur{animation:none}}
+@media (prefers-reduced-motion:reduce){.kartu-maju,.kartu-mundur,.ikon-kartu,.materi-tera>*,.materi-tera li,.materi-tera tr,.materi-tera details{animation:none}}
 `
 
 /** Pecah halaman materi menjadi kartu: judul + tujuan di kartu pertama, tiap bagian berikutnya satu kartu. */
-function bersihkan(html: string): { html: string; judul: string }[] {
+function bersihkan(html: string): { html: string; judul: string; pendek?: boolean }[] {
   const doc = new DOMParser().parseFromString(html, 'text/html')
   const isi = doc.querySelector('main') ?? doc.body
   isi.querySelectorAll('script,iframe,object,embed,form,link,style,base,meta').forEach((e) => e.remove())
@@ -72,19 +82,32 @@ function bersihkan(html: string): { html: string; judul: string }[] {
   const bagian = Array.from(isi.querySelectorAll(':scope > section')).map((e) => ({
     html: e.outerHTML,
     judul: e.querySelector('h2')?.textContent?.trim() || 'Materi',
+    pendek: (e.textContent?.length ?? 0) < 380,
   }))
-  if (bagian.length === 0) return [{ html: isi.innerHTML, judul: 'Materi' }]
+  if (bagian.length === 0) return [{ html: isi.innerHTML, judul: 'Materi', pendek: false }]
   bagian[0].html = awal + bagian[0].html
   bagian[bagian.length - 1].html += catatan
   return bagian
+}
+
+/** Ikon besar di puncak kartu, menurut jenis bagiannya — mengisi ruang kosong dan menandai jenis kartu sekilas. */
+function ikonKartu(judul: string, k: number): { ikon: string; warna: string } {
+  const j = judul.toLowerCase()
+  if (k === 0 || j.includes('tujuan')) return { ikon: '🎯', warna: 'bg-blue-50' }
+  if (j.includes('contoh')) return { ikon: '✏️', warna: 'bg-amber-50' }
+  if (j.includes('rangkuman')) return { ikon: '📌', warna: 'bg-rose-50' }
+  if (j.includes('cek')) return { ikon: '🧠', warna: 'bg-violet-50' }
+  return { ikon: '💡', warna: 'bg-emerald-50' }
 }
 
 /** Pembungkus layar penuh di bawah header — dipakai juga saat memuat, supaya hero topik tak sempat tampak. */
 const LAYAR = 'fixed inset-x-0 bottom-0 top-14 z-20 bg-slate-100'
 
 export default function MateriTera({ id, judul, akhir }: { id: string; judul: string; akhir?: ReactNode }) {
-  const keSoal = useContext(KonteksKeSoal)
-  const [kartu, setKartu] = useState<{ html: string; judul: string }[] | null>(null)
+  const tautan = useContext(KonteksKeSoal)
+  const keSoal = tautan?.keSoal ?? null
+  const berikutnya = tautan?.berikutnya ?? null
+  const [kartu, setKartu] = useState<{ html: string; judul: string; pendek?: boolean }[] | null>(null)
   const [gagal, setGagal] = useState(false)
   const [i, setI] = useState(0)
   const [daftar, setDaftar] = useState(false)
@@ -161,7 +184,14 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
           {i < kartu.length ? (
             <>
               <div className="flex min-h-full flex-col p-5">
-                <article className="materi-tera my-auto" dangerouslySetInnerHTML={{ __html: kartu[i].html }} />
+                <div className="my-auto">
+                  {kartu[i].pendek && (
+                    <div className={`ikon-kartu mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-3xl text-5xl ${ikonKartu(kartu[i].judul, i).warna}`} aria-hidden>
+                      {ikonKartu(kartu[i].judul, i).ikon}
+                    </div>
+                  )}
+                  <article className={`materi-tera ${kartu[i].pendek ? 'materi-besar' : ''}`} dangerouslySetInnerHTML={{ __html: kartu[i].html }} />
+                </div>
               </div>
               {i === 0 && (
                 <div className="pointer-events-none sticky bottom-0 bg-gradient-to-t from-white to-transparent px-5 pb-3 pt-6 text-center text-xs font-semibold text-gray-400">
@@ -174,11 +204,21 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
               <p className="text-3xl" aria-hidden>🎉</p>
               <h2 className="mt-2 text-xl font-bold text-slate-900">Selesai membaca!</h2>
               <p className="mt-1 text-gray-600">Sekarang coba kerjakan soalnya.</p>
+              {berikutnya && (
+                <button
+                  type="button"
+                  onClick={berikutnya.buka}
+                  className="mt-4 flex min-h-12 w-full flex-col items-center justify-center rounded-xl bg-blue-600 px-3 py-2 text-white shadow-kartu transition hover:bg-blue-700"
+                >
+                  <span className="text-xs font-medium opacity-80">Materi berikutnya</span>
+                  <span className="text-base font-semibold leading-tight">{berikutnya.judul} →</span>
+                </button>
+              )}
               {keSoal && (
                 <button
                   type="button"
                   onClick={keSoal}
-                  className="mt-4 h-12 w-full rounded-xl bg-blue-600 text-base font-semibold text-white shadow-kartu transition hover:bg-blue-700"
+                  className={`mt-2 h-12 w-full rounded-xl text-base font-semibold shadow-kartu transition ${berikutnya ? 'bg-white text-gray-800 ring-1 ring-slate-200 hover:bg-slate-50' : 'mt-4 bg-blue-600 text-white hover:bg-blue-700'}`}
                 >
                   Kerjakan Paket Soal
                 </button>
@@ -257,8 +297,13 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
                   </li>
                 ))}
               </ol>
+              {berikutnya && (
+                <button type="button" onClick={berikutnya.buka} className="mt-3 h-11 w-full rounded-xl bg-blue-600 px-3 text-sm font-semibold text-white transition hover:bg-blue-700">
+                  Materi berikutnya: {berikutnya.judul}
+                </button>
+              )}
               {keSoal && (
-                <button type="button" onClick={keSoal} className="mt-3 h-11 w-full rounded-xl bg-blue-600 text-sm font-semibold text-white transition hover:bg-blue-700">
+                <button type="button" onClick={keSoal} className="mt-2 h-11 w-full rounded-xl bg-white text-sm font-semibold text-gray-800 ring-1 ring-slate-200 transition hover:bg-slate-50">
                   Kerjakan Paket Soal
                 </button>
               )}
