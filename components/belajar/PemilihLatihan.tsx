@@ -286,6 +286,25 @@ function Panah({ className = '' }: { className?: string }) {
   )
 }
 
+/**
+ * Matematika masuk dari banyak folder Drive dengan nama tema sendiri-sendiri
+ * ("Bilangan sampai 100", "Evaluasi Bilangan", "Pengayaan Bilangan", ...), sehingga
+ * satu unsur pecah jadi banyak folder. Untuk tampilan saja, tema dilipat ke lima
+ * unsur CP; nama tema aslinya tetap muncul sebagai label di atas judul topik.
+ * Data tidak diubah. Tema tak dikenali dibiarkan apa adanya.
+ */
+function unsurMatematika(tema: string | null): string {
+  const t = (tema ?? '').toLowerCase()
+  if (!t) return ''
+  if (/geometri|pythagoras|bangun|transformasi|trigonometri|vektor/.test(t)) return 'Geometri'
+  if (/pengukuran|waktu/.test(t)) return 'Pengukuran'
+  if (/data|peluang|statistik/.test(t)) return 'Analisis Data dan Peluang'
+  if (/aljabar|persamaan|pertidaksamaan|relasi|fungsi|barisan|deret|eksponen|logaritma|matriks/.test(t)) return 'Aljabar'
+  if (/bilangan|pecahan|penjumlahan|pengurangan|perkalian|rasio|perbandingan|keuangan/.test(t)) return 'Bilangan'
+  if (/evaluasi|persiapan|pengayaan|ujian|asesmen|diagnostik|latihan|simulasi|pemantapan|uts|uas|ats|aas/.test(t)) return 'Evaluasi dan Persiapan'
+  return tema ?? ''
+}
+
 /** Penanda "sedang diambil", untuk kartu mapel yang barusan diketuk. */
 function Pemutar({ className = '' }: { className?: string }) {
   return (
@@ -1078,8 +1097,9 @@ export default function PemilihLatihan({
 
   function bagianTema(daftar: TopikLatihan[]) {
     const tema = new Map<string, TopikLatihan[]>()
+    const matematika = dipilih?.subject_name === 'Matematika'
     for (const t of daftar) {
-      const kunci = t.theme ?? ''
+      const kunci = matematika ? unsurMatematika(t.theme) : (t.theme ?? '')
       const isi = tema.get(kunci)
       if (isi) isi.push(t)
       else tema.set(kunci, [t])
@@ -1132,7 +1152,7 @@ export default function PemilihLatihan({
                 </span>
               </summary>
               <div className="border-t border-slate-900/[0.05]">
-                {isi.map(t => barisTopik(t, false, true, true))}
+                {isi.map(t => barisTopik(t, false, (t.theme ?? '') === kunci, true))}
               </div>
             </details>
           )
