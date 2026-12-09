@@ -45,13 +45,14 @@ R(9,1,'Pertidaksamaan Linear Satu Variabel',
    fig(langkah_aljabar([('5x − 3 < 2x + 9','kurangi 2x di kedua ruas'),('3x − 3 < 9','tambah 3 di kedua ruas'),('x < 4',None)],'Menyelesaikan 5x − 3 < 2x + 9'))+
    coba('Penyelesaian 3x + 2 &gt; x + 10 adalah ...',['x &gt; 4','x &gt; 6','x &lt; 4','x &gt; 12'],0,'Kurangi x: 2x + 2 > 10. Kurangi 2: 2x > 8. Bagi 2: x > 4.')),
   ('Dari cerita ke pertidaksamaan',
-   fig(baris_kata([('lebih dari 12','x > 12','biru'),('kurang dari 12','x < 12','hijau'),('paling sedikit 12','x ≥ 12','kuning'),('paling banyak 12','x ≤ 12','ungu')],'Kata kunci soal cerita'))+
+   fig(baris_kata([('lebih dari 12','x > 12','biru'),('kurang dari 12','x < 12','hijau'),('paling sedikit 12','x ≥ 12','kuning'),('tidak kurang dari 12','x ≥ 12','kuning'),('paling banyak 12','x ≤ 12','ungu'),('tidak lebih dari 12','x ≤ 12','ungu')],'Kata kunci soal cerita'))+
+   p('Kata lain: <b>minimal</b> = paling sedikit, <b>maksimal</b> = paling banyak. Ingat: “tidak lebih dari” berarti boleh <b>sama</b>, jadi tandanya ≤.')+
    p('Langkah: <b>(1)</b> beri nama pada yang dicari, misal umur Ali = x. <b>(2)</b> cari kata kunci. <b>(3)</b> tulis pertidaksamaannya.')+
    coba('Umur Ali (x) lebih dari 12 tahun. Model yang tepat adalah ...',['x &gt; 12','x = 12','x &lt; 12','x ≤ 12'],0,'"Lebih dari" berarti >, dan 12 tidak ikut. Jadi x > 12. Itu artinya Ali sudah 13 tahun atau lebih.')+
    coba('Tinggi badan (t) penumpang paling sedikit 150 cm. Model yang tepat adalah ...',['t &gt; 150','t &lt; 150','t ≥ 150','t ≤ 150'],2,'"Paling sedikit" berarti boleh 150 cm atau lebih, sehingga t ≥ 150.')),
   ('Soal cerita: dari model sampai jawaban',
-   p('Tiket permainan Rp5.000 per buah. Uang Dina Rp23.000. Paling banyak berapa tiket yang bisa dibeli? Misal banyak tiket = t.')+
-   fig(langkah_aljabar([('5.000t ≤ 23.000','bagi 5.000'),('t ≤ 4,6','t harus bilangan bulat'),('t = 4 tiket',None)],'Menyelesaikan soal cerita tiket'))+
+   p('Tarif taksi <b>Rp8.000 (tetap)</b> ditambah <b>Rp3.000 per km</b>. Uang Rina Rp35.000. Berapa km terjauh? Misal jarak = k km. Biaya tetap dibayar <b>sekali</b>, hanya tarif per km yang dikali k.')+
+   fig(langkah_aljabar([('8.000 + 3.000k ≤ 35.000','kurangi 8.000'),('3.000k ≤ 27.000','bagi 3.000'),('k ≤ 9  →  9 km',None)],'Soal cerita dengan biaya tetap'))+
    coba('Pensil seharga Rp2.000 per buah. Uang Budi Rp9.000. Paling banyak pensil yang bisa dibeli adalah ...',['4','5','4,5','3'],0,'Model: 2.000p ≤ 9.000, sehingga p ≤ 4,5. Jumlah pensil harus bulat, jadi paling banyak 4.')),
  ],
 [('Contoh 1',lx('Selesaikan 2x + 3 &gt; 11.',['x &gt; 7','x &gt; 4','x &lt; 4','x &gt; 14'],1,['Pindahkan +3 ke ruas kanan, tandanya jadi −3: <b>2x &gt; 11 − 3</b>.','Hitung ruas kanan: <b>2x &gt; 8</b>.','Bagi kedua ruas dengan 2 (positif, tanda tetap): <b>x &gt; 4</b>.'],'Jadi penyelesaiannya <b>x &gt; 4</b>.')),
