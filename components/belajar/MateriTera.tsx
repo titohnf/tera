@@ -1,20 +1,24 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
+import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from 'react'
 
 /**
- * Materi yang disusun di Tera dibaca langsung di halaman, tanpa bingkai, dan
- * disajikan sebagai KARTU YANG DIGESER: tiap bagian (tujuan, konsep, contoh,
- * rangkuman, cek pemahaman) satu kartu. Halaman panjang yang harus digulir
- * membuat anak malas membaca; satu kartu per layar lebih ringan. Geser kiri/
- * kanan, ketuk Lanjut/Kembali, atau panah keyboard.
+ * Materi Tera sebagai FEED layar penuh, meniru kebiasaan siswa di Reels/TikTok:
+ * satu kartu = satu layar, digulir ke atas untuk kartu berikutnya (scroll-snap
+ * vertikal), dengan bilah progres ala Stories di atas. Tiap bagian materi
+ * (tujuan, konsep, contoh, rangkuman, cek pemahaman) satu kartu; kartu yang
+ * lebih tinggi dari layar bergulir sendiri di dalamnya.
+ *
+ * Feed menutupi area di bawah header (`fixed`), jadi ia hanya tampil ketika tab
+ * Materi aktif (tab lain menyembunyikannya). Kartu terakhir mengajak siswa ke
+ * Paket Soal lewat `KonteksKeSoal`, dan memuat bahan lain topik itu (`akhir`).
  *
  * HTML-nya diambil dari `/api/materi/<id>` (lolos RLS di rute itu), lalu
  * DIBERSIHKAN sebelum dipasang: skrip, bingkai, formulir, dan atribut `on*`
- * dibuang, dan hanya isi `<main>` yang dipakai. Gayanya milik komponen ini
- * (dibatasi pada `.materi-tera`), bukan gaya halaman bawaan materi, supaya
- * tidak bocor ke halaman Belajar.
+ * dibuang. Gayanya milik komponen ini (dibatasi pada `.materi-tera`).
  */
+export const KonteksKeSoal = createContext<(() => void) | null>(null)
+
 const GAYA = `
 .materi-tera{color:#1f2937;font-size:16px;line-height:1.7}
 .materi-tera .lencana{display:inline-block;font-size:.8rem;background:#e3ebff;color:#1d3f91;border-radius:999px;padding:2px 10px;margin-bottom:6px}
@@ -38,9 +42,12 @@ const GAYA = `
 .materi-tera summary{cursor:pointer;font-weight:600}
 .materi-tera .catatan{font-size:.85rem;color:#6b7280;margin-top:1rem}
 
-.materi-kartu{animation:kartuMasuk .18s ease-out}
-@keyframes kartuMasuk{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){.materi-kartu{animation:none}}
+.materi-tera{font-size:17px}
+.materi-tera section{box-shadow:none;padding:0;margin:0;background:transparent}
+.materi-tera h2{font-size:1.3rem}
+@keyframes petunjuk{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.petunjuk-geser{animation:petunjuk 1.4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.petunjuk-geser{animation:none}}
 `
 
 /** Pecah halaman materi menjadi kartu: judul + tujuan di kartu pertama, tiap bagian berikutnya satu kartu. */
@@ -64,12 +71,12 @@ function bersihkan(html: string): string[] {
   return bagian
 }
 
-export default function MateriTera({ id, judul }: { id: string; judul: string }) {
+export default function MateriTera({ id, judul, akhir }: { id: string; judul: string; akhir?: ReactNode }) {
+  const keSoal = useContext(KonteksKeSoal)
   const [kartu, setKartu] = useState<string[] | null>(null)
   const [gagal, setGagal] = useState(false)
   const [i, setI] = useState(0)
-  const sentuh = useRef<{ x: number; y: number } | null>(null)
-  const atas = useRef<HTMLDivElement>(null)
+  const gulir = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
     let batal = false
@@ -80,72 +87,85 @@ export default function MateriTera({ id, judul }: { id: string; judul: string })
     return () => { batal = true }
   }, [id])
 
-  const total = kartu?.length ?? 0
-  function pindah(ke: number) {
-    if (ke < 0 || ke >= total) return
-    setI(ke)
-    // Kartu baru mulai dari atasnya, bukan dari posisi gulir kartu sebelumnya.
-    atas.current?.scrollIntoView({ block: 'nearest' })
-    if (atas.current && atas.current.getBoundingClientRect().top < 0) atas.current.scrollIntoView({ block: 'start' })
+  // Jumlah kartu = bagian materi + satu kartu penutup.
+  const total = (kartu?.length ?? 0) + 1
+  function ke(k: number) {
+    const w = gulir.current
+    if (w) w.scrollTo({ top: Math.max(0, Math.min(total - 1, k)) * w.clientHeight, behavior: 'smooth' })
   }
 
   if (gagal) return <p className="text-sm text-gray-500">Materi “{judul}” belum bisa dimuat. Coba muat ulang halaman.</p>
   if (kartu === null) return <div className="h-32 animate-pulse rounded-lg bg-slate-100" aria-label="Memuat materi" />
 
   return (
-    <div
-      ref={atas}
-      className="scroll-mt-16 outline-none"
-      tabIndex={0}
-      onKeyDown={(e) => {
-        if (e.key === 'ArrowRight') pindah(i + 1)
-        if (e.key === 'ArrowLeft') pindah(i - 1)
-      }}
-      onTouchStart={(e) => { sentuh.current = { x: e.touches[0].clientX, y: e.touches[0].clientY } }}
-      onTouchEnd={(e) => {
-        const a = sentuh.current; sentuh.current = null
-        if (!a) return
-        // Tabel yang lebar bergulir ke samping sendiri: geserannya bukan perintah pindah kartu.
-        if ((e.target as HTMLElement).closest('table,pre')) return
-        const dx = e.changedTouches[0].clientX - a.x, dy = e.changedTouches[0].clientY - a.y
-        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) pindah(dx < 0 ? i + 1 : i - 1)
-      }}
-    >
+    <div className="fixed inset-x-0 bottom-0 top-14 z-20 bg-slate-100">
       <style>{GAYA}</style>
-      <div className="mb-2 flex items-center gap-2" aria-label={`Kartu ${i + 1} dari ${total}`}>
-        <div className="flex flex-1 gap-1">
-          {kartu.map((_, k) => (
-            <button
-              key={k}
-              type="button"
-              aria-label={`Ke kartu ${k + 1}`}
-              onClick={() => pindah(k)}
-              className={`h-1.5 flex-1 rounded-full transition ${k <= i ? 'bg-blue-600' : 'bg-slate-300'}`}
-            />
-          ))}
+      <div className="mx-auto flex h-full w-full max-w-xl flex-col px-4 sm:px-6">
+        {/* Bilah progres ala Stories: ketuk segmen untuk lompat. */}
+        <div className="flex items-center gap-2 py-2.5" aria-label={`Kartu ${i + 1} dari ${total}`}>
+          <div className="flex flex-1 gap-1">
+            {Array.from({ length: total }, (_, k) => (
+              <button
+                key={k}
+                type="button"
+                aria-label={`Ke kartu ${k + 1}`}
+                onClick={() => ke(k)}
+                className={`h-1.5 flex-1 rounded-full transition-colors ${k <= i ? 'bg-blue-600' : 'bg-slate-300'}`}
+              />
+            ))}
+          </div>
+          <span className="text-xs font-medium tabular-nums text-gray-500">{i + 1}/{total}</span>
         </div>
-        <span className="text-xs font-medium tabular-nums text-gray-500">{i + 1}/{total}</span>
-      </div>
 
-      <article key={i} className="materi-tera materi-kartu" dangerouslySetInnerHTML={{ __html: kartu[i] }} />
-
-      <div className="sticky bottom-0 -mx-4 mt-3 flex gap-2 bg-gradient-to-t from-slate-100 via-slate-100 to-transparent px-4 pb-3 pt-4 sm:-mx-6 sm:px-6">
-        <button
-          type="button"
-          onClick={() => pindah(i - 1)}
-          disabled={i === 0}
-          className="h-11 flex-1 rounded-xl bg-white text-sm font-semibold text-gray-700 shadow-kartu transition disabled:opacity-40"
+        <div
+          ref={gulir}
+          tabIndex={0}
+          onScroll={(e) => {
+            const w = e.currentTarget
+            setI(Math.round(w.scrollTop / Math.max(1, w.clientHeight)))
+          }}
+          onKeyDown={(e) => {
+            if (e.key === 'ArrowDown' || e.key === 'PageDown') { e.preventDefault(); ke(i + 1) }
+            if (e.key === 'ArrowUp' || e.key === 'PageUp') { e.preventDefault(); ke(i - 1) }
+          }}
+          className="min-h-0 flex-1 snap-y snap-mandatory overflow-y-auto overscroll-contain rounded-2xl outline-none [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
-          Kembali
-        </button>
-        <button
-          type="button"
-          onClick={() => pindah(i + 1)}
-          disabled={i === total - 1}
-          className="h-11 flex-[2] rounded-xl bg-blue-600 text-sm font-semibold text-white shadow-kartu transition hover:bg-blue-700 disabled:bg-slate-300"
-        >
-          {i === total - 1 ? 'Selesai membaca' : 'Lanjut'}
-        </button>
+          {kartu.map((h, k) => (
+            <div key={k} className="relative h-full snap-start snap-always overflow-y-auto rounded-2xl bg-white shadow-kartu">
+              <div className="flex min-h-full flex-col p-5">
+                <article className="materi-tera my-auto" dangerouslySetInnerHTML={{ __html: h }} />
+              </div>
+              {k === 0 && (
+                <div className="petunjuk-geser pointer-events-none absolute inset-x-0 bottom-3 text-center text-xs font-semibold text-gray-400">
+                  ↑ Geser ke atas
+                </div>
+              )}
+            </div>
+          ))}
+          <div className="relative flex h-full snap-start snap-always flex-col justify-center overflow-y-auto rounded-2xl bg-white p-5 text-center shadow-kartu">
+            <p className="text-3xl" aria-hidden>🎉</p>
+            <h2 className="mt-2 text-xl font-bold text-slate-900">Selesai membaca!</h2>
+            <p className="mt-1 text-gray-600">Sekarang coba kerjakan soalnya.</p>
+            {keSoal && (
+              <button
+                type="button"
+                onClick={keSoal}
+                className="mt-4 h-12 w-full rounded-xl bg-blue-600 text-base font-semibold text-white shadow-kartu transition hover:bg-blue-700"
+              >
+                Kerjakan Paket Soal
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => ke(0)}
+              className="mt-2 h-11 w-full rounded-xl text-sm font-semibold text-blue-600 transition hover:bg-blue-50"
+            >
+              Baca ulang dari awal
+            </button>
+            {akhir && <div className="mt-4 space-y-2.5 text-left">{akhir}</div>}
+          </div>
+        </div>
+        <div className="h-3 shrink-0" />
       </div>
     </div>
   )

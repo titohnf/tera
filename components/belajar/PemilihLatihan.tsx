@@ -11,6 +11,7 @@ import { ALL_GRADES } from '@/lib/curriculum-config'
 import IkonMapel from './IkonMapel'
 import { useJudulKepala, useTombolKembali } from './Kepala'
 import Materi from './Materi'
+import { KonteksKeSoal } from './MateriTera'
 import DaftarPaket from './DaftarPaket'
 
 /**
@@ -264,7 +265,11 @@ function TabTopik({
         </div>
       )}
       <div className={tab === 'paket' || jumlahMateri === 0 ? '' : 'hidden'}>{paket}</div>
-      {jumlahMateri > 0 && <div className={tab === 'materi' ? '' : 'hidden'}>{materi}</div>}
+      {jumlahMateri > 0 && (
+        <div className={tab === 'materi' ? '' : 'hidden'}>
+          <KonteksKeSoal.Provider value={() => { setTab('paket'); window.scrollTo({ top: 0 }) }}>{materi}</KonteksKeSoal.Provider>
+        </div>
+      )}
     </div>
   )
 }

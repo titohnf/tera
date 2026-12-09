@@ -44,20 +44,25 @@ export default function Materi({ materi }: { materi: MateriTopik[] }) {
   // yang membacanya.
   if (materi.length === 0) return null
 
-  return (
-    <div className="space-y-2.5">
-      {materi.map((m) => m.tera ? (
-        <MateriTera key={m.id} id={m.id} judul={m.title} />
-      ) : (
-        <Bahan
-          key={m.id}
-          bahan={m}
-          terbuka={terbuka === m.id}
-          buka={() => setTerbuka(terbuka === m.id ? null : m.id)}
-        />
-      ))}
-    </div>
-  )
+  const bahanLain = (daftar: MateriTopik[]) =>
+    daftar.map((m) => (
+      <Bahan key={m.id} bahan={m} terbuka={terbuka === m.id} buka={() => setTerbuka(terbuka === m.id ? null : m.id)} />
+    ))
+
+  // Materi Tera tampil sebagai feed layar penuh; bahan lain (Drive, video)
+  // pindah ke kartu penutupnya, karena feed menutupi daftar di bawahnya.
+  const tera = materi.find((m) => m.tera)
+  if (tera) {
+    return (
+      <MateriTera
+        key={tera.id}
+        id={tera.id}
+        judul={tera.title}
+        akhir={materi.length > 1 ? <>{bahanLain(materi.filter((m) => m !== tera))}</> : undefined}
+      />
+    )
+  }
+  return <div className="space-y-2.5">{bahanLain(materi)}</div>
 }
 
 /** Ubin ikon bahan: video atau bacaan, supaya jenisnya terbaca sebelum dibuka. */
