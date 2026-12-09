@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import { ChevronDown, CirclePlay, ExternalLink, FileText } from 'lucide-react'
+import MateriTera from '@/components/belajar/MateriTera'
 import { sematkan, type MateriTopik } from '@/lib/belajar/sematan'
 
 /**
@@ -45,7 +46,9 @@ export default function Materi({ materi }: { materi: MateriTopik[] }) {
 
   return (
     <div className="space-y-2.5">
-      {materi.map((m) => (
+      {materi.map((m) => m.tera ? (
+        <MateriTera key={m.id} id={m.id} judul={m.title} />
+      ) : (
         <Bahan
           key={m.id}
           bahan={m}

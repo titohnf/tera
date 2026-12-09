@@ -71,6 +71,7 @@ function ubahMateri({ data }: { data: unknown }): MateriTopik[] {
   // ikut diubah setiap kali jawabannya bergeser.
   return ((data as MateriTopik[] | null) ?? []).map((m) => ({
     ...m,
+    tera: typeof m.link_url === 'string' && m.link_url.startsWith('tera:materi/'),
     link_url: `/api/materi/${m.id}`,
   }))
 }

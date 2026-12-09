@@ -26,6 +26,8 @@ export interface MateriTopik {
   group_id: string
   title: string
   link_url: string
+  /** Materi yang disusun di Tera (HTML di basis data): dibaca langsung di halaman, bukan di bingkai. */
+  tera?: boolean
 }
 
 /**
