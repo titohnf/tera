@@ -12,3 +12,12 @@ def tulis(path,judul,mapel,T,sort0=100):
     and t.grade_level = {g} and t.semester = {s} and t.theme = {q(th)} and t.topic = {q(tp)});""")
     o.append("end $$;")
     open(path,'w').write('\n'.join(o)+'\n')
+
+def tulis_multi(path,judul,per_mapel,sort0=400):
+    """per_mapel: {nama_mapel: [(kelas,semester,tema,topik,cp)]} -> satu berkas, satu blok do $$ per mapel."""
+    import os,tempfile
+    o=["-- ============================================================",f"-- {judul}","-- Hanya MENAMBAH: topik yang sudah ada tidak diubah/dihapus. Aman diulang.","-- Usulan Tera dari CP resmi 046/H/KR/2025, bukan ATP resmi. Topik baru masih kosong materi/soal.","-- ============================================================",""]
+    for i,(m,rows) in enumerate(per_mapel.items()):
+        t=os.path.join(tempfile.gettempdir(),f'_mm{i}.sql'); tulis(t,'x',m,rows,sort0+i*100)
+        o.append(open(t).read().split('\n\n',1)[1]); os.remove(t)
+    open(path,'w').write('\n'.join(o))

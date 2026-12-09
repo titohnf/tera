@@ -20,3 +20,11 @@ Matematika/Kelas 8/Relasi dan Fungsi; Ekonomi/Kelas 10/Simulasi Asesmen Akhir Se
 Peringatan: 241-244 membuat 168 topik BARU yang masih kosong materi dan soal. Jalankan bila siap topik kosong terlihat siswa,
 atau tunda sampai materi/soalnya ada (prioritas 3). 245 aman dijalankan lebih dulu karena materinya sudah ada di Drive.
 Usulan topik asalnya dari Usulan ATP (bukan resmi); CP 243/244 masih templat umum.
+
+## Pembaruan (9 Des 2026, sesudah 241-245 dijalankan)
+Migrasi 241-245 sudah dijalankan pemilik; 5 folder Drive sudah dipetakan (tanpa kecocokan: 0; materi siap baca 277).
+Baru ditulis, BELUM dijalankan (hanya menambah, CP templat umum, topik kosong materi/soal):
+- 246 Pancasila 96, Sejarah 24, Geografi 24, Sosiologi 24, Ekonomi 16 (= 184 topik)
+- 247 IPA 16 (kelas 9 + semester 2), Fisika 20, Kimia 20, Biologi 16, Informatika 48 (= 120)
+- 248 PJOK 96, Seni Budaya 96 (= 192)
+Sel mapel/kelas/semester yang sudah punya topik di Tera dilewati. Matematika Lanjut belum ada sebagai mapel di DB (dilewati).
