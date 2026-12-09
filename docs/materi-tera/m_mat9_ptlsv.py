@@ -72,3 +72,6 @@ def _pisah(m):
     m['konsep'] = baru
 _pisah(MATERI[0])
 
+
+# Dua soal TKA asli sudah ada di Paket Soal topik ini (bank, aktif), jadi kartu Contoh tidak ditampilkan lagi.
+MATERI[0]['contoh'] = []
