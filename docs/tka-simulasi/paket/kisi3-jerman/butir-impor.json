@@ -1,0 +1,54 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Jerman SMA P2 no. 19 (kisi 3 pilihan dipecah per baris). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Lies den folgenden Text!\n\n[gambar: @@02754_8b335277bace44be861cae510d1e223f.png@@]\n\n[pertanyaan]\n\nWer sagt was?\nKlick auf die richtige Antwort!\n\nPilihlah satu jawaban yang tepat untuk pernyataan berikut:\nIch frühstücke normalerweise ohne Obst.",
+   "options": {
+    "choices": [
+     "Laura",
+     "Lena",
+     "Cem"
+    ]
+   },
+   "correct_answer": "Laura",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kunci dari pembacaan soal dan gambar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lies den folgenden Text!\n\n[gambar: @@02754_8b335277bace44be861cae510d1e223f.png@@]\n\n[pertanyaan]\n\nWer sagt was?\nKlick auf die richtige Antwort!\n\nPilihlah satu jawaban yang tepat untuk pernyataan berikut:\nIch esse zum Frühstück eher salzig.",
+   "options": {
+    "choices": [
+     "Laura",
+     "Lena",
+     "Cem"
+    ]
+   },
+   "correct_answer": "Cem",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kunci dari pembacaan soal dan gambar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Lies den folgenden Text!\n\n[gambar: @@02754_8b335277bace44be861cae510d1e223f.png@@]\n\n[pertanyaan]\n\nWer sagt was?\nKlick auf die richtige Antwort!\n\nPilihlah satu jawaban yang tepat untuk pernyataan berikut:\nIch nehme oft Cerealien mit Milchprodukten.",
+   "options": {
+    "choices": [
+     "Laura",
+     "Lena",
+     "Cem"
+    ]
+   },
+   "correct_answer": "Lena",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kunci dari pembacaan soal dan gambar. [Kunci buatan Claude.]"
+  }
+ ]
+}

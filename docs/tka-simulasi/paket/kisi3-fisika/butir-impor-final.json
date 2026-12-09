@@ -1,0 +1,54 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Fisika SMA P1 no. 7 (kisi 3 pilihan dipecah per baris). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Suatu rangkaian listrik lampu warna-warni menggunakan lampu dengan resistansi tertulis pada bagian lampu.\n\nWarna Lampu | Pembacaan\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/26776_63f2c45072a60b2922a023ddccb28332.png] | Lampu tersebut memiliki resistansi 15 ohm\n\nLampu-lampu tersebut dipasang dan dihubungkan dengan dua buah sumber tegangan seperti pada gambar.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/26776_c6c52899188ed5beee95412a5cec44eb.png]\n\nJika lampu [gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/26776_f15f6709a998270456c1166392cc8c0e.png] diganti dengan lampu berwarna kuning dengan resistansi [gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/26776_2af2c83de9870eb7b5423e1a976b13a2.png]. Apakah yang terjadi dengan rangkaian lampu sekarang?\n\nPilihlah “lebih besar”, “lebih kecil”, atau “tetap” untuk setiap besaran fisis pada rangkaian.\n\nPilihlah satu jawaban yang tepat untuk pernyataan berikut:\nResistansi pengganti rangkaian.",
+   "options": {
+    "choices": [
+     "Lebih besar",
+     "Lebih kecil",
+     "Tetap"
+    ]
+   },
+   "correct_answer": "Lebih kecil",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kunci dari pembacaan soal dan gambar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Suatu rangkaian listrik lampu warna-warni menggunakan lampu dengan resistansi tertulis pada bagian lampu.\n\nWarna Lampu | Pembacaan\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/26776_63f2c45072a60b2922a023ddccb28332.png] | Lampu tersebut memiliki resistansi 15 ohm\n\nLampu-lampu tersebut dipasang dan dihubungkan dengan dua buah sumber tegangan seperti pada gambar.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/26776_c6c52899188ed5beee95412a5cec44eb.png]\n\nJika lampu [gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/26776_f15f6709a998270456c1166392cc8c0e.png] diganti dengan lampu berwarna kuning dengan resistansi [gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/26776_2af2c83de9870eb7b5423e1a976b13a2.png]. Apakah yang terjadi dengan rangkaian lampu sekarang?\n\nPilihlah “lebih besar”, “lebih kecil”, atau “tetap” untuk setiap besaran fisis pada rangkaian.\n\nPilihlah satu jawaban yang tepat untuk pernyataan berikut:\nKuat arus yang mengalir pada rangkaian.",
+   "options": {
+    "choices": [
+     "Lebih besar",
+     "Lebih kecil",
+     "Tetap"
+    ]
+   },
+   "correct_answer": "Lebih besar",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kunci dari pembacaan soal dan gambar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Suatu rangkaian listrik lampu warna-warni menggunakan lampu dengan resistansi tertulis pada bagian lampu.\n\nWarna Lampu | Pembacaan\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/26776_63f2c45072a60b2922a023ddccb28332.png] | Lampu tersebut memiliki resistansi 15 ohm\n\nLampu-lampu tersebut dipasang dan dihubungkan dengan dua buah sumber tegangan seperti pada gambar.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/26776_c6c52899188ed5beee95412a5cec44eb.png]\n\nJika lampu [gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/26776_f15f6709a998270456c1166392cc8c0e.png] diganti dengan lampu berwarna kuning dengan resistansi [gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/26776_2af2c83de9870eb7b5423e1a976b13a2.png]. Apakah yang terjadi dengan rangkaian lampu sekarang?\n\nPilihlah “lebih besar”, “lebih kecil”, atau “tetap” untuk setiap besaran fisis pada rangkaian.\n\nPilihlah satu jawaban yang tepat untuk pernyataan berikut:\nDaya yang bekerja pada lampu [gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/26776_340125c939274c997695c4c041621f77.png].",
+   "options": {
+    "choices": [
+     "Lebih besar",
+     "Lebih kecil",
+     "Tetap"
+    ]
+   },
+   "correct_answer": "Lebih besar",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kunci dari pembacaan soal dan gambar. [Kunci buatan Claude.]"
+  }
+ ]
+}

@@ -55,8 +55,15 @@ for s in data['soal']:
         pern = []
         for r in baris[1:]:
             cel = re.findall(r'<td[^>]*>(.*?)</td>', r, re.S); pern.append(teks(cel[1]))
-        hc = re.findall(r'<td[^>]*>(.*?)</td>', baris[0], re.S); lab = [teks(hc[-2]), teks(hc[-1])]
+        hc = re.findall(r'<td[^>]*>(.*?)</td>', baris[0], re.S); lab = [teks(c) for c in hc[2:]] if len(hc) > 4 else [teks(hc[-2]), teks(hc[-1])]
         assert len(pern) == len(jawab), (n, pern)
+        if len(lab) > 2:   # kisi tiga kolom atau lebih: tiap baris jadi satu soal pilihan ganda (kunci = indeks kolom)
+            for i3, (pr, j3) in enumerate(zip(pern, jawab)):
+                p3 = prompt + '\n\nPilihlah satu jawaban yang tepat untuk pernyataan berikut:\n' + pr
+                e3 = alasan + (' [Kunci buatan Claude; PERIKSA.]' if periksa else ' [Kunci buatan Claude.]')
+                butir.append({'type': 'mcq_single', 'prompt': p3, 'options': {'choices': lab}, 'correct_answer': lab[j3], 'weight': 1, 'sumber_pembuatan': 'manual', 'status_verifikasi': 'draf', 'explanation': e3, '_no': s['no']})
+                tinjau.append((f"{s['no']}.{i3 + 1}", 'mcq_single', lab[j3], alasan, periksa))
+            continue
         tipe = 'statement_grid'; opt = {'statements': pern, 'answer_labels': lab, 'statement_label': 'Pernyataan'}
         benar = {'answers': jawab, 'grading_mode': 'proportional'}; jw = [lab[0] if a else lab[1] for a in jawab]
     else:
@@ -76,7 +83,7 @@ for s in data['soal']:
 json.dump(sorted(dipakai), open(dirp + 'gambar-dipakai.json', 'w'), indent=1)
 json.dump({'format': 'tera/butir-impor@1', 'catatan': K['judul'] + '. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.', 'butir': [{k: v for k, v in b.items() if k != '_no'} for b in butir]}, open(dirp + 'butir-impor.json', 'w'), ensure_ascii=False, indent=1)
 md = ['# Tinjauan kunci: ' + K['judul'], '', 'Kunci dibuat Claude (situs sumber tidak menampilkan kunci). Tinjau yang bertanda **PERIKSA**.', '', '| No | Jenis | Kunci | Alasan | |', '|---|---|---|---|---|']
-for no, t, j, a, p in sorted(tinjau, key=lambda x: (not x[4], x[0])):
+for no, t, j, a, p in sorted(tinjau, key=lambda x: (not x[4], str(x[0]))):
     md.append(f"| {no} | {t} | {', '.join(map(str, j)) if isinstance(j, list) else j} | {a.replace('|', '/')} | {'**PERIKSA**' if p else ''} |")
 for no, a in lewati.items(): md.append(f'| {no} | dilewati | | {a} | |')
 open(dirp + 'tinjauan-kunci.md', 'w').write('\n'.join(md) + '\n')

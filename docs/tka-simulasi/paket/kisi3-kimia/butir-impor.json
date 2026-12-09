@@ -1,0 +1,54 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Kimia SMA P1 no. 3 (kisi 3 pilihan dipecah per baris). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Gas nitrogen dioksida yang berwarna merah kecoklatan dapat membentuk reaksi kesetimbangan dengan gas dinitrogen tetraoksida yang tak berwarna dalam suatu wadah tertutup dengan volume tertentu sesuai persamaan termokimia berikut.\n\n2NO_2(g) ⇌ N_2O_4(g) ΔH = –57,20 kJ\n\n(Merah coklat) (Tak berwarna)\n\nKetika suhu dinaikkan, warna campuran merah coklat semakin pekat.\n\n[pertanyaan]\n\nBerdasarkan info dari soal, kelompokkan variabel berikut apakah termasuk ke dalam variabel bebas/terikat/terkontrol!\n\nPilihlah satu jawaban yang tepat untuk pernyataan berikut:\nVolume",
+   "options": {
+    "choices": [
+     "Variabel Bebas",
+     "Variabel Terikat",
+     "Variabel Terkontrol"
+    ]
+   },
+   "correct_answer": "Variabel Terkontrol",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kunci dari pembacaan soal dan gambar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Gas nitrogen dioksida yang berwarna merah kecoklatan dapat membentuk reaksi kesetimbangan dengan gas dinitrogen tetraoksida yang tak berwarna dalam suatu wadah tertutup dengan volume tertentu sesuai persamaan termokimia berikut.\n\n2NO_2(g) ⇌ N_2O_4(g) ΔH = –57,20 kJ\n\n(Merah coklat) (Tak berwarna)\n\nKetika suhu dinaikkan, warna campuran merah coklat semakin pekat.\n\n[pertanyaan]\n\nBerdasarkan info dari soal, kelompokkan variabel berikut apakah termasuk ke dalam variabel bebas/terikat/terkontrol!\n\nPilihlah satu jawaban yang tepat untuk pernyataan berikut:\nSuhu",
+   "options": {
+    "choices": [
+     "Variabel Bebas",
+     "Variabel Terikat",
+     "Variabel Terkontrol"
+    ]
+   },
+   "correct_answer": "Variabel Bebas",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kunci dari pembacaan soal dan gambar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Gas nitrogen dioksida yang berwarna merah kecoklatan dapat membentuk reaksi kesetimbangan dengan gas dinitrogen tetraoksida yang tak berwarna dalam suatu wadah tertutup dengan volume tertentu sesuai persamaan termokimia berikut.\n\n2NO_2(g) ⇌ N_2O_4(g) ΔH = –57,20 kJ\n\n(Merah coklat) (Tak berwarna)\n\nKetika suhu dinaikkan, warna campuran merah coklat semakin pekat.\n\n[pertanyaan]\n\nBerdasarkan info dari soal, kelompokkan variabel berikut apakah termasuk ke dalam variabel bebas/terikat/terkontrol!\n\nPilihlah satu jawaban yang tepat untuk pernyataan berikut:\nWarna",
+   "options": {
+    "choices": [
+     "Variabel Bebas",
+     "Variabel Terikat",
+     "Variabel Terkontrol"
+    ]
+   },
+   "correct_answer": "Variabel Terikat",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kunci dari pembacaan soal dan gambar. [Kunci buatan Claude.]"
+  }
+ ]
+}
