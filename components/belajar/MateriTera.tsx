@@ -353,18 +353,28 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
             Daftar
           </button>
           <div className="flex min-w-0 flex-1 items-center justify-center" role="group" aria-label={`Kartu ${i + 1} dari ${total}`}>
-            {Array.from({ length: total }, (_, k) => (
-              <button
-                key={k}
-                type="button"
-                aria-label={`Ke kartu ${k + 1}`}
-                aria-current={k === i}
-                onClick={() => ke(k)}
-                className="flex h-8 w-3.5 items-center justify-center"
-              >
-                <span className={`block rounded-full transition-all ${k === i ? 'h-2.5 w-2.5 bg-blue-600' : 'h-2 w-2 bg-slate-300'}`} />
-              </button>
-            ))}
+            {total <= 10 ? (
+              Array.from({ length: total }, (_, k) => (
+                <button
+                  key={k}
+                  type="button"
+                  aria-label={`Ke kartu ${k + 1}`}
+                  aria-current={k === i}
+                  onClick={() => ke(k)}
+                  className="flex h-8 w-3.5 items-center justify-center"
+                >
+                  <span className={`block rounded-full transition-all ${k === i ? 'h-2.5 w-2.5 bg-blue-600' : 'h-2 w-2 bg-slate-300'}`} />
+                </button>
+              ))
+            ) : (
+              // Materi panjang: titik terlalu banyak dan menyerempet tombol, jadi pakai bilah kemajuan.
+              <div className="flex w-full flex-col items-center gap-1.5 px-1">
+                <span className="text-xs font-semibold tabular-nums text-slate-500">{Math.min(i + 1, total)} / {total}</span>
+                <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-200">
+                  <div className="h-full rounded-full bg-blue-600 transition-all" style={{ width: `${(Math.min(i + 1, total) / total) * 100}%` }} />
+                </div>
+              </div>
+            )}
           </div>
           {keSoal ? (
             <button
