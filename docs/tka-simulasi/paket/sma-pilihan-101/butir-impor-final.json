@@ -1,0 +1,150 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA SMA Bahasa Korea Simulasi Paket 2. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "빈칸에 들어갈 알맞은 것을 고르십시오.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/19423_c684bffcf82b9de6807545ed82f5138a.png]",
+   "options": {
+    "choices": [
+     "은",
+     "는",
+     "을",
+     "를",
+     "에"
+    ]
+   },
+   "correct_answer": "를",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "한국어를 공부합니다: partikel objek 를. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "다음을 읽고 맞는 것을 고르십시오.\n\n민수 씨는 사진 찍는 것을 좋아합니다. 그래서 연말에 1개월 동안 스위스에 여행을 갈 겁니다. 아름다운 풍경을 보고 사진을 많이 찍고 싶어 합니다. 민수 씨는 이번 여행을 아주 기대합니다.",
+   "options": {
+    "choices": [
+     "민수 씨는 여행을 기대하지 않습니다.",
+     "스위스에 친구와 여행을 갑니다.",
+     "이번 달에 스위스에 여행을 갑니다.",
+     "여행할 때 카메라를 가져갈 겁니다.",
+     "민수 씨는 스위스에서 일합니다."
+    ]
+   },
+   "correct_answer": "여행할 때 카메라를 가져갈 겁니다.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teks menyebut ingin banyak memotret; 'membawa kamera' disimpulkan. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "다음을 순서대로 맞게 배열한 것을 고르십시오.\nSusunlah kalimat berikut menjadi kalimat padu!\n\n그런데 이번 주말에 비가 많이 와서 자전거를 못 탔습니다.\n\n우리 오빠는 자전거 타는 것을 좋아합니다.\n\n그래서 오빠는 많이 슬펐습니다.\n\n그래서 주말마다 친구들과 같이 자전거를 타러 갑니다.",
+   "options": {
+    "choices": [
+     "2 - 4 - 3 - 1",
+     "3 - 4 - 1 - 2",
+     "3 - 4 - 2 - 1",
+     "2 - 4 - 1 - 3",
+     "1 - 4 - 2 - 3"
+    ]
+   },
+   "correct_answer": "2 - 4 - 1 - 3",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan 2-4-1-3. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "2학년 2반 학생들 아침 식사를 했는지 여부\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/95299_c1bb672a19c46578b218c564a69c328f.png]\n\n다음을 순서대로 맞게 배열한 것을 고르십시오.\n학생들이/ 식사를 / 많습니다 /아침 /하지 않는/ 더\n\n[pertanyaan]\n\nSusunlah kalimat tersebut menjadi kalimat padu!",
+   "options": {
+    "choices": [
+     "아침 학생들이 더 식사를 하지 않는 많습니다.",
+     "아침 식사를 하지 않는 학생들이 더 많습니다.",
+     "학생들이 더 아침 식사를 하지 않는 많습니다.",
+     "하지 않는 아침 식사를 학생들이 더 많습니다.",
+     "학생들이 식사를 하지 않는 더 아침 많습니다."
+    ]
+   },
+   "correct_answer": "아침 식사를 하지 않는 학생들이 더 많습니다.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "아침 식사를 하지 않는 학생들이 더 많습니다. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "다음을 보고 맞는 것을 고르십시오.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/19453_7aff7f675ac34215a2a648552d96b264.png]",
+   "options": {
+    "choices": [
+     "메뉴 안에 만두가 있어요.",
+     "라면 가격이 가장 싸요.",
+     "어묵 가격이 삼천원이에요.",
+     "떡볶이와 라면 가격이 똑같아요.",
+     "1000원으로 어묵을 두개 받을 수 있어요."
+    ]
+   },
+   "correct_answer": "떡볶이와 라면 가격이 똑같아요.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tteokbokki dan ramyeon sama-sama 2500 won. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "다음을 보고 맞는 것을 고르십시오.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/83703_7f61753e2e9b32b8b20d357ea12de57a.png]",
+   "options": {
+    "choices": [
+     "버스 요금이 칠천원입니다.",
+     "함창에 열한 시에 도착할 겁니다.",
+     "일곱 시에 안동에서 출발할 겁니다.",
+     "이 사람이 함창으로 기차를 타고 갑니다.",
+     "이 사람이 오월 삼일에 함창에 갈 겁니다."
+    ]
+   },
+   "correct_answer": "이 사람이 오월 삼일에 함창에 갈 겁니다.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tiket 3 Mei 2025. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "다음을 순서대로 맞게 배열한 것을 고르십시오.\nSusunlah kalimat berikut menjadi kalimat padu.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/33641_351b2d8d0eb41d35c43355ce0cfb1883.png]",
+   "options": {
+    "choices": [
+     "(라) - (가) - (나) - (다)",
+     "(다) - (나) - (라) - (가)",
+     "(가) - (나) - (라) - (다)",
+     "(다) - (라) - (나) - (가)",
+     "(가) - (라) - (나) - (다)"
+    ]
+   },
+   "correct_answer": "(라) - (가) - (나) - (다)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "라-가-나-다: bangun, mandi, sarapan ke sekolah, belajar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "다음 대화를 읽고 내용과 같은 것을 고르십시오.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/55243_4bda227a5f40794b4386fb24e2a60943.png]",
+   "options": {
+    "choices": [
+     "손님은 치마가 너무 비싸서 사지 않았어요.",
+     "점원은 3만 원으로 손님에게 치마를 팔았어요.",
+     "점원은 손님에게 다른 치마를 추천했어요.",
+     "손님은 만 5천 원에 치마를 샀어요.",
+     "손님은 두 개의 치마를 샀어요."
+    ]
+   },
+   "correct_answer": "손님은 만 5천 원에 치마를 샀어요.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dibeli 15.000 won (만 5천 원). [Kunci buatan Claude.]"
+  }
+ ]
+}
