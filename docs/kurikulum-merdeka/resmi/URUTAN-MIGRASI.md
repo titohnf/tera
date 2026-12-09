@@ -9,3 +9,6 @@
 ## Migrasi 252-253 (9 Des 2026)
 - `252_topik_bin_bing_lengkapi.sql`: BIN 2.2/6.2/9.2/12.2 (16) + BING 1.1/1.2/2.2/5.2/11.2 (17).
 - `253_topik_mapel_pilihan_sma.sql`: membuat 10 mapel pilihan SMA (Mat Lanjut, Antropologi, BIN/BING Lanjut, Arab, Jerman, Jepang, Korea, Mandarin, Prancis), kelas 11-12, 16 topik per mapel. Bahasa asing = kerangka generik, perlu ditinjau.
+
+## Migrasi 254
+`254_topik_cambridge_math_science.sql`: Math dan Science kelas 1-6 (kurikulum Cambridge, ±100 topik).
