@@ -150,6 +150,10 @@ def garis_bilangan(baris, a, b, label='Garis bilangan'):
         o += f'<line x1="{px(t):.1f}" y1="{ya}" x2="{ujung}" y2="{ya}" stroke="#3b6fd8" stroke-width="7" stroke-linecap="round" opacity=".75"/>'
         for v in (sisa[0] if sisa else []): o += f'<circle cx="{px(v):.1f}" cy="{ya}" r="5" fill="#2e9e5b" stroke="#fff" stroke-width="1.5"/>'
         o += f'<circle cx="{px(t):.1f}" cy="{ya}" r="8" fill="{"#3b6fd8" if tutup else "#fff"}" stroke="#3b6fd8" stroke-width="3"/>'
+    if any(len(r) > 4 and r[4] for r in baris):
+        yy = len(baris) * tinggi + 12
+        o += f'<circle cx="26" cy="{yy}" r="5" fill="#2e9e5b"/>' + _t(38, yy, 'bilangan bulat yang memenuhi', 13, False, '#475569', 'start')
+        return svg(o, len(baris) * tinggi + 24, label)
     return svg(o, len(baris) * tinggi + 4, label)
 
 def peta_simbol(items, label='Simbol dan artinya'):
@@ -161,3 +165,63 @@ def peta_simbol(items, label='Simbol dan artinya'):
         import textwrap
         o += _t(x + 62, y + 26, '\n'.join(textwrap.wrap(kata, 14)[:3]), 13, False, '#1f2937', 'start')
     return svg(o, 8 + baris * 64, label)
+
+
+# ---- Ilustrasi khusus Matematika --------------------------------------------------------------
+
+def timbangan(label='Persamaan dan pertidaksamaan'):
+    """Dua timbangan: seimbang (=) dan miring (<)."""
+    import math
+    o = ''
+    def satu(cx, a, kiri, kanan, judul, sub, warna):
+        f, c = WARNA[warna]; yb = 62; half = 44; r = math.radians(a)
+        lx, ly = cx - half * math.cos(r), yb - half * math.sin(r); rx, ry = cx + half * math.cos(r), yb + half * math.sin(r)
+        s = f'<path d="M{cx - 22} 150 L{cx} {yb + 6} L{cx + 22} 150 Z" fill="#e2e8f0" stroke="#334155" stroke-width="2.5" stroke-linejoin="round"/>'
+        s += f'<line x1="{lx:.1f}" y1="{ly:.1f}" x2="{rx:.1f}" y2="{ry:.1f}" stroke="#334155" stroke-width="5" stroke-linecap="round"/><circle cx="{cx}" cy="{yb}" r="6" fill="#334155"/>'
+        for (px_, py_), teks in (((lx, ly), kiri), ((rx, ry), kanan)):
+            s += f'<line x1="{px_:.1f}" y1="{py_:.1f}" x2="{px_ - 15:.1f}" y2="{py_ + 34:.1f}" stroke="#64748b" stroke-width="2"/><line x1="{px_:.1f}" y1="{py_:.1f}" x2="{px_ + 15:.1f}" y2="{py_ + 34:.1f}" stroke="#64748b" stroke-width="2"/>'
+            s += f'<path d="M{px_ - 22:.1f} {py_ + 34:.1f} h44 a22 20 0 0 1 -44 0 z" fill="{f}" stroke="{c}" stroke-width="2.5" stroke-linejoin="round"/>' + _t(px_, py_ + 70, teks, 15, True, '#1f2937')
+        s += _t(cx, 168, judul, 15, True, c) + _t(cx, 187, sub, 12, False, '#475569')
+        return s
+    o += satu(76, 0, 'x + 2', '7', 'Persamaan  =', 'kedua sisi sama berat', 'hijau')
+    o += satu(244, 13, 'x + 2', '7', 'Pertidaksamaan  <', 'sisi kiri lebih ringan', 'biru')
+    return svg(o, 196, label)
+
+def cermin_bilangan(label='Mengalikan dengan bilangan negatif'):
+    """Garis bilangan −6..6: 2 < 5 dicerminkan terhadap 0 menjadi −2 > −5."""
+    x0, x1 = 20, 300; st = (x1 - x0) / 12; px = lambda v: x0 + (v + 6) * st; ya = 118; o = ''
+    o += f'<line x1="{x0 - 8}" y1="{ya}" x2="{x1 + 8}" y2="{ya}" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/>'
+    for v in range(-6, 7):
+        o += f'<line x1="{px(v):.1f}" y1="{ya - 5}" x2="{px(v):.1f}" y2="{ya + 5}" stroke="#334155" stroke-width="2"/>'
+        if v % 2 == 0 or abs(v) in (5,): o += _t(px(v), ya + 20, str(v).replace('-', '−'), 12, False, '#475569')
+    for a, b_, c in ((2, -2, '#3b6fd8'), (5, -5, '#d64545')):
+        h = 84 if a == 2 else 40
+        o += f'<path d="M{px(a):.1f} {ya - 12} Q{px(0):.1f} {ya - 12 - (118 - h) * 1.0:.1f} {px(b_):.1f} {ya - 12}" fill="none" stroke="{c}" stroke-width="2.5" stroke-dasharray="5 4" stroke-linecap="round"/>'
+        o += f'<path d="M{px(b_) - 5:.1f} {ya - 22} L{px(b_):.1f} {ya - 11} L{px(b_) + 6:.1f} {ya - 21}" fill="none" stroke="{c}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>'
+    for v, c in ((2, '#3b6fd8'), (5, '#3b6fd8'), (-2, '#d64545'), (-5, '#d64545')):
+        o += f'<circle cx="{px(v):.1f}" cy="{ya}" r="8" fill="{c}" stroke="#fff" stroke-width="2"/>'
+    o += _t(px(0), 30, '× (−1)', 16, True, '#7c4dcc')
+    o += _t(px(3.5), 168, '2 < 5', 20, True, '#3b6fd8') + _t(px(-3.5), 168, '−2 > −5', 20, True, '#d64545')
+    return svg(o, 184, label)
+
+def langkah_aljabar(baris, label='Langkah penyelesaian'):
+    """baris: [(ekspresi, catatan|None)]. Ekspresi besar di kiri, catatan operasi di samping panah."""
+    n = len(baris); tinggi = 82; o = ''
+    for i, (ex, cat) in enumerate(baris):
+        y = 6 + i * tinggi; ujung = i == n - 1
+        if ujung: o += f'<rect x="16" y="{y}" width="170" height="40" rx="12" fill="#d9f3e3" stroke="#2e9e5b" stroke-width="2.5"/>'
+        o += _t(101, y + 20, ex, 24, True, '#14532d' if ujung else '#1f2937')
+        if cat:
+            o += f'<line x1="101" y1="{y + 42}" x2="101" y2="{y + 74}" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/><path d="M95 {y + 67} L101 {y + 75} L107 {y + 67}" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>'
+            o += f'<rect x="124" y="{y + 46}" width="190" height="26" rx="13" fill="#fff1c9" stroke="#d49a00" stroke-width="2"/>' + _t(219, y + 59, cat, 13, True, '#7a5a00')
+    return svg(o, 6 + n * tinggi, label)
+
+def baris_kata(baris, label='Kata kunci soal cerita'):
+    """baris: [(frasa, hasil, warna)]: frasa soal cerita → bentuk pertidaksamaan."""
+    o = ''
+    for i, (fr, hasil, wr) in enumerate(baris):
+        y = 6 + i * 58; f, c = WARNA[wr]
+        o += f'<rect x="4" y="{y}" width="158" height="44" rx="22" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>' + _t(83, y + 22, fr, 14, True)
+        o += f'<line x1="168" y1="{y + 22}" x2="190" y2="{y + 22}" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/><path d="M184 {y + 16} L191 {y + 22} L184 {y + 28}" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>'
+        o += f'<rect x="198" y="{y}" width="118" height="44" rx="14" fill="{f}" stroke="{c}" stroke-width="2.5"/>' + _t(257, y + 22, hasil, 21, True, c)
+    return svg(o, 6 + len(baris) * 58, label)
