@@ -1,0 +1,801 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA SMK Seni dan Kriya (Simulasi). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Seni Rupa)\n\nSeorang pelukis atau pematung mendaftarkan sertifikat hak cipta atas karyanya berupa lukisan atau patung. Dokumen tersebut menyatakan bahwa karya tersebut dilindungi hukum sehingga tidak boleh diperbanyak, dipublikasikan, atau digunakan pihak lain tanpa izin dari penciptanya.\n\n[pertanyaan]\n\nBerdasarkan uraian tersebut, manakah pernyataan yang tepat tentang konsep dasar Hak Kekayaan Intelektual (HKI) dalam konteks karya seni?",
+   "options": {
+    "choices": [
+     "HKI hanya melindungi karya seni yang memiliki nilai jual tinggi",
+     "HKI merupakan perlindungan hukum terhadap hasil karya cipta seseorang",
+     "HKI bertujuan membatasi penyebaran karya seni kepada masyarakat",
+     "HKI hanya berlaku untuk karya seni yang sudah dipamerkan",
+     "HKI diberikan kepada orang yang membeli karya seni tersebut"
+    ]
+   },
+   "correct_answer": "HKI merupakan perlindungan hukum terhadap hasil karya cipta seseorang",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "HKI = perlindungan hukum atas karya cipta. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Seni Rupa)\n\n[gambar: @@33216_6965b217443ca2e86d4d2e555ccd8849.png@@]\n(sumber: lutse.2016)\n\nPerhatikan gambar diatas, nirmana datar ini menampilkan susunan titik-titik kecil membentuk pola, berbagai garis melengkung dan lurus, bidang geometris berwarna, serta kombinasi warna kontras dan harmonis.\n\n[pertanyaan]\n\nBerdasarkan gambar tersebut, manakah pernyataan yang Benar atau Salah terkait analisis unsur-unsur seni rupa dan fungsinya dalam karya nirmana datar?",
+   "options": {
+    "statements": [
+     "Titik berfungsi sebagai unsur dasar pembentuk pola visual.",
+     "Bidang hanya berfungsi sebagai latar tanpa makna visual.",
+     "Warna berfungsi menciptakan kesan kontras, harmoni, dan penekanan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Titik pembentuk pola; bidang bermakna; warna kontras/harmoni. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Seni Rupa)\n\nNirmana datar merupakan karya seni rupa yang disusun dari unsur-unsur visual seperti titik, garis, bidang, warna, dan tekstur pada bidang dua dimensi tanpa menampilkan bentuk nyata.\n\n[pertanyaan]\n\nBerdasarkan pernyataan tersebut, pengertian nirmana datar yang tepat adalah …",
+   "options": {
+    "choices": [
+     "Karya seni rupa tiga dimensi yang memiliki panjang, lebar, dan tinggi",
+     "Karya seni rupa dua dimensi yang menekankan penyusunan unsur visual secara estetis",
+     "Karya seni rupa yang hanya menggunakan satu warna",
+     "Karya seni rupa yang meniru bentuk benda secara realistis",
+     "Karya seni rupa yang dibuat hanya untuk fungsi pakai"
+    ]
+   },
+   "correct_answer": "Karya seni rupa dua dimensi yang menekankan penyusunan unsur visual secara estetis",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Nirmana datar 2D. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Seni Rupa)\n\n[gambar: @@02927_d51584d2be4d9e471cb8ee35fe268c80.png@@]\n\n(sumber: Marsidik, 2005)\n\nPerhatikan contoh gambar di atas. Gambar bentuk tersebut dibuat dengan teknik pensil yang menampilkan variasi gelap terang, bayangan, serta kesan ruang.\n\n[pertanyaan]\n\nBerdasarkan gambar tersebut, pernyataan yang Benar atau Salah terkait analisis gambar bentuk adalah ...",
+   "options": {
+    "statements": [
+     "Proporsi antara botol, anggur, dan apel terlihat seimbang sehingga tidak ada objek yang tampak terlalu besar atau kecil secara tidak wajar",
+     "Pencahayaan tidak berpengaruh pada kesan volume, sehingga bayangan tidak perlu diperhatikan dalam gambar bentuk.",
+     "Penggunaan gelap terang (value) membantu menampilkan kedalaman dan volume pada objek."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gelap terang beri volume; cahaya penting. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Seni Rupa)\n\nSeorang murid menggambar sebuah jalan lurus yang diapit oleh deretan bangunan di kedua sisi. Pada gambar tersebut, garis-garis bangunan tampak semakin menyempit dan bertemu pada satu titik di kejauhan. Namun, hasil gambar terlihat kurang realistis. Berdasarkan kasus tersebut, kesalahan yang dilakukan adalah …",
+   "options": {
+    "choices": [
+     "Murid tidak menambahkan detail tekstur pada bangunan",
+     "Murid tidak menggunakan warna yang sesuai pada objek",
+     "Murid kurang tepat dalam mengarahkan garis ke titik lenyap",
+     "Murid menggambar objek terlalu besar di bagian depan",
+     "Murid tidak menggunakan alat gambar seperti penggaris"
+    ]
+   },
+   "correct_answer": "Murid kurang tepat dalam mengarahkan garis ke titik lenyap",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Garis tak tepat ke titik lenyap. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Seni Rupa)\n\n[gambar: @@76530_007287717acbbc0ea0637fc21af25d0c.png@@]\n\n(sumber: Marsidik, 2004)\n\nPerhatikan gambar di atas. Sketsa suasana tersebut menggambarkan aktivitas jual beli dengan banyak figur manusia dan lingkungan pasar.\n\n[pertanyaan]\n\nTentukan pernyataan benar atau salah berdasarkan gambar tersebut! (Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Proporsi antar objek (manusia, lapak, dan barang dagangan) terlihat cukup seimbang sehingga suasana mudah dipahami.",
+     "Ekspresi suasana ramai tidak terlihat karena semua figur digambar statis tanpa interaksi.",
+     "Penggunaan garis yang cepat dan spontan membantu menangkap dinamika aktivitas pasar.",
+     "Kualitas garis yang berani membuat sketsa lebih hidup meskipun tidak detail.",
+     "Sketsa suasana sebaiknya selalu dibuat dengan garis halus dan rapi agar terlihat realistis."
+    ]
+   },
+   "correct_answer": [
+    "Proporsi antar objek (manusia, lapak, dan barang dagangan) terlihat cukup seimbang sehingga suasana mudah dipahami.",
+    "Penggunaan garis yang cepat dan spontan membantu menangkap dinamika aktivitas pasar.",
+    "Kualitas garis yang berani membuat sketsa lebih hidup meskipun tidak detail."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sketsa pasar: proporsi baik, garis spontan dan berani. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Desain Komunikasi Visual)\n\nDisebut apakah jenis huruf yang memiliki kait atau garis kecil pada ujung-ujung huruf dan sering digunakan pada media cetak?",
+   "options": {
+    "choices": [
+     "Sans-serif",
+     "Script",
+     "Serif",
+     "Display",
+     "Monospace"
+    ]
+   },
+   "correct_answer": "Serif",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Serif. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Desain Komunikasi Visual)\n\nSebuah perusahaan minuman membuat iklan media cetak untuk mempromosikan produk barunya. Dalam iklan tersebut, ilustrasi produk ditampilkan dengan bentuk yang sederhana namun tetap menarik perhatian, sementara pada bagian tertentu terlihat detail yang dibuat sangat realistis agar produk tampak meyakinkan. Selain itu, gaya ilustrasi dipilih agar sesuai dengan target pasar remaja.\n\n[pertanyaan]\n\nBerdasarkan situasi tersebut, manakah pernyataan berikut yang menunjukkan hasil analisis teknik ilustrasi pada iklan media cetak? (Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Ilustrasi menggunakan teknik stilisasi untuk menyederhanakan bentuk agar pesan cepat dipahami",
+     "Ilustrasi dibuat secara digital hanya menggunakan software grafis vektor",
+     "Teknik rendering digunakan untuk menonjolkan detail produk dan kesan yang realistis",
+     "Pemilihan teknik ilustrasi disesuaikan dengan target audiens iklan",
+     "Ilustrasi hanya berfungsi sebagai hiasan tanpa adanya hubungan dengan pesan iklan yang disampaikan"
+    ]
+   },
+   "correct_answer": [
+    "Ilustrasi menggunakan teknik stilisasi untuk menyederhanakan bentuk agar pesan cepat dipahami",
+    "Teknik rendering digunakan untuk menonjolkan detail produk dan kesan yang realistis",
+    "Pemilihan teknik ilustrasi disesuaikan dengan target audiens iklan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Stilisasi, rendering, sesuai target. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Desain Komunikasi Visual)\n\nSudut pengambilan gambar yang diambil dari posisi kamera lebih tinggi dari objek disebut....",
+   "options": {
+    "choices": [
+     "Eye level",
+     "Low angle",
+     "High angle",
+     "Frog eye",
+     "Normal angle"
+    ]
+   },
+   "correct_answer": "High angle",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "High angle. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Desain Komunikasi Visual)\n\nSeorang fotografer sedang mengambil foto mercusuar yang ada di tepi pantai untuk diunggah ke media sosial. Fotografer itu ingin hasil fotonya terlihat lebih menarik dan tidak monoton, sehingga ia menerapkan prinsip komposisi rule of thirds.\n\n[pertanyaan]\n\nTentukanlah benar atau salah pernyataan berikut yang berkaitan dengan penerapan rule of thirds dalam komposisi fotografi!",
+   "options": {
+    "statements": [
+     "Mercusuar ditempatkan pada garis atau titik pertemuan garis imajiner pada frame agar komposisi terlihat lebih menarik.",
+     "Rule of thirds membagi bidang foto menjadi tiga bagian secara horizontal dan vertikal sehingga membentuk sembilan bagian yang sama.",
+     "Dalam rule of thirds, objek mercusuar harus selalu ditempatkan tepat di tengah frame agar komposisi terlihat seimbang."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Rule of thirds bukan di tengah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Desain Komunikasi Visual)\n\nRiana adalah seorang fotografer. Dia sedang melakukan dokumentasi untuk lomba lari. Riana memotret atlet yang sedang berlari di lapangan pada sore hari. Riana ingin menangkap momen saat atlet berlari dengan hasil foto yang tajam tanpa efek blur. Untuk itu, Riana harus mengatur segitiga exposure dengan tepat.\n\n[pertanyaan]\n\nTentukanlah pernyataan Benar atau Salah sesuai pengaturan segitiga exposure untuk memotret objek yang sedang bergerak cepat berikut ini:",
+   "options": {
+    "statements": [
+     "Shutter speed cepat membantu membekukan gerakan objek",
+     "ISO dapat dinaikkan saat cahaya kurang agar foto tetap terang",
+     "Shutter speed lambat membuat objek bergerak menjadi lebih tajam"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Shutter cepat membekukan gerak. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Desain Komunikasi Visual)\n\nSeorang fotografer sedang memotret produk di dalam ruangan dengan pencahayaan yang minim dan tidak menggunakan lampu tambahan (lighting). Ia ingin hasil foto tetap terang dan detail tanpa terlalu gelap. Oleh karena itu, fotografer harus mengatur segitiga exposure secara tepat.\n\n[pertanyaan]\n\nBerdasarkan situasi tersebut, manakah pernyataan pengaturan kamera yang tepat untuk mendapatkan pencahayaan yang cukup? (Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menggunakan ISO tinggi",
+     "Menggunakan aperture lebih besar (angka ‘f’ kecil)",
+     "Menggunakan shutter speed lebih lambat",
+     "Menggunakan ISO sangat rendah",
+     "Menggunakan shutter speed sangat cepat"
+    ]
+   },
+   "correct_answer": [
+    "Menggunakan ISO tinggi",
+    "Menggunakan aperture lebih besar (angka ‘f’ kecil)",
+    "Menggunakan shutter speed lebih lambat"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "ISO tinggi, bukaan besar, shutter lebih lambat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Desain dan Produksi Kriya)\n\nPerhatikan dua ilustrasi proses kerja pembuatan produk kulit berikut ini:\nIlustrasi 1 (metode produksi tradisional): Perajin memotong kulit menggunakan pisau seset manual berdasarkan pola karton, lalu menjahitnya dengan teknik saddle stitch (tangan).\nIlustrasi 2 (Hybrid Production): Perajin memotong kulit menggunakan mesin CNC Laser berdasarkan desain komputer (CAD), tetapi proses perakitan dan penyelesaian akhir (finishing) tepi kulit tetap dilakukan secara manual.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, perbedaan utama antara metode produksi tradisional (Ilustrasi 1) dengan metode 'Hybrid Production' (Ilustrasi 2) adalah...",
+   "options": {
+    "choices": [
+     "Ilustrasi 1 memiliki nilai jual rendah, sedangkan Ilustrasi 2 memiliki nilai jual yang sangat tinggi karena teknologi.",
+     "Ilustrasi 1 menghasilkan produk massal, sedangkan Ilustrasi 2 hanya menghasilkan produk prototipe.",
+     "Ilustrasi 1 mengandalkan keterampilan tangan sepenuhnya, sedangkan Ilustrasi 2 menggabungkan presisi digital dengan sentuhan akhir manual.",
+     "Ilustrasi 1 menggunakan material alami, sedangkan Ilustrasi 2 menggunakan material sintetis sepenuhnya.",
+     "Ilustrasi 1 tidak memerlukan desain awal, sedangkan Ilustrasi 2 sangat bergantung pada desain digital."
+    ]
+   },
+   "correct_answer": "Ilustrasi 1 mengandalkan keterampilan tangan sepenuhnya, sedangkan Ilustrasi 2 menggabungkan presisi digital dengan sentuhan akhir manual.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tangan vs presisi digital + manual. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Desain dan Produksi Kriya)\n\n[gambar: @@64648_f612c43fb7070e638234513e4c80661b.png@@]\n\n[pertanyaan]\n\nBerdasarkan tabel perbandingan marketplace A dan marketplace B, tentukan apakah pernyataan berikut Benar atau Salah.",
+   "options": {
+    "statements": [
+     "Marketplace A lebih menekankan pada kenyamanan visual dan kategori produk, sedangkan Marketplace B menekankan pada interaksi melalui fitur hiburan",
+     "Marketplace B sangat cocok bagi pembeli yang memprioritaskan biaya pengiriman rendah karena kebijakan gratis ongkirnya yang lebih agresif",
+     "Marketplace A dan Marketplace B memiliki strategi yang sama dalam hal integrasi dompet digital sebagai satu-satunya alat pembayaran"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Dari tabel: A tampilan kategori; B gratis ongkir; pembayaran berbeda. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Desain dan Produksi Kriya)\n\nPerhatikan deskripsi kedua produk kriya berikut!\nProduk A: wadah penyimpanan dari anyaman rotan alami dengan motif \"Pucuk Rebung\" yang memiliki makna pertumbuhan dan harapan dalam filosofi tradisional budaya Melayu.\nProduk B: lampu hias gantung berbahan acrylic transparan, dibuat dengan teknik laser cutting, dilengkapi sistem LED yang dapat dikontrol melalui aplikasi ponsel.\n\n[pertanyaan]\n\nBerdasarkan deskripsi tersebut, klasifikasi yang paling tepat adalah…",
+   "options": {
+    "choices": [
+     "Produk A adalah kriya kontemporer; Produk B adalah kriya tradisional.",
+     "Produk A adalah kriya tradisional; Produk B adalah kriya kontemporer.",
+     "Produk A dan Produk B keduanya termasuk dalam kategori kriya tradisional.",
+     "Produk A dan Produk B keduanya termasuk dalam kategori kriya kontemporer.",
+     "Produk A adalah kriya fungsional; Produk B adalah kriya hias murni."
+    ]
+   },
+   "correct_answer": "Produk A adalah kriya tradisional; Produk B adalah kriya kontemporer.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Rotan tradisional; akrilik laser kontemporer. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Desain dan Produksi Kriya)\n\nSebuah kafe bertema Industrial-Minimalis ingin memesan desain gantungan kunci kriya kulit sebagai merchandise. Brief klien menyebutkan bahwa produk harus terlihat maskulin, tahan lama untuk penggunaan luar ruang (outdoor), serta menampilkan tekstur alami material kulit. Berdasarkan brief tersebut, manakah kombinasi teknik dan material yang paling tepat untuk dirancang?",
+   "options": {
+    "choices": [
+     "Menggunakan kulit samak nabati (vegetable tanned) tebal dengan teknik emboss logo dan kaitan tembaga (brass) bergaya rustik.",
+     "Menggunakan sisa perca kulit berbagai warna dengan teknik anyaman longgar dan kaitan berbahan tali nilon.",
+     "Menggunakan kulit krom tipis dengan teknik cetak digital warna penuh serta kaitan besi tipis agar ringan dibawa.",
+     "Menggunakan kulit suede berwarna pastel dengan teknik lukis kuas dan gantungan berbahan plastik warna-warni.",
+     "Menggunakan kulit sintetis imitasi dengan teknik jahit mesin motif bunga dan gantungan berbahan pita kain."
+    ]
+   },
+   "correct_answer": "Menggunakan kulit samak nabati (vegetable tanned) tebal dengan teknik emboss logo dan kaitan tembaga (brass) bergaya rustik.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kulit samak nabati, emboss, kuningan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Desain dan Produksi Kriya)\n\nSebuah Brand lokal bernama \"Eka-Leather\" akan merancang tas laptop untuk profesional muda usia 25–35 tahun dengan mobilitas tinggi. Produk harus mampu melindungi laptop 14 inci, memiliki kompartemen alat tulis, serta mengusung gaya modern-minimalist dengan material kulit pull-up.\n\n[pertanyaan]\n\nBerdasarkan studi kasus di atas, manakah poin design brief berikut yang paling sesuai dengan kebutuhan produk tersebut?\n(Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menambahkan bantalan busa (padding) dalam tas dan kompartemen dengan ketebalan minimal 5mm pada bagian dalam tas serta sekat pengatur alat tulis.",
+     "Menggunakan ornamen ukiran tradisional yang rumit dan berwarna kontras di seluruh permukaan tas agar terlihat mewah.",
+     "Menerapkan desain slim-fit dengan detail garis jahitan detail jahitan sederhana yang bersih dan minim ornamen logam untuk menonjolkan tekstur kulit.",
+     "Menggunakan tali pundak (shoulder strap) yang dilengkapi bantalan ergonomis untuk meningkatkan kenyamanan mobilitas pengguna.",
+     "Menggunakan bahan suede warna cerah agar produk terlihat tampil mencolok dan mudah dikenali di tempat umum."
+    ]
+   },
+   "correct_answer": [
+    "Menambahkan bantalan busa (padding) dalam tas dan kompartemen dengan ketebalan minimal 5mm pada bagian dalam tas serta sekat pengatur alat tulis.",
+    "Menerapkan desain slim-fit dengan detail garis jahitan detail jahitan sederhana yang bersih dan minim ornamen logam untuk menonjolkan tekstur kulit.",
+    "Menggunakan tali pundak (shoulder strap) yang dilengkapi bantalan ergonomis untuk meningkatkan kenyamanan mobilitas pengguna."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Padding, slim minimalis, tali ergonomis. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Desain dan Produksi Kriya)\n\nSeorang desainer grafis di sebuah percetakan menerima pesanan untuk membuat logo perusahaan dan baliho berukuran 4 x 6 meter Desainer tersebut memilih menggunakan software berbasis vektor (seperti Adobe Illustrator atau CorelDRAW) dibandingkan perangkat lunak (software) berbasis bitmap.\n\n[pertanyaan]\n\nTentukan Benar atau Salah pada pernyataan berikut!",
+   "options": {
+    "statements": [
+     "File desain dapat diperbesar ke ukuran baliho tanpa kehilangan ketajaman atau menjadi pecah (pixelated)",
+     "Software vektor memiliki kemampuan untuk mengedit foto pemandangan dengan detail warna yang sangat kompleks dan halus",
+     "Garis dan bentuk yang dihasilkan tetap halus dan presisi karena didasarkan pada perhitungan matematis, bukan susunan titik warna"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Vektor tak pecah; bukan editor foto. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Seni Pertunjukan)\n\nSalah satu profesi yang merupakan tim produksi dari sebuah pertunjukan seni bidang manajemen adalah ….",
+   "options": {
+    "choices": [
+     "Aktor dan Aktris",
+     "Penata Rias dan Busana",
+     "Publikasi",
+     "Sutradara",
+     "Lighting man"
+    ]
+   },
+   "correct_answer": "Publikasi",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Publikasi masuk manajemen. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Seni Pertunjukan)\n\nSebuah perusahaan agensi periklanan digital sedang memproduksi video promosi komersial untuk produk pakaian olahraga. Sutradara ingin agar video tersebut tidak hanya menampilkan model yang berdiam diri, melainkan menampilkan rangkaian transisi visual yang dinamis, permainan tempo, serta ekspresi fisik yang kuat guna menyampaikan kesan fleksibilitas produk saat digunakan. Berdasarkan kebutuhan proses bisnis industri kreatif tersebut, keahlian dari profesi seni pertunjukan yang paling tepat untuk dilibatkan dalam tim produksi video adalah..",
+   "options": {
+    "choices": [
+     "Koreografer",
+     "Produser pelaksana",
+     "Direktur artistik panggung",
+     "Manajer panggung",
+     "Penulis naskah"
+    ]
+   },
+   "correct_answer": "Koreografer",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Koreografer. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Seni Pertunjukan)\n\nSebuah kelompok seni tradisional diminta menampilkan pertunjukan yang lebih modern agar sesuai dengan selera pasar dan menarik lebih banyak penonton. Namun, kelompok tersebut tetap ingin mempertahankan ciri khas budaya yang dimiliki serta tidak melanggar norma etika, susila, dan hukum. Strategi yang paling tepat dilakukan oleh kelompok seni tersebut adalah…",
+   "options": {
+    "choices": [
+     "Memadukan unsur teknologi digital dalam pementasan dan memodifikasi gerakan inti tradisi agar durasinya lebih singkat dan dinamis.",
+     "Mengadopsi alur cerita populer dari film barat ke dalam pementasan tradisi untuk mempermudah penonton muda memahami pesan moralnya.",
+     "Memanfaatkan media sosial untuk memviralkan pertunjukan agar memicu rasa penasaran dan mendorong mereka untuk datang menonton secara langsung.",
+     "Menampilkan pertunjukan secara gratis di platform digital dan menggunakan kostum kontemporer yang minim untuk menarik perhatian penonton muda.",
+     "Melakukan inovasi pada kemasan pertunjukan, seperti tata panggung atau media promosi, tetapi tetap mempertahankan nilai, gerak, dan makna tradisi."
+    ]
+   },
+   "correct_answer": "Melakukan inovasi pada kemasan pertunjukan, seperti tata panggung atau media promosi, tetapi tetap mempertahankan nilai, gerak, dan makna tradisi.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Inovasi kemasan, nilai tradisi dijaga. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Seni Pertunjukan)\n\nAnda sedang menyaksikan sebuah pertunjukan Topeng Ireng di Magelang. Suasana gegap gempita oleh gemerincing ratusan krincing di kaki penari. Denyut ritme tari yang biasanya hanya diiringi kendang dan kempul, kini berpadu dengan hentakan snare drum serta cymbal barat, mengiringi lengkingan vokal penyanyi yang membawakan lagu-lagu populer.\n\n[pertanyaan]\n\nBerdasarkan narasi tersebut, tentukan apakah pernyataan berikut ini Benar atau Salah!",
+   "options": {
+    "statements": [
+     "Komponen musik pengiring dalam pementasan tersebut menerapkan konsep musik modal barat secara murni sehingga menghilangkan sistem penalaan (tuning) gamelan tradisional.",
+     "Penggunaan aransemen lagu populer oleh penyanyi pengiring merupakan penerapan strategi komodifikasi seni untuk menyelaraskan pertunjukan dengan selera estetik penonton modern.",
+     "Kehadiran snare drum dan cymbal barat diterapkan dalam pementasan tersebut untuk menggantikan peran kendang dan kempul tradisional secara total. tanpa bantuan instrumen barat."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Komodifikasi; gamelan/kendang tidak sepenuhnya diganti. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Seni Pertunjukan)\n\nSebuah panitia konser musik etnik kontemporer lintas negara sedang menggalang dana pementasan melalui sistem urun dana digital (crowdfunding). Namun, tiga minggu menjelang acara, target dana yang terkumpul baru mencapai 20%. Tim humas melaporkan bahwa hambatan utama disebabkan oleh video materi promosi digital di media sosial terlalu panjang, membosankan, dan tidak memiliki kaitan emosional (engagement) yang kuat, sehingga netizen global enggan menyumbang uang mereka.\n\n[pertanyaan]\n\nBerdasarkan hambatan pemasaran tersebut, tentukan Benar atau Salah pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Tim humas harus merancang ulang promosi dengan membuat video pendek yang menonjolkan kisah di balik layar perjuangan para musisi lokal agar memicu empati dan ketertarikan donor global.",
+     "Panitia sebaiknya mengalihkan sisa anggaran iklan untuk mengoptimalkan Search Engine Optimization (SEO) pada situs web agar tautan galang dana (crowdfunding) otomatis muncul di halaman pertama mesin pencari global.",
+     "Divisi humas sebaiknya menyewa jasa influencer internasional untuk mengunggah ulang tautan penggalangan dana di akun pribadi mereka tanpa mengubah format video promosi yang sudah ada."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Video pendek berkisah; SEO dan repost tanpa ubah format tak mengatasi engagement. PERIKSA B. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Seni Pertunjukan)\n\nHari pementasan festival teater modern berskala regional telah tiba. Salah satu kelompok teater sedang bersiap di belakang panggung. Pementasan ini memanfaatkan teknologi digital live streaming global serta sistem pencahayaan pintar (smart lighting orchestration). Gerbang gedung pertunjukan telah dibuka dan penonton mulai memasuki area lobi.\n\n[pertanyaan]\n\nBerdasarkan manajemen operasional, manakah di antara tindakan berikut yang diklasifikasikan ke dalam aktivitas teknis Tim Pelaksana Lapangan pada hari-H pelaksanaan tersebut?\n(Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Stage Manager memberikan komando melalui handy-talkie kepada operator untuk melakukan uji coba sinyal live streaming terakhir.",
+     "Sutradara mendatangi ruang rias aktor untuk mengubah sebagian interpretasi karakter dan memotong naskah dialog agar durasi pertunjukan lebih efisien.",
+     "Tim penerima tamu memindai kode QR tiket digital penonton di pintu masuk gedung untuk mengatur sirkulasi kapasitas kursi.",
+     "Pimpinan produksi bersama perwakilan kru memimpin koordinasi akhir di area belakang panggung sesaat sebelum pintu auditorium dibuka.",
+     "Bendahara mengunci kotak penyimpanan uang kas di meja sekretariat panggung untuk menghitung total nominal hasil penjualan tiket manual."
+    ]
+   },
+   "correct_answer": [
+    "Stage Manager memberikan komando melalui handy-talkie kepada operator untuk melakukan uji coba sinyal live streaming terakhir.",
+    "Tim penerima tamu memindai kode QR tiket digital penonton di pintu masuk gedung untuk mengatur sirkulasi kapasitas kursi.",
+    "Pimpinan produksi bersama perwakilan kru memimpin koordinasi akhir di area belakang panggung sesaat sebelum pintu auditorium dibuka."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Stage manager, tim penerima tamu, koordinasi akhir. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Broadcasting dan Perfilman)\n\nPerhatikan informasi pembagian tugas dalam tim audio produksi film berikut!\n\nTim X: Bertanggung jawab memegang stik mikrofon panjang (boom pole) sedekat mungkin dengan aktor tanpa masuk ke dalam bingkai kamera.\n\nTim Y: Bertanggung jawab mengontrol volume, menjernihkan frekuensi suara, dan merekam seluruh dialog ke dalam perangkat audio recorder.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, nama profesi yang tepat untuk Tim X dan Tim Y adalah…",
+   "options": {
+    "choices": [
+     "Sound Designer dan Boom Operator",
+     "Boom Operator dan Sound Recordist",
+     "Audioman dan Music Director",
+     "Foley Artist dan Sound Editor",
+     "Sound Utility dan Sound Mixer"
+    ]
+   },
+   "correct_answer": "Boom Operator dan Sound Recordist",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Boom Operator dan Sound Recordist. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Broadcasting dan Perfilman)\n\nTim kontrol kualitas (Quality Control) sebuah stasiun TV menemukan tiga potensi pelanggaran aturan P3SPS KPI pada draf final film remaja (Klasifikasi R) pukul 19.00 WIB, yaitu: adegan adegan visual yang mengeksploitasi keintiman tubuh, adegan visual botol minuman keras yang dituang ke gelas, dan adegan makian kata-kata kotor saat perkelahian.\n\n[pertanyaan]\n\nBerdasarkan regulasi penyiaran nasional dan standar swasensor industri, manakah kombinasi tindakan penyuntingan (editing) yang wajib diterapkan oleh tim editor sebelum program tersebut ditayangkan secara sah? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Melakukan pemotongan gambar secara total (cut) pada seluruh visual adegan yang mengeksploitasi keintiman tubuh antartokoh.",
+     "Melakukan teknik sensor pemburaman (blur) pada visual adegan yang mengeksploitasi keintiman tubuh agar siluet wajah tokoh tetap terlihat.",
+     "Menerapkan teknik sensor pemburaman (blur) pada objek botol dan aktivitas penuangan minuman keras.",
+     "Menghilangkan atau membungkam suara (mute) pada bagian pengucapan kata-kata kotor saat adegan perkelahian.",
+     "Menerapkan teknik sensor pembungkaman suara (mute) pada seluruh efek suara hantaman fisik selama adegan perkelahian berlangsung."
+    ]
+   },
+   "correct_answer": [
+    "Melakukan teknik sensor pemburaman (blur) pada visual adegan yang mengeksploitasi keintiman tubuh agar siluet wajah tokoh tetap terlihat.",
+    "Menerapkan teknik sensor pemburaman (blur) pada objek botol dan aktivitas penuangan minuman keras.",
+    "Menghilangkan atau membungkam suara (mute) pada bagian pengucapan kata-kata kotor saat adegan perkelahian."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Blur visual intim, blur botol, mute makian. PERIKSA: cut vs blur. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Broadcasting dan Perfilman)\n\nSeorang kamerawan ditugaskan mengambil gambar adegan aksi kejar-kejaran (chase scene) yang intens antara dua karakter di gang sempit menggunakan teknik Following Shot (kamera mengejar dari belakang). Karena keterbatasan ruang gerak yang sempit, kamerawan terpaksa merekam tanpa menggunakan alat penstabil fisik (Gimbal/Steadicam). Hasil rekaman awal dinilai mengalami kerusakan estetika berupa guncangan liar yang ekstrem (shaky cam berlebihan) sehingga penonton menjadi pusing.\n\n[pertanyaan]\n\nTentukan apakah setiap tindakan teknis berikut Benar atau Salah untuk diterapkan oleh kamerawan dalam mereduksi guncangan tanpa mematikan ritem ketegangan adegan!",
+   "options": {
+    "statements": [
+     "Mengganti lensa ke jenis Wide Angle (panjang fokus pendek) dan memperpendek jarak fisik posisi kamera sedekat mungkin di belakang objek.",
+     "Mengganti lensa ke jenis Telephoto (panjang fokus panjang) lalu mengambil gambar dari jarak jauh menggunakan fitur Optical Zoom.",
+     "Mengaktifkan fitur Electronic Image Stabilization (EIS) atau In-Body Image Stabilization (IBIS) pada menu pengaturan sensor kamera."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Wide angle dekat dan stabilisasi elektronik; tele memperbesar guncangan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Broadcasting dan Perfilman)\n\nDi sebuah set studio televisi yang sedang melangsungkan siaran langsung (live), penataan kabel lampu berdaya tinggi (lighting) tampak berserakan di lantai tanpa dilapisi lakban pengaman (gaffer tape). Beberapa kru dan presenter berulang kali hampir tersandung saat berpindah adegan. Pihak manajemen produksi khawatir jika siaran dihentikan mendadak untuk merapikan kabel, stasiun TV akan terkena penalti finansial akibat memotong durasi program milik sponsor utama.\n\n[pertanyaan]\n\nSolusi paling tepat yang harus diuraikan oleh seorang Floor Manager untuk mengatasi risiko bahaya tersebut tanpa merusak kesepakatan bisnis secara ekstrem adalah…",
+   "options": {
+    "choices": [
+     "Memasang papan penanda bahaya (safety sign) di titik-titik kabel berserakan serta merubah rute pergerakan (blocking) presenter secara mendadak di sela-sela adegan.",
+     "Menugaskan asisten produksi (runner) untuk berdiri di area set guna memegangi dan merapikan kabel secara manual tepat saat kamera mengarah ke objek lain.",
+     "Memanfaatkan jeda iklan komersial (commercial break) terdekat untuk memasang penutup kabel karet (cable protector) pada jalur lalu lintas utama secara cepat.",
+     "Berkoordinasi dengan Technical Director di ruang kontrol (control room) untuk menghentikan pasokan listrik pada lampu studio yang kabelnya paling berantakan.",
+     "Menyerahkan keputusan mitigasi kepada koordinator penata cahaya untuk merapikan area tersebut setelah seluruh segmen siaran langsung selesai."
+    ]
+   },
+   "correct_answer": "Memanfaatkan jeda iklan komersial (commercial break) terdekat untuk memasang penutup kabel karet (cable protector) pada jalur lalu lintas utama secara cepat.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pasang cable protector saat jeda iklan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Broadcasting dan Perfilman)\n\nSebuah tim kreatif ingin memproduksi program Live Streaming Talkshow interaktif melalui platform media baru. Agar program tersebut secara nyata mengoptimalkan karakteristik interactivity (komunikasi dua arah) dan hypertextuality (keterhubungan teks), manakah tindakan operasional yang tepat untuk diterapkan oleh kru teknis dan kreator? (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Memasang stiker fitur jajak pendapat (polling) real-time di area layar digital untuk mengumpulkan opini penonton secara instan.",
+     "Menyematkan tautan (hyperlink) rujukan artikel atau modul digital di kolom obrolan langsung saat topik bahasan sedang diulas.",
+     "Menggunakan konfigurasi multi-camera yang berpindah otomatis (auto-switching) mengikuti deteksi suara narasumber aktif.",
+     "Mengaktifkan dan membacakan pertanyaan penonton yang masuk melalui fitur kotak tanya jawab (Q&A box) terjadwal di setiap segmen.",
+     "Melakukan proses penyuntingan audio (audio mixing) menggunakan mikrofon kondensor berkualitas studio untuk mereduksi bising."
+    ]
+   },
+   "correct_answer": [
+    "Memasang stiker fitur jajak pendapat (polling) real-time di area layar digital untuk mengumpulkan opini penonton secara instan.",
+    "Menyematkan tautan (hyperlink) rujukan artikel atau modul digital di kolom obrolan langsung saat topik bahasan sedang diulas.",
+    "Mengaktifkan dan membacakan pertanyaan penonton yang masuk melalui fitur kotak tanya jawab (Q&A box) terjadwal di setiap segmen."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Polling, hyperlink, Q&A. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Broadcasting dan Perfilman)\n\nDi dalam departemen tata artistik, benda-benda pendukung dekorasi yang diletakkan di dalam set lokasi syuting diklasifikasikan ke dalam beberapa kategori berdasarkan fungsi dan interaksinya dengan aktor. Salah satu unsurnya adalah benda-benda dekoratif berukuran kecil hingga sedang yang ditaruh di atas meja, ditempel di dinding, atau ditata di sudut ruangan untuk membangun keaslian atmosfer latar tempat cerita tanpa perlu disentuh langsung oleh aktor. Benda-benda dekoratif penunjang atmosfer latar tempat tersebut dikenal dengan istilah…",
+   "options": {
+    "choices": [
+     "Set Structure",
+     "Set Dressing",
+     "Set Property",
+     "Action Prop",
+     "Wardrobe Set"
+    ]
+   },
+   "correct_answer": "Set Dressing",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Set Dressing. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Animasi)\n\nPada tahap praproduksi, tim produksi membutuhkan seseorang yang bertugas membuat rangkaian gambar untuk menggambarkan alur cerita sebelum proses animasi dimulai.\nProfesi yang paling sesuai untuk tugas tersebut adalah …",
+   "options": {
+    "choices": [
+     "Script Writer",
+     "Animatic Artist",
+     "Storyboard Artist",
+     "Layout Artist",
+     "Sound Designer"
+    ]
+   },
+   "correct_answer": "Storyboard Artist",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Storyboard Artist. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Animasi)\n\nPerhatikan data tren industri animasi digital berikut:\n\n[gambar: @@23263_e796cb985f7bbdbe59869002b6d867cf.png@@]\n\nSumber gambar: Generated by AI\n\nSeorang lulusan SMK animasi ingin membuka usaha studio animasi kecil dengan sumber daya terbatas dan menargetkan pasar yang sedang berkembang.\n\n[pertanyaan]\n\nBerdasarkan data tersebut, peluang usaha yang paling relevan dan strategis untuk dikembangkan adalah …",
+   "options": {
+    "choices": [
+     "Produksi film animasi panjang untuk penayangan di bioskop nasional.",
+     "Jasa pembuatan konten iklan animasi digital untuk media sosial.",
+     "Jasa pembuatan animasi interaktif berbasis CD atau DVD pembelajaran.",
+     "Produksi serial animasi episodik untuk ditayangkan di televisi.",
+     "Pembuatan animasi dokumenter kreatif untuk kebutuhan festival film."
+    ]
+   },
+   "correct_answer": "Jasa pembuatan konten iklan animasi digital untuk media sosial.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Konten iklan animasi digital media sosial (tren tinggi/sangat tinggi). [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Animasi)\n\nSebuah tim animasi menggunakan Artificial Intelligence (AI) untuk membuat storyboard awal dan membantu menyinkronkan suara karakter secara otomatis.\n\n[pertanyaan]\n\nBerdasarkan dasar tentang penggunaan AI dalam industri animasi, pernyataan yang benar adalah … (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "AI dapat membantu menghasilkan rancangan visual awal dengan lebih cepat, meskipun tetap perlu penyempurnaan oleh animator",
+     "AI dapat dimanfaatkan untuk membantu sinkronisasi suara dengan gerakan karakter secara lebih efisien",
+     "AI dapat digunakan dalam proses produksi dengan pengawasan minimal karena sudah mampu mengikuti arahan secara otomatis",
+     "AI dapat membantu mempercepat alur kerja produksi animasi, terutama pada tahap praproduksi dan pascaproduksi",
+     "AI dapat menghasilkan output yang sudah matang dan sesuai dengan standar kualitas industri tanpa memerlukan proses koreksi."
+    ]
+   },
+   "correct_answer": [
+    "AI dapat membantu menghasilkan rancangan visual awal dengan lebih cepat, meskipun tetap perlu penyempurnaan oleh animator",
+    "AI dapat dimanfaatkan untuk membantu sinkronisasi suara dengan gerakan karakter secara lebih efisien",
+    "AI dapat membantu mempercepat alur kerja produksi animasi, terutama pada tahap praproduksi dan pascaproduksi"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "AI membantu tetapi perlu pengawasan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Animasi)\n\nSebuah studio animasi membuat karakter baru yang akan digunakan dalam serial dan produk komersial. mereka ingin memastikan tidak ada pihak lain yang mengklaim atau menggunakan karakter tersebut tanpa izin.\n\n[pertanyaan]\n\nLangkah yang tepat adalah … (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Mendaftarkan hak cipta atas desain karakter.",
+     "Menggunakan watermark pada karya yang dipublikasikan.",
+     "Mendaftarkan merek dagang untuk nama karakter.",
+     "Membuat kontrak kerja yang mengatur kepemilikan karya.",
+     "Membuat kontrak kerja yang mengatur kepemilikan karya. (pilihan kembar di sumber)"
+    ]
+   },
+   "correct_answer": [
+    "Mendaftarkan hak cipta atas desain karakter.",
+    "Mendaftarkan merek dagang untuk nama karakter.",
+    "Membuat kontrak kerja yang mengatur kepemilikan karya.",
+    "Membuat kontrak kerja yang mengatur kepemilikan karya. (pilihan kembar di sumber)"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hak cipta, merek, kontrak; pilihan D dan E kembar di sumber. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Animasi)\n\nSebuah studio animasi sedang melakukan revisi terhadap video animasi sebelum dipublikasikan. Ditemukan beberapa masalah, seperti warna karakter yang tidak konsisten, sinkronisasi audio yang kurang tepat, serta alur cerita yang membingungkan.\n\n[pertanyaan]\n\nTentukan apakah pernyataan berikut Benar atau Salah sebagai langkah perbaikan untuk memenuhi standar kualitas produksi animasi.",
+   "options": {
+    "statements": [
+     "Menyesuaikan kembali warna dan desain karakter agar konsisten pada setiap adegan dalam keseluruhan animasi",
+     "Menambahkan jumlah frame secara seragam pada setiap adegan untuk memaksimalkan kehalusan gerakan animasi.",
+     "Menyusun ulang alur cerita agar lebih jelas, runtut, dan sesuai dengan target penonton"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Konsistensi warna dan alur cerita. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Animasi)\n\nPerhatikan deskripsi dua shot storyboard berikut.\n\n[gambar: @@00582_d7980c7f863d264ed1690bbaec9fc49d.png@@]\n\nSumber gambar: Generate by AI\n\n[pertanyaan]\n\nGunakan kategori Shot A atau Shot B untuk menentukan apakah informasi pada tabel sesuai dengan shot tersebut.",
+   "options": {
+    "statements": [
+     "Digunakan untuk menampilkan ekspresi wajah karakter secara detail",
+     "Digunakan untuk memperlihatkan gerakan tubuh karakter secara utuh",
+     "Digunakan untuk memperlihatkan lingkungan sekitar karakter"
+    ],
+    "answer_labels": [
+     "Shot A",
+     "Shot B"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Shot A long shot; Shot B close up. [Kunci buatan Claude.]"
+  }
+ ]
+}

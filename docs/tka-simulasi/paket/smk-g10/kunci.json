@@ -1,0 +1,267 @@
+{
+ "judul": "Try Out TKA SMK Seni dan Kriya (Simulasi)",
+ "deskripsi": "Try out SMK rumpun Seni Rupa, Desain Komunikasi Visual, Kriya, Seni Pertunjukan, Broadcasting dan Animasi: soal contoh dari Simulasi TKA Pusmendik.",
+ "kunci": {
+  "1": [
+   1,
+   0,
+   "HKI = perlindungan hukum atas karya cipta."
+  ],
+  "2": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Titik pembentuk pola; bidang bermakna; warna kontras/harmoni."
+  ],
+  "3": [
+   1,
+   0,
+   "Nirmana datar 2D."
+  ],
+  "4": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Gelap terang beri volume; cahaya penting."
+  ],
+  "5": [
+   2,
+   0,
+   "Garis tak tepat ke titik lenyap."
+  ],
+  "6": [
+   [
+    0,
+    2,
+    3
+   ],
+   0,
+   "Sketsa pasar: proporsi baik, garis spontan dan berani."
+  ],
+  "7": [
+   2,
+   0,
+   "Serif."
+  ],
+  "8": [
+   [
+    0,
+    2,
+    3
+   ],
+   0,
+   "Stilisasi, rendering, sesuai target."
+  ],
+  "9": [
+   2,
+   0,
+   "High angle."
+  ],
+  "10": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Rule of thirds bukan di tengah."
+  ],
+  "11": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Shutter cepat membekukan gerak."
+  ],
+  "12": [
+   [
+    0,
+    1,
+    2
+   ],
+   0,
+   "ISO tinggi, bukaan besar, shutter lebih lambat."
+  ],
+  "13": [
+   2,
+   0,
+   "Tangan vs presisi digital + manual."
+  ],
+  "14": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Dari tabel: A tampilan kategori; B gratis ongkir; pembayaran berbeda."
+  ],
+  "15": [
+   1,
+   0,
+   "Rotan tradisional; akrilik laser kontemporer."
+  ],
+  "16": [
+   0,
+   0,
+   "Kulit samak nabati, emboss, kuningan."
+  ],
+  "17": [
+   [
+    0,
+    2,
+    3
+   ],
+   0,
+   "Padding, slim minimalis, tali ergonomis."
+  ],
+  "18": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Vektor tak pecah; bukan editor foto."
+  ],
+  "19": [
+   2,
+   0,
+   "Publikasi masuk manajemen."
+  ],
+  "20": [
+   0,
+   0,
+   "Koreografer."
+  ],
+  "21": [
+   4,
+   0,
+   "Inovasi kemasan, nilai tradisi dijaga."
+  ],
+  "22": [
+   [
+    false,
+    true,
+    false
+   ],
+   0,
+   "Komodifikasi; gamelan/kendang tidak sepenuhnya diganti."
+  ],
+  "23": [
+   [
+    true,
+    false,
+    false
+   ],
+   1,
+   "Video pendek berkisah; SEO dan repost tanpa ubah format tak mengatasi engagement. PERIKSA B."
+  ],
+  "24": [
+   [
+    0,
+    2,
+    3
+   ],
+   0,
+   "Stage manager, tim penerima tamu, koordinasi akhir."
+  ],
+  "25": [
+   1,
+   0,
+   "Boom Operator dan Sound Recordist."
+  ],
+  "26": [
+   [
+    1,
+    2,
+    3
+   ],
+   1,
+   "Blur visual intim, blur botol, mute makian. PERIKSA: cut vs blur."
+  ],
+  "27": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Wide angle dekat dan stabilisasi elektronik; tele memperbesar guncangan."
+  ],
+  "28": [
+   2,
+   0,
+   "Pasang cable protector saat jeda iklan."
+  ],
+  "29": [
+   [
+    0,
+    1,
+    3
+   ],
+   0,
+   "Polling, hyperlink, Q&A."
+  ],
+  "30": [
+   1,
+   0,
+   "Set Dressing."
+  ],
+  "31": [
+   2,
+   0,
+   "Storyboard Artist."
+  ],
+  "32": [
+   1,
+   0,
+   "Konten iklan animasi digital media sosial (tren tinggi/sangat tinggi)."
+  ],
+  "33": [
+   [
+    0,
+    1,
+    3
+   ],
+   0,
+   "AI membantu tetapi perlu pengawasan."
+  ],
+  "34": [
+   [
+    0,
+    2,
+    3,
+    4
+   ],
+   1,
+   "Hak cipta, merek, kontrak; pilihan D dan E kembar di sumber. PERIKSA."
+  ],
+  "35": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Konsistensi warna dan alur cerita."
+  ],
+  "36": [
+   [
+    false,
+    true,
+    true
+   ],
+   0,
+   "Shot A long shot; Shot B close up."
+  ]
+ }
+}
