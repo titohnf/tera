@@ -1,0 +1,78 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA SMA Bahasa Jepang Simulasi Paket 2. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan ilustrasi gambar dan tentukan jawaban yang sesuai!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/85180_342e85d182828cb91019dcd433858027.png]\n\nIlustrasi: Canva",
+   "options": {
+    "choices": [
+     "こんにちは",
+     "こんばんは",
+     "いただきます",
+     "おやすみなさい",
+     "おはようございます"
+    ]
+   },
+   "correct_answer": "おやすみなさい",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Malam hari: おやすみなさい. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/85953_f00aa4b80ceff7bcd41a073763ca0839.png]\n\nめぐみさんの　うちは どう ですか。",
+   "options": {
+    "choices": [
+     "めぐみさんの　うちは　ちいさくて　せまいです。",
+     "めぐみさんの　うちは　ちいさいと　せまいです。",
+     "めぐみさんの　うちは　ちいさくって　せまいです。",
+     "めぐみさんの　うちは　ちいさいで　せまいです。",
+     "めぐみさんの　うちは　ちいさいですが　せまいです。"
+    ]
+   },
+   "correct_answer": "めぐみさんの　うちは　ちいさくて　せまいです。",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bentuk te: ちいさくて せまいです. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Perhatikan gambar berikut lalu pilihlah pernyataan yang sesuai!\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/99456_e1feb79033a59d6486b3c3613690e841.png]\n\nIlustrasi: www.irasutoya.com",
+   "options": {
+    "choices": [
+     "このへやに　せんぷうきが　あります。",
+     "この　へやは　きたないです。",
+     "このへやに　テレビは　ありません。",
+     "このへやに　ソファが　あります。",
+     "このへやは　ふるいです。"
+    ]
+   },
+   "correct_answer": "このへやに　ソファが　あります。",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ada sofa dan TV; pilihan ソファがあります. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "アジ：せんしゅう、なんじに　えいがを　みましたか。\n\nレレ：ごご　３じに _______________。",
+   "options": {
+    "choices": [
+     "みます",
+     "みません",
+     "みました",
+     "みませんでした",
+     "みましたか"
+    ]
+   },
+   "correct_answer": "みました",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bentuk lampau: みました. [Kunci buatan Claude.]"
+  }
+ ]
+}

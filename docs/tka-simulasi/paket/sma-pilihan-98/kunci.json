@@ -1,0 +1,53 @@
+{
+ "judul": "Try Out TKA SMA Bahasa Jerman Simulasi Paket 2",
+ "deskripsi": "Soal baru Bahasa Jerman dari Simulasi TKA Pusmendik Paket 2 (SMA).",
+ "lewati": {
+  "1": "duplikat bank soal",
+  "2": "duplikat bank soal",
+  "3": "duplikat bank soal",
+  "4": "duplikat bank soal",
+  "5": "duplikat bank soal",
+  "6": "duplikat bank soal",
+  "8": "duplikat bank soal",
+  "9": "duplikat bank soal",
+  "11": "duplikat bank soal",
+  "12": "duplikat bank soal",
+  "13": "duplikat bank soal",
+  "14": "duplikat bank soal",
+  "15": "duplikat bank soal",
+  "16": "duplikat bank soal",
+  "17": "duplikat bank soal",
+  "18": "duplikat bank soal",
+  "20": "duplikat bank soal",
+  "22": "duplikat bank soal",
+  "23": "duplikat bank soal",
+  "24": "duplikat bank soal",
+  "25": "duplikat bank soal",
+  "26": "duplikat bank soal",
+  "27": "duplikat bank soal",
+  "28": "duplikat bank soal",
+  "29": "duplikat bank soal",
+  "19": "tabel 3 kolom jawaban tidak didukung"
+ },
+ "kunci": {
+  "7": [
+   2,
+   0,
+   "Urutan iklan: 2-4-1-5-3."
+  ],
+  "10": [
+   0,
+   1,
+   "Urutan wawancara; pilihan 3-1-5-2-4 paling mendekati (ideal 3-1-5-4-2 tak tersedia). PERIKSA."
+  ],
+  "21": [
+   [
+    true,
+    false,
+    false
+   ],
+   0,
+   "Metzgerei: daging dan sosis."
+  ]
+ }
+}

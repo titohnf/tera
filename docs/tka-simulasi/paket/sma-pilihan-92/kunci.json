@@ -1,0 +1,60 @@
+{
+ "judul": "Try Out TKA SMA Ekonomi Simulasi Paket 2",
+ "deskripsi": "Soal baru Ekonomi dari Simulasi TKA Pusmendik Paket 2 (SMA).",
+ "lewati": {
+  "1": "duplikat bank soal",
+  "2": "duplikat bank soal",
+  "4": "duplikat bank soal",
+  "6": "duplikat bank soal",
+  "7": "duplikat bank soal",
+  "8": "duplikat bank soal",
+  "9": "duplikat bank soal",
+  "10": "duplikat bank soal",
+  "11": "duplikat bank soal",
+  "12": "duplikat bank soal",
+  "13": "duplikat bank soal",
+  "14": "duplikat bank soal",
+  "15": "duplikat bank soal",
+  "17": "duplikat bank soal",
+  "18": "duplikat bank soal",
+  "19": "duplikat bank soal",
+  "20": "duplikat bank soal",
+  "22": "duplikat bank soal",
+  "23": "duplikat bank soal",
+  "25": "duplikat bank soal",
+  "26": "duplikat bank soal",
+  "27": "duplikat bank soal",
+  "28": "duplikat bank soal",
+  "29": "duplikat bank soal",
+  "5": "hitungan: Q=80, P=21 setelah pajak; tak ada pilihan yang cocok"
+ },
+ "kunci": {
+  "3": [
+   1,
+   0,
+   "Biaya naik: penawaran turun, harga naik, jumlah turun."
+  ],
+  "16": [
+   [
+    0,
+    2,
+    4
+   ],
+   0,
+   "BI: suku bunga acuan, sistem pembayaran, stabilitas keuangan."
+  ],
+  "21": [
+   [
+    1,
+    3
+   ],
+   0,
+   "Kerja sama pasokan dan investor; riset bahan sintetis."
+  ],
+  "24": [
+   4,
+   0,
+   "ASEAN regional; RI-Korea bilateral; WTO multilateral."
+  ]
+ }
+}

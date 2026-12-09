@@ -1,0 +1,42 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA SMA Biologi Simulasi Paket 2. Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang murid memiliki kebiasaan membeli minuman manis kemasan setiap hari di kantin dan hanya minum air putih saat makan siang. Saat ujian akhir semester, ia sering menahan buang air kecil dalam waktu lama. Dua minggu terakhir ia mengeluh nyeri saat berkemih, merasa tidak tuntas setelah buang air kecil, dan urine tampak keruh. Hasil laboratorium menunjukkan adanya bakteri Escherichia coli dan peningkatan jumlah sel darah putih dalam urine. Berdasarkan kasus murid tersebut, bagaimana pola hidup dapat memengaruhi proses ekskresi dan menimbulkan gangguan yang dialaminya?",
+   "options": {
+    "choices": [
+     "Sering menahan urine dapat memicu penumpukan yang mendukung pertumbuhan bakteri.",
+     "Konsumsi gula berlebih menyebabkan pembentukan kristal urat dalam saluran kemih.",
+     "Asupan cairan rendah memicu sekresi hormon ADH secara berlebihan oleh hipotalamus.",
+     "Kandungan gula dalam minuman kemasan mengganggu proses filtrasi di glomerulus.",
+     "Sering menahan buang air kecil mengganggu reabsorpsi air di tubulus proksimal."
+    ]
+   },
+   "correct_answer": "Sering menahan urine dapat memicu penumpukan yang mendukung pertumbuhan bakteri.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Menahan urine memicu pertumbuhan bakteri. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "Seorang murid kesulitan tidur meskipun tubuhnya sudah terasa lelah. Ia sering menggunakan ponsel hingga larut malam untuk mengerjakan tugas dan menonton video. Akibatnya ia merasa mengantuk saat pelajaran pagi dan sulit fokus di kelas. Hormon yang produksinya kemungkinan terganggu karena kebiasaan tersebut adalah ....",
+   "options": {
+    "choices": [
+     "adrenalin",
+     "kortisol",
+     "melatonin",
+     "oksitosin",
+     "tiroksin"
+    ]
+   },
+   "correct_answer": "melatonin",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Melatonin terganggu cahaya layar. [Kunci buatan Claude.]"
+  }
+ ]
+}

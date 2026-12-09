@@ -1,0 +1,53 @@
+{
+ "judul": "Try Out TKA SMA Bahasa Jepang Simulasi Paket 2",
+ "deskripsi": "Soal baru Bahasa Jepang dari Simulasi TKA Pusmendik Paket 2 (SMA).",
+ "lewati": {
+  "2": "duplikat bank soal",
+  "3": "duplikat bank soal",
+  "5": "duplikat bank soal",
+  "7": "duplikat bank soal",
+  "8": "duplikat bank soal",
+  "9": "duplikat bank soal",
+  "10": "duplikat bank soal",
+  "11": "duplikat bank soal",
+  "12": "duplikat bank soal",
+  "13": "duplikat bank soal",
+  "14": "duplikat bank soal",
+  "15": "duplikat bank soal",
+  "16": "duplikat bank soal",
+  "18": "duplikat bank soal",
+  "19": "duplikat bank soal",
+  "20": "duplikat bank soal",
+  "21": "duplikat bank soal",
+  "22": "duplikat bank soal",
+  "23": "duplikat bank soal",
+  "24": "duplikat bank soal",
+  "25": "duplikat bank soal",
+  "26": "duplikat bank soal",
+  "27": "duplikat bank soal",
+  "28": "duplikat bank soal",
+  "29": "duplikat bank soal"
+ },
+ "kunci": {
+  "1": [
+   3,
+   0,
+   "Malam hari: おやすみなさい."
+  ],
+  "4": [
+   0,
+   0,
+   "Bentuk te: ちいさくて せまいです."
+  ],
+  "6": [
+   3,
+   0,
+   "Ada sofa dan TV; pilihan ソファがあります."
+  ],
+  "17": [
+   2,
+   0,
+   "Bentuk lampau: みました."
+  ]
+ }
+}
