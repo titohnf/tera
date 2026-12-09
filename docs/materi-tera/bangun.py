@@ -40,7 +40,22 @@ def halaman(m, judul_mapel, kelas):
 
 def q(s): return "'" + s.replace("'", "''") + "'"
 
+def main_json():
+    """Tanpa migrasi: tulis docs/materi-tera/hasil/<nama>.json, lalu impor dengan scripts/impor-materi-tera.mjs."""
+    import json, os
+    mod = importlib.import_module(sys.argv[1]); nama = sys.argv[2]
+    hasil = []
+    for m in mod.MATERI:
+        kelas = m.get('kelas', mod.KELAS); sem = m.get('semester', mod.SEMESTER)
+        h = halaman(m, mod.MAPEL, kelas)
+        assert '<script' not in h.lower()
+        hasil.append(dict(mapel=mod.MAPEL, kurikulum=mod.KURIKULUM, kelas=kelas, semester=sem, topik=m['topik'], judul='Materi: ' + m['topik'], html=h))
+    os.makedirs('docs/materi-tera/hasil', exist_ok=True)
+    json.dump(hasil, open(f'docs/materi-tera/hasil/{nama}.json', 'w'), ensure_ascii=False)
+    print(len(hasil), 'materi -> docs/materi-tera/hasil/%s.json' % nama)
+
 def main():
+    if len(sys.argv) == 3: return main_json()
     mod = importlib.import_module(sys.argv[1]); nomor, nama = sys.argv[2], sys.argv[3]
     o = ["-- ============================================================",
          f"-- Materi disusun di Tera: {mod.MAPEL}, {len(mod.MATERI)} topik (9 Des 2026)",

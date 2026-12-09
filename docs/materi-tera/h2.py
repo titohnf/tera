@@ -1,0 +1,11 @@
+"""Pembantu penulisan materi yang lebih kaya (HTML mentah)."""
+def p(t): return '<p>'+t+'</p>'
+def ul(*a): return '<ul>'+''.join('<li>'+x+'</li>' for x in a)+'</ul>'
+def ol(*a): return '<ol>'+''.join('<li>'+x+'</li>' for x in a)+'</ol>'
+def tb(kepala, *baris): return '<table><tr>'+''.join('<th>'+h+'</th>' for h in kepala)+'</tr>'+''.join('<tr>'+''.join('<td>'+c+'</td>' for c in b)+'</tr>' for b in baris)+'</table>'
+def kotak(t): return '<div class="kotak">'+t+'</div>'
+def rumus(t): return '<div class="rumus">'+t+'</div>'
+def kode(t): return '<pre style="background:#0f172a;color:#e2e8f0;padding:10px 12px;border-radius:8px;overflow:auto;font-size:.9rem">'+t.replace('<','&lt;')+'</pre>'
+def istilah(*pasang): return tb(['Istilah','Artinya'],*[(a,b) for a,b in pasang])
+def R(k,sem,topik,tujuan,konsep,contoh,rang,cek):
+    return dict(topik=topik,kelas='Kelas '+str(k),semester=sem,tujuan=tujuan,konsep=konsep,contoh=contoh,rangkuman=rang,cek=cek)
