@@ -15,3 +15,6 @@
 
 ## Migrasi 255 (9 Des 2026)
 `255_topik_elemen_bin_bing.sql`: 96 topik Bahasa Indonesia (Menyimak, Berbicara, Menulis) + 96 topik Bahasa Inggris (Listening-Speaking, Writing) kelas 1-12; tema = nama elemen CP, teks CP dari CP 046/2025. Dibuat oleh migrasi_255.py.
+
+## 256 — Ekonomi: moneter, fiskal, pajak, kurs (9 Des 2026)
+5 topik tambahan agar lingkup CP Fase F Ekonomi (inflasi/moneter, fiskal, pajak, ekonomi internasional) punya topik. Hanya menambah. Tampilan Belajar kini mengelompokkan Fisika/Kimia/Biologi/Ekonomi/Geografi/Sosiologi/Sejarah menurut lingkup CP Pemahaman (tanpa perubahan data).
