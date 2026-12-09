@@ -10,6 +10,7 @@ import {
   ringkasanSesi,
   rubrikMapel,
   tinjauanSesi,
+  topikLatihan,
   tutupSesi,
   type PitaPenguasaan,
 } from '@/lib/belajar/sesi'
@@ -22,7 +23,7 @@ import {
 import { namaPaketAnak, namaPengayaanAnak } from '@/lib/belajar/nama-paket'
 import { persenDari } from '@/lib/belajar/penilaian'
 import { createClient } from '@/lib/supabase/server'
-import { materiTopik } from '@/lib/belajar/materi'
+import { materiMapel, materiTopik } from '@/lib/belajar/materi'
 import { probeSesi } from '@/lib/belajar/retest'
 import { nudgeBeban } from '@/lib/belajar/beban'
 import NudgeBeban from '@/components/belajar/NudgeBeban'
@@ -171,6 +172,25 @@ export default async function HasilSesi({
   const punyaMateri = topikTadi ? (await materiTopik([topikTadi])).length > 0 : false
   const ulangi =
     topikTadi && punyaMateri ? `${kembali}${pemilik.profileId ? '&' : '?'}topik=${topikTadi}` : null
+
+  // Materi berikutnya di jenjang yang sama (urutan kurikulum, hanya yang bermateri Tera) —
+  // alurnya: materi, Paket Soal, skor dan pembahasan, lalu lanjut ke materi berikutnya.
+  let materiLanjut: { judul: string; href: string } | null = null
+  const idMapel = (sesi?.subject_id as string | null) ?? null
+  if (topikTadi && idMapel) {
+    const [daftarTopik, bahanMapel] = await Promise.all([topikLatihan(pemilik.learnerId, idMapel), materiMapel(idMapel)])
+    const posisi = daftarTopik.findIndex(t => t.group_id === topikTadi)
+    const sekarang = daftarTopik[posisi]
+    const berikut =
+      posisi < 0
+        ? undefined
+        : daftarTopik
+            .slice(posisi + 1)
+            .find(t => t.grade_level === sekarang.grade_level && bahanMapel.some(m => m.group_id === t.group_id && m.tera))
+    if (berikut) {
+      materiLanjut = { judul: berikut.topic, href: `${kembali}${pemilik.profileId ? '&' : '?'}topik=${berikut.group_id}` }
+    }
+  }
 
   // Tiga tampilan, satu rute — dan yang membedakannya BUKAN kerapian melainkan
   // urutan belajar:
@@ -347,6 +367,7 @@ export default async function HasilSesi({
         terkunci={paketIni?.terkunci ?? false}
         kunciTerbuka={kunciTerbuka}
         materi={ulangi}
+        materiLanjut={materiLanjut}
         probe={bukanPaket !== null}
         lanjut={lanjut}
         ujian={ujianLangsung}

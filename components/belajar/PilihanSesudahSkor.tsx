@@ -38,6 +38,7 @@ export default function PilihanSesudahSkor({
   terkunci,
   kunciTerbuka,
   materi,
+  materiLanjut = null,
   probe = false,
   lanjut = null,
   ujian = null,
@@ -53,6 +54,8 @@ export default function PilihanSesudahSkor({
   kunciTerbuka: boolean
   /** Materi topik yang barusan dikerjakan, kalau topiknya punya materi. */
   materi: string | null
+  /** Materi topik berikutnya (jenjang yang sama), kalau ada. */
+  materiLanjut?: { judul: string; href: string } | null
   /**
    * Sesi ini probe retest (FR11), jadi tidak ada yang bisa diulang dan tidak
    * ada kunci yang boleh dibuka. Bukan karena pelit: kolam probe sebuah topik
@@ -168,6 +171,15 @@ export default function PilihanSesudahSkor({
         <div className="border-t border-gray-200 pt-4">
           <TombolKunciJawaban sesiId={sesiId} terkunci={terkunci} namaPaket={namaPaket} />
         </div>
+      )}
+
+      {materiLanjut && (
+        <Link
+          href={materiLanjut.href}
+          className="flex min-h-11 items-center justify-center rounded-xl bg-blue-600 px-4 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-blue-700"
+        >
+          Materi berikutnya: {materiLanjut.judul}
+        </Link>
       )}
 
       {materi && (
