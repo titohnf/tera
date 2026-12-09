@@ -1,0 +1,188 @@
+{
+ "judul": "Try Out TKA SMK Pertanian dan Perikanan (Simulasi)",
+ "deskripsi": "Try out SMK rumpun Agribisnis Tanaman, Agribisnis Ternak, Perikanan, dan Kapal Penangkap Ikan: soal contoh dari Simulasi TKA Pusmendik.",
+ "lewati": {
+  "7": "salinan soal 1 di sumber",
+  "8": "salinan soal 2 di sumber",
+  "9": "salinan soal 3 di sumber",
+  "10": "salinan soal 4 di sumber",
+  "11": "salinan soal 5 di sumber",
+  "12": "salinan soal 6 di sumber"
+ },
+ "kunci": {
+  "1": [
+   [
+    false,
+    true,
+    false
+   ],
+   0,
+   "Potensi hasil bergantung lingkungan; benih unggul menaikkan hasil; ketahanan juga genetik."
+  ],
+  "2": [
+   2,
+   0,
+   "Erosi, longsor, hilang kesuburan."
+  ],
+  "3": [
+   [
+    0,
+    1,
+    3
+   ],
+   0,
+   "Teknologi modern efisien, kompos inovasi, limbah lestari."
+  ],
+  "4": [
+   0,
+   0,
+   "Skarifikasi mekanis: mengikir."
+  ],
+  "5": [
+   [
+    0,
+    1,
+    3,
+    4
+   ],
+   0,
+   "Predator alami mati, monokultur, tanpa refugia, N berlebih; elang justru menekan."
+  ],
+  "6": [
+   4,
+   1,
+   "Urutan benar 1-4-2-3-5-6-7 tak tersedia; terdekat E. PERIKSA (pilihan A dan D kembar)."
+  ],
+  "13": [
+   4,
+   0,
+   "Supplier sarana produksi dan konsultan."
+  ],
+  "14": [
+   3,
+   0,
+   "Malam: fitoplankton respirasi, DO anjlok, ikan mati."
+  ],
+  "15": [
+   [
+    true,
+    true,
+    false
+   ],
+   1,
+   "A, B benar; C tak masuk akal. PERIKSA B."
+  ],
+  "16": [
+   [
+    0,
+    1,
+    2,
+    4
+   ],
+   0,
+   "FCR 1,5; Rp18.000/kg; total Rp18.000.000."
+  ],
+  "17": [
+   1,
+   0,
+   "APD lengkap."
+  ],
+  "18": [
+   [
+    1,
+    3
+   ],
+   0,
+   "Es:ikan berlapis, es dari air layak; bukan air laut/terbuka/padat."
+  ],
+  "19": [
+   0,
+   0,
+   "Masinis memantau mesin."
+  ],
+  "20": [
+   [
+    0,
+    2,
+    4
+   ],
+   0,
+   "Ear muff, wearpack tahan panas, pencahayaan."
+  ],
+  "21": [
+   4,
+   0,
+   "Life raft."
+  ],
+  "22": [
+   [
+    false,
+    true,
+    true
+   ],
+   0,
+   "Jaring kecil melanggar CCRF."
+  ],
+  "23": [
+   [
+    0,
+    1,
+    3,
+    4
+   ],
+   1,
+   "Gambar 3 tak menunjukkan injektor (kompresi), jadi C salah; E: urutan hisap-usaha-kompresi-buang bukan urutan benar. PERIKSA."
+  ],
+  "24": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "AVR dan brush/slip ring; bypass proteksi berbahaya."
+  ],
+  "25": [
+   2,
+   0,
+   "G di bawah M: stabil positif."
+  ],
+  "26": [
+   2,
+   0,
+   "Teriak dan alarm dahulu."
+  ],
+  "27": [
+   3,
+   0,
+   "LOA ujung haluan ke buritan."
+  ],
+  "28": [
+   [
+    true,
+    false,
+    false
+   ],
+   0,
+   "Crushed ice merata; tumpukan tinggi dan darah dibiarkan salah."
+  ],
+  "29": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Jaring lingkar besar, kecepatan tinggi; lampu penting."
+  ],
+  "30": [
+   [
+    0,
+    2,
+    3
+   ],
+   0,
+   "Upwelling dan klorofil-a: fishing ground potensial."
+  ]
+ }
+}

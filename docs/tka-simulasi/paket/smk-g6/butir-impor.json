@@ -1,0 +1,528 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA SMK Pertanian dan Perikanan (Simulasi). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Agribisnis Tanaman)\n\nSeorang petani ingin meningkatkan produktivitas tanaman dilahannya. Ia menggunakan benih varietas unggul yang memiliki potensi hasil tinggi dan ketahanan terhadap beberapa hama serta penyakit. Namun, kondisi lingkungan seperti kesuburan tanah, ketersediaan air, iklim, dan teknik budidaya juga mempengaruhi hasil akhir tanaman. Berdasarkan kondisi tersebut, tentukan Benar atau Salah pada pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Sifat bawaan suatu tanaman menentukan potensi hasil maksimal yang dapat dicapai, meskipun lingkungan tidak mendukung",
+     "Penggunaan benih unggul adalah salah satu cara untuk meningkatkan hasil produksi dengan memanfaatkan sifat bawaan tanaman yang lebih baik",
+     "Sifat ketahanan terhadap hama dan penyakit pada tanaman sepenuhnya dipengaruhi oleh faktor lingkungan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Potensi hasil bergantung lingkungan; benih unggul menaikkan hasil; ketahanan juga genetik. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Agribisnis Tanaman)\n\nPetani di daerah pegunungan X semula dikenal sebagai petani sayuran yang masih menerapkan sistem pertanian tumpang sari dan terasering, namun mereka berpindah menjadi petani yang hanya menanam kentang saja. Untuk memudahkan petani, pengolahan lahan dan pemanenan dilakukan menggunakan mesin, tidak lagi menggunakan sistem terasering.\n\n[pertanyaan]\n\nBerdasarkan kasus diatas, dampak negatif utama mungkin terjadi jika sistem tumpang sari dan terasering ditinggalkan adalah…",
+   "options": {
+    "choices": [
+     "Hasil panen menjadi kurang beragam meskipun harga jual ke pabrik lebih tinggi",
+     "Petani lebih memilih menggunakan mesin pertanian modern karena lahan menjadi rata",
+     "Meningkatnya resiko erosi tanah, longsor, hilangnya kesuburan tanah dan berkurangnya keanekaragaman hayati",
+     "Petani harus mengeluarkan biaya produksi lebih besar untuk membeli BBM karena menggunakan mesin",
+     "Petani lebih sulit mendapatkan bantuan bibit dari pemerintah karena semua memerlukan bibit yang sama"
+    ]
+   },
+   "correct_answer": "Meningkatnya resiko erosi tanah, longsor, hilangnya kesuburan tanah dan berkurangnya keanekaragaman hayati",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Erosi, longsor, hilang kesuburan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Agribisnis Tanaman)\n\nKelompok tani “Tani Maju” mengelola lahan seluas 2 hektar dengan komoditas sayuran. Dalam satu musim tanam, mereka menghasilkan limbah pertanian sekitar 1 ton (daun, batang, dan sisa panen).\nAwalnya limbah tersebut dibakar, namun setelah mendapat pelatihan, mereka mulai mengolah limbah menjadi kompos dan POC (Pupuk Organik Cair). Selain itu, sebagian petani mulai menggunakan teknologi modern seperti irigasi tetes, tetapi tetap mempertahankan beberapa teknik konvensional seperti penggunaan pupuk kandang.\nHasilnya:\n\nBiaya pupuk kimia turun 30%\n\nProduksi meningkat 15%\n\nKualitas tanah menjadi lebih baik\n\n[pertanyaan]\n\nBerdasarkan data di atas, tentukan pernyataan yang benar berikut ini! (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Teknologi modern dapat meningkatkan efisiensi produksi tanaman dibandingkan teknologi konvensional",
+     "Pengolahan limbah pertanian menjadi kompos dan POC merupakan inovasi pengelolaan limbah",
+     "Teknologi modern selalu menggantikan seluruh praktik konvensional tanpa perlu kombinasi",
+     "Pengelolaan limbah pertanian dapat mendukung keberlanjutan lingkungan",
+     "Teknologi konvensional mempunyai peran yang sama besar dengan teknologi modern khususnya efisiensi waktu"
+    ]
+   },
+   "correct_answer": [
+    "Teknologi modern dapat meningkatkan efisiensi produksi tanaman dibandingkan teknologi konvensional",
+    "Pengolahan limbah pertanian menjadi kompos dan POC merupakan inovasi pengelolaan limbah",
+    "Pengelolaan limbah pertanian dapat mendukung keberlanjutan lingkungan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teknologi modern efisien, kompos inovasi, limbah lestari. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Agribisnis Tanaman)\n\nSecara umum benih akan segera berkecambah jika disemai pada media yang sesuai. Namun, saat praktik penanaman pala, terdapat beberapa benih pala yang tidak mau berkecambah dan melewati batas waktu yang ditetapkan. Dari kasus di atas, perlakuan mekanis apa yang harus dilakukan agar mempercepat perkecambahan ….",
+   "options": {
+    "choices": [
+     "Mengikir",
+     "Merendam dengan ZPT",
+     "Memberikan pestisida",
+     "Merendam dengan air panas",
+     "Memberikan urea"
+    ]
+   },
+   "correct_answer": "Mengikir",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Skarifikasi mekanis: mengikir. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Agribisnis Tanaman)\n\nPada suatu wilayah persawahan seluas 10 hektar, produksi padi menurun dari 6 ton/ha menjadi 3 ton/ha akibat serangan wereng cokelat. Berdasarkan keterkaitan faktor biotik, tentukan pernyataan yang benar berikut ini! (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Penggunaan pestisida yang membunuh predator alami wereng",
+     "Penanaman padi varietas unggul secara terus-menerus (monokultur)",
+     "Peningkatan populasi burung elang di sekitar sawah",
+     "Kurangnya keberadaan tanaman refugia di pematang sawah",
+     "Penggunaan pupuk nitrogen yang berlebihan"
+    ]
+   },
+   "correct_answer": [
+    "Penggunaan pestisida yang membunuh predator alami wereng",
+    "Penanaman padi varietas unggul secara terus-menerus (monokultur)",
+    "Kurangnya keberadaan tanaman refugia di pematang sawah",
+    "Penggunaan pupuk nitrogen yang berlebihan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Predator alami mati, monokultur, tanpa refugia, N berlebih; elang justru menekan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Agribisnis Tanaman)\n\nBerikut merupakan pernyataan tentang cara mencangkok\n\nPilih dahan\n\nKeratlah kulit dahan dengan pisau.\n\nKeringkan bagian dahan yang telah dikupas.\n\nSayatlah kulit dahan secara melingkar.\n\nMasukkan tanah basah ke dalam pembungkus\n\nBungkuslah dahan yang telah terkelupas dengan plastik\n\nRapikan sehingga dahan yang terkelupas tertutup tanah seluruhnya\n\n[pertanyaan]\n\nUrutkanlah tahapan-tahapan mencangkok yang benar!",
+   "options": {
+    "choices": [
+     "1-2-4-3-6-5-7",
+     "1-2-3-4-5-6-7",
+     "1-4-3-2-5-7-6",
+     "1-2-4-3-6-5-7 (pilihan kembar di sumber)",
+     "1-4-2-3-6-5-7"
+    ]
+   },
+   "correct_answer": "1-4-2-3-6-5-7",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Urutan benar 1-4-2-3-5-6-7 tak tersedia; terdekat E. PERIKSA (pilihan A dan D kembar). [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Agribisnis Perikanan)\n\nSeorang lulusan SMK perikanan memilih untuk tidak melakukan usaha budidaya komoditas perikanan secara langsung, melainkan fokus pada penyediaan sarana produksi seperti pakan, obat-obatan, dan benih kepada para pembudidaya di daerahnya. Selain itu, ia memberikan jasa konsultasi teknis bagi kolam yang mengalami masalah penyakit.\n\n[pertanyaan]\n\nProfesi dan jenis usaha yang dijalankan orang tersebut adalah...",
+   "options": {
+    "choices": [
+     "Pembudidaya ikan dan pemasaran ikan",
+     "Laboran kualitas air dan penyedia sarana perikanan",
+     "Pengolah hasil perikanan dan pengecer produk perikanan",
+     "Eksportir ikan hias dan pembudidaya ikan hias",
+     "Supplier sarana produksi dan konsultan perikanan"
+    ]
+   },
+   "correct_answer": "Supplier sarana produksi dan konsultan perikanan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Supplier sarana produksi dan konsultan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Agribisnis Perikanan)\n\nDalam suatu ekosistem, kolam budidaya ikan sistem intensif, populasi fitoplankton dipelihara sebagai pakan alami dan penyedia oksigen. Namun, jika terjadi ledakan populasi (blooming) yang tidak terkendali, parameter kualitas air akan mengalami fluktuasi ekstrem.\n\n[pertanyaan]\n\nBerdasarkan hal tersebut di atas, dampak paling fatal yang terjadi pada malam hari terhadap kelangsungan hidup komoditas ikan adalah...",
+   "options": {
+    "choices": [
+     "Ikan akan memiliki makanan alami secara berlebih",
+     "Ikan mengalami keracunan amonia secara langsung",
+     "Air kolam menjadi terlalu keruh karena meledaknya fitoplankton",
+     "Ikan mati massal akibat kompetisi oksigen terlarut (DO)",
+     "Suhu air akan meningkat tajam karena fitoplankton"
+    ]
+   },
+   "correct_answer": "Ikan mati massal akibat kompetisi oksigen terlarut (DO)",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Malam: fitoplankton respirasi, DO anjlok, ikan mati. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Agribisnis Perikanan)\n\nDalam sebuah percobaan, kolam A memiliki sistem aerasi (DO > 5 mg/L), sedangkan kolam B mengandalkan difusi alami (DO < 3 mg/L). Setelah 2 bulan, ikan di kolam A 30% lebih besar dari kolam B. Tentukan benar atau salah pada pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Kandungan oksigen yang cukup di kolam A mengoptimalkan proses metabolisme sehingga pakan yang dikonsumsi efektif diubah menjadi massa daging.",
+     "Ikan di kolam B mengalami penurunan nafsu makan karena sebagian besar energi tubuhnya habis digunakan hanya untuk upaya pernapasan (respirasi).",
+     "Laju pertumbuhan kolam A lebih tinggi karena kadar oksigen yang melimpah membantu ikan mengeluarkan kotoran (feses) lebih sering sehingga perut ikan lebih cepat kosong untuk makan kembali."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "A, B benar; C tak masuk akal. PERIKSA B. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Agribisnis Perikanan)\n\nSeorang pengusaha ikan lele mencatat data produksi sebagai berikut: Pakan yang digunakan 1.500 kg, hasil panen 1.000 kg. Harga pakan Rp12.000/kg dan harga jual ikan Rp20.000/kg. Analisis manakah yang tepat berdasarkan data efisiensi pakan tersebut? (Jawaban Lebih Dari Satu)",
+   "options": {
+    "choices": [
+     "Nilai FCR (Feed Conversion Ratio) usaha tersebut adalah 1,5.",
+     "Biaya pakan yang dikeluarkan untuk menghasilkan setiap 1 kg ikan adalah sebesar Rp18.000.",
+     "Total biaya pakan yang dikeluarkan mencapai Rp18.000.000.",
+     "Usaha tersebut mengalami keuntungan karena memiliki FCR yang baik.",
+     "Nilai FCR 1,5 menunjukkan bahwa untuk menghasilkan 1 kg ikan diperlukan 1,5 kg pakan."
+    ]
+   },
+   "correct_answer": [
+    "Nilai FCR (Feed Conversion Ratio) usaha tersebut adalah 1,5.",
+    "Biaya pakan yang dikeluarkan untuk menghasilkan setiap 1 kg ikan adalah sebesar Rp18.000.",
+    "Total biaya pakan yang dikeluarkan mencapai Rp18.000.000.",
+    "Nilai FCR 1,5 menunjukkan bahwa untuk menghasilkan 1 kg ikan diperlukan 1,5 kg pakan."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "FCR 1,5; Rp18.000/kg; total Rp18.000.000. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Agribisnis Perikanan)\n\nSeorang teknisi atau pemilik usaha tambak, akan melakukan sterilisasi dinding kolam beton yang biasanya menggunakan bahan kimia berbahaya seperti larutan asam kuat atau kaporit dosis tinggi untuk mensterilkan wadah atau kolam yang digunakan. Prosedur K3LH (Kesehatan, Keselamatan Kerja, dan Lingkungan Hidup) wajib untuk dipatuhi agar dapat meminimalisir risiko kecelakaan kerja.\n\n[pertanyaan]\n\nHal apakah yang wajib dilaksanakan sesuai prosedur K3LH?",
+   "options": {
+    "choices": [
+     "Menggunakan alas kaki berbahan kain yang ringan guna menjaga fleksibilitas gerak di area kolam yang licin serta memastikan sirkulasi udara pada kaki tetap maksimal.",
+     "Mengenakan alat pelindung diri lengkap yang terdiri atas masker respirator, sarung tangan karet (nitril), dan sepatu boot antislip untuk menghindari kontak langsung.",
+     "Membatasi ventilasi udara di area kerja untuk memastikan konsentrasi bahan kimia tetap fokus pada dinding kolam sehingga proses sterilisasi menjadi lebih cepat.",
+     "Mencampurkan larutan kimia dengan air hangat dalam wadah tertutup guna meningkatkan daya sebar bahan tanpa perlu menggunakan perlindungan pernapasan tambahan.",
+     "Melakukan pengenceran sisa larutan kimia dengan air dalam volume besar sebelum dialirkan ke drainase umum agar kadar konsentrasinya berada di bawah ambang batas."
+    ]
+   },
+   "correct_answer": "Mengenakan alat pelindung diri lengkap yang terdiri atas masker respirator, sarung tangan karet (nitril), dan sepatu boot antislip untuk menghindari kontak langsung.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "APD lengkap. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Agribisnis Perikanan)\n\nSuatu UMKM perikanan melakukan distribusi ikan segar dalam kondisi suhu lingkungan yang tinggi. Untuk mencegah ikan cepat membusuk, UMKM tersebut harus menerapkan sistem rantai dingin (cold chain system) dan standar sanitasi yang ketat. Berdasarkan informasi tersebut, tentukan pernyataan yang benar! (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Melakukan pembilasan ikan menggunakan air laut yang diambil langsung dari area bongkar muat untuk menjaga salinitas alami kulit ikan selama proses pengemasan.",
+     "Menyusun ikan di dalam wadah berinsulasi (styrofoam) dengan metode selang-seling antara lapisan es dan ikan menggunakan perbandingan massa 1:1 agar suhu tetap rendah dan merata.",
+     "Menempatkan ikan di area terbuka yang terkena aliran udara luar tanpa perlindungan pendinginan aktif agar panas tubuh ikan dapat hilang secara alami ke lingkungan.",
+     "Menggunakan es batu yang diproduksi dari air yang telah melalui proses filtrasi dan memenuhi standar kualitas air minum.",
+     "Memaksimalkan kapasitas ruang angkut dengan menyusun ikan secara padat tanpa sekat agar tidak ada ruang udara yang dapat mempercepat pencairan es di dalam wadah."
+    ]
+   },
+   "correct_answer": [
+    "Menyusun ikan di dalam wadah berinsulasi (styrofoam) dengan metode selang-seling antara lapisan es dan ikan menggunakan perbandingan massa 1:1 agar suhu tetap rendah dan merata.",
+    "Menggunakan es batu yang diproduksi dari air yang telah melalui proses filtrasi dan memenuhi standar kualitas air minum."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Es:ikan berlapis, es dari air layak; bukan air laut/terbuka/padat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknika Kapal Penangkap Ikan)\n\nManakah di antara tugas berikut yang merupakan tanggung jawab utama seorang Masinis Jaga di departemen mesin saat kapal sedang melakukan pelayaran menuju daerah penangkapan ikan (fishing ground)?",
+   "options": {
+    "choices": [
+     "Memantau parameter suhu dan tekanan pada mesin penggerak utama secara berkala.",
+     "Mengatur distribusi hasil tangkapan di dalam palka agar stabilitas kapal terjaga.",
+     "Memimpin proses bongkar muat ikan saat kapal telah tiba di pelabuhan.",
+     "Menyusun rencana navigasi dan menentukan posisi koordinat kapal.",
+     "Melakukan pemeliharaan alat tangkap perikanan di geladak kapal."
+    ]
+   },
+   "correct_answer": "Memantau parameter suhu dan tekanan pada mesin penggerak utama secara berkala.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Masinis memantau mesin. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknika Kapal Penangkap Ikan)\n\nSeorang masinis diperintahkan untuk melakukan pengecekan kebocoran pada pipa uap panas di area kamar mesin yang sempit dan memiliki tingkat kebisingan tinggi. Manakah di antara tindakan dan penggunaan APD berikut yang merupakan prosedur kerja aman yang harus diterapkan untuk memitigasi risiko di lokasi tersebut? (Jawaban Benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menggunakan ear muff atau ear plug untuk melindungi pendengaran dari kebisingan mesin.",
+     "Menggunakan sarung tangan berbahan kain tipis agar lebih mudah meraba titik kebocoran uap.",
+     "Menggunakan wearpack lengan panjang dan sarung tangan tahan panas untuk mencegah luka bakar.",
+     "Membuka semua pintu kedap air di sekitar area kerja agar suhu ruangan menjadi lebih sejuk.",
+     "Memastikan area kerja memiliki pencahayaan yang cukup sebelum melakukan pemeriksaan."
+    ]
+   },
+   "correct_answer": [
+    "Menggunakan ear muff atau ear plug untuk melindungi pendengaran dari kebisingan mesin.",
+    "Menggunakan wearpack lengan panjang dan sarung tangan tahan panas untuk mencegah luka bakar.",
+    "Memastikan area kerja memiliki pencahayaan yang cukup sebelum melakukan pemeriksaan."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ear muff, wearpack tahan panas, pencahayaan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknika Kapal Penangkap Ikan)\n\nSebuah kapal penangkap ikan setelah dihantam ombak besar mengalami kebocoran parah hingga dinyatakan harus ditinggalkan. Setelah perintah “abandon ship” diberikan, awak kapal diarahkan untuk segera meninggalkan kapal dan menggunakan alat keselamatan yang mampu menampung seluruh awak dan menunjang kelangsungan hidup di laut. Peralatan yang paling tepat digunakan adalah ….",
+   "options": {
+    "choices": [
+     "Immersion suit",
+     "Rescue Boat",
+     "Life jacket",
+     "Life buoy",
+     "Life raft"
+    ]
+   },
+   "correct_answer": "Life raft",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Life raft. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknika Kapal Penangkap Ikan)\n\nSebuah kapal penangkap ikan beroperasi di wilayah perairan yang mulai mengalami penurunan hasil tangkapan. Untuk tetap mendapatkan keuntungan, nakhoda mengambil beberapa kebijakan: menggunakan jaring dengan ukuran mata kecil agar semua ikan tertangkap, menambah jumlah alat tangkap di kapal, serta tetap beroperasi meskipun jumlah ikan semakin sedikit. Di sisi lain, perusahaan mempertimbangkan untuk membatasi jumlah kapal yang beroperasi dan mengganti alat tangkap dengan yang lebih selektif. Konsep pengelolaan perikanan yang bertanggung jawab mengacu pada pedoman Code of Conduct for Responsible Fisheries dari FAO. Berdasarkan studi kasus tersebut, tentukan pernyataan berikut termasuk Sesuai atau Tidak Sesuai dengan prinsip CCRF!",
+   "options": {
+    "statements": [
+     "Menggunakan jaring dengan ukuran mesh size kecil agar semua ikan tertangkap",
+     "Membatasi jumlah kapal yang beroperasi di wilayah tersebut",
+     "Mengganti alat tangkap dengan yang lebih selektif"
+    ],
+    "answer_labels": [
+     "Sesuai",
+     "Tidak Sesuai"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jaring kecil melanggar CCRF. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknika Kapal Penangkap Ikan)\n\nPerhatikan gambar dibawah ini!\n\n[gambar: @@13305_65be00c443b517e8ef3678295a7ee667.png@@]\n\n[pertanyaan]\n\nBerdasarkan gambar diatas, pernyataan yang benar adalah..... (Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Gambar 1 menunjukkan langkah hisap, katup masuk terbuka dan udara masuk ke dalam silinder",
+     "Gambar 2 menunjukkan langkah usaha, terjadi pembakaran yang menghasilkan tenaga untuk menggerakkan piston",
+     "Gambar 3 menunjukkan langkah kompresi, bahan bakar mulai disemprotkan oleh injektor",
+     "Gambar 4 menunjukkan langkah buang, katup buang terbuka dan sisa gas pembakaran keluar dari silinder",
+     "Urutan langkah kerja mesin diesel 4 tak ditunjukkan gambar 1-2-3-4"
+    ]
+   },
+   "correct_answer": [
+    "Gambar 1 menunjukkan langkah hisap, katup masuk terbuka dan udara masuk ke dalam silinder",
+    "Gambar 2 menunjukkan langkah usaha, terjadi pembakaran yang menghasilkan tenaga untuk menggerakkan piston",
+    "Gambar 4 menunjukkan langkah buang, katup buang terbuka dan sisa gas pembakaran keluar dari silinder",
+    "Urutan langkah kerja mesin diesel 4 tak ditunjukkan gambar 1-2-3-4"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Gambar 3 tak menunjukkan injektor (kompresi), jadi C salah; E: urutan hisap-usaha-kompresi-buang bukan urutan benar. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknika Kapal Penangkap Ikan)\n\nSebuah kapal penangkap ikan mengalami gangguan pada generator (genset) saat beroperasi di laut. Tegangan listrik yang dihasilkan tidak stabil, terkadang turun drastis ketika beban meningkat. Setelah dilakukan pemeriksaan awal, ditemukan bahwa putaran mesin relatif konstan, tetapi terjadi fluktuasi arus listrik.\n\n[pertanyaan]\n\nBerdasarkan kondisi tersebut, tindakan dan analisis yang paling tepat adalah …\nTentukan jawaban yang Sesuai dan Tidak Sesuai!",
+   "options": {
+    "statements": [
+     "Memeriksa sistem Automatic Voltage Regulator (AVR) karena berfungsi mengatur kestabilan tegangan",
+     "Melakukan bypass sementara pada sistem proteksi overload agar generator dapat terus menyuplai daya tanpa mengalami penurunan tegangan.",
+     "Memeriksa kondisi brush dan slip ring yang mungkin aus atau kotor"
+    ],
+    "answer_labels": [
+     "Sesuai",
+     "Tidak Sesuai"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "AVR dan brush/slip ring; bypass proteksi berbahaya. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Nautika Kapal Penangkap Ikan)\n\nSebuah kapal kargo memuat muatan berat di palka bawah (dek dasar). Saat berlayar di laut lepas, kapal terkena ombak yang menyebabkan kapal miring beberapa derajat. Setelah ombak berlalu, kapal kembali ke posisi tegak semula secara perlahan.\nPerhatikan gambar di bawah ini!\n\n[gambar: @@40683_66d427b02713bf86dd18a1aa1dc631d1.png@@]\n\nGambar : Stabilitas Kapal\nSumber : Nautical Voice,2026\n\n[pertanyaan]\n\nJika Kondisi Posisi titik G di bawah titik M (G-M), berdasarkan kondisi tersebut, jenis stabilitas apa yang dimiliki kapal tersebut?",
+   "options": {
+    "choices": [
+     "Stabilitas Negatif.",
+     "Stabilitas Netral.",
+     "Stabilitas Positif.",
+     "Stabilitas Goyah.",
+     "Stabilitas Nol."
+    ]
+   },
+   "correct_answer": "Stabilitas Positif.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "G di bawah M: stabil positif. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Nautika Kapal Penangkap Ikan)\n\nSaat sedang dalam perjalanan menuju tempat penangkapan ikan (fishing ground), Budi, seorang ABK kapal penangkap ikan, melihat asap tebal keluar dari palka kamar mesin. Ia mencium bau kabel terbakar dan api mulai terlihat di dekat generator utama.\n\n[pertanyaan]\n\nApa tindakan pertama yang seharusnya dilakukan oleh Budi sesuai prosedur darurat?",
+   "options": {
+    "choices": [
+     "Mengambil alat pemadam api ringan (APAR) dan langsung menyemprot api.",
+     "Mengoperasikan sistem pompa air laut dan mengarahkan ke area yang diduga mengalami kebakaran.",
+     "Berteriak \"Kebakaran!\" dan membunyikan alarm tanda bahaya (general alarm).",
+     "Meninggalkan area kejadian, menuju titik kumpul darurat, dan menuju sekoci penyelama",
+     "Mengaktifkan pompa air utama dan menyiapkan sistem pemadaman ."
+    ]
+   },
+   "correct_answer": "Berteriak \"Kebakaran!\" dan membunyikan alarm tanda bahaya (general alarm).",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teriak dan alarm dahulu. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Nautika Kapal Penangkap Ikan)\n\nSebuah perusahaan perikanan di Jakarta akan membeli kapal penangkap ikan baru untuk melaut. Dalam dokumen teknis, tertulis ukuran kapal: Length Over All (LOA) = 25,45 meter, Lebar (B) = 5,40 meter, dan Tinggi (H) = 2,20 meter.\n\n[gambar: @@18045_c62caa6eed4053501ba89c7598a4b669.png@@]\nSumber: Lee, B. S. (2019), Hydrostatics and Stability of Marine Vehicles: Theory and Practice, Springer.\n\n[pertanyaan]\n\nBerdasarkan data teknis tersebut, yang dimaksud dengan Length Over All (LOA) adalah…",
+   "options": {
+    "choices": [
+     "Panjang kapal yang diukur melintang dari sisi kiri lambung ke sisi kanan lambung.",
+     "Panjang kapal yang diukur vertikal dari lunas hingga ke geladak utama kapal.",
+     "Panjang kapal yang diukur dari garis air sampai ke bagian struktur tertinggi kapal.",
+     "Panjang keseluruhan kapal yang diukur dari ujung haluan hingga ujung buritan.",
+     "Panjang kapal yang diukur antara garis tegak haluan dan garis tegak buritan kapal."
+    ]
+   },
+   "correct_answer": "Panjang keseluruhan kapal yang diukur dari ujung haluan hingga ujung buritan.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "LOA ujung haluan ke buritan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Nautika Kapal Penangkap Ikan)\n\nSeorang ABK baru sedang bertugas di ruang penyimpanan. Ia melihat beberapa balok es mulai mencair dan area penyimpanan sedikit kotor karena sisa lendir ikan sebelumnya.\n\n[pertanyaan]\n\nJika ABK Tersebut melakukan kegiatan tersebut sesuai SOP, tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Penggunaan es yang hancur (crushed ice) lebih baik daripada es balok besar karena dapat mendinginkan permukaan ikan secara lebih merata.",
+     "Menumpuk ikan dengan tinggi lebih dari 1 meter di dalam palka agar dapat menghemat ruang penyimpanan.",
+     "Darah ikan yang berceceran di geladak sebaiknya dibersihkan secara massal setelah seluruh proses pembongkaran selesai untuk menghemat waktu operasional."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Crushed ice merata; tumpukan tinggi dan darah dibiarkan salah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Nautika Kapal Penangkap Ikan)\n\nSebuah perusahaan perikanan ingin menangkap ikan tongkol (ikan pelagis kecil) yang hidup bergerombol di permukaan laut. Kapal yang dipilih harus memiliki geladak luas di bagian belakang untuk menampung jaring yang sangat panjang. Kapal tersebut dirancang sebagai kapal purse seine.\n\n[pertanyaan]\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut berdasarkan kesesuaiannya dengan karakteristik, operasi kapal purse seine dan jenis ikan yang ditangkap.",
+   "options": {
+    "statements": [
+     "Memiliki jaring lingkar berukuran besar yang digunakan untuk mengurung gerombolan ikan di perairan.",
+     "Memiliki lampu sorot bukan komponen penting dalam operasi kapal purse seine, sehingga kapal tetap dapat beroperasi efektif tanpa penggunaannya.",
+     "Memiliki kecepatan relatif tinggi untuk mendekati dan mengikuti pergerakan gerombolan ikan di laut."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Jaring lingkar besar, kecepatan tinggi; lampu penting. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Nautika Kapal Penangkap Ikan)\n\nSeorang manajer operasional penangkapan ikan sedang merencanakan lokasi penebaran jaring untuk armada kapal purse seine. Berdasarkan data satelit dan oseanografi minggu ini, ditemukan kondisi berikut di Wilayah Pengelolaan Perikanan (WPP) X :\n\nSuhu Permukaan Laut (SPL) : Terdeteksi adanya fenomena upwelling (kenaikan massa air dingin) yang membawa nutrien ke permukaan.\n\nKlorofil-a : Konsentrasi klorofil-a sangat tinggi, menandakan kelimpahan fitoplankton.\n\nSalinitas : Berada pada rentang optimal untuk ikan pelagis kecil.\n\nArus : Terdapat daerah pertemuan dua arus (daerah konvergensi) yang mengumpulkan plankton secara mekanis.\n\n[pertanyaan]\n\nBerdasarkan analisis kondisi perairan tersebut, tentukan pernyataan berikut yang benar mengenai potensi daerah operasi penangkapan ikan tersebut! (Jawaban Benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Lokasi tersebut merupakan fishing ground yang potensial karena rantai makanan (fitoplankton hingga ikan) terkumpul di sana.",
+     "Fenomena upwelling justru harus dihindari karena suhu dingin akan membuat ikan bermigrasi menjauh ke perairan yang lebih hangat.",
+     "Tingginya klorofil-a merupakan indikator kuat adanya kelimpahan stok ikan di wilayah tersebut.",
+     "Kombinasi upwelling dan tingginya klorofil-a menciptakan zona kesuburan primer yang meningkatkan peluang hasil tangkapan.",
+     "Daerah konvergensi arus tidak berpengaruh pada konsentrasi ikan, hanya berpengaruh pada navigasi kapal."
+    ]
+   },
+   "correct_answer": [
+    "Lokasi tersebut merupakan fishing ground yang potensial karena rantai makanan (fitoplankton hingga ikan) terkumpul di sana.",
+    "Tingginya klorofil-a merupakan indikator kuat adanya kelimpahan stok ikan di wilayah tersebut.",
+    "Kombinasi upwelling dan tingginya klorofil-a menciptakan zona kesuburan primer yang meningkatkan peluang hasil tangkapan."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Upwelling dan klorofil-a: fishing ground potensial. [Kunci buatan Claude.]"
+  }
+ ]
+}
