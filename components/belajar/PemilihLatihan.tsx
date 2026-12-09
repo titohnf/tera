@@ -325,6 +325,19 @@ function elemenBahasaIndonesia(topik: string | null): string {
   return 'Membaca dan Memirsa'
 }
 
+/**
+ * Bahasa Inggris menurut tiga elemen CP resmi (046/2025): Menyimak - Berbicara
+ * (Listening - Speaking), Membaca - Memirsa (Reading - Viewing), Menulis -
+ * Mempresentasikan (Writing - Presenting). Elemen tidak tersimpan di topik, jadi
+ * ditebak dari kata kunci judul; kosakata, tata bahasa, dan teks masuk Membaca - Memirsa.
+ */
+function elemenBahasaInggris(topik: string | null): string {
+  const t = (topik ?? '').toLowerCase()
+  if (/writing|\bwrite\b|letter|paragraph|e-?mail|essay|diary|poster|invitation|announcement|menulis/.test(t)) return 'Menulis - Mempresentasikan'
+  if (/listening|speaking|dialog|conversation|greeting|introducing|self-introduction|asking (and|for)|giving|interview|debate|storytelling|retelling|presentation|role.?play|menyimak|berbicara|percakapan|bercerita/.test(t)) return 'Menyimak - Berbicara'
+  return 'Membaca - Memirsa'
+}
+
 /** IPAS memuat puluhan tema sempit per kelas; dilipat ke lima kelompok untuk tampilan. */
 function kelompokIpas(tema: string | null): string {
   const t = (tema ?? '').toLowerCase()
@@ -1168,12 +1181,15 @@ export default function PemilihLatihan({
     const matematika = dipilih?.subject_name === 'Matematika'
     const ipas = dipilih?.subject_name === 'IPAS'
     const bin = dipilih?.subject_name === 'Bahasa Indonesia'
+    const bing = dipilih?.subject_name === 'Bahasa Inggris'
     for (const t of daftar) {
       const kunci = matematika
         ? unsurMatematika(t.theme)
         : temaEvaluasi(t.theme)
           ? 'Evaluasi dan Persiapan'
-          : bin
+          : bing
+            ? elemenBahasaInggris(t.topic)
+            : bin
             ? elemenBahasaIndonesia(t.topic)
             : ipas
               ? kelompokIpas(t.theme)
@@ -1183,8 +1199,10 @@ export default function PemilihLatihan({
       else tema.set(kunci, [t])
     }
     for (const [k, isi] of tema) if (matematika || k === 'Evaluasi dan Persiapan') tema.set(k, urutkanDalamUnsur(isi))
-    if (bin) {
-      const urut = ['Menyimak', 'Membaca dan Memirsa', 'Berbicara dan Mempresentasikan', 'Menulis']
+    if (bin || bing) {
+      const urut = bin
+        ? ['Menyimak', 'Membaca dan Memirsa', 'Berbicara dan Mempresentasikan', 'Menulis']
+        : ['Menyimak - Berbicara', 'Membaca - Memirsa', 'Menulis - Mempresentasikan']
       const rank = (k: string) => (urut.indexOf(k) === -1 ? urut.length : urut.indexOf(k))
       const terurut = [...tema.entries()].sort((a, b) => rank(a[0]) - rank(b[0]))
       tema.clear()
