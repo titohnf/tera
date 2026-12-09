@@ -50,19 +50,20 @@ const GAYA = `
 .materi-tera section{box-shadow:none;padding:0;margin:0;background:transparent}
 .materi-tera h2{font-size:1.3rem}
 @keyframes munculNaik{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@keyframes melayang{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 .materi-tera>*{animation:munculNaik .45s ease-out both}
 .materi-tera>*:nth-child(2){animation-delay:.08s}.materi-tera>*:nth-child(3){animation-delay:.16s}.materi-tera>*:nth-child(4){animation-delay:.24s}.materi-tera>*:nth-child(n+5){animation-delay:.32s}
 .materi-tera li,.materi-tera tr,.materi-tera details{animation:munculNaik .4s ease-out both}
 .materi-tera li:nth-child(1),.materi-tera tr:nth-child(1){animation-delay:.15s}.materi-tera li:nth-child(2),.materi-tera tr:nth-child(2){animation-delay:.28s}.materi-tera li:nth-child(3),.materi-tera tr:nth-child(3){animation-delay:.41s}.materi-tera li:nth-child(4),.materi-tera tr:nth-child(4){animation-delay:.54s}.materi-tera li:nth-child(n+5),.materi-tera tr:nth-child(n+5){animation-delay:.67s}
-.ikon-kartu{animation:melayang 2.6s ease-in-out infinite}
+.materi-tera figure.gambar{margin:0 0 .9rem;text-align:center}
+.materi-tera figure.gambar svg{width:100%;height:auto;max-height:230px}
+.materi-tera figure.gambar figcaption{font-size:.8rem;color:#6b7280;margin-top:.25rem}
 .materi-besar{font-size:19px;line-height:1.75}
 .materi-besar h2{font-size:1.5rem}
 @keyframes dariKanan{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
 @keyframes dariKiri{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
 .kartu-maju{animation:dariKanan .2s ease-out}
 .kartu-mundur{animation:dariKiri .2s ease-out}
-@media (prefers-reduced-motion:reduce){.kartu-maju,.kartu-mundur,.ikon-kartu,.materi-tera>*,.materi-tera li,.materi-tera tr,.materi-tera details{animation:none}}
+@media (prefers-reduced-motion:reduce){.kartu-maju,.kartu-mundur,.materi-tera>*,.materi-tera li,.materi-tera tr,.materi-tera details{animation:none}}
 `
 
 /** Pecah halaman materi menjadi kartu: judul + tujuan di kartu pertama, tiap bagian berikutnya satu kartu. */
@@ -88,16 +89,6 @@ function bersihkan(html: string): { html: string; judul: string; pendek?: boolea
   bagian[0].html = awal + bagian[0].html
   bagian[bagian.length - 1].html += catatan
   return bagian
-}
-
-/** Ikon besar di puncak kartu, menurut jenis bagiannya — mengisi ruang kosong dan menandai jenis kartu sekilas. */
-function ikonKartu(judul: string, k: number): { ikon: string; warna: string } {
-  const j = judul.toLowerCase()
-  if (k === 0 || j.includes('tujuan')) return { ikon: '🎯', warna: 'bg-blue-50' }
-  if (j.includes('contoh')) return { ikon: '✏️', warna: 'bg-amber-50' }
-  if (j.includes('rangkuman')) return { ikon: '📌', warna: 'bg-rose-50' }
-  if (j.includes('cek')) return { ikon: '🧠', warna: 'bg-violet-50' }
-  return { ikon: '💡', warna: 'bg-emerald-50' }
 }
 
 /** Pembungkus layar penuh di bawah header — dipakai juga saat memuat, supaya hero topik tak sempat tampak. */
@@ -185,11 +176,6 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
             <>
               <div className="flex min-h-full flex-col p-5">
                 <div className="my-auto">
-                  {kartu[i].pendek && (
-                    <div className={`ikon-kartu mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-3xl text-5xl ${ikonKartu(kartu[i].judul, i).warna}`} aria-hidden>
-                      {ikonKartu(kartu[i].judul, i).ikon}
-                    </div>
-                  )}
                   <article className={`materi-tera ${kartu[i].pendek ? 'materi-besar' : ''}`} dangerouslySetInnerHTML={{ __html: kartu[i].html }} />
                 </div>
               </div>

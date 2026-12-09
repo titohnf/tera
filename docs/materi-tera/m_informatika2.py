@@ -141,3 +141,6 @@ R(9,2,'Asesmen akhir jenjang',['Mengulang konsep inti Informatika SMP'],
 ['Hafalkan istilah dan hubungannya.','Latih menelusuri program kecil.'],
 [('Empat pilar?','Dekomposisi, pola, abstraksi, algoritma.'),('Struktur kontrol dasar?','Urutan, percabangan, perulangan.'),('Tipe data teks?','String.'),('Hak cipta melindungi?','Karya orisinal.')]),
 ]
+
+from g_informatika import pasang
+pasang(MATERI)

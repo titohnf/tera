@@ -133,3 +133,6 @@ R(12,2,'Pengembangan aplikasi',['Menjelaskan UI, UX, kebutuhan pengguna, basis d
 ['Mulai dari analisis kebutuhan pengguna.','UI = tampilan; UX = pengalaman.','Basis data menyimpan data.'],
 [('Pengembangan dimulai dari?','Analisis kebutuhan pengguna.'),('UI singkatan?','User Interface.'),('UX berkaitan dengan?','Pengalaman pengguna.'),('Basis data untuk?','Menyimpan data.')]),
 ]
+
+from g_informatika import pasang
+pasang(MATERI)
