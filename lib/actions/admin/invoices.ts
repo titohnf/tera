@@ -468,6 +468,7 @@ type SyncableLineItem = {
   unit?: 'bulan' | 'pertemuan'
   period?: string
   tambahan?: boolean
+  show_qty?: boolean
 }
 
 const lineSubtotal = (item: { months: number; amount: number }) =>
@@ -549,6 +550,17 @@ export async function syncPrivateClassDraftInvoices(
       // hitungan jadwal — dihitung ulang dari kalender ia akan berubah jadi
       // total sesi sebulan penuh.
       if (item.is_deduction || item.unit !== 'pertemuan' || item.tambahan) {
+        updatedItems.push(item)
+        continue
+      }
+      // Baris yang diketik admin di form ("Tambahan 1 sesi di bulan November",
+      // "Kurang bayar ...") bercirikan jumlah tampil (show_qty) dan tanpa
+      // `period`. Tanpa pengecualian ini ia dihitung ulang terhadap SELURUH
+      // kelas — kasus Jasmine Des 2026: "1 sesi" berubah jadi 47 pertemuan
+      // (Rp3,76 juta) setiap kali status sesi kelasnya berubah. Baris invoice
+      // pertama (generateFirstInvoice) tidak memakai show_qty, jadi tetap
+      // ikut disinkronkan.
+      if (!item.period && item.show_qty) {
         updatedItems.push(item)
         continue
       }
