@@ -42,7 +42,6 @@ const GAYA = `
 .materi-tera code{background:#eef2f7;border-radius:4px;padding:1px 5px;font-size:.9em}
 .materi-tera pre{background:#0f172a;color:#e2e8f0;padding:10px 12px;border-radius:8px;overflow:auto;font-size:.9rem;margin:.6rem 0}
 .materi-tera pre code{background:none;padding:0}
-.materi-tera details{border:1px solid #d9deea;border-radius:10px;padding:8px 12px;margin:.5rem 0;background:#fafbff}
 .materi-tera summary{cursor:pointer;font-weight:600}
 .materi-tera .catatan{font-size:.85rem;color:#6b7280;margin-top:1rem}
 
@@ -50,9 +49,20 @@ const GAYA = `
 @keyframes munculNaik{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .materi-tera>*{animation:munculNaik .45s ease-out both}
 .materi-tera>*:nth-child(2){animation-delay:.08s}.materi-tera>*:nth-child(3){animation-delay:.16s}.materi-tera>*:nth-child(4){animation-delay:.24s}.materi-tera>*:nth-child(n+5){animation-delay:.32s}
-.materi-tera figure.gambar{margin:0 0 1rem;text-align:center}
-.materi-tera figure.gambar svg{width:100%;height:auto;max-height:240px}
-.materi-tera figure.gambar figcaption{font-size:.8rem;color:#6b7280;margin-top:.25rem}
+.materi-tera figure.gambar{margin:0 0 1rem;padding:14px 10px 10px;border-radius:18px;background:linear-gradient(180deg,#eef4ff 0%,#f8faff 100%);border:1px solid #dbe5fb;text-align:center}
+.materi-tera figure.gambar svg{width:100%;height:auto;max-height:230px}
+.materi-tera figure.gambar figcaption{font-size:.8rem;color:#64748b;margin-top:.35rem}
+.materi-tera ul.langkah{list-style:none;padding:0;margin:.5rem 0;counter-reset:l}
+.materi-tera ul.langkah li{counter-increment:l;display:flex;gap:.7rem;align-items:flex-start;background:#f5f8ff;border:1px solid #dbe5fb;border-radius:14px;padding:10px 12px;margin:.45rem 0}
+.materi-tera ul.langkah li::before{content:counter(l);flex:none;width:1.7rem;height:1.7rem;border-radius:999px;background:#3b6fd8;color:#fff;font-weight:700;display:grid;place-items:center;font-size:.9rem}
+.materi-tera ul.centang{list-style:none;padding:0;margin:.5rem 0}
+.materi-tera ul.centang li{display:flex;gap:.65rem;align-items:flex-start;background:#f2fbf6;border:1px solid #cdebd9;border-radius:14px;padding:10px 12px;margin:.45rem 0}
+.materi-tera ul.centang li::before{content:'✓';flex:none;width:1.6rem;height:1.6rem;border-radius:999px;background:#2e9e5b;color:#fff;font-weight:700;display:grid;place-items:center;font-size:.9rem}
+.materi-tera p.tanya{background:#f1eafc;border:1px solid #dccdf6;border-radius:16px 16px 16px 4px;padding:10px 14px;margin:.5rem 2rem .4rem 0}
+.materi-tera p.jawab{background:#e8f7ee;border:1px solid #c7e8d3;border-radius:16px 16px 4px 16px;padding:10px 14px;margin:.4rem 0 .4rem 2rem}
+.materi-tera details{border:1px solid #dccdf6;border-radius:14px;padding:10px 14px;margin:.5rem 0;background:#faf7ff}
+.materi-tera details[open]{background:#f1eafc}
+.materi-tera details p{margin:.5rem 0 0;padding-top:.5rem;border-top:1px dashed #cdbbef}
 .materi-tera .baris{background:#f4f7ff;border-radius:12px;padding:10px 12px;margin:.5rem 0}
 .materi-tera .baris-judul{font-weight:700;color:#1d3f91;margin-bottom:.15rem}
 .materi-tera .baris-isi{display:grid;grid-template-columns:auto 1fr;column-gap:.6rem;row-gap:.1rem;font-size:.95em}

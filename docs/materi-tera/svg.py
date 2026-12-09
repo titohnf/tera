@@ -15,7 +15,7 @@ IKON = {
  'printer':'printer','switch':'router','wi-fi':'router','jaringan':'router','server':'db','basis data':'db','tabel':'db','data':'db','internet':'cloud','github':'cloud','kata sandi':'lock','kunci utama':'lock','kunci asing':'lock','enkripsi':'lock',
  'firewall':'shield','antivirus':'shield','akun aman':'shield','keamanan siber':'shield','software':'app','aplikasi':'app','ui':'app','ux':'app','brainware':'person','pengguna':'person','tamu':'person','pengembang':'person','bagi tugas':'person',
  'sistem operasi':'gear','otomatisasi':'gear','pelaksanaan':'gear','bangun':'gear','abstraksi':'bulb','simpul':'bulb','gagasan':'bulb','algoritma':'file','dokumentasi':'file','dokumen bersama':'file','srs':'file','kebutuhan':'file','karya':'file',
- 'presentasi':'mic','speaker':'speaker','flashdisk':'flashdisk','dekomposisi':'folder','hki':'file','e-commerce':'laptop',
+ 'presentasi':'mic','mikrofon':'mic','speaker':'speaker','pengeras suara':'speaker','mouse':'mouse','tetikus':'mouse','flash disk':'flashdisk','ssd':'ssd','hard disk':'ssd','ram':'cpu','prosesor':'cpu','router':'router','speaker':'speaker','flashdisk':'flashdisk','dekomposisi':'folder','hki':'file','e-commerce':'laptop',
 }
 def emo(teks):
     t = teks.lower().replace('\n', ' ')

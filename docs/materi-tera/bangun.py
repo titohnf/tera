@@ -1,3 +1,4 @@
+import re
 """Penghasil materi Tera: dict materi -> HTML satu halaman (tanpa skrip) -> migrasi SQL.
 Pakai: python3 docs/materi-tera/bangun.py <modul_data> <nomor_migrasi> <nama_berkas>
 Modul data memuat MAPEL, KELAS, SEMESTER, KURIKULUM dan MATERI = [dict(topik=, tujuan=[], konsep=[(judul, html)], contoh=[(soal, html)], rangkuman=[], cek=[(tanya, jawab)])]
@@ -24,17 +25,26 @@ summary{cursor:pointer;font-weight:600}
 .catatan{font-size:.85rem;color:#6b7280;margin-top:1rem}
 """
 
+def _contoh(s, p):
+    ps = re.findall(r'<p>.*?</p>', p, re.S)
+    if not ps: return f"<h3>{html.escape(s)}</h3>{p}"
+    return f"<h3>{html.escape(s)}</h3>" + ps[0].replace('<p>', '<p class="tanya">', 1) + ''.join(x.replace('<p>', '<p class="jawab">', 1) for x in ps[1:])
+
 def halaman(m, judul_mapel, kelas):
     e = html.escape
+    from adegan import adegan, istilah_ikon, _teks
+    semua = _teks(' '.join(str(x) for x in (m['tujuan'], [h for _, h in m['konsep']], [s + p for s, p in m.get('contoh', [])], m['rangkuman'])))
+    topik_ikon = istilah_ikon(semua, 4)
     o = [f"<!DOCTYPE html><html lang=\"id\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>{e(m['topik'])}</title><style>{CSS}</style></head><body><main>",
          f"<span class=\"lencana\">{e(judul_mapel)} · {e(kelas)}</span><h1>{e(m['topik'])}</h1>",
-         "<section><h2>Tujuan belajar</h2><p>Setelah belajar, kamu dapat:</p><ul>" + ''.join(f"<li>{e(t)}</li>" for t in m['tujuan']) + "</ul></section>"]
+         "<section><h2>Tujuan belajar</h2>" + adegan('tujuan', '', len(m['tujuan'])) + "<p>Setelah belajar, kamu dapat:</p><ul class=\"langkah\">" + ''.join(f"<li>{e(t)}</li>" for t in m['tujuan']) + "</ul></section>"]
     for j, isi in m['konsep']:
+        if 'class="gambar"' not in isi: isi = adegan('konsep', isi, topik_ikon=topik_ikon) + isi
         o.append(f"<section><h2>{e(j)}</h2>{isi}</section>")
     if m.get('contoh'):
-        o.append("<section><h2>Contoh</h2>" + ''.join(f"<h3>{e(s)}</h3>{p}" for s, p in m['contoh']) + "</section>")
-    o.append("<section><h2>Rangkuman</h2><ul>" + ''.join(f"<li>{t}</li>" for t in m['rangkuman']) + "</ul></section>")
-    o.append("<section><h2>Cek pemahaman</h2><p>Jawab dulu di kepalamu, lalu ketuk untuk melihat jawabannya.</p>" + ''.join(f"<details><summary>{i+1}. {e(q)}</summary><p>{a}</p></details>" for i, (q, a) in enumerate(m['cek'])) + "</section>")
+        o.append("<section><h2>Contoh</h2>" + adegan('contoh', ' '.join(s + p for s, p in m['contoh']), topik_ikon=topik_ikon) + ''.join(_contoh(s, p) for s, p in m['contoh']) + "</section>")
+    o.append("<section><h2>Rangkuman</h2>" + adegan('rangkuman', ' '.join(m['rangkuman']), topik_ikon=topik_ikon) + "<ul class=\"centang\">" + ''.join(f"<li>{t}</li>" for t in m['rangkuman']) + "</ul></section>")
+    o.append("<section><h2>Cek pemahaman</h2>" + adegan('cek', '') + "<p>Jawab dulu di kepalamu, lalu ketuk untuk melihat jawabannya.</p>" + ''.join(f"<details><summary>{i+1}. {e(q)}</summary><p>{a}</p></details>" for i, (q, a) in enumerate(m['cek'])) + "</section>")
     o.append("<p class=\"catatan\">Materi ringkas dari Tera. Angka pada contoh bersifat ilustrasi; untuk aturan yang bisa berubah (misalnya tarif pajak), periksa ketentuan terbaru.</p></main></body></html>")
     return ''.join(o)
 
