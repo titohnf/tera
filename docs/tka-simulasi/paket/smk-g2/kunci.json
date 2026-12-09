@@ -1,0 +1,224 @@
+{
+ "judul": "Try Out TKA SMK Teknik Mesin dan Transportasi (Simulasi)",
+ "deskripsi": "Try out SMK rumpun Teknik Furnitur/Mesin, Otomotif, Pengelasan, Pesawat Udara, dan Konstruksi Kapal: soal contoh dari Simulasi TKA Pusmendik.",
+ "kunci": {
+  "1": [
+   1,
+   0,
+   "Feed roller menarik papan melewati pisau."
+  ],
+  "2": [
+   [
+    0,
+    3,
+    4
+   ],
+   1,
+   "Pekerjaan entry level: operasi mesin, merakit, finishing; setting mesin dan QC lebih senior. PERIKSA."
+  ],
+  "3": [
+   2,
+   0,
+   "Memahat bertahap dari dua sisi dengan bevel menghadap atas."
+  ],
+  "4": [
+   1,
+   0,
+   "Rapi: kembalikan alat ke tempatnya sesuai tanda."
+  ],
+  "5": [
+   [
+    false,
+    true,
+    true
+   ],
+   0,
+   "Meja dan pisau tidak sejajar; setting tak boleh saat mesin berputar."
+  ],
+  "6": [
+   1,
+   0,
+   "Bahu lebar menyebar beban tekan."
+  ],
+  "7": [
+   1,
+   0,
+   "Ventilasi dan sistem pembuangan gas."
+  ],
+  "8": [
+   [
+    0,
+    1,
+    3
+   ],
+   0,
+   "APAR, matikan listrik utama, pindahkan tabung gas; jangan siram minyak dengan air."
+  ],
+  "9": [
+   [
+    false,
+    false,
+    true
+   ],
+   0,
+   "Kunci ring/segi enam paling aman; impact wrench tak maksimum; kunci bintang untuk baut aus tidak tepat."
+  ],
+  "10": [
+   2,
+   0,
+   "Hukum Pascal: 200 x 50 = 10.000 N."
+  ],
+  "11": [
+   [
+    false,
+    true,
+    false
+   ],
+   0,
+   "Tambah air accu (bukan accu zuur); BJ 1,15 perlu di-charge; SOH 5% buruk."
+  ],
+  "12": [
+   [
+    0,
+    1,
+    3
+   ],
+   1,
+   "Selektor, probe, terminal. PERIKSA: pilihan E (sekring mobil) kurang relevan."
+  ],
+  "13": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Sarung tangan katun tipis tak aman untuk las."
+  ],
+  "14": [
+   1,
+   0,
+   "Sudut elektroda salah menyebabkan panas tak seimbang."
+  ],
+  "15": [
+   2,
+   0,
+   "Rapi: tata ke posisi semula sesuai garis batas."
+  ],
+  "16": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Arus 45-95 A (flat dan vertical/overhead); polaritas AC atau DC±."
+  ],
+  "17": [
+   [
+    0,
+    2,
+    4
+   ],
+   0,
+   "Kacamata, penitik, RPM rendah untuk mata bor besar."
+  ],
+  "18": [
+   [
+    0,
+    1,
+    4
+   ],
+   0,
+   "Arus tinggi dan travel speed tak stabil; permukaan kasar menyulitkan inspeksi."
+  ],
+  "19": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Torsi tidak boleh dikendorkan; ganti baut atau tambah washer sesuai spesifikasi."
+  ],
+  "20": [
+   0,
+   0,
+   "French curves untuk garis lengkung."
+  ],
+  "21": [
+   [
+    0,
+    2,
+    3
+   ],
+   0,
+   "Stringer mencegah buckling, kulit lebih tipis, distribusi beban terpusat."
+  ],
+  "22": [
+   [
+    false,
+    true,
+    true
+   ],
+   0,
+   "Bernoulli: kecepatan tinggi, tekanan rendah."
+  ],
+  "23": [
+   1,
+   0,
+   "Combustion chamber: pencampuran dan pembakaran."
+  ],
+  "24": [
+   [
+    1,
+    2,
+    4
+   ],
+   0,
+   "Paralel: beban lain tetap bertegangan dan bekerja."
+  ],
+  "25": [
+   0,
+   0,
+   "Tanker: sekat memanjang dan melintang, kamar mesin di belakang."
+  ],
+  "26": [
+   0,
+   0,
+   "Sistem konstruksi melintang untuk kapal kecil."
+  ],
+  "27": [
+   [
+    false,
+    true,
+    true
+   ],
+   1,
+   "Kapal 50 m: peluncuran memanjang tak wajib; samping dan airbag umum. PERIKSA."
+  ],
+  "28": [
+   [
+    0,
+    1,
+    3
+   ],
+   0,
+   "Palka, penutup, crane; sekat memanjang/tangki pipa khas tanker."
+  ],
+  "29": [
+   2,
+   0,
+   "Air tawar: daya apung berkurang, kurangi muatan."
+  ],
+  "30": [
+   [
+    true,
+    false,
+    false
+   ],
+   0,
+   "LPP: antara FP dan AP."
+  ]
+ }
+}

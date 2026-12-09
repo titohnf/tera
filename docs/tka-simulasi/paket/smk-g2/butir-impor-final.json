@@ -1,0 +1,668 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA SMK Teknik Mesin dan Transportasi (Simulasi). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Furnitur)\n\nKomponen pada mesin penebal (thicknesser) yang berfungsi sebagai penggerak untuk menarik dan mendorong papan kayu secara otomatis melewati pisau penyayat disebut...",
+   "options": {
+    "choices": [
+     "Cutter head",
+     "Feed roller",
+     "Hand wheel",
+     "Pressure bar",
+     "Table locking lever"
+    ]
+   },
+   "correct_answer": "Feed roller",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Feed roller menarik papan melewati pisau. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Furnitur)\n\nLulusan baru SMK Teknik Furnitur dapat menempati pekerjaan-pekerjaan entry level pada beragam divisi di industri furnitur. Berikut ini yang merupakan deskripsi jabatan pekerjaan entry level yang tepat adalah …. (jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "mengoperasikan mesin planner",
+     "mengontrol kualitas hasil rakitan",
+     "melakukan pengaturan (setting) mesin",
+     "merakit bagian-bagian menjadi produk jadi",
+     "melakukan pengamplasan, staining, dan coating"
+    ]
+   },
+   "correct_answer": [
+    "mengoperasikan mesin planner",
+    "merakit bagian-bagian menjadi produk jadi",
+    "melakukan pengamplasan, staining, dan coating"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Pekerjaan entry level: operasi mesin, merakit, finishing; setting mesin dan QC lebih senior. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Furnitur)\n\nSaat melakukan pembuangan sisa kayu (waste) di antara celah ekor burung menggunakan pahat tusuk, prosedur yang paling tepat untuk menghasilkan dasar sambungan yang rata dan menghindari pecahnya serat kayu di bagian belakang adalah...",
+   "options": {
+    "choices": [
+     "Memahat langsung dari satu sisi atas hingga tembus ke bawah.",
+     "Memahat dari arah samping dengan posisi bilah pahat sejajar dengan arah serat kayu.",
+     "Memahat secara bertahap dari kedua sisi (bolak-balik) menuju ke tengah dengan posisi sisi miring (bevel) pahat menghadap ke atas.",
+     "Memahat dengan posisi sisi miring (bevel) menghadap ke bawah langsung tepat pada garis batas.",
+     "Mencongkel sisa kayu menggunakan ujung pahat tanpa menggunakan palu kayu."
+    ]
+   },
+   "correct_answer": "Memahat secara bertahap dari kedua sisi (bolak-balik) menuju ke tengah dengan posisi sisi miring (bevel) pahat menghadap ke atas.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Memahat bertahap dari dua sisi dengan bevel menghadap atas. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Furnitur)\n\nSetelah selesai melakukan proses perakitan lemari, meja kerja dipenuhi oleh klem, palu kayu, sisa potongan kayu, dan botol lem yang masih terbuka. Langkah penerapan prinsip Rapi yang paling tepat untuk memulihkan area kerja adalah...",
+   "options": {
+    "choices": [
+     "Menggeser semua benda ke bawah meja agar sementara permukaan meja bersih dari peralatan",
+     "Menutup botol dan membersihkan sisa lem, mengembalikan klem serta palu ke rak alat (shadow board) sesuai tanda polanya.",
+     "Menumpuk semua alat di tengah meja agar mudah ditemukan untuk penggunaan berikutnya.",
+     "Membuang sisa potongan kayu ke tempat sampah tanpa perlu menutup botol lem karena akan dipakai lagi",
+     "Menunggu instruksi dari instruktur sebelum menyentuh peralatan yang ada di meja."
+    ]
+   },
+   "correct_answer": "Menutup botol dan membersihkan sisa lem, mengembalikan klem serta palu ke rak alat (shadow board) sesuai tanda polanya.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Rapi: kembalikan alat ke tempatnya sesuai tanda. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Furnitur)\n\nSeorang Operator mesin ketam penebal (thicknesser) mendapati bahwa permukaan kayu hasil serutan tampak bergelombang dan ketebalannya tidak sama antara sisi kanan dan kiri. Kondisi tersebut menunjukkan adanya ketidaktepatan pada pengaturan atau komponen mesin.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, tentukan apakah setiap pernyataan berikut Benar atau Salah.",
+   "options": {
+    "statements": [
+     "Pengaturan ketinggian meja mesin dilakukan saat mesin sedang berputar.",
+     "Meja mesin dengan mata pisau atau rol penarik tidak sejajar atau presisi.",
+     "Permukaan kayu hasil serutan yang bergelombang menunjukkan adanya ketidaktepatan pada pengaturan mesin ketam penebal."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Meja dan pisau tidak sejajar; setting tak boleh saat mesin berputar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Furnitur)\n\nSeorang pengrajin furnitur ingin meningkatkan kekuatan tekan pada sambungan rangka rak buku. Ia memutuskan untuk memperlebar bahu purus (shoulder) bagian atas dan bawah. Analisislah mengapa langkah ini secara teknis dapat mencegah kegagalan konstruksi...",
+   "options": {
+    "choices": [
+     "Bahu yang lebar berfungsi untuk menutupi lem yang berceceran agar terlihat rapi.",
+     "Bahu yang lebar memperluas distribusi beban tekan ke permukaan kayu kaki, sehingga tekanan per mm² berkurang dan mencegah serat kayu kaki mengalami kerusakan struktural.",
+     "Memperlebar bahu purus akan mengubah arah serat kayu dari vertikal menjadi horizontal.",
+     "Semakin lebar bahu purus, maka kebutuhan lem akan semakin sedikit sehingga biaya produksi lebih murah.",
+     "Bahu yang lebar hanya berfungsi sebagai hiasan dan tidak berpengaruh pada kekuatan tekan vertikal."
+    ]
+   },
+   "correct_answer": "Bahu yang lebar memperluas distribusi beban tekan ke permukaan kayu kaki, sehingga tekanan per mm² berkurang dan mencegah serat kayu kaki mengalami kerusakan struktural.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bahu lebar menyebar beban tekan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Otomotif)\n\nSaat menghidupkan mesin kendaraan di dalam ruang bengkel yang tertutup, prosedur keselamatan lingkungan kerja yang paling utama untuk menghindari risiko keracunan gas buang kendaraan adalah...",
+   "options": {
+    "choices": [
+     "Mematikan lampu ruangan agar suhu tidak terlalu panas.",
+     "Menghidupkan sistem pembuangan gas dan membuka ventilasi udara .",
+     "Menutup rapat semua pintu bengkel agar suara mesin tidak bising ke luar.",
+     "Menggunakan masker kain tebal saat berada di dekat knalpot.",
+     "Menjauhkan kendaraan dari peralatan tangan (hand tools)."
+    ]
+   },
+   "correct_answer": "Menghidupkan sistem pembuangan gas dan membuka ventilasi udara .",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ventilasi dan sistem pembuangan gas. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Otomotif)\n\nSeorang pekerja melihat ada percikan api dari proses pengelasan knalpot mengenai tumpukan majun berminyak dan mulai menimbulkan api yang membesar. Tentukan pernyataan yang benar terkait tindakan yang tepat dilakukan untuk kondisi tersebut. (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Segera mengambil APAR (Alat Pemadam Api Ringan) terdekat dan memadamkan api dengan teknik yang benar.",
+     "Mematikan saklar utama listrik (emergency power off) untuk mencegah terjadinya arus pendek akibat kebakaran.",
+     "Menutup pintu dan jendela bengkel rapat-rapat agar oksigen tidak masuk, sebelum mengevakuasi orang.",
+     "Memindahkan tabung gas oksigen dan asetilen yang berada di dekat area kebakaran ke tempat yang lebih aman.",
+     "Langsung menyiram api yang berasal dari minyak tersebut dengan air agar api tidak semakin membesar."
+    ]
+   },
+   "correct_answer": [
+    "Segera mengambil APAR (Alat Pemadam Api Ringan) terdekat dan memadamkan api dengan teknik yang benar.",
+    "Mematikan saklar utama listrik (emergency power off) untuk mencegah terjadinya arus pendek akibat kebakaran.",
+    "Memindahkan tabung gas oksigen dan asetilen yang berada di dekat area kebakaran ke tempat yang lebih aman."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "APAR, matikan listrik utama, pindahkan tabung gas; jangan siram minyak dengan air. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Otomotif)\n\nSebuah bengkel otomotif sedang melakukan perbaikan besar pada area undercarriage (kaki-kaki) sebuah mobil. Tentukan benar atau salah pernyataan berikut terkait penggunaan peralatan bengkel yang tepat.",
+   "options": {
+    "statements": [
+     "Apabila baut yang mau dikendorkan sedikit aus, gunakan kunci shock tipe bintang agar cengkramannya semakin rapat.",
+     "Impact wrench sebaiknya disetel pada kecepatan maksimum saat mengencangkan baut/mur",
+     "Kunci yang paling aman untuk baut/mur yaitu kunci ring atau kunci shock tipe segi enam"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kunci ring/segi enam paling aman; impact wrench tak maksimum; kunci bintang untuk baut aus tidak tepat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Otomotif)\n\nDongkrak hidrolik memiliki perbandingan luas penampang piston kecil dan piston besar sebesar 1 : 50. Jika pada piston kecil diberikan gaya tekan sebesar 200 N, berapakah beban maksimal yang mampu diangkat oleh piston besar?",
+   "options": {
+    "choices": [
+     "1.000 N",
+     "4.000 N",
+     "10.000 N",
+     "25.000 N",
+     "50.000 N"
+    ]
+   },
+   "correct_answer": "10.000 N",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Hukum Pascal: 200 x 50 = 10.000 N. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Otomotif)\n\nSebuah mobil minibus mengalami masalah kelistrikan di mana klakson terdengar lemah dan lampu kepala redup saat mesin mati. Mekanik kemudian melakukan pemeriksaan menyeluruh terhadap kondisi baterai basah kendaraan tersebut dan mencatat beberapa data kondisi aktual di lembar kerja bengkel.\n\n[pertanyaan]\n\nBerdasarkan kasus tersebut, sesuaikan data hasil pemeriksaan mekanik dengan ketepatan tindakan perawatan atau perbaikan di bawah ini. Tentukan Benar atau Salah pernyataan-pernyataan berikut.",
+   "options": {
+    "statements": [
+     "Level elektrolit dibawah garis lower level, perlu ditambah accu zuur",
+     "Berat jenis elektrolit baterai 1,15 kg/dm3, perlu dilakukan charging",
+     "Tegangan baterai sebesar 12 V dengan SOH 5%, tidak perlu tindakan karena baterai masih bagus"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tambah air accu (bukan accu zuur); BJ 1,15 perlu di-charge; SOH 5% buruk. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Otomotif)\n\nSeorang teknisi mengukur tegangan aki menggunakan multimeter, tetapi hasil pengukuran selalu 0 volt. Tentukan pernyataan yang benar terkait tindakan yang perlu dilakukan pada kondisi tersebut! (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Memeriksa posisi selektor pada multimeter",
+     "Mengganti kabel probe yang rusak",
+     "Mengatur skala ke tegangan maks 12V",
+     "Memastikan probe terhubung ke terminal yang benar",
+     "Memeriksa fuse/sekring pengaman mobil"
+    ]
+   },
+   "correct_answer": [
+    "Memeriksa posisi selektor pada multimeter",
+    "Mengganti kabel probe yang rusak",
+    "Memastikan probe terhubung ke terminal yang benar"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Selektor, probe, terminal. PERIKSA: pilihan E (sekring mobil) kurang relevan. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Pengelasan dan Fabrikasi Logam)\n\nTentukan pernyataan berikut benar atau salah terkait prosedur keselamatan kerja dalam proses pengelasan dan fabrikasi logam!",
+   "options": {
+    "statements": [
+     "Menggunakan kedok las (welding helmet) dengan nomor kegelapan kaca (shade) yang sesuai untuk melindungi mata dari radiasi sinar ultraviolet dan inframerah",
+     "Memastikan area kerja memiliki ventilasi yang cukup atau sistem penghisap asap (fume extractor) untuk menghindari penghirupan gas berbahaya hasil pengelasan",
+     "Menggunakan sarung tangan berbahan katun tipis agar tangan tidak terasa panas dan gerakan jari tetap fleksibel saat melakukan pengelasan busur manual."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sarung tangan katun tipis tak aman untuk las. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Pengelasan dan Fabrikasi Logam)\n\nDalam sebuah proyek konstruksi, seorang welder harus menyambung dua pelat tebal menggunakan posisi 1F. Saat melakukan pengelasan, welder tersebut menyadari bahwa meskipun sudut benda kerja sudah benar, tetapi logam cair selalu mengalir lebih banyak ke salah satu sisi pelat, sehingga kaki las (leg length) menjadi tidak sama panjang dan dimensi lasan tidak memenuhi spesifikasi. Penyebab masalah dan solusi yang harus diambil adalah…",
+   "options": {
+    "choices": [
+     "Kecepatan tangan (travel speed) terlalu tinggi, solusinya adalah memperlambat gerakan tangan secara linear",
+     "Terjadi ketidakseimbangan distribusi panas karena sudut kerja elektroda tidak tepat, solusinya adalah mengatur ulang sudut kerja elektroda",
+     "Arus listrik (ampere) terlalu rendah sehingga logam tidak mencair sempurna, solusinya adalah menaikkan arus pada mesin las",
+     "Elektroda yang digunakan terlalu lembab, solusinya adalah mengeringkan elektroda di dalam oven sebelum digunakan kembali",
+     "Jarak busur (arc length) terlalu pendek, solusinya adalah menjauhkan jarak elektroda dari kawah las agar busur lebih lebar/panjang"
+    ]
+   },
+   "correct_answer": "Terjadi ketidakseimbangan distribusi panas karena sudut kerja elektroda tidak tepat, solusinya adalah mengatur ulang sudut kerja elektroda",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sudut elektroda salah menyebabkan panas tak seimbang. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Pengelasan dan Fabrikasi Logam)\n\nDi sebuah bengkel, seorang welder baru saja menyelesaikan proyek pembuatan pagar besi. Setelah selesai welder tersebut melakukan aktivitas 5R, salah satu hal yang dilakukan adalah aktivitas rapi. Aktivitas rapi yang dilakukan oleh welder tersebut adalah …..",
+   "options": {
+    "choices": [
+     "Memisahkan sisa potongan besi yang masih bisa digunakan dan yang tidak digunakan",
+     "Membuang terak las (slag) ke tempat sampah agar kerak las tidak tercecer di area kerja",
+     "Mengembalikan tabung gas serta mesin las ke posisi semula sesuai garis pembatas yang ada di lantai",
+     "Mengisi check sheet penggunaan mesin las yang sudah disediakan sebagai kontrol penggunaan mesin las",
+     "Membersihkan area yang digunakan untuk bekerja agar area kerja tetap terasa nyaman"
+    ]
+   },
+   "correct_answer": "Mengembalikan tabung gas serta mesin las ke posisi semula sesuai garis pembatas yang ada di lantai",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Rapi: tata ke posisi semula sesuai garis batas. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Pengelasan dan Fabrikasi Logam)\n\nPada box elektroda terdapat tabel spesifikasi elektroda seperti berikut ini:\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/17124_b61fc12e4eb10278c18c62668d7e838b.png]\n\n[pertanyaan]\n\nBerdasarkan tabel spesifikasi elektroda tersebut, pilihlah pernyataan yang Benar atau Salah jika seorang welder mengelas menggunakan elektroda sesuai spesifikasi tersebut!",
+   "options": {
+    "statements": [
+     "Welder bisa setting arus 45 ~ 95 ampere saat mengelas pada posisi bawah tangan",
+     "Welder hanya bisa menggunakan mesin las dengan polaritas AC dan DC+",
+     "Welder bisa setting arus 90 ampere saat mengelas posisi horizontal"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Arus 45-95 A (flat dan vertical/overhead); polaritas AC atau DC±. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Pengelasan dan Fabrikasi Logam)\n\nSaat melakukan pengeboran pada plat baja setebal 10 mm menggunakan bor tangan, tindakan yang harus dilakukan untuk menjaga keselamatan kerja dan kualitas hasil lubang adalah … (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menggunakan kacamata pelindung (safety goggles) untuk menghindari percikan tatal.",
+     "Menekan mesin bor sekuat tenaga agar proses pemakanan cepat selesai.",
+     "Membuat tanda dengan center punch (penitik) sebelum mulai mengebor.",
+     "Memegang benda kerja dengan tangan kosong agar posisi lebih fleksibel.",
+     "Mengatur kecepatan putar (RPM) lebih rendah untuk diameter mata bor yang besar."
+    ]
+   },
+   "correct_answer": [
+    "Menggunakan kacamata pelindung (safety goggles) untuk menghindari percikan tatal.",
+    "Membuat tanda dengan center punch (penitik) sebelum mulai mengebor.",
+    "Mengatur kecepatan putar (RPM) lebih rendah untuk diameter mata bor yang besar."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kacamata, penitik, RPM rendah untuk mata bor besar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Pengelasan dan Fabrikasi Logam)\n\nSeorang welder sedang menyambung dua plat besi tebal dengan teknik SMAW. Setelah selesai, ditemukan bahwa permukaan hasil lasnya sangat kasar, tidak rata, dan terdapat banyak percikan logam (spatter) yang menempel keras di sekitar jalur las, seperti terlihat pada gambar di bawah ini.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/97579_38408b260b2bc5249c008c0c2af1eb97.png]\n\n[pertanyaan]\n\nBerdasarkan pemeriksaan visual, analisis hasil las tersebut adalah… (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Percikan logam (spatter) yang berlebih kemungkinan besar disebabkan karena pengaturan arus listrik (ampere) yang terlalu tinggi.",
+     "Permukaan las yang kasar dan tidak rata menunjukkan bahwa kecepatan tangan pengelas (travel speed) tidak stabil atau tidak konsisten.",
+     "Jarak busur las (arc length) yang terlalu pendek adalah penyebab utama banyaknya percikan logam yang keluar dari kubangan las.",
+     "Meskipun terlihat kasar secara estetika, banyaknya spatter di permukaan logam induk tidak perlu dibersihkan karena tidak mempengaruhi kualitas sambungan sama sekali.",
+     "Kondisi permukaan yang kasar ini dapat menyulitkan proses inspeksi visual selanjutnya, karena bisa menyembunyikan cacat lain seperti retak halus atau porositas."
+    ]
+   },
+   "correct_answer": [
+    "Percikan logam (spatter) yang berlebih kemungkinan besar disebabkan karena pengaturan arus listrik (ampere) yang terlalu tinggi.",
+    "Permukaan las yang kasar dan tidak rata menunjukkan bahwa kecepatan tangan pengelas (travel speed) tidak stabil atau tidak konsisten.",
+    "Kondisi permukaan yang kasar ini dapat menyulitkan proses inspeksi visual selanjutnya, karena bisa menyembunyikan cacat lain seperti retak halus atau porositas."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Arus tinggi dan travel speed tak stabil; permukaan kasar menyulitkan inspeksi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Pesawat Udara)\n\nSeorang teknisi sedang melakukan pengencangan baut pada bagian engine mounting menggunakan torque wrench. Teknisi tersebut menemukan bahwa baut sudah mencapai nilai torsi yang ditentukan, namun posisi lubang safety wire pada baut belum sejajar dengan lubang pada komponen.\nBerdasarkan kasus tersebut, tentukan tindakan berikut Benar atau Salah terkait prosedur maintenance pesawat udara!",
+   "options": {
+    "statements": [
+     "Mengganti baut lain yang sesuai dengan spesifikasi yang ditentukan",
+     "Mengendurkan baut sedikit hingga lubang sejajar lalu memasang safety wire",
+     "Menambahkan washer (ring) sesuai spesifikasi untuk menyesuaikan posisi baut"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Torsi tidak boleh dikendorkan; ganti baut atau tambah washer sesuai spesifikasi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Pesawat Udara)\n\nSeorang teknisi perlu menggambar ulang diagram sistem hidrolik pesawat yang memiliki banyak garis pipa melengkung dan simbol komponen berbentuk lingkaran. Alat gambar yang paling tepat digunakan agar hasil gambar rapi dan presisi adalah….",
+   "options": {
+    "choices": [
+     "French Curves",
+     "T-Square",
+     "Triangular Scales",
+     "Busur derajat",
+     "Jangka tusuk"
+    ]
+   },
+   "correct_answer": "French Curves",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "French curves untuk garis lengkung. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Pesawat Udara)\n\nPesawat modern menggunakan konstruksi semi monocoque. Pernyataan yang menjadi alasan dari penggunaan stringers dan longerons pada tipe ini dianggap sebagai solusi atas kelemahan tipe monocoque adalah.... (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Stringers membantu skin agar tidak mudah mengalami buckling (tekuk) saat menerima beban tekan.",
+     "Mengalihkan seluruh beban dari skin ke rangka internal sepenuhnya.",
+     "Memungkinkan penggunaan skin yang lebih tipis namun tetap memiliki kekuatan tinggi.",
+     "Memudahkan proses distribusi beban terpusat dari komponen berat seperti mesin atau sayap.",
+     "Menghilangkan kebutuhan akan bulkhead di area bertekanan tinggi."
+    ]
+   },
+   "correct_answer": [
+    "Stringers membantu skin agar tidak mudah mengalami buckling (tekuk) saat menerima beban tekan.",
+    "Memungkinkan penggunaan skin yang lebih tipis namun tetap memiliki kekuatan tinggi.",
+    "Memudahkan proses distribusi beban terpusat dari komponen berat seperti mesin atau sayap."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Stringer mencegah buckling, kulit lebih tipis, distribusi beban terpusat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Pesawat Udara)\n\nSebuah pesawat udara sedang terbang. Tiba-tiba terjadi perubahan kecepatan aliran udara di atas sayap menjadi lebih cepat dibandingkan di bawah sayap sehingga terjadi perbedaan tekanan udara.\n\nTentukan apakah pernyataan berikut Benar atau Salah berdasarkan prinsip Bernoulli",
+   "options": {
+    "statements": [
+     "Tekanan di atas sayap lebih besar sehingga gaya angkat meningkat",
+     "Tekanan diatas sayap lebih kecil sehingga menghasilkan gaya angkat",
+     "Kecepatan aliran udara berbanding terbalik dengan besar tekanan"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bernoulli: kecepatan tinggi, tekanan rendah. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Pesawat Udara)\n\nPerhatikan gambar komponen utama gas turbine engine berikut. Pernyataan yang benar tentang prinsip kerja gas turbine engine adalah....\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/32399_9496c096233614edd2e71dd174bf2925.png]\n\nSumber: Air Flying Handbook/FAA (2021)",
+   "options": {
+    "choices": [
+     "Turbine berfungsi mengubah energi expansion gas menjadi energi mekanik untuk memutar compressor pada engine pesawat udara.",
+     "Combustion chamber berfungsi mencampurkan udara dan bahan bakar kemudian melakukan proses pembakaran di dalam engine.",
+     "Exhaust berfungsi meningkatkan tekanan udara yang masuk ke dalam sistem engine sebelum proses pembakaran berlangsung.",
+     "Air inlet berfungsi menurunkan suhu gas hasil pembakaran sebelum gas dialirkan menuju bagian turbin mesin.",
+     "Compressor berfungsi membuang gas sisa hasil pembakaran keluar dari engine pesawat udara melalui saluran pembuangan."
+    ]
+   },
+   "correct_answer": "Combustion chamber berfungsi mencampurkan udara dan bahan bakar kemudian melakukan proses pembakaran di dalam engine.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Combustion chamber: pencampuran dan pembakaran. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Pesawat Udara)\n\nSeorang teknisi menemukan gangguan pada rangkain kelistrikan pesawat. Dua buah beban dirangkai paralel, namun salah satu cabang mengalami putus/open circuit. Tentukan dampak yang terjadi terhadap beban lainnya! (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Tegangan pada beban lain meningkat drastis",
+     "Beban lain tetap memperoleh tegangan sumber",
+     "Arus berhenti pada cabang yang putus",
+     "Sistem menjadi hubung singkat (short circuit)",
+     "Beban lain tetap dapat bekerja"
+    ]
+   },
+   "correct_answer": [
+    "Beban lain tetap memperoleh tegangan sumber",
+    "Arus berhenti pada cabang yang putus",
+    "Beban lain tetap dapat bekerja"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Paralel: beban lain tetap bertegangan dan bekerja. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Konstruksi Kapal)\n\nSebuah perusahaan pelayaran merencanakan pembangunan kapal baru yang akan digunakan untuk mengangkut minyak antarpulau. Kapal tersebut harus memiliki konstruksi yang mampu menjaga stabilitas muatan cair, mengurangi efek permukaan bebas (free surface effect), serta memaksimalkan kapasitas ruang muat dengan tetap memperhatikan keamanan operasional kapal. Berdasarkan kebutuhan tersebut, maka perencanaan konstruksi kapal yang paling tepat adalah ....",
+   "options": {
+    "choices": [
+     "kapal dilengkapi sekat memanjang dan sekat melintang, serta kamar mesin ditempatkan di bagian belakang kapal",
+     "kapal menggunakan ruang muat terbuka tanpa sekat memanjang supaya muatan mudah dipindahkan",
+     "Kapal dirancang dengan ruang palka menggunakan sistem cell guide, serta mesin ditempatkan di bagian tengah kapal",
+     "Kapal memiliki palka besar tanpa pembagian ruang agar muatan lebih mudah dimuat",
+     "Kapal menggunakan geladak terbuka dengan penguat khusus"
+    ]
+   },
+   "correct_answer": "kapal dilengkapi sekat memanjang dan sekat melintang, serta kamar mesin ditempatkan di bagian belakang kapal",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tanker: sekat memanjang dan melintang, kamar mesin di belakang. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Konstruksi Kapal)\n\nSistem konstruksi kapal yang menggunakan metode perancangan struktur kapal di mana gading-gading (frame), pelat lantai, dan balok geladak dipasang melintang (tegak lurus lunas) untuk menahan beban kapal. Sistem ini umumnya digunakan pada kapal kecil dengan panjang ≤ 90 meter. Sistem konstruksi yang dimaksud adalah ….",
+   "options": {
+    "choices": [
+     "sistem konstruksi melintang",
+     "sistem konstruksi memanjang",
+     "sistem konstruksi kombinasi",
+     "sistem konstruksi dasar ganda",
+     "sistem konstruksi dasar tunggal"
+    ]
+   },
+   "correct_answer": "sistem konstruksi melintang",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Sistem konstruksi melintang untuk kapal kecil. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Konstruksi Kapal)\n\nProses peluncuran (launching) kapal dengan panjang 50 meter merupakan tahap krusial dalam tahapan pembangunan kapal baru, di mana kapal yang baru selesai proses pembangunannya dipindahkan dari landasan luncur ke air. Proses ini menggunakan gaya berat kapal atau dengan menggunakan dorongan mekanis. Jika galangan pembuat kapal baru ingin meluncurkan kapal, tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Peluncuran kapal dengan panjang 50 meter dilakukan dengan cara haluan menghadap langsung ke perairan.",
+     "Memindahkan kapal dengan panjang 50 meter dilakukan dengan cara menyamping.",
+     "Proses peluncuran kapal baru dengan panjang 50 meter dengan menggunakan airbag."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kapal 50 m: peluncuran memanjang tak wajib; samping dan airbag umum. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Konstruksi Kapal)\n\nKapal kargo merupakan kapal yang dirancang untuk mengangkut berbagai jenis muatan barang, baik dalam bentuk curah maupun kemasan, antar pelabuhan. Kapal ini memiliki karakteristik konstruksi yang disesuaikan dengan kebutuhan proses bongkar muat agar lebih efisien. Tentukan pernyataan berikut yang benar terkait ciri khas kapal kargo! (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Memiliki ruang palka untuk menyimpan muatan barang",
+     "Dilengkapi penutup palka untuk melindungi muatan",
+     "Memiliki sekat memanjang khusus untuk mengurangi free surface effect muatan cair",
+     "Umumnya memiliki alat bongkar muat seperti crane atau derrick",
+     "Memiliki tangki khusus dan jaringan pipa di atas dek utama"
+    ]
+   },
+   "correct_answer": [
+    "Memiliki ruang palka untuk menyimpan muatan barang",
+    "Dilengkapi penutup palka untuk melindungi muatan",
+    "Umumnya memiliki alat bongkar muat seperti crane atau derrick"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Palka, penutup, crane; sekat memanjang/tangki pipa khas tanker. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Konstruksi Kapal)\n\nSebuah kapal tanker berlayar dari pelabuhan di air laut (densitas 1.025 ton/m3) ke pelabuhan di air tawar (densitas 1.000 ton/m3) dengan muatan penuh. Berdasarkan kondisi tersebut, tindakan operasional yang paling tepat agar kapal tetap berada dalam batas load line adalah ....",
+   "options": {
+    "choices": [
+     "memaksimalkan muatan hingga batas maksimum saat kapal berlayar supaya pas dengan load line.",
+     "mengurangi jumlah bahan bakar (fuel oil) secara signifikan untuk memberikan daya apung yang lebih besar.",
+     "mengurangi jumlah muatan daripada kapasitas batas maksimum untuk mengkompensasi hilangnya daya apung.",
+     "menambah jumlah muatan karena air tawar akan membuat kapal lebih ringan sehingga daya apung bisa bertambah.",
+     "mengisi ballast tambahan saat berlayar di air tawar supaya kapal bisa mengapung lebih tinggi di atas load line nya."
+    ]
+   },
+   "correct_answer": "mengurangi jumlah muatan daripada kapasitas batas maksimum untuk mengkompensasi hilangnya daya apung.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Air tawar: daya apung berkurang, kurangi muatan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Konstruksi Kapal)\n\nPanjang kapal bervariasi tergantung jenis dan fungsinya, umumnya berkisar antara puluhan hingga ratusan meter. Panjang kapal yang dipergunakan dalam perhitungan adalah LPP. Tentukan Benar atau Salah untuk pernyataan berikut!",
+   "options": {
+    "statements": [
+     "LPP adalah panjang kapal yang diukur antara garis tegak haluan (Forward Perpendicular) dan garis tegak buritan (After Perpendicular).",
+     "LPP diukur sepanjang garis muat penuh dari perpotongan linggi haluan hingga garis tegak buritan.",
+     "LPP didapatkan dari panjang total kapal dari ujung haluan terdepan hingga ujung buritan terbelakang."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "LPP: antara FP dan AP. [Kunci buatan Claude.]"
+  }
+ ]
+}
