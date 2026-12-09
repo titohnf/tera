@@ -1,0 +1,1306 @@
+[
+ {
+  "gid": "19b5212e-c1d9-478c-8589-db4020119ab6",
+  "mapel": "IPA",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Hakikat Sains dan Percobaan dalam IPA",
+  "topik": "Pengukuran Dasar 1: Besaran Pokok & Satuan Baku"
+ },
+ {
+  "gid": "40bd5d15-3507-4862-95b9-6ff9f93daf17",
+  "mapel": "IPA",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Ekosistem dan interaksi makhluk hidup"
+ },
+ {
+  "gid": "b15d1006-750c-4e5d-8f4f-b1dfb9ac3bcc",
+  "mapel": "IPA",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Gerak dan gaya"
+ },
+ {
+  "gid": "30278dff-ffba-4e26-938b-dd9ad2ac53ab",
+  "mapel": "IPA",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Perubahan zat"
+ },
+ {
+  "gid": "043f9fdc-d805-4069-9fc2-045142555499",
+  "mapel": "IPA",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Tata surya dan sistem Bumi"
+ },
+ {
+  "gid": "01b267bc-ec29-4b03-968a-adfc57771c48",
+  "mapel": "IPA",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Bumi dan Tata Surya",
+  "topik": "Pengaruh Pergerakan Bumi dan Benda Langit"
+ },
+ {
+  "gid": "d2fe7b1a-8a78-40af-ba2e-4aa6f9bec0c1",
+  "mapel": "IPA",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Bumi dan Tata Surya",
+  "topik": "Perubahan Iklim Bumi yang Dipengaruhi Benda Langit"
+ },
+ {
+  "gid": "8f1742d3-3e8b-4538-a8ee-fc7f6c5cfcb6",
+  "mapel": "IPA",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Bumi dan Tata Surya",
+  "topik": "Tata Surya"
+ },
+ {
+  "gid": "461bffed-c4b6-4e44-b352-31ef63a8e422",
+  "mapel": "IPA",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Sistem Organisasi Kehidupan",
+  "topik": "Organ dan Sistem Organ pada Makhluk Hidup"
+ },
+ {
+  "gid": "6946074f-99d8-438d-a610-fe4de12f5b89",
+  "mapel": "IPA",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Sistem Organisasi Kehidupan",
+  "topik": "Sel sebagai Unit Struktural dan Fungsional"
+ },
+ {
+  "gid": "d85fe58b-05b1-44f3-8261-d8317e24f2d5",
+  "mapel": "IPA",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Cahaya dan alat optik"
+ },
+ {
+  "gid": "6ed0fa24-0651-4ef0-bd82-ce8950024775",
+  "mapel": "IPA",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Getaran, gelombang, dan bunyi"
+ },
+ {
+  "gid": "a654bfab-af41-4e9f-a2ad-e9ccbeb3dad1",
+  "mapel": "IPA",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Struktur bumi dan perubahan iklim"
+ },
+ {
+  "gid": "78b74ad8-4ae9-4714-82f4-a8240c7a2b5f",
+  "mapel": "IPA",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Unsur, senyawa, dan campuran"
+ },
+ {
+  "gid": "41c41fc2-f593-4c07-83e7-208f4293a2bd",
+  "mapel": "IPA",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Bioteknologi"
+ },
+ {
+  "gid": "63409936-b678-4877-8ea9-6526c10e6f16",
+  "mapel": "IPA",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Kelistrikan statis dan dinamis"
+ },
+ {
+  "gid": "c29c8bfe-76aa-47d0-ad26-5d015c6b33dc",
+  "mapel": "IPA",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Kemagnetan"
+ },
+ {
+  "gid": "6c3dbd99-9c7f-40e3-934e-47ea15e877ed",
+  "mapel": "IPA",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Fase D - Semester 1",
+  "topik": "Sistem reproduksi dan pewarisan sifat"
+ },
+ {
+  "gid": "b230e5fd-5b7a-4dcd-a4fc-033df5c17722",
+  "mapel": "IPA",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Energi terbarukan"
+ },
+ {
+  "gid": "478526e8-1509-4fcb-b4f7-55a98b390c65",
+  "mapel": "IPA",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Pencemaran lingkungan dan pelestarian"
+ },
+ {
+  "gid": "3d6f91b5-7bb4-4b9a-b5cb-0afe5dec0ede",
+  "mapel": "IPA",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Fase D - Semester 2",
+  "topik": "Sifat larutan asam-basa"
+ },
+ {
+  "gid": "6e853083-d648-4b67-91dd-2cf46a8bce8c",
+  "mapel": "Fisika",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Hakikat Fisika, Besaran, Satuan dan Dimensi",
+  "topik": "Hakikat Fisika, Metode Ilmiah, & Keselamatan Kerja"
+ },
+ {
+  "gid": "96b40e62-5432-4537-b1db-0f1c4a178cb5",
+  "mapel": "Fisika",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Notasi Ilmiah dan Pengukuran Alat Ukur",
+  "topik": "Kesalahan pada Hasil Pengukuran"
+ },
+ {
+  "gid": "04b35579-2f9d-459a-83db-34d7317926e3",
+  "mapel": "Fisika",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Vektor",
+  "topik": "Vektor"
+ },
+ {
+  "gid": "48d38c31-3b66-467c-b002-1d420f7150e8",
+  "mapel": "Fisika",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Fluida statis"
+ },
+ {
+  "gid": "0c457457-3bf5-461f-9f8e-62467244bfaf",
+  "mapel": "Fisika",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Gelombang dan bunyi"
+ },
+ {
+  "gid": "2ae4fe3c-faca-40f2-b9d2-f385332803b3",
+  "mapel": "Fisika",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Momentum dan impuls"
+ },
+ {
+  "gid": "7b7606d8-2305-44b6-82be-e6c156b98b1d",
+  "mapel": "Fisika",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Suhu dan kalor"
+ },
+ {
+  "gid": "c4c0f60f-fef5-44e4-b95d-9dbe12ab59a3",
+  "mapel": "Fisika",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Dinamika rotasi"
+ },
+ {
+  "gid": "39bb8765-ff52-45b8-83eb-fe1d54427968",
+  "mapel": "Fisika",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Fluida dinamis"
+ },
+ {
+  "gid": "12c07fb0-530f-462f-8a72-225758997d1f",
+  "mapel": "Fisika",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Kinematika gerak melingkar dan parabola"
+ },
+ {
+  "gid": "e3231db0-7d79-4451-81f7-96fa36d235d2",
+  "mapel": "Fisika",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Termodinamika"
+ },
+ {
+  "gid": "2c56dde0-762d-4ca6-80d1-69791fb8b675",
+  "mapel": "Fisika",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Gelombang mekanik dan cahaya"
+ },
+ {
+  "gid": "54b2592b-12e5-4103-9d09-44a91069fe3a",
+  "mapel": "Fisika",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Induksi elektromagnetik"
+ },
+ {
+  "gid": "87cfed47-96af-4d52-a244-cb2694f270d9",
+  "mapel": "Fisika",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Listrik statis"
+ },
+ {
+  "gid": "b59f93e6-bd42-42e5-9322-3997a2e645dd",
+  "mapel": "Fisika",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Medan magnet"
+ },
+ {
+  "gid": "ec05904d-fba6-4901-96b7-d32cea29ac20",
+  "mapel": "Fisika",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Gelombang elektromagnetik"
+ },
+ {
+  "gid": "f29fbef7-9584-4dcd-be63-cafbfac74991",
+  "mapel": "Fisika",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Listrik dan magnet lanjut"
+ },
+ {
+  "gid": "daf00816-acf1-4b96-b9fe-68573ef9e483",
+  "mapel": "Fisika",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Rangkaian arus searah dan bolak-balik"
+ },
+ {
+  "gid": "344b897a-b893-4498-b346-b1d0363e659a",
+  "mapel": "Fisika",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Teori relativitas"
+ },
+ {
+  "gid": "91bd4ac5-62f2-459b-9145-de1a96722a9c",
+  "mapel": "Fisika",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Fisika digital dasar"
+ },
+ {
+  "gid": "92c5c536-50ff-4b22-ae26-895ef7c582d4",
+  "mapel": "Fisika",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Fisika modern dan kuantum"
+ },
+ {
+  "gid": "8b027f36-b6b8-411a-ace1-f515f85eee65",
+  "mapel": "Fisika",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Inti atom dan radioaktivitas"
+ },
+ {
+  "gid": "057bd12c-079e-4846-8255-9ef64ef2d7c6",
+  "mapel": "Kimia",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Struktur Atom",
+  "topik": "Perkembangan Model Atom & Konfigurasi Elektron Mekanika Kuantum"
+ },
+ {
+  "gid": "7bb04320-30b5-4b34-b20e-2da891766971",
+  "mapel": "Kimia",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Hidrokarbon"
+ },
+ {
+  "gid": "e3a77f00-5f2f-4a0a-9929-e8b3e0b8d251",
+  "mapel": "Kimia",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Larutan elektrolit dan nonelektrolit"
+ },
+ {
+  "gid": "8bebb891-05ec-4b89-bc11-7999c4ba23b6",
+  "mapel": "Kimia",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Minyak bumi dan energi"
+ },
+ {
+  "gid": "336ea74c-5326-4e45-852b-c3ed378be53f",
+  "mapel": "Kimia",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Reaksi redoks"
+ },
+ {
+  "gid": "34740652-c0a1-466a-9f85-b9a43ac03df5",
+  "mapel": "Kimia",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Asam-basa"
+ },
+ {
+  "gid": "a26a2ce7-4b60-48d7-b91d-128d036c9292",
+  "mapel": "Kimia",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Kesetimbangan kimia"
+ },
+ {
+  "gid": "f30e35cf-cdb0-4660-bb4e-ef7c2f8ddf7d",
+  "mapel": "Kimia",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Laju reaksi"
+ },
+ {
+  "gid": "61b53da7-740d-4a69-b83d-e5489ad676cd",
+  "mapel": "Kimia",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Termokimia"
+ },
+ {
+  "gid": "71b615a0-e142-4533-a678-977eff0712e2",
+  "mapel": "Kimia",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Hidrolisis garam"
+ },
+ {
+  "gid": "24dcc1af-a540-4e7d-b661-d66dc3bf9d72",
+  "mapel": "Kimia",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Kelarutan dan Ksp"
+ },
+ {
+  "gid": "8ba9930f-9677-430c-9ca2-606c6992741a",
+  "mapel": "Kimia",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Larutan penyangga"
+ },
+ {
+  "gid": "cc0b8267-56f0-491c-afd0-fe3027778cc3",
+  "mapel": "Kimia",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Sistem koloid"
+ },
+ {
+  "gid": "43c7cafb-b966-40ec-8402-a2b1234dc741",
+  "mapel": "Kimia",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Kimia lingkungan"
+ },
+ {
+  "gid": "edee9201-4aff-42e8-b30d-4298b816b4a6",
+  "mapel": "Kimia",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Redoks dan elektrokimia"
+ },
+ {
+  "gid": "c7228e79-53e3-431f-9835-69d3dc21e749",
+  "mapel": "Kimia",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Sifat koligatif larutan"
+ },
+ {
+  "gid": "0d4066f3-3879-4e4c-bcc3-dab0da051603",
+  "mapel": "Kimia",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Unsur golongan utama dan transisi"
+ },
+ {
+  "gid": "6c5f179a-753f-4469-9b5f-5613d2f141c3",
+  "mapel": "Kimia",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Benzena dan turunannya"
+ },
+ {
+  "gid": "f4832b65-3908-473e-b041-d0f1383b90bd",
+  "mapel": "Kimia",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Polimer dan biomolekul"
+ },
+ {
+  "gid": "9ba808c5-5e76-4c0b-bcfe-aa80683af66e",
+  "mapel": "Kimia",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Senyawa organik dan gugus fungsi"
+ },
+ {
+  "gid": "f0b3306b-1ac4-439f-84ba-2883d9bd7f76",
+  "mapel": "Biologi",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Ekosistem"
+ },
+ {
+  "gid": "26d8e73f-45cf-4927-ac0f-dac2a63bce39",
+  "mapel": "Biologi",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Peran manusia dalam lingkungan"
+ },
+ {
+  "gid": "f492a3cb-c356-4ec3-a11c-b519bf7d2b81",
+  "mapel": "Biologi",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Perubahan lingkungan"
+ },
+ {
+  "gid": "1a65af57-a6a1-4dd2-8af4-311de7417b55",
+  "mapel": "Biologi",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Plantae dan Animalia"
+ },
+ {
+  "gid": "230c2186-083e-4c72-bc1a-d1a60b4af93c",
+  "mapel": "Biologi",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Jaringan dan organ"
+ },
+ {
+  "gid": "76e40dff-c31f-4da8-8f67-e12a91d69e70",
+  "mapel": "Biologi",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Sel dan transportasi membran"
+ },
+ {
+  "gid": "4270d8a6-4186-4c35-9119-67a49c009b6c",
+  "mapel": "Biologi",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Sistem pencernaan dan pernapasan"
+ },
+ {
+  "gid": "6d185661-0cd5-4e58-a44a-0163e116cbe1",
+  "mapel": "Biologi",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Sistem peredaran darah dan ekskresi"
+ },
+ {
+  "gid": "aafd2b2e-55b7-4ae2-9346-7c37818383f7",
+  "mapel": "Biologi",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Imunitas dan kesehatan"
+ },
+ {
+  "gid": "3c1c6bb8-a151-4922-9a30-18054b64e783",
+  "mapel": "Biologi",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Sistem gerak"
+ },
+ {
+  "gid": "328b16ac-0756-4154-bb86-6aaaab56a214",
+  "mapel": "Biologi",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Sistem reproduksi"
+ },
+ {
+  "gid": "e3a11611-3654-4cb7-a266-bb27c54416b7",
+  "mapel": "Biologi",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Sistem saraf dan hormon"
+ },
+ {
+  "gid": "663c609d-5f59-409e-a30d-5c29a497a42b",
+  "mapel": "Biologi",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Bioteknologi"
+ },
+ {
+  "gid": "c0081af9-fb85-4193-a7e0-0c173b33dbb8",
+  "mapel": "Biologi",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Evolusi"
+ },
+ {
+  "gid": "bde076ec-56c0-4e74-934f-df22f0623d4e",
+  "mapel": "Biologi",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Mutasi"
+ },
+ {
+  "gid": "695d8d88-ee98-4763-bb6c-2b61130e141d",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Kerajaan Hindu-Buddha"
+ },
+ {
+  "gid": "d74a8600-39a8-4eb9-9ff9-6a6ad2bdd5f2",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Konsep dasar sejarah"
+ },
+ {
+  "gid": "9a82cc50-2631-465f-8adc-c408e4ef0aa2",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Manusia purba dan prasejarah"
+ },
+ {
+  "gid": "b99d139d-7b2f-498e-b008-c5e964c3ac8d",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Peradaban awal dunia dan Indonesia"
+ },
+ {
+  "gid": "2a83d183-3750-4df4-9dac-d45e16cae5cf",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Jalur rempah dan perdagangan"
+ },
+ {
+  "gid": "0b248787-8fe2-4b3a-bbf3-027bfa180661",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Kerajaan Islam di Nusantara"
+ },
+ {
+  "gid": "e156b657-328a-4d63-a212-bee1e79fa77e",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Kolonialisme"
+ },
+ {
+  "gid": "16402174-9843-47ce-a69c-6e73fb491ed0",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Perlawanan terhadap kolonial"
+ },
+ {
+  "gid": "3c50abaf-85ba-4070-aa17-996bfc0a5a10",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Pendudukan Jepang"
+ },
+ {
+  "gid": "a3e20373-c17d-4db0-9e7b-d00f38a2cb02",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Pergerakan nasional"
+ },
+ {
+  "gid": "c401e7bb-2e66-4fc7-9acd-89d666fdf2ec",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Proklamasi kemerdekaan"
+ },
+ {
+  "gid": "eb4078c6-e8cd-4010-af2d-2a23db2ffc58",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Revolusi mempertahankan kemerdekaan"
+ },
+ {
+  "gid": "21329617-0340-4760-aed5-be6489173906",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Demokrasi liberal"
+ },
+ {
+  "gid": "6cdb30cd-6263-4748-9f42-ab470d9f4720",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Demokrasi terpimpin"
+ },
+ {
+  "gid": "cbb6e823-90ac-4da9-9d65-7e7da3616ab8",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Konflik dan integrasi nasional"
+ },
+ {
+  "gid": "77fb4f6c-3330-49ca-8379-bf903fee2fea",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Orde Baru"
+ },
+ {
+  "gid": "ccf05b21-ef8d-4413-800c-086c22d3c712",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Hubungan internasional"
+ },
+ {
+  "gid": "ce23b9fc-5a75-43de-bc53-c2b586caafa1",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Perang Dunia dan Perang Dingin"
+ },
+ {
+  "gid": "5f095187-f87e-4b2b-a9aa-39cbedbaa228",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Reformasi dan transisi demokrasi"
+ },
+ {
+  "gid": "2b2ec409-dff1-4477-9930-db0fa86c0b35",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Sejarah dunia modern"
+ },
+ {
+  "gid": "fb800ec5-f9c2-4160-9fc6-b615a09e7518",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Penelitian sejarah"
+ },
+ {
+  "gid": "347ce1f9-c269-4b91-bd80-83471ff21b2c",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Penulisan sejarah"
+ },
+ {
+  "gid": "04e0f75d-ac90-4676-8f78-d64ec5267636",
+  "mapel": "Sejarah",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Sejarah lokal dan kontemporer"
+ },
+ {
+  "gid": "ba46e91d-208a-458a-8afd-f0e9c5316e43",
+  "mapel": "Geografi",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Dinamika litosfer"
+ },
+ {
+  "gid": "7c1d7ad6-e956-4699-a531-71239316be7e",
+  "mapel": "Geografi",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Konsep dasar geografi"
+ },
+ {
+  "gid": "f53e86b9-d8bc-4bd1-9bbb-e3785324710f",
+  "mapel": "Geografi",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Pengindraan jauh dan SIG"
+ },
+ {
+  "gid": "6941ed1f-c569-449a-b16d-eb69ed3fd780",
+  "mapel": "Geografi",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Peta dan pemetaan"
+ },
+ {
+  "gid": "97ffd508-ddf7-4314-905b-155eec0c454f",
+  "mapel": "Geografi",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Atmosfer dan hidrosfer"
+ },
+ {
+  "gid": "f6c2625b-6854-4973-abde-0b4c9b663786",
+  "mapel": "Geografi",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Biosfer dan antroposfer"
+ },
+ {
+  "gid": "0f056b19-b642-40cf-a49f-c21f1d53da29",
+  "mapel": "Geografi",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Mitigasi bencana alam"
+ },
+ {
+  "gid": "a8ee1d44-e922-4815-9569-8b4e27590562",
+  "mapel": "Geografi",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Sumber daya alam"
+ },
+ {
+  "gid": "fed182a6-4056-49f9-a5a3-4c9560166885",
+  "mapel": "Geografi",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Dinamika penduduk dan migrasi"
+ },
+ {
+  "gid": "c267cddb-cc10-4e50-9c02-cf4bddcda06c",
+  "mapel": "Geografi",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Pertanian dan industri"
+ },
+ {
+  "gid": "4bb7f3bc-2af8-4dfc-93e1-723ad05bbde6",
+  "mapel": "Geografi",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Pola keruangan desa-kota"
+ },
+ {
+  "gid": "aca4ea9c-f273-438d-9d63-a54ade7c4b4a",
+  "mapel": "Geografi",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Wilayah dan pembangunan"
+ },
+ {
+  "gid": "4a459ac4-0aec-4d1c-8423-1d83dd9c40d9",
+  "mapel": "Geografi",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Kerja sama regional"
+ },
+ {
+  "gid": "19ad3307-e37b-4b28-ac08-42e245432c5d",
+  "mapel": "Geografi",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Ketahanan pangan"
+ },
+ {
+  "gid": "56f78ee4-54c8-4328-8770-29cfba6caf8c",
+  "mapel": "Geografi",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Transportasi dan perdagangan"
+ },
+ {
+  "gid": "4b709328-4280-4a46-a454-4779d3da2fd8",
+  "mapel": "Geografi",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Wilayah negara maju dan berkembang"
+ },
+ {
+  "gid": "f5e9028a-964a-4158-b4aa-85b2c897cec9",
+  "mapel": "Geografi",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Pengelolaan lingkungan hidup"
+ },
+ {
+  "gid": "9f2c6fa3-220b-4ec6-8a6c-f5e442d7ec3c",
+  "mapel": "Geografi",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Perubahan iklim global"
+ },
+ {
+  "gid": "a19ee68f-5d0d-4d00-b800-db75347c4fed",
+  "mapel": "Geografi",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Sistem informasi geografis lanjut"
+ },
+ {
+  "gid": "09f3e635-29ac-44fc-b714-5ce1e0391cab",
+  "mapel": "Geografi",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Wilayah Indonesia dalam global"
+ },
+ {
+  "gid": "ffcc3e90-f73e-4884-837b-bb368c058401",
+  "mapel": "Geografi",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Mitigasi dan adaptasi bencana"
+ },
+ {
+  "gid": "fc42cace-084a-493c-aefd-c75f2ec8c53a",
+  "mapel": "Geografi",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Pembangunan berkelanjutan"
+ },
+ {
+  "gid": "20bda68b-4d6f-4719-a63f-6587c6184672",
+  "mapel": "Geografi",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Penelitian geografi"
+ },
+ {
+  "gid": "0bf41949-23e3-4e4c-bebd-c37414fd1e24",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Hakikat sosiologi"
+ },
+ {
+  "gid": "12e51abf-1982-4a40-b6bb-7bc3f2bcb0fc",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Interaksi sosial"
+ },
+ {
+  "gid": "a17c1dd2-2832-44fb-a17f-2f0bbebfbe96",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Kelompok dan lembaga sosial"
+ },
+ {
+  "gid": "6a799e86-f5cc-4fef-ae10-09145a44dabc",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 10",
+  "sem": 1,
+  "tema": "Fase E - Semester 1",
+  "topik": "Metode penelitian sosial"
+ },
+ {
+  "gid": "00271200-aab6-49dd-9814-fb124264f600",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Keragaman dan integrasi"
+ },
+ {
+  "gid": "ecb6fe02-cf76-4c98-96af-794fe3259add",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Nilai dan norma"
+ },
+ {
+  "gid": "cdbd44b5-1643-4f39-8ace-39c79589e069",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Pengendalian sosial"
+ },
+ {
+  "gid": "9d5024ac-1fa7-41b9-8789-830b19527199",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Sosialisasi dan identitas"
+ },
+ {
+  "gid": "2dc9f725-7226-42e0-a29e-3ffe2800cdee",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Konflik sosial"
+ },
+ {
+  "gid": "fead5a46-4462-4143-887d-7a9ccdbf2a1d",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Masalah sosial"
+ },
+ {
+  "gid": "c42b030e-a8a1-4716-bb3b-b27d24778b95",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Mobilitas dan stratifikasi"
+ },
+ {
+  "gid": "92d7af9b-e5be-4487-a9e1-7b052ab28892",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Perubahan sosial"
+ },
+ {
+  "gid": "b217e744-8179-4000-a04b-5680dd62fcc3",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Gerakan sosial"
+ },
+ {
+  "gid": "c4ba36bd-3328-46ec-8d48-c7c864b156b3",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Globalisasi dan kebudayaan"
+ },
+ {
+  "gid": "dccf13fb-0dbb-4d19-ba34-dbc48ad62475",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Kebijakan publik dan intervensi"
+ },
+ {
+  "gid": "ef0f71d5-999d-46ba-b75b-c707fe34c0b0",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Penelitian sosial"
+ },
+ {
+  "gid": "5f807551-fe2d-4dde-8e4b-fd2b263cac8a",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Kesenjangan dan kemiskinan"
+ },
+ {
+  "gid": "d8ac8a9b-608d-4137-aa9e-c9ff99320bb0",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Masyarakat digital"
+ },
+ {
+  "gid": "64df6352-8f34-4b64-9a60-97f0a1db61c5",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Modernisasi dan pembangunan"
+ },
+ {
+  "gid": "3871f56f-bd90-4667-9cac-77d78dc2f83d",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Teori sosiologi"
+ },
+ {
+  "gid": "8d1e77fc-1692-45ed-9419-b2dd25f44cf8",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Etika penelitian"
+ },
+ {
+  "gid": "8e182d0f-b25d-461a-a8c4-d38c4d83653c",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Isu kontemporer"
+ },
+ {
+  "gid": "fa3c9895-f17a-48f0-9851-5093c67ac9f9",
+  "mapel": "Sosiologi",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Penelitian dan penyajian data"
+ },
+ {
+  "gid": "befb9168-e3ec-46f5-8e4a-b426d1a9144d",
+  "mapel": "Ekonomi",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Kewirausahaan"
+ },
+ {
+  "gid": "9e244972-8d03-4878-aebc-1e5fb0735474",
+  "mapel": "Ekonomi",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Koperasi dan UMKM"
+ },
+ {
+  "gid": "cb6b54cc-c450-4730-a89a-c81bdaacc27d",
+  "mapel": "Ekonomi",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Pendapatan nasional"
+ },
+ {
+  "gid": "a6eafe52-7e36-4c6a-9f12-7c1a4bc9d88a",
+  "mapel": "Ekonomi",
+  "kelas": "Kelas 10",
+  "sem": 2,
+  "tema": "Fase E - Semester 2",
+  "topik": "Uang dan perbankan"
+ },
+ {
+  "gid": "9da21788-0e61-4098-8def-b0fdfa9bb5f7",
+  "mapel": "Ekonomi",
+  "kelas": "Kelas 11",
+  "sem": 1,
+  "tema": "Dinamika Ekonomi & Tantangannya",
+  "topik": "Solusi Mengatasi Kemiskinan dan Kesenjangan"
+ },
+ {
+  "gid": "fd25e33c-763d-48a2-9965-6d0f010bb804",
+  "mapel": "Ekonomi",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Akuntansi dasar dan siklus"
+ },
+ {
+  "gid": "27d03ff8-bcf3-45ff-a48e-a8cabb949887",
+  "mapel": "Ekonomi",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Laporan keuangan"
+ },
+ {
+  "gid": "789f53d6-c90e-404f-9608-10edeee9d689",
+  "mapel": "Ekonomi",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Lembaga keuangan"
+ },
+ {
+  "gid": "c8e23592-6558-4db4-86c1-e7387ae19e3d",
+  "mapel": "Ekonomi",
+  "kelas": "Kelas 11",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Perdagangan internasional"
+ },
+ {
+  "gid": "676cc7fd-5349-4ecf-a193-fd4646ce0241",
+  "mapel": "Ekonomi",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Ekonomi pembangunan"
+ },
+ {
+  "gid": "d69171ac-cd80-4320-af77-4644cc77225f",
+  "mapel": "Ekonomi",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Globalisasi ekonomi"
+ },
+ {
+  "gid": "2f39b78a-e3b2-42e9-8e38-612eee9f6153",
+  "mapel": "Ekonomi",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Konsep ekonomi lanjut"
+ },
+ {
+  "gid": "2fe23f4a-6d1b-4fc9-8f3d-e15c5d210824",
+  "mapel": "Ekonomi",
+  "kelas": "Kelas 12",
+  "sem": 1,
+  "tema": "Fase F - Semester 1",
+  "topik": "Pasar modal dan investasi"
+ },
+ {
+  "gid": "dbb76e91-cae0-4981-a77d-c5f4831cee46",
+  "mapel": "Ekonomi",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Analisis laporan keuangan"
+ },
+ {
+  "gid": "6ad451c0-814c-435b-b2f7-45333df62cc7",
+  "mapel": "Ekonomi",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Ekonomi berkelanjutan"
+ },
+ {
+  "gid": "08838e1f-27f2-4184-87cd-ad0572b23d71",
+  "mapel": "Ekonomi",
+  "kelas": "Kelas 12",
+  "sem": 2,
+  "tema": "Fase F - Semester 2",
+  "topik": "Ekonomi digital"
+ }
+]
