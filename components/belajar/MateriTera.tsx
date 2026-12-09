@@ -1,10 +1,13 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
 /**
- * Materi yang disusun di Tera dibaca langsung di halaman, selebar kolom, tanpa
- * bingkai: tidak ada kotak setinggi 60% layar dengan gulir sendiri.
+ * Materi yang disusun di Tera dibaca langsung di halaman, tanpa bingkai, dan
+ * disajikan sebagai KARTU YANG DIGESER: tiap bagian (tujuan, konsep, contoh,
+ * rangkuman, cek pemahaman) satu kartu. Halaman panjang yang harus digulir
+ * membuat anak malas membaca; satu kartu per layar lebih ringan. Geser kiri/
+ * kanan, ketuk Lanjut/Kembali, atau panah keyboard.
  *
  * HTML-nya diambil dari `/api/materi/<id>` (lolos RLS di rute itu), lalu
  * DIBERSIHKAN sebelum dipasang: skrip, bingkai, formulir, dan atribut `on*`
@@ -34,9 +37,14 @@ const GAYA = `
 .materi-tera details{border:1px solid #d9deea;border-radius:10px;padding:8px 12px;margin:.5rem 0;background:#fafbff}
 .materi-tera summary{cursor:pointer;font-weight:600}
 .materi-tera .catatan{font-size:.85rem;color:#6b7280;margin-top:1rem}
+
+.materi-kartu{animation:kartuMasuk .18s ease-out}
+@keyframes kartuMasuk{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.materi-kartu{animation:none}}
 `
 
-function bersihkan(html: string): string {
+/** Pecah halaman materi menjadi kartu: judul + tujuan di kartu pertama, tiap bagian berikutnya satu kartu. */
+function bersihkan(html: string): string[] {
   const doc = new DOMParser().parseFromString(html, 'text/html')
   const isi = doc.querySelector('main') ?? doc.body
   isi.querySelectorAll('script,iframe,object,embed,form,link,style,base,meta').forEach((e) => e.remove())
@@ -46,28 +54,99 @@ function bersihkan(html: string): string {
       if (n.startsWith('on') || ((n === 'href' || n === 'src') && /^\s*javascript:/i.test(a.value))) e.removeAttribute(a.name)
     }
   })
-  return isi.innerHTML
+  const catatan = isi.querySelector('.catatan')?.outerHTML ?? ''
+  isi.querySelector('.catatan')?.remove()
+  const awal = ['.lencana', 'h1'].map((q) => isi.querySelector(q)?.outerHTML ?? '').join('')
+  const bagian = Array.from(isi.querySelectorAll(':scope > section')).map((e) => e.outerHTML)
+  if (bagian.length === 0) return [isi.innerHTML]
+  bagian[0] = awal + bagian[0]
+  bagian[bagian.length - 1] += catatan
+  return bagian
 }
 
 export default function MateriTera({ id, judul }: { id: string; judul: string }) {
-  const [html, setHtml] = useState<string | null>(null)
+  const [kartu, setKartu] = useState<string[] | null>(null)
   const [gagal, setGagal] = useState(false)
+  const [i, setI] = useState(0)
+  const sentuh = useRef<{ x: number; y: number } | null>(null)
+  const atas = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
     let batal = false
     fetch(`/api/materi/${id}`)
       .then((r) => (r.ok ? r.text() : Promise.reject(new Error(String(r.status)))))
-      .then((t) => { if (!batal) setHtml(bersihkan(t)) })
+      .then((t) => { if (!batal) { setKartu(bersihkan(t)); setI(0) } })
       .catch(() => { if (!batal) setGagal(true) })
     return () => { batal = true }
   }, [id])
 
+  const total = kartu?.length ?? 0
+  function pindah(ke: number) {
+    if (ke < 0 || ke >= total) return
+    setI(ke)
+    // Kartu baru mulai dari atasnya, bukan dari posisi gulir kartu sebelumnya.
+    atas.current?.scrollIntoView({ block: 'nearest' })
+    if (atas.current && atas.current.getBoundingClientRect().top < 0) atas.current.scrollIntoView({ block: 'start' })
+  }
+
   if (gagal) return <p className="text-sm text-gray-500">Materi “{judul}” belum bisa dimuat. Coba muat ulang halaman.</p>
-  if (html === null) return <div className="h-32 animate-pulse rounded-lg bg-slate-100" aria-label="Memuat materi" />
+  if (kartu === null) return <div className="h-32 animate-pulse rounded-lg bg-slate-100" aria-label="Memuat materi" />
+
   return (
-    <>
+    <div
+      ref={atas}
+      className="scroll-mt-16 outline-none"
+      tabIndex={0}
+      onKeyDown={(e) => {
+        if (e.key === 'ArrowRight') pindah(i + 1)
+        if (e.key === 'ArrowLeft') pindah(i - 1)
+      }}
+      onTouchStart={(e) => { sentuh.current = { x: e.touches[0].clientX, y: e.touches[0].clientY } }}
+      onTouchEnd={(e) => {
+        const a = sentuh.current; sentuh.current = null
+        if (!a) return
+        // Tabel yang lebar bergulir ke samping sendiri: geserannya bukan perintah pindah kartu.
+        if ((e.target as HTMLElement).closest('table,pre')) return
+        const dx = e.changedTouches[0].clientX - a.x, dy = e.changedTouches[0].clientY - a.y
+        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) pindah(dx < 0 ? i + 1 : i - 1)
+      }}
+    >
       <style>{GAYA}</style>
-      <article className="materi-tera" dangerouslySetInnerHTML={{ __html: html }} />
-    </>
+      <div className="mb-2 flex items-center gap-2" aria-label={`Kartu ${i + 1} dari ${total}`}>
+        <div className="flex flex-1 gap-1">
+          {kartu.map((_, k) => (
+            <button
+              key={k}
+              type="button"
+              aria-label={`Ke kartu ${k + 1}`}
+              onClick={() => pindah(k)}
+              className={`h-1.5 flex-1 rounded-full transition ${k <= i ? 'bg-blue-600' : 'bg-slate-300'}`}
+            />
+          ))}
+        </div>
+        <span className="text-xs font-medium tabular-nums text-gray-500">{i + 1}/{total}</span>
+      </div>
+
+      <article key={i} className="materi-tera materi-kartu" dangerouslySetInnerHTML={{ __html: kartu[i] }} />
+
+      <div className="sticky bottom-0 -mx-4 mt-3 flex gap-2 bg-gradient-to-t from-slate-100 via-slate-100 to-transparent px-4 pb-3 pt-4 sm:-mx-6 sm:px-6">
+        <button
+          type="button"
+          onClick={() => pindah(i - 1)}
+          disabled={i === 0}
+          className="h-11 flex-1 rounded-xl bg-white text-sm font-semibold text-gray-700 shadow-kartu transition disabled:opacity-40"
+        >
+          Kembali
+        </button>
+        <button
+          type="button"
+          onClick={() => pindah(i + 1)}
+          disabled={i === total - 1}
+          className="h-11 flex-[2] rounded-xl bg-blue-600 text-sm font-semibold text-white shadow-kartu transition hover:bg-blue-700 disabled:bg-slate-300"
+        >
+          {i === total - 1 ? 'Selesai membaca' : 'Lanjut'}
+        </button>
+      </div>
+    </div>
   )
 }
