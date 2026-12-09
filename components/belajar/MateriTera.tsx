@@ -3,15 +3,18 @@
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from 'react'
 
 /**
- * Materi Tera sebagai FEED layar penuh, meniru kebiasaan siswa di Reels/TikTok:
- * satu kartu = satu layar, digulir ke atas untuk kartu berikutnya (scroll-snap
- * vertikal), dengan bilah progres ala Stories di atas. Tiap bagian materi
- * (tujuan, konsep, contoh, rangkuman, cek pemahaman) satu kartu; kartu yang
- * lebih tinggi dari layar bergulir sendiri di dalamnya.
+ * Materi Tera sebagai STORY layar penuh, meniru kebiasaan siswa di Instagram/
+ * WhatsApp Story: satu kartu = satu layar, ketuk sisi kanan layar (atau geser ke
+ * kiri) untuk lanjut, ketuk sisi kiri (atau geser ke kanan) untuk mundur, dengan
+ * bilah progres bersegmen di atas. Tiap bagian materi (tujuan, konsep, contoh,
+ * rangkuman, cek pemahaman) satu kartu; kartu yang lebih tinggi dari layar
+ * bergulir sendiri di dalamnya.
  *
- * Feed menutupi area di bawah header (`fixed`), jadi ia hanya tampil ketika tab
- * Materi aktif (tab lain menyembunyikannya). Kartu terakhir mengajak siswa ke
- * Paket Soal lewat `KonteksKeSoal`, dan memuat bahan lain topik itu (`akhir`).
+ * Story menutupi area di bawah header (`fixed`) sejak render pertama, termasuk
+ * saat HTML-nya masih diambil, jadi halaman hero topik tidak sempat terlihat.
+ * Ia hanya tampil ketika tab Materi aktif (tab lain menyembunyikannya). Kartu
+ * terakhir mengajak siswa ke Paket Soal lewat `KonteksKeSoal`, dan memuat bahan
+ * lain topik itu (`akhir`).
  *
  * HTML-nya diambil dari `/api/materi/<id>` (lolos RLS di rute itu), lalu
  * DIBERSIHKAN sebelum dipasang: skrip, bingkai, formulir, dan atribut `on*`
@@ -45,9 +48,11 @@ const GAYA = `
 .materi-tera{font-size:17px}
 .materi-tera section{box-shadow:none;padding:0;margin:0;background:transparent}
 .materi-tera h2{font-size:1.3rem}
-@keyframes petunjuk{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-.petunjuk-geser{animation:petunjuk 1.4s ease-in-out infinite}
-@media (prefers-reduced-motion:reduce){.petunjuk-geser{animation:none}}
+@keyframes dariKanan{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+@keyframes dariKiri{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+.kartu-maju{animation:dariKanan .2s ease-out}
+.kartu-mundur{animation:dariKiri .2s ease-out}
+@media (prefers-reduced-motion:reduce){.kartu-maju,.kartu-mundur{animation:none}}
 `
 
 /** Pecah halaman materi menjadi kartu: judul + tujuan di kartu pertama, tiap bagian berikutnya satu kartu. */
@@ -71,12 +76,16 @@ function bersihkan(html: string): string[] {
   return bagian
 }
 
+/** Pembungkus layar penuh di bawah header — dipakai juga saat memuat, supaya hero topik tak sempat tampak. */
+const LAYAR = 'fixed inset-x-0 bottom-0 top-14 z-20 bg-slate-100'
+
 export default function MateriTera({ id, judul, akhir }: { id: string; judul: string; akhir?: ReactNode }) {
   const keSoal = useContext(KonteksKeSoal)
   const [kartu, setKartu] = useState<string[] | null>(null)
   const [gagal, setGagal] = useState(false)
   const [i, setI] = useState(0)
-  const gulir = useRef<HTMLDivElement>(null)
+  const [arah, setArah] = useState<'maju' | 'mundur'>('maju')
+  const sentuh = useRef<{ x: number; y: number; t: number } | null>(null)
 
   useEffect(() => {
     let batal = false
@@ -90,18 +99,41 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
   // Jumlah kartu = bagian materi + satu kartu penutup.
   const total = (kartu?.length ?? 0) + 1
   function ke(k: number) {
-    const w = gulir.current
-    if (w) w.scrollTo({ top: Math.max(0, Math.min(total - 1, k)) * w.clientHeight, behavior: 'smooth' })
+    if (k < 0 || k >= total || k === i) return
+    setArah(k > i ? 'maju' : 'mundur')
+    setI(k)
   }
 
-  if (gagal) return <p className="text-sm text-gray-500">Materi “{judul}” belum bisa dimuat. Coba muat ulang halaman.</p>
-  if (kartu === null) return <div className="h-32 animate-pulse rounded-lg bg-slate-100" aria-label="Memuat materi" />
+  if (gagal) {
+    return (
+      <div className={LAYAR}>
+        <p className="p-6 text-center text-sm text-gray-500">Materi “{judul}” belum bisa dimuat. Coba muat ulang halaman.</p>
+      </div>
+    )
+  }
+  if (kartu === null) {
+    return (
+      <div className={LAYAR}>
+        <div className="mx-auto h-full max-w-xl px-4 pb-3 pt-2.5 sm:px-6" aria-label="Memuat materi">
+          <div className="mb-3 h-1.5 rounded-full bg-slate-200" />
+          <div className="h-[calc(100%-1rem)] animate-pulse rounded-2xl bg-white shadow-kartu" />
+        </div>
+      </div>
+    )
+  }
 
   return (
-    <div className="fixed inset-x-0 bottom-0 top-14 z-20 bg-slate-100">
+    <div className={LAYAR}>
       <style>{GAYA}</style>
-      <div className="mx-auto flex h-full w-full max-w-xl flex-col px-4 sm:px-6">
-        {/* Bilah progres ala Stories: ketuk segmen untuk lompat. */}
+      <div
+        className="mx-auto flex h-full w-full max-w-xl select-none flex-col px-4 pb-3 sm:px-6"
+        tabIndex={0}
+        onKeyDown={(e) => {
+          if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { e.preventDefault(); ke(i + 1) }
+          if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); ke(i - 1) }
+        }}
+      >
+        {/* Bilah progres ala Story: ketuk segmen untuk lompat. */}
         <div className="flex items-center gap-2 py-2.5" aria-label={`Kartu ${i + 1} dari ${total}`}>
           <div className="flex flex-1 gap-1">
             {Array.from({ length: total }, (_, k) => (
@@ -117,55 +149,68 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
           <span className="text-xs font-medium tabular-nums text-gray-500">{i + 1}/{total}</span>
         </div>
 
+        {/* Ketuk sisi kiri (±35%) = mundur, sisi kanan = lanjut; geser kiri/kanan juga.
+            Ketukan pada kendali di dalam kartu (ketuk jawaban, tombol, tautan) bukan perintah pindah. */}
         <div
-          ref={gulir}
-          tabIndex={0}
-          onScroll={(e) => {
-            const w = e.currentTarget
-            setI(Math.round(w.scrollTop / Math.max(1, w.clientHeight)))
+          key={i}
+          style={{ touchAction: 'pan-y' }}
+          className={`relative min-h-0 flex-1 overflow-y-auto rounded-2xl bg-white shadow-kartu ${arah === 'maju' ? 'kartu-maju' : 'kartu-mundur'}`}
+          onPointerDown={(e) => { sentuh.current = { x: e.clientX, y: e.clientY, t: Date.now() } }}
+          onPointerCancel={() => { sentuh.current = null }}
+          onPointerUp={(e) => {
+            const a = sentuh.current; sentuh.current = null
+            if (!a) return
+            const dx = e.clientX - a.x, dy = e.clientY - a.y
+            const el = e.target as HTMLElement
+            if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+              // Tabel lebar bergulir ke samping sendiri; geserannya bukan perintah pindah.
+              if (el.closest('table,pre')) return
+              ke(dx < 0 ? i + 1 : i - 1)
+              return
+            }
+            if (Math.abs(dx) < 10 && Math.abs(dy) < 10 && Date.now() - a.t < 600) {
+              if (el.closest('summary,details,button,a,input')) return
+              const r = e.currentTarget.getBoundingClientRect()
+              ke((e.clientX - r.left) / r.width < 0.35 ? i - 1 : i + 1)
+            }
           }}
-          onKeyDown={(e) => {
-            if (e.key === 'ArrowDown' || e.key === 'PageDown') { e.preventDefault(); ke(i + 1) }
-            if (e.key === 'ArrowUp' || e.key === 'PageUp') { e.preventDefault(); ke(i - 1) }
-          }}
-          className="min-h-0 flex-1 snap-y snap-mandatory overflow-y-auto overscroll-contain rounded-2xl outline-none [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
-          {kartu.map((h, k) => (
-            <div key={k} className="relative h-full snap-start snap-always overflow-y-auto rounded-2xl bg-white shadow-kartu">
+          {i < kartu.length ? (
+            <>
               <div className="flex min-h-full flex-col p-5">
-                <article className="materi-tera my-auto" dangerouslySetInnerHTML={{ __html: h }} />
+                <article className="materi-tera my-auto" dangerouslySetInnerHTML={{ __html: kartu[i] }} />
               </div>
-              {k === 0 && (
-                <div className="petunjuk-geser pointer-events-none absolute inset-x-0 bottom-3 text-center text-xs font-semibold text-gray-400">
-                  ↑ Geser ke atas
+              {i === 0 && (
+                <div className="pointer-events-none sticky bottom-0 bg-gradient-to-t from-white to-transparent px-5 pb-3 pt-6 text-center text-xs font-semibold text-gray-400">
+                  Ketuk sisi kanan layar atau geser untuk lanjut →
                 </div>
               )}
-            </div>
-          ))}
-          <div className="relative flex h-full snap-start snap-always flex-col justify-center overflow-y-auto rounded-2xl bg-white p-5 text-center shadow-kartu">
-            <p className="text-3xl" aria-hidden>🎉</p>
-            <h2 className="mt-2 text-xl font-bold text-slate-900">Selesai membaca!</h2>
-            <p className="mt-1 text-gray-600">Sekarang coba kerjakan soalnya.</p>
-            {keSoal && (
+            </>
+          ) : (
+            <div className="flex min-h-full flex-col justify-center p-5 text-center">
+              <p className="text-3xl" aria-hidden>🎉</p>
+              <h2 className="mt-2 text-xl font-bold text-slate-900">Selesai membaca!</h2>
+              <p className="mt-1 text-gray-600">Sekarang coba kerjakan soalnya.</p>
+              {keSoal && (
+                <button
+                  type="button"
+                  onClick={keSoal}
+                  className="mt-4 h-12 w-full rounded-xl bg-blue-600 text-base font-semibold text-white shadow-kartu transition hover:bg-blue-700"
+                >
+                  Kerjakan Paket Soal
+                </button>
+              )}
               <button
                 type="button"
-                onClick={keSoal}
-                className="mt-4 h-12 w-full rounded-xl bg-blue-600 text-base font-semibold text-white shadow-kartu transition hover:bg-blue-700"
+                onClick={() => ke(0)}
+                className="mt-2 h-11 w-full rounded-xl text-sm font-semibold text-blue-600 transition hover:bg-blue-50"
               >
-                Kerjakan Paket Soal
+                Baca ulang dari awal
               </button>
-            )}
-            <button
-              type="button"
-              onClick={() => ke(0)}
-              className="mt-2 h-11 w-full rounded-xl text-sm font-semibold text-blue-600 transition hover:bg-blue-50"
-            >
-              Baca ulang dari awal
-            </button>
-            {akhir && <div className="mt-4 space-y-2.5 text-left">{akhir}</div>}
-          </div>
+              {akhir && <div className="mt-4 space-y-2.5 text-left">{akhir}</div>}
+            </div>
+          )}
         </div>
-        <div className="h-3 shrink-0" />
       </div>
     </div>
   )
