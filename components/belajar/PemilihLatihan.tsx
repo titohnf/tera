@@ -6,7 +6,7 @@ import type { MateriTopik } from '@/lib/belajar/sematan'
 import { adalahVideo } from '@/lib/belajar/sematan'
 import BilahJawaban, { KeteranganJawaban } from './BilahJawaban'
 import { persenDari } from '@/lib/belajar/penilaian'
-import { muatTopik } from '@/app/belajar/actions'
+import { muatPaket, muatTopik, mulaiPaket } from '@/app/belajar/actions'
 import { ALL_GRADES } from '@/lib/curriculum-config'
 import IkonMapel from './IkonMapel'
 import { useJudulKepala, useTombolKembali } from './Kepala'
@@ -217,6 +217,7 @@ function PapanKelas({ label }: { label: string }) {
  * Tanpa materi, tab tidak ditampilkan sama sekali.
  */
 function TabTopik({
+  anak,
   kunci,
   jumlahPaket,
   jumlahMateri,
@@ -224,6 +225,7 @@ function TabTopik({
   paket,
   materi,
 }: {
+  anak: string | undefined
   kunci: string
   jumlahPaket: number
   jumlahMateri: number
@@ -234,6 +236,26 @@ function TabTopik({
   // Materi dulu, baru Paket Soal: baca atau tonton sebelum mengerjakan.
   const awal = jumlahMateri > 0 ? 'materi' : 'paket'
   const [tab, setTab] = useState<'paket' | 'materi'>(awal)
+  const [sibuk, mulai] = useTransition()
+  // "Kerjakan Paket Soal" dari kartu terakhir materi: langsung membuka paket pertama yang masih bisa
+  // dikerjakan (belum tuntas, belum terkunci). Tak ada yang bisa dibuka -> jatuh ke tab Paket Soal.
+  function kerjakanSoal() {
+    mulai(async () => {
+      try {
+        const daftar = await muatPaket(anak, kunci)
+        const p = daftar.find(x => !x.terkunci && x.benar < x.total)
+        if (p) {
+          const hasil = await mulaiPaket(anak, kunci, p.nomor)
+          if (!(hasil && 'error' in hasil)) return
+        }
+      } catch (e) {
+        // redirect() dari server action dilempar sebagai galat khusus; biarkan Next menanganinya.
+        if (e && typeof e === 'object' && 'digest' in e && String((e as { digest: unknown }).digest).startsWith('NEXT_REDIRECT')) throw e
+      }
+      setTab('paket')
+      window.scrollTo({ top: 0 })
+    })
+  }
   const [kunciSebelumnya, setKunciSebelumnya] = useState(kunci)
   if (kunci !== kunciSebelumnya) {
     setKunciSebelumnya(kunci)
@@ -269,7 +291,7 @@ function TabTopik({
       <div className={tab === 'paket' || jumlahMateri === 0 ? '' : 'hidden'}>{paket}</div>
       {jumlahMateri > 0 && (
         <div className={tab === 'materi' ? '' : 'hidden'}>
-          <KonteksKeSoal.Provider value={{ keSoal: () => { setTab('paket'); window.scrollTo({ top: 0 }) }, berikutnya }}>{materi}</KonteksKeSoal.Provider>
+          <KonteksKeSoal.Provider value={{ keSoal: kerjakanSoal, sibuk, berikutnya }}>{materi}</KonteksKeSoal.Provider>
         </div>
       )}
     </div>
@@ -1209,6 +1231,7 @@ export default function PemilihLatihan({
         )}
 
         <TabTopik
+          anak={anak}
           kunci={terpilih.group_id}
           jumlahPaket={terpilih.paket_total}
           jumlahMateri={materiTopik.length}

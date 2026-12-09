@@ -20,7 +20,7 @@ import { createContext, useContext, useEffect, useRef, useState, type ReactNode 
  * DIBERSIHKAN sebelum dipasang: skrip, bingkai, formulir, dan atribut `on*`
  * dibuang. Gayanya milik komponen ini (dibatasi pada `.materi-tera`).
  */
-export type TautanTopik = { keSoal: () => void; berikutnya: { judul: string; buka: () => void } | null }
+export type TautanTopik = { keSoal: () => void; sibuk?: boolean; berikutnya: { judul: string; buka: () => void } | null }
 export const KonteksKeSoal = createContext<TautanTopik | null>(null)
 
 const GAYA = `
@@ -165,6 +165,7 @@ const LAYAR = 'fixed inset-x-0 bottom-0 top-14 z-20 bg-slate-100'
 export default function MateriTera({ id, judul, akhir }: { id: string; judul: string; akhir?: ReactNode }) {
   const tautan = useContext(KonteksKeSoal)
   const keSoal = tautan?.keSoal ?? null
+  const sibukSoal = tautan?.sibuk ?? false
   const berikutnya = tautan?.berikutnya ?? null
   const [kartu, setKartu] = useState<{ html: string; judul: string; pendek?: boolean }[] | null>(null)
   const [gagal, setGagal] = useState(false)
@@ -183,7 +184,8 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
   }, [id])
 
   // Jumlah kartu = bagian materi + satu kartu penutup.
-  const total = (kartu?.length ?? 0) + 1
+  // Kartu penutup hanya ada bila topik punya bahan lain (`akhir`); tanpa itu, kartu terakhir langsung mengajak mengerjakan soal.
+  const total = (kartu?.length ?? 0) + (akhir ? 1 : 0)
   function ke(k: number) {
     if (k < 0 || k >= total || k === i) return
     setArah(k > i ? 'maju' : 'mundur')
@@ -219,7 +221,7 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
     }
     bagianDaftar.push({ label: x.judul, dari: k, sampai: k })
   })
-  bagianDaftar.push({ label: 'Selesai', dari: kartu.length, sampai: kartu.length })
+  if (akhir) bagianDaftar.push({ label: 'Bahan lain', dari: kartu.length, sampai: kartu.length })
 
   return (
     <div className={LAYAR}>
@@ -311,6 +313,16 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
               <div className="flex min-h-full flex-col p-5">
                 <div className="my-auto">
                   <article className="materi-tera" dangerouslySetInnerHTML={{ __html: kartu[i].html }} />
+                  {i === kartu.length - 1 && keSoal && (
+                    <button
+                      type="button"
+                      onClick={keSoal}
+                      disabled={sibukSoal}
+                      className="mt-5 h-12 w-full rounded-xl bg-blue-600 text-base font-semibold text-white shadow-kartu transition hover:bg-blue-700 disabled:opacity-60"
+                    >
+                      {sibukSoal ? 'Membuka soal…' : 'Kerjakan Paket Soal'}
+                    </button>
+                  )}
                 </div>
               </div>
               {i === 0 && (
