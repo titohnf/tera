@@ -1,0 +1,442 @@
+[
+ {
+  "gid": "76909e4e-32da-4187-b3e6-201e3aead434",
+  "mapel": "IPAS",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Lingkungan Sekolahku",
+  "topik": "Denah Lingkungan Sekolah dan Kelas yang Tertata Rapi"
+ },
+ {
+  "gid": "4f6fc197-8c7c-4e20-b858-1f3ea77da9b3",
+  "mapel": "IPAS",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Mengenal Makhluk Hidup",
+  "topik": "Benda Hidup dan Tak Hidup"
+ },
+ {
+  "gid": "2cfdd30d-8ad2-47d3-aba6-7368c0e15128",
+  "mapel": "IPAS",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Pengalamanku di Sekolah",
+  "topik": "Cara Bersikap Dalam Perbedaan & Kegemaran di Sekolah"
+ },
+ {
+  "gid": "1ec79948-3507-4b48-8090-71fed117c460",
+  "mapel": "IPAS",
+  "kelas": "Kelas 2",
+  "sem": 1,
+  "tema": "Pengalamanku di Sekolah",
+  "topik": "Sikap dan Perilaku di Sekolah"
+ },
+ {
+  "gid": "7c2461df-3c01-4766-b699-6e5875f27832",
+  "mapel": "IPAS",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Bumi dan Antariksa",
+  "topik": "Bumi dan Benda Langit Sederhana"
+ },
+ {
+  "gid": "b5d33c05-ffb7-47a4-8fc0-b2d30311e082",
+  "mapel": "IPAS",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Makhluk Hidup",
+  "topik": "Makhluk Hidup dan Lingkungannya"
+ },
+ {
+  "gid": "4998d02c-ddd9-4146-8b64-5be810db73e7",
+  "mapel": "IPAS",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Materi dan Perubahannya",
+  "topik": "Panas dan Perubahan Wujud"
+ },
+ {
+  "gid": "dfb32e89-c0d2-498e-b5af-1cf2c2de7a13",
+  "mapel": "IPAS",
+  "kelas": "Kelas 3",
+  "sem": 1,
+  "tema": "Materi dan Perubahannya",
+  "topik": "Wujud Benda dan Perubahannya"
+ },
+ {
+  "gid": "8d15128c-16ae-446b-afd0-b7eb3a3e306a",
+  "mapel": "IPAS",
+  "kelas": "Kelas 3",
+  "sem": 2,
+  "tema": "Gaya dan Energi",
+  "topik": "Gaya dan Gerak Sederhana"
+ },
+ {
+  "gid": "4ed9be24-cb1d-4768-a86f-972d01b0e557",
+  "mapel": "IPAS",
+  "kelas": "Kelas 3",
+  "sem": 2,
+  "tema": "Gaya dan Energi",
+  "topik": "Sumber Energi di Sekitar Kita"
+ },
+ {
+  "gid": "dcfe44e4-14c6-466e-a663-e0ddd2072f59",
+  "mapel": "IPAS",
+  "kelas": "Kelas 3",
+  "sem": 2,
+  "tema": "Masyarakat dan Budaya",
+  "topik": "Keragaman Budaya di Lingkungan Sekitar"
+ },
+ {
+  "gid": "4c46876c-cdc6-4c28-ad6c-6a9a02e2d6f9",
+  "mapel": "IPAS",
+  "kelas": "Kelas 3",
+  "sem": 2,
+  "tema": "Masyarakat dan Ekonomi",
+  "topik": "Kebutuhan Hidup Manusia"
+ },
+ {
+  "gid": "8743d5c1-1388-46d7-a4b8-f0165c51e0e9",
+  "mapel": "IPAS",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Cahaya dan Bunyi",
+  "topik": "Cahaya dan Bunyi di Sekitar Kita"
+ },
+ {
+  "gid": "4db1f341-185a-4685-ae54-b4b970f311c3",
+  "mapel": "IPAS",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Gaya dan Energi",
+  "topik": "Gaya dan Pengaruhnya pada Benda"
+ },
+ {
+  "gid": "48d17b1d-e04f-4cbc-855b-630cd7c47923",
+  "mapel": "IPAS",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Makhluk Hidup",
+  "topik": "Bagian Tumbuhan dan Fungsinya"
+ },
+ {
+  "gid": "3658ae77-ffc7-4709-bae2-bee436b79156",
+  "mapel": "IPAS",
+  "kelas": "Kelas 4",
+  "sem": 1,
+  "tema": "Makhluk Hidup",
+  "topik": "Hewan dan Habitatnya"
+ },
+ {
+  "gid": "f79d9bfe-0e7c-4eb4-9f86-58a8e3581059",
+  "mapel": "IPAS",
+  "kelas": "Kelas 4",
+  "sem": 2,
+  "tema": "Bumi dan Wilayah",
+  "topik": "Kenampakan Alam dan Peta"
+ },
+ {
+  "gid": "e8d248a9-80e1-4e26-aa47-d663cd1ad59c",
+  "mapel": "IPAS",
+  "kelas": "Kelas 4",
+  "sem": 2,
+  "tema": "Gaya dan Energi",
+  "topik": "Sumber dan Perubahan Energi"
+ },
+ {
+  "gid": "ca2b1604-147b-4ca3-b6eb-d1af4f7e4ca9",
+  "mapel": "IPAS",
+  "kelas": "Kelas 4",
+  "sem": 2,
+  "tema": "Masyarakat dan Ekonomi",
+  "topik": "Kegiatan Ekonomi Masyarakat"
+ },
+ {
+  "gid": "917015aa-77cc-484d-9327-8c6dbe9e6c87",
+  "mapel": "IPAS",
+  "kelas": "Kelas 4",
+  "sem": 2,
+  "tema": "Materi dan Perubahannya",
+  "topik": "Perubahan Wujud Benda"
+ },
+ {
+  "gid": "f65b9704-7d20-4a0c-b1f2-a4c1ffcdc92a",
+  "mapel": "IPAS",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Akustik Dasar",
+  "topik": "Pemantulan dan Peredaman Bunyi"
+ },
+ {
+  "gid": "ad8daea1-f056-41a9-93dc-b7b19ec88355",
+  "mapel": "IPAS",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Akustik Dasar",
+  "topik": "Sifat Perambatan Bunyi dan Pendengaran"
+ },
+ {
+  "gid": "3b90e829-5f4c-4f00-aa00-11faa3c98fd4",
+  "mapel": "IPAS",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Geografi & Potensi Alam",
+  "topik": "Pemetaan Wilayah dan Karakteristik Negara Maritim-Agraris"
+ },
+ {
+  "gid": "1e743f03-93b5-47f9-8a90-98fa2c5ffb81",
+  "mapel": "IPAS",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Kesehatan Reproduksi",
+  "topik": "Menjaga Kesehatan Fisik, Pikiran, dan Privasi"
+ },
+ {
+  "gid": "d23db2ac-be9f-434f-91e4-6aa3c3e2d7e7",
+  "mapel": "IPAS",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Optik Dasar",
+  "topik": "Pembentukan Bayangan dan Spektrum Warna"
+ },
+ {
+  "gid": "7d1c8cb7-8ac5-4a1b-ab55-9a6a9dc66b64",
+  "mapel": "IPAS",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Optik Dasar",
+  "topik": "Sifat Perambatan Cahaya dan Penglihatan"
+ },
+ {
+  "gid": "dd4c1de8-7293-49ff-8915-76d45ffa8ce4",
+  "mapel": "IPAS",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Pelestarian Lingkungan",
+  "topik": "Menjaga Ketersediaan Air Bersih"
+ },
+ {
+  "gid": "8c1ba85e-7046-46f5-818f-60b82cc5b87d",
+  "mapel": "IPAS",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Pencernaan",
+  "topik": "Gangguan Pencernaan, Makanan, dan Kesehatan"
+ },
+ {
+  "gid": "f008a136-f6b0-4684-a4eb-626b13e864af",
+  "mapel": "IPAS",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Pencernaan",
+  "topik": "Uji Kompetensi Tema Pencernaan & Proyek Belajar"
+ },
+ {
+  "gid": "4bee9217-9a60-46bb-9d04-897562bf4f8d",
+  "mapel": "IPAS",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Peredaran Darah",
+  "topik": "Uji Kompetensi Bab 6 & Proyek Belajar"
+ },
+ {
+  "gid": "68f09ce1-f291-466e-82f4-9fa28a7111bd",
+  "mapel": "IPAS",
+  "kelas": "Kelas 5",
+  "sem": 1,
+  "tema": "Warisan Kebudayaan",
+  "topik": "Kekayaan Budaya Daerah"
+ },
+ {
+  "gid": "93538eab-d083-4bfe-bd1c-77cf32a8ef67",
+  "mapel": "IPS",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Interaksi Sosial",
+  "topik": "Interaksi Sosial dalam Masyarakat"
+ },
+ {
+  "gid": "90ee2a05-5756-4122-9c55-4a9f9efd9df6",
+  "mapel": "IPS",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Keragaman Sosial Budaya",
+  "topik": "Keragaman Sosial Budaya Indonesia"
+ },
+ {
+  "gid": "a2b2bde0-3391-4f3f-8df7-85c9dfd21642",
+  "mapel": "IPS",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Lembaga Sosial",
+  "topik": "Lembaga Sosial dan Kearifan Lokal"
+ },
+ {
+  "gid": "b30e7ee1-652d-477a-abb6-ff0c8541499f",
+  "mapel": "IPS",
+  "kelas": "Kelas 7",
+  "sem": 1,
+  "tema": "Manusia, Ruang, dan Waktu",
+  "topik": "Manusia, Ruang, dan Waktu"
+ },
+ {
+  "gid": "8708cc11-b3e1-4893-9d77-445457220b58",
+  "mapel": "IPS",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Geografi Indonesia",
+  "topik": "Kondisi Geografis Indonesia"
+ },
+ {
+  "gid": "ab1e2f49-f064-45e0-9b0b-eb761fcb0981",
+  "mapel": "IPS",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Kegiatan Ekonomi",
+  "topik": "Kebutuhan dan Kegiatan Ekonomi"
+ },
+ {
+  "gid": "d0423870-a05d-40ee-9b77-c3635b16a515",
+  "mapel": "IPS",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Sejarah Awal Nusantara",
+  "topik": "Prasejarah dan Kerajaan Awal Nusantara"
+ },
+ {
+  "gid": "744394e0-36e3-4222-a8e8-d4e47f0b81bd",
+  "mapel": "IPS",
+  "kelas": "Kelas 7",
+  "sem": 2,
+  "tema": "Sumber Daya Alam",
+  "topik": "Potensi dan Pemanfaatan Sumber Daya Alam"
+ },
+ {
+  "gid": "9a4bb65e-4f28-462a-a83c-9df9002b563f",
+  "mapel": "IPS",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Jalur Rempah",
+  "topik": "Kerajaan Islam dan Jalur Rempah Nusantara"
+ },
+ {
+  "gid": "4c79e3ef-b02b-4819-a7ac-e585ffd6d222",
+  "mapel": "IPS",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Kolonialisme",
+  "topik": "Kolonialisme dan Perlawanan di Nusantara"
+ },
+ {
+  "gid": "3744c130-7981-499b-9785-198a3b3bdc12",
+  "mapel": "IPS",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Pelaku Ekonomi",
+  "topik": "Pelaku Ekonomi dan Pasar"
+ },
+ {
+  "gid": "d2569dbb-6a18-428c-b025-8825daec9cd7",
+  "mapel": "IPS",
+  "kelas": "Kelas 8",
+  "sem": 1,
+  "tema": "Perdagangan dan Keuangan",
+  "topik": "Perdagangan dan Lembaga Keuangan"
+ },
+ {
+  "gid": "78388aa4-f0b4-4c1e-8eee-1dc327fa42e0",
+  "mapel": "IPS",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Geografi ASEAN",
+  "topik": "Kondisi Geografis ASEAN"
+ },
+ {
+  "gid": "63ab0abf-7177-4d90-b1cf-1c96a6e5e6ba",
+  "mapel": "IPS",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Konflik dan Integrasi",
+  "topik": "Konflik dan Integrasi Sosial"
+ },
+ {
+  "gid": "06bd89fc-6bd7-40d7-94e9-896044764a96",
+  "mapel": "IPS",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Pergerakan Nasional",
+  "topik": "Perkembangan Pergerakan Nasional"
+ },
+ {
+  "gid": "a56d8f54-34b7-4226-87ce-5066b51254b0",
+  "mapel": "IPS",
+  "kelas": "Kelas 8",
+  "sem": 2,
+  "tema": "Perubahan Sosial",
+  "topik": "Perubahan Sosial Budaya"
+ },
+ {
+  "gid": "8a88db5e-5dcf-4d97-af36-b438f570e333",
+  "mapel": "IPS",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Kemerdekaan",
+  "topik": "Proklamasi dan Mempertahankan Kemerdekaan"
+ },
+ {
+  "gid": "9395846c-baf3-45e9-8f16-c71fde45d4e8",
+  "mapel": "IPS",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Kependudukan",
+  "topik": "Dinamika Kependudukan"
+ },
+ {
+  "gid": "d23a3dbe-1579-4604-89ec-79cd8c2fbbaa",
+  "mapel": "IPS",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Kerja Sama Ekonomi",
+  "topik": "Kerja Sama Ekonomi ASEAN"
+ },
+ {
+  "gid": "f8b4b2a2-b64e-446e-9887-b352dafc9497",
+  "mapel": "IPS",
+  "kelas": "Kelas 9",
+  "sem": 1,
+  "tema": "Perdagangan Internasional",
+  "topik": "Perdagangan Internasional"
+ },
+ {
+  "gid": "64031e7f-e672-4f24-acc7-de70d456901c",
+  "mapel": "IPS",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Era Reformasi",
+  "topik": "Indonesia pada Era Reformasi"
+ },
+ {
+  "gid": "ab619103-788f-419a-b62f-434fae9b4157",
+  "mapel": "IPS",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Globalisasi",
+  "topik": "Globalisasi dan Perubahan Sosial"
+ },
+ {
+  "gid": "bcbaa1a1-c598-4681-9521-71c33d895cb6",
+  "mapel": "IPS",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Pemantapan",
+  "topik": "Pemantapan Materi IPS Akhir Jenjang"
+ },
+ {
+  "gid": "ed52364c-f0aa-4997-90a2-55ef682e624d",
+  "mapel": "IPS",
+  "kelas": "Kelas 9",
+  "sem": 2,
+  "tema": "Perubahan Iklim",
+  "topik": "Perubahan Iklim, Bencana, dan Pembangunan Berkelanjutan"
+ }
+]
