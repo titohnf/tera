@@ -346,6 +346,8 @@ export async function pindaiMateri(opsi: { db: Db; drive: drive_v3.Drive; tulis:
 
   type Putusan = { r: (typeof materi)[number]; siap: boolean; sebab?: string; pasti: boolean }
   const putusan = await paralel(materi, 8, async (r): Promise<Putusan> => {
+    // Materi yang disusun di Tera (migrasi 257) isinya ada di database, bukan di Drive.
+    if (r.link_url.startsWith('tera:materi/')) return { r, siap: true, pasti: true }
     const fileId = idBerkas(r.link_url)
     if (!fileId) return { r, siap: false, sebab: 'bukan tautan berkas Drive', pasti: true }
     try {

@@ -46,7 +46,7 @@ export async function GET(
   const supabase = await createClient()
   const { data: materi } = await supabase
     .from('curriculum_resources')
-    .select('title, link_url, kind')
+    .select('title, link_url, kind, konten_html')
     .eq('id', id)
     .eq('kind', 'materi')
     .maybeSingle()
@@ -54,6 +54,22 @@ export async function GET(
   // Tidak bisa dibedakan "tidak ada" dari "bukan hakmu", dan memang tidak perlu:
   // keduanya berarti halaman ini tidak punya apa-apa untuk orang ini.
   if (!materi) return new NextResponse('Tidak ditemukan', { status: 404 })
+
+  // Materi yang disusun langsung di Tera (kolom `konten_html`, migrasi 257) tidak
+  // punya berkas Drive. Urutannya tetap sama: baris sudah lolos RLS di atas,
+  // baru isinya dikirim. CSP menutup skrip dan sumber luar; gaya satu halaman
+  // saja yang diizinkan, dan hanya Tera yang boleh membingkainya.
+  if (typeof materi.konten_html === 'string' && materi.konten_html) {
+    return new NextResponse(materi.konten_html, {
+      headers: {
+        'Content-Type': 'text/html; charset=utf-8',
+        'Content-Disposition': 'inline',
+        'Cache-Control': 'private, no-store',
+        'Content-Security-Policy': "default-src 'none'; style-src 'unsafe-inline'; img-src data:; frame-ancestors 'self'",
+        'X-Sumber-Materi': 'tera',
+      },
+    })
+  }
 
   const fileId = extractDriveFileId(materi.link_url as string)
   if (!fileId) return new NextResponse('Tidak ditemukan', { status: 404 })

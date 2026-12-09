@@ -1,0 +1,63 @@
+"""Penghasil materi Tera: dict materi -> HTML satu halaman (tanpa skrip) -> migrasi SQL.
+Pakai: python3 docs/materi-tera/bangun.py <modul_data> <nomor_migrasi> <nama_berkas>
+Modul data memuat MAPEL, KELAS, SEMESTER, KURIKULUM dan MATERI = [dict(topik=, tujuan=[], konsep=[(judul, html)], contoh=[(soal, html)], rangkuman=[], cek=[(tanya, jawab)])]
+"""
+import sys, html, importlib
+
+CSS = """
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.65 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#1f2937;background:#f6f7fb}
+main{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.5rem;line-height:1.3;margin:.2rem 0 .4rem;color:#0f2a5f}
+.lencana{display:inline-block;font-size:.8rem;background:#e3ebff;color:#1d3f91;border-radius:999px;padding:2px 10px;margin-bottom:6px}
+section{background:#fff;border:1px solid #e5e7ef;border-radius:14px;padding:14px 18px;margin:14px 0}
+h2{font-size:1.1rem;margin:.1rem 0 .5rem;color:#1d3f91}
+h3{font-size:1rem;margin:.9rem 0 .3rem}
+ul,ol{padding-left:1.25rem;margin:.4rem 0}li{margin:.2rem 0}
+table{border-collapse:collapse;width:100%;margin:.6rem 0;font-size:.95rem}
+th,td{border:1px solid #d9deea;padding:6px 8px;text-align:left;vertical-align:top}th{background:#eef2fb}
+.kotak{background:#fff8e1;border-left:4px solid #f4b400;padding:8px 12px;border-radius:8px;margin:.6rem 0}
+.rumus{background:#eef6ff;border-radius:8px;padding:8px 12px;margin:.6rem 0;font-weight:600}
+details{border:1px solid #d9deea;border-radius:10px;padding:8px 12px;margin:.5rem 0;background:#fafbff}
+summary{cursor:pointer;font-weight:600}
+.catatan{font-size:.85rem;color:#6b7280;margin-top:1rem}
+"""
+
+def halaman(m, judul_mapel, kelas):
+    e = html.escape
+    o = [f"<!DOCTYPE html><html lang=\"id\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>{e(m['topik'])}</title><style>{CSS}</style></head><body><main>",
+         f"<span class=\"lencana\">{e(judul_mapel)} · {e(kelas)}</span><h1>{e(m['topik'])}</h1>",
+         "<section><h2>Tujuan belajar</h2><p>Setelah belajar, kamu dapat:</p><ul>" + ''.join(f"<li>{e(t)}</li>" for t in m['tujuan']) + "</ul></section>"]
+    for j, isi in m['konsep']:
+        o.append(f"<section><h2>{e(j)}</h2>{isi}</section>")
+    if m.get('contoh'):
+        o.append("<section><h2>Contoh</h2>" + ''.join(f"<h3>{e(s)}</h3>{p}" for s, p in m['contoh']) + "</section>")
+    o.append("<section><h2>Rangkuman</h2><ul>" + ''.join(f"<li>{t}</li>" for t in m['rangkuman']) + "</ul></section>")
+    o.append("<section><h2>Cek pemahaman</h2><p>Jawab dulu di kepalamu, lalu ketuk untuk melihat jawabannya.</p>" + ''.join(f"<details><summary>{i+1}. {e(q)}</summary><p>{a}</p></details>" for i, (q, a) in enumerate(m['cek'])) + "</section>")
+    o.append("<p class=\"catatan\">Materi ringkas dari Tera. Angka pada contoh bersifat ilustrasi; untuk aturan yang bisa berubah (misalnya tarif pajak), periksa ketentuan terbaru.</p></main></body></html>")
+    return ''.join(o)
+
+def q(s): return "'" + s.replace("'", "''") + "'"
+
+def main():
+    mod = importlib.import_module(sys.argv[1]); nomor, nama = sys.argv[2], sys.argv[3]
+    o = ["-- ============================================================",
+         f"-- Materi disusun di Tera: {mod.MAPEL}, {len(mod.MATERI)} topik (9 Des 2026)",
+         "-- Hanya MENAMBAH baris materi (kind 'materi', link tera:materi/...); aman diulang.",
+         "-- Butuh migrasi 257 (kolom konten_html).",
+         "-- ============================================================", ""]
+    for m in mod.MATERI:
+        kelas = m.get('kelas', mod.KELAS); sem = m.get('semester', mod.SEMESTER)
+        h = halaman(m, mod.MAPEL, kelas)
+        assert '$m$' not in h and '<script' not in h.lower()
+        o.append(f"""insert into curriculum_resources (subject_id, curriculum, grade_level, semester, theme, topic, group_id, kind, title, link_url, konten_html, readable_at)
+select g.subject_id, g.curriculum, g.grade_level, g.semester, g.theme, g.topic, g.id, 'materi', {q('Materi: ' + m['topik'])}, 'tera:materi/' || g.id, $m${h}$m$, now()
+from curriculum_topic_groups g join subjects s on s.id = g.subject_id
+where s.name = {q(mod.MAPEL)} and g.curriculum = {q(mod.KURIKULUM)} and g.grade_level = {q(kelas)} and g.semester = {sem} and g.topic = {q(m['topik'])}
+  and not exists (select 1 from curriculum_resources r where r.group_id = g.id and r.kind = 'materi' and r.link_url like 'tera:materi/%');
+""")
+    open(f"supabase/migrations/{nomor}_{nama}.sql", 'w').write('\n'.join(o))
+    print(len(mod.MATERI), 'materi ->', nomor, nama)
+if __name__ == '__main__':
+    sys.path.insert(0, 'docs/materi-tera'); main()
