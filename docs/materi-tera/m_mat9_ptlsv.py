@@ -145,3 +145,10 @@ _tambah('Soal bangun datar', 'Panjang suatu persegi panjang 4 cm', 'Tanah berben
 _tambah('Soal rata-rata nilai', 'Andri mendapat gaji')
 _tambah('Enam langkah soal cerita', 'Alif memiliki uang', 'Seekor paus', 'Mobil box (sekali jalan paling banyak')
 _tambah('Soal cerita: dari model sampai jawaban', 'Kelas membuka stan', 'Kamu memiliki Rp180.000', 'Mobil box dapat mengangkut', 'Mobil box berdaya angkut', 'Pak Fredy (60 kg)')
+
+# Soal resmi BERGAMBAR (scripts/tambah-soal-ptlsv-bergambar.mjs)
+_tambah('Soal bangun datar', 'Bentuk pertidaksamaan berikut yang menyatakan bahwa bangun', 'Pak Toni ingin memasang pagar', 'Tentukan nilai x sehingga volume balok')
+_tambah('Menulis himpunan penyelesaian', 'Di antara garis bilangan berikut yang menunjukkan selesaian', 'Berikut adalah gambar himpunan penyelesaian dari suatu PtLSV')
+_tambah('Menggambar pada garis bilangan', 'Perhatikan garis bilangan berikut.')
+_tambah('Dari cerita ke pertidaksamaan', 'Pak Bayu mempunyai kayu balok', 'Sebuah almari di koperasi siswa')
+_tambah('Mengecek dengan mencoba nilai', 'Muhalim memiliki tiga batang besi')
