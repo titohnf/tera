@@ -1,0 +1,225 @@
+{
+ "judul": "Try Out TKA SMK Kuliner, Kecantikan, Busana, Logistik dan Tekstil (Simulasi)",
+ "deskripsi": "Try out SMK rumpun Kuliner, Kecantikan dan SPA, Busana, Logistik, dan Tekstil: soal contoh dari Simulasi TKA Pusmendik.",
+ "kunci": {
+  "1": [
+   4,
+   0,
+   "Kantin sekolah semi komersial."
+  ],
+  "2": [
+   2,
+   0,
+   "Minta maaf dan beri solusi."
+  ],
+  "3": [
+   3,
+   0,
+   "Rugi: pendapatan 75.000 < food cost; hitung overhead dan harga ulang."
+  ],
+  "4": [
+   1,
+   0,
+   "Bakteri berkembang cepat di suhu ruang."
+  ],
+  "5": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Chafing dish dan station; traditional corner tidak sesuai tema Eropa."
+  ],
+  "6": [
+   [
+    0,
+    1,
+    3,
+    4
+   ],
+   0,
+   "Moist heat: stewing, bain marie, boiling, blanching; baking dry heat."
+  ],
+  "7": [
+   0,
+   0,
+   "Kualitas pelayanan, kebersihan, kenyamanan, keterampilan."
+  ],
+  "8": [
+   [
+    0,
+    2,
+    4
+   ],
+   0,
+   "Ulasan memengaruhi reputasi, evaluasi SOP, ulasan bahan evaluasi."
+  ],
+  "9": [
+   [
+    0,
+    2,
+    3
+   ],
+   0,
+   "Segmentasi pasar."
+  ],
+  "10": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Bersihkan dan beri tanda; penyebab bukan jarak."
+  ],
+  "11": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Perawatan dasar, tanpa tindakan korektif intensif."
+  ],
+  "12": [
+   1,
+   0,
+   "Scrub intensif: iritasi dan kering."
+  ],
+  "13": [
+   [
+    0,
+    2,
+    4
+   ],
+   0,
+   "Grain line searah, isi ruang dengan pola kecil, nesting."
+  ],
+  "14": [
+   [
+    1,
+    3
+   ],
+   1,
+   "Straight knife untuk tumpukan sedikit/rumit; die cutting massal. PERIKSA E (band knife)."
+  ],
+  "15": [
+   2,
+   1,
+   "Tusuk feston untuk lubang kancing; feston berkepala juga mungkin. PERIKSA."
+  ],
+  "16": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Fast fashion bertentangan; repair memperpanjang masa pakai."
+  ],
+  "17": [
+   2,
+   0,
+   "Tren = gaya populer pada waktu tertentu."
+  ],
+  "18": [
+   [
+    0,
+    2,
+    4
+   ],
+   0,
+   "Revisi pola dada dan bahu, fitting ulang."
+  ],
+  "19": [
+   1,
+   0,
+   "Inbound, proses, outbound."
+  ],
+  "20": [
+   2,
+   0,
+   "Penamaan sistematis."
+  ],
+  "21": [
+   [
+    0,
+    1,
+    3
+   ],
+   0,
+   "Susun, bersihkan, beri label."
+  ],
+  "22": [
+   [
+    0,
+    2,
+    4
+   ],
+   0,
+   "Maaf, solusi, transparan."
+  ],
+  "23": [
+   1,
+   0,
+   "Prioritas dan jadwal."
+  ],
+  "24": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Moda memengaruhi ketepatan waktu."
+  ],
+  "25": [
+   2,
+   0,
+   "Stapel diantih; filamen kontinu halus mengkilap."
+  ],
+  "26": [
+   [
+    true,
+    false,
+    true
+   ],
+   0,
+   "Kain rajut, bukan tenun."
+  ],
+  "27": [
+   [
+    0,
+    1,
+    4
+   ],
+   0,
+   "Ne1 semakin besar semakin halus; 200/0,25 = 800 TM; antihan dan kekuatan memenuhi."
+  ],
+  "28": [
+   1,
+   0,
+   "Teknisi mesin tekstil."
+  ],
+  "29": [
+   [
+    0,
+    1,
+    2,
+    4
+   ],
+   0,
+   "Antibakteri, serap, tahan desinfektan, anti-statik."
+  ],
+  "30": [
+   [
+    true,
+    true,
+    false
+   ],
+   0,
+   "Tetal pakan 42 < 45; mengkeret pakan 6,8% > 5%; kain tak memenuhi seluruh standar."
+  ]
+ }
+}

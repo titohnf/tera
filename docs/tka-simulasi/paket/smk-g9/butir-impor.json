@@ -1,0 +1,657 @@
+{
+ "format": "tera/butir-impor@1",
+ "catatan": "Try Out TKA SMK Kuliner, Kecantikan, Busana, Logistik dan Tekstil (Simulasi). Soal contoh resmi Simulasi TKA Pusmendik; kunci buatan Claude, perlu ditinjau guru.",
+ "butir": [
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Kuliner)\n\nJenis usaha untuk memenuhi kebutuhan masyarakat dalam bidang kuliner dapat bersifat komersial dan semi komersial. berdasarkan pernyataan tersebut salah satu contoh usaha bisnis kuliner yang bersifat semi komersial adalah...",
+   "options": {
+    "choices": [
+     "Restoran",
+     "Katering",
+     "Kafetaria",
+     "Kedai kopi",
+     "Kantin sekolah"
+    ]
+   },
+   "correct_answer": "Kantin sekolah",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kantin sekolah semi komersial. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Kuliner)\n\nPelanggan pada sebuah restoran mengeluhkan adanya rasa makanan yang kurang pas pada seorang pramusaji. Berdasarkan uraian tersebut, tindakan yang seharusnya diterapkan oleh pramusaji adalah ....",
+   "options": {
+    "choices": [
+     "Menjelaskan bahwa rasa makanan sudah sesuai standar resep dari dapur.",
+     "Menyarankan pelanggan untuk menambahkan bumbu sendiri sesuai selera.",
+     "Meminta maaf sambil menawarkan solusi penggantian atau perbaikan menu.",
+     "Menyampaikan bahwa setiap pelanggan memiliki selera rasa yang berbeda.",
+     "Menyarankan pelanggan untuk tidak terlalu sensitif terhadap rasa makanan."
+    ]
+   },
+   "correct_answer": "Meminta maaf sambil menawarkan solusi penggantian atau perbaikan menu.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Minta maaf dan beri solusi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Kuliner)\n\nDalam praktik siswa berkelompok di sebuah mata pelajaran kewirausahaan, mereka menjual sandwich seharga 3.000 dengan total biaya food cost 100.000 kemudian menjual sebanyak 25 porsi. Berdasarkan kondisi tersebut, mereka mengalami kerugian. Evaluasi paling tepat dalam masalah tersebut adalah…",
+   "options": {
+    "choices": [
+     "Meningkatkan promosi agar jumlah produk terjual semakin banyak",
+     "Harga jual perlu mengikuti harga pasaran sekitar",
+     "Kemasan perlu dicari yang lebih menarik",
+     "Memasukkan overhead cost dan menentukan harga jual ulang",
+     "Mengatur ulang struktur organisasi agar pekerjaan lebih jelas"
+    ]
+   },
+   "correct_answer": "Memasukkan overhead cost dan menentukan harga jual ulang",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Rugi: pendapatan 75.000 < food cost; hitung overhead dan harga ulang. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Kuliner)\n\nSeorang food handler menyimpan makanan di suhu ruang dalam waktu lama sebelum disajikan. Berdasarkan uraian tersebut resiko utama yang dapat terjadi adalah ....",
+   "options": {
+    "choices": [
+     "Mikroorganisme menjadi lebih pasif karena perubahan suhu ruang",
+     "Mikroorganisme dapat berkembang cepat pada makanan",
+     "Terjadinya kontaminasi silang akibat perpindahan bakteri pada suhu ruang.",
+     "Makanan mengalami kerusakan fisik akibat penurunan kadar air",
+     "Mikroorganisme mengkontaminasi makanan lain"
+    ]
+   },
+   "correct_answer": "Mikroorganisme dapat berkembang cepat pada makanan",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bakteri berkembang cepat di suhu ruang. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Kuliner)\n\nSuatu dapur hotel mendapatkan orderan untuk acara wedding party dengan tema buffet internasional Eropa. Penyajian menu disusun berdasarkan tema tersebut. Tentukan Benar atau Salah pada setiap pernyataan berikut.",
+   "options": {
+    "statements": [
+     "Disajikan pada chafing dish agar tetap hangat",
+     "Hidangan dibagi menjadi beberapa station sesuai set menu",
+     "Terdapat traditional corner bar, dan garnish juga plating menu yang berasal dari kombinasi bahan-bahan olahan yang meriah"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Chafing dish dan station; traditional corner tidak sesuai tema Eropa. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Kuliner)\n\nSeorang siswa jurusan kuliner diminta untuk mengidentifikasi beberapa metode pengolahan (cooking method) yang tepat digunakan dalam pembuatan menu oxtail soup dan cheese cake dessert. Berdasarkan menu yang dibuat seharusnya metode yang digunakan adalah metode moist-heat cooking method yaitu… (jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "stewing untuk soup adalah proses mengolah bahan makanan dengan menumis bumbu terlebih dahulu, lalu ditambahkan cairan dan menggunakan api sedang.",
+     "Au bai marie untuk cake adalah proses mengolah bahan makanan dalam sebuah tempat yang dipanaskan dalam air mendidih.",
+     "Baking untuk cake adalah proses mengolah bahan makan dengan oven pada suhu 120 - 240 derajat Celcius, tanpa disiram minyak selama pemanasan.",
+     "Boiling untuk soup yaitu memasak dengan air hingga titik didih.",
+     "Blanching untuk soup merupakan metode memasak dengan merebus sebentar dalam air mendidih kemudian direndam dalam air es untuk menghentikan proses pemanasan"
+    ]
+   },
+   "correct_answer": [
+    "stewing untuk soup adalah proses mengolah bahan makanan dengan menumis bumbu terlebih dahulu, lalu ditambahkan cairan dan menggunakan api sedang.",
+    "Au bai marie untuk cake adalah proses mengolah bahan makanan dalam sebuah tempat yang dipanaskan dalam air mendidih.",
+    "Boiling untuk soup yaitu memasak dengan air hingga titik didih.",
+    "Blanching untuk soup merupakan metode memasak dengan merebus sebentar dalam air mendidih kemudian direndam dalam air es untuk menghentikan proses pemanasan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Moist heat: stewing, bain marie, boiling, blanching; baking dry heat. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Kecantikan dan Spa)\n\nIndustri kecantikan dan SPA merupakan sektor bidang jasa yang memiliki ciri khas tersendiri.\n\n[pertanyaan]\n\nKarakteristik yang paling tepat adalah ...",
+   "options": {
+    "choices": [
+     "menekankan kualitas pelayanan, kebersihan, kenyamanan, dan keterampilan tenaga kerja",
+     "menekankan penggunaan promosi dan paket layanan untuk menarik minat pelanggan",
+     "menekankan kecepatan pelayanan agar dapat melayani pelanggan dalam jumlah banyak",
+     "menekankan pemilihan produk perawatan yang mengikuti tren kecantikan terbaru",
+     "menekankan penataan ruang usaha yang menarik agar pelanggan merasa nyaman"
+    ]
+   },
+   "correct_answer": "menekankan kualitas pelayanan, kebersihan, kenyamanan, dan keterampilan tenaga kerja",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kualitas pelayanan, kebersihan, kenyamanan, keterampilan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Kecantikan dan Spa)\n\nSalon \"Jelita\" menerima banyak ulasan pelanggan melalui platform digital. Sebagian ulasan memuji kemudahan reservasi online, tetapi ada juga yang menyoroti kebersihan alat yang kurang konsisten. Pemilik salon ingin membaca situasi ini sebagai peluang perbaikan usaha.\n\n[pertanyaan]\n\nPerhatikan pernyataan berikut yang sesuai dengan peningkatan mutu layanan adalah … (Jawaban benar Lebih dari satu)",
+   "options": {
+    "choices": [
+     "ulasan digital dapat mempengaruhi reputasi usaha dan keputusan calon pelanggan",
+     "keluhan pelanggan di platform digital bukan menjadi prioritas jika jumlah pelanggan tetap stabil",
+     "evaluasi SOP kebersihan penting dilakukan karena kualitas layanan tetap menjadi inti usaha",
+     "promosi digital sudah cukup untuk memperbaiki citra usaha tanpa berfokus pembenahan layanan",
+     "pengalaman pelanggan yang dibagikan secara online dapat menjadi bahan evaluasi mutu layanan"
+    ]
+   },
+   "correct_answer": [
+    "ulasan digital dapat mempengaruhi reputasi usaha dan keputusan calon pelanggan",
+    "evaluasi SOP kebersihan penting dilakukan karena kualitas layanan tetap menjadi inti usaha",
+    "pengalaman pelanggan yang dibagikan secara online dapat menjadi bahan evaluasi mutu layanan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ulasan memengaruhi reputasi, evaluasi SOP, ulasan bahan evaluasi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Kecantikan dan Spa)\n\nPelaku usaha kecantikan dan SPA harus memperhatikan beberapa hal terkait ketertarikan pelanggan remaja pada perawatan sederhana dan harga terjangkau, sedangkan pelanggan dewasa lebih membutuhkan layanan premium, kenyamanan, dan konsultasi personal. Ia ingin menyesuaikan strategi usahanya dengan kondisi tersebut.\n\n[pertanyaan]\n\nBerdasarkan ilustrasi tersebut, analisis yang tepat adalah … (Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Pelaku usaha perlu membedakan layanan berdasarkan karakteristik pasar yang dituju",
+     "Semua pelanggan sebaiknya diberi layanan yang sama agar usaha lebih mudah dikelola",
+     "Segmentasi pasar dapat membantu menentukan jenis layanan, harga, dan cara promosi",
+     "Perbedaan kebutuhan pelanggan menunjukkan bahwa peluang usaha di bidang kecantikan sangat dipengaruhi pasar",
+     "Strategi terbaik adalah hanya fokus pada pelanggan dengan daya beli tertinggi"
+    ]
+   },
+   "correct_answer": [
+    "Pelaku usaha perlu membedakan layanan berdasarkan karakteristik pasar yang dituju",
+    "Segmentasi pasar dapat membantu menentukan jenis layanan, harga, dan cara promosi",
+    "Perbedaan kebutuhan pelanggan menunjukkan bahwa peluang usaha di bidang kecantikan sangat dipengaruhi pasar"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Segmentasi pasar. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Kecantikan dan Spa)\n\nSaat jam pelayanan berlangsung, seorang terapis SPA membawa baskom berisi air dari area pencucian menuju ruang perawatan. Beberapa tetes air jatuh ke lantai, tetapi terapis tetap melanjutkan pekerjaan karena pelanggan berikutnya sudah menunggu. Tidak lama kemudian, pelanggan yang berjalan melewati area tersebut terpeleset dan mengalami memar ringan pada bagian tangan.\n\n[pertanyaan]\n\nBerdasarkan kasus tersebut, tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Penanganan yang tepat adalah memastikan kondisi pelanggan aman dan segera membersihkan area yang licin",
+     "Pemasangan tanda peringatan pada lantai licin dapat membantu mencegah kecelakaan serupa.",
+     "Kecelakaan terjadi karena penataan ruang kurang aman (letak area pencucian dengan ruang perawatan terlalu jauh)."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Bersihkan dan beri tanda; penyebab bukan jarak. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Kecantikan dan Spa)\n\nSeorang pelanggan melakukan reservasi perawatan wajah dasar. Pada tahap observasi, kulit wajah terlihat normal, tidak berjerawat, dan tidak sensitif. Petugas melakukan pembersihan, penyegaran, pemijatan ringan, mengoleskan masker, mengaplikasikan penyegar, lalu mengakhiri layanan dengan pelembab sesuai kebutuhan kulit pelanggan.\n\nTentukan Benar atau Salah pada pernyataan berikut!",
+   "options": {
+    "statements": [
+     "Perawatan wajah dasar untuk kulit tidak bermasalah bertujuan menjaga kebersihan, kesegaran, dan kenyamanan kulit.",
+     "Pada kulit wajah normal, tindakan korektif intensif selalu harus ditambahkan agar hasil layanan lebih terlihat.",
+     "Pembersihan, penyegaran, masker, dan pelembab termasuk rangkaian yang sesuai untuk perawatan wajah dasar."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Perawatan dasar, tanpa tindakan korektif intensif. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Kecantikan dan Spa)\n\nSeorang pelanggan datang untuk perawatan wajah dengan keluhan kulit tampak kusam dan terasa kasar pada beberapa bagian. Pelanggan mengaku sering beraktivitas di luar ruangan, jarang menggunakan pelembap, dan ingin wajah terlihat lebih cerah dalam waktu singkat. Petugas mempertimbangkan penggunaan scrub wajah dengan intensitas tinggi agar hasil perawatan lebih cepat terlihat. Kemungkinan yang terjadi ketika petugas melakukan hal tersebut adalah ....",
+   "options": {
+    "choices": [
+     "Kulit menjadi lebih lembap karena seluruh sel kulit mati terangkat sekaligus.",
+     "Kulit mengalami iritasi dan terasa lebih kering karena lapisan pelindung kulit ikut terkikis.",
+     "Produksi minyak pada wajah berkurang sehingga kulit tampak lebih halus.",
+     "Warna kulit langsung berubah lebih cerah setelah satu kali perawatan intensif.",
+     "Pori-pori wajah tertutup sempurna sehingga kulit tampak lebih bersih."
+    ]
+   },
+   "correct_answer": "Kulit mengalami iritasi dan terasa lebih kering karena lapisan pelindung kulit ikut terkikis.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Scrub intensif: iritasi dan kering. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Busana)\n\nSebuah perusahaan garmen akan memproduksi rok A-line secara massal menggunakan kain motif garis searah (directional fabric). Tim produksi membuat marker layout dengan kondisi sebagai berikut:\n\nBeberapa pola rok ditempatkan berlawanan arah serat (grain line)\n\nJarak antar pola cukup lebar sehingga menyisakan banyak ruang kosong\n\nPola ukuran kecil tidak dimanfaatkan untuk mengisi ruang sisa\n\nSusunan marker belum mempertimbangkan arah motif garis kain\n\nManajer produksi meminta perbaikan agar penggunaan bahan lebih efisien dan kualitas produk tetap terjaga.\n\n[pertanyaan]\n\nBerdasarkan kasus tersebut, pernyataan yang BENAR dari hasil analisis perbaikan marker layout adalah…(Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menyusun ulang pola agar seluruh grain line searah dengan arah serat kain",
+     "Menempatkan pola secara acak agar ruang kosong dapat terisi seluruhnya",
+     "Memanfaatkan potongan pola kecil untuk mengisi ruang kosong antar pola besar",
+     "Mengabaikan arah motif garis karena tidak mempengaruhi kualitas rok",
+     "Menata ulang posisi pola dengan teknik nesting untuk meningkatkan efisiensi bahan"
+    ]
+   },
+   "correct_answer": [
+    "Menyusun ulang pola agar seluruh grain line searah dengan arah serat kain",
+    "Memanfaatkan potongan pola kecil untuk mengisi ruang kosong antar pola besar",
+    "Menata ulang posisi pola dengan teknik nesting untuk meningkatkan efisiensi bahan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Grain line searah, isi ruang dengan pola kecil, nesting. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Busana)\n\nProsedur memotong bahan (cutting) dalam pembuatan busana di Industri garmen perlu memperhatikan beberapa hal agar sesuai desain dan jenis bahannya. Pernyataan yang tepat dalam proses memotong bahan adalah ...",
+   "options": {
+    "choices": [
+     "Alat yang digunakan dalam proses memotong bahan hanya gunting kain",
+     "Straight knife digunakan untuk memotong kain dengan tumpukan sedikit serta cocok untuk pola rumit",
+     "Pemotongan bahan mengabaikan marker layout yang telah dibuat",
+     "Memotong bahan pada bagian kerah dan kelim secara massal bisa menggunakan die cutting",
+     "teknik memotong bahan dengan tumpukan yang tidak begitu tebal bisa menggunakan band knife"
+    ]
+   },
+   "correct_answer": [
+    "Straight knife digunakan untuk memotong kain dengan tumpukan sedikit serta cocok untuk pola rumit",
+    "Memotong bahan pada bagian kerah dan kelim secara massal bisa menggunakan die cutting"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Straight knife untuk tumpukan sedikit/rumit; die cutting massal. PERIKSA E (band knife). [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Busana)\n\nPembuatan lubang kancing kemeja pada busana bisa menggunakan mesin lubang kancing. Tetapi pada suatu keadaan mesin lubang kancing yang dimiliki rusak, maka kitab bisa menggunakan jahit tangan untuk itu. Tusuk yang tepat digunakan untuk membuat lubang kancing adalah tusuk…",
+   "options": {
+    "choices": [
+     "Rantai",
+     "Flannel",
+     "Feston",
+     "Feston berkepala",
+     "Jelujur ganda"
+    ]
+   },
+   "correct_answer": "Feston",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tusuk feston untuk lubang kancing; feston berkepala juga mungkin. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Busana)\n\nSebuah brand busana lokal mulai menerapkan konsep life cycle produk untuk mengurangi dampak lingkungan. Perusahaan tersebut melakukan beberapa kebijakan pada tahap produksi, distribusi, penggunaan, dan pasca-pakai produk.\n\n[pertanyaan]\n\nTentukan pernyataan berikut yang Benar dan yang Salah berdasarkan kasus di atas:",
+   "options": {
+    "statements": [
+     "Menggunakan bahan ramah lingkungan dan mudah didaur ulang merupakan bagian dari tahap produksi dalam life cycle",
+     "Mendesain produk fast fashion merupakan strategi yang sesuai dengan konsep life cycle",
+     "Memberikan layanan perbaikan (repair service) kepada konsumen membantu memperpanjang masa pakai produk"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Fast fashion bertentangan; repair memperpanjang masa pakai. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Busana)\n\nPerkembangan mode selalu berubah mengikuti zaman. Gaya berpakaian remaja saat ini banyak dipengaruhi oleh media sosial, desainer ternama, serta tren global. Namun, dalam memilih busana, seseorang tetap harus menyesuaikan dengan selera pribadi, bentuk tubuh, dan kebutuhan acara. Mode yang sedang tren belum tentu sesuai untuk semua orang. Oleh karena itu, penting memahami perbedaan antara gaya pribadi dan tren yang sedang populer.\n\n[pertanyaan]\n\nBerdasarkan bacaan tersebut, yang dimaksud dengan tren dalam dunia mode adalah …",
+   "options": {
+    "choices": [
+     "Gaya berpakaian yang tidak pernah berubah",
+     "Cara berpakaian yang hanya digunakan oleh desainer",
+     "Perkembangan gaya yang sedang populer pada waktu tertentu",
+     "Pakaian yang wajib digunakan oleh sekelompok anak remaja",
+     "Model busana yang tetap sepanjang masa"
+    ]
+   },
+   "correct_answer": "Perkembangan gaya yang sedang populer pada waktu tertentu",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tren = gaya populer pada waktu tertentu. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Busana)\n\nPerhatikan kasus di bawah ini:\nSeorang klien memesan gaun pesta (evening dress) model body fit dengan bahan satin stretch. Hasil pengukuran menunjukkan bahwa klien memiliki: lingkar dada lebih besar dari standar ukuran, bahu agak turun, pinggang kecil, dan pinggul proporsional. Setelah proses jahit awal (fitting pertama), ditemukan: bagian dada terlalu sempit, garis bahu jatuh ke belakang, namun bagian pinggang sudah sesuai.\n\n[pertanyaan]\n\nBerdasarkan kasus tersebut, maka pernyataan berikut yang benar yaitu… (Jawaban lebih dari satu)",
+   "options": {
+    "choices": [
+     "Melakukan penyesuaian pola pada bagian kupnat dada untuk menambah ruang pada lingkar dada",
+     "Mengganti bahan satin stretch dengan kain katun agar lebih mudah dijahit",
+     "Menyesuaikan garis bahu pada pola agar sesuai dengan bentuk bahu klien",
+     "Mengurangi lingkar pinggang karena model busana body fit",
+     "Melakukan fitting ulang setelah revisi pola dan perbaikan konstruksi"
+    ]
+   },
+   "correct_answer": [
+    "Melakukan penyesuaian pola pada bagian kupnat dada untuk menambah ruang pada lingkar dada",
+    "Menyesuaikan garis bahu pada pola agar sesuai dengan bentuk bahu klien",
+    "Melakukan fitting ulang setelah revisi pola dan perbaikan konstruksi"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Revisi pola dada dan bahu, fitting ulang. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Logistik)\n\nSebuah perusahaan e-commerce menerima barang dari pemasok untuk disimpan di gudang, kemudian barang diproses dan dikirim kepada pelanggan sesuai pesanan. Urutan proses bisnis logistik yang tepat pada kegiatan tersebut adalah…",
+   "options": {
+    "choices": [
+     "Outbound → Proses → Inbound",
+     "Inbound → Proses → Outbound",
+     "Proses → Outbound → Inbound",
+     "Distribusi → Produksi → Konsumsi",
+     "Penyimpanan → Produksi → Pengiriman"
+    ]
+   },
+   "correct_answer": "Inbound → Proses → Outbound",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Inbound, proses, outbound. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Logistik)\n\nSeorang admin logistik menyimpan dokumen pengadaan dengan nama file \"data1\", \"data2\", “dokumenbaru”, “filefix” dan \"filebaru\" sehingga staf lain kesulitan mencari dokumen saat diperlukan. Tindakan yang paling tepat untuk memperbaiki sistem penyimpanan file kerja adalah…",
+   "options": {
+    "choices": [
+     "Membiarkan nama file karena dokumen sudah tersimpan di komputer",
+     "Menghapus file lama dan membuat file baru",
+     "Mengganti nama file menggunakan format penamaan yang jelas dan sistematis",
+     "Menyimpan ulang seluruh dokumen dengan tidak mengubah nama file",
+     "Menggabungkan seluruh dokumen menjadi satu file besar"
+    ]
+   },
+   "correct_answer": "Mengganti nama file menggunakan format penamaan yang jelas dan sistematis",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Penamaan sistematis. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Logistik)\n\nPerhatikan kondisi berikut di area gudang logistik:\n\nBarang disimpan tidak beraturan\n\nArea kerja kotor dan berdebu\n\nBarang tidak memiliki label identifikasi\n\nJalur perpindahan barang terhalang kardus kosong\n\n[pertanyaan]\n\nPada kondisi tersebut, tindakan yang harus dilakukan agar sesuai dengan penerapan budaya kerja 5R (Ringkas, Rapi, Resik, Rawat, Rajin) adalah…\n\n(Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menyusun barang sesuai kategori dan lokasi penyimpanan",
+     "Membersihkan area kerja secara rutin",
+     "Membiarkan barang di bawah agar mudah dijangkau",
+     "Memberi label identifikasi pada barang",
+     "Menunda perbaikan area kerja sampai ada inspeksi"
+    ]
+   },
+   "correct_answer": [
+    "Menyusun barang sesuai kategori dan lokasi penyimpanan",
+    "Membersihkan area kerja secara rutin",
+    "Memberi label identifikasi pada barang"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Susun, bersihkan, beri label. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Logistik)\n\nSeorang pelanggan mengeluhkan barang yang diterima dalam kondisi rusak dan mengalami keterlambatan pengiriman. Pelanggan merasa kecewa karena tidak memperoleh informasi sebelumnya mengenai kendala pengiriman dan meminta penjelasan dari pihak layanan pelanggan. Berdasarkan prinsip kualitas pelayanan pelanggan, tindakan yang paling tepat dilakukan petugas adalah …. (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Menyampaikan permintaan maaf dan menunjukkan empati kepada pelanggan",
+     "Menjelaskan penyebab keterlambatan tanpa memberikan solusi",
+     "Memberikan solusi penggantian barang atau kompensasi sesuai prosedur",
+     "Mengabaikan keluhan karena kerusakan terjadi di pihak pengiriman",
+     "Menjelaskan prosedur penanganan keluhan secara transparan"
+    ]
+   },
+   "correct_answer": [
+    "Menyampaikan permintaan maaf dan menunjukkan empati kepada pelanggan",
+    "Memberikan solusi penggantian barang atau kompensasi sesuai prosedur",
+    "Menjelaskan prosedur penanganan keluhan secara transparan"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Maaf, solusi, transparan. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Logistik)\n\nSebuah perusahaan logistik mengalami keterlambatan pengiriman barang karena proses pengepakan di gudang tidak dilakukan berdasarkan jadwal dan prioritas pengiriman. Akibatnya, beberapa barang dengan jadwal pengiriman lebih awal justru terlambat dikirim ke pelanggan. Solusi operasional yang paling tepat untuk mengatasi masalah tersebut adalah…",
+   "options": {
+    "choices": [
+     "Mengurangi jumlah barang yang diproses setiap hari",
+     "Mengatur proses pengepakan berdasarkan prioritas dan jadwal pengiriman barang",
+     "Menghentikan sementara aktivitas distribusi sampai gudang kembali normal",
+     "Mengurangi jumlah tenaga kerja pada bagian pengepakan",
+     "Memproses pengepakan dengan tidak menggunakan urutan prioritas."
+    ]
+   },
+   "correct_answer": "Mengatur proses pengepakan berdasarkan prioritas dan jadwal pengiriman barang",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Prioritas dan jadwal. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Logistik)\n\nSebuah perusahaan logistik melakukan evaluasi proses distribusi barang untuk meningkatkan ketepatan waktu pengiriman dan efisiensi operasional. Perusahaan meninjau beberapa praktek distribusi yang diterapkan pada proses pengumpulan, pengepakan, transportasi, dan pengantaran barang.\n\nTentukan apakah pernyataan berikut Benar atau Salah!",
+   "options": {
+    "statements": [
+     "Distribusi barang yang efektif mempertimbangkan waktu, jarak dan rute pengiriman",
+     "Pemilihan moda transportasi tidak mempengaruhi ketepatan waktu pengiriman barang",
+     "Pengelompokan barang berdasarkan tujuan pengiriman meningkatkan efisiensi distribusi"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Moda memengaruhi ketepatan waktu. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Tekstil)\n\nPerhatikan infografik klasifikasi jenis benang berikut!\n\n[gambar: @@86535_9a1e160ff640bf02af7739893f81a903.png@@]\n\n[pertanyaan]\n\nBerdasarkan infografik di atas, pernyataan yang paling tepat mengenai perbedaan jenis benang berdasarkan struktur dan proses pembuatannya adalah …",
+   "options": {
+    "choices": [
+     "Benang stapel dan benang filamen memiliki proses pembuatan yang sama, karena keduanya melalui proses pemintalan untuk menghasilkan benang yang kuat dan seragam.",
+     "Benang tekstur dibuat dari serat stapel pendek yang dikeriting melalui proses pemanasan sehingga menghasilkan benang yang mengembang dan elastis.",
+     "Benang stapel dibuat dari serat pendek yang dipintal membentuk antihan sehingga permukaannya cenderung berbulu dan berdaya serap baik, sedangkan benang filamen dibuat dari serat panjang kontinu tanpa pemintalan sehingga permukaannya lebih halus dan mengkilap.",
+     "Benang multifilamen dan monofilamen merupakan jenis benang yang sama karena keduanya tersusun dari satu filamen panjang yang tidak terputus.",
+     "Benang rangkap hanya dapat dibuat dari dua helai benang stapel yang dipintal bersama dan tidak dapat dikombinasikan dengan benang filamen."
+    ]
+   },
+   "correct_answer": "Benang stapel dibuat dari serat pendek yang dipintal membentuk antihan sehingga permukaannya cenderung berbulu dan berdaya serap baik, sedangkan benang filamen dibuat dari serat panjang kontinu tanpa pemintalan sehingga permukaannya lebih halus dan mengkilap.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Stapel diantih; filamen kontinu halus mengkilap. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Tekstil)\n\nSeorang teknisi quality control sedang menganalisis sampel kain tanpa label di laboratorium. Hasil pengamatan dicatat sebagai berikut:\n\nDATA HASIL PENGAMATAN SAMPEL KAIN\n\n[gambar: @@14412_bc1bc818b264a5d4a144b5d28cd4b948.png@@]\n\n[pertanyaan]\n\nTentukan apakah pernyataan berikut Benar atau Salah berdasarkan data hasil pengamatan di atas.",
+   "options": {
+    "statements": [
+     "Berdasarkan struktur jeratan benang dan elastisitas ke segala arah, sampel kain lebih tepat diklasifikasikan sebagai kain rajut dibandingkan kain tenun",
+     "Daya mulur tinggi pada kedua arah menunjukkan bahwa sampel kain merupakan hasil proses penenunan yang menghasilkan kain fleksibel.",
+     "Penggunaan kain pada pakaian dalam dan kaos olahraga sesuai dengan karakteristik kain rajut yang elastis, ringan, dan nyaman dipakai."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Kain rajut, bukan tenun. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Tekstil)\n\nSeorang analis laboratorium tekstil SMK Nusantara melakukan pengujian terhadap sampel benang katun. Hasil pengujian dicatat sebagai berikut:\n\nLaporan Hasil Pengujian Dasar Benang.\n\nParameter 1 : NOMOR BENANG\n\n[gambar: @@18971_b2ff64c95ff9e8e969468b1c9688d3a8.png@@]\n\nParameter 2 : ANTIHAN BENANG\n\n[gambar: @@18971_c5a631fb68dbe1e688b17a41bb3738f9.png@@]\n\nParameter 3 : KEKUATAN TARIK BENANG\n\n[gambar: @@18971_fecb27d9c662787c8487cc170d1f7e00.png@@]\n\nSpesifikasi standar pabrik: Benang katun Ne1 30, antihan 750–850 TM, kekuatan min. 300gf\n\n[pertanyaan]\n\nBerdasarkan data laporan pengujian di atas, pernyataan yang tepat mengenai prosedur, satuan pengukuran, dan interpretasi hasil pengujian dasar benang tersebut adalah … (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Pengujian nomor benang menggunakan metode gravimetri dengan satuan Ne1, di mana semakin besar angka Ne1 maka benang semakin halus dan ringan per satuan panjangnya.",
+     "Nilai antihan benang dinyatakan dalam satuan TM (Twist per Meter) dan dihitung dengan membagi jumlah putaran yang dibutuhkan untuk mengurai antihan dengan panjang sampel dalam meter, sehingga hasil pengujian sampel ini adalah 800 TM.",
+     "Hasil pengujian kekuatan tarik benang sebesar 350 gf menunjukkan bahwa benang tersebut tidak memenuhi spesifikasi standar pabrik karena berada di bawah nilai minimum kekuatan yang ditetapkan yaitu 300 gf.",
+     "Hasil pengujian antihan sebesar 800 TM menunjukkan bahwa benang tersebut tidak memenuhi spesifikasi standar pabrik karena berada di luar rentang antihan yang ditetapkan yaitu 750–850 TM.",
+     "Berdasarkan seluruh data hasil pengujian, sampel benang katun Ne1 30 ini memenuhi spesifikasi standar pabrik pada parameter antihan maupun kekuatan tarik benang."
+    ]
+   },
+   "correct_answer": [
+    "Pengujian nomor benang menggunakan metode gravimetri dengan satuan Ne1, di mana semakin besar angka Ne1 maka benang semakin halus dan ringan per satuan panjangnya.",
+    "Nilai antihan benang dinyatakan dalam satuan TM (Twist per Meter) dan dihitung dengan membagi jumlah putaran yang dibutuhkan untuk mengurai antihan dengan panjang sampel dalam meter, sehingga hasil pengujian sampel ini adalah 800 TM.",
+    "Berdasarkan seluruh data hasil pengujian, sampel benang katun Ne1 30 ini memenuhi spesifikasi standar pabrik pada parameter antihan maupun kekuatan tarik benang."
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Ne1 semakin besar semakin halus; 200/0,25 = 800 TM; antihan dan kekuatan memenuhi. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_single",
+   "prompt": "(Program keahlian: Teknik Tekstil)\n\nPerhatikan infografik struktur organisasi lantai produksi PT. Nusantara Textile berikut!\n\n[gambar: @@60843_6d99365a82d4b773201367ae65b03c54.png@@]\n\n[pertanyaan]\n\nBudi bekerja di PT Nusantara Textile. Setiap hari ia bertanggung jawab memastikan mesin produksi dalam kondisi prima, melakukan pengecekan berkala terhadap komponen mesin,serta menangani perbaikan apabila terjadi gangguan agar lini produksi tidak terhenti. Berdasarkan infografik di atas, profesi Budi serta tanggung jawab utamanya adalah …",
+   "options": {
+    "choices": [
+     "Operator Produksi, karena bertugas mengoperasikan mesin sesuai prosedur dan memenuhi target produksi harian.",
+     "Teknisi Mesin Tekstil, karena bertugas melakukan perawatan, pemeriksaan dan perbaikan mesin agar tetap beroperasi optimal.",
+     "Quality Control, karena bertugas memastikan hasil produksi memenuhi standar mutu melalui proses pengujian dan inspeksi",
+     "Desainer Tekstil, karena bertugas merancang motif, warna dan variasi produk sesuai kebutuhan pasar.",
+     "Supervisor Produksi, karena bertugas mengawasi jalannya proses produksi dan mengoordinasikan tenaga kerja di lapangan."
+    ]
+   },
+   "correct_answer": "Teknisi Mesin Tekstil, karena bertugas melakukan perawatan, pemeriksaan dan perbaikan mesin agar tetap beroperasi optimal.",
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Teknisi mesin tekstil. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "mcq_multi",
+   "prompt": "(Program keahlian: Teknik Tekstil)\n\nPerhatikan informasi berikut!\n\nSebuah perusahaan tekstil sedang mengembangkan produk pakaian kerja untuk tenaga medis di rumah sakit. Tim riset dan pengembangan diminta memilih jenis serat yang sesuai agar memenuhi kebutuhan fungsional di lingkungan medis.\n\n[pertanyaan]\n\nBerdasarkan informasi tersebut, sifat fungsional yang harus dimiliki serat tekstil untuk pakaian kerja tenaga medis adalah … (Jawaban benar lebih dari satu)",
+   "options": {
+    "choices": [
+     "Memiliki sifat antibakteri untuk mencegah penyebaran mikroorganisme patogen",
+     "Memiliki daya serap tinggi terhadap cairan tubuh untuk menjaga kenyamanan pemakai terjaga",
+     "Tahan terhadap paparan cairan kimia desinfektan yang digunakan saat sterilisasi",
+     "Bersifat transparan untuk menunjang penampilan yang modis",
+     "Memiliki kemampuan anti-statik untuk mengurangi risiko di lingkungan dengan peralatan medis elektronik"
+    ]
+   },
+   "correct_answer": [
+    "Memiliki sifat antibakteri untuk mencegah penyebaran mikroorganisme patogen",
+    "Memiliki daya serap tinggi terhadap cairan tubuh untuk menjaga kenyamanan pemakai terjaga",
+    "Tahan terhadap paparan cairan kimia desinfektan yang digunakan saat sterilisasi",
+    "Memiliki kemampuan anti-statik untuk mengurangi risiko di lingkungan dengan peralatan medis elektronik"
+   ],
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Antibakteri, serap, tahan desinfektan, anti-statik. [Kunci buatan Claude.]"
+  },
+  {
+   "type": "statement_grid",
+   "prompt": "(Program keahlian: Teknik Tekstil)\n\nLaboratorium tekstil SMK Nusantara melakukan pengujian konstruksi kain terhadap sampel kain katun tenun polos. Data hasil pengujian dicatat sebagai berikut:\n\nDATA HASIL PENGUJIAN KONSTRUKSI KAIN\n\n[gambar: @@95169_b6977570df855ba0cbfb547a7ecc8bb8.png@@]\n\n[pertanyaan]\n\nTentukan apakah pernyataan berikut Benar atau Salah berdasarkan data hasil pengujian konstruksi kain di atas.",
+   "options": {
+    "statements": [
+     "Berdasarkan data tetal lusi dan tetal pakan, konstruksi kain tersebut tidak seimbang karena tetal pakan sebesar 42 helai/cm berada di bawah rentang standar spesifikasi 45–55 helai/cm, sehingga kerapatan benang arah pakan tidak memenuhi syarat meskipun tetal lusi sudah memenuhi standar.",
+     "Nilai mengkeret pakan sebesar 6,8% yang melebihi batas maksimum 5,0% menunjukkan adanya penyusutan berlebih pada arah pakan, sehingga dapat mempengaruhi kestabilan dimensi kain dan menyebabkan permukaan kain mudah berubah bentuk setelah proses pencucian atau penyempurnaan.",
+     "Berdasarkan data hasil pengujian, kain tersebut dinyatakan memenuhi seluruh standar spesifikasi karena nilai berat kain, nomor benang, mengkeret lusi, dan tetal lusi telah sesuai standar yang ditetapkan."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "sumber_pembuatan": "manual",
+   "status_verifikasi": "draf",
+   "explanation": "Tetal pakan 42 < 45; mengkeret pakan 6,8% > 5%; kain tak memenuhi seluruh standar. [Kunci buatan Claude.]"
+  }
+ ]
+}
