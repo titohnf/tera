@@ -305,6 +305,11 @@ function unsurMatematika(tema: string | null): string {
   return tema ?? ''
 }
 
+/** Tema ulangan/persiapan ("Evaluasi Tema X", "Persiapan ATS", ...) dikumpulkan jadi satu folder di akhir. */
+function temaEvaluasi(tema: string | null): boolean {
+  return /^(evaluasi|persiapan|pengayaan|ujian|asesmen|latihan soal|simulasi|pemantapan|uts|uas|ats|aas)\b/i.test((tema ?? '').trim())
+}
+
 /**
  * `sort_order` berulang dari 1 di tiap tema, jadi setelah beberapa tema dilipat jadi
  * satu, urutannya bercampur ("sampai 1000" di atas "sampai 50"). Di sini: tema
@@ -1132,12 +1137,18 @@ export default function PemilihLatihan({
     const tema = new Map<string, TopikLatihan[]>()
     const matematika = dipilih?.subject_name === 'Matematika'
     for (const t of daftar) {
-      const kunci = matematika ? unsurMatematika(t.theme) : (t.theme ?? '')
+      const kunci = matematika ? unsurMatematika(t.theme) : temaEvaluasi(t.theme) ? 'Evaluasi dan Persiapan' : (t.theme ?? '')
       const isi = tema.get(kunci)
       if (isi) isi.push(t)
       else tema.set(kunci, [t])
     }
-    if (matematika) for (const [k, isi] of tema) tema.set(k, urutkanDalamUnsur(isi))
+    for (const [k, isi] of tema) if (matematika || k === 'Evaluasi dan Persiapan') tema.set(k, urutkanDalamUnsur(isi))
+    // Folder evaluasi selalu terakhir, apa pun mapelnya.
+    if (tema.has('Evaluasi dan Persiapan') && tema.size > 1) {
+      const ev = tema.get('Evaluasi dan Persiapan')!
+      tema.delete('Evaluasi dan Persiapan')
+      tema.set('Evaluasi dan Persiapan', ev)
+    }
     if (tema.size <= 1) {
       return <div className="flex flex-col gap-2">{(matematika ? urutkanDalamUnsur(daftar) : daftar).map(t => barisTopik(t, false, true))}</div>
     }
