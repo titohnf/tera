@@ -371,6 +371,12 @@ const ATURAN_ELEMEN: Record<string, [string, RegExp][]> = {
     ['Seni Rupa', /.*/],
   ],
 }
+/** Urutan tampil = urutan di CP resmi, bukan urutan pencocokan di atas. */
+const URUTAN_ELEMEN: Record<string, string[]> = {
+  'Pendidikan Pancasila': ['Pancasila', 'Undang-Undang Dasar 1945', 'Bhinneka Tunggal Ika', 'Negara Kesatuan Republik Indonesia'],
+  'Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)': ['Terampil Bergerak', 'Belajar Melalui Gerak', 'Bergaya Hidup Aktif', 'Memilih Hidup yang Menyehatkan'],
+  'Seni Budaya': ['Seni Musik', 'Seni Rupa', 'Seni Tari', 'Seni Teater'],
+}
 function elemenDariAturan(aturan: [string, RegExp][], topik: string | null): string {
   const t = (topik ?? '').toLowerCase()
   for (const [nama, pola] of aturan) if (pola.test(t)) return nama
@@ -1242,7 +1248,7 @@ export default function PemilihLatihan({
     }
     for (const [k, isi] of tema) if (matematika || k === 'Evaluasi dan Persiapan') tema.set(k, urutkanDalamUnsur(isi))
     if (aturanMapel) {
-      const urut = aturanMapel.map(a => a[0])
+      const urut = URUTAN_ELEMEN[dipilih?.subject_name ?? ''] ?? aturanMapel.map(a => a[0])
       const rank = (k: string) => (urut.indexOf(k) === -1 ? urut.length : urut.indexOf(k))
       const terurut = [...tema.entries()].sort((a, b) => rank(a[0]) - rank(b[0]))
       tema.clear()
