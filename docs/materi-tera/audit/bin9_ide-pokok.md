@@ -43,6 +43,26 @@ Grup: `094dc97c-6d40-4252-bfc0-7143228785f0` (Pemahaman Inferensial · "Menyimpu
   - **Masih tanpa rujukan resmi eksplisit:** "gagasan pendukung" dan "kalimat utama/penjelas" tidak muncul sebagai istilah (0 kali). Konsep ini dirumuskan dari struktur paragraf yang diajarkan (gagasan utama + kalimat yang menjelaskannya) dan label sumber dibuat jujur.
 - Berkas teks ekstraksi: folder sementara job (`bin9.txt`, `bin8.txt`), tidak masuk repo.
 
+## 3c. Audit cakupan (10 Des 2026): indikator → buku → soal yang ada → kebutuhan
+Catatan metode: soal Simulasi tidak berlabel indikator, jadi pemetaan di bawah memakai kalimat pertanyaannya saja (belum dibaca penuh per soal) dan harus dikonfirmasi saat soal dirakit. Soal Simulasi SMP BIN (Paket 1 = 30, Paket 2 = 27) sudah tayang sebagai Try Out, ada di bank berstatus `draf`, `sumber_pembuatan = manual`, **tanpa tag grup**; jadi belum muncul di Belajar.
+
+| No. TKA | Indikator | Rujukan buku (konsep) | Soal sudah ada (kandidat dari Simulasi) | Kebutuhan |
+|---|---|---|---|---|
+| 13 | Ide pokok / fokus utama | Kls VIII Bab I.B (topik vs gagasan utama, 5 cara temukan topik) | P2 no. 13 (tujuan utama brosur, MCMA); P1 no. 24 (judul pidato yang lebih sesuai) | Kartu "topik vs ide pokok"; ≥5 soal baru (paragraf nonfiksi) |
+| 10 | Ide pendukung sesuai ide pokok | **Tidak ada istilahnya di buku**; dirumuskan dari struktur paragraf (gagasan utama + penjelas); label sumber jujur | P2 no. 10 (manfaat ekonomi tips memilih barang) | Kartu "ide pendukung"; ≥4 soal baru |
+| 7 | Tujuan penulis | Kls VIII Bab III (Tabel 3.6 topik dan tujuan penulisan), Bab IV resensi | P2 no. 7 (mengapa penulis menyampaikan uji biodegradasi) | Kartu "tujuan penulis" (informasi/persuasi/hibur); ≥4 soal baru |
+| 14 | Menyimpulkan isi/substansi | Kls IX Bab I.B-C (menemukan makna, menginterpretasi informasi), Bab III.B | P2 no. 14 (mengapa kawasan konservasi dilindungi); P1 no. 26 (urban farming); beberapa butir "berdasarkan isi teks" | Kartu "menyimpulkan isi"; ≥3 soal baru |
+| 24 | Pesan/amanat | Kls IX Bab IV Kegiatan 3 (tema vs amanat); Kls VIII Bab V.C puisi | P2 no. 18 (yang dipelajari dari peristiwa Seno), no. 25 (yang dipahami Zainal) | Kartu "tema vs amanat"; ≥4 soal baru |
+| 16, 28 | Perubahan unsur intrinsik | Kls IX Bab IV.A; Kls VIII Bab IV.B | P2 no. 19-21 (sifat tokoh), 16-17 (cerita Seno); P1 no. 19-21 (Bola Bekel) | Kartu "perubahan tokoh/latar"; ≥3 soal baru |
+
+**Soal bank yang sudah ditag grup ini (16):** 8 ditarik (tanpa stimulus, §3b). 8 aktif: 4 di antaranya definisi unsur intrinsik (B2). Keputusan: tetap aktif sebagai "Coba jawab" dasar unsur intrinsik atau dipindah topik; tidak dihitung dalam 20 soal indikator.
+
+**Kesimpulan audit**
+1. **Konsep**: 6 dari 7 indikator punya rujukan buku; satu (ide pendukung, juga kalimat penjelas) tidak. Jangan mengklaim "menurut buku" untuk yang satu itu.
+2. **Soal**: ~12 butir Simulasi bisa dipakai ulang untuk topik ini (perlu pemeriksa kunci, status `draf` → `aktif` + tag grup), tetapi tidak cukup merata (no. 10, 7 hanya satu butir). Selebihnya ±20 butir baru dengan bacaan buatan sendiri, kunci dari kutipan bukti.
+3. **Kartu materi (6)**: topik vs ide pokok; ide pendukung; tujuan penulis; menyimpulkan isi; tema vs amanat; perubahan unsur intrinsik. Tiap kartu: konsep ringkas + contoh + Coba jawab yang membawa teks pendeknya.
+4. **Konteks nyata (1.4b)**: BIN nonfiksi memakai teks kehidupan nyata (brosur, iklan, label produk); foto hanya bila bernilai, mengikuti kebijakan lisensi.
+
 ## 4. Rencana
 1. Rujukan resmi: Buku Siswa Bahasa Indonesia kelas IX (Kemdikbud) untuk konsep (ide pokok, kalimat utama, gagasan pendukung, tujuan penulis, amanat). **Butuh izin unduh.**
 2. Audit cakupan (1.5a): soal TKA indikator di atas, soal Simulasi Pusmendik SMP BIN, dan soal bank yang tetap dipakai → tabel soal → kebutuhan → kartu.
