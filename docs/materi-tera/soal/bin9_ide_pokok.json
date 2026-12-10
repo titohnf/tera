@@ -28,12 +28,12 @@
   "prompt": "Bacalah teks berikut!\n\nBanyak siswa melewatkan sarapan karena terburu-buru. Padahal, sarapan memberi tenaga untuk berpikir selama pelajaran. Siswa yang sarapan juga lebih mudah memusatkan perhatian. Sekolah menganjurkan orang tua menyiapkan sarapan sederhana, seperti roti dan segelas susu.\n\n[pertanyaan]\n\nFokus utama teks tersebut adalah ...",
   "pilihan": [
    "pentingnya sarapan bagi siswa",
-   "resep sarapan sederhana untuk keluarga",
+   "anjuran sekolah agar orang tua menyiapkan sarapan",
    "alasan siswa terburu-buru berangkat sekolah",
-   "menu sarapan yang dijual di kantin sekolah"
+   "cara siswa memusatkan perhatian di kelas"
   ],
   "benar": 0,
-  "pembahasan": "Seluruh kalimat membahas mengapa siswa perlu sarapan (tenaga, konsentrasi). Roti dan susu hanya contoh; resep, alasan terburu-buru, dan menu kantin tidak dibahas. [Sumber soal: Sora (Bank Soal); kisi-kisi TKA Bahasa Indonesia SMP no. 13, teks buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Seluruh kalimat membahas mengapa siswa perlu sarapan (tenaga, konsentrasi). Anjuran sekolah, alasan terburu-buru, dan konsentrasi hanyalah bagian-bagian yang mendukung fokus itu, bukan fokus utamanya. [Sumber soal: Sora (Bank Soal); kisi-kisi TKA Bahasa Indonesia SMP no. 13, teks buatan Tim penyusun soal Tera.]"
  },
  {
   "indikator": 13,
@@ -51,10 +51,10 @@
   "indikator": 13,
   "prompt": "Bacalah teks berikut!\n\nPerpustakaan Keliling Kelurahan Sukamaju hadir setiap Sabtu pukul 09.00–11.00 di lapangan RW 03. Tersedia buku cerita anak, buku pelajaran, dan majalah. Layanan ini gratis untuk semua warga; cukup tunjukkan kartu tanda penduduk atau kartu pelajar.\n\n[pertanyaan]\n\nFokus utama pengumuman tersebut adalah ...",
   "pilihan": [
-   "ajakan menyumbang buku untuk perpustakaan kelurahan",
-   "pengumuman pemindahan perpustakaan kelurahan",
-   "informasi tentang layanan perpustakaan keliling yang gratis bagi warga",
-   "daftar buku terbaru yang dijual di kelurahan"
+   "ajakan kepada warga untuk menyumbang buku bagi perpustakaan kelurahan",
+   "pengumuman bahwa perpustakaan kelurahan dipindahkan ke tempat lain",
+   "informasi layanan perpustakaan keliling yang gratis",
+   "daftar buku terbaru yang dijual di toko dekat kelurahan"
   ],
   "benar": 2,
   "pembahasan": "Pengumuman memberi tahu jadwal, tempat, koleksi, dan syarat layanan yang gratis. Tidak ada ajakan menyumbang, pemindahan, atau penjualan buku. [Sumber soal: Sora (Bank Soal); kisi-kisi TKA Bahasa Indonesia SMP no. 13, teks buatan Tim penyusun soal Tera.]"
@@ -64,24 +64,24 @@
   "prompt": "Bacalah teks berikut!\n\nGotong royong membuat pekerjaan berat terasa lebih ringan. Saat kerja bakti, selokan sepanjang seratus meter selesai dibersihkan dalam satu pagi. Jika dikerjakan sendirian, pekerjaan itu mungkin memakan waktu berhari-hari. Selain itu, warga menjadi lebih saling mengenal.\n\n[pertanyaan]\n\nGagasan pendukung yang sesuai dengan ide pokok “Gotong royong membuat pekerjaan berat terasa lebih ringan” adalah ...",
   "pilihan": [
    "Selokan sepanjang seratus meter selesai dibersihkan dalam satu pagi.",
-   "Selokan sering tersumbat saat musim hujan.",
+   "Warga menjadi lebih saling mengenal.",
    "Kerja bakti biasanya diadakan pada hari Minggu.",
-   "Warga yang tidak ikut kerja bakti wajib membayar iuran."
+   "Selokan adalah saluran air di lingkungan warga."
   ],
   "benar": 0,
-  "pembahasan": "Kalimat kedua memberi contoh nyata bahwa kerja bersama mempercepat pekerjaan, sehingga mendukung ide pokok. Pilihan lain tidak menjelaskan keringanan pekerjaan. [Sumber soal: Sora (Bank Soal); kisi-kisi TKA Bahasa Indonesia SMP no. 10, teks buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Kalimat kedua memberi contoh nyata bahwa kerja bersama mempercepat pekerjaan, sehingga mendukung ide pokok. Pilihan A memang ada di teks, tetapi mendukung hal lain (saling mengenal), bukan keringanan pekerjaan; B dan C tidak menjelaskan keringanan pekerjaan. [Sumber soal: Sora (Bank Soal); kisi-kisi TKA Bahasa Indonesia SMP no. 10, teks buatan Tim penyusun soal Tera.]"
  },
  {
   "indikator": 10,
   "prompt": "Bacalah teks berikut!\n\nMencuci tangan dengan sabun dapat mencegah penyakit. Kuman penyebab diare ikut terbilas bersama busa sabun. Karena itu, anak-anak diajari mencuci tangan sebelum makan dan setelah dari kamar kecil.\n\n[pertanyaan]\n\nGagasan pendukung yang sesuai dengan ide pokok “Mencuci tangan dengan sabun dapat mencegah penyakit” adalah ...",
   "pilihan": [
    "Kuman penyebab diare ikut terbilas bersama busa sabun.",
-   "Sabun cair tersedia dalam berbagai aroma.",
-   "Air bersih sulit ditemukan di daerah pegunungan.",
-   "Tangan yang basah terasa lebih dingin."
+   "Diare adalah penyakit yang sering menyerang anak-anak.",
+   "Sabun dibuat dari campuran minyak dan zat pembersih.",
+   "Banyak sekolah menyediakan tempat cuci tangan."
   ],
   "benar": 0,
-  "pembahasan": "Kalimat kedua memberi alasan mengapa sabun mencegah penyakit. Aroma sabun, sulitnya air, dan rasa dingin tidak menjelaskan manfaat mencuci tangan. [Sumber soal: Sora (Bank Soal); kisi-kisi TKA Bahasa Indonesia SMP no. 10, teks buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Kalimat kedua memberi alasan mengapa sabun mencegah penyakit. Pilihan lain berhubungan dengan topik, tetapi tidak menjelaskan mengapa sabun mencegah penyakit. [Sumber soal: Sora (Bank Soal); kisi-kisi TKA Bahasa Indonesia SMP no. 10, teks buatan Tim penyusun soal Tera.]"
  },
  {
   "indikator": 10,
@@ -100,33 +100,33 @@
   "prompt": "Bacalah teks berikut!\n\nPantai Indah kini kotor oleh sampah plastik. Saat relawan membersihkan pantai, terkumpul 300 kilogram botol dan kantong plastik hanya dalam satu pagi. Hewan laut dapat tertelan plastik itu dan sakit.\n\n[pertanyaan]\n\nData yang mendukung ide pokok “Pantai Indah kini kotor oleh sampah plastik” adalah ...",
   "pilihan": [
    "Terkumpul 300 kilogram plastik dalam satu pagi bersih-bersih.",
-   "Pantai dibuka setiap hari pukul 08.00.",
-   "Harga tiket masuk pantai naik tahun ini.",
-   "Banyak wisatawan datang saat libur sekolah."
+   "Relawan datang dari berbagai kota.",
+   "Sampah plastik sulit terurai di alam.",
+   "Pantai Indah pernah menjadi tempat lomba selancar."
   ],
   "benar": 0,
-  "pembahasan": "Angka 300 kilogram dalam satu pagi menunjukkan banyaknya sampah plastik, sehingga membuktikan ide pokok. Jam buka, harga tiket, dan jumlah wisatawan tidak berkaitan dengan kekotoran pantai. [Sumber soal: Sora (Bank Soal); kisi-kisi TKA Bahasa Indonesia SMP no. 10, teks buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Angka 300 kilogram dalam satu pagi menunjukkan banyaknya sampah plastik, sehingga membuktikan ide pokok. Asal relawan dan riwayat lomba bukan data kekotoran pantai; sulit terurainya plastik adalah fakta umum, bukan data tentang Pantai Indah. [Sumber soal: Sora (Bank Soal); kisi-kisi TKA Bahasa Indonesia SMP no. 10, teks buatan Tim penyusun soal Tera.]"
  },
  {
   "indikator": 7,
   "prompt": "Bacalah teks berikut!\n\nKemarin, kucingku mengira bayangannya sendiri adalah musuh. Ia mendesis, melompat, lalu terjungkal ke dalam ember cucian. Seisi rumah tertawa terbahak-bahak.\n\n[pertanyaan]\n\nTujuan penulis menulis teks tersebut adalah ...",
   "pilihan": [
-   "mengajak pembaca memelihara kucing",
-   "menjelaskan cara merawat kucing",
-   "mengkritik orang yang membuang kucing",
+   "mengajak pembaca bersabar terhadap hewan peliharaan",
+   "menjelaskan mengapa kucing takut pada bayangannya",
+   "memberi tahu cara membersihkan ember cucian",
    "menghibur pembaca dengan kejadian lucu"
   ],
   "benar": 3,
-  "pembahasan": "Teks menceritakan kejadian lucu dan berakhir dengan tawa, jadi bertujuan menghibur. Tidak ada ajakan, penjelasan perawatan, atau kritik. [Sumber soal: Sora (Bank Soal); kisi-kisi TKA Bahasa Indonesia SMP no. 7, teks buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Teks menceritakan kejadian lucu dan berakhir dengan tawa, jadi bertujuan menghibur. Tidak ada ajakan, penjelasan sebab, atau petunjuk cara. [Sumber soal: Sora (Bank Soal); kisi-kisi TKA Bahasa Indonesia SMP no. 7, teks buatan Tim penyusun soal Tera.]"
  },
  {
   "indikator": 7,
   "prompt": "Bacalah teks berikut!\n\nKupu-kupu mengalami empat tahap hidup: telur, ulat, kepompong, lalu kupu-kupu dewasa. Tahap ulat adalah masa makan paling banyak. Dari kepompong, kupu-kupu muncul setelah beberapa minggu.\n\n[pertanyaan]\n\nTujuan penulis teks tersebut adalah ...",
   "pilihan": [
-   "mengajak pembaca menangkap kupu-kupu",
+   "mengajak pembaca melindungi kupu-kupu dari kepunahan",
    "menjelaskan tahap hidup kupu-kupu kepada pembaca",
-   "menghibur pembaca dengan kisah ulat yang lucu",
-   "mengkritik orang yang merusak kebun"
+   "menceritakan pengalaman penulis memelihara ulat",
+   "menyampaikan pendapat bahwa kupu-kupu hewan terindah"
   ],
   "benar": 1,
   "pembahasan": "Teks berisi urutan fakta tentang tahap hidup kupu-kupu, jadi bertujuan memberi informasi. [Sumber soal: Sora (Bank Soal); kisi-kisi TKA Bahasa Indonesia SMP no. 7, teks buatan Tim penyusun soal Tera.]"
@@ -159,10 +159,10 @@
   "indikator": 14,
   "prompt": "Bacalah teks berikut!\n\nRina rutin berlatih menari tiga kali seminggu. Ia mencatat gerakan yang masih salah dan memperbaikinya. Setelah enam bulan, Rina menjadi juara pertama lomba tari tingkat kota.\n\n[pertanyaan]\n\nSimpulan yang tepat dari teks tersebut adalah ...",
   "pilihan": [
-   "Semua penari yang berlatih pasti menjadi juara.",
-   "Latihan yang rutin dan sungguh-sungguh membuat Rina berhasil menjadi juara.",
-   "Rina berlatih menari tiga kali seminggu.",
-   "Lomba tari diadakan setiap enam bulan."
+   "Semua penari yang rajin berlatih pasti akan menjadi juara.",
+   "Latihan rutin dan perbaikan gerakan membuat Rina menjadi juara.",
+   "Rina berlatih menari tiga kali dalam seminggu dengan rutin.",
+   "Rina menjadi juara karena memiliki bakat menari sejak kecil."
   ],
   "benar": 1,
   "pembahasan": "Simpulan menghubungkan latihan dan hasilnya. A berlebihan (“semua… pasti”), B hanya detail, C tidak disebut dalam teks. [Sumber soal: Sora (Bank Soal); kisi-kisi TKA Bahasa Indonesia SMP no. 14, teks buatan Tim penyusun soal Tera.]"
@@ -171,10 +171,10 @@
   "indikator": 14,
   "prompt": "Bacalah teks berikut!\n\nListrik di desa itu hampir tiap malam padam. Warga lalu memasang panel surya di atap balai desa. Kini lampu balai desa menyala sepanjang malam dan anak-anak dapat belajar di sana.\n\n[pertanyaan]\n\nSimpulan yang tepat dari teks tersebut adalah ...",
   "pilihan": [
-   "Listrik di desa itu tidak pernah padam lagi.",
-   "Semua rumah di desa itu sudah memakai panel surya.",
-   "Panel surya membantu warga mendapatkan penerangan di balai desa.",
-   "Anak-anak desa hanya mau belajar di balai desa."
+   "Listrik di seluruh desa itu tidak pernah padam lagi sejak saat itu.",
+   "Warga memasang panel surya karena listrik di desa itu mahal.",
+   "Panel surya di balai desa membantu warga mendapat penerangan malam.",
+   "Balai desa kini menjadi tempat anak-anak bermain sepanjang malam."
   ],
   "benar": 2,
   "pembahasan": "Teks hanya menyebut panel surya di balai desa. A, B, dan C melebih-lebihkan isi teks. [Sumber soal: Sora (Bank Soal); kisi-kisi TKA Bahasa Indonesia SMP no. 14, teks buatan Tim penyusun soal Tera.]"
@@ -183,10 +183,10 @@
   "indikator": 14,
   "prompt": "Bacalah teks berikut!\n\nSebagian orang menganggap buku digital lebih praktis karena ratusan buku dapat dibawa dalam satu ponsel. Namun, banyak orang lebih suka buku cetak karena matanya tidak cepat lelah dan halamannya dapat dicoret-coret. Kedua jenis buku itu sama-sama punya penggemar.\n\n[pertanyaan]\n\nSimpulan yang tepat dari teks tersebut adalah ...",
   "pilihan": [
-   "Buku cetak akan segera tidak dipakai lagi.",
+   "Buku cetak akan segera ditinggalkan karena kalah praktis daripada ponsel.",
    "Buku digital lebih baik daripada buku cetak dalam segala hal.",
    "Ratusan buku dapat dibawa dalam satu ponsel.",
-   "Buku digital dan buku cetak sama-sama diminati karena masing-masing punya kelebihan."
+   "Kedua jenis buku sama-sama diminati karena punya kelebihan."
   ],
   "benar": 3,
   "pembahasan": "Teks membandingkan kelebihan keduanya dan menutup dengan “sama-sama punya penggemar”. A dan B tidak sesuai isi; C hanya satu detail. [Sumber soal: Sora (Bank Soal); kisi-kisi TKA Bahasa Indonesia SMP no. 14, teks buatan Tim penyusun soal Tera.]"
@@ -219,10 +219,10 @@
   "indikator": 24,
   "prompt": "Bacalah teks berikut!\n\nSeekor semut kecil mengangkut butir nasi ke sarangnya. Kancil mengejek, “Badanmu kecil, kerjamu sia-sia.” Semut tidak peduli dan terus bekerja. Ketika musim hujan tiba, kancil kelaparan, sedangkan semut memiliki banyak makanan.\n\n[pertanyaan]\n\nAmanat cerita tersebut adalah ...",
   "pilihan": [
-   "Kancil adalah hewan yang paling cerdik di hutan.",
-   "Musim hujan membuat makanan sulit ditemukan.",
-   "Kita tidak boleh meremehkan orang lain, dan kerja keras akan membawa manfaat.",
-   "Semut sebaiknya menjauhi kancil."
+   "Kita sebaiknya selalu berbagi makanan dengan hewan lain.",
+   "Teman yang suka mengejek sebaiknya dijauhi sejak awal.",
+   "Jangan meremehkan orang lain karena kerja keras membawa hasil.",
+   "Kita sebaiknya rajin membersihkan sarang setiap hari."
   ],
   "benar": 2,
   "pembahasan": "Kancil meremehkan semut dan akhirnya kelaparan, sedangkan semut yang tekun berkecukupan. Pesannya: jangan meremehkan orang lain; kerja keras berbuah baik. [Sumber soal: Sora (Bank Soal); kisi-kisi TKA Bahasa Indonesia SMP no. 24, teks buatan Tim penyusun soal Tera.]"
@@ -243,10 +243,10 @@
   "indikator": 24,
   "prompt": "Bacalah teks berikut!\n\nSari dan Lina berselisih karena salah paham. Sari menyimpan marah selama berhari-hari. Suatu pagi, Lina datang membawa kue dan meminta maaf. Sari terharu, lalu mereka berpelukan dan berjanji akan bertanya dulu sebelum berprasangka.\n\n[pertanyaan]\n\nAmanat cerita tersebut adalah ...",
   "pilihan": [
-   "Kue adalah hadiah terbaik untuk seorang teman.",
+   "Kita harus rajin membuatkan kue untuk teman setiap hari.",
    "Salah paham sebaiknya diselesaikan dengan bertanya dan saling memaafkan.",
-   "Persahabatan pasti berakhir bila ada salah paham.",
-   "Orang yang meminta maaf lebih dulu tampak lemah."
+   "Persahabatan akan kuat bila teman selalu sependapat dalam segala hal.",
+   "Teman sebaiknya sering diberi hadiah supaya tidak mudah marah."
   ],
   "benar": 1,
   "pembahasan": "Akhir cerita menunjukkan maaf dan janji bertanya dulu sebelum berprasangka. Pilihan lain bertentangan dengan jalan cerita. [Sumber soal: Sora (Bank Soal); kisi-kisi TKA Bahasa Indonesia SMP no. 24, teks buatan Tim penyusun soal Tera.]"
@@ -267,10 +267,10 @@
   "indikator": 28,
   "prompt": "Bacalah teks berikut!\n\nSore itu, rumah Nenek ramai oleh tawa cucu yang baru tiba. Tengah malam, kabar sakitnya Kakek datang lewat telepon. Tawa berhenti. Semua duduk diam sambil saling menggenggam tangan.\n\n[pertanyaan]\n\nPerubahan suasana yang terjadi dalam kutipan tersebut adalah ...",
   "pilihan": [
-   "dari tenang menjadi gembira",
+   "dari tenang dan sepi menjadi gembira dan ramai",
    "dari ramai dan gembira menjadi muram dan cemas",
-   "dari sedih menjadi lega",
-   "dari marah menjadi malu"
+   "dari sedih dan murung menjadi lega dan tenang",
+   "dari marah besar menjadi malu dan menyesal"
   ],
   "benar": 1,
   "pembahasan": "Awalnya ramai tawa; setelah kabar sakit, tawa berhenti dan semua diam sambil menggenggam tangan, menandakan muram dan cemas. [Sumber soal: Sora (Bank Soal); kisi-kisi TKA Bahasa Indonesia SMP no. 28, teks buatan Tim penyusun soal Tera.]"

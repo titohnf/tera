@@ -80,3 +80,10 @@ Catatan metode: soal Simulasi tidak berlabel indikator, jadi pemetaan di bawah m
 - Pemeriksa buta (Sonnet dan Opus): 24/24 cocok dengan kunci, 0 ambigu. Perbaikan sesudahnya: soal 5 ("brosur" jadi "pengumuman"), soal 8 ("Berdasarkan teks"), soal 9 (kalimat berulang). Sebaran kunci A6 B6 C6 D6.
 - Kelemahan yang diakui pemeriksa: pengecoh beberapa soal (3, 6, 7, 9, 10, 11, 19) mudah dibuang tanpa membaca teks; kunci soal 6 dan 8 dekat dengan kalimat teks.
 - Hasil di Belajar: 32 soal aktif dalam 5 paket (6, 2, 10, 10, 4). Soal Simulasi yang dipakai ulang belum diaktifkan.
+
+## 3f. Putaran perbaikan mutu (10 Des 2026)
+- Putaran 2 (36 butir: 24 bank + 12 kartu), dua pemeriksa buta: 36/36 cocok. Temuan: kunci sering opsi terpanjang; kartu 26/27 saling membocorkan; stem soal 25 tidak serasi dengan opsi frasa. Diperbaiki: panjang dan bentuk opsi disamakan, kartu topik/ide pokok dibedakan, stem diperbaiki.
+- Putaran 3 (12 butir hasil revisi): 12/12 cocok; temuan: kunci kini cenderung opsi terpendek atau satu-satunya yang berbentuk nasihat/frasa (koreksi berlebihan).
+- Putaran 4 (6 butir): 6/6 cocok; residu: pengecoh soal amanat bernilai moral salah (dapat dijawab tanpa membaca). Diubah menjadi pengecoh yang positif tetapi meleset (soal 19, 21), dan opsi D kartu topik tidak lagi kembar dengan kunci. **Perubahan terakhir ini belum diperiksa ulang.**
+- Pelajaran: memperbaiki satu pola (kunci terpanjang) dapat memunculkan pola lain (kunci terpendek). Periksa "dapat ditebak dari bentuk" bersama kebenaran kunci, dan hentikan putaran pada batas yang ditetapkan di muka.
+- Slide materi 1-11 sudah dilihat di HP 375 px (tabel bertumpuk sempit, tetap terbaca). Residu yang diakui: pengecoh sebagian soal tetap MUDAH; soal bertafsir belum ditinjau guru.

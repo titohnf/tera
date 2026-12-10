@@ -41,8 +41,8 @@ R(9, 1, TOPIK,
    p('Brosur, label kemasan, pengumuman sekolah, unggahan di media sosial. Setiap hari kita membaca teks, dan otak kita langsung bertanya: <b>apa intinya?</b> Siapa yang menulis ini, dan <b>untuk apa</b>?')+
    p('Di materi ini kamu melatih kebiasaan itu dengan cara yang rapi: menemukan <b>ide pokok</b>, <b>ide pendukung</b>, <b>tujuan penulis</b>, <b>simpulan</b>, serta <b>tema dan amanat</b> sebuah cerita.')+
    coba_teks('“Mulai Senin, perpustakaan buka pukul 07.00–15.00. Setiap siswa boleh meminjam paling banyak tiga buku selama tujuh hari. Bawa kartu siswa saat meminjam.”',
-     'Pengumuman itu terutama memberi tahu bahwa ...',
-     ['perpustakaan sekolah akan ditutup', 'jam layanan dan aturan peminjaman perpustakaan', 'siswa wajib membaca tiga buku', 'kartu siswa hilang harus dilaporkan'], 1,
+     'Pengumuman itu terutama berisi ...',
+     ['rencana penutupan perpustakaan sekolah mulai hari Senin', 'jam layanan dan aturan peminjaman perpustakaan', 'kewajiban siswa membaca tiga buku setiap pekan', 'cara melaporkan kartu siswa yang hilang ke petugas'], 1,
      'Pengumuman itu memuat jam buka (07.00–15.00) dan aturan pinjam (tiga buku, tujuh hari, bawa kartu). Intinya: jam layanan dan aturan peminjaman. Perpustakaan tidak ditutup, siswa tidak diwajibkan membaca, dan soal kartu hilang tidak disebut.')),
   ('Topik dan ide pokok',
    tb(['', 'Topik', 'Ide pokok (gagasan utama)'],
@@ -51,15 +51,15 @@ R(9, 1, TOPIK,
    p('Cara menemukan <b>topik</b>: tanyakan “apa yang paling banyak dibahas?”, lihat <b>judul</b>, periksa paragraf pertama dan terakhir, dan perhatikan <b>kata yang berulang</b>.')+
    coba_teks('Kantin sekolah kami mulai memisahkan sampah. Ada tiga tong: sisa makanan, plastik, dan kertas. Petugas kantin mengingatkan siswa lewat poster di dinding. Setelah dua minggu, sampah yang tercampur berkurang jauh.',
      'Topik teks tersebut adalah ...',
-     ['Kantin sekolah mulai memilah sampah dan hasilnya terlihat', 'Pemilahan sampah di kantin sekolah', 'Petugas kantin memasang poster di dinding', 'Sampah tercampur berkurang jauh'], 1,
-     'Topik berupa frasa yang menggambarkan keseluruhan teks: pemilahan sampah di kantin sekolah. Pilihan lain berupa kalimat: yang pertama adalah ide pokok, dua lainnya hanya detail.')+
+     ['Berkurangnya sampah yang tercampur di kantin', 'Pemilahan sampah di kantin sekolah', 'Poster pengingat di kantin sekolah', 'Sampah plastik di lingkungan sekolah'], 1,
+     'Topik menggambarkan keseluruhan teks: pemilahan sampah di kantin sekolah. “Berkurangnya sampah tercampur” hanya membahas kalimat terakhir, poster hanya satu rincian, dan sampah plastik tidak dibahas.')+
    rujuk(K8 + 'Bab I.B (topik dan gagasan utama). Gagasan utama disebut juga ide pokok.' + TIM)),
   ('Menemukan ide pokok paragraf',
    p('Ide pokok adalah <b>inti</b> paragraf. Kalimat lain di paragraf itu menjelaskan, memberi contoh, atau memberi alasan untuk inti tersebut. Karena itu, ide pokok biasanya bersifat <b>lebih umum</b> daripada kalimat di sekitarnya.')+
    ul('Dua pertanyaan penguji: “Apakah semua kalimat lain membicarakan hal ini?” dan “Bisakah kalimat ini diringkas lagi?”.', 'Ide pokok bisa di <b>awal</b>, di <b>akhir</b>, atau ada di <b>awal dan akhir</b> paragraf. Kadang tidak tertulis, dan pembaca menyimpulkannya.', 'Hati-hati: <b>detail yang benar</b> belum tentu ide pokok.')+
    coba_teks('Kantin sekolah kami mulai memisahkan sampah. Ada tiga tong: sisa makanan, plastik, dan kertas. Petugas kantin mengingatkan siswa lewat poster di dinding. Setelah dua minggu, sampah yang tercampur berkurang jauh.',
      'Ide pokok paragraf tersebut adalah ...',
-     ['Kantin sekolah mulai memilah sampah dan hasilnya terlihat', 'Petugas kantin memasang poster di dinding', 'Sampah plastik berbahaya bagi lingkungan', 'Sekolah membeli tiga tong sampah baru'], 0,
+     ['Kantin sekolah mulai memisahkan sampah dan terbukti berhasil', 'Petugas kantin memasang poster pengingat di dinding kantin', 'Sampah plastik sangat berbahaya bagi lingkungan sekitar sekolah', 'Sekolah membeli tiga tong sampah baru untuk kantin'], 0,
      'Semua kalimat membicarakan pemilahan sampah di kantin dan hasilnya. Pilihan B hanya detail, C tidak disebut dalam teks, D tidak disebut (teks hanya menyebut ada tiga tong).')+
    rujuk(K8 + 'Bab I.B.' + TIM)),
   ('Ide pendukung',
@@ -95,7 +95,7 @@ R(9, 1, TOPIK,
    ul('<b>Berdasar teks</b>, bukan pendapat atau pengetahuan kamu sendiri.', '<b>Mencakup keseluruhan</b>, bukan satu detail.', '<b>Tidak berlebihan</b>: kata seperti “semua” atau “selalu” jarang tepat bila teks tidak menyebutnya.')+
    coba_teks('Banyak siswa kini berangkat ke sekolah dengan bersepeda. Mereka berangkat lebih pagi karena jalan masih sepi. Sekolah menyediakan tempat parkir khusus sepeda. Menurut mereka, bersepeda membuat badan bugar dan menghemat uang saku.',
      'Simpulan yang tepat dari bacaan tersebut adalah ...',
-     ['Semua siswa wajib berangkat bersepeda', 'Sekolah menyediakan tempat parkir sepeda', 'Bersepeda ke sekolah makin diminati karena dinilai menyehatkan dan hemat', 'Sepeda motor berbahaya bagi siswa'], 2,
+     ['Semua siswa di sekolah itu wajib berangkat dengan bersepeda', 'Sekolah menyediakan tempat parkir khusus untuk sepeda siswa', 'Bersepeda ke sekolah diminati karena sehat dan hemat', 'Sepeda motor berbahaya sehingga dilarang dibawa siswa'], 2,
      'Simpulan mencakup isi keseluruhan: banyak yang bersepeda dan alasannya (bugar, hemat). A berlebihan karena teks tidak menyebut kewajiban, B hanya satu detail, D tidak ada dalam teks.')+
    rujuk(K9 + 'Bab I.B-C (menemukan makna dan menginterpretasi informasi) dan Bab III.B (pokok-pokok informasi).' + TIM)),
   ('Tema dan amanat cerita',
@@ -109,7 +109,7 @@ R(9, 1, TOPIK,
      'Seluruh kejadian bermuara pada Rani yang tetap jujur dan mengembalikan dompet. Membeli buku dan taman hanya bagian cerita, bukan gagasan sentralnya.')+
    coba_teks('Rani menemukan dompet berisi uang di bangku taman. Sebenarnya ia sedang butuh uang untuk membeli buku. Namun, ia teringat pesan ibunya. Rani mencari identitas pemilik dompet lewat kartu di dalamnya, lalu mengembalikannya. Pemilik dompet, seorang bapak tua, tersenyum haru.',
      'Amanat yang paling tepat dari cerita tersebut adalah ...',
-     ['Rani anak yang rajin membaca', 'Dompet sebaiknya disimpan di tempat aman', 'Kita harus tetap jujur meskipun sedang membutuhkan', 'Bapak tua perlu lebih berhati-hati'], 2,
+     ['Anak sebaiknya rajin membaca buku di taman', 'Barang berharga sebaiknya selalu disimpan di tempat aman', 'Kita harus tetap jujur meskipun sedang membutuhkan', 'Orang tua sebaiknya lebih berhati-hati menjaga barangnya'], 2,
      'Amanat berupa pesan: tetap jujur walau sedang butuh. A hanya tentang tokoh, B dan D tidak sesuai dengan inti kejadian.')+
    rujuk(K9 + 'Bab IV, Kegiatan 3 (tema dan amanat). Dasar pemahaman: tema = gagasan sentral, amanat = tanggapan terhadap tema.' + TIM)),
   ('Perubahan tokoh dan latar',
