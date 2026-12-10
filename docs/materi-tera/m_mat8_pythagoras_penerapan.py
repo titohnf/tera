@@ -1,5 +1,5 @@
 from h2 import *
-from svg import fig, svg, _t
+from svg import fig, svg, _t, foto
 # Matematika 8 · Penerapan Teorema Pythagoras (skill materi-belajar v0, rumpun hitungan).
 # Rujukan konsep: Buku Siswa Matematika SMP/MTs Kelas VIII, Kurikulum Merdeka (Pusat Perbukuan Kemendikdasmen), Bab 2.D hlm. 84-89 dan Bab 2.E hlm. 90.
 # Contoh dan angka: Tim penyusun soal Tera (bukan salinan buku). Angka kartu dihitung ulang di docs/materi-tera/soal/mat8_pythagoras_cek.py.
@@ -81,9 +81,14 @@ R(8, 1, TOPIK,
  ['Menggunakan rumus Pythagoras untuk mencari sisi miring dan sisi tegak', 'Mengenali segitiga siku-siku dalam soal cerita (tangga, jarak berjalan, diagonal)',
   'Memakai tripel Pythagoras sebagai jalan pintas', 'Menghitung jarak dua titik pada bidang koordinat', 'Menyelesaikan soal cerita yang memuat jarak, kecepatan, dan waktu'],
 [('Pythagoras di sekitar kita',
-   segi('dinding', 'kaki tangga', 'tangga', ('', '', ''), 'Tangga bersandar di dinding') +
-   p('Tangga bersandar di dinding. Layang-layang ditarik dengan tali. Jalan pintas memotong lapangan. Di semua situasi ini ada <b>segitiga siku-siku</b> yang tidak terlihat, dan kita ingin tahu satu <b>panjang</b> yang sulit diukur langsung.') +
-   p('Teorema Pythagoras membantu menghitung panjang itu dari dua panjang yang diketahui. Di materi ini kamu belajar <b>menerapkannya</b> pada soal cerita.') +
+   foto('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/tangga_dinding_800.jpg', 'Tangga merah bersandar miring pada dinding di dekat jendela', 'Tangga bersandar pada dinding',
+        'Foto: Baltimore Heritage, <a href="http://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ladder_leaning_against_the_wall,_Peabody_Institute,_1_E._Mount_Vernon_Place,_Baltimore,_MD_21202_(39542915101).jpg">Wikimedia Commons</a> · diubah: dikecilkan') +
+   p('<b>Tangga bersandar di dinding.</b> Dinding tegak lurus tanah, dan tangga miring. Dinding, tanah, dan tangga membentuk <b>segitiga siku-siku</b>. Tangga adalah sisi terpanjangnya, yaitu sisi miring. Tinggi ujung tangga tidak mudah diukur langsung, tetapi bisa dihitung dari panjang tangga dan jarak kakinya dari dinding.') +
+   foto('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/jalan_pintas_800.jpg', 'Jalan tanah memotong sudut rumput di antara dua jalan beraspal di taman', 'Jalan pintas memotong taman',
+        'Foto: Metro Centric, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Desire_path_(19811581366).jpg">Wikimedia Commons</a> · diubah: dikecilkan') +
+   p('<b>Jalan pintas.</b> Orang memotong sudut taman daripada berjalan lewat dua sisinya. Jalan tanah itu adalah sisi miring dari segitiga siku-siku, dan lebih pendek daripada jalan memutar. Layang-layang yang ditarik dengan tali juga begitu: talinya sisi miring, tinggi layang-layang dan jarak anak ke bawahnya adalah dua sisi lainnya.') +
+   segi('dinding', 'kaki tangga', 'tangga', ('', '', ''), 'Tangga bersandar di dinding: segitiga siku-siku') +
+   p('Teorema Pythagoras menghitung panjang yang sulit diukur itu dari dua panjang yang diketahui. Di materi ini kamu belajar <b>menerapkannya</b> pada soal cerita.') +
    cb('Tangga bersandar di dinding, membentuk segitiga siku-siku dengan tanah. Sisi <b>miring</b> segitiga itu adalah ...', ['dinding', 'tanah', 'tangga', 'sudut antara dinding dan tanah'], 2,
       'Sisi miring (hipotenusa) selalu berhadapan dengan sudut siku-siku dan paling panjang. Di sini sudut siku-sikunya antara dinding dan tanah, jadi tangganya yang menjadi sisi miring.') +
    rujuk(BUKU + 'Bab 2.D (Penerapan Teorema Pythagoras), hlm. 84.' + TIM)),
