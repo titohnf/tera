@@ -1,0 +1,278 @@
+[
+ {
+  "lama": null,
+  "prompt": "Relasi dari A = {a, b, c} ke B = {1, 2, 3, 4} dinyatakan oleh pasangan berurutan {(a, 1), (b, 3), (c, 3)}. Range relasi tersebut adalah ...",
+  "pilihan": [
+   "{1, 3}",
+   "{1, 2, 3, 4}",
+   "{a, b, c}",
+   "{1, 3, 2}"
+  ],
+  "benar": 0,
+  "pembahasan": "Range adalah anggota B yang mendapat pasangan.\nDari pasangan berurutan, anggota B yang muncul: $1, 3$.\nJadi range = {1, 3}. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Relasi dari A = {2, 4, 6} ke B = {1, 2, 3, 5} dinyatakan oleh pasangan berurutan {(2, 1), (4, 2), (6, 3)}. Range relasi tersebut adalah ...",
+  "pilihan": [
+   "{1, 2, 3, 5}",
+   "{1, 2, 3}",
+   "{2, 4, 6}",
+   "{1, 2}"
+  ],
+  "benar": 1,
+  "pembahasan": "Range adalah anggota B yang mendapat pasangan.\nDari pasangan berurutan, anggota B yang muncul: $1, 2, 3$.\nJadi range = {1, 2, 3}. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Relasi dari A = {p, q, r, s} ke B = {x, y, z} dinyatakan oleh pasangan berurutan {(p, x), (q, x), (r, z), (s, z)}. Range relasi tersebut adalah ...",
+  "pilihan": [
+   "{x, y, z}",
+   "{p, q, r, s}",
+   "{x, z}",
+   "{x, z, y}"
+  ],
+  "benar": 2,
+  "pembahasan": "Range adalah anggota B yang mendapat pasangan.\nDari pasangan berurutan, anggota B yang muncul: $x, z$.\nJadi range = {x, z}. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Relasi dari A = {1, 2, 3} ke B = {a, b, c} dinyatakan oleh pasangan berurutan {(1, a), (2, a), (3, c)}. Pernyataan yang benar tentang relasi tersebut adalah ...",
+  "pilihan": [
+   "Bukan fungsi, karena anggota b pada B tidak berpasangan",
+   "Bukan fungsi, karena ada anggota B yang berpasangan dengan dua anggota A",
+   "Bukan fungsi, karena anggota 1 berpasangan dengan dua anggota B",
+   "Fungsi, karena setiap anggota A berpasangan dengan tepat satu anggota B"
+  ],
+  "benar": 3,
+  "pembahasan": "Periksa tiap anggota A: masing-masing punya tepat satu pasangan.\nAnggota B boleh dipakai berkali-kali atau tidak dipakai sama sekali.\nJadi relasi ini fungsi. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Relasi dari A = {1, 2, 3, 4} ke B = {p, q, r} dinyatakan oleh pasangan berurutan {(1, p), (2, q), (2, r), (3, r), (4, p)}. Pernyataan yang benar tentang relasi tersebut adalah ...",
+  "pilihan": [
+   "Bukan fungsi, karena anggota 2 berpasangan dengan dua anggota B",
+   "Fungsi, karena setiap anggota A punya pasangan",
+   "Bukan fungsi, karena anggota 1 berpasangan dengan dua anggota B",
+   "Bukan fungsi, karena ada anggota B yang berpasangan dengan dua anggota A"
+  ],
+  "benar": 0,
+  "pembahasan": "Periksa tiap anggota A. Anggota 2 muncul dua kali pada pasangan berurutan, sehingga punya dua pasangan.\nFungsi mensyaratkan tepat satu pasangan, jadi relasi ini bukan fungsi. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Relasi dari A = {3, 5, 7} ke B = {1, 2, 3, 4} dinyatakan oleh pasangan berurutan {(3, 1), (5, 2)}. Pernyataan yang benar tentang relasi tersebut adalah ...",
+  "pilihan": [
+   "Fungsi, karena setiap anggota B dipakai paling banyak sekali",
+   "Bukan fungsi, karena anggota 7 tidak berpasangan dengan anggota B mana pun",
+   "Bukan fungsi, karena anggota 3 berpasangan dengan dua anggota B",
+   "Fungsi, karena tidak ada anggota A yang berpasangan dua kali"
+  ],
+  "benar": 1,
+  "pembahasan": "Periksa tiap anggota A. Anggota 7 tidak muncul pada pasangan berurutan mana pun, jadi tidak punya pasangan.\nFungsi mensyaratkan semua anggota A berpasangan, jadi relasi ini bukan fungsi. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Relasi dari A = {x, y, z} ke B = {10, 20, 30, 40} dinyatakan oleh pasangan berurutan {(x, 10), (y, 20), (z, 40)}. Pernyataan yang benar tentang relasi tersebut adalah ...",
+  "pilihan": [
+   "Bukan fungsi, karena anggota 30 pada B tidak berpasangan",
+   "Bukan fungsi, karena ada anggota B yang berpasangan dengan dua anggota A",
+   "Fungsi, karena setiap anggota A berpasangan dengan tepat satu anggota B",
+   "Bukan fungsi, karena anggota x berpasangan dengan dua anggota B"
+  ],
+  "benar": 2,
+  "pembahasan": "Periksa tiap anggota A: masing-masing punya tepat satu pasangan.\nAnggota B boleh dipakai berkali-kali atau tidak dipakai sama sekali.\nJadi relasi ini fungsi. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Relasi “faktor dari” dari A = {2, 3, 4} ke B = {4, 6, 8, 12}. Banyak pasangan berurutan pada relasi tersebut adalah ...",
+  "pilihan": [
+   "10",
+   "8",
+   "12",
+   "9"
+  ],
+  "benar": 3,
+  "pembahasan": "Daftar semua pasangan yang memenuhi “faktor dari”: {(2, 4), (2, 6), (2, 8), (2, 12), (3, 6), (3, 12), (4, 4), (4, 8), (4, 12)}.\nBanyaknya ada 9 pasangan. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Relasi “kurang dari” dari A = {1, 3, 5} ke B = {2, 4, 6}. Banyak pasangan berurutan pada relasi tersebut adalah ...",
+  "pilihan": [
+   "6",
+   "7",
+   "5",
+   "9"
+  ],
+  "benar": 0,
+  "pembahasan": "Daftar semua pasangan yang memenuhi “kurang dari”: {(1, 2), (1, 4), (1, 6), (3, 4), (3, 6), (5, 6)}.\nBanyaknya ada 6 pasangan. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Relasi “dua kali dari” dari A = {2, 4, 6, 8} ke B = {1, 2, 3, 5}. Banyak pasangan berurutan pada relasi tersebut adalah ...",
+  "pilihan": [
+   "4",
+   "3",
+   "2",
+   "16"
+  ],
+  "benar": 1,
+  "pembahasan": "Daftar semua pasangan yang memenuhi “dua kali dari”: {(2, 1), (4, 2), (6, 3)}.\nBanyaknya ada 3 pasangan. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Fungsi f ditentukan oleh f(x) = 3x − 5. Nilai f(4) adalah ...",
+  "pilihan": [
+   "17",
+   "2",
+   "7",
+   "10"
+  ],
+  "benar": 2,
+  "pembahasan": "Ganti x dengan $4$.\n$f(4) = 3(4) - 5$\n$f(4) = 12 - 5 = 7$\nJadi f(4) = 7. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Fungsi f ditentukan oleh f(x) = −2x + 7. Nilai f(3) adalah ...",
+  "pilihan": [
+   "−13",
+   "8",
+   "−1",
+   "1"
+  ],
+  "benar": 3,
+  "pembahasan": "Ganti x dengan $3$.\n$f(3) = -2(3) + 7$\n$f(3) = -6 + 7 = 1$\nJadi f(3) = 1. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Fungsi f ditentukan oleh f(x) = 5x + 1. Nilai f(−2) adalah ...",
+  "pilihan": [
+   "−9",
+   "−11",
+   "4",
+   "−4"
+  ],
+  "benar": 0,
+  "pembahasan": "Ganti x dengan $-2$.\n$f(-2) = 5(-2) + 1$\n$f(-2) = -10 + 1 = -9$\nJadi f(−2) = −9. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Fungsi f(x) = 2x − 1 dengan domain {0, 1, 2, 3}. Range fungsi tersebut adalah ...",
+  "pilihan": [
+   "{1, 3, 5, 7}",
+   "{−1, 1, 3, 5}",
+   "{0, 1, 2, 3}",
+   "{5, 3, 1, 0}"
+  ],
+  "benar": 1,
+  "pembahasan": "Hitung f(x) untuk tiap anggota domain.\n$f(0) = 2(0) - 1 = -1$\n$f(1) = 2(1) - 1 = 1$\n$f(2) = 2(2) - 1 = 3$\n$f(3) = 2(3) - 1 = 5$\nRange = {−1, 1, 3, 5}. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Fungsi f(x) = −3x + 4 dengan domain {−1, 0, 1, 2}. Range fungsi tersebut adalah ...",
+  "pilihan": [
+   "{−1, −4, −7, −10}",
+   "{−1, 0, 1, 2}",
+   "{7, 4, 1, −2}",
+   "{−2, 1, 4, 8}"
+  ],
+  "benar": 2,
+  "pembahasan": "Hitung f(x) untuk tiap anggota domain.\n$f(-1) = -3(-1) + 4 = 7$\n$f(0) = -3(0) + 4 = 4$\n$f(1) = -3(1) + 4 = 1$\n$f(2) = -3(2) + 4 = -2$\nRange = {7, 4, 1, −2}. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Fungsi f(x) = 4x − 3. Jika f(p) = 17, nilai p adalah ...",
+  "pilihan": [
+   "20",
+   "−5",
+   "6",
+   "5"
+  ],
+  "benar": 3,
+  "pembahasan": "$f(p) = 4p - 3 = 17$\n$4p = 20$\n$p = 5$\nCek: $4(5) - 3 = 17$. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Fungsi f(x) = −2x + 9. Jika f(p) = 3, nilai p adalah ...",
+  "pilihan": [
+   "3",
+   "−6",
+   "−3",
+   "4"
+  ],
+  "benar": 0,
+  "pembahasan": "$f(p) = -2p + 9 = 3$\n$-2p = -6$\n$p = 3$\nCek: $-2(3) + 9 = 3$. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Himpunan A dan B masing-masing memiliki 3 anggota. Banyak korespondensi satu-satu yang mungkin dari A ke B adalah ...",
+  "pilihan": [
+   "9",
+   "6",
+   "8",
+   "2"
+  ],
+  "benar": 1,
+  "pembahasan": "Pasangkan satu per satu: pilihan pertama 3, kedua 2, dan seterusnya sampai 1.\n$3 \\times 2 \\times 1 = 6$\nJadi ada 6 korespondensi satu-satu. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Himpunan A dan B masing-masing memiliki 5 anggota. Banyak korespondensi satu-satu yang mungkin dari A ke B adalah ...",
+  "pilihan": [
+   "25",
+   "32",
+   "120",
+   "24"
+  ],
+  "benar": 2,
+  "pembahasan": "Pasangkan satu per satu: pilihan pertama 5, kedua 4, dan seterusnya sampai 1.\n$5 \\times 4 \\times 3 \\times 2 \\times 1 = 120$\nJadi ada 120 korespondensi satu-satu. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Fungsi dari P = {1, 2, 3, 4, 5} ke Q = {a, b, c, d} tidak mungkin menjadi korespondensi satu-satu karena ...",
+  "pilihan": [
+   "P bukan himpunan bilangan",
+   "Q memuat huruf",
+   "setiap fungsi hanya punya satu pasangan",
+   "banyak anggota P dan Q berbeda"
+  ],
+  "benar": 3,
+  "pembahasan": "Korespondensi satu-satu mensyaratkan banyak anggota domain sama dengan banyak anggota kodomain.\nn(P) = 5, sedangkan n(Q) = 4, jadi tidak mungkin. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Fungsi linear f memenuhi f(1) = 5 dan f(4) = 11. Rumus fungsi f adalah ...",
+  "pilihan": [
+   "f(x) = 2x + 3",
+   "f(x) = 2x − 3",
+   "f(x) = 3x + 2",
+   "f(x) = 3x + 3"
+  ],
+  "benar": 0,
+  "pembahasan": "Misal $f(x) = ax + b$.\n$a = \\frac{11 - (5)}{4 - (1)} = 2$\n$b = 5 - 2(1) = 3$\nJadi f(x) = 2x + 3. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Fungsi linear f memenuhi f(0) = 5 dan f(2) = −1. Rumus fungsi f adalah ...",
+  "pilihan": [
+   "f(x) = −3x − 5",
+   "f(x) = −3x + 5",
+   "f(x) = 5x − 3",
+   "f(x) = −2x + 5"
+  ],
+  "benar": 1,
+  "pembahasan": "Misal $f(x) = ax + b$.\n$a = \\frac{-1 - (5)}{2 - (0)} = -3$\n$b = 5 - -3(0) = 5$\nJadi f(x) = −3x + 5. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Relasi dari P = {1, 2, 3, 4} ke Q = {a, b, c} dinyatakan oleh pasangan berurutan {(1, a), (2, a), (3, c), (4, c)}. Anggota Q yang termasuk kodomain tetapi bukan range adalah ...",
+  "pilihan": [
+   "a",
+   "c",
+   "b",
+   "4"
+  ],
+  "benar": 2,
+  "pembahasan": "Kodomain = {a, b, c}. Range = anggota Q yang mendapat pasangan = {a, c}.\nAnggota kodomain yang bukan range adalah b. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 4.]"
+ }
+]
