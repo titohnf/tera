@@ -2,7 +2,7 @@
 
 import { useState, useTransition } from 'react'
 import Link from 'next/link'
-import { mulaiLangkahTopik, ulangiPaket } from '@/app/belajar/actions'
+import { mulaiLangkahTopik, mulaiPaket, ulangiPaket } from '@/app/belajar/actions'
 import TombolKunciJawaban from '@/components/belajar/TombolKunciJawaban'
 
 /**
@@ -41,6 +41,7 @@ export default function PilihanSesudahSkor({
   materiLanjut = null,
   probe = false,
   lanjut = null,
+  paketLanjut = null,
   ujian = null,
   namaPaket = null,
   kunciDiKartu = false,
@@ -86,6 +87,8 @@ export default function PilihanSesudahSkor({
    * sekali sebelum tombol pembukanya ada.
    */
   ujian?: { alamatTopik: string } | null
+  /** Paket berikutnya di topik yang sama (jalur paket biasa), kalau ada yang belum terkunci dan belum benar semua. */
+  paketLanjut?: { groupId: string; nomor: number; anak: string | null } | null
   /** Nama paket yang barusan dikerjakan (mis. "Level 2"), supaya tombol kuncinya menyebut kunci yang mana. */
   namaPaket?: string | null
   /** Tombol kunci jawabannya sudah dipasang di kartu paket, jadi jangan dobel di sini. */
@@ -118,7 +121,8 @@ export default function PilihanSesudahSkor({
   // memperbaiki yang salah; kalau tidak ada, melangkah maju; kalau semua
   // sudah benar dan tak ada langkah, materi berikutnya.
   const utamaLangkah = !bisaDiulang && !!lanjut
-  const utamaMateri = !bisaDiulang && !lanjut && sisa === 0 && !!materiLanjut
+  const utamaPaket = !bisaDiulang && !lanjut && !!paketLanjut
+  const utamaMateri = !bisaDiulang && !lanjut && !paketLanjut && sisa === 0 && !!materiLanjut
 
   const barisLanjut =
     lanjut &&
@@ -139,6 +143,19 @@ export default function PilihanSesudahSkor({
         {panah}
       </button>
     ))
+
+  const barisPaket =
+    paketLanjut && !utamaPaket ? (
+      <button
+        type="button"
+        disabled={sibuk}
+        onClick={() => jalankan(() => mulaiPaket(paketLanjut.anak ?? undefined, paketLanjut.groupId, paketLanjut.nomor))}
+        className={barisGaya}
+      >
+        <span>Lanjut ke Paket {paketLanjut.nomor}</span>
+        {panah}
+      </button>
+    ) : null
 
   const adaKunci = !probe && !kunciTerbuka && !kunciDiKartu
   const barisMateri = materi ? (
@@ -161,7 +178,7 @@ export default function PilihanSesudahSkor({
     </Link>
   ) : null
 
-  const adaDaftar = !!(barisLanjut || barisUjian || adaKunci || barisMateri || barisMateriLanjut)
+  const adaDaftar = !!(barisPaket || barisLanjut || barisUjian || adaKunci || barisMateri || barisMateriLanjut)
 
   return (
     <div className="space-y-3">
@@ -199,6 +216,17 @@ export default function PilihanSesudahSkor({
           </button>
         ))}
 
+      {utamaPaket && paketLanjut && (
+        <button
+          type="button"
+          disabled={sibuk}
+          onClick={() => jalankan(() => mulaiPaket(paketLanjut.anak ?? undefined, paketLanjut.groupId, paketLanjut.nomor))}
+          className={utama}
+        >
+          Lanjut ke Paket {paketLanjut.nomor}
+        </button>
+      )}
+
       {utamaMateri && materiLanjut && (
         <Link href={materiLanjut.href} className={utama}>
           Materi berikutnya: {materiLanjut.judul}
@@ -211,6 +239,7 @@ export default function PilihanSesudahSkor({
 
       {adaDaftar && (
         <div className="divide-y divide-gray-100 overflow-hidden rounded-2xl bg-white shadow-kartu">
+          {barisPaket}
           {barisLanjut}
           {barisUjian}
           {barisMateri}

@@ -367,6 +367,17 @@ export default async function HasilSesi({
         }
       : null
 
+  // Paket biasa (jalur grup): tawarkan paket BERIKUTNYA di topik yang sama, yang belum terkunci dan belum benar semua.
+  // Jalur peta sudah punya `lanjut` sendiri (ambang skor, migrasi 190), jadi ini hanya untuk sesi paket grup.
+  const paketBerikut = paket
+    ? (semuaPaket as { nomor: number; terkunci: boolean | null; benar: number; total: number }[]).find(
+        p => p.nomor > paket.nomor && !p.terkunci && p.benar < p.total,
+      ) ?? null
+    : null
+  const paketLanjut = paket && paketBerikut
+    ? { groupId: paket.groupId, nomor: paketBerikut.nomor, anak: pemilik.milikSendiri ? null : (pemilik.profileId ?? null) }
+    : null
+
   // Pengayaan direkomendasikan lebih dulu (220), tetapi ujiannya tidak ditutup:
   // kalau paket wajib sudah lolos dan ujian masih menunggu, ia tetap ditawarkan
   // sebagai pilihan kedua, lewat halaman topik.
@@ -392,6 +403,7 @@ export default async function HasilSesi({
         materiLanjut={materiLanjut}
         probe={bukanPaket !== null}
         lanjut={lanjut}
+        paketLanjut={paketLanjut}
         ujian={ujianLangsung}
         namaPaket={petaPaket ? namaPaketAnak(petaPaket) : null}
         kunciDiKartu={!!(petaPaket && paketIni)}
