@@ -178,14 +178,14 @@ export default function PelariSesi({
     <div className="space-y-4">
       <div>
         <div className="flex items-baseline justify-between">
-          <p className="text-sm font-medium text-gray-700">
+          <p className="text-sm font-semibold text-gray-700">
             Soal {indeks + 1} dari {soal.length}
           </p>
           <p className="text-xs text-gray-400">{Math.round((indeks / soal.length) * 100)}%</p>
         </div>
         <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-gray-200">
           <div
-            className="h-full rounded-full bg-blue-600 transition-all"
+            className="h-full rounded-full bg-[#3b6fd8] transition-all"
             style={{ width: `${(indeks / soal.length) * 100}%` }}
           />
         </div>
@@ -214,7 +214,7 @@ export default function PelariSesi({
         </div>
       )}
 
-      <div className="rounded-xl bg-white p-4 shadow-kartu">
+      <div className="rounded-2xl bg-white p-4 shadow-kartu">
         <InputSoal soal={tampil} nilai={jawaban} onChange={setJawaban} />
       </div>
 
@@ -228,7 +228,7 @@ export default function PelariSesi({
         type="button"
         disabled={sibuk || jawaban === undefined}
         onClick={lanjut}
-        className="w-full rounded-xl bg-blue-600 px-4 py-3 text-sm font-semibold text-white transition hover:bg-blue-700 disabled:bg-gray-300"
+        className="w-full rounded-full bg-[#2e9e5b] px-4 py-3 text-base font-bold text-white transition active:bg-[#278a4e] disabled:bg-gray-300"
       >
         {sibuk ? 'Menyimpan…' : terakhir ? 'Selesai & Lihat Nilai' : 'Lanjut'}
       </button>

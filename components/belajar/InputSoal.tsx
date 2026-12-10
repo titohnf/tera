@@ -48,14 +48,15 @@ export default function InputSoal({
       {soal.tipe !== 'fill_blank' && (
         // Gambar dan tabel ikut di dalam `prompt`, di posisi yang dipilih
         // penyusun soalnya — lihat `IsiSoal`.
-        <IsiSoal text={tanpaPenandaPertanyaan(soal.prompt)} className="text-[15px] leading-relaxed text-gray-900" />
+        <IsiSoal text={tanpaPenandaPertanyaan(soal.prompt)} className="text-base leading-[1.7] text-gray-800" />
       )}
 
       {soal.tipe === 'mcq_single' && (
         <div className="mt-4 flex flex-col gap-2">
-          {opsiPilihan.map(pilihan => (
+          {opsiPilihan.map((pilihan, i) => (
             <PilihanKartu
               key={pilihan}
+              huruf={String.fromCharCode(65 + i)}
               terpilih={nilai === pilihan}
               onClick={() => onChange(pilihan)}
             >
@@ -204,40 +205,54 @@ function DuaTingkat({
 function PilihanKartu({
   terpilih,
   kotak,
+  huruf,
   onClick,
   children,
 }: {
   terpilih: boolean
   kotak?: boolean
+  huruf?: string
   onClick: () => void
   children: React.ReactNode
 }) {
+  // Gaya sama dengan "Coba jawab" di materi: bingkai 2px ungu muda, lencana
+  // huruf bulat, terpilih = ungu.
   return (
     <button
       type="button"
       onClick={onClick}
       aria-pressed={terpilih}
-      className={`flex w-full items-start gap-3 rounded-xl border p-3 text-left text-sm transition ${
+      className={`flex w-full items-center gap-3 rounded-xl border-2 px-3 py-2.5 text-left text-base leading-snug transition ${
         terpilih
-          ? 'border-blue-500 bg-blue-50 text-gray-900'
-          : 'border-gray-200 bg-white text-gray-700 hover:border-gray-300'
+          ? 'border-[#7c4dcc] bg-[#f6f1fd] text-gray-900'
+          : 'border-[#dccdf6] bg-white text-gray-800 active:bg-[#f6f1fd]'
       } disabled:opacity-70`}
     >
-      <span
-        className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center border-2 ${
-          kotak ? 'rounded' : 'rounded-full'
-        } ${terpilih ? 'border-blue-500 bg-blue-500' : 'border-gray-300'}`}
-      >
-        {terpilih && (
-          <svg className="h-3 w-3 text-white" viewBox="0 0 20 20" fill="currentColor">
-            <path
-              fillRule="evenodd"
-              d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0L3.3 9.7a1 1 0 111.4-1.4l3.8 3.8 6.8-6.8a1 1 0 011.4 0z"
-              clipRule="evenodd"
-            />
-          </svg>
-        )}
-      </span>
+      {huruf ? (
+        <span
+          className={`grid h-7 w-7 shrink-0 place-items-center rounded-full text-sm font-semibold ${
+            terpilih ? 'bg-[#7c4dcc] text-white' : 'bg-[#f1eafc] text-[#7c4dcc]'
+          }`}
+        >
+          {huruf}
+        </span>
+      ) : (
+        <span
+          className={`flex h-6 w-6 shrink-0 items-center justify-center border-2 ${
+            kotak ? 'rounded-md' : 'rounded-full'
+          } ${terpilih ? 'border-[#7c4dcc] bg-[#7c4dcc]' : 'border-[#dccdf6]'}`}
+        >
+          {terpilih && (
+            <svg className="h-3.5 w-3.5 text-white" viewBox="0 0 20 20" fill="currentColor">
+              <path
+                fillRule="evenodd"
+                d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0L3.3 9.7a1 1 0 111.4-1.4l3.8 3.8 6.8-6.8a1 1 0 011.4 0z"
+                clipRule="evenodd"
+              />
+            </svg>
+          )}
+        </span>
+      )}
       <span className="min-w-0 flex-1">{children}</span>
     </button>
   )
