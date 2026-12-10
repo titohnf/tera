@@ -268,3 +268,6 @@ Peta berkas (contoh lengkap: topik pilot PtLSV):
 - Pembahasan untuk soal bank lama yang kosong (Misi, dll.) dan label soal Try Out (`questions`).
 - Skill Claude Code `materi-belajar`: ditulis setelah standar v2 diuji pada topik kedua dari mapel non-matematika (Bahasa Indonesia atau IPA) dengan kriteria lulus di atas. Hasil uji menentukan apakah standar perlu v3.
 - Ukuran hasil belajar nyata: pasang metrik dari `jawaban_coba` dan skor paket pada pilot, dan uji ke beberapa siswa dan satu tutor bila memungkinkan.
+
+## 8. Skill dan keputusan council (10 Des 2026)
+Skill `materi-belajar` v0 ada di `.claude/skills/materi-belajar/SKILL.md`. Council memutuskan: skill ditulis sekarang tetapi hanya untuk rumpun hitungan dan bahasa; rumpun lain wajib pilot dulu; pemeriksa buta maksimal 3 putaran; satu kutipan buku per kunci dan per slide; tayang berjenjang; lint otomatis ditunda sampai ada data beberapa topik; jalur tarik-ulang lewat daftar ID butir per topik.
