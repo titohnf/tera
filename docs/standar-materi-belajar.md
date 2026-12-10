@@ -84,6 +84,17 @@ Urutan harus mengikuti rujukan resmi (modul/buku), disesuaikan agar siswa menemu
 - Setiap gambar SVG punya label teks yang menjelaskan isinya (`label`), kontras warna cukup, dan terbaca di layar ponsel kecil (lebar sekitar 360 px, teks tidak lebih kecil dari ±11 px). Jangan menaruh informasi hanya lewat warna (mis. bulatan penuh vs kosong harus juga berbeda bentuk).
 - Gambar soal yang dipotong dari buku diberi teks keterangan di soal bila perlu agar tidak mutlak bergantung pada gambar.
 
+### 1.4b Kaitan dengan kehidupan sehari-hari, dan gambar nyata (inti)
+Keputusan pemilik 10 Des 2026: contoh kehidupan nyata memakai **foto nyata** bila ada, dengan kredit.
+1. **Wajib:** minimal satu kartu konteks nyata di pembuka topik dan satu di soal cerita. Konteks dikenal siswa jenjangnya (1.7).
+2. **Gambar membawa informasi.** Isi gambar dipakai lagi di teks atau Coba jawab (mis. rambu "maks 30 km/jam" yang angkanya jadi contoh). Bukan hiasan. Tanpa maskot.
+3. **Kredit saja tidak cukup; lisensi yang menentukan.** Foto hanya boleh dipakai bila berlisensi yang mengizinkan pemakaian ulang dan komersial (bimbel berbayar): domain publik / CC0, CC BY, CC BY-SA (Wikimedia Commons), atau lisensi bebas Unsplash/Pexels/Pixabay, atau sumber pemerintah yang membolehkan pemakaian ulang. **Dilarang:** hasil pencarian gambar umum, situs berita/media sosial/stok berbayar tanpa lisensi, CC NC dan ND, dan gambar tanpa lisensi jelas. Ragu = jangan pakai; pakai alternatif (SVG sendiri, 3 di bawah).
+4. **Kredit tampil di layar** sebagai keterangan kecil di bawah gambar: `Foto: <pembuat>, <lisensi>, <sumber>` (kata "oleh/via" boleh), dengan tautan ke halaman asal bila memungkinkan. Syarat CC BY/BY-SA terpenuhi hanya bila kredit memuat pembuat, lisensi, dan sumber. BY-SA: bila gambar diubah (dipotong/diberi tulisan), keterangan memuat "diubah" dan lisensinya tetap sama.
+5. **Catat di registri `docs/materi-tera/kredit-gambar.md`:** berkas, pembuat, lisensi (dengan tautan), tautan sumber, tanggal diambil, dipakai di topik/kartu mana, diubah atau tidak. Tanpa baris registri, gambar tidak boleh tayang.
+6. **Unduh dengan izin pemilik** (prinsip 7): ajukan daftar gambar (nama, sumber, lisensi, ukuran) sekaligus per topik. Simpan di bucket penyimpanan sendiri, jangan menautkan langsung ke situs sumber. Kecilkan ukuran untuk HP.
+7. **Cadangan bila tak ada foto berlisensi yang cocok:** digambar sendiri sebagai SVG di gaya seragam (1.4). Gambar buatan sendiri tidak perlu kredit pihak ketiga.
+8. **Akurat:** rambu, label, atau tulisan pada foto harus benar terhadap kenyataan dan terbaca di HP. Hindari foto yang memuat wajah orang yang dapat dikenali, merek dagang yang menonjol, dan anak di bawah umur.
+
 ### 1.5 Keterkaitan dengan soal
 - Setiap kartu konsep dipetakan ke awalan soal bank di `MATERI[0]['peta']` (`{judul kartu: [awalan prompt...]}`, awalan = `startsWith`, bagian pertama yang cocok menang). Dipakai halaman hasil untuk tombol "Baca lagi".
 - Soal yang salah dikerjakan siswa harus menuntun ke **satu kartu** yang menjelaskannya. Bila ada soal tanpa kartu, tambah kartu atau perluas peta.
