@@ -59,17 +59,16 @@ def koord():
 
 
 def _hero():
-    """Gambar pembuka: foto tangga bersandar (CC0) dengan segitiga siku-siku ditempel di atasnya (dinding, lantai, tangga)."""
-    f = 'https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/tangga_dinding_800.jpg'
-    # koordinat pada foto 800 x 600: puncak tangga T, dasar dinding W, kaki tangga F
-    o = f'<image href="{f}" x="0" y="0" width="800" height="600"/>'
-    o += '<polygon points="406,118 405,548 262,572" fill="#3b6fd8" fill-opacity=".18" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>'
-    o += '<polygon points="406,118 405,548 262,572" fill="none" stroke="#f59e0b" stroke-width="6" stroke-linejoin="round"/>'
-    o += '<path d="M405 518 L375 520 L376 550" fill="none" stroke="#f59e0b" stroke-width="5"/>'
-    def tx(x, y, t, a='middle'): return f'<text x="{x}" y="{y}" font-size="34" font-weight="800" text-anchor="{a}" fill="#fff" stroke="#111827" stroke-width="7" paint-order="stroke" stroke-linejoin="round" font-family="system-ui,sans-serif">{t}</text>'
-    o += tx(432, 340, 'dinding', 'start') + tx(300, 628 - 14, 'lantai', 'middle') + tx(190, 300, 'tangga', 'middle')
-    svgs = f'<svg viewBox="110 90 520 540" role="img" aria-label="Foto tangga bersandar di dinding dengan segitiga siku-siku: dinding, lantai, dan tangga" xmlns="http://www.w3.org/2000/svg" style="max-height:158px;width:auto;margin:0 auto;display:block;border-radius:14px">{o}</svg>'
-    return ('<figure class="gambar foto">' + svgs + '<figcaption><span class="kredit">Foto: Baltimore Heritage, <a href="http://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ladder_leaning_against_the_wall,_Peabody_Institute,_1_E._Mount_Vernon_Place,_Baltimore,_MD_21202_(39542915101).jpg">Wikimedia Commons</a> · diubah: dikecilkan, diberi garis</span></figcaption></figure>')
+    """Gambar pembuka: ilustrasi tangga bersandar di dinding; dinding, lantai, dan tangga membentuk segitiga siku-siku."""
+    o = '<rect x="150" y="10" width="14" height="150" fill="#cbd5e1"/>'            # dinding (tebal)
+    o += '<rect x="20" y="160" width="280" height="12" rx="3" fill="#94a3b8"/>'      # lantai
+    o += '<polygon points="157,26 157,160 70,160" fill="#dbe8ff" stroke="#3b6fd8" stroke-width="3" stroke-linejoin="round"/>'
+    o += '<line x1="157" y1="26" x2="70" y2="160" stroke="#b45309" stroke-width="7" stroke-linecap="round"/>'  # tangga
+    for t in (.2, .38, .56, .74):
+        x1 = 157 - 87 * t - 6; y1 = 26 + 134 * t; o += f'<line x1="{x1 - 3:.1f}" y1="{y1 - 2:.1f}" x2="{x1 + 15:.1f}" y2="{y1 + 8:.1f}" stroke="#b45309" stroke-width="3.5" stroke-linecap="round"/>'
+    o += '<path d="M157 146 h-14 v14" fill="none" stroke="#3b6fd8" stroke-width="2.5"/>'
+    o += _t(194, 96, 'dinding', 15, True, '#475569', 'start') + _t(112, 188, 'lantai', 15, True, '#475569') + _t(76, 70, 'tangga', 15, True, '#b45309')
+    return fig(svg(o, 196, 'Ilustrasi tangga bersandar pada dinding; dinding, lantai, dan tangga membentuk segitiga siku-siku'))
 
 
 MATERI = [
@@ -77,10 +76,13 @@ R(8, 1, TOPIK,
  ['Menggunakan rumus Pythagoras untuk mencari sisi miring dan sisi tegak', 'Mengenali segitiga siku-siku dalam soal cerita (tangga, jarak berjalan, diagonal)',
   'Memakai tripel Pythagoras sebagai jalan pintas', 'Menghitung jarak dua titik pada bidang koordinat', 'Menyelesaikan soal cerita yang memuat jarak, kecepatan, dan waktu'],
 [('Pythagoras di sekitar kita',
+   foto('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/tangga_dinding_800.jpg', 'Tangga merah bersandar miring pada dinding di dekat jendela', 'Tangga bersandar pada dinding',
+        'Foto: Baltimore Heritage, <a href="http://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ladder_leaning_against_the_wall,_Peabody_Institute,_1_E._Mount_Vernon_Place,_Baltimore,_MD_21202_(39542915101).jpg">Wikimedia Commons</a> · diubah: dikecilkan') +
+   p('<b>Tangga bersandar di dinding.</b> Dinding tegak lurus tanah, dan tangga miring. Dinding, tanah, dan tangga membentuk <b>segitiga siku-siku</b>. Tangga adalah sisi terpanjangnya, yaitu sisi miring. Tinggi ujung tangga tidak mudah diukur langsung, tetapi bisa dihitung dari panjang tangga dan jarak kakinya dari dinding.') +
    foto('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/jalan_pintas_800.jpg', 'Jalan tanah memotong sudut rumput di antara dua jalan beraspal di taman', 'Jalan pintas memotong taman',
         'Foto: Metro Centric, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Desire_path_(19811581366).jpg">Wikimedia Commons</a> · diubah: dikecilkan') +
    p('<b>Jalan pintas.</b> Orang memotong sudut taman daripada berjalan lewat dua sisinya. Jalan tanah itu adalah sisi miring dari segitiga siku-siku, dan lebih pendek daripada jalan memutar. ')+
-   p('<b>Tangga, layar, layang-layang.</b> Tangga yang bersandar pada dinding tadi adalah sisi miringnya. Diagonal layar monitor juga sisi miring dari lebar dan tingginya. Tali layang-layang yang ditarik pun begitu: tinggi layang-layang dan jarak anak ke bawahnya adalah dua sisi lainnya.') +
+   p('<b>Layar, layang-layang.</b> Diagonal layar monitor sisi miring dari lebar dan tingginya. Tali layang-layang yang ditarik pun begitu: tinggi layang-layang dan jarak anak ke bawahnya adalah dua sisi lainnya.') +
    segi('dinding', 'kaki tangga', 'tangga', ('', '', ''), 'Tangga bersandar di dinding: segitiga siku-siku') +
    p('Teorema Pythagoras menghitung panjang yang sulit diukur itu dari dua panjang yang diketahui. Di materi ini kamu belajar <b>menerapkannya</b> pada soal cerita.') +
    cb('Tangga bersandar di dinding, membentuk segitiga siku-siku dengan tanah. Sisi <b>miring</b> segitiga itu adalah ...', ['dinding', 'tanah', 'tangga', 'sudut antara dinding dan tanah'], 2,
@@ -174,4 +176,4 @@ R(8, 1, TOPIK,
 []),
 ]
 MATERI[0]['hero'] = _hero()
-MATERI[0]['hook'] = '<span class="hj">Ada segitiga siku-siku tersembunyi di foto ini.</span>Tinggi ujung tangga bisa dihitung tanpa memanjat.'
+MATERI[0]['hook'] = '<span class="hj">Ada segitiga siku-siku tersembunyi di gambar ini.</span>Tinggi ujung tangga bisa dihitung tanpa memanjat.'
