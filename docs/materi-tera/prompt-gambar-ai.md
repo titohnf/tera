@@ -25,3 +25,10 @@ Aturan: gambar tanpa tulisan (label dan angka ditempel Claude sebagai SVG). Simp
 | Berkas | Kartu | Prompt | Lapisan |
 |---|---|---|---|
 | `ptlsv_k17_ai.jpg` | 17 "antara" | A child standing against a tall height-measuring board at an amusement ride entrance, with a lower and an upper colored marker on the board. | 150 dan 170 cm |
+
+## BIN 9 Ide Pokok (Kelas 9), opsional (hero AI sudah ada)
+Kartu BIN 9 saat ini memakai diagram SVG (`alur`). Bila ingin gambar AI tambahan:
+| Berkas | Kartu | Prompt (setelah gaya dasar) | Lapisan yang ditempel |
+|---|---|---|---|
+| `bin9_k10_ai.jpg` | 10 jawaban | Two junior-high girls on a school bench, one of them handing a lost wallet back to a smiling classmate, a school yard in the background. | Kata "kejujuran" dan panah bukti |
+| `bin9_k13_ai.jpg` | 13 perubahan tokoh | A split scene: left, a student peeking at a classmate's paper in an exam room; right, the same student writing alone, calm and proud. | Label "awal" dan "akhir" |

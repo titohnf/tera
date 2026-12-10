@@ -7,11 +7,14 @@ import json, re, sys
 from collections import Counter
 DIR = 'docs/materi-tera/hasil/'
 TANPA_AI = '--tanpa-ai' in sys.argv
+BAHASA = False
 BAWAAN = ['mat8_pythagoras_penerapan', 'mat9_ptlsv', 'mat8_relasi_fungsi']
 
 def teks(s): return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', s)).strip()
 
 def periksa(nama):
+    global BAHASA
+    BAHASA = '--bahasa' in sys.argv or nama.startswith('bin')
     m = json.load(open(DIR + nama + '.json'))[0]; h = m['html']
     kartu = []
     for at, s in re.findall(r'<section([^>]*)>(.*?)</section>', h, re.S):
@@ -36,7 +39,10 @@ def periksa(nama):
     else: ok('hook bergambar')
     ai = bool(re.search(r'materi-foto/[^"\s]*_ai\.jpg', kartu[0]['html']))
     (ok if ai else (tegur if TANPA_AI else gagal))('hook memakai gambar AI (standar v3.2)', 'halaman 1 belum memakai gambar AI (berkas *_ai.jpg)')
-    (ok if kartu[1]['judul'].lower().startswith('jawabannya') else gagal)('kartu 2 menjawab hook', f'judul kartu 2: "{kartu[1]["judul"]}"')
+    if BAHASA:
+        (ok if any(k['judul'].lower().startswith('jawabannya') for k in kartu) else gagal)('ada kartu "Jawabannya…" untuk hook (rumpun bahasa: boleh di kartu belakang)', 'tidak ada kartu berjudul "Jawabannya…"')
+    else:
+        (ok if kartu[1]['judul'].lower().startswith('jawabannya') else gagal)('kartu 2 menjawab hook', f'judul kartu 2: "{kartu[1]["judul"]}"')
     # 3 label konteks
     tanpa = [i + 1 for i, k in enumerate(kartu) if i > 0 and k['judul'] != 'Rangkuman' and not k['kicker']]
     (ok if not tanpa else gagal)('label konteks tiap kartu', f'kartu tanpa label: {tanpa}')
