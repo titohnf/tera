@@ -214,10 +214,10 @@ export default function PilihanSesudahSkor({
           {barisLanjut}
           {barisUjian}
           {barisMateri}
-          {barisMateriLanjut}
           {adaKunci && (
             <TombolKunciJawaban sesiId={sesiId} terkunci={terkunci} namaPaket={namaPaket} baris />
           )}
+          {barisMateriLanjut}
         </div>
       )}
     </div>

@@ -20,7 +20,7 @@ import { createContext, useContext, useEffect, useRef, useState, type ReactNode 
  * DIBERSIHKAN sebelum dipasang: skrip, bingkai, formulir, dan atribut `on*`
  * dibuang. Gayanya milik komponen ini (dibatasi pada `.materi-tera`).
  */
-export type TautanTopik = { keSoal: () => void; sibuk?: boolean; catat?: (kartu: string, soal: string, pilihan: string, benar: boolean) => void; berikutnya: { judul: string; buka: () => void } | null }
+export type TautanTopik = { keSoal: () => void; keDaftar?: () => void; sibuk?: boolean; catat?: (kartu: string, soal: string, pilihan: string, benar: boolean) => void; berikutnya: { judul: string; buka: () => void } | null }
 export const KonteksKeSoal = createContext<TautanTopik | null>(null)
 
 const GAYA = `
@@ -415,7 +415,7 @@ export default function MateriTera({ id, judul, akhir }: { id: string; judul: st
           {keSoal ? (
             <button
               type="button"
-              onClick={keSoal}
+              onClick={tautan?.keDaftar ?? keSoal}
               className="flex h-10 items-center gap-1 rounded-full bg-white px-3 text-sm font-semibold text-gray-700 shadow-kartu transition hover:bg-slate-50"
             >
               Soal

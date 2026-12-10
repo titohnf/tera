@@ -256,6 +256,11 @@ function TabTopik({
       window.scrollTo({ top: 0 })
     })
   }
+  // Tombol "Soal" di bilah bawah pembaca materi: tampilkan DAFTAR paket (semua paket, bukan hanya yang berikutnya).
+  function keDaftar() {
+    setTab('paket')
+    window.scrollTo({ top: 0 })
+  }
   const [kunciSebelumnya, setKunciSebelumnya] = useState(kunci)
   if (kunci !== kunciSebelumnya) {
     setKunciSebelumnya(kunci)
@@ -291,7 +296,7 @@ function TabTopik({
       <div className={tab === 'paket' || jumlahMateri === 0 ? '' : 'hidden'}>{paket}</div>
       {jumlahMateri > 0 && (
         <div className={tab === 'materi' ? '' : 'hidden'}>
-          <KonteksKeSoal.Provider value={{ keSoal: kerjakanSoal, sibuk, berikutnya, catat: (k, q, p, b) => { void catatCoba(anak, kunci, k, q, p, b) } }}>{materi}</KonteksKeSoal.Provider>
+          <KonteksKeSoal.Provider value={{ keSoal: kerjakanSoal, keDaftar, sibuk, berikutnya, catat: (k, q, p, b) => { void catatCoba(anak, kunci, k, q, p, b) } }}>{materi}</KonteksKeSoal.Provider>
         </div>
       )}
     </div>
