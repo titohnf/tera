@@ -211,7 +211,8 @@ R(8, 1, TOPIK,
   ('Soal cerita lanjutan||Jarak, kecepatan, dan waktu',
    _f10() +
    p('Setelah jarak lurus ditemukan, soal sering melanjutkan: <b>berapa lama</b> menempuhnya? Ingat: <b>waktu = jarak ÷ kecepatan</b>.') +
-   p('Contoh: perahu bergerak 9 km ke timur, lalu 12 km ke utara. Jika perahu kemudian menempuh jarak lurus kembali ke titik awal dengan kecepatan 30 km/jam, jarak lurus = √(81 + 144) = 15 km. Waktu = 15 ÷ 30 = 0,5 jam = <b>30 menit</b>.') +
+   p('Contoh di gambar: lapangan berukuran 60 m × 80 m. Dimas bersepeda memotong lapangan secara diagonal, jaraknya √(3.600 + 6.400) = 100 m. Dengan kecepatan 5 m/detik, waktu = 100 ÷ 5 = <b>20 detik</b>.') +
+   p('Contoh lain: perahu bergerak 9 km ke timur, lalu 12 km ke utara. Jika perahu kemudian menempuh jarak lurus kembali ke titik awal dengan kecepatan 30 km/jam, jarak lurus = √(81 + 144) = 15 km. Waktu = 15 ÷ 30 = 0,5 jam = <b>30 menit</b>.') +
    kotak('Samakan satuan dulu: km dengan km/jam, m dengan m/menit. 0,5 jam = 30 menit.') +
    cb('Sebuah perahu bergerak 6 km ke timur lalu 8 km ke utara. Perahu motor lain menempuh jarak lurus antara dua titik itu dengan kecepatan 40 km/jam. Waktu tempuhnya adalah ...', ['15 menit', '21 menit', '25 menit', '10 menit'], 0,
       'Jarak lurus = √(6² + 8²) = 10 km. Waktu = 10 ÷ 40 = 0,25 jam = 15 menit. Jawaban 21 menit muncul bila 6 + 8 = 14 km dipakai (14 ÷ 40 = 0,35 jam).') +
