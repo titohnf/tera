@@ -1,5 +1,5 @@
 from h2 import *
-from svg import fig, svg, _t, panah_himpunan, cartesius, langkah_aljabar
+from svg import fig, svg, _t, ai_gambar, panah_himpunan, cartesius, langkah_aljabar
 # Matematika 8 · Relasi dan Fungsi. Uji kontrak kartu (docs/standar-belajar/kontrak-kartu-matematika.md) pada topik abstrak, 10 Des 2026.
 # Rujukan konsep: Buku Siswa Matematika SMP/MTs Kelas VIII, Kurikulum Merdeka (Pusat Perbukuan Kemendikdasmen), Bab 4 hlm. 137-206.
 # Contoh dan angka: Tim penyusun soal Tera. Angka kartu dihitung ulang di docs/materi-tera/soal/mat8_relasi_fungsi_cek.py.
@@ -17,12 +17,14 @@ def cb(soal, opsi, benar, jelas):
             + '<p class="mc-umpan" hidden></p><p class="mc-sumber">Sumber soal: Sora (Bank Soal)</p></div>')
 
 def _hero():
-    def kotak(x, judul, baris, warna, tepi):
-        o = f'<rect x="{x}" y="20" width="148" height="132" rx="14" fill="{warna}" stroke="{tepi}" stroke-width="2.5"/>' + _t(x + 74, 42, judul, 15, True, tepi)
-        for i, b in enumerate(baris): o += _t(x + 74, 74 + i * 26, b, 14, True)
+    """Gambar pembuka: kantin sekolah (gambar AI), dua kertas daftar pesanan ditempel sebagai lapisan SVG."""
+    def kertas(x, judul, baris):
+        o = f'<rect x="{x}" y="10" width="282" height="152" rx="18" fill="#f2f6ff" fill-opacity=".96" stroke="#3b6fd8" stroke-width="5"/>' + f'<text x="{x+141}" y="46" font-size="26" font-weight="800" text-anchor="middle" fill="#3b6fd8">{judul}</text>'
+        for i, b in enumerate(baris): o += f'<text x="{x+141}" y="{86 + i * 34}" font-size="28" font-weight="700" text-anchor="middle" fill="#1f2937">{b}</text>'
         return o
-    o = kotak(8, 'Daftar A', ['Andi – bakso', 'Bimo – bakso', 'Cici – soto'], '#f4f7ff', '#3b6fd8') + kotak(164, 'Daftar B', ['Andi – bakso', 'Andi – soto', 'Bimo – bakso'], '#f4f7ff', '#3b6fd8')
-    return fig(svg(o, 168, 'Dua daftar pesanan kantin. Daftar A: Andi bakso, Bimo bakso, Cici soto. Daftar B: Andi bakso, Andi soto, Bimo bakso'))
+    o = kertas(14, 'Daftar A', ['Andi – bakso', 'Bimo – bakso', 'Cici – soto']) + kertas(312, 'Daftar B', ['Andi – bakso', 'Andi – soto', 'Bimo – bakso'])
+    return ai_gambar('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/relasi_hero_ai.jpg',
+                     'Kantin sekolah: tiga siswa antre di depan penjual. Daftar A: Andi bakso, Bimo bakso, Cici soto. Daftar B: Andi bakso, Andi soto, Bimo bakso', o)
 
 K = ['Andi', 'Bimo', 'Cici']
 MATERI = [
