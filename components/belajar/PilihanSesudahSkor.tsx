@@ -103,14 +103,68 @@ export default function PilihanSesudahSkor({
   }
 
   const utama =
-    'block w-full rounded-xl bg-blue-600 px-4 py-3 text-center text-sm font-semibold text-white transition hover:bg-blue-700 disabled:bg-gray-300'
-  const biasa =
-    'block w-full rounded-xl bg-white px-4 py-3 text-center text-sm font-semibold text-gray-700 shadow-kartu transition hover:bg-slate-100 disabled:text-gray-400'
+    'block w-full rounded-full bg-[#3b6fd8] px-4 py-3 text-center text-base font-bold text-white transition active:bg-[#2f5ec0] disabled:bg-gray-300'
+  const barisGaya =
+    'flex w-full items-center justify-between gap-3 px-4 py-3.5 text-left text-base font-medium text-gray-800 transition active:bg-gray-50 disabled:text-gray-400'
+  const panah = (
+    <svg className="h-4 w-4 shrink-0 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5} aria-hidden>
+      <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
+    </svg>
+  )
 
   const bisaDiulang = !probe && sisa > 0 && !terkunci
+  // SATU tombol utama, sisanya daftar baris di satu kartu. Empat tombol
+  // sederajat membuat anak membaca daftar alih-alih memilih. Yang utama:
+  // memperbaiki yang salah; kalau tidak ada, melangkah maju; kalau semua
+  // sudah benar dan tak ada langkah, materi berikutnya.
+  const utamaLangkah = !bisaDiulang && !!lanjut
+  const utamaMateri = !bisaDiulang && !lanjut && sisa === 0 && !!materiLanjut
+
+  const barisLanjut =
+    lanjut &&
+    !utamaLangkah &&
+    (lanjut.alamatTopik ? (
+      <Link href={lanjut.alamatTopik} className={barisGaya}>
+        <span>{lanjut.label}</span>
+        {panah}
+      </Link>
+    ) : (
+      <button
+        type="button"
+        disabled={sibuk}
+        onClick={() => jalankan(() => mulaiLangkahTopik(lanjut.anak ?? undefined, lanjut.topikId))}
+        className={barisGaya}
+      >
+        <span>{lanjut.label}</span>
+        {panah}
+      </button>
+    ))
+
+  const adaKunci = !probe && !kunciTerbuka && !kunciDiKartu
+  const barisMateri = materi ? (
+    <Link href={materi} className={barisGaya}>
+      <span>{sisa > 0 ? 'Baca ulang materinya' : 'Baca materinya dulu'}</span>
+      {panah}
+    </Link>
+  ) : null
+  const barisMateriLanjut =
+    materiLanjut && !utamaMateri ? (
+      <Link href={materiLanjut.href} className={barisGaya}>
+        <span>Materi berikutnya: {materiLanjut.judul}</span>
+        {panah}
+      </Link>
+    ) : null
+  const barisUjian = ujian ? (
+    <Link href={ujian.alamatTopik} className={barisGaya}>
+      <span>Lanjut ke Tantangan Akhir</span>
+      {panah}
+    </Link>
+  ) : null
+
+  const adaDaftar = !!(barisLanjut || barisUjian || adaKunci || barisMateri || barisMateriLanjut)
 
   return (
-    <div className="space-y-2">
+    <div className="space-y-3">
       {galat && (
         <p className="rounded-xl bg-amber-50 p-3 text-sm text-amber-800 ring-1 ring-amber-100">
           {galat}
@@ -128,81 +182,43 @@ export default function PilihanSesudahSkor({
         </button>
       )}
 
-      {/* Melangkah maju berdiri SESUDAH "kerjakan lagi" dan SEBELUM kunci
-          jawaban. Urutannya bukan selera: yang paling atas adalah yang paling
-          kita harapkan dilakukan anak, dan memperbaiki yang salah lebih
-          berharga daripada menambah paket baru. Tapi ia tetap di atas kunci
-          jawaban — melangkah maju selalu lebih baik daripada mengakhiri paket
-          ini dengan melihat kuncinya. */}
-      {lanjut &&
+      {utamaLangkah &&
+        lanjut &&
         (lanjut.alamatTopik ? (
-          <Link href={lanjut.alamatTopik} className={bisaDiulang ? biasa : utama}>
+          <Link href={lanjut.alamatTopik} className={utama}>
             {lanjut.label}
           </Link>
         ) : (
           <button
             type="button"
             disabled={sibuk}
-            onClick={() =>
-              jalankan(() => mulaiLangkahTopik(lanjut.anak ?? undefined, lanjut.topikId))
-            }
-            className={bisaDiulang ? biasa : utama}
+            onClick={() => jalankan(() => mulaiLangkahTopik(lanjut.anak ?? undefined, lanjut.topikId))}
+            className={utama}
           >
             {lanjut.label}
           </button>
         ))}
 
-      {ujian && (
-        <div className="space-y-1.5 pt-2">
-          <p className="text-center text-sm text-gray-600">
-            Sudah siap untuk menghadapi Tantangan Akhir?
-          </p>
-          <Link href={ujian.alamatTopik} className={biasa}>
-            Lanjut ke Tantangan Akhir
-          </Link>
-        </div>
-      )}
-
-      {/* Kunci jawaban: di sesi jalur peta ia tinggal DI DALAM kartu paketnya
-          (hasil/page.tsx, `kunciDiKartu`), karena kunci itu milik paket yang
-          kartunya baru ditampilkan. Di sesi lain yang tidak punya kartu itu ia
-          berdiri di sini, sebagai tombol sekunder. */}
-      {!probe && !kunciTerbuka && !kunciDiKartu && (
-        <div className="border-t border-gray-200 pt-4">
-          <TombolKunciJawaban sesiId={sesiId} terkunci={terkunci} namaPaket={namaPaket} />
-        </div>
-      )}
-
-      {/* Masih ada soal yang salah: membaca ulang materinya lebih dulu, lanjut ke materi berikutnya jadi pilihan kedua.
-          Semua soal sudah benar: sebaliknya. */}
-      {materi && sisa > 0 && (
-        <Link
-          href={materi}
-          className="flex min-h-11 items-center justify-center rounded-xl bg-blue-600 px-4 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-blue-700"
-        >
-          Baca ulang materinya
-        </Link>
-      )}
-
-      {materiLanjut && (
-        <Link
-          href={materiLanjut.href}
-          className={
-            sisa > 0
-              ? 'flex min-h-11 items-center justify-center rounded-xl bg-white px-4 py-2.5 text-center text-sm font-semibold text-gray-800 ring-1 ring-slate-200 transition hover:bg-slate-50'
-              : 'flex min-h-11 items-center justify-center rounded-xl bg-blue-600 px-4 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-blue-700'
-          }
-        >
+      {utamaMateri && materiLanjut && (
+        <Link href={materiLanjut.href} className={utama}>
           Materi berikutnya: {materiLanjut.judul}
         </Link>
       )}
 
-      {materi && sisa === 0 && (
-        <p className="pt-1 text-center">
-          <Link href={materi} className="text-sm font-medium text-blue-600">
-            Baca materinya dulu
-          </Link>
-        </p>
+      {ujian && (
+        <p className="text-center text-sm text-gray-600">Sudah siap untuk menghadapi Tantangan Akhir?</p>
+      )}
+
+      {adaDaftar && (
+        <div className="divide-y divide-gray-100 overflow-hidden rounded-2xl bg-white shadow-kartu">
+          {barisLanjut}
+          {barisUjian}
+          {barisMateri}
+          {barisMateriLanjut}
+          {adaKunci && (
+            <TombolKunciJawaban sesiId={sesiId} terkunci={terkunci} namaPaket={namaPaket} baris />
+          )}
+        </div>
       )}
     </div>
   )

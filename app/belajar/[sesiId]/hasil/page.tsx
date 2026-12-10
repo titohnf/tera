@@ -480,8 +480,7 @@ export default async function HasilSesi({
                   : petaPaket
                     ? namaPaketAnak(petaPaket)
                     : 'Latihan'}
-            </span>{' '}
-            · {pemilik.nama}
+            </span>
           </p>
           <p className="mt-1 text-4xl font-bold tracking-tight text-gray-900">{persen}%</p>
           {label && <p className="mt-0.5 text-sm font-semibold text-blue-600">{label}</p>}

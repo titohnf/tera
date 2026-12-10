@@ -24,6 +24,7 @@ export default function TombolKunciJawaban({
   terkunci,
   namaPaket,
   dalamKartu = false,
+  baris = false,
 }: {
   sesiId: string
   /** Kuncinya sudah pernah dibuka, jadi tombol ini tinggal membuka layarnya lagi. */
@@ -31,6 +32,8 @@ export default function TombolKunciJawaban({
   /** Nama paketnya (mis. "Level 2"), dipakai di tombol luar kartu. */
   namaPaket?: string | null
   dalamKartu?: boolean
+  /** Tampil sebagai baris daftar (dalam kartu pilihan), bukan tombol sendiri. */
+  baris?: boolean
 }) {
   const [galat, setGalat] = useState<string | null>(null)
   const [tanya, setTanya] = useState(false)
@@ -46,15 +49,17 @@ export default function TombolKunciJawaban({
   }, [tanya, sibuk])
 
   const judul = `Lihat Kunci Jawaban${namaPaket && !dalamKartu ? ` ${namaPaket}` : ''}`
-  const gaya = dalamKartu
+  const gaya = baris
+    ? 'flex w-full items-center justify-between gap-3 px-4 py-3.5 text-left text-base font-medium text-gray-800 transition active:bg-gray-50 disabled:text-gray-400'
+    : dalamKartu
     ? 'inline-flex items-center gap-1 text-xs font-medium text-blue-600 transition hover:text-blue-700 hover:underline disabled:text-gray-400'
     : 'block w-full rounded-xl bg-white px-4 py-3 text-center text-sm font-semibold text-gray-700 shadow-kartu transition hover:bg-slate-100 disabled:text-gray-400'
 
   const isi = (
     <>
       {judul}
-      {dalamKartu && (
-        <svg className="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5} aria-hidden>
+      {(dalamKartu || baris) && (
+        <svg className={baris ? 'h-4 w-4 text-gray-400' : 'h-3 w-3'} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5} aria-hidden>
           <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
         </svg>
       )}
