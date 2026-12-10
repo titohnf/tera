@@ -151,8 +151,7 @@ R(9,1,'Pertidaksamaan Linear Satu Variabel',
    p('Alas harus positif: 2x − 1 &gt; 0, sehingga x &gt; ½. Jadi penyelesaian lengkapnya <b>½ &lt; x ≤ 6</b>.')+
    cb('Persegi panjang berukuran 8 cm × (2x − 3) cm, luasnya tidak lebih dari 40 cm². Nilai x yang mungkin ...',['x ≤ 4','x ≥ 4','1,5 &lt; x ≤ 4','x &gt; 1,5'],2,'Luas: 8(2x − 3) ≤ 40, jadi 2x − 3 ≤ 5 dan x ≤ 4. Lebar harus positif: 2x − 3 > 0, jadi x > 1,5. Gabungan: 1,5 < x ≤ 4.')),
  ],
-[('Contoh 1',lx('Diketahui pertidaksamaan 3x + 17 ≤ 7 − 2x. Pernyataan yang menunjukkan himpunan penyelesaiannya adalah ...',['Lingkaran penuh di −2, arsiran ke kiri (x ≤ −2)','Lingkaran kosong di −2, arsiran ke kiri (x &lt; −2)','Lingkaran penuh di −2, arsiran ke kanan (x ≥ −2)','Lingkaran penuh di 2, arsiran ke kiri (x ≤ 2)'],0,['Pindahkan suku x ke kiri dan bilangan ke kanan. Tambah 2x di kedua ruas: <b>5x + 17 ≤ 7</b>.','Kurangi 17: <b>5x ≤ −10</b>.','Bagi 5 (positif, tanda tetap): <b>x ≤ −2</b>.'],'Tanda ≤ berarti −2 ikut (<b>lingkaran penuh</b>) dan nilainya lebih kecil (<b>arsiran ke kiri</b>).',sumber='Soal TKA · pilihan gambar ditulis ulang')),
- ],
+[],
  ['<b>Wahana tadi:</b> “minimal 120 cm” berarti <b>t ≥ 120</b>, dan batas 120 ikut, jadi Rani boleh naik.','Pertidaksamaan memakai &lt;, &gt;, ≤, ≥; penyelesaiannya banyak nilai.','Lingkaran kosong untuk &lt; dan &gt;; lingkaran penuh untuk ≤ dan ≥.','Tambah, kurang, kali, bagi bilangan positif: tanda tetap.','Kali atau bagi bilangan negatif: tanda berbalik.','Bilangan bulat batas: periksa apakah batasnya ikut atau tidak.','HP ditulis {x | x &lt; a, x ∈ R} atau (−∞, a); “antara a dan b” berarti a &lt; x &lt; b.','Ukuran bangun harus positif; rata-rata: jumlah ÷ banyak.','Soal cerita: catat, buat model, selesaikan, tafsirkan, cek, simpulkan.'],
  []),
 ]
