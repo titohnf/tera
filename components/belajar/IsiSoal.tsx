@@ -182,6 +182,9 @@ function Gambar({
   className?: string
 }) {
   const [rusak, setRusak] = useState(false)
+  // Strip lebar (garis bilangan, rasio ≥ 3:1) dibuat selebar kolom: pada 70% angkanya mengecil
+  // sampai tak terbaca di ponsel. Gambar lain tetap sebagai pendamping teks.
+  const [strip, setStrip] = useState(false)
 
   if (rusak) {
     return (
@@ -198,10 +201,16 @@ function Gambar({
       type="button"
       onClick={onBuka}
       title="Ketuk untuk memperbesar"
-      className={`max-w-[70%] cursor-zoom-in rounded-lg border border-gray-200 hover:border-gray-300 ${className ?? ''}`}
+      className={`${strip ? 'w-full max-w-full' : 'max-w-[70%]'} cursor-zoom-in rounded-lg border border-gray-200 hover:border-gray-300 ${className ?? ''}`}
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={url} alt={alt} onError={() => setRusak(true)} className="w-full rounded-lg" />
+      <img
+        src={url}
+        alt={alt}
+        onError={() => setRusak(true)}
+        onLoad={e => setStrip(e.currentTarget.naturalWidth / Math.max(1, e.currentTarget.naturalHeight) >= 3)}
+        className="w-full rounded-lg"
+      />
     </button>
   )
 }
