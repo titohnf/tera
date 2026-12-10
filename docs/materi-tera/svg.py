@@ -51,11 +51,11 @@ def svg(isi, tinggi, label):
 def fig(isi_svg, ket=''):
     return '<figure class="gambar">' + isi_svg + (f'<figcaption>{e(ket)}</figcaption>' if ket else '') + '</figure>'
 
-def foto(url, alt, kredit):
-    """Foto pihak ketiga berlisensi terbuka + keterangan kredit (standar 1.4b). `kredit` boleh memuat HTML (tautan).
-    Wajib punya baris di docs/materi-tera/kredit-gambar.md."""
+def foto(url, alt, ket, kredit):
+    """Foto pihak ketiga berlisensi terbuka (standar 1.4b). `ket` = keterangan isi gambar (konteks bagi siswa);
+    `kredit` = sumber/lisensi (boleh HTML). Wajib punya baris di docs/materi-tera/kredit-gambar.md."""
     return ('<figure class="gambar foto"><img src="' + url + '" alt="' + e(alt) + '" loading="lazy">'
-            '<figcaption class="kredit">' + kredit + '</figcaption></figure>')
+            '<figcaption><span class="ket">' + ket + '</span><span class="kredit">' + kredit + '</span></figcaption></figure>')
 
 def alur(items, label, warna=None, tinggi=104, ukuran=12):
     """Kotak berurutan dengan panah, mendatar. items: ['Input','Proses',...]"""
