@@ -59,19 +59,17 @@ def koord():
 
 
 def _hero():
-    """Gambar pembuka: tangga bersandar di dinding = segitiga siku-siku, dengan rumus 3-4-5."""
-    o = '<rect x="20" y="150" width="280" height="10" rx="3" fill="#cbd5e1"/>'
-    o += '<rect x="30" y="22" width="40" height="128" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>'
-    o += '<polygon points="70,34 70,150 160,150" fill="#dbe7ff" opacity=".8"/>'
-    o += '<line x1="70" y1="34" x2="160" y2="150" stroke="#b45309" stroke-width="6" stroke-linecap="round"/>'
-    o += '<line x1="70" y1="34" x2="160" y2="150" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="1 11" stroke-linecap="round"/>'
-    o += '<path d="M70 134 L86 134 L86 150" fill="none" stroke="#3b6fd8" stroke-width="2.5"/>'
-    o += _t(80, 100, '? m', 18, True, '#b42318', 'start')
-    o += _t(115, 174, 'jarak 3 m', 14, True, '#1f2937')
-    o += _t(150, 78, 'tangga\n5 m', 14, True, '#b42318', 'start')
-    o += '<rect x="214" y="62" width="92" height="50" rx="12" fill="#fff" stroke="#3b6fd8" stroke-width="2.5"/>'
-    o += _t(260, 87, 'a² + b² = c²', 15, True, '#3b6fd8')
-    return fig(svg(o, 184, 'Tangga 5 m bersandar pada dinding: jarak kaki 3 m, tinggi ujung belum diketahui'))
+    """Gambar pembuka: layar monitor 40 x 30 cm, diagonalnya ditanyakan (beda dari kartu 2 yang memakai tangga dan jalan pintas)."""
+    o = '<rect x="70" y="14" width="180" height="135" rx="10" fill="#e2e8f0" stroke="#94a3b8" stroke-width="3"/>'
+    o += '<rect x="80" y="24" width="160" height="115" rx="4" fill="#dbe7ff"/>'
+    o += '<polygon points="80,139 80,24 240,139" fill="#bcd2ff" opacity=".7"/>'
+    o += '<line x1="80" y1="139" x2="240" y2="24" stroke="#b42318" stroke-width="3.5" stroke-dasharray="7 6" stroke-linecap="round"/>'
+    o += '<path d="M80 125 L94 125 L94 139" fill="none" stroke="#3b6fd8" stroke-width="2.5"/>'
+    o += '<rect x="145" y="149" width="30" height="14" fill="#cbd5e1"/><rect x="120" y="161" width="80" height="8" rx="4" fill="#cbd5e1"/>'
+    o += _t(160, 126, '40 cm', 14, True, '#1f2937')
+    o += _t(100, 78, '30 cm', 14, True, '#1f2937', 'start')
+    o += _t(206, 88, '? cm', 20, True, '#b42318')
+    return fig(svg(o, 176, 'Layar monitor lebar 40 cm dan tinggi 30 cm; panjang diagonalnya ditanyakan'))
 
 
 MATERI = [
@@ -178,4 +176,4 @@ R(8, 1, TOPIK,
 []),
 ]
 MATERI[0]['hero'] = _hero()
-MATERI[0]['hook'] = 'Tangga 5 m bersandar di dinding, kakinya 3 m dari dinding. Setinggi apa ujung tangga itu? Kamu bisa <b>menghitungnya tanpa memanjat dan tanpa meteran</b>.'
+MATERI[0]['hook'] = 'Layar monitor ini lebarnya 40 cm dan tingginya 30 cm. Di kardusnya tertulis ukuran layar, yaitu <b>panjang diagonalnya</b>. Berapa angkanya? Kamu bisa <b>menghitungnya tanpa meteran</b>.'
