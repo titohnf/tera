@@ -1,6 +1,18 @@
 from h2 import *
 from svg import ai_gambar, gel_ai, teks_ai, svg, _t, fig, foto, garis_bilangan, peta_simbol, alur, timbangan, cermin_bilangan, langkah_aljabar, baris_kata
 MAPEL='Matematika'; KELAS='Kelas 9'; SEMESTER=1; KURIKULUM='TKA'
+def _kecepatan():
+    x0, x1, ya = 24, 296, 70; px = lambda v: x0 + v / 40 * (x1 - x0)
+    o = _t(160, 16, 'Kecepatan yang boleh (km/jam)', 15, True, '#1d3f91')
+    o += f'<line x1="{x0-8}" y1="{ya}" x2="{x1+8}" y2="{ya}" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/>'
+    for v in range(0, 41, 10):
+        o += f'<line x1="{px(v):.0f}" y1="{ya-5}" x2="{px(v):.0f}" y2="{ya+5}" stroke="#334155" stroke-width="2"/>' + _t(px(v), ya + 20, str(v), 13, False, '#475569')
+    o += f'<line x1="{x0-8}" y1="{ya}" x2="{px(30):.0f}" y2="{ya}" stroke="#3b6fd8" stroke-width="7" stroke-linecap="round" opacity=".75"/>'
+    for v in (10, 20, 25): o += f'<circle cx="{px(v):.0f}" cy="{ya}" r="5" fill="#2e9e5b" stroke="#fff" stroke-width="1.5"/>'
+    o += f'<circle cx="{px(30):.0f}" cy="{ya}" r="8" fill="#3b6fd8" stroke="#3b6fd8" stroke-width="3"/>' + _t(px(30), ya - 18, '30', 14, True, '#1d3f91')
+    return fig(svg(o, 100, 'Garis bilangan: semua kecepatan sampai 30 km/jam boleh'))
+
+
 MATERI=[
 R(9,1,'Pertidaksamaan Linear Satu Variabel',
  ['Menyelesaikan pertidaksamaan linear satu variabel','Menggambar penyelesaiannya pada garis bilangan','Mengecek nilai x dengan substitusi','Menentukan bilangan bulat terkecil atau terbesar yang memenuhi','Menyusun dan menyelesaikan pertidaksamaan dari soal cerita'],
@@ -14,6 +26,7 @@ R(9,1,'Pertidaksamaan Linear Satu Variabel',
    p('Di depan sekolah ada batas <b>kecepatan maksimum 30 km/jam</b>. Film tertentu juga punya batas: <b>usia tidak kurang dari 17 tahun</b>.')),
   ('Jawabannya bukan satu angka',
    p('Kendaraan yang taat aturan di depan sekolah melaju 30, 25, 20, bahkan 10 km/jam. Semuanya boleh.')+
+   _kecepatan()+
    p('Jadi jawabannya <b>banyak nilai</b>: semua kecepatan yang tidak lebih dari 30. Itulah ciri pertidaksamaan.')),
   ('Apa itu pertidaksamaan?',
    fig(timbangan('Persamaan seimbang, pertidaksamaan miring'))+
