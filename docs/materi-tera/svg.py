@@ -248,13 +248,13 @@ def baris_kata(baris, label='Kata kunci soal cerita'):
     return svg(o, 6 + len(baris) * 58, label)
 
 
-def ai_gambar(url, alt, lapisan='', kredit='Ilustrasi dibuat dengan AI (Dreamina)'):
+def ai_gambar(url, alt, lapisan='', kredit=''):
     """Gambar latar buatan AI (lihat docs/materi-tera/kredit-gambar.md) + lapisan SVG berkoordinat 800 x 450 (label/angka/gelembung
     ditempel sendiri karena AI tak andal untuk teks dan geometri). Watermark sumber dipertahankan."""
     return ('<figure class="gambar foto"><svg viewBox="0 0 800 450" role="img" aria-label="' + e(alt) + '" xmlns="http://www.w3.org/2000/svg" '
             'font-family="system-ui,-apple-system,Segoe UI,sans-serif" style="width:100%;height:auto;display:block;border-radius:14px">'
             '<image href="' + url + '" x="0" y="0" width="800" height="450" preserveAspectRatio="xMidYMid slice"/>' + lapisan + '</svg>'
-            '<figcaption><span class="kredit">' + kredit + '</span></figcaption></figure>')
+            (('<figcaption><span class="kredit">' + kredit + '</span></figcaption>') if kredit else '') + '</figure>')
 
 def gel_ai(x, y, w, h, ex, ey, nama, teks, ukuran=30):
     """Gelembung ucapan di atas gambar AI: kotak putih bergaris biru, ekor menuju (ex, ey)."""
