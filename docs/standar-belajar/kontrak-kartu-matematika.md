@@ -38,5 +38,14 @@ Wajib: fungsi bertanda "ya", pemeriksa kunci, label sumber, peta kartu-soal. Ops
 ## Celah visual (syarat 3) — selesai 10 Des 2026
 Pythagoras: sisi miring ditandai di kartu 4; kartu 12 (uji kebalikan) bergambar dua segitiga dari panjang sisinya; kartu 13 bergambar segitiga; kartu 14 bergambar taman baru. Jebakan: contoh salah dicoret merah (CSS .sb-s, berlaku semua topik, termasuk PtLSV).
 
+## Uji topik abstrak (syarat 1): Matematika 8 · Relasi dan Fungsi, 10 Des 2026
+Materi 17 kartu (kontrak: hook, jawaban, situasi→istilah 2 kartu, 3 cara penyajian 2 kartu, relasi→fungsi 2 kartu, fungsi dalam rumus 3 kartu, jebakan, pembatas Inti, 4 Lanjutan, rangkuman) dan 23 soal berkunci hitung kode (`soal/mat8_relasi_fungsi.py`, pemeriksa independen `..._periksa.py`, LULUS).
+- **Hook tanpa benda fisik bisa dibuat**: aturan kantin "satu anak, satu pesanan" lalu dua daftar pesanan; jawabannya langsung memperkenalkan fungsi. Hook abstrak = aturan sosial yang dilanggar atau dipenuhi.
+- **Perangkat baru yang dibutuhkan topik abstrak**: `panah_himpunan` (diagram panah, panah merah untuk pelanggaran) dan `cartesius` di svg.py. Dua helper itu menggantikan tabel; tidak butuh gambar AI.
+- **Biaya**: kerja pokok = baca buku (bab 4), 1 berkas materi, 1 berkas soal+pemeriksa, 1 skrip tambah (salinan skrip Pythagoras dengan 4 penggantian). Soal dihitung kode: tidak ada penyelesai buta manual.
+- **Hal yang tidak terbawa dari Pythagoras**: gambar AI, tripel, kecepatan. Yang terbawa utuh: urutan fungsi kartu, kicker, pembatas Inti/Lanjutan, cek biru, sorotan hijau, salah_benar dicoret.
+- **Temuan**: bank soal topik ini sudah berisi sekitar 14 soal lama tanpa tinjauan; 23 soal baru membuatnya 4 paket (10+10+10+7). Soal lama perlu diperiksa dan dilabel terpisah.
+- **Sisa**: soal lama belum diaudit; belum diuji siswa; tidak ada gambar Cartesius numerik (hanya kategori angka).
+
 ## Belum dikerjakan (syarat dewan)
-Uji 5–10 siswa nyata; pencatatan kartu terakhir dibaca dan nilai putaran; peninjauan manusia 5 menit/topik; peninjauan mekanik "Lihat Kunci" mengunci paket.
+Uji 5–10 siswa nyata (syarat 1 selesai, lihat di atas); pencatatan kartu terakhir dibaca dan nilai putaran; peninjauan manusia 5 menit/topik; peninjauan mekanik "Lihat Kunci" mengunci paket.
