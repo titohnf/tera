@@ -105,14 +105,14 @@ R(9,1,'Pertidaksamaan Linear Satu Variabel',
  []),
 ]
 def _hero9():
-    """Gambar pembuka: rambu 'maks. 30'; Raka melaju tepat 30, dua anak berdebat apakah ia aman."""
-    o = '<circle cx="62" cy="80" r="52" fill="#fff" stroke="#d92d20" stroke-width="12"/>'
-    o += _t(62, 62, 'MAKS.', 13, True, '#111827') + _t(62, 92, '30', 40, True, '#111827')
-    o += '<rect x="52" y="134" width="20" height="40" fill="#94a3b8"/>'
-    for y, nm, t in ((12, 'Sinta', 'Tepat 30? Aman,\nkan batasnya 30'), (92, 'Dimas', 'Tetap ditilang,\nharus kurang dari 30')):
-        o += f'<rect x="132" y="{y}" width="180" height="66" rx="14" fill="#f2f6ff" stroke="#3b6fd8" stroke-width="2.5"/>'
-        o += _t(146, y + 17, nm, 13, False, '#475569', 'start') + _t(146, y + 43, t, 13, True, '#1f2937', 'start')
-    return fig(svg(o, 186, 'Rambu maksimal 30 km/jam. Raka melaju tepat 30 km/jam; Sinta bilang aman, Dimas bilang ditilang'))
+    """Gambar pembuka: papan syarat wahana 'tinggi minimal 120 cm'; Rani tepat 120 cm, dua anak berdebat apakah boleh naik."""
+    o = '<rect x="14" y="16" width="112" height="118" rx="14" fill="#fff7ed" stroke="#ea580c" stroke-width="5"/>'
+    o += _t(70, 40, 'TINGGI', 14, True, '#9a3412') + _t(70, 60, 'MINIMAL', 14, True, '#9a3412') + _t(70, 98, '120 cm', 26, True, '#111827')
+    o += '<rect x="62" y="134" width="16" height="30" fill="#94a3b8"/>'
+    for y, nm, t in ((12, 'Sinta', 'Boleh naik, kan\nminimal 120'), (92, 'Dimas', 'Belum boleh,\nharus lebih dari 120')):
+        o += f'<rect x="136" y="{y}" width="176" height="66" rx="14" fill="#f2f6ff" stroke="#3b6fd8" stroke-width="2.5"/>'
+        o += _t(150, y + 17, nm, 13, False, '#475569', 'start') + _t(150, y + 43, t, 13, True, '#1f2937', 'start')
+    return fig(svg(o, 176, 'Papan wahana: tinggi minimal 120 cm. Rani tingginya tepat 120 cm; Sinta bilang boleh naik, Dimas bilang belum boleh'))
 
 MATERI[0]['hero'] = _hero9()
-MATERI[0]['hook'] = '<span class="hj">Rambu "maks. 30", Raka melaju tepat 30. Aman?</span>Sinta dan Dimas berbeda pendapat. Siapa yang benar?'
+MATERI[0]['hook'] = '<span class="hj">Minimal 120 cm, Rani tepat 120. Boleh naik?</span>Sinta dan Dimas berbeda pendapat. Siapa yang benar?'

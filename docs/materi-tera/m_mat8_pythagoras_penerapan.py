@@ -59,15 +59,17 @@ def koord():
 
 
 def _hero():
-    """Gambar pembuka: tali 12 simpul berjarak sama dibentuk menjadi segitiga (3-4-5); sudutnya selalu siku (rahasia tukang bangunan)."""
-    A = (50, 150); B = (186, 150); C = (50, 48)
-    o = '<rect x="14" y="158" width="190" height="10" rx="3" fill="#e2e8f0"/>'
-    o += f'<polygon points="{A[0]},{A[1]} {B[0]},{B[1]} {C[0]},{C[1]}" fill="#dbe8ff" stroke="#b45309" stroke-width="5" stroke-linejoin="round"/>'
-    pts = {(50 + 34 * k, 150) for k in range(5)} | {(50, 150 - 34 * k) for k in range(4)} | {(round(186 - 27.2 * k, 1), round(150 - 20.4 * k, 1)) for k in range(6)}
-    for x, y in sorted(pts): o += f'<circle cx="{x}" cy="{y}" r="5.5" fill="#92400e" stroke="#fff" stroke-width="1.5"/>'
-    o += '<path d="M50 134 h16 v16" fill="none" stroke="#3b6fd8" stroke-width="2.5"/>'
-    o += _t(262, 70, 'Seutas tali,', 15, True, '#1f2937') + _t(262, 92, '12 simpul', 15, True, '#b45309') + _t(262, 114, 'berjarak sama', 15, True, '#1f2937')
-    return fig(svg(o, 176, 'Tali dengan 12 simpul berjarak sama dibentuk menjadi segitiga dengan sisi 3, 4, dan 5 ruas; sudutnya siku-siku'))
+    """Gambar pembuka: taman berbentuk persegi panjang; lewat pinggir (40 m + 30 m) atau potong lewat rumput (jalan pintas)."""
+    S = (24, 142); B = (150, 142); C = (150, 22)
+    o = f'<rect x="{S[0]}" y="{C[1]}" width="{B[0] - S[0]}" height="{S[1] - C[1]}" rx="6" fill="#dcfce7"/>'
+    o += f'<polyline points="{S[0]},{S[1]} {B[0]},{B[1]} {C[0]},{C[1]}" fill="none" stroke="#b08968" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>'
+    o += f'<line x1="{S[0]}" y1="{S[1]}" x2="{C[0]}" y2="{C[1]}" stroke="#d92d20" stroke-width="4" stroke-dasharray="9 7" stroke-linecap="round"/>'
+    o += f'<path d="M{B[0] - 14} {B[1]} v-14 h14" fill="none" stroke="#3b6fd8" stroke-width="2.5"/>'
+    o += f'<circle cx="{S[0]}" cy="{S[1]}" r="9" fill="#3b6fd8" stroke="#fff" stroke-width="2.5"/><circle cx="{C[0]}" cy="{C[1]}" r="9" fill="#f59e0b" stroke="#fff" stroke-width="2.5"/>'
+    o += _t(87, 168, '40 m', 14, True, '#475569') + _t(162, 86, '30 m', 14, True, '#475569', 'start')
+    o += _t(206, 48, 'Lewat pinggir:', 13, False, '#475569', 'start') + _t(206, 68, '40 + 30 = 70 m', 15, True, '#1f2937', 'start')
+    o += _t(206, 108, 'Jalan pintas:', 13, False, '#475569', 'start') + _t(206, 128, '? m', 20, True, '#d92d20', 'start')
+    return fig(svg(o, 180, 'Taman persegi panjang: lewat pinggir 40 m lalu 30 m (70 m) atau potong lewat rumput lewat jalan pintas yang panjangnya belum diketahui'))
 
 
 MATERI = [
@@ -175,4 +177,4 @@ R(8, 1, TOPIK,
 []),
 ]
 MATERI[0]['hero'] = _hero()
-MATERI[0]['hook'] = '<span class="hj">Tukang bangunan membuat sudut siku hanya dengan seutas tali.</span>Tanpa penggaris siku. Kenapa bentuk ini selalu pas siku-siku?'
+MATERI[0]['hook'] = '<span class="hj">Lewat pinggir taman, atau potong lewat rumput?</span>Jalan pintas pasti lebih dekat. Tapi hemat berapa meter? Bisa dihitung tanpa mengukur.'
