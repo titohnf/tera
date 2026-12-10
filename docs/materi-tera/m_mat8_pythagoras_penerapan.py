@@ -21,7 +21,7 @@ def cb(soal, opsi, benar, jelas):
 
 
 def rujuk(t):
-    return '<p style="font-size:.75rem;color:#6b7280;margin-top:.8rem">' + t + '</p>'
+    return ''  # rujukan per kartu dihapus (10 Des 2026, permintaan pemilik): sumber cukup di label soal dan dokumen audit
 
 
 BUKU = 'Rujukan konsep: Buku Siswa Matematika SMP/MTs Kelas VIII, Kurikulum Merdeka (Pusat Perbukuan), '
@@ -170,9 +170,13 @@ R(8, 1, TOPIK,
    rujuk(BUKU + 'Bab 2.D. Langkah pengerjaan dirumuskan Tim penyusun soal Tera.')),
 ],
 [],
-['<b>a² + b² = c²</b>; c adalah sisi miring, sisi terpanjang.', 'Mencari sisi miring: <b>jumlahkan</b> kuadrat lalu akar. Mencari sisi tegak atau alas: <b>kurangkan</b>.',
- 'Gambar sketsa dan tandai sisi miring sebelum menghitung.', 'Tripel Pythagoras (3-4-5, 5-12-13, 8-15-17, 7-24-25) dan kelipatannya mempercepat.',
- 'Jarak dua titik: √[(x₂ − x₁)² + (y₂ − y₁)²].', 'Soal waktu: jarak lurus dulu, lalu waktu = jarak ÷ kecepatan; samakan satuan.'],
+['Rumus Pythagoras: <b>a² + b² = c²</b>, dengan c sisi miring (sisi terpanjang, di depan sudut siku-siku).',
+ 'Mencari <b>sisi miring</b>: jumlahkan kuadrat kedua sisi siku-siku, lalu tarik akar.',
+ 'Mencari <b>sisi tegak atau alas</b>: kuadrat sisi miring dikurangi kuadrat sisi yang diketahui, lalu tarik akar.',
+ 'Pada soal cerita, gambar sketsa dan tandai sisi miring sebelum menghitung.',
+ 'Tripel Pythagoras (3-4-5, 5-12-13, 8-15-17, 7-24-25) dan kelipatannya mempercepat hitungan.',
+ 'Jarak dua titik: <b>√[(x₂ − x₁)² + (y₂ − y₁)²]</b>.',
+ 'Soal waktu: hitung jarak lurusnya dulu, lalu waktu = jarak ÷ kecepatan. Samakan satuannya.'],
 []),
 ]
 MATERI[0]['hero'] = _hero()
