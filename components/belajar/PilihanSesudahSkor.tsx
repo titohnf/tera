@@ -178,7 +178,8 @@ export default function PilihanSesudahSkor({
     </Link>
   ) : null
 
-  const adaDaftar = !!(barisPaket || barisLanjut || barisUjian || adaKunci || barisMateri || barisMateriLanjut)
+  const adaDaftarPelajari = !!(adaKunci || barisMateri)
+  const adaDaftarLanjut = !!(barisPaket || barisLanjut || barisUjian || barisMateriLanjut)
 
   return (
     <div className="space-y-3">
@@ -237,16 +238,27 @@ export default function PilihanSesudahSkor({
         <p className="text-center text-sm text-gray-600">Sudah siap untuk menghadapi Tantangan Akhir?</p>
       )}
 
-      {adaDaftar && (
-        <div className="divide-y divide-gray-100 overflow-hidden rounded-2xl bg-white shadow-kartu">
-          {barisPaket}
-          {barisLanjut}
-          {barisUjian}
-          {barisMateri}
-          {adaKunci && (
-            <TombolKunciJawaban sesiId={sesiId} terkunci={terkunci} namaPaket={namaPaket} baris />
-          )}
-          {barisMateriLanjut}
+      {adaDaftarPelajari && (
+        <div>
+          <p className="mb-1.5 px-1 text-xs font-semibold uppercase tracking-wide text-gray-500">Pelajari dulu</p>
+          <div className="divide-y divide-gray-100 overflow-hidden rounded-2xl bg-white shadow-kartu">
+            {barisMateri}
+            {adaKunci && (
+              <TombolKunciJawaban sesiId={sesiId} terkunci={terkunci} namaPaket={namaPaket} baris />
+            )}
+          </div>
+        </div>
+      )}
+
+      {adaDaftarLanjut && (
+        <div>
+          <p className="mb-1.5 px-1 text-xs font-semibold uppercase tracking-wide text-gray-500">Lanjut belajar</p>
+          <div className="divide-y divide-gray-100 overflow-hidden rounded-2xl bg-white shadow-kartu">
+            {barisPaket}
+            {barisLanjut}
+            {barisUjian}
+            {barisMateriLanjut}
+          </div>
         </div>
       )}
     </div>

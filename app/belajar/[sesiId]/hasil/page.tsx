@@ -604,6 +604,7 @@ export default async function HasilSesi({
                 </div>
                 <div className="shrink-0 text-right">
                   <p className="text-sm font-semibold text-gray-900">{p}%</p>
+                  {paketIni && <p className="text-xs text-gray-500">nilai putaran ini</p>}
                   {l && <p className="text-xs text-gray-500">{l}</p>}
                 </div>
               </div>
