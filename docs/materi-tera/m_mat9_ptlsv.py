@@ -238,7 +238,7 @@ _pindah('Panjang diagonal belah ketupat', 'Soal bangun datar', 'Rumus bangun yan
 _sisip('Bila tidak ada bilangan bulat yang memenuhi',
  ('Membaca timbangan miring',
   p('Pada timbangan, sisi yang <b>lebih berat turun</b>. Dari satu gambar kita dapat <b>satu pertidaksamaan</b>. Dua timbangan memberi <b>dua syarat sekaligus</b>, dan jawabannya adalah nilai yang memenuhi keduanya.')+
-  fig(langkah_aljabar([('Timbangan 1: b < 5','satu batang lebih ringan dari 5 g'),('Timbangan 2: 2b > 6','dua batang lebih berat dari 6 g, jadi b > 3'),('3 < b < 5','berat satu batang antara 3 g dan 5 g')],'Dua timbangan, dua syarat'))+
+  fig(langkah_aljabar([('b < 5','Timbangan 1: satu batang lebih ringan dari 5 g'),('2b > 6','Timbangan 2: dua batang lebih berat dari 6 g, jadi b > 3'),('3 < b < 5',None)],'Dua timbangan, dua syarat'))+
   coba('Sebuah apel beratnya a gram. Pada satu timbangan, 3 apel lebih berat daripada beban 12 g. Pada timbangan lain, 1 apel lebih ringan daripada beban 6 g. Berat satu apel yang mungkin adalah ...',['3 g','4 g','5 g','6 g'],2,'3a > 12 berarti a > 4, dan a < 6. Gabungan: 4 < a < 6, jadi 5 g. Nilai 4 g dan 6 g tidak boleh karena batasnya tidak ikut.')))
 _pindah('Muhalim memiliki tiga batang besi', 'Mengecek dengan mencoba nilai', 'Membaca timbangan miring')
 

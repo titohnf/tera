@@ -204,17 +204,32 @@ def cermin_bilangan(label='Mengalikan dengan bilangan negatif'):
     o += _t(px(3.5), 168, '2 < 5', 20, True, '#3b6fd8') + _t(px(-3.5), 168, '−2 > −5', 20, True, '#d64545')
     return svg(o, 184, label)
 
+def _bungkus(teks, maks=25):
+    kata = teks.split(); baris = []; cur = ''
+    for k in kata:
+        if cur and len(cur) + 1 + len(k) > maks: baris.append(cur); cur = k
+        else: cur = (cur + ' ' + k).strip()
+    if cur: baris.append(cur)
+    return baris
+
 def langkah_aljabar(baris, label='Langkah penyelesaian'):
-    """baris: [(ekspresi, catatan|None)]. Ekspresi besar di kiri, catatan operasi di samping panah."""
-    n = len(baris); tinggi = 82; o = ''
+    """baris: [(ekspresi, catatan|None)]. Ekspresi besar di kiri, catatan operasi di samping panah (dibungkus bila panjang)."""
+    n = len(baris); o = ''; y = 6; maks = 0
     for i, (ex, cat) in enumerate(baris):
-        y = 6 + i * tinggi; ujung = i == n - 1
+        ujung = i == n - 1
+        bl = _bungkus(cat) if cat else []
+        ph = 26 + 16 * max(0, len(bl) - 1)          # tinggi pil
+        tinggi = 82 + (ph - 26)                       # tinggi satu baris langkah
         if ujung: o += f'<rect x="16" y="{y}" width="170" height="40" rx="12" fill="#d9f3e3" stroke="#2e9e5b" stroke-width="2.5"/>'
-        o += _t(101, y + 20, ex, 24, True, '#14532d' if ujung else '#1f2937')
+        o += _t(101, y + 20, ex, 24 if len(ex) <= 13 else max(14, int(24 * 13 / len(ex))), True, '#14532d' if ujung else '#1f2937')
         if cat:
-            o += f'<line x1="101" y1="{y + 42}" x2="101" y2="{y + 74}" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/><path d="M95 {y + 67} L101 {y + 75} L107 {y + 67}" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>'
-            o += f'<rect x="124" y="{y + 46}" width="190" height="26" rx="13" fill="#fff1c9" stroke="#d49a00" stroke-width="2"/>' + _t(219, y + 59, cat, 13, True, '#7a5a00')
-    return svg(o, 6 + n * tinggi, label)
+            o += f'<line x1="101" y1="{y + 42}" x2="101" y2="{y + tinggi - 8}" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/><path d="M95 {y + tinggi - 15} L101 {y + tinggi - 7} L107 {y + tinggi - 15}" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>'
+            o += f'<rect x="124" y="{y + 46}" width="190" height="{ph}" rx="13" fill="#fff1c9" stroke="#d49a00" stroke-width="2"/>'
+            for j, t in enumerate(bl): o += _t(219, y + 59 + 16 * j, t, 13, True, '#7a5a00')
+        akhir = y + (46 + ph + 6 if cat else 46)
+        maks = max(maks, akhir)
+        y += tinggi if (cat and not ujung) else 82
+    return svg(o, max(maks, 6) if n else 10, label)
 
 def baris_kata(baris, label='Kata kunci soal cerita'):
     """baris: [(frasa, hasil, warna)]: frasa soal cerita → bentuk pertidaksamaan."""
