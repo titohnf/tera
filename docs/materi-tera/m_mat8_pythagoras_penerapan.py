@@ -57,6 +57,25 @@ def koord():
     return fig(svg(o, 220, 'Jarak titik A dan B pada bidang koordinat'), 'Garis merah = jarak A ke B, sisi miring segitiga siku-siku')
 
 
+
+def _hero():
+    """Gambar pembuka: tangga bersandar di dinding = segitiga siku-siku, dengan rumus 3-4-5."""
+    o = '<rect x="20" y="150" width="280" height="10" rx="3" fill="#cbd5e1"/>'
+    o += '<rect x="30" y="22" width="40" height="128" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>'
+    o += '<polygon points="70,34 70,150 160,150" fill="#dbe7ff" opacity=".8"/>'
+    o += '<line x1="70" y1="34" x2="160" y2="150" stroke="#b45309" stroke-width="6" stroke-linecap="round"/>'
+    o += '<line x1="70" y1="34" x2="160" y2="150" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="1 11" stroke-linecap="round"/>'
+    o += '<path d="M70 134 L86 134 L86 150" fill="none" stroke="#3b6fd8" stroke-width="2.5"/>'
+    o += _t(77, 100, '4 m', 14, True, '#1f2937', 'start')
+    o += _t(115, 174, 'jarak 3 m', 14, True, '#1f2937')
+    o += _t(150, 78, 'tangga\n5 m', 14, True, '#b42318', 'start')
+    o += '<rect x="214" y="44" width="92" height="84" rx="12" fill="#fff" stroke="#3b6fd8" stroke-width="2.5"/>'
+    o += _t(260, 62, 'a² + b² = c²', 14, True, '#3b6fd8')
+    o += _t(260, 88, '3² + 4² = 5²', 14, True, '#1f2937')
+    o += _t(260, 110, '9 + 16 = 25', 14, True, '#1f2937')
+    return fig(svg(o, 184, 'Tangga 5 m bersandar pada dinding: tinggi 4 m, jarak kaki 3 m; 3² + 4² = 5²'))
+
+
 MATERI = [
 R(8, 1, TOPIK,
  ['Menggunakan rumus Pythagoras untuk mencari sisi miring dan sisi tegak', 'Mengenali segitiga siku-siku dalam soal cerita (tangga, jarak berjalan, diagonal)',
@@ -151,3 +170,4 @@ R(8, 1, TOPIK,
  'Jarak dua titik: √[(x₂ − x₁)² + (y₂ − y₁)²].', 'Soal waktu: jarak lurus dulu, lalu waktu = jarak ÷ kecepatan; samakan satuan.'],
 []),
 ]
+MATERI[0]['hero'] = _hero()
