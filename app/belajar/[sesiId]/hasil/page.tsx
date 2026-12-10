@@ -585,8 +585,10 @@ export default async function HasilSesi({
               <div key={baris.group_id} className="flex items-center justify-between gap-3 p-4">
                 <div className="min-w-0">
                   <p className="text-base font-semibold text-gray-900">{baris.topic}</p>
-                  {baris.theme && <p className="text-xs text-gray-400">{baris.theme}</p>}
-                  <p className="text-xs text-gray-400">{baris.answered} Soal</p>
+                  {baris.theme && <p className="text-sm text-gray-400">{baris.theme}</p>}
+                  <p className="text-sm text-gray-400">
+                    {paketIni ? 'Putaran ini · ' : ''}{baris.answered} Soal
+                  </p>
                 </div>
                 <div className="shrink-0 text-right">
                   <p className="text-sm font-semibold text-gray-900">{p}%</p>
