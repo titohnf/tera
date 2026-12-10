@@ -68,7 +68,7 @@ def _hero():
     o += '<rect x="145" y="149" width="30" height="14" fill="#cbd5e1"/><rect x="120" y="161" width="80" height="8" rx="4" fill="#cbd5e1"/>'
     o += _t(160, 126, '40 cm', 14, True, '#1f2937')
     o += _t(100, 78, '30 cm', 14, True, '#1f2937', 'start')
-    o += _t(208, 90, '50 cm?', 19, True, '#b42318')
+    o += _t(208, 90, '50 cm', 19, True, '#b42318')
     return fig(svg(o, 176, 'Layar monitor lebar 40 cm dan tinggi 30 cm; tertulis 50 cm di kardusnya'))
 
 
@@ -176,4 +176,4 @@ R(8, 1, TOPIK,
 []),
 ]
 MATERI[0]['hero'] = _hero()
-MATERI[0]['hook'] = 'Lebar layar monitor ini 40 cm, tingginya 30 cm. Tapi di kardusnya tertulis <b>50 cm</b>. Salah cetak? <b>Ternyata tidak.</b> Kamu bisa membuktikannya.'
+MATERI[0]['hook'] = '<span class="hj">Layar 40 × 30 cm, kok ukurannya 50 cm?</span>Tertulis jelas di kardus monitor. Bukan salah cetak: ada segitiga tersembunyi di balik layar itu.'
