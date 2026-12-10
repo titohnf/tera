@@ -185,6 +185,11 @@ function Gambar({
   // Strip lebar (garis bilangan, rasio ≥ 3:1) dibuat selebar kolom: pada 70% angkanya mengecil
   // sampai tak terbaca di ponsel. Gambar lain tetap sebagai pendamping teks.
   const [strip, setStrip] = useState(false)
+  const cekStrip = (g: HTMLImageElement) => setStrip(g.naturalWidth / Math.max(1, g.naturalHeight) >= 3)
+  // Gambar dari cache bisa selesai dimuat sebelum React memasang onLoad; periksa juga saat terpasang.
+  const pasangRef = (g: HTMLImageElement | null) => {
+    if (g && g.complete && g.naturalWidth > 0) cekStrip(g)
+  }
 
   if (rusak) {
     return (
@@ -195,23 +200,33 @@ function Gambar({
   }
 
   return (
-    // Tombol, bukan gambar dengan onClick: yang bisa dibuka harus bisa ditemukan
-    // lewat keyboard dan disebut pembaca layar sebagai sesuatu yang bisa ditekan.
-    <button
-      type="button"
+    // Berperan tombol (bisa difokus dan ditekan lewat keyboard, disebut pembaca layar sebagai
+    // tombol), tapi sengaja <span>, bukan <button>: gambar juga dipakai sebagai pilihan jawaban,
+    // yang dirender di dalam <button> kartu pilihan, dan <button> di dalam <button> itu HTML tidak
+    // sah serta memicu galat hidrasi React.
+    <span
+      role="button"
+      tabIndex={0}
       onClick={onBuka}
+      onKeyDown={e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault()
+          onBuka()
+        }
+      }}
       title="Ketuk untuk memperbesar"
-      className={`${strip ? 'w-full max-w-full' : 'max-w-[70%]'} cursor-zoom-in rounded-lg border border-gray-200 hover:border-gray-300 ${className ?? ''}`}
+      className={`block ${strip ? 'w-full max-w-full' : 'max-w-[70%]'} cursor-zoom-in rounded-lg border border-gray-200 hover:border-gray-300 ${className ?? ''}`}
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={url}
         alt={alt}
         onError={() => setRusak(true)}
-        onLoad={e => setStrip(e.currentTarget.naturalWidth / Math.max(1, e.currentTarget.naturalHeight) >= 3)}
+        ref={pasangRef}
+        onLoad={e => cekStrip(e.currentTarget)}
         className="w-full rounded-lg"
       />
-    </button>
+    </span>
   )
 }
 

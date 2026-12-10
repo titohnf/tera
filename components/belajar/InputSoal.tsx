@@ -11,6 +11,7 @@ import type {
 } from '@/lib/belajar/tipe-soal'
 import type { SoalSesi } from '@/lib/belajar/sesi'
 import IsiSoal from './IsiSoal'
+import { tanpaPenandaPertanyaan } from '@/lib/belajar/teks-soal'
 import RumusTeks from './RumusTeks'
 
 /**
@@ -45,7 +46,7 @@ export default function InputSoal({
       {soal.tipe !== 'fill_blank' && (
         // Gambar dan tabel ikut di dalam `prompt`, di posisi yang dipilih
         // penyusun soalnya — lihat `IsiSoal`.
-        <IsiSoal text={soal.prompt} className="text-[15px] leading-relaxed text-gray-900" />
+        <IsiSoal text={tanpaPenandaPertanyaan(soal.prompt)} className="text-[15px] leading-relaxed text-gray-900" />
       )}
 
       {soal.tipe === 'mcq_single' && (
