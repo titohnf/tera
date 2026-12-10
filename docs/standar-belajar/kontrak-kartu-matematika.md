@@ -35,5 +35,8 @@ Wajib: fungsi bertanda "ya", pemeriksa kunci, label sumber, peta kartu-soal. Ops
 - PtLSV 21 kartu: sudah dibagi (10 Des 2026). Inti 14 kartu (hook sampai jebakan), kartu pembatas "Kamu sudah menguasai intinya", lalu 8 kartu Lanjutan (kicker berawalan "Lanjutan ·"). Siswa diberi tahu boleh langsung ke soal.
 - Jebakan PtLSV tanpa gambar; perlu contoh dicoret.
 
+## Celah visual (syarat 3) — selesai 10 Des 2026
+Pythagoras: sisi miring ditandai di kartu 4; kartu 12 (uji kebalikan) bergambar dua segitiga dari panjang sisinya; kartu 13 bergambar segitiga; kartu 14 bergambar taman baru. Jebakan: contoh salah dicoret merah (CSS .sb-s, berlaku semua topik, termasuk PtLSV).
+
 ## Belum dikerjakan (syarat dewan)
-Uji 5–10 siswa nyata; pencatatan kartu terakhir dibaca dan nilai putaran; gambar kartu 12–14 Pythagoras; penanda visual sisi miring di kartu 4; peninjauan manusia 5 menit/topik; peninjauan mekanik "Lihat Kunci" mengunci paket.
+Uji 5–10 siswa nyata; pencatatan kartu terakhir dibaca dan nilai putaran; peninjauan manusia 5 menit/topik; peninjauan mekanik "Lihat Kunci" mengunci paket.

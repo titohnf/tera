@@ -84,7 +84,11 @@ def kuadrat():
     o += lab(L + 2 * s, B + 2 * s, 'b²', '40²', '1.600', 14)
     o += lab(L + 4 * s + 1.5 * s, B - 1.5 * s, 'a²', '30²', '900', 13)
     o += lab(L + 0.5 * s, B - 3.5 * s, 'c²', '50²', '2.500', 14)
-    return fig(svg(o, 290, 'Kuadrat sisi 30, 40, dan 50: 900 + 1.600 = 2.500'))
+    xs = L + 4 * s
+    o += f'<path d="M{xs-12} {B} L{xs-12} {B-12} L{xs} {B-12}" fill="none" stroke="#3b6fd8" stroke-width="2"/>'
+    o += _t(206, 22, 'c = sisi miring', 13, True, '#b42318', 'start') + _t(206, 40, 'terpanjang, di depan', 11, False, '#4b5563', 'start') + _t(206, 55, 'sudut siku-siku', 11, False, '#4b5563', 'start')
+    o += _t(206, 76, 'a, b = dua sisi', 11.5, False, '#4b5563', 'start') + _t(206, 91, 'pengapit sudut siku', 11, False, '#4b5563', 'start')
+    return fig(svg(o, 290, 'Kuadrat sisi 30, 40, dan 50: 900 + 1.600 = 2.500. Sisi miring c adalah yang terpanjang, di depan sudut siku-siku'))
 
 
 def situasi():
@@ -108,6 +112,26 @@ def _tripel(judul, daftar):
     """Satu keluarga tripel: semua angka sama besar dan sama tebal, diberi jarak, bisa turun baris."""
     chip = ''.join('<span style="display:inline-block;margin:.25rem .35rem .25rem 0;padding:.3rem .6rem;border-radius:8px;background:#fff;border:1px solid #bfe3c9;font-weight:700;color:#1f2937">' + c + '</span>' for c in daftar)
     return '<div class="rumus" style="padding:.6rem .8rem;margin:.7rem 0"><div style="font-size:.78rem;font-weight:700;color:#1f7a45;margin-bottom:.15rem">' + judul + '</div>' + chip + '</div>'
+
+
+def uji_kebalikan():
+    """Dua segitiga digambar dari panjang sisinya: 7-24-25 (siku-siku) dan 7-9-12 (bukan)."""
+    from math import sqrt
+    def seg(a, b, cc, x0, ok, hit1, hit2):
+        x = (b*b + cc*cc - a*a) / (2*cc); y = sqrt(b*b - x*x); k = min(130 / cc, 70 / y)
+        A = (x0, 112); B = (x0 + cc*k, 112); C = (x0 + x*k, 112 - y*k)
+        o = f'<polygon points="{A[0]:.1f},{A[1]:.1f} {B[0]:.1f},{B[1]:.1f} {C[0]:.1f},{C[1]:.1f}" fill="{"#dbe7ff" if ok else "#fdecec"}" stroke="{"#3b6fd8" if ok else "#d64545"}" stroke-width="3" stroke-linejoin="round"/>'
+        if ok:
+            ux, uy = (A[0]-C[0], A[1]-C[1]); vx, vy = (B[0]-C[0], B[1]-C[1]); nu, nv = sqrt(ux*ux+uy*uy), sqrt(vx*vx+vy*vy)
+            p1 = (C[0]+ux/nu*10, C[1]+uy/nu*10); p3 = (C[0]+vx/nv*10, C[1]+vy/nv*10); p2 = (p1[0]+p3[0]-C[0], p1[1]+p3[1]-C[1])
+            o += f'<polygon points="{C[0]:.1f},{C[1]:.1f} {p1[0]:.1f},{p1[1]:.1f} {p2[0]:.1f},{p2[1]:.1f} {p3[0]:.1f},{p3[1]:.1f}" fill="none" stroke="#3b6fd8" stroke-width="2"/>'
+        o += _t((A[0]+B[0])/2, 128, str(cc), 13, True)
+        o += _t((A[0]+C[0])/2 - 11, (A[1]+C[1])/2 - 2, str(b), 13, True, '#1f2937', 'end') + _t((B[0]+C[0])/2 + 11, (B[1]+C[1])/2 - 2, str(a), 13, True, '#1f2937', 'start')
+        return o
+    o = seg(7, 24, 25, 12, True, 0, 0) + seg(7, 9, 12, 182, False, 0, 0)
+    o += _t(80, 150, '49 + 576 = 625 = 25²', 12.5, True, '#1f7a46') + _t(80, 168, 'cocok: siku-siku', 12, True, '#1f7a46')
+    o += _t(240, 150, '49 + 81 = 130 ≠ 144', 12.5, True, '#b42318') + _t(240, 168, 'tidak cocok: bukan siku-siku', 12, True, '#b42318')
+    return fig(svg(o, 180, 'Segitiga 7, 24, 25 siku-siku karena 49 + 576 = 625. Segitiga 7, 9, 12 bukan karena 49 + 81 = 130, bukan 144'))
 
 
 def _hero():
@@ -195,13 +219,15 @@ R(8, 1, TOPIK,
   ('Kebalikan Pythagoras||Apakah ini segitiga siku-siku?',
    p('Rumus Pythagoras juga bisa dibalik untuk <b>menguji</b>: jika tiga sisi cocok dengan rumus, segitiga itu pasti siku-siku.') +
    rumus('sisi terpanjang² = jumlah kuadrat dua sisi lain') +
+   uji_kebalikan() +
    p('Contoh: sisi 7, 9, 12. Sisi terpanjang 12, 12² = 144. Dua sisi lain: 7² + 9² = 49 + 81 = 130. Karena 130 <b>tidak sama</b> dengan 144, segitiga itu <b>bukan</b> siku-siku.') +
    p('Selalu uji sisi <b>terpanjang</b> sebagai sisi miring. Menguji sisi yang lain memberi hasil yang keliru.') +
    cb('Tiga sisi manakah yang membentuk segitiga siku-siku?', ['6, 8, 11', '7, 24, 25', '5, 6, 9', '9, 12, 16'], 1,
       '7² + 24² = 49 + 576 = 625 = 25², jadi 7, 24, 25 siku-siku. Pilihan lain tidak cocok: 6² + 8² = 100 (bukan 121), 5² + 6² = 61 (bukan 81), 9² + 12² = 225 (bukan 256).') +
    rujuk(BUKU + 'Bab 2.A (kebalikan Teorema Pythagoras, Tabel 2.1); dibahas penuh pada topik Pengertian Teorema Pythagoras.' + TIM)),
   ('Biar tidak terjebak||Kesalahan yang sering terjadi',
-   p('Kenali jebakan ini supaya tidak terkecoh pada soal.') +
+   p('Kenali jebakan ini supaya tidak terkecoh pada soal. Contoh salah ditandai merah dan dicoret.') +
+   segi_taman('? m', '5 m', '13 m', ('dicari', 'diketahui', 'sisi miring'), 'Sisi miring 13 diketahui, sisi tegak dicari: harus dikurangi, bukan dijumlah') +
    salah_benar(('Mencari sisi tegak dengan menjumlah: tegak = √(13² + 5²)', 'Sisi miring diketahui, jadi dikurangi: tegak = √(13² − 5²) = 12'),
                ('Berhenti di c² = 25 dan menjawab 25', 'Tarik akar: c = √25 = 5'),
                ('Menganggap sisi 9, 12, dan 15: 9² + 15² = 12²', 'Sisi miring yang terpanjang: 9² + 12² = 15²'),
@@ -211,6 +237,7 @@ R(8, 1, TOPIK,
    rujuk(BUKU + 'Bab 2.A-2.D. Kesalahan umum dirumuskan Tim penyusun soal Tera.')),
   ('Resep untuk semua soal cerita||Soal cerita: lima langkah',
    p('Giliran kamu: taman baru dengan jalur pinggir <b>60 m</b> dan <b>80 m</b>. Dengan lima langkah ini, jalan pintasnya bisa kamu hitung sendiri.') +
+   segi_taman('60 m', '80 m', '? m', ('jalur pinggir', 'jalur pinggir', 'jalan pintas'), 'Taman baru: jalur pinggir 60 m dan 80 m, jalan pintas dicari') +
    ol('<b>Baca</b> dan tandai angka serta satuan.', '<b>Gambar sketsa</b> segitiga siku-siku.', '<b>Tandai sisi miring</b> (jarak lurus, tangga, tali, diagonal).',
       'Pilih: sisi miring dicari → <b>jumlah</b>; sisi lain dicari → <b>kurang</b>. Lalu akar.', '<b>Periksa</b>: sisi miring harus yang terpanjang; tulis satuan di jawaban.') +
    cb('Tiang bendera setinggi 9 m. Tali dari puncak tiang diikat ke tanah pada titik 12 m dari kaki tiang. Panjang tali minimal adalah ...', ['15 m', '21 m', '3 m', '225 m'], 0,

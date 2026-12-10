@@ -98,7 +98,7 @@ const GAYA = `
 .materi-tera .mc-tag::before{content:'';flex:none;width:1rem;height:1rem;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20h9'/%3E%3Cpath d='M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20h9'/%3E%3Cpath d='M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z'/%3E%3C/svg%3E") center/contain no-repeat}
 .materi-tera .sb{margin:.55rem 0;border-radius:14px;overflow:hidden;border:1px solid #e5e7ef}
 .materi-tera .sb p{display:flex;gap:.6rem;align-items:flex-start;margin:0;padding:8px 12px}
-.materi-tera .sb-s{background:#fdecec}.materi-tera .sb-b{background:#e8f7ee}
+.materi-tera .sb-s span{text-decoration:line-through;text-decoration-color:#d64545;text-decoration-thickness:2px}.materi-tera .sb-s{background:#fdecec}.materi-tera .sb-b{background:#e8f7ee}
 .materi-tera .sb p>b{flex:none;width:1.4rem;height:1.4rem;border-radius:999px;color:#fff;display:grid;place-items:center;font-size:.8rem;margin-top:.1rem}
 .materi-tera .sb-s>b{background:#d64545}.materi-tera .sb-b>b{background:#2e9e5b}
 .materi-tera .mc-umpan.ya{color:#1f7a45}.materi-tera .mc-umpan.tidak{color:#b23a3a}
