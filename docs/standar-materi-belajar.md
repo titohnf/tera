@@ -1,7 +1,8 @@
 # Standar materi dan soal menu Belajar
 
-**Versi 2 — 10 Des 2026** (revisi setelah tinjauan dewan penasihat). Setiap baris registri topik (`docs/rujukan-resmi-belajar.md`) mencatat versi standar yang dipakai. Perubahan standar tidak otomatis menimpa topik lama: topik lama diperbarui bila ada waktu, dan versinya tetap tercatat.
+**Versi 2.1 — 10 Des 2026** (revisi setelah tinjauan dewan penasihat). Setiap baris registri topik (`docs/rujukan-resmi-belajar.md`) mencatat versi standar yang dipakai. Perubahan standar tidak otomatis menimpa topik lama: topik lama diperbarui bila ada waktu, dan versinya tetap tercatat.
 - v1 (9 Des 2026): rancangan awal dari pilot PtLSV.
+- v2.1 (10 Des 2026): pembahasan ikut diperiksa; kualitas pengecoh dan sebaran kunci; pemeriksa untuk mapel non-hitungan (kutipan bukti); tingkat bahasa per jenjang; loop perbaikan dari data siswa; keterkaitan kurikulum; konsistensi gaya; aksesibilitas gambar.
 - v2 (10 Des 2026): inti vs pelengkap; pemeriksa kunci independen tiga lapis dan kebijakan tayang; kriteria lulus beroda angka; jalur koreksi pasca-tayang; kamus istilah dan peta berkas; ketentuan bila rujukan resmi tidak ada.
 
 Standar ini dirumuskan dari topik pilot **Matematika 9 · Pertidaksamaan Linear Satu Variabel (PtLSV)**. Topik lain wajib setara kualitasnya.
@@ -17,9 +18,10 @@ Urutan risiko menentukan urutan kerja. **Inti** wajib dan dijaga ketat; **peleng
 |---|---|
 | Rujukan resmi + registri | Label Bloom per soal (1.5c) |
 | Kunci benar: pemeriksa independen (2.3) | Urutan kartu menurut SOLO (1.5c) |
-| Pembahasan dan label sumber di setiap soal | Jalan pintas / trik cepat (1.5b), khusus mapel hitungan |
+| Pembahasan diperiksa dan label sumber di setiap soal; pengecoh dan sebaran kunci (2.4) | Jalan pintas / trik cepat (1.5b), khusus mapel hitungan |
 | Peta kartu → soal dan audit cakupan (1.5a) | Kartu penyegar prasyarat |
 | Alur uji siswa dan gerbang kualitas (4) | Tabel audit berformat data (JSON) untuk diagnosis di masa depan |
+| Tingkat bahasa per jenjang (1.7), keterkaitan kurikulum (1.8) | Konsistensi gaya dan aksesibilitas gambar (1.4a), loop perbaikan dari data siswa (5) |
 
 Target waktu: satu topik selesai dalam 1–2 sesi kerja. Bila lebih dari itu, pangkas pelengkap, jangan inti.
 
@@ -66,6 +68,11 @@ Urutan harus mengikuti rujukan resmi (modul/buku), disesuaikan agar siswa menemu
 - Minimal satu interaksi tiap 2–3 kartu konsep.
 - Gambar dari buku asli hanya untuk **soal** (dipotong dari PDF), bukan untuk menyalin penjelasan.
 
+### 1.4a Konsistensi gaya dan aksesibilitas gambar (pelengkap)
+- Warna, ikon, dan nada mengikuti `docs/desain-siswa.md`. Pakai generator `svg.py` yang sama (palet seragam) supaya ratusan topik terasa satu produk.
+- Setiap gambar SVG punya label teks yang menjelaskan isinya (`label`), kontras warna cukup, dan terbaca di layar ponsel kecil (lebar sekitar 360 px, teks tidak lebih kecil dari ±11 px). Jangan menaruh informasi hanya lewat warna (mis. bulatan penuh vs kosong harus juga berbeda bentuk).
+- Gambar soal yang dipotong dari buku diberi teks keterangan di soal bila perlu agar tidak mutlak bergantung pada gambar.
+
 ### 1.5 Keterkaitan dengan soal
 - Setiap kartu konsep dipetakan ke awalan soal bank di `MATERI[0]['peta']` (`{judul kartu: [awalan prompt...]}`, awalan = `startsWith`, bagian pertama yang cocok menang). Dipakai halaman hasil untuk tombol "Baca lagi".
 - Soal yang salah dikerjakan siswa harus menuntun ke **satu kartu** yang menjelaskannya. Bila ada soal tanpa kartu, tambah kartu atau perluas peta.
@@ -105,6 +112,15 @@ Hasil audit cakupan (1.5a) memuat kolom "ada trik?" untuk tiap jenis soal.
 - **SOLO (pedoman urutan kartu).** Kartu disusun naik: satu fakta (unistruktural) → beberapa langkah dirangkai (multistruktural) → menghubungkan konsep dan alasan, mis. mengapa tanda berbalik, kaitan model, garis bilangan, dan rumus (relasional) → soal cerita baru dan menjelaskan sendiri (abstrak yang diperluas).
   - Kartu "Kesalahan yang sering terjadi" membedakan siswa yang tahu langkah tetapi belum paham alasannya (multistruktural) dari yang paham (relasional).
 - **Tidak ada kolom baru di database** untuk taksonomi saat ini. `paket_topik.level_bloom` milik Misi tetap seperti adanya. Kolom di bank soal ditambahkan hanya bila label di tabel audit terbukti terpakai.
+
+### 1.7 Tingkat bahasa per jenjang (inti)
+- **SD (kelas 1–6):** kalimat maksimal ±12 kata, satu ide per kalimat, kosakata sehari-hari, istilah baru maksimal 2 per kartu dan langsung dijelaskan dengan contoh. Angka dan situasi akrab (jajan, bermain, keluarga). Kartu lebih pendek.
+- **SMP (7–9):** kalimat maksimal ±18 kata; istilah baru maksimal 3 per kartu; contoh dari kehidupan remaja.
+- **SMA (10–12):** kalimat boleh lebih panjang dan abstrak, istilah formal diperkenankan bila didefinisikan; contoh dari konteks nyata (data, teknologi, ekonomi).
+- Hitung cepat: kartu yang jauh melewati batas dipecah atau disederhanakan. Istilah yang dipakai dikaitkan dengan istilah di buku resmi supaya siswa tidak kebingungan saat membaca bukunya.
+
+### 1.8 Keterkaitan kurikulum (inti)
+Tiap topik mencatat di registri: fase/kelas, capaian pembelajaran (CP) Kurikulum Merdeka yang dicakup, dan indikator kisi-kisi TKA yang dilayani (kode di `docs/tka-kemendikdasmen/indeks.json`). Topik tidak boleh keluar jenjang: materi prasyarat dari kelas lebih rendah diberi kartu penyegar, bukan dijelaskan penuh; materi lebih tinggi tidak dimasukkan.
 
 ### 1.6 Pipeline teknis
 ```
@@ -148,6 +164,13 @@ Kebijakan tayang dan kolom `kunci_ditinjau`:
 - Setiap topik menyimpan hasil pemeriksaan (jumlah SAMA/BEDA per lapis) di baris registri.
 - Kunci hanya dianggap lulus untuk versi soal yang diperiksa. Mengubah pilihan atau teks soal berarti periksa ulang.
 
+### 2.4 Pembahasan, pengecoh, dan sebaran kunci (inti)
+
+- **Pembahasan ikut diperiksa.** Sesudah kunci lolos (2.3), satu penyelesai buta tambahan membaca **pembahasan** dan menilai: (a) langkahnya benar dan lengkap, (b) mengarah ke kunci, (c) tidak ada salah hitung atau kalimat menyesatkan, (d) tidak menyebut posisi pilihan. Pembahasan yang gagal diperbaiki sebelum soal aktif. Pembahasan tidak ditulis ulang bila hanya kurang rapi.
+- **Pengecoh bermakna.** Tiap pengecoh mewakili satu miskonsepsi yang nyata (lupa membalik tanda, salah buka kurung, salah memilih batas), bukan angka acak. Tidak boleh ada dua pilihan ekuivalen (diperiksa lapis kode) dan tidak boleh ada pilihan yang jelas konyol. Pembahasan menyebut miskonsepsi itu bila relevan.
+- **Sebaran kunci.** Per topik, tiap posisi (A–D) memuat 15–35% kunci untuk soal pilihan ganda satu jawaban. Periksa otomatis (`node scripts/periksa-kunci/sebaran.mjs <grup>`). Bila miring, **acak ulang urutan pilihan** soal buatan sendiri (bukan soal resmi: urutan resmi tidak diubah, kecuali soal itu mengacu "pilihan di atas"). Layar siswa sebaiknya juga mengacak pilihan saat tayang; ini dicatat sebagai kebutuhan tampilan.
+- **Mapel non-hitungan** (bahasa, bacaan, hafalan): kunci wajib disertai **kutipan bukti** (kalimat bacaan, bagian buku/kisi-kisi) di berkas data. Penyelesai buta menjawab tanpa melihat kutipan itu. Bila penyelesai dan kunci berbeda, penengah adalah kutipan bukti, bukan suara terbanyak.
+
 ## 3. Label sumber
 
 | Label | Kapan |
@@ -179,6 +202,7 @@ Kebijakan tayang dan kolom `kunci_ditinjau`:
 - [ ] Urutan paket benar (resmi → TKA → Sora), tidak ada paket yang kosong atau terlalu kecil.
 - [ ] Tes alur penuh dengan akun siswa: baca materi, Coba jawab (catatan `jawaban_coba`), kerjakan paket, halaman hasil, "Baca lagi".
 - [ ] Gambar dan pilihan bergambar tampil benar di layar.
+- [ ] Pembahasan diperiksa (2.4), sebaran kunci sehat, pengecoh bermakna, tingkat bahasa sesuai jenjang (1.7), keterkaitan kurikulum tercatat (1.8).
 - [ ] **Kriteria lulus beroda angka:** (a) 100% soal aktif lolos pemeriksa kunci; (b) 100% soal punya pembahasan dan label sumber; (c) 0 soal tanpa kartu di peta (atau dikecualikan dengan alasan); (d) tiap soal aktif tercakup audit 1.5a tanpa celah terbuka; (e) minimal 20 soal aktif; (f) Coba jawab minimal 1 per 3 kartu konsep. Gagal satu saja = belum selesai.
 - [ ] **Kriteria berhenti:** bila pemeriksa kunci menemukan lebih dari 10% soal salah pada satu topik, hentikan produksi topik berikutnya dan perbaiki cara pembuatannya dulu.
 - [ ] Laporan akhir ke pemilik: apa yang dikerjakan, apa yang dilewati dan mengapa, soal yang perlu ditinjau tutor, apa yang belum di-push/deploy.
@@ -189,6 +213,7 @@ Kebijakan tayang dan kolom `kunci_ditinjau`:
 - **Kebijakan koreksi label:** bila soal "Resmi" ternyata salah cetak di sumbernya, soal diperbaiki atau dikeluarkan, dan hal itu dicatat di registri (bukan disembunyikan).
 - **Penarikan massal:** bila pemeriksa menemukan galat sistematis pada satu cara pembuatan, tarik seluruh soal dari cara itu (`status_verifikasi = 'draf'`) lalu periksa ulang.
 - **Peluncuran bertahap:** topik baru diaktifkan setelah lulus gerbang. Impor materi bersifat menimpa isi topik, jadi simpan salinan JSON sebelumnya di `docs/materi-tera/hasil/` (sudah di git) dan jangan mengimpor ulang tanpa alasan.
+- **Loop perbaikan dari data siswa:** tiap bulan (atau setelah ≥30 siswa mengerjakan topik) tinjau `ringkasan_jawaban_coba` dan hasil paket. Kartu "Coba jawab" dengan salah ≥50% dan soal dengan salah ≥60% masuk daftar perbaikan: tulis ulang penjelasan atau tambah kartu, lalu periksa ulang kuncinya (2.3). Hasil dicatat di registri.
 - **Versi standar:** lihat bagian atas dokumen.
 
 ## 6. Kamus istilah dan peta berkas
