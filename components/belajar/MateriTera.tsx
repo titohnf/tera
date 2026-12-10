@@ -40,7 +40,7 @@ const GAYA = `
 .materi-tera th,.materi-tera td{border:1px solid #d9deea;padding:6px 8px;text-align:left;vertical-align:top}
 .materi-tera th{background:#eef2fb}
 .materi-tera .kotak{background:#fff8e1;border-left:4px solid #f4b400;padding:8px 12px;border-radius:8px;margin:.6rem 0}
-.materi-tera .rumus{background:#eef6ff;border-radius:8px;padding:8px 12px;margin:.6rem 0;font-weight:600}
+.materi-tera .rumus{background:#e8f6ec;border-radius:8px;padding:8px 12px;margin:.6rem 0;font-weight:600}
 .materi-tera code{background:#eef2f7;border-radius:4px;padding:1px 5px;font-size:.9em}
 .materi-tera pre{background:#0f172a;color:#e2e8f0;padding:10px 12px;border-radius:8px;overflow:auto;font-size:.9rem;margin:.6rem 0}
 .materi-tera pre code{background:none;padding:0}
@@ -93,8 +93,8 @@ const GAYA = `
 .materi-tera button.opsi.salah{background:#fdecec;border-color:#d64545}
 .materi-tera button.opsi.salah b{background:#d64545;color:#fff}
 .materi-tera .mc-umpan{margin:.4rem 0 0;font-size:.95rem;font-weight:500;line-height:1.55}
-.materi-tera .mc.coba{background:#f3faf5;border:1px solid #cde6d5;border-radius:16px;padding:12px;margin:.9rem 0}
-.materi-tera .mc-tag{display:flex;align-items:center;gap:.4rem;margin:0 0 .35rem;color:#1f8a4c;font-size:.85rem;font-weight:700}
+.materi-tera .mc.coba{background:#f6f9ff;border:1px solid #d3e0f9;border-radius:16px;padding:12px;margin:.9rem 0}
+.materi-tera .mc-tag{display:flex;align-items:center;gap:.4rem;margin:0 0 .35rem;color:#3b6fd8;font-size:.85rem;font-weight:700}
 .materi-tera .mc-tag::before{content:'';flex:none;width:1rem;height:1rem;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20h9'/%3E%3Cpath d='M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20h9'/%3E%3Cpath d='M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z'/%3E%3C/svg%3E") center/contain no-repeat}
 .materi-tera .sb{margin:.55rem 0;border-radius:14px;overflow:hidden;border:1px solid #e5e7ef}
 .materi-tera .sb p{display:flex;gap:.6rem;align-items:flex-start;margin:0;padding:8px 12px}
