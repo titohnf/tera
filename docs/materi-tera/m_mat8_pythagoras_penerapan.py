@@ -77,17 +77,19 @@ R(8, 1, TOPIK,
  ['Menggunakan rumus Pythagoras untuk mencari sisi miring dan sisi tegak', 'Mengenali segitiga siku-siku dalam soal cerita (tangga, jarak berjalan, diagonal)',
   'Memakai tripel Pythagoras sebagai jalan pintas', 'Menghitung jarak dua titik pada bidang koordinat', 'Menyelesaikan soal cerita yang memuat jarak, kecepatan, dan waktu'],
 [('Jawabannya: jalan pintas hemat 20 m',
-   p('Jalan pintas memotong taman lurus dari awal ke tujuan. Jalan itu adalah <b>sisi miring</b> dari segitiga siku-siku, sedangkan dua jalur pinggir (<b>40 m</b> dan <b>30 m</b>) adalah dua sisi yang membentuk sudut siku-siku.') +
+   p('Jalan pintas adalah <b>sisi miring</b>. Dua jalur pinggir (<b>30 m</b> dan <b>40 m</b>) adalah dua sisi yang membentuk sudut siku-siku.') +
    segi('30 m', '40 m', '? m', ('jalur pinggir', 'jalur pinggir', 'jalan pintas'), 'Segitiga siku-siku taman: sisi 30 m dan 40 m, sisi miring jalan pintas') +
-   rumus('c = √(40² + 30²) = √(1.600 + 900) = √2.500 = 50 m') +
-   p('Lewat pinggir: 40 + 30 = <b>70 m</b>. Lewat jalan pintas: <b>50 m</b>. Jadi jalan pintas <b>menghemat 20 m</b>, dan panjangnya bisa dihitung tanpa mengukur. Teorema Pythagoras menghitung panjang yang sulit diukur dari dua panjang yang diketahui. Di materi ini kamu belajar <b>menerapkannya</b> pada soal cerita.') +
+   rumus('c = √(40² + 30²) = √2.500 = 50 m') +
+   p('Lewat pinggir <b>70 m</b>, lewat jalan pintas <b>50 m</b>. Hemat <b>20 m</b>, dan dihitung tanpa mengukur.') +
    cb('Taman lain punya jalur pinggir 9 m dan 12 m yang saling tegak lurus. Panjang jalan pintasnya adalah ...', ['21 m', '15 m', '108 m', '3 m'], 1,
-      '9² + 12² = 81 + 144 = 225, dan √225 = 15. Jawaban 21 salah karena hanya menjumlah 9 + 12 tanpa mengkuadratkan.') +
+      '9² + 12² = 81 + 144 = 225, dan √225 = 15. Jawaban 21 salah karena hanya menjumlah 9 + 12 tanpa mengkuadratkan.')),
+  ('Segitiga yang sama ada di mana-mana',
    foto('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/jalan_pintas_800.jpg', 'Jalan tanah memotong sudut rumput di antara dua jalan beraspal di taman', 'Jalan pintas yang sering dilewati orang',
         'Foto: Metro Centric, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Desire_path_(19811581366).jpg">Wikimedia Commons</a> · diubah: dikecilkan') +
+   p('Bukan hanya di taman. Orang memotong sudut lapangan dengan cara yang sama.') +
    foto('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/tangga_dinding_800.jpg', 'Tangga merah bersandar miring pada dinding di dekat jendela', 'Tangga bersandar pada dinding',
         'Foto: Baltimore Heritage, <a href="http://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ladder_leaning_against_the_wall,_Peabody_Institute,_1_E._Mount_Vernon_Place,_Baltimore,_MD_21202_(39542915101).jpg">Wikimedia Commons</a> · diubah: dikecilkan') +
-   p('<b>Segitiga yang sama ada di mana-mana.</b> Tangga yang bersandar pada dinding, diagonal layar monitor, dan tali layang-layang yang ditarik semuanya membentuk sisi miring dari segitiga siku-siku.')),
+   p('Tangga yang bersandar, diagonal layar, dan tali layang-layang juga sisi miring. Panjang yang sulit diukur bisa dihitung dari dua panjang yang diketahui. Di materi ini kamu belajar <b>menerapkannya</b>.')),
   ('Ingat dulu: rumus Pythagoras',
    segi('a', 'b', 'c', ('sisi tegak', 'sisi alas', 'sisi miring'), 'Segitiga siku-siku dengan sisi a, b, dan c') +
    rumus('a² + b² = c²') +

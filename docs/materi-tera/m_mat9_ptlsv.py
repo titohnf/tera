@@ -5,13 +5,14 @@ MATERI=[
 R(9,1,'Pertidaksamaan Linear Satu Variabel',
  ['Menyelesaikan pertidaksamaan linear satu variabel','Menggambar penyelesaiannya pada garis bilangan','Mengecek nilai x dengan substitusi','Menentukan bilangan bulat terkecil atau terbesar yang memenuhi','Menyusun dan menyelesaikan pertidaksamaan dari soal cerita'],
 [('Jawabannya: Sinta benar',
-   p('Papan wahana bertuliskan <b>tinggi minimal 120 cm</b>. “Minimal” berarti <b>paling pendek</b> yang boleh adalah 120, jadi tinggi anak harus <b>120 cm atau lebih</b>. Ditulis dengan tanda <b>≥</b>:')+
+   p('“Minimal 120 cm” berarti tinggi harus <b>120 cm atau lebih</b>:')+
    rumus('t ≥ 120')+
-   p('Rani tingginya <b>tepat 120 cm</b>. Karena tanda ≥ berarti “lebih besar <b>atau sama dengan</b>”, angka 120 ikut diterima: 120 ≥ 120 itu benar. Jadi <b>Rani boleh naik</b>, dan <b>Sinta benar</b>.')+
-   p('Dimas keliru karena memakai tanda <b>&gt;</b> (“lebih dari 120”), yang tidak menerima angka 120 itu sendiri. Perhatikan juga: yang boleh naik bukan hanya satu tinggi. 120, 121, 130, 150 cm semuanya boleh. Jawabannya <b>banyak nilai</b>, dan itulah ciri pertidaksamaan.')+
-   coba('Papan wahana: tinggi minimal 120 cm. Anak dengan tinggi berikut yang <b>tidak</b> boleh naik adalah ...',['121 cm','120 cm','119 cm','150 cm'],2,'Tinggi minimal 120 cm berarti t ≥ 120. Anak 119 cm kurang dari 120, jadi belum boleh. Tinggi 120 cm masih boleh karena tanda ≥ menerima batasnya.')+
+   p('Rani tepat <b>120 cm</b>, dan 120 ≥ 120 itu benar. Jadi <b>Rani boleh naik</b>. Dimas keliru karena memakai &gt; (“lebih dari 120”), yang menolak angka 120 sendiri.')+
+   coba('Papan wahana: tinggi minimal 120 cm. Anak dengan tinggi berikut yang <b>tidak</b> boleh naik adalah ...',['121 cm','120 cm','119 cm','150 cm'],2,'Tinggi minimal 120 cm berarti t ≥ 120. Anak 119 cm kurang dari 120, jadi belum boleh. Tinggi 120 cm masih boleh karena tanda ≥ menerima batasnya.')),
+  ('Batas ada di mana-mana',
    foto('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/kebumen_800.jpg','Rambu batas kecepatan 30 km di tepi jalan','Rambu batas kecepatan 30 km/jam','Foto: DARMAS SB, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Rambu_Batas_Kecepatan_Di_Jl.Indrakila_Kebumen_Pada_Kendaraan_Maximal_30_Km.jpg">Wikimedia Commons</a>')+
-   p('Aturan lain yang memakai batas: <b>kecepatan maksimum 30 km/jam</b> di depan sekolah (v ≤ 30), atau film yang <b>hanya untuk usia tidak kurang dari 17 tahun</b> (u ≥ 17).')),
+   p('Di depan sekolah: <b>kecepatan maksimum 30 km/jam</b>. Film tertentu: <b>usia tidak kurang dari 17 tahun</b>.')+
+   p('Perhatikan: yang boleh bukan satu angka. 30, 25, 20, bahkan 10 km/jam semuanya boleh. Jawabannya <b>banyak nilai</b>, dan itulah ciri pertidaksamaan.')),
   ('Apa itu pertidaksamaan?',
    fig(timbangan('Persamaan seimbang, pertidaksamaan miring'))+
    p('<b>Persamaan</b> memakai “=” karena kedua sisi <b>sama</b>. <b>Pertidaksamaan</b> memakai &lt;, &gt;, ≤, atau ≥ karena kedua sisi <b>dibandingkan</b>: ada yang lebih besar atau lebih kecil.')+
