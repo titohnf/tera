@@ -157,8 +157,10 @@ function bersihkan(html: string): { html: string; judul: string; pendek?: boolea
   })
   tabelJadiKartu(isi, doc)
   isi.querySelector('.catatan')?.remove()
-  // Nama topik sudah ada di bilah judul di atas; halaman 1 cukup memuat label mapel/kelas (h1 tidak ditampilkan).
-  const awal = ['.lencana'].map((q) => isi.querySelector(q)?.outerHTML ?? '').join('')
+  // Nama topik sudah ada di bilah judul di atas, jadi h1 hanya ikut tampil bila namanya panjang
+  // (terpotong di bilah judul): supaya nama lengkap tetap terbaca di halaman 1.
+  const h1 = isi.querySelector('h1')
+  const awal = ['.lencana'].map((q) => isi.querySelector(q)?.outerHTML ?? '').join('') + ((h1?.textContent?.length ?? 0) > 38 ? h1!.outerHTML : '')
   // Cek pemahaman tidak ditampilkan: latihannya ada di Paket Soal.
   const bagian = Array.from(isi.querySelectorAll(':scope > section')).filter((e) => e.querySelector('h2')?.textContent?.trim() !== 'Cek pemahaman').map((e) => ({
     html: e.outerHTML,
