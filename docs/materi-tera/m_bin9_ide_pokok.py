@@ -10,9 +10,15 @@ def bacaan(teks):
             'padding:8px 12px;margin:0 0 .5rem">' + teks + '</span>')
 
 
+_POS = [1, 3, 0, 2, 3, 0, 1, 2, 3, 1, 0, 2]  # sebaran kunci A3 B3 C3 D3 (soal dibangun berurutan)
+_n = [0]
+
+
 def coba_teks(teks, soal, opsi, benar, jelas):
     """Seperti coba(), tetapi bacaan ikut di dalam soal (ikut tercatat bersama jawaban siswa)."""
     from html import escape
+    opsi = list(opsi); t = _POS[_n[0] % len(_POS)]; _n[0] += 1
+    opsi[benar], opsi[t] = opsi[t], opsi[benar]; benar = t
     return ('<div class="mc coba" data-jelas="' + escape(jelas, quote=True) + '"><p class="mc-tag">Coba jawab</p><p class="mc-tanya">'
             + bacaan(teks) + soal + '</p>'
             + ''.join(f'<button type="button" class="opsi" data-benar="{1 if k == benar else 0}"><b>{"ABCD"[k]}</b><span>{t}</span></button>' for k, t in enumerate(opsi))
@@ -44,9 +50,9 @@ R(9, 1, TOPIK,
       ['Bentuk', 'Biasanya frasa: “pemilahan sampah di kantin”', 'Kalimat yang berkata sesuatu tentang topik: “Kantin mulai memilah sampah dan hasilnya terlihat”'])+
    p('Cara menemukan <b>topik</b>: tanyakan “apa yang paling banyak dibahas?”, lihat <b>judul</b>, periksa paragraf pertama dan terakhir, dan perhatikan <b>kata yang berulang</b>.')+
    coba_teks('Kantin sekolah kami mulai memisahkan sampah. Ada tiga tong: sisa makanan, plastik, dan kertas. Petugas kantin mengingatkan siswa lewat poster di dinding. Setelah dua minggu, sampah yang tercampur berkurang jauh.',
-     'Manakah yang merupakan <b>topik</b> teks, bukan ide pokok?',
+     'Topik teks tersebut adalah ...',
      ['Kantin sekolah mulai memilah sampah dan hasilnya terlihat', 'Pemilahan sampah di kantin sekolah', 'Petugas kantin memasang poster di dinding', 'Sampah tercampur berkurang jauh'], 1,
-     'Topik berupa frasa yang menggambarkan keseluruhan teks: pemilahan sampah di kantin sekolah. Pilihan pertama sudah berupa kalimat yang menyatakan sesuatu tentang topik, jadi itu ide pokok. Dua pilihan lain hanya detail.')+
+     'Topik berupa frasa yang menggambarkan keseluruhan teks: pemilahan sampah di kantin sekolah. Pilihan lain berupa kalimat: yang pertama adalah ide pokok, dua lainnya hanya detail.')+
    rujuk(K8 + 'Bab I.B (topik dan gagasan utama). Gagasan utama disebut juga ide pokok.' + TIM)),
   ('Menemukan ide pokok paragraf',
    p('Ide pokok adalah <b>inti</b> paragraf. Kalimat lain di paragraf itu menjelaskan, memberi contoh, atau memberi alasan untuk inti tersebut. Karena itu, ide pokok biasanya bersifat <b>lebih umum</b> daripada kalimat di sekitarnya.')+
@@ -61,12 +67,12 @@ R(9, 1, TOPIK,
    ul('<b>Alasan</b>: mengapa ide pokok benar.', '<b>Contoh</b>: bukti nyata.', '<b>Data</b>: angka atau hasil pengamatan.', '<b>Akibat</b>: dampak dari ide pokok.')+
    coba_teks('Siswa sebaiknya membawa botol minum sendiri ke sekolah. Botol yang dipakai berulang mengurangi sampah gelas plastik. Air dari rumah juga lebih hemat daripada membeli minuman kemasan setiap hari.',
      'Ide pendukung yang sesuai dengan ide pokok “Siswa sebaiknya membawa botol minum sendiri” adalah ...',
-     ['Botol yang dipakai berulang mengurangi sampah gelas plastik', 'Kantin sekolah menjual berbagai minuman kemasan', 'Botol minum tersedia dalam banyak warna', 'Olahraga membuat tubuh cepat haus'], 0,
+     ['Memakai botol berulang membuat limbah plastik berkurang', 'Kantin sekolah menjual berbagai minuman kemasan', 'Botol minum tersedia dalam banyak warna', 'Olahraga membuat tubuh cepat haus'], 0,
      'Kalimat itu memberi alasan mengapa membawa botol sendiri baik. B dan D memang berhubungan dengan minuman, tetapi tidak membantu ide pokok. C hanya fakta lain tentang botol.')+
    coba_teks('Membaca sebelum tidur memberi banyak manfaat. Suasana tenang membuat pikiran lebih rileks. Kebiasaan itu juga menambah kosakata karena kita bertemu kata baru setiap hari.',
      'Kalimat yang mendukung ide pokok “Membaca sebelum tidur memberi banyak manfaat” adalah ...',
-     ['Toko buku mengadakan diskon akhir tahun', 'Kebiasaan itu menambah kosakata', 'Buku cetak lebih murah daripada buku digital', 'Tidur terlalu larut membuat sulit bangun pagi'], 1,
-     '“Menambah kosakata” adalah salah satu manfaat, yaitu alasan yang memperkuat ide pokok. Pilihan lain tidak menjelaskan manfaat membaca sebelum tidur.')+
+     ['Toko buku mengadakan diskon akhir tahun', 'Membaca membantu kita mengenal lebih banyak kata', 'Buku cetak lebih murah daripada buku digital', 'Tidur terlalu larut membuat sulit bangun pagi'], 1,
+     '“Mengenal lebih banyak kata” (kosakata bertambah) adalah salah satu manfaat, yaitu alasan yang memperkuat ide pokok. Pilihan lain tidak menjelaskan manfaat membaca sebelum tidur.')+
    rujuk('Rumusan Tim penyusun soal Tera dari struktur paragraf (gagasan utama dan kalimat yang menjelaskannya) di Buku Siswa Kelas VIII Bab I.B; istilah “ide pendukung” sendiri mengikuti kisi-kisi TKA Bahasa Indonesia SMP, bukan istilah buku.' + TIM)),
   ('Tujuan penulis',
    p('<b>Tujuan penulis</b> adalah apa yang ingin dicapai penulis dengan tulisannya. Cari petunjuknya di <b>isi</b> dan <b>cara menulisnya</b>.')+
@@ -81,8 +87,8 @@ R(9, 1, TOPIK,
      'Kata “Ayo” dan kalimat “Mulai besok, bawalah…” adalah ajakan. Jadi tujuannya mengajak pembaca. Teks tidak menjelaskan cara membuat tas, pengalaman, atau sejarah.')+
    coba_teks('Hasil survei di kelas kami: dari 100 siswa, 62 membawa bekal dari rumah. Alasan terbanyak adalah lebih hemat dan lebih sehat.',
      'Penulis mencantumkan angka “62 dari 100 siswa” terutama untuk ...',
-     ['menghibur pembaca dengan cerita lucu', 'mengajak pembaca membeli bekal', 'memberi bukti bahwa membawa bekal cukup banyak dilakukan', 'menjelaskan cara membuat bekal'], 2,
-     'Angka adalah data. Data dipakai penulis untuk memberi bukti atau informasi, di sini bahwa kebiasaan membawa bekal cukup banyak. Teks tidak berisi lelucon, ajakan membeli, atau resep.')+
+     ['menghibur pembaca dengan cerita lucu', 'mengajak pembaca membeli bekal', 'memberi bukti bahwa banyak siswa membawa bekal', 'menjelaskan cara membuat bekal'], 2,
+     'Angka adalah data. Data dipakai penulis untuk memberi bukti atau informasi, di sini bahwa banyak siswa membawa bekal. Teks tidak berisi lelucon, ajakan membeli, atau resep.')+
    rujuk(K8 + 'Bab III (artikel ilmiah populer, Tabel 3.6 topik dan tujuan penulisan). Pengelompokan tujuan dan petunjuknya disusun Tim penyusun soal Tera.' + TIM)),
   ('Menyimpulkan isi bacaan',
    p('<b>Simpulan</b> adalah ringkasan yang mencakup <b>seluruh</b> isi bacaan, dibuat dari ide pokok tiap bagian. Simpulan yang baik:')+
@@ -115,8 +121,8 @@ R(9, 1, TOPIK,
      'Di awal Dika menyontek, di akhir ia mengerjakan sendiri dan puas. Teks tidak menyebut ia melawan, malas, atau nilainya turun (nilainya “belum bagus”).')+
    coba_teks('Ruang kelas riuh menjelang bel. Beberapa menit kemudian, setelah Bu Ani membagikan soal, ruangan itu hening. Hanya terdengar suara pensil yang bergesekan dengan kertas.',
      'Perubahan suasana dalam kutipan tersebut adalah ...',
-     ['dari hening menjadi riuh', 'dari ramai menjadi tegang karena marah', 'dari riuh menjadi hening', 'dari sedih menjadi gembira'], 2,
-     'Awalnya riuh, lalu hening setelah soal dibagikan. Teks tidak menyebut marah, sedih, atau gembira.')+
+     ['dari sunyi menjadi ramai', 'dari ramai menjadi tegang karena marah', 'dari ramai menjadi sunyi', 'dari sedih menjadi gembira'], 2,
+     'Awalnya riuh (ramai), lalu hening (sunyi) setelah soal dibagikan. Teks tidak menyebut marah, sedih, atau gembira.')+
    rujuk(K9 + 'Bab IV.A (unsur intrinsik legenda: tokoh dan watak, latar); ' + K8.replace('Rujukan konsep: ', '') + 'Bab IV.B (unsur karya fiksi).' + TIM)),
 ],
 [],

@@ -69,3 +69,8 @@ Catatan metode: soal Simulasi tidak berlabel indikator, jadi pemetaan di bawah m
 3. Materi: kartu per konsep, ber-"Coba jawab" yang membawa teks pendek (stimulus ikut di soal), pembuka konteks nyata (1.4b).
 4. Soal: min 20 aktif; kunci dari kutipan bukti; pemeriksa independen (dua agen buta + penengah); sebaran kunci; pengecoh bermakna (miskonsepsi: topik vs ide pokok, detail vs gagasan, tujuan vs pesan).
 5. Modul rumpun `docs/standar-belajar/rumpun-bahasa.md` dan resep `resep/ide-pokok-amanat.md` ditulis dari hasilnya.
+
+## 3d. Pemeriksa kunci kartu materi (10 Des 2026)
+- 12 soal Coba jawab diperiksa dua pemeriksa buta (Sonnet dan Opus) dengan urutan opsi diacak. Hasil: 11 dari 12 kunci cocok pada keduanya; soal 2 (topik vs ide pokok) berbeda karena rumusan "topik, bukan ide pokok" berbelit; diganti "Topik teks tersebut adalah ...".
+- Temuan mutu: kunci soal 4, 5, 7, 12 menyalin kata teks; diparafrasekan. Sebaran kunci semula A2 B6 C4 D0; sekarang A3 B3 C3 D3.
+- Catatan: pemeriksaan ulang setelah perubahan rumusan belum dilakukan.
