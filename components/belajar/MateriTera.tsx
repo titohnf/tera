@@ -52,8 +52,9 @@ const GAYA = `
 .materi-tera figure.gambar{margin:0 0 1.1rem;text-align:center}
 .materi-tera figure.gambar svg{width:100%;height:auto;max-height:380px}
 .materi-tera figure.gambar img{width:100%;height:auto;max-height:300px;object-fit:cover;border-radius:12px}
-.materi-tera figure.gambar figcaption .ket{display:block;font-size:.85rem;line-height:1.4;color:#475569}
-.materi-tera figure.gambar figcaption .kredit{display:block;font-size:.7rem;line-height:1.35;margin-top:.2rem}
+.materi-tera figure.gambar figcaption.k,.materi-tera figure.gambar figcaption:has(.ket){font-size:.7rem;line-height:1.4;color:#64748b}
+.materi-tera figure.gambar figcaption .ket{font-weight:600;color:#475569}
+.materi-tera figure.gambar figcaption .ket::after{content:' · '}
 .materi-tera figure.gambar figcaption .kredit a{color:inherit;text-decoration:underline}
 .materi-tera figure.gambar figcaption{font-size:.8rem;color:#64748b;margin-top:.35rem}
 .materi-tera ul.langkah{list-style:none;padding:0;margin:.5rem 0;counter-reset:l}
