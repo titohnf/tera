@@ -27,7 +27,7 @@ def texrad(n):
         if n % (k * k) == 0: return f'{k}\\sqrt{{{n // (k * k)}}}'
     return f'\\sqrt{{{n}}}'
 
-SUMBER = ' [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]'
+SUMBER = ' [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]'
 S = []   # (awalan_prompt_lama|None, prompt, kunci, [3 pengecoh], pembahasan)
 
 def miring_soal(lama, prompt, a, b, satuan, konteks, salah_a_b=None, kata='panjangnya'):

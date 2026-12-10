@@ -9,7 +9,7 @@
    "10 m"
   ],
   "benar": 0,
-  "pembahasan": "Timur dan utara saling tegak lurus, jadi jarak lurusnya adalah sisi miring segitiga siku-siku.\n$c^2 = 30^2 + 40^2 = 900 + 1600 = 2500$\n$c = \\sqrt{2500} = 50$\nJadi jaraknya 50 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Timur dan utara saling tegak lurus, jadi jarak lurusnya adalah sisi miring segitiga siku-siku.\n$c^2 = 30^2 + 40^2 = 900 + 1600 = 2500$\n$c = \\sqrt{2500} = 50$\nJadi jaraknya 50 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": "Layang-layang tali 13",
@@ -21,7 +21,7 @@
    "13,9 m"
   ],
   "benar": 0,
-  "pembahasan": "Tali adalah sisi miring, jarak mendatar adalah sisi alas, dan tinggi layang-layang adalah sisi tegak.\n$b^2 = 13^2 - 5^2 = 169 - 25 = 144$\n$b = \\sqrt{144} = 12$\nJadi panjangnya 12 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Tali adalah sisi miring, jarak mendatar adalah sisi alas, dan tinggi layang-layang adalah sisi tegak.\n$b^2 = 13^2 - 5^2 = 169 - 25 = 144$\n$b = \\sqrt{144} = 12$\nJadi panjangnya 12 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": "Diagonal persegi panjang 6",
@@ -33,7 +33,7 @@
    "2 cm"
   ],
   "benar": 2,
-  "pembahasan": "Diagonal persegi panjang membagi bangun itu menjadi dua segitiga siku-siku, dengan diagonal sebagai sisi miring.\n$c^2 = 6^2 + 8^2 = 36 + 64 = 100$\n$c = \\sqrt{100} = 10$\nJadi panjangnya 10 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Diagonal persegi panjang membagi bangun itu menjadi dua segitiga siku-siku, dengan diagonal sebagai sisi miring.\n$c^2 = 6^2 + 8^2 = 36 + 64 = 100$\n$c = \\sqrt{100} = 10$\nJadi panjangnya 10 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": "Panjang diagonal persegi sisi 10",
@@ -45,7 +45,7 @@
    "5√2 cm"
   ],
   "benar": 1,
-  "pembahasan": "Diagonal persegi adalah sisi miring segitiga siku-siku dengan dua sisi 10 cm.\n$d^2 = 10^2 + 10^2 = 100 + 100 = 200$\n$d = \\sqrt{200} = \\sqrt{100 \\times 2} = 10\\sqrt{2}$\nJadi diagonalnya 10√2 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Diagonal persegi adalah sisi miring segitiga siku-siku dengan dua sisi 10 cm.\n$d^2 = 10^2 + 10^2 = 100 + 100 = 200$\n$d = \\sqrt{200} = \\sqrt{100 \\times 2} = 10\\sqrt{2}$\nJadi diagonalnya 10√2 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": "Tangga 5 m bersandar",
@@ -57,7 +57,7 @@
    "16 m"
   ],
   "benar": 0,
-  "pembahasan": "Tangga adalah sisi miring, jarak kaki ke dinding adalah sisi alas, dan tinggi pada dinding adalah sisi tegak.\n$b^2 = 5^2 - 3^2 = 25 - 9 = 16$\n$b = \\sqrt{16} = 4$\nJadi panjangnya 4 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Tangga adalah sisi miring, jarak kaki ke dinding adalah sisi alas, dan tinggi pada dinding adalah sisi tegak.\n$b^2 = 5^2 - 3^2 = 25 - 9 = 16$\n$b = \\sqrt{16} = 4$\nJadi panjangnya 4 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": "Segitiga siku-siku sisi 9",
@@ -69,7 +69,7 @@
    "15 cm"
   ],
   "benar": 3,
-  "pembahasan": "Dua sisi yang diketahui membentuk sudut siku-siku, jadi sisi miringnya dicari dengan menjumlahkan kuadrat keduanya.\n$c^2 = 9^2 + 12^2 = 81 + 144 = 225$\n$c = \\sqrt{225} = 15$\nJadi panjangnya 15 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Dua sisi yang diketahui membentuk sudut siku-siku, jadi sisi miringnya dicari dengan menjumlahkan kuadrat keduanya.\n$c^2 = 9^2 + 12^2 = 81 + 144 = 225$\n$c = \\sqrt{225} = 15$\nJadi panjangnya 15 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": "Jarak antara (0,0)",
@@ -81,7 +81,7 @@
    "100 satuan"
   ],
   "benar": 0,
-  "pembahasan": "Selisih x = 6 − 0 = 6, selisih y = 8 − 0 = 8; keduanya menjadi sisi siku-siku.\n$d^2 = 6^2 + 8^2 = 36 + 64 = 100$\n$d = \\sqrt{100} = 10$\nJadi jaraknya 10 satuan. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Selisih x = 6 − 0 = 6, selisih y = 8 − 0 = 8; keduanya menjadi sisi siku-siku.\n$d^2 = 6^2 + 8^2 = 36 + 64 = 100$\n$d = \\sqrt{100} = 10$\nJadi jaraknya 10 satuan. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": "Sisi tegak 24",
@@ -93,7 +93,7 @@
    "34,7 cm"
   ],
   "benar": 2,
-  "pembahasan": "Sisi miring sudah diketahui, jadi kuadrat sisi tegak dikurangkan dari kuadrat sisi miring.\n$b^2 = 25^2 - 24^2 = 625 - 576 = 49$\n$b = \\sqrt{49} = 7$\nJadi panjangnya 7 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Sisi miring sudah diketahui, jadi kuadrat sisi tegak dikurangkan dari kuadrat sisi miring.\n$b^2 = 25^2 - 24^2 = 625 - 576 = 49$\n$b = \\sqrt{49} = 7$\nJadi panjangnya 7 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": null,
@@ -105,7 +105,7 @@
    "17 cm"
   ],
   "benar": 3,
-  "pembahasan": "Sisi tegak dan sisi alas membentuk sudut siku-siku, jadi sisi miring dicari dengan menjumlahkan kuadratnya.\n$c^2 = 8^2 + 15^2 = 64 + 225 = 289$\n$c = \\sqrt{289} = 17$\nJadi panjangnya 17 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Sisi tegak dan sisi alas membentuk sudut siku-siku, jadi sisi miring dicari dengan menjumlahkan kuadratnya.\n$c^2 = 8^2 + 15^2 = 64 + 225 = 289$\n$c = \\sqrt{289} = 17$\nJadi panjangnya 17 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": null,
@@ -117,7 +117,7 @@
    "576 cm"
   ],
   "benar": 2,
-  "pembahasan": "Sisi miring diketahui, jadi kuadrat sisi alas dikurangkan dari kuadrat sisi miring.\n$b^2 = 26^2 - 10^2 = 676 - 100 = 576$\n$b = \\sqrt{576} = 24$\nJadi panjangnya 24 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Sisi miring diketahui, jadi kuadrat sisi alas dikurangkan dari kuadrat sisi miring.\n$b^2 = 26^2 - 10^2 = 676 - 100 = 576$\n$b = \\sqrt{576} = 24$\nJadi panjangnya 24 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": null,
@@ -129,7 +129,7 @@
    "17,5 m"
   ],
   "benar": 2,
-  "pembahasan": "Tangga adalah sisi miring, jadi tinggi ujungnya dicari dengan mengurangkan kuadrat jarak kaki dari kuadrat panjang tangga.\n$b^2 = 15^2 - 9^2 = 225 - 81 = 144$\n$b = \\sqrt{144} = 12$\nJadi panjangnya 12 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Tangga adalah sisi miring, jadi tinggi ujungnya dicari dengan mengurangkan kuadrat jarak kaki dari kuadrat panjang tangga.\n$b^2 = 15^2 - 9^2 = 225 - 81 = 144$\n$b = \\sqrt{144} = 12$\nJadi panjangnya 12 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": null,
@@ -141,7 +141,7 @@
    "10 satuan"
   ],
   "benar": 3,
-  "pembahasan": "Selisih x = 8 − 2 = 6 dan selisih y = 11 − 3 = 8.\n$d^2 = 6^2 + 8^2 = 36 + 64 = 100$\n$d = \\sqrt{100} = 10$\nJadi jaraknya 10 satuan. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Selisih x = 8 − 2 = 6 dan selisih y = 11 − 3 = 8.\n$d^2 = 6^2 + 8^2 = 36 + 64 = 100$\n$d = \\sqrt{100} = 10$\nJadi jaraknya 10 satuan. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": null,
@@ -153,7 +153,7 @@
    "13 satuan"
   ],
   "benar": 3,
-  "pembahasan": "Selisih x = 2 − (−3) = 5 dan selisih y = 10 − (−2) = 12.\n$d^2 = 5^2 + 12^2 = 25 + 144 = 169$\n$d = \\sqrt{169} = 13$\nJadi jaraknya 13 satuan. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Selisih x = 2 − (−3) = 5 dan selisih y = 10 − (−2) = 12.\n$d^2 = 5^2 + 12^2 = 25 + 144 = 169$\n$d = \\sqrt{169} = 13$\nJadi jaraknya 13 satuan. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": null,
@@ -165,7 +165,7 @@
    "31 m"
   ],
   "benar": 1,
-  "pembahasan": "Lewat tepi: 24 + 7 = 31 m.\nLewat diagonal, dua tepi menjadi sisi siku-siku:\n$d^2 = 24^2 + 7^2 = 576 + 49 = 625$\n$d = \\sqrt{625} = 25$\nJarak yang dihemat: 31 − 25 = 6 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Lewat tepi: 24 + 7 = 31 m.\nLewat diagonal, dua tepi menjadi sisi siku-siku:\n$d^2 = 24^2 + 7^2 = 576 + 49 = 625$\n$d = \\sqrt{625} = 25$\nJarak yang dihemat: 31 − 25 = 6 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": null,
@@ -177,7 +177,7 @@
    "6 m"
   ],
   "benar": 3,
-  "pembahasan": "Kawat adalah sisi miring dan tiang adalah sisi tegak, jadi jarak kaki kawat ke kaki tiang adalah sisi alas.\n$b^2 = 10^2 - 8^2 = 100 - 64 = 36$\n$b = \\sqrt{36} = 6$\nJadi panjangnya 6 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Kawat adalah sisi miring dan tiang adalah sisi tegak, jadi jarak kaki kawat ke kaki tiang adalah sisi alas.\n$b^2 = 10^2 - 8^2 = 100 - 64 = 36$\n$b = \\sqrt{36} = 6$\nJadi panjangnya 6 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": "Sebuah kapal berlayar 15 km",
@@ -189,7 +189,7 @@
    "35 menit"
   ],
   "benar": 0,
-  "pembahasan": "Barat dan selatan saling tegak lurus, jadi jarak lurus adalah sisi miring.\n$d^2 = 15^2 + 20^2 = 225 + 400 = 625$\n$d = \\sqrt{625} = 25$\nWaktu = jarak ÷ kecepatan = 25 ÷ 50 = 0,5 jam.\n0,5 jam = 30 menit. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Barat dan selatan saling tegak lurus, jadi jarak lurus adalah sisi miring.\n$d^2 = 15^2 + 20^2 = 225 + 400 = 625$\n$d = \\sqrt{625} = 25$\nWaktu = jarak ÷ kecepatan = 25 ÷ 50 = 0,5 jam.\n0,5 jam = 30 menit. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": null,
@@ -201,7 +201,7 @@
    "23 m"
   ],
   "benar": 0,
-  "pembahasan": "Mula-mula: $t_1 = \\sqrt{17^2 - 8^2} = \\sqrt{225} = 15$ m.\nSesudah digeser: $t_2 = \\sqrt{17^2 - 15^2} = \\sqrt{64} = 8$ m.\nUjung tangga turun 15 − 8 = 7 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Mula-mula: $t_1 = \\sqrt{17^2 - 8^2} = \\sqrt{225} = 15$ m.\nSesudah digeser: $t_2 = \\sqrt{17^2 - 15^2} = \\sqrt{64} = 8$ m.\nUjung tangga turun 15 − 8 = 7 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": null,
@@ -213,7 +213,7 @@
    "25,6 cm"
   ],
   "benar": 1,
-  "pembahasan": "Diagonal adalah sisi miring, jadi lebar dicari dengan mengurangkan kuadrat panjang dari kuadrat diagonal.\n$b^2 = 20^2 - 16^2 = 400 - 256 = 144$\n$b = \\sqrt{144} = 12$\nJadi panjangnya 12 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Diagonal adalah sisi miring, jadi lebar dicari dengan mengurangkan kuadrat panjang dari kuadrat diagonal.\n$b^2 = 20^2 - 16^2 = 400 - 256 = 144$\n$b = \\sqrt{144} = 12$\nJadi panjangnya 12 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": "Tiga sisi sebuah segitiga adalah 9 cm",
@@ -225,7 +225,7 @@
    "bukan segitiga siku-siku, karena tidak ada sisi yang sama panjang"
   ],
   "benar": 1,
-  "pembahasan": "Sisi terpanjang 16 cm harus menjadi sisi miring bila segitiga itu siku-siku.\n$9^2 + 12^2 = 81 + 144 = 225$\n$16^2 = 256$\nKarena 225 tidak sama dengan 256, segitiga itu bukan segitiga siku-siku. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Sisi terpanjang 16 cm harus menjadi sisi miring bila segitiga itu siku-siku.\n$9^2 + 12^2 = 81 + 144 = 225$\n$16^2 = 256$\nKarena 225 tidak sama dengan 256, segitiga itu bukan segitiga siku-siku. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": null,
@@ -237,7 +237,7 @@
    "52 cm"
   ],
   "benar": 2,
-  "pembahasan": "$c^2 = 4^2 + 6^2 = 16 + 36 = 52$\n$c = \\sqrt{52} = \\sqrt{4 \\times 13} = 2\\sqrt{13}$\nJadi sisi miringnya 2√13 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "$c^2 = 4^2 + 6^2 = 16 + 36 = 52$\n$c = \\sqrt{52} = \\sqrt{4 \\times 13} = 2\\sqrt{13}$\nJadi sisi miringnya 2√13 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": null,
@@ -249,7 +249,7 @@
    "100 satuan"
   ],
   "benar": 1,
-  "pembahasan": "Selisih x = 0 − (−6) = 6 (dikuadratkan tetap 36) dan selisih y = 8.\n$d^2 = 6^2 + 8^2 = 36 + 64 = 100$\n$d = \\sqrt{100} = 10$\nJadi jaraknya 10 satuan. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Selisih x = 0 − (−6) = 6 (dikuadratkan tetap 36) dan selisih y = 8.\n$d^2 = 6^2 + 8^2 = 36 + 64 = 100$\n$d = \\sqrt{100} = 10$\nJadi jaraknya 10 satuan. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": null,
@@ -261,7 +261,7 @@
    "2,9 m"
   ],
   "benar": 1,
-  "pembahasan": "Tangga adalah sisi miring: $t^2 = 2{,}5^2 - 1{,}5^2 = 6{,}25 - 2{,}25 = 4$\n$t = \\sqrt{4} = 2$\nJadi tingginya 2 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Tangga adalah sisi miring: $t^2 = 2{,}5^2 - 1{,}5^2 = 6{,}25 - 2{,}25 = 4$\n$t = \\sqrt{4} = 2$\nJadi tingginya 2 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": null,
@@ -273,7 +273,7 @@
    "1600 cm"
   ],
   "benar": 0,
-  "pembahasan": "Sisi miring diketahui, jadi kuadrat sisi tegak dikurangkan dari kuadrat sisi miring.\n$b^2 = 41^2 - 9^2 = 1681 - 81 = 1600$\n$b = \\sqrt{1600} = 40$\nJadi panjangnya 40 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Sisi miring diketahui, jadi kuadrat sisi tegak dikurangkan dari kuadrat sisi miring.\n$b^2 = 41^2 - 9^2 = 1681 - 81 = 1600$\n$b = \\sqrt{1600} = 40$\nJadi panjangnya 40 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": null,
@@ -285,7 +285,7 @@
    "2500 cm"
   ],
   "benar": 2,
-  "pembahasan": "Diagonal layar adalah sisi miring dari segitiga siku-siku dengan sisi 48 cm dan 14 cm.\n$d^2 = 48^2 + 14^2 = 2304 + 196 = 2500$\n$d = \\sqrt{2500} = 50$\nJadi ukuran televisi itu 50 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Diagonal layar adalah sisi miring dari segitiga siku-siku dengan sisi 48 cm dan 14 cm.\n$d^2 = 48^2 + 14^2 = 2304 + 196 = 2500$\n$d = \\sqrt{2500} = 50$\nJadi ukuran televisi itu 50 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": null,
@@ -297,7 +297,7 @@
    "2√13 satuan"
   ],
   "benar": 3,
-  "pembahasan": "Selisih x = 4 − (−2) = 6 dan selisih y = 5 − 1 = 4.\n$d^2 = 6^2 + 4^2 = 36 + 16 = 52$\n$d = \\sqrt{52} = \\sqrt{4 \\times 13} = 2\\sqrt{13}$\nJadi jaraknya 2√13 satuan. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Selisih x = 4 − (−2) = 6 dan selisih y = 5 − 1 = 4.\n$d^2 = 6^2 + 4^2 = 36 + 16 = 52$\n$d = \\sqrt{52} = \\sqrt{4 \\times 13} = 2\\sqrt{13}$\nJadi jaraknya 2√13 satuan. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": "Sebuah perahu bergerak 7 km",
@@ -309,7 +309,7 @@
    "75 menit"
   ],
   "benar": 3,
-  "pembahasan": "Utara dan timur saling tegak lurus, jadi jarak lurus adalah sisi miring.\n$d^2 = 7^2 + 24^2 = 49 + 576 = 625$\n$d = \\sqrt{625} = 25$\nWaktu = jarak ÷ kecepatan = 25 ÷ 20 = 1,25 jam.\n1,25 jam = 75 menit. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Utara dan timur saling tegak lurus, jadi jarak lurus adalah sisi miring.\n$d^2 = 7^2 + 24^2 = 49 + 576 = 625$\n$d = \\sqrt{625} = 25$\nWaktu = jarak ÷ kecepatan = 25 ÷ 20 = 1,25 jam.\n1,25 jam = 75 menit. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": "Tiga sisi sebuah segitiga adalah 5 cm",
@@ -321,7 +321,7 @@
    "segitiga siku-siku, karena 5 + 12 lebih dari 13"
   ],
   "benar": 0,
-  "pembahasan": "Sisi terpanjang 13 cm diuji sebagai sisi miring.\n$5^2 + 12^2 = 25 + 144 = 169$\n$13^2 = 169$\nKarena sama, segitiga itu adalah segitiga siku-siku. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Sisi terpanjang 13 cm diuji sebagai sisi miring.\n$5^2 + 12^2 = 25 + 144 = 169$\n$13^2 = 169$\nKarena sama, segitiga itu adalah segitiga siku-siku. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": "Diagonal sebuah persegi panjangnya 6",
@@ -333,7 +333,7 @@
    "72 cm"
   ],
   "benar": 2,
-  "pembahasan": "Misalkan sisi persegi $s$; diagonalnya sisi miring dengan dua sisi $s$.\n$s^2 + s^2 = (6\\sqrt{2})^2 = 72$\n$2s^2 = 72$, sehingga $s^2 = 36$\n$s = \\sqrt{36} = 6$\nJadi sisi persegi itu 6 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Misalkan sisi persegi $s$; diagonalnya sisi miring dengan dua sisi $s$.\n$s^2 + s^2 = (6\\sqrt{2})^2 = 72$\n$2s^2 = 72$, sehingga $s^2 = 36$\n$s = \\sqrt{36} = 6$\nJadi sisi persegi itu 6 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": null,
@@ -345,7 +345,7 @@
    "140 m"
   ],
   "benar": 1,
-  "pembahasan": "Andi lewat tepi: 60 + 80 = 140 m.\nBudi lewat diagonal:\n$d^2 = 60^2 + 80^2 = 3600 + 6400 = 10000$\n$d = \\sqrt{10000} = 100$\nSelisihnya 140 − 100 = 40 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Andi lewat tepi: 60 + 80 = 140 m.\nBudi lewat diagonal:\n$d^2 = 60^2 + 80^2 = 3600 + 6400 = 10000$\n$d = \\sqrt{10000} = 100$\nSelisihnya 140 − 100 = 40 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  },
  {
   "lama": null,
@@ -357,6 +357,6 @@
    "54 cm"
   ],
   "benar": 1,
-  "pembahasan": "Sisi miring dicari dahulu:\n$c^2 = 9^2 + 12^2 = 81 + 144 = 225$\n$c = \\sqrt{225} = 15$\nKeliling = 9 + 12 + 15 = 36 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+  "pembahasan": "Sisi miring dicari dahulu:\n$c^2 = 9^2 + 12^2 = 81 + 144 = 225$\n$c = \\sqrt{225} = 15$\nKeliling = 9 + 12 + 15 = 36 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka, Bab 2.]"
  }
 ]
