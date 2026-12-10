@@ -141,7 +141,7 @@ def _hero_bin():
         o += ikon('person', cx, 128, 58)
         o += f'<rect x="{bx}" y="14" width="100" height="46" rx="12" fill="#f2f6ff" stroke="#3b6fd8" stroke-width="2.5"/>'
         o += _t(bx + 50, 37, t, 13, True, '#1f2937')
-    return fig(svg(o, 168, 'Dua teman membaca teks yang sama: satu menyimpulkan persahabatan, satu menyimpulkan kejujuran'))
+    return fig(svg(o, 180, 'Dua teman membaca teks yang sama: satu menyimpulkan persahabatan, satu menyimpulkan kejujuran'))
 
 MATERI[0]['hero'] = _hero_bin()
 MATERI[0]['hook'] = '<span class="hj">Satu teks, dua teman, dua simpulan berbeda.</span>Siapa yang benar? Jawabannya ada di dalam teks itu sendiri.'

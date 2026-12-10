@@ -69,7 +69,7 @@ def _hero():
     o += _t(160, 126, '40 cm', 14, True, '#1f2937')
     o += _t(100, 78, '30 cm', 14, True, '#1f2937', 'start')
     o += _t(208, 90, '50 cm', 19, True, '#b42318')
-    return fig(svg(o, 176, 'Layar monitor lebar 40 cm dan tinggi 30 cm; tertulis 50 cm di kardusnya'))
+    return fig(svg(o, 180, 'Layar monitor lebar 40 cm dan tinggi 30 cm; tertulis 50 cm di kardusnya'))
 
 
 MATERI = [
