@@ -26,7 +26,7 @@ export const KonteksKeSoal = createContext<TautanTopik | null>(null)
 const GAYA = `
 .materi-tera{color:#1f2937;font-size:16px;line-height:1.7;font-feature-settings:'calt' 0,'liga' 0;font-variant-ligatures:none}
 .materi-tera .lencana{display:block;font-size:.72rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#3b6fd8;margin:0 0 2px}
-.materi-tera h1{font-size:1.02rem;line-height:1.4;margin:.15rem 0 .5rem;color:#475569;font-weight:600;overflow-wrap:anywhere;min-height:4.3rem}
+.materi-tera h1{font-size:1.02rem;line-height:1.4;margin:.15rem 0 .5rem;color:#475569;font-weight:600;overflow-wrap:anywhere;min-height:4.3rem;margin-bottom:.9rem}
 .materi-tera section{background:#fff;border-radius:12px;padding:14px 18px;margin:12px 0;box-shadow:0 1px 2px rgba(15,23,42,.06),0 0 0 1px rgba(15,23,42,.04)}
 .materi-tera h2{font-size:1.25rem;margin:.1rem 0 .5rem;color:#1d3f91;font-weight:700}
 .materi-tera h3{font-size:1rem;margin:.9rem 0 .3rem;font-weight:600}
