@@ -81,9 +81,9 @@ const GAYA = `
 .materi-tera button.lx-btn{margin-top:.4rem;background:#3b6fd8;color:#fff;font-weight:600;border:0;border-radius:999px;padding:8px 18px;font-size:.95rem}
 .materi-tera .mc{margin:.9rem 0}
 .materi-tera .mc-tanya{font-weight:600;margin:0 0 .4rem}
-.materi-tera button.opsi{display:flex;width:100%;gap:.65rem;align-items:center;text-align:left;background:#fff;border:2px solid #c9d9f7;border-radius:12px;padding:8px 12px;margin:.3rem 0;font:inherit;color:inherit}
-.materi-tera button.opsi b{flex:none;width:1.6rem;height:1.6rem;border-radius:999px;background:#e3ebff;color:#3b6fd8;display:grid;place-items:center;font-size:.85rem}
-.materi-tera button.opsi:active:not([disabled]){background:#eef3ff}
+.materi-tera button.opsi{display:flex;width:100%;gap:.65rem;align-items:center;text-align:left;background:#fff;border:2px solid #e5e7eb;border-radius:12px;padding:8px 12px;margin:.3rem 0;font:inherit;color:inherit}
+.materi-tera button.opsi b{flex:none;width:1.6rem;height:1.6rem;border-radius:999px;background:#f3f4f6;color:#4b5563;display:grid;place-items:center;font-size:.85rem}
+.materi-tera button.opsi:active:not([disabled]){background:#f9fafb}
 .materi-tera button.opsi.benar{background:#e8f7ee;border-color:#2e9e5b}
 .materi-tera button.opsi.benar b{background:#2e9e5b;color:#fff}
 .materi-tera button.opsi.salah{background:#fdecec;border-color:#d64545}

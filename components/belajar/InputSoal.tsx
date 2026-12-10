@@ -225,13 +225,13 @@ function PilihanKartu({
       className={`flex w-full items-center gap-3 rounded-xl border-2 px-3 py-2.5 text-left text-base leading-snug transition ${
         terpilih
           ? 'border-[#3b6fd8] bg-[#eef3ff] text-gray-900'
-          : 'border-[#c9d9f7] bg-white text-gray-800 active:bg-[#eef3ff]'
+          : 'border-gray-200 bg-white text-gray-800 active:bg-gray-50'
       } disabled:opacity-70`}
     >
       {huruf ? (
         <span
           className={`grid h-7 w-7 shrink-0 place-items-center rounded-full text-sm font-semibold ${
-            terpilih ? 'bg-[#3b6fd8] text-white' : 'bg-[#e3ebff] text-[#3b6fd8]'
+            terpilih ? 'bg-[#3b6fd8] text-white' : 'bg-gray-100 text-gray-600'
           }`}
         >
           {huruf}
@@ -240,7 +240,7 @@ function PilihanKartu({
         <span
           className={`flex h-6 w-6 shrink-0 items-center justify-center border-2 ${
             kotak ? 'rounded-md' : 'rounded-full'
-          } ${terpilih ? 'border-[#3b6fd8] bg-[#3b6fd8]' : 'border-[#c9d9f7]'}`}
+          } ${terpilih ? 'border-[#3b6fd8] bg-[#3b6fd8]' : 'border-gray-300'}`}
         >
           {terpilih && (
             <svg className="h-3.5 w-3.5 text-white" viewBox="0 0 20 20" fill="currentColor">
