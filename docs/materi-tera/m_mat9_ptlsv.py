@@ -105,17 +105,14 @@ R(9,1,'Pertidaksamaan Linear Satu Variabel',
  []),
 ]
 def _hero9():
-    """Gambar pembuka: rambu batas kecepatan 30 dan dua motor (30 dan 31 km/jam) yang statusnya ditanyakan."""
-    o = '<circle cx="76" cy="88" r="56" fill="#fff" stroke="#d92d20" stroke-width="12"/>'
-    o += _t(76, 90, '30', 44, True, '#111827')
-    o += '<rect x="66" y="150" width="20" height="24" fill="#94a3b8"/>'
-    for y, nm, v in ((24, 'Motor A', '30 km/jam'), (92, 'Motor B', '31 km/jam')):
-        o += f'<rect x="156" y="{y}" width="150" height="56" rx="14" fill="#f2f6ff" stroke="#3b6fd8" stroke-width="2.5"/>'
-        o += _t(172, y + 20, nm, 13, False, '#475569', 'start') + _t(172, y + 40, v, 17, True, '#1f2937', 'start')
-        ok = v.startswith('30'); w = '#2e9e5b' if ok else '#d92d20'
-        o += f'<circle cx="282" cy="{y + 28}" r="15" fill="{w}"/>'
-        o += ('<path d="M274 ' + str(y + 28) + ' l6 6 l11 -12" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>' if ok else '<path d="M276 ' + str(y + 22) + ' l12 12 M288 ' + str(y + 22) + ' l-12 12" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>')
-    return fig(svg(o, 180, 'Rambu batas kecepatan 30 km/jam; motor A melaju 30 km/jam (aman) dan motor B 31 km/jam (melanggar)'))
+    """Gambar pembuka: rambu 'maks. 30'; Raka melaju tepat 30, dua anak berdebat apakah ia aman."""
+    o = '<circle cx="62" cy="80" r="52" fill="#fff" stroke="#d92d20" stroke-width="12"/>'
+    o += _t(62, 62, 'MAKS.', 13, True, '#111827') + _t(62, 92, '30', 40, True, '#111827')
+    o += '<rect x="52" y="134" width="20" height="40" fill="#94a3b8"/>'
+    for y, nm, t in ((12, 'Sinta', 'Tepat 30? Aman,\nkan batasnya 30'), (92, 'Dimas', 'Tetap ditilang,\nharus kurang dari 30')):
+        o += f'<rect x="132" y="{y}" width="180" height="66" rx="14" fill="#f2f6ff" stroke="#3b6fd8" stroke-width="2.5"/>'
+        o += _t(146, y + 17, nm, 13, False, '#475569', 'start') + _t(146, y + 43, t, 13, True, '#1f2937', 'start')
+    return fig(svg(o, 186, 'Rambu maksimal 30 km/jam. Raka melaju tepat 30 km/jam; Sinta bilang aman, Dimas bilang ditilang'))
 
 MATERI[0]['hero'] = _hero9()
-MATERI[0]['hook'] = '<span class="hj">30 aman, 31 melanggar. Beda satu saja!</span>Ada satu tanda kecil yang menentukan semuanya.'
+MATERI[0]['hook'] = '<span class="hj">Rambu "maks. 30", Raka melaju tepat 30. Aman?</span>Sinta dan Dimas berbeda pendapat. Siapa yang benar?'

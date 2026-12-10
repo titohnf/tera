@@ -59,16 +59,16 @@ def koord():
 
 
 def _hero():
-    """Gambar pembuka: ilustrasi tangga bersandar di dinding; dinding, lantai, dan tangga membentuk segitiga siku-siku."""
-    o = '<rect x="150" y="10" width="14" height="150" fill="#cbd5e1"/>'            # dinding (tebal)
-    o += '<rect x="20" y="160" width="280" height="12" rx="3" fill="#94a3b8"/>'      # lantai
-    o += '<polygon points="157,26 157,160 70,160" fill="#dbe8ff" stroke="#3b6fd8" stroke-width="3" stroke-linejoin="round"/>'
-    o += '<line x1="157" y1="26" x2="70" y2="160" stroke="#b45309" stroke-width="7" stroke-linecap="round"/>'  # tangga
-    for t in (.2, .38, .56, .74):
-        x1 = 157 - 87 * t - 6; y1 = 26 + 134 * t; o += f'<line x1="{x1 - 3:.1f}" y1="{y1 - 2:.1f}" x2="{x1 + 15:.1f}" y2="{y1 + 8:.1f}" stroke="#b45309" stroke-width="3.5" stroke-linecap="round"/>'
-    o += '<path d="M157 146 h-14 v14" fill="none" stroke="#3b6fd8" stroke-width="2.5"/>'
-    o += _t(194, 96, 'dinding', 15, True, '#475569', 'start') + _t(112, 188, 'lantai', 15, True, '#475569') + _t(76, 70, 'tangga', 15, True, '#b45309')
-    return fig(svg(o, 196, 'Ilustrasi tangga bersandar pada dinding; dinding, lantai, dan tangga membentuk segitiga siku-siku'))
+    """Gambar pembuka: tangga 5 m, kaki 3 m dari dinding; dua anak berdebat soal tinggi ujungnya (2 m atau 4 m)."""
+    o = '<rect x="136" y="14" width="12" height="144" fill="#cbd5e1"/><rect x="14" y="158" width="150" height="10" rx="3" fill="#94a3b8"/>'
+    o += '<polygon points="136,38 136,158 46,158" fill="#dbe8ff" stroke="#3b6fd8" stroke-width="3" stroke-linejoin="round"/>'
+    o += '<line x1="136" y1="38" x2="46" y2="158" stroke="#b45309" stroke-width="7" stroke-linecap="round"/>'
+    o += '<path d="M136 144 h-14 v14" fill="none" stroke="#3b6fd8" stroke-width="2.5"/>'
+    o += _t(72, 88, '5 m', 15, True, '#b45309') + _t(91, 184, '3 m', 15, True, '#475569') + _t(154, 98, '? m', 17, True, '#d92d20', 'start')
+    for y, nm, t in ((14, 'Dina', 'Tingginya 2 m,\nkan 5 \u2212 3'), (92, 'Eko', 'Bukan,\ntingginya 4 m')):
+        o += f'<rect x="196" y="{y}" width="116" height="66" rx="14" fill="#f2f6ff" stroke="#3b6fd8" stroke-width="2.5"/>'
+        o += _t(208, y + 17, nm, 13, False, '#475569', 'start') + _t(208, y + 43, t, 13, True, '#1f2937', 'start')
+    return fig(svg(o, 196, 'Tangga 5 m bersandar di dinding, kakinya 3 m dari dinding. Dina bilang tingginya 2 m, Eko bilang 4 m'))
 
 
 MATERI = [
@@ -176,4 +176,4 @@ R(8, 1, TOPIK,
 []),
 ]
 MATERI[0]['hero'] = _hero()
-MATERI[0]['hook'] = '<span class="hj">Ada segitiga siku-siku tersembunyi di gambar ini.</span>Tinggi ujung tangga bisa dihitung tanpa memanjat.'
+MATERI[0]['hook'] = '<span class="hj">Dina dan Eko berdebat soal tinggi tangga.</span>Siapa yang benar? Jawabannya bisa dihitung tanpa memanjat.'
