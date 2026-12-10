@@ -30,7 +30,8 @@ const GAYA = `
 .materi-tera section{background:#fff;border-radius:12px;padding:14px 18px;margin:12px 0;box-shadow:0 1px 2px rgba(15,23,42,.06),0 0 0 1px rgba(15,23,42,.04)}
 .materi-tera h2{font-size:1.25rem;margin:.1rem 0 .5rem;color:#1d3f91;font-weight:700}
 .materi-tera h3{font-size:1rem;margin:.9rem 0 .3rem;font-weight:600}
-.materi-tera p{margin:.4rem 0}
+.materi-tera p{margin:0 0 .95rem}
+.materi-tera p:last-child{margin-bottom:0}
 .materi-tera ul{list-style:disc;padding-left:1.25rem;margin:.4rem 0}
 .materi-tera ol{list-style:decimal;padding-left:1.25rem;margin:.4rem 0}
 .materi-tera li{margin:.2rem 0}
