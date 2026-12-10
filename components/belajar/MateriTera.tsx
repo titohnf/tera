@@ -25,6 +25,7 @@ export const KonteksKeSoal = createContext<TautanTopik | null>(null)
 
 const GAYA = `
 .materi-tera{color:#1f2937;font-size:16px;line-height:1.7;font-feature-settings:'calt' 0,'liga' 0;font-variant-ligatures:none}
+.materi-tera .kicker{display:block;font-size:.72rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#3b6fd8;margin:0 0 2px}
 .materi-tera .lencana{display:block;font-size:.72rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#3b6fd8;margin:0 0 2px}
 .materi-tera h1{font-size:1.02rem;line-height:1.4;margin:.15rem 0 .5rem;color:#475569;font-weight:600;overflow-wrap:anywhere;min-height:4.3rem;margin-bottom:.9rem}
 .materi-tera section{background:#fff;border-radius:12px;padding:14px 18px;margin:12px 0;box-shadow:0 1px 2px rgba(15,23,42,.06),0 0 0 1px rgba(15,23,42,.04)}
@@ -92,8 +93,8 @@ const GAYA = `
 .materi-tera button.opsi.salah{background:#fdecec;border-color:#d64545}
 .materi-tera button.opsi.salah b{background:#d64545;color:#fff}
 .materi-tera .mc-umpan{margin:.4rem 0 0;font-size:.95rem;font-weight:500;line-height:1.55}
-.materi-tera .mc.coba{background:#f6f9ff;border:1px solid #d3e0f9;border-radius:16px;padding:12px;margin:.9rem 0}
-.materi-tera .mc-tag{display:flex;align-items:center;gap:.4rem;margin:0 0 .35rem;color:#3b6fd8;font-size:.85rem;font-weight:700}
+.materi-tera .mc.coba{background:#f3faf5;border:1px solid #cde6d5;border-radius:16px;padding:12px;margin:.9rem 0}
+.materi-tera .mc-tag{display:flex;align-items:center;gap:.4rem;margin:0 0 .35rem;color:#1f8a4c;font-size:.85rem;font-weight:700}
 .materi-tera .mc-tag::before{content:'';flex:none;width:1rem;height:1rem;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20h9'/%3E%3Cpath d='M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20h9'/%3E%3Cpath d='M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z'/%3E%3C/svg%3E") center/contain no-repeat}
 .materi-tera .sb{margin:.55rem 0;border-radius:14px;overflow:hidden;border:1px solid #e5e7ef}
 .materi-tera .sb p{display:flex;gap:.6rem;align-items:flex-start;margin:0;padding:8px 12px}
@@ -160,7 +161,17 @@ function bersihkan(html: string): { html: string; judul: string; pendek?: boolea
   // Halaman 1: label mapel/kelas + nama topik (subjudul kecil) di semua topik, supaya seragam dan nama panjang yang terpotong di bilah judul tetap terbaca.
   const awal = ['.lencana', 'h1'].map((q) => isi.querySelector(q)?.outerHTML ?? '').join('')
   // Cek pemahaman tidak ditampilkan: latihannya ada di Paket Soal.
-  const bagian = Array.from(isi.querySelectorAll(':scope > section')).filter((e) => e.querySelector('h2')?.textContent?.trim() !== 'Cek pemahaman').map((e) => ({
+  const bagian = Array.from(isi.querySelectorAll(':scope > section')).filter((e) => e.querySelector('h2')?.textContent?.trim() !== 'Cek pemahaman').map((e) => {
+    // Label kecil di atas judul kartu (data-kicker): memberi konteks "kartu ini bagian dari apa".
+    const label = e.getAttribute('data-kicker')
+    if (label) {
+      const p = doc.createElement('p')
+      p.className = 'kicker'
+      p.textContent = label
+      e.insertBefore(p, e.firstChild)
+    }
+    return e
+  }).map((e) => ({
     html: e.outerHTML,
     judul: e.querySelector('h2')?.textContent?.trim() || 'Materi',
     pendek: (e.textContent?.length ?? 0) < 380,

@@ -58,6 +58,47 @@ def koord():
 
 
 
+def segi_taman(t, a, m, nama=('', '', ''), label='Segitiga siku-siku taman'):
+    """Segitiga taman, arah sama dengan gambar halaman 1: siku di kanan bawah, sisi miring dari kiri bawah ke kanan atas."""
+    nt, na, nm = nama
+    o = '<polygon points="50,148 220,148 220,28" fill="#dbe7ff" stroke="#3b6fd8" stroke-width="3" stroke-linejoin="round"/>'
+    o += '<path d="M204 148 L204 132 L220 132" fill="none" stroke="#3b6fd8" stroke-width="2"/>'
+    o += _t(230, 88, t + ('\n' + nt if nt else ''), 15, True, '#1f2937', 'start')
+    o += _t(135, 170, a + (' · ' + na if na else ''), 15, True, '#1f2937')
+    o += _t(140, 52, m + ('\n' + nm if nm else ''), 15, True, '#b42318', 'end')
+    return fig(svg(o, 184, label))
+
+
+def kuadrat():
+    """Teorema Pythagoras sebagai luas: kuadrat sisi (3-4-5 dikali 10) pada segitiga taman."""
+    L, B, s = 130, 150, 20
+    o = f'<rect x="{L}" y="{B}" width="{4*s}" height="{4*s}" fill="#fde9c9" stroke="#e8a33d" stroke-width="2"/>'
+    o += f'<rect x="{L+4*s}" y="{B-3*s}" width="{3*s}" height="{3*s}" fill="#d9f2e1" stroke="#2e9e5b" stroke-width="2"/>'
+    o += f'<polygon points="{L},{B} {L+4*s},{B-3*s} {L+4*s-3*s},{B-3*s-4*s} {L-3*s},{B-4*s}" fill="#fbdcdc" stroke="#d9534f" stroke-width="2"/>'
+    o += f'<polygon points="{L},{B} {L+4*s},{B} {L+4*s},{B-3*s}" fill="#dbe7ff" stroke="#3b6fd8" stroke-width="3" stroke-linejoin="round"/>'
+    o += _t(L + 2 * s, B + 2 * s, '40²\n= 1.600', 14, True, '#1f2937')
+    o += _t(L + 4 * s + 1.5 * s, B - 1.5 * s, '30²\n= 900', 13, True, '#1f2937')
+    o += _t(L + 10, B - 70, '50²\n= 2.500', 14, True, '#1f2937')
+    return fig(svg(o, 240, 'Kuadrat sisi 30, 40, dan 50: 900 + 1.600 = 2.500'))
+
+
+def situasi():
+    """Tiga situasi soal cerita dan sisi miringnya (tanpa tabel)."""
+    def baris(y, gambar, judul, ket):
+        return (f'<g transform="translate(0,{y})">{gambar}' + _t(150, 24, judul, 14, True, '#1f2937', 'start')
+                + _t(150, 70, ket, 14, True, '#b42318', 'start') + '</g>')
+    jalan = ('<polyline points="22,76 112,76 112,18" fill="none" stroke="#3b6fd8" stroke-width="5" stroke-linejoin="round"/>'
+             '<line x1="22" y1="76" x2="112" y2="18" stroke="#d92d20" stroke-width="4" stroke-dasharray="7 5"/>')
+    tangga = ('<line x1="30" y1="14" x2="30" y2="78" stroke="#64748b" stroke-width="6"/><line x1="30" y1="78" x2="118" y2="78" stroke="#64748b" stroke-width="4"/>'
+              '<line x1="100" y1="78" x2="30" y2="26" stroke="#d92d20" stroke-width="5"/>')
+    persegi = ('<rect x="22" y="18" width="94" height="58" fill="#dbe7ff" stroke="#3b6fd8" stroke-width="3"/>'
+               '<line x1="22" y1="76" x2="116" y2="18" stroke="#d92d20" stroke-width="4" stroke-dasharray="7 5"/>')
+    o = baris(0, jalan, 'Berjalan dua arah\nyang saling tegak lurus', 'sisi miring:\njarak lurus') + '<line x1="10" y1="96" x2="310" y2="96" stroke="#e5e7ef"/>'
+    o += baris(100, tangga, 'Tangga bersandar\ndi dinding', 'sisi miring:\npanjang tangga') + '<line x1="10" y1="196" x2="310" y2="196" stroke="#e5e7ef"/>'
+    o += baris(200, persegi, 'Persegi panjang', 'sisi miring:\ndiagonal')
+    return fig(svg(o, 296, 'Tiga situasi soal cerita: berjalan dua arah, tangga, persegi panjang, dan sisi miringnya'))
+
+
 def _hero():
     """Gambar pembuka: taman (gambar AI) + segitiga jalur pinggir 40 m + 30 m dan jalan pintas '? m' ditempel tepat dengan SVG."""
     S, Bp, C = (240, 362), (625, 362), (625, 76)
@@ -76,65 +117,70 @@ MATERI = [
 R(8, 1, TOPIK,
  ['Menggunakan rumus Pythagoras untuk mencari sisi miring dan sisi tegak', 'Mengenali segitiga siku-siku dalam soal cerita (tangga, jarak berjalan, diagonal)',
   'Memakai tripel Pythagoras sebagai jalan pintas', 'Menghitung jarak dua titik pada bidang koordinat', 'Menyelesaikan soal cerita yang memuat jarak, kecepatan, dan waktu'],
-[('Jawabannya: jalan pintas hemat 20 m',
-   p('Jalan pintas adalah <b>sisi miring</b>, dan dua jalur pinggir (<b>30 m</b> dan <b>40 m</b>) adalah dua sisi yang membentuk sudut siku-siku.') +
-   segi('30 m', '40 m', '50 m', ('jalur pinggir', 'jalur pinggir', 'jalan pintas'), 'Segitiga siku-siku taman: sisi 30 m dan 40 m, sisi miring 50 m') +
-   p('Lewat pinggir <b>70 m</b>, lewat jalan pintas hanya <b>50 m</b>. Hemat <b>20 m</b>. Tapi dari mana angka 50 itu? Kita temukan di kartu berikutnya.')),
-  ('Taman tadi, kita hitung',
-   segi('30 m', '40 m', '? m', ('jalur pinggir', 'jalur pinggir', 'jalan pintas'), 'Segitiga siku-siku taman dengan sisi miring yang dicari') +
+[('Kembali ke taman||Jawabannya: jalan pintas 50 m',
+   p('Lewat pinggir, kamu berjalan <b>40 m</b> lalu <b>30 m</b>. Jarak yang ditempuh: <b>40 + 30 = 70 m</b>.') +
+   segi_taman('30 m', '40 m', '50 m', ('jalur pinggir', 'jalur pinggir', 'jalan pintas'), 'Segitiga siku-siku taman: sisi 30 m dan 40 m, sisi miring 50 m') +
+   p('Lewat jalan pintas (sisi miring), kamu hanya berjalan <b>50 m</b>. Selisihnya 70 − 50 = <b>20 m</b>, jadi jalan pintas lebih dekat 20 m. Tapi dari mana angka 50 itu? Kita temukan di kartu berikutnya.')),
+  ('Dari taman ke rumus||Taman tadi, kita hitung',
+   segi_taman('30 m', '40 m', '? m', ('jalur pinggir', 'jalur pinggir', 'jalan pintas'), 'Segitiga siku-siku taman dengan sisi miring yang dicari') +
    fig(__import__('svg').langkah_aljabar([('c² = 30² + 40²', 'kuadratkan kedua jalur pinggir'), ('c² = 900 + 1.600 = 2.500', 'jumlahkan'), ('c = √2.500 = 50 m', 'tarik akar')], 'Menghitung jalan pintas taman')) +
    p('Dua jalur pinggir dikuadratkan, dijumlahkan, lalu diakar. Hasilnya 50 m, persis seperti tadi.')),
-  ('Inilah Teorema Pythagoras',
+  ('Dari taman ke rumus||Inilah Teorema Pythagoras',
+   kuadrat() +
    p('Cara menghitung tadi berlaku untuk <b>semua</b> segitiga siku-siku: kuadrat sisi miring sama dengan jumlah kuadrat dua sisi lainnya.') +
    rumus('a² + b² = c²') +
    p('<b>c</b> adalah sisi miring (jalan pintas), <b>a</b> dan <b>b</b> dua sisi yang membentuk sudut siku-siku (jalur pinggir).') +
    cb('Taman lain punya jalur pinggir 9 m dan 12 m yang saling tegak lurus. Panjang jalan pintasnya adalah ...', ['21 m', '15 m', '108 m', '3 m'], 1,
       '9² + 12² = 81 + 144 = 225, dan √225 = 15. Jawaban 21 salah karena hanya menjumlah 9 + 12 tanpa mengkuadratkan.')),
-  ('Taman dibalik: mencari sisi tegak',
+  ('Kalau yang dicari sisi lain||Taman dibalik: mencari sisi tegak',
    p('Sekarang dibalik. Jalan pintas sudah diketahui <b>50 m</b>, satu jalur pinggir <b>30 m</b>. Berapa jalur pinggir yang lain?') +
    fig(__import__('svg').langkah_aljabar([('b² = 50² − 30²', 'sisi miring dikurangi sisi yang diketahui'), ('b² = 2.500 − 900 = 1.600', 'kurangkan'), ('b = √1.600 = 40 m', 'tarik akar')], 'Mencari jalur pinggir yang hilang')) +
    tb(['Yang dicari', 'Rumus', 'Operasi'], ('Sisi miring c', 'c = √(a² + b²)', '<b>jumlahkan</b> kuadrat, lalu akar'), ('Sisi tegak atau alas', 'a = √(c² − b²)', '<b>kurangkan</b> kuadrat, lalu akar')) +
    cb('Sisi miring 13 dan satu sisi siku-siku 5. Sisi siku-siku yang lain adalah ...', ['12', '18', '14', '8'], 0, '13² − 5² = 169 − 25 = 144, dan √144 = 12. Sisi miring diketahui, jadi dikurangi, bukan dijumlahkan.')),
-  ('Tangga dan layang-layang',
+  ('Pythagoras di kehidupan sehari-hari||Tangga dan layang-layang',
    foto('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/tangga_dinding_800.jpg', 'Tangga merah bersandar miring pada dinding di dekat jendela', 'Tangga bersandar pada dinding',
         'Foto: Baltimore Heritage, <a href="http://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ladder_leaning_against_the_wall,_Peabody_Institute,_1_E._Mount_Vernon_Place,_Baltimore,_MD_21202_(39542915101).jpg">Wikimedia Commons</a> · diubah: dikecilkan') +
    p('Tangga yang bersandar membentuk segitiga siku-siku yang sama dengan taman. Tangga adalah sisi miringnya: <b>tangga 10 m, kaki 6 m dari dinding</b>, maka tinggi ujungnya √(10² − 6²) = <b>8 m</b>.') +
    cb('Tali layang-layang 17 m, jarak mendatar kaki tali ke titik di bawah layang-layang 8 m. Tinggi layang-layang adalah ...', ['25 m', '9 m', '15 m', '12 m'], 2,
       '17² − 8² = 289 − 64 = 225, dan √225 = 15. Tali adalah sisi miring, jadi kuadratnya dikurangi. Angka 25 muncul bila 17 dan 8 dijumlahkan.')),
-  ('Cari dulu segitiga siku-sikunya',
+  ('Langkah pertama soal cerita||Cari dulu segitiga siku-sikunya',
    p('Soal cerita jarang menggambar segitiganya. Tugasmu: <b>gambar sketsa</b>, lalu tandai mana sisi miringnya.') +
-   tb(['Situasi dalam soal', 'Sisi tegak dan alas', 'Sisi miring'], ('Berjalan dua arah yang saling tegak lurus (utara lalu timur)', 'dua jarak berjalan', 'jarak lurus awal ke akhir'), ('Tangga bersandar di dinding', 'tinggi dinding dan jarak kaki', 'panjang tangga'), ('Persegi panjang', 'panjang dan lebar', 'diagonal')) +
+   situasi() +
    p('Kunci kalimatnya: sisi miring <b>selalu yang terpanjang</b>. Jika hasilmu lebih pendek dari salah satu sisi lain, ada yang keliru.') +
    cb('Dina berjalan 9 m ke utara, lalu 12 m ke barat. Jarak lurus dari tempat awal ke tempat akhir adalah ...', ['21 m', '15 m', '108 m', '3 m'], 1,
       'Utara dan barat saling tegak lurus, jadi 9 dan 12 adalah dua sisi siku-siku. √(9² + 12²) = √(81 + 144) = √225 = 15. Angka 21 hanya menjumlah 9 + 12.') +
    rujuk(BUKU + 'Bab 2.D, permainan Bentengan (hlm. 84-85).' + TIM)),
-  ('Tripel: hafalan kilat',
-   p('Angka taman kita, <b>30 – 40 – 50</b>, adalah kelipatan 10 dari <b>3 – 4 – 5</b>. Beberapa tiga bilangan bulat <b>selalu cocok</b> dengan rumus Pythagoras. Hafalkan, dan kelipatannya ikut berlaku.') +
-   ul('<b>3 – 4 – 5</b>, kelipatannya 6 – 8 – 10, 9 – 12 – 15, 12 – 16 – 20, 15 – 20 – 25', '<b>5 – 12 – 13</b>, kelipatannya 10 – 24 – 26', '<b>8 – 15 – 17</b>, kelipatannya 16 – 30 – 34', '<b>7 – 24 – 25</b>, kelipatannya 14 – 48 – 50') +
-   p('Jika dua sisi segitiga siku-siku cocok dengan tripel (atau kelipatannya), <b>sisi ketiga langsung ketahuan</b> tanpa menghitung akar. Tetap perhatikan: bilangan terbesar di tripel adalah sisi miring.') +
+  ('Cara sat-set tanpa menghitung akar||Tripel Pythagoras',
+   p('Angka taman kita, <b>30 – 40 – 50</b>, adalah kelipatan 10 dari <b>3 – 4 – 5</b>. Beberapa tiga bilangan bulat <b>selalu cocok</b> dengan rumus Pythagoras. Kalau kamu hafal polanya, sisi ketiga langsung ketahuan.') +
+   rumus('<b>3 – 4 – 5</b><br><span style="font-size:.8rem;font-weight:400;color:#475569">6–8–10 · 9–12–15 · 12–16–20 · 15–20–25</span>') +
+   rumus('<b>5 – 12 – 13</b><br><span style="font-size:.8rem;font-weight:400;color:#475569">10–24–26</span>') +
+   rumus('<b>8 – 15 – 17</b><br><span style="font-size:.8rem;font-weight:400;color:#475569">16–30–34</span>') +
+   rumus('<b>7 – 24 – 25</b><br><span style="font-size:.8rem;font-weight:400;color:#475569">14–48–50</span>') +
+   p('Bilangan terbesar di tripel selalu <b>sisi miring</b>.') +
    cb('Sisi tegak 15 dan sisi alas 20 (kelipatan 5 dari 3 – 4 – 5). Sisi miringnya adalah ...', ['25', '35', '30', '5'], 0, '15 = 3 × 5 dan 20 = 4 × 5, jadi sisi miring 5 × 5 = 25. Periksa: 15² + 20² = 225 + 400 = 625 = 25².') +
    rujuk(BUKU + 'Bab 2.B (Tripel Pythagoras).' + TIM)),
-  ('Jarak dua titik pada bidang koordinat',
+  ('Pythagoras di peta dan denah||Jarak dua titik pada bidang koordinat',
+   p('Posisi di peta atau denah sering ditulis dengan <b>koordinat</b>. Jarak lurus antara dua titik pun ternyata sisi miring sebuah segitiga siku-siku.') +
    koord() +
    p('Dua titik pada bidang koordinat dapat dihubungkan menjadi <b>sisi miring</b>. Sisi tegaknya adalah <b>selisih x</b> dan <b>selisih y</b>.') +
    rumus('jarak = √[(x₂ − x₁)² + (y₂ − y₁)²]') +
    p('Contoh gambar: A(−5, 3) dan B(3, −4). Selisih x = 3 − (−5) = <b>8</b>, selisih y = −4 − 3 = <b>−7</b> (dikuadratkan menjadi 49). Jarak = √(64 + 49) = <b>√113</b> satuan.') +
    cb('Jarak antara titik (1, 2) dan (4, 6) adalah ...', ['5', '7', '25', '3'], 0, 'Selisih x = 3, selisih y = 4. √(3² + 4²) = √25 = 5 (tripel 3 – 4 – 5). Jawaban 7 hanya menjumlah 3 + 4.') +
    rujuk(BUKU + 'Bab 2.D (jarak antara dua titik, hlm. 85-87) dan Bab 2.E Rumus Jarak (pengayaan, hlm. 90).' + TIM)),
-  ('Jarak, kecepatan, dan waktu',
+  ('Soal cerita lanjutan||Jarak, kecepatan, dan waktu',
    p('Setelah jarak lurus ditemukan, soal sering melanjutkan: <b>berapa lama</b> menempuhnya? Ingat: <b>waktu = jarak ÷ kecepatan</b>.') +
    p('Contoh: perahu bergerak 9 km ke timur, lalu 12 km ke utara. Jika perahu kemudian menempuh jarak lurus kembali ke titik awal dengan kecepatan 30 km/jam, jarak lurus = √(81 + 144) = 15 km. Waktu = 15 ÷ 30 = 0,5 jam = <b>30 menit</b>.') +
    kotak('Samakan satuan dulu: km dengan km/jam, m dengan m/menit. 0,5 jam = 30 menit.') +
    cb('Sebuah perahu bergerak 6 km ke timur lalu 8 km ke utara. Perahu motor lain menempuh jarak lurus antara dua titik itu dengan kecepatan 40 km/jam. Waktu tempuhnya adalah ...', ['15 menit', '21 menit', '25 menit', '10 menit'], 0,
       'Jarak lurus = √(6² + 8²) = 10 km. Waktu = 10 ÷ 40 = 0,25 jam = 15 menit. Jawaban 21 menit muncul bila 6 + 8 = 14 km dipakai (14 ÷ 40 = 0,35 jam).') +
    rujuk(BUKU + 'Contoh 2.6 (hlm. 87-88).' + TIM)),
-  ('Dua langkah Pythagoras',
+  ('Soal cerita lanjutan||Dua langkah Pythagoras',
    p('Beberapa soal memakai Pythagoras <b>dua kali</b>: sekali untuk keadaan awal, sekali untuk keadaan akhir, lalu dibandingkan.') +
    p('Contoh: tangga <b>25 m</b>. Mula-mula kaki tangga 7 m dari dinding, tingginya √(25² − 7²) = √(625 − 49) = <b>24 m</b>. Kaki digeser menjadi 15 m dari dinding, tingginya √(625 − 225) = <b>20 m</b>. Ujung tangga <b>turun 24 − 20 = 4 m</b>.') +
    cb('Tangga 13 m. Mula-mula kakinya 5 m dari dinding (tinggi 12 m). Kaki digeser sehingga 12 m dari dinding. Ujung tangga turun sejauh ...', ['7 m', '5 m', '12 m', '17 m'], 0,
       'Kaki 12 m: tinggi = √(13² − 12²) = √25 = 5 m. Turun = 12 − 5 = 7 m. Jawaban 17 hanya menjumlah 12 + 5.') +
    rujuk(BUKU + 'Bab 2.D, Contoh 2.7 (hlm. 88-89): menyelesaikan masalah lebih dari satu segitiga siku-siku.' + TIM)),
-  ('Apakah ini segitiga siku-siku?',
+  ('Kebalikan Pythagoras||Apakah ini segitiga siku-siku?',
    p('Rumus Pythagoras juga bisa dibalik untuk <b>menguji</b>: jika tiga sisi cocok dengan rumus, segitiga itu pasti siku-siku.') +
    rumus('sisi terpanjang² = jumlah kuadrat dua sisi lain') +
    p('Contoh: sisi 7, 9, 12. Sisi terpanjang 12, 12² = 144. Dua sisi lain: 7² + 9² = 49 + 81 = 130. Karena 130 <b>tidak sama</b> dengan 144, segitiga itu <b>bukan</b> siku-siku.') +
@@ -142,7 +188,7 @@ R(8, 1, TOPIK,
    cb('Tiga sisi manakah yang membentuk segitiga siku-siku?', ['6, 8, 11', '7, 24, 25', '5, 6, 9', '9, 12, 16'], 1,
       '7² + 24² = 49 + 576 = 625 = 25², jadi 7, 24, 25 siku-siku. Pilihan lain tidak cocok: 6² + 8² = 100 (bukan 121), 5² + 6² = 61 (bukan 81), 9² + 12² = 225 (bukan 256).') +
    rujuk(BUKU + 'Bab 2.A (kebalikan Teorema Pythagoras, Tabel 2.1); dibahas penuh pada topik Pengertian Teorema Pythagoras.' + TIM)),
-  ('Kesalahan yang sering terjadi',
+  ('Biar tidak terjebak||Kesalahan yang sering terjadi',
    p('Kenali jebakan ini supaya tidak terkecoh pada soal.') +
    salah_benar(('Mencari sisi tegak dengan menjumlah: tegak = √(13² + 5²)', 'Sisi miring diketahui, jadi dikurangi: tegak = √(13² − 5²) = 12'),
                ('Berhenti di c² = 25 dan menjawab 25', 'Tarik akar: c = √25 = 5'),
@@ -151,7 +197,7 @@ R(8, 1, TOPIK,
    cb('Sisi miring 13 dan satu sisi siku-siku 5. Sisi siku-siku lainnya dicari dengan ...', ['√(13² + 5²)', '√(13² − 5²)', '13 − 5', '13² − 5²'], 1,
       'Sisi miring sudah diketahui, jadi kuadrat sisi lain dikurangkan dari kuadrat sisi miring, lalu diakar: √(169 − 25) = √144 = 12. Pilihan C tidak mengkuadratkan; pilihan D lupa akar.') +
    rujuk(BUKU + 'Bab 2.A-2.D. Kesalahan umum dirumuskan Tim penyusun soal Tera.')),
-  ('Soal cerita: lima langkah',
+  ('Menyatukan semuanya||Soal cerita: lima langkah',
    p('Giliran kamu: taman baru dengan jalur pinggir <b>60 m</b> dan <b>80 m</b>. Dengan lima langkah ini, jalan pintasnya bisa kamu hitung sendiri.') +
    ol('<b>Baca</b> dan tandai angka serta satuan.', '<b>Gambar sketsa</b> segitiga siku-siku.', '<b>Tandai sisi miring</b> (jarak lurus, tangga, tali, diagonal).',
       'Pilih: sisi miring dicari → <b>jumlah</b>; sisi lain dicari → <b>kurang</b>. Lalu akar.', '<b>Periksa</b>: sisi miring harus yang terpanjang; tulis satuan di jawaban.') +
