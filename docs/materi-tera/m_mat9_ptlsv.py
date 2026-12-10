@@ -11,8 +11,10 @@ R(9,1,'Pertidaksamaan Linear Satu Variabel',
    coba('Papan wahana: tinggi minimal 120 cm. Anak dengan tinggi berikut yang <b>tidak</b> boleh naik adalah ...',['121 cm','120 cm','119 cm','150 cm'],2,'Tinggi minimal 120 cm berarti t ≥ 120. Anak 119 cm kurang dari 120, jadi belum boleh. Tinggi 120 cm masih boleh karena tanda ≥ menerima batasnya.')),
   ('Batas ada di mana-mana',
    foto('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/kebumen_800.jpg','Rambu batas kecepatan 30 km di tepi jalan','Rambu batas kecepatan 30 km/jam','Foto: DARMAS SB, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Rambu_Batas_Kecepatan_Di_Jl.Indrakila_Kebumen_Pada_Kendaraan_Maximal_30_Km.jpg">Wikimedia Commons</a>')+
-   p('Di depan sekolah: <b>kecepatan maksimum 30 km/jam</b>. Film tertentu: <b>usia tidak kurang dari 17 tahun</b>.')+
-   p('Perhatikan: yang boleh bukan satu angka. 30, 25, 20, bahkan 10 km/jam semuanya boleh. Jawabannya <b>banyak nilai</b>, dan itulah ciri pertidaksamaan.')),
+   p('Di depan sekolah ada batas <b>kecepatan maksimum 30 km/jam</b>. Film tertentu juga punya batas: <b>usia tidak kurang dari 17 tahun</b>.')),
+  ('Jawabannya bukan satu angka',
+   p('Kendaraan yang taat aturan di depan sekolah melaju 30, 25, 20, bahkan 10 km/jam. Semuanya boleh.')+
+   p('Jadi jawabannya <b>banyak nilai</b>: semua kecepatan yang tidak lebih dari 30. Itulah ciri pertidaksamaan.')),
   ('Apa itu pertidaksamaan?',
    fig(timbangan('Persamaan seimbang, pertidaksamaan miring'))+
    p('<b>Persamaan</b> memakai “=” karena kedua sisi <b>sama</b>. <b>Pertidaksamaan</b> memakai &lt;, &gt;, ≤, atau ≥ karena kedua sisi <b>dibandingkan</b>: ada yang lebih besar atau lebih kecil.')+

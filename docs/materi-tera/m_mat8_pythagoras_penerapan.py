@@ -83,10 +83,11 @@ R(8, 1, TOPIK,
   ('Segitiga yang sama ada di mana-mana',
    foto('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/jalan_pintas_800.jpg', 'Jalan tanah memotong sudut rumput di antara dua jalan beraspal di taman', 'Jalan pintas yang sering dilewati orang',
         'Foto: Metro Centric, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Desire_path_(19811581366).jpg">Wikimedia Commons</a> · diubah: dikecilkan') +
-   p('Bukan hanya di taman. Orang memotong sudut lapangan dengan cara yang sama.') +
+   p('Bukan hanya di taman. Orang memotong sudut lapangan dengan cara yang sama.')),
+  ('Tangga, layar, layang-layang',
    foto('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/tangga_dinding_800.jpg', 'Tangga merah bersandar miring pada dinding di dekat jendela', 'Tangga bersandar pada dinding',
         'Foto: Baltimore Heritage, <a href="http://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ladder_leaning_against_the_wall,_Peabody_Institute,_1_E._Mount_Vernon_Place,_Baltimore,_MD_21202_(39542915101).jpg">Wikimedia Commons</a> · diubah: dikecilkan') +
-   p('Tangga yang bersandar, diagonal layar, dan tali layang-layang juga sisi miring. Panjang yang sulit diukur bisa dihitung dari dua panjang yang diketahui. Di materi ini kamu belajar <b>menerapkannya</b>.')),
+   p('Tangga, diagonal layar, dan tali layang-layang juga sisi miring. Di materi ini kamu belajar <b>menerapkannya</b>.')),
   ('Ingat dulu: rumus Pythagoras',
    segi('a', 'b', 'c', ('sisi tegak', 'sisi alas', 'sisi miring'), 'Segitiga siku-siku dengan sisi a, b, dan c') +
    rumus('a² + b² = c²') +
