@@ -217,7 +217,7 @@ _sisip('Menyelesaikan pertidaksamaan ganda',
 _sisip('Soal rata-rata nilai',
  ('Rumus bangun yang sering muncul',
   p('Soal pertidaksamaan sering memakai rumus bangun. Ini <b>penyegar</b> dari pelajaran sebelumnya; hafalkan yang ini saja.')+
-  tb(['Bangun','Rumus'],('Persegi panjang','Luas = p × l &nbsp;·&nbsp; Keliling = 2(p + l)'),('Jajar genjang','Luas = alas × tinggi'),('Segitiga','Luas = ½ × alas × tinggi'),('Belah ketupat','Luas = ½ × d₁ × d₂ (d = diagonal)'),('Balok','Volume = p × l × t'),('Kerangka balok','Panjang rusuk seluruhnya = 4(p + l + t)'))+
+  tb(['Bangun','Rumus'],('Persegi panjang (luas)','Luas = p × l'),('Persegi panjang (keliling)','Keliling = 2(p + l)'),('Jajar genjang','Luas = alas × tinggi'),('Segitiga','Luas = ½ × alas × tinggi'),('Belah ketupat','Luas = ½ × d₁ × d₂ (d = diagonal)'),('Balok','Volume = p × l × t'),('Kerangka balok','Panjang rusuk seluruhnya = 4(p + l + t)'))+
   coba('Jajar genjang beralas (x + 2) cm dan tinggi 4 cm. Luasnya tidak lebih dari 40 cm². Pertidaksamaannya ...',['4(x + 2) ≤ 40','½ · 4(x + 2) ≤ 40','2(x + 6) ≤ 40','4 + x + 2 ≤ 40'],0,'Luas jajar genjang = alas × tinggi = (x + 2) × 4. "Tidak lebih dari 40" berarti ≤ 40. Pilihan dengan ½ adalah rumus segitiga.')+
   coba('Kawat sepanjang 100 cm dipakai untuk membuat kerangka balok berukuran p cm × 3 cm × 2 cm. Seluruh rusuk balok tidak boleh lebih panjang dari kawat itu. Pertidaksamaannya ...',['4(p + 3 + 2) ≤ 100','p · 3 · 2 ≤ 100','2(p + 3 + 2) ≤ 100','4p + 3 + 2 ≤ 100'],0,'Balok punya 12 rusuk: 4 rusuk tiap ukuran. Panjang seluruh rusuk = 4(p + 3 + 2). Pilihan p · 3 · 2 adalah rumus volume, bukan panjang rusuk.')),
  ('Yang ditanya belum tentu x',
