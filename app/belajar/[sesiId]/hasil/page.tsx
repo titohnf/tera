@@ -404,6 +404,7 @@ export default async function HasilSesi({
         probe={bukanPaket !== null}
         lanjut={lanjut}
         paketLanjut={paketLanjut}
+        menuBelajar={kembali}
         ujian={ujianLangsung}
         namaPaket={petaPaket ? namaPaketAnak(petaPaket) : null}
         kunciDiKartu={!!(petaPaket && paketIni)}

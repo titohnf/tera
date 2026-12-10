@@ -42,6 +42,7 @@ export default function PilihanSesudahSkor({
   probe = false,
   lanjut = null,
   paketLanjut = null,
+  menuBelajar = null,
   ujian = null,
   namaPaket = null,
   kunciDiKartu = false,
@@ -88,6 +89,8 @@ export default function PilihanSesudahSkor({
    */
   ujian?: { alamatTopik: string } | null
   /** Paket berikutnya di topik yang sama (jalur paket biasa), kalau ada yang belum terkunci dan belum benar semua. */
+  /** Alamat menu Belajar (daftar mapel dan topik), untuk tombol pulang di dasar halaman. */
+  menuBelajar?: string | null
   paketLanjut?: { groupId: string; nomor: number; anak: string | null } | null
   /** Nama paket yang barusan dikerjakan (mis. "Level 2"), supaya tombol kuncinya menyebut kunci yang mana. */
   namaPaket?: string | null
@@ -260,6 +263,15 @@ export default function PilihanSesudahSkor({
             {barisMateriLanjut}
           </div>
         </div>
+      )}
+
+      {menuBelajar && (
+        <Link
+          href={menuBelajar}
+          className="block w-full rounded-full bg-white px-4 py-3 text-center text-base font-semibold text-gray-700 ring-1 ring-gray-200 transition active:bg-gray-50"
+        >
+          Kembali ke Menu Belajar
+        </Link>
       )}
     </div>
   )
