@@ -59,16 +59,15 @@ def koord():
 
 
 def _hero():
-    """Gambar pembuka: tangga 5 m, kaki 3 m dari dinding; dua anak berdebat soal tinggi ujungnya (2 m atau 4 m)."""
-    o = '<rect x="136" y="14" width="12" height="144" fill="#cbd5e1"/><rect x="14" y="158" width="150" height="10" rx="3" fill="#94a3b8"/>'
-    o += '<polygon points="136,38 136,158 46,158" fill="#dbe8ff" stroke="#3b6fd8" stroke-width="3" stroke-linejoin="round"/>'
-    o += '<line x1="136" y1="38" x2="46" y2="158" stroke="#b45309" stroke-width="7" stroke-linecap="round"/>'
-    o += '<path d="M136 144 h-14 v14" fill="none" stroke="#3b6fd8" stroke-width="2.5"/>'
-    o += _t(72, 88, '5 m', 15, True, '#b45309') + _t(91, 184, '3 m', 15, True, '#475569') + _t(154, 98, '? m', 17, True, '#d92d20', 'start')
-    for y, nm, t in ((14, 'Dina', 'Tingginya 2 m,\nkan 5 \u2212 3'), (92, 'Eko', 'Bukan,\ntingginya 4 m')):
-        o += f'<rect x="196" y="{y}" width="116" height="66" rx="14" fill="#f2f6ff" stroke="#3b6fd8" stroke-width="2.5"/>'
-        o += _t(208, y + 17, nm, 13, False, '#475569', 'start') + _t(208, y + 43, t, 13, True, '#1f2937', 'start')
-    return fig(svg(o, 196, 'Tangga 5 m bersandar di dinding, kakinya 3 m dari dinding. Dina bilang tingginya 2 m, Eko bilang 4 m'))
+    """Gambar pembuka: tali 12 simpul berjarak sama dibentuk menjadi segitiga (3-4-5); sudutnya selalu siku (rahasia tukang bangunan)."""
+    A = (50, 150); B = (186, 150); C = (50, 48)
+    o = '<rect x="14" y="158" width="190" height="10" rx="3" fill="#e2e8f0"/>'
+    o += f'<polygon points="{A[0]},{A[1]} {B[0]},{B[1]} {C[0]},{C[1]}" fill="#dbe8ff" stroke="#b45309" stroke-width="5" stroke-linejoin="round"/>'
+    pts = {(50 + 34 * k, 150) for k in range(5)} | {(50, 150 - 34 * k) for k in range(4)} | {(round(186 - 27.2 * k, 1), round(150 - 20.4 * k, 1)) for k in range(6)}
+    for x, y in sorted(pts): o += f'<circle cx="{x}" cy="{y}" r="5.5" fill="#92400e" stroke="#fff" stroke-width="1.5"/>'
+    o += '<path d="M50 134 h16 v16" fill="none" stroke="#3b6fd8" stroke-width="2.5"/>'
+    o += _t(262, 70, 'Seutas tali,', 15, True, '#1f2937') + _t(262, 92, '12 simpul', 15, True, '#b45309') + _t(262, 114, 'berjarak sama', 15, True, '#1f2937')
+    return fig(svg(o, 176, 'Tali dengan 12 simpul berjarak sama dibentuk menjadi segitiga dengan sisi 3, 4, dan 5 ruas; sudutnya siku-siku'))
 
 
 MATERI = [
@@ -176,4 +175,4 @@ R(8, 1, TOPIK,
 []),
 ]
 MATERI[0]['hero'] = _hero()
-MATERI[0]['hook'] = '<span class="hj">Dina dan Eko berdebat soal tinggi tangga.</span>Siapa yang benar? Jawabannya bisa dihitung tanpa memanjat.'
+MATERI[0]['hook'] = '<span class="hj">Tukang bangunan membuat sudut siku hanya dengan seutas tali.</span>Tanpa penggaris siku. Kenapa bentuk ini selalu pas siku-siku?'
