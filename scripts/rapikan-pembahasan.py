@@ -13,7 +13,8 @@ REL = re.compile(r'=|<|>|\\le|\\ge')
 def _persamaan_sendiri(t):
     """Tiap persamaan/pertidaksamaan ($...$ berisi = < > ≤ ≥) satu baris sendiri, terpisah dari teksnya."""
     # "Volume =" + $4 \\times ...$ : tanda '=' di ujung teks ikut ke baris persamaan
-    t = re.sub(r'[ \t]*=[ \t]*\$(?!=)([^$\n]+)\$', lambda m: '\n$= ' + m.group(1) + '$', t)
+    # permisalan pendek ('lebar = $l$', 'panjang = $l + 2$') tetap sebaris dengan teksnya
+    t = re.sub(r'[ \t]*=[ \t]*\$(?!=)([^$\n]+)\$', lambda m: ('\n$= ' + m.group(1) + '$') if len(m.group(1)) > 14 else m.group(0), t)
     def ganti(m):
         isi, tanda = m.group(1), m.group(2)
         if not REL.search(isi): return m.group(0)
