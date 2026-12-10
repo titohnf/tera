@@ -200,7 +200,11 @@ export function KepalaBelajar() {
   return (
     <header className={KELAS_BILAH}>
       <div className={ISI_BILAH}>
-        {kembali ? (
+        {keluar ? (
+          <button type="button" onClick={() => setTanyaKeluar(true)} aria-label="Keluar" className={GAYA_KEMBALI}>
+            <PanahKiri />
+          </button>
+        ) : kembali ? (
           <button type="button" onClick={kembali} aria-label="Kembali" className={GAYA_KEMBALI}>
             <PanahKiri />
           </button>
@@ -247,7 +251,7 @@ export function KepalaBelajar() {
             className="w-full max-w-xs rounded-2xl bg-white p-5 shadow-xl"
             onClick={(e) => e.stopPropagation()}
           >
-            <h2 id="judul-keluar" className="text-lg font-bold text-slate-900">Keluar dari paket soal?</h2>
+            <h2 id="judul-keluar" className="text-lg font-bold text-slate-900">Keluar dari latihan?</h2>
             <p className="mt-1.5 text-base leading-relaxed text-slate-600">
               Jawaban yang sudah kamu kirim tetap tersimpan. Soal yang belum dijawab bisa kamu lanjutkan nanti.
             </p>
