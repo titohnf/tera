@@ -55,7 +55,7 @@ def halaman(m, judul_mapel, kelas):
     semua = _teks(' '.join(str(x) for x in (m['tujuan'], [h for _, h in m['konsep']], [s + p for s, p in m.get('contoh', [])], m['rangkuman'])))
     topik_ikon = istilah_ikon(semua, 4)
     o = [f"<!DOCTYPE html><html lang=\"id\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>{e(m['topik'])}</title><style>{CSS}</style></head><body><main>",
-         f"<span class=\"lencana\">{e(judul_mapel)} · {e(kelas)}</span><h1>{e(m['topik'])}</h1>",
+         f"<span class=\"lencana\">{e(judul_mapel)} · {e(kelas)}</span><h1>{e(m.get('judul') or m['topik'])}</h1>",
          "<section>" + (m.get('hero') or __import__('hero').hero(kelas, m['topik']) or adegan('tujuan', '', len(m['tujuan']))) + (f"<p class=\"hook\">{m['hook']}</p>" if m.get('hook') else "<h2>Tujuan belajar</h2><p>Setelah belajar, kamu dapat:</p><ul class=\"langkah\">" + ''.join(f"<li>{e(t)}</li>" for t in m['tujuan']) + "</ul>") + "</section>"]
     for j, isi in m['konsep']:
         if 'class="gambar"' not in isi: isi = adegan('konsep', isi, topik_ikon=topik_ikon) + isi

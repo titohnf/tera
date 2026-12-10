@@ -1,4 +1,6 @@
 from h2 import *
+from svg import svg, _t, fig
+from ikon import ikon
 # Pilot kedua (Bahasa Indonesia 9). Teks contoh buatan Tim penyusun soal Tera (bukan salinan buku).
 # Rujukan konsep: Buku Siswa Bahasa Indonesia SMP/MTs Kelas VIII dan IX (Edisi Revisi, Pusat Perbukuan); lihat docs/rujukan-resmi-belajar.md (BS-MRD-BIN).
 MAPEL = 'Bahasa Indonesia'; KELAS = 'Kelas 9'; SEMESTER = 1; KURIKULUM = 'TKA'
@@ -131,4 +133,16 @@ R(9, 1, TOPIK,
  '<b>Tema</b> = gagasan sentral cerita; <b>amanat</b> = pesan yang dapat dipetik.', 'Perubahan tokoh dan latar dilihat dengan membandingkan awal dan akhir cerita.'],
 []),
 ]
-MATERI[0]['hook'] = 'Dua temanmu membaca teks yang sama, tetapi menyimpulkan hal yang berbeda. <b>Siapa yang benar?</b> Kamu akan belajar membuktikannya dari teks itu sendiri.'
+def _hero_bin():
+    """Gambar pembuka: dua teman membaca teks yang sama, simpulannya berbeda (hook)."""
+    o = '<rect x="118" y="26" width="84" height="108" rx="8" fill="#fff" stroke="#94a3b8" stroke-width="2.5"/>'
+    for k in range(7): o += f'<rect x="130" y="{40 + k * 13}" width="{60 if k % 3 != 2 else 42}" height="5" rx="2.5" fill="#cbd5e1"/>'
+    for cx, bx, t in ((46, 8, 'Intinya:\npersahabatan'), (274, 212, 'Intinya:\nkejujuran')):
+        o += ikon('person', cx, 128, 58)
+        o += f'<rect x="{bx}" y="14" width="100" height="46" rx="12" fill="#f2f6ff" stroke="#3b6fd8" stroke-width="2.5"/>'
+        o += _t(bx + 50, 37, t, 13, True, '#1f2937')
+    return fig(svg(o, 168, 'Dua teman membaca teks yang sama: satu menyimpulkan persahabatan, satu menyimpulkan kejujuran'))
+
+MATERI[0]['hero'] = _hero_bin()
+MATERI[0]['hook'] = '<span class="hj">Satu teks, dua teman, dua simpulan berbeda.</span>Siapa yang benar? Jawabannya ada di dalam teks itu sendiri.'
+MATERI[0]['judul'] = 'Menyimpulkan Isi Teks'  # judul tampilan di halaman 1; nama topik di basis data tidak diubah
