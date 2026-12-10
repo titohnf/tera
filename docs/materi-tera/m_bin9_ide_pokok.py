@@ -39,13 +39,17 @@ MATERI = [
 R(9, 1, TOPIK,
  ['Membedakan topik dan ide pokok', 'Menemukan ide pokok paragraf dan ide pendukungnya', 'Menyimpulkan tujuan penulis dari isi dan ciri teks',
   'Menyimpulkan isi bacaan tanpa menambah pendapat sendiri', 'Membedakan tema dan amanat cerita', 'Menjelaskan perubahan tokoh dan latar dalam cerita'],
-[('Teks di sekitar kita',
-   p('Brosur, label kemasan, pengumuman sekolah, unggahan di media sosial. Setiap hari kita membaca teks, dan otak kita langsung bertanya: <b>apa intinya?</b> Siapa yang menulis ini, dan <b>untuk apa</b>?')+
-   p('Di materi ini kamu melatih kebiasaan itu dengan cara yang rapi: menemukan <b>ide pokok</b>, <b>ide pendukung</b>, <b>tujuan penulis</b>, <b>simpulan</b>, serta <b>tema dan amanat</b> sebuah cerita.')+
-   coba_teks('“Mulai Senin, perpustakaan buka pukul 07.00–15.00. Setiap siswa boleh meminjam paling banyak tiga buku selama tujuh hari. Bawa kartu siswa saat meminjam.”',
-     'Pengumuman itu terutama berisi ...',
-     ['rencana penutupan perpustakaan sekolah mulai hari Senin', 'jam layanan dan aturan peminjaman perpustakaan', 'kewajiban siswa membaca tiga buku setiap pekan', 'cara melaporkan kartu siswa yang hilang ke petugas'], 1,
-     'Pengumuman itu memuat jam buka (07.00–15.00) dan aturan pinjam (tiga buku, tujuh hari, bawa kartu). Intinya: jam layanan dan aturan peminjaman. Perpustakaan tidak ditutup, siswa tidak diwajibkan membaca, dan soal kartu hilang tidak disebut.')),
+[('Jawabannya: yang benar adalah kejujuran',
+   p('Inilah teks yang dibaca dua temanmu tadi:')+
+   bacaan('Rani menemukan dompet berisi uang di kantin. Uang itu cukup untuk membeli sepatu baru, dan tidak ada yang melihatnya. Rani sempat ragu, tetapi ia teringat pesan ibunya untuk selalu jujur. Sepulang sekolah, ia mencari pemilik dompet itu dari kelas ke kelas dan menyerahkannya kepada Dito, adik kelas yang menangis di depan ruang guru. Sejak hari itu, Dito selalu menyapa Rani, dan keduanya menjadi teman.')+
+   p('Satu teman menyimpulkan <b>persahabatan</b>, satu lagi <b>kejujuran</b>. Cara menentukannya: tanyakan <b>apa yang paling banyak dibahas</b>, lalu periksa apakah simpulan itu <b>mewakili seluruh teks</b>, bukan hanya satu bagian.')+
+   tb(['Simpulan', 'Bukti di teks', 'Cakupan'],
+      ('<b>Kejujuran</b>', 'Menemukan dompet, tergoda uangnya, teringat pesan jujur, lalu mengembalikannya', '<b>Hampir seluruh teks</b>'),
+      ('<b>Persahabatan</b>', 'Hanya kalimat terakhir: Dito menyapa Rani dan mereka berteman', 'Satu kalimat, akibat dari cerita')) +
+   p('Jadi yang paling tepat adalah <b>kejujuran</b>. Persahabatan hanya <b>akibat</b> yang muncul di akhir, bukan inti ceritanya. Di materi ini kamu belajar menemukan <b>ide pokok</b>, <b>ide pendukung</b>, <b>tujuan penulis</b>, <b>simpulan</b>, serta <b>tema dan amanat</b> dengan cara yang sama: berpegang pada isi teks.')+
+   coba_teks('Rani menemukan dompet berisi uang di kantin. Uang itu cukup untuk membeli sepatu baru, dan tidak ada yang melihatnya. Rani sempat ragu, tetapi ia teringat pesan ibunya untuk selalu jujur. Sepulang sekolah, ia mencari pemilik dompet itu dari kelas ke kelas dan menyerahkannya kepada Dito, adik kelas yang menangis di depan ruang guru. Sejak hari itu, Dito selalu menyapa Rani, dan keduanya menjadi teman.', 'Simpulan yang paling tepat untuk teks itu adalah ...',
+     ['Rani tetap jujur meskipun tergoda memiliki dompet itu', 'Rani dan Dito menjadi teman sejak hari pertama sekolah', 'Rani selalu ragu dalam mengambil keputusan', 'Dito sering kehilangan barang berharga'], 0,
+     'Hampir seluruh teks membahas Rani yang menemukan dompet, tergoda, lalu memilih mengembalikannya karena jujur. Pilihan tentang persahabatan hanya cocok dengan kalimat terakhir, keraguan Rani hanya satu bagian, dan kebiasaan Dito kehilangan barang tidak disebut.')),
   ('Topik dan ide pokok',
    tb(['', 'Topik', 'Ide pokok (gagasan utama)'],
       ['Cakupan', 'Umum, menggambarkan seluruh teks', 'Khusus, inti satu paragraf'],

@@ -76,19 +76,18 @@ MATERI = [
 R(8, 1, TOPIK,
  ['Menggunakan rumus Pythagoras untuk mencari sisi miring dan sisi tegak', 'Mengenali segitiga siku-siku dalam soal cerita (tangga, jarak berjalan, diagonal)',
   'Memakai tripel Pythagoras sebagai jalan pintas', 'Menghitung jarak dua titik pada bidang koordinat', 'Menyelesaikan soal cerita yang memuat jarak, kecepatan, dan waktu'],
-[('Pythagoras di sekitar kita',
+[('Jawabannya: jalan pintas hemat 20 m',
+   p('Jalan pintas memotong taman lurus dari awal ke tujuan. Jalan itu adalah <b>sisi miring</b> dari segitiga siku-siku, sedangkan dua jalur pinggir (<b>40 m</b> dan <b>30 m</b>) adalah dua sisi yang membentuk sudut siku-siku.') +
+   segi('30 m', '40 m', '? m', ('jalur pinggir', 'jalur pinggir', 'jalan pintas'), 'Segitiga siku-siku taman: sisi 30 m dan 40 m, sisi miring jalan pintas') +
+   rumus('c = √(40² + 30²) = √(1.600 + 900) = √2.500 = 50 m') +
+   p('Lewat pinggir: 40 + 30 = <b>70 m</b>. Lewat jalan pintas: <b>50 m</b>. Jadi jalan pintas <b>menghemat 20 m</b>, dan panjangnya bisa dihitung tanpa mengukur. Teorema Pythagoras menghitung panjang yang sulit diukur dari dua panjang yang diketahui. Di materi ini kamu belajar <b>menerapkannya</b> pada soal cerita.') +
+   cb('Taman lain punya jalur pinggir 9 m dan 12 m yang saling tegak lurus. Panjang jalan pintasnya adalah ...', ['21 m', '15 m', '108 m', '3 m'], 1,
+      '9² + 12² = 81 + 144 = 225, dan √225 = 15. Jawaban 21 salah karena hanya menjumlah 9 + 12 tanpa mengkuadratkan.') +
+   foto('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/jalan_pintas_800.jpg', 'Jalan tanah memotong sudut rumput di antara dua jalan beraspal di taman', 'Jalan pintas yang sering dilewati orang',
+        'Foto: Metro Centric, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Desire_path_(19811581366).jpg">Wikimedia Commons</a> · diubah: dikecilkan') +
    foto('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/tangga_dinding_800.jpg', 'Tangga merah bersandar miring pada dinding di dekat jendela', 'Tangga bersandar pada dinding',
         'Foto: Baltimore Heritage, <a href="http://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ladder_leaning_against_the_wall,_Peabody_Institute,_1_E._Mount_Vernon_Place,_Baltimore,_MD_21202_(39542915101).jpg">Wikimedia Commons</a> · diubah: dikecilkan') +
-   p('<b>Tangga bersandar di dinding.</b> Dinding tegak lurus tanah, dan tangga miring. Dinding, tanah, dan tangga membentuk <b>segitiga siku-siku</b>. Tangga adalah sisi terpanjangnya, yaitu sisi miring. Tinggi ujung tangga tidak mudah diukur langsung, tetapi bisa dihitung dari panjang tangga dan jarak kakinya dari dinding.') +
-   foto('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/jalan_pintas_800.jpg', 'Jalan tanah memotong sudut rumput di antara dua jalan beraspal di taman', 'Jalan pintas memotong taman',
-        'Foto: Metro Centric, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Desire_path_(19811581366).jpg">Wikimedia Commons</a> · diubah: dikecilkan') +
-   p('<b>Jalan pintas.</b> Orang memotong sudut taman daripada berjalan lewat dua sisinya. Jalan tanah itu adalah sisi miring dari segitiga siku-siku, dan lebih pendek daripada jalan memutar. ')+
-   p('<b>Layar, layang-layang.</b> Diagonal layar monitor sisi miring dari lebar dan tingginya. Tali layang-layang yang ditarik pun begitu: tinggi layang-layang dan jarak anak ke bawahnya adalah dua sisi lainnya.') +
-   segi('dinding', 'kaki tangga', 'tangga', ('', '', ''), 'Tangga bersandar di dinding: segitiga siku-siku') +
-   p('Teorema Pythagoras menghitung panjang yang sulit diukur itu dari dua panjang yang diketahui. Di materi ini kamu belajar <b>menerapkannya</b> pada soal cerita.') +
-   cb('Tangga bersandar di dinding, membentuk segitiga siku-siku dengan tanah. Sisi <b>miring</b> segitiga itu adalah ...', ['dinding', 'tanah', 'tangga', 'sudut antara dinding dan tanah'], 2,
-      'Sisi miring (hipotenusa) selalu berhadapan dengan sudut siku-siku dan paling panjang. Di sini sudut siku-sikunya antara dinding dan tanah, jadi tangganya yang menjadi sisi miring.') +
-   rujuk(BUKU + 'Bab 2.D (Penerapan Teorema Pythagoras), hlm. 84.' + TIM)),
+   p('<b>Segitiga yang sama ada di mana-mana.</b> Tangga yang bersandar pada dinding, diagonal layar monitor, dan tali layang-layang yang ditarik semuanya membentuk sisi miring dari segitiga siku-siku.')),
   ('Ingat dulu: rumus Pythagoras',
    segi('a', 'b', 'c', ('sisi tegak', 'sisi alas', 'sisi miring'), 'Segitiga siku-siku dengan sisi a, b, dan c') +
    rumus('a² + b² = c²') +
