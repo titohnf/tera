@@ -224,14 +224,14 @@ function PilihanKartu({
       aria-pressed={terpilih}
       className={`flex w-full items-center gap-3 rounded-xl border-2 px-3 py-2.5 text-left text-base leading-snug transition ${
         terpilih
-          ? 'border-[#7c4dcc] bg-[#f6f1fd] text-gray-900'
-          : 'border-[#dccdf6] bg-white text-gray-800 active:bg-[#f6f1fd]'
+          ? 'border-[#3b6fd8] bg-[#eef3ff] text-gray-900'
+          : 'border-[#c9d9f7] bg-white text-gray-800 active:bg-[#eef3ff]'
       } disabled:opacity-70`}
     >
       {huruf ? (
         <span
           className={`grid h-7 w-7 shrink-0 place-items-center rounded-full text-sm font-semibold ${
-            terpilih ? 'bg-[#7c4dcc] text-white' : 'bg-[#f1eafc] text-[#7c4dcc]'
+            terpilih ? 'bg-[#3b6fd8] text-white' : 'bg-[#e3ebff] text-[#3b6fd8]'
           }`}
         >
           {huruf}
@@ -240,7 +240,7 @@ function PilihanKartu({
         <span
           className={`flex h-6 w-6 shrink-0 items-center justify-center border-2 ${
             kotak ? 'rounded-md' : 'rounded-full'
-          } ${terpilih ? 'border-[#7c4dcc] bg-[#7c4dcc]' : 'border-[#dccdf6]'}`}
+          } ${terpilih ? 'border-[#3b6fd8] bg-[#3b6fd8]' : 'border-[#c9d9f7]'}`}
         >
           {terpilih && (
             <svg className="h-3.5 w-3.5 text-white" viewBox="0 0 20 20" fill="currentColor">

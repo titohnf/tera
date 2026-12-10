@@ -64,7 +64,7 @@ const GAYA = `
 .materi-tera ul.centang{list-style:none;padding:0;margin:.5rem 0}
 .materi-tera ul.centang li{display:flex;gap:.65rem;align-items:flex-start;background:#f2fbf6;border:1px solid #cdebd9;border-radius:14px;padding:10px 12px;margin:.45rem 0}
 .materi-tera ul.centang li::before{content:'✓';flex:none;width:1.6rem;height:1.6rem;border-radius:999px;background:#2e9e5b;color:#fff;font-weight:700;display:grid;place-items:center;font-size:.9rem}
-.materi-tera p.tanya{background:#f1eafc;border:1px solid #dccdf6;border-radius:16px 16px 16px 4px;padding:10px 14px;margin:.5rem 2rem .4rem 0}
+.materi-tera p.tanya{background:#e3ebff;border:1px solid #c9d9f7;border-radius:16px 16px 16px 4px;padding:10px 14px;margin:.5rem 2rem .4rem 0}
 .materi-tera p.jawab{background:#e8f7ee;border:1px solid #c7e8d3;border-radius:16px 16px 4px 16px;padding:10px 14px;margin:.4rem 0 .4rem 2rem}
 .materi-tera figure.kecil{margin:0 0 .4rem;text-align:left}
 .materi-tera figure.kecil svg{width:44px;height:44px}
@@ -77,20 +77,20 @@ const GAYA = `
 .materi-tera li.lx-akhir::before{content:'✓';background:#2e9e5b}
 .materi-tera .sumber{display:flex;align-items:center;gap:.5rem;margin:0 0 .6rem;padding:8px 12px;border-radius:12px;background:#e8f0fe;border:1px solid #c5d6fa;color:#1d3f91;font-size:.85rem;font-weight:600}
 .materi-tera .sumber b{font-size:1rem}
-.materi-tera button.lx-lanjut{display:block;margin:.8rem 0 0 auto;background:#2e9e5b;color:#fff;font-weight:700;border:0;border-radius:999px;padding:10px 22px;font-size:1rem}
+.materi-tera button.lx-lanjut{display:block;margin:.8rem 0 0 auto;background:#3b6fd8;color:#fff;font-weight:700;border:0;border-radius:999px;padding:10px 22px;font-size:1rem}
 .materi-tera button.lx-btn{margin-top:.4rem;background:#3b6fd8;color:#fff;font-weight:600;border:0;border-radius:999px;padding:8px 18px;font-size:.95rem}
 .materi-tera .mc{margin:.9rem 0}
 .materi-tera .mc-tanya{font-weight:600;margin:0 0 .4rem}
-.materi-tera button.opsi{display:flex;width:100%;gap:.65rem;align-items:center;text-align:left;background:#fff;border:2px solid #dccdf6;border-radius:12px;padding:8px 12px;margin:.3rem 0;font:inherit;color:inherit}
-.materi-tera button.opsi b{flex:none;width:1.6rem;height:1.6rem;border-radius:999px;background:#f1eafc;color:#7c4dcc;display:grid;place-items:center;font-size:.85rem}
-.materi-tera button.opsi:active:not([disabled]){background:#f6f1fd}
+.materi-tera button.opsi{display:flex;width:100%;gap:.65rem;align-items:center;text-align:left;background:#fff;border:2px solid #c9d9f7;border-radius:12px;padding:8px 12px;margin:.3rem 0;font:inherit;color:inherit}
+.materi-tera button.opsi b{flex:none;width:1.6rem;height:1.6rem;border-radius:999px;background:#e3ebff;color:#3b6fd8;display:grid;place-items:center;font-size:.85rem}
+.materi-tera button.opsi:active:not([disabled]){background:#eef3ff}
 .materi-tera button.opsi.benar{background:#e8f7ee;border-color:#2e9e5b}
 .materi-tera button.opsi.benar b{background:#2e9e5b;color:#fff}
 .materi-tera button.opsi.salah{background:#fdecec;border-color:#d64545}
 .materi-tera button.opsi.salah b{background:#d64545;color:#fff}
 .materi-tera .mc-umpan{margin:.4rem 0 0;font-size:.95rem;font-weight:500;line-height:1.55}
-.materi-tera .mc.coba{background:#faf8ff;border:1px solid #e4d9f8;border-radius:16px;padding:12px;margin:.9rem 0}
-.materi-tera .mc-tag{display:inline-block;margin:0 0 .3rem;padding:1px 10px;border-radius:999px;background:#7c4dcc;color:#fff;font-size:.75rem;font-weight:700}
+.materi-tera .mc.coba{background:#f6f9ff;border:1px solid #d3e0f9;border-radius:16px;padding:12px;margin:.9rem 0}
+.materi-tera .mc-tag{display:inline-block;margin:0 0 .3rem;padding:1px 10px;border-radius:999px;background:#3b6fd8;color:#fff;font-size:.75rem;font-weight:700}
 .materi-tera .sb{margin:.55rem 0;border-radius:14px;overflow:hidden;border:1px solid #e5e7ef}
 .materi-tera .sb p{display:flex;gap:.6rem;align-items:flex-start;margin:0;padding:8px 12px}
 .materi-tera .sb-s{background:#fdecec}.materi-tera .sb-b{background:#e8f7ee}

@@ -228,7 +228,7 @@ export default function PelariSesi({
         type="button"
         disabled={sibuk || jawaban === undefined}
         onClick={lanjut}
-        className="w-full rounded-full bg-[#2e9e5b] px-4 py-3 text-base font-bold text-white transition active:bg-[#278a4e] disabled:bg-gray-300"
+        className="w-full rounded-full bg-[#3b6fd8] px-4 py-3 text-base font-bold text-white transition active:bg-[#2f5ec0] disabled:bg-gray-300"
       >
         {sibuk ? 'Menyimpan…' : terakhir ? 'Selesai & Lihat Nilai' : 'Lanjut'}
       </button>
