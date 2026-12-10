@@ -4,7 +4,7 @@
  * Hasil per soal: SAMA (kunci = satu-satunya pilihan yang benar), BEDA (kunci salah/ganda/tidak ada), - (tidak tercakup kode -> lapis 2 buta).
  */
 import { createClient } from '@supabase/supabase-js'
-import { le, lt, ge, gt, predikat, ambilPertidaksamaan, grid, cocokkan, himpunanPilihan, himpunanSama, angka } from './lib.mjs'
+import { le, lt, ge, gt, predikat, ambilPertidaksamaan, grid, cocokkan, himpunanPilihan, himpunanSama, angka, lepasTeX } from './lib.mjs'
 const db = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.SUPABASE_SERVICE_ROLE_KEY)
 const GROUP = process.argv[2] ?? 'efb753a8-bd41-4ff1-a196-5528b4de97ef'
 const { data: t } = await db.from('question_curriculum_tags').select('question_bank_item_id').eq('group_id', GROUP)
@@ -47,7 +47,7 @@ const ATURAN = [
   // soal cerita: enumerasi nilai bulat terhadap syarat yang tertulis di soal
   ['Andri mendapat gaji', s => { let m; for (let g = 0; g <= 60_000_000; g += 500_000) if (ge((18 + 23 + 15 + 22 + 28) * 1e6 + g, 6 * 21e6)) { m = g; break } return { cocok: angkaPilihan(s, m) } }],
   ['Kelas membuka stan jus', s => { let m; for (let n = 0; n < 500; n++) if (ge(5000 * n - 80000, 300000)) { m = n; break } return { cocok: angkaPilihan(s, m) } }],
-  ['Kamu memiliki Rp180.000,00', s => { let m = 0; for (let j = 0; j < 100; j++) if (le(15000 * j, 180000)) m = j; return { cocok: pil(s).map((c, k) => (c.startsWith('15.000j ≤ 180.000') && angka(c.split(';')[1]) === m ? k : -1)).filter(k => k >= 0) } }],
+  ['Kamu memiliki Rp180.000,00', s => { let m = 0; for (let j = 0; j < 100; j++) if (le(15000 * j, 180000)) m = j; return { cocok: pil(s).map((c, k) => (lepasTeX(c).replace(/\$/g, '').startsWith('15.000j ≤ 180.000') && angka(c.split(';')[1]) === m ? k : -1)).filter(k => k >= 0) } }],
   ['Tanah berbentuk persegi panjang berukuran panjang 20 m', s => { let m = 0; for (let y = 0; y < 50; y += 0.25) if (ge(20 * (6 * y - 1), 100)) { m = 6 * y - 1; break } return { cocok: angkaPilihan(s, m) } }],
   ['Tanah seluas minimal 100', s => ({ cocok: angkaPilihan(s, 100 * 2_000_000) })],
   ['Tanah berbentuk persegi panjang berukuran panjang 30 m', s => { let m = 0; for (let y = 0; y < 50; y += 0.25) if (le(30 * (2 * y + 1), 150)) m = 2 * y + 1; return { cocok: angkaPilihan(s, m) } }],

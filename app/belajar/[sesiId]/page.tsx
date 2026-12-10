@@ -1,4 +1,3 @@
-import Link from 'next/link'
 import { redirect } from 'next/navigation'
 import { alamatMisi } from '@/lib/belajar/alamat-misi'
 import { batasWaktuSesi, keadaanSesi, paketSesi, pemilikSesi } from '@/lib/belajar/sesi'
@@ -7,6 +6,7 @@ import { probeSesi } from '@/lib/belajar/retest'
 import { menitTanpaJeda } from '@/lib/belajar/beban'
 import { namaPaketAnak } from '@/lib/belajar/nama-paket'
 import PelariSesi from '@/components/belajar/PelariSesi'
+import JudulSesi from '@/components/belajar/JudulSesi'
 import PulangKe from '@/components/belajar/PulangKe'
 
 /**
@@ -75,39 +75,19 @@ export default async function SesiLatihan({
   return (
     <div className="space-y-4">
       <PulangKe href={pulangKe} />
-      <div className="flex items-center justify-between gap-3">
-        {/* Nama paketnya, bukan cuma "Latihan": sepuluh soal ini satu satuan
-            penilaian yang berdiri sendiri, dan anak yang tahu ia sedang
-            mengerjakan Paket 3 tahu pula bahwa Paket 1 dan 2 sudah punya
-            nilainya masing-masing yang tidak akan terhapus. */}
-        <p className="text-sm text-gray-500">
-          <span className="font-medium text-gray-700">
-            {/* Probe disebut namanya sendiri. Anak yang mengira ini paket
-                latihan biasa akan mencari tombol "kerjakan lagi" yang sengaja
-                tidak ada di ujungnya (FR11: tanpa retry), dan ketiadaan tanpa
-                penjelasan terbaca sebagai layar yang rusak. */}
-            {probe
-              ? `Pengecekan Ulang — ${probe.nama}`
-              : paket
-                ? `Paket ${paket.nomor}`
-                : petaPaket
-                  ? namaPaketAnak(petaPaket)
-                  : 'Latihan'}
-          </span>{' '}
-          · {pemilik.nama}
-        </p>
-        {/* "Keluar" dan panah di header menuju tempat yang SAMA. Dua jalan
-            keluar boleh ada — panahnya kecil dan di pojok, sedangkan yang
-            sedang mengerjakan soal perlu tahu ia boleh berhenti tanpa mencari
-            — tapi dua jalan keluar yang mendarat di tempat berbeda adalah
-            aplikasi yang tidak punya satu jawaban untuk "tadi saya dari mana". */}
-        <Link
-          href={pulangKe}
-          className="shrink-0 text-sm font-medium text-gray-500 hover:text-gray-900"
-        >
-          Keluar
-        </Link>
-      </div>
+      {/* Nama paket jadi judul bilah; panah di bilah itu satu-satunya jalan keluar
+          (ke tempat yang sama dengan yang dulu dilayani tautan "Keluar"). */}
+      <JudulSesi
+        judul={
+          probe
+            ? `Pengecekan Ulang — ${probe.nama}`
+            : paket
+              ? `Paket ${paket.nomor}`
+              : petaPaket
+                ? namaPaketAnak(petaPaket)
+                : 'Latihan'
+        }
+      />
 
       <PelariSesi
         sesiId={sesiId}

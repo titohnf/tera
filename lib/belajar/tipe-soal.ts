@@ -108,6 +108,8 @@ export interface SoalLatihan {
   prompt: string
   opsi: OpsiSoal
   bobot: number
+  /** Nama sumber baku (`sumber_soal`), untuk label di layar soal. Null = belum dilabeli. */
+  sumber?: string | null
 }
 
 /**

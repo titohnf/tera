@@ -11,6 +11,7 @@ import type {
 } from '@/lib/belajar/tipe-soal'
 import type { SoalSesi } from '@/lib/belajar/sesi'
 import IsiSoal from './IsiSoal'
+import LabelSumber from './LabelSumber'
 import { tanpaPenandaPertanyaan } from '@/lib/belajar/teks-soal'
 import RumusTeks from './RumusTeks'
 
@@ -43,6 +44,7 @@ export default function InputSoal({
   // pengelompokannya, dan itu memang yang dibutuhkan pembaca layar.
   return (
     <fieldset className="min-w-0">
+      <LabelSumber sumber={soal.sumber} />
       {soal.tipe !== 'fill_blank' && (
         // Gambar dan tabel ikut di dalam `prompt`, di posisi yang dipilih
         // penyusun soalnya — lihat `IsiSoal`.

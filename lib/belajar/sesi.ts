@@ -1,6 +1,7 @@
 import { semuaHalaman } from '@/lib/curriculum-topics-semua'
 import { createClient } from '@/lib/supabase/server'
 import { bersihkanPembahasan } from '@/lib/tryout/bersihkan-pembahasan'
+import { sumberDariPembahasan } from './teks-soal'
 import { getUserCepat } from '@/lib/supabase/get-user'
 import { adalahVideo } from './sematan'
 import { ALL_GRADES, SEMUA_KELAS } from '@/lib/curriculum-config'
@@ -1024,15 +1025,36 @@ export async function paketSesi(
 }
 
 /**
+ * Sumber tiap soal sesi (id soal → label), dari `practice_session_sources` (migrasi 277).
+ * Kosong bila fungsinya belum ada di database: label cuma tidak tampil, soal tetap jalan.
+ */
+async function sumberSesi(sesiId: string): Promise<Map<string, string>> {
+  const supabase = await createClient()
+  const { data, error } = await supabase.rpc('practice_session_sources', {
+    p_session_id: sesiId,
+    p_access_code: TANPA_KODE,
+  })
+  const peta = new Map<string, string>()
+  if (error) return peta
+  for (const b of (data as { item_id: string; sumber_soal: string | null }[] | null) ?? []) {
+    if (b.sumber_soal) peta.set(b.item_id, b.sumber_soal)
+  }
+  return peta
+}
+
+/**
  * Isi sebuah sesi beserta kemajuannya, atau daftar kosong kalau sesi itu bukan
  * milik pemanggil. Gerbangnya di `practice_session_state()`, bukan di sini.
  */
 export async function keadaanSesi(sesiId: string): Promise<SoalSesi[]> {
   const supabase = await createClient()
-  const { data, error } = await supabase.rpc('practice_session_state', {
-    p_session_id: sesiId,
-    p_access_code: TANPA_KODE,
-  })
+  const [{ data, error }, sumber] = await Promise.all([
+    supabase.rpc('practice_session_state', {
+      p_session_id: sesiId,
+      p_access_code: TANPA_KODE,
+    }),
+    sumberSesi(sesiId),
+  ])
   if (error) {
     console.error('[belajar] gagal membaca keadaan sesi:', error)
     return []
@@ -1048,6 +1070,7 @@ export async function keadaanSesi(sesiId: string): Promise<SoalSesi[]> {
       prompt: baris.prompt,
       opsi: baris.options,
       bobot: Number(baris.weight) || 1,
+      sumber: sumber.get(baris.item_id) ?? null,
       sudahDijawab: baris.answered,
       benar: baris.is_correct,
       skor: baris.score === null ? null : Number(baris.score),
@@ -1069,10 +1092,13 @@ export async function keadaanSesi(sesiId: string): Promise<SoalSesi[]> {
  */
 export async function tinjauanSesi(sesiId: string): Promise<SoalTinjauan[]> {
   const supabase = await createClient()
-  const { data, error } = await supabase.rpc('practice_session_review', {
-    p_session_id: sesiId,
-    p_access_code: TANPA_KODE,
-  })
+  const [{ data, error }, sumber] = await Promise.all([
+    supabase.rpc('practice_session_review', {
+      p_session_id: sesiId,
+      p_access_code: TANPA_KODE,
+    }),
+    sumberSesi(sesiId),
+  ])
   if (error) {
     console.error('[belajar] gagal membaca tinjauan sesi:', error)
     return []
@@ -1089,6 +1115,7 @@ export async function tinjauanSesi(sesiId: string): Promise<SoalTinjauan[]> {
       prompt: baris.prompt,
       opsi: baris.options,
       bobot: Number(baris.weight) || 1,
+      sumber: sumber.get(baris.item_id) ?? sumberDariPembahasan(baris.explanation),
       jawaban: baris.response,
       kunci: baris.correct_answer,
       pembahasan: bersihkanPembahasan(baris.explanation),

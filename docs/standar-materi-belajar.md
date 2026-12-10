@@ -188,7 +188,11 @@ Kebijakan tayang dan kolom `kunci_ditinjau`:
 - **Tampilan ke siswa**:
   - **Soal TKA** (`Resmi (TKA Kemendikdasmen 2026)` dan Simulasi TKA) mendapat **banner khusus** yang jelas dan menonjol, ditulis kata "TKA".
   - Soal lain tidak berbanner: cukup baris label kecil dan tenang ("Sumber: …"), atau tidak ditampilkan.
-  - Desain banner (warna, ikon, letak) ditetapkan pada tahap pengerjaan tampilan, bukan di dokumen ini.
+  - Label tampil **di soal** (di atas teks soal, juga di tinjauan), bukan di pembahasan: `components/belajar/LabelSumber.tsx`. Soal TKA berbanner biru bertulisan "TKA"; sumber lain baris kecil abu-abu "Sumber: …". Catatan `[Sumber soal: …]` di pembahasan tetap disimpan untuk penelaah tetapi dibuang oleh `bersihkanPembahasan`. Label dibaca lewat `practice_session_sources` (migrasi 277, dijalankan manual); tanpa migrasi itu label hanya muncul di tinjauan (diambil dari catatan pembahasan).
+
+### 2.5 Penulisan aljabar: KaTeX
+
+Ekspresi aljabar di soal, pilihan, dan pembahasan ditulis dengan KaTeX (`$36x + 18 \le 36$`), bukan teks biasa: huruf "x" dan "l" pada font tubuh mirip "×" dan "1". Satuan (`20 m`, `5 g`) dan nominal rupiah tetap teks biasa. Pecahan `\frac{1}{2}`, desimal `2{,}5` (tanpa `{,}` KaTeX menambah spasi). Untuk soal pilihan ganda, ubah **pilihan dan kunci bersama** (kunci = string pilihan), dan petakan juga `practice_answers.response` yang sudah ada. Alat: `scripts/katex-aljabar.py` (konverter, `konversi(teks)`); pemeriksa kunci (`lib.mjs: lepasTeX`) membaca bentuk KaTeX, jadi jalankan ulang `kode-ptlsv.mjs` sesudah konversi (hasil harus tetap sama).
 
 ## 4. Gerbang kualitas ("selesai" berarti semua terpenuhi)
 

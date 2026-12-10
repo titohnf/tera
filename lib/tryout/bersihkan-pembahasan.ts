@@ -9,6 +9,10 @@
  */
 export function bersihkanPembahasan(teks: string | null | undefined): string | null {
   if (!teks) return null
-  const bersih = teks.replace(/\s*\[Kunci buatan Claude[^\]]*\][\s\S]*$/i, '').trim()
+  // Label sumber tampil di soalnya (bukan di pembahasan), jadi catatan "[Sumber soal: …]" ikut dibuang.
+  const bersih = teks
+    .replace(/\s*\[Kunci buatan Claude[^\]]*\][\s\S]*$/i, '')
+    .replace(/\s*\[Sumber soal:[^\]]*\]/gi, '')
+    .trim()
   return bersih || null
 }

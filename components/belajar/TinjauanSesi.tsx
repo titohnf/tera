@@ -4,6 +4,7 @@ import { bacaJawaban, bacaKunci, type BarisJawaban } from '@/lib/belajar/jawaban
 import { angkaSkor } from '@/lib/belajar/penilaian'
 import { hasilSoal, PetakNomor, type HasilSoal } from './BilahJawaban'
 import IsiSoal from './IsiSoal'
+import LabelSumber from './LabelSumber'
 import { tanpaPenandaPertanyaan } from '@/lib/belajar/teks-soal'
 import RumusTeks from './RumusTeks'
 
@@ -79,7 +80,8 @@ export default function TinjauanSesi({
                 dikerjakan — rumpangnya diganti kotak isian. Di sini ia dicetak
                 apa adanya, garis bawahnya jadi tempat kosong yang isinya
                 disebutkan di bawah, berurut nomor. */}
-            <IsiSoal text={tanpaPenandaPertanyaan(s.prompt)} className="mt-3 text-[15px] leading-relaxed text-gray-900" />
+            <div className="mt-3"><LabelSumber sumber={s.sumber} /></div>
+            <IsiSoal text={tanpaPenandaPertanyaan(s.prompt)} className="text-[15px] leading-relaxed text-gray-900" />
 
             {!kunciTampil && (
               <p className="mt-3 text-xs text-gray-400">

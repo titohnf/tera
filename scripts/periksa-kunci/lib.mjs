@@ -10,8 +10,16 @@ export const ge = (a, b) => le(b, a)
 export const gt = (a, b) => lt(b, a)
 
 // ---------- parser ekspresi linear ----------
+/** Teks soal kini memakai KaTeX ($x \le 6$, \frac{1}{2}); kembalikan ke bentuk polos sebelum diurai. */
+export function lepasTeX(s) {
+  return s
+    .replace(/(\d)\s*\\frac\{(\d+)\}\{(\d+)\}/g, (_, w, a, b) => `${w} ${a}/${b}`)
+    .replace(/\\frac\{(\d+)\}\{(\d+)\}/g, (_, a, b) => `${a}/${b}`)
+    .replace(/\\le\s*/g, '≤ ').replace(/\\ge\s*/g, '≥ ').replace(/\\times\s*/g, '× ').replace(/\\div\s*/g, '÷ ')
+    .replace(/\{,\}/g, ',')
+}
 function pra(s) {
-  s = s.replace(/−/g, '-').replace(/\s+/g, ' ').trim()
+  s = lepasTeX(s).replace(/−/g, '-').replace(/\s+/g, ' ').trim()
   s = s.replace(/(\d+)\s+(\d+)\/(\d+)/g, '($1+$2/$3)')            // 1 5/6 -> (1+5/6)
   s = s.replace(/(\d)½/g, '($1+1/2)').replace(/½/g, '(1/2)')
   s = s.replace(/\d{1,3}(?:\.\d{3})+/g, m => m.replace(/\./g, '')) // 3.000 -> 3000
@@ -47,7 +55,7 @@ function parseEkspresi(src) {
 const OPS = { '<': lt, '>': gt, '≤': le, '≥': ge, '<=': le, '>=': ge }
 /** "a < b ≤ c" atau "a op b" -> fungsi x => boolean (satu variabel, huruf apa pun). */
 export function predikat(teks) {
-  const bagian = teks.split(/(<=|>=|<|>|≤|≥)/).map(t => t.trim())
+  const bagian = lepasTeX(teks).split(/(<=|>=|<|>|≤|≥)/).map(t => t.trim())
   if (bagian.length < 3 || bagian.length % 2 === 0) throw new Error('bukan pertidaksamaan: ' + teks)
   const ek = [], op = []
   bagian.forEach((b, k) => (k % 2 ? op.push(OPS[b]) : ek.push(parseEkspresi(b))))
@@ -55,7 +63,7 @@ export function predikat(teks) {
 }
 /** Ambil pertidaksamaan dari kalimat soal. */
 export function ambilPertidaksamaan(prompt) {
-  const t = prompt.replace(/\$\$?/g, ' ').replace(/\s+/g, ' ')
+  const t = lepasTeX(prompt).replace(/\$\$?/g, ' ').replace(/\s+/g, ' ')
   const tok = t.split(' ')
   const ok = w => /^[−\-+()\d½.,×÷*/<>≤≥=]*[a-z]?[−\-+()\d½.,×÷*/<>≤≥=]*$/.test(w) && w !== '...' && w !== '..'
   const adaOp = w => /[<>≤≥]/.test(w)
@@ -71,7 +79,7 @@ export function ambilPertidaksamaan(prompt) {
 export function grid(lo = -60, hi = 60, langkah = 1 / 12) { const g = []; for (let x = lo; x <= hi + EPS; x += langkah) g.push(Math.round(x * 1e6) / 1e6); return g }
 export const sama = (p, q, g) => g.every(x => p(x) === q(x))
 /** Pilihan -> predikat jika berupa pertidaksamaan; null jika bukan. */
-export function pilihanPredikat(teks) { try { return /[<>≤≥]/.test(teks) ? predikat(teks.split(';')[0]) : null } catch { return null } }
+export function pilihanPredikat(teks) { try { teks = lepasTeX(teks); return /[<>≤≥]/.test(teks) ? predikat(teks.split(';')[0]) : null } catch { return null } }
 /** Kembalikan indeks pilihan yang ekuivalen dengan `benar` (predikat) di atas grid. */
 export function cocokkan(benar, pilihan, g) { return pilihan.map((c, k) => { const p = pilihanPredikat(c); return p && sama(benar, p, g) ? k : -1 }).filter(k => k >= 0) }
 

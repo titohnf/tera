@@ -7,3 +7,12 @@
  */
 export const tanpaPenandaPertanyaan = (teks: string) =>
   teks.replace(/^[ \t]*\[pertanyaan\][ \t]*$/gim, '').replace(/\n{3,}/g, '\n\n')
+
+/** Soal TKA (resmi atau simulasi Pusmendik) mendapat banner; sumber lain cukup label kecil. */
+export const adalahSoalTka = (sumber: string | null | undefined) => !!sumber && /\bTKA\b/.test(sumber)
+
+/** Sumber soal yang tertulis di akhir pembahasan: `[Sumber soal: <label>; <detail>.]`. */
+export function sumberDariPembahasan(teks: string | null | undefined): string | null {
+  const m = teks?.match(/\[Sumber soal:\s*([^;\]]+?)(?:;[^\]]*)?\.?\]/i)
+  return m ? m[1].trim() : null
+}
