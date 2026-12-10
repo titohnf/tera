@@ -1,0 +1,33 @@
+# Pilot kedua: Bahasa Indonesia 9 · Menyimpulkan ide pokok, gagasan pendukung, tujuan penulis, dan amanat
+
+Standar: v3.0 (inti saja; belum ada modul rumpun bahasa, dan modul itu ditulis dari pilot ini). Tanggal mulai: 10 Des 2026.
+Grup: `094dc97c-6d40-4252-bfc0-7143228785f0` (Pemahaman Inferensial · "Menyimpulkan ide pokok/gagasan pendukung/tokoh/peristiwa/latar/nilai (dalam dan antarteks)"), kurikulum TKA, semester 1.
+
+## 1. Mengapa topik ini
+- Kompetensi inti TKA BIN SMP (Pemahaman Inferensial), dan berbasis bacaan: tidak ada pemeriksa kode, jadi menguji inti umum (kunci dari bukti kutipan, pemeriksa independen).
+- Belum bermateri (0 kartu), tetapi sudah ada 16 soal.
+
+## 2. Indikator TKA yang dicakup (kisi-kisi Pusmendik, `docs/tka-kemendikdasmen/smp-BINP`)
+| No. TKA | Indikator | Bentuk soal contoh |
+|---|---|---|
+| 13 | Menjelaskan ide pokok atau fokus utama teks | PG kompleks (MCMA) |
+| 10 | Menjelaskan ide pendukung yang sesuai ide pokok | PG |
+| 7 | Menyimpulkan tujuan penulis dalam teks | PG |
+| 14 | Menyimpulkan isi atau substansi dalam teks | PG |
+| 24 | Menentukan pesan/amanat dalam teks | PG kompleks (kategori) |
+| 16, 28 | Menjelaskan/mengidentifikasi perubahan unsur intrinsik (tokoh, latar, alur) | PG kompleks (kategori); PG |
+
+## 3. Temuan awal pada bank soal yang ada (16 soal, semua `Sora (Asesmen)`, status aktif)
+| # | Temuan | Tindakan |
+|---|---|---|
+| B1 | **Stimulus hilang.** Soal 7, 8, 9, 10, 12, 13, 14, 15 merujuk "Teks Bacaan 1/2" yang tidak ada di soalnya. Siswa tidak bisa menjawab. | Tarik dari tayang (nonaktif) atau sisipkan teksnya; keputusan di tahap audit |
+| B2 | Soal 1, 4, 5, 16 menguji definisi unsur intrinsik (tokoh, tema, sudut pandang, latar), bukan inferensi ide pokok/amanat. Di luar cakupan indikator TKA topik ini. | Pindah ke topik "Unsur Intrinsik Teks Fiksi (Dasar)" atau tetap sebagai Coba jawab |
+| B3 | Tidak ada satu pun soal resmi (TKA/Simulasi) dan tidak ada label sumber resmi. | Tambah soal resmi indikator 7, 10, 13, 14, 24, 16, 28 (cek duplikat dulu) |
+| B4 | Tidak ada soal berpasangan dengan teks nonfiksi/informasi (ide pokok paragraf). | Soal baru dengan bacaan pendek buatan sendiri |
+
+## 4. Rencana
+1. Rujukan resmi: Buku Siswa Bahasa Indonesia kelas IX (Kemdikbud) untuk konsep (ide pokok, kalimat utama, gagasan pendukung, tujuan penulis, amanat). **Butuh izin unduh.**
+2. Audit cakupan (1.5a): soal TKA indikator di atas, soal Simulasi Pusmendik SMP BIN, dan soal bank yang tetap dipakai → tabel soal → kebutuhan → kartu.
+3. Materi: kartu per konsep, ber-"Coba jawab" yang membawa teks pendek (stimulus ikut di soal), pembuka konteks nyata (1.4b).
+4. Soal: min 20 aktif; kunci dari kutipan bukti; pemeriksa independen (dua agen buta + penengah); sebaran kunci; pengecoh bermakna (miskonsepsi: topik vs ide pokok, detail vs gagasan, tujuan vs pesan).
+5. Modul rumpun `docs/standar-belajar/rumpun-bahasa.md` dan resep `resep/ide-pokok-amanat.md` ditulis dari hasilnya.
