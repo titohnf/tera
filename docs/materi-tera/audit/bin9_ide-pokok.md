@@ -27,10 +27,12 @@ Grup: `094dc97c-6d40-4252-bfc0-7143228785f0` (Pemahaman Inferensial · "Menyimpu
 
 ## 3b. Tindak lanjut 10 Des 2026
 - Delapan soal tanpa stimulus ditarik (`status_verifikasi = 'ditarik'`, tidak dihapus): 75a4c6ec, 8bbbbbe2, a371ebd5, a614cc79, e10b961e, e350d1d3, ea0b18ef, ec587dbe (awalan id). Pemulihan: set kembali ke `aktif`.
-- Kandidat rujukan resmi (host resmi Kemdikbud, belum diunduh, menunggu izin pemilik):
-  1. Kurikulum Merdeka: `https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Bahasa-Indonesia-BS-KLS-IX.pdf` (Bahasa Indonesia untuk SMP/MTs Kelas IX, Buku Siswa; penyusun Eva Y. Nukman dkk.). Lebih sesuai CP terbaru.
-  2. K13 revisi 2018: `https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/k13/bukusiswa/Kelas%209%20Bahasa%20Indonesia%20BS%20press.pdf` (Agus Trianto, Titik Harsiati, E. Kosasih).
-- Ukuran berkas belum diketahui (DNS host itu tidak terjangkau dari sandbox saat HEAD). Unduhan perlu jaringan tanpa sandbox.
+- **Rujukan resmi terunduh** (izin pemilik, 10 Des 2026): *Bahasa Indonesia untuk SMP/MTs Kelas IX (Edisi Revisi)*, Buku Siswa Kurikulum Merdeka, Pusat Perbukuan, ISBN 978-634-00-3189-8, penulis Yeti Islamawati dan Maman; 224 hlm, 4,97 MB. Alamat yang benar (dari tombol Unduh PDF di buku.kemendikdasmen.go.id): `https://static.sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Indonesia_BS_KLS_IX_Rev.pdf`. Alamat `static.buku.kemdikbud.go.id/...Bahasa-Indonesia-BS-KLS-IX.pdf` yang ditemukan lewat pencarian sudah mati (host tidak ada). Berkas ada di folder sementara job; teks diekstrak dengan Swift PDFKit.
+- **Isi buku (4 bab):** I Teks Diskusi, II Pantun, III Artikel Ilmiah Populer, IV Legenda.
+- **Temuan cakupan terhadap topik ini:**
+  - Tercakup: **tema dan amanat** (Bab IV Kegiatan 3, 21 kali "amanat", 38 kali "pesan moral"), **menginterpretasi informasi** (Bab III.B-C: pokok-pokok informasi artikel; Bab IV.C), **menemukan makna dan menyimpulkan** dari teks diskusi (Bab I.B-C), unsur intrinsik legenda (IV.A).
+  - **Tidak tercakup:** "ide pokok", "gagasan pendukung", "kalimat utama", "tujuan penulis" tidak muncul sebagai konsep yang diajarkan (hanya 6 kali "pokok", 5 "pendukung", 0 "kalimat utama"). Padahal indikator TKA no. 13, 10, 7, 14 menguji persis itu.
+  - Akibat: materi ide pokok/gagasan pendukung/tujuan penulis perlu rujukan resmi kedua (kandidat: Buku Siswa kelas VII dan VIII Kurikulum Merdeka atau K13 untuk paragraf, gagasan utama, kalimat utama) atau dirumuskan dari kisi-kisi dan soal TKA yang resmi, dengan label sumber yang jujur.
 
 ## 4. Rencana
 1. Rujukan resmi: Buku Siswa Bahasa Indonesia kelas IX (Kemdikbud) untuk konsep (ide pokok, kalimat utama, gagasan pendukung, tujuan penulis, amanat). **Butuh izin unduh.**
