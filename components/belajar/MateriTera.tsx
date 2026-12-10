@@ -61,6 +61,7 @@ const GAYA = `
 .materi-tera ul.langkah{list-style:none;padding:0;margin:.5rem 0;counter-reset:l}
 .materi-tera ul.langkah li{counter-increment:l;position:relative;min-width:0;overflow-wrap:anywhere;background:#f5f8ff;border:1px solid #dbe5fb;border-radius:14px;padding:10px 12px 10px 3.1rem;margin:.45rem 0}
 .materi-tera ul.langkah li::before{content:counter(l);position:absolute;left:12px;top:10px;width:1.7rem;height:1.7rem;border-radius:999px;background:#3b6fd8;color:#fff;font-weight:700;display:grid;place-items:center;font-size:.9rem}
+.materi-tera .mc .mc-sumber{font-size:.72rem;color:#8a94a6;margin:.6rem 0 0}
 .materi-tera ul.centang{list-style:none;padding:0;margin:.5rem 0}
 .materi-tera ul.centang li{position:relative;min-width:0;overflow-wrap:anywhere;background:#f2fbf6;border:1px solid #cdebd9;border-radius:14px;padding:10px 12px 10px 3.05rem;margin:.45rem 0}
 .materi-tera ul.centang li::before{content:'✓';position:absolute;left:12px;top:10px;width:1.6rem;height:1.6rem;border-radius:999px;background:#2e9e5b;color:#fff;font-weight:700;display:grid;place-items:center;font-size:.9rem}

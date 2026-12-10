@@ -15,9 +15,9 @@ def cb(soal, opsi, benar, jelas):
     from html import escape
     opsi = list(opsi); t = _POS[_n[0] % len(_POS)]; _n[0] += 1
     opsi[benar], opsi[t] = opsi[t], opsi[benar]; benar = t
-    return ('<div class="mc coba" data-jelas="' + escape(jelas, quote=True) + '"><p class="mc-tag">Coba jawab</p><p class="mc-tanya">' + soal + '</p>'
+    return ('<div class="mc coba" data-jelas="' + escape(jelas, quote=True) + '"><p class="mc-tag">Cek pemahamanmu</p><p class="mc-tanya">' + soal + '</p>'
             + ''.join(f'<button type="button" class="opsi" data-benar="{1 if k == benar else 0}"><b>{"ABCD"[k]}</b><span>{x}</span></button>' for k, x in enumerate(opsi))
-            + '<p class="mc-umpan" hidden></p></div>')
+            + '<p class="mc-umpan" hidden></p><p class="mc-sumber">Sumber soal: Tim penyusun soal Tera</p></div>')
 
 
 def rujuk(t):
