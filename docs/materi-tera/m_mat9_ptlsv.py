@@ -5,7 +5,7 @@ MATERI=[
 R(9,1,'Pertidaksamaan Linear Satu Variabel',
  ['Menyelesaikan pertidaksamaan linear satu variabel','Menggambar penyelesaiannya pada garis bilangan','Mengecek nilai x dengan substitusi','Menentukan bilangan bulat terkecil atau terbesar yang memenuhi','Menyusun dan menyelesaikan pertidaksamaan dari soal cerita'],
 [('Jawabannya: Sinta benar',
-   p('“Minimal 120 cm” berarti tinggi harus <b>120 cm atau lebih</b>:')+
+   p('“Minimal 120 cm” berarti tinggi harus <b>120 cm atau lebih</b>. Ditulis dengan tanda <b>≥</b> (dibaca “lebih dari atau sama dengan”), dengan t = tinggi anak:')+
    rumus('t ≥ 120')+
    p('Rani tepat <b>120 cm</b>, dan 120 ≥ 120 itu benar. Jadi <b>Rani boleh naik</b>. Dimas keliru karena memakai &gt; (“lebih dari 120”), yang menolak angka 120 sendiri.')+
    coba('Papan wahana: tinggi minimal 120 cm. Anak dengan tinggi berikut yang <b>tidak</b> boleh naik adalah ...',['121 cm','120 cm','119 cm','150 cm'],2,'Tinggi minimal 120 cm berarti t ≥ 120. Anak 119 cm kurang dari 120, jadi belum boleh. Tinggi 120 cm masih boleh karena tanda ≥ menerima batasnya.')),

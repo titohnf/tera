@@ -77,12 +77,9 @@ R(8, 1, TOPIK,
  ['Menggunakan rumus Pythagoras untuk mencari sisi miring dan sisi tegak', 'Mengenali segitiga siku-siku dalam soal cerita (tangga, jarak berjalan, diagonal)',
   'Memakai tripel Pythagoras sebagai jalan pintas', 'Menghitung jarak dua titik pada bidang koordinat', 'Menyelesaikan soal cerita yang memuat jarak, kecepatan, dan waktu'],
 [('Jawabannya: jalan pintas hemat 20 m',
-   p('Jalan pintas adalah <b>sisi miring</b>. Dua jalur pinggir (<b>30 m</b> dan <b>40 m</b>) adalah dua sisi yang membentuk sudut siku-siku.') +
-   segi('30 m', '40 m', '? m', ('jalur pinggir', 'jalur pinggir', 'jalan pintas'), 'Segitiga siku-siku taman: sisi 30 m dan 40 m, sisi miring jalan pintas') +
-   rumus('c = √(40² + 30²) = √2.500 = 50 m') +
-   p('Lewat pinggir <b>70 m</b>, lewat jalan pintas <b>50 m</b>. Hemat <b>20 m</b>, dan dihitung tanpa mengukur.') +
-   cb('Taman lain punya jalur pinggir 9 m dan 12 m yang saling tegak lurus. Panjang jalan pintasnya adalah ...', ['21 m', '15 m', '108 m', '3 m'], 1,
-      '9² + 12² = 81 + 144 = 225, dan √225 = 15. Jawaban 21 salah karena hanya menjumlah 9 + 12 tanpa mengkuadratkan.')),
+   p('Jalan pintas adalah <b>sisi miring</b>, dan dua jalur pinggir (<b>30 m</b> dan <b>40 m</b>) adalah dua sisi yang membentuk sudut siku-siku.') +
+   segi('30 m', '40 m', '50 m', ('jalur pinggir', 'jalur pinggir', 'jalan pintas'), 'Segitiga siku-siku taman: sisi 30 m dan 40 m, sisi miring 50 m') +
+   p('Lewat pinggir <b>70 m</b>, lewat jalan pintas hanya <b>50 m</b>. Hemat <b>20 m</b>, dan panjang 50 m itu <b>dihitung tanpa mengukur</b>. Caranya memakai <b>Teorema Pythagoras</b>, yang kita ingat dulu rumusnya di kartu berikutnya.')),
   ('Segitiga yang sama ada di mana-mana',
    foto('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/jalan_pintas_800.jpg', 'Jalan tanah memotong sudut rumput di antara dua jalan beraspal di taman', 'Jalan pintas yang sering dilewati orang',
         'Foto: Metro Centric, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Desire_path_(19811581366).jpg">Wikimedia Commons</a> · diubah: dikecilkan') +
