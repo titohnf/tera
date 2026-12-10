@@ -41,6 +41,7 @@ Tiap fase diakhiri **commit lokal + catatan di dokumen audit topik** (`docs/mate
 4. **Soal**: berkas `docs/materi-tera/soal/<topik>.py` → JSON → skrip tambah (dry-run dulu, `--tulis` sesudahnya). Label sumber di akhir pembahasan, tag topik, status sesuai Langkah 4.
 5. **Pemeriksa kunci** (Langkah 3).
 6. **Uji layar HP 375 px** dan alur siswa (gerbang bagian 4 inti).
+   Aturan tampilan kartu (standar bagian 8b): tanpa rujukan konsep di kartu; kotak soal materi berlabel "Cek pemahamanmu" + baris `Sumber soal: Sora (Bank Soal)`; nama sumber HARUS dari registri penamaan (bukan "Tim penyusun soal Tera"); foto nyata harus memperlihatkan pemakaian.
 7. **Registri + laporan**: baris registri topik (versi skill/standar, jumlah soal, daftar butir PERIKSA), laporan akhir ke pemilik.
 
 ## Langkah 3. Pemeriksa kunci: batas keras

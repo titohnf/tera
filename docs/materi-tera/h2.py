@@ -19,11 +19,11 @@ def lx(soal, opsi, benar, langkah, akhir, sumber=None):
             + '<button type="button" class="lx-btn">Belum tahu? Lihat langkah 1</button></div>')
 
 def coba(soal, opsi, benar, jelas):
-    """Soal 'Coba jawab' di dalam slide: pilih jawaban, langsung dapat umpan balik beserta alasan."""
+    """Soal 'Cek pemahamanmu' di dalam slide: pilih jawaban, langsung dapat umpan balik beserta alasan."""
     from html import escape
-    return ('<div class="mc coba" data-jelas="' + escape(jelas, quote=True) + '"><p class="mc-tag">Coba jawab</p><p class="mc-tanya">' + soal + '</p>'
+    return ('<div class="mc coba" data-jelas="' + escape(jelas, quote=True) + '"><p class="mc-tag">Cek pemahamanmu</p><p class="mc-tanya">' + soal + '</p>'
             + ''.join(f'<button type="button" class="opsi" data-benar="{1 if k == benar else 0}"><b>{"ABCD"[k]}</b><span>{t}</span></button>' for k, t in enumerate(opsi))
-            + '<p class="mc-umpan" hidden></p></div>')
+            + '<p class="mc-umpan" hidden></p><p class="mc-sumber">Sumber soal: Sora (Bank Soal)</p></div>')
 
 def salah_benar(*pasang):
     """Kartu 'kesalahan yang sering terjadi': (salah, benar)."""

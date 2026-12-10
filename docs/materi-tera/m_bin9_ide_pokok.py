@@ -19,14 +19,14 @@ def coba_teks(teks, soal, opsi, benar, jelas):
     from html import escape
     opsi = list(opsi); t = _POS[_n[0] % len(_POS)]; _n[0] += 1
     opsi[benar], opsi[t] = opsi[t], opsi[benar]; benar = t
-    return ('<div class="mc coba" data-jelas="' + escape(jelas, quote=True) + '"><p class="mc-tag">Coba jawab</p><p class="mc-tanya">'
+    return ('<div class="mc coba" data-jelas="' + escape(jelas, quote=True) + '"><p class="mc-tag">Cek pemahamanmu</p><p class="mc-tanya">'
             + bacaan(teks) + soal + '</p>'
             + ''.join(f'<button type="button" class="opsi" data-benar="{1 if k == benar else 0}"><b>{"ABCD"[k]}</b><span>{t}</span></button>' for k, t in enumerate(opsi))
-            + '<p class="mc-umpan" hidden></p></div>')
+            + '<p class="mc-umpan" hidden></p><p class="mc-sumber">Sumber soal: Sora (Bank Soal)</p></div>')
 
 
 def rujuk(t):
-    return '<p style="font-size:.75rem;color:#6b7280;margin-top:.8rem">' + t + '</p>'
+    return ''  # rujukan per kartu dihapus (10 Des 2026); sumber cukup di label soal dan dokumen audit
 
 
 K8 = 'Rujukan konsep: Buku Siswa Bahasa Indonesia SMP/MTs Kelas VIII (Pusat Perbukuan), '

@@ -271,3 +271,9 @@ Peta berkas (contoh lengkap: topik pilot PtLSV):
 
 ## 8. Skill dan keputusan council (10 Des 2026)
 Skill `materi-belajar` v0 ada di `.claude/skills/materi-belajar/SKILL.md`. Council memutuskan: skill ditulis sekarang tetapi hanya untuk rumpun hitungan dan bahasa; rumpun lain wajib pilot dulu; pemeriksa buta maksimal 3 putaran; satu kutipan buku per kunci dan per slide; tayang berjenjang; lint otomatis ditunda sampai ada data beberapa topik; jalur tarik-ulang lewat daftar ID butir per topik.
+
+### 8b. Aturan tampilan kartu materi (keputusan pemilik, 10 Des 2026)
+1. **Tanpa "rujukan konsep" di kartu.** Nomor bab/halaman buku tidak ditampilkan ke siswa. Sumber konsep dicatat di dokumen audit topik dan registri `docs/rujukan-resmi-belajar.md`. Yang tampil ke siswa hanya **sumber soal**.
+2. **Kotak soal di materi** berlabel **"Cek pemahamanmu"** (bukan "Coba jawab"), tanpa bentuk pill; gaya: teks biru tebal dengan ikon pensil kecil di depan (CSS `.mc-tag`).
+3. **Sumber soal tampil di tiap kotak soal materi**, baris kecil abu-abu di dasar kotak: `Sumber soal: Sora (Bank Soal)`. Nama sumber WAJIB mengikuti penamaan baku di `docs/rujukan-resmi-belajar.md` ("Penamaan sumber untuk label soal"). **Jangan** memakai "Tim penyusun soal Tera" atau "Asesmen Tera" (nama lama, sudah digantikan). Di akhir pembahasan soal bank: `[Sumber soal: Sora (Bank Soal); <detail rujukan>.]`.
+4. Foto nyata pada kartu konteks memperlihatkan **pemakaian** (mis. tangga yang bersandar miring), bukan hanya bentuk; periksa sudut pandang foto sebelum dipakai.
