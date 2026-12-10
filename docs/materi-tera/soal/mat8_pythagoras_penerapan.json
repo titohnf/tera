@@ -1,0 +1,362 @@
+[
+ {
+  "lama": "Bagas jalan 30 m",
+  "prompt": "Bagas berjalan 30 m ke timur, lalu 40 m ke utara. Jarak lurus dari titik awal ke titik akhir adalah ... m",
+  "pilihan": [
+   "50 m",
+   "70 m",
+   "35 m",
+   "10 m"
+  ],
+  "benar": 0,
+  "pembahasan": "Timur dan utara saling tegak lurus, jadi jarak lurusnya adalah sisi miring segitiga siku-siku.\n$c^2 = 30^2 + 40^2 = 900 + 1600 = 2500$\n$c = \\sqrt{2500} = 50$\nJadi jaraknya 50 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": "Layang-layang tali 13",
+  "prompt": "Seutas tali layang-layang yang panjangnya 13 m terentang lurus. Kaki tali berjarak mendatar 5 m dari titik tepat di bawah layang-layang. Tinggi layang-layang dari tanah adalah ... m",
+  "pilihan": [
+   "12 m",
+   "18 m",
+   "8 m",
+   "13,9 m"
+  ],
+  "benar": 0,
+  "pembahasan": "Tali adalah sisi miring, jarak mendatar adalah sisi alas, dan tinggi layang-layang adalah sisi tegak.\n$b^2 = 13^2 - 5^2 = 169 - 25 = 144$\n$b = \\sqrt{144} = 12$\nJadi panjangnya 12 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": "Diagonal persegi panjang 6",
+  "prompt": "Sebuah persegi panjang berukuran 6 cm × 8 cm. Panjang diagonalnya adalah ... cm",
+  "pilihan": [
+   "14 cm",
+   "100 cm",
+   "10 cm",
+   "2 cm"
+  ],
+  "benar": 2,
+  "pembahasan": "Diagonal persegi panjang membagi bangun itu menjadi dua segitiga siku-siku, dengan diagonal sebagai sisi miring.\n$c^2 = 6^2 + 8^2 = 36 + 64 = 100$\n$c = \\sqrt{100} = 10$\nJadi panjangnya 10 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": "Panjang diagonal persegi sisi 10",
+  "prompt": "Sebuah persegi memiliki sisi 10 cm. Panjang diagonalnya adalah ... cm",
+  "pilihan": [
+   "20 cm",
+   "10√2 cm",
+   "10 cm",
+   "5√2 cm"
+  ],
+  "benar": 1,
+  "pembahasan": "Diagonal persegi adalah sisi miring segitiga siku-siku dengan dua sisi 10 cm.\n$d^2 = 10^2 + 10^2 = 100 + 100 = 200$\n$d = \\sqrt{200} = \\sqrt{100 \\times 2} = 10\\sqrt{2}$\nJadi diagonalnya 10√2 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": "Tangga 5 m bersandar",
+  "prompt": "Tangga 5 m bersandar pada dinding. Jarak kaki tangga ke dinding 3 m. Tinggi ujung tangga pada dinding adalah ... m",
+  "pilihan": [
+   "4 m",
+   "8 m",
+   "2 m",
+   "16 m"
+  ],
+  "benar": 0,
+  "pembahasan": "Tangga adalah sisi miring, jarak kaki ke dinding adalah sisi alas, dan tinggi pada dinding adalah sisi tegak.\n$b^2 = 5^2 - 3^2 = 25 - 9 = 16$\n$b = \\sqrt{16} = 4$\nJadi panjangnya 4 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": "Segitiga siku-siku sisi 9",
+  "prompt": "Dua sisi siku-siku sebuah segitiga adalah 9 cm dan 12 cm. Panjang sisi miringnya adalah ... cm",
+  "pilihan": [
+   "21 cm",
+   "225 cm",
+   "3 cm",
+   "15 cm"
+  ],
+  "benar": 3,
+  "pembahasan": "Dua sisi yang diketahui membentuk sudut siku-siku, jadi sisi miringnya dicari dengan menjumlahkan kuadrat keduanya.\n$c^2 = 9^2 + 12^2 = 81 + 144 = 225$\n$c = \\sqrt{225} = 15$\nJadi panjangnya 15 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": "Jarak antara (0,0)",
+  "prompt": "Jarak antara titik (0, 0) dan titik (6, 8) pada bidang koordinat adalah ... satuan",
+  "pilihan": [
+   "10 satuan",
+   "14 satuan",
+   "2 satuan",
+   "100 satuan"
+  ],
+  "benar": 0,
+  "pembahasan": "Selisih x = 6 − 0 = 6, selisih y = 8 − 0 = 8; keduanya menjadi sisi siku-siku.\n$d^2 = 6^2 + 8^2 = 36 + 64 = 100$\n$d = \\sqrt{100} = 10$\nJadi jaraknya 10 satuan. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": "Sisi tegak 24",
+  "prompt": "Sebuah segitiga siku-siku memiliki sisi miring 25 cm dan sisi tegak 24 cm. Panjang sisi alasnya adalah ... cm",
+  "pilihan": [
+   "49 cm",
+   "1 cm",
+   "7 cm",
+   "34,7 cm"
+  ],
+  "benar": 2,
+  "pembahasan": "Sisi miring sudah diketahui, jadi kuadrat sisi tegak dikurangkan dari kuadrat sisi miring.\n$b^2 = 25^2 - 24^2 = 625 - 576 = 49$\n$b = \\sqrt{49} = 7$\nJadi panjangnya 7 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Sebuah segitiga siku-siku memiliki sisi tegak 8 cm dan sisi alas 15 cm. Panjang sisi miringnya adalah ... cm",
+  "pilihan": [
+   "23 cm",
+   "7 cm",
+   "289 cm",
+   "17 cm"
+  ],
+  "benar": 3,
+  "pembahasan": "Sisi tegak dan sisi alas membentuk sudut siku-siku, jadi sisi miring dicari dengan menjumlahkan kuadratnya.\n$c^2 = 8^2 + 15^2 = 64 + 225 = 289$\n$c = \\sqrt{289} = 17$\nJadi panjangnya 17 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Sebuah segitiga siku-siku memiliki sisi miring 26 cm dan sisi alas 10 cm. Panjang sisi tegaknya adalah ... cm",
+  "pilihan": [
+   "36 cm",
+   "16 cm",
+   "24 cm",
+   "576 cm"
+  ],
+  "benar": 2,
+  "pembahasan": "Sisi miring diketahui, jadi kuadrat sisi alas dikurangkan dari kuadrat sisi miring.\n$b^2 = 26^2 - 10^2 = 676 - 100 = 576$\n$b = \\sqrt{576} = 24$\nJadi panjangnya 24 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Sebuah tangga sepanjang 15 m bersandar pada dinding. Kaki tangga berjarak 9 m dari dinding. Tinggi ujung tangga dari tanah adalah ... m",
+  "pilihan": [
+   "24 m",
+   "6 m",
+   "12 m",
+   "17,5 m"
+  ],
+  "benar": 2,
+  "pembahasan": "Tangga adalah sisi miring, jadi tinggi ujungnya dicari dengan mengurangkan kuadrat jarak kaki dari kuadrat panjang tangga.\n$b^2 = 15^2 - 9^2 = 225 - 81 = 144$\n$b = \\sqrt{144} = 12$\nJadi panjangnya 12 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Jarak antara titik (2, 3) dan titik (8, 11) pada bidang koordinat adalah ... satuan",
+  "pilihan": [
+   "14 satuan",
+   "8 satuan",
+   "100 satuan",
+   "10 satuan"
+  ],
+  "benar": 3,
+  "pembahasan": "Selisih x = 8 − 2 = 6 dan selisih y = 11 − 3 = 8.\n$d^2 = 6^2 + 8^2 = 36 + 64 = 100$\n$d = \\sqrt{100} = 10$\nJadi jaraknya 10 satuan. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Jarak antara titik (−3, −2) dan titik (2, 10) pada bidang koordinat adalah ... satuan",
+  "pilihan": [
+   "17 satuan",
+   "7 satuan",
+   "169 satuan",
+   "13 satuan"
+  ],
+  "benar": 3,
+  "pembahasan": "Selisih x = 2 − (−3) = 5 dan selisih y = 10 − (−2) = 12.\n$d^2 = 5^2 + 12^2 = 25 + 144 = 169$\n$d = \\sqrt{169} = 13$\nJadi jaraknya 13 satuan. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Sebuah lapangan berbentuk persegi panjang berukuran 24 m × 7 m. Siska berjalan dari satu sudut ke sudut yang berseberangan lewat diagonal, bukan lewat tepi lapangan. Berapa meter jarak yang ia hemat?",
+  "pilihan": [
+   "17 m",
+   "6 m",
+   "25 m",
+   "31 m"
+  ],
+  "benar": 1,
+  "pembahasan": "Lewat tepi: 24 + 7 = 31 m.\nLewat diagonal, dua tepi menjadi sisi siku-siku:\n$d^2 = 24^2 + 7^2 = 576 + 49 = 625$\n$d = \\sqrt{625} = 25$\nJarak yang dihemat: 31 − 25 = 6 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Tiang setinggi 8 m ditopang kawat yang terentang dari puncak tiang ke tanah sepanjang 10 m. Jarak kaki kawat ke kaki tiang adalah ... m",
+  "pilihan": [
+   "18 m",
+   "2 m",
+   "12,8 m",
+   "6 m"
+  ],
+  "benar": 3,
+  "pembahasan": "Kawat adalah sisi miring dan tiang adalah sisi tegak, jadi jarak kaki kawat ke kaki tiang adalah sisi alas.\n$b^2 = 10^2 - 8^2 = 100 - 64 = 36$\n$b = \\sqrt{36} = 6$\nJadi panjangnya 6 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": "Sebuah kapal berlayar 15 km",
+  "prompt": "Sebuah kapal berlayar 15 km ke barat, lalu 20 km ke selatan. Kapal lain menempuh jarak lurus dari titik awal ke titik akhir kapal pertama dengan kecepatan 50 km/jam. Waktu tempuhnya adalah ... menit",
+  "pilihan": [
+   "30 menit",
+   "42 menit",
+   "25 menit",
+   "35 menit"
+  ],
+  "benar": 0,
+  "pembahasan": "Barat dan selatan saling tegak lurus, jadi jarak lurus adalah sisi miring.\n$d^2 = 15^2 + 20^2 = 225 + 400 = 625$\n$d = \\sqrt{625} = 25$\nWaktu = jarak ÷ kecepatan = 25 ÷ 50 = 0,5 jam.\n0,5 jam = 30 menit. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Tangga 17 m bersandar pada dinding dengan kaki tangga 8 m dari dinding. Kaki tangga digeser menjauh hingga 15 m dari dinding. Ujung tangga turun sejauh ... m",
+  "pilihan": [
+   "7 m",
+   "15 m",
+   "8 m",
+   "23 m"
+  ],
+  "benar": 0,
+  "pembahasan": "Mula-mula: $t_1 = \\sqrt{17^2 - 8^2} = \\sqrt{225} = 15$ m.\nSesudah digeser: $t_2 = \\sqrt{17^2 - 15^2} = \\sqrt{64} = 8$ m.\nUjung tangga turun 15 − 8 = 7 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Diagonal sebuah persegi panjang 20 cm dan panjangnya 16 cm. Lebar persegi panjang itu adalah ... cm",
+  "pilihan": [
+   "4 cm",
+   "12 cm",
+   "36 cm",
+   "25,6 cm"
+  ],
+  "benar": 1,
+  "pembahasan": "Diagonal adalah sisi miring, jadi lebar dicari dengan mengurangkan kuadrat panjang dari kuadrat diagonal.\n$b^2 = 20^2 - 16^2 = 400 - 256 = 144$\n$b = \\sqrt{144} = 12$\nJadi panjangnya 12 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": "Tiga sisi sebuah segitiga adalah 9 cm",
+  "prompt": "Tiga sisi sebuah segitiga adalah 9 cm, 12 cm, dan 16 cm. Pernyataan beserta alasan yang benar tentang segitiga itu adalah ...",
+  "pilihan": [
+   "segitiga siku-siku, karena 9² + 12² = 225 dan 16² = 225",
+   "bukan segitiga siku-siku, karena 9² + 12² = 225 sedangkan 16² = 256",
+   "segitiga siku-siku, karena 9 + 12 lebih dari 16",
+   "bukan segitiga siku-siku, karena tidak ada sisi yang sama panjang"
+  ],
+  "benar": 1,
+  "pembahasan": "Sisi terpanjang 16 cm harus menjadi sisi miring bila segitiga itu siku-siku.\n$9^2 + 12^2 = 81 + 144 = 225$\n$16^2 = 256$\nKarena 225 tidak sama dengan 256, segitiga itu bukan segitiga siku-siku. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Sebuah segitiga siku-siku memiliki sisi tegak 4 cm dan sisi alas 6 cm. Panjang sisi miringnya adalah ... cm",
+  "pilihan": [
+   "10 cm",
+   "√20 cm",
+   "2√13 cm",
+   "52 cm"
+  ],
+  "benar": 2,
+  "pembahasan": "$c^2 = 4^2 + 6^2 = 16 + 36 = 52$\n$c = \\sqrt{52} = \\sqrt{4 \\times 13} = 2\\sqrt{13}$\nJadi sisi miringnya 2√13 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Jarak titik (−6, 8) dari titik asal O(0, 0) pada bidang koordinat adalah ... satuan",
+  "pilihan": [
+   "14 satuan",
+   "10 satuan",
+   "2 satuan",
+   "100 satuan"
+  ],
+  "benar": 1,
+  "pembahasan": "Selisih x = 0 − (−6) = 6 (dikuadratkan tetap 36) dan selisih y = 8.\n$d^2 = 6^2 + 8^2 = 36 + 64 = 100$\n$d = \\sqrt{100} = 10$\nJadi jaraknya 10 satuan. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Tangga sepanjang 2,5 m bersandar pada dinding. Kaki tangga berjarak 1,5 m dari dinding. Tinggi ujung tangga dari tanah adalah ... m",
+  "pilihan": [
+   "4 m",
+   "2 m",
+   "1 m",
+   "2,9 m"
+  ],
+  "benar": 1,
+  "pembahasan": "Tangga adalah sisi miring: $t^2 = 2{,}5^2 - 1{,}5^2 = 6{,}25 - 2{,}25 = 4$\n$t = \\sqrt{4} = 2$\nJadi tingginya 2 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Sebuah segitiga siku-siku memiliki sisi miring 41 cm dan sisi tegak 9 cm. Panjang sisi alasnya adalah ... cm",
+  "pilihan": [
+   "40 cm",
+   "50 cm",
+   "32 cm",
+   "1600 cm"
+  ],
+  "benar": 0,
+  "pembahasan": "Sisi miring diketahui, jadi kuadrat sisi tegak dikurangkan dari kuadrat sisi miring.\n$b^2 = 41^2 - 9^2 = 1681 - 81 = 1600$\n$b = \\sqrt{1600} = 40$\nJadi panjangnya 40 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Layar sebuah televisi berbentuk persegi panjang dengan lebar 48 cm dan tinggi 14 cm. Ukuran televisi dinyatakan dengan panjang diagonal layarnya. Ukuran televisi itu adalah ... cm",
+  "pilihan": [
+   "62 cm",
+   "34 cm",
+   "50 cm",
+   "2500 cm"
+  ],
+  "benar": 2,
+  "pembahasan": "Diagonal layar adalah sisi miring dari segitiga siku-siku dengan sisi 48 cm dan 14 cm.\n$d^2 = 48^2 + 14^2 = 2304 + 196 = 2500$\n$d = \\sqrt{2500} = 50$\nJadi ukuran televisi itu 50 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Jarak antara titik (−2, 1) dan titik (4, 5) pada bidang koordinat adalah ... satuan",
+  "pilihan": [
+   "10 satuan",
+   "2√5 satuan",
+   "52 satuan",
+   "2√13 satuan"
+  ],
+  "benar": 3,
+  "pembahasan": "Selisih x = 4 − (−2) = 6 dan selisih y = 5 − 1 = 4.\n$d^2 = 6^2 + 4^2 = 36 + 16 = 52$\n$d = \\sqrt{52} = \\sqrt{4 \\times 13} = 2\\sqrt{13}$\nJadi jaraknya 2√13 satuan. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": "Sebuah perahu bergerak 7 km",
+  "prompt": "Sebuah perahu bergerak 7 km ke utara, lalu 24 km ke timur. Perahu lain menempuh jarak lurus dari titik awal ke titik akhir perahu pertama dengan kecepatan 20 km/jam. Waktu tempuhnya adalah ... menit",
+  "pilihan": [
+   "93 menit",
+   "125 menit",
+   "25 menit",
+   "75 menit"
+  ],
+  "benar": 3,
+  "pembahasan": "Utara dan timur saling tegak lurus, jadi jarak lurus adalah sisi miring.\n$d^2 = 7^2 + 24^2 = 49 + 576 = 625$\n$d = \\sqrt{625} = 25$\nWaktu = jarak ÷ kecepatan = 25 ÷ 20 = 1,25 jam.\n1,25 jam = 75 menit. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": "Tiga sisi sebuah segitiga adalah 5 cm",
+  "prompt": "Tiga sisi sebuah segitiga adalah 5 cm, 12 cm, dan 13 cm. Pernyataan beserta alasan yang benar tentang segitiga itu adalah ...",
+  "pilihan": [
+   "segitiga siku-siku, karena 5² + 12² = 169 dan 13² = 169",
+   "bukan segitiga siku-siku, karena 5² + 12² = 144 dan 13² = 169",
+   "bukan segitiga siku-siku, karena ketiga sisinya tidak sama panjang",
+   "segitiga siku-siku, karena 5 + 12 lebih dari 13"
+  ],
+  "benar": 0,
+  "pembahasan": "Sisi terpanjang 13 cm diuji sebagai sisi miring.\n$5^2 + 12^2 = 25 + 144 = 169$\n$13^2 = 169$\nKarena sama, segitiga itu adalah segitiga siku-siku. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": "Diagonal sebuah persegi panjangnya 6",
+  "prompt": "Panjang diagonal sebuah persegi adalah 6√2 cm. Panjang sisi persegi itu adalah ... cm",
+  "pilihan": [
+   "12 cm",
+   "3√2 cm",
+   "6 cm",
+   "72 cm"
+  ],
+  "benar": 2,
+  "pembahasan": "Misalkan sisi persegi $s$; diagonalnya sisi miring dengan dua sisi $s$.\n$s^2 + s^2 = (6\\sqrt{2})^2 = 72$\n$2s^2 = 72$, sehingga $s^2 = 36$\n$s = \\sqrt{36} = 6$\nJadi sisi persegi itu 6 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Sebuah lapangan berbentuk persegi panjang berukuran 60 m × 80 m. Andi berjalan dari satu sudut ke sudut yang berseberangan lewat tepi lapangan, sedangkan Budi lewat diagonal. Selisih jarak yang mereka tempuh adalah ... m",
+  "pilihan": [
+   "20 m",
+   "40 m",
+   "100 m",
+   "140 m"
+  ],
+  "benar": 1,
+  "pembahasan": "Andi lewat tepi: 60 + 80 = 140 m.\nBudi lewat diagonal:\n$d^2 = 60^2 + 80^2 = 3600 + 6400 = 10000$\n$d = \\sqrt{10000} = 100$\nSelisihnya 140 − 100 = 40 m. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ },
+ {
+  "lama": null,
+  "prompt": "Sebuah segitiga siku-siku memiliki sisi siku-siku 9 cm dan 12 cm. Keliling segitiga itu adalah ... cm",
+  "pilihan": [
+   "21 cm",
+   "36 cm",
+   "42 cm",
+   "54 cm"
+  ],
+  "benar": 1,
+  "pembahasan": "Sisi miring dicari dahulu:\n$c^2 = 9^2 + 12^2 = 81 + 144 = 225$\n$c = \\sqrt{225} = 15$\nKeliling = 9 + 12 + 15 = 36 cm. [Sumber soal: Sora (Bank Soal); mengacu Buku Siswa Matematika SMP/MTs Kelas VIII Kurikulum Merdeka Bab 2, soal buatan Tim penyusun soal Tera.]"
+ }
+]

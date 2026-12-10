@@ -6,7 +6,7 @@ from svg import fig, svg, _t
 MAPEL = 'Matematika'; KELAS = 'Kelas 8'; SEMESTER = 1; KURIKULUM = 'Kurikulum Merdeka'
 TOPIK = 'Penerapan Teorema Pythagoras'
 
-_POS = [0, 1, 2, 3, 1, 2, 3, 0, 2, 0, 1]  # sebaran kunci kartu: A3 B3 C3 D2
+_POS = [0, 1, 2, 3, 1, 2, 3, 0, 2, 3, 0, 1]  # sebaran kunci kartu: A3 B3 C3 D3
 _n = [0]
 
 
@@ -121,6 +121,14 @@ R(8, 1, TOPIK,
    cb('Tangga 13 m. Mula-mula kakinya 5 m dari dinding (tinggi 12 m). Kaki digeser sehingga 12 m dari dinding. Ujung tangga turun sejauh ...', ['7 m', '5 m', '12 m', '17 m'], 0,
       'Kaki 12 m: tinggi = √(13² − 12²) = √25 = 5 m. Turun = 12 − 5 = 7 m. Jawaban 17 hanya menjumlah 12 + 5.') +
    rujuk(BUKU + 'Bab 2.D, Contoh 2.7 (hlm. 88-89): menyelesaikan masalah lebih dari satu segitiga siku-siku.' + TIM)),
+  ('Apakah ini segitiga siku-siku?',
+   p('Rumus Pythagoras juga bisa dibalik untuk <b>menguji</b>: jika tiga sisi cocok dengan rumus, segitiga itu pasti siku-siku.') +
+   rumus('sisi terpanjang² = jumlah kuadrat dua sisi lain') +
+   p('Contoh: sisi 7, 9, 12. Sisi terpanjang 12, 12² = 144. Dua sisi lain: 7² + 9² = 49 + 81 = 130. Karena 130 <b>tidak sama</b> dengan 144, segitiga itu <b>bukan</b> siku-siku.') +
+   p('Selalu uji sisi <b>terpanjang</b> sebagai sisi miring. Menguji sisi yang lain memberi hasil yang keliru.') +
+   cb('Tiga sisi manakah yang membentuk segitiga siku-siku?', ['6, 8, 11', '7, 24, 25', '5, 6, 9', '9, 12, 16'], 1,
+      '7² + 24² = 49 + 576 = 625 = 25², jadi 7, 24, 25 siku-siku. Pilihan lain tidak cocok: 6² + 8² = 100 (bukan 121), 5² + 6² = 61 (bukan 81), 9² + 12² = 225 (bukan 256).') +
+   rujuk(BUKU + 'Bab 2.A (kebalikan Teorema Pythagoras, Tabel 2.1); dibahas penuh pada topik Pengertian Teorema Pythagoras.' + TIM)),
   ('Kesalahan yang sering terjadi',
    p('Kenali jebakan ini supaya tidak terkecoh pada soal.') +
    salah_benar(('Mencari sisi tegak dengan menjumlah: tegak = √(13² + 5²)', 'Sisi miring diketahui, jadi dikurangi: tegak = √(13² − 5²) = 12'),

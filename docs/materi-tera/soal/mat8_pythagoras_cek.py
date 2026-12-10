@@ -17,6 +17,7 @@ cek = {
  'kartu9 coba tangga 13': sisi(13,5)==12 and sisi(13,12)==5 and 12-5==7,
  'kartu10 13,5 -> 12': sisi(13,5)==12 and 9*9+12*12==15*15,
  'kartu11 coba 9,12 -> 15': miring(9,12)==15,
+ 'kartu kebalikan: 7,9,12 bukan; 7,24,25 siku; lainnya bukan': 7**2+9**2==130 and 12**2==144 and 7**2+24**2==25**2 and 6**2+8**2!=11**2 and 5**2+6**2!=9**2 and 9**2+12**2!=16**2,
  'kartu7 satuan 120 cm = 1,2 m': 120/100==1.2,
 }
 if __name__=='__main__':
