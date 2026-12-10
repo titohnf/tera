@@ -145,4 +145,3 @@ def _hero_bin():
 
 MATERI[0]['hero'] = _hero_bin()
 MATERI[0]['hook'] = '<span class="hj">Satu teks, dua teman, dua simpulan berbeda.</span>Siapa yang benar? Jawabannya ada di dalam teks itu sendiri.'
-MATERI[0]['judul'] = 'Menyimpulkan Isi Teks'  # judul tampilan di halaman 1; nama topik di basis data tidak diubah
