@@ -74,3 +74,9 @@ Catatan metode: soal Simulasi tidak berlabel indikator, jadi pemetaan di bawah m
 - 12 soal Coba jawab diperiksa dua pemeriksa buta (Sonnet dan Opus) dengan urutan opsi diacak. Hasil: 11 dari 12 kunci cocok pada keduanya; soal 2 (topik vs ide pokok) berbeda karena rumusan "topik, bukan ide pokok" berbelit; diganti "Topik teks tersebut adalah ...".
 - Temuan mutu: kunci soal 4, 5, 7, 12 menyalin kata teks; diparafrasekan. Sebaran kunci semula A2 B6 C4 D0; sekarang A3 B3 C3 D3.
 - Catatan: pemeriksaan ulang setelah perubahan rumusan belum dilakukan.
+
+## 3e. Paket soal baru (10 Des 2026)
+- 24 soal baru (`docs/materi-tera/soal/bin9_ide_pokok.py/.json`, skrip `scripts/tambah-soal-bin9-ide-pokok.mjs`): indikator 13 ×5, 10 ×4, 7 ×4, 14 ×4, 24 ×4, 16/28 ×3. Bacaan buatan Tim penyusun soal Tera; label `Sora (Bank Soal)`; aktif dan bertag grup.
+- Pemeriksa buta (Sonnet dan Opus): 24/24 cocok dengan kunci, 0 ambigu. Perbaikan sesudahnya: soal 5 ("brosur" jadi "pengumuman"), soal 8 ("Berdasarkan teks"), soal 9 (kalimat berulang). Sebaran kunci A6 B6 C6 D6.
+- Kelemahan yang diakui pemeriksa: pengecoh beberapa soal (3, 6, 7, 9, 10, 11, 19) mudah dibuang tanpa membaca teks; kunci soal 6 dan 8 dekat dengan kalimat teks.
+- Hasil di Belajar: 32 soal aktif dalam 5 paket (6, 2, 10, 10, 4). Soal Simulasi yang dipakai ulang belum diaktifkan.
