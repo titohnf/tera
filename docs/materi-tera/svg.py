@@ -219,15 +219,30 @@ def _bungkus(teks, maks=25):
     return baris
 
 def langkah_aljabar(baris, label='Langkah penyelesaian'):
-    """baris: [(ekspresi, catatan|None)]. Ekspresi besar di kiri, catatan operasi di samping panah (dibungkus bila panjang)."""
+    """baris: [(ekspresi, catatan|None)]. Ekspresi besar di kiri, catatan operasi di samping panah (dibungkus bila panjang).
+    Bila setiap ekspresi memuat ' = ', tanda sama dengan pertama disejajarkan atas-bawah."""
     n = len(baris); o = ''; y = 6; maks = 0
+    ukr = lambda ex: 24 if len(ex) <= 13 else max(14, int(24 * 13 / len(ex)))
+    sejajar = n > 0 and all(' = ' in ex for ex, _ in baris)
+    if sejajar:
+        kiri = [ex.split(' = ', 1)[0] for ex, _ in baris]
+        xe = 16 + 14 + max(len(k) * ukr(ex) * .58 for k, (ex, _) in zip(kiri, baris))
     for i, (ex, cat) in enumerate(baris):
         ujung = i == n - 1
         bl = _bungkus(cat) if cat else []
         ph = 26 + 16 * max(0, len(bl) - 1)          # tinggi pil
         tinggi = 82 + (ph - 26)                       # tinggi satu baris langkah
-        if ujung: o += f'<rect x="16" y="{y}" width="170" height="40" rx="12" fill="#d9f3e3" stroke="#2e9e5b" stroke-width="2.5"/>'
-        o += _t(101, y + 20, ex, 24 if len(ex) <= 13 else max(14, int(24 * 13 / len(ex))), True, '#14532d' if ujung else '#1f2937')
+        sz = ukr(ex); wr = '#14532d' if ujung else '#1f2937'
+        if sejajar:
+            k, r = ex.split(' = ', 1); r = '= ' + r
+            lebar = max(170, xe + len(r) * sz * .58 + 14 - 16)
+            if ujung: o += f'<rect x="16" y="{y}" width="{lebar:.0f}" height="40" rx="12" fill="#e8f6ec" stroke="#2e9e5b" stroke-width="2.5"/>'
+            o += _t(f'{xe - 6:.0f}', y + 20, k, sz, True, wr, 'end') + _t(f'{xe:.0f}', y + 20, r, sz, True, wr, 'start')
+            cx = 16 + lebar / 2 if ujung else xe
+        else:
+            if ujung: o += f'<rect x="16" y="{y}" width="170" height="40" rx="12" fill="#e8f6ec" stroke="#2e9e5b" stroke-width="2.5"/>'
+            o += _t(101, y + 20, ex, sz, True, wr)
+            cx = 101
         if cat:
             o += f'<line x1="101" y1="{y + 42}" x2="101" y2="{y + tinggi - 8}" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/><path d="M95 {y + tinggi - 15} L101 {y + tinggi - 7} L107 {y + tinggi - 15}" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>'
             o += f'<rect x="124" y="{y + 46}" width="190" height="{ph}" rx="13" fill="#fff1c9" stroke="#d49a00" stroke-width="2"/>'

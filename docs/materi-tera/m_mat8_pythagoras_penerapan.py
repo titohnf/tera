@@ -76,9 +76,14 @@ def kuadrat():
     o += f'<rect x="{L+4*s}" y="{B-3*s}" width="{3*s}" height="{3*s}" fill="#d9f2e1" stroke="#2e9e5b" stroke-width="2"/>'
     o += f'<polygon points="{L},{B} {L+4*s},{B-3*s} {L+4*s-3*s},{B-3*s-4*s} {L-3*s},{B-4*s}" fill="#fbdcdc" stroke="#d9534f" stroke-width="2"/>'
     o += f'<polygon points="{L},{B} {L+4*s},{B} {L+4*s},{B-3*s}" fill="#dbe7ff" stroke="#3b6fd8" stroke-width="3" stroke-linejoin="round"/>'
-    o += _t(L + 2 * s, B + 2 * s, 'b² = 40²\n= 1.600', 14, True, '#1f2937')
-    o += _t(L + 4 * s + 1.5 * s, B - 1.5 * s, 'a² = 30²\n= 900', 13, True, '#1f2937')
-    o += _t(L + 0.5 * s, B - 3.5 * s, 'c² = 50²\n= 2.500', 14, True, '#1f2937')
+    def lab(cx, cy, simbol, atas, bawah, ukr):
+        """Dua baris dengan tanda '=' sejajar: '= atas' di baris 1, '= bawah' di baris 2."""
+        xe = cx - 14
+        return (_t(xe - 4, cy - ukr * .7, simbol, ukr, True, '#1f2937', 'end') + _t(xe, cy - ukr * .7, '= ' + atas, ukr, True, '#1f2937', 'start')
+                + _t(xe, cy + ukr * .7, '= ' + bawah, ukr, True, '#1f2937', 'start'))
+    o += lab(L + 2 * s, B + 2 * s, 'b²', '40²', '1.600', 14)
+    o += lab(L + 4 * s + 1.5 * s, B - 1.5 * s, 'a²', '30²', '900', 13)
+    o += lab(L + 0.5 * s, B - 3.5 * s, 'c²', '50²', '2.500', 14)
     return fig(svg(o, 290, 'Kuadrat sisi 30, 40, dan 50: 900 + 1.600 = 2.500'))
 
 
