@@ -98,7 +98,7 @@ R(9, 1, TOPIK,
      'Simpulan mencakup isi keseluruhan: banyak yang bersepeda dan alasannya (bugar, hemat). A berlebihan karena teks tidak menyebut kewajiban, B hanya satu detail, D tidak ada dalam teks.')+
    rujuk(K9 + 'Bab I.B-C (menemukan makna dan menginterpretasi informasi) dan Bab III.B (pokok-pokok informasi).' + TIM)),
   ('Kembali ke dua temanmu: siapa yang benar?',
-   bacaan('Rani menemukan dompet berisi uang di kantin. Uang itu cukup untuk membeli sepatu baru, dan tidak ada yang melihatnya. Rani sempat ragu, tetapi ia teringat pesan ibunya untuk selalu jujur. Sepulang sekolah, ia mencari pemilik dompet itu dari kelas ke kelas dan menyerahkannya kepada Dito, adik kelas yang menangis di depan ruang guru. Sejak hari itu, Dito selalu menyapa Rani, dan keduanya menjadi teman.')+
+   bacaan('Rani menemukan dompet berisi uang, sempat ragu, lalu mengembalikannya kepada Dito. Sejak itu keduanya berteman.')+
    p('Tanyakan <b>apa yang paling banyak dibahas</b>, lalu periksa apakah simpulan itu <b>mewakili seluruh teks</b>.')+
    tb(['Simpulan', 'Bukti di teks', 'Cakupan'],
       ('<b>Kejujuran</b>', 'Menemukan dompet, tergoda uangnya, teringat pesan jujur, lalu mengembalikannya', '<b>Hampir seluruh teks</b>'),
