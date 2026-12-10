@@ -25,6 +25,13 @@ Grup: `094dc97c-6d40-4252-bfc0-7143228785f0` (Pemahaman Inferensial · "Menyimpu
 | B3 | Tidak ada satu pun soal resmi (TKA/Simulasi) dan tidak ada label sumber resmi. | Tambah soal resmi indikator 7, 10, 13, 14, 24, 16, 28 (cek duplikat dulu) |
 | B4 | Tidak ada soal berpasangan dengan teks nonfiksi/informasi (ide pokok paragraf). | Soal baru dengan bacaan pendek buatan sendiri |
 
+## 3b. Tindak lanjut 10 Des 2026
+- Delapan soal tanpa stimulus ditarik (`status_verifikasi = 'ditarik'`, tidak dihapus): 75a4c6ec, 8bbbbbe2, a371ebd5, a614cc79, e10b961e, e350d1d3, ea0b18ef, ec587dbe (awalan id). Pemulihan: set kembali ke `aktif`.
+- Kandidat rujukan resmi (host resmi Kemdikbud, belum diunduh, menunggu izin pemilik):
+  1. Kurikulum Merdeka: `https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Bahasa-Indonesia-BS-KLS-IX.pdf` (Bahasa Indonesia untuk SMP/MTs Kelas IX, Buku Siswa; penyusun Eva Y. Nukman dkk.). Lebih sesuai CP terbaru.
+  2. K13 revisi 2018: `https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/k13/bukusiswa/Kelas%209%20Bahasa%20Indonesia%20BS%20press.pdf` (Agus Trianto, Titik Harsiati, E. Kosasih).
+- Ukuran berkas belum diketahui (DNS host itu tidak terjangkau dari sandbox saat HEAD). Unduhan perlu jaringan tanpa sandbox.
+
 ## 4. Rencana
 1. Rujukan resmi: Buku Siswa Bahasa Indonesia kelas IX (Kemdikbud) untuk konsep (ide pokok, kalimat utama, gagasan pendukung, tujuan penulis, amanat). **Butuh izin unduh.**
 2. Audit cakupan (1.5a): soal TKA indikator di atas, soal Simulasi Pusmendik SMP BIN, dan soal bank yang tetap dipakai → tabel soal → kebutuhan → kartu.
