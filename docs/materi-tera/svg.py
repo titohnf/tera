@@ -253,7 +253,7 @@ def ai_gambar(url, alt, lapisan='', kredit=''):
     ditempel sendiri karena AI tak andal untuk teks dan geometri). Watermark sumber dipertahankan."""
     return ('<figure class="gambar foto"><svg viewBox="0 0 800 450" role="img" aria-label="' + e(alt) + '" xmlns="http://www.w3.org/2000/svg" '
             'font-family="system-ui,-apple-system,Segoe UI,sans-serif" style="width:100%;height:auto;display:block;border-radius:14px">'
-            '<image href="' + url + '" x="0" y="0" width="800" height="450" preserveAspectRatio="xMidYMid slice"/>' + lapisan + '</svg>'
+            '<image href="' + url + '" x="0" y="0" width="800" height="450" preserveAspectRatio="xMidYMid slice"/>' + lapisan + '</svg>' +
             (('<figcaption><span class="kredit">' + kredit + '</span></figcaption>') if kredit else '') + '</figure>')
 
 def gel_ai(x, y, w, h, ex, ey, nama, teks, ukuran=30):
