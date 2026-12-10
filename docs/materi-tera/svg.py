@@ -285,3 +285,32 @@ def teks_ai(x, y, t, ukuran=34, warna='#fff', anchor='middle', garis='#111827'):
     """Teks berkontur gelap agar terbaca di atas gambar."""
     return (f'<text x="{x}" y="{y}" font-size="{ukuran}" font-weight="800" text-anchor="{anchor}" fill="{warna}" stroke="{garis}" stroke-width="{ukuran * .22:.1f}" '
             f'paint-order="stroke" stroke-linejoin="round">{e(t)}</text>')
+
+
+def panah_himpunan(kiri, kanan, pasangan, label, nk='A', nb='B', merah=(), tinggi_min=0):
+    """Diagram panah dua himpunan. pasangan = [(i_kiri, i_kanan)]; merah = indeks pasangan yang disorot merah."""
+    n = max(len(kiri), len(kanan)); h = max(n * 30 + 62, tinggi_min)
+    yk = lambda i, tot: 52 + i * 30 + (n - tot) * 15
+    o = ''
+    for cx, nm in ((80, nk), (240, nb)):
+        o += f'<ellipse cx="{cx}" cy="{h/2+8:.0f}" rx="68" ry="{(n*30+30)/2:.0f}" fill="#f4f7ff" stroke="#9fb4e6" stroke-width="2"/>' + _t(cx, 16, nm, 15, True, '#3b6fd8')
+    for i, t in enumerate(kiri): o += _t(80, yk(i, len(kiri)), t, 13.5, True)
+    for i, t in enumerate(kanan): o += _t(240, yk(i, len(kanan)), t, 13.5, True)
+    for k, (a, b) in enumerate(pasangan):
+        w = '#d64545' if k in merah else '#3b6fd8'
+        o += _panah(80 + 32, yk(a, len(kiri)), 240 - 34, yk(b, len(kanan)), w)
+    return fig(svg(o, h, label))
+
+
+def cartesius(xs, ys, titik, label, xn='', yn=''):
+    """Bidang Cartesius kategori/angka: xs, ys = daftar label sumbu; titik = [(i_x, i_y)]."""
+    g = 34; L = 66; B = len(ys) * g + 18; h = B + 34
+    o = f'<line x1="{L}" y1="{B}" x2="{L+len(xs)*g+8}" y2="{B}" stroke="#64748b" stroke-width="2"/><line x1="{L}" y1="{B}" x2="{L}" y2="8" stroke="#64748b" stroke-width="2"/>'
+    for i, t in enumerate(xs): o += _t(L + (i + 1) * g - g / 2 + 0, B + 16, t, 12.5) + f'<line x1="{L+(i+1)*g-g/2}" y1="{B}" x2="{L+(i+1)*g-g/2}" y2="{B-4}" stroke="#64748b"/>'
+    for j, t in enumerate(ys): o += _t(L - 8, B - (j + 1) * g + g / 2, t, 12.5, False, '#1f2937', 'end')
+    for a, b in titik:
+        px, py = L + (a + 1) * g - g / 2, B - (b + 1) * g + g / 2
+        o += f'<line x1="{px}" y1="{B}" x2="{px}" y2="{py}" stroke="#c9d6f5" stroke-dasharray="3 3"/><line x1="{L}" y1="{py}" x2="{px}" y2="{py}" stroke="#c9d6f5" stroke-dasharray="3 3"/><circle cx="{px}" cy="{py}" r="6" fill="#3b6fd8"/>'
+    if xn: o += _t(L + len(xs) * g + 4, B + 16, xn, 13, True, '#3b6fd8', 'end')
+    if yn: o += _t(L + 10, 12, yn, 13, True, '#3b6fd8', 'start')
+    return fig(svg(o, h, label))
