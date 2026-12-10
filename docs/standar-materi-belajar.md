@@ -5,12 +5,13 @@
 | Lapis | Berkas | Isi |
 |---|---|---|
 | 1 Inti umum | `docs/standar-materi-belajar.md` | sumber & label, mutu butir (pemeriksa independen, pengecoh, sebaran), bentuk kartu, audit cakupan, uji layar HP, gerbang selesai |
-| 2 Rumpun | `docs/standar-belajar/rumpun-hitungan.md` | Matematika/Fisika/Kimia: pemeriksa kode, KaTeX, bentuk pembahasan, visual hitungan, jalan pintas. Rumpun bahasa, IPS, IPA konseptual: **belum ditulis** (dari pilot topik kedua) |
-| 3 Resep topik | `docs/standar-belajar/resep/pertidaksamaan-linear.md` | rangka materi, bentuk pembahasan, pengecoh, jalan pintas, cacat yang pernah ditemukan |
+| 2 Rumpun | `docs/standar-belajar/rumpun-hitungan.md`, `docs/standar-belajar/rumpun-bahasa.md` | Matematika/Fisika/Kimia: pemeriksa kode, KaTeX, bentuk pembahasan, visual hitungan, jalan pintas. IPS dan IPA konseptual: **belum ditulis** (dari pilot topik kedua) |
+| 3 Resep topik | `docs/standar-belajar/resep/pertidaksamaan-linear.md`, `docs/standar-belajar/resep/ide-pokok-amanat.md` | rangka materi, bentuk pembahasan, pengecoh, jalan pintas, cacat yang pernah ditemukan |
 
 Cara memakai: tentukan rumpun mapel dan jenis topiknya, baca inti + rumpun + resep. Bila resep belum ada, kerjakan dengan inti + rumpun, lalu tulis resepnya dari pengalaman topik itu (bagian dari "selesai" bagi topik pertama jenisnya).
 
 **Versi 2.1 — 10 Des 2026** (revisi setelah tinjauan dewan penasihat). Setiap baris registri topik (`docs/rujukan-resmi-belajar.md`) mencatat versi standar yang dipakai. Perubahan standar tidak otomatis menimpa topik lama: topik lama diperbarui bila ada waktu, dan versinya tetap tercatat.
+- v3.1 (10 Des 2026): modul rumpun bahasa dan resep ide pokok/amanat ditulis dari pilot kedua BIN 9 (inti tidak berubah).
 - v3.0 (10 Des 2026): standar dipisah jadi tiga lapis; isi khas matematika (jalan pintas, KaTeX, bentuk pembahasan, pemeriksa kode) dipindah ke modul rumpun dan resep.
 - v2.1 (10 Des 2026): pembahasan ikut diperiksa; kualitas pengecoh dan sebaran kunci; pemeriksa untuk mapel non-hitungan (kutipan bukti); tingkat bahasa per jenjang; loop perbaikan dari data siswa; keterkaitan kurikulum; konsistensi gaya; aksesibilitas gambar.
 - v2 (10 Des 2026): inti vs pelengkap; pemeriksa kunci independen tiga lapis dan kebijakan tayang; kriteria lulus beroda angka; jalur koreksi pasca-tayang; kamus istilah dan peta berkas; ketentuan bila rujukan resmi tidak ada.
