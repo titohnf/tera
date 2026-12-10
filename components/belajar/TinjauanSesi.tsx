@@ -65,11 +65,11 @@ export default function TinjauanSesi({
             id={`soal-${s.nomor}`}
             // Jangkarnya mendarat di bawah bilah kepala yang menempel, bukan di
             // belakangnya.
-            className="scroll-mt-20 rounded-xl bg-white p-4 shadow-kartu"
+            className="scroll-mt-20 rounded-2xl bg-white p-4 shadow-kartu"
           >
             <div className="flex items-center gap-2">
               <PetakNomor nomor={s.nomor} hasil={hasil} />
-              <p className={`text-sm font-semibold ${NADA[hasil].judul}`}>
+              <p className={`text-base font-bold ${NADA[hasil].judul}`}>
                 {hasil === 'sebagian'
                   ? `Sebagian benar — ${angkaSkor(skor)} dari ${angkaSkor(maks)}`
                   : JUDUL[hasil]}
@@ -81,7 +81,7 @@ export default function TinjauanSesi({
                 apa adanya, garis bawahnya jadi tempat kosong yang isinya
                 disebutkan di bawah, berurut nomor. */}
             <div className="mt-3"><LabelSumber sumber={s.sumber} /></div>
-            <IsiSoal text={tanpaPenandaPertanyaan(s.prompt)} className="text-[15px] leading-relaxed text-gray-900" />
+            <IsiSoal text={tanpaPenandaPertanyaan(s.prompt)} className="text-base leading-[1.7] text-gray-800" />
 
             {!kunciTampil && (
               <p className="mt-3 text-xs text-gray-400">
@@ -111,11 +111,11 @@ export default function TinjauanSesi({
                 menahan kunci sambil membiarkan pembahasan cuma memindahkan
                 kebocorannya ke tempat yang lebih panjang. */}
             {kunciTampil && s.pembahasan && (
-              <div className="mt-3 rounded-lg bg-slate-50 p-3">
-                <p className="text-xs font-semibold text-gray-500">Pembahasan</p>
+              <div className="mt-3 rounded-xl bg-[#f3f7ff] p-3.5">
+                <p className="text-sm font-bold text-[#3b6fd8]">Pembahasan</p>
                 <IsiSoal
                   text={s.pembahasan}
-                  className="mt-1 text-sm leading-relaxed text-gray-700"
+                  className="mt-1 text-base leading-[1.7] text-gray-800"
                 />
               </div>
             )}
@@ -164,9 +164,9 @@ export function RincianJawaban({
         )}
       </div>
       {pembahasan && (
-        <div className="mt-3 rounded-lg bg-slate-50 p-3">
-          <p className="text-xs font-semibold text-gray-500">Pembahasan</p>
-          <IsiSoal text={pembahasan} className="mt-1 text-sm leading-relaxed text-gray-700" />
+        <div className="mt-3 rounded-xl bg-[#f3f7ff] p-3.5">
+          <p className="text-sm font-bold text-[#3b6fd8]">Pembahasan</p>
+          <IsiSoal text={pembahasan} className="mt-1 text-base leading-[1.7] text-gray-800" />
         </div>
       )}
     </>
@@ -240,7 +240,7 @@ function Perbandingan({
         const cocok = b.teks === kunci[i].teks
         return (
           <li key={i} className="p-3">
-            <p className="text-sm text-gray-800">
+            <p className="text-base text-gray-800">
               <RumusTeks text={b.label ?? ''} />
             </p>
             <p className="mt-1 flex flex-wrap items-baseline gap-x-4 gap-y-0.5 text-sm">
@@ -285,11 +285,11 @@ function Jawaban({
   nada: { judul: string; bingkai: string }
 }) {
   return (
-    <div className={`rounded-lg p-3 ring-1 ${nada.bingkai}`}>
-      <p className={`text-xs font-semibold ${nada.judul}`}>{judul}</p>
+    <div className={`rounded-xl p-3 ring-1 ${nada.bingkai}`}>
+      <p className={`text-sm font-bold ${nada.judul}`}>{judul}</p>
       <ul className="mt-1 space-y-1">
         {baris.map((b, i) => (
-          <li key={i} className="flex gap-2 text-sm text-gray-800">
+          <li key={i} className="flex gap-2 text-base leading-snug text-gray-800">
             {b.label && (
               <span className="min-w-0 flex-1 text-gray-500">
                 <RumusTeks text={b.label} />
