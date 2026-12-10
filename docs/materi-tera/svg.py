@@ -314,3 +314,10 @@ def cartesius(xs, ys, titik, label, xn='', yn=''):
     if xn: o += _t(L + len(xs) * g + 4, B + 16, xn, 13, True, '#3b6fd8', 'end')
     if yn: o += _t(L + 10, 12, yn, 13, True, '#3b6fd8', 'start')
     return fig(svg(o, h, label))
+
+
+def pil_ai(x, y, t, ukuran=26, isi='#f2f6ff', garis='#3b6fd8', teks='#1f2937'):
+    """Label berbentuk pil berpusat di (x, y) di atas gambar AI; dipakai juga untuk menutup tulisan AI yang keliru."""
+    w = len(t) * ukuran * .56 + 36; h = ukuran + 18
+    return (f'<rect x="{x - w / 2:.0f}" y="{y - h / 2:.0f}" width="{w:.0f}" height="{h}" rx="{h / 2:.0f}" fill="{isi}" stroke="{garis}" stroke-width="4"/>'
+            f'<text x="{x}" y="{y + ukuran * .35:.0f}" font-size="{ukuran}" font-weight="800" text-anchor="middle" fill="{teks}">{e(t)}</text>')

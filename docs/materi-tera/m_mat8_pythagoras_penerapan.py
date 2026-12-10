@@ -1,5 +1,5 @@
 from h2 import *
-from svg import fig, svg, _t, foto, ai_gambar, gel_ai, teks_ai
+from svg import fig, svg, _t, foto, ai_gambar, gel_ai, teks_ai, pil_ai
 # Matematika 8 · Penerapan Teorema Pythagoras (skill materi-belajar v0, rumpun hitungan).
 # Rujukan konsep: Buku Siswa Matematika SMP/MTs Kelas VIII, Kurikulum Merdeka (Pusat Perbukuan Kemendikdasmen), Bab 2.D hlm. 84-89 dan Bab 2.E hlm. 90.
 # Contoh dan angka: Tim penyusun soal Tera (bukan salinan buku). Angka kartu dihitung ulang di docs/materi-tera/soal/mat8_pythagoras_cek.py.
@@ -8,6 +8,10 @@ TOPIK = 'Penerapan Teorema Pythagoras'
 
 _POS = [0, 1, 2, 3, 1, 2, 3, 0, 2, 3, 0, 1]  # sebaran kunci kartu: A3 B3 C3 D3
 _n = [0]
+
+
+def _f8(): return ai_gambar('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/pyth_k8_ai.jpg', 'Tukang membentuk sudut siku di tanah dengan tali berbuhul 3 – 4 – 5', pil_ai(400, 34, 'tali berbuhul 3 – 4 – 5', 28))
+def _f10(): return ai_gambar('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/pyth_k10_ai.jpg', 'Siswa bersepeda memotong lapangan secara diagonal, jalan lurus lebih pendek dari jalan memutar', pil_ai(560, 40, 'waktu = jarak ÷ kecepatan', 26))
 
 
 def cb(soal, opsi, benar, jelas):
@@ -186,6 +190,7 @@ R(8, 1, TOPIK,
       'Utara dan barat saling tegak lurus, jadi 9 dan 12 adalah dua sisi siku-siku. √(9² + 12²) = √(81 + 144) = √225 = 15. Angka 21 hanya menjumlah 9 + 12.') +
    rujuk(BUKU + 'Bab 2.D, permainan Bentengan (hlm. 84-85).' + TIM)),
   ('Cara sat-set tanpa menghitung akar||Tripel Pythagoras',
+   _f8() +
    p('Angka taman kita, <b>30 – 40 – 50</b>, adalah kelipatan 10 dari <b>3 – 4 – 5</b>. Beberapa tiga bilangan bulat <b>selalu cocok</b> dengan rumus Pythagoras. Kalau kamu hafal polanya, sisi ketiga langsung ketahuan.') +
    _tripel('Keluarga 3 – 4 – 5', ['3 – 4 – 5', '6 – 8 – 10', '9 – 12 – 15', '12 – 16 – 20', '15 – 20 – 25']) +
    _tripel('Keluarga 5 – 12 – 13', ['5 – 12 – 13', '10 – 24 – 26']) +
@@ -204,6 +209,7 @@ R(8, 1, TOPIK,
    cb('Jarak antara titik (1, 2) dan (4, 6) adalah ...', ['5', '7', '25', '3'], 0, 'Selisih x = 3, selisih y = 4. √(3² + 4²) = √25 = 5 (tripel 3 – 4 – 5). Jawaban 7 hanya menjumlah 3 + 4.') +
    rujuk(BUKU + 'Bab 2.D (jarak antara dua titik, hlm. 85-87) dan Bab 2.E Rumus Jarak (pengayaan, hlm. 90).' + TIM)),
   ('Soal cerita lanjutan||Jarak, kecepatan, dan waktu',
+   _f10() +
    p('Setelah jarak lurus ditemukan, soal sering melanjutkan: <b>berapa lama</b> menempuhnya? Ingat: <b>waktu = jarak ÷ kecepatan</b>.') +
    p('Contoh: perahu bergerak 9 km ke timur, lalu 12 km ke utara. Jika perahu kemudian menempuh jarak lurus kembali ke titik awal dengan kecepatan 30 km/jam, jarak lurus = √(81 + 144) = 15 km. Waktu = 15 ÷ 30 = 0,5 jam = <b>30 menit</b>.') +
    kotak('Samakan satuan dulu: km dengan km/jam, m dengan m/menit. 0,5 jam = 30 menit.') +

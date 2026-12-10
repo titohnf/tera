@@ -1,5 +1,5 @@
 from h2 import *
-from svg import fig, svg, _t, ai_gambar, panah_himpunan, cartesius, langkah_aljabar
+from svg import fig, svg, _t, ai_gambar, pil_ai, panah_himpunan, cartesius, langkah_aljabar
 # Matematika 8 · Relasi dan Fungsi. Uji kontrak kartu (docs/standar-belajar/kontrak-kartu-matematika.md) pada topik abstrak, 10 Des 2026.
 # Rujukan konsep: Buku Siswa Matematika SMP/MTs Kelas VIII, Kurikulum Merdeka (Pusat Perbukuan Kemendikdasmen), Bab 4 hlm. 137-206.
 # Contoh dan angka: Tim penyusun soal Tera. Angka kartu dihitung ulang di docs/materi-tera/soal/mat8_relasi_fungsi_cek.py.
@@ -15,6 +15,17 @@ def cb(soal, opsi, benar, jelas):
     return ('<div class="mc coba" data-jelas="' + escape(jelas, quote=True) + '"><p class="mc-tag">Cek pemahamanmu</p><p class="mc-tanya">' + soal + '</p>'
             + ''.join(f'<button type="button" class="opsi" data-benar="{1 if k == benar else 0}"><b>{"ABCD"[k]}</b><span>{x}</span></button>' for k, x in enumerate(opsi))
             + '<p class="mc-umpan" hidden></p><p class="mc-sumber">Sumber soal: Sora (Bank Soal)</p></div>')
+
+def _foto(nama, alt, lapisan):
+    return ai_gambar('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/' + nama + '_ai.jpg', alt, lapisan)
+
+def _f2(): return _foto('relasi_k2', 'Tiga siswa memegang mangkuk di kantin: dua bakso dan satu soto, penjual mengacungkan jempol', pil_ai(400, 34, 'Andi → bakso · Bimo → bakso · Cici → soto', 24))
+def _f4(): return _foto('relasi_k4', 'Tiga mangkuk di meja kantin: bakso, soto, rawon', pil_ai(200, 132, 'bakso', 24) + pil_ai(413, 138, 'soto', 24) + pil_ai(630, 141, 'rawon', 24) + pil_ai(520, 36, 'Kodomain: 3 menu · Range: yang dipesan', 22))
+def _f9(): return _foto('relasi_k9', 'Mesin jus: jeruk masuk di kiri, jus keluar di kanan; seperti fungsi yang mengubah masukan x menjadi keluaran f(x)',
+    pil_ai(110, 40, 'masukan x', 24) + '<path d="M110 66 L165 200" stroke="#3b6fd8" stroke-width="5" fill="none"/><polygon points="158,188 176,190 168,206" fill="#3b6fd8"/>' + pil_ai(470, 410, 'keluaran f(x)', 24) + pil_ai(640, 40, 'f(x) = 4x − 3', 26))
+def _f12(): return _foto('relasi_k12', 'Siswa memegang dua mangkuk sekaligus, penjual menggeleng: satu anak dua pesanan bukan fungsi', pil_ai(400, 32, 'Satu anak, dua pesanan → bukan fungsi', 28, '#fff1f1', '#d64545'))
+def _f14(): return _foto('relasi_k14', 'Tiga siswa, tiga loker berbeda warna: tiap siswa tepat satu loker', pil_ai(170, 96, '1', 30) + pil_ai(395, 96, '2', 30) + pil_ai(620, 96, '3', 30))
+
 
 def _hero():
     """Gambar pembuka: kantin sekolah (gambar AI), dua kertas daftar pesanan ditempel sebagai lapisan SVG."""
@@ -32,6 +43,7 @@ R(8, 1, TOPIK,
  ['Memahami relasi dan istilah domain, kodomain, dan range', 'Menyajikan relasi dengan diagram panah, pasangan berurutan, dan diagram Cartesius',
   'Menentukan apakah suatu relasi merupakan fungsi', 'Menghitung nilai fungsi dan daerah hasil dari rumus fungsi', 'Mengenali korespondensi satu-satu dan menemukan rumus fungsi linear'],
 [('Kembali ke kantin||Jawabannya: Daftar A',
+   _f2() +
    p('Aturan kantin: <b>satu anak, satu pesanan</b>. Di <b>Daftar A</b>, Andi dan Bimo sama-sama memesan bakso. Itu <b>boleh</b>, karena aturannya tentang anak, bukan tentang makanan.') +
    panah_himpunan(K, ['bakso', 'soto'], [(0, 0), (1, 0), (2, 1)], 'Daftar A: Andi dan Bimo ke bakso, Cici ke soto', 'Anak', 'Menu') +
    p('<b>Daftar B</b> melanggar dua hal: Andi memesan <b>dua</b> makanan, dan Cici <b>tidak</b> memesan apa pun.') +
@@ -44,6 +56,7 @@ R(8, 1, TOPIK,
    cb('Relasi “faktor dari” menghubungkan P = {2, 3, 5} ke Q = {4, 6, 9}. Pasangan yang termasuk relasi ini adalah ...', ['(2, 9)', '(3, 6)', '(5, 6)', '(3, 4)'], 1,
       '3 adalah faktor dari 6 (6 ÷ 3 = 2), jadi (3, 6) termasuk. 2 bukan faktor dari 9, 5 bukan faktor dari 6, dan 3 bukan faktor dari 4.')),
   ('Dari kantin ke istilah||Domain, kodomain, dan range',
+   _f4() +
    p('Misalkan menu kantin ada tiga: bakso, soto, rawon. Tapi hari ini tidak ada yang memesan rawon.') +
    panah_himpunan(K, ['bakso', 'soto', 'rawon'], [(0, 0), (1, 0), (2, 1)], 'Domain Andi Bimo Cici, kodomain bakso soto rawon, range bakso dan soto', 'Domain', 'Kodomain') +
    tb(['Istilah', 'Artinya', 'Pada kantin'], ('Domain', 'himpunan asal', '{Andi, Bimo, Cici}'), ('Kodomain', 'himpunan tujuan', '{bakso, soto, rawon}'), ('Range', 'anggota kodomain yang <b>benar-benar</b> dapat pasangan', '{bakso, soto}')) +
@@ -76,6 +89,7 @@ R(8, 1, TOPIK,
    cb('Relasi dari {1, 2, 3} ke {a, b, c} berupa {(1, a), (2, a), (3, c)}. Relasi ini ...', ['fungsi, tiap anggota domain punya tepat satu pasangan', 'bukan fungsi, a dipasangkan dengan dua anggota', 'bukan fungsi, b tidak punya pasangan', 'bukan fungsi, 3 punya dua pasangan'], 0,
       'Anggota 1, 2, dan 3 masing-masing punya tepat satu pasangan, jadi ini fungsi. a boleh dipakai dua kali, dan b boleh tidak dipakai karena b ada di kodomain, bukan domain.')),
   ('Fungsi dalam rumus||f(x) dan nilai fungsi',
+   _f9() +
    p('Fungsi sering ditulis sebagai rumus: <b>f(x) = 4x − 3</b>. Huruf <b>x</b> adalah anggota domain, dan <b>f(x)</b> adalah pasangannya. Untuk mencari nilainya, <b>ganti x dengan angkanya</b>.') +
    fig(langkah_aljabar([('f(x) = 4x − 3', 'ganti x dengan 2'), ('f(2) = 4(2) − 3', 'kalikan dulu'), ('f(2) = 8 − 3 = 5', None)], 'Menghitung f(2) untuk f(x) = 4x − 3')) +
    p('Artinya x = 2 berpasangan dengan 5, ditulis <b>(2, 5)</b>.') +
@@ -91,6 +105,7 @@ R(8, 1, TOPIK,
    p('Cek: f(−3) = 3(−3) + 1 = −9 + 1 = −8. Cocok.') +
    cb('Fungsi f(x) = 2x − 5. Bila f(a) = 9, nilai a adalah ...', ['7', '4', '13', '−7'], 0, '2a − 5 = 9, jadi 2a = 14 dan a = 7. Cek: 2(7) − 5 = 9.')),
   ('Biar tidak terjebak||Kesalahan yang sering terjadi',
+   _f12() +
    p('Kenali jebakan ini supaya tidak terkecoh pada soal. Contoh salah ditandai merah dan dicoret.') +
    panah_himpunan(K, ['bakso', 'soto', 'rawon'], [(0, 0), (1, 0), (2, 1)], 'Tetap fungsi walaupun rawon tidak dipesan dan bakso dipesan dua anak', 'Domain', 'Kodomain') +
    p('Gambar di atas <b>tetap fungsi</b>: tiap anak punya tepat satu pesanan.') +
@@ -104,6 +119,7 @@ R(8, 1, TOPIK,
    p('Kamu sudah bisa mengenali relasi, menyajikannya, menguji fungsi, dan menghitung nilai fungsi. Itu <b>inti</b> topik ini, dan sudah cukup untuk mulai mengerjakan soal.') +
    p('Kartu berikutnya adalah <b>lanjutan</b>: korespondensi satu-satu dan menemukan rumus fungsi. Boleh lanjut membaca, atau coba soal dulu.')),
   ('Lanjutan · Fungsi khusus||Korespondensi satu-satu',
+   _f14() +
    p('Ada fungsi yang lebih ketat. Di kantin, bayangkan <b>tiap anak mendapat menu berbeda</b> dan <b>tiap menu dipesan tepat satu anak</b>. Itu <b>korespondensi satu-satu</b>: fungsi yang juga memberi anggota kodomain <b>tepat satu</b> pasangan.') +
    panah_himpunan(['1', '2', '3'], ['a', 'b', 'c'], [(0, 1), (1, 0), (2, 2)], 'Korespondensi satu-satu: tiap anggota dipasangkan tepat satu', 'A', 'B') +
    p('Syarat awal: <b>banyak anggota A dan B harus sama</b>.') +

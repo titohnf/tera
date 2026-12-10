@@ -12,6 +12,14 @@ Tiap gambar pihak ketiga yang tayang di materi/soal punya satu baris di sini (st
 | materi-foto/pythagoras_taman_ai.jpg | Dibuat dengan AI (Dreamina / Seedream 4.7, akun gratis milik pemilik; prompt di catatan sesi 10 Des 2026) | Keluaran AI, watermark "DreaminaAI" sengaja DIPERTAHANKAN (tidak dipotong). Syarat penggunaan komersial Dreamina belum diperiksa: pemilik perlu memastikan | - | 2026-12-10 | Mat 8 Pythagoras, halaman 1 (gambar pembuka) | ya: dikecilkan ke 960 px; garis segitiga, label, dan panel ditempel SVG |
 | materi-foto/ptlsv_wahana_ai.jpg | Dibuat dengan AI (Dreamina / Seedream 4.7) | idem | - | 2026-12-10 | Mat 9 PtLSV, halaman 1 | ya: dikecilkan; teks papan dan gelembung ditempel SVG |
 | materi-foto/relasi_hero_ai.jpg | Dibuat dengan AI (Dreamina / Seedream 4.7) | idem | - | 2026-12-10 | Mat 8 Relasi dan Fungsi, halaman 1 | ya: dikecilkan; kertas Daftar A dan B ditempel SVG |
+| materi-foto/relasi_k2_ai.jpg | Dibuat dengan AI (Dreamina / Seedream 4.7) | idem | - | 2026-12-10 | Mat 8 Relasi dan Fungsi, kartu 2 | ya: dikecilkan; label ditempel SVG |
+| materi-foto/relasi_k4_ai.jpg | Dibuat dengan AI (Dreamina / Seedream 4.7) | idem | - | 2026-12-10 | Mat 8 Relasi dan Fungsi, kartu 4 (tulisan AI ditutup pil SVG) | ya: dikecilkan; label ditempel SVG |
+| materi-foto/relasi_k9_ai.jpg | Dibuat dengan AI (Dreamina / Seedream 4.7) | idem | - | 2026-12-10 | Mat 8 Relasi dan Fungsi, kartu 9 | ya: dikecilkan; label ditempel SVG |
+| materi-foto/relasi_k12_ai.jpg | Dibuat dengan AI (Dreamina / Seedream 4.7) | idem | - | 2026-12-10 | Mat 8 Relasi dan Fungsi, kartu 12 | ya: dikecilkan; label ditempel SVG |
+| materi-foto/relasi_k14_ai.jpg | Dibuat dengan AI (Dreamina / Seedream 4.7) | idem | - | 2026-12-10 | Mat 8 Relasi dan Fungsi, kartu 14 | ya: dikecilkan; label ditempel SVG |
+| materi-foto/pyth_k8_ai.jpg | Dibuat dengan AI (Dreamina / Seedream 4.7) | idem | - | 2026-12-10 | Mat 8 Pythagoras, kartu 8 | ya: dikecilkan; label ditempel SVG |
+| materi-foto/pyth_k10_ai.jpg | Dibuat dengan AI (Dreamina / Seedream 4.7) | idem | - | 2026-12-10 | Mat 8 Pythagoras, kartu 10 | ya: dikecilkan; label ditempel SVG |
+| materi-foto/ptlsv_k17_ai.jpg | Dibuat dengan AI (Dreamina / Seedream 4.7) | idem | - | 2026-12-10 | Mat 9 PtLSV, kartu 17 | ya: dikecilkan; label ditempel SVG |
 | materi-foto/bin9_koridor_ai.jpg | Dibuat dengan AI (Dreamina / Seedream 4.7) | idem | - | 2026-12-10 | BIN 9 Ide Pokok, halaman 1 | ya: dikecilkan; gelembung ditempel SVG |
 
 Catatan: ikon `ID Rambu larangan 4h (40).svg` (CC0, มองโกเลีย๔๔) sudah diunduh tetapi belum dipakai.

@@ -1,5 +1,5 @@
 from h2 import *
-from svg import ai_gambar, gel_ai, teks_ai, svg, _t, fig, foto, garis_bilangan, peta_simbol, alur, timbangan, cermin_bilangan, langkah_aljabar, baris_kata
+from svg import pil_ai, ai_gambar, gel_ai, teks_ai, svg, _t, fig, foto, garis_bilangan, peta_simbol, alur, timbangan, cermin_bilangan, langkah_aljabar, baris_kata
 _POS=[0,1,2,3,1,2,3,0,2,3,0,1,3,0,1,2]; _n=[0]
 def cb(soal, opsi, benar, jelas):
     """Cek pemahamanmu dengan kunci dipindah ke posisi sasaran (sebaran kunci rata)."""
@@ -20,6 +20,11 @@ def _kecepatan():
     for v in (10, 20, 25): o += f'<circle cx="{px(v):.0f}" cy="{ya}" r="5" fill="#2e9e5b" stroke="#fff" stroke-width="1.5"/>'
     o += f'<circle cx="{px(30):.0f}" cy="{ya}" r="8" fill="#3b6fd8" stroke="#3b6fd8" stroke-width="3"/>' + _t(px(30), ya - 18, '30', 14, True, '#1d3f91')
     return fig(svg(o, 100, 'Garis bilangan: semua kecepatan sampai 30 km/jam boleh'))
+
+
+def _f17():
+    gb = lambda y, t: f'<line x1="150" y1="{y}" x2="470" y2="{y}" stroke="#d64545" stroke-width="5" stroke-dasharray="14 8"/>' + pil_ai(580, y, t, 24)
+    return ai_gambar('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/ptlsv_k17_ai.jpg', 'Anak di papan pengukur tinggi wahana: tinggi badannya harus antara 150 dan 170 cm', gb(130, '170 cm') + gb(255, '150 cm'))
 
 
 def _antara():
@@ -115,6 +120,7 @@ R(9,1,'Pertidaksamaan Linear Satu Variabel',
    p('Pada x &lt; 7, angka 7 <b>tidak ikut</b>, jadi bilangan bulat terbesar adalah <b>6</b>. Pada x &gt; 3, angka 3 tidak ikut, jadi yang terkecil adalah <b>4</b>. Bila tandanya ≤ atau ≥, batasnya ikut.')+
    cb('HP dari 3 − 6x ≥ 13 − x untuk x bilangan bulat adalah ...',['{…, −5, −4, −3}','{−2, −1, 0, …}','{…, −4, −3, −2}','{−3, −2, −1, …}'],2,'Kumpulkan x: 3 − 13 ≥ 6x − x, jadi −10 ≥ 5x. Bagi 5: −2 ≥ x, yaitu x ≤ −2. Bilangan bulat yang memenuhi: …, −4, −3, −2 (−2 ikut karena ≤).')),
   ('Lanjutan · Variasi soal||Pertidaksamaan “antara”',
+   _f17() +
    p('Kadang ada <b>dua batas sekaligus</b>. “Berat badan ayah <b>antara</b> 55 dan 60 kg” berarti lebih dari 55 <b>dan</b> kurang dari 60. Ditulis <b>55 &lt; b &lt; 60</b>. Kata “antara” tidak memuat batasnya.')+
    _antara()+
    p('Bila kalimatnya “<b>paling sedikit</b> 55 dan <b>paling banyak</b> 60”, kedua batas ikut: <b>55 ≤ b ≤ 60</b>.')+
