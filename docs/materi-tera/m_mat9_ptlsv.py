@@ -1,5 +1,5 @@
 from h2 import *
-from svg import svg, _t, fig, foto, garis_bilangan, peta_simbol, alur, timbangan, cermin_bilangan, langkah_aljabar, baris_kata
+from svg import ai_gambar, gel_ai, teks_ai, svg, _t, fig, foto, garis_bilangan, peta_simbol, alur, timbangan, cermin_bilangan, langkah_aljabar, baris_kata
 MAPEL='Matematika'; KELAS='Kelas 9'; SEMESTER=1; KURIKULUM='TKA'
 MATERI=[
 R(9,1,'Pertidaksamaan Linear Satu Variabel',
@@ -105,14 +105,11 @@ R(9,1,'Pertidaksamaan Linear Satu Variabel',
  []),
 ]
 def _hero9():
-    """Gambar pembuka: papan syarat wahana 'tinggi minimal 120 cm'; Rani tepat 120 cm, dua anak berdebat apakah boleh naik."""
-    o = '<rect x="14" y="16" width="112" height="118" rx="14" fill="#fff7ed" stroke="#ea580c" stroke-width="5"/>'
-    o += _t(70, 40, 'TINGGI', 14, True, '#9a3412') + _t(70, 60, 'MINIMAL', 14, True, '#9a3412') + _t(70, 98, '120 cm', 26, True, '#111827')
-    o += '<rect x="62" y="134" width="16" height="30" fill="#94a3b8"/>'
-    for y, nm, t in ((12, 'Sinta', 'Boleh naik, kan\nminimal 120'), (92, 'Dimas', 'Belum boleh,\nharus lebih dari 120')):
-        o += f'<rect x="136" y="{y}" width="176" height="66" rx="14" fill="#f2f6ff" stroke="#3b6fd8" stroke-width="2.5"/>'
-        o += _t(150, y + 17, nm, 13, False, '#475569', 'start') + _t(150, y + 43, t, 13, True, '#1f2937', 'start')
-    return fig(svg(o, 176, 'Papan wahana: tinggi minimal 120 cm. Rani tingginya tepat 120 cm; Sinta bilang boleh naik, Dimas bilang belum boleh'))
+    """Gambar pembuka: gerbang wahana (gambar AI), papan kosong ditulisi 'tinggi minimal 120 cm', dua teman berdebat."""
+    o = teks_ai(102, 150, 'TINGGI', 28, '#7c2d12', garis='#fff7ed') + teks_ai(102, 190, 'MINIMAL', 28, '#7c2d12', garis='#fff7ed') + teks_ai(102, 252, '120 cm', 38, '#111827', garis='#fff7ed')
+    o += gel_ai(398, 38, 204, 76, 575, 198, 'Sinta', 'Boleh naik!')
+    o += gel_ai(596, 128, 194, 68, 690, 214, 'Dimas', 'Belum boleh!', 28)
+    return ai_gambar('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/ptlsv_wahana_ai.jpg', 'Papan wahana: tinggi minimal 120 cm. Rani tepat 120 cm; Sinta bilang boleh naik, Dimas bilang belum boleh', o)
 
 MATERI[0]['hero'] = _hero9()
 MATERI[0]['hook'] = '<span class="hj">Minimal 120 cm, Rani tepat 120. Boleh naik?</span>Sinta dan Dimas berbeda pendapat. Siapa yang benar?'

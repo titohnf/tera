@@ -9,5 +9,8 @@ Tiap gambar pihak ketiga yang tayang di materi/soal punya satu baris di sini (st
 
 | materi-foto/tangga_dinding_800.jpg | Baltimore Heritage | CC0 (http://creativecommons.org/publicdomain/zero/1.0/) | https://commons.wikimedia.org/wiki/File:Ladder_leaning_against_the_wall,_Peabody_Institute,_1_E._Mount_Vernon_Place,_Baltimore,_MD_21202_(39542915101).jpg | 2026-12-10 | Mat 8 Penerapan Pythagoras, kartu 1 | ya: dikecilkan ke 800 px |
 | materi-foto/jalan_pintas_800.jpg | Metro Centric | CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) | https://commons.wikimedia.org/wiki/File:Desire_path_(19811581366).jpg | 2026-12-10 | Mat 8 Penerapan Pythagoras, kartu 1 | ya: dikecilkan ke 800 px |
+| materi-foto/pythagoras_taman_ai.jpg | Dibuat dengan AI (Dreamina / Seedream 4.7, akun gratis milik pemilik; prompt di catatan sesi 10 Des 2026) | Keluaran AI, watermark "DreaminaAI" sengaja DIPERTAHANKAN (tidak dipotong). Syarat penggunaan komersial Dreamina belum diperiksa: pemilik perlu memastikan | - | 2026-12-10 | Mat 8 Pythagoras, halaman 1 (gambar pembuka) | ya: dikecilkan ke 960 px; garis segitiga, label, dan panel ditempel SVG |
+| materi-foto/ptlsv_wahana_ai.jpg | Dibuat dengan AI (Dreamina / Seedream 4.7) | idem | - | 2026-12-10 | Mat 9 PtLSV, halaman 1 | ya: dikecilkan; teks papan dan gelembung ditempel SVG |
+| materi-foto/bin9_koridor_ai.jpg | Dibuat dengan AI (Dreamina / Seedream 4.7) | idem | - | 2026-12-10 | BIN 9 Ide Pokok, halaman 1 | ya: dikecilkan; gelembung ditempel SVG |
 
 Catatan: ikon `ID Rambu larangan 4h (40).svg` (CC0, มองโกเลีย๔๔) sudah diunduh tetapi belum dipakai.

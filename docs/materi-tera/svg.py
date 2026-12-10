@@ -246,3 +246,27 @@ def baris_kata(baris, label='Kata kunci soal cerita'):
         o += f'<line x1="168" y1="{y + 22}" x2="190" y2="{y + 22}" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/><path d="M184 {y + 16} L191 {y + 22} L184 {y + 28}" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>'
         o += f'<rect x="198" y="{y}" width="118" height="44" rx="14" fill="{f}" stroke="{c}" stroke-width="2.5"/>' + _t(257, y + 22, hasil, 21, True, c)
     return svg(o, 6 + len(baris) * 58, label)
+
+
+def ai_gambar(url, alt, lapisan='', kredit='Ilustrasi dibuat dengan AI (Dreamina)'):
+    """Gambar latar buatan AI (lihat docs/materi-tera/kredit-gambar.md) + lapisan SVG berkoordinat 800 x 450 (label/angka/gelembung
+    ditempel sendiri karena AI tak andal untuk teks dan geometri). Watermark sumber dipertahankan."""
+    return ('<figure class="gambar foto"><svg viewBox="0 0 800 450" role="img" aria-label="' + e(alt) + '" xmlns="http://www.w3.org/2000/svg" '
+            'font-family="system-ui,-apple-system,Segoe UI,sans-serif" style="width:100%;height:auto;display:block;border-radius:14px">'
+            '<image href="' + url + '" x="0" y="0" width="800" height="450" preserveAspectRatio="xMidYMid slice"/>' + lapisan + '</svg>'
+            '<figcaption><span class="kredit">' + kredit + '</span></figcaption></figure>')
+
+def gel_ai(x, y, w, h, ex, ey, nama, teks, ukuran=30):
+    """Gelembung ucapan di atas gambar AI: kotak putih bergaris biru, ekor menuju (ex, ey)."""
+    mx = min(max(ex, x + 24), x + w - 24)
+    o = f'<polygon points="{mx - 14},{y + h - 2} {mx + 14},{y + h - 2} {ex},{ey}" fill="#f2f6ff" stroke="#3b6fd8" stroke-width="5" stroke-linejoin="round"/>'
+    o += f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="22" fill="#f2f6ff" stroke="#3b6fd8" stroke-width="5"/>'
+    o += f'<polygon points="{mx - 11},{y + h - 4} {mx + 11},{y + h - 4} {mx},{y + h + 6}" fill="#f2f6ff"/>'
+    o += f'<text x="{x + 18}" y="{y + 28}" font-size="22" fill="#475569">{e(nama)}</text>'
+    o += f'<text x="{x + 18}" y="{y + 28 + ukuran + 4}" font-size="{ukuran}" font-weight="700" fill="#1f2937">{e(teks)}</text>'
+    return o
+
+def teks_ai(x, y, t, ukuran=34, warna='#fff', anchor='middle', garis='#111827'):
+    """Teks berkontur gelap agar terbaca di atas gambar."""
+    return (f'<text x="{x}" y="{y}" font-size="{ukuran}" font-weight="800" text-anchor="{anchor}" fill="{warna}" stroke="{garis}" stroke-width="{ukuran * .22:.1f}" '
+            f'paint-order="stroke" stroke-linejoin="round">{e(t)}</text>')

@@ -1,5 +1,5 @@
 from h2 import *
-from svg import svg, _t, fig
+from svg import svg, _t, fig, ai_gambar, gel_ai
 from ikon import ikon
 # Pilot kedua (Bahasa Indonesia 9). Teks contoh buatan Tim penyusun soal Tera (bukan salinan buku).
 # Rujukan konsep: Buku Siswa Bahasa Indonesia SMP/MTs Kelas VIII dan IX (Edisi Revisi, Pusat Perbukuan); lihat docs/rujukan-resmi-belajar.md (BS-MRD-BIN).
@@ -134,14 +134,10 @@ R(9, 1, TOPIK,
 []),
 ]
 def _hero_bin():
-    """Gambar pembuka: dua teman membaca teks yang sama, simpulannya berbeda (hook)."""
-    o = '<rect x="118" y="26" width="84" height="108" rx="8" fill="#fff" stroke="#94a3b8" stroke-width="2.5"/>'
-    for k in range(7): o += f'<rect x="130" y="{40 + k * 13}" width="{60 if k % 3 != 2 else 42}" height="5" rx="2.5" fill="#cbd5e1"/>'
-    for cx, bx, t in ((46, 8, 'Intinya:\npersahabatan'), (274, 212, 'Intinya:\nkejujuran')):
-        o += ikon('person', cx, 128, 58)
-        o += f'<rect x="{bx}" y="14" width="100" height="46" rx="12" fill="#f2f6ff" stroke="#3b6fd8" stroke-width="2.5"/>'
-        o += _t(bx + 50, 37, t, 13, True, '#1f2937')
-    return fig(svg(o, 180, 'Dua teman membaca teks yang sama: satu menyimpulkan persahabatan, satu menyimpulkan kejujuran'))
+    """Gambar pembuka: dua siswi membaca lembar yang sama (gambar AI), simpulannya berbeda (gelembung ditempel)."""
+    o = gel_ai(60, 8, 232, 82, 262, 112, 'Intinya:', 'persahabatan')
+    o += gel_ai(462, 18, 214, 82, 430, 128, 'Intinya:', 'kejujuran')
+    return ai_gambar('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/bin9_koridor_ai.jpg', 'Dua teman membaca teks yang sama: satu menyimpulkan persahabatan, satu menyimpulkan kejujuran', o)
 
 MATERI[0]['hero'] = _hero_bin()
 MATERI[0]['hook'] = '<span class="hj">Satu teks, dua teman, dua simpulan berbeda.</span>Siapa yang benar? Jawabannya ada di dalam teks itu sendiri.'

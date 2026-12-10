@@ -1,5 +1,5 @@
 from h2 import *
-from svg import fig, svg, _t, foto
+from svg import fig, svg, _t, foto, ai_gambar, gel_ai, teks_ai
 # Matematika 8 · Penerapan Teorema Pythagoras (skill materi-belajar v0, rumpun hitungan).
 # Rujukan konsep: Buku Siswa Matematika SMP/MTs Kelas VIII, Kurikulum Merdeka (Pusat Perbukuan Kemendikdasmen), Bab 2.D hlm. 84-89 dan Bab 2.E hlm. 90.
 # Contoh dan angka: Tim penyusun soal Tera (bukan salinan buku). Angka kartu dihitung ulang di docs/materi-tera/soal/mat8_pythagoras_cek.py.
@@ -59,17 +59,17 @@ def koord():
 
 
 def _hero():
-    """Gambar pembuka: taman berbentuk persegi panjang; lewat pinggir (40 m + 30 m) atau potong lewat rumput (jalan pintas)."""
-    S = (24, 142); B = (150, 142); C = (150, 22)
-    o = f'<rect x="{S[0]}" y="{C[1]}" width="{B[0] - S[0]}" height="{S[1] - C[1]}" rx="6" fill="#dcfce7"/>'
-    o += f'<polyline points="{S[0]},{S[1]} {B[0]},{B[1]} {C[0]},{C[1]}" fill="none" stroke="#b08968" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>'
-    o += f'<line x1="{S[0]}" y1="{S[1]}" x2="{C[0]}" y2="{C[1]}" stroke="#d92d20" stroke-width="4" stroke-dasharray="9 7" stroke-linecap="round"/>'
-    o += f'<path d="M{B[0] - 14} {B[1]} v-14 h14" fill="none" stroke="#3b6fd8" stroke-width="2.5"/>'
-    o += f'<circle cx="{S[0]}" cy="{S[1]}" r="9" fill="#3b6fd8" stroke="#fff" stroke-width="2.5"/><circle cx="{C[0]}" cy="{C[1]}" r="9" fill="#f59e0b" stroke="#fff" stroke-width="2.5"/>'
-    o += _t(87, 168, '40 m', 14, True, '#475569') + _t(162, 86, '30 m', 14, True, '#475569', 'start')
-    o += _t(206, 48, 'Lewat pinggir:', 13, False, '#475569', 'start') + _t(206, 68, '40 + 30 = 70 m', 15, True, '#1f2937', 'start')
-    o += _t(206, 108, 'Jalan pintas:', 13, False, '#475569', 'start') + _t(206, 128, '? m', 20, True, '#d92d20', 'start')
-    return fig(svg(o, 180, 'Taman persegi panjang: lewat pinggir 40 m lalu 30 m (70 m) atau potong lewat rumput lewat jalan pintas yang panjangnya belum diketahui'))
+    """Gambar pembuka: taman (gambar AI) + segitiga jalur pinggir 40 m + 30 m dan jalan pintas '? m' ditempel tepat dengan SVG."""
+    S, Bp, C = (240, 362), (625, 362), (625, 76)
+    o = f'<polyline points="{S[0]},{S[1]} {Bp[0]},{Bp[1]} {C[0]},{C[1]}" fill="none" stroke="#fff" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" opacity=".9"/>'
+    o += f'<polyline points="{S[0]},{S[1]} {Bp[0]},{Bp[1]} {C[0]},{C[1]}" fill="none" stroke="#b45309" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>'
+    o += f'<line x1="{S[0]}" y1="{S[1]}" x2="{C[0]}" y2="{C[1]}" stroke="#d92d20" stroke-width="7" stroke-dasharray="16 12" stroke-linecap="round"/>'
+    o += '<path d="M595 362 v-30 h30" fill="none" stroke="#fff" stroke-width="7"/>'
+    o += teks_ai(432, 408, '40 m') + teks_ai(650, 232, '30 m', anchor='start') + teks_ai(372, 196, '? m', 40, '#fecaca')
+    o += '<rect x="58" y="12" width="262" height="112" rx="20" fill="#fff" fill-opacity=".92"/>'
+    o += '<text x="76" y="44" font-size="25" fill="#475569">Lewat pinggir:</text><text x="76" y="80" font-size="32" font-weight="800" fill="#1f2937">40 + 30 = 70 m</text>'
+    o += '<text x="76" y="114" font-size="27" fill="#475569">Jalan pintas: <tspan font-weight="800" fill="#d92d20" font-size="32">? m</tspan></text>'
+    return ai_gambar('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/pythagoras_taman_ai.jpg', 'Taman: lewat pinggir 40 m lalu 30 m (70 m) atau potong lewat rumput lewat jalan pintas yang panjangnya belum diketahui', o)
 
 
 MATERI = [
