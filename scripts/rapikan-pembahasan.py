@@ -45,6 +45,55 @@ def _sejajarkan(t):
     return '\n'.join(out)
 
 
+SIMBOL = re.compile(r'(<=|>=|\\le|\\ge|<|>|=)')
+OPERASI = re.compile(r'(Tambah|Kurangi|Bagi|Kalikan|Buka|Kumpulkan|Sederhanakan|Pindahkan)')
+LANGKAH = re.compile(r'^(jadi|dan|yaitu|sehingga|maka)? ?\$([^$\n]+)\$[.,;:]?$')
+
+
+def _blok_langkah(t):
+    """Langkah menyelesaikan pertidaksamaan (>=2 baris rumus berurutan) jadi satu blok aligned:
+    simbol relasi sejajar, nama operasi ('Kurangi 3') di kolom kanan."""
+    L = t.split('\n'); out = []; i = 0
+    while i < len(L):
+        m = LANGKAH.match(L[i])
+        if not m or not SIMBOL.search(m.group(2)):
+            out.append(L[i]); i += 1; continue
+        # kumpulkan langkah: [label?] + rumus
+        lab0 = None
+        if out and out[-1].endswith(':') and '$' not in out[-1] and OPERASI.match(out[-1]):
+            lab0 = out.pop()[:-1]
+        langkah = [(lab0, m.group(2))]; j = i + 1
+        while j < len(L):
+            lab = None; k = j
+            if k + 1 < len(L) and '$' not in L[k] and L[k].endswith(':') and len(L[k]) <= 48 and OPERASI.match(L[k]):
+                lab = L[k][:-1]; k += 1
+            mm = LANGKAH.match(L[k]) if k < len(L) else None
+            if not mm or not SIMBOL.search(mm.group(2)): break
+            langkah.append((lab, mm.group(2))); j = k + 1
+        if len(langkah) < 2:
+            out.append(L[i]); i += 1; continue
+        baris = []
+        for lab, rumus in langkah:
+            a = SIMBOL.search(rumus)
+            kiri, sisa = rumus[:a.start()].strip(), rumus[a.start():].strip()
+            r = (kiri + ' &' + sisa).replace(r'\frac', r'\tfrac')
+            if lab:
+                tanda = r'\downarrow\ ' if baris else ''
+                baris.append(r'&\ ' + tanda + r'\text{\small ' + lab.replace('%', r'\%') + '}')
+            baris.append(r)
+        out.append(r'$$\begin{aligned}' + r' \\ '.join(baris) + r'\end{aligned}$$')
+        i = j
+    return '\n'.join(out)
+
+
+def _permisalan(t):
+    """Satu permisalan satu baris: 'lebar = $l$, maka panjang = $l + 2$' dipecah sebelum 'maka'/'dan'."""
+    def per_baris(b):
+        if len(re.findall(r'= \$[^$]{1,14}\$', b)) < 2: return b
+        return re.sub(r'(= \$[^$]{1,14}\$[,.]?)\s+(maka|dan|serta)\s', r'\1\n\2 ', b)
+    return '\n'.join(per_baris(b) for b in t.split('\n'))
+
+
 def rapikan(teks):
     if not teks: return teks
     kepala, sep, ekor = teks.partition('[Sumber soal:')
@@ -58,6 +107,8 @@ def rapikan(teks):
     t = _persamaan_sendiri(t)
     t = '\n'.join(l.strip() for l in t.split('\n')).strip()
     t = _sejajarkan(t)
+    t = _blok_langkah(t)
+    t = _permisalan(t)
     return t + ('\n' + sep + ekor if sep else '')
 
 
