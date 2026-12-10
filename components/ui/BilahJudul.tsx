@@ -34,5 +34,5 @@ export function PanahKiri() {
 }
 
 export function JudulBilah({ children }: { children: React.ReactNode }) {
-  return <h1 className="truncate text-lg font-extrabold tracking-tight text-slate-900">{children}</h1>
+  return <h1 className="min-w-0 truncate text-base font-bold tracking-tight text-slate-900">{children}</h1>
 }
