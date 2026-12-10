@@ -102,3 +102,10 @@ Sebaran Bloom soal: C2 ≈ 11, C3 ≈ 22, C4 ≈ 13. Cocok untuk persiapan TKA (
 - **Cakupan:** setiap soal aktif kini terpeta ke satu kartu; 0 soal tanpa kartu.
 - **Materi:** 63 slide (33 kartu konsep, 20 kartu baru/Coba hasil audit). Belum diuji dengan siswa nyata.
 - **Belum:** uji tampilan di layar siswa (gambar, slide baru), label/banner TKA di tampilan, ukuran hasil belajar dari data siswa.
+
+## 6. Uji layar HP 375 px (10 Des 2026, akun uji pemilik)
+
+- Diuji: materi (kartu baru), Coba jawab, Paket 3 soal 7-10, Paket 4 soal 1-10, layar hasil, "Baca lagi", "Lihat Kunci Jawaban".
+- **Diperbaiki:** gambar langkah aljabar meluber/terpotong/mengecil; strip garis bilangan (potongan PDF) terbaca ±30% (diganti 15 PNG buatan sendiri + strip tampil selebar kolom); `<button>` dalam `<button>` pada pilihan bergambar (galat hidrasi); penanda `[pertanyaan]` bocor ke siswa; galat server-vs-klien pada tinjauan; gambar segitiga soal 30 memuat serpihan teks buku di tepi kiri (dipotong ulang, `uk18_segitiga_b.png`).
+- **Terbuka (keputusan pemilik):** huruf "x" dan "l" pada teks biasa (font tubuh) mirip "×" dan "1" ("36x" tampak "36×", "12l" tampak "12l/121"). Pilihan: rumus aljabar pendek di pembahasan/soal ditulis dengan KaTeX (`$36x+18$`), atau huruf variabel dalam teks biasa dirender miring.
+- Label beban pada gambar timbangan (soal 29) kecil di HP, tetapi nilainya ada di teks soal dan gambar bisa diperbesar.
