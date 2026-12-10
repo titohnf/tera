@@ -27,6 +27,9 @@ Lewat batas: pindahkan ke "Lanjutan" atau pangkas pelengkap, bukan inti. Pythago
 - Sorotan hijau, soal cek biru; tabel sempit diganti gambar.
 - Setiap kartu bersoal punya awalan soal bank untuk "Baca lagi".
 
+## Pemeriksa otomatis (lapis 1, wajib sebelum topik dinyatakan selesai)
+`python3 -I docs/materi-tera/periksa_materi.py <nama topik>` (tanpa nama: tiga topik matematika). GAGAL (keluar 1) = wajib diperbaiki: jumlah kartu (Inti ≤ 14, Lanjutan ≤ 8, atau ≤ 15 tanpa pembatas), hook bergambar, kartu 2 berjudul "Jawabannya…", label konteks tiap kartu, maks. satu cek per kartu, sebaran kunci cek 15-40% per huruf, kartu Contoh mati, pembahasan dan label sumber tiap cek, teks alternatif gambar, tanpa tulisan "dibuat dengan AI". TEGUR = dilihat manusia: kartu >130 kata tanpa gambar, lebih dari 2 kartu berturut-turut tanpa gambar, rangkuman tidak kembali ke hook, kartu >220 kata. Diuji: PtLSV versi lama GAGAL 5, versi sekarang 0; Pythagoras dan Relasi dan Fungsi 0. Aturan "kartu 2 menjawab hook" belum cocok untuk BIN 9 (rumpun bahasa menjawab di kartu belakang), jadi pemeriksa ini khusus matematika. Dewan hanya untuk jenis topik baru atau perubahan standar; tiap topik cukup pemeriksa ini plus tinjauan manusia 5 menit.
+
 ## Wajib vs opsional
 Wajib: fungsi bertanda "ya", pemeriksa kunci, label sumber, peta kartu-soal. Opsional: jumlah gambar, tripel/koordinat dan sejenisnya (khas topik), tes awal, tautan pengecoh-miskonsepsi.
 
