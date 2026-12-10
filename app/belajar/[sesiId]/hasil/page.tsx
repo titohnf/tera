@@ -461,14 +461,14 @@ export default async function HasilSesi({
 
           Deretan nomor tanpa tautan, sengaja: di layar ini nomor bukan pintu
           menuju kunci, melainkan peta soal mana yang akan dikerjakan ulang. */}
-      <div className="rounded-xl bg-white p-5 shadow-kartu">
+      <div className="rounded-2xl bg-white p-5 shadow-kartu">
         <div className="text-center">
           {/* Yang dinilai PAKET ini, bukan putaran yang barusan. Putaran kedua
               yang berisi empat soal dan benar semua bukan "100%" — ia paket
               yang naik dari 6/10 jadi 10/10, dan angka yang dicetak di sini
               harus angka yang sama dengan yang dibawa pulang ke daftar paket. */}
-          <p className="text-sm text-gray-500">
-            <span className="font-medium text-gray-700">
+          <p className="text-base text-gray-500">
+            <span className="font-semibold text-gray-800">
               {/* Nama yang sama dengan yang dibaca di layar pengerjaannya.
                   Sebuah probe yang di halaman soalnya bernama "Pengecekan
                   Ulang" lalu di halaman nilainya bernama "Latihan" membuat
@@ -483,9 +483,9 @@ export default async function HasilSesi({
             </span>
           </p>
           <p className="mt-1 text-4xl font-bold tracking-tight text-gray-900">{persen}%</p>
-          {label && <p className="mt-0.5 text-sm font-semibold text-blue-600">{label}</p>}
+          {label && <p className="mt-0.5 text-base font-bold text-[#3b6fd8]">{label}</p>}
           {paketIni && (
-            <p className="mt-1 text-sm text-gray-500">
+            <p className="mt-1 text-base text-gray-600">
               {paketIni.benar} dari {paketIni.total} soal benar
               {paketIni.putaran > 1 && ` · putaran ke-${paketIni.putaran}`}
             </p>
@@ -503,7 +503,7 @@ export default async function HasilSesi({
             kesepuluh soal paketnya. */}
         {petak.length > 0 && (
           <>
-            <p className="mt-4 text-xs font-medium text-gray-500">
+            <p className="mt-4 text-sm font-medium text-gray-500">
               Putaran ini — {petak.length} soal
             </p>
             <KeteranganJawaban rincian={cacah} className="mt-2" />
@@ -526,8 +526,8 @@ export default async function HasilSesi({
           Bukan peringatan dan bukan pagar — warnanya biru muda, bukan merah,
           dan tidak ada satu pun kendali yang dinonaktifkan olehnya. */}
       {pendampingan && (
-        <div className="rounded-xl bg-blue-50 p-4">
-          <p className="text-sm leading-relaxed text-blue-900">{pendampingan}</p>
+        <div className="rounded-2xl bg-blue-50 p-4">
+          <p className="text-base leading-[1.7] text-blue-900">{pendampingan}</p>
         </div>
       )}
 
@@ -546,18 +546,18 @@ export default async function HasilSesi({
           dengan nilai di atas: bukan pengulangan tanpa guna, melainkan satu-
           satunya tempat nama topiknya muncul di layar hasil. */}
       {petaPaket && paketIni ? (
-        <div className="overflow-hidden rounded-xl bg-white shadow-kartu">
+        <div className="overflow-hidden rounded-2xl bg-white shadow-kartu">
           <div className="flex items-start justify-between gap-3 p-4">
             <div className="min-w-0">
-              <p className="text-sm font-medium text-gray-900">{petaPaket.topikNama}</p>
-              <p className="text-xs text-gray-400">
+              <p className="text-base font-semibold text-gray-900">{petaPaket.topikNama}</p>
+              <p className="text-sm text-gray-400">
                 {petaPaket.topikId} · {namaPaketAnak(petaPaket)}
               </p>
-              <p className="text-xs text-gray-400">{paketIni.total} Soal</p>
+              <p className="text-sm text-gray-400">{paketIni.total} Soal</p>
             </div>
             <div className="shrink-0 text-right">
-              <p className="text-sm font-semibold text-gray-900">{persen}%</p>
-              {label && <p className="text-xs text-gray-500">{label}</p>}
+              <p className="text-base font-bold text-gray-900">{persen}%</p>
+              {label && <p className="text-sm text-gray-500">{label}</p>}
               {/* Kunci jawaban milik paket ini, jadi tinggal di kartunya: link
                   kecil tepat di bawah nilai yang dikuncinya. */}
               {bukanPaket === null && !kunciTerbuka && (
@@ -571,20 +571,20 @@ export default async function HasilSesi({
           </div>
         </div>
       ) : rincian.length === 0 ? (
-        <div className="rounded-xl bg-white p-4 shadow-kartu">
-          <p className="text-sm leading-relaxed text-gray-500">
+        <div className="rounded-2xl bg-white p-4 shadow-kartu">
+          <p className="text-base leading-relaxed text-gray-500">
             Tidak ada rincian topik untuk sesi ini.
           </p>
         </div>
       ) : (
-        <div className="divide-y divide-gray-100 overflow-hidden rounded-xl bg-white shadow-kartu">
+        <div className="divide-y divide-gray-100 overflow-hidden rounded-2xl bg-white shadow-kartu">
           {rincian.map(baris => {
             const p = persenDari(Number(baris.score), Number(baris.max_score))
             const l = labelPenguasaan(rubrik, p)
             return (
               <div key={baris.group_id} className="flex items-center justify-between gap-3 p-4">
                 <div className="min-w-0">
-                  <p className="text-sm font-medium text-gray-900">{baris.topic}</p>
+                  <p className="text-base font-semibold text-gray-900">{baris.topic}</p>
                   {baris.theme && <p className="text-xs text-gray-400">{baris.theme}</p>}
                   <p className="text-xs text-gray-400">{baris.answered} Soal</p>
                 </div>
@@ -599,12 +599,12 @@ export default async function HasilSesi({
       )}
 
       {bacaUlang.length > 0 && (
-        <div className="rounded-xl bg-white p-4 shadow-kartu">
-          <p className="text-sm font-semibold text-gray-900">Baca lagi bagian ini</p>
-          <p className="mt-0.5 text-xs text-gray-500">Soal yang masih salah berhubungan dengan bagian materi berikut.</p>
+        <div className="rounded-2xl bg-white p-4 shadow-kartu">
+          <p className="text-base font-bold text-gray-900">Baca lagi bagian ini</p>
+          <p className="mt-0.5 text-sm text-gray-500">Soal yang masih salah berhubungan dengan bagian materi berikut.</p>
           <div className="mt-2 divide-y divide-gray-100">
             {bacaUlang.map(b => (
-              <Link key={b.judul} href={b.href} className="flex items-center justify-between gap-3 py-2.5 text-sm font-medium text-blue-600">
+              <Link key={b.judul} href={b.href} className="flex items-center justify-between gap-3 py-3 text-base font-medium text-[#3b6fd8]">
                 <span>{b.judul}</span>
                 <span aria-hidden>→</span>
               </Link>
