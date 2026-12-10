@@ -131,3 +131,4 @@ R(9, 1, TOPIK,
  '<b>Tema</b> = gagasan sentral cerita; <b>amanat</b> = pesan yang dapat dipetik.', 'Perubahan tokoh dan latar dilihat dengan membandingkan awal dan akhir cerita.'],
 []),
 ]
+MATERI[0]['hook'] = 'Dua temanmu membaca teks yang sama, tetapi menyimpulkan hal yang berbeda. <b>Siapa yang benar?</b> Kamu akan belajar membuktikannya dari teks itu sendiri.'

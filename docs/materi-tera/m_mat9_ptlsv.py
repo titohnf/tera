@@ -282,3 +282,4 @@ _sisip('Kesalahan yang sering terjadi',
   coba('Pertidaksamaan 5x + 2 &gt; 22. Pilihan yang benar adalah ...',['x &gt; 4','x &lt; 4','x &gt; 20','x &lt; 20'],0,'Uji batas 4: 5(4) + 2 = 22, dan 22 > 22 salah, jadi 4 tidak ikut. Uji x = 5: 27 > 22 benar, jadi arah ke kanan. Jadi x > 4. (Hitung lengkap: 5x > 20, x > 4.)')))
 
 _tambah('Awas: bilangan negatif membalik tanda', 'Penyelesaian 7 − 2x')
+MATERI[0]['hook'] = 'Rambu di depan sekolah: <b>maks. 30 km/jam</b>. Motor yang melaju 30 km/jam: boleh atau tidak? Bagaimana dengan 31? Matematika punya cara menulis aturan seperti ini.'

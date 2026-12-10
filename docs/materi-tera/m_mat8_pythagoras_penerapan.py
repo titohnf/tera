@@ -66,14 +66,12 @@ def _hero():
     o += '<line x1="70" y1="34" x2="160" y2="150" stroke="#b45309" stroke-width="6" stroke-linecap="round"/>'
     o += '<line x1="70" y1="34" x2="160" y2="150" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="1 11" stroke-linecap="round"/>'
     o += '<path d="M70 134 L86 134 L86 150" fill="none" stroke="#3b6fd8" stroke-width="2.5"/>'
-    o += _t(77, 100, '4 m', 14, True, '#1f2937', 'start')
+    o += _t(80, 100, '? m', 18, True, '#b42318', 'start')
     o += _t(115, 174, 'jarak 3 m', 14, True, '#1f2937')
     o += _t(150, 78, 'tangga\n5 m', 14, True, '#b42318', 'start')
-    o += '<rect x="214" y="44" width="92" height="84" rx="12" fill="#fff" stroke="#3b6fd8" stroke-width="2.5"/>'
-    o += _t(260, 62, 'a² + b² = c²', 14, True, '#3b6fd8')
-    o += _t(260, 88, '3² + 4² = 5²', 14, True, '#1f2937')
-    o += _t(260, 110, '9 + 16 = 25', 14, True, '#1f2937')
-    return fig(svg(o, 184, 'Tangga 5 m bersandar pada dinding: tinggi 4 m, jarak kaki 3 m; 3² + 4² = 5²'))
+    o += '<rect x="214" y="62" width="92" height="50" rx="12" fill="#fff" stroke="#3b6fd8" stroke-width="2.5"/>'
+    o += _t(260, 87, 'a² + b² = c²', 15, True, '#3b6fd8')
+    return fig(svg(o, 184, 'Tangga 5 m bersandar pada dinding: jarak kaki 3 m, tinggi ujung belum diketahui'))
 
 
 MATERI = [
@@ -180,3 +178,4 @@ R(8, 1, TOPIK,
 []),
 ]
 MATERI[0]['hero'] = _hero()
+MATERI[0]['hook'] = 'Tangga 5 m bersandar di dinding, kakinya 3 m dari dinding. Setinggi apa ujung tangga itu? Kamu bisa <b>menghitungnya tanpa memanjat dan tanpa meteran</b>.'
