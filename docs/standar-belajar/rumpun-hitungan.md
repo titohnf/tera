@@ -45,3 +45,6 @@ Hasil audit cakupan (1.5a) memuat kolom "ada trik?" untuk tiap jenis soal.
 - Generator `docs/materi-tera/svg.py`: `garis_bilangan`, `timbangan`, `cermin_bilangan`, `langkah_aljabar`, `peta_simbol`, `alur`, `kisi`.
 - Pilihan jawaban bergambar (mis. garis bilangan): dibuat sendiri sebagai PNG berukuran ramah HP (viewBox 300–340, angka besar, strip lebar tampil selebar kolom), bukan potongan PDF lebar. Bucket `quiz-uploads` menolak SVG: render ke PNG 4x. Gambar yang dipotong dari PDF diperiksa: tidak boleh memuat serpihan teks buku di tepinya.
 - Gambar langkah aljabar: catatan panjang dibungkus, tinggi dihitung dinamis, batas tinggi 380 px.
+
+## H6. Membangun materi
+Jalankan dari akar repo: `PYTHONPATH=docs/materi-tera python3 docs/materi-tera/bangun.py <modul> <nama>` (jalur keluaran relatif; dari folder lain hasilnya tersasar). Lalu `node --env-file=.env.local scripts/impor-materi-tera.mjs <nama> --tulis`. Foto berlisensi: pembantu `foto()` di `svg.py` (standar 1.4b).

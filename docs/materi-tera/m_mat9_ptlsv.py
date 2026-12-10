@@ -1,10 +1,11 @@
 from h2 import *
-from svg import fig, garis_bilangan, peta_simbol, alur, timbangan, cermin_bilangan, langkah_aljabar, baris_kata
+from svg import fig, foto, garis_bilangan, peta_simbol, alur, timbangan, cermin_bilangan, langkah_aljabar, baris_kata
 MAPEL='Matematika'; KELAS='Kelas 9'; SEMESTER=1; KURIKULUM='TKA'
 MATERI=[
 R(9,1,'Pertidaksamaan Linear Satu Variabel',
  ['Menyelesaikan pertidaksamaan linear satu variabel','Menggambar penyelesaiannya pada garis bilangan','Mengecek nilai x dengan substitusi','Menentukan bilangan bulat terkecil atau terbesar yang memenuhi','Menyusun dan menyelesaikan pertidaksamaan dari soal cerita'],
 [('Pertidaksamaan di sekitar kita',
+   foto('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/kebumen_800.jpg','Rambu batas kecepatan 30 km di tepi jalan Kebumen','Foto: DARMAS SB, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Rambu_Batas_Kecepatan_Di_Jl.Indrakila_Kebumen_Pada_Kendaraan_Maximal_30_Km.jpg">Wikimedia Commons</a> (diubah: dikecilkan)')+
    p('Aturan sehari-hari sering memakai batas: <b>kecepatan maksimum 30 km/jam</b> di depan sekolah, atau film yang <b>hanya untuk usia tidak kurang dari 17 tahun</b>.')+
    p('Perhatikan: kecepatan yang boleh bukan hanya satu angka. 30, 25, 20, bahkan 10 km/jam semuanya boleh. Jawabannya <b>banyak nilai</b>, yaitu semua kecepatan yang tidak lebih dari 30. Inilah ciri pertidaksamaan.')+
    coba('Kecepatan maksimum di depan sekolah 30 km/jam. Kecepatan yang <b>tidak</b> diperbolehkan adalah ...',['25 km/jam','30 km/jam','40 km/jam','15 km/jam'],2,'"Maksimum 30" berarti tidak boleh lebih dari 30, tetapi tepat 30 masih boleh. Jadi yang dilarang adalah 40 km/jam.')),
@@ -69,6 +70,8 @@ R(9,1,'Pertidaksamaan Linear Satu Variabel',
    p('Bila dikali atau dibagi bilangan <b>negatif</b>, kedua tanda berbalik <b>dan urutan bagian ikut tertukar</b>.')+
    coba('Penyelesaian 3 ≤ 5 − x &lt; 7 adalah ...',['−2 &lt; x ≤ 2','−2 ≤ x &lt; 2','2 ≤ x &lt; −2','−2 &lt; x &lt; 2'],0,'Kurangi 5: −2 ≤ −x < 2. Kalikan −1: tanda berbalik dan urutan tertukar, sehingga 2 ≥ x > −2, yaitu −2 < x ≤ 2. Cek: x = 2 memberi 5 − 2 = 3 (memenuhi ≤ 3), sedangkan x = −2 memberi 7 (tidak memenuhi < 7).')),
   ('Dari cerita ke pertidaksamaan',
+   foto('https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/materi-foto/jembatan_800.jpg','Rambu batas beban 10 ton di jembatan','Foto: Judgefloro, domain publik, via <a href="https://commons.wikimedia.org/wiki/File:10-ton_weight_limit_sign_at_the_Old_Sta._Mesa_Bridge_-_1.jpg">Wikimedia Commons</a> (diubah: dikecilkan)')+
+   p('Rambu di jembatan: <b>10 T</b> berarti beban kendaraan <b>tidak lebih dari 10 ton</b>. Kita tulis b ≤ 10, dengan b = beban dalam ton.')+
    fig(baris_kata([('lebih dari 12','x > 12','biru'),('kurang dari 12','x < 12','hijau'),('paling sedikit 12','x ≥ 12','kuning'),('tidak kurang dari 12','x ≥ 12','kuning'),('paling banyak 12','x ≤ 12','ungu'),('tidak lebih dari 12','x ≤ 12','ungu')],'Kata kunci soal cerita'))+
    p('Kata lain: <b>minimal</b> = paling sedikit, <b>maksimal</b> = paling banyak. Ingat: “tidak lebih dari” berarti boleh <b>sama</b>, jadi tandanya ≤.')+
    p('Langkah: <b>(1)</b> beri nama pada yang dicari, misal umur Ali = x. <b>(2)</b> cari kata kunci. <b>(3)</b> tulis pertidaksamaannya.')+
