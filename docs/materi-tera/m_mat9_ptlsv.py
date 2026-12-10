@@ -118,16 +118,15 @@ MATERI[0]['contoh'] = []
 
 # Soal bank (awalan prompt) -> bagian materi yang menjelaskannya; dipakai halaman hasil untuk "Baca lagi".
 MATERI[0]['peta'] = {
-    'Boleh menambah, mengurangi, mengalikan, membagi': ['Penyelesaian x - 5'],
-    'Awas: bilangan negatif membalik tanda': ['Penyelesaian -2x < 10', 'Jika kedua ruas dikali bilangan neg'],
-    'Langkah menyelesaikan': ['Penyelesaian 3x - 4', 'Penyelesaian 2x + 3 > 11'],
-    'Bilangan bulat terkecil dan terbesar': ['Bilangan bulat terbesar yang memenu', 'Nilai x bulat terkecil'],
+    'Boleh menambah, mengurangi, mengalikan, membagi': ['Penyelesaian x + 9'],
+    'Awas: bilangan negatif membalik tanda': ['Penyelesaian −3x < 12', 'Jika kedua ruas pertidaksamaan 6 < 10'],
+    'Langkah menyelesaikan': ['Penyelesaian 5x + 3'],
+    'Bilangan bulat terkecil dan terbesar': ['Bilangan bulat terbesar yang memenuhi x ≤', 'Bilangan bulat terkecil yang memenuhi 2x'],
     'Variabel di kedua ruas': ['Diketahui pertidaksamaan sebagai berikut'],
     'Menggambar pada garis bilangan': ['Diketahui pertidaksamaan sebagai berikut'],
     'Menulis himpunan penyelesaian': ['Diketahui pertidaksamaan sebagai berikut'],
     'Enam langkah soal cerita': ['Sebuah jasa pengantaran'],
-    'Pertidaksamaan di sekitar kita': ['Umur Ali (x) lebih dari 12'],
-    'Dari cerita ke pertidaksamaan': ['Umur Ali (x) lebih dari 12'],
+        'Dari cerita ke pertidaksamaan': ['Tinggi badan Raka (t)'],
     'Soal cerita: dari model sampai jawaban': ['Sebuah jasa pengantaran'],
 }
 
@@ -152,3 +151,131 @@ _tambah('Menulis himpunan penyelesaian', 'Di antara garis bilangan berikut yang 
 _tambah('Menggambar pada garis bilangan', 'Perhatikan garis bilangan berikut.')
 _tambah('Dari cerita ke pertidaksamaan', 'Pak Bayu mempunyai kayu balok', 'Sebuah almari di koperasi siswa')
 _tambah('Mengecek dengan mencoba nilai', 'Muhalim memiliki tiga batang besi')
+
+
+# ====== Audit cakupan (docs/materi-tera/audit/mat9_ptlsv.md): kartu penutup celah ======
+def _kartu(judul, html):
+    """Satu kartu; blok Coba dipisah jadi kartu 'Coba: <judul>' seperti _pisah()."""
+    k = html.find('<div class="mc coba"')
+    if k < 0: return [(judul, html)]
+    return [(judul, html[:k]), ('Coba: ' + judul, '<p>Uji dirimu dulu sebelum lanjut.</p>' + html[k:])]
+
+def _sisip(setelah, *kartu):
+    """Sisipkan kartu baru sesudah kartu 'setelah' (dan kartu Coba-nya bila ada)."""
+    daftar = MATERI[0]['konsep']; judul = [j for j, _ in daftar]
+    i = judul.index(setelah)
+    if i + 1 < len(daftar) and daftar[i + 1][0] == 'Coba: ' + setelah: i += 1
+    baru = [t for j, h in kartu for t in _kartu(j, h)]
+    MATERI[0]['konsep'] = daftar[:i + 1] + baru + daftar[i + 1:]
+
+def _pindah(awalan, dari, ke):
+    peta = MATERI[0]['peta']
+    peta[dari] = [a for a in peta.get(dari, []) if a != awalan]
+    peta.setdefault(ke, []).append(awalan)
+
+# N11: pertidaksamaan -> garis bilangan (arah sebaliknya) + uji nilai negatif
+_sisip('Menggambar pada garis bilangan',
+ ('Dari pertidaksamaan ke garis bilangan',
+  p('Sekarang arahnya dibalik: kamu punya pertidaksamaan, lalu menggambar penyelesaiannya. Langkahnya <b>selesaikan dulu</b>, baru <b>gambar</b>.')+
+  fig(langkah_aljabar([('2x − 4 ≥ 6','tambah 4'),('2x ≥ 10','bagi 2 (positif)'),('x ≥ 5','lingkaran penuh di 5, arsiran ke kanan')],'Dari 2x − 4 ≥ 6 ke garis bilangan'))+
+  fig(garis_bilangan([('x ≥ 5',5,True,'kanan')],2,8,'Penyelesaian 2x − 4 ≥ 6'))+
+  p('<b>Memeriksa gambar:</b> ambil satu angka di daerah arsiran, misal 7. 2(7) − 4 = 10, dan 10 ≥ 6 benar. Angka di luar arsiran, misal 3, memberi 2 ≥ 6 yang salah.')+
+  coba('Pertidaksamaan 3x + 1 &lt; 10. Gambar penyelesaiannya adalah ...',['lingkaran kosong di 3, arsiran ke kiri','lingkaran penuh di 3, arsiran ke kiri','lingkaran kosong di 3, arsiran ke kanan','lingkaran kosong di 9, arsiran ke kiri'],0,'3x + 1 < 10 → 3x < 9 → x < 3. Tanda < berarti lingkaran kosong, dan "kurang dari" berarti arsiran ke kiri.')+
+  coba('Apakah x = −2 memenuhi 1 − 3x &gt; 5?',['ya, 1 − 3(−2) = 7 dan 7 &gt; 5','tidak, 1 − 3(−2) = −5','ya, 1 − 3(−2) = 5','tidak, karena −2 negatif'],0,'Ganti x dengan −2: 1 − 3(−2) = 1 + 6 = 7. Karena 7 > 5, nilai itu memenuhi. Hati-hati: −3 dikali −2 hasilnya positif.')))
+
+# N1: sederhanakan dulu (kurung, tanda minus)
+_sisip('Langkah menyelesaikan',
+ ('Sederhanakan dulu: kurung dan suku sejenis',
+  p('Kadang pertidaksamaan memuat <b>kurung</b>. Buka kurung dulu, gabungkan <b>suku sejenis</b> (yang sama-sama memuat x, atau sama-sama bilangan), baru selesaikan.')+
+  p('<b>Awas:</b> tanda <b>minus di depan kurung</b> membalik tanda semua yang ada di dalam: <b>−(2x − 3) = −2x + 3</b>.')+
+  fig(langkah_aljabar([('6x − (2x − 3) ≥ 15','buka kurung: −(2x − 3) = −2x + 3'),('6x − 2x + 3 ≥ 15','gabung suku x: 4x + 3 ≥ 15'),('4x ≥ 12','bagi 4'),('x ≥ 3',None)],'Menyederhanakan sebelum menyelesaikan'))+
+  coba('Penyelesaian 5x − (3x + 4) &lt; 10 adalah ...',['x &lt; 7','x &lt; 3','x &gt; 7','x &lt; 14'],0,'Buka kurung: 5x − 3x − 4 < 10, jadi 2x − 4 < 10, 2x < 14, x < 7. Jawaban x < 3 muncul bila −(3x + 4) dibuka menjadi −3x + 4 (lupa membalik tanda di dalam kurung).')+
+  coba('Penyelesaian −(x − 4) ≥ 2(x − 1) adalah ...',['x ≤ 2','x ≥ 2','x ≤ −2','x ≤ 6'],0,'Buka kurung: −x + 4 ≥ 2x − 2. Kumpulkan: 6 ≥ 3x. Bagi 3: 2 ≥ x, yaitu x ≤ 2. Cek x = 0: −(0 − 4) = 4 dan 2(0 − 1) = −2, benar 4 ≥ −2.')))
+_pindah('Penyelesaian dari (7x', 'Langkah menyelesaikan', 'Sederhanakan dulu: kurung dan suku sejenis')
+_pindah('Penyelesaian dari 8x − (5x', 'Langkah menyelesaikan', 'Sederhanakan dulu: kurung dan suku sejenis')
+_pindah('Jika −(3y', 'Awas: bilangan negatif membalik tanda', 'Sederhanakan dulu: kurung dan suku sejenis')
+
+# N2: koefisien pecahan dan hasil pecahan
+_sisip('Variabel di kedua ruas',
+ ('Koefisien pecahan dan jawaban pecahan',
+  p('Bila x dikali pecahan, misalnya <b>½x</b>, kalikan kedua ruas dengan <b>kebalikannya</b> supaya koefisien menjadi 1. Untuk ½x kalikan 2; untuk ¼x kalikan 4.')+
+  fig(langkah_aljabar([('⅓x − 2 < 4','tambah 2'),('⅓x < 6','kali 3 (positif, tanda tetap)'),('x < 18',None)],'Koefisien pecahan'))+
+  p('Jawaban juga boleh <b>pecahan</b>. Contoh: −4x ≥ 10, bagi −4 (negatif, tanda berbalik): x ≤ −10/4 = <b>−2½</b>. Bilangan campuran negatif: −2½ lebih kecil dari −2, bukan lebih besar.')+
+  coba('Penyelesaian ¼x + 3 ≥ 5 adalah ...',['x ≥ 8','x ≥ 2','x ≥ 1/2','x ≥ 20'],0,'Kurangi 3: ¼x ≥ 2. Kalikan 4: x ≥ 8. Pilihan x ≥ 2 muncul bila lupa mengalikan 4.')+
+  coba('Penyelesaian −4x ≥ 10 adalah ...',['x ≤ −2½','x ≥ −2½','x ≤ 2½','x ≥ 2½'],0,'Bagi −4 (negatif), tanda berbalik: x ≤ −10/4 = −2½. Tanda "≥" menjadi "≤" dan hasilnya tetap negatif.')))
+_pindah('Penyelesaian dari ½x', 'Langkah menyelesaikan', 'Koefisien pecahan dan jawaban pecahan')
+
+# N3: himpunan kosong
+_sisip('Menyelesaikan pertidaksamaan ganda',
+ ('Bila tidak ada bilangan bulat yang memenuhi',
+  p('Untuk x <b>bilangan bulat</b>, kadang rentang penyelesaiannya <b>terlalu sempit</b>. Contoh: 1 &lt; 3x &lt; 2. Bagi 3: ⅓ &lt; x &lt; ⅔. Tidak ada bilangan bulat di antara ⅓ dan ⅔.')+
+  p('Maka himpunan penyelesaiannya <b>kosong</b>, ditulis <b>{ }</b> atau <b>∅</b>. Itu jawaban yang sah, bukan salah hitung.')+
+  coba('HP dari 2 &lt; 4x &lt; 3 untuk x bilangan bulat adalah ...',['{1}','{0}','{ }','{0, 1}'],2,'Bagi 4: ½ < x < ¾. Tidak ada bilangan bulat di antara ½ dan ¾, jadi HP = { }.')+
+  coba('HP dari −1 &lt; 2x &lt; 1 untuk x bilangan bulat adalah ...',['{0}','{−1, 0, 1}','{ }','{−½, 0, ½}'],0,'Bagi 2: −½ < x < ½. Bilangan bulat di antaranya hanya 0, jadi HP = {0}. Pecahan seperti −½ tidak boleh karena x harus bulat.')))
+
+# N4: rumus bangun (penyegar) dan N5: yang ditanya belum tentu x
+_sisip('Soal rata-rata nilai',
+ ('Rumus bangun yang sering muncul',
+  p('Soal pertidaksamaan sering memakai rumus bangun. Ini <b>penyegar</b> dari pelajaran sebelumnya; hafalkan yang ini saja.')+
+  tb(['Bangun','Rumus'],('Persegi panjang','Luas = p × l &nbsp;·&nbsp; Keliling = 2(p + l)'),('Jajar genjang','Luas = alas × tinggi'),('Segitiga','Luas = ½ × alas × tinggi'),('Belah ketupat','Luas = ½ × d₁ × d₂ (d = diagonal)'),('Balok','Volume = p × l × t'),('Kerangka balok','Panjang rusuk seluruhnya = 4(p + l + t)'))+
+  coba('Jajar genjang beralas (x + 2) cm dan tinggi 4 cm. Luasnya tidak lebih dari 40 cm². Pertidaksamaannya ...',['4(x + 2) ≤ 40','½ · 4(x + 2) ≤ 40','2(x + 6) ≤ 40','4 + x + 2 ≤ 40'],0,'Luas jajar genjang = alas × tinggi = (x + 2) × 4. "Tidak lebih dari 40" berarti ≤ 40. Pilihan dengan ½ adalah rumus segitiga.')+
+  coba('Kawat sepanjang 100 cm dipakai untuk membuat kerangka balok berukuran p cm × 3 cm × 2 cm. Seluruh rusuk balok tidak boleh lebih panjang dari kawat itu. Pertidaksamaannya ...',['4(p + 3 + 2) ≤ 100','p · 3 · 2 ≤ 100','2(p + 3 + 2) ≤ 100','4p + 3 + 2 ≤ 100'],0,'Balok punya 12 rusuk: 4 rusuk tiap ukuran. Panjang seluruh rusuk = 4(p + 3 + 2). Pilihan p · 3 · 2 adalah rumus volume, bukan panjang rusuk.')),
+ ('Yang ditanya belum tentu x',
+  p('Kadang yang ditanya bukan x, tetapi <b>ekspresi</b> seperti lebar (4y + 2). Tulis dulu <b>apa yang ditanya</b>, lalu jangan lupa menghitungnya di akhir.')+
+  fig(langkah_aljabar([('15(4y + 2) ≥ 150','luas ≥ 150, bagi 15'),('4y + 2 ≥ 10','ini sudah lebarnya'),('lebar ≥ 10 m',None)],'Persegi panjang: panjang 15 m, lebar (4y + 2) m'))+
+  p('Kata <b>minimal</b> pada luas membuat <b>biaya minimal</b>: biaya terkecil terjadi pada luas terkecil. Jadi biaya minimal = luas minimal × harga per m².')+
+  coba('Persegi panjang berukuran panjang 12 m dan lebar (3y − 1) m. Luasnya tidak lebih dari 96 m². Lebar paling besar adalah ...',['8 m','3 m','96 m','12 m'],0,'12(3y − 1) ≤ 96, jadi 3y − 1 ≤ 8. Itu sudah lebarnya, jadi lebar paling besar 8 m. Jawaban 3 m adalah nilai y (y ≤ 3), bukan lebar.')+
+  coba('Tanah seluas minimal 50 m² akan dibangun. Biaya membangun Rp1.500.000 per m². Biaya minimal yang disediakan adalah ...',['Rp75.000.000','Rp50.000.000','Rp7.500.000','Rp750.000.000'],0,'Luas minimal 50 m², jadi biaya minimal = 50 × 1.500.000 = 75.000.000.')))
+_pindah('Tanah berbentuk persegi panjang berukuran panjang 20', 'Soal bangun datar', 'Yang ditanya belum tentu x')
+_pindah('Tanah seluas minimal', 'Soal bangun datar', 'Yang ditanya belum tentu x')
+_pindah('Tanah berbentuk persegi panjang berukuran panjang 30', 'Soal bangun datar', 'Yang ditanya belum tentu x')
+_pindah('Bentuk pertidaksamaan berikut yang menyatakan bahwa bangun', 'Soal bangun datar', 'Rumus bangun yang sering muncul')
+_pindah('Pak Toni ingin memasang pagar', 'Soal bangun datar', 'Rumus bangun yang sering muncul')
+_pindah('Tentukan nilai x sehingga volume balok', 'Soal bangun datar', 'Rumus bangun yang sering muncul')
+_pindah('Panjang diagonal belah ketupat', 'Soal bangun datar', 'Rumus bangun yang sering muncul')
+
+# N6: membaca timbangan
+_sisip('Bila tidak ada bilangan bulat yang memenuhi',
+ ('Membaca timbangan miring',
+  p('Pada timbangan, sisi yang <b>lebih berat turun</b>. Dari satu gambar kita dapat <b>satu pertidaksamaan</b>. Dua timbangan memberi <b>dua syarat sekaligus</b>, dan jawabannya adalah nilai yang memenuhi keduanya.')+
+  fig(langkah_aljabar([('Timbangan 1: b < 5','satu batang lebih ringan dari 5 g'),('Timbangan 2: 2b > 6','dua batang lebih berat dari 6 g, jadi b > 3'),('3 < b < 5','berat satu batang antara 3 g dan 5 g')],'Dua timbangan, dua syarat'))+
+  coba('Sebuah apel beratnya a gram. Pada satu timbangan, 3 apel lebih berat daripada beban 12 g. Pada timbangan lain, 1 apel lebih ringan daripada beban 6 g. Berat satu apel yang mungkin adalah ...',['3 g','4 g','5 g','6 g'],2,'3a > 12 berarti a > 4, dan a < 6. Gabungan: 4 < a < 6, jadi 5 g. Nilai 4 g dan 6 g tidak boleh karena batasnya tidak ikut.')))
+_pindah('Muhalim memiliki tiga batang besi', 'Mengecek dengan mencoba nilai', 'Membaca timbangan miring')
+
+# N7-N9: dua besaran, satuan, pembulatan ke atas
+_sisip('Enam langkah soal cerita',
+ ('Dua besaran yang berhubungan',
+  p('Kalau ada dua jenis benda yang jumlahnya dibatasi, tulis <b>keduanya dengan satu huruf saja</b>. Misal bebek 20 ekor lebih banyak dari ayam: ayam = a, bebek = a + 20.')+
+  fig(langkah_aljabar([('ayam a, bebek a + 20','bebek 20 lebih banyak'),('a + (a + 20) ≤ 100','jumlah tidak lebih dari 100'),('2a ≤ 80  →  a ≤ 40',None)],'Dua besaran, satu variabel'))+
+  p('Model <b>"sisa"</b>: uang Rp200.000 dipakai membeli b barang seharga Rp5.000, dan sisanya tidak boleh kurang dari Rp120.000. Maka <b>200.000 − 5.000b ≥ 120.000</b>.')+
+  coba('Kelereng merah 5 butir lebih sedikit daripada kelereng biru. Jumlah keduanya paling banyak 45. Bila kelereng biru b butir, pertidaksamaannya ...',['b + (b − 5) ≤ 45','b + (b + 5) ≤ 45','b − 5 ≤ 45','b + 5 ≤ 45'],0,'Merah 5 lebih sedikit dari biru, jadi merah = b − 5. Jumlah keduanya b + (b − 5), dan paling banyak 45 berarti ≤ 45.')+
+  coba('Uang Rp200.000 dipakai membeli b buku seharga Rp8.000. Sisa uang tidak boleh kurang dari Rp100.000. Pertidaksamaannya ...',['200.000 − 8.000b ≥ 100.000','200.000 − 8.000b ≤ 100.000','200.000 + 8.000b ≥ 100.000','8.000b ≥ 100.000'],0,'Sisa uang = 200.000 − 8.000b. "Tidak boleh kurang dari" berarti ≥ 100.000.')),
+ ('Samakan satuan dulu',
+  p('Sebelum membuat model, <b>samakan satuannya</b>. 1 ton = 1.000 kg, 1 kg = 1.000 g, 1 jam = 60 menit.')+
+  p('Contoh: truk berdaya angkut 2 ton, sopir 80 kg, tiap kotak 40 kg. Ubah 2 ton = 2.000 kg. Model: 80 + 40k ≤ 2.000, jadi k ≤ 48.')+
+  coba('Kapasitas lift 0,5 ton. Berat Pak Dedi 70 kg dan tiap kardus 20 kg. Paling banyak kardus yang boleh dibawa Pak Dedi adalah ...',['21','22','25','18'],0,'0,5 ton = 500 kg. Model: 70 + 20k ≤ 500, jadi k ≤ 21,5. Kardus utuh, jadi paling banyak 21. Pilihan 25 muncul bila berat Pak Dedi lupa dihitung (500 ÷ 20).')),
+ ('Paling sedikit berapa kali? Bulatkan ke atas',
+  p('Untuk "paling sedikit berapa kali", <b>bagi</b> jumlah seluruhnya dengan kapasitas sekali jalan, lalu <b>bulatkan ke atas</b>. Contoh: 125 kotak, sekali angkut 30 kotak. 125 ÷ 30 = 4,17. Empat kali masih sisa, jadi <b>5 kali</b>.')+
+  coba('Sebuah bus berkapasitas 40 kursi akan mengantar 170 siswa. Paling sedikit berapa kali perjalanan?',['4','5','6','170'],1,'170 ÷ 40 = 4,25. Empat kali masih menyisakan siswa, jadi harus 5 kali. Pembulatan ke atas, bukan ke bawah.')+
+  coba('Satu kotak muat 12 buku. Untuk 100 buku, paling sedikit diperlukan kotak sebanyak ...',['8','9','10','12'],1,'100 ÷ 12 = 8,33. Delapan kotak belum cukup, jadi 9 kotak.')))
+_pindah('Sebuah almari di koperasi siswa', 'Dari cerita ke pertidaksamaan', 'Dua besaran yang berhubungan')
+_pindah('Alif memiliki uang', 'Enam langkah soal cerita', 'Dua besaran yang berhubungan')
+_pindah('Mobil box berdaya angkut maksimal', 'Soal cerita: dari model sampai jawaban', 'Samakan satuan dulu')
+_pindah('Mobil box (sekali jalan paling banyak 37', 'Enam langkah soal cerita', 'Paling sedikit berapa kali? Bulatkan ke atas')
+_pindah('Mobil box (sekali jalan paling banyak 38', 'Enam langkah soal cerita', 'Paling sedikit berapa kali? Bulatkan ke atas')
+
+# N10: model keuntungan
+_sisip('Soal cerita: dari model sampai jawaban',
+ ('Model keuntungan',
+  p('<b>Untung = pendapatan − biaya</b>. Pendapatan = harga × banyak yang terjual. Contoh: jus Rp3.000 per gelas, biaya stan Rp50.000, untung paling sedikit Rp100.000. Model: 3.000n − 50.000 ≥ 100.000, jadi n ≥ 50.')+
+  coba('Kue dijual Rp4.000 per buah. Biaya membuat kue Rp60.000. Untung paling sedikit Rp100.000. Banyak kue minimal yang harus terjual adalah ...',['40','25','15','160'],0,'Model: 4.000n − 60.000 ≥ 100.000, jadi 4.000n ≥ 160.000 dan n ≥ 40. Pilihan 25 muncul bila biaya dikurangkan, bukan ditambahkan, pada 100.000.')))
+_pindah('Kelas membuka stan', 'Soal cerita: dari model sampai jawaban', 'Model keuntungan')
+
+# J1: jalan pintas (pelengkap)
+_sisip('Kesalahan yang sering terjadi',
+ ('Jalan pintas: uji batas pada pilihan',
+  p('Soal pilihan ganda sering menawarkan <b>x &gt; a</b>, <b>x &lt; a</b>, <b>x ≥ a</b>. Tanpa menghitung semuanya: <b>(1)</b> masukkan batas a ke pertidaksamaan asal. Bila "sama dengan" benar, batas ikut (≤ atau ≥); bila salah, batas tidak ikut. <b>(2)</b> masukkan satu angka di sisi arsiran; kalau benar, arah sudah tepat.')+
+  p('Jalan pintas ini bekerja bila pilihan berbeda pada batas atau arah. Bila semua batasnya berbeda, hitung lengkap. Untuk soal "pilih semua yang benar", periksa pernyataan satu per satu.')+
+  coba('Pertidaksamaan 5x + 2 &gt; 22. Pilihan yang benar adalah ...',['x &gt; 4','x &lt; 4','x &gt; 20','x &lt; 20'],0,'Uji batas 4: 5(4) + 2 = 22, dan 22 > 22 salah, jadi 4 tidak ikut. Uji x = 5: 27 > 22 benar, jadi arah ke kanan. Jadi x > 4. (Hitung lengkap: 5x > 20, x > 4.)')))
+
+_tambah('Awas: bilangan negatif membalik tanda', 'Penyelesaian 7 − 2x')

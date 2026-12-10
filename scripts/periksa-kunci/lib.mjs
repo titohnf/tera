@@ -90,4 +90,4 @@ export function himpunanPilihan(teks, lo = -30, hi = 30) {
 export const himpunanSama = (a, b) => a.size === b.size && [...a].every(x => b.has(x))
 
 // ---------- angka dari kunci ----------
-export function angka(teks) { const m = String(teks).replace(/\d{1,3}(?:\.\d{3})+/g, s => s.replace(/\./g, '')).replace(/,00\b/g, '').match(/-?\d+(?:[.,]\d+)?/); return m ? parseFloat(m[0].replace(',', '.')) : NaN }
+export function angka(teks) { const m = String(teks).replace(/−/g, '-').replace(/\d{1,3}(?:\.\d{3})+/g, s => s.replace(/\./g, '')).replace(/,00\b/g, '').match(/-?\d+(?:[.,]\d+)?/); return m ? parseFloat(m[0].replace(',', '.')) : NaN }

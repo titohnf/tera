@@ -33,7 +33,12 @@ const ATURAN = [
   ['Penyelesaian -2x', s => ({ cocok: cocokkan(predikat(ambilPertidaksamaan(s.prompt)), pil(s), G) })],
   ['Penyelesaian 3x', s => ({ cocok: cocokkan(predikat(ambilPertidaksamaan(s.prompt)), pil(s), G) })],
   ['Penyelesaian 2x', s => ({ cocok: cocokkan(predikat(ambilPertidaksamaan(s.prompt)), pil(s), G) })],
+  ['Penyelesaian ', s => ({ cocok: cocokkan(predikat(ambilPertidaksamaan(s.prompt)), pil(s), G) })],
   ['Penyelesaian x', s => ({ cocok: cocokkan(predikat(ambilPertidaksamaan(s.prompt)), pil(s), G) })],
+  ['Tinggi badan Raka', s => ({ cocok: cocokkan(x => le(x, 140), pil(s), GU) })],
+  ['Jika kedua ruas pertidaksamaan 6 < 10', s => ({ cocok: pil(s).map((c, k) => { try { return predikat(c)(0) ? k : -1 } catch { return -1 } }).filter(k => k >= 0), catatan: 'pernyataan numerik: hanya yang benar' })],
+  ['Bilangan bulat terbesar yang memenuhi', s => { const p = predikat(ambilPertidaksamaan(s.prompt)); let m; for (let n = -60; n <= 60; n++) if (p(n)) m = n; return { cocok: angkaPilihan(s, m) } }],
+  ['Bilangan bulat terkecil yang memenuhi', s => { const p = predikat(ambilPertidaksamaan(s.prompt)); let m; for (let n = 60; n >= -60; n--) if (p(n)) m = n; return { cocok: angkaPilihan(s, m) } }],
   ['Umur Ali', s => ({ cocok: cocokkan(x => gt(x, 12), pil(s), G) })],
   ['Himpunan penyelesaian dari', s => {
     const p = predikat(ambilPertidaksamaan(s.prompt)); const benar = new Set(); for (let n = -30; n <= 30; n++) if (p(n)) benar.add(n)
