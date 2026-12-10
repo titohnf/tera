@@ -32,7 +32,7 @@ Wajib: fungsi bertanda "ya", pemeriksa kunci, label sumber, peta kartu-soal. Ops
 
 ## Temuan uji PtLSV (dewan: "uji pada topik non-geometri")
 - Hook-jawaban-penurunan berlaku: wahana (≥ 120) bekerja untuk aljabar; hook fisik ada karena ada batas di mana-mana.
-- PtLSV 21 kartu: sudah dibagi (10 Des 2026). Inti 14 kartu (hook sampai jebakan), kartu pembatas "Kamu sudah menguasai intinya", lalu 8 kartu Lanjutan (kicker berawalan "Lanjutan ·"). Siswa diberi tahu boleh langsung ke soal.
+- PtLSV (diperbarui 10 Des 2026 mengikuti pola Pythagoras): 25 kartu (Inti 14, pembatas, Lanjutan 8, rangkuman), satu cek per kartu, kunci cek merata (A5 B5 C4 D4), benang wahana kembali di kartu 6-7, jebakan, dan rangkuman, gambar baru untuk kartu himpunan, jebakan, antara, enam langkah. Contoh 2 dihapus (duplikat soal taksi). Aturan: Inti 10-14 kartu, Lanjutan maksimal 8. (catatan lama: sudah dibagi (10 Des 2026). Inti 14 kartu (hook sampai jebakan), kartu pembatas "Kamu sudah menguasai intinya", lalu 8 kartu Lanjutan (kicker berawalan "Lanjutan ·"). Siswa diberi tahu boleh langsung ke soal.
 - Jebakan PtLSV tanpa gambar; perlu contoh dicoret.
 
 ## Celah visual (syarat 3) — selesai 10 Des 2026
