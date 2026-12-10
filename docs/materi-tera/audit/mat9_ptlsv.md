@@ -93,4 +93,12 @@ Sebaran Bloom soal: C2 ≈ 11, C3 ≈ 22, C4 ≈ 13. Cocok untuk persiapan TKA (
 - Kartu baru N1–N11 dan J1 ditambahkan ke materi (lihat `docs/materi-tera/m_mat9_ptlsv.py`, bagian "Audit cakupan").
 - 8 soal Sora (no. 39–46) diganti varian angka baru; kunci diacak; diperiksa ulang (kode).
 - Sebaran kunci dicek ulang dengan `scripts/periksa-kunci/sebaran.mjs`.
-- Pembahasan 46 soal belum diperiksa oleh penyelesai buta (2.4); jadwalkan.
+## 5. Hasil akhir pemeriksaan (10 Des 2026)
+
+- **Kunci:** lapis kode 38 SAMA / 0 BEDA / 8 tak tercakup; lapis buta (15 soal, dua penyelesai) 14 SAMA / 1 BEDA yang diputuskan penengah kode (no. 36). Semua 46 soal lulus; `kunci_ditinjau = true`.
+- **Kunci "Coba jawab" kartu baru:** 20 butir diperiksa kode, 20 SAMA (satu cacat pengecoh ekuivalen di kartu rumus bangun ditemukan dan diperbaiki sebelum tayang).
+- **Pembahasan (2.4):** dua peninjau independen membaca 46 pembahasan: keduanya hanya menolak no. 4 (memakai label (a)/(b)/(c) yang bergantung urutan pilihan). Sudah ditulis ulang tanpa label huruf.
+- **Sebaran kunci:** A 31%, B 33%, C 18%, D 18% (45 soal satu jawaban). Sehat.
+- **Cakupan:** setiap soal aktif kini terpeta ke satu kartu; 0 soal tanpa kartu.
+- **Materi:** 63 slide (33 kartu konsep, 20 kartu baru/Coba hasil audit). Belum diuji dengan siswa nyata.
+- **Belum:** uji tampilan di layar siswa (gambar, slide baru), label/banner TKA di tampilan, ukuran hasil belajar dari data siswa.
