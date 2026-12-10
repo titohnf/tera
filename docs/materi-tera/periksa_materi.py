@@ -1,11 +1,12 @@
 """Pemeriksa otomatis materi kartu Belajar (lapis 1, 10 Des 2026). Membaca docs/materi-tera/hasil/<nama>.json.
 Aturan berasal dari docs/standar-belajar/kontrak-kartu-matematika.md dan standar-materi-belajar.md. Hanya memeriksa yang BISA dihitung;
 mutu isi, hook, dan gambar tetap perlu mata manusia (tinjauan 5 menit).
-Pakai:  python3 -I docs/materi-tera/periksa_materi.py [nama ...]   (tanpa nama = tiga topik matematika)
+Pakai:  python3 -I docs/materi-tera/periksa_materi.py [--tanpa-ai] [nama ...]   (tanpa nama = tiga topik matematika)
 Keluar 1 bila ada GAGAL. TEGUR = perlu dilihat, tidak menggagalkan."""
 import json, re, sys
 from collections import Counter
 DIR = 'docs/materi-tera/hasil/'
+TANPA_AI = '--tanpa-ai' in sys.argv
 BAWAAN = ['mat8_pythagoras_penerapan', 'mat9_ptlsv', 'mat8_relasi_fungsi']
 
 def teks(s): return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', s)).strip()
@@ -33,6 +34,8 @@ def periksa(nama):
     # 2 hook dan jawabannya
     if kartu[0]['gambar'] == 0: gagal('hook bergambar', 'kartu 1 tanpa gambar')
     else: ok('hook bergambar')
+    ai = bool(re.search(r'materi-foto/[^"\s]*_ai\.jpg', kartu[0]['html']))
+    (ok if ai else (tegur if TANPA_AI else gagal))('hook memakai gambar AI (standar v3.2)', 'halaman 1 belum memakai gambar AI (berkas *_ai.jpg)')
     (ok if kartu[1]['judul'].lower().startswith('jawabannya') else gagal)('kartu 2 menjawab hook', f'judul kartu 2: "{kartu[1]["judul"]}"')
     # 3 label konteks
     tanpa = [i + 1 for i, k in enumerate(kartu) if i > 0 and k['judul'] != 'Rangkuman' and not k['kicker']]
@@ -80,7 +83,7 @@ def periksa(nama):
     return n, hasil
 
 def main():
-    nama = sys.argv[1:] or BAWAAN; ada_gagal = False
+    nama = [a for a in sys.argv[1:] if not a.startswith('--')] or BAWAAN; ada_gagal = False
     for nm in nama:
         n, hasil = periksa(nm); g = sum(1 for s, *_ in hasil if s == 'GAGAL'); t = sum(1 for s, *_ in hasil if s == 'TEGUR')
         print(f'\n== {nm}: {n} kartu | GAGAL {g} | TEGUR {t} | LULUS {len(hasil) - g - t}')
