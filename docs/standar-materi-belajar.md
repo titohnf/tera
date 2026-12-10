@@ -1,9 +1,20 @@
 # Standar materi dan soal menu Belajar
 
+**Versi 3.0 — 10 Des 2026.** Standar kini berlapis: dokumen ini = **inti umum** (berlaku semua mapel). Lapis 2 = modul rumpun mapel (`docs/standar-belajar/rumpun-*.md`), lapis 3 = resep topik (`docs/standar-belajar/resep/*.md`). Makin spesifik lapisnya, makin rinci aturannya; aturan yang berlaku umum hanya ada di sini.
+
+| Lapis | Berkas | Isi |
+|---|---|---|
+| 1 Inti umum | `docs/standar-materi-belajar.md` | sumber & label, mutu butir (pemeriksa independen, pengecoh, sebaran), bentuk kartu, audit cakupan, uji layar HP, gerbang selesai |
+| 2 Rumpun | `docs/standar-belajar/rumpun-hitungan.md` | Matematika/Fisika/Kimia: pemeriksa kode, KaTeX, bentuk pembahasan, visual hitungan, jalan pintas. Rumpun bahasa, IPS, IPA konseptual: **belum ditulis** (dari pilot topik kedua) |
+| 3 Resep topik | `docs/standar-belajar/resep/pertidaksamaan-linear.md` | rangka materi, bentuk pembahasan, pengecoh, jalan pintas, cacat yang pernah ditemukan |
+
+Cara memakai: tentukan rumpun mapel dan jenis topiknya, baca inti + rumpun + resep. Bila resep belum ada, kerjakan dengan inti + rumpun, lalu tulis resepnya dari pengalaman topik itu (bagian dari "selesai" bagi topik pertama jenisnya).
+
 **Versi 2.1 — 10 Des 2026** (revisi setelah tinjauan dewan penasihat). Setiap baris registri topik (`docs/rujukan-resmi-belajar.md`) mencatat versi standar yang dipakai. Perubahan standar tidak otomatis menimpa topik lama: topik lama diperbarui bila ada waktu, dan versinya tetap tercatat.
-- v1 (9 Des 2026): rancangan awal dari pilot PtLSV.
+- v3.0 (10 Des 2026): standar dipisah jadi tiga lapis; isi khas matematika (jalan pintas, KaTeX, bentuk pembahasan, pemeriksa kode) dipindah ke modul rumpun dan resep.
 - v2.1 (10 Des 2026): pembahasan ikut diperiksa; kualitas pengecoh dan sebaran kunci; pemeriksa untuk mapel non-hitungan (kutipan bukti); tingkat bahasa per jenjang; loop perbaikan dari data siswa; keterkaitan kurikulum; konsistensi gaya; aksesibilitas gambar.
 - v2 (10 Des 2026): inti vs pelengkap; pemeriksa kunci independen tiga lapis dan kebijakan tayang; kriteria lulus beroda angka; jalur koreksi pasca-tayang; kamus istilah dan peta berkas; ketentuan bila rujukan resmi tidak ada.
+- v1 (9 Des 2026): rancangan awal dari pilot PtLSV.
 
 Standar ini dirumuskan dari topik pilot **Matematika 9 · Pertidaksamaan Linear Satu Variabel (PtLSV)**. Topik lain wajib setara kualitasnya.
 Rujukan sumber: lihat `docs/rujukan-resmi-belajar.md` (hanya sumber resmi pemerintah).
@@ -18,7 +29,7 @@ Urutan risiko menentukan urutan kerja. **Inti** wajib dan dijaga ketat; **peleng
 |---|---|
 | Rujukan resmi + registri | Label Bloom per soal (1.5c) |
 | Kunci benar: pemeriksa independen (2.3) | Urutan kartu menurut SOLO (1.5c) |
-| Pembahasan diperiksa dan label sumber di setiap soal; pengecoh dan sebaran kunci (2.4) | Jalan pintas / trik cepat (1.5b), khusus mapel hitungan |
+| Pembahasan diperiksa dan label sumber di setiap soal; pengecoh dan sebaran kunci (2.4) | Strategi menjawab / jalan pintas (1.5b; isinya per rumpun) |
 | Peta kartu → soal dan audit cakupan (1.5a) | Kartu penyegar prasyarat |
 | Alur uji siswa dan gerbang kualitas (4) | Tabel audit berformat data (JSON) untuk diagnosis di masa depan |
 | Tingkat bahasa per jenjang (1.7), keterkaitan kurikulum (1.8) | Konsistensi gaya dan aksesibilitas gambar (1.4a), loop perbaikan dari data siswa (5) |
@@ -90,18 +101,9 @@ Cara memeriksa (wajib, dikerjakan setelah soal masuk bank):
 7. Hasil audit (tabel dan celah yang ditutup) disimpan di `docs/materi-tera/audit/<topik>.md`.
 Bila soal resmi tidak bisa didukung materi (di luar cakupan topik), pindahkan tag soalnya ke topik yang tepat atau catat di registri. Jangan memaksa memasukkannya.
 
-### 1.5b Jalan pintas (trik cepat) untuk soal TKA — pelengkap
-Berlaku untuk mapel hitungan. Untuk mapel hafalan/bacaan (Sejarah, PPKn, Bahasa) diganti dengan *strategi menjawab* yang setara (mis. cara mencari kata kunci di bacaan, mengeliminasi pengecoh), atau dilewati.
-Soal TKA dibatasi waktu, jadi materi melampirkan **jalan pintas** yang benar, setelah konsepnya diajarkan.
-Aturan:
-1. **Konsep dulu, trik sesudahnya.** Kartu trik berjudul "Jalan pintas: ..." dan ditaruh setelah kartu konsep yang mendasarinya.
-2. **Benar secara matematis.** Setiap trik diperiksa: mengapa ia selalu benar, dan **kapan gagal**. Tulis syarat berlakunya dan satu contoh ketika trik tidak boleh dipakai. Trik yang hanya kebetulan benar pada beberapa soal tidak dimasukkan.
-3. **Terbukti dari soal.** Tunjukkan trik itu pada soal nyata di paket (resmi/TKA), dengan perbandingan langkah panjang vs jalan pintas.
-4. **Ada Coba jawab** yang melatih trik, dan bila mungkin satu Coba jawab jebakan ketika trik tidak berlaku.
-5. Satu kartu satu trik, bahasa ringan ("Biar cepat…"). Bukan pengganti pembahasan: pembahasan soal tetap menjelaskan jalan penuh, dan boleh menambahkan baris "Jalan pintas: ...".
-6. Trik adalah isi pedagogi buatan sendiri, bukan kutipan sumber. Tidak diberi label sumber resmi, dan diperiksa oleh penyusun dengan menghitung ulang pada contoh uji.
-Contoh pada PtLSV: uji pilihan jawaban dengan substitusi nilai batas; tebak tanda dari kata kunci ("paling sedikit" = ≥, "kurang dari" = <); periksa kebenaran jawaban dengan satu nilai uji (mis. 0); bulatan penuh/kosong menentukan sama dengan atau tidak; pada pilihan garis bilangan, tentukan dulu titik batas, baru arah.
-Hasil audit cakupan (1.5a) memuat kolom "ada trik?" untuk tiap jenis soal.
+### 1.5b Strategi menjawab (jalan pintas) — pelengkap
+Soal TKA dibatasi waktu, jadi materi boleh melampirkan strategi menjawab **setelah konsepnya diajarkan**. Prinsip umum: konsep dulu, strategi sesudahnya; strategi harus benar dan memuat syarat berlakunya serta kapan gagal; ada Coba jawab yang melatihnya; satu kartu satu strategi; ia isi pedagogi buatan sendiri (tanpa label sumber resmi), tidak menggantikan pembahasan penuh.
+Isinya per rumpun: hitungan → jalan pintas (`rumpun-hitungan.md` H4); bahasa/bacaan → mencari kata kunci, eliminasi pengecoh; hafalan → dst. (ditulis pada rumpunnya).
 
 ### 1.5c Taksonomi: Bloom untuk soal, SOLO untuk urutan kartu — pelengkap
 - **Bloom (label soal).** Setiap soal di tabel audit (1.5a) diberi level kognitif Bloom revisi: C1 mengingat, C2 memahami, C3 menerapkan, C4 menganalisis, C5 mengevaluasi, C6 mencipta. Kolom ini wajib di tabel audit.
@@ -152,7 +154,7 @@ Aman diulang: topik yang sudah punya materi Tera diperbarui isinya. Jangan menja
 
 Pembuat kunci tidak boleh menjadi satu-satunya pemeriksa: galat model yang sama saling berkorelasi, dan buku resmi pun bisa salah cetak. Tiga lapis, dijalankan **sebelum soal diaktifkan** (`status_verifikasi = 'aktif'`):
 
-1. **Lapis kode (soal hitungan).** `scripts/periksa-kunci/kode-ptlsv.mjs` (pustaka `lib.mjs`): kondisi pada teks soal diuji pada ribuan nilai (grid) lalu dicocokkan dengan tiap pilihan. Tidak menurunkan rumus, jadi tidak membawa galat penalaran pembuat. Syarat lulus: **tepat satu** pilihan benar dan itu adalah kunci. Hasil "dua pilihan benar" atau "tak ada yang benar" = soal cacat (pada pilot, soal Alif punya dua pilihan ekuivalen, diperbaiki).
+1. **Lapis kode (rumpun hitungan; alat dan aturan di `rumpun-hitungan.md` H1).** Kondisi pada teks soal diuji pada ribuan nilai (grid) lalu dicocokkan dengan tiap pilihan. Tidak menurunkan rumus, jadi tidak membawa galat penalaran pembuat. Syarat lulus: **tepat satu** pilihan benar dan itu adalah kunci. Hasil "dua pilihan benar" atau "tak ada yang benar" = soal cacat (pada pilot, soal Alif punya dua pilihan ekuivalen, diperbaiki).
 2. **Lapis penyelesai buta (soal bergambar, model, bacaan, apa pun yang tak tercakup kode).** `scripts/periksa-kunci/buta.mjs ekspor` mengekspor soal **tanpa kunci dan pembahasan** (gambar diunduh lokal). **Dua penyelesai independen** (agen tanpa konteks, tidak boleh membuka berkas lain atau jawaban satu sama lain) menjawab sendiri; `buta.mjs bandingkan` mencocokkan dengan kunci. Syarat lulus: **kedua penyelesai sama dengan kunci**. Penyelesai juga mencatat soal ambigu atau berjawaban ganda.
    **Bila ada penyelesai yang berbeda:** jangan langsung menganggap kunci salah atau penyelesai benar. Selesaikan dengan penengah, yaitu hitungan kode atau penalaran tertulis langkah demi langkah yang dicatat di registri. Pada pilot, penyelesai kedua keliru di soal almari buku (lupa menjumlahkan dua jenis buku); hitungan kode menetapkan kunci benar.
 3. **Antrean tinjau manusia (tidak wajib, bonus).** Soal yang gagal lapis 1 atau 2 dan tidak bisa diperbaiki dibuang atau ditahan sebagai draf. Tutor boleh meninjau kapan saja, dengan prioritas pada soal yang paling banyak dikerjakan.
@@ -170,6 +172,12 @@ Kebijakan tayang dan kolom `kunci_ditinjau`:
 - **Pengecoh bermakna.** Tiap pengecoh mewakili satu miskonsepsi yang nyata (lupa membalik tanda, salah buka kurung, salah memilih batas), bukan angka acak. Tidak boleh ada dua pilihan ekuivalen (diperiksa lapis kode) dan tidak boleh ada pilihan yang jelas konyol. Pembahasan menyebut miskonsepsi itu bila relevan.
 - **Sebaran kunci.** Per topik, tiap posisi (A–D) memuat 15–35% kunci untuk soal pilihan ganda satu jawaban. Periksa otomatis (`node scripts/periksa-kunci/sebaran.mjs <grup>`). Bila miring, **acak ulang urutan pilihan** soal buatan sendiri (bukan soal resmi: urutan resmi tidak diubah, kecuali soal itu mengacu "pilihan di atas"). Layar siswa sebaiknya juga mengacak pilihan saat tayang; ini dicatat sebagai kebutuhan tampilan.
 - **Mapel non-hitungan** (bahasa, bacaan, hafalan): kunci wajib disertai **kutipan bukti** (kalimat bacaan, bagian buku/kisi-kisi) di berkas data. Penyelesai buta menjawab tanpa melihat kutipan itu. Bila penyelesai dan kunci berbeda, penengah adalah kutipan bukti, bukan suara terbanyak.
+
+### 2.5 Penulisan khusus rumpun, dan konsistensi saat mengubah butir
+
+- Cara menulis dan menata isi soal/pembahasan mengikuti modul rumpun (mis. hitungan: KaTeX dan bentuk pembahasan, `rumpun-hitungan.md` H2–H3).
+- **Aturan umum saat mengubah teks butir pilihan ganda:** ubah pilihan **dan** kunci bersama (kunci = string pilihan), petakan juga `practice_answers.response` yang sudah ada, simpan cadangan nilai lama, lalu jalankan ulang pemeriksa kunci (2.3): hasilnya harus tetap sama. Jangan menjalankan ulang skrip massal di atas butir yang sudah disunting manual.
+- Hasil konversi massal **ditinjau dulu** (cetak perbedaannya) sebelum ditulis ke database, lalu dicek di layar 375 px.
 
 ## 3. Label sumber
 
@@ -189,10 +197,6 @@ Kebijakan tayang dan kolom `kunci_ditinjau`:
   - **Soal TKA** (`Resmi (TKA Kemendikdasmen 2026)` dan Simulasi TKA) mendapat **banner khusus** yang jelas dan menonjol, ditulis kata "TKA".
   - Soal lain tidak berbanner: cukup baris label kecil dan tenang ("Sumber: …"), atau tidak ditampilkan.
   - Label tampil **di soal** (di atas teks soal, juga di tinjauan), bukan di pembahasan: `components/belajar/LabelSumber.tsx`. Soal TKA berbanner biru bertulisan "TKA"; sumber lain baris kecil abu-abu "Sumber: …". Catatan `[Sumber soal: …]` di pembahasan tetap disimpan untuk penelaah tetapi dibuang oleh `bersihkanPembahasan`. Label dibaca lewat `practice_session_sources` (migrasi 277, dijalankan manual); tanpa migrasi itu label hanya muncul di tinjauan (diambil dari catatan pembahasan).
-
-### 2.5 Penulisan aljabar: KaTeX
-
-Ekspresi aljabar di soal, pilihan, dan pembahasan ditulis dengan KaTeX (`$36x + 18 \le 36$`), bukan teks biasa: huruf "x" dan "l" pada font tubuh mirip "×" dan "1". Satuan (`20 m`, `5 g`) dan nominal rupiah tetap teks biasa. Pecahan `\frac{1}{2}`, desimal `2{,}5` (tanpa `{,}` KaTeX menambah spasi). Untuk soal pilihan ganda, ubah **pilihan dan kunci bersama** (kunci = string pilihan), dan petakan juga `practice_answers.response` yang sudah ada. Alat: `scripts/katex-aljabar.py` (konverter, `konversi(teks)`); pemeriksa kunci (`lib.mjs: lepasTeX`) membaca bentuk KaTeX, jadi jalankan ulang `kode-ptlsv.mjs` sesudah konversi (hasil harus tetap sama).
 
 ## 4. Gerbang kualitas ("selesai" berarti semua terpenuhi)
 
@@ -247,6 +251,7 @@ Peta berkas (contoh lengkap: topik pilot PtLSV):
 ## 7. Yang belum dibakukan
 
 - Tampilan label dan banner TKA di layar soal dan pembahasan; tombol lapor soal (bagian 5).
+- Modul rumpun selain hitungan (bahasa, IPS, IPA konseptual) dan resepnya: ditulis dari pilot topik kedua; sampai itu, mapel tersebut memakai inti saja.
 - Skrip generik (`tambah-soal-resmi.mjs <berkas-data>`, `kode-<mapel>.mjs`) menggantikan templat khusus PtLSV; pemeriksa kode untuk mapel lain (Fisika, Kimia, dst.).
 - Pembahasan untuk soal bank lama yang kosong (Misi, dll.) dan label soal Try Out (`questions`).
 - Skill Claude Code `materi-belajar`: ditulis setelah standar v2 diuji pada topik kedua dari mapel non-matematika (Bahasa Indonesia atau IPA) dengan kriteria lulus di atas. Hasil uji menentukan apakah standar perlu v3.
