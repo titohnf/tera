@@ -2,7 +2,7 @@
 
 import { createContext, useCallback, useContext, useEffect, useState } from 'react'
 import Link from 'next/link'
-import { usePathname } from 'next/navigation'
+import { usePathname, useRouter } from 'next/navigation'
 import { GAYA_KEMBALI, ISI_BILAH, JudulBilah, KELAS_BILAH, PanahKiri } from '@/components/ui/BilahJudul'
 import PemilihAnak from '@/components/keluarga/PemilihAnak'
 import type { Anak } from '@/lib/keluarga'
@@ -55,6 +55,8 @@ const KonteksKepala = createContext<{
   pasangPulang: (v: string | boolean) => void
   pemilih: Pemilih
   pasangPemilih: (p: Pemilih) => void
+  keluar: string | null
+  pasangKeluar: (href: string | null) => void
 }>({
   kembali: null,
   pasang: () => {},
@@ -64,6 +66,8 @@ const KonteksKepala = createContext<{
   pasangPulang: () => {},
   pemilih: null,
   pasangPemilih: () => {},
+  keluar: null,
+  pasangKeluar: () => {},
 })
 
 export function PenyediaKepala({ children }: { children: React.ReactNode }) {
@@ -71,6 +75,8 @@ export function PenyediaKepala({ children }: { children: React.ReactNode }) {
   const [judul, setJudul] = useState<string | null>(null)
   const [pulang, setPulang] = useState<string | boolean>(true)
   const [pemilih, setPemilih] = useState<Pemilih>(null)
+  const [keluar, setKeluar] = useState<string | null>(null)
+  const pasangKeluar = useCallback((h: string | null) => setKeluar(h), [])
   // Pembungkus fungsi: `setState` menganggap fungsi sebagai pembaru, jadi
   // menyimpan fungsi harus lewat satu lapis lagi.
   const pasang = useCallback((fn: Kembali) => setKembali(() => fn), [])
@@ -88,6 +94,8 @@ export function PenyediaKepala({ children }: { children: React.ReactNode }) {
         pasangPulang,
         pemilih,
         pasangPemilih,
+        keluar,
+        pasangKeluar,
       }}
     >
       {children}
@@ -143,6 +151,15 @@ export function usePemilihKepala(anak: Anak[], aktif: string) {
   }, [pasangPemilih, anak, aktif])
 }
 
+/** Memasang tombol "Keluar" (dengan konfirmasi) di sisi kanan header selama komponen terpasang. */
+export function useKeluarKepala(href: string | null) {
+  const { pasangKeluar } = useContext(KonteksKepala)
+  useEffect(() => {
+    pasangKeluar(href)
+    return () => pasangKeluar(null)
+  }, [pasangKeluar, href])
+}
+
 /**
  * Mengganti judul header selama komponen terpasang.
  *
@@ -176,8 +193,10 @@ function judulBawaan(pathname: string): string {
 }
 
 export function KepalaBelajar() {
-  const { kembali, judul, pulang, pemilih } = useContext(KonteksKepala)
+  const { kembali, judul, pulang, pemilih, keluar } = useContext(KonteksKepala)
   const pathname = usePathname()
+  const router = useRouter()
+  const [tanyaKeluar, setTanyaKeluar] = useState(false)
   return (
     <header className={KELAS_BILAH}>
       <div className={ISI_BILAH}>
@@ -191,6 +210,16 @@ export function KepalaBelajar() {
           </Link>
         ) : null}
         <JudulBilah>{judul ?? judulBawaan(pathname)}</JudulBilah>
+
+        {keluar && (
+          <button
+            type="button"
+            onClick={() => setTanyaKeluar(true)}
+            className="ml-auto shrink-0 rounded-full px-3 py-1.5 text-sm font-semibold text-slate-600 active:bg-slate-100"
+          >
+            Keluar
+          </button>
+        )}
 
         {pemilih && pemilih.anak.length > 1 && (
           <div className="ml-auto pl-2">
@@ -206,6 +235,42 @@ export function KepalaBelajar() {
           </div>
         )}
       </div>
+      {tanyaKeluar && keluar && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="judul-keluar"
+          className="fixed inset-0 z-50 grid place-items-center bg-slate-900/40 p-6"
+          onClick={() => setTanyaKeluar(false)}
+        >
+          <div
+            className="w-full max-w-xs rounded-2xl bg-white p-5 shadow-xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <h2 id="judul-keluar" className="text-lg font-bold text-slate-900">Keluar dari paket soal?</h2>
+            <p className="mt-1.5 text-base leading-relaxed text-slate-600">
+              Jawaban yang sudah kamu kirim tetap tersimpan. Soal yang belum dijawab bisa kamu lanjutkan nanti.
+            </p>
+            <div className="mt-4 flex flex-col gap-2">
+              <button
+                type="button"
+                autoFocus
+                onClick={() => setTanyaKeluar(false)}
+                className="w-full rounded-full bg-[#3b6fd8] px-4 py-2.5 text-base font-bold text-white active:bg-[#2f5ec0]"
+              >
+                Lanjut mengerjakan
+              </button>
+              <button
+                type="button"
+                onClick={() => router.push(keluar)}
+                className="w-full rounded-full px-4 py-2.5 text-base font-semibold text-slate-600 active:bg-slate-100"
+              >
+                Keluar
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </header>
   )
 }

@@ -78,6 +78,7 @@ export default async function SesiLatihan({
       {/* Nama paket jadi judul bilah; panah di bilah itu satu-satunya jalan keluar
           (ke tempat yang sama dengan yang dulu dilayani tautan "Keluar"). */}
       <JudulSesi
+        keluarKe={pulangKe}
         judul={
           probe
             ? `Pengecekan Ulang — ${probe.nama}`
