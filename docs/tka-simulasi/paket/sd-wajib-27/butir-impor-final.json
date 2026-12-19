@@ -412,7 +412,7 @@
    "correct_answer": {
     "answers": [
      true,
-     true,
+     false,
      true
     ],
     "grading_mode": "proportional"
@@ -420,7 +420,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "Ketiganya mendukung ketidaksetujuan terhadap menyerobot. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+   "explanation": "Kunci mengikuti kunci resmi Pusat Asesmen Pendidikan (Pusmendik)."
   },
   {
    "type": "mcq_single",
@@ -574,7 +574,7 @@
    "correct_answer": {
     "answers": [
      true,
-     true,
+     false,
      true
     ],
     "grading_mode": "proportional"
@@ -582,7 +582,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "35 juta dolar, abad ke-9/10, lebih dari 22 juta kg. [Kunci buatan Claude.]"
+   "explanation": "Kunci mengikuti kunci resmi Pusat Asesmen Pendidikan (Pusmendik)."
   },
   {
    "type": "statement_grid",

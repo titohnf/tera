@@ -1,0 +1,33 @@
+[
+ {
+  "code": "6JKUW2",
+  "idx": 2,
+  "prompt": "Terdapat tiga bilangan yang dinyatakan dengan (33^2 − 3^2), (8^2 + 296), dan (36 × 35).\n\n[pertanyaan]\n\nBilangan apa saja yang merupakan faktor persekutuan ketiga bilangan tersebut?\nPilihlah jawaban yang benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "2^3 × 3^3 × 7",
+    "2^2 × 3^2 × 7",
+    "2^2 × 3^2 × 5",
+    "2 × 3^2 × 5"
+   ]
+  },
+  "correct_answer": [
+   "2^2 × 3^2 × 5",
+   "2 × 3^2 × 5"
+  ]
+ },
+ {
+  "code": "7VTDTR",
+  "idx": 8,
+  "prompt": "Sebuah bak berbentuk kubus memiliki volume sebesar $9\\, {m}^{3}$^ Bak tersebut akan diubah menjadi sebuah balok dengan panjangnya 2 kali dari ukuran bak sebelumnya, lebarnya $\\frac {1} {2}$ dari ukuran bak sebelumnya, dan tingginya sama dengan ukuran bak sebelumnya.\n\n[pertanyaan]\n\nVolume dari bak yang baru adalah ….",
+  "options": {
+   "choices": [
+    "4,5 m^3",
+    "9 m^3",
+    "18 m^3",
+    "22,5 m^3"
+   ]
+  },
+  "correct_answer": "9 m^3"
+ }
+]

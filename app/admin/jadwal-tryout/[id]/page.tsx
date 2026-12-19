@@ -107,7 +107,14 @@ export default async function DetailJadwalTryOutPage({ params }: { params: Promi
       </form>
 
       <section className="space-y-3">
-        <h2 className="text-base font-semibold text-gray-900">Paket di jadwal ini ({baris.length})</h2>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h2 className="text-base font-semibold text-gray-900">Paket di jadwal ini ({baris.length})</h2>
+          {baris.length > 0 && (
+            <Link href={`/admin/jadwal-tryout/${jadwal.id}/skor`} className="rounded-lg bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700">
+              Skor langsung semua paket →
+            </Link>
+          )}
+        </div>
         {baris.length === 0 ? (
           <p className="rounded-2xl border border-slate-200 bg-white p-6 text-sm text-gray-500">Belum ada paket. Pilih paket di bagian bawah.</p>
         ) : (

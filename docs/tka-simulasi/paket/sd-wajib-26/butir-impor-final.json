@@ -514,7 +514,7 @@
    },
    "correct_answer": {
     "answers": [
-     false,
+     true,
      false,
      false
     ],
@@ -523,7 +523,7 @@
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "Kapasitas 40 m2/2 = 20 motor; sisa 1 berarti 19 terisi, sebelumnya 7. A tak dapat dibenarkan. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+   "explanation": "Kunci mengikuti kunci resmi Pusat Asesmen Pendidikan (Pusmendik)."
   },
   {
    "type": "mcq_single",
@@ -561,14 +561,14 @@
     "answers": [
      true,
      true,
-     true
+     false
     ],
     "grading_mode": "proportional"
    },
    "weight": 1,
    "sumber_pembuatan": "manual",
    "status_verifikasi": "draf",
-   "explanation": "329x2/3 = 219,3; 340x50% = 170; 382x3/4 = 286,5 (dibulatkan 287). PERIKSA: pembulatan. [Kunci buatan Claude; PERIKSA.]"
+   "explanation": "Kunci mengikuti kunci resmi Pusat Asesmen Pendidikan (Pusmendik)."
   },
   {
    "type": "mcq_multi",

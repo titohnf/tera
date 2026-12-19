@@ -1,0 +1,942 @@
+[
+ {
+  "qid": "93abaa45-db1b-4ccb-9824-bcafa63dfa45",
+  "title": "Try Out TKA Bahasa Mandarin SMA (Simulasi Paket 1)",
+  "no": 7,
+  "soal": {
+   "correct_answer": "Wǒ nǚér shuìjiào le\n\n我 女儿 睡觉 了。",
+   "explanation": "Gambar anak tidur: 我女儿睡觉了. [Kunci buatan Claude.]"
+  },
+  "bank": {
+   "id": "84828651-390f-44d2-86a5-e8f8baed23fe",
+   "correct_answer": "Wǒ nǚér shuìjiào le\n\n我 女儿 睡觉 了。",
+   "explanation": "Gambar anak tidur: 我女儿睡觉了. [Kunci buatan Claude.]"
+  }
+ },
+ {
+  "qid": "b19410a6-5bb8-4b5a-8917-d88873e7bbf2",
+  "title": "Try Out TKA Bahasa Indonesia SMP Kelas 9 (Simulasi Paket 1)",
+  "no": 30,
+  "soal": {
+   "correct_answer": [
+    "Suasana desa yang nyaman dan alami.",
+    "Pelayanan yang ramah dan menyenangkan."
+   ],
+   "explanation": "Suasana desa asri dan keramahan desa disebut teks. [Kunci buatan Claude.]"
+  },
+  "bank": {
+   "id": "a652097d-cda1-4e04-8f41-60bdabc62463",
+   "correct_answer": [
+    "Suasana desa yang nyaman dan alami.",
+    "Pelayanan yang ramah dan menyenangkan."
+   ],
+   "explanation": "Suasana desa asri dan keramahan desa disebut teks. [Kunci buatan Claude.]"
+  }
+ },
+ {
+  "qid": "360b96b1-0b48-49d1-8963-ba95ebe31fc4",
+  "title": "Try Out TKA Matematika SMA Kelas 12 (Simulasi Paket 1)",
+  "no": 29,
+  "soal": {
+   "correct_answer": [
+    "Beban statis yang disediakan tim logistik cukup untuk pengujian tonase hingga titik tumpuan ke-6."
+   ],
+   "explanation": "Beban kumulatif: sampai titik 5 = 15,5 ton; sampai titik 6 = 31,5 ton (cukup untuk 32 ton). Pernyataan lain tidak sesuai. PERIKSA: tafsir pernyataan B, C, D. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "6c79afa7-6b0e-4032-b0f5-c77b86ef3972",
+   "correct_answer": [
+    "Beban statis yang disediakan tim logistik cukup untuk pengujian tonase hingga titik tumpuan ke-6."
+   ],
+   "explanation": "Beban kumulatif: sampai titik 5 = 15,5 ton; sampai titik 6 = 31,5 ton (cukup untuk 32 ton). Pernyataan lain tidak sesuai. PERIKSA: tafsir pernyataan B, C, D. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "bcddeec7-3fff-4a9e-94d3-e2fa0dd3917e",
+  "title": "Try Out TKA Biologi SMA (Simulasi Paket 1)",
+  "no": 10,
+  "soal": {
+   "correct_answer": [
+    "Immunoglobulin G berperan dalam pertahanan tubuh sekunder terhadap antigen yang sama ketika masuk lagi ke dalam tubuh.",
+    "Imunoglobulin E yang menempel pada sel mast dan bereaksi dengan antigen sehingga memicu reaksi alergi pada jaringan tubuh.",
+    "Antibodi yang terbentuk dalam plasma bekerja sama dengan protein komplemen untuk melisis sel asing yang masuk ke tubuh."
+   ],
+   "explanation": "Imunoglobulin G, E (sel mast) dan antibodi plus komplemen. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "898f90d6-a59c-4981-a75e-14613004312e",
+   "correct_answer": [
+    "Immunoglobulin G berperan dalam pertahanan tubuh sekunder terhadap antigen yang sama ketika masuk lagi ke dalam tubuh.",
+    "Imunoglobulin E yang menempel pada sel mast dan bereaksi dengan antigen sehingga memicu reaksi alergi pada jaringan tubuh.",
+    "Antibodi yang terbentuk dalam plasma bekerja sama dengan protein komplemen untuk melisis sel asing yang masuk ke tubuh."
+   ],
+   "explanation": "Imunoglobulin G, E (sel mast) dan antibodi plus komplemen. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "291690ff-c412-403c-9de6-96ad1069f551",
+  "title": "Try Out TKA Biologi SMA (Simulasi Paket 1)",
+  "no": 4,
+  "soal": {
+   "correct_answer": "merumuskan masalah dengan memperjelas batasan permasalahan yang akan dipecahkan",
+   "explanation": "Langkah pertama: merumuskan masalah. PERIKSA: pilihan 1 (kumpul informasi) mirip. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "04e5704c-4410-42f8-bc25-986617a012c3",
+   "correct_answer": "merumuskan masalah dengan memperjelas batasan permasalahan yang akan dipecahkan",
+   "explanation": "Langkah pertama: merumuskan masalah. PERIKSA: pilihan 1 (kumpul informasi) mirip. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "4769a282-805c-4e00-a77c-984cc7b6598e",
+  "title": "Try Out TKA Bahasa Inggris SMA Kelas 12 (Simulasi Paket 1)",
+  "no": 5,
+  "soal": {
+   "correct_answer": [
+    "Accept defeat gracefully to prevent harm to others.",
+    "Be fair and follow the agreed rules in competitions.",
+    "Choose peaceful solutions rather than angry reactions."
+   ],
+   "explanation": "Pelajaran: menerima kekalahan, adil mengikuti aturan, memilih damai. PERIKSA: pilihan E (hormati keputusan pemimpin) juga mungkin. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "36501708-d172-4276-aae9-0b29de5f1f4a",
+   "correct_answer": [
+    "Accept defeat gracefully to prevent harm to others.",
+    "Be fair and follow the agreed rules in competitions.",
+    "Choose peaceful solutions rather than angry reactions."
+   ],
+   "explanation": "Pelajaran: menerima kekalahan, adil mengikuti aturan, memilih damai. PERIKSA: pilihan E (hormati keputusan pemimpin) juga mungkin. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "43970a96-69eb-41ca-85d2-9a3856a65991",
+  "title": "Try Out TKA Sosiologi SMA (Simulasi Paket 1)",
+  "no": 13,
+  "soal": {
+   "correct_answer": [
+    "Peneliti perlu memperjelas rumusan masalah agar sesuai dengan pengalaman sosial remaja dalam berinteraksi dengan keluarga dan teman sebaya.",
+    "Peneliti perlu mengubah jenis pertanyaan menjadi pertanyaan tertutup agar data lebih mudah dianalisis secara statistik."
+   ],
+   "explanation": "Rumusan masalah perlu diperjelas; pertanyaan tertutup agar sesuai analisis statistik. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "a2dd7f75-02d3-492b-9507-e879b9b9d377",
+   "correct_answer": [
+    "Peneliti perlu memperjelas rumusan masalah agar sesuai dengan pengalaman sosial remaja dalam berinteraksi dengan keluarga dan teman sebaya.",
+    "Peneliti perlu mengubah jenis pertanyaan menjadi pertanyaan tertutup agar data lebih mudah dianalisis secara statistik."
+   ],
+   "explanation": "Rumusan masalah perlu diperjelas; pertanyaan tertutup agar sesuai analisis statistik. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "5381c0bb-ece0-4215-919c-9e6061209b58",
+  "title": "Try Out TKA Bahasa Indonesia Tingkat Lanjut SMA (Simulasi Paket 1)",
+  "no": 7,
+  "soal": {
+   "correct_answer": [
+    "Menurut saya, pernyataan ‘semua orang pasti jatuh cinta’ terlalu menggeneralisasi.",
+    "Kekuatan desa ini bukan pada fasilitas wisata modern, melainkan pada kesederhanaan hidup yang penuh makna."
+   ],
+   "explanation": "Kalimat penilaian: 'terlalu menggeneralisasi' dan 'kekuatan desa ini bukan pada...'. PERIKSA: pilihan 1. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "72049659-4fcc-4fb6-b3b8-caada3c9ddce",
+   "correct_answer": [
+    "Menurut saya, pernyataan ‘semua orang pasti jatuh cinta’ terlalu menggeneralisasi.",
+    "Kekuatan desa ini bukan pada fasilitas wisata modern, melainkan pada kesederhanaan hidup yang penuh makna."
+   ],
+   "explanation": "Kalimat penilaian: 'terlalu menggeneralisasi' dan 'kekuatan desa ini bukan pada...'. PERIKSA: pilihan 1. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "e98554d0-d3a7-4f40-adc5-9b72374e4ac9",
+  "title": "Try Out TKA Matematika SMP Kelas 9 (Simulasi Paket 1)",
+  "no": 10,
+  "soal": {
+   "correct_answer": [
+    "Ketika Yuda proses pengambilan darah, Fajar telah pulang lebih dulu.",
+    "Sejak pertama kali datang hingga pulang, Yuda menghabiskan waktu lebih dari 1,5 jam."
+   ],
+   "explanation": "Rama mengambil darah lebih dulu; Yuda menunggu sampai tempat kosong (menit ke-44); total sekitar 104 menit (>1,5 jam); Fajar bisa pulang lebih dulu. PERIKSA: pernyataan B. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "16cd4bc7-b6d8-47ef-94df-922fc7b1f60b",
+   "correct_answer": [
+    "Ketika Yuda proses pengambilan darah, Fajar telah pulang lebih dulu.",
+    "Sejak pertama kali datang hingga pulang, Yuda menghabiskan waktu lebih dari 1,5 jam."
+   ],
+   "explanation": "Rama mengambil darah lebih dulu; Yuda menunggu sampai tempat kosong (menit ke-44); total sekitar 104 menit (>1,5 jam); Fajar bisa pulang lebih dulu. PERIKSA: pernyataan B. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "bc2546a4-c335-441c-bce3-739da7bc77d5",
+  "title": "Try Out TKA Bahasa Indonesia Tingkat Lanjut SMA (Simulasi Paket 1)",
+  "no": 9,
+  "soal": {
+   "correct_answer": [
+    "Kami merasa sangat dihargai sebagai tamu, dan pengalaman berinteraksi langsung dengan masyarakat adat memberikan kesan yang sulit dilupakan.",
+    "Ia mengikuti tur budaya yang dipandu oleh sesepuh adat dan merasakan kedalaman nilai-nilai spiritual yang dijunjung tinggi oleh masyarakat."
+   ],
+   "explanation": "Kalimat setara: dua klausa sejajar dengan 'dan'. [Kunci buatan Claude.]"
+  },
+  "bank": {
+   "id": "ba80a346-2b5f-47ad-a81d-9156112d44b9",
+   "correct_answer": [
+    "Kami merasa sangat dihargai sebagai tamu, dan pengalaman berinteraksi langsung dengan masyarakat adat memberikan kesan yang sulit dilupakan.",
+    "Ia mengikuti tur budaya yang dipandu oleh sesepuh adat dan merasakan kedalaman nilai-nilai spiritual yang dijunjung tinggi oleh masyarakat."
+   ],
+   "explanation": "Kalimat setara: dua klausa sejajar dengan 'dan'. [Kunci buatan Claude.]"
+  }
+ },
+ {
+  "qid": "c4a559db-95ad-4445-82a3-eeeecfa5ab2e",
+  "title": "Try Out TKA Bahasa Indonesia SMA Kelas 12 (Simulasi Paket 1)",
+  "no": 9,
+  "soal": {
+   "correct_answer": "Rhodamin B berdampak buruk bagi kesehatan, tetapi mudah ditemukan pada kembang gula dan sirup.",
+   "explanation": "Teks 1: Rhodamin B ditemukan pada kembang gula dan sirup; kedua teks: berdampak buruk bagi kesehatan. PERIKSA: pilihan B juga mendekati. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "d681ae4f-e8f2-4854-bc4e-dc3acef7614a",
+   "correct_answer": "Rhodamin B berdampak buruk bagi kesehatan, tetapi mudah ditemukan pada kembang gula dan sirup.",
+   "explanation": "Teks 1: Rhodamin B ditemukan pada kembang gula dan sirup; kedua teks: berdampak buruk bagi kesehatan. PERIKSA: pilihan B juga mendekati. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "24240f68-b63b-4dfd-909f-40354bc8caf6",
+  "title": "Try Out TKA Bahasa Inggris SMA Kelas 12 (Simulasi Paket 1)",
+  "no": 18,
+  "soal": {
+   "correct_answer": [
+    "Research data showing the number of teenagers experiencing anxiety or depression because of social media.",
+    "Expert opinions from doctors or psychologists about the dangers of social media for mental health."
+   ],
+   "explanation": "Data penelitian dan pendapat ahli paling menguatkan argumen. PERIKSA: pilihan B bertentangan dengan tesis, C dan D netral. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "0c2a0d5a-084c-48f4-8a82-652502591c8e",
+   "correct_answer": [
+    "Research data showing the number of teenagers experiencing anxiety or depression because of social media.",
+    "Expert opinions from doctors or psychologists about the dangers of social media for mental health."
+   ],
+   "explanation": "Data penelitian dan pendapat ahli paling menguatkan argumen. PERIKSA: pilihan B bertentangan dengan tesis, C dan D netral. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "62e87db4-5179-4b4e-949a-446fbd316550",
+  "title": "Try Out TKA Sosiologi SMA (Simulasi Paket 1)",
+  "no": 6,
+  "soal": {
+   "correct_answer": [
+    "Konflik kepentingan antara kelompok yang tidak setara secara ekonomi.",
+    "Konflik struktural akibat akses yang tidak setara dalam pengambilan keputusan."
+   ],
+   "explanation": "Konflik kepentingan dan struktural akibat akses keputusan tak setara. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "fdc3f28b-a173-4eec-8aee-b3c9d5764245",
+   "correct_answer": [
+    "Konflik kepentingan antara kelompok yang tidak setara secara ekonomi.",
+    "Konflik struktural akibat akses yang tidak setara dalam pengambilan keputusan."
+   ],
+   "explanation": "Konflik kepentingan dan struktural akibat akses keputusan tak setara. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "190200ec-48c5-47cd-9d01-63d36478ba13",
+  "title": "Try Out TKA Ekonomi SMA (Simulasi Paket 1)",
+  "no": 5,
+  "soal": {
+   "correct_answer": "penguatan ketahanan pangan dan stabilisasi produksi pangan nasional",
+   "explanation": "Waduk dan irigasi: ketahanan pangan. PERIKSA: pilihan E (pertanian dan infrastruktur) mirip. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "e4237a7a-c420-4911-bc29-aadebfff1272",
+   "correct_answer": "penguatan ketahanan pangan dan stabilisasi produksi pangan nasional",
+   "explanation": "Waduk dan irigasi: ketahanan pangan. PERIKSA: pilihan E (pertanian dan infrastruktur) mirip. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "f1af58cd-de2e-4af5-bbf6-dd1a69fa8869",
+  "title": "Try Out TKA Bahasa Indonesia SMP Kelas 9 (Simulasi Paket 1)",
+  "no": 9,
+  "soal": {
+   "correct_answer": [
+    "Populasi babirusa akan berkurang akibat aktivitas manusia.",
+    "Flora yang menjadi makanan utama babirusa bisa terpengaruh."
+   ],
+   "explanation": "Populasi berkurang dan flora makanannya terpengaruh. [Kunci buatan Claude.]"
+  },
+  "bank": {
+   "id": "2cb968fe-75d1-422a-af24-336039d678e8",
+   "correct_answer": [
+    "Populasi babirusa akan berkurang akibat aktivitas manusia.",
+    "Flora yang menjadi makanan utama babirusa bisa terpengaruh."
+   ],
+   "explanation": "Populasi berkurang dan flora makanannya terpengaruh. [Kunci buatan Claude.]"
+  }
+ },
+ {
+  "qid": "cf47f8a1-79ff-4715-914c-e12ee66ef3b8",
+  "title": "Try Out TKA Matematika SMP Kelas 9 (Simulasi Paket 1)",
+  "no": 8,
+  "soal": {
+   "correct_answer": [
+    "Sisa waktu efektif yang tersedia untuk menyelesaikan seluruh sisa pekerjaan adalah 24 hari.",
+    "Manajer proyek harus menyiapkan total 30 pegawai agar proyek selesai tepat waktu."
+   ],
+   "explanation": "Total 20 x 60 = 1.200; sisa setelah 24 hari = 720; sisa waktu 60-24-12 = 24 hari; perlu 720/24 = 30 pegawai. [Kunci buatan Claude.]"
+  },
+  "bank": {
+   "id": "8b734188-8ed5-49ed-868c-4d951b3d307b",
+   "correct_answer": [
+    "Sisa waktu efektif yang tersedia untuk menyelesaikan seluruh sisa pekerjaan adalah 24 hari.",
+    "Manajer proyek harus menyiapkan total 30 pegawai agar proyek selesai tepat waktu."
+   ],
+   "explanation": "Total 20 x 60 = 1.200; sisa setelah 24 hari = 720; sisa waktu 60-24-12 = 24 hari; perlu 720/24 = 30 pegawai. [Kunci buatan Claude.]"
+  }
+ },
+ {
+  "qid": "36ad515e-80ff-4131-aee5-6b54887c5d7c",
+  "title": "Try Out TKA Antropologi SMA (Simulasi Paket 1)",
+  "no": 8,
+  "soal": {
+   "correct_answer": [
+    "Masyarakat mulai terbuka terhadap pentingnya pendidikan formal.",
+    "Meningkatnya akses terhadap teknologi komunikasi dan informasi.",
+    "Anak-anak menjadi lebih akrab dengan budaya digital dan gaya hidup global."
+   ],
+   "explanation": "Pendidikan formal, akses teknologi, keakraban budaya digital. PERIKSA: pilihan A dan E bisa dianggap positif. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "b5708b71-78fe-4838-b66c-8f9f267258e1",
+   "correct_answer": [
+    "Masyarakat mulai terbuka terhadap pentingnya pendidikan formal.",
+    "Meningkatnya akses terhadap teknologi komunikasi dan informasi.",
+    "Anak-anak menjadi lebih akrab dengan budaya digital dan gaya hidup global."
+   ],
+   "explanation": "Pendidikan formal, akses teknologi, keakraban budaya digital. PERIKSA: pilihan A dan E bisa dianggap positif. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "911989c1-2a14-4de1-b1c4-dd7a5f6965fa",
+  "title": "Try Out TKA Bahasa Indonesia SMA Kelas 12 (Simulasi Paket 1)",
+  "no": 10,
+  "soal": {
+   "correct_answer": [
+    "Meningkatkan kesadaran masyarakat tentang bahaya Rhodamin B dalam makanan",
+    "Menjelaskan bahwa Rhodamin B adalah zat berbahaya jika dikonsumsi, terutama dalam jangka panjang."
+   ],
+   "explanation": "Dampak kesehatan disebut untuk meningkatkan kesadaran bahaya dan menjelaskan bahaya konsumsi jangka panjang. PERIKSA: pilihan A dan E. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "56c09f8e-04b2-4378-9987-a5ecb600020c",
+   "correct_answer": [
+    "Meningkatkan kesadaran masyarakat tentang bahaya Rhodamin B dalam makanan",
+    "Menjelaskan bahwa Rhodamin B adalah zat berbahaya jika dikonsumsi, terutama dalam jangka panjang."
+   ],
+   "explanation": "Dampak kesehatan disebut untuk meningkatkan kesadaran bahaya dan menjelaskan bahaya konsumsi jangka panjang. PERIKSA: pilihan A dan E. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "0dafa894-d2c1-4fca-9605-bb1d6be8acd3",
+  "title": "Try Out TKA Bahasa Mandarin SMA (Simulasi Paket 1)",
+  "no": 8,
+  "soal": {
+   "correct_answer": [
+    "(Érzi)\n\n儿子",
+    "(Māmā)\n\n妈妈",
+    "(Nǚér)\n\n女儿",
+    "(Bàba)\n\n爸爸"
+   ],
+   "explanation": "他们都很高兴: semua orang senang. [Kunci buatan Claude.]"
+  },
+  "bank": {
+   "id": "4d3630bc-b93d-4100-b32b-ca775c9358f1",
+   "correct_answer": [
+    "(Érzi)\n\n儿子",
+    "(Māmā)\n\n妈妈",
+    "(Nǚér)\n\n女儿",
+    "(Bàba)\n\n爸爸"
+   ],
+   "explanation": "他们都很高兴: semua orang senang. [Kunci buatan Claude.]"
+  }
+ },
+ {
+  "qid": "c1936226-1cdf-4e86-b014-caf6bd5b14a8",
+  "title": "Try Out TKA Bahasa Inggris SMA Kelas 12 (Simulasi Paket 1)",
+  "no": 15,
+  "soal": {
+   "correct_answer": [
+    "Careful and ready to help",
+    "Responsible and willing to learn"
+   ],
+   "explanation": "Teliti dan siap membantu; bertanggung jawab dan mau belajar. PERIKSA: 'friendly' (D) juga mungkin. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "fde61a8c-4b9b-4391-a272-eae47e2c06c5",
+   "correct_answer": [
+    "Careful and ready to help",
+    "Responsible and willing to learn"
+   ],
+   "explanation": "Teliti dan siap membantu; bertanggung jawab dan mau belajar. PERIKSA: 'friendly' (D) juga mungkin. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "c5010cb3-150a-42f6-9e51-38bd45416852",
+  "title": "Try Out TKA Bahasa Indonesia SMA Kelas 12 (Simulasi Paket 1)",
+  "no": 6,
+  "soal": {
+   "correct_answer": [
+    "Tokoh aku akan kehilangan kesempatan belajar untuk mengikuti",
+    "Ayah akan tetap melarang tokoh aku untuk belajar dan mengikuti lomba.",
+    "Permasalahan tokoh aku dan ayah akan berlarut karena tidak terselesaikan."
+   ],
+   "explanation": "Tanpa menemui iyye, Ayah tetap melarang, masalah berlarut, dan kesempatan belajar hilang. PERIKSA: pilihan E (tidak fokus) juga mungkin. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "080ce540-6cb1-44ac-b065-8c285347a2b2",
+   "correct_answer": [
+    "Tokoh aku akan kehilangan kesempatan belajar untuk mengikuti",
+    "Ayah akan tetap melarang tokoh aku untuk belajar dan mengikuti lomba.",
+    "Permasalahan tokoh aku dan ayah akan berlarut karena tidak terselesaikan."
+   ],
+   "explanation": "Tanpa menemui iyye, Ayah tetap melarang, masalah berlarut, dan kesempatan belajar hilang. PERIKSA: pilihan E (tidak fokus) juga mungkin. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "bdc3e53c-f1fa-4300-bcc5-13eb388a9506",
+  "title": "Try Out TKA Matematika SMA Kelas 12 (Simulasi Paket 1)",
+  "no": 17,
+  "soal": {
+   "correct_answer": "400 kotak kemasan.",
+   "explanation": "Jaring-jaring kotak sekitar 25 x 32 cm; kertas Plano (Rp15.000) memuat paling banyak 5 pola bila disusun rapat: 80 lembar x 5 = 400. PERIKSA: perkiraan susunan jaring-jaring, kunci belum pasti. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "312b51ec-86f6-497a-bc6f-248ef51e356e",
+   "correct_answer": "400 kotak kemasan.",
+   "explanation": "Jaring-jaring kotak sekitar 25 x 32 cm; kertas Plano (Rp15.000) memuat paling banyak 5 pola bila disusun rapat: 80 lembar x 5 = 400. PERIKSA: perkiraan susunan jaring-jaring, kunci belum pasti. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "ca255048-e272-448d-851b-ab7375598e4d",
+  "title": "Try Out TKA Bahasa Korea SMA (Simulasi Paket 1)",
+  "no": 10,
+  "soal": {
+   "correct_answer": "안 가요.",
+   "explanation": "'아니요, 안 가요.' PERIKSA: 가지 않아요 sama benarnya. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "8395c178-5c7d-45a9-9c2b-40858296df4f",
+   "correct_answer": "안 가요.",
+   "explanation": "'아니요, 안 가요.' PERIKSA: 가지 않아요 sama benarnya. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "0089bfa5-c6a8-4bac-afc5-cc50b3bbef04",
+  "title": "Try Out TKA Bahasa Indonesia SMP Kelas 9 (Simulasi Paket 1)",
+  "no": 20,
+  "soal": {
+   "correct_answer": [
+    "Percaya diri.",
+    "Suportif.",
+    "Optimis."
+   ],
+   "explanation": "Dinda percaya diri, mendukung Sarah, dan optimis. PERIKSA: pantang menyerah lebih cocok untuk Sarah. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "cbf2f33f-daa1-434c-a0cc-1e12fb5e88d8",
+   "correct_answer": [
+    "Percaya diri.",
+    "Suportif.",
+    "Optimis."
+   ],
+   "explanation": "Dinda percaya diri, mendukung Sarah, dan optimis. PERIKSA: pantang menyerah lebih cocok untuk Sarah. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "bb6dc99a-b471-4faf-ad51-d7abffd963c4",
+  "title": "Try Out TKA Matematika SMA Kelas 12 (Simulasi Paket 1)",
+  "no": 2,
+  "soal": {
+   "correct_answer": [
+    "Peluang terpilihnya ponsel pintar adalah 40%.",
+    "Peluang terpilihnya gadget bukan jam tangan pintar adalah 70%."
+   ],
+   "explanation": "Ponsel 4/10=40%; bukan smartwatch 7/10=70%. Bukan tablet 0,8 dan smart tag 1/10 (bukan 0,2 atau 1/5). [Kunci buatan Claude.]"
+  },
+  "bank": {
+   "id": "3a7f95a0-195c-4b85-a052-64debc881867",
+   "correct_answer": [
+    "Peluang terpilihnya ponsel pintar adalah 40%.",
+    "Peluang terpilihnya gadget bukan jam tangan pintar adalah 70%."
+   ],
+   "explanation": "Ponsel 4/10=40%; bukan smartwatch 7/10=70%. Bukan tablet 0,8 dan smart tag 1/10 (bukan 0,2 atau 1/5). [Kunci buatan Claude.]"
+  }
+ },
+ {
+  "qid": "f2bf7a40-5664-450f-a991-6144ac0dbdfd",
+  "title": "Try Out TKA Biologi SMA (Simulasi Paket 1)",
+  "no": 13,
+  "soal": {
+   "correct_answer": [
+    "Penurunan jumlah kasus setelah Januari 2022 menunjukkan bahwa booster memiliki dampak besar terhadap kekebalan seseorang.",
+    "Vaksin primer dan booster bekerja sama membentuk kekebalan kolektif, sehingga menurunkan jumlah kasus secara bertahap."
+   ],
+   "explanation": "Kasus turun setelah booster; vaksin primer dan booster bekerja sama. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "87e94a01-8e8a-4cb3-916e-8bfa0399a5b0",
+   "correct_answer": [
+    "Penurunan jumlah kasus setelah Januari 2022 menunjukkan bahwa booster memiliki dampak besar terhadap kekebalan seseorang.",
+    "Vaksin primer dan booster bekerja sama membentuk kekebalan kolektif, sehingga menurunkan jumlah kasus secara bertahap."
+   ],
+   "explanation": "Kasus turun setelah booster; vaksin primer dan booster bekerja sama. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "0bfa8bb8-ebd5-4e9a-bb42-b43724d2d8cd",
+  "title": "Try Out TKA Bahasa Inggris Tingkat Lanjut SMA (Simulasi Paket 1)",
+  "no": 3,
+  "soal": {
+   "correct_answer": [
+    "Improve your emotional intelligence",
+    "Undergo personalized training to close skill gaps",
+    "Focus on tasks that require creativity and complex thinking"
+   ],
+   "explanation": "Asah kecerdasan emosional, pelatihan personal, fokus pada kreativitas dan pemikiran kompleks. [Kunci buatan Claude.]"
+  },
+  "bank": {
+   "id": "e5f879d5-7ed6-4ca8-9fc5-d1aeb6a30712",
+   "correct_answer": [
+    "Improve your emotional intelligence",
+    "Undergo personalized training to close skill gaps",
+    "Focus on tasks that require creativity and complex thinking"
+   ],
+   "explanation": "Asah kecerdasan emosional, pelatihan personal, fokus pada kreativitas dan pemikiran kompleks. [Kunci buatan Claude.]"
+  }
+ },
+ {
+  "qid": "7d73af4d-bd50-474c-8013-b4e1e7ee2e26",
+  "title": "Try Out TKA Bahasa Inggris SMA Kelas 12 (Simulasi Paket 1)",
+  "no": 3,
+  "soal": {
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Keduanya roh/bukan manusia, sama-sama berkuasa atas unsur (gunung/air), dan sama-sama ingin menikahi putri. PERIKSA: butir B bisa dibaca sebagai perbedaan unsur. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "6bd0984c-05dc-4f78-bafa-d3ef3bc602fc",
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Keduanya roh/bukan manusia, sama-sama berkuasa atas unsur (gunung/air), dan sama-sama ingin menikahi putri. PERIKSA: butir B bisa dibaca sebagai perbedaan unsur. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "f02a430e-661f-4162-b4d8-ff66d276159e",
+  "title": "Try Out TKA Bahasa Indonesia SMA Kelas 12 (Simulasi Paket 1)",
+  "no": 15,
+  "soal": {
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Tanpa tokoh saya: seragam tidak dipakai menyabet, tidak ada api, tidak perlu berlari. PERIKSA: pernyataan B. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "a912e7d6-db21-409f-a5c8-6475233e8b37",
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Tanpa tokoh saya: seragam tidak dipakai menyabet, tidak ada api, tidak perlu berlari. PERIKSA: pernyataan B. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "d7fc21de-33db-46ce-8457-e0d67a4beb65",
+  "title": "Try Out TKA Geografi SMA (Simulasi Paket 1)",
+  "no": 2,
+  "soal": {
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Perkakas obsidian menunjukkan hunian sudah lama; tidak ada bukti pertanian di utara danau. PERIKSA no. B. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "b32ee9bf-5fa5-4bf5-8b6d-e6c51887b9b5",
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Perkakas obsidian menunjukkan hunian sudah lama; tidak ada bukti pertanian di utara danau. PERIKSA no. B. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "d10055cc-db99-404e-b2fc-bd8602a19cf0",
+  "title": "Try Out TKA Matematika SMP Kelas 9 (Simulasi Paket 1)",
+  "no": 11,
+  "soal": {
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Y mulai pemulihan 11.15 sehingga datang paling lambat 10.30 (bisa lebih awal); kursi tunggu bisa berisi 3 orang; pendonor lain mungkin sudah di pemulihan sebelum 11.00. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "3e21fe74-620a-46ea-92b0-784637752ea9",
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Y mulai pemulihan 11.15 sehingga datang paling lambat 10.30 (bisa lebih awal); kursi tunggu bisa berisi 3 orang; pendonor lain mungkin sudah di pemulihan sebelum 11.00. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "5b8ea4bb-d821-43fe-9379-5fa7c9dcc7fd",
+  "title": "Try Out TKA Bahasa Indonesia SMA Kelas 12 (Simulasi Paket 1)",
+  "no": 12,
+  "soal": {
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Paragraf 1 sebab-akibat; paragraf 2 dan 3 bukan proses dan klasifikasi. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "5a33d5e8-1b2e-45a3-9f85-bab1b57fbc50",
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Paragraf 1 sebab-akibat; paragraf 2 dan 3 bukan proses dan klasifikasi. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "1d43fed4-49cb-475d-944c-b72deacbfda5",
+  "title": "Try Out TKA Geografi SMA (Simulasi Paket 1)",
+  "no": 7,
+  "soal": {
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Tropis bertani menetap; kutub berburu-meramu; lintang sedang berburu musiman. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "2fdc7261-d59b-42b1-a17f-b79e5054969d",
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Tropis bertani menetap; kutub berburu-meramu; lintang sedang berburu musiman. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "fb94337b-241e-496f-8664-785fd12739cd",
+  "title": "Try Out TKA Bahasa Indonesia SMP Kelas 9 (Simulasi Paket 1)",
+  "no": 6,
+  "soal": {
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Suasana haru ditunjukkan pendapat Tika yang berempati. [Kunci buatan Claude.]"
+  },
+  "bank": {
+   "id": "1f69bcbf-9333-4763-b0e6-fae2a0560228",
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Suasana haru ditunjukkan pendapat Tika yang berempati. [Kunci buatan Claude.]"
+  }
+ },
+ {
+  "qid": "a3938b89-3486-4013-8015-2b1e428c8a4a",
+  "title": "Try Out TKA Bahasa Indonesia Tingkat Lanjut SMA (Simulasi Paket 1)",
+  "no": 8,
+  "soal": {
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Hanya B yang memakai kata 'sederhana' secara langsung. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "5f263b4c-8c1c-4b11-a1c6-0ee90f927dff",
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Hanya B yang memakai kata 'sederhana' secara langsung. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "e53e001e-e984-4196-8791-146f45b88723",
+  "title": "Try Out TKA Sejarah SMA (Simulasi Paket 1)",
+  "no": 5,
+  "soal": {
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Pemilu 1955 menghasilkan banyak partai dan sistem parlementer; partisipasi tinggi. [Kunci buatan Claude.]"
+  },
+  "bank": {
+   "id": "044b7d28-e66f-479c-b951-f96c00dee9f3",
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Pemilu 1955 menghasilkan banyak partai dan sistem parlementer; partisipasi tinggi. [Kunci buatan Claude.]"
+  }
+ },
+ {
+  "qid": "69dec9dc-43ee-4de3-8d6e-d6117600adae",
+  "title": "Try Out TKA Bahasa Indonesia Tingkat Lanjut SMA (Simulasi Paket 1)",
+  "no": 1,
+  "soal": {
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Proposal menjangkau 50% pelaku UKM (bukan 100); e-commerce Rp476 triliun sesuai; kunjungan kementerian tidak disebut. [Kunci buatan Claude.]"
+  },
+  "bank": {
+   "id": "d03bdab0-f6ef-47c7-8f21-4da288e3081b",
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Proposal menjangkau 50% pelaku UKM (bukan 100); e-commerce Rp476 triliun sesuai; kunjungan kementerian tidak disebut. [Kunci buatan Claude.]"
+  }
+ },
+ {
+  "qid": "6b10d845-c3bc-44b0-aa70-4b9186ebb4c9",
+  "title": "Try Out TKA Sosiologi SMA (Simulasi Paket 1)",
+  "no": 2,
+  "soal": {
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Letak geografis, budaya, dan literasi teknologi memengaruhi penerimaan informasi; transaksi digital bukan faktor penerimaan. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "ff19b51e-90bc-4b51-a752-5f9d88e42e99",
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Letak geografis, budaya, dan literasi teknologi memengaruhi penerimaan informasi; transaksi digital bukan faktor penerimaan. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  }
+ },
+ {
+  "qid": "fa61f369-f062-40be-81a8-f852d1100309",
+  "title": "Try Out TKA Geografi SMA (Simulasi Paket 1)",
+  "no": 4,
+  "soal": {
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Abu vulkanik memperkaya hara; pernyataan B dan C terlalu mutlak. [Kunci buatan Claude.]"
+  },
+  "bank": {
+   "id": "ce18f2d9-c549-4dc8-b18b-36dea1f20d82",
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Abu vulkanik memperkaya hara; pernyataan B dan C terlalu mutlak. [Kunci buatan Claude.]"
+  }
+ },
+ {
+  "qid": "2a257da0-c2ca-4dbd-b1c2-35619301e67c",
+  "title": "Try Out TKA Matematika Tingkat Lanjut SMA (Simulasi Paket 1)",
+  "no": 12,
+  "soal": {
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "f(1) = 6 ribu, bukan 3.000; berlipat dua tiap hari; eksponensial tidak realistis untuk t besar. [Kunci buatan Claude.]"
+  },
+  "bank": {
+   "id": "af6d5d85-b47e-47d7-a3e0-848b2d607ace",
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "f(1) = 6 ribu, bukan 3.000; berlipat dua tiap hari; eksponensial tidak realistis untuk t besar. [Kunci buatan Claude.]"
+  }
+ },
+ {
+  "qid": "ae0eb06a-2a2f-4380-ac1e-1f5ea817d1ee",
+  "title": "Try Out TKA Bahasa Jerman SMA (Simulasi Paket 1)",
+  "no": 3,
+  "soal": {
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Berangkat 7.15, kelas mulai 8.30, sekolah Senin-Jumat. [Kunci buatan Claude.]"
+  },
+  "bank": {
+   "id": "b1d640c4-1f27-47d2-8eb7-1f73f59469dc",
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Berangkat 7.15, kelas mulai 8.30, sekolah Senin-Jumat. [Kunci buatan Claude.]"
+  }
+ },
+ {
+  "qid": "ec39e297-42fe-4f33-91d2-2b0396127523",
+  "title": "Try Out TKA Bahasa Indonesia Tingkat Lanjut SMA (Simulasi Paket 1)",
+  "no": 3,
+  "soal": {
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "'pasti memperluas' berlebihan; pernyataan A dan B di sumber identik. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  "bank": {
+   "id": "1336d6f9-c892-4ddd-a320-60564ca758b4",
+   "correct_answer": {
+    "answers": [
+     false,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "'pasti memperluas' berlebihan; pernyataan A dan B di sumber identik. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  }
+ }
+]

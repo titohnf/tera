@@ -159,12 +159,12 @@
   ],
   "26": [
    [
-    false,
+    true,
     false,
     false
    ],
-   1,
-   "Kapasitas 40 m2/2 = 20 motor; sisa 1 berarti 19 terisi, sebelumnya 7. A tak dapat dibenarkan. PERIKSA."
+   0,
+   "Kunci mengikuti kunci resmi Pusat Asesmen Pendidikan (Pusmendik)."
   ],
   "27": [
    3,
@@ -175,10 +175,10 @@
    [
     true,
     true,
-    true
+    false
    ],
-   1,
-   "329x2/3 = 219,3; 340x50% = 170; 382x3/4 = 286,5 (dibulatkan 287). PERIKSA: pembulatan."
+   0,
+   "Kunci mengikuti kunci resmi Pusat Asesmen Pendidikan (Pusmendik)."
   ],
   "29": [
    [
