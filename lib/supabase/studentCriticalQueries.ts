@@ -44,7 +44,7 @@ export async function fetchCriticalEvaluationData(): Promise<StudentCriticalInpu
     admin
       .from('attendances')
       .select('session_id, student_id, status')
-      .gte('created_at', startOfMonth),
+      .gte('marked_at', startOfMonth),
 
     // Sesi terakhir per siswa (limit besar, disaring di JS).
     //

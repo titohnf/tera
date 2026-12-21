@@ -2,6 +2,7 @@ import { createAdminClient } from '@/lib/supabase/server-admin'
 import { fetchCriticalEvaluationData } from '@/lib/supabase/studentCriticalQueries'
 import { evaluateBatchCritical } from '@/lib/studentCritical'
 import Link from 'next/link'
+import { Suspense } from 'react'
 import InsightBanner from '@/components/admin/InsightBanner'
 import StatusSummary from '@/components/dashboard/StatusSummary'
 import { getDateRange, formatPeriodLabel, VALID_PERIODS, PERIODS, type Period } from '@/lib/dateRange'
@@ -56,28 +57,107 @@ function SectionTitle({ title }: { title: string }) {
 }
 
 
-export default async function AdminDashboard({
-  searchParams,
-}: {
+type DashboardProps = {
   searchParams: Promise<{ period?: string; year?: string; month?: string }>
-}) {
-  const { period: rawPeriod, year: rawYear, month: rawMonth } = await searchParams
-  const period: Period = (VALID_PERIODS as string[]).includes(rawPeriod ?? '')
-    ? (rawPeriod as Period)
-    : 'ytd'
+}
 
+function KerangkaBagian({ tinggi }: { tinggi: string }) {
+  return <div className={`bg-white border border-slate-200 rounded-2xl animate-pulse ${tinggi}`} />
+}
+
+// Kerangka halaman tampil seketika; bagian yang berat dimuat bertahap lewat
+// Suspense, dan kedua bagian mengambil datanya bersamaan.
+export default function AdminDashboard({ searchParams }: DashboardProps) {
+  const lastUpdatedAt = new Date().toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })
+  return (
+    <div className="space-y-5">
+      <StatusSummary lastUpdatedAt={lastUpdatedAt} />
+      <Suspense fallback={<><KerangkaBagian tinggi="h-28" /><KerangkaBagian tinggi="h-80" /></>}>
+        <RingkasanDashboard searchParams={searchParams} />
+      </Suspense>
+      <Suspense fallback={<KerangkaBagian tinggi="h-96" />}>
+        <KalenderDashboard searchParams={searchParams} />
+      </Suspense>
+    </div>
+  )
+}
+
+async function KalenderDashboard({ searchParams }: DashboardProps) {
+  const { year: rawYear, month: rawMonth } = await searchParams
   const admin = createAdminClient()
   const now = new Date()
-
   const calYear = rawYear ? parseInt(rawYear, 10) : now.getFullYear()
   const calMonth = rawMonth ? parseInt(rawMonth, 10) : now.getMonth()
   const calFrom = new Date(calYear, calMonth, 1).toISOString()
   const calTo = new Date(calYear, calMonth + 1, 0, 23, 59, 59).toISOString()
 
   const today = todayWib()
-  const todayGroups = await getTutorGroupsForDate(admin, today)
+  const [todayGroups, { data: calendarSessionsRaw }] = await Promise.all([
+    getTutorGroupsForDate(admin, today),
+    admin.from('sessions')
+      .select('id, scheduled_at, status, classes(id, name), profiles!tutor_id(full_name)')
+      .gte('scheduled_at', calFrom)
+      .lte('scheduled_at', calTo)
+      .in('status', ['scheduled', 'ongoing', 'completed', 'cancelled'])
+      .order('scheduled_at', { ascending: true })
+      .limit(200) as unknown as Promise<{ data: { id: string; scheduled_at: string; status: string; classes: { id: string; name: string } | null; profiles: { full_name: string } | null }[] | null }>,
+  ])
   const todayMessage = buildDailyMessageText(formatDateLabel(today), todayGroups)
   const whatsappHref = buildWhatsappShareUrl(todayMessage)
+
+  const calendarSessions = (calendarSessionsRaw ?? []).map(s => ({
+    id: s.id,
+    scheduled_at: s.scheduled_at,
+    status: s.status,
+    classId: s.classes?.id ?? null,
+    className: s.classes?.name ?? 'Kelas',
+    tutorName: s.profiles?.full_name ?? null,
+  }))
+
+  return (
+    <div className="bg-white border border-slate-200 rounded-2xl overflow-hidden">
+      <div className="flex items-center justify-between px-5 pt-5 pb-0">
+          <h2 className="text-xs font-semibold text-gray-500 uppercase tracking-widest">Kalender Sesi</h2>
+          <div className="flex items-center gap-2">
+            <a
+              href={whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-1.5 px-3 py-1.5 bg-white border border-gray-300 text-gray-700 text-sm font-medium rounded-lg hover:bg-gray-50 transition-colors"
+            >
+              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-4 4v-4z" />
+              </svg>
+              Pesan Jadwal Harian
+            </a>
+            <Link
+              href="/admin/sessions"
+              className="flex items-center gap-1.5 px-3 py-1.5 bg-white border border-gray-300 text-gray-700 text-sm font-medium rounded-lg hover:bg-gray-50 transition-colors"
+            >
+              Kelola sesi
+            </Link>
+          </div>
+        </div>
+        <div className="p-5 pt-3">
+          <SessionCalendar
+            sessions={calendarSessions}
+            year={calYear}
+            month={calMonth}
+            navBase="/admin"
+          />
+        </div>
+    </div>
+  )
+}
+
+async function RingkasanDashboard({ searchParams }: DashboardProps) {
+  const { period: rawPeriod } = await searchParams
+  const period: Period = (VALID_PERIODS as string[]).includes(rawPeriod ?? '')
+    ? (rawPeriod as Period)
+    : 'ytd'
+
+  const admin = createAdminClient()
+  const now = new Date()
 
   const dateRange = getDateRange(period, now)
   const fromISO = dateRange.from.toISOString()
@@ -115,11 +195,9 @@ export default async function AdminDashboard({
     { data: allActiveStudents },
     { data: invoicesInPeriod },
     { data: inactiveEnrollments },
-    { data: allUnpaidInvoices },
     { data: earliestStudent },
     { data: recentSessions },
     { data: allStudentsForChart },
-    { data: calendarSessionsRaw },
     { data: allPayslipsForChart },
     { data: tutorProfilesRaw },
     { data: activeClassesForWorkload },
@@ -129,6 +207,8 @@ export default async function AdminDashboard({
     { data: expensesInPeriod },
     { data: allPaymentsForChart },
     { data: allExpensesForChart },
+    { data: attendancesRaw },
+    criticalInputs,
   ] = await Promise.all([
     admin.from('profiles').select('*', { count: 'exact', head: true }).eq('role', 'tutor'),
     admin.from('profiles').select('*', { count: 'exact', head: true }).eq('role', 'student').gte('created_at', firstOfThisMonth),
@@ -151,7 +231,6 @@ export default async function AdminDashboard({
     admin.from('class_students').select('student_id').eq('is_active', true),
     admin.from('invoices').select('student_id').gte('issued_at', fromISO).lte('issued_at', toISO).neq('status', 'draft'),
     admin.from('class_students').select('student_id').eq('is_active', false),
-    admin.from('invoices').select(`${OUTSTANDING_SELECT}, student_id`).neq('status', 'paid') as unknown as Promise<{ data: (InvoiceWithPayments & { student_id: string })[] | null }>,
     admin.from('profiles').select('created_at').eq('role', 'student').order('created_at', { ascending: true }).limit(1),
     admin.from('sessions')
       .select('id, scheduled_at, topic, status, classes(name), profiles!tutor_id(full_name)')
@@ -159,13 +238,6 @@ export default async function AdminDashboard({
       .order('scheduled_at', { ascending: false })
       .limit(5) as unknown as Promise<{ data: RecentSession[] | null }>,
     admin.from('profiles').select('id, created_at').eq('role', 'student').gte('created_at', chartWideFrom).order('created_at', { ascending: true }).limit(1000),
-    admin.from('sessions')
-      .select('id, scheduled_at, status, classes(id, name), profiles!tutor_id(full_name)')
-      .gte('scheduled_at', calFrom)
-      .lte('scheduled_at', calTo)
-      .in('status', ['scheduled', 'ongoing', 'completed', 'cancelled'])
-      .order('scheduled_at', { ascending: true })
-      .limit(200) as unknown as Promise<{ data: { id: string; scheduled_at: string; status: string; classes: { id: string; name: string } | null; profiles: { full_name: string } | null }[] | null }>,
     admin.from('payslips').select('grand_total, pay_date').in('status', ['sent', 'paid']).gte('pay_date', chartWideFrom).limit(500),
     admin.from('profiles').select('id, full_name, is_active').eq('role', 'tutor') as unknown as Promise<{ data: { id: string; full_name: string; is_active: boolean }[] | null }>,
     admin.from('classes').select('id, tutor_id').eq('is_active', true) as unknown as Promise<{ data: { id: string; tutor_id: string }[] | null }>,
@@ -183,15 +255,20 @@ export default async function AdminDashboard({
       .gte('paid_at', chartWideFrom).limit(2000) as unknown as Promise<{ data: CashPaymentRow[] | null }>,
     admin.from('operational_expenses').select('amount, incurred_on')
       .gte('incurred_on', chartWideFrom.slice(0, 10)).limit(1000) as unknown as Promise<{ data: { amount: number; incurred_on: string }[] | null }>,
+    // Presensi sesi selesai di periode ini, difilter lewat relasinya supaya tidak
+    // perlu menunggu daftar id sesi dulu (dulu satu perjalanan tersendiri).
+    admin.from('attendances')
+      .select('status, session_id, student_id, sessions!inner(status, scheduled_at)')
+      .eq('sessions.status', 'completed')
+      .gte('sessions.scheduled_at', fromISO)
+      .lte('sessions.scheduled_at', toISO) as unknown as Promise<{ data: { status: string; session_id: string; student_id: string }[] | null }>,
+    fetchCriticalEvaluationData(),
   ])
 
-  // ── Attendances (sequential) ───────────────────────────────────────────────
-  const sessionIds = (periodSessions ?? []).map(s => s.id)
-  let attendances: { status: string; session_id: string; student_id: string }[] = []
-  if (sessionIds.length > 0) {
-    const { data } = await admin.from('attendances').select('status, session_id, student_id').in('session_id', sessionIds)
-    attendances = (data ?? []) as typeof attendances
-  }
+  // Sama persis dengan invoicesPendingRaw: dulu diambil dua kali.
+  const allUnpaidInvoices = invoicesPendingRaw
+
+  const attendances = attendancesRaw ?? []
 
   // ── Computed values ────────────────────────────────────────────────────────
 
@@ -279,7 +356,6 @@ export default async function AdminDashboard({
     isActive: t.is_active,
   }))
 
-  const criticalInputs = await fetchCriticalEvaluationData()
   const { summary: criticalSummary } = evaluateBatchCritical(criticalInputs)
 
   // ── Overview chart data ────────────────────────────────────────────────────
@@ -538,22 +614,8 @@ export default async function AdminDashboard({
     tutorWorkloads,
   }
 
-  const calendarSessions = (calendarSessionsRaw ?? []).map(s => ({
-    id: s.id,
-    scheduled_at: s.scheduled_at,
-    status: s.status,
-    classId: s.classes?.id ?? null,
-    className: s.classes?.name ?? 'Kelas',
-    tutorName: s.profiles?.full_name ?? null,
-  }))
-
-  const lastUpdatedAt = now.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })
-
   return (
-    <div className="space-y-5">
-      {/* Header */}
-      <StatusSummary lastUpdatedAt={lastUpdatedAt} />
-
+    <>
       {/* Insights */}
       <div className="bg-white border border-slate-200 rounded-2xl p-5">
         <InsightBanner metrics={insightMetrics} />
@@ -570,39 +632,6 @@ export default async function AdminDashboard({
         />
       </div>
 
-      {/* Kalender Sesi */}
-      <div className="bg-white border border-slate-200 rounded-2xl overflow-hidden">
-        <div className="flex items-center justify-between px-5 pt-5 pb-0">
-          <h2 className="text-xs font-semibold text-gray-500 uppercase tracking-widest">Kalender Sesi</h2>
-          <div className="flex items-center gap-2">
-            <a
-              href={whatsappHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-1.5 px-3 py-1.5 bg-white border border-gray-300 text-gray-700 text-sm font-medium rounded-lg hover:bg-gray-50 transition-colors"
-            >
-              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-4 4v-4z" />
-              </svg>
-              Pesan Jadwal Harian
-            </a>
-            <Link
-              href="/admin/sessions"
-              className="flex items-center gap-1.5 px-3 py-1.5 bg-white border border-gray-300 text-gray-700 text-sm font-medium rounded-lg hover:bg-gray-50 transition-colors"
-            >
-              Kelola sesi
-            </Link>
-          </div>
-        </div>
-        <div className="p-5 pt-3">
-          <SessionCalendar
-            sessions={calendarSessions}
-            year={calYear}
-            month={calMonth}
-            navBase="/admin"
-          />
-        </div>
-      </div>
-    </div>
+    </>
   )
 }
