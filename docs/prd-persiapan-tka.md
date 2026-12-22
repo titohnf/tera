@@ -240,3 +240,6 @@ Catatan: satu pengembang, termasuk libur Natal dan Tahun Baru. Bila (a) belum se
 
 ## 6C. Pemeriksaan 30 kunci Try Out 1 (23 Des 2026)
 Dua penyelesai buta (Opus dan Sonnet, melihat gambar soal) mengerjakan 30 butir. 28 butir cocok dengan kunci pada kedua penyelesai. Dua butir perlu keputusan pemilik: no. 14 (pernyataan bangun datar: Opus menjawab semua benar, Sonnet sesuai kunci; soal membuka tafsir pemotongan) dan no. 15 (jumlah kubus; 13/14/15 sama-sama mungkin menurut proyeksi, Sonnet menjawab "?"). Soal ini berasal dari situs kisi-kisi resmi, jadi kunci tidak diubah. Catatan kecil: no. 11 gambar bertuliskan "susu sugar", no. 12 opsi "October" berbahasa Inggris, no. 6 pecahan campuran 3 7/6 tidak baku. Karena Try Out 1 hanya baseline, saran: no. 14 dan 15 tidak dihitung dalam pembacaan hasil.
+
+## 6D. Uji pakai dengan akun uji (23 Des 2026)
+Akun uji dibuat di database (peserta + hasil Try Out 1 buatan + rencana), masuk dengan kode lewat sora.localhost:3000, lalu: beranda tampil, kartu Persiapan TKA terbuka, sesi hari ke-1 muncul (8 butir, "103 hari lagi menuju TKA"), jawaban dinilai "Benar" dan pembahasan tampil. Seluruh data uji sudah dihapus (peserta, percobaan, jawaban, rencana, sesi). Simulasi 95 hari dengan bank sungguhan: sesi terisi, bank tidak habis. Belum diuji lewat layar: hari cek, tantangan, hari istirahat/tenang.
