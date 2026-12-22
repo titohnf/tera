@@ -483,7 +483,7 @@ function kataPerubahan(nilai: (number | null)[]) {
   const sebelum = ada[ada.length - 2];
   const r = Math.round(akhir.v) - Math.round(sebelum.v);
   if (r === 0) return null;
-  return { naik: r > 0, teks: `${r > 0 ? "▲ Naik" : "▼ Turun"} ${Math.abs(r)} poin dari Try Out ${sebelum.no}` };
+  return { naik: r > 0, teks: `${r > 0 ? "Naik" : "Turun"} ${Math.abs(r)} poin dari Try Out ${sebelum.no}` };
 }
 
 /** Tombol dan lembar layar penuh: perkembangan tiap topik di semua try out sekaligus, satu kolom per try out. */
@@ -502,7 +502,11 @@ function PerkembanganLengkap({ titik }: { titik: RingkasanPaket[] }) {
   const lebarMin = 190 + titik.length * 76;
   const Perubahan = ({ nilai }: { nilai: (number | null)[] }) => {
     const k = kataPerubahan(nilai);
-    return k ? <span className={`mt-0.5 block text-sm font-semibold ${k.naik ? "text-emerald-700" : "text-rose-700"}`}>{k.teks}</span> : null;
+    return k ? (
+      <span className="mt-1 block text-sm font-normal text-gray-600">
+        <span className={`font-semibold ${k.naik ? "text-emerald-700" : "text-rose-700"}`}>{k.naik ? "▲" : "▼"}</span> {k.teks}
+      </span>
+    ) : null;
   };
   return (
     <>
@@ -555,8 +559,11 @@ function PerkembanganLengkap({ titik }: { titik: RingkasanPaket[] }) {
                   <tbody key={bd.nama}>
                     <tr className="bg-gray-50">
                       <th scope="row" className="border-b border-gray-200 bg-gray-50 px-3 py-2.5 text-sm font-semibold leading-snug text-gray-900">
-                        {bi + 1}. {bd.nama}
-                        <Perubahan nilai={bd.persen} />
+                        <span className="relative block" style={{ paddingLeft: `${`${bi + 1}.`.length * 0.55 + 0.25 + 0.5}rem` }}>
+                          <span className="absolute left-0 top-0 tabular-nums text-gray-700">{bi + 1}.</span>
+                          {bd.nama}
+                          <Perubahan nilai={bd.persen} />
+                        </span>
                       </th>
                       {kolom.map((i) => (
                         <td key={i} className="border-b border-l border-gray-200 bg-gray-50 px-1 py-2.5 text-center text-sm font-semibold tabular-nums text-gray-900">
@@ -567,11 +574,13 @@ function PerkembanganLengkap({ titik }: { titik: RingkasanPaket[] }) {
                     {bd.topik.map((tp, ti) => (
                       <tr key={tp.nama}>
                         <th scope="row" className="border-b border-gray-200 px-3 py-2.5 text-sm font-normal leading-snug text-gray-800">
-                          <span className="mr-2 font-semibold tabular-nums text-gray-700">
-                            {bi + 1}.{ti + 1}
+                          <span className="relative block" style={{ paddingLeft: `${`${bi + 1}.${ti + 1}`.length * 0.55 + 0.25 + 0.5}rem` }}>
+                            <span className="absolute left-0 top-0 font-semibold tabular-nums text-gray-700">
+                              {bi + 1}.{ti + 1}
+                            </span>
+                            {tp.nama}
+                            <Perubahan nilai={tp.per.map((x) => (x ? x.persen : null))} />
                           </span>
-                          {tp.nama}
-                          <Perubahan nilai={tp.per.map((x) => (x ? x.persen : null))} />
                         </th>
                         {kolom.map((i) => {
                           const x = tp.per[i];
