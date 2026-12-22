@@ -474,13 +474,16 @@ function RincianTry({ p }: { p: RingkasanPaket }) {
   );
 }
 
-/** Perubahan antara dua try out terakhir yang menguji topik, dalam kata; kosong bila belum ada dua titik atau nilainya tetap. */
+/** Perubahan antara dua try out terakhir yang menguji topik, dalam kata dan dengan menyebut pembandingnya; kosong bila belum ada dua titik atau nilainya tetap. */
 function kataPerubahan(nilai: (number | null)[]) {
-  const ada = nilai.filter((v): v is number => v !== null);
+  // Urutan try out (dari 1) yang punya nilai; yang kosong dilewati.
+  const ada = nilai.map((v, i) => ({ v, no: i + 1 })).filter((x): x is { v: number; no: number } => x.v !== null);
   if (ada.length < 2) return null;
-  const r = Math.round(ada[ada.length - 1]) - Math.round(ada[ada.length - 2]);
+  const akhir = ada[ada.length - 1];
+  const sebelum = ada[ada.length - 2];
+  const r = Math.round(akhir.v) - Math.round(sebelum.v);
   if (r === 0) return null;
-  return { naik: r > 0, teks: `${r > 0 ? "▲ Naik" : "▼ Turun"} ${Math.abs(r)} poin` };
+  return { naik: r > 0, teks: `${r > 0 ? "▲ Naik" : "▼ Turun"} ${Math.abs(r)} poin dari Try Out ${sebelum.no}` };
 }
 
 /** Tombol dan lembar layar penuh: perkembangan tiap topik di semua try out sekaligus, satu kolom per try out. */
