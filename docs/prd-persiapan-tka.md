@@ -237,3 +237,6 @@ Catatan: satu pengembang, termasuk libur Natal dan Tahun Baru. Bila (a) belum se
 - 748 butir ditandai `kunci_ditinjau=true`; 9 ditolak (daftar: `docs/audit-kunci-persiapan-tka-ditolak.json`). Pemilih hanya membaca butir bertanda ini.
 - Keterbatasan: belum ada lapisan kode independen untuk soal berangka; beberapa penyelesai mengaku menghitung di kepala.
 - Cadangan bank asli: ~/tera-cadangan-bank-persiapan-tka-2026-12-23.json.
+
+## 6C. Pemeriksaan 30 kunci Try Out 1 (23 Des 2026)
+Dua penyelesai buta (Opus dan Sonnet, melihat gambar soal) mengerjakan 30 butir. 28 butir cocok dengan kunci pada kedua penyelesai. Dua butir perlu keputusan pemilik: no. 14 (pernyataan bangun datar: Opus menjawab semua benar, Sonnet sesuai kunci; soal membuka tafsir pemotongan) dan no. 15 (jumlah kubus; 13/14/15 sama-sama mungkin menurut proyeksi, Sonnet menjawab "?"). Soal ini berasal dari situs kisi-kisi resmi, jadi kunci tidak diubah. Catatan kecil: no. 11 gambar bertuliskan "susu sugar", no. 12 opsi "October" berbahasa Inggris, no. 6 pecahan campuran 3 7/6 tidak baku. Karena Try Out 1 hanya baseline, saran: no. 14 dan 15 tidak dihitung dalam pembacaan hasil.
