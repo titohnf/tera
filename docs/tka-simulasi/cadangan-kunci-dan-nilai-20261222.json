@@ -1,0 +1,629 @@
+{
+ "kunci_lama": [
+  {
+   "id": "152360f2-f06d-4d94-8d0b-ac53bf76aa47",
+   "quiz_id": "7c675773-bdb7-49f0-99ef-e91df3cf1553",
+   "weight": 1,
+   "type": "statement_grid",
+   "options": {
+    "statements": [
+     "Daerah utara memiliki lereng curam",
+     "Aliran sungai mengarah ke utara",
+     "Interval kontur adalah 25 meter"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     true
+    ],
+    "grading_mode": "proportional"
+   }
+  },
+  {
+   "id": "3298cc23-bcaa-441d-87ce-ca43da9486f2",
+   "quiz_id": "e9869e3c-bac6-4b7a-9a6d-f360f49f167d",
+   "weight": 1,
+   "type": "statement_grid",
+   "options": {
+    "statements": [
+     "Pengaturan ketinggian meja mesin dilakukan saat mesin sedang berputar.",
+     "Meja mesin dengan mata pisau atau rol penarik tidak sejajar atau presisi.",
+     "Permukaan kayu hasil serutan yang bergelombang menunjukkan adanya ketidaktepatan pada pengaturan mesin ketam penebal."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   }
+  },
+  {
+   "id": "3702e401-f3ee-4e1e-9931-dc1e1762edb3",
+   "quiz_id": "7c675773-bdb7-49f0-99ef-e91df3cf1553",
+   "weight": 1,
+   "type": "mcq_multi",
+   "options": {
+    "choices": [
+     "waktu proses preparasi yang singkat.",
+     "Terjadi kesalahan dapat menimbang agar.",
+     "Derajat keasaman media yang tinggi.",
+     "Proses pelarutan agar yang tidak sempurna.",
+     "Pengadukan larutan agar yang tidak homogen."
+    ]
+   },
+   "correct_answer": [
+    "Terjadi kesalahan dapat menimbang agar.",
+    "Derajat keasaman media yang tinggi.",
+    "Proses pelarutan agar yang tidak sempurna."
+   ]
+  },
+  {
+   "id": "61114cd1-c805-415e-a6e5-3a84ed814108",
+   "quiz_id": "f3fa1c3a-1d08-40bd-9bfe-36666b6059c0",
+   "weight": 1,
+   "type": "statement_grid",
+   "options": {
+    "statements": [
+     "Memberikan sanksi teguran tertulis kepada Oiler sebagai langkah utama untuk memastikan kepatuhan terhadap keselamatan kerja.",
+     "Mengevaluasi jadwal inspeksi rutin kamar mesin karena kegagalan deteksi dini terhadap kebocoran pipa",
+     "Memastikan pemasangan rambu peringatan dan prosedur pembersihan tumpahan minyak melalui audit internal"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   }
+  },
+  {
+   "id": "624498a5-9471-4e6a-93da-3e80383312c6",
+   "quiz_id": "7c675773-bdb7-49f0-99ef-e91df3cf1553",
+   "weight": 1,
+   "type": "statement_grid",
+   "options": {
+    "statements": [
+     "Mencatat koordinat lokasi dengan GPS dilakukan sebelum membersihkan singkapan",
+     "Mengukur jurus dan kemiringan lapisan dilakukan sebelum mendeskripsikan ciri fisik batuan",
+     "Mendeskripsikan ciri fisik batuan dilakukan setelah mengambil sampel batuan"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   }
+  },
+  {
+   "id": "69a4d9f8-34b7-4bc2-9366-46d43ab854b2",
+   "quiz_id": "373e1e93-7549-485b-b0d8-896bd57bdf73",
+   "weight": 1,
+   "type": "mcq_multi",
+   "options": {
+    "choices": [
+     "Gambar 1 menunjukkan langkah hisap, katup masuk terbuka dan udara masuk ke dalam silinder",
+     "Gambar 2 menunjukkan langkah usaha, terjadi pembakaran yang menghasilkan tenaga untuk menggerakkan piston",
+     "Gambar 3 menunjukkan langkah kompresi, bahan bakar mulai disemprotkan oleh injektor",
+     "Gambar 4 menunjukkan langkah buang, katup buang terbuka dan sisa gas pembakaran keluar dari silinder",
+     "Urutan langkah kerja mesin diesel 4 tak ditunjukkan gambar 1-2-3-4"
+    ]
+   },
+   "correct_answer": [
+    "Gambar 1 menunjukkan langkah hisap, katup masuk terbuka dan udara masuk ke dalam silinder",
+    "Gambar 2 menunjukkan langkah usaha, terjadi pembakaran yang menghasilkan tenaga untuk menggerakkan piston",
+    "Gambar 4 menunjukkan langkah buang, katup buang terbuka dan sisa gas pembakaran keluar dari silinder",
+    "Urutan langkah kerja mesin diesel 4 tak ditunjukkan gambar 1-2-3-4"
+   ]
+  },
+  {
+   "id": "88fffadc-6c12-4214-a34a-0b62d2e76535",
+   "quiz_id": "1f0ad68a-82ec-42e3-97e4-19ddfb65a646",
+   "weight": 1,
+   "type": "mcq_multi",
+   "options": {
+    "choices": [
+     "Menyesuaikan pengaturan trigger agar sinkron dengan sinyal",
+     "Pengaturan posisi hold off pada bagian trigger kurang tepat",
+     "Mengubah pengaturan level trigger hingga tampilan stabil",
+     "Mengaktifkan mode sweep/time base dengan benar",
+     "Pemilihan sumber sinkronisasi trigger internal yang keliru"
+    ]
+   },
+   "correct_answer": [
+    "Pengaturan posisi hold off pada bagian trigger kurang tepat",
+    "Pemilihan sumber sinkronisasi trigger internal yang keliru"
+   ]
+  },
+  {
+   "id": "8e6ca26b-d2ff-461c-932f-b1f752ee107e",
+   "quiz_id": "83852fd5-1cb3-48a2-ab20-4a05dc7a561b",
+   "weight": 1,
+   "type": "mcq_multi",
+   "options": {
+    "choices": [
+     "Penggunaan peralatan semi manual dikarenakan tenaga kerja berasal dari warga lokal.",
+     "Penggunaan bahan baku utama berasal dari wilayah setempat dapat menyebabkan efisiensi biaya.",
+     "Target produksi disusun dengan mempertimbangkan kapasitas peralatan yang digunakan.",
+     "Produksi dijadwalkan pada hari kerja untuk memastikan efektivitas pelaksanaan.",
+     "Produksi dilakukan bertahap berdasarkan strategi perusahaan untuk menyesuaikan ritme kerja dan pengawasan mutu."
+    ]
+   },
+   "correct_answer": [
+    "Penggunaan bahan baku utama berasal dari wilayah setempat dapat menyebabkan efisiensi biaya.",
+    "Target produksi disusun dengan mempertimbangkan kapasitas peralatan yang digunakan.",
+    "Produksi dijadwalkan pada hari kerja untuk memastikan efektivitas pelaksanaan.",
+    "Produksi dilakukan bertahap berdasarkan strategi perusahaan untuk menyesuaikan ritme kerja dan pengawasan mutu."
+   ]
+  },
+  {
+   "id": "985c02f3-047b-4f45-be2d-8c65b66b343a",
+   "quiz_id": "705cb75b-1715-4807-bdc4-7d0c8ccafb2f",
+   "weight": 1,
+   "type": "mcq_multi",
+   "options": {
+    "choices": [
+     "Melakukan pemotongan gambar secara total (cut) pada seluruh visual adegan yang mengeksploitasi keintiman tubuh antartokoh.",
+     "Melakukan teknik sensor pemburaman (blur) pada visual adegan yang mengeksploitasi keintiman tubuh agar siluet wajah tokoh tetap terlihat.",
+     "Menerapkan teknik sensor pemburaman (blur) pada objek botol dan aktivitas penuangan minuman keras.",
+     "Menghilangkan atau membungkam suara (mute) pada bagian pengucapan kata-kata kotor saat adegan perkelahian.",
+     "Menerapkan teknik sensor pembungkaman suara (mute) pada seluruh efek suara hantaman fisik selama adegan perkelahian berlangsung."
+    ]
+   },
+   "correct_answer": [
+    "Melakukan teknik sensor pemburaman (blur) pada visual adegan yang mengeksploitasi keintiman tubuh agar siluet wajah tokoh tetap terlihat.",
+    "Menerapkan teknik sensor pemburaman (blur) pada objek botol dan aktivitas penuangan minuman keras.",
+    "Menghilangkan atau membungkam suara (mute) pada bagian pengucapan kata-kata kotor saat adegan perkelahian."
+   ]
+  },
+  {
+   "id": "9b47f3d8-fdf8-4b0c-affa-4d47e367f813",
+   "quiz_id": "f3fa1c3a-1d08-40bd-9bfe-36666b6059c0",
+   "weight": 1,
+   "type": "mcq_multi",
+   "options": {
+    "choices": [
+     "Menggunakan metode brining (penggaraman basah) dengan konsentrasi garam yang dikontrol untuk mengatur laju perpindahan air dari dalam sel ikan secara bertahap.",
+     "Menambahkan gula (sukrosa) ke dalam larutan garam untuk menyeimbangkan tekanan osmotik sehingga tekstur ikan tetap kenyal.",
+     "Menggunakan garam dengan tingkat kemurnian rendah (banyak mengandung kalsium dan magnesium) agar proses penetrasi garam ke dalam jaringan ikan lebih cepat terjadi.",
+     "Mengatur suhu larutan penggaraman tetap dingin selama proses berlangsung untuk memperlambat denaturasi protein berlebih dan menghambat pertumbuhan bakteri halofilik.",
+     "Melakukan penggaraman dengan metode dry salting (penggaraman kering) secara langsung dengan dosis garam berlebih untuk memastikan air keluar sepenuhnya dari jaringan dalam waktu singkat."
+    ]
+   },
+   "correct_answer": [
+    "Menggunakan metode brining (penggaraman basah) dengan konsentrasi garam yang dikontrol untuk mengatur laju perpindahan air dari dalam sel ikan secara bertahap.",
+    "Mengatur suhu larutan penggaraman tetap dingin selama proses berlangsung untuk memperlambat denaturasi protein berlebih dan menghambat pertumbuhan bakteri halofilik."
+   ]
+  },
+  {
+   "id": "a16c01b3-c090-44f8-93a9-9e8a6ed68445",
+   "quiz_id": "705cb75b-1715-4807-bdc4-7d0c8ccafb2f",
+   "weight": 1,
+   "type": "mcq_multi",
+   "options": {
+    "choices": [
+     "Mendaftarkan hak cipta atas desain karakter.",
+     "Menggunakan watermark pada karya yang dipublikasikan.",
+     "Mendaftarkan merek dagang untuk nama karakter.",
+     "Membuat kontrak kerja yang mengatur kepemilikan karya.",
+     "Membuat kontrak kerja yang mengatur kepemilikan karya. (pilihan kembar di sumber)"
+    ]
+   },
+   "correct_answer": [
+    "Mendaftarkan hak cipta atas desain karakter.",
+    "Mendaftarkan merek dagang untuk nama karakter.",
+    "Membuat kontrak kerja yang mengatur kepemilikan karya.",
+    "Membuat kontrak kerja yang mengatur kepemilikan karya. (pilihan kembar di sumber)"
+   ]
+  },
+  {
+   "id": "ac92c848-8cf4-408f-a0c3-59c46d5e3447",
+   "quiz_id": "373e1e93-7549-485b-b0d8-896bd57bdf73",
+   "weight": 1,
+   "type": "mcq_multi",
+   "options": {
+    "choices": [
+     "Penggunaan pestisida yang membunuh predator alami wereng",
+     "Penanaman padi varietas unggul secara terus-menerus (monokultur)",
+     "Peningkatan populasi burung elang di sekitar sawah",
+     "Kurangnya keberadaan tanaman refugia di pematang sawah",
+     "Penggunaan pupuk nitrogen yang berlebihan"
+    ]
+   },
+   "correct_answer": [
+    "Penggunaan pestisida yang membunuh predator alami wereng",
+    "Penanaman padi varietas unggul secara terus-menerus (monokultur)",
+    "Kurangnya keberadaan tanaman refugia di pematang sawah",
+    "Penggunaan pupuk nitrogen yang berlebihan"
+   ]
+  },
+  {
+   "id": "adeb5467-87ca-455f-8184-9db178ace4c0",
+   "quiz_id": "e9869e3c-bac6-4b7a-9a6d-f360f49f167d",
+   "weight": 1,
+   "type": "statement_grid",
+   "options": {
+    "statements": [
+     "Peluncuran kapal dengan panjang 50 meter dilakukan dengan cara haluan menghadap langsung ke perairan.",
+     "Memindahkan kapal dengan panjang 50 meter dilakukan dengan cara menyamping.",
+     "Proses peluncuran kapal baru dengan panjang 50 meter dengan menggunakan airbag."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     false,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   }
+  },
+  {
+   "id": "b3c623c8-7404-4d2b-94b1-42be1642dbdb",
+   "quiz_id": "009f8774-6d45-4612-9c95-37378ee443ad",
+   "weight": 1,
+   "type": "statement_grid",
+   "options": {
+    "statements": [
+     "Membandingkan harga dan kualitas menunjukkan tahap evaluasi alternatif dalam keputusan pembelian",
+     "Bertanya kepada teman melalui chat termasuk faktor psikologis dalam perilaku konsumen",
+     "Memberikan ulasan setelah pembelian merupakan bagian dari perilaku pasca pembelian"
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   }
+  },
+  {
+   "id": "bb6dc99a-b471-4faf-ad51-d7abffd963c4",
+   "quiz_id": "87b889d2-be92-439d-9bca-94a89694f185",
+   "weight": 1,
+   "type": "mcq_multi",
+   "options": {
+    "choices": [
+     "Peluang terpilihnya ponsel pintar adalah 40%.",
+     "Peluang terpilihnya gadget bukan komputer tablet adalah 0,2.",
+     "Peluang terpilihnya unit pelacak lokasi adalah $\\frac {1} {5}$",
+     "Peluang terpilihnya gadget bukan jam tangan pintar adalah 70%."
+    ]
+   },
+   "correct_answer": [
+    "Peluang terpilihnya ponsel pintar adalah 40%."
+   ]
+  },
+  {
+   "id": "c541c3cc-876a-49c5-bed8-03362cebe0f6",
+   "quiz_id": "f3fa1c3a-1d08-40bd-9bfe-36666b6059c0",
+   "weight": 1,
+   "type": "mcq_multi",
+   "options": {
+    "choices": [
+     "Destilasi uap cocok untuk memisahkan minyak atsiri dari daun cengkeh karena minyak atsiri tidak larut air dan mudah menguap bersama uap air.",
+     "Ekstraksi sokletasi dengan n-heksana dapat digunakan untuk mengambil oleoresin cengkeh, tetapi tidak cocok untuk senyawa yang sangat termolabil.",
+     "Destilasi fraksinasi vakum digunakan untuk memisahkan eugenol (titik didih 253°C) dari minyak cengkeh tanpa dekomposisi.",
+     "Maserasi dengan air panas pada suhu 90°C adalah metode terbaik untuk mengekstrak senyawa antioksidan dari cengkeh.",
+     "Ekstraksi cair-cair dengan etanol dapat digunakan untuk memisahkan eugenol dari air hasil kondensasi destilasi uap."
+    ]
+   },
+   "correct_answer": [
+    "Destilasi uap cocok untuk memisahkan minyak atsiri dari daun cengkeh karena minyak atsiri tidak larut air dan mudah menguap bersama uap air.",
+    "Ekstraksi sokletasi dengan n-heksana dapat digunakan untuk mengambil oleoresin cengkeh, tetapi tidak cocok untuk senyawa yang sangat termolabil.",
+    "Destilasi fraksinasi vakum digunakan untuk memisahkan eugenol (titik didih 253°C) dari minyak cengkeh tanpa dekomposisi."
+   ]
+  },
+  {
+   "id": "c8a943dc-2953-4767-9104-7d291abbf04f",
+   "quiz_id": "1f0ad68a-82ec-42e3-97e4-19ddfb65a646",
+   "weight": 1,
+   "type": "mcq_multi",
+   "options": {
+    "choices": [
+     "Energi listrik yang dihasilkan turbin sebelum memperhitungkan efisiensi adalah 4800 W",
+     "Energi efektif yang dihasilkan turbin sebesar 3600 Wh",
+     "Energi total yang dibutuhkan peralatan sebesar 1400 Wh",
+     "Energi yang dihasilkan turbin angin tidak dapat memenuhi total kebutuhan energi peralatan",
+     "Energi yang dihasilkan turbin angin masih tersisa ketika semua peralatan digunakan"
+    ]
+   },
+   "correct_answer": [
+    "Energi efektif yang dihasilkan turbin sebesar 3600 Wh",
+    "Energi yang dihasilkan turbin angin masih tersisa ketika semua peralatan digunakan"
+   ]
+  },
+  {
+   "id": "cf47f8a1-79ff-4715-914c-e12ee66ef3b8",
+   "quiz_id": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+   "weight": 1,
+   "type": "mcq_multi",
+   "options": {
+    "choices": [
+     "Sisa waktu efektif yang tersedia untuk menyelesaikan seluruh sisa pekerjaan adalah 24 hari.",
+     "Beban pekerjaan yang masih tersisa setara dengan hasil kerja 20 orang selama 60 hari.",
+     "Manajer proyek harus menyiapkan total 30 pegawai agar proyek selesai tepat waktu.",
+     "Manajer proyek cukup menambah 5 orang pegawai dari jumlah semula agar renovasi gedung selesai tepat waktu."
+    ]
+   },
+   "correct_answer": [
+    "Sisa waktu efektif yang tersedia untuk menyelesaikan seluruh sisa pekerjaan adalah 24 hari."
+   ]
+  },
+  {
+   "id": "e98554d0-d3a7-4f40-adc5-9b72374e4ac9",
+   "quiz_id": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+   "weight": 1,
+   "type": "mcq_multi",
+   "options": {
+    "choices": [
+     "Yuda sempat bertemu Rama di kursi tunggu.",
+     "Ketika Yuda proses pengambilan darah, Fajar telah pulang lebih dulu.",
+     "Yuda menunggu di kursi tunggu selama 30 menit.",
+     "Sejak pertama kali datang hingga pulang, Yuda menghabiskan waktu lebih dari 1,5 jam."
+    ]
+   },
+   "correct_answer": [
+    "Yuda sempat bertemu Rama di kursi tunggu."
+   ]
+  },
+  {
+   "id": "eeb8f296-2527-46cc-94fa-454cf1f2c1ce",
+   "quiz_id": "7c12af1e-c49c-4753-b56e-dc765b7ca4c0",
+   "weight": 1,
+   "type": "mcq_multi",
+   "options": {
+    "choices": [
+     "stewing untuk soup adalah proses mengolah bahan makanan dengan menumis bumbu terlebih dahulu, lalu ditambahkan cairan dan menggunakan api sedang.",
+     "Au bai marie untuk cake adalah proses mengolah bahan makanan dalam sebuah tempat yang dipanaskan dalam air mendidih.",
+     "Baking untuk cake adalah proses mengolah bahan makan dengan oven pada suhu 120 - 240 derajat Celcius, tanpa disiram minyak selama pemanasan.",
+     "Boiling untuk soup yaitu memasak dengan air hingga titik didih.",
+     "Blanching untuk soup merupakan metode memasak dengan merebus sebentar dalam air mendidih kemudian direndam dalam air es untuk menghentikan proses pemanasan"
+    ]
+   },
+   "correct_answer": [
+    "stewing untuk soup adalah proses mengolah bahan makanan dengan menumis bumbu terlebih dahulu, lalu ditambahkan cairan dan menggunakan api sedang.",
+    "Au bai marie untuk cake adalah proses mengolah bahan makanan dalam sebuah tempat yang dipanaskan dalam air mendidih.",
+    "Boiling untuk soup yaitu memasak dengan air hingga titik didih.",
+    "Blanching untuk soup merupakan metode memasak dengan merebus sebentar dalam air mendidih kemudian direndam dalam air es untuk menghentikan proses pemanasan"
+   ]
+  }
+ ],
+ "jawaban": [
+  {
+   "id": "14f631bd-b5be-42e7-b5cd-3831b69ed174",
+   "attempt_id": "234471b8-5c15-412f-9a53-8a9a6b3eb959",
+   "question_id": "cf47f8a1-79ff-4715-914c-e12ee66ef3b8",
+   "response": null,
+   "auto_score": 0,
+   "manual_score": null
+  },
+  {
+   "id": "f6bac604-4bc8-43b7-abdf-664021a270dd",
+   "attempt_id": "3e29bb7f-2a7a-41bb-a330-757b9273cc77",
+   "question_id": "cf47f8a1-79ff-4715-914c-e12ee66ef3b8",
+   "response": [
+    "Manajer proyek harus menyiapkan total 30 pegawai agar proyek selesai tepat waktu.",
+    "Sisa waktu efektif yang tersedia untuk menyelesaikan seluruh sisa pekerjaan adalah 24 hari."
+   ],
+   "auto_score": 0,
+   "manual_score": null
+  },
+  {
+   "id": "f8ce4f5b-0096-4394-947d-eafb63023e17",
+   "attempt_id": "6d1e0686-50cf-4e64-8187-63301b6d1a3b",
+   "question_id": "cf47f8a1-79ff-4715-914c-e12ee66ef3b8",
+   "response": null,
+   "auto_score": 0,
+   "manual_score": null
+  },
+  {
+   "id": "2c0cadf6-8c8b-4cc5-a316-34e9df5b4e23",
+   "attempt_id": "9ff607a2-933d-4212-a199-682976f19113",
+   "question_id": "cf47f8a1-79ff-4715-914c-e12ee66ef3b8",
+   "response": [
+    "Manajer proyek harus menyiapkan total 30 pegawai agar proyek selesai tepat waktu.",
+    "Sisa waktu efektif yang tersedia untuk menyelesaikan seluruh sisa pekerjaan adalah 24 hari."
+   ],
+   "auto_score": 0,
+   "manual_score": null
+  },
+  {
+   "id": "46eff2d7-12fb-49c5-b5d6-0bb8e25dd459",
+   "attempt_id": "bca431f3-4aee-46f3-9410-4ba4a2ea3636",
+   "question_id": "cf47f8a1-79ff-4715-914c-e12ee66ef3b8",
+   "response": null,
+   "auto_score": 0,
+   "manual_score": null
+  },
+  {
+   "id": "b0cafba3-4aae-41a2-905a-b3668e730dd6",
+   "attempt_id": "dac1984b-89f9-4adf-acab-d74e3afa0cfa",
+   "question_id": "cf47f8a1-79ff-4715-914c-e12ee66ef3b8",
+   "response": [
+    "Beban pekerjaan yang masih tersisa setara dengan hasil kerja 20 orang selama 60 hari.",
+    "Sisa waktu efektif yang tersedia untuk menyelesaikan seluruh sisa pekerjaan adalah 24 hari."
+   ],
+   "auto_score": 0,
+   "manual_score": null
+  },
+  {
+   "id": "a96c713c-85bc-4f95-a43e-cae7be379550",
+   "attempt_id": "ff736ab9-2f33-4631-89a5-825e22fdc7c7",
+   "question_id": "cf47f8a1-79ff-4715-914c-e12ee66ef3b8",
+   "response": [
+    "Sisa waktu efektif yang tersedia untuk menyelesaikan seluruh sisa pekerjaan adalah 24 hari.",
+    "Manajer proyek harus menyiapkan total 30 pegawai agar proyek selesai tepat waktu."
+   ],
+   "auto_score": 0,
+   "manual_score": null
+  },
+  {
+   "id": "8e1583cd-7134-44f6-81a2-afbfbe860c32",
+   "attempt_id": "234471b8-5c15-412f-9a53-8a9a6b3eb959",
+   "question_id": "e98554d0-d3a7-4f40-adc5-9b72374e4ac9",
+   "response": [
+    "Ketika Yuda proses pengambilan darah, Fajar telah pulang lebih dulu.",
+    "Sejak pertama kali datang hingga pulang, Yuda menghabiskan waktu lebih dari 1,5 jam."
+   ],
+   "auto_score": 0,
+   "manual_score": null
+  },
+  {
+   "id": "975398c8-2bd5-4d28-9452-9dbd935fb4f7",
+   "attempt_id": "3e29bb7f-2a7a-41bb-a330-757b9273cc77",
+   "question_id": "e98554d0-d3a7-4f40-adc5-9b72374e4ac9",
+   "response": [
+    "Yuda sempat bertemu Rama di kursi tunggu.",
+    "Ketika Yuda proses pengambilan darah, Fajar telah pulang lebih dulu."
+   ],
+   "auto_score": 0,
+   "manual_score": null
+  },
+  {
+   "id": "f7a05178-df41-46a3-a55c-1b625164cf47",
+   "attempt_id": "6d1e0686-50cf-4e64-8187-63301b6d1a3b",
+   "question_id": "e98554d0-d3a7-4f40-adc5-9b72374e4ac9",
+   "response": null,
+   "auto_score": 0,
+   "manual_score": null
+  },
+  {
+   "id": "2ba2a692-f636-422c-a1ee-f01e9b541013",
+   "attempt_id": "9ff607a2-933d-4212-a199-682976f19113",
+   "question_id": "e98554d0-d3a7-4f40-adc5-9b72374e4ac9",
+   "response": [
+    "Yuda sempat bertemu Rama di kursi tunggu.",
+    "Ketika Yuda proses pengambilan darah, Fajar telah pulang lebih dulu.",
+    "Yuda menunggu di kursi tunggu selama 30 menit."
+   ],
+   "auto_score": 0,
+   "manual_score": null
+  },
+  {
+   "id": "50f8dee9-0c19-4486-b12d-252a949acc20",
+   "attempt_id": "bca431f3-4aee-46f3-9410-4ba4a2ea3636",
+   "question_id": "e98554d0-d3a7-4f40-adc5-9b72374e4ac9",
+   "response": [
+    "Yuda sempat bertemu Rama di kursi tunggu.",
+    "Ketika Yuda proses pengambilan darah, Fajar telah pulang lebih dulu."
+   ],
+   "auto_score": 0,
+   "manual_score": null
+  },
+  {
+   "id": "a35d38b2-6cf3-40e0-bb9a-632766999745",
+   "attempt_id": "dac1984b-89f9-4adf-acab-d74e3afa0cfa",
+   "question_id": "e98554d0-d3a7-4f40-adc5-9b72374e4ac9",
+   "response": [
+    "Ketika Yuda proses pengambilan darah, Fajar telah pulang lebih dulu.",
+    "Yuda sempat bertemu Rama di kursi tunggu."
+   ],
+   "auto_score": 0,
+   "manual_score": null
+  },
+  {
+   "id": "19f4eaa3-6303-44e2-8211-c04c783efc9c",
+   "attempt_id": "ff736ab9-2f33-4631-89a5-825e22fdc7c7",
+   "question_id": "e98554d0-d3a7-4f40-adc5-9b72374e4ac9",
+   "response": [
+    "Ketika Yuda proses pengambilan darah, Fajar telah pulang lebih dulu.",
+    "Sejak pertama kali datang hingga pulang, Yuda menghabiskan waktu lebih dari 1,5 jam."
+   ],
+   "auto_score": 0,
+   "manual_score": null
+  }
+ ],
+ "attempts": [
+  {
+   "id": "234471b8-5c15-412f-9a53-8a9a6b3eb959",
+   "quiz_id": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+   "learner_id": "e7f92ca5-b1a8-42bf-991f-d58ab74d6d58",
+   "total_score": 17.333333333333332,
+   "submitted_at": "2026-12-13T04:21:46.53514+00:00"
+  },
+  {
+   "id": "3e29bb7f-2a7a-41bb-a330-757b9273cc77",
+   "quiz_id": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+   "learner_id": "2c64853c-dfe8-4337-be4c-33e544576081",
+   "total_score": 11.666666666666666,
+   "submitted_at": "2026-12-13T04:12:13.892393+00:00"
+  },
+  {
+   "id": "6d1e0686-50cf-4e64-8187-63301b6d1a3b",
+   "quiz_id": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+   "learner_id": "d945dc08-5d05-4946-a035-732057f35707",
+   "total_score": 0,
+   "submitted_at": "2026-12-17T09:21:28.130113+00:00"
+  },
+  {
+   "id": "9ff607a2-933d-4212-a199-682976f19113",
+   "quiz_id": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+   "learner_id": "8d746233-4f3d-4d29-a99b-1dcfd4cc6cad",
+   "total_score": 11.333333333333334,
+   "submitted_at": "2026-12-13T04:17:38.286362+00:00"
+  },
+  {
+   "id": "bca431f3-4aee-46f3-9410-4ba4a2ea3636",
+   "quiz_id": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+   "learner_id": "62562803-6f87-4f10-a79c-5a7d6b68d98b",
+   "total_score": 1,
+   "submitted_at": "2026-12-13T04:20:49.375484+00:00"
+  },
+  {
+   "id": "dac1984b-89f9-4adf-acab-d74e3afa0cfa",
+   "quiz_id": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+   "learner_id": "29769cb9-9495-42ad-8aa1-cc21792ad51a",
+   "total_score": 7.666666666666667,
+   "submitted_at": "2026-12-13T04:15:17.539094+00:00"
+  },
+  {
+   "id": "ff736ab9-2f33-4631-89a5-825e22fdc7c7",
+   "quiz_id": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+   "learner_id": "77f8a200-312d-41d6-be54-38e3e5f4b59e",
+   "total_score": 17.333333333333332,
+   "submitted_at": "2026-12-13T04:21:10.179239+00:00"
+  }
+ ]
+}

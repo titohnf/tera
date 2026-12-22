@@ -1,0 +1,2534 @@
+[
+ {
+  "id": "31091159-4543-4bac-9eba-8eb8f549b5da",
+  "quiz": "87b889d2-be92-439d-9bca-94a89694f185",
+  "no": 1,
+  "explanation_lama": "Laut atau twin bed = 18+10-6 = 22 dari 30 = 11/15. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "c948dffd-dbc2-49b1-a28a-883ecf8d0e36",
+  "quiz": "87b889d2-be92-439d-9bca-94a89694f185",
+  "no": 3,
+  "explanation_lama": "Penggaris Rp3.000, buku Rp4.000: 2 buku + 5 penggaris = 8.000+15.000 = Rp23.000. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "d3adf3ff-1676-4509-aacd-094574881f90",
+  "quiz": "87b889d2-be92-439d-9bca-94a89694f185",
+  "no": 4,
+  "explanation_lama": "Diagram: A65+B40+C25+D20+F35+G50 = 235 ratus = 23.500; E = 25.000-23.500 = 1.500. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "22d12ada-0cc6-4b91-8a04-7b98b5437489",
+  "quiz": "87b889d2-be92-439d-9bca-94a89694f185",
+  "no": 5,
+  "explanation_lama": "Daerah di bawah x+y=4 dan di atas x+3y=6 di kuadran I: daerah II. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "bf2f60e0-f280-4a32-80b6-ff24ac184991",
+  "quiz": "87b889d2-be92-439d-9bca-94a89694f185",
+  "no": 6,
+  "explanation_lama": "Bunga majemuk 10%/tahun 3 tahun: 7.000.000 x 1,331 = 9.317.000. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "4ad2a4d1-0f86-43aa-98aa-e9529717f0d3",
+  "quiz": "87b889d2-be92-439d-9bca-94a89694f185",
+  "no": 7,
+  "explanation_lama": "y=sqrt(2x+3) -> x=(y^2-3)/2, jadi f^-1(3)=3. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "662add5e-1bf5-4713-b5a5-e42d272d1b2a",
+  "quiz": "87b889d2-be92-439d-9bca-94a89694f185",
+  "no": 8,
+  "explanation_lama": "f(g(x))=x^3-4x, g(x)=x-1; f(2) saat x=3: 27-12=15. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "7aa94e05-ad9f-4f22-a34d-ae65a06230f1",
+  "quiz": "87b889d2-be92-439d-9bca-94a89694f185",
+  "no": 9,
+  "explanation_lama": "E = 2^4.5^2 x 2^-1.5^-1 x 2^3.5 = 2^6.5^2 = 1600; E bersih = 1600/(2^2.5) = 80 J. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3d143448-8eeb-4f4e-9717-68e9a5a62619",
+  "quiz": "87b889d2-be92-439d-9bca-94a89694f185",
+  "no": 11,
+  "explanation_lama": "(2+sqrt2)/(sqrt6-sqrt2) x (sqrt6+sqrt2)/(sqrt6+sqrt2) = (sqrt6+sqrt2+sqrt3+1)/2. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "dcd29009-11e0-48ec-9b02-c1b257503e51",
+  "quiz": "87b889d2-be92-439d-9bca-94a89694f185",
+  "no": 12,
+  "explanation_lama": "Membelah tiap 1/2 hari: dua hari 4 kali membelah = 32; 1/4 mati = 24; sisa 1 hari 2 kali membelah = 96. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "0eee4dd4-1860-406a-9751-17b4ce8102fc",
+  "quiz": "4a50421f-7bc0-4e74-bcfd-e09fff446825",
+  "no": 1,
+  "explanation_lama": "Mobilisasi = pengerahan/penggerakan banyak pihak: bergerak bersama. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "a8ccdb52-1659-43b3-873a-fae11bb14b07",
+  "quiz": "4a50421f-7bc0-4e74-bcfd-e09fff446825",
+  "no": 2,
+  "explanation_lama": "Paragraf 1 menguraikan ancaman bagi lautan, terutama plastik. PERIKSA: gagasan utama bisa juga dibaca sebagai ancaman umum bagi lautan. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "91d42516-aa7a-4700-bf52-6e34d46cc3db",
+  "quiz": "4a50421f-7bc0-4e74-bcfd-e09fff446825",
+  "no": 3,
+  "explanation_lama": "Teks: tahun 2050 sampah plastik lebih banyak daripada ikan bila kecenderungan penggunaan plastik berlanjut. PERIKSA: pilihan B dan C tentang ancaman lain. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "5c20f2ce-1c5b-4243-a08a-1e59812b336c",
+  "quiz": "4a50421f-7bc0-4e74-bcfd-e09fff446825",
+  "no": 4,
+  "explanation_lama": "Kalimat itu menegaskan masalah plastik rumit dan tidak mudah diselesaikan cepat; tanggung jawab bukan hanya masyarakat sipil dan bukan bergantung pada ekonomi negara berkembang. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "8a18f9bf-14bd-4353-a6b7-c4dbc94e7721",
+  "quiz": "4a50421f-7bc0-4e74-bcfd-e09fff446825",
+  "no": 5,
+  "explanation_lama": "Tokoh aku kecewa dan sedih karena dilarang sekolah padahal lomba dekat; tidak ada tugas menghalau burung atau aturan setiap musim. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "a96ec538-d483-48c5-ab87-c5a2b29ac307",
+  "quiz": "4a50421f-7bc0-4e74-bcfd-e09fff446825",
+  "no": 7,
+  "explanation_lama": "Nilai sosial: orang tua yang mengutamakan pekerjaan anak daripada pendidikan masih ada. PERIKSA: pilihan B dan D juga dekat. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "b20daf98-ada8-4ca3-9ce6-217bbcef73ec",
+  "quiz": "4a50421f-7bc0-4e74-bcfd-e09fff446825",
+  "no": 8,
+  "explanation_lama": "Teks 1 menginformasikan dampak konsumsi makanan ber-Rhodamin B bagi tubuh. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3ce3a51c-c03b-4114-a733-8d5995b5436a",
+  "quiz": "4a50421f-7bc0-4e74-bcfd-e09fff446825",
+  "no": 11,
+  "explanation_lama": "Bagan 'Ekonomi Digital' memuat dampak, manfaat teknis, tantangan adaptasi dan keamanan, serta peluang UKM sesuai isi teks. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "715f99d8-4749-4dee-bbcd-f67c30b61bf7",
+  "quiz": "4a50421f-7bc0-4e74-bcfd-e09fff446825",
+  "no": 14,
+  "explanation_lama": "Boyongan: pindah rumah bersama seluruh keluarga membawa semua barang (tak satu pun tertinggal). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "4a5e9a8a-54e5-4e0a-a69f-2d379cce05ea",
+  "quiz": "4a50421f-7bc0-4e74-bcfd-e09fff446825",
+  "no": 16,
+  "explanation_lama": "Melindungi dengan seragam, menggendong, dan rasa tanggung jawab menunjukkan setia kawan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "08441786-468e-4fdd-ae08-9a76c9380e22",
+  "quiz": "4a50421f-7bc0-4e74-bcfd-e09fff446825",
+  "no": 18,
+  "explanation_lama": "Kalimat (2) menyebut dampak, kalimat (3) 'Oleh karena itu' mengajak langkah tegas: sebab-akibat. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "05bcd86f-d4bc-4e98-b2f6-4dcf85049c94",
+  "quiz": "4a50421f-7bc0-4e74-bcfd-e09fff446825",
+  "no": 19,
+  "explanation_lama": "Penutup yang sejalan dengan paragraf 4: teknologi hijau menciptakan dunia lebih baik. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "d6faed60-1e1d-4fe4-b992-dde4087e831f",
+  "quiz": "4a50421f-7bc0-4e74-bcfd-e09fff446825",
+  "no": 20,
+  "explanation_lama": "Fakta pendukung: dirancang mengatasi perubahan iklim, mengurangi ketergantungan bahan bakar fosil, mengurangi dampak negatif lingkungan. B dan D memuat kesalahan kutipan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "6527b938-a2da-419f-a850-5f2154fa6216",
+  "quiz": "c8efb06e-79e1-4378-bc84-bee1c32642e6",
+  "no": 1,
+  "explanation_lama": "Ringkasan yang urut dan benar: pengumuman, dua pelamar, tes hadiah, Son Tinh tiba lebih dulu, Thuy Tinh menyerang dengan banjir. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "5234fee9-2381-4952-b59a-5af16dbefe79",
+  "quiz": "c8efb06e-79e1-4378-bc84-bee1c32642e6",
+  "no": 2,
+  "explanation_lama": "Thuy Tinh marah karena kalah (iri atas kemenangan Son Tinh). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "60c5a93e-6ade-4d16-b30e-eff2e335819a",
+  "quiz": "c8efb06e-79e1-4378-bc84-bee1c32642e6",
+  "no": 4,
+  "explanation_lama": "Kept his promise = melakukan apa yang telah dijanjikan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "74c23ae3-95ba-485d-862d-605fa1bb8dc3",
+  "quiz": "c8efb06e-79e1-4378-bc84-bee1c32642e6",
+  "no": 7,
+  "explanation_lama": "Infografis langkah 2: meja dengan cahaya baik, jauh dari pintu masuk dan toilet; white noise tidak disebut. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "2bb6f1e8-c410-4824-abef-bb5eb5f6d6d8",
+  "quiz": "c8efb06e-79e1-4378-bc84-bee1c32642e6",
+  "no": 8,
+  "explanation_lama": "Infografis dipasang di perpustakaan sekolah untuk siswa sekolah itu. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3258aae4-c0f5-4ac3-8558-c7b7da92f8a7",
+  "quiz": "c8efb06e-79e1-4378-bc84-bee1c32642e6",
+  "no": 9,
+  "explanation_lama": "Bicara keras, makan, memutar musik, dan memindahkan kursi dengan berisik mengganggu; ponsel senyap tidak. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "0de6de99-ff0c-4860-849f-eec8536335dd",
+  "quiz": "c8efb06e-79e1-4378-bc84-bee1c32642e6",
+  "no": 10,
+  "explanation_lama": "Langkah 1: bawa buku, catatan, alat tulis. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "0664a49c-75bb-4d8b-9f18-f84a870ca711",
+  "quiz": "c8efb06e-79e1-4378-bc84-bee1c32642e6",
+  "no": 12,
+  "explanation_lama": "Teks membahas alam yang indah dan tempat-tempat menakjubkan di Bali. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "6b059b5f-3d93-47d2-bec5-85dbffa9ba7b",
+  "quiz": "c8efb06e-79e1-4378-bc84-bee1c32642e6",
+  "no": 13,
+  "explanation_lama": "Deskripsi keindahan alam: hutan/mangrove/terumbu, air terjun, kabut dan sinar matahari di sawah. PERIKSA: pilihan B dan E soal petani. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "03819e66-2fbe-4f3e-a3e6-b692ad35ab5d",
+  "quiz": "c8efb06e-79e1-4378-bc84-bee1c32642e6",
+  "no": 14,
+  "explanation_lama": "Setiap pagi bangun pagi, tiba tepat waktu, mengikuti instruksi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3d7d5387-adf8-499c-acdd-add7c8fbfbd2",
+  "quiz": "c8efb06e-79e1-4378-bc84-bee1c32642e6",
+  "no": 16,
+  "explanation_lama": "Penulis berharap bekerja lagi di klub olahraga. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "928c2ace-0da3-4bf2-a8fb-94e2c931c68b",
+  "quiz": "c8efb06e-79e1-4378-bc84-bee1c32642e6",
+  "no": 17,
+  "explanation_lama": "Kurang tidur: nilai turun, sulit fokus, stres. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "7ce10019-073e-49e1-9feb-ccf0ed52f1ea",
+  "quiz": "c8efb06e-79e1-4378-bc84-bee1c32642e6",
+  "no": 19,
+  "explanation_lama": "Pernyataan yang mendukung tesis bahwa media sosial merugikan: perbandingan diri, kurang tidur, cyberbullying. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "32c7f694-bfe5-4e35-b84a-abc98ffa7fa8",
+  "quiz": "c8efb06e-79e1-4378-bc84-bee1c32642e6",
+  "no": 20,
+  "explanation_lama": "Kesan utama: perbandingan diri, gangguan tidur dan fokus, cyberbullying. PERIKSA: B dan E terlalu mutlak. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "b6545bf7-7dba-48ba-bcfe-6001c35f84a2",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 1,
+  "explanation_lama": "Frasa 'harmoni alam' pada ulasan 1 (deburan ombak menciptakan harmoni alam). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3ef1aa1c-e523-4f8e-8016-5b92c4b7c43f",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 2,
+  "explanation_lama": "Ulasan 1 menyebut akses mudah; ulasan 2 menonjolkan tempat berfoto. Fasilitas dan senja ada di keduanya. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "1a359ecf-000e-4c25-8d86-c9b39c45d3ef",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 3,
+  "explanation_lama": "Keunggulan ulasan 2: gaya santai nonformal. Gambar justru ada pada ulasan 1; ulasan 2 tidak diakhiri ajakan eksplisit. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "aef9fe7a-5aee-4b0c-8e20-b6e263b3e663",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 4,
+  "explanation_lama": "Latar waktu: 'sebelum hari bermula' dan 'berlomba dengan surya' (pagi). PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "24515045-8e22-4a5f-8eee-688854629b95",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 5,
+  "explanation_lama": "Merebut hidup = kegigihan dan perjuangan perempuan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "5bdd5f1c-8b98-47c3-af46-29f9cf0c5125",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 7,
+  "explanation_lama": "Umbi-umbian: kilo, tunas globa, rebung; ulat bukan umbi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "5b7e1c34-7e70-4912-96a6-83261bc912c4",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 8,
+  "explanation_lama": "Betina bertaring pendek atau tanpa taring; hidup di hutan hujan dataran rendah; suara khas. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "bf1f357a-9c7d-4625-b716-b08ce129a119",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 10,
+  "explanation_lama": "Alat: gunting dan jarum; ritsleting dan busa termasuk bahan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "fef170f9-378f-4e39-866a-9c9bf2dfad5b",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 11,
+  "explanation_lama": "Kain perca dapat diolah menjadi kerajinan bermanfaat dan bernilai ekonomi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "be0e1bd4-ebd3-4ce2-bb7e-bebad247de43",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 12,
+  "explanation_lama": "Busa menjadi lapisan empuk bagian dalam tas. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "85dde357-d182-4058-b119-654ce5a9a221",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 13,
+  "explanation_lama": "Pria memegang ujung pita kertas di garis finis. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "81c1670c-9505-4270-9e83-e5c8ee3cfca5",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 14,
+  "explanation_lama": "Tokoh aku terharu, kagum, dan teringat saat kesulitan; yang bangga menunggu adalah pria di garis finis. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "ff629e5a-0da7-4887-b2f5-5f17091bfdde",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 15,
+  "explanation_lama": "Gambar menunjukkan momen melintasi garis finis dan menguatkan pesan menyelesaikan apa yang dimulai. PERIKSA: pernyataan A. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "57db296b-a7ea-46b6-8282-ccbd41a8127a",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 16,
+  "explanation_lama": "Eksploitasi = pemanfaatan berlebihan yang merusak lingkungan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "d44a5616-b111-4d3e-8bfb-ee36f4520d21",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 17,
+  "explanation_lama": "Urutan teks: pengantar, Baduy Dalam, Baduy Luar, tantangan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3f238fdf-9361-40f1-91f0-dff46dbe2534",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 18,
+  "explanation_lama": "Paragraf 4 menyebut pembangunan, eksploitasi sumber daya, dan tantangan bagi pelestarian. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "47e69b93-72ea-4f6a-8903-c1ce69701c7a",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 19,
+  "explanation_lama": "Mama mengobrol dengan Tante Mira. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "b7a4e7c9-3e70-437a-bd28-ac29d97eb17a",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 21,
+  "explanation_lama": "Tanpa ajakan Dinda, Sarah tidak tahu bekel dan tetap sering main game online; ia mencari informasi karena terdorong ajakan itu. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "d29dfd01-cced-4e11-8b7f-e76bbf4ee062",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 22,
+  "explanation_lama": "Pidato ditujukan kepada guru dan murid. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "69d20d45-9782-45b3-ac9a-dba1f5613639",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 23,
+  "explanation_lama": "Pesan: tanggung jawab pribadi dalam bermedia sosial dan kesadaran memilah informasi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "8c1d3f7b-ebf7-4ac0-9b34-3c2403074c14",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 24,
+  "explanation_lama": "Judul yang mencerminkan isi pidato (hoaks dan literasi informasi). PERIKSA: pilihan B. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "b1626506-b7dc-4461-9fbb-4301aeb3dc43",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 25,
+  "explanation_lama": "Teks menyebut teknisi sistem energi matahari di Cina. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "e3449595-ee9f-4f0d-a0b8-5aa528ba33f7",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 26,
+  "explanation_lama": "Urban farming sebagai langkah awal: belajar bercocok tanam ramah lingkungan di lahan mana saja. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "f2eb08cd-e2f4-406a-a47e-4e101f6ff529",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 27,
+  "explanation_lama": "Data bersumber laporan ILO dan IRENA lengkap dengan tahun. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "623df3bd-faf6-4c3d-a4cd-f966ffb9a3d9",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 28,
+  "explanation_lama": "Perekonomian = dampak pusat kuliner terhadap pendapatan warga. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "1d72b4e1-ab24-4e13-85ce-1be9ce0bf618",
+  "quiz": "2313fecc-6072-49b7-be58-d9d9a74a57f7",
+  "no": 29,
+  "explanation_lama": "Paragraf 2 menguraikan pemanggangan dan bumbu yang menjelaskan daging lunak dan bumbu meresap. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "b2ef9faf-397d-4f7b-8c85-5172522b406f",
+  "quiz": "415ce72c-3856-4387-a8a8-bb9b03598076",
+  "no": 4,
+  "explanation_lama": "Periode = 360/2 = 180 derajat. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "9eb2053e-7084-42cf-8ec1-08b80aad7bf5",
+  "quiz": "415ce72c-3856-4387-a8a8-bb9b03598076",
+  "no": 5,
+  "explanation_lama": "Maks 1/2 di 45, min -3/2 di 135, y=-1/2 di x=0 dan 90. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "32e37206-7cc0-475a-b8a4-17a689fa0590",
+  "quiz": "415ce72c-3856-4387-a8a8-bb9b03598076",
+  "no": 6,
+  "explanation_lama": "Waktu 50/20 = 2,5 menit; hanyut 10 x 2,5 = 25 m. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "0b21c620-7dde-42d2-afba-b9fc0d5be47e",
+  "quiz": "415ce72c-3856-4387-a8a8-bb9b03598076",
+  "no": 7,
+  "explanation_lama": "Pusat (3,1), r = 6; garis y=0 memotong di dua titik (diskriminan positif). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "234f5fd3-161e-4b61-a2f3-9e1ee668dcd3",
+  "quiz": "415ce72c-3856-4387-a8a8-bb9b03598076",
+  "no": 8,
+  "explanation_lama": "Translasi lalu dilatasi 2: y = x^2 + 12x + 30. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "36b2d432-e097-4cb4-9ca6-684e1006d6cf",
+  "quiz": "415ce72c-3856-4387-a8a8-bb9b03598076",
+  "no": 11,
+  "explanation_lama": "pM^-1 = qN dengan p = 2q. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "289f3c3f-f4ea-4a2c-bd15-b2cafe8264cd",
+  "quiz": "415ce72c-3856-4387-a8a8-bb9b03598076",
+  "no": 13,
+  "explanation_lama": "w = (0, 1-v1, -3), jadi w1 = 1-v1. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "28affc89-252f-4f43-92cc-d08b6f50f673",
+  "quiz": "415ce72c-3856-4387-a8a8-bb9b03598076",
+  "no": 14,
+  "explanation_lama": "Luas 10 x 9 = 90. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "9aabc0d1-76f6-4b4a-aa60-d1b730245311",
+  "quiz": "5c069ebc-6d26-4794-a6cb-98bd2423ba15",
+  "no": 2,
+  "explanation_lama": "Paragraf 2 memaparkan peluang dan persaingan; paragraf 3 mengajukan program dengan tujuan. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "c8032d3e-5fd6-436e-8999-82bc74122ff1",
+  "quiz": "5c069ebc-6d26-4794-a6cb-98bd2423ba15",
+  "no": 4,
+  "explanation_lama": "Batu penghabisan = batas akhir, perpisahan dengan yang dikasihi. PERIKSA: pilihan 4 mirip. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "0d39e442-ee63-4b1f-861e-e9568051da01",
+  "quiz": "5c069ebc-6d26-4794-a6cb-98bd2423ba15",
+  "no": 5,
+  "explanation_lama": "Senja dan musim gugur melambangkan menjelang akhir kehidupan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "a845482d-35ba-4f2b-a234-6426a314567d",
+  "quiz": "5c069ebc-6d26-4794-a6cb-98bd2423ba15",
+  "no": 6,
+  "explanation_lama": "Kecemasan kehilangan kekasih: kesedihan karena takut kehilangan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "15472200-287c-4f0d-a886-14c1e9734530",
+  "quiz": "5c069ebc-6d26-4794-a6cb-98bd2423ba15",
+  "no": 10,
+  "explanation_lama": "B bertentangan: ulasan 'semua orang' vs fakta tidak semua nyaman. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "a44a38d9-8f6a-4b77-9e95-6172bf000b32",
+  "quiz": "c52b7de8-e274-401f-aa7a-54801e08f639",
+  "no": 1,
+  "explanation_lama": "t = 12/30 = 0,4 s, y = 0,8 m; B perlu 30 m/s, bukan 10; massa tak berpengaruh. PERIKSA: pernyataan A. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "e38f912d-4a5f-4054-bb42-a09108bfd354",
+  "quiz": "c52b7de8-e274-401f-aa7a-54801e08f639",
+  "no": 2,
+  "explanation_lama": "Batas R = mu g / omega^2 = 0,3 m = 30 cm. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "b5cf4f85-cc54-46cc-9e20-89d826cf1e76",
+  "quiz": "c52b7de8-e274-401f-aa7a-54801e08f639",
+  "no": 3,
+  "explanation_lama": "Tumbukan tak lenting sempurna: kecepatan sama, momentum kekal, e = 0. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "f05e40d2-4c20-44b2-b786-430e87ed7631",
+  "quiz": "c52b7de8-e274-401f-aa7a-54801e08f639",
+  "no": 4,
+  "explanation_lama": "Frekuensi lebih tinggi bila jarak relatif mengecil. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "2c658960-26bf-4a64-b1c6-c0df05aecf87",
+  "quiz": "c52b7de8-e274-401f-aa7a-54801e08f639",
+  "no": 5,
+  "explanation_lama": "s = 48 cm: M = 1/4; s = 64 cm: M = 1/5; perbandingan 5 : 4. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "d8f579ea-0d92-4b8d-b87a-9e440d642ca4",
+  "quiz": "c52b7de8-e274-401f-aa7a-54801e08f639",
+  "no": 6,
+  "explanation_lama": "F=20 N di R=3 cm: q2 = 1,0e-6 C, q1 = 2,0e-6 C. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "e4456d16-6013-4ff1-b30b-175b09df00fe",
+  "quiz": "215a6470-783f-4c67-98bc-a1c06027f266",
+  "no": 1,
+  "explanation_lama": "Buffer sama mol: pH = pKa = 5. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "c087ab8c-a4e5-4124-9913-93a8eabd4620",
+  "quiz": "215a6470-783f-4c67-98bc-a1c06027f266",
+  "no": 2,
+  "explanation_lama": "5 C primer (CH3), 1 C tersier (CH). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "6aa45fa4-f6f1-460e-93df-7cb53f33ce82",
+  "quiz": "12bf8a09-c3de-41b6-a423-8a06c2ef85f9",
+  "no": 2,
+  "explanation_lama": "Klasifikasi berdasar persamaan dan perbedaan ciri. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "d2bdb5ba-d51d-4933-9fe3-248c5106ef80",
+  "quiz": "12bf8a09-c3de-41b6-a423-8a06c2ef85f9",
+  "no": 3,
+  "explanation_lama": "IUD: ganggu sperma/pembuahan, hambat implantasi, ion tembaga atau hormon; bukan permanen. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "f64d8d9b-88ce-452d-bb4e-bbb57e3c18cf",
+  "quiz": "12bf8a09-c3de-41b6-a423-8a06c2ef85f9",
+  "no": 5,
+  "explanation_lama": "Olahraga butuh energi lebih banyak sehingga butuh oksigen lebih banyak. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "66059dd9-b8e6-4025-ad78-cafeaa31e958",
+  "quiz": "12bf8a09-c3de-41b6-a423-8a06c2ef85f9",
+  "no": 6,
+  "explanation_lama": "Tiroksin mengatur metabolisme tubuh. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "47519b53-1175-4ea8-b147-876fe2dd0446",
+  "quiz": "12bf8a09-c3de-41b6-a423-8a06c2ef85f9",
+  "no": 7,
+  "explanation_lama": "X = vas deferens: semen keluar tanpa sperma. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "2457b09d-222e-4ac6-86c5-b5fd182da357",
+  "quiz": "12bf8a09-c3de-41b6-a423-8a06c2ef85f9",
+  "no": 8,
+  "explanation_lama": "Mitokondria menghasilkan energi (ATP). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "7c1e3b2b-a891-4d87-a0f7-0927987478f6",
+  "quiz": "12bf8a09-c3de-41b6-a423-8a06c2ef85f9",
+  "no": 9,
+  "explanation_lama": "Leukosit meningkat melebihi batas normal akibat gangguan sumsum tulang. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "2a3943e4-ee82-464f-a7da-35d69c0770e3",
+  "quiz": "12bf8a09-c3de-41b6-a423-8a06c2ef85f9",
+  "no": 11,
+  "explanation_lama": "Ikan kecil berkurang: mangsanya (zooplankton) naik. PERIKSA: tafsir jaring makanan. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "f8ce4372-07f3-4914-aa36-c46d14e1e6fc",
+  "quiz": "12bf8a09-c3de-41b6-a423-8a06c2ef85f9",
+  "no": 12,
+  "explanation_lama": "RE kasar (protein), RE halus (lipid, kalsium, detoksifikasi); ATP urusan mitokondria. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "12da3b52-1dc5-477d-8786-a504d8170c53",
+  "quiz": "12bf8a09-c3de-41b6-a423-8a06c2ef85f9",
+  "no": 14,
+  "explanation_lama": "Silia tuba dan transportasi embrio; pembuahan bukan di vagina. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "90298302-8a40-4005-b1d1-164d1f8402d6",
+  "quiz": "12bf8a09-c3de-41b6-a423-8a06c2ef85f9",
+  "no": 16,
+  "explanation_lama": "Bakteri ditambahkan pada suhu 40-45 derajat C. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "735d98a3-43b4-4ffd-ba18-85d095442829",
+  "quiz": "12bf8a09-c3de-41b6-a423-8a06c2ef85f9",
+  "no": 17,
+  "explanation_lama": "Katabolisme: glukosa menjadi asam piruvat. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "9e481909-8167-44dd-ba72-5072c5fe068e",
+  "quiz": "12bf8a09-c3de-41b6-a423-8a06c2ef85f9",
+  "no": 18,
+  "explanation_lama": "Pendinginan dan napas dalam, bukan langsung diam. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "996dfd21-5053-4916-a777-db9111c64f31",
+  "quiz": "12bf8a09-c3de-41b6-a423-8a06c2ef85f9",
+  "no": 19,
+  "explanation_lama": "Zat sisa metabolisme (urea, kreatinin) tertahan di darah. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "987fdbe4-4e97-42d8-9b66-6421d10ce3d1",
+  "quiz": "12bf8a09-c3de-41b6-a423-8a06c2ef85f9",
+  "no": 20,
+  "explanation_lama": "Katak ditandai untuk tahu apakah yang kembali yang pernah dipindah. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "daf0673c-3d11-493f-8c04-e9844d62eb93",
+  "quiz": "eac15866-251a-434d-a7c9-0d694f233e18",
+  "no": 1,
+  "explanation_lama": "Kebijakan daerah kadang tak sejalan dengan program nasional. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "91401b2c-2517-4dcc-b5d5-c8172c0d35c0",
+  "quiz": "eac15866-251a-434d-a7c9-0d694f233e18",
+  "no": 2,
+  "explanation_lama": "Sila 1 menjamin kebebasan beribadah semua agama; A dan B menyempitkan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "0aa3270d-54a4-4cdc-b0c0-13ab8d51c6a4",
+  "quiz": "eac15866-251a-434d-a7c9-0d694f233e18",
+  "no": 3,
+  "explanation_lama": "Menjaga lingkungan aman, kedaulatan wilayah, dan peran dalam sistem pertahanan; bukan mengatur urusan negara atau sekadar meringankan aparat. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "cc02055e-fb36-42ae-a78e-11eeb5ca2725",
+  "quiz": "eac15866-251a-434d-a7c9-0d694f233e18",
+  "no": 4,
+  "explanation_lama": "Keterlibatan masyarakat dalam kebijakan mencegah pembatasan kebebasan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "5bc12cd5-c807-470c-b659-64788c027b27",
+  "quiz": "eac15866-251a-434d-a7c9-0d694f233e18",
+  "no": 5,
+  "explanation_lama": "Akibat paham ekstrem: perpecahan dan konflik. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "5b4bf743-72ac-401e-af6a-ae45b76b0857",
+  "quiz": "eac15866-251a-434d-a7c9-0d694f233e18",
+  "no": 6,
+  "explanation_lama": "Menghargai budaya, selektif informasi, dan interaksi tanpa membedakan; B dan E keliru. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3e1b4c33-eb34-4d4e-8d0a-b26c3b6eda73",
+  "quiz": "eac15866-251a-434d-a7c9-0d694f233e18",
+  "no": 7,
+  "explanation_lama": "Sila 1: kebebasan beribadah adalah perlindungan HAM. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3ee0a918-31be-48da-8615-92ea5067a651",
+  "quiz": "eac15866-251a-434d-a7c9-0d694f233e18",
+  "no": 8,
+  "explanation_lama": "Dialog terbuka mengatasi rasa ketidakadilan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "f5f93c23-0a12-4c55-a107-a88deee20a9b",
+  "quiz": "8d0586a9-cf0c-4a57-9ce6-554ebd119085",
+  "no": 1,
+  "explanation_lama": "Manfaat (lapangan kerja) sekaligus tantangan yang perlu dikelola. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "54c51c2b-3d8c-4102-955d-6b9c265486ba",
+  "quiz": "8d0586a9-cf0c-4a57-9ce6-554ebd119085",
+  "no": 2,
+  "explanation_lama": "Permintaan lewat (1.000; 25.000) dan (1.500; 20.000): Qd = -0,1P + 3.500. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "54c2045c-d0d4-4e50-b293-3005982fdd3d",
+  "quiz": "8d0586a9-cf0c-4a57-9ce6-554ebd119085",
+  "no": 3,
+  "explanation_lama": "Qd = 800 - 0,2(P-9000); Qs = 1000 + 0,2(P-9000); sama pada P = 8.500, Q = 900. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "94b32861-ef29-4fe7-b13f-66743d725bc1",
+  "quiz": "8d0586a9-cf0c-4a57-9ce6-554ebd119085",
+  "no": 4,
+  "explanation_lama": "Pendapatan per kapita Alengka tertinggi (10,17 juta; 10,54 juta pada 2023). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "ab648a07-59ec-4760-ad61-d4cd40deb8ff",
+  "quiz": "8d0586a9-cf0c-4a57-9ce6-554ebd119085",
+  "no": 6,
+  "explanation_lama": "(8.000-7.800)/7.800 = 2,56%. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "654fd8fd-1fda-4e03-9c60-260c832cf352",
+  "quiz": "8d0586a9-cf0c-4a57-9ce6-554ebd119085",
+  "no": 7,
+  "explanation_lama": "Memperketat pemberian kredit mencegah kredit macet. PERIKSA: pilihan B (transparansi, audit, manajemen risiko) mirip. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "a6904cbb-5b2f-412c-9604-1f28078901d1",
+  "quiz": "8d0586a9-cf0c-4a57-9ce6-554ebd119085",
+  "no": 8,
+  "explanation_lama": "Mesin modern, pengelolaan bahan baku, pengawasan kualitas = manajemen produksi; pemasaran dan harga bukan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "fb23e47a-aac4-4f7e-bddc-0b75332dc78d",
+  "quiz": "8d0586a9-cf0c-4a57-9ce6-554ebd119085",
+  "no": 9,
+  "explanation_lama": "Proteksi dan mutu produk rendah menghambat; perdagangan bebas bukan hambatan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "6bc39114-f6b9-4bfe-8940-a7b37630ed8b",
+  "quiz": "8d0586a9-cf0c-4a57-9ce6-554ebd119085",
+  "no": 10,
+  "explanation_lama": "Sewa dibayar tunai menukar aset dengan aset (sewa dibayar di muka); tidak menambah kewajiban. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3b6ccbc2-f0d2-45e9-9075-58b3b96191c5",
+  "quiz": "8d0586a9-cf0c-4a57-9ce6-554ebd119085",
+  "no": 11,
+  "explanation_lama": "Pembatasan tarif, edukasi, dan evaluasi berkala; fasilitas baru lambat dan mahal. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "77fae66d-b08a-4bde-9ed2-655324aa7e8c",
+  "quiz": "8d0586a9-cf0c-4a57-9ce6-554ebd119085",
+  "no": 12,
+  "explanation_lama": "Kenaikan upah bukan solusi pengangguran; investasi dan UMKM menambah lapangan kerja. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "0ee2280a-672d-4fed-ae5e-ea3ef3605091",
+  "quiz": "8d0586a9-cf0c-4a57-9ce6-554ebd119085",
+  "no": 13,
+  "explanation_lama": "Menaikkan BI Rate = kebijakan moneter. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "1bd1f403-5a26-43a3-9ca6-bf421e6a1f10",
+  "quiz": "8d0586a9-cf0c-4a57-9ce6-554ebd119085",
+  "no": 14,
+  "explanation_lama": "Ekspor manufaktur menambah ekspor tanpa mematikan impor. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "11e7e381-33dd-4bef-a9a9-fb2bd166f13e",
+  "quiz": "8d0586a9-cf0c-4a57-9ce6-554ebd119085",
+  "no": 15,
+  "explanation_lama": "120 - 25 - 5 - 10 - 15 = 65 juta. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "a0f3a0fa-5431-4f51-9abf-4b80d803f790",
+  "quiz": "8d0586a9-cf0c-4a57-9ce6-554ebd119085",
+  "no": 16,
+  "explanation_lama": "Harga turun, permintaan naik lebih banyak (elastis); penjualan naik. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "9690b568-c014-4524-9249-a17e24244a08",
+  "quiz": "8d0586a9-cf0c-4a57-9ce6-554ebd119085",
+  "no": 17,
+  "explanation_lama": "Inflasi 2023 = 5,36%; 2024 = 5,93%. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "ac526bae-ddc8-413b-9adc-01dbc7aa7dd9",
+  "quiz": "8d0586a9-cf0c-4a57-9ce6-554ebd119085",
+  "no": 18,
+  "explanation_lama": "Inflasi tinggi: kontraksi moneter (BI Rate naik, jual SBN) dan stabilkan rupiah. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "e9a53751-12cc-4172-9cf9-492029b546c1",
+  "quiz": "8d0586a9-cf0c-4a57-9ce6-554ebd119085",
+  "no": 19,
+  "explanation_lama": "Lapangan kerja, pemerataan, dan devisa ekspor. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3c2216b3-3086-4181-a807-0dcac8f5d1ae",
+  "quiz": "8d0586a9-cf0c-4a57-9ce6-554ebd119085",
+  "no": 20,
+  "explanation_lama": "Modal, beban, dan pendapatan/HPP memengaruhi ekuitas; kredit dan utang tidak. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "8f6c430f-68d7-4117-baa8-94bef08733fc",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 2,
+  "explanation_lama": "Gambar 12.000 + tulis 18.000 = 30.000; diskon 10% menjadi 27.000. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "ff2ade34-2721-4414-aa35-f6c417512377",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 3,
+  "explanation_lama": "43,75 L; tiap botol besar 35/46 L; botol kecil 525/92 L, bukan 525/46. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "9cc2eb29-aac8-46f4-9a32-d39de094d45e",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 4,
+  "explanation_lama": "Sisi atas 4, jadi bawah 3 (pasangan berjumlah 7; sisi 1 dan 2 terlihat). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "64ea74c7-1cac-4dc0-ac72-aa346b32c7d5",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 5,
+  "explanation_lama": "Total 4.425 g; mi 425 g (<0,5 kg); gula 500 g > mi 425 g. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "496e4cc5-ebb1-41db-8648-1a73f657a24d",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 6,
+  "explanation_lama": "Data 15,18,20,24,20; total 97; selisih harian maks 4. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "a3496461-011b-41f7-b8c7-10db7235e086",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 7,
+  "explanation_lama": "Rina 10, Dika 8, Siti 6 buku (1 gambar = 2 buku). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "5fd00bc2-94c1-4350-a6ce-b3899f10dc80",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 8,
+  "explanation_lama": "3,5 x (1-1/5) = 2,8 hektar. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "fab16ccb-45a3-4652-bdbb-a6081d07fa99",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 9,
+  "explanation_lama": "s x s x s = 9; balok 2s x s/2 x s = s^3 = 9. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "42c2fca5-0168-4339-8b76-e192c584bb64",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 10,
+  "explanation_lama": "140/80 = 1 jam 45 menit + 15 menit = 2 jam; tiba 08.00. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "511e275e-7958-4036-a9f7-5a230297ca9d",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 11,
+  "explanation_lama": "30 April ke 14 Juni = 45 hari = 6 minggu 3 hari, bukan 2 bulan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "7620ff90-cc0f-4e78-8117-f5c5730c117a",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 12,
+  "explanation_lama": "(3-1,25)/7 = 0,25 kg. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "c259fc5f-0f4b-4580-a750-4aa12b36e63e",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 13,
+  "explanation_lama": "0,8 hl = 80 L; 80/20 = 4 kali; 10 baris x 4 L = 40 L = setengah. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "646c8e95-d0d8-4a06-ac56-45f19fd8eee9",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 14,
+  "explanation_lama": "Volume 64: 8x2x4 dan 4x4x4. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "bf241cfa-78b2-4c6a-a92f-44b36e804f5e",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 15,
+  "explanation_lama": "Zebra 60 m = 60.000 mm; Capybara-Kanguru 15 m = 1.500 cm; Jerapah ke Kanguru 75+35 = 110 m = 0,11 km (arah berlawanan). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "00a05de5-4ad4-4afe-874a-c7077d0fd93e",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 16,
+  "explanation_lama": "320 = 21 x 15 + 5. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "b2c29556-0ab0-4a02-84b0-26f08cd70744",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 17,
+  "explanation_lama": "KPK 2, 3, 4 = 12 minggu. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "077da835-10a6-48cd-8b08-3591b1fd4d1f",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 19,
+  "explanation_lama": "Dua potong cokelat dari delapan = 1/4. PERIKSA: jumlah potongan dihitung dari gambar kecil. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "991a7a05-7625-49c8-9e8e-fd96cdc5c95f",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 20,
+  "explanation_lama": "Sisi: 8+6+6+10+8+22+8 = 68 m (miring 10 dari segitiga 6-8-10). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "9a174677-873b-41b0-881a-7634646991f7",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 21,
+  "explanation_lama": "(28+36+32) x 3 = 288 buku; 288/24 = 12 dus. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "27c025ac-d1b4-4163-bf9f-d8edcd70bd8a",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 22,
+  "explanation_lama": "3/5 = 60% = Beni. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "b45e3e51-1a35-49e4-bcd4-08fdf07b4b6a",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 23,
+  "explanation_lama": "Belah ketupat. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "bf8edf8f-9de9-440a-95b3-e3fb0f6859f4",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 24,
+  "explanation_lama": "07.25+45 menit = 08.10; +1 j 35 = 09.45; +20 menit = 10.05. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "b4e5035f-da50-4228-9606-40423ca4c140",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 25,
+  "explanation_lama": "Panjang 4+24 = 28 m, muat 14 mobil; 5 terlihat, satu keluar = 4; sisa 10. PERIKSA: tafsir jumlah mobil. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "81152a96-fa22-4636-9b36-9ef9ee10d2e4",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 27,
+  "explanation_lama": "Caca membaca buku merah, 3/4 = 75%. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "ac94ab64-1290-404d-aeb4-200111050d33",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 29,
+  "explanation_lama": "Sapi 26x2,5 = 65 g; ikan 22x2,5 = 55 g; telur 32,5 g. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "af01f6a5-910d-47c7-8e19-1ee15ade1f0f",
+  "quiz": "43cb66c1-4c55-4dda-a41c-2548a86aa469",
+  "no": 30,
+  "explanation_lama": "Protein 58: +ikan 11 = 69 (<70), +sapi 13 = 71; lemak 46 +keju 16,5 = 62,5. PERIKSA: nilai batang dibaca dari gambar. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "46248066-8683-4ef1-b319-2ff9a506fe35",
+  "quiz": "34908fff-935f-4be2-8964-f4d0ed8d45c3",
+  "no": 3,
+  "explanation_lama": "Kerusakan karena konversi mangrove (aktivitas manusia); ekowisata konservasi dan penanaman mangrove mengurangi abrasi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "22c07fb1-9ffa-41ab-958d-fd07eb5830ec",
+  "quiz": "34908fff-935f-4be2-8964-f4d0ed8d45c3",
+  "no": 5,
+  "explanation_lama": "Citra gunung api pascaletusan: peta kawasan rawan bencana. PERIKSA: pilihan penggunaan lahan mirip. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "e3a1c36f-6209-42d1-ba66-d97155cb1ca7",
+  "quiz": "34908fff-935f-4be2-8964-f4d0ed8d45c3",
+  "no": 6,
+  "explanation_lama": "Megapolitan: peri-urbanisasi ke pinggiran dan kota satelit. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "ef6db7be-6390-4aab-8aed-cc106e247a13",
+  "quiz": "34908fff-935f-4be2-8964-f4d0ed8d45c3",
+  "no": 8,
+  "explanation_lama": "Wisatawan Indonesia dari Malaysia/Tiongkok; Thailand (28 juta) lebih besar dari Indonesia (10,5). PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "a8281ad8-46ab-473a-9c13-976b14c85494",
+  "quiz": "34908fff-935f-4be2-8964-f4d0ed8d45c3",
+  "no": 9,
+  "explanation_lama": "Banjir akibat hujan tinggi (fisik) dan alih fungsi lahan (manusia). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "d3f7b970-e92b-4b97-a88c-29d7bd683e55",
+  "quiz": "34908fff-935f-4be2-8964-f4d0ed8d45c3",
+  "no": 10,
+  "explanation_lama": "Aplikasi rute: SIG. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "116861ca-1ddf-4b8c-983b-e786c69ae85a",
+  "quiz": "9db886ef-32ff-43b9-bd7b-ecfb3214252b",
+  "no": 1,
+  "explanation_lama": "Teori terus disempurnakan: ciri kumulatif. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "44e9fbd5-b9f6-4551-a683-39793ff94763",
+  "quiz": "9db886ef-32ff-43b9-bd7b-ecfb3214252b",
+  "no": 3,
+  "explanation_lama": "Sikap kritis: memetakan konflik, melibatkan tokoh, mendorong kebijakan yang menjamin kebebasan; bukan membatasi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "2f3196c9-c4de-4040-b5c5-9e17a8fe4213",
+  "quiz": "9db886ef-32ff-43b9-bd7b-ecfb3214252b",
+  "no": 4,
+  "explanation_lama": "Rumusan pertanyaan sebelum populasi/sampel, lalu pengumpulan data; hipotesis dan statistik khas kuantitatif. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "3eaf5aa6-ceb5-4cd4-8088-d1c7b833886c",
+  "quiz": "9db886ef-32ff-43b9-bd7b-ecfb3214252b",
+  "no": 5,
+  "explanation_lama": "Kuantitatif: statistik, SPSS/Excel; kualitatif: makna dan konteks, bukan kode angka. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "a72fe868-f6c7-4195-be6a-3e3bb661985a",
+  "quiz": "9db886ef-32ff-43b9-bd7b-ecfb3214252b",
+  "no": 7,
+  "explanation_lama": "Perubahan sosial karena transformasi teknologi dan ekonomi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "d6444f51-7520-4b3e-9212-b7d093ee6bb1",
+  "quiz": "9db886ef-32ff-43b9-bd7b-ecfb3214252b",
+  "no": 9,
+  "explanation_lama": "Era digital membuka peluang ekonomi sekaligus ketidaksetaraan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "6140c1d2-9a4d-4d0e-8d46-95d8c0acd3ee",
+  "quiz": "9db886ef-32ff-43b9-bd7b-ecfb3214252b",
+  "no": 10,
+  "explanation_lama": "Literasi digital dan berpikir kritis. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "f7ed687c-3f61-47ed-a2c2-1c7550d3d61a",
+  "quiz": "9db886ef-32ff-43b9-bd7b-ecfb3214252b",
+  "no": 11,
+  "explanation_lama": "Objek sosiologi: interaksi dan perilaku sosial. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "159b7663-a117-440a-8227-905a68c3db8f",
+  "quiz": "9db886ef-32ff-43b9-bd7b-ecfb3214252b",
+  "no": 12,
+  "explanation_lama": "A dan B sejalan dengan anjuran pendampingan; infografis tidak menyebut kelompok pengguna terbesar. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "1d4ba95d-6345-4de3-9390-36833e6a66e5",
+  "quiz": "9db886ef-32ff-43b9-bd7b-ecfb3214252b",
+  "no": 14,
+  "explanation_lama": "Forum partisipatif, dialog inklusif, mediasi netral. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "23149d88-e664-4edd-ae3a-858a247cf3fc",
+  "quiz": "9db886ef-32ff-43b9-bd7b-ecfb3214252b",
+  "no": 16,
+  "explanation_lama": "Sosiologi meneliti perilaku sosial dan pemberdayaan; peluruhan gas rumah kaca ranah sains. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "0a2e7d1e-5424-474d-82c7-5b5a89be28ef",
+  "quiz": "9db886ef-32ff-43b9-bd7b-ecfb3214252b",
+  "no": 17,
+  "explanation_lama": "Sulit membedakan citra ideal dan jati diri. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "330eda50-7480-494d-bf35-eea915bd5a73",
+  "quiz": "9db886ef-32ff-43b9-bd7b-ecfb3214252b",
+  "no": 18,
+  "explanation_lama": "Penelitian praktis memberi solusi nyata. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "dfc7a2be-c633-4acb-b899-e7daa7c45316",
+  "quiz": "9db886ef-32ff-43b9-bd7b-ecfb3214252b",
+  "no": 19,
+  "explanation_lama": "Kelompok sekunder: tujuan dan kepentingan bersama. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "b48ba057-1e48-4150-a8bf-c2d77a8d807f",
+  "quiz": "9db886ef-32ff-43b9-bd7b-ecfb3214252b",
+  "no": 20,
+  "explanation_lama": "Selektif, promosi budaya lokal, literasi media. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "a109e325-a6ac-42d5-ad62-60397ab42602",
+  "quiz": "450f6726-5183-4f38-8e11-02c1cf75163e",
+  "no": 1,
+  "explanation_lama": "Sejarah sebagai ilmu: kajian sistematis peristiwa lampau. PERIKSA: teks pilihan terpotong di sumber. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "a655b13b-605e-4d55-a1c9-d86066528c72",
+  "quiz": "450f6726-5183-4f38-8e11-02c1cf75163e",
+  "no": 2,
+  "explanation_lama": "Sekaten (Keraton) dan Tabuik (Pariaman) berasal dari tradisi Islam; Kasada, Topeng Malangan, Reog bukan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "bca00f98-92c9-4794-bdba-8554ed3b0b9f",
+  "quiz": "450f6726-5183-4f38-8e11-02c1cf75163e",
+  "no": 4,
+  "explanation_lama": "Jepang terdesak perang dan butuh dukungan rakyat. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "6653e396-961b-439c-8dfc-324984ebd691",
+  "quiz": "450f6726-5183-4f38-8e11-02c1cf75163e",
+  "no": 6,
+  "explanation_lama": "Krisis ekonomi, desakan IMF, dan kekecewaan terhadap rezim Orde Baru. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "a006f5dc-b1fb-4397-95dd-3f9673461cf4",
+  "quiz": "450f6726-5183-4f38-8e11-02c1cf75163e",
+  "no": 7,
+  "explanation_lama": "Sumber primer: koran sezaman, teks proklamasi, foto 17 Agustus 1945. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "da1a0cd6-b8c2-4d65-a8e7-69df74261746",
+  "quiz": "450f6726-5183-4f38-8e11-02c1cf75163e",
+  "no": 8,
+  "explanation_lama": "Lokasi strategis di jalur perdagangan Selat Malaka. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "31a298ab-e7a1-4d2a-97b5-6c445fd49ff8",
+  "quiz": "450f6726-5183-4f38-8e11-02c1cf75163e",
+  "no": 9,
+  "explanation_lama": "Perlawanan sporadis, dipimpin tokoh lokal, kurang terkoordinasi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "e51753a8-d4df-44bf-a44e-af6255b43a58",
+  "quiz": "e1252f6d-7909-411b-8c6e-1cad9a1fb0c8",
+  "no": 2,
+  "explanation_lama": "Etnografi: membaur, observasi partisipatif, pencatatan mendalam; bukan wawancara aparat saja atau menjauh. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "dc788634-a87c-4a60-8d40-e49c25761a3f",
+  "quiz": "e1252f6d-7909-411b-8c6e-1cad9a1fb0c8",
+  "no": 3,
+  "explanation_lama": "Warga lintas agama saling membantu saat perayaan = praktik keberagaman multikultural. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "c5afaf1c-c3c2-41f4-afa4-e6a258302f4b",
+  "quiz": "e1252f6d-7909-411b-8c6e-1cad9a1fb0c8",
+  "no": 4,
+  "explanation_lama": "Alih fungsi lahan menantang kearifan lokal; resistensi anak muda bukan pelestarian. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "8dfe46ee-6e7b-4f50-8b02-a9766ce56bd8",
+  "quiz": "e1252f6d-7909-411b-8c6e-1cad9a1fb0c8",
+  "no": 5,
+  "explanation_lama": "Antropologi terapan: kajian struktur sosial, makna simbolik untuk ekowisata, pelatihan identitas; bukan mengganti atau menyeragamkan budaya. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "81a47e3d-60b8-4c41-9e0a-af1ed286cf44",
+  "quiz": "e1252f6d-7909-411b-8c6e-1cad9a1fb0c8",
+  "no": 6,
+  "explanation_lama": "Etnografi: keterlibatan langsung di masyarakat. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "85e9d43c-109a-4427-8829-7f5816d887a7",
+  "quiz": "e1252f6d-7909-411b-8c6e-1cad9a1fb0c8",
+  "no": 9,
+  "explanation_lama": "A dan B memperhatikan budaya lokal; C mengabaikan nilai budaya. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "242b0fb3-6bbe-4428-9d0e-9d3433b60d5d",
+  "quiz": "e1252f6d-7909-411b-8c6e-1cad9a1fb0c8",
+  "no": 10,
+  "explanation_lama": "Kearifan lokal berkembang dari praktik dan nilai dalam waktu lama. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "7946ed1b-45f4-470a-a1f8-f554eaf77a5f",
+  "quiz": "2f81978d-7585-4de3-ac7f-4f1af2dbcc2b",
+  "no": 1,
+  "explanation_lama": "Paul habite à Paris tapi berasal dari Lyon (lyonnais). PERIKSA: 'Il est parisien' juga mungkin. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "39641d1e-555f-40a1-bb9f-8e1cb2e25219",
+  "quiz": "2f81978d-7585-4de3-ac7f-4f1af2dbcc2b",
+  "no": 2,
+  "explanation_lama": "Panneau interdit aux chiens près du parc; Léa attend au feu rouge; devant le passage piéton hanya panneau. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "c3783ef8-deb2-4de1-9b55-8ff73f2279a5",
+  "quiz": "2f81978d-7585-4de3-ac7f-4f1af2dbcc2b",
+  "no": 3,
+  "explanation_lama": "Tema teks: banyak panneau di jalan sekolah; Léa membaca jadwal bus. PERIKSA: pilihan terpotong di sumber. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "2eb4cd19-0cd1-42fd-8b3e-5ab21e5eebef",
+  "quiz": "2f81978d-7585-4de3-ac7f-4f1af2dbcc2b",
+  "no": 4,
+  "explanation_lama": "Tu es vraiment bonne en mathématiques. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "fbd08b3c-dbc2-4b27-9a45-beef2526e863",
+  "quiz": "2f81978d-7585-4de3-ac7f-4f1af2dbcc2b",
+  "no": 5,
+  "explanation_lama": "Urutan hari Claire: bangun, sarapan, kelas, makan siang, pulang, malam. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "40377c91-6a91-4c7a-a52b-15d572851686",
+  "quiz": "2f81978d-7585-4de3-ac7f-4f1af2dbcc2b",
+  "no": 6,
+  "explanation_lama": "Cheveux longs et blonds. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3b8512c7-4359-4e7b-88d9-524c9a7255a4",
+  "quiz": "2f81978d-7585-4de3-ac7f-4f1af2dbcc2b",
+  "no": 7,
+  "explanation_lama": "Setelah salam: Comment ça va ? [Kunci buatan Claude.]"
+ },
+ {
+  "id": "936d7165-a99e-4665-9e00-f0d2a4fa03e3",
+  "quiz": "2f81978d-7585-4de3-ac7f-4f1af2dbcc2b",
+  "no": 8,
+  "explanation_lama": "Urutan dialog 3-1-6-2-4-5. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "62476bbb-d714-438b-bc4f-3febe12b99fc",
+  "quiz": "2f81978d-7585-4de3-ac7f-4f1af2dbcc2b",
+  "no": 9,
+  "explanation_lama": "Apotek di seberang bank; bank tepat setelah toko roti; Léo menyeberang. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "03001de2-6d3e-4c4f-bc3e-e9b6bfbd70a6",
+  "quiz": "2f81978d-7585-4de3-ac7f-4f1af2dbcc2b",
+  "no": 10,
+  "explanation_lama": "Setiap rambu punya arti sendiri. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "e1d5f110-4dc0-494a-8977-378c82c74a91",
+  "quiz": "464e9ae5-1da9-47b4-8e31-c9bdbde8b599",
+  "no": 1,
+  "explanation_lama": "Urutan sesuai email: senang menulis, sekolah internasional, kelas 7d, bangun 6.30, mulai 8.30, di rumah 16.30. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "0c4072ea-c052-4649-a62a-33d52fd26955",
+  "quiz": "464e9ae5-1da9-47b4-8e31-c9bdbde8b599",
+  "no": 2,
+  "explanation_lama": "Unterricht mulai 8.30 dan sampai 12.40 masih di sekolah; 16.00 sekolah baru selesai. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "13e4921f-54fa-45eb-855d-c3536488b986",
+  "quiz": "464e9ae5-1da9-47b4-8e31-c9bdbde8b599",
+  "no": 4,
+  "explanation_lama": "Herr und Frau Weber haben zwei Kinder (foto: dua anak). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "17b7ad88-a330-43c3-bc16-02f940b3940c",
+  "quiz": "464e9ae5-1da9-47b4-8e31-c9bdbde8b599",
+  "no": 5,
+  "explanation_lama": "Tim lahir di Bamberg; orang tua tinggal di Sonnefeld; 2017 hanya tahun masuk sekolah. PERIKSA: pilihan terpotong. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "1d7b8e5e-2a1a-482b-bf65-cf9e31e1999d",
+  "quiz": "464e9ae5-1da9-47b4-8e31-c9bdbde8b599",
+  "no": 7,
+  "explanation_lama": "Selasa 10.00 Deutsch; Senin 12.00 Geo; Rabu 10.50 Werken. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "a35e3dc0-f503-4574-9293-2558ead3c8b6",
+  "quiz": "464e9ae5-1da9-47b4-8e31-c9bdbde8b599",
+  "no": 8,
+  "explanation_lama": "Urutan cerita: sekolah, sepeda, PR, teman, malam. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "56375f59-e107-4da7-acd5-d1173786e989",
+  "quiz": "464e9ae5-1da9-47b4-8e31-c9bdbde8b599",
+  "no": 9,
+  "explanation_lama": "Teks: kursus dansa pemula (Freizeitaktivität, Tanzkurs). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "44271481-28d4-4e1d-85de-a679a48b3542",
+  "quiz": "464e9ae5-1da9-47b4-8e31-c9bdbde8b599",
+  "no": 10,
+  "explanation_lama": "Menonton TV hobi favorit; tidak tiap hari. PERIKSA: teks pilihan terpotong. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "efe39e91-38f9-4ad3-902e-9a00df3c7fc9",
+  "quiz": "378ba49f-25ab-4b02-a53a-ac29ff8e40a0",
+  "no": 3,
+  "explanation_lama": "すみません、じゅうねんせいの きょうしつは どこですか。 [Kunci buatan Claude.]"
+ },
+ {
+  "id": "12da1036-54c2-4150-ab17-95f9cae73cf0",
+  "quiz": "378ba49f-25ab-4b02-a53a-ac29ff8e40a0",
+  "no": 4,
+  "explanation_lama": "Kyou = 6 Mei (Selasa); besok Rabu; lusa tanggal 8, bukan yokka; kemarin 5 Mei libur. PERIKSA: letak penunjuk gambar. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "6771c1a7-1080-4f46-a2d7-f8cc1654d2b3",
+  "quiz": "378ba49f-25ab-4b02-a53a-ac29ff8e40a0",
+  "no": 5,
+  "explanation_lama": "Semua berolahraga; Akiko bisa berenang; Maya bulutangkis. PERIKSA: kesimpulan tafsiran. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "1352ed1e-43a8-478e-b795-a67660266259",
+  "quiz": "378ba49f-25ab-4b02-a53a-ac29ff8e40a0",
+  "no": 6,
+  "explanation_lama": "Akiko berenang hari Minggu; Kenta dan Maya bulutangkis Jumat; Maya dan Anton kadang berenang. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "d02f3326-16cc-4057-ba81-45394cb15839",
+  "quiz": "378ba49f-25ab-4b02-a53a-ac29ff8e40a0",
+  "no": 8,
+  "explanation_lama": "Perpustakaan: tempat tenang, membaca buku. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "8f27543c-2e5f-4403-a3f4-e326c2f5b880",
+  "quiz": "f98368dc-de96-4746-b88f-704e6574aba8",
+  "no": 1,
+  "explanation_lama": "高兴 (gāoxìng) = senang. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "e64ee145-c8ba-4709-bf4b-395a49a969c1",
+  "quiz": "f98368dc-de96-4746-b88f-704e6574aba8",
+  "no": 2,
+  "explanation_lama": "Dialog tentang membaca/menulis hanzi: tempat yang cocok sekolah. PERIKSA: tidak ada petunjuk lokasi eksplisit. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "908d0235-03ed-46f8-920b-179124eef0dc",
+  "quiz": "df54afa7-fa7b-493c-ba0e-0633fefbfad3",
+  "no": 2,
+  "explanation_lama": "수미 makan siang dengan temannya; 미영 tidak bertemu 수미. PERIKSA: pilihan B tafsiran. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "1c58f8c7-5d36-440b-a90b-dd4260425ae2",
+  "quiz": "df54afa7-fa7b-493c-ba0e-0633fefbfad3",
+  "no": 3,
+  "explanation_lama": "Urutan: 나 (pagi musik), 가 (senang), 다 (maka sering mendengar). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "266d3f72-ec35-4561-811e-4e47937e0653",
+  "quiz": "df54afa7-fa7b-493c-ba0e-0633fefbfad3",
+  "no": 6,
+  "explanation_lama": "Ingin ke Korea bersama ibu dan adik. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "90663a95-ca50-44cb-b23a-2b5ec0fa49a2",
+  "quiz": "df54afa7-fa7b-493c-ba0e-0633fefbfad3",
+  "no": 7,
+  "explanation_lama": "Kereta Seoul ke Busan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3bae6a5e-f093-429a-8fae-ed073bd4d3d6",
+  "quiz": "df54afa7-fa7b-493c-ba0e-0633fefbfad3",
+  "no": 8,
+  "explanation_lama": "Tiket 70.000 won; kursi 11D; berangkat 20.00, tiba 22.30. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "5d403adc-fa87-4925-b591-309ffc3f72da",
+  "quiz": "32eec526-bfa7-405d-9692-b3ee90121663",
+  "no": 2,
+  "explanation_lama": "أشاهد = saya menyaksikan/menonton. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "e6bae633-c6be-4fb0-981a-97c8f69b87ec",
+  "quiz": "32eec526-bfa7-405d-9692-b3ee90121663",
+  "no": 3,
+  "explanation_lama": "نشاهد التلفاز مع العائلة في المساء. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "910d80b1-d282-4cc9-bdd7-383d905ff61c",
+  "quiz": "32eec526-bfa7-405d-9692-b3ee90121663",
+  "no": 4,
+  "explanation_lama": "Fatimah rajin bekerja dan pergi ke tempat kerja di sekolah setiap hari. PERIKSA: tafsiran pilihan 1. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "f0e30fbf-8c51-450b-8472-4cc41f6404c4",
+  "quiz": "32eec526-bfa7-405d-9692-b3ee90121663",
+  "no": 9,
+  "explanation_lama": "Urutan (2)-(1)-(3): suka hobi, menggambar, mendengar musik. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "5709c960-3c81-4352-a7a8-f0d470333d9c",
+  "quiz": "83852fd5-1cb3-48a2-ab20-4a05dc7a561b",
+  "no": 1,
+  "explanation_lama": "Label wajib: bahan, nomor PIRT, nama produk, tanggal kedaluwarsa; klaim menyembuhkan dilarang. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3c2eaadf-0391-4174-a1f0-9f03416443a7",
+  "quiz": "83852fd5-1cb3-48a2-ab20-4a05dc7a561b",
+  "no": 2,
+  "explanation_lama": "Sasaran konsumen, saluran penjualan, dan keunggulan = strategi pemasaran. PERIKSA: bisa dianggap analisis peluang usaha. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "c1f6247a-f293-41d4-8faa-0b68579d9141",
+  "quiz": "83852fd5-1cb3-48a2-ab20-4a05dc7a561b",
+  "no": 3,
+  "explanation_lama": "Logo orisinal dan legal, hentikan produk yang melanggar; ganti nama saja tidak cukup. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "63184efd-4201-4284-845b-90270c77ca52",
+  "quiz": "83852fd5-1cb3-48a2-ab20-4a05dc7a561b",
+  "no": 4,
+  "explanation_lama": "Kemasan, distribusi, dan promosi digital; jangan menurunkan kualitas bahan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "5e7f2dc4-8096-4fcc-9a70-0c7a87e05d06",
+  "quiz": "83852fd5-1cb3-48a2-ab20-4a05dc7a561b",
+  "no": 5,
+  "explanation_lama": "Setelah sketsa desain: prototipe awal untuk uji fitur. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "c61422b8-a370-4996-9107-2de5fc5a55a3",
+  "quiz": "83852fd5-1cb3-48a2-ab20-4a05dc7a561b",
+  "no": 6,
+  "explanation_lama": "Bahan baku tepat waktu dan jadwal kerja; target produksi harus fleksibel saat permintaan naik. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "6bbb80a1-a7c1-40fb-a381-f8d256fece12",
+  "quiz": "83852fd5-1cb3-48a2-ab20-4a05dc7a561b",
+  "no": 7,
+  "explanation_lama": "Total biaya 2.200.000 / 240 boks = Rp9.167 (≈ Rp9.170). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "b4792fc5-1bbd-4cfc-94c5-0f2d592588cc",
+  "quiz": "83852fd5-1cb3-48a2-ab20-4a05dc7a561b",
+  "no": 8,
+  "explanation_lama": "Dijual langsung tanpa perantara: distribusi langsung. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3b8ca0e1-9f81-4a64-ba48-3b35e8d998ac",
+  "quiz": "83852fd5-1cb3-48a2-ab20-4a05dc7a561b",
+  "no": 10,
+  "explanation_lama": "Solusi: inovasi sistem; bukan menurunkan harga produk lama atau mempertahankan desain lama. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "0b1fb9df-c90b-4c7c-ab82-27d55dcdcace",
+  "quiz": "9bf16d09-c326-4ace-9507-786d05384c46",
+  "no": 1,
+  "explanation_lama": "Awal perawatan: identifikasi dan analisis kerusakan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "46c05372-6ce2-4403-a5ec-cf0ca85707b9",
+  "quiz": "9bf16d09-c326-4ace-9507-786d05384c46",
+  "no": 2,
+  "explanation_lama": "SOP: konsistensi mutu dan K3, kepatuhan prosedur, acuan evaluasi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "e50edb37-7028-4e9e-9656-14d579c35d0c",
+  "quiz": "9bf16d09-c326-4ace-9507-786d05384c46",
+  "no": 3,
+  "explanation_lama": "Tespen memastikan tak ada arus, lalu obeng melepas sekrup. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "d93b2a51-8709-4b09-b0d5-f4b2231df048",
+  "quiz": "9bf16d09-c326-4ace-9507-786d05384c46",
+  "no": 4,
+  "explanation_lama": "Bekerja di ketinggian: full body harness. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "cc2a985e-eab2-4338-ba35-beb0ccd7d066",
+  "quiz": "9bf16d09-c326-4ace-9507-786d05384c46",
+  "no": 5,
+  "explanation_lama": "Modifikasi Shitsuke dengan pendekatan partisipatif. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "5a16228a-1aba-4861-8f0d-fc02ba8d900e",
+  "quiz": "9bf16d09-c326-4ace-9507-786d05384c46",
+  "no": 6,
+  "explanation_lama": "5S harus memadukan keselamatan dalam disiplin. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "a15eb7c9-b93d-4356-b503-0af705cce696",
+  "quiz": "9bf16d09-c326-4ace-9507-786d05384c46",
+  "no": 10,
+  "explanation_lama": "Q=200 kg; RB=100 kg; Mmaks=125 kg.m. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "c29540f2-9995-4a5d-80a3-dc659c802184",
+  "quiz": "9bf16d09-c326-4ace-9507-786d05384c46",
+  "no": 14,
+  "explanation_lama": "Energi lebih banyak menaikkan jejak karbon. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "40106807-9eca-429e-87f9-e767bd7475fb",
+  "quiz": "9bf16d09-c326-4ace-9507-786d05384c46",
+  "no": 18,
+  "explanation_lama": "Baja ringan, bata, kayu kusen, semen; pasir bukan bahan utama balok. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "e9652fd6-69a7-40ee-be76-f64ef93188ec",
+  "quiz": "9bf16d09-c326-4ace-9507-786d05384c46",
+  "no": 20,
+  "explanation_lama": "Vibrator memadatkan; modular/prefab benar; excavator bukan pengangkut beton. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3b5174e9-e01a-4837-98fd-76475c81bcd8",
+  "quiz": "9bf16d09-c326-4ace-9507-786d05384c46",
+  "no": 24,
+  "explanation_lama": "Clash detection, estimasi material, simulasi 4D. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "aa830806-1505-4316-836c-adc7895c4181",
+  "quiz": "e9869e3c-bac6-4b7a-9a6d-f360f49f167d",
+  "no": 2,
+  "explanation_lama": "Pekerjaan entry level: operasi mesin, merakit, finishing; setting mesin dan QC lebih senior. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "8c88f8b9-aae0-4837-8d8b-d0daf73a1947",
+  "quiz": "e9869e3c-bac6-4b7a-9a6d-f360f49f167d",
+  "no": 8,
+  "explanation_lama": "APAR, matikan listrik utama, pindahkan tabung gas; jangan siram minyak dengan air. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "03ef8d20-9c5e-4495-b84c-7895a9c9f794",
+  "quiz": "e9869e3c-bac6-4b7a-9a6d-f360f49f167d",
+  "no": 9,
+  "explanation_lama": "Kunci ring/segi enam paling aman; impact wrench tak maksimum; kunci bintang untuk baut aus tidak tepat. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "1a89e706-eeac-4805-ad31-75d441ad5d4a",
+  "quiz": "e9869e3c-bac6-4b7a-9a6d-f360f49f167d",
+  "no": 11,
+  "explanation_lama": "Tambah air accu (bukan accu zuur); BJ 1,15 perlu di-charge; SOH 5% buruk. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "b231baf0-e3f1-4ce8-a68a-d0ab9322b464",
+  "quiz": "e9869e3c-bac6-4b7a-9a6d-f360f49f167d",
+  "no": 13,
+  "explanation_lama": "Sarung tangan katun tipis tak aman untuk las. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "55cbac73-5d59-4e15-b666-f131e94eec1c",
+  "quiz": "e9869e3c-bac6-4b7a-9a6d-f360f49f167d",
+  "no": 16,
+  "explanation_lama": "Arus 45-95 A (flat dan vertical/overhead); polaritas AC atau DC±. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "d57f9c45-d0b1-4b27-a293-c2c0a4e25481",
+  "quiz": "e9869e3c-bac6-4b7a-9a6d-f360f49f167d",
+  "no": 17,
+  "explanation_lama": "Kacamata, penitik, RPM rendah untuk mata bor besar. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "148c4f1d-f6d2-494c-b8ec-248c6f7f2261",
+  "quiz": "e9869e3c-bac6-4b7a-9a6d-f360f49f167d",
+  "no": 18,
+  "explanation_lama": "Arus tinggi dan travel speed tak stabil; permukaan kasar menyulitkan inspeksi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "e80f2d5c-472d-480a-9bb0-e8cf967c55d9",
+  "quiz": "e9869e3c-bac6-4b7a-9a6d-f360f49f167d",
+  "no": 19,
+  "explanation_lama": "Torsi tidak boleh dikendorkan; ganti baut atau tambah washer sesuai spesifikasi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "a91c1207-edce-4ea6-aeb8-f305ee2f4398",
+  "quiz": "e9869e3c-bac6-4b7a-9a6d-f360f49f167d",
+  "no": 21,
+  "explanation_lama": "Stringer mencegah buckling, kulit lebih tipis, distribusi beban terpusat. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "5510ffb7-51c5-4e93-abe1-d781c8fbef3d",
+  "quiz": "e9869e3c-bac6-4b7a-9a6d-f360f49f167d",
+  "no": 22,
+  "explanation_lama": "Bernoulli: kecepatan tinggi, tekanan rendah. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "ab15c09f-4d13-41fa-8ec0-007284f00c34",
+  "quiz": "e9869e3c-bac6-4b7a-9a6d-f360f49f167d",
+  "no": 28,
+  "explanation_lama": "Palka, penutup, crane; sekat memanjang/tangki pipa khas tanker. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "02311637-9d59-471c-9587-fbb904571721",
+  "quiz": "1f0ad68a-82ec-42e3-97e4-19ddfb65a646",
+  "no": 3,
+  "explanation_lama": "Ringkas = sortir; menumpuk bukan Rapi; membersihkan = Resik. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "82d38542-2a1c-4c46-afe7-b91a12fdba64",
+  "quiz": "1f0ad68a-82ec-42e3-97e4-19ddfb65a646",
+  "no": 8,
+  "explanation_lama": "Smart meter berkomunikasi dua arah. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "9e292fc9-553d-4616-ba58-d5a61367f89f",
+  "quiz": "1f0ad68a-82ec-42e3-97e4-19ddfb65a646",
+  "no": 9,
+  "explanation_lama": "R paralel 3 Ω; total 7 Ω; I = 12/7 = 1,71 A; arus R2 = R3; tegangan R2 lebih kecil dari R1. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "f38fba51-3997-417f-bb0e-9272535a1e1f",
+  "quiz": "1f0ad68a-82ec-42e3-97e4-19ddfb65a646",
+  "no": 16,
+  "explanation_lama": "Penggaris segitiga, jangka, pensil teknik. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "83cdf1c2-5ac1-47ae-acde-6e37acc6b9f0",
+  "quiz": "1f0ad68a-82ec-42e3-97e4-19ddfb65a646",
+  "no": 17,
+  "explanation_lama": "Generator mengubah energi kinetik air, bukan kimia. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "005fa854-4e79-48fb-944a-50f90730e43a",
+  "quiz": "1f0ad68a-82ec-42e3-97e4-19ddfb65a646",
+  "no": 23,
+  "explanation_lama": "Lulus >= 75: dua nilai (85, 90). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "cec2b843-91ec-4ed2-8c37-b7fd397e9679",
+  "quiz": "1f0ad68a-82ec-42e3-97e4-19ddfb65a646",
+  "no": 24,
+  "explanation_lama": "Overriding dan polymorphism. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3ad39fee-46ca-4728-909c-f5d9c9e53596",
+  "quiz": "1f0ad68a-82ec-42e3-97e4-19ddfb65a646",
+  "no": 27,
+  "explanation_lama": "Tata kabel dan jaga area rapi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "7860faab-4913-4f11-8194-b4d46a161e74",
+  "quiz": "1f0ad68a-82ec-42e3-97e4-19ddfb65a646",
+  "no": 29,
+  "explanation_lama": "Bersihkan konektor, panjang gelombang sesuai, koneksi baik. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "cb858a20-8ddf-45ff-9dd5-1fb971fd0ab1",
+  "quiz": "1f0ad68a-82ec-42e3-97e4-19ddfb65a646",
+  "no": 30,
+  "explanation_lama": "Kabel drop outdoor, APD, sarung tangan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "ae804507-43f7-4086-91d2-b4ff12a87f9c",
+  "quiz": "7c675773-bdb7-49f0-99ef-e91df3cf1553",
+  "no": 2,
+  "explanation_lama": "Netralkan, bilas setelah netral, adsorben; jangan air langsung. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "992d5e15-ba10-49b5-9607-c08a112a46b3",
+  "quiz": "7c675773-bdb7-49f0-99ef-e91df3cf1553",
+  "no": 3,
+  "explanation_lama": "Noda transparan, larut pelarut nonpolar, brom memudar = lemak tak jenuh; Sudan memberi warna merah. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "4c8ee5d0-fac0-4dbf-a601-8f55faacbc0b",
+  "quiz": "7c675773-bdb7-49f0-99ef-e91df3cf1553",
+  "no": 9,
+  "explanation_lama": "Autoklaf merusak protein susu; tyndalisasi dan oven 170 C untuk alat. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "224a1780-1d90-490f-8c02-ef9ceeaef504",
+  "quiz": "7c675773-bdb7-49f0-99ef-e91df3cf1553",
+  "no": 10,
+  "explanation_lama": "Suhu >60 C mematikan sel. PERIKSA: pernyataan C. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "a17c0d1f-01c6-401a-8189-444b2277cdcf",
+  "quiz": "7c675773-bdb7-49f0-99ef-e91df3cf1553",
+  "no": 11,
+  "explanation_lama": "SO2 -> hujan asam; seng terkorosi; kontrol suhu reaktor; SO3 diserap ke asam pekat; CO bukan produk. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "ebfcc900-fd73-4144-aef0-5f56b1d354fc",
+  "quiz": "7c675773-bdb7-49f0-99ef-e91df3cf1553",
+  "no": 12,
+  "explanation_lama": "Fe teroksidasi; lumpur anoda berisi Ag; Fe2+ tak mengendap di katoda. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "97f98e73-ebd7-45ff-bb4a-09011b624f11",
+  "quiz": "7c675773-bdb7-49f0-99ef-e91df3cf1553",
+  "no": 21,
+  "explanation_lama": "Lubang tak tembus; garis horizontal putus-putus = dasar lubang; diameter lebih kecil dari lebar benda. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "56793f1e-48fa-4720-987b-6dc542d5b114",
+  "quiz": "7c675773-bdb7-49f0-99ef-e91df3cf1553",
+  "no": 25,
+  "explanation_lama": "K3 dan kualitas layanan; jangan mengurangi biaya APD. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "07346315-b0f4-4bfd-a134-8b8a40d8f6b6",
+  "quiz": "7c675773-bdb7-49f0-99ef-e91df3cf1553",
+  "no": 26,
+  "explanation_lama": "Helm, pelindung wajah, respirator. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "cc0691bc-d850-41ac-bed9-3e256ab5df4e",
+  "quiz": "7c675773-bdb7-49f0-99ef-e91df3cf1553",
+  "no": 27,
+  "explanation_lama": "Rig-down dan rig-up bagian moving rig; tubing/wellhead bukan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "529d1068-8e8e-40a7-bc76-02141e5cec16",
+  "quiz": "3908832d-2831-4a89-809c-2d696ff732e2",
+  "no": 4,
+  "explanation_lama": "Pola makan buruk mengganggu mikrobiota; kortisol tidak mempercepat penyerapan; peradangan tidak meningkatkan daya tahan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "07e66f1f-87a8-47aa-a564-d064d11daff8",
+  "quiz": "3908832d-2831-4a89-809c-2d696ff732e2",
+  "no": 5,
+  "explanation_lama": "Side rail = non-maleficence; membedakan layanan berdasar biaya melanggar justice; menepati janji = fidelity. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "63a69eaa-d4c4-45dc-8728-b287ac2ff63b",
+  "quiz": "3908832d-2831-4a89-809c-2d696ff732e2",
+  "no": 6,
+  "explanation_lama": "Manajemen stres, mentor, komunikasi asertif; bukan menarik diri. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "560c6c78-01ae-4271-9cd6-b1464bb0ebb1",
+  "quiz": "3908832d-2831-4a89-809c-2d696ff732e2",
+  "no": 10,
+  "explanation_lama": "Beri tahu obat, puasa 10-12 jam, tanpa olahraga berat. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "d02c812f-c0d9-44e3-a7a0-fb71dd344504",
+  "quiz": "3908832d-2831-4a89-809c-2d696ff732e2",
+  "no": 14,
+  "explanation_lama": "Fase kematangan; reformulasi; kompetitor generik. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "6dbeb1c2-dcc9-475c-9910-0c1984e6a052",
+  "quiz": "3908832d-2831-4a89-809c-2d696ff732e2",
+  "no": 17,
+  "explanation_lama": "CPOTB mencakup pengawasan mutu. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "edadf064-ae02-4e62-996f-811355b736e4",
+  "quiz": "3908832d-2831-4a89-809c-2d696ff732e2",
+  "no": 18,
+  "explanation_lama": "Cuci, keringkan, wadah tertutup; irisan tebal dan tempat lembab keliru. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "be3ff37e-6d5a-4318-bbce-ef7f1b30f399",
+  "quiz": "3908832d-2831-4a89-809c-2d696ff732e2",
+  "no": 19,
+  "explanation_lama": "Tujuan jelas dan metode terpadu. PERIKSA: pernyataan C. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "426760a5-4dd3-4e33-9c37-c76de102823b",
+  "quiz": "3908832d-2831-4a89-809c-2d696ff732e2",
+  "no": 21,
+  "explanation_lama": "Laporan: proses, hasil evaluasi, rekomendasi, data terintegrasi; bukan opini pribadi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "cc47ef2f-663a-4c7e-ac98-940912142220",
+  "quiz": "3908832d-2831-4a89-809c-2d696ff732e2",
+  "no": 23,
+  "explanation_lama": "Rujuk sesuai kebutuhan dan koordinasi dengan lembaga tujuan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "c11ef8b6-663d-45f3-be5e-4523f9791133",
+  "quiz": "373e1e93-7549-485b-b0d8-896bd57bdf73",
+  "no": 1,
+  "explanation_lama": "Potensi hasil bergantung lingkungan; benih unggul menaikkan hasil; ketahanan juga genetik. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "67dc1860-97ae-4b8b-8e91-14f6ff446ad6",
+  "quiz": "373e1e93-7549-485b-b0d8-896bd57bdf73",
+  "no": 9,
+  "explanation_lama": "A, B benar; C tak masuk akal. PERIKSA B. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "e820b451-f71b-4157-8ae7-1526c0d7b3e9",
+  "quiz": "373e1e93-7549-485b-b0d8-896bd57bdf73",
+  "no": 10,
+  "explanation_lama": "FCR 1,5; Rp18.000/kg; total Rp18.000.000. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "04e5c764-ee72-415e-a6c2-46d88ce113c9",
+  "quiz": "373e1e93-7549-485b-b0d8-896bd57bdf73",
+  "no": 12,
+  "explanation_lama": "Es:ikan berlapis, es dari air layak; bukan air laut/terbuka/padat. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "fb529b53-fb87-4279-9b02-5d6160e5fa85",
+  "quiz": "373e1e93-7549-485b-b0d8-896bd57bdf73",
+  "no": 14,
+  "explanation_lama": "Ear muff, wearpack tahan panas, pencahayaan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "67d275fd-a710-4326-b498-041b78ce9df3",
+  "quiz": "373e1e93-7549-485b-b0d8-896bd57bdf73",
+  "no": 18,
+  "explanation_lama": "AVR dan brush/slip ring; bypass proteksi berbahaya. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "78699b76-fbba-4297-9445-f5cb50793e71",
+  "quiz": "373e1e93-7549-485b-b0d8-896bd57bdf73",
+  "no": 22,
+  "explanation_lama": "Crushed ice merata; tumpukan tinggi dan darah dibiarkan salah. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "daf15343-5ad3-4073-b3ae-3b857b9737ff",
+  "quiz": "373e1e93-7549-485b-b0d8-896bd57bdf73",
+  "no": 23,
+  "explanation_lama": "Jaring lingkar besar, kecepatan tinggi; lampu penting. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "934d81fe-4cc2-4007-98c3-7845d28adee1",
+  "quiz": "373e1e93-7549-485b-b0d8-896bd57bdf73",
+  "no": 24,
+  "explanation_lama": "Upwelling dan klorofil-a: fishing ground potensial. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "2b113fd2-d1a1-421e-9e91-26b70d91c4bf",
+  "quiz": "f3fa1c3a-1d08-40bd-9bfe-36666b6059c0",
+  "no": 8,
+  "explanation_lama": "Lesitin emulsifier; mayones tipe M/A; emulsi pecah. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "33d85d2c-0661-4aa3-82d9-629b87a79049",
+  "quiz": "f3fa1c3a-1d08-40bd-9bfe-36666b6059c0",
+  "no": 11,
+  "explanation_lama": "Cuka dan garam benar; metabisulfit menghambat pencoklatan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "1db1534d-8ba3-41c9-9f09-3e6b960559f2",
+  "quiz": "f3fa1c3a-1d08-40bd-9bfe-36666b6059c0",
+  "no": 15,
+  "explanation_lama": "Acak, sistematik, petak ukur untuk tegakan homogen. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "58cb5b2a-74cf-47b5-b1ec-201a828d840c",
+  "quiz": "f3fa1c3a-1d08-40bd-9bfe-36666b6059c0",
+  "no": 20,
+  "explanation_lama": "Tutup katup bahan bakar, APAR CO2/foam, APD; bukan air. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3f319aa4-87fa-4daf-9ad3-6635d0604571",
+  "quiz": "f3fa1c3a-1d08-40bd-9bfe-36666b6059c0",
+  "no": 21,
+  "explanation_lama": "Generator darurat dan sekat api. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "c9c3eb79-f1fb-41b8-aaef-5e496c292a55",
+  "quiz": "f3fa1c3a-1d08-40bd-9bfe-36666b6059c0",
+  "no": 23,
+  "explanation_lama": "Cek oli, buka discharge, drain, V-belt. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "79812f2b-7faf-44d4-abf2-93b03f4400bc",
+  "quiz": "f3fa1c3a-1d08-40bd-9bfe-36666b6059c0",
+  "no": 26,
+  "explanation_lama": "Laporkan ke anjungan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "39fa71b9-1961-4da3-9423-0928ddc90c44",
+  "quiz": "f3fa1c3a-1d08-40bd-9bfe-36666b6059c0",
+  "no": 27,
+  "explanation_lama": "CoC, CoE, BST. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "d10e6c15-4905-4d73-bb01-6c18dd3d42ed",
+  "quiz": "f3fa1c3a-1d08-40bd-9bfe-36666b6059c0",
+  "no": 28,
+  "explanation_lama": "Oli tak boleh dibuang. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "c2f73a66-46de-4dc8-a696-2e567b0f7d0c",
+  "quiz": "009f8774-6d45-4612-9c95-37378ee443ad",
+  "no": 1,
+  "explanation_lama": "Keputusan berdasar survei; sampel 150 tak otomatis mewakili; segmentasi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "d2fc1a86-142b-4d06-8bd3-3b908e6bd706",
+  "quiz": "009f8774-6d45-4612-9c95-37378ee443ad",
+  "no": 3,
+  "explanation_lama": "A unggul di 15-20; B unggul di 21-30. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "72fac65d-145c-4470-8b2e-e5030903dc53",
+  "quiz": "009f8774-6d45-4612-9c95-37378ee443ad",
+  "no": 6,
+  "explanation_lama": "Bahasa kurang elegan, Action pada AIDA, murah semua kalangan tak sesuai segmen. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "b97188b8-2da5-465e-9a6d-774e8dc58dda",
+  "quiz": "009f8774-6d45-4612-9c95-37378ee443ad",
+  "no": 11,
+  "explanation_lama": "Terminal digit: 23.40.47. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "d0004702-9536-4c78-9f69-54c438691f54",
+  "quiz": "009f8774-6d45-4612-9c95-37378ee443ad",
+  "no": 12,
+  "explanation_lama": "Balas cepat dengan maaf dan estimasi; lacak resi. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "7042ac1c-5bb1-469f-97a7-dd94e3e20b94",
+  "quiz": "009f8774-6d45-4612-9c95-37378ee443ad",
+  "no": 14,
+  "explanation_lama": "Laba 7 juta; beban 8 juta; modal akhir = awal + laba - prive. Prive di soal ditulis Rp2.000.00 (salah ketik). PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "763bbfd7-a629-4b03-819a-c6ea82caeb41",
+  "quiz": "009f8774-6d45-4612-9c95-37378ee443ad",
+  "no": 16,
+  "explanation_lama": "Kelangkaan: daya beli turun, penimbunan; rantai tidak jadi pendek. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "72cd462d-c0e8-49f0-bec7-e3b7cf0348ef",
+  "quiz": "009f8774-6d45-4612-9c95-37378ee443ad",
+  "no": 17,
+  "explanation_lama": "Intermediasi; A keliru. PERIKSA C. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "e1c38142-f1ca-4209-b57a-72d0176ede3a",
+  "quiz": "009f8774-6d45-4612-9c95-37378ee443ad",
+  "no": 20,
+  "explanation_lama": "Etika berlaku bagi semua profesi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "44328940-cf21-45be-a9e2-1be0762d6afa",
+  "quiz": "009f8774-6d45-4612-9c95-37378ee443ad",
+  "no": 21,
+  "explanation_lama": "Transportasi, akomodasi, konsumsi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "480980f9-03b1-45c3-8b40-36c3e66a5c16",
+  "quiz": "009f8774-6d45-4612-9c95-37378ee443ad",
+  "no": 23,
+  "explanation_lama": "P3K, tenangkan, pastikan jalur aman. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "71fab8b7-954b-40a7-94e6-8a2b3f983f79",
+  "quiz": "009f8774-6d45-4612-9c95-37378ee443ad",
+  "no": 28,
+  "explanation_lama": "Kemasan sekali pakai bukan solusi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "c16e52bc-28b9-48eb-a367-9aefe324f41e",
+  "quiz": "7c12af1e-c49c-4753-b56e-dc765b7ca4c0",
+  "no": 5,
+  "explanation_lama": "Chafing dish dan station; traditional corner tidak sesuai tema Eropa. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "8c6d3efc-3d24-48c3-b6ae-fe49836a34a7",
+  "quiz": "7c12af1e-c49c-4753-b56e-dc765b7ca4c0",
+  "no": 8,
+  "explanation_lama": "Ulasan memengaruhi reputasi, evaluasi SOP, ulasan bahan evaluasi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "32e289fd-68a4-4bb0-adb3-781cbc1e2dbf",
+  "quiz": "7c12af1e-c49c-4753-b56e-dc765b7ca4c0",
+  "no": 9,
+  "explanation_lama": "Segmentasi pasar. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "791d2b49-c897-4f22-8d94-89694432fc3e",
+  "quiz": "7c12af1e-c49c-4753-b56e-dc765b7ca4c0",
+  "no": 10,
+  "explanation_lama": "Bersihkan dan beri tanda; penyebab bukan jarak. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "da93d9d7-f167-4a0f-9998-bf4dcce7d498",
+  "quiz": "7c12af1e-c49c-4753-b56e-dc765b7ca4c0",
+  "no": 11,
+  "explanation_lama": "Perawatan dasar, tanpa tindakan korektif intensif. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "4b975b9f-1d9a-4ee4-952c-f24e45bc6fd4",
+  "quiz": "7c12af1e-c49c-4753-b56e-dc765b7ca4c0",
+  "no": 13,
+  "explanation_lama": "Grain line searah, isi ruang dengan pola kecil, nesting. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "e209a594-9459-4ff0-90be-d98350735fe0",
+  "quiz": "7c12af1e-c49c-4753-b56e-dc765b7ca4c0",
+  "no": 16,
+  "explanation_lama": "Fast fashion bertentangan; repair memperpanjang masa pakai. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "cb0fb71e-86bc-46a3-a6dd-d9fd088fe03f",
+  "quiz": "7c12af1e-c49c-4753-b56e-dc765b7ca4c0",
+  "no": 18,
+  "explanation_lama": "Revisi pola dada dan bahu, fitting ulang. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "d9680533-7169-4f17-959d-686a9f41c05b",
+  "quiz": "7c12af1e-c49c-4753-b56e-dc765b7ca4c0",
+  "no": 21,
+  "explanation_lama": "Susun, bersihkan, beri label. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "6eb3bfbb-3439-45d2-b9dc-b57bcb5f0918",
+  "quiz": "7c12af1e-c49c-4753-b56e-dc765b7ca4c0",
+  "no": 22,
+  "explanation_lama": "Maaf, solusi, transparan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "35606b7a-04f1-40ce-a8fb-28f96c1db2ff",
+  "quiz": "7c12af1e-c49c-4753-b56e-dc765b7ca4c0",
+  "no": 26,
+  "explanation_lama": "Kain rajut, bukan tenun. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "f30c24c5-ca3d-407a-9aa4-f88be3d6b51e",
+  "quiz": "7c12af1e-c49c-4753-b56e-dc765b7ca4c0",
+  "no": 30,
+  "explanation_lama": "Tetal pakan 42 < 45; mengkeret pakan 6,8% > 5%; kain tak memenuhi seluruh standar. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "4b0864cf-da7f-4af5-8173-5306ccfa2c38",
+  "quiz": "705cb75b-1715-4807-bdc4-7d0c8ccafb2f",
+  "no": 2,
+  "explanation_lama": "Titik pembentuk pola; bidang bermakna; warna kontras/harmoni. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "082497b3-44ef-4725-9e5f-92d25a56e083",
+  "quiz": "705cb75b-1715-4807-bdc4-7d0c8ccafb2f",
+  "no": 4,
+  "explanation_lama": "Gelap terang beri volume; cahaya penting. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "f2701cc4-29ec-4bbe-93f3-4c1329fb6eac",
+  "quiz": "705cb75b-1715-4807-bdc4-7d0c8ccafb2f",
+  "no": 8,
+  "explanation_lama": "Stilisasi, rendering, sesuai target. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "0dee4c75-b55d-448c-abb3-96d77cddc1e3",
+  "quiz": "705cb75b-1715-4807-bdc4-7d0c8ccafb2f",
+  "no": 10,
+  "explanation_lama": "Rule of thirds bukan di tengah. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "a5ba58b0-11b2-4a73-a7c5-1988d6103cf9",
+  "quiz": "705cb75b-1715-4807-bdc4-7d0c8ccafb2f",
+  "no": 11,
+  "explanation_lama": "Shutter cepat membekukan gerak. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "1f5e775c-2a03-45fb-b71a-1e555f7dd43b",
+  "quiz": "705cb75b-1715-4807-bdc4-7d0c8ccafb2f",
+  "no": 12,
+  "explanation_lama": "ISO tinggi, bukaan besar, shutter lebih lambat. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "2ab40eb0-ed10-444b-ac7b-12c911b1470d",
+  "quiz": "705cb75b-1715-4807-bdc4-7d0c8ccafb2f",
+  "no": 14,
+  "explanation_lama": "Dari tabel: A tampilan kategori; B gratis ongkir; pembayaran berbeda. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "07df7227-07a9-4cb0-9cae-9531db2ac06e",
+  "quiz": "705cb75b-1715-4807-bdc4-7d0c8ccafb2f",
+  "no": 17,
+  "explanation_lama": "Padding, slim minimalis, tali ergonomis. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "56286faa-b16b-41ad-86ee-0328265b2951",
+  "quiz": "705cb75b-1715-4807-bdc4-7d0c8ccafb2f",
+  "no": 18,
+  "explanation_lama": "Vektor tak pecah; bukan editor foto. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3ff4faf2-7ffe-4a9c-9564-9159d8167055",
+  "quiz": "705cb75b-1715-4807-bdc4-7d0c8ccafb2f",
+  "no": 22,
+  "explanation_lama": "Komodifikasi; gamelan/kendang tidak sepenuhnya diganti. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "bd71ba3a-ca89-4101-96ac-a66405e94a42",
+  "quiz": "705cb75b-1715-4807-bdc4-7d0c8ccafb2f",
+  "no": 23,
+  "explanation_lama": "Video pendek berkisah; SEO dan repost tanpa ubah format tak mengatasi engagement. PERIKSA B. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "15d683ce-d43d-4910-b36a-6f85fa5f45cb",
+  "quiz": "705cb75b-1715-4807-bdc4-7d0c8ccafb2f",
+  "no": 24,
+  "explanation_lama": "Stage manager, tim penerima tamu, koordinasi akhir. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "aa380ad6-5c23-48da-8457-6b0aef4d744c",
+  "quiz": "705cb75b-1715-4807-bdc4-7d0c8ccafb2f",
+  "no": 27,
+  "explanation_lama": "Wide angle dekat dan stabilisasi elektronik; tele memperbesar guncangan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "f26eb661-20c4-45ed-b1c8-7b85314e522f",
+  "quiz": "705cb75b-1715-4807-bdc4-7d0c8ccafb2f",
+  "no": 29,
+  "explanation_lama": "Polling, hyperlink, Q&A. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "2a23029c-6da2-4b40-81e1-e7af5835f124",
+  "quiz": "705cb75b-1715-4807-bdc4-7d0c8ccafb2f",
+  "no": 33,
+  "explanation_lama": "AI membantu tetapi perlu pengawasan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "bd88a459-35c2-4fa0-85a5-70a4eb71795f",
+  "quiz": "705cb75b-1715-4807-bdc4-7d0c8ccafb2f",
+  "no": 35,
+  "explanation_lama": "Konsistensi warna dan alur cerita. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "bf97b92c-fa12-4f34-b6f7-7656cf7f5adc",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 1,
+  "explanation_lama": "4 barang = 40.000, potongan harga barang termurah 8.000 = Rp32.000. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "92a40c2a-b8c4-4bf1-a7bc-198c162b2548",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 2,
+  "explanation_lama": "12.750 x 19,6 = 249.900: kurang dari 260.000, lebih dari 240.000, dapat ditaksir 20 x 12.500; tidak mendekati 230.000. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3c755250-ce81-4d14-bba2-b91e7e0d2a9f",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 3,
+  "explanation_lama": "Bilangan 1.080, 360, 1.260 FPB 180 = 2^2 x 3^2 x 5; faktor persekutuan = pembagi 180: 180 dan 90. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "345f99cd-0004-4da2-9959-ade1c1f53577",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 4,
+  "explanation_lama": "B 2,5 liter -> A 1,5 liter; total 4,0 liter. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "04535365-4b07-4a85-bfc7-06ef5cd8f17d",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 5,
+  "explanation_lama": "70.000 per kg x 2,25 = Rp157.500. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "2a07958f-dd30-40bf-96f2-b7422a53b8a6",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 6,
+  "explanation_lama": "12 x 60 = 720 hari-orang; 720 / 18 = 40 hari. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "e0234e17-94ea-432a-b5d5-b30d2ca6b558",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 7,
+  "explanation_lama": "Total 15 x 60 = 900; 10 hari pertama 10 orang = 100, sisa 800; tertinggal 50 hari-orang; 15 orang x 50 hari = 750 < 800 sehingga perlu tambahan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "d37ef717-47fa-4403-8d00-ee1388e712d4",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 9,
+  "explanation_lama": "Daftar 5 menit, periksa 10 menit; pada menit ke-25 sedang pengambilan darah. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "d5bd3844-f3d4-4360-963c-0d0ed890fbd6",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 12,
+  "explanation_lama": "(x+2)[(3+y)+(1-y)] = 4(x+2). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "dc4b68a5-c818-4a2d-9c3f-fb3f7fd84353",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 13,
+  "explanation_lama": "4.000x + 12.000 <= 40.000 -> x <= 7 km; 8 km = 44.000 > 40.000; tiap km menambah 4.000. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "3dd62a54-842a-4553-93f7-5b8c7f995ebf",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 14,
+  "explanation_lama": "10 - 2a = 4 -> a=3 (prima); 5b + 4 = -1 -> b=-1 (ganjil); 10a+b = 29. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "44f97d00-09c0-4568-ba50-3c0fac55fc9f",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 15,
+  "explanation_lama": "f(7) = 35 + 10 = 45 kg. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "25cba7bf-c543-4f52-9f98-5aa91ae2358d",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 16,
+  "explanation_lama": "Pola ke-n berisi n(n+1)/2 titik: pola ke-6 = 21. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "aebe7877-d429-4419-9727-558700f8b485",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 17,
+  "explanation_lama": "U_n = 240 - 12(n-1): U5=192, U9=144, U2-U8 = 228-156 = 72. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "f5bc622f-4a3d-4c06-8204-855ecfd4d6f9",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 18,
+  "explanation_lama": "Sudut A=50: D=50 (sehadap/berseberangan), C = 130 (bukan 50), B dan E = 130. PERIKSA: penentuan letak sudut dari gambar. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "f8e046d1-c123-4c4c-a73d-54f5c1c24737",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 19,
+  "explanation_lama": "Segitiga siku-siku di A: AB^2 = BD x BC -> BC = 144/9,6 = 15; AC = 9; ABD dan CAD sebangun. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "449944a7-f790-4850-a869-d74d9f3eb5ed",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 20,
+  "explanation_lama": "Taman 280, kolam 38,5: selisih 241,5; diameter 8 m -> 50,29, bertambah > 7; rumput 241,5 > 240. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "cf710d63-c88a-42da-a34b-80eb0d63e13a",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 21,
+  "explanation_lama": "Luas dinding 56 m2 (20 + 24 + 12); Bulux butuh 5,6 kg, beli 6 kg (sisa 0,4 kg) paling sedikit. PERIKSA: ukuran dari gambar. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "bd1bdb90-145b-4876-a031-d716db3ce020",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 22,
+  "explanation_lama": "Jaring-jaring 24 x 21,6 cm; karton 50 x 100 memuat 8 jaring dengan tata letak rapi. PERIKSA: tata letak lebih rapat mungkin memuat 9. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "ca615f59-c3fb-4c27-aa5d-cbfbceea9475",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 23,
+  "explanation_lama": "(6,5) + (4,-2) = (10,3) = titik C. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "a64a330f-6147-405d-b492-af44be86427a",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 24,
+  "explanation_lama": "Rotasi 90 derajat berlawanan jarum jam: (x,y) -> (-y,x) cocok untuk A, B, C. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "c50abbe9-2dc8-453d-b0c0-ef89f5f26360",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 25,
+  "explanation_lama": "Volume balok 180 + limas 36 = 216 m3; bata 0,012 m3; 18.000 buah. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "1ffedf27-2e46-4f8a-8ca4-a75f27d599ef",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 26,
+  "explanation_lama": "Rabu terbanyak (72); selisih Senin-Jumat 8; Kamis (64) lebih banyak dari Selasa (56). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "1115e031-bfbb-414e-a72d-f763c7e213cd",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 27,
+  "explanation_lama": "April ke Mei naik 25 (terbesar); 40% x 160 = 64 pulpen; April turun; buku tulis 30% x 160 = 48. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "f6fb5e1f-0d36-40d2-a86e-031e400d9b07",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 28,
+  "explanation_lama": "10 telur x 55 = 550 g; saat ini 430 g; dua telur harus 120 g: 1 besar + 1 sedang. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "2c1342fa-194d-4652-b74a-11cd68ef7049",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 29,
+  "explanation_lama": "20/1.000 = 1/50. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "f804350a-0132-46c4-970f-8c815c714785",
+  "quiz": "02c42fa0-62c2-4277-a9f1-efdfb0185763",
+  "no": 30,
+  "explanation_lama": "Gagal 62 dari 500 = 0,124; Tahap III 0,14 > Tahap I 0,09; 1.000 x 0,124 = 124; peluang berhasil 0,876 bukan 0,91. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "be164df9-e82d-4509-ae28-da6088792e30",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 1,
+  "explanation_lama": "Hari si harimau mengusulkan meminta bantuan Ucil. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "a5153ba3-d74e-4931-bc02-45c2910a22d4",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 2,
+  "explanation_lama": "Diam seribu bahasa = menahan diri tidak berkomentar. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "22b7a893-6a25-4c82-b0dc-1623b7d5f78f",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 3,
+  "explanation_lama": "Ucil dipercaya dan menjalankan tugas dengan tanggung jawab; ide cemerlang bukan peristiwa Ucil. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "8f97b353-1a0a-48c9-95fa-3f94ddd4e7ff",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 4,
+  "explanation_lama": "Panda dan koala; sapi herbivora biasa. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "e80873af-d218-47ea-a28f-f13e9104c0ec",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 5,
+  "explanation_lama": "Urutan teks: kelompok hewan, pengertian folivora, cara mencerna, contoh. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "d6e9333e-dc80-49b1-b586-c55f5bf7e177",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 6,
+  "explanation_lama": "Paragraf ketiga tentang cara khusus mencerna daun. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "9c3da0c1-8d2d-45f5-b3f6-5b2e25e00120",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 7,
+  "explanation_lama": "Koko: anak lembu tidak jahat, lembu tidak makan katak. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "6d0cb790-700c-449d-8331-98b807e77a1f",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 8,
+  "explanation_lama": "Kenthus menyesal setelah mengembang hingga jatuh lemas. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "d2be4c5b-e72e-4149-bd67-9e76954f32b7",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 9,
+  "explanation_lama": "Kenthus meminta maaf; tidak berbaikan dengan lembu, tidak membuktikan kekuatan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "c42db52e-304b-4825-9da0-616fc6aef86d",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 10,
+  "explanation_lama": "Menegangkan = menimbulkan rasa khawatir karena situasi genting. PERIKSA: pilihan C mirip. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "8eb389d8-439a-4ce4-aef6-88f184855b9f",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 11,
+  "explanation_lama": "Kode komputer membuat astronaut mendarat dengan aman. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "38049444-e6f4-4f61-b6d6-6b75b2fa4e13",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 12,
+  "explanation_lama": "Ketelitian dan tanggung jawab; memotivasi orang lain tidak dinyatakan. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "3142036d-6a61-48ad-b3ae-4eac92dde6b0",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 13,
+  "explanation_lama": "Gunting atau cutter disebut sebagai alat. PERIKSA: pertanyaan umum. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "56d5fa60-e66f-41b8-b115-d716cceda2b5",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 14,
+  "explanation_lama": "Langkah kedua mengisi lubang dengan tanah liat agar rata/rapi untuk magnet. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "c4ac30d5-8c85-404b-9d11-d41c1b831a72",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 15,
+  "explanation_lama": "Dua bagian agar ada bagian rata untuk menempelkan magnet. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "b177292d-9e28-4044-a370-d49541ed5bcc",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 16,
+  "explanation_lama": "Elektrolit mencegah dehidrasi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "f193c8ba-5bb4-4aed-bcb2-7bbd794faeb5",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 17,
+  "explanation_lama": "Air putih dari sungai, danau, sumur, keran: mudah ditemukan. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "52cc57c5-1325-477e-86cd-7dd7b8d4672c",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 18,
+  "explanation_lama": "Warna oranye menekankan pokok utama; bukan soal selera. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "0cb78a92-83d4-4de9-bf06-8301d1bd1e09",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 19,
+  "explanation_lama": "Pak Satpam menenangkan keributan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "38f9a72e-c5c9-4c87-9576-a92eb9bdc5a0",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 20,
+  "explanation_lama": "Tia membeli buku bersama Devi dan menegur pemuda; ibu menasihati pemuda. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "aa43da07-f422-4b2b-a687-54b413ee499a",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 22,
+  "explanation_lama": "Bakteri melepaskan asam yang melubangi gigi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "80c4d232-4eba-46ec-b775-ad0d9be55fc4",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 23,
+  "explanation_lama": "Gigi rusak bolong dan ditumbuhi bakteri. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "b29f85ae-3ccd-4f08-833a-bc2dbe4bbb6a",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 24,
+  "explanation_lama": "Panah menunjuk lapisan-lapisan gigi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "93dcb147-b759-41fd-a1c0-c24e772a0423",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 25,
+  "explanation_lama": "Larik penyambutan/kehangatan pertemuan; maaf bukan rindu. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "21163e31-f341-4de4-bfed-2a2edefb1a85",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 26,
+  "explanation_lama": "Kesetiaan abadi meski waktu dan jarak. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "7c0d1102-a2d5-4276-bd0b-9a4e549c4878",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 27,
+  "explanation_lama": "Pesan: pengertian, kesetiaan, saling menghargai. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "27bcd5bd-a428-45e7-a7ff-09d1bd5191a5",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 28,
+  "explanation_lama": "Kerupuk paling tua: rambak. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "50f79624-5497-4f5c-96d2-b5db52ce9c68",
+  "quiz": "b3c1aa34-7b01-4eb8-a15e-1a4bd744949b",
+  "no": 30,
+  "explanation_lama": "Gambar menunjukkan ragam jenis, bukan bahan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "003250ef-9657-4b3d-ab87-e5ddb1e31237",
+  "quiz": "87b889d2-be92-439d-9bca-94a89694f185",
+  "no": 10,
+  "explanation_lama": "Pola potongan buah 4, 8, 16 (kelipatan dua): berikutnya 32, lalu 64. PERIKSA: apakah hanya susunan berikutnya (32) yang dimaksud. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "b9e0b8d5-e3fe-4fbf-8235-e45695325039",
+  "quiz": "4a50421f-7bc0-4e74-bcfd-e09fff446825",
+  "no": 13,
+  "explanation_lama": "Sena menilai kelengkapan dan bukti (keakuratan); kemudahan dipahami adalah pendapat Rio; Sena tidak mengaku ahli. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "f0825191-f0d9-4d2b-8265-24ff0699c6c2",
+  "quiz": "4a50421f-7bc0-4e74-bcfd-e09fff446825",
+  "no": 17,
+  "explanation_lama": "'Menginvestigasi banjir' kurang tepat (lebih tepat memantau/memprediksi). PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "a5780579-902e-40a0-a499-3bc4b154f3f2",
+  "quiz": "c8efb06e-79e1-4378-bc84-bee1c32642e6",
+  "no": 6,
+  "explanation_lama": "Membawa buku = persiapan; berdiri dan peregangan = istirahat (langkah 5). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "58d88622-76d9-40db-9189-343bcd2127a8",
+  "quiz": "c8efb06e-79e1-4378-bc84-bee1c32642e6",
+  "no": 11,
+  "explanation_lama": "Taman Nasional Bali Barat: area terlindungi (konservasi); air terjun dan sawah bertingkat: relaksasi. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "e6f454d9-c3a8-4183-b23a-5c153cc7c8b3",
+  "quiz": "12bf8a09-c3de-41b6-a423-8a06c2ef85f9",
+  "no": 1,
+  "explanation_lama": "DDT hanya 60% di wilayah B (kina 7 hari 82%); kina 3 hari hanya 50%. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "1e98e1e3-708f-45ea-96da-7629903fef52",
+  "quiz": "12bf8a09-c3de-41b6-a423-8a06c2ef85f9",
+  "no": 15,
+  "explanation_lama": "Perlu banyak sampel dan variabel lain sama (pupuk sama). [Kunci buatan Claude.]"
+ },
+ {
+  "id": "cf5cbf25-1877-4d9c-b0eb-750551ae666f",
+  "quiz": "9db886ef-32ff-43b9-bd7b-ecfb3214252b",
+  "no": 8,
+  "explanation_lama": "Globalisasi dan masyarakat digital: B keliru karena menolak budaya luar. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "215e1c6f-c967-4b2f-8be5-efdd17756e97",
+  "quiz": "9db886ef-32ff-43b9-bd7b-ecfb3214252b",
+  "no": 15,
+  "explanation_lama": "Respons kritis: literasi media dan menyeimbangkan dengan budaya lokal. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "fdc4f94c-f90c-4dbc-925f-0897930b4701",
+  "quiz": "450f6726-5183-4f38-8e11-02c1cf75163e",
+  "no": 3,
+  "explanation_lama": "Gowa dipaksa menyepakati Bongaya; hasilnya memperkuat monopoli VOC, bukan konsesi bagi Gowa. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "838f78c8-8337-408b-a54d-90008f8ed099",
+  "quiz": "450f6726-5183-4f38-8e11-02c1cf75163e",
+  "no": 10,
+  "explanation_lama": "PETA Blitar: perlawanan militer terorganisasi; Kalimantan Barat gagal karena bocor. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "6144e0c4-2b8f-410f-8add-9809cbeeb42c",
+  "quiz": "e1252f6d-7909-411b-8c6e-1cad9a1fb0c8",
+  "no": 1,
+  "explanation_lama": "Prinsip relativisme dan holistik; B menilai berdasarkan ukuran kemajuan. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "38ef5b5c-c47d-42ea-a29a-087e6bea1645",
+  "quiz": "e1252f6d-7909-411b-8c6e-1cad9a1fb0c8",
+  "no": 7,
+  "explanation_lama": "Keterhubungan tanpa batas dan kerukunan karena saling menghargai; B keliru. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "7d1df497-2877-41a0-90dd-f4bffbba8b56",
+  "quiz": "464e9ae5-1da9-47b4-8e31-c9bdbde8b599",
+  "no": 6,
+  "explanation_lama": "Pizza Margherita; pelayan menawarkan tambahan; tamu menolak. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "6afe7602-aad6-4639-941f-86a748e5dec9",
+  "quiz": "3908832d-2831-4a89-809c-2d696ff732e2",
+  "no": 3,
+  "explanation_lama": "Sendi peluru, sliding filament, reseptor peraba; ligamen menghubungkan tulang ke tulang dan sumsum merah membentuk darah. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "4bb11e03-cbae-46eb-90db-769ac182a625",
+  "quiz": "373e1e93-7549-485b-b0d8-896bd57bdf73",
+  "no": 3,
+  "explanation_lama": "Teknologi modern efisien, kompos inovasi, limbah lestari. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "5151cc34-8db6-49d3-a715-66d5895e47b8",
+  "quiz": "373e1e93-7549-485b-b0d8-896bd57bdf73",
+  "no": 16,
+  "explanation_lama": "Jaring kecil melanggar CCRF. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "6b62c497-8fc7-49bf-9f21-a2d9621eed06",
+  "quiz": "f3fa1c3a-1d08-40bd-9bfe-36666b6059c0",
+  "no": 4,
+  "explanation_lama": "Pirolisis tanpa oksigen, 300 C, kondensasi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "231079a5-a022-49c3-8242-012c1bd7744b",
+  "quiz": "f3fa1c3a-1d08-40bd-9bfe-36666b6059c0",
+  "no": 5,
+  "explanation_lama": "Biogas itu gas; pupuk berasal dari ampas/slurry, jadi C kurang tepat. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "d3901e35-b7d4-4182-974f-d451678fc7f8",
+  "quiz": "f3fa1c3a-1d08-40bd-9bfe-36666b6059c0",
+  "no": 17,
+  "explanation_lama": "Jati, meranti, sengon. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "6793adf1-93a5-4747-88c8-516d404d80c5",
+  "quiz": "f3fa1c3a-1d08-40bd-9bfe-36666b6059c0",
+  "no": 29,
+  "explanation_lama": "A=LOA, B=LBP, C=LWL. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "a9118f3d-4941-4a41-a554-fdd648d7dd90",
+  "quiz": "009f8774-6d45-4612-9c95-37378ee443ad",
+  "no": 9,
+  "explanation_lama": "A konvensional, B e-commerce; C pesan via chat tapi transaksi di toko. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+ },
+ {
+  "id": "329b7063-06c7-48a2-b8aa-b4b8a2cad399",
+  "quiz": "009f8774-6d45-4612-9c95-37378ee443ad",
+  "no": 27,
+  "explanation_lama": "Wet floor, laporkan alat rusak, teknik angkat. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "aa4ccdc8-6dc0-4e87-9a65-57603a39e50c",
+  "quiz": "7c12af1e-c49c-4753-b56e-dc765b7ca4c0",
+  "no": 27,
+  "explanation_lama": "Ne1 semakin besar semakin halus; 200/0,25 = 800 TM; antihan dan kekuatan memenuhi. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "1466dd0f-1866-44aa-a6cf-afcf31c332a3",
+  "quiz": "7c12af1e-c49c-4753-b56e-dc765b7ca4c0",
+  "no": 29,
+  "explanation_lama": "Antibakteri, serap, tahan desinfektan, anti-statik. [Kunci buatan Claude.]"
+ },
+ {
+  "id": "c40a6094-e375-47ca-90f5-7dad15abf1dc",
+  "quiz": "705cb75b-1715-4807-bdc4-7d0c8ccafb2f",
+  "no": 6,
+  "explanation_lama": "Sketsa pasar: proporsi baik, garis spontan dan berani. [Kunci buatan Claude.]"
+ }
+]
