@@ -1153,7 +1153,6 @@ export default function HasilView({
   const subjek = kamu ? "Kamu" : namaDepan;
   const mapel = keluarga && semuaMapel.some(([nm]) => cocokAwal(nm, awal)) ? semuaMapel.filter(([nm]) => cocokAwal(nm, awal)) : semuaMapel;
   const ringkasan = mapel.map(([nm, t]) => susunRingkasan(nm, subjek, t));
-  const adaDitinjau = paket.some((x) => x.soalDitinjau > 0);
   const adaSmaSmk = mapel.some(([nm]) => /^(?:.*\s)?(SMA|SMK|MA)(?:\s.*)?$/i.test(nm));
 
   const [aktifMapel, setAktifMapel] = useState("0");
@@ -1242,10 +1241,10 @@ export default function HasilView({
         <h3 className="text-base font-semibold text-[#1b4f94]">Rencana belajar menuju TKA untuk {kamu ? "kamu" : namaDepan}</h3>
         {topikPesan.length > 0 ? (
           <p className="mt-2 text-sm text-gray-700">
-            Di Tera, latihan soal dan materi disusun per topik, jadi persiapan TKA bisa langsung difokuskan ke {topikPesan.length} topik yang paling perlu {kamu ? "kamu perkuat" : "didampingi"} (tercantum di atas).
+            Admin Tera bisa menyusun rencana persiapan TKA yang langsung difokuskan ke {topikPesan.length} topik yang paling perlu {kamu ? "kamu perkuat" : "didampingi"} (tercantum di atas).
           </p>
         ) : (
-          <p className="mt-2 text-sm text-gray-700">{kamu ? "Hasilmu sudah baik. Di Tera, latihan soal dan materi bisa dipakai untuk menjaga dan mengasah kesiapanmu menghadapi TKA." : `Hasil ${namaDepan} sudah baik. Di Tera, latihan soal dan materi bisa dipakai untuk menjaga dan mengasah kesiapannya menghadapi TKA.`}</p>
+          <p className="mt-2 text-sm text-gray-700">{kamu ? "Hasilmu sudah baik. Admin Tera bisa menyusun rencana persiapan TKA untuk menjaga dan mengasah kesiapanmu." : `Hasil ${namaDepan} sudah baik. Admin Tera bisa menyusun rencana persiapan TKA untuk menjaga dan mengasah kesiapannya.`}</p>
         )}
         <p className="mt-3 text-sm text-gray-700">Riwayat try out TKA ini ikut tersimpan di akun Tera, lengkap dengan laporan kemajuan persiapan TKA.</p>
         <a
@@ -1259,11 +1258,8 @@ export default function HasilView({
       </div>
       )}
 
-      {(adaDitinjau || adaSmaSmk) && (
+      {adaSmaSmk && (
         <div className="space-y-1 text-sm leading-relaxed text-gray-500">
-          {adaDitinjau && (
-            <p>Catatan data: kunci jawaban sebagian soal masih diverifikasi, jadi nilai dan daftar topik bisa sedikit bergeser setelah verifikasi selesai.</p>
-          )}
           {adaSmaSmk && (
             <p>Nilai di halaman ini dihitung dari poin soal (skala 0–100). Skor TKA resmi SMA/SMK memakai skala 200–800 dengan metode IRT, jadi angkanya tidak bisa dikonversi langsung.</p>
           )}

@@ -161,3 +161,33 @@ export async function buatKodeSiswaBimbel(formData: FormData): Promise<void> {
   }
   revalidatePath('/admin/peserta-tryout')
 }
+
+/**
+ * Membuka atau menjeda paket Persiapan TKA (Matematika SD) untuk satu peserta. Membuka = saklar per anak:
+ * kartu di beranda anak baru muncul bila rencananya aktif. Menjeda tidak menghapus riwayat; membuka lagi
+ * melanjutkan dari hari yang sama.
+ */
+export async function ubahRencanaTka(formData: FormData): Promise<void> {
+  const ctx = await verifyAdmin()
+  if (!ctx) return
+  const learnerId = String(formData.get('learner_id') ?? '')
+  const aksi = String(formData.get('aksi') ?? '')
+  if (!learnerId || !['buka', 'jeda'].includes(aksi)) return
+  const { data: ada } = await ctx.admin
+    .from('tka_rencana')
+    .select('id,status')
+    .eq('learner_id', learnerId)
+    .eq('mapel', 'Matematika')
+    .in('status', ['aktif', 'jeda'])
+    .order('dibuat_pada', { ascending: false })
+    .limit(1)
+    .maybeSingle()
+  const r = ada as { id: string; status: string } | null
+  if (aksi === 'buka') {
+    if (r && r.status === 'jeda') await ctx.admin.from('tka_rencana').update({ status: 'aktif' }).eq('id', r.id)
+    else if (!r) await ctx.admin.from('tka_rencana').insert({ learner_id: learnerId, mapel: 'Matematika', jenjang: 'SD' })
+  } else if (r && r.status === 'aktif') {
+    await ctx.admin.from('tka_rencana').update({ status: 'jeda' }).eq('id', r.id)
+  }
+  revalidatePath('/admin/peserta-tryout')
+}

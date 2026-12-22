@@ -1,0 +1,397 @@
+import { createAdminClient } from '@/lib/supabase/server-admin'
+import { bersihkanPembahasan } from '@/lib/tryout/bersihkan-pembahasan'
+import type { HasilPesertaRpc } from '@/lib/tryout/ringkas-hasil'
+import { pilihSesi, pilihTantangan, urutanTerlemah, type Butir, type SkorTopik } from './pemilih'
+import { skorPerTopik, type BarisPeta } from './skor-topik'
+import { nilaiButir, teksKunci, TIPE_SESI } from './nilai'
+
+/**
+ * Sisi server Persiapan TKA (Matematika SD): menyusun sesi harian dari hasil try out, menyimpannya, dan
+ * menilai jawaban. Semua berjalan dengan klien admin SESUDAH pemanggil membuktikan kodenya (`umumContext`),
+ * dan penulisan tetap lewat fungsi database `tka_*` (migrasi 280) yang memeriksa kode lagi dan menjaga
+ * idempotensi. Kunci jawaban tidak pernah dikirim ke browser sebelum anak menjawab.
+ */
+
+export const MAPEL = 'Matematika'
+export const JENJANG = 'SD'
+export const TOTAL_HARI = 30
+export const VERSI_PEMILIH = 1
+const KATA_SUMBER = 'SD Matematika'
+const TOPIK_BANK = Array.from({ length: 19 }, (_, i) => `AC-${13 + i}`)
+
+export type Bagian = 'pemanasan' | 'inti' | 'ulang' | 'tantangan'
+
+export interface ButirTampil {
+  id: string
+  tipe: string
+  prompt: string
+  opsi: unknown
+  sumber: string | null
+  bagian: Bagian
+}
+
+export interface TopikLemah {
+  nama: string
+  persen: number
+}
+
+export interface RingkasanRencana {
+  hariKe: number
+  totalHari: number
+  topikLemah: TopikLemah[]
+}
+
+export type Keadaan =
+  | { jenis: 'tanpa_rencana' }
+  | { jenis: 'belum_ada_hasil' }
+  | { jenis: 'habis'; ringkasan: RingkasanRencana }
+  | { jenis: 'selesai_hari_ini'; ringkasan: RingkasanRencana; istirahat: boolean; benar: number; total: number }
+  | { jenis: 'sesi'; ringkasan: RingkasanRencana; sesiId: string; jenisHari: string; butir: ButirTampil[]; sudahDijawab: number; total: number; sisaAlasan: number }
+
+const hariWib = (iso: string) => new Date(iso).toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' })
+
+interface BarisBank {
+  id: string
+  type: string
+  topik_id: string
+  peruntukan: string
+  bloom_level: number | null
+}
+
+async function muatBank(): Promise<Butir[]> {
+  const admin = createAdminClient()
+  const hasil: Butir[] = []
+  for (let dari = 0; ; dari += 1000) {
+    const { data } = await admin
+      .from('question_bank_items')
+      .select('id,type,topik_id,peruntukan,bloom_level')
+      .in('topik_id', TOPIK_BANK)
+      .eq('status_verifikasi', 'aktif')
+      .in('peruntukan', ['latihan', 'probe'])
+      .in('type', [...TIPE_SESI])
+      .range(dari, dari + 999)
+    const baris = (data ?? []) as BarisBank[]
+    for (const b of baris) {
+      hasil.push({
+        id: b.id,
+        topikId: b.topik_id,
+        peruntukan: b.peruntukan as Butir['peruntukan'],
+        bloom: b.bloom_level ?? 1,
+        isian: b.type === 'short_answer',
+      })
+    }
+    if (baris.length < 1000) break
+  }
+  return hasil
+}
+
+async function muatHasilTryout(kode: string): Promise<HasilPesertaRpc | null> {
+  const { data } = await createAdminClient().rpc('hasil_peserta_tryout', { p_kode: kode })
+  return (data as HasilPesertaRpc | null) ?? null
+}
+
+async function muatPeta(): Promise<BarisPeta[]> {
+  const { data } = await createAdminClient()
+    .from('tka_peta_indikator_topik')
+    .select('indikator,topik_id,kekuatan')
+    .eq('mapel', MAPEL)
+    .eq('jenjang', JENJANG)
+  return ((data ?? []) as { indikator: number; topik_id: string; kekuatan: BarisPeta['kekuatan'] }[]).map((b) => ({
+    indikator: b.indikator,
+    topikId: b.topik_id,
+    kekuatan: b.kekuatan,
+  }))
+}
+
+async function skorTopikAnak(kode: string): Promise<SkorTopik[]> {
+  const [hasil, peta] = await Promise.all([muatHasilTryout(kode), muatPeta()])
+  return skorPerTopik(hasil?.paket ?? [], peta, KATA_SUMBER)
+}
+
+async function ringkasan(kode: string, hariKe: number): Promise<RingkasanRencana> {
+  const skor = await skorTopikAnak(kode)
+  const nama = new Map<string, string>()
+  const { data } = await createAdminClient().from('topik').select('id,nama').in('id', TOPIK_BANK)
+  for (const t of (data ?? []) as { id: string; nama: string }[]) nama.set(t.id, t.nama)
+  const urut = urutanTerlemah(skor).slice(0, 3)
+  return {
+    hariKe,
+    totalHari: TOTAL_HARI,
+    topikLemah: urut.map((id) => ({
+      nama: nama.get(id) ?? id,
+      persen: Math.round((skor.find((s) => s.topikId === id)?.skor ?? 0) * 100),
+    })),
+  }
+}
+
+interface BarisSesi {
+  id: string
+  hari_ke: number
+  jenis: string
+  butir_ids: string[]
+  alasan: unknown
+  selesai_pada: string | null
+}
+interface BarisJawab {
+  sesi_id: string
+  butir_id: string
+  benar: boolean
+  alasan_salah: string | null
+}
+
+function bagianDari(alasan: unknown): Record<string, Bagian> {
+  const a = alasan as { bagian?: Record<string, Bagian> } | null
+  return a && !Array.isArray(a) && a.bagian ? a.bagian : {}
+}
+
+export async function learnerIdDariKode(kode: string): Promise<string | null> {
+  const { data } = await createAdminClient().from('learners').select('id').eq('access_code', kode).maybeSingle()
+  return (data as { id: string } | null)?.id ?? null
+}
+
+export async function adaRencana(kode: string): Promise<boolean> {
+  const id = await learnerIdDariKode(kode)
+  if (!id) return false
+  const { data } = await createAdminClient()
+    .from('tka_rencana')
+    .select('id')
+    .eq('learner_id', id)
+    .eq('mapel', MAPEL)
+    .eq('status', 'aktif')
+    .maybeSingle()
+  return !!data
+}
+
+export async function muatKeadaan(kode: string): Promise<Keadaan> {
+  const admin = createAdminClient()
+  const learnerId = await learnerIdDariKode(kode)
+  if (!learnerId) return { jenis: 'tanpa_rencana' }
+  const { data: rencana } = await admin
+    .from('tka_rencana')
+    .select('id,hari_ke')
+    .eq('learner_id', learnerId)
+    .eq('mapel', MAPEL)
+    .eq('status', 'aktif')
+    .maybeSingle()
+  if (!rencana) return { jenis: 'tanpa_rencana' }
+  const { id: rencanaId, hari_ke: hariKe } = rencana as { id: string; hari_ke: number }
+
+  const { data: sesiData } = await admin
+    .from('tka_sesi_harian')
+    .select('id,hari_ke,jenis,butir_ids,alasan,selesai_pada')
+    .eq('rencana_id', rencanaId)
+    .order('hari_ke')
+  const semuaSesi = (sesiData ?? []) as BarisSesi[]
+  const sesiIds = semuaSesi.map((s) => s.id)
+  const { data: jawabData } = sesiIds.length
+    ? await admin.from('tka_jawaban').select('sesi_id,butir_id,benar,alasan_salah').in('sesi_id', sesiIds)
+    : { data: [] }
+  const semuaJawab = (jawabData ?? []) as BarisJawab[]
+
+  // Sesi yang selesai HARI INI (WIB): satu sesi per hari, sisanya menunggu besok.
+  const hariIni = hariWib(new Date().toISOString())
+  const selesaiHariIni = semuaSesi.find((s) => s.selesai_pada && hariWib(s.selesai_pada) === hariIni)
+  if (selesaiHariIni) {
+    const j = semuaJawab.filter((x) => x.sesi_id === selesaiHariIni.id)
+    return {
+      jenis: 'selesai_hari_ini',
+      ringkasan: await ringkasan(kode, hariKe),
+      istirahat: selesaiHariIni.jenis === 'istirahat',
+      benar: j.filter((x) => x.benar).length,
+      total: selesaiHariIni.butir_ids.length,
+    }
+  }
+
+  let sesi = semuaSesi.find((s) => s.hari_ke === hariKe && !s.selesai_pada)
+  if (!sesi) {
+    const hasil = await muatHasilTryout(kode)
+    const skor = await skorTopikAnak(kode)
+    if (!hasil || skor.length === 0) return { jenis: 'belum_ada_hasil' }
+
+    const bank = await muatBank()
+    const topikDari = new Map(bank.map((b) => [b.id, b.topikId]))
+    const sudahDilihat = new Set<string>()
+    for (const s of semuaSesi) for (const id of s.butir_ids) sudahDilihat.add(id)
+    const terakhir = new Map<string, number>()
+    const salahTerakhir = new Map<string, number>()
+    for (const s of semuaSesi) {
+      for (const id of s.butir_ids) {
+        const t = topikDari.get(id)
+        if (t) terakhir.set(t, Math.max(terakhir.get(t) ?? 0, s.hari_ke))
+      }
+    }
+    for (const j of semuaJawab) {
+      const t = topikDari.get(j.butir_id)
+      const hs = semuaSesi.find((s) => s.id === j.sesi_id)?.hari_ke
+      if (t && hs && !j.benar) salahTerakhir.set(t, Math.max(salahTerakhir.get(t) ?? 0, hs))
+    }
+    const jatuhTempo = [...salahTerakhir.entries()].filter(([, h]) => hariKe - h >= 3).map(([t]) => t)
+
+    const pilihan = pilihSesi({
+      hariKe,
+      skorTopik: skor,
+      butir: bank,
+      sudahDilihat,
+      terakhirDikerjakan: terakhir,
+      jatuhTempo,
+      benih: Number.parseInt(learnerId.replace(/-/g, '').slice(0, 7), 16),
+    })
+    const urut = [
+      ...pilihan.pemanasan.map((b) => ({ b, bagian: 'pemanasan' as Bagian })),
+      ...pilihan.inti.map((b) => ({ b, bagian: 'inti' as Bagian })),
+      ...pilihan.ulang.map((b) => ({ b, bagian: 'ulang' as Bagian })),
+    ]
+    if (pilihan.jenis !== 'istirahat' && urut.length === 0) {
+      return { jenis: 'habis', ringkasan: await ringkasan(kode, hariKe) }
+    }
+    const bagian: Record<string, Bagian> = {}
+    for (const x of urut) bagian[x.b.id] = x.bagian
+    const { data: sesiId } = await admin.rpc('tka_simpan_sesi', {
+      p_access_code: kode,
+      p_learner_id: null,
+      p_rencana: rencanaId,
+      p_hari_ke: hariKe,
+      p_jenis: pilihan.jenis,
+      p_butir: urut.map((x) => x.b.id),
+      p_alasan: { catatan: pilihan.alasan, bagian },
+      p_versi: VERSI_PEMILIH,
+    })
+    if (!sesiId) return { jenis: 'tanpa_rencana' }
+    if (pilihan.jenis === 'istirahat') {
+      await admin.rpc('tka_selesaikan_sesi', { p_access_code: kode, p_learner_id: null, p_sesi: sesiId })
+      return { jenis: 'selesai_hari_ini', ringkasan: await ringkasan(kode, hariKe + 1), istirahat: true, benar: 0, total: 0 }
+    }
+    sesi = { id: sesiId as string, hari_ke: hariKe, jenis: pilihan.jenis, butir_ids: urut.map((x) => x.b.id), alasan: { bagian }, selesai_pada: null }
+  }
+
+  const dijawab = new Set(semuaJawab.filter((j) => j.sesi_id === sesi!.id).map((j) => j.butir_id))
+  const sisaAlasan = Math.max(0, 2 - semuaJawab.filter((j) => j.sesi_id === sesi!.id && j.alasan_salah).length)
+  const belum = sesi.butir_ids.filter((id) => !dijawab.has(id))
+  const { data: isi } = belum.length
+    ? await admin.from('question_bank_items').select('id,type,prompt,options,sumber_soal').in('id', belum)
+    : { data: [] }
+  const peta = new Map(((isi ?? []) as { id: string; type: string; prompt: string; options: unknown; sumber_soal: string | null }[]).map((x) => [x.id, x]))
+  const bagian = bagianDari(sesi.alasan)
+  const butir: ButirTampil[] = belum.flatMap((id) => {
+    const x = peta.get(id)
+    return x ? [{ id, tipe: x.type, prompt: x.prompt, opsi: x.options, sumber: x.sumber_soal, bagian: bagian[id] ?? 'inti' }] : []
+  })
+  return {
+    jenis: 'sesi',
+    ringkasan: await ringkasan(kode, hariKe),
+    sesiId: sesi.id,
+    jenisHari: sesi.jenis,
+    butir,
+    sudahDijawab: dijawab.size,
+    total: sesi.butir_ids.length,
+    sisaAlasan,
+  }
+}
+
+export interface HasilJawaban {
+  benar: boolean
+  kunci: string
+  pembahasan: string | null
+}
+
+/** Menilai satu jawaban dan menyimpannya. Butir harus milik sesi anak ini; yang sudah dijawab tidak dinilai ulang. */
+export async function nilaiDanSimpan(kode: string, sesiId: string, butirId: string, jawaban: unknown): Promise<HasilJawaban | null> {
+  const admin = createAdminClient()
+  const learnerId = await learnerIdDariKode(kode)
+  if (!learnerId) return null
+  const { data: sesi } = await admin
+    .from('tka_sesi_harian')
+    .select('id,butir_ids,alasan,selesai_pada,rencana:tka_rencana!inner(learner_id)')
+    .eq('id', sesiId)
+    .maybeSingle()
+  const s = sesi as { butir_ids: string[]; alasan: unknown; selesai_pada: string | null; rencana: { learner_id: string } | { learner_id: string }[] } | null
+  const pemilik = Array.isArray(s?.rencana) ? s?.rencana[0]?.learner_id : s?.rencana?.learner_id
+  if (!s || pemilik !== learnerId || !s.butir_ids.includes(butirId)) return null
+
+  const { data: butir } = await admin
+    .from('question_bank_items')
+    .select('type,correct_answer,explanation')
+    .eq('id', butirId)
+    .maybeSingle()
+  const b = butir as { type: string; correct_answer: unknown; explanation: string | null } | null
+  if (!b) return null
+  const benar = nilaiButir(b.type, b.correct_answer, jawaban)
+  const bagian = bagianDari(s.alasan)[butirId] ?? 'inti'
+  await admin.rpc('tka_catat_jawaban', {
+    p_access_code: kode,
+    p_learner_id: null,
+    p_sesi: sesiId,
+    p_butir: butirId,
+    p_bagian: bagian,
+    p_jawaban: typeof jawaban === 'string' ? jawaban : JSON.stringify(jawaban),
+    p_benar: benar,
+  })
+  return { benar, kunci: teksKunci(b.type, b.correct_answer), pembahasan: bersihkanPembahasan(b.explanation) }
+}
+
+export async function catatAlasan(kode: string, sesiId: string, butirId: string, alasan: string): Promise<void> {
+  const admin = createAdminClient()
+  const { count } = await admin.from('tka_jawaban').select('*', { count: 'exact', head: true }).eq('sesi_id', sesiId).not('alasan_salah', 'is', null)
+  if ((count ?? 0) >= 2) return
+  await admin.rpc('tka_catat_alasan_salah', { p_access_code: kode, p_learner_id: null, p_sesi: sesiId, p_butir: butirId, p_alasan: alasan })
+}
+
+export async function selesaikan(kode: string, sesiId: string): Promise<void> {
+  await createAdminClient().rpc('tka_selesaikan_sesi', { p_access_code: kode, p_learner_id: null, p_sesi: sesiId })
+}
+
+/**
+ * Satu butir tantangan untuk anak yang menjawab SEMUA butir pemanasan dengan benar. Server memeriksa syaratnya
+ * sendiri (bukan percaya browser), hanya sekali per sesi, dan butirnya ditambahkan ke daftar butir sesi supaya
+ * jawabannya sah dicatat.
+ */
+export async function tambahTantangan(kode: string, sesiId: string): Promise<ButirTampil | null> {
+  const admin = createAdminClient()
+  const learnerId = await learnerIdDariKode(kode)
+  if (!learnerId) return null
+  const { data: sesi } = await admin
+    .from('tka_sesi_harian')
+    .select('id,rencana_id,butir_ids,alasan,selesai_pada,rencana:tka_rencana!inner(learner_id)')
+    .eq('id', sesiId)
+    .maybeSingle()
+  const s = sesi as {
+    id: string
+    rencana_id: string
+    butir_ids: string[]
+    alasan: unknown
+    selesai_pada: string | null
+    rencana: { learner_id: string } | { learner_id: string }[]
+  } | null
+  const pemilik = Array.isArray(s?.rencana) ? s?.rencana[0]?.learner_id : s?.rencana?.learner_id
+  if (!s || pemilik !== learnerId || s.selesai_pada) return null
+
+  const bagian = bagianDari(s.alasan)
+  if (Object.values(bagian).includes('tantangan')) return null
+  const idPemanasan = Object.entries(bagian).filter(([, b]) => b === 'pemanasan').map(([id]) => id)
+  if (idPemanasan.length === 0) return null
+  const { data: jawab } = await admin.from('tka_jawaban').select('butir_id,benar').eq('sesi_id', sesiId).in('butir_id', idPemanasan)
+  const baris = (jawab ?? []) as { butir_id: string; benar: boolean }[]
+  if (baris.length !== idPemanasan.length || !baris.every((x) => x.benar)) return null
+
+  const { data: semua } = await admin.from('tka_sesi_harian').select('butir_ids').eq('rencana_id', s.rencana_id)
+  const sudahDilihat = new Set<string>()
+  for (const x of (semua ?? []) as { butir_ids: string[] }[]) for (const id of x.butir_ids) sudahDilihat.add(id)
+  const [skor, bank] = await Promise.all([skorTopikAnak(kode), muatBank()])
+  const pilih = pilihTantangan(
+    { hariKe: 0, skorTopik: skor, butir: bank, sudahDilihat, terakhirDikerjakan: new Map(), jatuhTempo: [], benih: 0 },
+    new Set(),
+  )
+  if (!pilih) return null
+
+  const { data: isi } = await admin.from('question_bank_items').select('id,type,prompt,options,sumber_soal').eq('id', pilih.id).maybeSingle()
+  const x = isi as { id: string; type: string; prompt: string; options: unknown; sumber_soal: string | null } | null
+  if (!x) return null
+  const alasanBaru = { ...(s.alasan as object), bagian: { ...bagian, [x.id]: 'tantangan' as Bagian } }
+  const { error } = await admin
+    .from('tka_sesi_harian')
+    .update({ butir_ids: [...s.butir_ids, x.id], alasan: alasanBaru })
+    .eq('id', sesiId)
+    .eq('butir_ids', `{${s.butir_ids.join(',')}}`)
+  if (error) return null
+  return { id: x.id, tipe: x.type, prompt: x.prompt, opsi: x.options, sumber: x.sumber_soal, bagian: 'tantangan' }
+}

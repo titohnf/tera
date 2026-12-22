@@ -1,5 +1,5 @@
 import { createAdminClient } from '@/lib/supabase/server-admin'
-import { buatKodeSiswaBimbel, tambahPesertaTryOut, tautkanPesertaKeSiswa } from '@/lib/actions/admin/peserta-tryout'
+import { buatKodeSiswaBimbel, tambahPesertaTryOut, tautkanPesertaKeSiswa, ubahRencanaTka } from '@/lib/actions/admin/peserta-tryout'
 import { TRYOUT_URL_PUBLIK } from '@/lib/tryout/alamat'
 
 export const metadata = { title: 'Peserta Try Out' }
@@ -46,6 +46,12 @@ export default async function PesertaTryOutPage() {
       .in('learner_id', ids)
       .not('submitted_at', 'is', null)
     for (const a of (percobaan ?? []) as { learner_id: string }[]) selesai.set(a.learner_id, (selesai.get(a.learner_id) ?? 0) + 1)
+  }
+
+  const statusTka = new Map<string, string>()
+  if (ids.length > 0) {
+    const { data: rc } = await admin.from('tka_rencana').select('learner_id,status,hari_ke').eq('mapel', 'Matematika').in('learner_id', ids)
+    for (const r of (rc ?? []) as { learner_id: string; status: string; hari_ke: number }[]) statusTka.set(r.learner_id, `${r.status}:${r.hari_ke}`)
   }
 
   const profilTertaut = new Map<string, string>()
@@ -196,6 +202,28 @@ export default async function PesertaTryOutPage() {
                     )}
                   </div>
                 </div>
+
+                {n > 0 && (
+                  <form action={ubahRencanaTka} className="mt-4 flex flex-wrap items-center gap-3 border-t border-slate-100 pt-4">
+                    <input type="hidden" name="learner_id" value={p.id} />
+                    <span className="text-sm text-gray-600">
+                      Persiapan TKA (Matematika SD):{' '}
+                      {(() => {
+                        const [st, hari] = (statusTka.get(p.id) ?? '').split(':')
+                        return st === 'aktif' ? `aktif, hari ke-${hari}` : st === 'jeda' ? `dijeda di hari ke-${hari}` : 'belum dibuka'
+                      })()}
+                    </span>
+                    {statusTka.get(p.id)?.startsWith('aktif') ? (
+                      <button name="aksi" value="jeda" type="submit" className="rounded-lg border border-slate-300 px-3 py-1.5 text-sm font-medium text-gray-700 hover:bg-slate-50">
+                        Jeda
+                      </button>
+                    ) : (
+                      <button name="aksi" value="buka" type="submit" className="rounded-lg bg-green-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-green-700">
+                        Buka paket
+                      </button>
+                    )}
+                  </form>
+                )}
 
                 {!p.profile_id && (
                   <form action={tautkanPesertaKeSiswa} className="mt-4 flex flex-wrap items-center gap-2 border-t border-slate-100 pt-4">

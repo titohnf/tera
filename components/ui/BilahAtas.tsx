@@ -13,7 +13,7 @@ function judulLayar(segmen: string[]): string {
     case 'materi':
       return 'Materi'
     case 'tryout':
-      if (sisa[0] === 'laporan') return sisa.length > 1 ? 'Perkembangan per topik' : 'Laporan'
+      if (sisa[0] === 'laporan') return sisa.length > 1 ? 'Perkembangan per topik' : 'Laporan Try Out TKA'
       return sisa.length > 0 ? 'Pembahasan' : 'Try Out'
     case 'akun':
       return 'Akun'
