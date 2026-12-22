@@ -1,6 +1,6 @@
 # PRD: Persiapan TKA
 
-Status: **v2.1, 23 Des 2026**, sudah melewati final check council (5 penasihat). Keputusan pemilik sudah diambil; angka diperiksa terhadap database dan berita. Perbaikan dari final check sudah dimasukkan; lima hal yang butuh keputusan pemilik tercantum di §9A. Versi 2 (ditulis ulang). Rincian model, pemetaan bahan tahun lalu, keputusan council, dan rencana pembuktian lengkap ada di **`docs/prd-persiapan-tka-lampiran.md`** (versi 1, dipakai sebagai lampiran). Dokumen ini hanya memuat yang perlu untuk memutuskan dan bekerja.
+Status: **v2.2, 23 Des 2026**, sudah melewati final check council (5 penasihat); kelima hal yang diangkat council sudah dijawab pemilik (§9A). Semua keputusan sudah diambil; angka diperiksa terhadap database dan berita. Versi 2 (ditulis ulang). Rincian model, pemetaan bahan tahun lalu, keputusan council, dan rencana pembuktian lengkap ada di **`docs/prd-persiapan-tka-lampiran.md`** (versi 1, dipakai sebagai lampiran). Dokumen ini hanya memuat yang perlu untuk memutuskan dan bekerja.
 
 ---
 
@@ -14,7 +14,7 @@ Status: **v2.1, 23 Des 2026**, sudah melewati final check council (5 penasihat).
 
 **Keputusan pemilik (23 Des 2026):** tidak ada pilot terpisah; paket langsung live untuk semua anak peserta Try Out yang sudah dilaksanakan. Semua kunci dipastikan benar dan dapat dipertanggungjawabkan lewat pemeriksaan penuh oleh pembangun (bukan sampel) yang terdokumentasi per butir dan melaporkan jumlah koreksi; ini bukan jaminan mutlak (lihat §9). Tidak ada tombol "Soal ini aneh": yang dipakai hanya soal terbaik. Pembanding luar memakai hasil TKA resmi dari situs pemerintah, bukan data tahun lalu.
 
-**Yang wajib selesai sebelum anak pertama masuk:** (a) pemeriksaan penuh kunci seluruh butir yang bisa dipilih pemilih dan set pengukur, (b) set soal pengukur terpisah (A/B), (c) tapering sesuai council, (d) halaman admin kehadiran, (e) uji pakai oleh pembangun dengan akun uji.
+**Yang wajib selesai sebelum anak pertama masuk:** (a) pemeriksaan penuh kunci seluruh butir yang bisa dipilih pemilih dan 30 butir Try Out 1, (b) mekanisme tes akhir = Try Out 1 dikerjakan ulang, (c) tapering sesuai council, (d) halaman admin kehadiran, (e) uji pakai oleh pembangun dengan akun uji.
 
 **Waktu.** TKA SD 5–8 April 2027 = 103 hari dari hari ini (tanggal dari siaran media, belum dikonfirmasi sumber resmi). Live ditargetkan Senin 11 Januari 2027, dengan syarat butir (a) dan (b) selesai.
 
@@ -71,8 +71,8 @@ Hari 0: admin menekan "Buka paket" (tanggal TKA terisi 5 April 2027). Anak masuk
 
 | # | Fitur | Selesai bila |
 |---|---|---|
-| a | **Pemeriksaan penuh kunci** | Setiap butir yang dapat dipilih (957: 568 PG, 189 benar-salah, 200 isian) dan semua butir set pengukur diperiksa independen dengan tiga lapis: (1) **kode**: hitungan, urutan, konversi, keliling/luas/volume, KPK/FPB dihitung ulang oleh skrip dari teks soal bila dapat; (2) **penyelesai buta**: dua agen tanpa konteks mengerjakan soal tanpa kunci dan pembahasan, lalu dibandingkan dengan kunci; (3) **penengah** untuk setiap selisih. Butir yang tak lolos diperbaiki lalu diulang, atau dikeluarkan (status bukan aktif). Isian: kunci ganda/varian format diuji dengan penilai toleran. 11 butir tanpa pembahasan dilengkapi. **Definisi selesai:** berkas `docs/audit-kunci-persiapan-tka.csv`, satu baris per butir (id, lapis kode: lulus/tak berlaku/gagal, penyelesai buta 1, penyelesai buta 2, penengah, keputusan akhir: lulus/diperbaiki/dikeluarkan, tanggal). **Syarat live: 0 butir berstatus "belum diperiksa"**; setiap selisih diselesaikan penengah; butir tanpa kesepakatan dikeluarkan; jumlah koreksi per lapis dilaporkan (itu "galat yang dilaporkan"). Usulan council (opsional, butuh waktu pemilik 1–2 jam): pemilik memeriksa sampel acak ±10% butir berstatus lulus (≥5 per topik, semua butir yang berhitung berat); satu salah pada sampel memicu pemeriksaan ulang topik itu |
-| b | **Set pengukur** | **Dua set masing-masing 20 butir (A dan B)** dari butir yang dikeluarkan dari pemilih sesi (40 dari 957). **Wajib diuji:** simulasi kapasitas ulang pada 917 butir (angka 896 butir terpakai sebelumnya dihitung dari 957) dan tes otomatis keseimbangan A–B (domain, level, bentuk, topik berpasangan). Susunan tiap set sama: tiga domain TKA seimbang (±7 Bilangan, ±7 Geometri-Pengukuran, ±6 Data), tiga level (±6 Knowing, ±8 Applying, ±6 Reasoning), campuran bentuk (±10 PG, ±5 benar-salah, ±5 isian), pasangan butir A–B memakai topik dan level yang sama. Urutan **acak**: separuh anak mengerjakan A lalu B, separuh B lalu A, supaya selisih kesulitan terukur tanpa anak tambahan. Galat satu anak pada 20 butir ±11 poin, jadi baca median dan proporsi, bukan nilai satu anak |
+| a | **Pemeriksaan penuh kunci** | Setiap butir yang dapat dipilih (957: 568 PG, 189 benar-salah, 200 isian) dan 30 butir Try Out 1 diperiksa independen dengan tiga lapis: (1) **kode**: hitungan, urutan, konversi, keliling/luas/volume, KPK/FPB dihitung ulang oleh skrip dari teks soal bila dapat; (2) **penyelesai buta**: dua agen tanpa konteks mengerjakan soal tanpa kunci dan pembahasan, lalu dibandingkan dengan kunci; (3) **penengah** untuk setiap selisih. Butir yang tak lolos diperbaiki lalu diulang, atau dikeluarkan (status bukan aktif). Isian: kunci ganda/varian format diuji dengan penilai toleran. 11 butir tanpa pembahasan dilengkapi. **Definisi selesai:** berkas `docs/audit-kunci-persiapan-tka.csv`, satu baris per butir (id, lapis kode: lulus/tak berlaku/gagal, penyelesai buta 1, penyelesai buta 2, penengah, keputusan akhir: lulus/diperbaiki/dikeluarkan, tanggal). **Syarat live: 0 butir berstatus "belum diperiksa"**; setiap selisih diselesaikan penengah; butir tanpa kesepakatan dikeluarkan; jumlah koreksi per lapis dilaporkan (itu "galat yang dilaporkan"). Usulan council (opsional, butuh waktu pemilik 1–2 jam): pemilik memeriksa sampel acak ±10% butir berstatus lulus (≥5 per topik, semua butir yang berhitung berat); satu salah pada sampel memicu pemeriksaan ulang topik itu |
+| b | **Pengukur = Try Out 1** (keputusan pemilik: "patokan soal kita adalah soal Try Out 1") | Hasil Try Out 1 (30 butir, tiap butir terkait indikator) adalah **tes awal** yang sudah ada. **Tes akhir** = Try Out 1 dikerjakan ulang oleh anak yang sama pada hari ke-28 dan pada akhir program. Mekanisme ulang diperiksa dulu (sistem menandai kuis yang sudah dikirim sebagai "sudah mengerjakan"): cara termurah tanpa migrasi, mis. salinan kuis dengan butir yang sama sebagai kuis baru "Cek Akhir"; hasil tersimpan per anak dan terpisah dari hasil awal. **Ke-30 kunci Try Out 1 (termasuk butir PERIKSA) diperiksa penuh di tahap (a)**, karena seluruh bukti bergantung padanya. Set A/B 20 butir buatan Tera **dibatalkan** (tidak perlu mengeluarkan 40 butir dari pemilih; kapasitas tetap 957) |
 | c | **Tapering** | Sesi mengikuti jadwal §4 dari `tanggal_tka`; teruji dengan simulasi tanggal |
 | d | **Admin kehadiran** (boleh diganti rekap manual sementara bila waktu mepet; tidak menghalangi live) | Tabel per anak: hari terakhir mengerjakan, hari ke-N, persen hari terisi, hasil cek terakhir, topik buntu; tanda merah bila 3 hari tak mengerjakan; terbukti di browser admin |
 | e | **Layar anak lolos uji** (dilakukan SESUDAH bank dibekukan; lihat §8) | Pembangun menjalankan 3 sesi lengkap dengan akun uji di sora.localhost dan memeriksa tiap layar (tanpa istilah teknis); bukan pilot dengan anak |
@@ -96,18 +96,19 @@ Bank Misi SD: 957 butir yang dipakai (mcq tunggal, benar-salah, isian; topik AC-
 
 | Tingkat klaim | Boleh? |
 |---|---|
-| 1. "Anak yang rajin naik X poin pada soal pengukur" | **Ya** (set pengukur terpisah) |
+| 1. "Anak yang rajin naik X poin pada Try Out 1 yang diulang" | **Ya**, dengan catatan efek ingat soal (di bawah) |
 | 2. Anak rajin naik lebih tinggi daripada anak yang jarang (dosis-respons) | Ya, sebagai petunjuk kasar |
 | 3. "Skor TKA asli di atas harapan awal" | Ya bila dilaporkan sukarela setelah 14 Mei 2027, dengan jumlah yang tak melapor; dapat dibandingkan dengan sebaran skor TKA resmi dari situs pemerintah |
 | 4. "Program menaikkan nilai TKA" | **Tidak diklaim** |
 
 **Ambang (keputusan council, bukan tebakan tunggal):**
-- Ukuran utama: selisih persen benar set B − set A per anak, hanya anak yang menyelesaikan kedua set dan punya ≥10 sesi. Baca **median dan proporsi**, bukan rata-rata (galat satu anak pada set 10–15 butir ±8–10 poin).
+- Ukuran utama: selisih persen benar **Try Out 1 ulang − Try Out 1 awal** per anak, hanya anak yang menyelesaikan keduanya dan punya ≥10 sesi. Baca **median dan proporsi**, bukan rata-rata (galat satu anak pada 30 butir ±9 poin). Ukuran pendamping: kenaikan per indikator dan per topik yang dilatih dibanding yang tidak.
+- **Catatan efek ingat soal (diterima pemilik):** soal yang sama dikerjakan ulang dapat naik karena anak mengingat jawaban, bukan karena paham. Mitigasi: jeda ≥28 hari, pembahasan Try Out 1 tidak ditampilkan ulang di sesi latihan, dan bila ada anak yang belum mengerjakan paket simulasi lain, hasilnya (soal yang belum pernah dilihat) dilaporkan sebagai pembanding. Laporan menyebut ukuran ini apa adanya.
 - **Baik:** median ≥ +8 poin, ≥ 60% anak naik, dan anak yang rajin (≥70% hari terisi) naik lebih tinggi daripada yang jarang; topik yang dilatih naik lebih daripada topik yang tidak dilatih.
 - **Ubah isi:** median 0 sampai +7. **Hentikan penjualan ke anak baru:** median ≤ 0 pada ≥30 anak; **ambang ini belum dapat terpicu selama peserta di bawah 30** (anak yang sudah live tetap dilayani sampai TKA, orang tua diberi tahu jujur).
-- Anak yang berhenti di tengah **dihitung** (skor tetap), bukan dibuang; jumlah yang tidak menyelesaikan set B dilaporkan.
+- Anak yang berhenti di tengah **dihitung** (skor tetap), bukan dibuang; jumlah yang tidak menyelesaikan tes akhir dilaporkan.
 - Titik keputusan: 25 Jan (hanya bug dan keterlibatan, tanpa putusan skor), hari ke-28 (8 Feb), hari ke-56 (8 Mar), dan 14 Mei.
-- **Jumlah anak saat ini hanya 9** (7 dengan dua paket). Karena itu: (1) ambang "≥30 anak" untuk berhenti menjual **tidak berlaku** sampai peserta cukup; sampai itu, median ≤ 0 pada ≥7 anak yang menyelesaikan set B berarti **ubah isi dan tunda pemasaran**, bukan penghentian; dengan galat ±11 poin per anak, putusan 8 Feb pada n=9 adalah **laporan arah dan keterlibatan**, bukan putusan jual/berhenti; (2) semua hasil dengan n < 30 disebut "arah kasar" di setiap laporan; (3) dengan 9 anak, 6 anak naik = 67%, jadi "≥60% naik" dapat tercapai hanya dengan kenaikan jelas pada 6 anak; (4) bukti yang lebih kuat baru ada bila peserta bertambah; perluasan peserta (try out tambahan dan paket Persiapan TKA terbuka untuk anak baru) adalah syarat agar §7 bermakna.
+- **Jumlah anak saat ini hanya 9** (7 dengan dua paket). Karena itu: (1) ambang "≥30 anak" untuk berhenti menjual **tidak berlaku** sampai peserta cukup; sampai itu, median ≤ 0 pada ≥7 anak yang menyelesaikan tes akhir berarti **ubah isi dan tunda pemasaran**, bukan penghentian; dengan galat ±11 poin per anak, putusan 8 Feb pada n=9 adalah **laporan arah dan keterlibatan**, bukan putusan jual/berhenti; (2) semua hasil dengan n < 30 disebut "arah kasar" di setiap laporan; (3) dengan 9 anak, 6 anak naik = 67%, jadi "≥60% naik" dapat tercapai hanya dengan kenaikan jelas pada 6 anak; (4) bukti yang lebih kuat baru ada bila peserta bertambah; perluasan peserta (try out tambahan dan paket Persiapan TKA terbuka untuk anak baru) adalah syarat agar §7 bermakna.
 - Bila gagal: bekukan anak baru, periksa dulu apakah penyebabnya kepatuhan atau isi, perbaiki modul yang lemah; jangan menghentikan anak yang sedang berjalan.
 
 **Pembanding luar:** hasil TKA SD 2026 (rata-rata nasional Matematika ±43,4; per provinsi dan negeri/swasta tersedia di media dan rilis Kemendikdasmen) sebagai konteks sebaran skor, bukan sebagai pembanding anak per anak; skor TKA 2027 anak dibandingkan dengan sebaran 2026 dengan catatan skala dan kesulitan dapat berbeda antar tahun. Tidak ada pembukaan bergilir dan tidak ada data tahun lalu. Kenaikan di bank kita sendiri hanya dilaporkan sebagai kesiapan bila juga tampak di soal luar (simulasi Pusmendik).
@@ -116,14 +117,14 @@ Bank Misi SD: 957 butir yang dipakai (mcq tunggal, benar-salah, isian; topik AC-
 
 | Tanggal | Pekerjaan | Penanggung jawab |
 |---|---|---|
-| 24–27 Des | Pilih dan **periksa dulu 40 butir set pengukur**; skrip lapis kode; tapering di kode; simulasi kapasitas 917 butir; konfirmasi tanggal TKA dari sumber resmi | Claude |
+| 24–27 Des | **Periksa dulu 30 kunci Try Out 1** (termasuk butir PERIKSA); periksa cara mengulang Try Out 1; skrip lapis kode; tapering di kode; konfirmasi tanggal TKA dari sumber resmi | Claude |
 | 27 Des–6 Jan | **Pemeriksaan penuh kunci 957 butir** (perkiraan 48 putaran penyelesai buta + lapis kode + penengah + perbaikan dan pengulangan; ±3–5 hari kalender bila lancar, biaya token besar, batas laju belum diketahui); berkas audit diisi sejak awal. Paralel: admin kehadiran (opsional) | Claude |
 | 7 Jan | **Bank dibekukan** (tidak ada perubahan butir setelahnya tanpa pemeriksaan ulang) | Claude |
 | 7–9 Jan | Uji pakai 3 sesi dengan akun uji pada bank beku; perbaikan layar | Claude |
-| 11 Jan (Sen) | **Live** untuk semua anak peserta Try Out; set pengukur pertama (urutan A/B acak) | Pemilik membuka paket |
+| 11 Jan (Sen) | **Live** untuk semua anak peserta Try Out; tes awal = hasil Try Out 1 yang sudah ada | Pemilik membuka paket |
 | 25 Jan | Cek keterlibatan dan bug (tanpa putusan skor) | Sistem + Claude |
 | 1–4 Feb | Simulasi resmi TKA (siaran media) | — |
-| 8 Feb (Sen) | Hari ke-28: set pengukur kedua; **putusan pertama** | Pemilik + Claude |
+| 8 Feb (Sen) | Hari ke-28: Try Out 1 diulang; **laporan arah pertama** | Pemilik + Claude |
 | 22–25 Feb | Gladi resmi | — |
 | 8 Mar | Putusan kedua (hari ke-56) | Pemilik + Claude |
 | 15 Mar | Simulasi penuh berwaktu (bila v2 siap) | Claude |
@@ -167,20 +168,22 @@ Catatan: satu pengembang, termasuk libur Natal dan Tahun Baru. Bila (a) belum se
 | Peserta terlalu sedikit (9 anak) untuk membuktikan apa pun | Disebut "arah kasar"; hindari klaim; perluas peserta; pembanding luar TKA 2026 sebagai konteks |
 | Kunci salah (tanpa tombol laporan) | Pemeriksaan penuh independen atas semua butir yang dapat dipilih; butir meragukan dikeluarkan; label sumber soal; admin dapat menonaktifkan butir manual |
 | Klaim berlebihan | Tingkat klaim §7; semua teks ke orang tua "gambaran kemajuan latihan" |
-| Kenaikan hanya karena hafal gaya soal kita | Set pengukur terpisah; validasi dengan soal luar |
+| Kenaikan hanya karena ingat soal Try Out 1 | Jeda ≥28 hari; pembanding paket simulasi yang belum pernah dilihat; laporan menyebut apa adanya |
 | Anak kewalahan | Maks ±15 menit, hari istirahat, tapering; pantau tren akurasi turun dan bolos |
 | Tanggal/format TKA berubah | Tanggal satu konstanta (`lib/persiapan-tka/jadwal.ts`); konfirmasi resmi |
 | Satu pengembang, jendela waktu ketat | Daftar wajib dipangkas di §5; tanggal live digeser bila butir (a) belum selesai |
 | Kanibalisasi kelas tatap muka | Dipantau; paket diposisikan pendamping harian |
 | Data anak | Dipakai hanya untuk program ini; data pembanding tanpa nama; skor TKA sukarela dengan persetujuan |
 
-## 9A. Hal yang butuh keputusan pemilik (dari final check council)
+## 9A. Jawaban pemilik atas final check council (23 Des 2026)
 
-1. **Ukuran utama dari soal luar.** Council (dua penasihat) menilai set A/B buatan Tera tidak independen: kenaikan bisa berarti anak makin hafal gaya soal kita. Usulan: pakai **try out resmi-simulasi Pusmendik yang belum dikerjakan anak** (kunci resmi terverifikasi) sebagai ukuran utama sebelum/sesudah; set A/B Tera menjadi ukuran pendamping. Pertimbangan: soal Simulasi yang sudah dikerjakan tidak bisa dipakai lagi pada anak itu; perlu pembagian paket.
-2. **Halaman baca-saja untuk orang tua** (tautan per anak, tanpa login) sebagai alat retensi dan pemasaran. **Bertentangan dengan keputusan "tidak ada halaman orang tua"**; hanya dikerjakan bila pemilik mengubah keputusan itu.
-3. **Bahasa Indonesia SD** (mapel kedua TKA SD) lebih awal daripada v3, karena paket satu mapel dapat tampak setengah jadi.
-4. **Menambah peserta:** menjadikan try out sebagai pintu masuk Persiapan TKA agar n bertambah (syarat §7).
-5. **Pemeriksaan sampel oleh manusia** (§5a, opsional, 1–2 jam).
+| # | Usulan council | Jawaban pemilik | Dampak |
+|---|---|---|---|
+| 1 | Ukuran utama dari soal luar | **Patokan = soal Try Out 1.** Paket yang sudah dikerjakan boleh diulang oleh anak yang sama | Try Out 1 jadi tes awal dan tes akhir; set A/B Tera dibatalkan; efek ingat soal diterima dan dicatat di §7 |
+| 2 | Halaman baca-saja orang tua | **Buat bila memang dibutuhkan** | Belum dibangun. Pemicu: bila ringkasan WhatsApp manual dari admin tak lagi tertangani (peserta bertambah jauh di atas 9) atau orang tua berhenti karena tak melihat kemajuan. Keputusan dinilai ulang pada putusan hari ke-56 (8 Mar) |
+| 3 | Bahasa Indonesia SD lebih awal | **Fokus Matematika dulu** | Bahasa Indonesia tetap di tahap berikutnya (§10) |
+| 4 | Menambah peserta | **Ya, bisa ditambah nanti** | Peserta try out ditambah bertahap; hasil tetap "arah kasar" sampai n ≥ 30 |
+| 5 | Pemeriksaan sampel oleh manusia | **Tidak ada**; pemilik mempercayakan pembangun | Mutu kunci sepenuhnya bergantung pada pemeriksaan tiga lapis dan berkas audit (§5a); tidak ada jaring kedua, jadi pemeriksaan tidak boleh dilonggarkan |
 
 ## 12. Istilah
 
@@ -192,7 +195,7 @@ Catatan: satu pengembang, termasuk libur Natal dan Tahun Baru. Bila (a) belum se
 - **Knowing / Applying / Reasoning:** tiga level kognitif kerangka asesmen resmi.
 - **Soal mutan (varian):** soal yang sama dengan angka atau cerita diubah untuk menguji pemahaman. *Belum ada.*
 - **Probe / interleaving / tapering:** istilah internal (soal pengukur topik jatuh tempo / mencampur topik / mengurangi beban menjelang ujian). Tidak muncul di layar anak.
-- **Set pengukur A/B:** dua kumpulan 20 butir yang tidak pernah muncul di sesi latihan.
+- **Tes awal / tes akhir:** Try Out 1 (30 butir) saat pertama dikerjakan / saat dikerjakan ulang pada hari ke-28 dan akhir program.
 - **Hari ke-N, cek kemajuan:** hari sesi yang telah selesai; tiap 14 hari sesi berisi 9 butir baru dari tiga topik terlemah.
 
 ## 13. Lampiran dan berkas terkait
