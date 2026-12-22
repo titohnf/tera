@@ -260,7 +260,7 @@ function NilaiTryOut({ daftar, dasar }: { daftar: RiwayatMapel[]; dasar: string 
                 <span className="mt-0.5 block text-sm text-gray-500">Try Out ke-{urutan}</span>
               </span>
               <span className="shrink-0 text-xl font-semibold tabular-nums text-gray-900">
-                {nilai === null ? '–' : nilai.toLocaleString('id-ID', { maximumFractionDigits: 1 })}
+                {nilai === null ? '–' : nilai.toLocaleString('id-ID', { maximumFractionDigits: 0 })}
               </span>
               {kategori && (
                 <span className={`w-[5.25rem] shrink-0 rounded-full px-2 py-1 text-center text-xs font-semibold ring-1 ${WARNA_KATEGORI[kategori]}`}>{kategori}</span>

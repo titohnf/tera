@@ -1,22 +1,18 @@
 'use client'
 
 import { X } from 'lucide-react'
-import { useEffect, useId, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { GAYA_SEL_KATEGORI, kategoriNilai } from '@/lib/tryout/kategori-nilai'
 import type { BidangRiwayat, RiwayatMapel, TopikPerTryOut } from '@/lib/tryout/riwayat-kemampuan'
 
-const fmt = (n: number) => n.toLocaleString('id-ID', { minimumFractionDigits: 1, maximumFractionDigits: 1 })
 const bulat = (n: number) => n.toLocaleString('id-ID', { maximumFractionDigits: 0 })
 
 type Tingkat = { label: string; sel: string; teks: string }
 
 function tingkat(p: number | null): Tingkat {
-  if (p === null) return { label: 'Belum ada data', sel: '', teks: 'text-gray-300' }
-  // Kategori nilai TKA, dari angka yang tampil (dibulatkan): 85–100 Istimewa, 70–84 Baik, 55–69 Memadai, 0–54 Kurang.
-  const n = Math.round(p)
-  if (n >= 85) return { label: 'Istimewa', sel: 'bg-green-50', teks: 'text-green-800' }
-  if (n >= 70) return { label: 'Baik', sel: 'bg-sky-50', teks: 'text-sky-800' }
-  if (n >= 55) return { label: 'Memadai', sel: 'bg-amber-50', teks: 'text-amber-800' }
-  return { label: 'Kurang', sel: 'bg-red-50', teks: 'text-red-700' }
+  const k = kategoriNilai(p)
+  if (!k) return { label: 'Belum ada data', sel: '', teks: 'text-gray-300' }
+  return { label: k, ...GAYA_SEL_KATEGORI[k] }
 }
 
 /** Satu sel nilai: persen skor, dan jumlah soal benar di bawahnya. Bila `onBuka` ada, selnya tombol yang membuka soal-soalnya. */
@@ -25,8 +21,8 @@ function Sel({ x, onBuka, label }: { x: TopikPerTryOut | null; onBuka?: () => vo
   const isi =
     x && x.persen !== null ? (
       <>
-        <span className={`block text-sm font-semibold tabular-nums ${t.teks}`}>{bulat(x.persen)}%</span>
-        <span className="block text-xs tabular-nums text-gray-500">
+        <span className="block text-sm font-semibold tabular-nums text-gray-900">{bulat(x.persen)}%</span>
+        <span className="block text-sm tabular-nums text-gray-600">
           {x.benar}/{x.total}
         </span>
         <span className="sr-only">{t.label}</span>
@@ -87,77 +83,65 @@ function Popup({ judul, onTutup, children }: { judul: string; onTutup: () => voi
   )
 }
 
-/** Selisih antara dua try out terakhir yang menguji topik ini; naik, turun, atau tetap. */
-function Tren({ nilai }: { nilai: (number | null)[] }) {
+/** Selisih antara dua try out terakhir yang menguji topik ini, sebagai kalimat singkat di bawah nama; null bila belum ada dua kali. */
+function Perubahan({ nilai }: { nilai: (number | null)[] }) {
   const ada = nilai.filter((v): v is number => v !== null)
-  if (ada.length < 2) return <td className="hidden border-l border-gray-100 px-2 py-2 text-center text-gray-300 sm:table-cell">–</td>
-  const r = Math.round(ada[ada.length - 1] - ada[ada.length - 2])
-  const naik = r > 0
-  const turun = r < 0
+  if (ada.length < 2) return null
+  const r = Math.round(ada[ada.length - 1]) - Math.round(ada[ada.length - 2])
+  if (r === 0) return <span className="mt-0.5 block text-sm font-semibold text-gray-600">= Tetap</span>
   return (
-    <td className="hidden border-l border-gray-100 px-2 py-2 text-center sm:table-cell">
-      <span className={`text-sm font-semibold tabular-nums ${naik ? 'text-green-700' : turun ? 'text-red-700' : 'text-gray-500'}`}>
-        <span aria-hidden>{naik ? '▲' : turun ? '▼' : '='}</span> {Math.abs(r)}
-      </span>
-      <span className="sr-only">{naik ? ' naik' : turun ? ' turun' : ' tetap'}</span>
-    </td>
+    <span className={`mt-0.5 block text-sm font-semibold ${r > 0 ? 'text-emerald-700' : 'text-amber-700'}`}>
+      {r > 0 ? '▲ Naik' : '▼ Turun'} {Math.abs(r)} poin
+    </span>
   )
 }
 
-/** Satu bidang: barisnya bisa diketuk untuk membuka atau menutup topik di bawahnya (1.1, 1.2, ...). Awalnya terbuka. */
-function GrupBidang({ b, no, kolom, adaTren, bisaBuka, onBuka }: { b: BidangRiwayat; no: number; kolom: number[]; adaTren: boolean; bisaBuka: (kunci: string) => boolean; onBuka: (kunci: string, judul: string) => void }) {
-  const [buka, setBuka] = useState(true)
-  const idTopik = useId()
+/** Satu bidang: baris judul bidang lalu topik-topiknya (1.1, 1.2, ...), selalu terbuka seperti di halaman hasil peserta. */
+function GrupBidang({ b, no, kolom, bisaBuka, onBuka }: { b: BidangRiwayat; no: number; kolom: number[]; bisaBuka: (kunci: string) => boolean; onBuka: (kunci: string, judul: string) => void }) {
   return (
     <tbody>
       <tr className="bg-gray-50">
-        <th scope="colgroup" className="sticky left-0 z-10 border-r sm:static sm:border-r-0 border-t border-gray-200 bg-gray-50 p-0 text-left">
-          <button
-            type="button"
-            onClick={() => setBuka((v) => !v)}
-            aria-expanded={buka}
-            aria-controls={idTopik}
-            className="flex w-full items-start gap-1.5 px-2 py-2 text-left text-sm font-semibold leading-snug text-gray-900 hover:bg-gray-100 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gray-400 sm:px-3"
-          >
-            <span className={`mt-[3px] shrink-0 text-[10px] text-gray-400 transition-transform ${buka ? 'rotate-90' : ''}`} aria-hidden>
-              ▶
+        <th scope="colgroup" className="sticky left-0 z-10 border-r border-t border-gray-200 bg-gray-50 px-2 py-2.5 text-left text-sm font-semibold leading-snug text-gray-900 sm:static sm:border-r-0 sm:px-3">
+          <span className="flex gap-1.5">
+            <span className="shrink-0 tabular-nums text-gray-700">{no}.</span>
+            <span className="min-w-0">
+              {b.nama}
+              <Perubahan nilai={b.persenPerTryOut} />
             </span>
-            <span className="shrink-0 tabular-nums text-gray-400">{no}.</span>
-            <span className="min-w-0 break-words">{b.nama}</span>
-          </button>
+          </span>
         </th>
         {kolom.map((i) => {
           const p = b.persenPerTryOut[i] ?? null
           return (
-            <td key={i} className={`border-l border-t border-gray-200 px-1 py-2 text-center text-sm font-semibold tabular-nums sm:px-2 ${tingkat(p).teks}`}>
+            <td key={i} className="border-l border-t border-gray-200 px-1 py-2 text-center text-sm font-semibold tabular-nums text-gray-900 sm:px-2">
               {p !== null ? `${bulat(p)}%` : '–'}
             </td>
           )
         })}
-        {adaTren && <Tren nilai={b.persenPerTryOut} />}
       </tr>
-      {buka &&
-        b.topik.map((t, ti) => (
-          <tr key={t.kunci} id={ti === 0 ? idTopik : undefined} className="bg-white">
-            <th scope="row" className="sticky left-0 z-10 border-r sm:static sm:border-r-0 border-t border-gray-100 bg-white px-2 py-2 pl-3 text-left text-sm font-normal leading-snug text-gray-700 sm:px-3 sm:pl-5">
-              <span className="flex gap-1.5">
-                <span className="w-6 shrink-0 tabular-nums text-gray-400 sm:w-7">
-                  {no}.{ti + 1}
-                </span>
-                <span className="min-w-0">{t.nama}</span>
+      {b.topik.map((t, ti) => (
+        <tr key={t.kunci} className="bg-white">
+          <th scope="row" className="sticky left-0 z-10 border-r border-t border-gray-100 bg-white px-2 py-2 text-left text-sm font-normal leading-snug text-gray-900 sm:static sm:border-r-0 sm:px-3">
+            <span className="flex gap-1.5">
+              <span className="shrink-0 font-semibold tabular-nums text-gray-700">
+                {no}.{ti + 1}
               </span>
-            </th>
-            {kolom.map((i) => (
-              <Sel
-                key={i}
-                x={t.perTryOut[i] ?? null}
-                label={`${no}.${ti + 1} ${t.nama}, TO ${i + 1}`}
-                onBuka={bisaBuka(`${t.kunci}|${i}`) ? () => onBuka(`${t.kunci}|${i}`, `${no}.${ti + 1} ${t.nama} · TO ${i + 1}`) : undefined}
-              />
-            ))}
-            {adaTren && <Tren nilai={t.perTryOut.map((x) => (x ? x.persen : null))} />}
-          </tr>
-        ))}
+              <span className="min-w-0">
+                {t.nama}
+                <Perubahan nilai={t.perTryOut.map((x) => (x ? x.persen : null))} />
+              </span>
+            </span>
+          </th>
+          {kolom.map((i) => (
+            <Sel
+              key={i}
+              x={t.perTryOut[i] ?? null}
+              label={`${no}.${ti + 1} ${t.nama}, Try Out ${i + 1}`}
+              onBuka={bisaBuka(`${t.kunci}|${i}`) ? () => onBuka(`${t.kunci}|${i}`, `${no}.${ti + 1} ${t.nama} · Try Out ${i + 1}`) : undefined}
+            />
+          ))}
+        </tr>
+      ))}
     </tbody>
   )
 }
@@ -173,7 +157,6 @@ export function TabelHasil({ m, soal }: { m: RiwayatMapel; soal?: Record<string,
   const [pilih, setPilih] = useState<{ kunci: string; judul: string } | null>(null)
   // Di HP dua try out terlihat sekaligus, sisanya digeser ke samping dengan kolom topik tetap menempel di kiri.
   const kolom = Array.from({ length: Math.max(KOLOM_MINIMAL, m.tryOut.length) }, (_, i) => i)
-  const adaTren = m.tryOut.length > 1
   return (
     <div className="space-y-3">
       <div className="[container-type:inline-size]">
@@ -184,42 +167,35 @@ export function TabelHasil({ m, soal }: { m: RiwayatMapel; soal?: Record<string,
           {kolom.map((i) => (
             <col key={i} className="w-[27cqw] sm:w-auto" />
           ))}
-          {adaTren && <col className="hidden sm:table-column" />}
         </colgroup>
         <thead>
           <tr className="bg-slate-50">
-            <th scope="col" className="sticky left-0 z-20 border-r sm:static sm:border-r-0 border-gray-200 bg-slate-50 px-2 py-2.5 text-xs font-medium text-gray-500 sm:px-3">
+            <th scope="col" className="sticky left-0 z-20 border-r sm:static sm:border-r-0 border-gray-200 bg-slate-50 px-2 py-2.5 text-sm font-medium text-gray-600 sm:px-3">
               Topik
             </th>
             {kolom.map((i) => {
               const to = m.tryOut[i]
               return (
                 <th key={i} scope="col" className="border-l border-gray-100 px-1 py-2.5 text-center sm:px-2">
-                  <span className={`block text-xs font-medium leading-tight ${to ? 'text-gray-500' : 'text-gray-300'}`}>
-                    <span className="sm:hidden">TO {i + 1}</span>
-                    <span className="hidden sm:inline">Try Out {i + 1}</span>
+                  <span className={`block text-sm font-medium leading-tight ${to ? 'text-gray-600' : 'text-gray-300'}`}>
+                    Try Out {i + 1}
                   </span>
-                  <span className={`block text-sm font-semibold tabular-nums sm:text-base ${to ? 'text-gray-900' : 'text-gray-300'}`}>{to && to.nilai !== null ? fmt(to.nilai) : '–'}</span>
-                  {to && to.nilai !== null && <span className={`mt-1 inline-block rounded-full px-2 py-0.5 text-xs font-semibold sm:text-sm ${tingkat(to.nilai).sel} ${tingkat(to.nilai).teks}`}>{tingkat(to.nilai).label}</span>}
+                  <span className={`block text-sm font-semibold tabular-nums ${to ? 'text-gray-900' : 'text-gray-300'}`}>{to && to.nilai !== null ? bulat(to.nilai) : '–'}</span>
+                  {to && to.nilai !== null && <span className={`mt-1 inline-block rounded-full px-2 py-0.5 text-sm font-semibold ${tingkat(to.nilai).sel} ${tingkat(to.nilai).teks}`}>{tingkat(to.nilai).label}</span>}
                 </th>
               )
             })}
-            {adaTren && (
-              <th scope="col" className="hidden w-20 border-l border-gray-100 px-2 py-2.5 text-center text-xs font-medium text-gray-500 sm:table-cell">
-                Perubahan
-              </th>
-            )}
           </tr>
         </thead>
         {m.bidang.map((b, bi) => (
-          <GrupBidang key={b.kunci} b={b} no={bi + 1} kolom={kolom} adaTren={adaTren} bisaBuka={(k) => !!soal && k in soal} onBuka={(kunci, judul) => setPilih({ kunci, judul })} />
+          <GrupBidang key={b.kunci} b={b} no={bi + 1} kolom={kolom} bisaBuka={(k) => !!soal && k in soal} onBuka={(kunci, judul) => setPilih({ kunci, judul })} />
         ))}
       </table>
         </div>
       </div>
-      {kolom.length > 2 && <p className="text-xs text-gray-500 sm:hidden">Geser tabel ke samping untuk melihat try out berikutnya.</p>}
-      {soal && <p className="text-xs text-gray-500">Ketuk persentase pada sebuah topik untuk melihat soal, jawaban anak, dan kuncinya.</p>}
-      <p className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-gray-500">
+      {kolom.length > 2 && <p className="text-sm text-gray-600 sm:hidden">Geser tabel ke samping untuk melihat try out berikutnya.</p>}
+      {soal && <p className="text-sm text-gray-600">Ketuk persentase pada sebuah topik untuk melihat soal, jawaban anak, dan kuncinya.</p>}
+      <p className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-gray-600">
         <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-green-200" />85–100, Istimewa</span>
         <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-sky-200" />70–84, Baik</span>
         <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-amber-200" />55–69, Memadai</span>
