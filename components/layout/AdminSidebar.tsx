@@ -30,7 +30,7 @@ import {
   UserGroupIcon,
 } from '@heroicons/react/24/outline'
 
-type NavItem = { href: string; label: string; icon: React.ReactNode; alsoMatch?: string }
+type NavItem = { href: string; label: string; icon: React.ReactNode; alsoMatch?: string[] }
 type NavSection = { divider: string; items: NavItem[] }
 type NavEntry = NavItem | NavSection
 
@@ -53,7 +53,7 @@ const nav: NavEntry[] = [
   {
     href: '/admin/classes',
     label: 'Kelas',
-    alsoMatch: '/admin/sessions',
+    alsoMatch: ['/admin/sessions'],
     icon: <PresentationChartBarIcon className="w-5 h-5" />,
   },
   {
@@ -90,24 +90,10 @@ const nav: NavEntry[] = [
         icon: <FlagIcon className="w-5 h-5" />,
       },
       {
-        href: '/admin/hasil-tryout',
-        label: 'Hasil Try Out',
-        icon: <ChartBarIcon className="w-5 h-5" />,
-      },
-      {
-        href: '/admin/rekap-tryout',
-        label: 'Rekap Skor',
-        icon: <DocumentChartBarIcon className="w-5 h-5" />,
-      },
-      {
-        href: '/admin/peserta-tryout',
-        label: 'Peserta Try Out',
-        icon: <UserGroupIcon className="w-5 h-5" />,
-      },
-      {
         href: '/admin/jadwal-tryout',
-        label: 'Jadwal Try Out',
-        icon: <CalendarDaysIcon className="w-5 h-5" />,
+        label: 'Try Out',
+        icon: <ClipboardDocumentListIcon className="w-5 h-5" />,
+        alsoMatch: ['/admin/peserta-tryout', '/admin/hasil-tryout', '/admin/rekap-tryout'],
       },
     ],
   },
@@ -208,7 +194,7 @@ function NavLink({ href, label, icon, alsoMatch, pathname, searchParams }: NavIt
   } else if (hrefRole !== null) {
     isActive = pathname.startsWith(hrefPath) && currentRole === hrefRole
   } else {
-    isActive = pathname.startsWith(hrefPath) || (!!alsoMatch && pathname.startsWith(alsoMatch))
+    isActive = pathname.startsWith(hrefPath) || (alsoMatch?.some(p => pathname.startsWith(p)) ?? false)
   }
   return (
     <Link
