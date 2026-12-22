@@ -130,7 +130,7 @@ Bank Misi SD: 957 butir yang dipakai (mcq tunggal, benar-salah, isian; topik AC-
 - **Baik:** median ≥ +8 poin, ≥ 60% anak naik, dan anak yang rajin (≥70% hari terisi) naik lebih tinggi daripada yang jarang; topik yang dilatih naik lebih daripada topik yang tidak dilatih.
 - **Ubah isi:** median 0 sampai +7. **Hentikan penjualan ke anak baru:** median ≤ 0 pada ≥30 anak; **ambang ini belum dapat terpicu selama peserta di bawah 30** (anak yang sudah live tetap dilayani sampai TKA, orang tua diberi tahu jujur).
 - Anak yang berhenti di tengah **dihitung** (skor tetap), bukan dibuang; jumlah yang tidak menyelesaikan tes akhir dilaporkan.
-- Titik keputusan: 25 Jan (hanya bug dan keterlibatan, tanpa putusan skor), hari ke-28 (8 Feb), hari ke-56 (8 Mar), dan 14 Mei.
+- Titik keputusan: 15 Jan (hanya bug dan keterlibatan, tanpa putusan skor), hari ke-28 (±29 Jan), hari ke-56 (±26 Feb), dan 14 Mei.
 - **Jumlah anak saat ini hanya 9** (7 dengan dua paket). Karena itu: (1) ambang "≥30 anak" untuk berhenti menjual **tidak berlaku** sampai peserta cukup; sampai itu, median ≤ 0 pada ≥7 anak yang menyelesaikan tes akhir berarti **ubah isi dan tunda pemasaran**, bukan penghentian; dengan galat ±11 poin per anak, putusan 8 Feb pada n=9 adalah **laporan arah dan keterlibatan**, bukan putusan jual/berhenti; (2) semua hasil dengan n < 30 disebut "arah kasar" di setiap laporan; (3) dengan 9 anak, 6 anak naik = 67%, jadi "≥60% naik" dapat tercapai hanya dengan kenaikan jelas pada 6 anak; (4) bukti yang lebih kuat baru ada bila peserta bertambah; perluasan peserta (try out tambahan dan paket Persiapan TKA terbuka untuk anak baru) adalah syarat agar §7 bermakna.
 - Bila gagal: bekukan anak baru, periksa dulu apakah penyebabnya kepatuhan atau isi, perbaiki modul yang lemah; jangan menghentikan anak yang sedang berjalan.
 
@@ -140,14 +140,14 @@ Bank Misi SD: 957 butir yang dipakai (mcq tunggal, benar-salah, isian; topik AC-
 
 | Tanggal | Pekerjaan | Penanggung jawab |
 |---|---|---|
-| 24–27 Des | **Periksa dulu 30 kunci Try Out 1** (titik awal, termasuk butir PERIKSA); susun dan periksa 60 butir Cek Akhir C1/C2 paralel Try Out 1 (Claude); skrip lapis kode; tapering di kode; simulasi kapasitas 897 butir; konfirmasi tanggal TKA dari sumber resmi | Claude |
-| 27 Des–6 Jan | **Pemeriksaan penuh kunci 957 butir** (perkiraan 48 putaran penyelesai buta + lapis kode + penengah + perbaikan dan pengulangan; ±3–5 hari kalender bila lancar, biaya token besar, batas laju belum diketahui); berkas audit diisi sejak awal. Paralel: admin kehadiran (opsional) | Claude |
-| 7 Jan | **Bank dibekukan** (tidak ada perubahan butir setelahnya tanpa pemeriksaan ulang) | Claude |
-| 7–9 Jan | Uji pakai 3 sesi dengan akun uji pada bank beku; perbaikan layar | Claude |
-| 11 Jan (Sen) | **Live** untuk semua anak peserta Try Out; titik awal = hasil Try Out 1 yang sudah ada | Pemilik membuka paket |
-| 25 Jan | Cek keterlibatan dan bug (tanpa putusan skor) | Sistem + Claude |
+| 23–25 Des | **Periksa 30 kunci Try Out 1** (titik awal, termasuk butir PERIKSA); filter pemilih hanya memilih butir yang sudah lulus periksa (kolom `kunci_ditinjau`, tanpa migrasi); skrip lapis kode; mulai berkas audit | Claude |
+| 25–30 Des | **Pemeriksaan kunci bank dalam gelombang, urut prioritas:** PG dan benar-salah per topik yang paling sering dipilih lebih dulu, isian terakhir. Setiap gelombang selesai langsung dibuka ke pemilih. Paralel: pilih dan periksa butir Formative/Simulasi untuk lapis bergaya TKA | Claude |
+| 30–31 Des | Uji pakai 3 sesi dengan akun uji; perbaikan layar; konfirmasi tanggal TKA dari sumber resmi; laporan: berapa butir yang lulus dan berapa yang dikeluarkan | Claude |
+| **1 Jan (Jum)** | **Live** untuk semua anak peserta Try Out; titik awal = hasil Try Out 1 yang sudah ada. **Yang dipilih pemilih hanya butir yang sudah lulus periksa**; bank menebal tiap hari setelahnya (sesuai aturan "0 butir belum diperiksa" untuk yang dipilih, bukan untuk seluruh bank) | Pemilik membuka paket |
+| 1–20 Jan | Pemeriksaan sisa bank dan penebalan lapis bergaya TKA; susun dan periksa Cek Akhir C1 (paralel Try Out 1) sebelum hari ke-28 (±29 Jan); tapering di kode dan tes tanggal sebelum 29 Mar; admin kehadiran (opsional) | Claude |
+| 15 Jan | Cek keterlibatan dan bug (tanpa putusan skor) | Sistem + Claude |
 | 1–4 Feb | Simulasi resmi TKA (siaran media) | — |
-| 8 Feb (Sen) | Hari ke-28: Cek Akhir C1; **laporan arah pertama** | Pemilik + Claude |
+| ±29 Jan | Hari ke-28 sejak 1 Jan: Cek Akhir C1; **laporan arah pertama** | Pemilik + Claude |
 | 22–25 Feb | Gladi resmi | — |
 | 8 Mar | Putusan kedua (hari ke-56) | Pemilik + Claude |
 | 15 Mar | Simulasi penuh berwaktu (bila v2 siap) | Claude |
