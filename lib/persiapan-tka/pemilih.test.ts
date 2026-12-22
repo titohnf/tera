@@ -3,7 +3,7 @@
 // Jalankan: node --test lib/persiapan-tka/
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { pilihSesi, jenisHari, urutanTerlemah, pilihTantangan } from './pemilih.ts'
+import { pilihSesi, jenisHari, urutanTerlemah, pilihTantangan, adalahHariCek } from './pemilih.ts'
 
 // Bank sintetis seukuran bank Misi SD: 19 topik x (10 isian latihan, 12 PG latihan, 5 probe, 6 ujian), Bloom 1-6.
 function bank(jumlahTopik = 19) {
@@ -82,6 +82,17 @@ test('simulasi 100 hari: isian habis, sesi tetap terisi (>= 6 butir) selama bank
     if (s.jenis === 'biasa' && semua.length < 6) kurang++
   }
   assert.equal(kurang, 0)
+})
+test('cek kemajuan: hari 13 dan 27, 3 butir baru dari tiap topik terlemah', () => {
+  assert.ok(adalahHariCek(13) && adalahHariCek(27) && !adalahHariCek(6) && !adalahHariCek(20))
+  const butir = bank()
+  const lihat = new Set([butir[0].id])
+  const s = pilihSesi({ hariKe: 13, skorTopik: skor, butir, sudahDilihat: lihat, terakhirDikerjakan: new Map(), jatuhTempo: [], benih: 1 })
+  assert.equal(s.cek, true)
+  assert.equal(s.inti.length, 9)
+  assert.deepEqual([...new Set(s.inti.map((b) => b.topikId))].sort(), ['T1', 'T2', 'T3'])
+  assert.ok(s.inti.every((b) => b.peruntukan === 'latihan' && !lihat.has(b.id)))
+  assert.equal(pilihSesi({ hariKe: 6, skorTopik: skor, butir, sudahDilihat: new Set(), terakhirDikerjakan: new Map(), jatuhTempo: [], benih: 1 }).cek, undefined)
 })
 test('sama masukan, sama sesi', () => {
   const m = { hariKe: 3, skorTopik: skor, butir: bank(), sudahDilihat: new Set(), terakhirDikerjakan: new Map(), jatuhTempo: ['T2'], benih: 9 }

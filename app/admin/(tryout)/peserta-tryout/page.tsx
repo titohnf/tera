@@ -1,6 +1,8 @@
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { buatKodeSiswaBimbel, tambahPesertaTryOut, tautkanPesertaKeSiswa, ubahRencanaTka } from '@/lib/actions/admin/peserta-tryout'
 import { TRYOUT_URL_PUBLIK } from '@/lib/tryout/alamat'
+import { ringkasanUntukAdmin } from '@/lib/persiapan-tka/data'
+import { susunPesanKemajuan } from '@/lib/persiapan-tka/kemajuan'
 
 export const metadata = { title: 'Peserta Try Out' }
 export const dynamic = 'force-dynamic'
@@ -53,6 +55,30 @@ export default async function PesertaTryOutPage() {
     const { data: rc } = await admin.from('tka_rencana').select('learner_id,status,hari_ke').eq('mapel', 'Matematika').in('learner_id', ids)
     for (const r of (rc ?? []) as { learner_id: string; status: string; hari_ke: number }[]) statusTka.set(r.learner_id, `${r.status}:${r.hari_ke}`)
   }
+
+  // Pesan ringkasan kemajuan untuk orang tua, hanya untuk rencana yang sudah berjalan (ada sesi).
+  const pesanKemajuan = new Map<string, string>()
+  await Promise.all(
+    peserta
+      .filter((p) => statusTka.has(p.id))
+      .map(async (p) => {
+        const h = await ringkasanUntukAdmin(p.id)
+        if (!h || h.r.hariKe <= 1) return
+        pesanKemajuan.set(
+          p.id,
+          susunPesanKemajuan({
+            nama: h.nama,
+            hariKe: h.r.hariKe,
+            hariLagi: h.r.hariLagi,
+            topik: h.r.kemajuan.map((k) => ({
+              nama: k.nama,
+              kemajuan: { topikId: k.nama, persenTryout: k.persenTryout, terlatih: k.terlatih, persenLatihan: k.persenLatihan, tahap: k.tahap },
+            })),
+            cek: h.r.cek,
+          }),
+        )
+      }),
+  )
 
   const profilTertaut = new Map<string, string>()
   const idProfil = peserta.map((p) => p.profile_id).filter((x): x is string => !!x)
@@ -213,6 +239,16 @@ export default async function PesertaTryOutPage() {
                         return st === 'aktif' ? `aktif, hari ke-${hari}` : st === 'jeda' ? `dijeda di hari ke-${hari}` : 'belum dibuka'
                       })()}
                     </span>
+                    {p.wa && pesanKemajuan.get(p.id) && (
+                      <a
+                        href={`https://wa.me/${p.wa}?text=${encodeURIComponent(pesanKemajuan.get(p.id) as string)}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-sm font-medium text-green-700 hover:underline"
+                      >
+                        Kirim ringkasan kemajuan lewat WhatsApp
+                      </a>
+                    )}
                     {statusTka.get(p.id)?.startsWith('aktif') ? (
                       <button name="aksi" value="jeda" type="submit" className="rounded-lg border border-slate-300 px-3 py-1.5 text-sm font-medium text-gray-700 hover:bg-slate-50">
                         Jeda

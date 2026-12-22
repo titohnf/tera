@@ -64,9 +64,16 @@ export interface Sesi {
   pemanasan: Butir[]
   inti: Butir[]
   ulang: Butir[]
+  /** Sesi cek kemajuan (tiap dua minggu): soal baru dari topik terlemah awal, untuk dibandingkan dengan try out. */
+  cek?: boolean
   /** Penjelasan singkat tiap pilihan, untuk log dan untuk memeriksa aturan. */
   alasan: string[]
 }
+
+/** Hari cek kemajuan: hari campuran, tiap dua minggu (13, 27, 41, …). */
+export const adalahHariCek = (hariKe: number) => hariKe % 14 === 13
+export const BUTIR_CEK_PER_TOPIK = 3
+export const TOPIK_CEK = 3
 
 export function jenisHari(hariKe: number): JenisHari {
   if (hariKe % 7 === 0) return 'istirahat'
@@ -126,6 +133,23 @@ export function pilihSesi(m: MasukanPemilih): Sesi {
   const dariTopik = (topik: string, saring: (b: Butir) => boolean) => tersedia.filter((b) => b.topikId === topik && saring(b))
 
   const terlemah = urutanTerlemah(m.skorTopik)
+
+  if (jenis === 'campuran' && adalahHariCek(m.hariKe)) {
+    const tersediaCek = m.butir.filter((b) => b.peruntukan === 'latihan' && !m.sudahDilihat.has(b.id))
+    const topikCek = urutanTerlemah(m.skorTopik).slice(0, TOPIK_CEK)
+    const hasil: Butir[] = []
+    for (const t of topikCek) {
+      // Tingkat sedang dulu (Bloom 3 ± ): mengukur penguasaan, bukan ketangkasan dasar atau soal terberat.
+      const ambilT = tersediaCek.filter((b) => b.topikId === t).sort((a, b) => Math.abs(a.bloom - 3) - Math.abs(b.bloom - 3)).slice(0, BUTIR_CEK_PER_TOPIK)
+      hasil.push(...ambilT)
+    }
+    if (hasil.length > 0) {
+      sesi.cek = true
+      sesi.inti = hasil
+      sesi.alasan.push(`hari ke-${m.hariKe}: cek kemajuan, ${hasil.length} butir baru dari ${topikCek.join(', ')}`)
+      return sesi
+    }
+  }
 
   if (jenis === 'campuran') {
     const semua = kocok(tersedia.filter((b) => b.peruntukan === 'latihan'), rnd)

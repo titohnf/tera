@@ -3,6 +3,7 @@ import { umumContext } from '@/lib/umum'
 import { muatKeadaan, type RingkasanRencana } from '@/lib/persiapan-tka/data'
 import SesiHarian from '@/components/persiapan/SesiHarian'
 import { tautanWaAdmin } from '@/lib/kontak'
+import { LABEL_TAHAP } from '@/lib/persiapan-tka/kemajuan'
 
 export const metadata = { title: 'Persiapan TKA' }
 export const dynamic = 'force-dynamic'
@@ -28,12 +29,40 @@ function KartuPerjalanan({ r, tamat = false }: { r: RingkasanRencana; tamat?: bo
           <div className="h-full rounded-full bg-green-500" style={{ width: `${Math.round((tamat ? 1 : r.bagianLewat) * 100)}%` }} />
         </div>
       )}
-      {r.topikLemah.length > 0 && (
+      {r.cek && r.cek.topik.length > 0 && (
+        <div className="mt-4 rounded-xl bg-green-50 p-3 ring-1 ring-green-200">
+          <p className="text-sm font-semibold text-green-900">Cek kemajuan hari ke-{r.cek.hari}</p>
+          <ul className="mt-1 space-y-1 text-sm text-green-900">
+            {r.cek.topik.map((t) => (
+              <li key={t.nama}>
+                {t.nama}: {t.persenTryout !== null ? `${t.persenTryout}% di try out → ` : ''}
+                <span className="font-semibold">{t.persenCek}%</span> di cek
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {r.kemajuan.length > 0 && (
         <>
-          <p className="mt-4 text-sm font-medium text-gray-700">{tamat ? 'Yang paling banyak kamu latih:' : 'Yang sedang kita perkuat:'}</p>
-          <ul className="mt-1 list-disc space-y-1 pl-5 text-sm text-gray-600">
-            {r.topikLemah.map((t) => (
-              <li key={t.nama}>{t.nama}</li>
+          <p className="mt-4 text-sm font-medium text-gray-700">{tamat ? 'Posisimu sekarang:' : 'Posisimu di topik yang sedang kita perkuat:'}</p>
+          <ul className="mt-2 space-y-3">
+            {r.kemajuan.map((k) => (
+              <li key={k.nama}>
+                <div className="flex items-start justify-between gap-3">
+                  <span className="text-sm text-gray-800">{k.nama}</span>
+                  <span
+                    className={`shrink-0 rounded-full px-2 py-0.5 text-xs font-medium ${
+                      k.tahap === 'kuat' ? 'bg-green-100 text-green-800' : k.tahap === 'lancar' ? 'bg-sky-100 text-sky-800' : 'bg-gray-100 text-gray-600'
+                    }`}
+                  >
+                    {k.tahap ? LABEL_TAHAP[k.tahap] : 'Baru mulai'}
+                  </span>
+                </div>
+                <p className="mt-0.5 text-xs text-gray-500">
+                  {k.persenTryout !== null ? `Try out: ${k.persenTryout}%` : 'Belum ada di try out'}
+                  {k.persenLatihan !== null ? ` · Latihan terakhir: ${k.persenLatihan}%` : ` · ${k.terlatih} soal dilatih`}
+                </p>
+              </li>
             ))}
           </ul>
         </>
@@ -109,11 +138,11 @@ export default async function PersiapanTka() {
     <div className="space-y-4">
       {k.sudahDijawab === 0 && (
         <div>
-          <h1 className="text-xl font-bold tracking-tight text-gray-900">{k.jenisHari === 'campuran' ? 'Latihan campuran' : 'Latihan hari ini'}</h1>
-          <p className="mt-0.5 text-sm text-gray-500">Hari ke-{k.ringkasan.hariKe}{k.ringkasan.hariLagi !== null && k.ringkasan.hariLagi > 0 ? ` · ${k.ringkasan.hariLagi} hari lagi menuju TKA` : ''} · sekitar 15 menit, pelan-pelan saja.</p>
+          <h1 className="text-xl font-bold tracking-tight text-gray-900">{k.jenisHari === 'cek' ? 'Cek kemajuan' : k.jenisHari === 'campuran' ? 'Latihan campuran' : 'Latihan hari ini'}</h1>
+          <p className="mt-0.5 text-sm text-gray-500">Hari ke-{k.ringkasan.hariKe}{k.ringkasan.hariLagi !== null && k.ringkasan.hariLagi > 0 ? ` · ${k.ringkasan.hariLagi} hari lagi menuju TKA` : ''} · sekitar 15 menit, pelan-pelan saja.{k.jenisHari === 'cek' ? ' Soalnya baru semua, dari topik yang tadinya paling sulit. Ini untuk melihat seberapa jauh kamu sudah maju.' : ''}</p>
         </div>
       )}
-      <SesiHarian sesiId={k.sesiId} butir={k.butir} sudahDijawab={k.sudahDijawab} total={k.total} sisaAlasan={k.sisaAlasan} />
+      <SesiHarian sesiId={k.sesiId} butir={k.butir} sudahDijawab={k.sudahDijawab} total={k.total} sisaAlasan={k.sisaAlasan} cek={k.jenisHari === 'cek'} />
     </div>
   )
 }

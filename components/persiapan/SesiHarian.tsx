@@ -53,12 +53,14 @@ export default function SesiHarian({
   sudahDijawab,
   total: totalAwal,
   sisaAlasan,
+  cek = false,
 }: {
   sesiId: string
   butir: ButirTampil[]
   sudahDijawab: number
   total: number
   sisaAlasan: number
+  cek?: boolean
 }) {
   const [butir, setButir] = useState(butirAwal)
   const [total, setTotal] = useState(totalAwal)
@@ -144,7 +146,7 @@ export default function SesiHarian({
     <div className="space-y-4">
       <div>
         <div className="flex items-center justify-between text-xs font-medium text-gray-500">
-          <span>{JUDUL_BAGIAN[b.bagian] ?? 'Latihan'}</span>
+          <span>{cek ? 'Cek kemajuan' : (JUDUL_BAGIAN[b.bagian] ?? 'Latihan')}</span>
           <span>
             {nomor} dari {total}
           </span>
