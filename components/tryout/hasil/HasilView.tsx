@@ -1118,10 +1118,12 @@ export default function HasilView({
     kelompok.set(nm, [...(kelompok.get(nm) ?? []), x]);
   }
   // Matematika selalu di depan, mapel lain mengikuti urutan pengerjaan pertama.
-  const mapel = [...kelompok.entries()]
+  const semuaMapel = [...kelompok.entries()]
     .map(([nm, t]) => [nm, [...t].sort((a, b) => a.dikirim.localeCompare(b.dikirim))] as const)
     .sort((a, b) => Number(!/^Matematika/i.test(a[0])) - Number(!/^Matematika/i.test(b[0])))
     .sort((a, b) => Number(!cocokAwal(a[0], awal)) - Number(!cocokAwal(b[0], awal)));
+  // Akun keluarga masuk lewat satu mapel di rapor: yang tampil hanya mapel itu. Tanpa tujuan yang dikenal, semuanya.
+  const mapel = keluarga && semuaMapel.some(([nm]) => cocokAwal(nm, awal)) ? semuaMapel.filter(([nm]) => cocokAwal(nm, awal)) : semuaMapel;
   const ringkasan = mapel.map(([nm, t]) => susunRingkasan(nm, namaDepan, t));
   const adaDitinjau = paket.some((x) => x.soalDitinjau > 0);
   const adaSmaSmk = mapel.some(([nm]) => /^(?:.*\s)?(SMA|SMK|MA)(?:\s.*)?$/i.test(nm));
@@ -1177,7 +1179,7 @@ export default function HasilView({
       </div>
       )}
 
-      <p className="rounded-2xl bg-[#1b4f94] px-5 py-4 text-base font-semibold leading-snug text-white shadow-sm">{kalimatGabungan(namaDepan, ringkasan)}</p>
+      {!(keluarga && mapel.length === 1) && <p className="rounded-2xl bg-[#1b4f94] px-5 py-4 text-base font-semibold leading-snug text-white shadow-sm">{kalimatGabungan(namaDepan, ringkasan)}</p>}
 
       {mapel.length > 1 && (
         <nav aria-label="Pilih mapel" className="sticky top-0 z-10 -mx-4 border-b border-gray-200 bg-[#eef3f8]/95 px-4 py-3 backdrop-blur">
