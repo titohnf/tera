@@ -1,7 +1,7 @@
 'use client'
 
 import { X } from 'lucide-react'
-import { useEffect, useId, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useId, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import type { BidangRiwayat, RiwayatMapel, TopikPerTryOut } from '@/lib/tryout/riwayat-kemampuan'
 
 const fmt = (n: number) => n.toLocaleString('id-ID', { minimumFractionDigits: 1, maximumFractionDigits: 1 })
@@ -25,8 +25,8 @@ function Sel({ x, onBuka, label }: { x: TopikPerTryOut | null; onBuka?: () => vo
   const isi =
     x && x.persen !== null ? (
       <>
-        <span className={`block text-xs font-semibold tabular-nums sm:text-sm ${t.teks}`}>{bulat(x.persen)}%</span>
-        <span className="block text-[10px] tabular-nums text-gray-500 sm:text-[11px]">
+        <span className={`block text-sm font-semibold tabular-nums ${t.teks}`}>{bulat(x.persen)}%</span>
+        <span className="block text-xs tabular-nums text-gray-500">
           {x.benar}/{x.total}
         </span>
         <span className="sr-only">{t.label}</span>
@@ -111,13 +111,13 @@ function GrupBidang({ b, no, kolom, adaTren, bisaBuka, onBuka }: { b: BidangRiwa
   return (
     <tbody>
       <tr className="bg-gray-50">
-        <th scope="colgroup" className="border-t border-gray-200 bg-gray-50 p-0 text-left">
+        <th scope="colgroup" className="sticky left-0 z-10 border-r sm:static sm:border-r-0 border-t border-gray-200 bg-gray-50 p-0 text-left">
           <button
             type="button"
             onClick={() => setBuka((v) => !v)}
             aria-expanded={buka}
             aria-controls={idTopik}
-            className="flex w-full items-start gap-1.5 px-2 py-2 text-left text-[13px] font-semibold leading-snug text-gray-900 hover:bg-gray-100 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gray-400 sm:px-3 sm:text-sm"
+            className="flex w-full items-start gap-1.5 px-2 py-2 text-left text-sm font-semibold leading-snug text-gray-900 hover:bg-gray-100 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gray-400 sm:px-3"
           >
             <span className={`mt-[3px] shrink-0 text-[10px] text-gray-400 transition-transform ${buka ? 'rotate-90' : ''}`} aria-hidden>
               ▶
@@ -129,7 +129,7 @@ function GrupBidang({ b, no, kolom, adaTren, bisaBuka, onBuka }: { b: BidangRiwa
         {kolom.map((i) => {
           const p = b.persenPerTryOut[i] ?? null
           return (
-            <td key={i} className={`border-l border-t border-gray-200 px-1 py-2 text-center text-xs font-semibold tabular-nums sm:px-2 sm:text-sm ${tingkat(p).teks}`}>
+            <td key={i} className={`border-l border-t border-gray-200 px-1 py-2 text-center text-sm font-semibold tabular-nums sm:px-2 ${tingkat(p).teks}`}>
               {p !== null ? `${bulat(p)}%` : '–'}
             </td>
           )
@@ -139,7 +139,7 @@ function GrupBidang({ b, no, kolom, adaTren, bisaBuka, onBuka }: { b: BidangRiwa
       {buka &&
         b.topik.map((t, ti) => (
           <tr key={t.kunci} id={ti === 0 ? idTopik : undefined} className="bg-white">
-            <th scope="row" className="border-t border-gray-100 bg-white px-2 py-2 pl-3 text-left text-[13px] font-normal leading-snug text-gray-700 break-words hyphens-auto sm:px-3 sm:pl-5 sm:text-sm">
+            <th scope="row" className="sticky left-0 z-10 border-r sm:static sm:border-r-0 border-t border-gray-100 bg-white px-2 py-2 pl-3 text-left text-sm font-normal leading-snug text-gray-700 sm:px-3 sm:pl-5">
               <span className="flex gap-1.5">
                 <span className="w-6 shrink-0 tabular-nums text-gray-400 sm:w-7">
                   {no}.{ti + 1}
@@ -162,7 +162,7 @@ function GrupBidang({ b, no, kolom, adaTren, bisaBuka, onBuka }: { b: BidangRiwa
   )
 }
 
-const KOLOM_MINIMAL = 5
+const KOLOM_MINIMAL = 2
 
 /**
  * Hasil kemampuan anak untuk satu mata pelajaran sebagai tabel: tiap baris satu topik, tiap kolom satu
@@ -171,26 +171,35 @@ const KOLOM_MINIMAL = 5
  */
 export function TabelHasil({ m, soal }: { m: RiwayatMapel; soal?: Record<string, ReactNode> }) {
   const [pilih, setPilih] = useState<{ kunci: string; judul: string } | null>(null)
-  // Selalu minimal 5 kolom; try out yang belum dikerjakan tampil kosong dan terisi sendiri saat datanya ada.
+  // Di HP dua try out terlihat sekaligus, sisanya digeser ke samping dengan kolom topik tetap menempel di kiri.
   const kolom = Array.from({ length: Math.max(KOLOM_MINIMAL, m.tryOut.length) }, (_, i) => i)
   const adaTren = m.tryOut.length > 1
   return (
     <div className="space-y-3">
-      <table className="w-full table-fixed border-separate border-spacing-0 overflow-hidden rounded-lg text-left ring-1 ring-gray-200">
+      <div className="[container-type:inline-size]">
+        <div className="overflow-x-auto rounded-lg ring-1 ring-gray-200 sm:overflow-hidden">
+      <table style={{ '--n': kolom.length } as CSSProperties} className="w-[calc(46cqw+var(--n)*27cqw)] table-fixed border-separate border-spacing-0 text-left sm:w-full">
+        <colgroup>
+          <col className="w-[46cqw] sm:w-[34%]" />
+          {kolom.map((i) => (
+            <col key={i} className="w-[27cqw] sm:w-auto" />
+          ))}
+          {adaTren && <col className="hidden sm:table-column" />}
+        </colgroup>
         <thead>
           <tr className="bg-slate-50">
-            <th scope="col" className="w-[31%] bg-slate-50 px-2 py-2.5 text-xs font-medium text-gray-500 sm:w-[34%] sm:px-3">
+            <th scope="col" className="sticky left-0 z-20 border-r sm:static sm:border-r-0 border-gray-200 bg-slate-50 px-2 py-2.5 text-xs font-medium text-gray-500 sm:px-3">
               Topik
             </th>
             {kolom.map((i) => {
               const to = m.tryOut[i]
               return (
                 <th key={i} scope="col" className="border-l border-gray-100 px-1 py-2.5 text-center sm:px-2">
-                  <span className={`block text-[11px] font-medium leading-tight sm:text-xs ${to ? 'text-gray-500' : 'text-gray-300'}`}>
+                  <span className={`block text-xs font-medium leading-tight ${to ? 'text-gray-500' : 'text-gray-300'}`}>
                     <span className="sm:hidden">TO {i + 1}</span>
                     <span className="hidden sm:inline">Try Out {i + 1}</span>
                   </span>
-                  <span className={`block text-xs font-semibold tabular-nums sm:text-base ${to ? 'text-gray-900' : 'text-gray-300'}`}>{to && to.nilai !== null ? fmt(to.nilai) : '–'}</span>
+                  <span className={`block text-sm font-semibold tabular-nums sm:text-base ${to ? 'text-gray-900' : 'text-gray-300'}`}>{to && to.nilai !== null ? fmt(to.nilai) : '–'}</span>
                 </th>
               )
             })}
@@ -205,6 +214,9 @@ export function TabelHasil({ m, soal }: { m: RiwayatMapel; soal?: Record<string,
           <GrupBidang key={b.kunci} b={b} no={bi + 1} kolom={kolom} adaTren={adaTren} bisaBuka={(k) => !!soal && k in soal} onBuka={(kunci, judul) => setPilih({ kunci, judul })} />
         ))}
       </table>
+        </div>
+      </div>
+      {kolom.length > 2 && <p className="text-xs text-gray-500 sm:hidden">Geser tabel ke samping untuk melihat try out berikutnya.</p>}
       {soal && <p className="text-xs text-gray-500">Ketuk persentase pada sebuah topik untuk melihat soal, jawaban anak, dan kuncinya.</p>}
       <p className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-gray-500">
         <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-green-200" />85–100, Istimewa</span>
