@@ -36,7 +36,12 @@ const nextConfig: NextConfig = {
   async rewrites() {
     const sora = (process.env.SORA_ORIGIN ?? 'https://sora-bimbeltera.vercel.app').replace(/\/$/, '')
     return {
-      beforeFiles: [{ source: '/tryout/:path*', destination: `${sora}/tryout/:path*` }],
+      // Halaman hasil peserta (/tryout/hasil) kini dilayani Tera sendiri, supaya tampilannya satu kode
+      // dengan hasil di akun keluarga. Sisanya (/tryout/q, /tryout/dashboard, dan seterusnya) tetap ke Sora.
+      beforeFiles: [
+        { source: '/tryout', destination: `${sora}/tryout` },
+        { source: '/tryout/:path((?!hasil(?:/|$)).+)', destination: `${sora}/tryout/:path` },
+      ],
     }
   },
   async redirects() {
