@@ -243,3 +243,6 @@ Dua penyelesai buta (Opus dan Sonnet, melihat gambar soal) mengerjakan 30 butir.
 
 ## 6D. Uji pakai dengan akun uji (23 Des 2026)
 Akun uji dibuat di database (peserta + hasil Try Out 1 buatan + rencana), masuk dengan kode lewat sora.localhost:3000, lalu: beranda tampil, kartu Persiapan TKA terbuka, sesi hari ke-1 muncul (8 butir, "103 hari lagi menuju TKA"), jawaban dinilai "Benar" dan pembahasan tampil. Seluruh data uji sudah dihapus (peserta, percobaan, jawaban, rencana, sesi). Simulasi 95 hari dengan bank sungguhan: sesi terisi, bank tidak habis. Belum diuji lewat layar: hari cek, tantangan, hari istirahat/tenang.
+
+## 6E. Lapisan kode untuk butir berangka (23 Des 2026)
+570 butir bank latihan yang memuat angka (474 PG + 96 B/S) dikerjakan penyelesai ketiga yang wajib menghitung dengan program Python lalu mencocokkannya ke tiap pilihan. 569 cocok dengan kunci. Satu beda (no. 421, "siapa membaca buku paling banyak": kunci Budi, 8 buku; penyelesai kode menjawab Citra, 3 buku) adalah galat penyelesai, bukan kunci: dicek manual, kunci benar. 167 butir berupa konsep dan ditandai mode "nalar" (tidak bisa dihitung). Catatan jujur: sebagian penyelesai menulis konstanta jawaban di skrip untuk beberapa butir, jadi lapisan ini lebih lemah daripada hitungan murni.
