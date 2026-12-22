@@ -7,17 +7,27 @@ import { tautanWaAdmin } from '@/lib/kontak'
 export const metadata = { title: 'Persiapan TKA' }
 export const dynamic = 'force-dynamic'
 
+function teksMenujuTka(hariLagi: number | null): string | null {
+  if (hariLagi === null) return null
+  if (hariLagi > 0) return `${hariLagi} hari lagi menuju TKA`
+  if (hariLagi === 0) return 'Hari ini TKA dimulai. Semangat!'
+  return 'TKA sedang berlangsung. Semangat!'
+}
+
 function KartuPerjalanan({ r, tamat = false }: { r: RingkasanRencana; tamat?: boolean }) {
-  const hari = Math.min(tamat ? r.totalHari : r.hariKe - 1, r.totalHari)
+  const menuju = teksMenujuTka(r.hariLagi)
+  const lalui = Math.max(0, r.hariKe - 1)
   return (
     <div className="rounded-2xl bg-white p-5 shadow ring-1 ring-gray-900/5">
       <p className="text-base font-semibold text-gray-900">Perjalananmu</p>
       <p className="mt-1 text-sm text-gray-600">
-        {hari} dari {r.totalHari} hari sudah kamu lalui
+        {lalui} hari latihan sudah kamu lalui{menuju && !tamat ? ` · ${menuju}` : ''}
       </p>
-      <div className="mt-2 h-2 overflow-hidden rounded-full bg-gray-200">
-        <div className="h-full rounded-full bg-green-500" style={{ width: `${(hari / r.totalHari) * 100}%` }} />
-      </div>
+      {r.bagianLewat !== null && (
+        <div className="mt-2 h-2 overflow-hidden rounded-full bg-gray-200">
+          <div className="h-full rounded-full bg-green-500" style={{ width: `${Math.round((tamat ? 1 : r.bagianLewat) * 100)}%` }} />
+        </div>
+      )}
       {r.topikLemah.length > 0 && (
         <>
           <p className="mt-4 text-sm font-medium text-gray-700">{tamat ? 'Yang paling banyak kamu latih:' : 'Yang sedang kita perkuat:'}</p>
@@ -75,8 +85,8 @@ export default async function PersiapanTka() {
     return (
       <div className="space-y-4">
         <div className="rounded-2xl bg-white p-6 text-center shadow ring-1 ring-gray-900/5">
-          <p className="text-xl font-bold text-gray-900">30 hari selesai 🎉</p>
-          <p className="mt-2 text-sm text-gray-600">Kamu sudah berlatih setiap hari selama {k.ringkasan.totalHari} hari. Hebat! Terus semangat sampai hari TKA.</p>
+          <p className="text-xl font-bold text-gray-900">Latihanmu sudah selesai 🎉</p>
+          <p className="mt-2 text-sm text-gray-600">Kamu sudah menjalani {Math.max(0, k.ringkasan.hariKe - 1)} hari latihan menuju TKA. Hebat! Terima kasih sudah berjuang.</p>
         </div>
         <KartuPerjalanan r={k.ringkasan} tamat />
       </div>
@@ -100,7 +110,7 @@ export default async function PersiapanTka() {
       {k.sudahDijawab === 0 && (
         <div>
           <h1 className="text-xl font-bold tracking-tight text-gray-900">{k.jenisHari === 'campuran' ? 'Latihan campuran' : 'Latihan hari ini'}</h1>
-          <p className="mt-0.5 text-sm text-gray-500">Hari ke-{k.ringkasan.hariKe} dari {k.ringkasan.totalHari} · sekitar 15 menit, pelan-pelan saja.</p>
+          <p className="mt-0.5 text-sm text-gray-500">Hari ke-{k.ringkasan.hariKe}{k.ringkasan.hariLagi !== null && k.ringkasan.hariLagi > 0 ? ` · ${k.ringkasan.hariLagi} hari lagi menuju TKA` : ''} · sekitar 15 menit, pelan-pelan saja.</p>
         </div>
       )}
       <SesiHarian sesiId={k.sesiId} butir={k.butir} sudahDijawab={k.sudahDijawab} total={k.total} sisaAlasan={k.sisaAlasan} />

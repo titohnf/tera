@@ -4,6 +4,7 @@ import type { HasilPesertaRpc } from '@/lib/tryout/ringkas-hasil'
 import { pilihSesi, pilihTantangan, urutanTerlemah, type Butir, type SkorTopik } from './pemilih'
 import { skorPerTopik, type BarisPeta } from './skor-topik'
 import { nilaiButir, teksKunci, TIPE_SESI } from './nilai'
+import { hitungWaktu } from './jadwal'
 
 /**
  * Sisi server Persiapan TKA (Matematika SD): menyusun sesi harian dari hasil try out, menyimpannya, dan
@@ -14,7 +15,6 @@ import { nilaiButir, teksKunci, TIPE_SESI } from './nilai'
 
 export const MAPEL = 'Matematika'
 export const JENJANG = 'SD'
-export const TOTAL_HARI = 30
 export const VERSI_PEMILIH = 1
 const KATA_SUMBER = 'SD Matematika'
 const TOPIK_BANK = Array.from({ length: 19 }, (_, i) => `AC-${13 + i}`)
@@ -37,7 +37,10 @@ export interface TopikLemah {
 
 export interface RingkasanRencana {
   hariKe: number
-  totalHari: number
+  /** Hari menuju hari pertama TKA; null bila tanggal TKA belum diisi. */
+  hariLagi: number | null
+  /** Bagian waktu rencana yang sudah lewat (0–1), untuk bilah kemajuan; null bila tanggal TKA belum diisi. */
+  bagianLewat: number | null
   topikLemah: TopikLemah[]
 }
 
@@ -109,15 +112,17 @@ async function skorTopikAnak(kode: string): Promise<SkorTopik[]> {
   return skorPerTopik(hasil?.paket ?? [], peta, KATA_SUMBER)
 }
 
-async function ringkasan(kode: string, hariKe: number): Promise<RingkasanRencana> {
+async function ringkasan(kode: string, hariKe: number, mulai: string, tanggalTka: string | null): Promise<RingkasanRencana> {
   const skor = await skorTopikAnak(kode)
   const nama = new Map<string, string>()
   const { data } = await createAdminClient().from('topik').select('id,nama').in('id', TOPIK_BANK)
   for (const t of (data ?? []) as { id: string; nama: string }[]) nama.set(t.id, t.nama)
   const urut = urutanTerlemah(skor).slice(0, 3)
+  const waktu = hitungWaktu(mulai, tanggalTka, hariWib(new Date().toISOString()))
   return {
     hariKe,
-    totalHari: TOTAL_HARI,
+    hariLagi: waktu.hariLagi,
+    bagianLewat: waktu.bagianLewat,
     topikLemah: urut.map((id) => ({
       nama: nama.get(id) ?? id,
       persen: Math.round((skor.find((s) => s.topikId === id)?.skor ?? 0) * 100),
@@ -169,13 +174,14 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
   if (!learnerId) return { jenis: 'tanpa_rencana' }
   const { data: rencana } = await admin
     .from('tka_rencana')
-    .select('id,hari_ke')
+    .select('id,hari_ke,mulai,tanggal_tka')
     .eq('learner_id', learnerId)
     .eq('mapel', MAPEL)
     .eq('status', 'aktif')
     .maybeSingle()
   if (!rencana) return { jenis: 'tanpa_rencana' }
-  const { id: rencanaId, hari_ke: hariKe } = rencana as { id: string; hari_ke: number }
+  const { id: rencanaId, hari_ke: hariKe, mulai, tanggal_tka: tanggalTka } = rencana as { id: string; hari_ke: number; mulai: string; tanggal_tka: string | null }
+  const rgk = (hari: number) => ringkasan(kode, hari, mulai, tanggalTka)
 
   const { data: sesiData } = await admin
     .from('tka_sesi_harian')
@@ -196,14 +202,14 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
     const j = semuaJawab.filter((x) => x.sesi_id === selesaiHariIni.id)
     return {
       jenis: 'selesai_hari_ini',
-      ringkasan: await ringkasan(kode, hariKe),
+      ringkasan: await rgk(hariKe),
       istirahat: selesaiHariIni.jenis === 'istirahat',
       benar: j.filter((x) => x.benar).length,
       total: selesaiHariIni.butir_ids.length,
     }
   }
 
-  if (hariKe > TOTAL_HARI) return { jenis: 'tamat', ringkasan: await ringkasan(kode, TOTAL_HARI) }
+  if (hitungWaktu(mulai, tanggalTka, hariIni).selesai) return { jenis: 'tamat', ringkasan: await rgk(hariKe) }
 
   let sesi = semuaSesi.find((s) => s.hari_ke === hariKe && !s.selesai_pada)
   if (!sesi) {
@@ -245,7 +251,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
       ...pilihan.ulang.map((b) => ({ b, bagian: 'ulang' as Bagian })),
     ]
     if (pilihan.jenis !== 'istirahat' && urut.length === 0) {
-      return { jenis: 'habis', ringkasan: await ringkasan(kode, hariKe) }
+      return { jenis: 'habis', ringkasan: await rgk(hariKe) }
     }
     const bagian: Record<string, Bagian> = {}
     for (const x of urut) bagian[x.b.id] = x.bagian
@@ -262,7 +268,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
     if (!sesiId) return { jenis: 'tanpa_rencana' }
     if (pilihan.jenis === 'istirahat') {
       await admin.rpc('tka_selesaikan_sesi', { p_access_code: kode, p_learner_id: null, p_sesi: sesiId })
-      return { jenis: 'selesai_hari_ini', ringkasan: await ringkasan(kode, hariKe + 1), istirahat: true, benar: 0, total: 0 }
+      return { jenis: 'selesai_hari_ini', ringkasan: await rgk(hariKe + 1), istirahat: true, benar: 0, total: 0 }
     }
     sesi = { id: sesiId as string, hari_ke: hariKe, jenis: pilihan.jenis, butir_ids: urut.map((x) => x.b.id), alasan: { bagian }, selesai_pada: null }
   }
@@ -281,7 +287,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
   })
   return {
     jenis: 'sesi',
-    ringkasan: await ringkasan(kode, hariKe),
+    ringkasan: await rgk(hariKe),
     sesiId: sesi.id,
     jenisHari: sesi.jenis,
     butir,

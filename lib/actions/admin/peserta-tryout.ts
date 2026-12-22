@@ -4,6 +4,7 @@ import { createAdminClient } from '@/lib/supabase/server-admin'
 import { getUser } from '@/lib/supabase/get-user'
 import { revalidatePath } from 'next/cache'
 import { akhirHariWib } from '@/lib/tryout/paket'
+import { TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
 
 /**
  * Peserta try out dari luar bimbel: dibuatkan kode, dan ditautkan ke akun
@@ -185,7 +186,7 @@ export async function ubahRencanaTka(formData: FormData): Promise<void> {
   const r = ada as { id: string; status: string } | null
   if (aksi === 'buka') {
     if (r && r.status === 'jeda') await ctx.admin.from('tka_rencana').update({ status: 'aktif' }).eq('id', r.id)
-    else if (!r) await ctx.admin.from('tka_rencana').insert({ learner_id: learnerId, mapel: 'Matematika', jenjang: 'SD' })
+    else if (!r) await ctx.admin.from('tka_rencana').insert({ learner_id: learnerId, mapel: 'Matematika', jenjang: 'SD', tanggal_tka: TANGGAL_TKA_SD_2027 })
   } else if (r && r.status === 'aktif') {
     await ctx.admin.from('tka_rencana').update({ status: 'jeda' }).eq('id', r.id)
   }
