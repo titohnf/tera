@@ -1,0 +1,126 @@
+{
+ "kunci_lama": [
+  {
+   "id": "cda88467-8739-4ace-af1a-b454cf7fdf95",
+   "quiz_id": "e3896a7f-e386-4c69-8530-517d9549fcfb",
+   "weight": 1,
+   "type": "mcq_single",
+   "options": {
+    "choices": [
+     "SCOBY tetap terbentuk dengan baik karena cahaya tidak akan memengaruhi fermentasi.",
+     "SCOBY gagal terbentuk karena keberadaan cahaya menghambat pertumbuhan mikroorganisme.",
+     "SCOBY terbentuk lebih cepat karena matahari dapat membantu mempercepat proses fermentasi.",
+     "SCOBY akan mengandung lebih banyak gula karena proses fermentasi tidak pernah berlangsung."
+    ]
+   },
+   "correct_answer": "SCOBY gagal terbentuk karena keberadaan cahaya menghambat pertumbuhan mikroorganisme."
+  },
+  {
+   "id": "e81232c2-1330-4130-8a1c-ed56e6f04f04",
+   "quiz_id": "e3896a7f-e386-4c69-8530-517d9549fcfb",
+   "weight": 1,
+   "type": "statement_grid",
+   "options": {
+    "statements": [
+     "Dini menyukai keputusan nenek yang memperlakukan warga seperti warga memperlakukan nenek.",
+     "Dini setuju dengan tindakan nenek saat merasa tidak enak hati bila merahasiakan pohon emas.",
+     "Dini merasa kagum sebab perilaku nenek terpuji dan layak dicontoh untuk orang lain."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   }
+  }
+ ],
+ "jawaban_lama": [],
+ "label_lama": [
+  {
+   "id": "b4e88a01-bc9b-4fe4-bab2-cf1e8e9325f8",
+   "paket": "Try Out TKA Matematika SMP Kelas 9 (Simulasi Paket 2)",
+   "no": 9,
+   "explanation_lama": "Lokasi 1, 3, 4 di lahan kosong: (9,-2) kosong di lokasi 4; (-2,9) di lokasi 2; (-9,-9) tepat di bedeng. PERIKSA: titik (-9,-9). [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "id": "5bf91825-7182-4f0d-b501-964347f52e7c",
+   "paket": "Try Out TKA Matematika SMP Kelas 9 (Simulasi Paket 2)",
+   "no": 17,
+   "explanation_lama": "Rusuk AC bertemu sisi tegak nomor 3 pada jaring-jaring. PERIKSA: dibaca dari gambar. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "id": "63824011-eb2c-4f10-89d4-17fe5ad056f1",
+   "paket": "Try Out TKA Matematika SMP Kelas 9 (Simulasi Paket 2)",
+   "no": 18,
+   "explanation_lama": "Sudut b sehadap/bertolak belakang dengan 46 derajat. PERIKSA: pembacaan gambar. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "id": "4009e744-6663-416b-8c43-d82d918e9d75",
+   "paket": "Try Out TKA Matematika SMP Kelas 9 (Simulasi Paket 2)",
+   "no": 19,
+   "explanation_lama": "Pagar tangga dua sisi sekitar 2 x 2,5 m = 5 m: besi 5,5 m paling hemat. PERIKSA: jumlah anak tangga dari gambar. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "id": "1ccf21d7-8800-44c5-a890-d1e77d59c16b",
+   "paket": "Try Out TKA Matematika SMP Kelas 9 (Simulasi Paket 2)",
+   "no": 20,
+   "explanation_lama": "Bayangan PQR sejajar dengan KLM (PQ sejajar KL dan terpisah). PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "id": "b9ad2f77-75df-463e-abac-511ddb0e9756",
+   "paket": "Try Out TKA Bahasa Indonesia SMP Kelas 9",
+   "no": 3,
+   "explanation_lama": "Istilah (navigasi otonom, LiDAR, Fleet Management System) dijelaskan dan ada glosarium; istilahnya teknis, bukan istilah yang familiar. [Kunci buatan Claude; PERIKSA.] Sumber bacaan: https://www.kompas.id/artikel/heboh-robot-pelayan-restoran-pertama-di-kuba | https://food.detik.com/info-kuliner/d-7660919/bule-ini-girang-lihat-robot-antar-makanan-di-hotel-china | https://radarsampit.jawapos.com/featured/2345605645/robot-pengantar-makanan-mulai-populer-di-as-jadi-andalan-saat-musim-dingin | https://kumparan.com/kumparanfood/robot-pengantar-makanan-tersedia-di-hotel-beijing-selama-olimpiade-musim-dingin-1xR1I7m1m1L/full | https://voi.id/berita/410805/dubai-sustainable-city-luncurkan-program-robot-pengantar-waktu-tunggunya-kurang-dari-30-menit | www.robotrunner.com/en/indoor-delivery-service-robot.html"
+  },
+  {
+   "id": "6c5c05fc-998a-4441-80e2-d8a09f1f4080",
+   "paket": "Try Out TKA Bahasa Indonesia SMP Kelas 9",
+   "no": 6,
+   "explanation_lama": "Infografik langkah 6: fermentasi butuh tempat hangat (24-29 C). Tanpa itu fermentasi tidak berlangsung sehingga gula tidak terpakai. Pilihan 2 dan 3 mengaitkan penyebab dengan cahaya, padahal syaratnya suhu. Soal ambigu. [Kunci buatan Claude; PERIKSA.] Sumber bacaan: https://kumparan.com/seputar-hobi/cara-membuat-scoby-kombucha-yang-mudah-dan-tepat-20U6EHsuNX9/full | https://picklesnhoney-com.translate.goog/how-to-make-kombucha-growing-a-scoby/?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tc | https://www-foodnetwork-com.translate.goog/how-to/packages/food-network-essentials/how-to-make-a-scoby?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tc"
+  },
+  {
+   "id": "9ed794ab-9422-4d29-88fa-d16e7c72c0d9",
+   "paket": "Try Out TKA Bahasa Indonesia SMP Kelas 9",
+   "no": 15,
+   "explanation_lama": "Peta menegaskan lokasi di Indonesia. Peta hanya gambar umum seluruh Indonesia, tidak menandai persebaran atau letak kawasan tertentu. [Kunci buatan Claude; PERIKSA.] Sumber bacaan: Situs Kementerian Kelautan dan Perikanan RI. https://kkp.go.id | https://lautsehat.id/ekonomi-hijau/lautsehat/kawasan-konservasi-laut-di-indonesia/ | https://jdih.maritim.go.id/cfind/source/files/permen-kp/permen-kp-nomor-31-tahun-2020.pdf"
+  },
+  {
+   "id": "1cf3ed08-e815-4cbc-a019-23bc9b4e3181",
+   "paket": "Try Out TKA Bahasa Indonesia SMP Kelas 9",
+   "no": 22,
+   "explanation_lama": "Larik \"suara kalong menghalau petang\", \"sebelum surya berlalu\", dan \"suara bedug bertalu-talu\" menggambarkan petang. \"Hamparan waktu\" tidak spesifik. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "id": "07772b8c-93c9-4cd5-a785-eae0ebbd5e18",
+   "paket": "Try Out TKA Bahasa Indonesia SMP Kelas 9",
+   "no": 23,
+   "explanation_lama": "Belalang berloncatan di semak: rindu yang bergejolak/tidak tenang namun indah. Bukan hilang begitu saja (kenangan di puisi bertahan: \"masih kudengar\") dan bukan keputusasaan. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "id": "d539e57a-627d-459b-8afa-93ed866d344e",
+   "paket": "Try Out TKA Bahasa Indonesia SMP Kelas 9 (Simulasi Paket 2)",
+   "no": 3,
+   "explanation_lama": "Teks disertai penjelasan istilah dan glosarium; banyak istilah asing sehingga bukan 'familiar'. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "id": "16e5c9da-7d13-40c1-b7f0-068d64d99a94",
+   "paket": "Try Out TKA Bahasa Indonesia SMP Kelas 9 (Simulasi Paket 2)",
+   "no": 7,
+   "explanation_lama": "Uji bertujuan mengetahui pengaruh larutan cuka terhadap biodegradasi bioplastik dibanding plastik konvensional. PERIKSA: pilihan D. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "id": "5779638b-cf65-4594-9f61-bbe996c847fc",
+   "paket": "Try Out TKA Bahasa Indonesia SMP Kelas 9 (Simulasi Paket 2)",
+   "no": 15,
+   "explanation_lama": "Peta menegaskan lokasi di Indonesia; tidak menunjukkan satu daerah atau letak spesifik. PERIKSA. [Kunci buatan Claude; PERIKSA.]"
+  }
+ ]
+}
