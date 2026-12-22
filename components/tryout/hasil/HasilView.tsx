@@ -48,6 +48,13 @@ export interface RingkasanPaket {
 
 const f = (n: number, d = 0) => n.toLocaleString("id-ID", { minimumFractionDigits: d, maximumFractionDigits: d });
 
+/** Apakah nama kelompok mapel ("Matematika SD Kelas 6") cocok dengan mapel yang diminta tautan. */
+function cocokAwal(nama: string, awal?: { jenjang?: string; mapel?: string }) {
+  if (!awal || (!awal.jenjang && !awal.mapel)) return false;
+  const n = nama.toLowerCase();
+  return (!awal.mapel || n.includes(awal.mapel.toLowerCase())) && (!awal.jenjang || n.includes(awal.jenjang.toLowerCase()));
+}
+
 /** "Try Out TKA Matematika SD Kelas 6 (Simulasi Paket 1)" → { nama, ket }. */
 function pecahJudul(judul: string) {
   const bersih = judul.replace(/^Try Out TKA\s+/i, "");
@@ -1085,7 +1092,24 @@ function kalimatGabungan(namaDepan: string, r: RingkasanMapel[]) {
   return `${namaDepan} paling kuat di ${namaPendek(atas.nama)} (${f(atas.rataNilai)}) dan paling perlu didampingi di ${namaPendek(bawah.nama)} (${f(bawah.rataNilai)}).`;
 }
 
-export default function HasilView({ nama, kode, paket, waAdmin }: { nama: string; kode: string; paket: RingkasanPaket[]; waAdmin: string }) {
+export default function HasilView({
+  nama,
+  kode,
+  paket,
+  waAdmin,
+  mode = "peserta",
+  awal,
+}: {
+  nama: string;
+  kode: string;
+  paket: RingkasanPaket[];
+  waAdmin: string;
+  /** "keluarga": dibuka dari akun orang tua bimbel, jadi tanpa ajakan berlangganan dan tanpa judul halaman (sudah ada di bilah atas). */
+  mode?: "peserta" | "keluarga";
+  /** Mapel yang ditampilkan paling depan (dari tautan rapor), mis. { jenjang: "SMP", mapel: "Matematika" }. */
+  awal?: { jenjang?: string; mapel?: string };
+}) {
+  const keluarga = mode === "keluarga";
   const namaDepan = nama.trim().split(/\s+/)[0] || nama;
   // Kelompokkan per mapel, tiap kelompok diurut dari pengerjaan paling awal.
   const kelompok = new Map<string, RingkasanPaket[]>();
@@ -1096,7 +1120,8 @@ export default function HasilView({ nama, kode, paket, waAdmin }: { nama: string
   // Matematika selalu di depan, mapel lain mengikuti urutan pengerjaan pertama.
   const mapel = [...kelompok.entries()]
     .map(([nm, t]) => [nm, [...t].sort((a, b) => a.dikirim.localeCompare(b.dikirim))] as const)
-    .sort((a, b) => Number(!/^Matematika/i.test(a[0])) - Number(!/^Matematika/i.test(b[0])));
+    .sort((a, b) => Number(!/^Matematika/i.test(a[0])) - Number(!/^Matematika/i.test(b[0])))
+    .sort((a, b) => Number(!cocokAwal(a[0], awal)) - Number(!cocokAwal(b[0], awal)));
   const ringkasan = mapel.map(([nm, t]) => susunRingkasan(nm, namaDepan, t));
   const adaDitinjau = paket.some((x) => x.soalDitinjau > 0);
   const adaSmaSmk = mapel.some(([nm]) => /^(?:.*\s)?(SMA|SMK|MA)(?:\s.*)?$/i.test(nm));
@@ -1145,10 +1170,12 @@ export default function HasilView({ nama, kode, paket, waAdmin }: { nama: string
 
   return (
     <div className="space-y-6 pb-20">
+      {!keluarga && (
       <div>
         <h1 className="text-xl font-semibold text-gray-900">Hasil Try Out TKA {nama}</h1>
         <p className="mt-0.5 text-sm text-gray-600">{paket.length} try out TKA sudah selesai dikerjakan. Berikut gambaran kesiapan {namaDepan} menghadapi TKA.</p>
       </div>
+      )}
 
       <p className="rounded-2xl bg-[#1b4f94] px-5 py-4 text-base font-semibold leading-snug text-white shadow-sm">{kalimatGabungan(namaDepan, ringkasan)}</p>
 
@@ -1180,6 +1207,7 @@ export default function HasilView({ nama, kode, paket, waAdmin }: { nama: string
         <BagianMapel key={nm} id={String(i)} nama={nm} titik={titik} ringkasan={ringkasan[i]} />
       ))}
 
+      {!keluarga && (
       <div ref={kartuCta} className="rounded-2xl border border-[#2a6ab5]/30 bg-gradient-to-br from-blue-50 to-white p-5">
         <h3 className="text-base font-semibold text-[#1b4f94]">Rencana belajar menuju TKA untuk {namaDepan}</h3>
         {topikPesan.length > 0 ? (
@@ -1199,6 +1227,7 @@ export default function HasilView({ nama, kode, paket, waAdmin }: { nama: string
           Tanyakan rencana belajar TKA lewat WhatsApp
         </a>
       </div>
+      )}
 
       {(adaDitinjau || adaSmaSmk) && (
         <div className="space-y-1 text-sm leading-relaxed text-gray-500">
@@ -1211,7 +1240,7 @@ export default function HasilView({ nama, kode, paket, waAdmin }: { nama: string
         </div>
       )}
 
-      {!ctaTerlihat && (
+      {!keluarga && !ctaTerlihat && (
         <div className="fixed inset-x-0 bottom-0 z-20 border-t border-gray-200 bg-white/95 px-4 py-3 shadow-[0_-4px_16px_rgba(0,0,0,0.06)] backdrop-blur">
           <div className="mx-auto flex max-w-3xl items-center justify-between gap-3">
             <p className="min-w-0 text-sm text-gray-800">

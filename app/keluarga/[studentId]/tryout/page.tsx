@@ -1,17 +1,14 @@
-import { redirect } from 'next/navigation'
 import { anakOrRedirect } from '@/lib/keluarga'
-import { TabelHasil } from '@/components/tryout/RiwayatKemampuan'
-import { muatMasukanAnak, muatTeksMasukan } from '@/lib/tryout/hasil-anak'
-import { soalPerSel } from '@/components/tryout/SoalPerSel'
-import { susunRiwayat } from '@/lib/tryout/riwayat-kemampuan'
+import HasilView from '@/components/tryout/hasil/HasilView'
+import { muatHasilKeluarga } from '@/lib/tryout/hasil-keluarga'
+import { NOMOR_WA_ADMIN } from '@/lib/kontak'
 
 export const metadata = { title: 'Try Out' }
 export const dynamic = 'force-dynamic'
 
 /**
- * Laporan Try Out untuk orang tua: skor dan kemampuan anak per bidang dan topik. Tampilan keluarga
- * memantau; mengerjakan try out dan membahas soalnya ada di tampilan siswa (`/siswa/<anak>/tryout`).
- * Tanpa pembanding nasional atau rata-rata peserta dan tanpa rincian indikator (itu untuk admin).
+ * Laporan Try Out untuk orang tua bimbel. Tampilannya komponen yang sama dengan halaman hasil peserta
+ * (`/tryout/hasil/<kode>`), tanpa ajakan berlangganan. `?mapel=<jenjang>|<mapel>` menaruh mapel itu paling depan.
  * Hasil muncul di sini setelah admin membuka hasilnya.
  */
 export default async function TryOutKeluargaPage({
@@ -22,11 +19,11 @@ export default async function TryOutKeluargaPage({
   searchParams: Promise<{ mapel?: string }>
 }) {
   const { studentId } = await params
-  const { mapel: kunciMapel } = await searchParams
-  await anakOrRedirect(studentId)
-  const masukan = (await muatMasukanAnak(studentId)).sort((a, b) => b.dikirim.localeCompare(a.dikirim))
+  const { mapel: kunci } = await searchParams
+  const { anak } = await anakOrRedirect(studentId)
+  const paket = await muatHasilKeluarga(studentId, anak.full_name)
 
-  if (masukan.length === 0) {
+  if (paket.length === 0) {
     return (
       <div className="rounded-xl bg-white p-4 shadow-kartu">
         <p className="font-semibold tracking-tight text-gray-900">Belum ada laporan try out</p>
@@ -37,20 +34,6 @@ export default async function TryOutKeluargaPage({
     )
   }
 
-  // Hanya ada rincian per mapel. Tanpa `?mapel=` (atau dengan kunci yang tidak dikenal) arahkan ke mapel pertama.
-  const semua = susunRiwayat(masukan)
-  const dipilih = semua.find((x) => x.kunci === kunciMapel)
-  if (!dipilih) redirect(`/keluarga/${studentId}/tryout?mapel=${encodeURIComponent(semua[0].kunci)}`)
-
-  // Soal dimuat hanya untuk try out mapel ini, supaya halaman tetap ringan.
-  const kuis = new Set(dipilih.tryOut.map((t) => t.quizId))
-  const denganTeks = await muatTeksMasukan(masukan.filter((x) => kuis.has(x.quizId)))
-  const mapel = susunRiwayat(denganTeks).find((x) => x.kunci === dipilih.kunci) ?? dipilih
-
-  return (
-    <section className="space-y-3 rounded-xl bg-white p-4 shadow-kartu">
-      <h2 className="text-base font-semibold tracking-tight text-gray-900">{mapel.judul}</h2>
-      <TabelHasil m={mapel} soal={soalPerSel(mapel)} />
-    </section>
-  )
+  const [jenjang, mapel] = kunci?.includes('|') ? kunci.split('|') : [undefined, kunci]
+  return <HasilView mode="keluarga" nama={anak.full_name} kode="" paket={paket} waAdmin={NOMOR_WA_ADMIN} awal={{ jenjang, mapel }} />
 }
