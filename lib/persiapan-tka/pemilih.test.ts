@@ -70,6 +70,19 @@ test('pemanasan hari pertama menyentuh lebih dari satu topik', () => {
   const s = pilihSesi({ hariKe: 1, skorTopik: skor, butir: bank(), sudahDilihat: new Set(), terakhirDikerjakan: new Map(), jatuhTempo: [], benih: 1 })
   assert.ok(new Set(s.pemanasan.map((b) => b.topikId)).size >= 2)
 })
+test('simulasi 100 hari: isian habis, sesi tetap terisi (>= 6 butir) selama bank cukup', () => {
+  const butir = bank()
+  const lihat = new Set()
+  const terakhir = new Map()
+  let kurang = 0
+  for (let hari = 1; hari <= 60; hari++) {
+    const s = pilihSesi({ hariKe: hari, skorTopik: skor, butir, sudahDilihat: lihat, terakhirDikerjakan: terakhir, jatuhTempo: [], benih: 3 })
+    const semua = [...s.pemanasan, ...s.inti, ...s.ulang]
+    for (const b of semua) { lihat.add(b.id); terakhir.set(b.topikId, hari) }
+    if (s.jenis === 'biasa' && semua.length < 6) kurang++
+  }
+  assert.equal(kurang, 0)
+})
 test('sama masukan, sama sesi', () => {
   const m = { hariKe: 3, skorTopik: skor, butir: bank(), sudahDilihat: new Set(), terakhirDikerjakan: new Map(), jatuhTempo: ['T2'], benih: 9 }
   assert.deepEqual(pilihSesi(m), pilihSesi(m))

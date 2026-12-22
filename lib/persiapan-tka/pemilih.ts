@@ -21,6 +21,7 @@
 export const AMBANG_BUTIR = 3
 export const JEDA_PEMANASAN_HARI = 3
 export const JUMLAH_PEMANASAN = 5
+export const UKURAN_SESI = 8
 
 export type Peruntukan = 'latihan' | 'ujian' | 'probe'
 
@@ -168,6 +169,15 @@ export function pilihSesi(m: MasukanPemilih): Sesi {
   const mudah = kandidatPemanasan.slice(0, 1)
   const sisa = kandidatPemanasan.slice(1)
   sesi.pemanasan = ambil([...mudah, ...sisa], JUMLAH_PEMANASAN)
+  // Isian latihan jumlahnya terbatas (±160 di bank SD) dan habis lebih dulu. Bila kurang, pemanasan diisi butir
+  // paling mudah (Bloom terendah) dari topik menurut prioritas yang sama, supaya sesi tidak menyusut di tengah rencana.
+  if (sesi.pemanasan.length < JUMLAH_PEMANASAN) {
+    const cadangan = urutanSumber
+      .flatMap((t) => dariTopik(t, (b) => b.peruntukan === 'latihan' && !b.isian && b.bloom <= 2).sort((x, y) => x.bloom - y.bloom))
+    const tambahan = ambil(cadangan, JUMLAH_PEMANASAN - sesi.pemanasan.length)
+    sesi.pemanasan.push(...tambahan)
+    if (tambahan.length > 0) sesi.alasan.push(`pemanasan ditambah ${tambahan.length} butir mudah karena isian habis`)
+  }
   sesi.alasan.push(
     lama.length > 0
       ? `pemanasan dari topik ≥ ${JEDA_PEMANASAN_HARI} hari tidak muncul, lalu topik terlemah: ${[...new Set(sesi.pemanasan.map((b) => b.topikId))].join(', ')}`
@@ -192,6 +202,19 @@ export function pilihSesi(m: MasukanPemilih): Sesi {
     const dapat = ambil(dariTopik(t, (b) => b.peruntukan === 'probe'), 1)
     sesi.ulang.push(...dapat)
     if (dapat.length > 0) sesi.alasan.push(`ulang ${t} (jatuh tempo)`)
+  }
+
+  // Pengisi akhir: sesi yang masih kurang dari ukuran wajar (bank menipis menjelang akhir rencana) dilengkapi
+  // butir apa pun yang belum dipakai — latihan dulu, lalu probe — menurut urutan topik terlemah.
+  const total = sesi.pemanasan.length + sesi.inti.length + sesi.ulang.length
+  if (total < UKURAN_SESI) {
+    const sisaTopik = [...new Set([...terlemah, ...m.butir.map((b) => b.topikId)])]
+    const pengisi = sisaTopik.flatMap((t) =>
+      dariTopik(t, () => true).sort((x, y) => (x.peruntukan === y.peruntukan ? x.bloom - y.bloom : x.peruntukan === 'latihan' ? -1 : 1)),
+    )
+    const tambahan = ambil(pengisi, UKURAN_SESI - total)
+    sesi.inti.push(...tambahan)
+    if (tambahan.length > 0) sesi.alasan.push(`sesi dilengkapi ${tambahan.length} butir sisa bank`)
   }
 
   return sesi
