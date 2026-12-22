@@ -200,6 +200,7 @@ export function TabelHasil({ m, soal }: { m: RiwayatMapel; soal?: Record<string,
                     <span className="hidden sm:inline">Try Out {i + 1}</span>
                   </span>
                   <span className={`block text-sm font-semibold tabular-nums sm:text-base ${to ? 'text-gray-900' : 'text-gray-300'}`}>{to && to.nilai !== null ? fmt(to.nilai) : '–'}</span>
+                  {to && to.nilai !== null && <span className={`mt-1 inline-block rounded-full px-2 py-0.5 text-xs font-semibold sm:text-sm ${tingkat(to.nilai).sel} ${tingkat(to.nilai).teks}`}>{tingkat(to.nilai).label}</span>}
                 </th>
               )
             })}
