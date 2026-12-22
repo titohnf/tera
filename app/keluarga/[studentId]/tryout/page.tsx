@@ -35,5 +35,5 @@ export default async function TryOutKeluargaPage({
   }
 
   const [jenjang, mapel] = kunci?.includes('|') ? kunci.split('|') : [undefined, kunci]
-  return <HasilView mode="keluarga" nama={anak.full_name} kode="" paket={paket} waAdmin={NOMOR_WA_ADMIN} awal={{ jenjang, mapel }} />
+  return <HasilView mode="keluarga" nama={anak.full_name} kode="" paket={paket} waAdmin={NOMOR_WA_ADMIN} awal={{ jenjang, mapel }} hrefPerkembangan={`/keluarga/${studentId}/tryout/perkembangan`} />
 }

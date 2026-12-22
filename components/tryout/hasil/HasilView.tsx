@@ -2,6 +2,8 @@
 
 import IsiSoal from "@/components/belajar/IsiSoal";
 import { kategoriNilai } from "@/lib/tryout/kategori-nilai";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import type { Simpul } from "@/lib/reports/kompetensi-tryout";
 
@@ -474,80 +476,44 @@ function RincianTry({ p }: { p: RingkasanPaket }) {
   );
 }
 
-/** Perubahan antara dua try out terakhir yang menguji topik, dalam kata dan dengan menyebut pembandingnya; kosong bila belum ada dua titik atau nilainya tetap. */
-function kataPerubahan(nilai: (number | null)[]) {
-  // Urutan try out (dari 1) yang punya nilai; yang kosong dilewati.
-  const ada = nilai.map((v, i) => ({ v, no: i + 1 })).filter((x): x is { v: number; no: number } => x.v !== null);
-  if (ada.length < 2) return null;
-  const akhir = ada[ada.length - 1];
-  const sebelum = ada[ada.length - 2];
-  const r = Math.round(akhir.v) - Math.round(sebelum.v);
-  if (r === 0) return null;
-  return { naik: r > 0, teks: `${r > 0 ? "Naik" : "Turun"} ${Math.abs(r)} poin dari Try Out ${sebelum.no}` };
+const PENANDA_DARI_LAPORAN = "tryout-perkembangan-dari";
+
+/** Tautan ke halaman perkembangan per topik semua try out satu mapel (bukan pop up, supaya tombol Kembali bekerja wajar). */
+function TautanPerkembangan({ href }: { href: string }) {
+  return (
+    <Link
+      href={href}
+      // Menandai bahwa halaman perkembangan dibuka dari laporan ini, supaya tombol Kembali di sana boleh memakai riwayat.
+      onClick={() => sessionStorage.setItem(PENANDA_DARI_LAPORAN, window.location.pathname + window.location.search)}
+      className="mt-4 block w-full rounded-xl border border-[#1b4f94] px-4 py-2.5 text-center text-sm font-semibold text-[#1b4f94] hover:bg-blue-50"
+    >
+      Lihat perkembangan lengkap per topik
+    </Link>
+  );
 }
 
-/** Tombol dan lembar layar penuh: perkembangan tiap topik di semua try out sekaligus, satu kolom per try out. */
-function PerkembanganLengkap({ titik }: { titik: RingkasanPaket[] }) {
+/** Tabel perkembangan tiap topik di semua try out sekaligus, satu kolom per try out. */
+function TabelPerkembangan({ titik, mapel, bilahSendiri }: { titik: RingkasanPaket[]; mapel: string; bilahSendiri: boolean }) {
+  // Bilah atas (setinggi 3,5 rem) menempel di kedua halaman, jadi judul kolom menempel tepat di bawahnya.
+  const atas = "top-14";
+  // Halaman yang menggulir sendiri; hanya bila kolomnya melebihi layar HP tabel digeser mendatar (dan judul kolom tidak lagi menempel).
+  const geser = titik.length > 2;
   const bidang = susunRincian(titik);
-  const [buka, setBuka] = useState(false);
   const [pilih, setPilih] = useState<{ judul: string; butir: Butir[] } | null>(null);
-  const dialog = useRef<HTMLDialogElement>(null);
-  useEffect(() => {
-    const d = dialog.current;
-    if (!d) return;
-    if (buka && !d.open) d.showModal();
-    if (!buka && d.open) d.close();
-  }, [buka]);
   const kolom = titik.map((_, i) => i);
   const lebarMin = 190 + titik.length * 76;
-  const Perubahan = ({ nilai }: { nilai: (number | null)[] }) => {
-    const k = kataPerubahan(nilai);
-    return k ? (
-      <span className="mt-1 block text-sm font-normal text-gray-600">
-        <span className={`font-semibold ${k.naik ? "text-emerald-700" : "text-rose-700"}`}>{k.naik ? "▲" : "▼"}</span> {k.teks}
-      </span>
-    ) : null;
-  };
   return (
     <>
-      <button
-        type="button"
-        onClick={() => setBuka(true)}
-        className="mt-4 w-full rounded-xl border border-[#1b4f94] px-4 py-2.5 text-sm font-semibold text-[#1b4f94] hover:bg-blue-50"
-      >
-        Lihat perkembangan lengkap per topik
-      </button>
-      <dialog
-        ref={dialog}
-        onClose={() => setBuka(false)}
-        onClick={(e) => {
-          if (e.target === dialog.current) setBuka(false);
-        }}
-        aria-label="Perkembangan per topik"
-        className="m-auto h-[100dvh] w-full max-w-3xl overflow-hidden rounded-none bg-white p-0 shadow-2xl backdrop:bg-black/50 sm:h-auto sm:max-h-[90vh] sm:rounded-2xl"
-      >
-        {buka && (
-          <div className="flex h-full max-h-[100dvh] flex-col sm:max-h-[90vh]">
-            <div className="flex items-start justify-between gap-3 border-b border-gray-200 px-4 py-3">
-              <div className="min-w-0">
-                <p className="text-sm font-semibold text-gray-900">Perkembangan per topik</p>
-                <p className="mt-0.5 text-sm text-gray-600">Ketuk sebuah persentase untuk melihat soal dan jawabannya.</p>
-              </div>
-              <button type="button" onClick={() => setBuka(false)} aria-label="Tutup" className="shrink-0 rounded-lg p-1.5 text-gray-500 hover:bg-gray-100">
-                <svg viewBox="0 0 20 20" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-                  <path d="M5 5l10 10M15 5L5 15" strokeLinecap="round" />
-                </svg>
-              </button>
-            </div>
-            <div className="min-h-0 flex-1 overflow-auto">
+      <div className={`-mx-4 ${bilahSendiri ? "" : "-mt-5 sm:mt-0"} ${geser ? "overflow-x-auto" : ""} border-y border-gray-200 bg-white sm:mx-0 sm:rounded-xl sm:border-0 sm:shadow-sm sm:ring-1 sm:ring-gray-900/5`}>
               <table className="w-full table-fixed border-separate border-spacing-0 text-left" style={{ minWidth: lebarMin }}>
                 <thead>
                   <tr>
-                    <th scope="col" className="sticky top-0 z-10 w-[46%] border-b border-gray-300 bg-white px-3 py-2.5 text-sm font-medium text-gray-600">
+                    <th scope="col" className={`sticky ${atas} z-10 w-[46%] border-b border-gray-300 bg-white px-3 py-2.5 text-sm font-medium text-gray-600`}>
                       Topik
+                      <span className="block font-semibold text-gray-900">{mapel}</span>
                     </th>
                     {kolom.map((i) => (
-                      <th key={i} scope="col" className="sticky top-0 z-10 border-b border-l border-gray-200 bg-white px-1 py-2.5 text-center">
+                      <th key={i} scope="col" className={`sticky ${atas} z-10 border-b border-l border-gray-200 bg-white px-1 py-2.5 text-center`}>
                         <span className="block text-sm font-medium leading-tight text-gray-600">Try Out {i + 1}</span>
                         <span className="block text-sm font-semibold tabular-nums text-gray-900">{f(titik[i].nilai, 0)}</span>
                         <span className={`mt-1 inline-block rounded-full px-2.5 py-0.5 text-sm font-semibold ${kategoriTka(titik[i].nilai).latar} ${kategoriTka(titik[i].nilai).teks}`}>{kategoriTka(titik[i].nilai).label}</span>
@@ -559,10 +525,9 @@ function PerkembanganLengkap({ titik }: { titik: RingkasanPaket[] }) {
                   <tbody key={bd.nama}>
                     <tr className="bg-gray-50">
                       <th scope="row" className="border-b border-gray-200 bg-gray-50 px-3 py-2.5 text-sm font-semibold leading-snug text-gray-900">
-                        <span className="relative block" style={{ paddingLeft: `${`${bi + 1}.`.length * 0.55 + 0.25 + 0.5}rem` }}>
+                        <span className="relative block break-words" style={{ paddingLeft: `${`${bi + 1}.`.length * 0.55 + 0.25 + 0.5}rem` }}>
                           <span className="absolute left-0 top-0 tabular-nums text-gray-700">{bi + 1}.</span>
                           {bd.nama}
-                          <Perubahan nilai={bd.persen} />
                         </span>
                       </th>
                       {kolom.map((i) => (
@@ -574,12 +539,11 @@ function PerkembanganLengkap({ titik }: { titik: RingkasanPaket[] }) {
                     {bd.topik.map((tp, ti) => (
                       <tr key={tp.nama}>
                         <th scope="row" className="border-b border-gray-200 px-3 py-2.5 text-sm font-normal leading-snug text-gray-800">
-                          <span className="relative block" style={{ paddingLeft: `${`${bi + 1}.${ti + 1}`.length * 0.55 + 0.25 + 0.5}rem` }}>
+                          <span className="relative block break-words" style={{ paddingLeft: `${`${bi + 1}.${ti + 1}`.length * 0.55 + 0.25 + 0.5}rem` }}>
                             <span className="absolute left-0 top-0 font-semibold tabular-nums text-gray-700">
                               {bi + 1}.{ti + 1}
                             </span>
                             {tp.nama}
-                            <Perubahan nilai={tp.per.map((x) => (x ? x.persen : null))} />
                           </span>
                         </th>
                         {kolom.map((i) => {
@@ -625,12 +589,48 @@ function PerkembanganLengkap({ titik }: { titik: RingkasanPaket[] }) {
                   </li>
                 ))}
               </ul>
+              <p className="px-3 pb-4 text-sm text-gray-600">Ketuk sebuah persentase untuk melihat soal dan jawabannya.</p>
             </div>
-            {pilih && <PopupSoal key={pilih.judul} judul={pilih.judul} butir={pilih.butir} onTutup={() => setPilih(null)} />}
-          </div>
-        )}
-      </dialog>
+      {pilih && <PopupSoal key={pilih.judul} judul={pilih.judul} butir={pilih.butir} onTutup={() => setPilih(null)} />}
     </>
+  );
+}
+
+/**
+ * Isi halaman perkembangan per topik satu mapel; `kembali` dipakai bila tidak ada riwayat penjelajahan (tautan dibuka langsung).
+ * `bilahSendiri`: halaman tanpa bilah atas dari tata letak (peserta berkode), jadi bilah "‹ Perkembangan per topik" digambar di sini.
+ */
+export function PerkembanganHalaman({ paket, mapel, kembali, bilahSendiri = false }: { paket: RingkasanPaket[]; mapel: string; kembali: string; bilahSendiri?: boolean }) {
+  const router = useRouter();
+  const titik = paket.filter((x) => pecahJudul(x.judul).nama === mapel).sort((a, b) => a.dikirim.localeCompare(b.dikirim));
+  const keLaporan = () => {
+    // Riwayat dipakai hanya bila halaman ini dibuka dari laporan lewat tautannya (posisi gulir laporan ikut kembali).
+    // Dibuka langsung (tautan dibagikan, tab baru, dimuat ulang), Kembali menuju laporannya.
+    const dariLaporan = sessionStorage.getItem(PENANDA_DARI_LAPORAN);
+    sessionStorage.removeItem(PENANDA_DARI_LAPORAN);
+    if (dariLaporan && window.history.length > 1) router.back();
+    else router.push(kembali);
+  };
+  return (
+    <div>
+      {bilahSendiri && (
+        <header className="sticky top-0 z-20 flex h-14 items-center gap-1 border-b border-gray-200 bg-white px-4 sm:px-6">
+          <button type="button" onClick={keLaporan} aria-label="Kembali" className="-ml-2 p-2 text-gray-400 transition-colors hover:text-gray-700">
+            <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
+            </svg>
+          </button>
+          <h1 className="text-base font-semibold text-gray-900">Perkembangan per topik</h1>
+        </header>
+      )}
+      <div className={bilahSendiri ? "mx-auto max-w-3xl overflow-x-clip px-4 pb-3 sm:p-4" : ""}>
+        {titik.length === 0 ? (
+          <p className="rounded-xl bg-white p-4 text-sm text-gray-600 shadow-sm ring-1 ring-gray-900/5">Belum ada hasil untuk mapel ini.</p>
+        ) : (
+          <TabelPerkembangan titik={titik} mapel={mapel} bilahSendiri={bilahSendiri} />
+        )}
+      </div>
+    </div>
   );
 }
 
@@ -713,7 +713,7 @@ function BidangRata({ titik }: { titik: RingkasanPaket[] }) {
 }
 
 /** Satu kartu per mapel, dengan tab: Ringkasan (grafik + titik lemah) lalu satu tab per try out. */
-function BagianMapel({ id, nama, titik, ringkasan }: { id: string; nama: string; titik: RingkasanPaket[]; ringkasan: RingkasanMapel }) {
+function BagianMapel({ id, nama, titik, ringkasan, hrefPerkembangan }: { id: string; nama: string; titik: RingkasanPaket[]; ringkasan: RingkasanMapel; hrefPerkembangan?: string }) {
   const [tab, setTab] = useState<string>("ringkasan");
   const p = titik.find((x) => x.id === tab);
   const label = (pid: string) => `Try Out ${titik.findIndex((x) => x.id === pid) + 1}`;
@@ -747,7 +747,7 @@ function BagianMapel({ id, nama, titik, ringkasan }: { id: string; nama: string;
 
       <div className="p-4 sm:p-5">
         {!p ? (
-          <IsiRingkasan r={ringkasan} titik={titik} />
+          <IsiRingkasan r={ringkasan} titik={titik} hrefPerkembangan={hrefPerkembangan} />
         ) : (
           <div>
           <div>
@@ -996,7 +996,7 @@ function Akordeon({ judul, ket, children }: { judul: string; ket?: string; child
   );
 }
 
-function IsiRingkasan({ r, titik }: { r: RingkasanMapel; titik: RingkasanPaket[] }) {
+function IsiRingkasan({ r, titik, hrefPerkembangan }: { r: RingkasanMapel; titik: RingkasanPaket[]; hrefPerkembangan?: string }) {
   const totalSoal = titik.reduce((a, t) => a + t.pohon.reduce((b, e) => b + e.jumlahSoal, 0), 0);
   const kecil = "rounded-full px-2.5 py-1 text-sm font-semibold";
   // Pembanding se-Indonesia hanya dipakai di ringkasan bila berlaku untuk semua try out; kalau sebagian, ada di tab try out terkait.
@@ -1080,7 +1080,7 @@ function IsiRingkasan({ r, titik }: { r: RingkasanMapel; titik: RingkasanPaket[]
           <PanelLemah titik={titik} />
         </Akordeon>
       </div>
-      {titik.length > 1 && titik.some((t) => t.pohon.length > 0) && <PerkembanganLengkap titik={titik} />}
+      {hrefPerkembangan && titik.length > 1 && titik.some((t) => t.pohon.length > 0) && <TautanPerkembangan href={hrefPerkembangan} />}
 
     </div>
   );
@@ -1111,6 +1111,7 @@ export default function HasilView({
   waAdmin,
   mode = "peserta",
   awal,
+  hrefPerkembangan,
 }: {
   nama: string;
   kode: string;
@@ -1120,6 +1121,8 @@ export default function HasilView({
   mode?: "peserta" | "keluarga";
   /** Mapel yang ditampilkan paling depan (dari tautan rapor), mis. { jenjang: "SMP", mapel: "Matematika" }. */
   awal?: { jenjang?: string; mapel?: string };
+  /** Alamat dasar halaman perkembangan per topik (tanpa query); `?mapel=<nama mapel>` ditambahkan. Tanpa ini, tombolnya tidak tampil. */
+  hrefPerkembangan?: string;
 }) {
   const keluarga = mode === "keluarga";
   const namaDepan = nama.trim().split(/\s+/)[0] || nama;
@@ -1218,7 +1221,7 @@ export default function HasilView({
       )}
 
       {mapel.map(([nm, titik], i) => (
-        <BagianMapel key={nm} id={String(i)} nama={nm} titik={titik} ringkasan={ringkasan[i]} />
+        <BagianMapel key={nm} id={String(i)} nama={nm} titik={titik} ringkasan={ringkasan[i]} hrefPerkembangan={hrefPerkembangan ? `${hrefPerkembangan}?mapel=${encodeURIComponent(nm)}` : undefined} />
       ))}
 
       {!keluarga && (

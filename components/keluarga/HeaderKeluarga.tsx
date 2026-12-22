@@ -2,7 +2,7 @@
 
 import Image from 'next/image'
 import Link from 'next/link'
-import { usePathname } from 'next/navigation'
+import { usePathname, useSearchParams } from 'next/navigation'
 import PemilihAnak from '@/components/keluarga/PemilihAnak'
 import { adalahKodeTopik } from '@/lib/belajar/kode-topik'
 import type { Anak } from '@/lib/keluarga'
@@ -96,6 +96,8 @@ const LAYAR_RINCI: Record<string, { judul: string; kembali: (kunci: string) => s
   // `/misi/<kode topik>` — halaman satu topik, tempat alurnya menyebutkan paket
   // berikutnya (migrasi 190). Panah kembalinya selalu ke peta, apa pun kodenya.
   misi: { judul: 'Topik', kembali: () => '/misi' },
+  // Perkembangan per topik satu mapel; kembali ke laporan mapel yang sama (query ditambahkan di bawah).
+  tryout: { judul: 'Perkembangan per topik', kembali: () => '/tryout' },
   penguasaan: {
     judul: 'Rincian Topik',
     kembali: kunci => (adalahKodeTopik(kunci) ? '/ketuntasan' : '/penguasaan'),
@@ -118,6 +120,7 @@ const LAYAR_DALAM: Record<string, { judul: string; kembali: (topik: string) => s
 
 export default function HeaderKeluarga({ anak }: { anak: Anak[] }) {
   const pathname = usePathname()
+  const mapelDibuka = useSearchParams().get('mapel')
   const cocok = pathname.match(/^\/keluarga\/([^/]+)\/([^/]+)(?:\/([^/]+))?(?:\/([^/]+))?/)
   const studentId = cocok?.[1]
   const bagian = cocok?.[2]
@@ -137,13 +140,15 @@ export default function HeaderKeluarga({ anak }: { anak: Anak[] }) {
      dari sana. Id-nya ditelusuri sendiri. */
   const anakDibuka = pathname.match(/^\/keluarga\/([^/]+)/)?.[1]
 
+  // Bilah menempel hanya di layar yang isinya tabel panjang (perkembangan per topik), supaya judul kolomnya
+  // bisa menempel tepat di bawahnya; layar lain tetap menggulir bersama halaman.
   return (
-    <header className="h-14 bg-white border-b border-gray-200 flex items-center px-4 sm:px-6">
+    <header className={`h-14 bg-white border-b border-gray-200 flex items-center px-4 sm:px-6 ${bagian === 'tryout' && cocok?.[3] ? 'sticky top-0 z-20' : ''}`}>
       {layar ? (
         <div className="flex items-center gap-1">
           {layar.kembali !== undefined && (
             <Link
-              href={`/keluarga/${studentId}${layar.kembali}`}
+              href={`/keluarga/${studentId}${layar.kembali}${bagian === 'tryout' && layar.kembali === '/tryout' && mapelDibuka ? `?mapel=${encodeURIComponent(mapelDibuka)}` : ''}`}
               aria-label="Kembali"
               /* `-ml-2` menarik panahnya kembali ke garis tepi isi halaman:
                  tanpa itu, padding tombol yang dibutuhkan ibu jari membuat

@@ -40,6 +40,7 @@ export default async function HasilKodePage({ params }: { params: Promise<{ kode
             nama={hasil.nama}
             kode={decodeURIComponent(kode).toUpperCase()}
             waAdmin={NOMOR_WA_ADMIN}
+            hrefPerkembangan={`/tryout/hasil/${encodeURIComponent(decodeURIComponent(kode).toUpperCase())}/perkembangan`}
             paket={hasil.paket.map((p) => ringkas(p, hasil.nama, decodeURIComponent(kode).toUpperCase()))}
           />
         )}
