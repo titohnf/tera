@@ -92,7 +92,12 @@ export async function materiKurikulumSesi(
   const berkas = ((data as { id: string; title: string; group_id: string | null }[] | null) ?? [])
     .filter((r) => r.group_id)
     .map((r) => ({ id: r.id, title: r.title, groupId: r.group_id as string }))
-  return [...berkas, ...(await materiInteraktifGrup(db, grup))]
+  // Dua grup bisa menunjuk topik mastery yang sama, sehingga materi interaktif
+  // yang sama muncul dua kali dengan id kembar — id ini dipakai sebagai `key`
+  // di daftar materi, dan materi yang sama memang tidak perlu ditampilkan ulang.
+  const semua = [...berkas, ...(await materiInteraktifGrup(db, grup))]
+  const terlihat = new Set<string>()
+  return semua.filter((m) => (terlihat.has(m.id) ? false : (terlihat.add(m.id), true)))
 }
 
 /**

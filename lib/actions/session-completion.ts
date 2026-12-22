@@ -56,6 +56,19 @@ async function bolehLihatSesi(
  */
 const PEMBAHASAN_WAJIB_SEJAK = new Date('2026-09-01T00:00:00+07:00')
 
+/**
+ * Sejak kapan pembahasan ujian Misi ditagih tanpa menunggu ada nilai.
+ *
+ * Nilai ujian Misi datang dari siswa (hasil ujiannya di Misi), bukan dari
+ * tutor, jadi nilai kosong tidak boleh menahan jurnal: tutor tidak bisa
+ * memaksa siswa mengerjakan ujian. Pembahasannya pekerjaan tutor sendiri,
+ * maka ditagih untuk setiap ujian Misi di sesi yang siswanya hadir — walau
+ * nilainya belum ada. Sebelumnya hanya ditagih setelah ada nilai (sesi 18 Des
+ * 2026 lolos review dengan ujian yang belum dikerjakan dan tanpa pembahasan).
+ * Tidak surut: sesi sebelum tanggal ini memakai aturan lama.
+ */
+const PEMBAHASAN_UJIAN_TANPA_NILAI_SEJAK = new Date('2026-12-01T00:00:00+07:00')
+
 /** Tautan yang benar-benar terisi, bukan sekadar kolom yang ada. */
 function adaTautan(url: string | null | undefined): boolean {
   return !!url?.trim()
@@ -89,7 +102,7 @@ export type CompletionCheck = {
    */
   gradedTampil: number
   gradesRequiredTampil: number
-  /** Asesmen ujian Misi yang sudah bernilai tetapi pembahasannya belum diisi. */
+  /** Asesmen ujian Misi yang pembahasannya belum diisi (sejak PEMBAHASAN_UJIAN_TANPA_NILAI_SEJAK, nilai kosong pun ditagih). */
   ujianTanpaPembahasan: number
   /** Sesi ini sudah kena aturan pembahasan? Lihat PEMBAHASAN_WAJIB_SEJAK. */
   pembahasanWajib: boolean
@@ -243,7 +256,9 @@ export async function getSessionCompletionStatus(sessionId: string): Promise<Com
       .not('score', 'is', null)
     ujianBernilai = (nilaiUjian ?? []).length
     const adaNilai = new Set((nilaiUjian ?? []).map(r => r.assessment_id))
-    ujianTanpaPembahasan = asesmenSistem.filter(a => adaNilai.has(a.id) && !adaTautan(a.pembahasan_url)).length
+    const tanpaNilaiJugaDitagih = new Date(session.scheduled_at) >= PEMBAHASAN_UJIAN_TANPA_NILAI_SEJAK
+    ujianTanpaPembahasan = asesmenSistem
+      .filter(a => (tanpaNilaiJugaDitagih || adaNilai.has(a.id)) && !adaTautan(a.pembahasan_url)).length
   }
 
   const hasTopic = !!(session.topic?.trim())
