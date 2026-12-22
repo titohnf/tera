@@ -1,0 +1,47 @@
+[
+ {
+  "idx": 44,
+  "id": "10be5e00-4c43-424e-83da-70c3e8de1b67",
+  "alasan": "verif1:beda A=Salah B=?"
+ },
+ {
+  "idx": 83,
+  "id": "1a6a30d9-2c55-47a7-a615-198a36aaf13a",
+  "alasan": "verif2:beda"
+ },
+ {
+  "idx": 158,
+  "id": "369b4ea0-316d-41fc-b317-3052d408f7c9",
+  "alasan": "verif1:beda A=Benar B=?"
+ },
+ {
+  "idx": 272,
+  "id": "5ef679bb-5ffe-4f2c-b2c5-8a3c501fe69e",
+  "alasan": "verif2:beda"
+ },
+ {
+  "idx": 306,
+  "id": "67f05095-db5e-4454-a969-3c0160b55544",
+  "alasan": "verif1:beda A=Benar B=?"
+ },
+ {
+  "idx": 451,
+  "id": "9a7b4537-f622-4612-beac-86ac4125bf98",
+  "alasan": "verif1:beda A=? B=Benar"
+ },
+ {
+  "idx": 596,
+  "id": "cbc6d034-5014-4fde-9dc6-fef6fa88b18d",
+  "alasan": "verif1:beda A=D B=A"
+ },
+ {
+  "idx": 639,
+  "id": "da3e1577-250b-4e57-9ed6-7b4fdec4d023",
+  "alasan": "verif2:beda"
+ },
+ {
+  "idx": 660,
+  "id": "df9278bb-ce85-40af-a622-9afaf5c62d3c",
+  "alasan": "verif2:beda"
+ }
+]

@@ -3,7 +3,7 @@ import { bersihkanPembahasan } from '@/lib/tryout/bersihkan-pembahasan'
 import type { HasilPesertaRpc } from '@/lib/tryout/ringkas-hasil'
 import { pilihSesi, pilihTantangan, urutanTerlemah, type Butir, type SkorTopik } from './pemilih'
 import { skorPerTopik, type BarisPeta } from './skor-topik'
-import { nilaiButir, teksKunci, TIPE_SESI } from './nilai'
+import { nilaiButir, teksKunci } from './nilai'
 import { hitungWaktu } from './jadwal'
 import { hitungHasilCek, hitungKemajuan, MIN_DATA, type JawabanTopik, type Tahap } from './kemajuan'
 
@@ -89,7 +89,10 @@ async function muatBank(): Promise<Butir[]> {
       .in('topik_id', TOPIK_BANK)
       .eq('status_verifikasi', 'aktif')
       .in('peruntukan', ['latihan', 'probe'])
-      .in('type', [...TIPE_SESI])
+      // Keputusan 23 Des 2026: soal isian tidak dipakai (TKA tidak punya isian), dan hanya butir yang kuncinya
+      // sudah lulus pemeriksaan tiga lapis (kunci_ditinjau) yang boleh dipilih untuk anak.
+      .in('type', ['mcq_single', 'true_false'])
+      .eq('kunci_ditinjau', true)
       .range(dari, dari + 999)
     const baris = (data ?? []) as BarisBank[]
     for (const b of baris) {

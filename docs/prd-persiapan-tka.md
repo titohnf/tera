@@ -227,3 +227,13 @@ Catatan: satu pengembang, termasuk libur Natal dan Tahun Baru. Bila (a) belum se
 - `docs/rancangan-persiapan-tka.md`: keputusan council 23 Des (sebagian usang).
 - `docs/audit-cakupan-tka-sd-mat.md`: cakupan bank soal terhadap 30 indikator.
 - Kode: `lib/persiapan-tka/`, `app/umum/persiapan/`, migrasi `supabase/migrations/280_persiapan_tka.sql` (sudah dijalankan).
+
+## 6B. Pemeriksaan kunci bank latihan (23 Des 2026)
+
+- Soal isian (200) dibuang: TKA tidak punya isian. Bank latihan = 757 butir (568 PG + 189 B/S).
+- Temuan mutu: 567 dari 568 kunci PG = A, 77% kunci adalah opsi terpanjang, B/S 172 benar : 17 salah. Pola ini membocorkan jawaban.
+- Perbaikan: 439 PG ditulis ulang dan diacak (kunci A152/B140/C146/D130, terpanjang 19%), 78 pernyataan B/S dibalik jadi salah (98 benar : 91 salah).
+- Pemeriksaan buta oleh dua penyelesai independen (Sonnet dan Opus): 509 dari 513 butir yang diubah lulus; 129 butir hanya diacak lulus pada pemeriksaan awal.
+- 748 butir ditandai `kunci_ditinjau=true`; 9 ditolak (daftar: `docs/audit-kunci-persiapan-tka-ditolak.json`). Pemilih hanya membaca butir bertanda ini.
+- Keterbatasan: belum ada lapisan kode independen untuk soal berangka; beberapa penyelesai mengaku menghitung di kepala.
+- Cadangan bank asli: ~/tera-cadangan-bank-persiapan-tka-2026-12-23.json.
