@@ -13,6 +13,8 @@ export default async function LoginPage() {
   const tampilan = tampilanDariHost(host)
   const lawan = hostUntuk(host, tampilan === 'sora' ? 'app' : 'sora')
   const protokol = h.get('x-forwarded-proto') ?? (host?.includes('localhost') ? 'http' : 'https')
-  const hrefLawan = lawan ? `${protokol}://${lawan}/login` : null
+  // Dari `sora.` (kode) tidak ada tautan ke pintu email: peserta berkode tidak punya akun orang tua, dan tombol
+  // "Orang tua atau wali?" di sana membingungkan mereka. Dari `app.` tautan ke pintu kode tetap ada.
+  const hrefLawan = lawan && tampilan === 'app' ? `${protokol}://${lawan}/login` : null
   return <FormLoginHalaman tampilan={tampilan} hrefLawan={hrefLawan} />
 }

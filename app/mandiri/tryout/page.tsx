@@ -4,6 +4,7 @@ import { createClient } from '@/lib/supabase/server'
 import { nilaiDariHasil } from '@/lib/tryout/nilai-hasil'
 import DaftarTryOut, { paketTryOutTerbit } from '@/components/tryout/DaftarTryOut'
 import type { HasilTryOut } from '@/components/tryout/HasilPeserta'
+import TautanLaporan from '@/components/tryout/TautanLaporan'
 
 export const metadata = { title: 'Try Out' }
 export const dynamic = 'force-dynamic'
@@ -16,6 +17,7 @@ export default async function TryOutMandiri() {
   const [paket, { data }, { data: penguji }] = await Promise.all([paketTryOutTerbit(supabase), supabase.rpc('hasil_tryout_saya'), supabase.rpc('akun_penguji')])
   return (
     <div className="space-y-5">
+      {((data as HasilTryOut | null)?.paket.length ?? 0) > 0 && <TautanLaporan href="/mandiri/tryout/laporan" />}
       <DaftarTryOut
         paket={paket}
         hasil={(data as HasilTryOut | null) ?? null}

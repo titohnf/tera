@@ -1110,6 +1110,7 @@ export default function HasilView({
   paket,
   waAdmin,
   mode = "peserta",
+  sapaan = "nama",
   awal,
   hrefPerkembangan,
 }: {
@@ -1117,13 +1118,23 @@ export default function HasilView({
   kode: string;
   paket: RingkasanPaket[];
   waAdmin: string;
-  /** "keluarga": dibuka dari akun orang tua bimbel, jadi tanpa ajakan berlangganan dan tanpa judul halaman (sudah ada di bilah atas). */
-  mode?: "peserta" | "keluarga";
+  /**
+   * Siapa yang membuka laporan ini:
+   * - "peserta": halaman hasil berkode yang berdiri sendiri (judul halaman + ajakan berlangganan);
+   * - "umum": peserta luar di area `/umum` (judulnya sudah di bilah atas, ajakan berlangganan tetap ada);
+   * - "langganan": akun langganan di `/mandiri` (judul di bilah atas, tanpa ajakan);
+   * - "keluarga": orang tua bimbel (seperti "langganan", dan hanya mapel yang dituju dari rapor yang tampil).
+   */
+  mode?: "peserta" | "umum" | "langganan" | "keluarga";
+  /** Sudut pandang kalimat ringkasan: nama anak (dibaca orang tua) atau "Kamu" (dibaca siswa sendiri). */
+  sapaan?: "nama" | "kamu";
   /** Mapel yang ditampilkan paling depan (dari tautan rapor), mis. { jenjang: "SMP", mapel: "Matematika" }. */
   awal?: { jenjang?: string; mapel?: string };
   /** Alamat dasar halaman perkembangan per topik (tanpa query); `?mapel=<nama mapel>` ditambahkan. Tanpa ini, tombolnya tidak tampil. */
   hrefPerkembangan?: string;
 }) {
+  const tanpaJudul = mode !== "peserta";
+  const tanpaAjakan = mode === "keluarga" || mode === "langganan";
   const keluarga = mode === "keluarga";
   const namaDepan = nama.trim().split(/\s+/)[0] || nama;
   // Kelompokkan per mapel, tiap kelompok diurut dari pengerjaan paling awal.
@@ -1138,8 +1149,10 @@ export default function HasilView({
     .sort((a, b) => Number(!/^Matematika/i.test(a[0])) - Number(!/^Matematika/i.test(b[0])))
     .sort((a, b) => Number(!cocokAwal(a[0], awal)) - Number(!cocokAwal(b[0], awal)));
   // Akun keluarga masuk lewat satu mapel di rapor: yang tampil hanya mapel itu. Tanpa tujuan yang dikenal, semuanya.
+  const kamu = sapaan === "kamu";
+  const subjek = kamu ? "Kamu" : namaDepan;
   const mapel = keluarga && semuaMapel.some(([nm]) => cocokAwal(nm, awal)) ? semuaMapel.filter(([nm]) => cocokAwal(nm, awal)) : semuaMapel;
-  const ringkasan = mapel.map(([nm, t]) => susunRingkasan(nm, namaDepan, t));
+  const ringkasan = mapel.map(([nm, t]) => susunRingkasan(nm, subjek, t));
   const adaDitinjau = paket.some((x) => x.soalDitinjau > 0);
   const adaSmaSmk = mapel.some(([nm]) => /^(?:.*\s)?(SMA|SMK|MA)(?:\s.*)?$/i.test(nm));
 
@@ -1168,7 +1181,7 @@ export default function HasilView({
   // Pesan WhatsApp memuat topik prioritas, supaya admin langsung tahu konteksnya.
   const topikPesan = ringkasan.flatMap((r) => r.prioritas.slice(0, 2).map((t) => `TKA ${r.nama}: ${t}`));
   const pesanWa = encodeURIComponent(
-    `Halo Bimbel Tera, saya orang tua ${nama} (kode peserta ${kode}). Saya sudah membaca hasil try out TKA ${namaDepan}` +
+    (kamu ? `Halo Bimbel Tera, saya ${nama} (kode peserta ${kode}). Saya sudah membaca hasil try out TKA saya` : `Halo Bimbel Tera, saya orang tua ${nama} (kode peserta ${kode}). Saya sudah membaca hasil try out TKA ${namaDepan}`) +
       (topikPesan.length > 0 ? ` dan ingin tahu rencana belajar menuju TKA untuk topik yang masih lemah:\n- ${topikPesan.join("\n- ")}\n` : ". ") +
       `Mohon info berlangganan Tera yang sesuai.`,
   );
@@ -1187,17 +1200,17 @@ export default function HasilView({
 
   return (
     <div className="space-y-6 pb-20">
-      {!keluarga && (
+      {!tanpaJudul && (
       <div>
         <h1 className="text-xl font-semibold text-gray-900">Hasil Try Out TKA {nama}</h1>
         <p className="mt-0.5 text-sm text-gray-600">{paket.length} try out TKA sudah selesai dikerjakan. Berikut gambaran kesiapan {namaDepan} menghadapi TKA.</p>
       </div>
       )}
 
-      {!(keluarga && mapel.length === 1) && <p className="rounded-2xl bg-[#1b4f94] px-5 py-4 text-base font-semibold leading-snug text-white shadow-sm">{kalimatGabungan(namaDepan, ringkasan)}</p>}
+      {!(tanpaJudul && mapel.length === 1) && <p className="rounded-2xl bg-[#1b4f94] px-5 py-4 text-base font-semibold leading-snug text-white shadow-sm">{kalimatGabungan(subjek, ringkasan)}</p>}
 
       {mapel.length > 1 && (
-        <nav aria-label="Pilih mapel" className="sticky top-0 z-10 -mx-4 border-b border-gray-200 bg-[#eef3f8]/95 px-4 py-3 backdrop-blur">
+        <nav aria-label="Pilih mapel" className={`sticky ${mode === "umum" || mode === "langganan" ? "top-14" : "top-0"} z-10 -mx-4 border-b border-gray-200 bg-[#eef3f8]/95 px-4 py-3 backdrop-blur`}>
           <div role="tablist" className="flex gap-2 overflow-x-auto">
             {mapel.map(([nm], i) => {
               const on = aktifMapel === String(i);
@@ -1224,15 +1237,15 @@ export default function HasilView({
         <BagianMapel key={nm} id={String(i)} nama={nm} titik={titik} ringkasan={ringkasan[i]} hrefPerkembangan={hrefPerkembangan ? `${hrefPerkembangan}?mapel=${encodeURIComponent(nm)}` : undefined} />
       ))}
 
-      {!keluarga && (
+      {!tanpaAjakan && (
       <div ref={kartuCta} className="rounded-2xl border border-[#2a6ab5]/30 bg-gradient-to-br from-blue-50 to-white p-5">
-        <h3 className="text-base font-semibold text-[#1b4f94]">Rencana belajar menuju TKA untuk {namaDepan}</h3>
+        <h3 className="text-base font-semibold text-[#1b4f94]">Rencana belajar menuju TKA untuk {kamu ? "kamu" : namaDepan}</h3>
         {topikPesan.length > 0 ? (
           <p className="mt-2 text-sm text-gray-700">
-            Di Tera, latihan soal dan materi disusun per topik, jadi persiapan TKA bisa langsung difokuskan ke {topikPesan.length} topik yang paling perlu didampingi (tercantum di atas).
+            Di Tera, latihan soal dan materi disusun per topik, jadi persiapan TKA bisa langsung difokuskan ke {topikPesan.length} topik yang paling perlu {kamu ? "kamu perkuat" : "didampingi"} (tercantum di atas).
           </p>
         ) : (
-          <p className="mt-2 text-sm text-gray-700">Hasil {namaDepan} sudah baik. Di Tera, latihan soal dan materi bisa dipakai untuk menjaga dan mengasah kesiapannya menghadapi TKA.</p>
+          <p className="mt-2 text-sm text-gray-700">{kamu ? "Hasilmu sudah baik. Di Tera, latihan soal dan materi bisa dipakai untuk menjaga dan mengasah kesiapanmu menghadapi TKA." : `Hasil ${namaDepan} sudah baik. Di Tera, latihan soal dan materi bisa dipakai untuk menjaga dan mengasah kesiapannya menghadapi TKA.`}</p>
         )}
         <p className="mt-3 text-sm text-gray-700">Riwayat try out TKA ini ikut tersimpan di akun Tera, lengkap dengan laporan kemajuan persiapan TKA.</p>
         <a
@@ -1257,11 +1270,11 @@ export default function HasilView({
         </div>
       )}
 
-      {!keluarga && !ctaTerlihat && (
+      {!tanpaAjakan && !ctaTerlihat && (
         <div className="fixed inset-x-0 bottom-0 z-20 border-t border-gray-200 bg-white/95 px-4 py-3 shadow-[0_-4px_16px_rgba(0,0,0,0.06)] backdrop-blur">
           <div className="mx-auto flex max-w-3xl items-center justify-between gap-3">
             <p className="min-w-0 text-sm text-gray-800">
-              Ingin {namaDepan} lebih siap TKA? <span className="hidden sm:inline">Tanya rencana belajarnya.</span>
+              {kamu ? "Ingin lebih siap TKA?" : `Ingin ${namaDepan} lebih siap TKA?`} <span className="hidden sm:inline">Tanya rencana belajarnya.</span>
             </p>
             <a
               href={hrefWa}

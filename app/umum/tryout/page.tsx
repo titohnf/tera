@@ -5,6 +5,7 @@ import { createClient } from '@/lib/supabase/server'
 import { nilaiDariHasil } from '@/lib/tryout/nilai-hasil'
 import DaftarTryOut, { paketTryOutTerbit } from '@/components/tryout/DaftarTryOut'
 import type { HasilTryOut } from '@/components/tryout/HasilPeserta'
+import TautanLaporan from '@/components/tryout/TautanLaporan'
 
 export const metadata = { title: 'Try Out' }
 export const dynamic = 'force-dynamic'
@@ -19,6 +20,7 @@ export default async function TryOutUmum() {
   const paket = semuaPaket.filter((p) => !jenjang || p.jenjang === jenjang || p.jenjang === 'Lainnya')
   return (
     <div className="space-y-5">
+      {((data as HasilTryOut | null)?.paket.length ?? 0) > 0 && <TautanLaporan href="/umum/tryout/laporan" />}
       <DaftarTryOut
         paket={paket}
         hasil={(data as HasilTryOut | null) ?? null}

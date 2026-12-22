@@ -1,0 +1,33 @@
+import { alihkanKeTampilanSiswa, umumContext } from '@/lib/umum'
+import { createClient } from '@/lib/supabase/server'
+import { NOMOR_WA_ADMIN } from '@/lib/kontak'
+import HasilView from '@/components/tryout/hasil/HasilView'
+import { ringkas, type HasilPesertaRpc } from '@/lib/tryout/ringkas-hasil'
+
+export const metadata = { title: 'Laporan' }
+export const dynamic = 'force-dynamic'
+
+/**
+ * Laporan hasil try out untuk peserta luar yang masuk dengan kode. Komponen dan datanya sama dengan halaman hasil
+ * berkode (`/tryout/hasil/<kode>`), akun keluarga, dan akun langganan; bedanya hanya ajakan berlangganan yang tetap ada.
+ */
+export default async function LaporanUmum() {
+  const { kode, nama, studentId } = await umumContext()
+  await alihkanKeTampilanSiswa(studentId, (id) => `/siswa/${id}/tryout`)
+  const { data } = await (await createClient()).rpc('hasil_peserta_tryout', { p_kode: kode })
+  const hasil = (data as HasilPesertaRpc | null) ?? null
+  const paket = (hasil?.paket ?? []).map((p) => ringkas(p, nama, kode))
+  if (paket.length === 0) {
+    return (
+      <div className="rounded-xl bg-white p-5 shadow ring-1 ring-gray-900/5">
+        <p className="font-semibold text-gray-900">Belum ada laporan try out</p>
+        <p className="mt-1 text-sm text-gray-600">
+          {hasil && hasil.menunggu.length > 0
+            ? 'Jawabanmu sudah kami terima. Laporan dibuka setelah seluruh sesi try out selesai dan hasilnya diumumkan.'
+            : 'Laporan muncul di sini setelah kamu mengerjakan try out dan hasilnya dibuka.'}
+        </p>
+      </div>
+    )
+  }
+  return <HasilView mode="umum" sapaan="kamu" nama={nama} kode={kode} paket={paket} waAdmin={NOMOR_WA_ADMIN} hrefPerkembangan="/umum/tryout/laporan/perkembangan" />
+}

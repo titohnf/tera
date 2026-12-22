@@ -3,6 +3,7 @@ import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import DaftarTryOut, { paketTryOutTerbit } from '@/components/tryout/DaftarTryOut'
 import type { HasilTryOut } from '@/components/tryout/HasilPeserta'
+import TautanLaporan from '@/components/tryout/TautanLaporan'
 import { muatNilaiAnak } from '@/lib/tryout/hasil-anak'
 import { jenjangAnak } from '@/lib/tryout/jenjang-anak'
 import { kodeAnak } from '@/lib/tryout/kode-anak'
@@ -44,6 +45,9 @@ export default async function TryOutSiswaPage({ params }: { params: Promise<{ st
 
   return (
     <div className="space-y-5">
+      {/* Selalu tampil: `hasil` di atas hanya mengenal percobaan tanpa jadwal, sedangkan laporan juga memuat percobaan di jadwal.
+          Bila belum ada hasil yang dibuka, halaman laporannya sendiri menjelaskannya. */}
+      <TautanLaporan href={`/siswa/${studentId}/tryout/laporan`} />
       <DaftarTryOut
         paket={paket}
         hasil={hasil}
