@@ -125,9 +125,9 @@ export default async function PersiapanTka() {
     return (
       <div className="space-y-4">
         <div className="rounded-2xl bg-white p-6 text-center shadow ring-1 ring-gray-900/5">
-          <p className="text-xl font-bold text-gray-900">{k.istirahat ? 'Hari ini istirahat 😴' : 'Latihan hari ini selesai 🎉'}</p>
+          <p className="text-xl font-bold text-gray-900">{k.tenang ? 'Kamu sudah siap 🌟' : k.istirahat ? 'Hari ini istirahat 😴' : 'Latihan hari ini selesai 🎉'}</p>
           <p className="mt-2 text-sm text-gray-600">
-            {k.istirahat ? 'Tidak ada soal hari ini. Besok kita lanjut lagi.' : `${k.benar} dari ${k.total} soal kamu jawab dengan benar. Sampai ketemu besok.`}
+            {k.tenang ? 'Hari ini tidak ada soal baru. Tidur yang cukup, sarapan dulu, dan percaya pada dirimu. Semangat!' : k.istirahat ? 'Tidak ada soal hari ini. Besok kita lanjut lagi.' : `${k.benar} dari ${k.total} soal kamu jawab dengan benar. Sampai ketemu besok.`}
           </p>
         </div>
         <KartuPerjalanan r={k.ringkasan} />

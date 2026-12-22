@@ -34,3 +34,18 @@ export function hitungWaktu(mulai: string, tanggalTka: string | null, hariIni: s
   const lewat = Math.min(1, Math.max(0, selisihHari(mulai, hariIni) / total))
   return { hariLagi, bagianLewat: lewat, selesai: hariLagi <= -HARI_UJIAN }
 }
+
+/**
+ * Menjelang TKA (keputusan council 23 Des 2026), dihitung dari tanggal, bukan keputusan manual:
+ * - 'biasa'  : lebih dari 7 hari lagi.
+ * - 'ringan' : H-7 sampai H-4, sesi pendek (±10 menit), tanpa topik baru.
+ * - 'tenang' : H-3 sampai hari ujian, tanpa soal sama sekali (istirahat dan pesan semangat).
+ */
+export type ModeMenjelang = 'biasa' | 'ringan' | 'tenang'
+export const BUTIR_SESI_RINGAN = 5
+
+export function modeMenjelangTka(hariLagi: number | null): ModeMenjelang {
+  if (hariLagi === null || hariLagi > 7) return 'biasa'
+  if (hariLagi >= 4) return 'ringan'
+  return 'tenang'
+}

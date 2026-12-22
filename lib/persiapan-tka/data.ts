@@ -4,7 +4,7 @@ import type { HasilPesertaRpc } from '@/lib/tryout/ringkas-hasil'
 import { pilihSesi, pilihTantangan, urutanTerlemah, type Butir, type SkorTopik } from './pemilih'
 import { skorPerTopik, type BarisPeta } from './skor-topik'
 import { nilaiButir, teksKunci } from './nilai'
-import { hitungWaktu } from './jadwal'
+import { BUTIR_SESI_RINGAN, hitungWaktu, modeMenjelangTka } from './jadwal'
 import { hitungHasilCek, hitungKemajuan, MIN_DATA, type JawabanTopik, type Tahap } from './kemajuan'
 
 /**
@@ -66,7 +66,7 @@ export type Keadaan =
   | { jenis: 'belum_ada_hasil' }
   | { jenis: 'habis'; ringkasan: RingkasanRencana }
   | { jenis: 'tamat'; ringkasan: RingkasanRencana }
-  | { jenis: 'selesai_hari_ini'; ringkasan: RingkasanRencana; istirahat: boolean; benar: number; total: number }
+  | { jenis: 'selesai_hari_ini'; ringkasan: RingkasanRencana; istirahat: boolean; tenang?: boolean; benar: number; total: number }
   | { jenis: 'sesi'; ringkasan: RingkasanRencana; sesiId: string; jenisHari: string; butir: ButirTampil[]; sudahDijawab: number; total: number; sisaAlasan: number }
 
 const hariWib = (iso: string) => new Date(iso).toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' })
@@ -281,6 +281,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
       jenis: 'selesai_hari_ini',
       ringkasan: await rgk(hariKe),
       istirahat: selesaiHariIni.jenis === 'istirahat',
+      tenang: selesaiHariIni.jenis === 'istirahat' && modeMenjelangTka(hitungWaktu(mulai, tanggalTka, hariIni).hariLagi) === 'tenang',
       benar: j.filter((x) => x.benar).length,
       total: selesaiHariIni.butir_ids.length,
     }
@@ -313,15 +314,25 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
     }
     const jatuhTempo = [...salahTerakhir.entries()].filter(([, h]) => hariKe - h >= 3).map(([t]) => t)
 
-    const pilihan = pilihSesi({
-      hariKe,
+    const mode = modeMenjelangTka(hitungWaktu(mulai, tanggalTka, hariIni).hariLagi)
+    // Ringan (H-7..H-4): hanya topik yang sudah pernah dikerjakan, tanpa topik baru. Tenang (H-3..ujian): tanpa soal.
+    const bankSesi = mode === 'ringan' && terakhir.size > 0 ? bank.filter((b) => terakhir.has(b.topikId)) : bank
+    const pilihanPenuh = pilihSesi({
+      hariKe: mode === 'tenang' ? 7 : hariKe,
       skorTopik: skor,
-      butir: bank,
+      butir: bankSesi,
       sudahDilihat,
       terakhirDikerjakan: terakhir,
       jatuhTempo,
       benih: Number.parseInt(learnerId.replace(/-/g, '').slice(0, 7), 16),
     })
+    const pilihan =
+      mode === 'ringan' && pilihanPenuh.jenis !== 'istirahat'
+        ? (() => {
+            const semua = [...pilihanPenuh.pemanasan, ...pilihanPenuh.inti, ...pilihanPenuh.ulang].slice(0, BUTIR_SESI_RINGAN)
+            return { ...pilihanPenuh, cek: false, pemanasan: [], inti: semua, ulang: [], alasan: [...pilihanPenuh.alasan, `menjelang TKA: sesi ringan ${semua.length} butir`] }
+          })()
+        : pilihanPenuh
     const urut = [
       ...pilihan.pemanasan.map((b) => ({ b, bagian: 'pemanasan' as Bagian })),
       ...pilihan.inti.map((b) => ({ b, bagian: 'inti' as Bagian })),
@@ -345,7 +356,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
     if (!sesiId) return { jenis: 'tanpa_rencana' }
     if (pilihan.jenis === 'istirahat') {
       await admin.rpc('tka_selesaikan_sesi', { p_access_code: kode, p_learner_id: null, p_sesi: sesiId })
-      return { jenis: 'selesai_hari_ini', ringkasan: await rgk(hariKe + 1), istirahat: true, benar: 0, total: 0 }
+      return { jenis: 'selesai_hari_ini', ringkasan: await rgk(hariKe + 1), istirahat: true, tenang: mode === 'tenang', benar: 0, total: 0 }
     }
     sesi = { id: sesiId as string, hari_ke: hariKe, jenis: pilihan.jenis, butir_ids: urut.map((x) => x.b.id), alasan: { bagian, cek: !!pilihan.cek }, selesai_pada: null }
   }

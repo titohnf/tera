@@ -61,7 +61,7 @@ Hari 0: admin menekan "Buka paket" (tanggal TKA terisi 5 April 2027). Anak masuk
 
 **Anak C (zona merah, ≤8/30).** *(Belum ada; v1.5.)* Tiga sampai lima hari pertama hanya fondasi: perkalian, porogapit, desimal koma lurus, hafalan satuan. Baru kemudian masuk program utama. Orang tua diberi tahu secara hangat lewat admin.
 
-**Menjelang TKA (tapering)** *(belum ada; wajib sebelum live; keputusan council)*:
+**Menjelang TKA (tapering)** *(sudah ada di kode sejak 23 Des 2026: `modeMenjelangTka` di jadwal.ts + data.ts; H-3 sampai ujian dipadatkan menjadi hari tenang tanpa soal dan tanpa kartu hafalan terpisah)*:
 - H-7 sampai H-4: sesi ±10 menit, tanpa topik baru, hanya mengulang soal topik yang pernah salah atau sudah lancar.
 - H-3 sampai H-1: ±5 menit, kartu hafalan dan ringkasan ("lembar sakti"), tanpa soal baru dan tanpa skor, plus pesan tidur cukup.
 - Hari ujian (5–8 April): tidak ada soal; satu kartu semangat, tanpa hitung mundur dan tanpa skor.
