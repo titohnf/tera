@@ -11,9 +11,12 @@ type Tingkat = { label: string; sel: string; teks: string }
 
 function tingkat(p: number | null): Tingkat {
   if (p === null) return { label: 'Belum ada data', sel: '', teks: 'text-gray-300' }
-  if (p >= 75) return { label: 'Sudah kuat', sel: 'bg-green-50', teks: 'text-green-800' }
-  if (p >= 50) return { label: 'Cukup', sel: 'bg-amber-50', teks: 'text-amber-800' }
-  return { label: 'Perlu dilatih', sel: 'bg-red-50', teks: 'text-red-700' }
+  // Kategori nilai TKA, dari angka yang tampil (dibulatkan): 85–100 Istimewa, 70–84 Baik, 55–69 Memadai, 0–54 Kurang.
+  const n = Math.round(p)
+  if (n >= 85) return { label: 'Istimewa', sel: 'bg-green-50', teks: 'text-green-800' }
+  if (n >= 70) return { label: 'Baik', sel: 'bg-sky-50', teks: 'text-sky-800' }
+  if (n >= 55) return { label: 'Memadai', sel: 'bg-amber-50', teks: 'text-amber-800' }
+  return { label: 'Kurang', sel: 'bg-red-50', teks: 'text-red-700' }
 }
 
 /** Satu sel nilai: persen skor, dan jumlah soal benar di bawahnya. Bila `onBuka` ada, selnya tombol yang membuka soal-soalnya. */
@@ -204,9 +207,10 @@ export function TabelHasil({ m, soal }: { m: RiwayatMapel; soal?: Record<string,
       </table>
       {soal && <p className="text-xs text-gray-500">Ketuk persentase pada sebuah topik untuk melihat soal, jawaban anak, dan kuncinya.</p>}
       <p className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-gray-500">
-        <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-green-200" />75% ke atas, sudah kuat</span>
-        <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-amber-200" />50–74%, cukup</span>
-        <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-red-200" />di bawah 50%, perlu dilatih</span>
+        <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-green-200" />85–100, Istimewa</span>
+        <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-sky-200" />70–84, Baik</span>
+        <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-amber-200" />55–69, Memadai</span>
+        <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-red-200" />0–54, Kurang</span>
       </p>
       {pilih && soal && pilih.kunci in soal && (
         <Popup key={pilih.kunci} judul={pilih.judul} onTutup={() => setPilih(null)}>
