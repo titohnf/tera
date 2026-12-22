@@ -66,6 +66,10 @@ test('pemanasan hanya isian, dimulai dari yang termudah', () => {
   assert.ok(s.pemanasan.every((b) => b.isian))
   assert.equal(s.pemanasan[0].bloom, Math.min(...s.pemanasan.map((b) => b.bloom)))
 })
+test('pemanasan hari pertama menyentuh lebih dari satu topik', () => {
+  const s = pilihSesi({ hariKe: 1, skorTopik: skor, butir: bank(), sudahDilihat: new Set(), terakhirDikerjakan: new Map(), jatuhTempo: [], benih: 1 })
+  assert.ok(new Set(s.pemanasan.map((b) => b.topikId)).size >= 2)
+})
 test('sama masukan, sama sesi', () => {
   const m = { hariKe: 3, skorTopik: skor, butir: bank(), sudahDilihat: new Set(), terakhirDikerjakan: new Map(), jatuhTempo: ['T2'], benih: 9 }
   assert.deepEqual(pilihSesi(m), pilihSesi(m))

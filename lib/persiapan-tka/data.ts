@@ -45,6 +45,7 @@ export type Keadaan =
   | { jenis: 'tanpa_rencana' }
   | { jenis: 'belum_ada_hasil' }
   | { jenis: 'habis'; ringkasan: RingkasanRencana }
+  | { jenis: 'tamat'; ringkasan: RingkasanRencana }
   | { jenis: 'selesai_hari_ini'; ringkasan: RingkasanRencana; istirahat: boolean; benar: number; total: number }
   | { jenis: 'sesi'; ringkasan: RingkasanRencana; sesiId: string; jenisHari: string; butir: ButirTampil[]; sudahDijawab: number; total: number; sisaAlasan: number }
 
@@ -201,6 +202,8 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
       total: selesaiHariIni.butir_ids.length,
     }
   }
+
+  if (hariKe > TOTAL_HARI) return { jenis: 'tamat', ringkasan: await ringkasan(kode, TOTAL_HARI) }
 
   let sesi = semuaSesi.find((s) => s.hari_ke === hariKe && !s.selesai_pada)
   if (!sesi) {

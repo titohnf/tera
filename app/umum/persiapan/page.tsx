@@ -7,27 +7,25 @@ import { tautanWaAdmin } from '@/lib/kontak'
 export const metadata = { title: 'Persiapan TKA' }
 export const dynamic = 'force-dynamic'
 
-function KartuOrangTua({ r }: { r: RingkasanRencana }) {
+function KartuPerjalanan({ r, tamat = false }: { r: RingkasanRencana; tamat?: boolean }) {
+  const hari = Math.min(tamat ? r.totalHari : r.hariKe - 1, r.totalHari)
   return (
     <div className="rounded-2xl bg-white p-5 shadow ring-1 ring-gray-900/5">
-      <p className="text-xs font-semibold uppercase tracking-wide text-gray-400">Untuk orang tua</p>
-      <p className="mt-1 text-base font-semibold text-gray-900">
-        Hari ke-{Math.min(r.hariKe, r.totalHari)} dari {r.totalHari}
+      <p className="text-base font-semibold text-gray-900">Perjalananmu</p>
+      <p className="mt-1 text-sm text-gray-600">
+        {hari} dari {r.totalHari} hari sudah kamu lalui
       </p>
       <div className="mt-2 h-2 overflow-hidden rounded-full bg-gray-200">
-        <div className="h-full rounded-full bg-green-500" style={{ width: `${(Math.min(r.hariKe - 1, r.totalHari) / r.totalHari) * 100}%` }} />
+        <div className="h-full rounded-full bg-green-500" style={{ width: `${(hari / r.totalHari) * 100}%` }} />
       </div>
       {r.topikLemah.length > 0 && (
         <>
-          <p className="mt-4 text-sm font-medium text-gray-700">Yang sedang diperkuat (dari hasil try out):</p>
-          <ul className="mt-1 space-y-1 text-sm text-gray-600">
+          <p className="mt-4 text-sm font-medium text-gray-700">{tamat ? 'Yang paling banyak kamu latih:' : 'Yang sedang kita perkuat:'}</p>
+          <ul className="mt-1 list-disc space-y-1 pl-5 text-sm text-gray-600">
             {r.topikLemah.map((t) => (
-              <li key={t.nama}>
-                {t.nama} <span className="text-gray-400">· {t.persen}% benar di try out</span>
-              </li>
+              <li key={t.nama}>{t.nama}</li>
             ))}
           </ul>
-          <p className="mt-3 text-xs text-gray-400">Ini gambaran awal dari beberapa soal try out, bukan penilaian akhir. Latihan harian terus menyesuaikan.</p>
         </>
       )}
     </div>
@@ -69,7 +67,18 @@ export default async function PersiapanTka() {
           <p className="font-semibold text-gray-900">Belum ada soal baru hari ini</p>
           <p className="mt-1 text-sm text-gray-600">Soal yang cocok untukmu sudah kamu kerjakan semua. Admin akan menambah soal baru.</p>
         </div>
-        <KartuOrangTua r={k.ringkasan} />
+        <KartuPerjalanan r={k.ringkasan} />
+      </div>
+    )
+  }
+  if (k.jenis === 'tamat') {
+    return (
+      <div className="space-y-4">
+        <div className="rounded-2xl bg-white p-6 text-center shadow ring-1 ring-gray-900/5">
+          <p className="text-xl font-bold text-gray-900">30 hari selesai 🎉</p>
+          <p className="mt-2 text-sm text-gray-600">Kamu sudah berlatih setiap hari selama {k.ringkasan.totalHari} hari. Hebat! Terus semangat sampai hari TKA.</p>
+        </div>
+        <KartuPerjalanan r={k.ringkasan} tamat />
       </div>
     )
   }
@@ -82,7 +91,7 @@ export default async function PersiapanTka() {
             {k.istirahat ? 'Tidak ada soal hari ini. Besok kita lanjut lagi.' : `${k.benar} dari ${k.total} soal kamu jawab dengan benar. Sampai ketemu besok.`}
           </p>
         </div>
-        <KartuOrangTua r={k.ringkasan} />
+        <KartuPerjalanan r={k.ringkasan} />
       </div>
     )
   }
@@ -91,11 +100,10 @@ export default async function PersiapanTka() {
       {k.sudahDijawab === 0 && (
         <div>
           <h1 className="text-xl font-bold tracking-tight text-gray-900">{k.jenisHari === 'campuran' ? 'Latihan campuran' : 'Latihan hari ini'}</h1>
-          <p className="mt-0.5 text-sm text-gray-500">Sekitar 15 menit. Kerjakan pelan-pelan, tidak ada batas waktu.</p>
+          <p className="mt-0.5 text-sm text-gray-500">Hari ke-{k.ringkasan.hariKe} dari {k.ringkasan.totalHari} · sekitar 15 menit, pelan-pelan saja.</p>
         </div>
       )}
       <SesiHarian sesiId={k.sesiId} butir={k.butir} sudahDijawab={k.sudahDijawab} total={k.total} sisaAlasan={k.sisaAlasan} />
-      {k.sudahDijawab === 0 && <KartuOrangTua r={k.ringkasan} />}
     </div>
   )
 }

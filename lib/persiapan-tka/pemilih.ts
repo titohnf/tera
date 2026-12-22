@@ -157,10 +157,14 @@ export function pilihSesi(m: MasukanPemilih): Sesi {
     .map(([t]) => t)
   // Bila topik pilihan kehabisan butir, turun ke topik berikutnya menurut urutan terlemah: sesi tidak boleh kosong.
   const urutanSumber = [...new Set([...(lama.length > 0 ? lama : []), ...terlemah, ...m.butir.map((b) => b.topikId)])]
-  const kandidatPemanasan = urutanSumber.flatMap((t) =>
-    dariTopik(t, (b) => b.isian && b.peruntukan === 'latihan').sort((a, b) => a.bloom - b.bloom),
-  )
-  // Yang paling mudah di depan; sisanya diacak per topik agar tidak monoton tetapi tetap menurut prioritas.
+  // Selang-seling antara tiga topik pertama yang punya butir isian, tiap topik dari yang termudah: pemanasan
+  // menyentuh beberapa topik, bukan satu topik terlemah saja.
+  const perTopik = urutanSumber
+    .map((t) => dariTopik(t, (b) => b.isian && b.peruntukan === 'latihan').sort((x, y) => x.bloom - y.bloom))
+    .filter((l) => l.length > 0)
+    .slice(0, 3)
+  const kandidatPemanasan: Butir[] = []
+  for (let k = 0; perTopik.some((l) => k < l.length); k++) for (const l of perTopik) if (k < l.length) kandidatPemanasan.push(l[k])
   const mudah = kandidatPemanasan.slice(0, 1)
   const sisa = kandidatPemanasan.slice(1)
   sesi.pemanasan = ambil([...mudah, ...sisa], JUMLAH_PEMANASAN)
