@@ -82,6 +82,18 @@ Hari 0: admin menekan "Buka paket" (tanggal TKA terisi 5 April 2027). Anak masuk
 
 ## 6. Isi dan batas isi
 
+**Temuan 23 Des 2026 (dicek terhadap data): bank latihan Misi TIDAK menyerupai soal TKA asli.** Perbandingan bank 957 butir dengan Try Out 1 (30 butir):
+
+| | Bank latihan Misi (957) | Try Out 1 (30) |
+|---|---|---|
+| Panjang soal (median, huruf) | 143 | 593 |
+| Soal lebih dari 300 huruf | 4% | 83% |
+| Bergambar | 0 | 27 dari 30 |
+| Bentuk | PG tunggal 568, benar-salah tunggal 189, isian 200 | PG tunggal 16, PG pilih banyak 6, benar-salah per pernyataan 8 |
+| Gaya | Latihan keterampilan pendek | Cerita/konteks panjang dengan gambar dan tabel |
+
+Artinya bank Misi melatih **keterampilan dasar dan prasyarat** (cocok untuk fondasi, pemanasan, dan ulang), tetapi **tidak melatih membaca soal TKA yang panjang, bergambar, dan berbentuk majemuk**. Latihan harian dari bank ini sendiri tidak cukup untuk menjamin kesiapan format ujian. Keputusan desain yang diperlukan: tambah lapisan **soal bergaya TKA** (sumber: Racikan Soal, 30 soal kisi-kisi beserta pembahasan, dan butir try out yang ada), dan susun Cek Akhir dengan gaya TKA. Lihat §9A butir 6.
+
 Bank Misi SD: 957 butir yang dipakai (mcq tunggal, benar-salah, isian; topik AC-13..31). Celah yang diketahui:
 - Indikator 7 (diagram alir) dan 18 (neraca) tanpa butir; indikator 27–30 (tabel/diagram) tanpa butir bergambar.
 - Bentuk soal TKA PGK kategori dan MCMA belum dilatih di Persiapan TKA (mesin ada di Misi, belum disambung ke pemilih dan skor).
@@ -184,6 +196,7 @@ Catatan: satu pengembang, termasuk libur Natal dan Tahun Baru. Bila (a) belum se
 | 3 | Bahasa Indonesia SD lebih awal | **Fokus Matematika dulu** | Bahasa Indonesia tetap di tahap berikutnya (§10) |
 | 4 | Menambah peserta | **Ya, bisa ditambah nanti** | Peserta try out ditambah bertahap; hasil tetap "arah kasar" sampai n ≥ 30 |
 | 5 | Pemeriksaan sampel oleh manusia | **Tidak ada**; pemilik mempercayakan pembangun | Mutu kunci sepenuhnya bergantung pada pemeriksaan tiga lapis dan berkas audit (§5a); tidak ada jaring kedua, jadi pemeriksaan tidak boleh dilonggarkan |
+| 6 | Bank latihan bergaya TKA (temuan §6) | **Menunggu keputusan pemilik** | Usulan: dua lapis bank (fondasi Misi + bergaya TKA), Cek Akhir bergaya TKA; sumber dari bahan Drive dan try out; butuh pemeriksaan kunci dan, untuk butir bergambar, gambar |
 
 ## 12. Istilah
 
