@@ -29,7 +29,7 @@
   {
     "no": 2,
     "type": "mcq_single",
-    "prompt": "Perpustakaan sebuah sekolah menerima sumbangan 1.500 buku dari para alumni. Berikut bagian setiap jenis buku dari seluruh buku sumbangan.\n\nJenis buku | Bagian dari seluruh buku\nBuku cerita | 0,3\nBuku pelajaran | 36%\nKomik | 4/25\nEnsiklopedia | 3/25\nKamus | 0,06\n\n[pertanyaan]\n\nJenis buku yang paling banyak disumbangkan adalah ....",
+    "prompt": "Perpustakaan sebuah sekolah menerima sumbangan 1.500 buku dari para alumni. Berikut bagian setiap jenis buku dari seluruh buku sumbangan.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-t2.png]\n\n[pertanyaan]\n\nJenis buku yang paling banyak disumbangkan adalah ....",
     "options": {
       "choices": [
         "Buku cerita",
@@ -45,7 +45,7 @@
   {
     "no": 3,
     "type": "mcq_multi",
-    "prompt": "Karang taruna sebuah kelurahan mengadakan kegiatan berbagi untuk keluarga yang rumahnya terkena banjir.\n\nBantuan yang diberikan berupa minyak goreng.\n\nSebelum dibagikan, minyak goreng dimasukkan ke dalam jeriken-jeriken dengan ukuran yang sama.\n\nKarang taruna hanya dapat menggunakan salah satu jenis jeriken berikut.\n\nJenis jeriken | Isi\nJeriken jenis A | 5 liter\nJeriken jenis B | 2 liter\n\nPada bulan Februari, terdapat 210 jeriken minyak goreng yang akan dibagikan ke beberapa keluarga.\n\nSetiap keluarga akan menerima jeriken dengan jumlah yang sama, dan jeriken tidak boleh dibuka.\n\nSetiap keluarga dapat menerima lebih dari satu jeriken.\n\n[pertanyaan]\n\nBerapa banyak keluarga yang mungkin akan menerima minyak goreng pada bulan Februari?\n\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "prompt": "Karang taruna sebuah kelurahan mengadakan kegiatan berbagi untuk keluarga yang rumahnya terkena banjir.\n\nBantuan yang diberikan berupa minyak goreng.\n\nSebelum dibagikan, minyak goreng dimasukkan ke dalam jeriken-jeriken dengan ukuran yang sama.\n\nKarang taruna hanya dapat menggunakan salah satu jenis jeriken berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-t3.png]\n\nPada bulan Februari, terdapat 210 jeriken minyak goreng yang akan dibagikan ke beberapa keluarga.\n\nSetiap keluarga akan menerima jeriken dengan jumlah yang sama, dan jeriken tidak boleh dibuka.\n\nSetiap keluarga dapat menerima lebih dari satu jeriken.\n\n[pertanyaan]\n\nBerapa banyak keluarga yang mungkin akan menerima minyak goreng pada bulan Februari?\n\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
     "options": {
       "choices": [
         "42",
@@ -63,7 +63,7 @@
   {
     "no": 4,
     "type": "mcq_single",
-    "prompt": "Karang taruna sebuah kelurahan mengadakan kegiatan berbagi untuk keluarga yang rumahnya terkena banjir.\n\nBantuan yang diberikan berupa minyak goreng.\n\nSebelum dibagikan, minyak goreng dimasukkan ke dalam jeriken-jeriken dengan ukuran yang sama.\n\nKarang taruna hanya dapat menggunakan salah satu jenis jeriken berikut.\n\nJenis jeriken | Isi\nJeriken jenis A | 5 liter\nJeriken jenis B | 2 liter\n\nPada bulan Agustus, karang taruna hanya memiliki persediaan minyak goreng sebanyak 1.240 liter.\n\nSebagian minyak goreng tersebut akan dibagikan kepada 575 keluarga.\n\nSeluruh minyak goreng akan dikemas dalam jeriken jenis B.\n\nKarang taruna berencana membagikan satu jeriken minyak goreng untuk masing-masing keluarga.\n\n[pertanyaan]\n\nSetelah semua keluarga memperoleh bantuan minyak goreng, berapa jeriken yang tersisa?",
+    "prompt": "Karang taruna sebuah kelurahan mengadakan kegiatan berbagi untuk keluarga yang rumahnya terkena banjir.\n\nBantuan yang diberikan berupa minyak goreng.\n\nSebelum dibagikan, minyak goreng dimasukkan ke dalam jeriken-jeriken dengan ukuran yang sama.\n\nKarang taruna hanya dapat menggunakan salah satu jenis jeriken berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-t4.png]\n\nPada bulan Agustus, karang taruna hanya memiliki persediaan minyak goreng sebanyak 1.240 liter.\n\nSebagian minyak goreng tersebut akan dibagikan kepada 575 keluarga.\n\nSeluruh minyak goreng akan dikemas dalam jeriken jenis B.\n\nKarang taruna berencana membagikan satu jeriken minyak goreng untuk masing-masing keluarga.\n\n[pertanyaan]\n\nSetelah semua keluarga memperoleh bantuan minyak goreng, berapa jeriken yang tersisa?",
     "options": {
       "choices": [
         "620 jeriken.",
@@ -127,7 +127,7 @@
   {
     "no": 9,
     "type": "mcq_multi",
-    "prompt": "Air sangat dibutuhkan petani untuk mengairi sawah, terutama pada musim kemarau. Salah satu cara mendapatkan air adalah dengan memompa air dari sumur bor.\n\nDi suatu desa, terdapat tiga pompa air yang dipakai bersama oleh para petani, yaitu pompa Kenanga, pompa Melati, dan pompa Mawar. Banyak air yang dipompa oleh masing-masing pompa setiap hari tercatat sebagai berikut.\n\nPompa | Air yang dipompa per hari\nPompa Kenanga | 46 kiloliter\nPompa Melati | 39 kiloliter\nPompa Mawar | 52 kiloliter\n\nAir hasil pompa ditampung lebih dulu di dalam kolam penampungan sebelum dialirkan ke sawah. Ketiga pompa dinyalakan selama empat hari. Setelah itu, sisa air yang belum dialirkan ke sawah dicatat. Sisa air dari pompa Kenanga 30 kiloliter, pompa Melati 9 kiloliter, dan pompa Mawar 51 kiloliter.\n\n[pertanyaan]\n\nBerdasarkan air yang sudah dialirkan ke sawah, air dari pompa mana saja yang telah dipakai petani lebih dari 150 kiloliter?\n\nPilih semua jawaban yang benar! Jawaban benar lebih dari satu.",
+    "prompt": "Air sangat dibutuhkan petani untuk mengairi sawah, terutama pada musim kemarau. Salah satu cara mendapatkan air adalah dengan memompa air dari sumur bor.\n\nDi suatu desa, terdapat tiga pompa air yang dipakai bersama oleh para petani, yaitu pompa Kenanga, pompa Melati, dan pompa Mawar. Banyak air yang dipompa oleh masing-masing pompa setiap hari tercatat sebagai berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-t9.png]\n\nAir hasil pompa ditampung lebih dulu di dalam kolam penampungan sebelum dialirkan ke sawah. Ketiga pompa dinyalakan selama empat hari. Setelah itu, sisa air yang belum dialirkan ke sawah dicatat. Sisa air dari pompa Kenanga 30 kiloliter, pompa Melati 9 kiloliter, dan pompa Mawar 51 kiloliter.\n\n[pertanyaan]\n\nBerdasarkan air yang sudah dialirkan ke sawah, air dari pompa mana saja yang telah dipakai petani lebih dari 150 kiloliter?\n\nPilih semua jawaban yang benar! Jawaban benar lebih dari satu.",
     "options": {
       "choices": [
         "Pompa Kenanga",
@@ -145,7 +145,7 @@
   {
     "no": 10,
     "type": "mcq_single",
-    "prompt": "Kacang hijau merupakan bahan makanan yang murah dan memiliki banyak kandungan bergizi. Kacang hijau sering diolah menjadi bubur.\n\nBerikut ini informasi kandungan gizi bubur kacang hijau.\n\nKandungan | Jumlah per porsi\nKarbohidrat | sekitar 21 gram\nProtein | sekitar 7 gram\nSerat | sekitar 3 gram\nKalori | sekitar 120 kalori\n\nSerat dalam kacang hijau membantu melancarkan pencernaan, sedangkan proteinnya membantu pertumbuhan tubuh.\n\n[pertanyaan]\n\nJika dalam satu panci bubur kacang hijau terdapat 21 gram serat, berapa porsi bubur yang ada di dalam panci tersebut?",
+    "prompt": "Kacang hijau merupakan bahan makanan yang murah dan memiliki banyak kandungan bergizi. Kacang hijau sering diolah menjadi bubur.\n\nBerikut ini informasi kandungan gizi bubur kacang hijau.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-t10.png]\n\nSerat dalam kacang hijau membantu melancarkan pencernaan, sedangkan proteinnya membantu pertumbuhan tubuh.\n\n[pertanyaan]\n\nJika dalam satu panci bubur kacang hijau terdapat 21 gram serat, berapa porsi bubur yang ada di dalam panci tersebut?",
     "options": {
       "choices": [
         "3 porsi.",
@@ -161,7 +161,7 @@
   {
     "no": 11,
     "type": "statement_grid",
-    "prompt": "Wedang jahe adalah minuman hangat khas Indonesia yang dipercaya dapat menghangatkan tubuh.\n\nJahe mengandung zat yang memberi rasa pedas dan hangat. Madu ditambahkan untuk memberi rasa manis sekaligus menambah tenaga.\n\nWedang jahe sederhana dapat dibuat sendiri dengan bahan-bahan untuk satu resep sebagai berikut.\n\nBahan | Takaran\nAir | 4 gelas\nMadu | 3 sendok makan\n\nKeterangan: 1 gelas = 150 ml dan 1 sendok makan = 15 ml.\n\nBerikut cara membuat wedang jahe sederhana.\n1. Kupas jahe, cuci bersih, lalu memarkan dengan ulekan.\n2. Rebus air hingga mendidih, lalu masukkan jahe.\n3. Biarkan mendidih selama 10 menit agar sari jahe keluar.\n4. Matikan api, saring air jahe, lalu tambahkan madu dan aduk rata.\n\nSetelah ditimbang, ternyata setiap satu resep wedang jahe membutuhkan jahe sebanyak 40 gr.\n\nBu Ratna akan membuat wedang jahe sebanyak 6 kali resep awal untuk acara pengajian. Persediaan bahan yang dimiliki Bu Ratna adalah 4.000 ml air, 240 ml madu, dan 300 gr jahe.\n\n[pertanyaan]\n\nApakah bahan yang tersedia cukup?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
+    "prompt": "Wedang jahe adalah minuman hangat khas Indonesia yang dipercaya dapat menghangatkan tubuh.\n\nJahe mengandung zat yang memberi rasa pedas dan hangat. Madu ditambahkan untuk memberi rasa manis sekaligus menambah tenaga.\n\nWedang jahe sederhana dapat dibuat sendiri dengan bahan-bahan untuk satu resep sebagai berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-t11.png]\n\nKeterangan: 1 gelas = 150 ml dan 1 sendok makan = 15 ml.\n\nBerikut cara membuat wedang jahe sederhana.\n1. Kupas jahe, cuci bersih, lalu memarkan dengan ulekan.\n2. Rebus air hingga mendidih, lalu masukkan jahe.\n3. Biarkan mendidih selama 10 menit agar sari jahe keluar.\n4. Matikan api, saring air jahe, lalu tambahkan madu dan aduk rata.\n\nSetelah ditimbang, ternyata setiap satu resep wedang jahe membutuhkan jahe sebanyak 40 gr.\n\nBu Ratna akan membuat wedang jahe sebanyak 6 kali resep awal untuk acara pengajian. Persediaan bahan yang dimiliki Bu Ratna adalah 4.000 ml air, 240 ml madu, dan 300 gr jahe.\n\n[pertanyaan]\n\nApakah bahan yang tersedia cukup?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
     "options": {
       "statements": [
         "Seharusnya disediakan madu sebanyak 270 ml.",

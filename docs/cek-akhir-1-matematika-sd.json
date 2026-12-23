@@ -31,7 +31,7 @@
   {
     "no": 2,
     "type": "mcq_single",
-    "prompt": "Pak Darto memiliki kebun buah di lereng gunung. Pada musim panen tahun ini, kebunnya menghasilkan 2.000 kg buah. Berikut bagian hasil panen setiap jenis buah dari seluruh hasil panen.\n\nJenis buah | Bagian dari seluruh hasil panen\nMangga | 0,35\nJeruk | 2/5\nPepaya | 3/20\nRambutan | 6%\nSalak | 4%\n\n[pertanyaan]\n\nJenis buah yang hasil panennya paling banyak adalah ....",
+    "prompt": "Pak Darto memiliki kebun buah di lereng gunung. Pada musim panen tahun ini, kebunnya menghasilkan 2.000 kg buah. Berikut bagian hasil panen setiap jenis buah dari seluruh hasil panen.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-t2.png]\n\n[pertanyaan]\n\nJenis buah yang hasil panennya paling banyak adalah ....",
     "options": {
       "choices": [
         "Mangga",
@@ -47,7 +47,7 @@
   {
     "no": 3,
     "type": "mcq_multi",
-    "prompt": "Sebuah koperasi desa membuat program bantuan untuk keluarga lansia.\n\nKoperasi tersebut akan memberikan bantuan berupa gula pasir kepada warga setempat.\n\nSebelum dibagikan, gula pasir dimasukkan ke dalam kantong-kantong dengan ukuran yang sama.\n\nKoperasi hanya dapat menggunakan salah satu jenis kantong berikut.\n\nJenis kantong | Berat isi\nKantong jenis A | 5 kg\nKantong jenis B | 4 kg\n\nPada bulan Maret, terdapat 180 kantong gula pasir yang akan dibagikan ke beberapa keluarga lansia.\n\nKoperasi akan membagikan gula pasir dengan jumlah kantong yang sama ke setiap keluarga.\n\nSetiap keluarga dapat menerima lebih dari satu kantong gula pasir, dan kantong tidak boleh dibuka.\n\n[pertanyaan]\n\nBerapa banyak keluarga lansia yang mungkin akan menerima gula pasir pada bulan Maret?\n\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "prompt": "Sebuah koperasi desa membuat program bantuan untuk keluarga lansia.\n\nKoperasi tersebut akan memberikan bantuan berupa gula pasir kepada warga setempat.\n\nSebelum dibagikan, gula pasir dimasukkan ke dalam kantong-kantong dengan ukuran yang sama.\n\nKoperasi hanya dapat menggunakan salah satu jenis kantong berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-t3.png]\n\nPada bulan Maret, terdapat 180 kantong gula pasir yang akan dibagikan ke beberapa keluarga lansia.\n\nKoperasi akan membagikan gula pasir dengan jumlah kantong yang sama ke setiap keluarga.\n\nSetiap keluarga dapat menerima lebih dari satu kantong gula pasir, dan kantong tidak boleh dibuka.\n\n[pertanyaan]\n\nBerapa banyak keluarga lansia yang mungkin akan menerima gula pasir pada bulan Maret?\n\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
     "options": {
       "choices": [
         "36",
@@ -65,7 +65,7 @@
   {
     "no": 4,
     "type": "mcq_single",
-    "prompt": "Sebuah koperasi desa membuat program bantuan untuk keluarga lansia.\n\nKoperasi tersebut akan memberikan bantuan berupa gula pasir kepada warga setempat.\n\nSebelum dibagikan, gula pasir dimasukkan ke dalam kantong-kantong dengan ukuran yang sama.\n\nKoperasi hanya dapat menggunakan salah satu jenis kantong berikut.\n\nJenis kantong | Berat isi\nKantong jenis A | 5 kg\nKantong jenis B | 4 kg\n\nPada bulan Agustus, koperasi hanya memiliki persediaan gula pasir sebanyak 1.800 kg.\n\nSebagian gula pasir tersebut akan dibagikan kepada 380 keluarga lansia.\n\nKeseluruhan gula pasir akan dikemas dalam kantong jenis B.\n\nKoperasi berencana membagikan satu kantong gula pasir untuk masing-masing keluarga lansia.\n\n[pertanyaan]\n\nSetelah semua keluarga lansia memperoleh bantuan gula pasir, berapa kantong gula pasir yang tersisa?",
+    "prompt": "Sebuah koperasi desa membuat program bantuan untuk keluarga lansia.\n\nKoperasi tersebut akan memberikan bantuan berupa gula pasir kepada warga setempat.\n\nSebelum dibagikan, gula pasir dimasukkan ke dalam kantong-kantong dengan ukuran yang sama.\n\nKoperasi hanya dapat menggunakan salah satu jenis kantong berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-t4.png]\n\nPada bulan Agustus, koperasi hanya memiliki persediaan gula pasir sebanyak 1.800 kg.\n\nSebagian gula pasir tersebut akan dibagikan kepada 380 keluarga lansia.\n\nKeseluruhan gula pasir akan dikemas dalam kantong jenis B.\n\nKoperasi berencana membagikan satu kantong gula pasir untuk masing-masing keluarga lansia.\n\n[pertanyaan]\n\nSetelah semua keluarga lansia memperoleh bantuan gula pasir, berapa kantong gula pasir yang tersisa?",
     "options": {
       "choices": [
         "450 kantong.",
@@ -129,7 +129,7 @@
   {
     "no": 9,
     "type": "mcq_multi",
-    "prompt": "Banyak rumah kini memasang panel surya untuk mengubah cahaya matahari menjadi listrik. Listrik itu dapat dipakai untuk menyalakan lampu dan alat rumah tangga.\n\nDi sebuah perumahan, terdapat tiga panel surya yang dipasang di atap balai warga, yaitu panel P, Q, dan R. Besar energi listrik yang dihasilkan masing-masing panel setiap hari tercatat sebagai berikut.\n\nPanel | Energi per hari\nPanel P | 73 Wh\nPanel Q | 88 Wh\nPanel R | 65 Wh\n\nListrik yang dihasilkan disimpan di dalam baterai sebelum dipakai. Ketiga panel digunakan selama tiga hari. Setelah itu, sisa energi listrik yang belum dipakai warga dicatat. Sisa energi listrik dari panel P 58 Wh, panel Q 121 Wh, dan panel R 32 Wh.\n\n[pertanyaan]\n\nBerdasarkan pemakaian warga, energi listrik dari panel mana saja yang telah dipakai lebih dari 160 Wh?\n\nPilih semua jawaban yang benar! Jawaban benar lebih dari satu.",
+    "prompt": "Banyak rumah kini memasang panel surya untuk mengubah cahaya matahari menjadi listrik. Listrik itu dapat dipakai untuk menyalakan lampu dan alat rumah tangga.\n\nDi sebuah perumahan, terdapat tiga panel surya yang dipasang di atap balai warga, yaitu panel P, Q, dan R. Besar energi listrik yang dihasilkan masing-masing panel setiap hari tercatat sebagai berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-t9.png]\n\nListrik yang dihasilkan disimpan di dalam baterai sebelum dipakai. Ketiga panel digunakan selama tiga hari. Setelah itu, sisa energi listrik yang belum dipakai warga dicatat. Sisa energi listrik dari panel P 58 Wh, panel Q 121 Wh, dan panel R 32 Wh.\n\n[pertanyaan]\n\nBerdasarkan pemakaian warga, energi listrik dari panel mana saja yang telah dipakai lebih dari 160 Wh?\n\nPilih semua jawaban yang benar! Jawaban benar lebih dari satu.",
     "options": {
       "choices": [
         "Panel P",
@@ -147,7 +147,7 @@
   {
     "no": 10,
     "type": "mcq_single",
-    "prompt": "Tempe merupakan makanan khas Indonesia yang dibuat dari kedelai dan memiliki banyak kandungan bergizi.\n\nBerikut ini informasi kandungan gizi tempe.\n\nKandungan | Jumlah per porsi\nProtein | sekitar 15 gram\nLemak | sekitar 18 gram\nSerat | sekitar 6 gram\nKalori | sekitar 160 kalori\n\nSelain itu, tempe mengandung vitamin dan mineral yang baik untuk tubuh serta dapat membantu menjaga kesehatan pencernaan.\n\n[pertanyaan]\n\nJika dalam satu hidangan tempe terdapat 90 gram protein, berapa porsi tempe yang disajikan dalam hidangan tersebut?",
+    "prompt": "Tempe merupakan makanan khas Indonesia yang dibuat dari kedelai dan memiliki banyak kandungan bergizi.\n\nBerikut ini informasi kandungan gizi tempe.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-t10.png]\n\nSelain itu, tempe mengandung vitamin dan mineral yang baik untuk tubuh serta dapat membantu menjaga kesehatan pencernaan.\n\n[pertanyaan]\n\nJika dalam satu hidangan tempe terdapat 90 gram protein, berapa porsi tempe yang disajikan dalam hidangan tersebut?",
     "options": {
       "choices": [
         "15 porsi.",
@@ -163,7 +163,7 @@
   {
     "no": 11,
     "type": "statement_grid",
-    "prompt": "Puding susu adalah makanan penutup yang lembut dan mengandung protein serta kalsium dari susu.\n\nPuding dibuat dengan cara memasak susu bersama agar-agar. Agar-agar berasal dari rumput laut dan berfungsi membuat puding menjadi padat setelah dingin.\n\nPuding susu sederhana dapat dibuat sendiri dengan bahan-bahan untuk satu resep sebagai berikut.\n\nBahan | Takaran\nSusu cair | 3 gelas\nSirup gula | 2 sendok makan\nAgar-agar bubuk | 1 bungkus\n\nKeterangan: 1 gelas = 250 ml, 1 sendok makan = 15 ml, dan 1 bungkus agar-agar = 7 gr.\n\nSirup gula berfungsi memberi rasa manis, sedangkan agar-agar membuat adonan mengeras.\n\nBerikut cara membuat puding susu sederhana.\n1. Tuang susu cair ke dalam panci, lalu masukkan agar-agar bubuk dan aduk rata.\n2. Tambahkan sirup gula, lalu masak sambil diaduk hingga mendidih.\n3. Tuang adonan ke dalam cetakan dan biarkan hingga hangat.\n4. Setelah agak dingin, masukkan puding ke dalam lemari es.\n\nSeseorang akan membuat puding sebanyak 4 kali resep awal. Persediaan bahan yang dimiliki orang tersebut adalah 2.500 ml susu cair, 150 ml sirup gula, dan 21 gr agar-agar bubuk.\n\n[pertanyaan]\n\nApakah bahan yang tersedia cukup?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
+    "prompt": "Puding susu adalah makanan penutup yang lembut dan mengandung protein serta kalsium dari susu.\n\nPuding dibuat dengan cara memasak susu bersama agar-agar. Agar-agar berasal dari rumput laut dan berfungsi membuat puding menjadi padat setelah dingin.\n\nPuding susu sederhana dapat dibuat sendiri dengan bahan-bahan untuk satu resep sebagai berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-t11.png]\n\nKeterangan: 1 gelas = 250 ml, 1 sendok makan = 15 ml, dan 1 bungkus agar-agar = 7 gr.\n\nSirup gula berfungsi memberi rasa manis, sedangkan agar-agar membuat adonan mengeras.\n\nBerikut cara membuat puding susu sederhana.\n1. Tuang susu cair ke dalam panci, lalu masukkan agar-agar bubuk dan aduk rata.\n2. Tambahkan sirup gula, lalu masak sambil diaduk hingga mendidih.\n3. Tuang adonan ke dalam cetakan dan biarkan hingga hangat.\n4. Setelah agak dingin, masukkan puding ke dalam lemari es.\n\nSeseorang akan membuat puding sebanyak 4 kali resep awal. Persediaan bahan yang dimiliki orang tersebut adalah 2.500 ml susu cair, 150 ml sirup gula, dan 21 gr agar-agar bubuk.\n\n[pertanyaan]\n\nApakah bahan yang tersedia cukup?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
     "options": {
       "statements": [
         "Seharusnya disediakan susu cair sebanyak 3.000 ml.",
