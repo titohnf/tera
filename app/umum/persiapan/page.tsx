@@ -15,7 +15,7 @@ function teksMenujuTka(hariLagi: number | null): string | null {
   return 'TKA sedang berlangsung. Semangat!'
 }
 
-function KartuPerjalanan({ r, tamat = false }: { r: RingkasanRencana; tamat?: boolean }) {
+function KartuPerjalanan({ r, tamat = false, kodeMulai }: { r: RingkasanRencana; tamat?: boolean; kodeMulai?: string }) {
   const menuju = teksMenujuTka(r.hariLagi)
   const lalui = Math.max(0, r.hariKe - 1)
   return (
@@ -27,6 +27,24 @@ function KartuPerjalanan({ r, tamat = false }: { r: RingkasanRencana; tamat?: bo
       {r.bagianLewat !== null && (
         <div className="mt-2 h-2 overflow-hidden rounded-full bg-gray-200">
           <div className="h-full rounded-full bg-green-500" style={{ width: `${Math.round((tamat ? 1 : r.bagianLewat) * 100)}%` }} />
+        </div>
+      )}
+      {r.cekAkhir && (
+        <div className="mt-4 rounded-xl bg-amber-50 p-3 ring-1 ring-amber-200">
+          <p className="text-sm font-semibold text-amber-900">Cek Akhir 1</p>
+          {r.cekAkhir.selesai ? (
+            <p className="mt-1 text-sm text-amber-900">
+              Soal barunya kamu jawab benar <span className="font-semibold">{r.cekAkhir.persenCek}%</span>
+              {r.cekAkhir.persenTryout !== null ? ` (di try out pertama: ${r.cekAkhir.persenTryout}%)` : ''}. Hasil ini untuk melihat seberapa jauh kamu maju.
+            </p>
+          ) : (
+            <>
+              <p className="mt-1 text-sm text-amber-900">Saatnya melihat kemajuanmu dengan soal baru yang belum pernah kamu lihat. Kerjakan sekali saja, tanpa buru-buru.</p>
+              <a href={`/tryout/q/${r.cekAkhir.kode}${kodeMulai ? `?kode=${encodeURIComponent(kodeMulai)}` : '?akun=1'}`} className="mt-2 inline-block rounded-lg bg-amber-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-amber-700">
+                Mulai Cek Akhir 1
+              </a>
+            </>
+          )}
         </div>
       )}
       {r.cek && r.cek.topik.length > 0 && (
@@ -106,7 +124,7 @@ export default async function PersiapanTka() {
           <p className="font-semibold text-gray-900">Belum ada soal baru hari ini</p>
           <p className="mt-1 text-sm text-gray-600">Soal yang cocok untukmu sudah kamu kerjakan semua. Admin akan menambah soal baru.</p>
         </div>
-        <KartuPerjalanan r={k.ringkasan} />
+        <KartuPerjalanan r={k.ringkasan} kodeMulai={kode} />
       </div>
     )
   }
@@ -130,7 +148,7 @@ export default async function PersiapanTka() {
             {k.tenang ? 'Hari ini tidak ada soal baru. Tidur yang cukup, sarapan dulu, dan percaya pada dirimu. Semangat!' : k.istirahat ? 'Tidak ada soal hari ini. Besok kita lanjut lagi.' : `${k.benar} dari ${k.total} soal kamu jawab dengan benar. Sampai ketemu besok.`}
           </p>
         </div>
-        <KartuPerjalanan r={k.ringkasan} />
+        <KartuPerjalanan r={k.ringkasan} kodeMulai={kode} />
       </div>
     )
   }

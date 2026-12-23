@@ -49,6 +49,16 @@ export interface CekTampil {
   topik: { nama: string; persenTryout: number | null; persenCek: number }[]
 }
 
+export interface CekAkhirTampil {
+  /** Kode kuis untuk tautan mulai (/tryout/q/<kode>). */
+  kode: string
+  selesai: boolean
+  /** Persen benar di Cek Akhir; null bila belum dikerjakan. */
+  persenCek: number | null
+  /** Persen benar di Try Out 1 pada indikator yang sama (tanpa indikator 7 dan 18). */
+  persenTryout: number | null
+}
+
 export interface RingkasanRencana {
   hariKe: number
   /** Hari menuju hari pertama TKA; null bila tanggal TKA belum diisi. */
@@ -59,6 +69,8 @@ export interface RingkasanRencana {
   kemajuan: KemajuanTampil[]
   /** Hasil cek kemajuan terakhir yang sudah selesai dikerjakan; null bila belum ada. */
   cek: CekTampil | null
+  /** Cek Akhir 1 (soal baru paralel Try Out 1): ada bila sudah terbit dan anak sudah di hari ke-28 atau lebih. */
+  cekAkhir: CekAkhirTampil | null
 }
 
 export type Keadaan =
@@ -132,6 +144,60 @@ async function skorTopikAnak(kode: string): Promise<SkorTopik[]> {
   return skorPerTopik(hasil?.paket ?? [], peta, KATA_SUMBER)
 }
 
+const JUDUL_CEK_AKHIR_1 = 'Cek Akhir 1 Matematika SD'
+const JUDUL_TRYOUT_1 = 'Try Out TKA Matematika SD Kelas 6'
+export const HARI_CEK_AKHIR_1 = 28
+/** Nomor soal Try Out 1 yang tidak punya padanan di Cek Akhir (indikator 7 dan 18). */
+const NOMOR_TANPA_PADANAN = new Set([7, 18])
+
+async function persenKuis(quizId: string, learnerId: string, tanpaNomor: Set<number>): Promise<number | null> {
+  const admin = createAdminClient()
+  const { data: at } = await admin
+    .from('attempts')
+    .select('id')
+    .eq('quiz_id', quizId)
+    .eq('learner_id', learnerId)
+    .not('submitted_at', 'is', null)
+    .order('submitted_at', { ascending: false })
+    .limit(1)
+    .maybeSingle()
+  const attemptId = (at as { id: string } | null)?.id
+  if (!attemptId) return null
+  const [{ data: qs }, { data: an }] = await Promise.all([
+    admin.from('questions').select('id,weight,order_index').eq('quiz_id', quizId).order('order_index'),
+    admin.from('answers').select('question_id,auto_score,manual_score').eq('attempt_id', attemptId),
+  ])
+  const skorPer = new Map(((an ?? []) as { question_id: string; auto_score: number | null; manual_score: number | null }[]).map((a) => [a.question_id, a.manual_score ?? a.auto_score ?? 0]))
+  let dapat = 0
+  let maks = 0
+  ;((qs ?? []) as { id: string; weight: number | null }[]).forEach((q, i) => {
+    if (tanpaNomor.has(i + 1)) return
+    maks += q.weight ?? 1
+    dapat += skorPer.get(q.id) ?? 0
+  })
+  return maks > 0 ? Math.round((dapat / maks) * 100) : null
+}
+
+async function muatCekAkhir(kode: string, hariKe: number, hariLagi: number | null): Promise<CekAkhirTampil | null> {
+  if (hariKe < HARI_CEK_AKHIR_1) return null
+  // Menjelang TKA (H-7 dan sesudahnya) tidak ada tes baru.
+  if (hariLagi !== null && hariLagi <= 7) return null
+  const admin = createAdminClient()
+  const learnerId = await learnerIdDariKode(kode)
+  if (!learnerId) return null
+  const { data: ck } = await admin.from('quizzes').select('id,share_code').eq('title', JUDUL_CEK_AKHIR_1).eq('status', 'published').limit(1).maybeSingle()
+  const cek = ck as { id: string; share_code: string | null } | null
+  if (!cek?.share_code) return null
+  const persenCek = await persenKuis(cek.id, learnerId, new Set())
+  let persenTryout: number | null = null
+  if (persenCek !== null) {
+    const { data: t1 } = await admin.from('quizzes').select('id').eq('title', JUDUL_TRYOUT_1).eq('kind', 'tryout').limit(1).maybeSingle()
+    const id1 = (t1 as { id: string } | null)?.id
+    if (id1) persenTryout = await persenKuis(id1, learnerId, NOMOR_TANPA_PADANAN)
+  }
+  return { kode: cek.share_code, selesai: persenCek !== null, persenCek, persenTryout }
+}
+
 async function ringkasan(kode: string, hariKe: number, mulai: string, tanggalTka: string | null, rencanaId: string): Promise<RingkasanRencana> {
   const [skor, bank, jawab] = await Promise.all([skorTopikAnak(kode), muatBank(), muatJawabanRencana(rencanaId)])
   const nama = new Map<string, string>()
@@ -178,6 +244,7 @@ async function ringkasan(kode: string, hariKe: number, mulai: string, tanggalTka
     })),
     kemajuan,
     cek,
+    cekAkhir: await muatCekAkhir(kode, hariKe, waktu.hariLagi),
   }
 }
 

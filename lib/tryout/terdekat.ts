@@ -53,7 +53,7 @@ export async function tryOutTerdekat(studentId: string): Promise<TryOutTerdekat 
     for (const e of entri) perPaket.set(e.quizId, [...(perPaket.get(e.quizId) ?? []), e])
     // Paket di jadwal aktif dihitung per jadwal (dikirim di jadwal lain tidak menutupnya); paket tanpa jadwal seperti dulu.
     const kandidat = ((kuis ?? []) as { id: string; title: string; share_code: string | null; settings: Record<string, unknown> | null }[])
-      .filter((q) => q.share_code)
+      .filter((q) => q.share_code && !q.title.startsWith('Cek Akhir'))
       .flatMap((q) => {
         const dasar = infoPaket(q.title, q.settings)
         const di = perPaket.get(q.id)

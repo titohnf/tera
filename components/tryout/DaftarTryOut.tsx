@@ -25,7 +25,7 @@ export async function paketTryOutTerbit(supabase: { from: (t: string) => any }):
     .eq('kind', 'tryout')
     .eq('status', 'published')
     .order('created_at', { ascending: false })
-  const terbit = ((data ?? []) as { id: string; title: string; share_code: string | null; settings: Record<string, unknown> | null }[]).filter((q) => q.share_code)
+  const terbit = ((data ?? []) as { id: string; title: string; share_code: string | null; settings: Record<string, unknown> | null }[]).filter((q) => q.share_code && !q.title.startsWith('Cek Akhir'))
 
   // Jumlah soal tiap try out: hanya hitungannya yang dibaca (klien admin), bukan isi soalnya.
   const admin = createAdminClient()
