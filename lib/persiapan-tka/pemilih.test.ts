@@ -3,7 +3,7 @@
 // Jalankan: node --test lib/persiapan-tka/
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { pilihSesi, jenisHari, urutanTerlemah, pilihTantangan, adalahHariCek } from './pemilih.ts'
+import { pilihSesi, jenisHari, urutanTerlemah, pilihTantangan, adalahHariCek, kuantilSasaran, pilihKuantil, jatahTka } from './pemilih.ts'
 
 // Bank sintetis seukuran bank Misi SD: 19 topik x (10 isian latihan, 12 PG latihan, 5 probe, 6 ujian), Bloom 1-6.
 function bank(jumlahTopik = 19) {
@@ -62,7 +62,7 @@ test('simulasi 30 hari: tanpa ulang, tanpa ujian, ukuran wajar, deterministik', 
 })
 test('pemanasan hanya isian, dimulai dari yang termudah', () => {
   const s = pilihSesi({ hariKe: 1, skorTopik: skor, butir: bank(), sudahDilihat: new Set(), terakhirDikerjakan: new Map(), jatuhTempo: [], benih: 1 })
-  assert.equal(s.pemanasan.length, 5)
+  assert.equal(s.pemanasan.length, 3)
   assert.ok(s.pemanasan.every((b) => b.isian))
   assert.equal(s.pemanasan[0].bloom, Math.min(...s.pemanasan.map((b) => b.bloom)))
 })
@@ -124,4 +124,25 @@ test('tantangan: Bloom tertinggi dari topik terlemah, bukan yang sudah dipakai',
   const t = pilihTantangan(m, new Set())
   assert.equal(t.topikId, 'T2')
   assert.equal(t.bloom, 6)
+})
+
+test('tanjakan: kuantil sasaran naik bersama kemajuan program, topik kuat lebih cepat, pemanasan lebih ringan', () => {
+  assert.ok(kuantilSasaran(0, false, false) >= 0.4)
+  assert.ok(kuantilSasaran(1, false, false) > kuantilSasaran(0, false, false))
+  assert.ok(kuantilSasaran(0.5, true, false) > kuantilSasaran(0.5, false, false))
+  assert.ok(kuantilSasaran(0.5, false, true) < kuantilSasaran(0.5, false, false))
+  assert.ok(kuantilSasaran(1, true, false) <= 1)
+})
+test('pilihKuantil: mengambil di sekitar kuantil dan melebar, tanpa duplikat', () => {
+  const l = [1, 2, 3, 4, 5, 6].map((b) => ({ id: `b${b}`, bloom: b }))
+  assert.deepEqual(pilihKuantil(l, 0, 2).map((x) => x.bloom), [1, 2])
+  assert.deepEqual(pilihKuantil(l, 1, 2).map((x) => x.bloom), [6, 5])
+  assert.equal(new Set(pilihKuantil(l, 0.5, 4).map((x) => x.id)).size, 4)
+  assert.deepEqual(pilihKuantil([], 0.5, 3), [])
+})
+test('jatah soal berformat TKA: naik per minggu tetapi dibagi rata dengan persediaan', () => {
+  assert.equal(jatahTka(1, 54, 100), 1)
+  assert.equal(jatahTka(50, 10, 100), 1)
+  assert.equal(jatahTka(50, 0, 100), 0)
+  assert.ok(jatahTka(50, 1000, 100) <= 5)
 })

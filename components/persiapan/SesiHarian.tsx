@@ -162,7 +162,7 @@ export default function SesiHarian({
       </div>
 
       <div className="rounded-2xl bg-white p-5 shadow ring-1 ring-gray-900/5">
-        <InputSoal key={b.id} soal={keSoal(b)} nilai={nilai} onChange={umpan ? () => {} : setNilai} />
+        <InputSoal key={b.id} soal={keSoal(b)} nilai={nilai} onChange={umpan ? () => {} : setNilai} tampilanTka />
       </div>
 
       {umpan && (

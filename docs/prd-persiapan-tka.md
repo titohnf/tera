@@ -289,3 +289,9 @@ Gambar dibuat dua jalur: (a) diagram batang dan jam dibuat dengan kode (`docs/ce
 
 ### 6N. Tabel Cek Akhir jadi gambar; pemeriksaan gambar (23 Des 2026)
 Tabel data C1/C2 no. 2, 3, 4, 9, 10, 11 diganti gambar tabel (12 gambar; no. 12 tanpa judul kolom dan no. 26 tetap teks). Pemeriksaan: 42 gambar di 56 soal draf dimuat dari penyimpanan publik tanpa gagal. Tampilan di layar anak sebenarnya belum dilihat (soal masih draf).
+
+### 6O. Umpan balik pemilik atas hari 1 dan 2, dan perbaikannya (23 Des 2026)
+- **Kesulitan:** hari 1 terlalu mudah, hari 2 loncat (sebagian karena sesi hari 2 saya susun manual untuk uji tampilan). Perbaikan di `lib/persiapan-tka/pemilih.ts`: pemanasan 3 butir (sedikit lebih ringan) + inti 5 butir; butir dipilih menurut **kuantil tingkat** dari butir yang masih tersedia (awal program di sekitar tengah, makin dekat TKA makin ke soal tersulit; topik kuat naik lebih cepat). Kuantil dipakai, bukan angka Bloom tetap, supaya soal sulit yang terbatas tidak habis di awal. Jatah butir berformat TKA = min(tanjakan minggu 1..5, persediaan ÷ hari aktif tersisa), jadi 1 per hari hampir sepanjang program. Simulasi 95 hari: tidak ada hari kehabisan soal; inti hari 1 sekitar tingkat 3 dengan 1 butir TKA, akhir program didominasi tingkat 5–6.
+- **Keterbatasan jujur:** persediaan butir berformat TKA hanya ±54 (8% dari seluruh butir yang dipakai). Penambahan butir berformat TKA (soal Formative/Mini Try Out dari Drive atau disusun baru) adalah cara terbaik menaikkan proporsinya.
+- **Tampilan:** benar-salah per pernyataan di sesi harian kini tabel (kolom Pernyataan, kolom Benar, kolom Salah dengan radio) seperti TKA asli (`InputSoal` prop `tampilanTka`, hanya Persiapan TKA).
+- **Teks:** lencana/label sumber untuk butir buatan sendiri kini "Disusun Tim Tera · format TKA" (sebelumnya "Tim penyusun soal Tera (bergaya TKA)").

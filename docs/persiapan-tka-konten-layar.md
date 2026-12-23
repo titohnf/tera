@@ -14,7 +14,7 @@ Tanggal TKA SD 5–8 April 2027 masih dari media (belum rilis resmi); satu konst
 | 4 | Beranda Persiapan (kartu Perjalananmu) | Setiap hari | ✅ "Perjalananmu: N hari latihan sudah kamu lalui · M hari lagi menuju TKA", bilah kemajuan; daftar topik dengan tahap (mulai/lancar/kuat) |
 | 5 | Sesi harian: satu soal per layar | Hari biasa dan campuran | ✅ Judul bagian: Pemanasan, Latihan hari ini, Ingat lagi, Tantangan. Satu soal, tombol Periksa, lalu benar/salah + pembahasan |
 | 6 | Pembahasan soal | Sesudah menjawab | ✅ Jawaban benar, pembahasan, label "[Sumber soal: …]"; bila salah: pilih alasan (maks 2 per sesi): Kurang teliti / Lupa caranya / Tidak paham soalnya / Menebak |
-| 7 | Tantangan | Bila 5 butir pemanasan benar semua | ✅ Satu butir tambahan, tingkat lebih sulit (bergaya TKA) |
+| 7 | Tantangan | Bila 5 butir pemanasan benar semua | ✅ Satu butir tambahan, tingkat lebih sulit (berformat TKA) |
 | 8 | Sesi selesai | Akhir sesi | ✅ "Selesai untuk hari ini 🎉 — X dari Y soal terakhir kamu jawab dengan benar. Besok kita lanjut lagi, ya." + tombol Lihat ringkasan |
 | 9 | Hari istirahat (tiap hari ke-7) | Hari 7, 14, 21, … | ✅ "Hari ini istirahat 😴 — Tidak ada soal hari ini. Besok kita lanjut lagi." |
 | 10 | Hari campuran (hari ke-6, 13, …) | Sesi memakai semua topik | Sama dengan layar 5; judul bagian tetap |

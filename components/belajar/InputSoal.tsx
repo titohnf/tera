@@ -31,10 +31,13 @@ export default function InputSoal({
   soal,
   nilai,
   onChange,
+  tampilanTka = false,
 }: {
   soal: SoalSesi
   nilai: unknown
   onChange: (nilai: unknown) => void
+  /** Kisi pernyataan ditampilkan sebagai tabel seperti soal TKA asli (kolom pernyataan, kolom Benar, kolom Salah). */
+  tampilanTka?: boolean
 }) {
   const opsiPilihan = (soal.opsi as OpsiPilihan | null)?.choices ?? []
 
@@ -121,7 +124,7 @@ export default function InputSoal({
       )}
 
       {soal.tipe === 'statement_grid' && (
-        <KisiPernyataan soal={soal} nilai={nilai} onChange={onChange} />
+        <KisiPernyataan soal={soal} nilai={nilai} onChange={onChange} tabel={tampilanTka} />
       )}
 
       {soal.tipe === 'matching' && (
@@ -262,10 +265,12 @@ function KisiPernyataan({
   soal,
   nilai,
   onChange,
+  tabel = false,
 }: {
   soal: SoalSesi
   nilai: unknown
   onChange: (nilai: unknown) => void
+  tabel?: boolean
 }) {
   const opsi = soal.opsi as OpsiPernyataan | null
   const pernyataan = opsi?.statements ?? []
@@ -279,6 +284,47 @@ function KisiPernyataan({
     const berikut = pernyataan.map((_, j) => jawaban[j] ?? null)
     berikut[i] = v
     onChange(berikut)
+  }
+
+  if (tabel) {
+    return (
+      <div className="mt-4 overflow-hidden rounded-xl border border-gray-300">
+        <table className="w-full border-collapse text-sm">
+          <thead>
+            <tr className="bg-gray-100 text-gray-700">
+              <th scope="col" className="px-3 py-2 text-left font-semibold">
+                {judulBaris ? <RumusTeks text={judulBaris} /> : 'Pernyataan'}
+              </th>
+              <th scope="col" className="w-20 border-l border-gray-300 px-2 py-2 text-center font-semibold">{labelBenar}</th>
+              <th scope="col" className="w-20 border-l border-gray-300 px-2 py-2 text-center font-semibold">{labelSalah}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {pernyataan.map((p, i) => (
+              <tr key={i} className="border-t border-gray-300">
+                <th scope="row" className="px-3 py-3 text-left align-middle font-normal text-gray-800">
+                  <RumusTeks text={p} />
+                </th>
+                {([true, false] as const).map(v => (
+                  <td key={String(v)} className="border-l border-gray-300 text-center align-middle">
+                    <label className="flex h-full min-h-12 cursor-pointer items-center justify-center">
+                      <input
+                        type="radio"
+                        name={`${soal.id}-pernyataan-${i}`}
+                        checked={jawaban[i] === v}
+                        onChange={() => set(i, v)}
+                        aria-label={`${v ? labelBenar : labelSalah}: ${p}`}
+                        className="h-5 w-5 accent-blue-600"
+                      />
+                    </label>
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )
   }
 
   return (

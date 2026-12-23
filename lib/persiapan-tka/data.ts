@@ -91,6 +91,7 @@ interface BarisBank {
   topik_id: string
   peruntukan: string
   bloom_level: number | null
+  sumber_soal: string | null
 }
 
 async function muatBank(): Promise<Butir[]> {
@@ -99,7 +100,7 @@ async function muatBank(): Promise<Butir[]> {
   for (let dari = 0; ; dari += 1000) {
     const { data } = await admin
       .from('question_bank_items')
-      .select('id,type,topik_id,peruntukan,bloom_level')
+      .select('id,type,topik_id,peruntukan,bloom_level,sumber_soal')
       .in('topik_id', TOPIK_BANK)
       .eq('status_verifikasi', 'aktif')
       .in('peruntukan', ['latihan', 'probe'])
@@ -116,6 +117,7 @@ async function muatBank(): Promise<Butir[]> {
         peruntukan: b.peruntukan as Butir['peruntukan'],
         bloom: b.bloom_level ?? 1,
         isian: b.type === 'short_answer',
+        tka: b.type === 'mcq_multi' || b.type === 'statement_grid' || /\bTKA\b/.test(b.sumber_soal ?? ''),
       })
     }
     if (baris.length < 1000) break
@@ -390,6 +392,14 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
       const hs = semuaSesi.find((s) => s.id === j.sesi_id)?.hari_ke
       if (t && hs && !j.benar) salahTerakhir.set(t, Math.max(salahTerakhir.get(t) ?? 0, hs))
     }
+    // Topik kuat dari latihan: tiga jawaban terakhir di topik itu benar semua (menaikkan tingkat soal berikutnya).
+    const perTopikRiwayat = new Map<string, boolean[]>()
+    const hariSesi = new Map(semuaSesi.map((x) => [x.id, x.hari_ke]))
+    for (const j of [...semuaJawab].sort((a, b) => (hariSesi.get(a.sesi_id) ?? 0) - (hariSesi.get(b.sesi_id) ?? 0))) {
+      const t = topikDari.get(j.butir_id)
+      if (t) perTopikRiwayat.set(t, [...(perTopikRiwayat.get(t) ?? []), j.benar])
+    }
+    const topikKuat = new Set([...perTopikRiwayat.entries()].filter(([, r]) => r.length >= 3 && r.slice(-3).every(Boolean)).map(([t]) => t))
     const jatuhTempo = [...salahTerakhir.entries()].filter(([, h]) => hariKe - h >= 3).map(([t]) => t)
 
     const mode = modeMenjelangTka(hitungWaktu(mulai, tanggalTka, hariIni).hariLagi)
@@ -403,6 +413,9 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
       terakhirDikerjakan: terakhir,
       jatuhTempo,
       benih: Number.parseInt(learnerId.replace(/-/g, '').slice(0, 7), 16),
+      topikKuat,
+      progres: hitungWaktu(mulai, tanggalTka, hariIni).bagianLewat ?? undefined,
+      hariSisa: hitungWaktu(mulai, tanggalTka, hariIni).hariLagi ?? undefined,
     })
     const pilihan =
       mode === 'ringan' && pilihanPenuh.jenis !== 'istirahat'
