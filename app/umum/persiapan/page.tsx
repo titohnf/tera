@@ -89,6 +89,35 @@ function KartuPerjalanan({ r, tamat = false, kodeMulai }: { r: RingkasanRencana;
   )
 }
 
+const LEMBAR_SAKTI: { judul: string; isi: string[] }[] = [
+  { judul: 'Bangun datar', isi: ['Keliling persegi = 4 × sisi', 'Keliling persegi panjang = 2 × (panjang + lebar)', 'Luas persegi panjang = panjang × lebar', 'Luas segitiga = ½ × alas × tinggi', 'Jumlah sudut segitiga = 180°'] },
+  { judul: 'Bangun ruang', isi: ['Volume kubus = sisi × sisi × sisi', 'Volume balok = panjang × lebar × tinggi', 'Luas permukaan kubus = 6 × sisi × sisi'] },
+  { judul: 'Pecahan dan persen', isi: ['Pecahan senilai: kali atau bagi pembilang dan penyebut dengan bilangan yang sama', 'Membandingkan pecahan: samakan penyebutnya dulu', '½ = 50%, ¼ = 25%, ¾ = 75%, ⅕ = 20%'] },
+  { judul: 'Bilangan', isi: ['KPK = kelipatan persekutuan terkecil, FPB = faktor persekutuan terbesar', 'Bilangan prima punya tepat dua faktor: 2, 3, 5, 7, 11, ...', 'Urutan hitung: kurung, lalu kali atau bagi, lalu tambah atau kurang'] },
+  { judul: 'Satuan dan data', isi: ['1 km = 1.000 m, 1 m = 100 cm, 1 kg = 1.000 g, 1 jam = 60 menit', 'Sudut siku-siku 90°, lancip kurang dari 90°, tumpul lebih dari 90°', 'Rata-rata = jumlah semua data ÷ banyak data'] },
+]
+
+function LembarSakti() {
+  return (
+    <div className="rounded-2xl bg-white p-5 shadow ring-1 ring-gray-900/5">
+      <p className="text-base font-semibold text-gray-900">Lembar sakti</p>
+      <p className="mt-1 text-sm text-gray-600">Baca pelan-pelan saja, tanpa soal dan tanpa nilai.</p>
+      <div className="mt-3 space-y-3">
+        {LEMBAR_SAKTI.map((b) => (
+          <div key={b.judul}>
+            <p className="text-sm font-medium text-gray-800">{b.judul}</p>
+            <ul className="mt-1 list-disc space-y-0.5 pl-5 text-sm text-gray-700">
+              {b.isi.map((x) => (
+                <li key={x}>{x}</li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}
+
 export default async function PersiapanTka() {
   const { kode, nama } = await umumContext()
   const k = await muatKeadaan(kode)
@@ -148,6 +177,7 @@ export default async function PersiapanTka() {
             {k.tenang ? 'Hari ini tidak ada soal baru. Tidur yang cukup, sarapan dulu, dan percaya pada dirimu. Semangat!' : k.istirahat ? 'Tidak ada soal hari ini. Besok kita lanjut lagi.' : `${k.benar} dari ${k.total} soal kamu jawab dengan benar. Sampai ketemu besok.`}
           </p>
         </div>
+        {k.tenang && k.ringkasan.hariLagi !== null && k.ringkasan.hariLagi >= 1 && <LembarSakti />}
         <KartuPerjalanan r={k.ringkasan} kodeMulai={kode} />
       </div>
     )

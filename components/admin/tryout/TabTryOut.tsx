@@ -8,6 +8,7 @@ const TAB = [
   { href: '/admin/peserta-tryout', label: 'Peserta' },
   { href: '/admin/hasil-tryout', label: 'Hasil' },
   { href: '/admin/rekap-tryout', label: 'Rekap Skor' },
+  { href: '/admin/kehadiran-persiapan', label: 'Kehadiran Persiapan' },
 ]
 
 /** Tab bersama keempat halaman Try Out admin; tab aktif dari awalan alamatnya. */
