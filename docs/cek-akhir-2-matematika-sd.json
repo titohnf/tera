@@ -310,7 +310,7 @@
  {
   "no": 19,
   "type": "mcq_single",
-  "prompt": "Kirana berlatih menari di sanggar pada Sabtu siang. Keadaan jam dinding sanggar saat latihan dimulai dan saat latihan selesai dicatat seperti berikut.\n\nMulai | jarum pendek sudah melewati angka 1, hampir sampai ke angka 2; jarum panjang menunjuk angka 9\nSelesai | jarum pendek baru sedikit melewati angka 4; jarum panjang menunjuk angka 2\n\n[pertanyaan]\n\nBerapa lama Kirana berlatih menari?",
+  "prompt": "Kirana berlatih menari di sanggar pada Sabtu siang. Keadaan jam dinding sanggar saat latihan dimulai dan saat latihan selesai dicatat seperti berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-19.png]\n\n[pertanyaan]\n\nBerapa lama Kirana berlatih menari?",
   "options": {
    "choices": [
     "3 jam 35 menit.",
@@ -469,7 +469,7 @@
  {
   "no": 28,
   "type": "mcq_single",
-  "prompt": "Kak Dimas adalah petugas koperasi sekolah yang menjual berbagai macam alat tulis. Kak Dimas selalu mencatat banyak siswa yang membeli setiap jenis alat tulis. Berikut adalah catatan pembeli di koperasi pada hari Senin.\n\nData Pembeli Alat Tulis di Koperasi pada Hari Senin\nAlat Tulis | Banyak Pembeli (siswa)\nPensil | 18\nBuku Tulis | 21\nPenghapus | 14\nPenggaris | 13\nPulpen | 15\nRautan | 10\nKrayon | 6\nMap Plastik | 9\n\n[pertanyaan]\n\nBerapa banyak siswa yang membeli penghapus?",
+  "prompt": "Kak Dimas adalah petugas koperasi sekolah yang menjual berbagai macam alat tulis. Kak Dimas selalu mencatat banyak siswa yang membeli setiap jenis alat tulis. Berikut adalah catatan pembeli di koperasi pada hari Senin.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-28.png]\n\n[pertanyaan]\n\nBerapa banyak siswa yang membeli penghapus?",
   "options": {
    "choices": [
     "15",
@@ -485,7 +485,7 @@
  {
   "no": 29,
   "type": "statement_grid",
-  "prompt": "Tahukah kalian, cahaya matahari ternyata bisa diubah menjadi listrik, loh.\n\nPanel surya adalah lempengan berwarna gelap yang dipasang di atap bangunan. Saat terkena sinar matahari, panel surya menghasilkan listrik yang dapat menyalakan lampu dan kipas angin. Indonesia mendapat sinar matahari hampir sepanjang tahun, sehingga sangat cocok memakai panel surya. Berikut ini adalah data banyak panel surya yang terpasang di atap beberapa sekolah (data rekaan).\n\nBanyak Panel Surya di Beberapa Sekolah\nSekolah | Banyak Panel Surya\nSD Mawar | 6\nSD Melati | 15\nSD Kenanga | 11\nSD Cempaka | 6\nSD Dahlia | 9\nSD Teratai | 20\n\n[pertanyaan]\n\nKepala SD Mawar mengatakan bahwa semua panel surya di sekolahnya dapat menghasilkan paling sedikit 1.800 watt listrik. Jika setiap panel surya dianggap menghasilkan setidaknya listrik yang sama besar, berapakah listrik yang dihasilkan panel surya di sekolah lainnya?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut ini!",
+  "prompt": "Tahukah kalian, cahaya matahari ternyata bisa diubah menjadi listrik, loh.\n\nPanel surya adalah lempengan berwarna gelap yang dipasang di atap bangunan. Saat terkena sinar matahari, panel surya menghasilkan listrik yang dapat menyalakan lampu dan kipas angin. Indonesia mendapat sinar matahari hampir sepanjang tahun, sehingga sangat cocok memakai panel surya. Berikut ini adalah data banyak panel surya yang terpasang di atap beberapa sekolah (data rekaan).\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-29.png]\n\n[pertanyaan]\n\nKepala SD Mawar mengatakan bahwa semua panel surya di sekolahnya dapat menghasilkan paling sedikit 1.800 watt listrik. Jika setiap panel surya dianggap menghasilkan setidaknya listrik yang sama besar, berapakah listrik yang dihasilkan panel surya di sekolah lainnya?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut ini!",
   "options": {
    "statements": [
     "Panel surya di SD Melati dapat menghasilkan paling sedikit 4.500 watt listrik.",
@@ -512,7 +512,7 @@
  {
   "no": 30,
   "type": "mcq_single",
-  "prompt": "Wisata Kebun Raya\n\nSD Tunas Mekar akan berwisata ke Kebun Raya Bogor. Para siswa kelas 6 akan pergi bersama-sama dengan menumpang sebuah kereta wisata. Pak Hendra, wali kelas 6A, mencatat banyak siswa dari setiap kelas yang ikut berwisata. Catatan Pak Hendra tampak pada tabel berikut.\n\nBanyak Siswa Kelas 6 SD Tunas Mekar yang Ikut Berwisata\nKelas | Banyak Siswa\n6A | 29\n6B | 27\n6C | ?\n\n[pertanyaan]\n\nKereta wisata tersebut memiliki 84 kursi. Semua siswa kelas 6 duduk di kereta itu dan seluruh kursinya terisi penuh oleh siswa. Berapa banyak siswa kelas 6C yang ikut berwisata?",
+  "prompt": "Wisata Kebun Raya\n\nSD Tunas Mekar akan berwisata ke Kebun Raya Bogor. Para siswa kelas 6 akan pergi bersama-sama dengan menumpang sebuah kereta wisata. Pak Hendra, wali kelas 6A, mencatat banyak siswa dari setiap kelas yang ikut berwisata. Catatan Pak Hendra tampak pada gambar berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-30.png]\n\n[pertanyaan]\n\nKereta wisata tersebut memiliki 84 kursi. Semua siswa kelas 6 duduk di kereta itu dan seluruh kursinya terisi penuh oleh siswa. Berapa banyak siswa kelas 6C yang ikut berwisata?",
   "options": {
    "choices": [
     "28 siswa.",

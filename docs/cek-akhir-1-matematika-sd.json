@@ -320,7 +320,7 @@
     "2 jam 30 menit."
    ]
   },
-  "prompt": "Pak Hasan memperbaiki pagar rumahnya pada hari Minggu pagi. Ia melihat jam dinding saat mulai bekerja dan saat selesai bekerja.\n\nSaat mulai: jarum pendek berada di antara angka 6 dan 7 (hampir mencapai angka 7), sedangkan jarum panjang menunjuk angka 10.\nSaat selesai: jarum pendek berada di antara angka 9 dan 10 (masih dekat angka 9), sedangkan jarum panjang menunjuk angka 4.\n\n[pertanyaan]\n\nBerapa lama Pak Hasan memperbaiki pagar?",
+  "prompt": "Pak Hasan memperbaiki pagar rumahnya pada hari Minggu pagi. Ia melihat jam dinding saat mulai bekerja dan saat selesai bekerja. Perhatikan gambar jam berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-19.png]\n\n[pertanyaan]\n\nBerapa lama Pak Hasan memperbaiki pagar?",
   "correct_answer": "2 jam 30 menit.",
   "explanation": "Jarum panjang di angka 10 berarti menit ke-50 dan di angka 4 berarti menit ke-20, jadi mulai pukul 06.50 dan selesai pukul 09.20. Dari 06.50 ke 07.00 ada 10 menit, dari 07.00 ke 09.00 ada 2 jam, lalu 20 menit lagi, sehingga lamanya 2 jam 30 menit. [Sumber soal: Tim penyusun soal Tera]",
   "catatan": "Kompromi: gambar dua jam analog diganti deskripsi posisi jarum pendek dan jarum panjang."
@@ -479,7 +479,7 @@
     "22"
    ]
   },
-  "prompt": "Bu Rina adalah pengurus perpustakaan sekolah yang meminjamkan berbagai macam buku. Bu Rina selalu mendata banyak siswa yang meminjam buku setiap hari menurut jenis bukunya. Berikut adalah data peminjam buku hari ini (Selasa).\n\nData Peminjam Buku di Perpustakaan pada Hari Selasa\nJenis Buku | Banyak Peminjam (siswa)\nDongeng | 17\nKomik Pendidikan | 22\nBiografi Tokoh | 19\nEnsiklopedia | 11\nAtlas | 7\nPuisi Anak | 9\nSains Populer | 16\n\n[pertanyaan]\n\nBerapa banyak siswa yang meminjam buku biografi tokoh?",
+  "prompt": "Bu Rina adalah pengurus perpustakaan sekolah yang meminjamkan berbagai macam buku. Bu Rina selalu mendata banyak siswa yang meminjam buku setiap hari menurut jenis bukunya. Berikut adalah data peminjam buku hari ini (Selasa).\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-28.png]\n\n[pertanyaan]\n\nBerapa banyak siswa yang meminjam buku biografi tokoh?",
   "correct_answer": "19",
   "explanation": "Cari baris jenis buku Biografi Tokoh pada tabel, lalu baca angka di sebelahnya, yaitu 19 siswa. Angka 17 dan 22 adalah milik baris di atasnya, jadi jangan tertukar baris. [Sumber soal: Tim penyusun soal Tera]",
   "catatan": "Butir asli membaca tinggi batang pada diagram batang bergambar; diganti tabel teks sehingga membaca nilai menjadi sedikit lebih mudah (tidak perlu menaksir skala). Pengecoh diambil dari nilai baris yang berdekatan."
@@ -499,7 +499,7 @@
    ],
    "statement_label": "Pernyataan"
   },
-  "prompt": "Tahukah kalian, angin yang bertiup kencang ternyata bisa diubah menjadi listrik, loh.\n\nAngin memutar baling-baling kincir angin yang besar. Putaran itu menggerakkan mesin pembangkit sehingga menghasilkan listrik. Daerah pantai dan perbukitan di Indonesia banyak yang berangin kencang sepanjang tahun, sehingga cocok untuk membangun kincir angin. Berikut ini adalah data banyak kincir angin pembangkit listrik di beberapa desa (data rekaan).\n\nBanyak Kincir Angin di Beberapa Desa\nDesa | Banyak Kincir Angin\nSukamaju | 30\nTanjungsari | 20\nPadasuka | 8\nKarangmulya | 12\nBumiayu | 16\n\n[pertanyaan]\n\nPetugas mengatakan bahwa dengan banyak kincir angin yang ada di Desa Padasuka, desa tersebut dapat menghasilkan paling sedikit 280 kilowatt (kW) listrik. Bila setiap kincir angin diasumsikan dapat menghasilkan setidaknya energi listrik yang sama, maka berapakah besar energi listrik yang dihasilkan oleh desa lainnya?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut ini!",
+  "prompt": "Tahukah kalian, angin yang bertiup kencang ternyata bisa diubah menjadi listrik, loh.\n\nAngin memutar baling-baling kincir angin yang besar. Putaran itu menggerakkan mesin pembangkit sehingga menghasilkan listrik. Daerah pantai dan perbukitan di Indonesia banyak yang berangin kencang sepanjang tahun, sehingga cocok untuk membangun kincir angin. Berikut ini adalah data banyak kincir angin pembangkit listrik di beberapa desa (data rekaan).\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-29.png]\n\n[pertanyaan]\n\nPetugas mengatakan bahwa dengan banyak kincir angin yang ada di Desa Padasuka, desa tersebut dapat menghasilkan paling sedikit 280 kilowatt (kW) listrik. Bila setiap kincir angin diasumsikan dapat menghasilkan setidaknya energi listrik yang sama, maka berapakah besar energi listrik yang dihasilkan oleh desa lainnya?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut ini!",
   "correct_answer": {
    "answers": [
     true,
@@ -522,7 +522,7 @@
     "26 siswa."
    ]
   },
-  "prompt": "Kunjungan Museum\n\nSD Harapan Bangsa mengadakan kegiatan kunjungan ke Museum Geologi. Siswa akan berangkat dari sekolah menuju museum menggunakan satu gerbong kereta wisata. Bu Sinta sebagai guru mendata banyak siswa kelas 6 yang mengikuti kegiatan kunjungan tersebut. Berikut data yang didapatkan Bu Sinta.\n\nBanyak Siswa Kelas 6 SD Harapan Bangsa\nKelas | Banyak Siswa\n6A | 27\n6B | 26\n6C | ?\n\n[pertanyaan]\n\nSeluruh siswa kelas 6 akan menempati 1 gerbong kereta yang dapat menampung paling banyak 78 orang siswa. Diketahui tidak ada kursi tersisa di gerbong tersebut. Berapa banyak siswa kelas 6C yang mengikuti kegiatan kunjungan?",
+  "prompt": "Kunjungan Museum\n\nSD Harapan Bangsa mengadakan kegiatan kunjungan ke Museum Geologi. Siswa akan berangkat dari sekolah menuju museum menggunakan satu gerbong kereta wisata. Bu Sinta sebagai guru mendata banyak siswa kelas 6 yang mengikuti kegiatan kunjungan tersebut. Berikut data yang didapatkan Bu Sinta.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-30.png]\n\n[pertanyaan]\n\nSeluruh siswa kelas 6 akan menempati 1 gerbong kereta yang dapat menampung paling banyak 78 orang siswa. Diketahui tidak ada kursi tersisa di gerbong tersebut. Berapa banyak siswa kelas 6C yang mengikuti kegiatan kunjungan?",
   "correct_answer": "25 siswa.",
   "explanation": "Gerbong terisi penuh, jadi seluruh siswa kelas 6 ada 78 orang. Siswa 6A dan 6B berjumlah 27 + 26 = 53, sehingga siswa 6C ada 78 - 53 = 25 siswa. [Sumber soal: Tim penyusun soal Tera]",
   "catatan": "Diagram batang dengan batang 6C bertanda tanya diganti tabel teks dengan tanda tanya."
