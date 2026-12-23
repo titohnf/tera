@@ -35,7 +35,8 @@ export function pilihFakta(a: {
     .sort((p, q) => q.persenLatihan! - q.persenTryout! - (p.persenLatihan! - p.persenTryout!))[0]
   if (naik) return { isi: `Di try out, ${naik.nama} baru benar ${naik.persenTryout}%. Sekarang di latihan sudah ${naik.persenLatihan}%.`, sebab: 'Itu hasil latihanmu sendiri.' }
   if (a.hariLagi !== null && a.hariLagi <= 30) return { isi: 'Soal yang terasa sulit bisa dilewati dulu, lalu dikerjakan di akhir.', sebab: 'Kerjakan yang pasti bisa lebih dulu, itu strategi yang baik di hari TKA.' }
-  if (a.istirahat || a.sesiPendek) return UMUM[0]
+  if (a.sesiPendek) return { isi: 'Belajar sedikit tiap hari lebih awet daripada belajar lama sekali dalam sehari.', sebab: 'Itu sebabnya hari ini cukup sesi pendek.' }
+  if (a.istirahat) return UMUM[0]
   if (a.intiTopik && a.intiTopik.lanjutan.length > 0) {
     return { isi: `Kalau kamu mantap di ${a.intiTopik.nama}, soal ${a.intiTopik.lanjutan.join(' dan ')} jadi jauh lebih mudah.`, sebab: `Itu sebabnya ${a.intiTopik.nama} jadi targetmu hari ini.` }
   }

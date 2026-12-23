@@ -83,7 +83,7 @@ async function KartuTes({ r, kode }: { r: RingkasanRencana; kode: string }) {
                   <p className="text-[13px] leading-relaxed text-slate-700">Soal-soal baru lagi. Hasilnya dibandingkan dengan Tes Perkembangan 1 dan Try Out 1. Hari ini tidak ada latihan lain.</p>
                 </>
               )}
-              <p className="text-xs font-semibold text-slate-500">Batas waktu 75 menit, tanpa latihan lain hari ini</p>
+              <p className="text-xs font-semibold text-slate-500">{tunda ? 'Batas waktu 75 menit' : 'Batas waktu 75 menit, tanpa latihan lain hari ini'}</p>
             </Kartu>
           )
         }
@@ -173,14 +173,18 @@ const LEMBAR_SAKTI: { judul: string; isi: string[] }[] = [
 
 function LembarSakti() {
   return (
-    <div className="rounded-2xl bg-white p-5 shadow ring-1 ring-gray-900/5">
-      <p className="text-base font-semibold text-gray-900">Lembar sakti</p>
-      <p className="mt-1 text-sm text-gray-600">Baca pelan-pelan saja, tanpa soal dan tanpa nilai.</p>
-      <div className="mt-3 space-y-3">
+    <details className="group rounded-[18px] border border-[#e6edf5] bg-white px-5 py-4 shadow-[0_1px_3px_rgba(15,23,42,.08)]">
+      <summary className="cursor-pointer list-none space-y-1">
+        <p className="text-xs font-bold tracking-[.04em] text-slate-600">LEMBAR SAKTI</p>
+        <p className="text-base font-extrabold leading-snug text-slate-900">Rumus ringkas untuk dibaca pelan-pelan</p>
+        <p className="text-[13px] leading-relaxed text-slate-700">Bangun datar, bangun ruang, pecahan dan persen, bilangan, satuan, dan data. Tanpa soal dan tanpa nilai.</p>
+        <span className="inline-block text-sm font-bold text-blue-700 group-open:hidden">Buka Lembar sakti</span>
+      </summary>
+      <div className="mt-3 space-y-3 border-t border-slate-200 pt-3">
         {LEMBAR_SAKTI.map((b) => (
           <div key={b.judul}>
-            <p className="text-sm font-medium text-gray-800">{b.judul}</p>
-            <ul className="mt-1 list-disc space-y-0.5 pl-5 text-sm text-gray-700">
+            <p className="text-sm font-bold text-slate-800">{b.judul}</p>
+            <ul className="mt-1 list-disc space-y-0.5 pl-5 text-sm text-slate-700">
               {b.isi.map((x) => (
                 <li key={x}>{x}</li>
               ))}
@@ -188,7 +192,7 @@ function LembarSakti() {
           </div>
         ))}
       </div>
-    </div>
+    </details>
   )
 }
 

@@ -23,7 +23,7 @@ test('kemajuan hanya bila naik ≥15 poin dan angkanya nyata', () => {
 test('mulai H-30 strategi; istirahat/pendek kebiasaan; kaitan hanya bila ada lanjutan', () => {
   assert.match(pilihFakta({ ...dasar, hariLagi: 30 }).isi, /dilewati dulu/)
   assert.match(pilihFakta({ ...dasar, istirahat: true }).isi, /Belajar sedikit tiap hari/)
-  assert.match(pilihFakta({ ...dasar, sesiPendek: true }).isi, /Belajar sedikit tiap hari/)
+  assert.match(pilihFakta({ ...dasar, sesiPendek: true }).sebab, /sesi pendek/)
   assert.match(pilihFakta({ ...dasar, intiTopik: { nama: 'Keliling', lanjutan: ['Luas'] } }).isi, /mantap di Keliling.*Luas/)
   assert.doesNotMatch(pilihFakta({ ...dasar, intiTopik: { nama: 'Keliling', lanjutan: [] } }).isi, /mantap di/)
 })
