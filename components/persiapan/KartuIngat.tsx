@@ -7,7 +7,7 @@ export default function KartuIngat({ topikId, nama, label = 'INGAT DULU', terbuk
   return (
     <details open={terbuka} className="group rounded-[18px] border border-[#e6edf5] bg-white px-5 py-4 shadow-[0_1px_3px_rgba(15,23,42,.08)]">
       <summary className="cursor-pointer list-none space-y-1">
-        <p className="text-xs font-bold tracking-[.04em] text-slate-600">{label} · SEKITAR 1 MENIT</p>
+        <p className="text-xs font-bold tracking-[.04em] text-slate-600">{label}</p>
         {nama && <p className="text-base font-extrabold leading-snug text-slate-900">{nama}</p>}
         <p className="text-[13px] leading-relaxed text-slate-700">{k.inti}</p>
         <span className="inline-block text-sm font-bold text-blue-700 group-open:hidden">Baca dulu</span>
@@ -20,8 +20,12 @@ export default function KartuIngat({ topikId, nama, label = 'INGAT DULU', terbuk
         </ul>
         <div className="rounded-xl bg-blue-50 px-3 py-2.5 text-sm leading-relaxed text-slate-800">
           <p className="text-[11px] font-bold tracking-[.04em] text-blue-700">CONTOH</p>
-          <p>{k.contoh.soal}</p>
-          <p className="font-bold">{k.contoh.jawab}</p>
+          {k.contoh.map((c) => (
+            <div key={c.soal} className="mt-1 first:mt-0">
+              <p>{c.soal}</p>
+              <p className="font-bold">{c.jawab}</p>
+            </div>
+          ))}
         </div>
       </div>
     </details>
