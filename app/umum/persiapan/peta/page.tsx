@@ -116,7 +116,7 @@ export default async function PetaPage() {
         </Fase>
         <Tes judul="Tes Perkembangan 2" tanggal={`± ${tgl(tambahHari(p.tanggalTka, -16))}`} />
         <Fase no={4} tanggal={rentang(4)} judul={fase[3].judul} isi={fase[3].isi} sekarang={kini === 4} terakhir>
-          <Baris s="dilatih" nama="Menutup topik lemah dari Tes 2" sub="Tiga sampai empat hari pertama" />
+          <Baris s="menunggu" nama="Menutup topik lemah dari Tes 2" sub="Tiga sampai empat hari pertama" />
           <Baris s="menunggu" nama="Mengulang yang sudah kuat" sub="Lalu ringan dan tenang" />
           <Baris s="menunggu" nama="Lembar sakti: rumus ringkas" sub="Tiga hari terakhir, tanpa soal" />
         </Fase>
