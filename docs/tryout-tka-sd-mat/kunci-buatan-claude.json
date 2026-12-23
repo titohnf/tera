@@ -109,10 +109,10 @@
    "jenis": "statement_grid",
    "jawaban": [
     "Benar",
-    "Salah",
-    "Salah"
+    "Benar",
+    "Benar"
    ],
-   "alasan": "Dari gambar berpetak: bagian tengah persegi panjang 6 x 3 satuan, ditambah 3 segitiga (atas, kanan, bawah). Jadi 3 segitiga dan 1 persegi panjang. Pilihan lain tidak sesuai susunan yang tergambar. Catatan: sebuah persegi panjang bisa dipotong menjadi segitiga dan trapesium, tetapi susunan yang digambar adalah 3 segitiga dan 1 persegi panjang.",
+   "alasan": "Gambar hanya garis tepi luar; bagian tengah boleh dibagi berbeda sehingga ketiganya dapat dibentuk. Kunci diperbaiki 23 Des 2026 (sebelumnya Benar-Salah-Salah), cocok dengan ChatGPT, Gemini, dan kunci Drillo.",
    "periksa": true
   },
   "15": {
