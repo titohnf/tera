@@ -213,7 +213,7 @@
    "statements": [
     "Memiliki 10 sisi.",
     "Terdapat 8 titik sudut.",
-    "Terdapat 8 sudut siku-siku."
+    "Terdapat 7 sudut siku-siku."
    ],
    "answer_labels": [
     "Benar",
@@ -229,7 +229,7 @@
    ],
    "grading_mode": "proportional"
   },
-  "explanation": "Telusuri tepi huruf F: ada 10 sisi dan 10 titik sudut, jadi pernyataan 8 titik sudut salah. Dari 10 sudut itu, 8 sudut siku-siku (90 derajat), sedangkan 2 sudut di lekukan dalam (tempat lengan menempel pada batang) besarnya 270 derajat. [Sumber soal: Tim penyusun soal Tera]",
+  "explanation": "Telusuri tepi huruf F: ada 10 sisi dan 10 titik sudut, jadi pernyataan 8 titik sudut salah. Dari 10 sudut itu, 7 sudut siku-siku (90 derajat), sedangkan 3 sudut di lekukan dalam (tempat lengan menempel pada batang) besarnya 270 derajat. [Sumber soal: Tim penyusun soal Tera]",
   "catatan": "Gambar huruf diganti uraian bentuk huruf F balok; anak membayangkan bentuknya."
  },
  {
