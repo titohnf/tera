@@ -78,3 +78,29 @@ Kartu Perjalananmu (bilah, jumlah hari, topik dengan tahap), kartu Cek Akhir (be
 - Terlihat di browser: hanya layar Soal (bulat + tombol biru). Selesai, hasil Tes, Tamat, Jeda, Hari-H, sesi pendek/mengulang BELUM dilihat di browser (klik di Chrome macet).
 - "BERIKUTNYA" (layar Selesai) dan "Kenapa soal ini penting?" (Pembahasan) diturunkan dari rantai prasyarat topik (`topik_prasyarat`): topik yang bergantung pada topik soal. Tidak dikarang; hilang bila topik tak punya pengikut. Teks "BESOK" diganti "BERIKUTNYA" karena pindah topik menurut kesiapan, bukan tanggal.
 - Tidak ada: pola "Tahukah kamu" lanjutan.
+
+## Matriks kondisi Beranda (audit 24 Des 2026)
+Dikodekan, belum dilihat di browser (kecuali yang tertulis). "Tes" = fungsi murni yang diuji otomatis.
+| Kondisi | Dari | Papan desain |
+|---|---|---|
+| Rencana belum dibuka | `tanpa_rencana` | – (pesan + WhatsApp) |
+| Paket dijeda | `jeda` | Jeda |
+| Belum ada hasil Try Out 1 | `belum_ada_hasil` | BelumTO |
+| Hari ke-1 | sesi, hariKe ≤ 1 | Hari1 |
+| Latihan biasa / lanjut sebagian | sesi, `sudahDijawab` | (Beranda) / Lanjut |
+| Absen 2 hari | `hariTerlewat` ≥ 2, mode null | Lewat2 |
+| Absen 3–6 hari: sesi pendek | `mode=pendek` (Tes) | Lewat4 |
+| Absen ≥ 7 hari: mengulang dasar | `mode=ulang` (Tes) + kartu kendala | Lewat7 |
+| Mepet (≤14 hari lagi, pendek/ulang) | `mode` + `hariLagi` | LewatDekat |
+| Dekat (≤21 hari, rajin) | `hariLagi` ≤ 21 | Dekat |
+| Soal baru habis → mengulang yang salah | `mode=habis` | Ulang |
+| Soal habis & belum ada riwayat | `habis` | – |
+| Tes 1 / Tes 2 menunggu; tertunda | `tes_menunggu` | Cek / Cek2 / CekTunda |
+| Tes selesai hari ini: hasil naik/stabil/turun, tanpa latihan | `selesai_hari_ini.hasilTes` | CekHasil / Stabil / Turun |
+| Selesai hari ini / istirahat | `selesai_hari_ini` | Selesai / Istirahat |
+| Hari tenang (H-3…) | `tenang` + Lembar sakti | Tenang |
+| Hari-H | `tenang` & hariLagi=0 | Ujian |
+| Sesudah TKA | `tamat` | Tamat |
+| Galat memuat | `error.tsx` | Galat |
+"Tahukah kamu" memilih pola dengan `pilihFakta` (Tes): strategi, salah itu wajar, kemajuanmu, kaitan TKA, kebiasaan, rotasi.
+Belum: istirahat khusus "Dua minggu terlewati" (memakai kalimat istirahat umum); tampilan nama topik panjang belum dilihat.

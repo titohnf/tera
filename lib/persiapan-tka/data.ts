@@ -91,6 +91,8 @@ export interface RingkasanRencana {
   /** Jumlah hari latihan (bukan istirahat) yang selesai dan jumlah soal yang pernah dijawab. */
   hariLatihan: number
   soalDikerjakan: number
+  /** Jawaban salah berturut-turut yang paling akhir (0 bila jawaban terakhir benar). */
+  salahBeruntun: number
   hariKe: number
   /** Hari menuju hari pertama TKA; null bila tanggal TKA belum diisi. */
   hariLagi: number | null
@@ -113,7 +115,7 @@ export type Keadaan =
   | { jenis: 'tes_menunggu'; ringkasan: RingkasanRencana }
   | { jenis: 'habis'; ringkasan: RingkasanRencana }
   | { jenis: 'tamat'; ringkasan: RingkasanRencana }
-  | { jenis: 'selesai_hari_ini'; ringkasan: RingkasanRencana; istirahat: boolean; tenang?: boolean; benar: number; total: number }
+  | { jenis: 'selesai_hari_ini'; ringkasan: RingkasanRencana; istirahat: boolean; tenang?: boolean; /** Hari ini diisi Tes Perkembangan: tanpa latihan lain. */ hasilTes?: boolean; benar: number; total: number }
   | { jenis: 'sesi'; ringkasan: RingkasanRencana; sesiId: string; jenisHari: string; /** Sesi khusus sesudah anak lama tidak hadir. */ mode: ModeAbsen | null; butir: ButirTampil[]; sudahDijawab: number; total: number; sisaAlasan: number }
 
 const hariWib = (iso: string) => new Date(iso).toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' })
@@ -333,6 +335,7 @@ async function ringkasan(kode: string, hariKe: number, mulai: string, tanggalTka
     pekan: susunPekan(hariIniWib, selesaiPer),
     hariLatihan: [...selesaiPer.values()].filter((v) => v === 'latihan').length,
     soalDikerjakan: jawab.semua.length,
+    salahBeruntun: (() => { let n = 0; for (let i = jawab.semua.length - 1; i >= 0 && !jawab.semua[i].benar; i--) n++; return n })(),
     hariTerlewat: terakhirSel ? Math.max(0, Math.round((Date.parse(hariIniWib) - Date.parse(terakhirSel)) / 86400000)) : null,
     hariKe,
     hariLagi: waktu.hariLagi,
@@ -450,6 +453,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
       jenis: 'selesai_hari_ini',
       ringkasan: await rgk(hariKe),
       istirahat: selesaiHariIni.jenis === 'istirahat',
+      hasilTes: JSON.stringify(selesaiHariIni.alasan ?? {}).includes('Tes Perkembangan selesai hari ini'),
       tenang: selesaiHariIni.jenis === 'istirahat' && modeMenjelangTka(hitungWaktu(mulai, tanggalTka, hariIni).hariLagi) === 'tenang',
       benar: j.filter((x) => x.benar).length,
       total: selesaiHariIni.butir_ids.length,
@@ -469,6 +473,24 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
   }
   if (!sesi) {
     const hasil = await muatHasilTryout(kode)
+    // Tes Perkembangan yang selesai HARI INI mengisi hari itu: tanpa latihan lain (dicatat sebagai hari istirahat supaya hari ke maju).
+    const tesHariIni = ((hasil?.paket ?? []) as { judul: string; dikirim: string | null }[]).some((p) => /^Tes Perkembangan \d+ Matematika SD$/.test(p.judul) && p.dikirim && hariWib(p.dikirim) === hariIni)
+    if (tesHariIni) {
+      const { data: tesSesi } = await admin.rpc('tka_simpan_sesi', {
+        p_access_code: kode,
+        p_learner_id: null,
+        p_rencana: rencanaId,
+        p_hari_ke: hariKe,
+        p_jenis: 'istirahat',
+        p_butir: [],
+        p_alasan: { catatan: ['Tes Perkembangan selesai hari ini: tanpa latihan lain'], bagian: {}, cek: false, mode: null },
+        p_versi: VERSI_PEMILIH,
+      })
+      if (tesSesi) {
+        await admin.rpc('tka_selesaikan_sesi', { p_access_code: kode, p_learner_id: null, p_sesi: tesSesi })
+        return { jenis: 'selesai_hari_ini', ringkasan: await rgk(hariKe + 1), istirahat: true, hasilTes: true, benar: 0, total: 0 }
+      }
+    }
     const skor = await skorTopikAnak(kode)
     if (!hasil || skor.length === 0) return { jenis: 'belum_ada_hasil' }
 

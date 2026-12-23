@@ -104,19 +104,12 @@ export function TautanDuaKartu() {
   )
 }
 
-const FAKTA = [
-  { isi: 'Belajar sedikit tiap hari lebih awet daripada belajar lama sekali dalam sehari.', sebab: 'Itu sebabnya latihanmu hanya sekitar 15 menit.' },
-  { isi: 'Soal yang pernah kamu salah akan muncul lagi beberapa hari kemudian, sampai kamu mantap.', sebab: 'Itu sebabnya ada soal ulang di latihanmu.' },
-  { isi: 'Salah itu bagian dari belajar. Otak paling banyak belajar justru dari soal yang belum bisa.', sebab: 'Jadi tidak apa-apa kalau ada yang belum tepat.' },
-]
-
-export function KartuFakta({ hariKe, tenang = false }: { hariKe: number; tenang?: boolean }) {
-  const f = tenang ? { isi: 'Tidur cukup dan sarapan sebelum ujian membuat kamu lebih fokus daripada belajar sampai larut.', sebab: 'Percaya pada dirimu. Semangat!' } : FAKTA[hariKe % FAKTA.length]
+export function KartuFakta({ fakta }: { fakta: { isi: string; sebab: string } }) {
   return (
     <Kartu className="space-y-1.5 !py-4">
       <p className={LABEL}>TAHUKAH KAMU?</p>
-      <p className="text-[15px] font-bold leading-snug text-slate-900">{f.isi}</p>
-      <p className="text-[13px] leading-relaxed text-slate-700">{f.sebab}</p>
+      <p className="text-[15px] font-bold leading-snug text-slate-900">{fakta.isi}</p>
+      <p className="text-[13px] leading-relaxed text-slate-700">{fakta.sebab}</p>
     </Kartu>
   )
 }

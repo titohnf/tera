@@ -1,5 +1,6 @@
 import { umumContext } from '@/lib/umum'
 import { muatKeadaan, muatPosisi, type RingkasanRencana } from '@/lib/persiapan-tka/data'
+import { pilihFakta } from '@/lib/persiapan-tka/fakta'
 import SesiHarian from '@/components/persiapan/SesiHarian'
 import { tautanWaAdmin } from '@/lib/kontak'
 import {
@@ -18,16 +19,17 @@ export const metadata = { title: 'Persiapan TKA' }
 export const dynamic = 'force-dynamic'
 
 /** Judul dan kalimat penyemangat Perjalananmu menurut keadaan hari ini (nada: tenang, tanpa menyalahkan). */
-function sapaan(r: RingkasanRencana, keadaan: 'latihan' | 'lanjut' | 'selesai' | 'istirahat' | 'tenang' | 'tes' | 'habis' | 'tamat' | 'pendek' | 'ulang' | 'ujian' | 'mepet' | 'tes1' | 'tes2' | 'hasil' | 'habisBaru'): { judul: string; sub: string; pil?: string } {
+function sapaan(r: RingkasanRencana, keadaan: 'latihan' | 'lanjut' | 'selesai' | 'istirahat' | 'tenang' | 'tes' | 'habis' | 'tamat' | 'pendek' | 'ulang' | 'ujian' | 'mepet' | 'dekat' | 'tes1' | 'tes2' | 'hasil' | 'habisBaru'): { judul: string; sub: string; pil?: string } {
   if (keadaan === 'tamat') return { judul: 'Selamat, sudah lewat TKA! 🎉', sub: 'Apa pun hasilnya nanti, kamu sudah berusaha dengan baik. Kebiasaan belajar yang kamu bangun akan terus berguna.' }
-  if (keadaan === 'ujian') return { judul: 'Hari-H TKA 🍀', sub: 'Hari ini harinya. Kamu sudah berlatih dengan baik, tinggal tenang dan kerjakan semampumu.' }
-  if (keadaan === 'ulang') return { judul: 'Yuk, kita mulai lagi pelan-pelan 🌱', sub: 'Tidak ada yang tertinggal. Hari ini kita mengulang dasar dulu, tanpa soal baru, sampai kamu merasa nyaman lagi.' }
-  if (keadaan === 'pendek') return { judul: 'Senang kamu kembali! 🌱', sub: 'Jeda beberapa hari itu wajar, dan yang sudah kamu pelajari tidak hilang. Hari ini cukup sesi pendek.' }
-  if (keadaan === 'mepet') return { judul: 'Waktunya mepet, kita fokus 💪', sub: 'TKA sudah dekat. Hari ini sesi pendek pada topik yang paling berguna, tidak perlu panik.' }
+  if (keadaan === 'ujian') return { judul: 'Hari-H TKA 🍀', sub: 'Hari ini tidak ada soal. Kamu sudah berlatih dengan tekun, jadi tarik napas dan kerjakan yang kamu bisa dulu.' }
+  if (keadaan === 'ulang') return { judul: 'Yuk, kita mulai lagi pelan-pelan 🌱', sub: 'Tidak ada yang tertinggal. Kita awali dengan mengulang dasar, tanpa soal baru, sampai kamu merasa nyaman lagi.' }
+  if (keadaan === 'pendek') return { judul: 'Senang kamu kembali! 🌱', sub: 'Jeda beberapa hari itu wajar, dan yang sudah kamu pelajari tidak hilang. Hari ini cukup 10 menit, kita mulai pelan-pelan.' }
+  if (keadaan === 'mepet') return { judul: 'Waktunya mepet, kita fokus 💪', sub: 'Waktu yang tersisa masih cukup. Kita pilih yang paling berpengaruh saja, dan itu sudah memadai.' }
   if (keadaan === 'tenang') return { judul: 'Kamu sudah siap! 🌟', sub: 'Kamu sudah melakukan bagianmu. Hari ini tidak ada soal baru, tinggal percaya pada dirimu sendiri.' }
   if (keadaan === 'istirahat') return { judul: 'Hari ini istirahat 🌙', sub: 'Hari ini tidak ada soal. Istirahat juga bagian dari belajar, dan kamu masih di jalur yang tepat. Sampai ketemu besok.' }
   if (keadaan === 'selesai') return { judul: 'Terus lanjut! 🔥', sub: 'Kamu di jalur yang tepat. Latihan hari ini sudah selesai, sampai ketemu besok.' }
   if (keadaan === 'habisBaru') return { judul: 'Kamu luar biasa! 🌟', sub: 'Kamu sudah melewati semua soal baru di topik ini. Mengulang membuat yang kamu pelajari makin kuat.' }
+  if (keadaan === 'dekat') return { judul: 'Tinggal sedikit lagi! 💪', sub: 'Kamu sudah di jalur yang tepat dan sudah menguasai banyak hal. Sekarang tinggal dirapikan supaya kamu makin yakin.' }
   if (keadaan === 'tes1') return { judul: 'Sudah sebulan, hebat! 🎉', sub: 'Kamu sudah di jalur yang tepat. Hari ini cukup Tes Perkembangan 1, tanpa latihan lain, untuk melihat seberapa jauh kamu maju.' }
   if (keadaan === 'tes2') return { judul: 'Cek terakhir! 🎯', sub: 'Sebentar lagi TKA. Cek ini bukan untuk menakutimu, tapi supaya kita tahu apa yang perlu dirapikan.' }
   if (keadaan === 'hasil') return { judul: 'Selesai, kerja bagus! 🎯', sub: 'Hasil ini sudah masuk ke rencana latihanmu, dipakai untuk menyusun latihan yang paling pas buatmu.' }
@@ -38,7 +40,7 @@ function sapaan(r: RingkasanRencana, keadaan: 'latihan' | 'lanjut' | 'selesai' |
   const t = r.hariTerlewat ?? 0
   if (t >= 7) return { judul: 'Yuk, kita mulai lagi pelan-pelan 🌱', sub: 'Tidak ada yang tertinggal. Kita awali pelan-pelan, sampai kamu merasa nyaman lagi.' }
   if (t >= 3) return { judul: 'Senang kamu kembali! 🌱', sub: 'Jeda beberapa hari itu wajar, dan yang sudah kamu pelajari tidak hilang. Kita mulai pelan-pelan.' }
-  if (t >= 2) return { judul: 'Selamat datang kembali! 🌱', sub: 'Jeda sebentar itu wajar. Hari ini kita lanjut seperti biasa.' }
+  if (t >= 2) return { judul: 'Selamat datang kembali! 👋', sub: 'Dua hari terlewat tidak mengubah apa-apa. Kamu masih di jalur yang tepat, dan kita lanjut dari tempat terakhirmu.' }
   return { judul: 'Kamu hebat, terus lanjut! 🔥', sub: 'Kamu sudah di jalur yang tepat. Latihan 15 menit sehari seperti ini cukup untuk siap di hari TKA, tidak perlu ditambah.' }
 }
 
@@ -286,7 +288,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
     )
   }
   if (k.jenis === 'selesai_hari_ini') {
-    const keadaan = k.tenang && k.ringkasan.hariLagi === 0 ? 'ujian' : k.tenang ? 'tenang' : k.istirahat ? 'istirahat' : 'selesai'
+    const keadaan = k.tenang && k.ringkasan.hariLagi === 0 ? 'ujian' : k.tenang ? 'tenang' : k.hasilTes ? 'hasil' : k.istirahat ? 'istirahat' : 'selesai'
     return (
       <div className="space-y-3.5">
         <Kepala r={k.ringkasan} {...sapaan(k.ringkasan, keadaan)} />
@@ -307,10 +309,9 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
               <li>✓ Sarapan dan air minum</li>
               <li>✓ Datang lebih awal</li>
             </ul>
-            <p className="text-[13px] leading-relaxed text-slate-700">Kalau ada soal yang terasa sulit, lewati dulu dan kembali lagi nanti. Jangan terpaku pada satu soal.</p>
           </Kartu>
         )}
-        <KartuFakta hariKe={k.ringkasan.hariKe} tenang={k.tenang} />
+        <KartuFakta fakta={pilihFakta({ hariKe: k.ringkasan.hariKe, hariLagi: k.ringkasan.hariLagi, tenang: !!k.tenang, ujian: !!k.tenang && k.ringkasan.hariLagi === 0, istirahat: k.istirahat, sesiPendek: false, salahBeruntun: k.ringkasan.salahBeruntun, kemajuan: k.ringkasan.kemajuan, intiTopik: null })} />
         <TautanDuaKartu />
       </div>
     )
@@ -325,8 +326,22 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
   }
   const lanjut = k.sudahDijawab > 0
   const sisa = k.butir.length
-  const mepet = k.ringkasan.hariLagi !== null && k.ringkasan.hariLagi <= 14 && (k.ringkasan.hariTerlewat ?? 0) >= 2
-  const keadaanSapa = lanjut ? 'lanjut' : k.mode === 'habis' ? 'habisBaru' : k.mode === 'ulang' ? 'ulang' : mepet ? 'mepet' : k.mode === 'pendek' ? 'pendek' : 'latihan'
+  const hl = k.ringkasan.hariLagi
+  const mepet = hl !== null && hl <= 14 && (k.mode === 'pendek' || k.mode === 'ulang')
+  const dekat = hl !== null && hl <= 21 && hl > 0
+  const keadaanSapa = lanjut ? 'lanjut' : k.mode === 'habis' ? 'habisBaru' : mepet ? 'mepet' : k.mode === 'ulang' ? 'ulang' : k.mode === 'pendek' ? 'pendek' : dekat && (k.ringkasan.hariTerlewat ?? 0) < 2 ? 'dekat' : 'latihan'
+  const inti = k.butir.find((x) => x.bagian === 'inti')
+  const fakta = pilihFakta({
+    hariKe: k.ringkasan.hariKe,
+    hariLagi: hl,
+    tenang: false,
+    ujian: false,
+    istirahat: false,
+    sesiPendek: k.mode === 'pendek' || k.mode === 'ulang',
+    salahBeruntun: k.ringkasan.salahBeruntun,
+    kemajuan: k.ringkasan.kemajuan,
+    intiTopik: inti?.topik ? { nama: inti.topik, lanjutan: inti.lanjutan } : null,
+  })
   const judulKartu = k.mode === 'habis' ? 'Mengulang soal yang dulu salah' : k.mode === 'ulang' ? 'Mengulang dasar' : k.mode === 'pendek' ? 'Sesi pendek' : k.jenisHari === 'cek' ? 'Cek kemajuan' : k.jenisHari === 'campuran' ? 'Latihan campuran' : 'Latihan hari ini'
   return (
     <div className="space-y-3.5">
@@ -344,17 +359,17 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
       {k.mode === 'ulang' && (
         <Kartu className="space-y-1.5 !py-4">
           <p className="text-xs font-bold tracking-[.04em] text-slate-600">ADA KENDALA?</p>
-          <p className="text-[13px] text-slate-700">Kalau ada yang menghambat belajarmu, kabari admin. Kami bantu atur ulang.</p>
+          <p className="text-[13px] text-slate-700">Kalau kode masuk atau soalnya terasa sulit, tanya admin lewat WhatsApp. Kami siap membantu.</p>
           <a href={tautanWaAdmin(`Halo Bimbel Tera, saya ${nama} (kode peserta ${kode}). Saya sempat berhenti berlatih Persiapan TKA dan ingin tanya.`)} target="_blank" rel="noopener noreferrer" className="text-sm font-bold text-green-700 hover:underline">
             Tanya admin lewat WhatsApp
           </a>
         </Kartu>
       )}
-      <KartuFakta hariKe={k.ringkasan.hariKe} />
+      <KartuFakta fakta={fakta} />
       <TautanDuaKartu />
       <BilahTombol>
-        {lanjut ? <p className="mb-1.5 text-center text-xs font-semibold text-slate-600">Sisa {sisa} soal</p> : null}
-        <TombolUtama href="/umum/persiapan?mulai=1">{lanjut ? 'Lanjutkan latihan' : k.mode === 'habis' ? 'Mulai mengulang' : k.mode === 'ulang' ? 'Mulai mengulang dasar' : k.mode === 'pendek' ? 'Mulai sesi pendek' : k.ringkasan.hariKe <= 1 ? 'Mulai latihan pertamaku' : 'Mulai latihan'}</TombolUtama>
+        {lanjut ? <p className="mb-1.5 text-center text-xs font-semibold text-slate-600">Sisa {sisa} soal</p> : k.mode === 'pendek' || k.mode === 'ulang' ? <p className="mb-1.5 text-center text-xs font-semibold text-slate-600">Cukup {menitSesi(k.total)} menit hari ini</p> : null}
+        <TombolUtama href="/umum/persiapan?mulai=1">{lanjut ? 'Lanjutkan latihan' : k.mode === 'habis' ? 'Mulai mengulang' : k.mode === 'ulang' ? 'Mulai mengulang dasar' : k.mode === 'pendek' ? 'Mulai sesi pendek' : (k.ringkasan.hariTerlewat ?? 0) >= 2 && k.ringkasan.hariKe > 1 ? 'Lanjut latihan' : k.ringkasan.hariKe <= 1 ? 'Mulai latihan pertamaku' : 'Mulai latihan'}</TombolUtama>
       </BilahTombol>
     </div>
   )
