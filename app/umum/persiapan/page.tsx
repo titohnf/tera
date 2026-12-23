@@ -32,6 +32,9 @@ function KartuPerjalanan({ r, tamat = false, kodeMulai }: { r: RingkasanRencana;
       <Link href="/umum/persiapan/posisi" className="mt-3 inline-block text-sm font-medium text-blue-700 hover:underline">
         Lihat posisimu
       </Link>
+      <Link href="/umum/persiapan/peta" className="ml-4 mt-3 inline-block text-sm font-medium text-blue-700 hover:underline">
+        Peta jalanmu
+      </Link>
       {r.cekAkhir.map((c) => (
         <div key={c.nomor} className="mt-4 rounded-xl bg-amber-50 p-3 ring-1 ring-amber-200">
           <p className="text-sm font-semibold text-amber-900">Tes Perkembangan {c.nomor}</p>

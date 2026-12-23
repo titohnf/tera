@@ -638,7 +638,7 @@ const JUDUL_TES = /^Tes Perkembangan (\d+) Matematika SD$/
  * dibuka. Topik yang sedang dilatih dihitung dengan aturan yang sama dengan pemilih sesi.
  * Null bila anak belum punya hasil Try Out 1.
  */
-export async function muatPosisi(kode: string): Promise<(Posisi & { nomorTes: number | null }) | null> {
+export async function muatPosisi(kode: string): Promise<(Posisi & { nomorTes: number | null; prasyarat: Map<string, string[]>; mulai: string | null; tanggalTka: string | null }) | null> {
   const [hasil, peta, prasyarat, nama] = await Promise.all([muatHasilTryout(kode), muatPeta(), muatPrasyarat(), muatNamaTopik(TOPIK_BANK)])
   const paket = (hasil?.paket ?? []) as (PaketNilai & { judul: string; dikirim: string })[]
   const awal = paket.find((p) => p.judul === JUDUL_TRYOUT_1) ?? null
@@ -655,9 +655,14 @@ export async function muatPosisi(kode: string): Promise<(Posisi & { nomorTes: nu
   const skor = skorPerTopik(paket, peta, KATA_SUMBER)
   const learnerId = await learnerIdDariKode(kode)
   const riwayat = new Map<string, boolean[]>()
+  let mulai: string | null = null
+  let tanggalTka: string | null = null
   if (learnerId) {
-    const { data: r } = await createAdminClient().from('tka_rencana').select('id').eq('learner_id', learnerId).eq('mapel', MAPEL).eq('status', 'aktif').maybeSingle()
-    const rencanaId = (r as { id: string } | null)?.id
+    const { data: r } = await createAdminClient().from('tka_rencana').select('id,mulai,tanggal_tka').eq('learner_id', learnerId).eq('mapel', MAPEL).eq('status', 'aktif').maybeSingle()
+    const rr = r as { id: string; mulai: string; tanggal_tka: string | null } | null
+    const rencanaId = rr?.id
+    mulai = rr?.mulai ?? null
+    tanggalTka = rr?.tanggal_tka ?? null
     if (rencanaId) {
       const [bank, jawab] = await Promise.all([muatBank(), muatJawabanRencana(rencanaId)])
       const topikDari = new Map(bank.map((b) => [b.id, b.topikId]))
@@ -668,5 +673,5 @@ export async function muatPosisi(kode: string): Promise<(Posisi & { nomorTes: nu
     }
   }
   const aktif = topikAktif(skor, riwayat, prasyarat, TOPIK_BANK)
-  return { ...susunPosisi({ awal, sekarang, peta, kataSumber: KATA_SUMBER, topikAktif: aktif, namaTopik: nama }), nomorTes }
+  return { ...susunPosisi({ awal, sekarang, peta, kataSumber: KATA_SUMBER, topikAktif: aktif, namaTopik: nama }), nomorTes, prasyarat: new Map([...prasyarat].map(([k, v]) => [k, [...v]])), mulai, tanggalTka }
 }
