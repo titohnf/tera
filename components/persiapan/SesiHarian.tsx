@@ -6,7 +6,7 @@ import IsiSoal from '@/components/belajar/IsiSoal'
 import type { SoalSesi } from '@/lib/belajar/sesi'
 import type { TipeSoal, OpsiSoal } from '@/lib/belajar/tipe-soal'
 import type { ButirTampil } from '@/lib/persiapan-tka/data'
-import { alasanSalahPersiapan, jawabPersiapan, mintaTantangan, selesaiPersiapan } from '@/lib/actions/persiapan-tka'
+import { alasanSalahPersiapan, jawabPersiapan, kemajuanSesudahSesi, mintaTantangan, selesaiPersiapan } from '@/lib/actions/persiapan-tka'
 
 interface Umpan {
   benar: boolean
@@ -72,20 +72,66 @@ export default function SesiHarian({
   const [alasanSisa, setAlasanSisa] = useState(sisaAlasan)
   const [alasanDipilih, setAlasanDipilih] = useState<string | null>(null)
   const [selesai, setSelesai] = useState(false)
+  const [hasil, setHasil] = useState<{ topik: string; benar: boolean }[]>([])
+  const [kemajuan, setKemajuan] = useState<{ nama: string; persenTryout: number | null; persenLatihan: number | null }[]>([])
   const [galat, setGalat] = useState(false)
   const [sibuk, mulai] = useTransition()
 
   if (selesai) {
+    const perTopik = new Map<string, { benar: number; total: number }>()
+    for (const h of hasil) {
+      const x = perTopik.get(h.topik) ?? { benar: 0, total: 0 }
+      perTopik.set(h.topik, { benar: x.benar + (h.benar ? 1 : 0), total: x.total + 1 })
+    }
+    const banyakTopik = [...perTopik.entries()].sort((p, q) => q[1].total - p[1].total)
+    const utama = banyakTopik[0]?.[0]
+    const km = kemajuan.find((x) => x.nama === utama)
+    const adaTurunTopik = utama ? perTopik.get(utama)! : null
+    const salah = hasil.length - benarBaru
     return (
-      <div className="rounded-2xl bg-white p-6 text-center shadow ring-1 ring-gray-900/5">
-        <p className="text-xl font-bold text-gray-900">Selesai untuk hari ini 🎉</p>
-        <p className="mt-2 text-sm text-gray-600">
-          {sudahDijawab > 0
-            ? `Kamu sudah mengerjakan ${total} soal hari ini. Hasil lengkapnya ada di ringkasan. Besok kita lanjut lagi, ya.`
-            : `${benarBaru} dari ${butir.length} soal terakhir kamu jawab dengan benar. Besok kita lanjut lagi, ya.`}
-        </p>
-        <a href="/umum/persiapan" className="mt-5 inline-block rounded-xl bg-green-600 px-5 py-2.5 text-sm font-semibold text-white">
-          Lihat ringkasan
+      <div className="space-y-3.5">
+        <div className="rounded-[18px] border border-[#e6edf5] bg-white p-5">
+          <p className="text-[22px] font-extrabold leading-tight text-slate-900">Selesai untuk hari ini 🎉</p>
+          <p className="mt-1.5 text-[13px] leading-relaxed text-slate-700">
+            {hasil.length > 0 ? `Kamu menjawab benar ${benarBaru} dari ${hasil.length} soal hari ini.` : `Kamu sudah mengerjakan ${total} soal hari ini.`}
+            {sudahDijawab > 0 && hasil.length > 0 ? ' Jawabanmu sebelumnya sudah tersimpan juga.' : ''}
+          </p>
+        </div>
+        {utama && km && km.persenLatihan !== null && (
+          <div className="space-y-2 rounded-[18px] border border-[#e6edf5] bg-white p-5">
+            <p className="text-xs font-bold tracking-[.04em] text-slate-600">ARTINYA BUATMU</p>
+            <p className="text-base font-extrabold leading-snug">{utama}</p>
+            <p className="text-[13px] leading-relaxed text-slate-700">
+              {km.persenTryout !== null ? `Ketepatanmu di topik ini ${km.persenTryout}% di try out, dan ${km.persenLatihan}% di latihan sekarang. ` : `Ketepatanmu di topik ini ${km.persenLatihan}% di latihan sekarang. `}
+              Ketika sudah 70%, topik ini kita anggap kuat dan kamu lanjut ke topik berikutnya.
+            </p>
+            <div className="flex items-center gap-2.5">
+              <div className="relative h-2 flex-1 overflow-hidden rounded-full bg-slate-200">
+                <div className="h-full rounded-full bg-blue-600" style={{ width: `${Math.min(100, km.persenLatihan)}%` }} />
+              </div>
+              <span className="text-xs font-bold text-slate-700">Sekarang {km.persenLatihan}%</span>
+            </div>
+            <p className="text-[11px] text-slate-500">Siap di 70%</p>
+            {salah > 0 && adaTurunTopik && <p className="text-[13px] leading-relaxed text-slate-700">Soal yang salah tadi akan muncul lagi dalam beberapa hari, supaya kamu makin hafal.</p>}
+          </div>
+        )}
+        {banyakTopik.length > 0 && (
+          <div className="space-y-2 rounded-[18px] border border-[#e6edf5] bg-white p-5">
+            <p className="text-xs font-bold tracking-[.04em] text-slate-600">YANG KAMU LATIH HARI INI</p>
+            <ul className="space-y-1.5 text-sm text-slate-800">
+              {banyakTopik.map(([nama, v]) => (
+                <li key={nama} className="flex items-center justify-between gap-3">
+                  <span>{nama}</span>
+                  <span className="shrink-0 font-bold">
+                    {v.benar} dari {v.total} benar
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+        <a href="/umum/persiapan" className="block w-full rounded-2xl bg-blue-600 px-5 py-3.5 text-center text-[15px] font-extrabold text-white">
+          Kembali ke Beranda
         </a>
       </div>
     )
@@ -106,6 +152,7 @@ export default function SesiHarian({
       const r = await jawabPersiapan(sesiId, b.id, nilai)
       if (!r) return setGalat(true)
       setUmpan(r)
+      setHasil((h) => [...h, { topik: b.topik ?? 'Latihan', benar: r.benar }])
       if (r.benar) setBenarBaru((n) => n + 1)
       else if (b.bagian === 'pemanasan') setPemanasanBenar(false)
     })
@@ -137,6 +184,7 @@ export default function SesiHarian({
     }
     mulai(async () => {
       await selesaiPersiapan(sesiId)
+      setKemajuan(await kemajuanSesudahSesi().catch(() => []))
       setSelesai(true)
     })
   }
@@ -155,15 +203,15 @@ export default function SesiHarian({
         <div className="flex items-center justify-between text-xs font-medium text-gray-500">
           <span>{cek ? 'Cek kemajuan' : (JUDUL_BAGIAN[b.bagian] ?? 'Latihan')}</span>
           <span>
-            {nomor} dari {total}
+            Soal {nomor} dari {total}
           </span>
         </div>
         <div className="mt-1.5 h-2 overflow-hidden rounded-full bg-gray-200">
-          <div className="h-full rounded-full bg-green-500 transition-all" style={{ width: `${((nomor - (umpan ? 0 : 1)) / total) * 100}%` }} />
+          <div className="h-full rounded-full bg-blue-600 transition-all" style={{ width: `${((nomor - (umpan ? 0 : 1)) / total) * 100}%` }} />
         </div>
       </div>
 
-      <div className="rounded-2xl bg-white p-5 shadow ring-1 ring-gray-900/5">
+      <div className="rounded-[18px] border border-[#e6edf5] bg-white p-5">
         {b.topik && <p className="mb-3 inline-block rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">Topik: {b.topik}</p>}
         <InputSoal key={b.id} soal={keSoal(b)} nilai={nilai} onChange={umpan ? () => {} : setNilai} tampilanTka />
       </div>
@@ -197,11 +245,11 @@ export default function SesiHarian({
 
       <div className="flex justify-end">
         {!umpan ? (
-          <button type="button" disabled={!bisaPeriksa || sibuk} onClick={periksa} className="rounded-xl bg-green-600 px-6 py-3 text-sm font-semibold text-white disabled:opacity-40">
+          <button type="button" disabled={!bisaPeriksa || sibuk} onClick={periksa} className="rounded-xl bg-blue-600 px-6 py-3 text-sm font-bold text-white disabled:opacity-40">
             Periksa
           </button>
         ) : (
-          <button type="button" disabled={sibuk} onClick={lanjut} className="rounded-xl bg-green-600 px-6 py-3 text-sm font-semibold text-white disabled:opacity-40">
+          <button type="button" disabled={sibuk} onClick={lanjut} className="rounded-xl bg-blue-600 px-6 py-3 text-sm font-bold text-white disabled:opacity-40">
             {i + 1 < butir.length ? 'Lanjut' : 'Selesai'}
           </button>
         )}

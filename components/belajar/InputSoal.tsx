@@ -59,7 +59,7 @@ export default function InputSoal({
           {opsiPilihan.map((pilihan, i) => (
             <PilihanKartu
               key={pilihan}
-              huruf={String.fromCharCode(65 + i)}
+              huruf={tampilanTka ? undefined : String.fromCharCode(65 + i)}
               terpilih={nilai === pilihan}
               onClick={() => onChange(pilihan)}
             >

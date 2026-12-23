@@ -74,4 +74,6 @@ Kartu Perjalananmu (bilah, jumlah hari, topik dengan tahap), kartu Cek Akhir (be
 
 ## Pembaruan 24 Des 2026 (kode, belum diuji di browser)
 - Dibangun: sesi pendek (tidak hadir 3–6 hari, 5 butir) dan mengulang dasar (≥7 hari, hanya soal yang pernah dilihat, yang dulu salah didahulukan) di `muatKeadaan`; `mode` tersimpan di `alasan` sesi. Judul/CTA Beranda mengikuti mode, kartu "ADA KENDALA?" untuk ≥7 hari. Mepet (≤14 hari lagi dan absen ≥2 hari), Hari-H (checklist), Jeda, dan `error.tsx` Galat.
-- BELUM: layar Selesai (Artinya buatmu / Yang kamu latih), restyle Soal dan Pembahasan di `SesiHarian`, papan Cek 1/2 dan hasil Tes naik/stabil/turun sesuai desain, ringkasan Tamat, varian Ulang (soal baru habis), pola "Tahukah kamu" lanjutan.
+- Dibangun juga (kode, `tsc` bersih, 63 tes lolos): layar Selesai (Artinya buatmu, Yang kamu latih hari ini, Kembali ke Beranda), Soal dengan tombol biru dan pilihan bulat, "Soal N dari M"; kartu Tes Perkembangan 1/2 (undangan, tunda) dan hasil Tes naik/stabil/turun dengan topik sebelum→sesudah dari `muatPosisi`; ringkasan Tamat (hari latihan, soal dikerjakan); mode "habis" (soal baru habis, mengulang yang dulu salah).
+- Terlihat di browser: hanya layar Soal (bulat + tombol biru). Selesai, hasil Tes, Tamat, Jeda, Hari-H, sesi pendek/mengulang BELUM dilihat di browser (klik di Chrome macet).
+- Tidak ada: "BESOK" di layar Selesai dan "Kenapa soal ini penting?" di Pembahasan (tidak ada data jujur untuk keduanya); pola "Tahukah kamu" lanjutan.
