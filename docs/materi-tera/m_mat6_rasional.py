@@ -3,7 +3,7 @@ from svg import fig, svg, _t
 # Matematika 6 · Bilangan Rasional (pecahan, desimal, persen). Skill materi-belajar v1, rumpun hitungan (SD).
 # Rujukan: kisi-kisi TKA SD Matematika (bilangan: pecahan senilai, membandingkan, operasi pecahan; docs/tka-kemendikdasmen).
 # Isi dirumuskan Tim penyusun soal Tera. Angka dicek di docs/materi-tera/soal/mat6_rasional_cek.py.
-MAPEL = 'Matematika'; KELAS = 'Kelas 6'; SEMESTER = 1; KURIKULUM = 'Kurikulum Merdeka'
+MAPEL = 'Matematika'; KELAS = 'Kelas 6'; SEMESTER = 1; KURIKULUM = 'TKA'
 TOPIK = 'Bilangan Rasional'
 
 _POS = [0, 1, 2, 3, 1, 2, 3, 0, 2, 3, 0, 1]
