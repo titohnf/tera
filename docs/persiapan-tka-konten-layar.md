@@ -71,3 +71,7 @@ Aturan: selalu jujur bahwa ini **gambaran kemajuan latihan, bukan prediksi nilai
 
 ## D. Daftar komponen yang perlu dirancang
 Kartu Perjalananmu (bilah, jumlah hari, topik dengan tahap), kartu Cek Akhir (belum/sudah), kartu hasil cek per topik, layar soal (tiga bentuk di atas, gambar, tabel, rumus), panel pembahasan + pilihan alasan salah, bilah kemajuan sesi, layar selesai (biasa, istirahat, tenang), kartu Lembar sakti, keadaan kosong (belum dibuka, belum try out, soal habis), tabel kehadiran admin, tombol salin WhatsApp.
+
+## Pembaruan 24 Des 2026 (kode, belum diuji di browser)
+- Dibangun: sesi pendek (tidak hadir 3–6 hari, 5 butir) dan mengulang dasar (≥7 hari, hanya soal yang pernah dilihat, yang dulu salah didahulukan) di `muatKeadaan`; `mode` tersimpan di `alasan` sesi. Judul/CTA Beranda mengikuti mode, kartu "ADA KENDALA?" untuk ≥7 hari. Mepet (≤14 hari lagi dan absen ≥2 hari), Hari-H (checklist), Jeda, dan `error.tsx` Galat.
+- BELUM: layar Selesai (Artinya buatmu / Yang kamu latih), restyle Soal dan Pembahasan di `SesiHarian`, papan Cek 1/2 dan hasil Tes naik/stabil/turun sesuai desain, ringkasan Tamat, varian Ulang (soal baru habis), pola "Tahukah kamu" lanjutan.

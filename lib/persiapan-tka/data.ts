@@ -98,14 +98,19 @@ export interface RingkasanRencana {
   cekAkhir: CekAkhirTampil[]
 }
 
+export type ModeAbsen = 'pendek' | 'ulang'
+/** Sesi pendek (3–6 hari tidak hadir) dan mengulang dasar (7 hari atau lebih): jumlah butir. */
+export const BUTIR_SESI_PENDEK = 5
+
 export type Keadaan =
   | { jenis: 'tanpa_rencana' }
   | { jenis: 'belum_ada_hasil' }
+  | { jenis: 'jeda' }
   | { jenis: 'tes_menunggu'; ringkasan: RingkasanRencana }
   | { jenis: 'habis'; ringkasan: RingkasanRencana }
   | { jenis: 'tamat'; ringkasan: RingkasanRencana }
   | { jenis: 'selesai_hari_ini'; ringkasan: RingkasanRencana; istirahat: boolean; tenang?: boolean; benar: number; total: number }
-  | { jenis: 'sesi'; ringkasan: RingkasanRencana; sesiId: string; jenisHari: string; butir: ButirTampil[]; sudahDijawab: number; total: number; sisaAlasan: number }
+  | { jenis: 'sesi'; ringkasan: RingkasanRencana; sesiId: string; jenisHari: string; /** Sesi khusus sesudah anak lama tidak hadir. */ mode: ModeAbsen | null; butir: ButirTampil[]; sudahDijawab: number; total: number; sisaAlasan: number }
 
 const hariWib = (iso: string) => new Date(iso).toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' })
 
@@ -400,7 +405,10 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
     .eq('mapel', MAPEL)
     .eq('status', 'aktif')
     .maybeSingle()
-  if (!rencana) return { jenis: 'tanpa_rencana' }
+  if (!rencana) {
+    const { data: jeda } = await admin.from('tka_rencana').select('id').eq('learner_id', learnerId).eq('mapel', MAPEL).eq('status', 'jeda').limit(1).maybeSingle()
+    return jeda ? { jenis: 'jeda' } : { jenis: 'tanpa_rencana' }
+  }
   const { id: rencanaId, hari_ke: hariKe, mulai, tanggal_tka: tanggalTka } = rencana as { id: string; hari_ke: number; mulai: string; tanggal_tka: string | null }
   const rgk = (hari: number) => ringkasan(kode, hari, mulai, tanggalTka, rencanaId)
 
@@ -475,6 +483,8 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
     const jatuhTempo = [...salahTerakhir.entries()].filter(([, h]) => hariKe - h >= 3).map(([t]) => t)
 
     const mode = modeMenjelangTka(hitungWaktu(mulai, tanggalTka, hariIni).hariLagi)
+    const terakhirSel = semuaSesi.filter((x) => x.selesai_pada).map((x) => hariWib(x.selesai_pada as string)).sort().pop()
+    const hariTertundaBaru = terakhirSel ? Math.max(0, Math.round((Date.parse(hariIni) - Date.parse(terakhirSel)) / 86400000)) : 0
     // Ringan (H-7..H-4): hanya topik yang sudah pernah dikerjakan, tanpa topik baru. Tenang (H-3..ujian): tanpa soal.
     const bankSesi = mode === 'ringan' && terakhir.size > 0 ? bank.filter((b) => terakhir.has(b.topikId)) : bank
     const pilihanPenuh = pilihSesi({
@@ -491,13 +501,29 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
       progres: hitungWaktu(mulai, tanggalTka, hariIni).bagianLewat ?? undefined,
       hariSisa: hitungWaktu(mulai, tanggalTka, hariIni).hariLagi ?? undefined,
     })
+    // Sesudah tidak hadir: 3–6 hari = sesi pendek; 7 hari atau lebih = mengulang dasar (hanya soal yang pernah
+    // dilihat, yang dulu salah didahulukan), tanpa soal baru. Menjelang TKA tetap memakai aturan ringan/tenang.
+    const modeAbsen: ModeAbsen | null =
+      mode !== 'biasa' || pilihanPenuh.jenis === 'istirahat' ? null : hariTertundaBaru >= 7 && sudahDilihat.size > 0 ? 'ulang' : hariTertundaBaru >= 3 ? 'pendek' : null
+    let pilihanAbsen: typeof pilihanPenuh | null = null
+    if (modeAbsen === 'pendek') {
+      const semua = [...pilihanPenuh.pemanasan, ...pilihanPenuh.inti, ...pilihanPenuh.ulang].slice(0, BUTIR_SESI_PENDEK)
+      pilihanAbsen = { ...pilihanPenuh, cek: false, pemanasan: [], inti: semua, ulang: [], alasan: [...pilihanPenuh.alasan, `tidak hadir ${hariTertundaBaru} hari: sesi pendek ${semua.length} butir`] }
+    } else if (modeAbsen === 'ulang') {
+      const salahId = new Set(semuaJawab.filter((j) => !j.benar).map((j) => j.butir_id))
+      const lama = bank.filter((b) => sudahDilihat.has(b.id)).sort((a, b) => Number(salahId.has(b.id)) - Number(salahId.has(a.id)))
+      const dasar = lama.filter((b) => (b.bloom) <= 4)
+      const semua = (dasar.length >= BUTIR_SESI_PENDEK ? dasar : lama).slice(0, BUTIR_SESI_PENDEK)
+      pilihanAbsen = { ...pilihanPenuh, cek: false, pemanasan: [], inti: [], ulang: semua, alasan: [...pilihanPenuh.alasan, `tidak hadir ${hariTertundaBaru} hari: mengulang dasar ${semua.length} butir`] }
+    }
     const pilihan =
-      mode === 'ringan' && pilihanPenuh.jenis !== 'istirahat'
+      pilihanAbsen ??
+      (mode === 'ringan' && pilihanPenuh.jenis !== 'istirahat'
         ? (() => {
             const semua = [...pilihanPenuh.pemanasan, ...pilihanPenuh.inti, ...pilihanPenuh.ulang].slice(0, BUTIR_SESI_RINGAN)
             return { ...pilihanPenuh, cek: false, pemanasan: [], inti: semua, ulang: [], alasan: [...pilihanPenuh.alasan, `menjelang TKA: sesi ringan ${semua.length} butir`] }
           })()
-        : pilihanPenuh
+        : pilihanPenuh)
     const urut = [
       ...pilihan.pemanasan.map((b) => ({ b, bagian: 'pemanasan' as Bagian })),
       ...pilihan.inti.map((b) => ({ b, bagian: 'inti' as Bagian })),
@@ -515,7 +541,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
       p_hari_ke: hariKe,
       p_jenis: pilihan.jenis,
       p_butir: urut.map((x) => x.b.id),
-      p_alasan: { catatan: pilihan.alasan, bagian, cek: !!pilihan.cek },
+      p_alasan: { catatan: pilihan.alasan, bagian, cek: !!pilihan.cek, mode: modeAbsen },
       p_versi: VERSI_PEMILIH,
     })
     if (!sesiId) return { jenis: 'tanpa_rencana' }
@@ -523,7 +549,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
       await admin.rpc('tka_selesaikan_sesi', { p_access_code: kode, p_learner_id: null, p_sesi: sesiId })
       return { jenis: 'selesai_hari_ini', ringkasan: await rgk(hariKe + 1), istirahat: true, tenang: mode === 'tenang', benar: 0, total: 0 }
     }
-    sesi = { id: sesiId as string, hari_ke: hariKe, jenis: pilihan.jenis, butir_ids: urut.map((x) => x.b.id), alasan: { bagian, cek: !!pilihan.cek }, selesai_pada: null }
+    sesi = { id: sesiId as string, hari_ke: hariKe, jenis: pilihan.jenis, butir_ids: urut.map((x) => x.b.id), alasan: { bagian, cek: !!pilihan.cek, mode: modeAbsen }, selesai_pada: null }
   }
 
   const dijawab = new Set(semuaJawab.filter((j) => j.sesi_id === sesi!.id).map((j) => j.butir_id))
@@ -544,6 +570,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
     ringkasan: await rgk(hariKe),
     sesiId: sesi.id,
     jenisHari: (sesi.alasan as { cek?: boolean } | null)?.cek ? 'cek' : sesi.jenis,
+    mode: ((sesi.alasan as { mode?: ModeAbsen | null } | null)?.mode ?? null) as ModeAbsen | null,
     butir,
     sudahDijawab: dijawab.size,
     total: sesi.butir_ids.length,
