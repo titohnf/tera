@@ -295,3 +295,16 @@ Tabel data C1/C2 no. 2, 3, 4, 9, 10, 11 diganti gambar tabel (12 gambar; no. 12 
 - **Keterbatasan jujur:** persediaan butir berformat TKA hanya ±54 (8% dari seluruh butir yang dipakai). Penambahan butir berformat TKA (soal Formative/Mini Try Out dari Drive atau disusun baru) adalah cara terbaik menaikkan proporsinya.
 - **Tampilan:** benar-salah per pernyataan di sesi harian kini tabel (kolom Pernyataan, kolom Benar, kolom Salah dengan radio) seperti TKA asli (`InputSoal` prop `tampilanTka`, hanya Persiapan TKA).
 - **Teks:** lencana/label sumber untuk butir buatan sendiri kini "Disusun Tim Tera · format TKA" (sebelumnya "Tim penyusun soal Tera (bergaya TKA)").
+
+### 6P. Pemilih menurut rantai prasyarat, Tes Perkembangan, Posisimu, Peta (24 Des 2026)
+- **Topik aktif:** maksimal 3 topik dilatih bersamaan; sebuah topik terbuka bila belum kuat (<70%) dan semua prasyaratnya kuat (rantai dari `topik_prasyarat`).
+  Topik yang membuka paling banyak topik lain didahulukan, lalu yang terlemah. Penguasaan dari latihan (minimal 5 jawaban) menggantikan hasil Try Out;
+  status kuat hanya dicabut bila akurasi latihan turun di bawah 50%. Topik buntu (20 jawaban, <50%) digeser ke belakang. Soal sulit (Bloom 5-6) maksimal 2 per hari
+  dan tidak diberikan di topik yang dasarnya belum terbukti. Diuji dengan simulasi 84 hari (`docs/tka-simulasi/simulasi-pemilih-20261224.mts`; anak simulasi belajar lebih cepat dari anak nyata).
+- **Tes Perkembangan** menggantikan "Cek Akhir": Tes 1 pada hari ke-28 (akhir fase 2), Tes 2 pada H-16..H-8. Tes yang sudah terbit dan belum dikerjakan menggantikan latihan
+  paling lama 5 hari kalender. Cek kemajuan hari ke-27 dihapus. Cek kemajuan lain hanya memakai soal Bloom <5 dan jatuh ke sesi campuran bila isinya <6 butir.
+- **Posisimu** (`/umum/persiapan/posisi`): nilai dan kategori, persen per bidang dan topik, garis patokan awal (Try Out 1), target (min 70, +30) hanya untuk topik yang sedang dilatih.
+  **Peta jalanmu** (`/umum/persiapan/peta`): empat fase menurut tanggal rencana, topik menunggu dikelompokkan menurut prasyarat.
+- **Bank soal:** +152 butir format TKA hari ini (semua 19 topik kini >= 8 butir format TKA; total 206). Lolos pemeriksa buta kedua 152/152. Lihat `stok-soal-persiapan-tka.md`.
+- **Belum:** Tes Perkembangan 1/2 masih berjudul "(draf)" sampai pemilik menerbitkan; tombol admin "lewati tes" dan penanda WhatsApp orang tua belum dibuat;
+  tampilan Posisimu dan Peta belum dilihat di browser (360px). Vercel sudah dideploy (97e7e62, 24 Des 2026); Netlify belum.
