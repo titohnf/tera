@@ -32,20 +32,20 @@ def bar(y, n, k, teks, isi=BIRU, garis=BIRU_T, x0=24, lebar=272, tinggi=30, ukur
 
 def hero():
     o = bar(40, 3, 2, 'Made makan 2/3 loyang', ORANYE, ORANYE_T) + bar(112, 9, 5, 'Wati makan 5/9 loyang', HIJAU, HIJAU_T)
-    o += _t(160, 168, 'Dua loyang sama besar. Siapa makan lebih banyak?', 14, True, '#b42318')
-    return fig(svg(o, 184, 'Dua loyang kue sama besar: bagian Made 2/3, bagian Wati 5/9'))
+    o += _t(160, 168, 'Dua loyang sama besar.\nSiapa makan lebih banyak?', 14, True, '#b42318')
+    return fig(svg(o, 196, 'Dua loyang kue sama besar: bagian Made 2/3, bagian Wati 5/9'))
 
 
 def senilai():
     o = bar(34, 2, 1, '1/2') + bar(88, 4, 2, '2/4') + bar(142, 8, 4, '4/8')
-    o += _t(160, 194, 'Lebih banyak potongan, bagian yang diarsir sama luas', 13, True, '#4b5563')
-    return fig(svg(o, 206, 'Tiga batang sama panjang: 1/2, 2/4, dan 4/8 diarsir sama luas'))
+    o += _t(160, 196, 'Potongan makin banyak,\nbagian diarsir sama luas', 13, True, '#4b5563')
+    return fig(svg(o, 222, 'Tiga batang sama panjang: 1/2, 2/4, dan 4/8 diarsir sama luas'))
 
 
 def banding_gambar():
     o = bar(34, 9, 6, '2/3 = 6/9 (Made)', ORANYE, ORANYE_T) + bar(98, 9, 5, '5/9 (Wati)', HIJAU, HIJAU_T)
-    o += _t(160, 160, 'Penyebut sama (9), jadi bandingkan pembilangnya: 6 > 5', 13, True, '#b42318')
-    return fig(svg(o, 176, 'Batang 6/9 lebih panjang daripada batang 5/9'))
+    o += _t(160, 162, 'Penyebut sama (9), jadi\nbandingkan pembilangnya: 6 > 5', 13, True, '#b42318')
+    return fig(svg(o, 186, 'Batang 6/9 lebih panjang daripada batang 5/9'))
 
 
 def campuran():
@@ -56,8 +56,8 @@ def campuran():
             x = 20 + b * (w * 4 // 4 + 28) + i * 14 if False else 20 + b * 100 + i * 22
             o += f'<rect x="{x}" y="40" width="22" height="30" fill="{BIRU if (b < 2 or i < 3) else "#fff"}" stroke="{BIRU_T}" stroke-width="2"/>'
     o += _t(64, 94, '1 utuh', 13, True) + _t(164, 94, '1 utuh', 13, True) + _t(264, 94, '3/4', 13, True)
-    o += _t(160, 126, '2 utuh = 8/4, ditambah 3/4 = 11/4', 14, True, '#b42318')
-    return fig(svg(o, 140, 'Pecahan campuran 2 3/4: dua utuh dan tiga perempat, sama dengan 11 perempat'))
+    o += _t(160, 126, '2 utuh = 8/4, ditambah 3/4\n= 11/4', 14, True, '#b42318')
+    return fig(svg(o, 150, 'Pecahan campuran 2 3/4: dua utuh dan tiga perempat, sama dengan 11 perempat'))
 
 
 def kali_bulat():
