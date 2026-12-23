@@ -1,15 +1,16 @@
 /**
- * Menyalin 32 butir bank soal Misi (AC-18, AC-19, AC-23; aktif + kunci_ditinjau) ke topik Belajar
- * "Matematika Kelas 6 · Pecahan (campuran, senilai, dan perkalian)" (group 022dbb5c...) dan menautkan salinannya lewat question_curriculum_tags.
- * Tidak mengubah butirnya. Delapan butir lama di grup ini kuncinya dihitung ulang (Fraction) = benar, lalu kunci_ditinjau = true.
+ * Pakai: node --env-file=.env.local scripts/salin-soal-misi.mjs <group_id> <berkas-ids.json> [--tulis] [--tandai-lama]
+ * Menyalin butir bank soal Misi (aktif + kunci_ditinjau) ke topik Belajar
+ * (group <group_id>) dan menautkan salinannya lewat question_curriculum_tags.
+ * Tidak mengubah butirnya. Dengan --tandai-lama, butir lama di grup yang kunci_ditinjau=false DITANDAI true: hanya setelah kuncinya dihitung ulang dan benar (periksa dulu, jangan jalankan buta).
  * Dry-run bila tanpa --tulis. Aman diulang.
  */
 import { createClient } from '@supabase/supabase-js'
 import { readFileSync } from 'node:fs'
 const db = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.SUPABASE_SERVICE_ROLE_KEY)
-const GROUP = '022dbb5c-07ea-45ce-94e6-f95a5ec25e9a'
+const GROUP = process.argv[2]
 const tulis = process.argv.includes('--tulis')
-const ids = JSON.parse(readFileSync('docs/materi-tera/soal/mat6_pecahan_ids.json', 'utf8'))
+const ids = JSON.parse(readFileSync(process.argv[3], 'utf8'))
 const { data: ada } = await db.from('question_curriculum_tags').select('question_bank_item_id').eq('group_id', GROUP)
 const sudah = new Set(ada.map(a => a.question_bank_item_id))
 // Butir Misi (bertopik_id AC-xx) tidak boleh ditautkan ke grup (pemicu basis data), jadi disalin sebagai butir Belajar baru: isi dan kunci sama.
@@ -33,5 +34,5 @@ for (const x of sumber) {
 console.log(`butir sumber ${sumber.length}; disalin baru ${baru}`)
 const { data: lama } = await db.from('question_bank_items').select('id,prompt').in('id', [...sudah]).eq('kunci_ditinjau', false)
 console.log('butir lama kunci_ditinjau=false:', lama.length)
-if (tulis && lama.length) { const { error } = await db.from('question_bank_items').update({ kunci_ditinjau: true }).in('id', lama.map(l => l.id)); if (error) throw error }
+if (tulis && lama.length && process.argv.includes('--tandai-lama')) { const { error } = await db.from('question_bank_items').update({ kunci_ditinjau: true }).in('id', lama.map(l => l.id)); if (error) throw error }
 console.log(tulis ? 'DITULIS' : 'DRY-RUN')
