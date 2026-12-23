@@ -1,530 +1,530 @@
 [
- {
-  "no": 1,
-  "type": "statement_grid",
-  "prompt": "Ibu memotong sebuah kue lapis menjadi beberapa potong yang sama besar. Satu potong kue tersebut berbentuk persegi panjang dengan panjang 5 cm dan lebar 3 cm. Potongan itu merupakan 1/4 bagian dari kue utuh.\n\nBayangkan empat bentuk kue utuh berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-1.png]\n\n[pertanyaan]\n\nManakah yang merupakan kue utuh tersebut?\n\nTentukan Benar atau Salah pada setiap pernyataan berikut!",
-  "options": {
-   "statements": [
-    "Kue 1 adalah kue utuh tersebut.",
-    "Kue 2 adalah kue utuh tersebut.",
-    "Kue 3 adalah kue utuh tersebut.",
-    "Kue 4 adalah kue utuh tersebut."
-   ],
-   "answer_labels": [
-    "Benar",
-    "Salah"
-   ],
-   "statement_label": "Kue"
+  {
+    "no": 1,
+    "type": "statement_grid",
+    "prompt": "Ibu memotong sebuah kue lapis menjadi beberapa potong yang sama besar. Satu potong kue tersebut berbentuk persegi panjang dengan panjang 5 cm dan lebar 3 cm. Potongan itu merupakan 1/4 bagian dari kue utuh.\n\nBayangkan empat bentuk kue utuh berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-1.png]\n\n[pertanyaan]\n\nManakah yang merupakan kue utuh tersebut?\n\nTentukan Benar atau Salah pada setiap pernyataan berikut!",
+    "options": {
+      "statements": [
+        "Kue 1 adalah kue utuh tersebut.",
+        "Kue 2 adalah kue utuh tersebut.",
+        "Kue 3 adalah kue utuh tersebut.",
+        "Kue 4 adalah kue utuh tersebut."
+      ],
+      "answer_labels": [
+        "Benar",
+        "Salah"
+      ],
+      "statement_label": "Kue"
+    },
+    "correct_answer": {
+      "answers": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "grading_mode": "proportional"
+    },
+    "explanation": "Potongan 5 cm x 3 cm adalah 1/4 bagian, jadi kue utuh harus tersusun dari tepat 4 potong yang sama, masing-masing 5 cm x 3 cm. Kue 2 dan Kue 4 memenuhi; Kue 1 hanya 3 potong (potongannya 1/3 bagian), sedangkan Kue 3 berisi 4 potong yang tidak sama besar. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Gambar bangun diganti deskripsi ukuran teks; pengecoh 'potongan tidak sama besar' dipertahankan (Kue 3). Ditambah satu pernyataan (4, bukan 3)."
   },
-  "correct_answer": {
-   "answers": [
-    false,
-    true,
-    false,
-    true
-   ],
-   "grading_mode": "proportional"
+  {
+    "no": 2,
+    "type": "mcq_single",
+    "prompt": "Pak Darto memiliki kebun buah di lereng gunung. Pada musim panen tahun ini, kebunnya menghasilkan 2.000 kg buah. Berikut bagian hasil panen setiap jenis buah dari seluruh hasil panen.\n\nJenis buah | Bagian dari seluruh hasil panen\nMangga | 0,35\nJeruk | 2/5\nPepaya | 3/20\nRambutan | 6%\nSalak | 4%\n\n[pertanyaan]\n\nJenis buah yang hasil panennya paling banyak adalah ....",
+    "options": {
+      "choices": [
+        "Mangga",
+        "Pepaya",
+        "Jeruk",
+        "Rambutan"
+      ]
+    },
+    "correct_answer": "Jeruk",
+    "explanation": "Ubah semua ke persen: Mangga 0,35 = 35%, Jeruk 2/5 = 40%, Pepaya 3/20 = 15%, Rambutan 6%, dan Salak 4%. Yang terbesar adalah Jeruk dengan 40%. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Gambar data diganti tabel teks."
   },
-  "explanation": "Potongan 5 cm x 3 cm adalah 1/4 bagian, jadi kue utuh harus tersusun dari tepat 4 potong yang sama, masing-masing 5 cm x 3 cm. Kue 2 dan Kue 4 memenuhi; Kue 1 hanya 3 potong (potongannya 1/3 bagian), sedangkan Kue 3 berisi 4 potong yang tidak sama besar. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Gambar bangun diganti deskripsi ukuran teks; pengecoh 'potongan tidak sama besar' dipertahankan (Kue 3). Ditambah satu pernyataan (4, bukan 3)."
- },
- {
-  "no": 2,
-  "type": "mcq_single",
-  "prompt": "Pak Darto memiliki kebun buah di lereng gunung. Pada musim panen tahun ini, kebunnya menghasilkan 2.000 kg buah. Berikut bagian hasil panen setiap jenis buah dari seluruh hasil panen.\n\nJenis buah | Bagian dari seluruh hasil panen\nMangga | 0,35\nJeruk | 2/5\nPepaya | 3/20\nRambutan | 6%\nSalak | 4%\n\n[pertanyaan]\n\nJenis buah yang hasil panennya paling banyak adalah ....",
-  "options": {
-   "choices": [
-    "Mangga",
-    "Pepaya",
-    "Jeruk",
-    "Rambutan"
-   ]
+  {
+    "no": 3,
+    "type": "mcq_multi",
+    "prompt": "Sebuah koperasi desa membuat program bantuan untuk keluarga lansia.\n\nKoperasi tersebut akan memberikan bantuan berupa gula pasir kepada warga setempat.\n\nSebelum dibagikan, gula pasir dimasukkan ke dalam kantong-kantong dengan ukuran yang sama.\n\nKoperasi hanya dapat menggunakan salah satu jenis kantong berikut.\n\nJenis kantong | Berat isi\nKantong jenis A | 5 kg\nKantong jenis B | 4 kg\n\nPada bulan Maret, terdapat 180 kantong gula pasir yang akan dibagikan ke beberapa keluarga lansia.\n\nKoperasi akan membagikan gula pasir dengan jumlah kantong yang sama ke setiap keluarga.\n\nSetiap keluarga dapat menerima lebih dari satu kantong gula pasir, dan kantong tidak boleh dibuka.\n\n[pertanyaan]\n\nBerapa banyak keluarga lansia yang mungkin akan menerima gula pasir pada bulan Maret?\n\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
+    "options": {
+      "choices": [
+        "36",
+        "40",
+        "45"
+      ]
+    },
+    "correct_answer": [
+      "36",
+      "45"
+    ],
+    "explanation": "Banyak keluarga harus membagi habis 180 kantong: 180 : 36 = 5 kantong dan 180 : 45 = 4 kantong (bisa), sedangkan 180 : 40 = 4,5 kantong (tidak bisa karena kantong tidak boleh dibuka). [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Gambar jenis kantong diganti tabel teks. Ditambahkan 'kantong tidak boleh dibuka' agar kunci tak ambigu."
   },
-  "correct_answer": "Jeruk",
-  "explanation": "Ubah semua ke persen: Mangga 0,35 = 35%, Jeruk 2/5 = 40%, Pepaya 3/20 = 15%, Rambutan 6%, dan Salak 4%. Yang terbesar adalah Jeruk dengan 40%. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Gambar data diganti tabel teks."
- },
- {
-  "no": 3,
-  "type": "mcq_multi",
-  "prompt": "Sebuah koperasi desa membuat program bantuan untuk keluarga lansia.\n\nKoperasi tersebut akan memberikan bantuan berupa gula pasir kepada warga setempat.\n\nSebelum dibagikan, gula pasir dimasukkan ke dalam kantong-kantong dengan ukuran yang sama.\n\nKoperasi hanya dapat menggunakan salah satu jenis kantong berikut.\n\nJenis kantong | Berat isi\nKantong jenis A | 5 kg\nKantong jenis B | 4 kg\n\nPada bulan Maret, terdapat 180 kantong gula pasir yang akan dibagikan ke beberapa keluarga lansia.\n\nKoperasi akan membagikan gula pasir dengan jumlah kantong yang sama ke setiap keluarga.\n\nSetiap keluarga dapat menerima lebih dari satu kantong gula pasir, dan kantong tidak boleh dibuka.\n\n[pertanyaan]\n\nBerapa banyak keluarga lansia yang mungkin akan menerima gula pasir pada bulan Maret?\n\nKlik pada setiap jawaban benar! Jawaban benar lebih dari satu.",
-  "options": {
-   "choices": [
-    "36",
-    "40",
-    "45"
-   ]
+  {
+    "no": 4,
+    "type": "mcq_single",
+    "prompt": "Sebuah koperasi desa membuat program bantuan untuk keluarga lansia.\n\nKoperasi tersebut akan memberikan bantuan berupa gula pasir kepada warga setempat.\n\nSebelum dibagikan, gula pasir dimasukkan ke dalam kantong-kantong dengan ukuran yang sama.\n\nKoperasi hanya dapat menggunakan salah satu jenis kantong berikut.\n\nJenis kantong | Berat isi\nKantong jenis A | 5 kg\nKantong jenis B | 4 kg\n\nPada bulan Agustus, koperasi hanya memiliki persediaan gula pasir sebanyak 1.800 kg.\n\nSebagian gula pasir tersebut akan dibagikan kepada 380 keluarga lansia.\n\nKeseluruhan gula pasir akan dikemas dalam kantong jenis B.\n\nKoperasi berencana membagikan satu kantong gula pasir untuk masing-masing keluarga lansia.\n\n[pertanyaan]\n\nSetelah semua keluarga lansia memperoleh bantuan gula pasir, berapa kantong gula pasir yang tersisa?",
+    "options": {
+      "choices": [
+        "450 kantong.",
+        "360 kantong.",
+        "70 kantong.",
+        "1.420 kantong."
+      ]
+    },
+    "correct_answer": "70 kantong.",
+    "explanation": "Kantong jenis B berisi 4 kg, jadi 1.800 : 4 = 450 kantong. Setelah dibagikan 380 kantong, sisanya 450 - 380 = 70 kantong. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Gambar jenis kantong diganti tabel teks."
   },
-  "correct_answer": [
-   "36",
-   "45"
-  ],
-  "explanation": "Banyak keluarga harus membagi habis 180 kantong: 180 : 36 = 5 kantong dan 180 : 45 = 4 kantong (bisa), sedangkan 180 : 40 = 4,5 kantong (tidak bisa karena kantong tidak boleh dibuka). [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Gambar jenis kantong diganti tabel teks. Ditambahkan 'kantong tidak boleh dibuka' agar kunci tak ambigu."
- },
- {
-  "no": 4,
-  "type": "mcq_single",
-  "prompt": "Sebuah koperasi desa membuat program bantuan untuk keluarga lansia.\n\nKoperasi tersebut akan memberikan bantuan berupa gula pasir kepada warga setempat.\n\nSebelum dibagikan, gula pasir dimasukkan ke dalam kantong-kantong dengan ukuran yang sama.\n\nKoperasi hanya dapat menggunakan salah satu jenis kantong berikut.\n\nJenis kantong | Berat isi\nKantong jenis A | 5 kg\nKantong jenis B | 4 kg\n\nPada bulan Agustus, koperasi hanya memiliki persediaan gula pasir sebanyak 1.800 kg.\n\nSebagian gula pasir tersebut akan dibagikan kepada 380 keluarga lansia.\n\nKeseluruhan gula pasir akan dikemas dalam kantong jenis B.\n\nKoperasi berencana membagikan satu kantong gula pasir untuk masing-masing keluarga lansia.\n\n[pertanyaan]\n\nSetelah semua keluarga lansia memperoleh bantuan gula pasir, berapa kantong gula pasir yang tersisa?",
-  "options": {
-   "choices": [
-    "450 kantong.",
-    "360 kantong.",
-    "70 kantong.",
-    "1.420 kantong."
-   ]
+  {
+    "no": 5,
+    "type": "mcq_single",
+    "prompt": "Bu Ratna mempunyai usaha rumahan yang membuat kue bawang.\n\nTepung terigu disimpan dalam satu karung berisi 25 kg.\n\nDari satu karung tepung itu telah dibuat sejumlah kue bawang dan masih tersisa 3 kg tepung.\n\nSetiap 1 kg tepung dapat dibuat menjadi 8 bungkus kue bawang.\n\nKue bawang yang sudah jadi dimasukkan ke dalam kotak besar.\n\nSetiap kotak besar dapat memuat 4 bungkus kue bawang.\n\n[pertanyaan]\n\nPerhitungan yang tepat untuk menentukan banyak kotak besar yang dibutuhkan untuk mengemas kue bawang adalah ....",
+    "options": {
+      "choices": [
+        "(25 – 3) x 8 : 4",
+        "(25 – 3) : 8 x 4",
+        "(25 + 3) x 8 : 4",
+        "(25 – 3) x 4 : 8"
+      ]
+    },
+    "correct_answer": "(25 – 3) x 8 : 4",
+    "explanation": "Tepung yang sudah dipakai adalah 25 - 3 kg. Setiap kg menjadi 8 bungkus sehingga dikali 8, lalu setiap kotak memuat 4 bungkus sehingga dibagi 4: (25 - 3) x 8 : 4. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Gambar karung 100 kg diganti keterangan teks 25 kg."
   },
-  "correct_answer": "70 kantong.",
-  "explanation": "Kantong jenis B berisi 4 kg, jadi 1.800 : 4 = 450 kantong. Setelah dibagikan 380 kantong, sisanya 450 - 380 = 70 kantong. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Gambar jenis kantong diganti tabel teks."
- },
- {
-  "no": 5,
-  "type": "mcq_single",
-  "prompt": "Bu Ratna mempunyai usaha rumahan yang membuat kue bawang.\n\nTepung terigu disimpan dalam satu karung berisi 25 kg.\n\nDari satu karung tepung itu telah dibuat sejumlah kue bawang dan masih tersisa 3 kg tepung.\n\nSetiap 1 kg tepung dapat dibuat menjadi 8 bungkus kue bawang.\n\nKue bawang yang sudah jadi dimasukkan ke dalam kotak besar.\n\nSetiap kotak besar dapat memuat 4 bungkus kue bawang.\n\n[pertanyaan]\n\nPerhitungan yang tepat untuk menentukan banyak kotak besar yang dibutuhkan untuk mengemas kue bawang adalah ....",
-  "options": {
-   "choices": [
-    "(25 – 3) x 8 : 4",
-    "(25 – 3) : 8 x 4",
-    "(25 + 3) x 8 : 4",
-    "(25 – 3) x 4 : 8"
-   ]
+  {
+    "no": 6,
+    "type": "mcq_single",
+    "prompt": "Hasil dari $\\frac{7}{27} \\times 2\\frac{4}{7} + 156 : 12$ adalah ....",
+    "options": {
+      "choices": [
+        "$13\\frac{1}{18}$",
+        "$156\\frac{2}{3}$",
+        "$13\\frac{8}{27}$",
+        "$13\\frac{2}{3}$"
+      ]
+    },
+    "correct_answer": "$13\\frac{2}{3}$",
+    "explanation": "Ubah $2\\frac{4}{7}$ menjadi $\\frac{18}{7}$, lalu kerjakan perkalian dan pembagian lebih dulu: $\\frac{7}{27} \\times \\frac{18}{7} = \\frac{2}{3}$ dan $156 : 12 = 13$. Jadi hasilnya $13 + \\frac{2}{3} = 13\\frac{2}{3}$. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": ""
   },
-  "correct_answer": "(25 – 3) x 8 : 4",
-  "explanation": "Tepung yang sudah dipakai adalah 25 - 3 kg. Setiap kg menjadi 8 bungkus sehingga dikali 8, lalu setiap kotak memuat 4 bungkus sehingga dibagi 4: (25 - 3) x 8 : 4. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Gambar karung 100 kg diganti keterangan teks 25 kg."
- },
- {
-  "no": 6,
-  "type": "mcq_single",
-  "prompt": "Hasil dari $\\frac{7}{27} \\times 2\\frac{4}{7} + 156 : 12$ adalah ....",
-  "options": {
-   "choices": [
-    "$13\\frac{1}{18}$",
-    "$156\\frac{2}{3}$",
-    "$13\\frac{8}{27}$",
-    "$13\\frac{2}{3}$"
-   ]
+  {
+    "no": 8,
+    "type": "mcq_single",
+    "prompt": "Tahukah kamu bahwa hewan dapat dikelompokkan berdasarkan jenis makanannya?\n\nHerbivora adalah hewan pemakan tumbuhan.\n\nKarnivora adalah hewan pemakan daging.\n\nOmnivora adalah hewan pemakan tumbuhan dan daging.\n\nSebuah kebun binatang mini memelihara 34 ekor hewan. Petugas mencatat jenis makanan setiap hewan satu per satu. Ternyata 15 ekor di antaranya termasuk herbivora dan 11 ekor lainnya termasuk karnivora. Sisanya adalah hewan omnivora. Beberapa bulan kemudian, kebun binatang itu mendatangkan hewan omnivora baru sehingga jumlah hewan omnivora menjadi 14 ekor.\n\n[pertanyaan]\n\nBerapa ekor hewan omnivora yang baru didatangkan?",
+    "options": {
+      "choices": [
+        "8 ekor.",
+        "6 ekor.",
+        "14 ekor.",
+        "20 ekor."
+      ]
+    },
+    "correct_answer": "6 ekor.",
+    "explanation": "Omnivora mula-mula ada 34 - 15 - 11 = 8 ekor. Karena jumlahnya menjadi 14 ekor, hewan yang didatangkan adalah 14 - 8 = 6 ekor. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Gambar magnet pada butir asli hanya hiasan; diganti konteks pengelompokan hewan dalam teks."
   },
-  "correct_answer": "$13\\frac{2}{3}$",
-  "explanation": "Ubah $2\\frac{4}{7}$ menjadi $\\frac{18}{7}$, lalu kerjakan perkalian dan pembagian lebih dulu: $\\frac{7}{27} \\times \\frac{18}{7} = \\frac{2}{3}$ dan $156 : 12 = 13$. Jadi hasilnya $13 + \\frac{2}{3} = 13\\frac{2}{3}$. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": ""
- },
- {
-  "no": 8,
-  "type": "mcq_single",
-  "prompt": "Tahukah kamu bahwa hewan dapat dikelompokkan berdasarkan jenis makanannya?\n\nHerbivora adalah hewan pemakan tumbuhan.\n\nKarnivora adalah hewan pemakan daging.\n\nOmnivora adalah hewan pemakan tumbuhan dan daging.\n\nSebuah kebun binatang mini memelihara 34 ekor hewan. Petugas mencatat jenis makanan setiap hewan satu per satu. Ternyata 15 ekor di antaranya termasuk herbivora dan 11 ekor lainnya termasuk karnivora. Sisanya adalah hewan omnivora. Beberapa bulan kemudian, kebun binatang itu mendatangkan hewan omnivora baru sehingga jumlah hewan omnivora menjadi 14 ekor.\n\n[pertanyaan]\n\nBerapa ekor hewan omnivora yang baru didatangkan?",
-  "options": {
-   "choices": [
-    "8 ekor.",
-    "6 ekor.",
-    "14 ekor.",
-    "20 ekor."
-   ]
+  {
+    "no": 9,
+    "type": "mcq_multi",
+    "prompt": "Banyak rumah kini memasang panel surya untuk mengubah cahaya matahari menjadi listrik. Listrik itu dapat dipakai untuk menyalakan lampu dan alat rumah tangga.\n\nDi sebuah perumahan, terdapat tiga panel surya yang dipasang di atap balai warga, yaitu panel P, Q, dan R. Besar energi listrik yang dihasilkan masing-masing panel setiap hari tercatat sebagai berikut.\n\nPanel | Energi per hari\nPanel P | 73 Wh\nPanel Q | 88 Wh\nPanel R | 65 Wh\n\nListrik yang dihasilkan disimpan di dalam baterai sebelum dipakai. Ketiga panel digunakan selama tiga hari. Setelah itu, sisa energi listrik yang belum dipakai warga dicatat. Sisa energi listrik dari panel P 58 Wh, panel Q 121 Wh, dan panel R 32 Wh.\n\n[pertanyaan]\n\nBerdasarkan pemakaian warga, energi listrik dari panel mana saja yang telah dipakai lebih dari 160 Wh?\n\nPilih semua jawaban yang benar! Jawaban benar lebih dari satu.",
+    "options": {
+      "choices": [
+        "Panel P",
+        "Panel Q",
+        "Panel R"
+      ]
+    },
+    "correct_answer": [
+      "Panel P",
+      "Panel R"
+    ],
+    "explanation": "Selama tiga hari dihasilkan P 3 x 73 = 219, Q 3 x 88 = 264, dan R 3 x 65 = 195 Wh. Energi yang dipakai = dihasilkan - sisa: P 219 - 58 = 161, Q 264 - 121 = 143, R 195 - 32 = 163 Wh, sehingga yang lebih dari 160 Wh adalah panel P dan R. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Data daya per panel yang pada butir asli ada di gambar disajikan sebagai tabel teks."
   },
-  "correct_answer": "6 ekor.",
-  "explanation": "Omnivora mula-mula ada 34 - 15 - 11 = 8 ekor. Karena jumlahnya menjadi 14 ekor, hewan yang didatangkan adalah 14 - 8 = 6 ekor. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Gambar magnet pada butir asli hanya hiasan; diganti konteks pengelompokan hewan dalam teks."
- },
- {
-  "no": 9,
-  "type": "mcq_multi",
-  "prompt": "Banyak rumah kini memasang panel surya untuk mengubah cahaya matahari menjadi listrik. Listrik itu dapat dipakai untuk menyalakan lampu dan alat rumah tangga.\n\nDi sebuah perumahan, terdapat tiga panel surya yang dipasang di atap balai warga, yaitu panel P, Q, dan R. Besar energi listrik yang dihasilkan masing-masing panel setiap hari tercatat sebagai berikut.\n\nPanel | Energi per hari\nPanel P | 73 Wh\nPanel Q | 88 Wh\nPanel R | 65 Wh\n\nListrik yang dihasilkan disimpan di dalam baterai sebelum dipakai. Ketiga panel digunakan selama tiga hari. Setelah itu, sisa energi listrik yang belum dipakai warga dicatat. Sisa energi listrik dari panel P 58 Wh, panel Q 121 Wh, dan panel R 32 Wh.\n\n[pertanyaan]\n\nBerdasarkan pemakaian warga, energi listrik dari panel mana saja yang telah dipakai lebih dari 160 Wh?\n\nPilih semua jawaban yang benar! Jawaban benar lebih dari satu.",
-  "options": {
-   "choices": [
-    "Panel P",
-    "Panel Q",
-    "Panel R"
-   ]
+  {
+    "no": 10,
+    "type": "mcq_single",
+    "prompt": "Tempe merupakan makanan khas Indonesia yang dibuat dari kedelai dan memiliki banyak kandungan bergizi.\n\nBerikut ini informasi kandungan gizi tempe.\n\nKandungan | Jumlah per porsi\nProtein | sekitar 15 gram\nLemak | sekitar 18 gram\nSerat | sekitar 6 gram\nKalori | sekitar 160 kalori\n\nSelain itu, tempe mengandung vitamin dan mineral yang baik untuk tubuh serta dapat membantu menjaga kesehatan pencernaan.\n\n[pertanyaan]\n\nJika dalam satu hidangan tempe terdapat 90 gram protein, berapa porsi tempe yang disajikan dalam hidangan tersebut?",
+    "options": {
+      "choices": [
+        "15 porsi.",
+        "5 porsi.",
+        "6 porsi.",
+        "18 porsi."
+      ]
+    },
+    "correct_answer": "6 porsi.",
+    "explanation": "Satu porsi tempe mengandung sekitar 15 gram protein. Banyak porsi = 90 : 15 = 6 porsi. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Infografik gizi pada butir asli disajikan sebagai tabel teks."
   },
-  "correct_answer": [
-   "Panel P",
-   "Panel R"
-  ],
-  "explanation": "Selama tiga hari dihasilkan P 3 x 73 = 219, Q 3 x 88 = 264, dan R 3 x 65 = 195 Wh. Energi yang dipakai = dihasilkan - sisa: P 219 - 58 = 161, Q 264 - 121 = 143, R 195 - 32 = 163 Wh, sehingga yang lebih dari 160 Wh adalah panel P dan R. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Data daya per panel yang pada butir asli ada di gambar disajikan sebagai tabel teks."
- },
- {
-  "no": 10,
-  "type": "mcq_single",
-  "prompt": "Tempe merupakan makanan khas Indonesia yang dibuat dari kedelai dan memiliki banyak kandungan bergizi.\n\nBerikut ini informasi kandungan gizi tempe.\n\nKandungan | Jumlah per porsi\nProtein | sekitar 15 gram\nLemak | sekitar 18 gram\nSerat | sekitar 6 gram\nKalori | sekitar 160 kalori\n\nSelain itu, tempe mengandung vitamin dan mineral yang baik untuk tubuh serta dapat membantu menjaga kesehatan pencernaan.\n\n[pertanyaan]\n\nJika dalam satu hidangan tempe terdapat 90 gram protein, berapa porsi tempe yang disajikan dalam hidangan tersebut?",
-  "options": {
-   "choices": [
-    "15 porsi.",
-    "5 porsi.",
-    "6 porsi.",
-    "18 porsi."
-   ]
+  {
+    "no": 11,
+    "type": "statement_grid",
+    "prompt": "Puding susu adalah makanan penutup yang lembut dan mengandung protein serta kalsium dari susu.\n\nPuding dibuat dengan cara memasak susu bersama agar-agar. Agar-agar berasal dari rumput laut dan berfungsi membuat puding menjadi padat setelah dingin.\n\nPuding susu sederhana dapat dibuat sendiri dengan bahan-bahan untuk satu resep sebagai berikut.\n\nBahan | Takaran\nSusu cair | 3 gelas\nSirup gula | 2 sendok makan\nAgar-agar bubuk | 1 bungkus\n\nKeterangan: 1 gelas = 250 ml, 1 sendok makan = 15 ml, dan 1 bungkus agar-agar = 7 gr.\n\nSirup gula berfungsi memberi rasa manis, sedangkan agar-agar membuat adonan mengeras.\n\nBerikut cara membuat puding susu sederhana.\n1. Tuang susu cair ke dalam panci, lalu masukkan agar-agar bubuk dan aduk rata.\n2. Tambahkan sirup gula, lalu masak sambil diaduk hingga mendidih.\n3. Tuang adonan ke dalam cetakan dan biarkan hingga hangat.\n4. Setelah agak dingin, masukkan puding ke dalam lemari es.\n\nSeseorang akan membuat puding sebanyak 4 kali resep awal. Persediaan bahan yang dimiliki orang tersebut adalah 2.500 ml susu cair, 150 ml sirup gula, dan 21 gr agar-agar bubuk.\n\n[pertanyaan]\n\nApakah bahan yang tersedia cukup?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
+    "options": {
+      "statements": [
+        "Seharusnya disediakan susu cair sebanyak 3.000 ml.",
+        "Terdapat kekurangan sirup gula sebanyak 30 ml.",
+        "Agar-agar bubuk yang tersedia sudah cukup."
+      ],
+      "answer_labels": [
+        "Benar",
+        "Salah"
+      ],
+      "statement_label": "Pernyataan"
+    },
+    "correct_answer": {
+      "answers": [
+        true,
+        false,
+        false
+      ],
+      "grading_mode": "proportional"
+    },
+    "explanation": "Empat resep membutuhkan susu 4 x 3 x 250 = 3.000 ml, sirup 4 x 2 x 15 = 120 ml, dan agar-agar 4 x 7 = 28 gr. Pernyataan 1 benar; pernyataan 2 salah karena sirup 150 ml justru lebih 30 ml; pernyataan 3 salah karena agar-agar 21 gr masih kurang 7 gr. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Gambar bahan dan langkah pembuatan pada butir asli disajikan sebagai tabel teks dan daftar langkah."
   },
-  "correct_answer": "6 porsi.",
-  "explanation": "Satu porsi tempe mengandung sekitar 15 gram protein. Banyak porsi = 90 : 15 = 6 porsi. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Infografik gizi pada butir asli disajikan sebagai tabel teks."
- },
- {
-  "no": 11,
-  "type": "statement_grid",
-  "prompt": "Puding susu adalah makanan penutup yang lembut dan mengandung protein serta kalsium dari susu.\n\nPuding dibuat dengan cara memasak susu bersama agar-agar. Agar-agar berasal dari rumput laut dan berfungsi membuat puding menjadi padat setelah dingin.\n\nPuding susu sederhana dapat dibuat sendiri dengan bahan-bahan untuk satu resep sebagai berikut.\n\nBahan | Takaran\nSusu cair | 3 gelas\nSirup gula | 2 sendok makan\nAgar-agar bubuk | 1 bungkus\n\nKeterangan: 1 gelas = 250 ml, 1 sendok makan = 15 ml, dan 1 bungkus agar-agar = 7 gr.\n\nSirup gula berfungsi memberi rasa manis, sedangkan agar-agar membuat adonan mengeras.\n\nBerikut cara membuat puding susu sederhana.\n1. Tuang susu cair ke dalam panci, lalu masukkan agar-agar bubuk dan aduk rata.\n2. Tambahkan sirup gula, lalu masak sambil diaduk hingga mendidih.\n3. Tuang adonan ke dalam cetakan dan biarkan hingga hangat.\n4. Setelah agak dingin, masukkan puding ke dalam lemari es.\n\nSeseorang akan membuat puding sebanyak 4 kali resep awal. Persediaan bahan yang dimiliki orang tersebut adalah 2.500 ml susu cair, 150 ml sirup gula, dan 21 gr agar-agar bubuk.\n\n[pertanyaan]\n\nApakah bahan yang tersedia cukup?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
-  "options": {
-   "statements": [
-    "Seharusnya disediakan susu cair sebanyak 3.000 ml.",
-    "Terdapat kekurangan sirup gula sebanyak 30 ml.",
-    "Agar-agar bubuk yang tersedia sudah cukup."
-   ],
-   "answer_labels": [
-    "Benar",
-    "Salah"
-   ],
-   "statement_label": "Pernyataan"
+  {
+    "no": 12,
+    "type": "mcq_multi",
+    "prompt": "Perpustakaan Kampung\n\nPerpustakaan kampung adalah tempat membaca yang terbuka untuk semua warga. Di sana, warga dapat membaca buku, majalah, dan koran tanpa membayar. Banyak anak datang sepulang sekolah untuk meminjam buku cerita.\n\nDina dan Rafi sama-sama rajin datang ke perpustakaan kampung tersebut. Jadwal kedatangan mereka berbeda, tetapi keduanya selalu datang pada jam yang sama, yaitu sekitar pukul 15.00.\n\nDina | datang setiap 6 hari sekali\nRafi | datang setiap 9 hari sekali\n\nIngat: bulan Januari memiliki 31 hari dan bulan Februari 2025 memiliki 28 hari.\n\n[pertanyaan]\n\nPada tanggal 20 Januari 2025, Dina dan Rafi bertemu di perpustakaan tersebut. Kapan saja mereka akan bertemu kembali di perpustakaan sampai pertengahan Maret 2025?\n\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+    "options": {
+      "choices": [
+        "4 Februari 2025",
+        "7 Februari 2025",
+        "15 Maret 2025"
+      ]
+    },
+    "correct_answer": [
+      "7 Februari 2025",
+      "15 Maret 2025"
+    ],
+    "explanation": "Dina dan Rafi bertemu lagi setiap KPK(6, 9) = 18 hari, sehingga pertemuan berikutnya 20 Januari + 18 hari = 7 Februari, + 36 hari = 25 Februari, dan + 54 hari = 15 Maret 2025. Tanggal 4 Februari didapat dari menjumlahkan 6 + 9 = 15 hari, padahal yang dicari adalah kelipatan persekutuan. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Kalender bergambar diganti keterangan banyak hari tiap bulan; satu pengecoh (jumlah 6 + 9) agar tidak semua pilihan benar."
   },
-  "correct_answer": {
-   "answers": [
-    true,
-    false,
-    false
-   ],
-   "grading_mode": "proportional"
+  {
+    "no": 13,
+    "type": "statement_grid",
+    "prompt": "Seorang perajin kayu membuat papan nama berbentuk huruf F kapital yang tegas. Perhatikan bentuk papan nama pada gambar berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-13.png]\n\nBentuk huruf tersebut dianggap menjadi satu bidang datar.\n\n[pertanyaan]\n\nBagaimanakah ciri-ciri papan nama tersebut?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
+    "options": {
+      "statements": [
+        "Memiliki 10 sisi.",
+        "Terdapat 8 titik sudut.",
+        "Terdapat 7 sudut siku-siku."
+      ],
+      "answer_labels": [
+        "Benar",
+        "Salah"
+      ],
+      "statement_label": "Pernyataan"
+    },
+    "correct_answer": {
+      "answers": [
+        true,
+        false,
+        true
+      ],
+      "grading_mode": "proportional"
+    },
+    "explanation": "Telusuri tepi huruf F: ada 10 sisi dan 10 titik sudut, jadi pernyataan 8 titik sudut salah. Dari 10 sudut itu, 7 sudut siku-siku (90 derajat), sedangkan 3 sudut di lekukan dalam (tempat lengan menempel pada batang) besarnya 270 derajat. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Gambar huruf diganti uraian bentuk huruf F balok; anak membayangkan bentuknya."
   },
-  "explanation": "Empat resep membutuhkan susu 4 x 3 x 250 = 3.000 ml, sirup 4 x 2 x 15 = 120 ml, dan agar-agar 4 x 7 = 28 gr. Pernyataan 1 benar; pernyataan 2 salah karena sirup 150 ml justru lebih 30 ml; pernyataan 3 salah karena agar-agar 21 gr masih kurang 7 gr. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Gambar bahan dan langkah pembuatan pada butir asli disajikan sebagai tabel teks dan daftar langkah."
- },
- {
-  "no": 12,
-  "type": "mcq_multi",
-  "prompt": "Perpustakaan Kampung\n\nPerpustakaan kampung adalah tempat membaca yang terbuka untuk semua warga. Di sana, warga dapat membaca buku, majalah, dan koran tanpa membayar. Banyak anak datang sepulang sekolah untuk meminjam buku cerita.\n\nDina dan Rafi sama-sama rajin datang ke perpustakaan kampung tersebut. Jadwal kedatangan mereka berbeda, tetapi keduanya selalu datang pada jam yang sama, yaitu sekitar pukul 15.00.\n\nDina | datang setiap 6 hari sekali\nRafi | datang setiap 9 hari sekali\n\nIngat: bulan Januari memiliki 31 hari dan bulan Februari 2025 memiliki 28 hari.\n\n[pertanyaan]\n\nPada tanggal 20 Januari 2025, Dina dan Rafi bertemu di perpustakaan tersebut. Kapan saja mereka akan bertemu kembali di perpustakaan sampai pertengahan Maret 2025?\n\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
-  "options": {
-   "choices": [
-    "4 Februari 2025",
-    "7 Februari 2025",
-    "15 Maret 2025"
-   ]
+  {
+    "no": 14,
+    "type": "statement_grid",
+    "prompt": "Kevin membuat hiasan berbentuk segi banyak dari empat potongan kertas yang ditempel berdampingan tanpa saling menumpuk. Ciri setiap potongan sebagai berikut.\n\nPotongan A | 4 sisi sama panjang dan 4 sudut siku-siku; diletakkan di tengah\nPotongan B | 3 sisi; ditempel pada sisi atas potongan A\nPotongan C | 4 sisi, hanya sepasang sisi yang sejajar dan panjang kedua sisi sejajar itu berbeda; ditempel pada sisi kiri potongan A\nPotongan D | 3 sisi, dua di antaranya sama panjang; ditempel pada sisi kanan potongan A\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-14.png]\n\n[pertanyaan]\n\nBerikut ini adalah pernyataan tentang bangun datar yang menyusun segi banyak tersebut.\nTentukan Benar atau Salah pada setiap pernyataan berikut!",
+    "options": {
+      "statements": [
+        "2 segitiga, 1 persegi, dan 1 trapesium.",
+        "3 segitiga dan 1 persegi panjang.",
+        "2 segitiga dan 2 segiempat."
+      ],
+      "answer_labels": [
+        "Benar",
+        "Salah"
+      ],
+      "statement_label": "Pernyataan"
+    },
+    "correct_answer": {
+      "answers": [
+        true,
+        false,
+        true
+      ],
+      "grading_mode": "proportional"
+    },
+    "explanation": "Potongan A persegi, potongan B dan D segitiga (bersisi tiga), dan potongan C trapesium (tepat sepasang sisi sejajar). Jadi penyusunnya 2 segitiga, 1 persegi, dan 1 trapesium, yang juga berarti 2 segitiga dan 2 segiempat; pernyataan 3 segitiga salah karena hanya ada dua bangun bersisi tiga. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "KOMPROMI: gambar segi banyak berpetak tidak dapat digantikan teks tanpa memberi tahu potongannya; diganti identifikasi jenis bangun penyusun dari ciri-cirinya."
   },
-  "correct_answer": [
-   "7 Februari 2025",
-   "15 Maret 2025"
-  ],
-  "explanation": "Dina dan Rafi bertemu lagi setiap KPK(6, 9) = 18 hari, sehingga pertemuan berikutnya 20 Januari + 18 hari = 7 Februari, + 36 hari = 25 Februari, dan + 54 hari = 15 Maret 2025. Tanggal 4 Februari didapat dari menjumlahkan 6 + 9 = 15 hari, padahal yang dicari adalah kelipatan persekutuan. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Kalender bergambar diganti keterangan banyak hari tiap bulan; satu pengecoh (jumlah 6 + 9) agar tidak semua pilihan benar."
- },
- {
-  "no": 13,
-  "type": "statement_grid",
-  "prompt": "Seorang perajin kayu membuat papan nama berbentuk huruf F kapital yang tegas. Perhatikan bentuk papan nama pada gambar berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-13.png]\n\nBentuk huruf tersebut dianggap menjadi satu bidang datar.\n\n[pertanyaan]\n\nBagaimanakah ciri-ciri papan nama tersebut?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
-  "options": {
-   "statements": [
-    "Memiliki 10 sisi.",
-    "Terdapat 8 titik sudut.",
-    "Terdapat 7 sudut siku-siku."
-   ],
-   "answer_labels": [
-    "Benar",
-    "Salah"
-   ],
-   "statement_label": "Pernyataan"
+  {
+    "no": 15,
+    "type": "mcq_single",
+    "prompt": "Sinta menyusun kubus-kubus berukuran sama di atas lantai. Dilihat dari atas, susunannya menempati 2 baris dan 3 kolom. Tabel berikut menunjukkan banyak kubus yang ditumpuk pada setiap petak.\n\nBaris belakang | 3 | 1 | 2\nBaris depan | 2 | 1 | 1\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-15.png]\n\nSinta ingin menambah kubus sehingga susunannya menjadi balok penuh dengan panjang 3 kubus, lebar 2 kubus, dan tinggi 3 kubus.\n\n[pertanyaan]\n\nBanyak kubus yang harus ditambahkan Sinta adalah ....",
+    "options": {
+      "choices": [
+        "6",
+        "7",
+        "10",
+        "8"
+      ]
+    },
+    "correct_answer": "8",
+    "explanation": "Susunan sekarang berisi 3 + 1 + 2 + 2 + 1 + 1 = 10 kubus, sedangkan balok penuh 3 x 2 x 3 membutuhkan 18 kubus. Jadi Sinta harus menambah 18 - 10 = 8 kubus. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "KOMPROMI: gambar susunan kubus dengan kubus tersembunyi diganti tabel tampak atas; tugas menjadi melengkapi susunan menjadi balok (tetap konstruksi bangun ruang)."
   },
-  "correct_answer": {
-   "answers": [
-    true,
-    false,
-    true
-   ],
-   "grading_mode": "proportional"
+  {
+    "no": 16,
+    "type": "mcq_multi",
+    "prompt": "Berikut ini, manakah yang menunjukkan hasil pengukuran yang paling tepat dan masuk akal?\n\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+    "options": {
+      "choices": [
+        "Tinggi pintu kelas sekitar 2 kilometer.",
+        "Panjang pensil baru sekitar 18 sentimeter.",
+        "Jarak antara dua kota yang bertetangga sekitar 40 kilometer."
+      ]
+    },
+    "correct_answer": [
+      "Panjang pensil baru sekitar 18 sentimeter.",
+      "Jarak antara dua kota yang bertetangga sekitar 40 kilometer."
+    ],
+    "explanation": "Tinggi pintu kelas sekitar 2 meter, bukan 2 kilometer (2.000 meter), jadi pernyataan itu tidak masuk akal. Pensil baru sekitar 18 sentimeter dan jarak dua kota bertetangga sekitar 40 kilometer sama-sama masuk akal. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": ""
   },
-  "explanation": "Telusuri tepi huruf F: ada 10 sisi dan 10 titik sudut, jadi pernyataan 8 titik sudut salah. Dari 10 sudut itu, 7 sudut siku-siku (90 derajat), sedangkan 3 sudut di lekukan dalam (tempat lengan menempel pada batang) besarnya 270 derajat. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Gambar huruf diganti uraian bentuk huruf F balok; anak membayangkan bentuknya."
- },
- {
-  "no": 14,
-  "type": "statement_grid",
-  "prompt": "Kevin membuat hiasan berbentuk segi banyak dari empat potongan kertas yang ditempel berdampingan tanpa saling menumpuk. Ciri setiap potongan sebagai berikut.\n\nPotongan A | 4 sisi sama panjang dan 4 sudut siku-siku; diletakkan di tengah\nPotongan B | 3 sisi; ditempel pada sisi atas potongan A\nPotongan C | 4 sisi, hanya sepasang sisi yang sejajar dan panjang kedua sisi sejajar itu berbeda; ditempel pada sisi kiri potongan A\nPotongan D | 3 sisi, dua di antaranya sama panjang; ditempel pada sisi kanan potongan A\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-14.png]\n\n[pertanyaan]\n\nBerikut ini adalah pernyataan tentang bangun datar yang menyusun segi banyak tersebut.\nTentukan Benar atau Salah pada setiap pernyataan berikut!",
-  "options": {
-   "statements": [
-    "2 segitiga, 1 persegi, dan 1 trapesium.",
-    "3 segitiga dan 1 persegi panjang.",
-    "2 segitiga dan 2 segiempat."
-   ],
-   "answer_labels": [
-    "Benar",
-    "Salah"
-   ],
-   "statement_label": "Pernyataan"
+  {
+    "no": 17,
+    "type": "mcq_single",
+    "options": {
+      "choices": [
+        "P, Q, R, S",
+        "Q, S, P, R",
+        "R, P, S, Q",
+        "S, Q, P, R"
+      ]
+    },
+    "prompt": "Pada acara pentas seni, Raka dan teman-temannya membuat alat musik dari botol kaca. Keempat botol yang dipakai mempunyai bentuk dan ukuran yang sama.\n\nBotol P diisi air sebanyak 620 ml, botol Q diisi air sebanyak 580 ml, botol R diisi air sebanyak 650 ml, dan botol S diisi air sebanyak 605 ml.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-17.png]\n\n[pertanyaan]\n\nKeempat botol dijajarkan. Urutan botol dari yang tinggi permukaan airnya paling rendah sampai yang paling tinggi adalah ….",
+    "correct_answer": "Q, S, P, R",
+    "explanation": "Karena bentuk dan ukuran botol sama, makin banyak air makin tinggi permukaannya. Urutan isi dari yang paling sedikit: Q 580 ml, S 605 ml, P 620 ml, R 650 ml, jadi urutannya Q, S, P, R. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Kompromi: butir asli memilih gambar tinggi air di botol; pengganti tanpa gambar meminta urutan tinggi permukaan air dalam bentuk teks."
   },
-  "correct_answer": {
-   "answers": [
-    true,
-    false,
-    true
-   ],
-   "grading_mode": "proportional"
+  {
+    "no": 19,
+    "type": "mcq_single",
+    "options": {
+      "choices": [
+        "2 jam 14 menit.",
+        "3 jam 10 menit.",
+        "3 jam 30 menit.",
+        "2 jam 30 menit."
+      ]
+    },
+    "prompt": "Pak Hasan memperbaiki pagar rumahnya pada hari Minggu pagi. Ia melihat jam dinding saat mulai bekerja dan saat selesai bekerja. Perhatikan gambar jam berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-19.png]\n\n[pertanyaan]\n\nBerapa lama Pak Hasan memperbaiki pagar?",
+    "correct_answer": "2 jam 30 menit.",
+    "explanation": "Jarum panjang di angka 10 berarti menit ke-50 dan di angka 4 berarti menit ke-20, jadi mulai pukul 06.50 dan selesai pukul 09.20. Dari 06.50 ke 07.00 ada 10 menit, dari 07.00 ke 09.00 ada 2 jam, lalu 20 menit lagi, sehingga lamanya 2 jam 30 menit. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Kompromi: gambar dua jam analog diganti deskripsi posisi jarum pendek dan jarum panjang."
   },
-  "explanation": "Potongan A persegi, potongan B dan D segitiga (bersisi tiga), dan potongan C trapesium (tepat sepasang sisi sejajar). Jadi penyusunnya 2 segitiga, 1 persegi, dan 1 trapesium, yang juga berarti 2 segitiga dan 2 segiempat; pernyataan 3 segitiga salah karena hanya ada dua bangun bersisi tiga. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "KOMPROMI: gambar segi banyak berpetak tidak dapat digantikan teks tanpa memberi tahu potongannya; diganti identifikasi jenis bangun penyusun dari ciri-cirinya."
- },
- {
-  "no": 15,
-  "type": "mcq_single",
-  "prompt": "Sinta menyusun kubus-kubus berukuran sama di atas lantai. Dilihat dari atas, susunannya menempati 2 baris dan 3 kolom. Tabel berikut menunjukkan banyak kubus yang ditumpuk pada setiap petak.\n\nBaris belakang | 3 | 1 | 2\nBaris depan | 2 | 1 | 1\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-15.png]\n\nSinta ingin menambah kubus sehingga susunannya menjadi balok penuh dengan panjang 3 kubus, lebar 2 kubus, dan tinggi 3 kubus.\n\n[pertanyaan]\n\nBanyak kubus yang harus ditambahkan Sinta adalah ....",
-  "options": {
-   "choices": [
-    "6",
-    "7",
-    "10",
-    "8"
-   ]
+  {
+    "no": 20,
+    "type": "mcq_single",
+    "options": {
+      "choices": [
+        "53 cm",
+        "68 cm",
+        "62 cm",
+        "76 cm"
+      ]
+    },
+    "prompt": "Sebuah sketsa bangun datar segi enam memiliki ukuran sebagai berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-20.png]\n\n[pertanyaan]\n\nKeliling bangun tersebut adalah ….",
+    "correct_answer": "68 cm",
+    "explanation": "Keliling adalah jumlah panjang semua sisi, termasuk sisi yang sama panjang dihitung dua kali. Keliling = 24 + 14 + 6 + 6 + 9 + 9 = 68 cm. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Kompromi: gambar sketsa dengan tanda sisi sama panjang diganti tabel ukuran dan deskripsi letak sisi."
   },
-  "correct_answer": "8",
-  "explanation": "Susunan sekarang berisi 3 + 1 + 2 + 2 + 1 + 1 = 10 kubus, sedangkan balok penuh 3 x 2 x 3 membutuhkan 18 kubus. Jadi Sinta harus menambah 18 - 10 = 8 kubus. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "KOMPROMI: gambar susunan kubus dengan kubus tersembunyi diganti tabel tampak atas; tugas menjadi melengkapi susunan menjadi balok (tetap konstruksi bangun ruang)."
- },
- {
-  "no": 16,
-  "type": "mcq_multi",
-  "prompt": "Berikut ini, manakah yang menunjukkan hasil pengukuran yang paling tepat dan masuk akal?\n\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
-  "options": {
-   "choices": [
-    "Tinggi pintu kelas sekitar 2 kilometer.",
-    "Panjang pensil baru sekitar 18 sentimeter.",
-    "Jarak antara dua kota yang bertetangga sekitar 40 kilometer."
-   ]
+  {
+    "no": 21,
+    "type": "mcq_single",
+    "options": {
+      "choices": [
+        "234 cm².",
+        "216 cm².",
+        "126 cm².",
+        "198 cm²."
+      ]
+    },
+    "prompt": "Sinta membuat hiasan dinding berbentuk segi banyak dari potongan kertas berbentuk segitiga yang berukuran sama. Luas satu potongan segitiga adalah 18 cm².\n\nSusunan hiasannya sebagai berikut: bagian tengah berupa 7 segitiga yang dijajarkan bergantian menghadap ke atas dan ke bawah sehingga membentuk jajargenjang, ditambah 2 segitiga di atasnya dan 2 segitiga di bawahnya.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/seg-c1-21.png]\n\nSegitiga-segitiga itu tidak saling menumpuk.\n\n[pertanyaan]\n\nBerapakah luas hiasan segi banyak tersebut?",
+    "correct_answer": "198 cm².",
+    "explanation": "Banyak segitiga seluruhnya 7 + 2 + 2 = 11. Karena semua segitiga sama besar, luas hiasan = 11 x 18 = 198 cm². [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Kompromi: butir asli meminta anak menghitung segitiga dari gambar berpetak; pengganti menyebut susunan segitiga lewat tabel teks."
   },
-  "correct_answer": [
-   "Panjang pensil baru sekitar 18 sentimeter.",
-   "Jarak antara dua kota yang bertetangga sekitar 40 kilometer."
-  ],
-  "explanation": "Tinggi pintu kelas sekitar 2 meter, bukan 2 kilometer (2.000 meter), jadi pernyataan itu tidak masuk akal. Pensil baru sekitar 18 sentimeter dan jarak dua kota bertetangga sekitar 40 kilometer sama-sama masuk akal. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": ""
- },
- {
-  "no": 17,
-  "type": "mcq_single",
-  "options": {
-   "choices": [
-    "P, Q, R, S",
-    "Q, S, P, R",
-    "R, P, S, Q",
-    "S, Q, P, R"
-   ]
+  {
+    "no": 22,
+    "type": "mcq_single",
+    "options": {
+      "choices": [
+        "Lukisan P dan Lukisan S",
+        "Lukisan R dan Lukisan S",
+        "Lukisan Q dan Lukisan T",
+        "Lukisan P dan Lukisan R"
+      ]
+    },
+    "prompt": "Nadia senang menggambar pemandangan. Pada suatu hari, ia mengunjungi pameran lukisan di sekolahnya. Di salah satu dinding terpajang 5 lukisan bertema pemandangan alam dengan ukuran berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-22.png]\n\n[pertanyaan]\n\nNadia ingin membeli dua lukisan untuk dipajang di ruang tamu. Tempat yang tersedia luasnya 6.000 cm² dan ia ingin kedua lukisan itu menutupi tempat tersebut dengan pas. Lukisan manakah yang bisa dipajang Nadia?",
+    "correct_answer": "Lukisan R dan Lukisan S",
+    "explanation": "Luas tiap lukisan: P 2.500, Q 5.600, R 2.400, S 3.600, dan T 2.100 cm². Pasangan yang jumlah luasnya tepat 6.000 cm² adalah R dan S, yaitu 2.400 + 3.600 = 6.000 cm². [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Kompromi: gambar dinding lukisan berukuran diganti daftar ukuran berbentuk teks; ditambahkan syarat dua lukisan agar jawaban tunggal."
   },
-  "prompt": "Pada acara pentas seni, Raka dan teman-temannya membuat alat musik dari botol kaca. Keempat botol yang dipakai mempunyai bentuk dan ukuran yang sama.\n\nBotol P diisi air sebanyak 620 ml, botol Q diisi air sebanyak 580 ml, botol R diisi air sebanyak 650 ml, dan botol S diisi air sebanyak 605 ml.\n\n[pertanyaan]\n\nKeempat botol dijajarkan. Urutan botol dari yang tinggi permukaan airnya paling rendah sampai yang paling tinggi adalah ….",
-  "correct_answer": "Q, S, P, R",
-  "explanation": "Karena bentuk dan ukuran botol sama, makin banyak air makin tinggi permukaannya. Urutan isi dari yang paling sedikit: Q 580 ml, S 605 ml, P 620 ml, R 650 ml, jadi urutannya Q, S, P, R. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Kompromi: butir asli memilih gambar tinggi air di botol; pengganti tanpa gambar meminta urutan tinggi permukaan air dalam bentuk teks."
- },
- {
-  "no": 19,
-  "type": "mcq_single",
-  "options": {
-   "choices": [
-    "2 jam 14 menit.",
-    "3 jam 10 menit.",
-    "3 jam 30 menit.",
-    "2 jam 30 menit."
-   ]
+  {
+    "no": 23,
+    "type": "mcq_single",
+    "options": {
+      "choices": [
+        "5 rumbai",
+        "3 rumbai",
+        "4 rumbai",
+        "7 rumbai"
+      ]
+    },
+    "prompt": "Desa Sukaraja terkenal sebagai desa pembuat kerajinan anyaman daun pandan. Di sekitar desa itu banyak tumbuh pohon pandan berduri yang daunnya panjang dan kuat. Daun pandan dijemur, diwarnai, lalu dianyam oleh warga menjadi berbagai barang. Salah satu produk yang paling laris adalah tatakan meja. Tatakan meja buatan warga Desa Sukaraja sudah dijual ke berbagai daerah di Indonesia.\n\nTatakan meja yang dibuat terdiri atas tiga jenis. Berikut ciri dan berat masing-masing jenis.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-tatakan.png]\n\n[pertanyaan]\n\nSuatu hari, ada pesanan tatakan meja jenis 2 yang diberi rumbai pada setiap sudut bentuk luarnya. Berapa banyak rumbai yang ada pada satu tatakan tersebut?",
+    "correct_answer": "5 rumbai",
+    "explanation": "Gabungan persegi dan segitiga atap membentuk segilima: 2 sudut di bawah, 2 sudut di tempat atap bertemu dinding, dan 1 sudut di puncak atap. Sisi atas persegi tertutup atap sehingga tidak dihitung, jadi ada 5 sudut dan 5 rumbai. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Gambar bentuk keset diganti tabel ciri bentuk dalam teks; anak membayangkan segilima dari gabungan persegi dan segitiga."
   },
-  "prompt": "Pak Hasan memperbaiki pagar rumahnya pada hari Minggu pagi. Ia melihat jam dinding saat mulai bekerja dan saat selesai bekerja. Perhatikan gambar jam berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-19.png]\n\n[pertanyaan]\n\nBerapa lama Pak Hasan memperbaiki pagar?",
-  "correct_answer": "2 jam 30 menit.",
-  "explanation": "Jarum panjang di angka 10 berarti menit ke-50 dan di angka 4 berarti menit ke-20, jadi mulai pukul 06.50 dan selesai pukul 09.20. Dari 06.50 ke 07.00 ada 10 menit, dari 07.00 ke 09.00 ada 2 jam, lalu 20 menit lagi, sehingga lamanya 2 jam 30 menit. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Kompromi: gambar dua jam analog diganti deskripsi posisi jarum pendek dan jarum panjang."
- },
- {
-  "no": 20,
-  "type": "mcq_single",
-  "options": {
-   "choices": [
-    "53 cm",
-    "68 cm",
-    "62 cm",
-    "76 cm"
-   ]
+  {
+    "no": 24,
+    "type": "statement_grid",
+    "options": {
+      "statements": [
+        "15 buah tatakan.",
+        "14 buah tatakan.",
+        "6 buah tatakan."
+      ],
+      "answer_labels": [
+        "Benar",
+        "Salah"
+      ],
+      "statement_label": "Pernyataan"
+    },
+    "prompt": "Desa Sukaraja terkenal sebagai desa pembuat kerajinan anyaman daun pandan. Di sekitar desa itu banyak tumbuh pohon pandan berduri yang daunnya panjang dan kuat. Daun pandan dijemur, diwarnai, lalu dianyam oleh warga menjadi berbagai barang. Salah satu produk yang paling laris adalah tatakan meja. Tatakan meja buatan warga Desa Sukaraja sudah dijual ke berbagai daerah di Indonesia.\n\nTatakan meja yang dibuat terdiri atas tiga jenis. Berikut ciri dan berat masing-masing jenis.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-tatakan.png]\n\nTatakan-tatakan ini akan dikirim ke berbagai daerah di Indonesia dalam sebuah kotak. Di dalam satu kotak harus ada dua jenis tatakan yang berbeda. Banyak tatakan dalam setiap kotak dibuat sebanyak mungkin, tetapi total beratnya tidak boleh melebihi 9 kg.\n\n[pertanyaan]\n\nBerapa banyak tatakan yang sebaiknya dimasukkan ke dalam kotak?\n\nPilih Benar atau Salah untuk setiap jumlah tatakan!",
+    "correct_answer": {
+      "answers": [
+        false,
+        true,
+        false
+      ],
+      "grading_mode": "proportional"
+    },
+    "explanation": "Batas 9 kg = 9.000 gram; agar paling banyak, pakai jenis teringan (600 gram) ditambah satu tatakan jenis 2 (900 gram): 13 x 600 + 900 = 8.700 gram, jadi 14 tatakan. Lima belas tatakan paling ringan beratnya 14 x 600 + 900 = 9.300 gram sehingga melebihi batas, sedangkan 6 tatakan muat tetapi bukan yang terbanyak. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Gambar berat keset diganti tabel teks."
   },
-  "prompt": "Sebuah sketsa bangun datar segi enam memiliki ukuran sebagai berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-20.png]\n\n[pertanyaan]\n\nKeliling bangun tersebut adalah ….",
-  "correct_answer": "68 cm",
-  "explanation": "Keliling adalah jumlah panjang semua sisi, termasuk sisi yang sama panjang dihitung dua kali. Keliling = 24 + 14 + 6 + 6 + 9 + 9 = 68 cm. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Kompromi: gambar sketsa dengan tanda sisi sama panjang diganti tabel ukuran dan deskripsi letak sisi."
- },
- {
-  "no": 21,
-  "type": "mcq_single",
-  "options": {
-   "choices": [
-    "234 cm².",
-    "216 cm².",
-    "126 cm².",
-    "198 cm²."
-   ]
+  {
+    "no": 25,
+    "type": "mcq_multi",
+    "options": {
+      "choices": [
+        "37°",
+        "62°",
+        "84°"
+      ]
+    },
+    "prompt": "Rina dan Dodi masing-masing membuka sebuah kipas lipat. Kedua tepi kipas Rina membentuk sudut 40°. Kipas Dodi dibuka lebih lebar daripada kipas Rina, tetapi kedua tepi kipas Dodi masih membentuk sudut lancip.\n\n[pertanyaan]\n\nBerapa besar sudut yang mungkin dibentuk oleh kipas Dodi?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+    "correct_answer": [
+      "62°",
+      "84°"
+    ],
+    "explanation": "Sudut kipas Dodi harus lebih besar dari 40° dan tetap sudut lancip, yaitu kurang dari 90°. Jadi 62° dan 84° mungkin, sedangkan 37° lebih kecil dari sudut kipas Rina. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Gambar gunting diganti uraian teks; perbandingan lebar bukaan dinyatakan dengan kata, bukan dari gambar."
   },
-  "prompt": "Sinta membuat hiasan dinding berbentuk segi banyak dari potongan kertas berbentuk segitiga yang berukuran sama. Luas satu potongan segitiga adalah 18 cm².\n\nSusunan hiasannya sebagai berikut.\n\nBagian tengah | 7 segitiga yang dijajarkan bergantian menghadap ke atas dan ke bawah sehingga membentuk jajargenjang\nDi atas bagian tengah | 2 segitiga ditempel\nDi bawah bagian tengah | 2 segitiga ditempel\n\nSegitiga-segitiga itu tidak saling menumpuk.\n\n[pertanyaan]\n\nBerapakah luas hiasan segi banyak tersebut?",
-  "correct_answer": "198 cm².",
-  "explanation": "Banyak segitiga seluruhnya 7 + 2 + 2 = 11. Karena semua segitiga sama besar, luas hiasan = 11 x 18 = 198 cm². [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Kompromi: butir asli meminta anak menghitung segitiga dari gambar berpetak; pengganti menyebut susunan segitiga lewat tabel teks."
- },
- {
-  "no": 22,
-  "type": "mcq_single",
-  "options": {
-   "choices": [
-    "Lukisan P dan Lukisan S",
-    "Lukisan R dan Lukisan S",
-    "Lukisan Q dan Lukisan T",
-    "Lukisan P dan Lukisan R"
-   ]
+  {
+    "no": 26,
+    "type": "mcq_single",
+    "options": {
+      "choices": [
+        "Juni 750, Juli 1.300, Agustus 1.900, September 2.500, Oktober 3.500",
+        "Juni 750, Juli 1.300, Agustus 1.800, September 2.500, Oktober 3.500",
+        "Juni 750, Juli 800, Agustus 1.900, September 2.500, Oktober 3.500",
+        "Juni 750, Juli 1.300, Agustus 1.900, September 3.500, Oktober 2.500"
+      ]
+    },
+    "prompt": "Bu Lastri merintis usaha kue lapis. Ia sudah membuka dua cabang, yaitu cabang Bogor dan cabang Depok. Berikut data banyak kue lapis yang dibuat setiap cabang.\n\nBulan | Cabang Bogor | Cabang Depok\nJuni | 400 | 350\nJuli | 800 | 500\nAgustus | 650 | 1.250\nSeptember | 1.200 | 1.300\nOktober | 1.500 | 2.000\n\nBu Lastri ingin membuat diagram batang gabungan produksi kedua cabang. Sumbu mendatar menyatakan bulan produksi, sedangkan sumbu tegak menyatakan banyak kue lapis yang dibuat. Berikut tinggi batang pada empat diagram yang dibuat oleh karyawannya, berurutan dari batang pertama sampai batang kelima.\n\n[pertanyaan]\n\nBerdasarkan informasi yang diberikan, diagram manakah yang menyajikan gabungan produksi kue lapis kedua cabang dengan tepat?",
+    "correct_answer": "Juni 750, Juli 1.300, Agustus 1.900, September 2.500, Oktober 3.500",
+    "explanation": "Jumlahkan produksi kedua cabang setiap bulan: 750, 1.300, 1.900, 2.500, dan 3.500. Diagram lain keliru karena Agustus 650 + 1.250 dihitung 1.800, Juli hanya memakai data Bogor, atau batang September dan Oktober tertukar. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Kompromi: data dan pilihan diagram batang disajikan sebagai tabel dan daftar tinggi batang dalam teks, bukan gambar diagram."
   },
-  "prompt": "Nadia senang menggambar pemandangan. Pada suatu hari, ia mengunjungi pameran lukisan di sekolahnya. Di salah satu dinding terpajang 5 lukisan bertema pemandangan alam dengan ukuran berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-22.png]\n\n[pertanyaan]\n\nNadia ingin membeli dua lukisan untuk dipajang di ruang tamu. Tempat yang tersedia luasnya 6.000 cm² dan ia ingin kedua lukisan itu menutupi tempat tersebut dengan pas. Lukisan manakah yang bisa dipajang Nadia?",
-  "correct_answer": "Lukisan R dan Lukisan S",
-  "explanation": "Luas tiap lukisan: P 2.500, Q 5.600, R 2.400, S 3.600, dan T 2.100 cm². Pasangan yang jumlah luasnya tepat 6.000 cm² adalah R dan S, yaitu 2.400 + 3.600 = 6.000 cm². [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Kompromi: gambar dinding lukisan berukuran diganti daftar ukuran berbentuk teks; ditambahkan syarat dua lukisan agar jawaban tunggal."
- },
- {
-  "no": 23,
-  "type": "mcq_single",
-  "options": {
-   "choices": [
-    "5 rumbai",
-    "3 rumbai",
-    "4 rumbai",
-    "7 rumbai"
-   ]
+  {
+    "no": 27,
+    "type": "mcq_multi",
+    "options": {
+      "choices": [
+        "5 jam",
+        "3,5 jam",
+        "4 jam"
+      ]
+    },
+    "prompt": "Tahukah kamu apa itu waktu layar? Waktu layar adalah lamanya waktu yang dipakai untuk menonton televisi, memakai tablet atau laptop, bermain gim, memakai ponsel, dan sejenisnya. Waktu layar yang berlebihan dapat berdampak buruk, misalnya mata cepat lelah dan kurang tidur. Karena itu, orang tua Raka menetapkan batas waktu layar untuk Raka, yaitu 2 jam pada hari sekolah dan 2,5 jam pada hari libur.\n\nWali kelas Raka meminta laporan waktu layar Raka setiap hari. Berikut laporan yang Raka berikan.\n\nJenis | Hari sekolah | Hari libur\nTelevisi | 1,5 jam | 2 jam\nTablet | 1 jam | 1,5 jam\nLaptop | 0,5 jam | 1 jam\nGim | 2 jam | 2,5 jam\nPonsel | 1 jam | 1,5 jam\n\n[pertanyaan]\n\nRaka sudah melewati batas waktu layar yang diperbolehkan. Ia disarankan mengurangi waktu layarnya agar tidak timbul dampak buruk. Tentukan pengurangan total waktu layar pada hari sekolah yang membuat Raka tidak lagi melewati batas! Jawaban benar lebih dari satu!",
+    "correct_answer": [
+      "5 jam",
+      "4 jam"
+    ],
+    "explanation": "Waktu layar hari sekolah: 1,5 + 1 + 0,5 + 2 + 1 = 6 jam, sedangkan batasnya 2 jam, jadi harus dikurangi paling sedikit 4 jam. Pengurangan 4 jam dan 5 jam memenuhi; pengurangan 3,5 jam masih menyisakan 2,5 jam (memakai batas hari libur) sehingga melebihi batas hari sekolah. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Diagram batang diganti tabel teks."
   },
-  "prompt": "Desa Sukaraja terkenal sebagai desa pembuat kerajinan anyaman daun pandan. Di sekitar desa itu banyak tumbuh pohon pandan berduri yang daunnya panjang dan kuat. Daun pandan dijemur, diwarnai, lalu dianyam oleh warga menjadi berbagai barang. Salah satu produk yang paling laris adalah tatakan meja. Tatakan meja buatan warga Desa Sukaraja sudah dijual ke berbagai daerah di Indonesia.\n\nTatakan meja yang dibuat terdiri atas tiga jenis. Berikut ciri dan berat masing-masing jenis.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-tatakan.png]\n\n[pertanyaan]\n\nSuatu hari, ada pesanan tatakan meja jenis 2 yang diberi rumbai pada setiap sudut bentuk luarnya. Berapa banyak rumbai yang ada pada satu tatakan tersebut?",
-  "correct_answer": "5 rumbai",
-  "explanation": "Gabungan persegi dan segitiga atap membentuk segilima: 2 sudut di bawah, 2 sudut di tempat atap bertemu dinding, dan 1 sudut di puncak atap. Sisi atas persegi tertutup atap sehingga tidak dihitung, jadi ada 5 sudut dan 5 rumbai. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Gambar bentuk keset diganti tabel ciri bentuk dalam teks; anak membayangkan segilima dari gabungan persegi dan segitiga."
- },
- {
-  "no": 24,
-  "type": "statement_grid",
-  "options": {
-   "statements": [
-    "15 buah tatakan.",
-    "14 buah tatakan.",
-    "6 buah tatakan."
-   ],
-   "answer_labels": [
-    "Benar",
-    "Salah"
-   ],
-   "statement_label": "Pernyataan"
+  {
+    "no": 28,
+    "type": "mcq_single",
+    "options": {
+      "choices": [
+        "19",
+        "16",
+        "17",
+        "22"
+      ]
+    },
+    "prompt": "Bu Rina adalah pengurus perpustakaan sekolah yang meminjamkan berbagai macam buku. Bu Rina selalu mendata banyak siswa yang meminjam buku setiap hari menurut jenis bukunya. Berikut adalah data peminjam buku hari ini (Selasa).\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-28.png]\n\n[pertanyaan]\n\nBerapa banyak siswa yang meminjam buku biografi tokoh?",
+    "correct_answer": "19",
+    "explanation": "Cari baris jenis buku Biografi Tokoh pada tabel, lalu baca angka di sebelahnya, yaitu 19 siswa. Angka 17 dan 22 adalah milik baris di atasnya, jadi jangan tertukar baris. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Butir asli membaca tinggi batang pada diagram batang bergambar; diganti tabel teks sehingga membaca nilai menjadi sedikit lebih mudah (tidak perlu menaksir skala). Pengecoh diambil dari nilai baris yang berdekatan."
   },
-  "prompt": "Desa Sukaraja terkenal sebagai desa pembuat kerajinan anyaman daun pandan. Di sekitar desa itu banyak tumbuh pohon pandan berduri yang daunnya panjang dan kuat. Daun pandan dijemur, diwarnai, lalu dianyam oleh warga menjadi berbagai barang. Salah satu produk yang paling laris adalah tatakan meja. Tatakan meja buatan warga Desa Sukaraja sudah dijual ke berbagai daerah di Indonesia.\n\nTatakan meja yang dibuat terdiri atas tiga jenis. Berikut ciri dan berat masing-masing jenis.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-tatakan.png]\n\nTatakan-tatakan ini akan dikirim ke berbagai daerah di Indonesia dalam sebuah kotak. Di dalam satu kotak harus ada dua jenis tatakan yang berbeda. Banyak tatakan dalam setiap kotak dibuat sebanyak mungkin, tetapi total beratnya tidak boleh melebihi 9 kg.\n\n[pertanyaan]\n\nBerapa banyak tatakan yang sebaiknya dimasukkan ke dalam kotak?\n\nPilih Benar atau Salah untuk setiap jumlah tatakan!",
-  "correct_answer": {
-   "answers": [
-    false,
-    true,
-    false
-   ],
-   "grading_mode": "proportional"
+  {
+    "no": 29,
+    "type": "statement_grid",
+    "options": {
+      "statements": [
+        "Kincir angin di Desa Sukamaju dapat menghasilkan paling sedikit 1.050 kW listrik.",
+        "Kincir angin di Desa Tanjungsari dapat menghasilkan paling sedikit 750 kW listrik.",
+        "Kincir angin di Desa Karangmulya dapat menghasilkan paling sedikit 420 kW listrik."
+      ],
+      "answer_labels": [
+        "Benar",
+        "Salah"
+      ],
+      "statement_label": "Pernyataan"
+    },
+    "prompt": "Tahukah kalian, angin yang bertiup kencang ternyata bisa diubah menjadi listrik, loh.\n\nAngin memutar baling-baling kincir angin yang besar. Putaran itu menggerakkan mesin pembangkit sehingga menghasilkan listrik. Daerah pantai dan perbukitan di Indonesia banyak yang berangin kencang sepanjang tahun, sehingga cocok untuk membangun kincir angin. Berikut ini adalah data banyak kincir angin pembangkit listrik di beberapa desa (data rekaan).\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-29.png]\n\n[pertanyaan]\n\nPetugas mengatakan bahwa dengan banyak kincir angin yang ada di Desa Padasuka, desa tersebut dapat menghasilkan paling sedikit 280 kilowatt (kW) listrik. Bila setiap kincir angin diasumsikan dapat menghasilkan setidaknya energi listrik yang sama, maka berapakah besar energi listrik yang dihasilkan oleh desa lainnya?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut ini!",
+    "correct_answer": {
+      "answers": [
+        true,
+        false,
+        true
+      ],
+      "grading_mode": "proportional"
+    },
+    "explanation": "Desa Padasuka punya 8 kincir dengan 280 kW, jadi setiap kincir paling sedikit 280 : 8 = 35 kW. Sukamaju 30 x 35 = 1.050 kW (benar), Tanjungsari 20 x 35 = 700 kW, bukan 750 kW (salah), dan Karangmulya 12 x 35 = 420 kW (benar). [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Diagram batang asli diganti tabel teks; data rekaan."
   },
-  "explanation": "Batas 9 kg = 9.000 gram; agar paling banyak, pakai jenis teringan (600 gram) ditambah satu tatakan jenis 2 (900 gram): 13 x 600 + 900 = 8.700 gram, jadi 14 tatakan. Lima belas tatakan paling ringan beratnya 14 x 600 + 900 = 9.300 gram sehingga melebihi batas, sedangkan 6 tatakan muat tetapi bukan yang terbanyak. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Gambar berat keset diganti tabel teks."
- },
- {
-  "no": 25,
-  "type": "mcq_multi",
-  "options": {
-   "choices": [
-    "37°",
-    "62°",
-    "84°"
-   ]
-  },
-  "prompt": "Rina dan Dodi masing-masing membuka sebuah kipas lipat. Kedua tepi kipas Rina membentuk sudut 40°. Kipas Dodi dibuka lebih lebar daripada kipas Rina, tetapi kedua tepi kipas Dodi masih membentuk sudut lancip.\n\n[pertanyaan]\n\nBerapa besar sudut yang mungkin dibentuk oleh kipas Dodi?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
-  "correct_answer": [
-   "62°",
-   "84°"
-  ],
-  "explanation": "Sudut kipas Dodi harus lebih besar dari 40° dan tetap sudut lancip, yaitu kurang dari 90°. Jadi 62° dan 84° mungkin, sedangkan 37° lebih kecil dari sudut kipas Rina. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Gambar gunting diganti uraian teks; perbandingan lebar bukaan dinyatakan dengan kata, bukan dari gambar."
- },
- {
-  "no": 26,
-  "type": "mcq_single",
-  "options": {
-   "choices": [
-    "Juni 750, Juli 1.300, Agustus 1.900, September 2.500, Oktober 3.500",
-    "Juni 750, Juli 1.300, Agustus 1.800, September 2.500, Oktober 3.500",
-    "Juni 750, Juli 800, Agustus 1.900, September 2.500, Oktober 3.500",
-    "Juni 750, Juli 1.300, Agustus 1.900, September 3.500, Oktober 2.500"
-   ]
-  },
-  "prompt": "Bu Lastri merintis usaha kue lapis. Ia sudah membuka dua cabang, yaitu cabang Bogor dan cabang Depok. Berikut data banyak kue lapis yang dibuat setiap cabang.\n\nBulan | Cabang Bogor | Cabang Depok\nJuni | 400 | 350\nJuli | 800 | 500\nAgustus | 650 | 1.250\nSeptember | 1.200 | 1.300\nOktober | 1.500 | 2.000\n\nBu Lastri ingin membuat diagram batang gabungan produksi kedua cabang. Sumbu mendatar menyatakan bulan produksi, sedangkan sumbu tegak menyatakan banyak kue lapis yang dibuat. Berikut tinggi batang pada empat diagram yang dibuat oleh karyawannya, berurutan dari batang pertama sampai batang kelima.\n\n[pertanyaan]\n\nBerdasarkan informasi yang diberikan, diagram manakah yang menyajikan gabungan produksi kue lapis kedua cabang dengan tepat?",
-  "correct_answer": "Juni 750, Juli 1.300, Agustus 1.900, September 2.500, Oktober 3.500",
-  "explanation": "Jumlahkan produksi kedua cabang setiap bulan: 750, 1.300, 1.900, 2.500, dan 3.500. Diagram lain keliru karena Agustus 650 + 1.250 dihitung 1.800, Juli hanya memakai data Bogor, atau batang September dan Oktober tertukar. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Kompromi: data dan pilihan diagram batang disajikan sebagai tabel dan daftar tinggi batang dalam teks, bukan gambar diagram."
- },
- {
-  "no": 27,
-  "type": "mcq_multi",
-  "options": {
-   "choices": [
-    "5 jam",
-    "3,5 jam",
-    "4 jam"
-   ]
-  },
-  "prompt": "Tahukah kamu apa itu waktu layar? Waktu layar adalah lamanya waktu yang dipakai untuk menonton televisi, memakai tablet atau laptop, bermain gim, memakai ponsel, dan sejenisnya. Waktu layar yang berlebihan dapat berdampak buruk, misalnya mata cepat lelah dan kurang tidur. Karena itu, orang tua Raka menetapkan batas waktu layar untuk Raka, yaitu 2 jam pada hari sekolah dan 2,5 jam pada hari libur.\n\nWali kelas Raka meminta laporan waktu layar Raka setiap hari. Berikut laporan yang Raka berikan.\n\nJenis | Hari sekolah | Hari libur\nTelevisi | 1,5 jam | 2 jam\nTablet | 1 jam | 1,5 jam\nLaptop | 0,5 jam | 1 jam\nGim | 2 jam | 2,5 jam\nPonsel | 1 jam | 1,5 jam\n\n[pertanyaan]\n\nRaka sudah melewati batas waktu layar yang diperbolehkan. Ia disarankan mengurangi waktu layarnya agar tidak timbul dampak buruk. Tentukan pengurangan total waktu layar pada hari sekolah yang membuat Raka tidak lagi melewati batas! Jawaban benar lebih dari satu!",
-  "correct_answer": [
-   "5 jam",
-   "4 jam"
-  ],
-  "explanation": "Waktu layar hari sekolah: 1,5 + 1 + 0,5 + 2 + 1 = 6 jam, sedangkan batasnya 2 jam, jadi harus dikurangi paling sedikit 4 jam. Pengurangan 4 jam dan 5 jam memenuhi; pengurangan 3,5 jam masih menyisakan 2,5 jam (memakai batas hari libur) sehingga melebihi batas hari sekolah. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Diagram batang diganti tabel teks."
- },
- {
-  "no": 28,
-  "type": "mcq_single",
-  "options": {
-   "choices": [
-    "19",
-    "16",
-    "17",
-    "22"
-   ]
-  },
-  "prompt": "Bu Rina adalah pengurus perpustakaan sekolah yang meminjamkan berbagai macam buku. Bu Rina selalu mendata banyak siswa yang meminjam buku setiap hari menurut jenis bukunya. Berikut adalah data peminjam buku hari ini (Selasa).\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-28.png]\n\n[pertanyaan]\n\nBerapa banyak siswa yang meminjam buku biografi tokoh?",
-  "correct_answer": "19",
-  "explanation": "Cari baris jenis buku Biografi Tokoh pada tabel, lalu baca angka di sebelahnya, yaitu 19 siswa. Angka 17 dan 22 adalah milik baris di atasnya, jadi jangan tertukar baris. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Butir asli membaca tinggi batang pada diagram batang bergambar; diganti tabel teks sehingga membaca nilai menjadi sedikit lebih mudah (tidak perlu menaksir skala). Pengecoh diambil dari nilai baris yang berdekatan."
- },
- {
-  "no": 29,
-  "type": "statement_grid",
-  "options": {
-   "statements": [
-    "Kincir angin di Desa Sukamaju dapat menghasilkan paling sedikit 1.050 kW listrik.",
-    "Kincir angin di Desa Tanjungsari dapat menghasilkan paling sedikit 750 kW listrik.",
-    "Kincir angin di Desa Karangmulya dapat menghasilkan paling sedikit 420 kW listrik."
-   ],
-   "answer_labels": [
-    "Benar",
-    "Salah"
-   ],
-   "statement_label": "Pernyataan"
-  },
-  "prompt": "Tahukah kalian, angin yang bertiup kencang ternyata bisa diubah menjadi listrik, loh.\n\nAngin memutar baling-baling kincir angin yang besar. Putaran itu menggerakkan mesin pembangkit sehingga menghasilkan listrik. Daerah pantai dan perbukitan di Indonesia banyak yang berangin kencang sepanjang tahun, sehingga cocok untuk membangun kincir angin. Berikut ini adalah data banyak kincir angin pembangkit listrik di beberapa desa (data rekaan).\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-29.png]\n\n[pertanyaan]\n\nPetugas mengatakan bahwa dengan banyak kincir angin yang ada di Desa Padasuka, desa tersebut dapat menghasilkan paling sedikit 280 kilowatt (kW) listrik. Bila setiap kincir angin diasumsikan dapat menghasilkan setidaknya energi listrik yang sama, maka berapakah besar energi listrik yang dihasilkan oleh desa lainnya?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut ini!",
-  "correct_answer": {
-   "answers": [
-    true,
-    false,
-    true
-   ],
-   "grading_mode": "proportional"
-  },
-  "explanation": "Desa Padasuka punya 8 kincir dengan 280 kW, jadi setiap kincir paling sedikit 280 : 8 = 35 kW. Sukamaju 30 x 35 = 1.050 kW (benar), Tanjungsari 20 x 35 = 700 kW, bukan 750 kW (salah), dan Karangmulya 12 x 35 = 420 kW (benar). [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Diagram batang asli diganti tabel teks; data rekaan."
- },
- {
-  "no": 30,
-  "type": "mcq_single",
-  "options": {
-   "choices": [
-    "23 siswa.",
-    "24 siswa.",
-    "25 siswa.",
-    "26 siswa."
-   ]
-  },
-  "prompt": "Kunjungan Museum\n\nSD Harapan Bangsa mengadakan kegiatan kunjungan ke Museum Geologi. Siswa akan berangkat dari sekolah menuju museum menggunakan satu gerbong kereta wisata. Bu Sinta sebagai guru mendata banyak siswa kelas 6 yang mengikuti kegiatan kunjungan tersebut. Berikut data yang didapatkan Bu Sinta.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-30.png]\n\n[pertanyaan]\n\nSeluruh siswa kelas 6 akan menempati 1 gerbong kereta yang dapat menampung paling banyak 78 orang siswa. Diketahui tidak ada kursi tersisa di gerbong tersebut. Berapa banyak siswa kelas 6C yang mengikuti kegiatan kunjungan?",
-  "correct_answer": "25 siswa.",
-  "explanation": "Gerbong terisi penuh, jadi seluruh siswa kelas 6 ada 78 orang. Siswa 6A dan 6B berjumlah 27 + 26 = 53, sehingga siswa 6C ada 78 - 53 = 25 siswa. [Sumber soal: Tim penyusun soal Tera]",
-  "catatan": "Diagram batang dengan batang 6C bertanda tanya diganti tabel teks dengan tanda tanya."
- }
+  {
+    "no": 30,
+    "type": "mcq_single",
+    "options": {
+      "choices": [
+        "23 siswa.",
+        "24 siswa.",
+        "25 siswa.",
+        "26 siswa."
+      ]
+    },
+    "prompt": "Kunjungan Museum\n\nSD Harapan Bangsa mengadakan kegiatan kunjungan ke Museum Geologi. Siswa akan berangkat dari sekolah menuju museum menggunakan satu gerbong kereta wisata. Bu Sinta sebagai guru mendata banyak siswa kelas 6 yang mengikuti kegiatan kunjungan tersebut. Berikut data yang didapatkan Bu Sinta.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-30.png]\n\n[pertanyaan]\n\nSeluruh siswa kelas 6 akan menempati 1 gerbong kereta yang dapat menampung paling banyak 78 orang siswa. Diketahui tidak ada kursi tersisa di gerbong tersebut. Berapa banyak siswa kelas 6C yang mengikuti kegiatan kunjungan?",
+    "correct_answer": "25 siswa.",
+    "explanation": "Gerbong terisi penuh, jadi seluruh siswa kelas 6 ada 78 orang. Siswa 6A dan 6B berjumlah 27 + 26 = 53, sehingga siswa 6C ada 78 - 53 = 25 siswa. [Sumber soal: Tim penyusun soal Tera]",
+    "catatan": "Diagram batang dengan batang 6C bertanda tanya diganti tabel teks dengan tanda tanya."
+  }
 ]

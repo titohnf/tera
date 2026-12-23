@@ -268,3 +268,8 @@ Beda dengan database: Try Out 1 no. 12 (laundry; resmi hanya 3 Sep + 27 Sep, DB 
 
 ### 6J. Gambar Cek Akhir (23 Des 2026)
 Gambar dibuat dua jalur: (a) diagram batang dan jam dibuat dengan kode (`docs/cek-akhir-gambar/buat-gambar-data.mjs`, SVG lalu PNG supaya angka tepat; bucket quiz-uploads menolak SVG), diunggah ke `quiz-uploads/cek-akhir/`; (b) bangun datar/ilustrasi lewat ChatGPT (percobaan C1 no. 14 baik, `c1-14-percobaan-chatgpt.png`, belum dipasang). Terpasang di soal draf: C1 no. 19, 28, 29, 30 dan C2 no. 19, 28, 29, 30 (tabel/uraian teks diganti gambar). Tahap 2 (kode, presisi): C1 no. 1, 13, 14, 15, 20, 22, 23, 24 dan C2 no. 1, 13, 14, 15, 20, 21, 22, 23, 24 (kue/lahan, huruf F/T, bangun datar, kubus isometrik, segi enam/rumah, lukisan/poster, tatakan/alas duduk, bintang) lewat `bentuk.mjs` + `render.py`. Sisa masih teks/tabel: no. 2-5, 9-12, 17 (botol/gelas), 21 C1 (susunan segitiga), 25 (kipas/jangka), 26 (diagram pilihan) dan tabel gizi/jadwal.
+
+### 6K. Gambar Cek Akhir, gelombang 3 (23 Des 2026)
+- Dipasang: C1 no. 17 (botol P/Q/R/S), C1 no. 21 (susunan segitiga), C2 no. 17 (gelas K/L/M/N). Skrip: `docs/cek-akhir-gambar/tambahan.mjs`.
+- Sisa tanpa gambar: no. 2–5, 9–12 (tabel teks, sudah terbaca), no. 25 (kipas/jangka), no. 26 (pilihan diagram).
+- Catatan: nomor `no` di JSON tidak berurutan 1..28 dan tidak sama dengan `order_index` di DB (indeks ke-i JSON = order_index i). Cocokkan baris DB dengan JSON lewat indeks, bukan `no`.
