@@ -33,6 +33,8 @@ export interface ButirTampil {
   bagian: Bagian
   /** Nama topik soal, supaya anak tahu sedang melatih apa. */
   topik: string | null
+  /** Nama topik yang bergantung pada topik soal ini (rantai prasyarat): untuk "kenapa soal ini penting" dan "berikutnya". */
+  lanjutan: string[]
 }
 
 export interface TopikLemah {
@@ -151,6 +153,17 @@ async function muatNamaTopik(ids: string[]): Promise<Map<string, string>> {
 async function muatPrasyarat(): Promise<Map<string, string[]>> {
   const { data } = await createAdminClient().from('topik_prasyarat').select('topik_id,prasyarat_id').limit(2000)
   return prasyaratEfektif((data ?? []) as { topik_id: string; prasyarat_id: string }[], new Set(TOPIK_BANK))
+}
+
+/** Nama topik yang menjadikan `topikId` sebagai prasyarat (urut nama), maks. 2. */
+function lanjutanDari(topikId: string | null, prasyarat: Map<string, string[]>, nama: Map<string, string>): string[] {
+  if (!topikId) return []
+  return [...prasyarat.entries()]
+    .filter(([, pr]) => pr.includes(topikId))
+    .map(([t]) => nama.get(t))
+    .filter((x): x is string => !!x)
+    .sort()
+    .slice(0, 2)
 }
 
 async function muatBank(): Promise<Butir[]> {
@@ -576,11 +589,15 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
     ? await admin.from('question_bank_items').select('id,type,prompt,options,sumber_soal,topik_id').in('id', belum)
     : { data: [] }
   const peta = new Map(((isi ?? []) as { id: string; type: string; prompt: string; options: unknown; sumber_soal: string | null; topik_id: string | null }[]).map((x) => [x.id, x]))
-  const namaTopik = await muatNamaTopik([...new Set([...peta.values()].map((x) => x.topik_id).filter((t): t is string => !!t))])
+  const [namaTopik, prasyaratSesi, namaSemua] = await Promise.all([
+    muatNamaTopik([...new Set([...peta.values()].map((x) => x.topik_id).filter((t): t is string => !!t))]),
+    muatPrasyarat(),
+    muatNamaTopik(TOPIK_BANK),
+  ])
   const bagian = bagianDari(sesi.alasan)
   const butir: ButirTampil[] = belum.flatMap((id) => {
     const x = peta.get(id)
-    return x ? [{ id, tipe: x.type, prompt: x.prompt, opsi: x.options, sumber: x.sumber_soal, bagian: bagian[id] ?? 'inti', topik: x.topik_id ? (namaTopik.get(x.topik_id) ?? null) : null }] : []
+    return x ? [{ id, tipe: x.type, prompt: x.prompt, opsi: x.options, sumber: x.sumber_soal, bagian: bagian[id] ?? 'inti', topik: x.topik_id ? (namaTopik.get(x.topik_id) ?? null) : null, lanjutan: lanjutanDari(x.topik_id, prasyaratSesi, namaSemua) }] : []
   })
   return {
     jenis: 'sesi',
@@ -693,7 +710,7 @@ export async function tambahTantangan(kode: string, sesiId: string): Promise<But
   const { data: isi } = await admin.from('question_bank_items').select('id,type,prompt,options,sumber_soal,topik_id').eq('id', pilih.id).maybeSingle()
   const x = isi as { id: string; type: string; prompt: string; options: unknown; sumber_soal: string | null; topik_id: string | null } | null
   if (!x) return null
-  const namaT = await muatNamaTopik(x.topik_id ? [x.topik_id] : [])
+  const [namaT, prasyaratT, namaSemuaT] = await Promise.all([muatNamaTopik(x.topik_id ? [x.topik_id] : []), muatPrasyarat(), muatNamaTopik(TOPIK_BANK)])
   const alasanBaru = { ...(s.alasan as object), bagian: { ...bagian, [x.id]: 'tantangan' as Bagian } }
   const { error } = await admin
     .from('tka_sesi_harian')
@@ -701,7 +718,7 @@ export async function tambahTantangan(kode: string, sesiId: string): Promise<But
     .eq('id', sesiId)
     .eq('butir_ids', `{${s.butir_ids.join(',')}}`)
   if (error) return null
-  return { id: x.id, tipe: x.type, prompt: x.prompt, opsi: x.options, sumber: x.sumber_soal, bagian: 'tantangan', topik: x.topik_id ? (namaT.get(x.topik_id) ?? null) : null }
+  return { id: x.id, tipe: x.type, prompt: x.prompt, opsi: x.options, sumber: x.sumber_soal, bagian: 'tantangan', topik: x.topik_id ? (namaT.get(x.topik_id) ?? null) : null, lanjutan: lanjutanDari(x.topik_id, prasyaratT, namaSemuaT) }
 }
 
 /** Untuk admin: ringkasan kemajuan seorang peserta yang rencananya aktif atau dijeda. */

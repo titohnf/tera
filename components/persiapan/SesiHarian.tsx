@@ -72,7 +72,7 @@ export default function SesiHarian({
   const [alasanSisa, setAlasanSisa] = useState(sisaAlasan)
   const [alasanDipilih, setAlasanDipilih] = useState<string | null>(null)
   const [selesai, setSelesai] = useState(false)
-  const [hasil, setHasil] = useState<{ topik: string; benar: boolean }[]>([])
+  const [hasil, setHasil] = useState<{ topik: string; benar: boolean; lanjutan: string[] }[]>([])
   const [kemajuan, setKemajuan] = useState<{ nama: string; persenTryout: number | null; persenLatihan: number | null }[]>([])
   const [galat, setGalat] = useState(false)
   const [sibuk, mulai] = useTransition()
@@ -130,6 +130,13 @@ export default function SesiHarian({
             </ul>
           </div>
         )}
+        {utama && (hasil.find((h) => h.topik === utama)?.lanjutan.length ?? 0) > 0 && (
+          <div className="space-y-1.5 rounded-[18px] border border-[#e6edf5] bg-white p-5">
+            <p className="text-xs font-bold tracking-[.04em] text-slate-600">BERIKUTNYA</p>
+            <p className="text-base font-extrabold leading-snug">Setelah {utama} kuat, kita lanjut ke {hasil.find((h) => h.topik === utama)!.lanjutan.join(' dan ')}</p>
+            <p className="text-[13px] leading-relaxed text-slate-700">Topik ini jadi dasar untuk itu, jadi tidak perlu buru-buru. Kita pindah setelah kamu siap, bukan menurut tanggal.</p>
+          </div>
+        )}
         <a href="/umum/persiapan" className="block w-full rounded-2xl bg-blue-600 px-5 py-3.5 text-center text-[15px] font-extrabold text-white">
           Kembali ke Beranda
         </a>
@@ -152,7 +159,7 @@ export default function SesiHarian({
       const r = await jawabPersiapan(sesiId, b.id, nilai)
       if (!r) return setGalat(true)
       setUmpan(r)
-      setHasil((h) => [...h, { topik: b.topik ?? 'Latihan', benar: r.benar }])
+      setHasil((h) => [...h, { topik: b.topik ?? 'Latihan', benar: r.benar, lanjutan: b.lanjutan }])
       if (r.benar) setBenarBaru((n) => n + 1)
       else if (b.bagian === 'pemanasan') setPemanasanBenar(false)
     })
@@ -225,6 +232,15 @@ export default function SesiHarian({
             </p>
           )}
           {umpan.pembahasan && <IsiSoal text={umpan.pembahasan} className="mt-2 text-sm leading-relaxed text-gray-700" />}
+
+          {b.topik && b.lanjutan.length > 0 && (
+            <div className="mt-3 border-t border-black/10 pt-3">
+              <p className="text-xs font-bold text-slate-700">Kenapa soal ini penting?</p>
+              <p className="mt-1 text-[13px] leading-relaxed text-slate-700">
+                {b.topik} jadi dasar untuk {b.lanjutan.join(' dan ')}. Kalau ini sudah mantap, kamu siap melangkah ke sana.
+              </p>
+            </div>
+          )}
 
           {!umpan.benar && alasanSisa > 0 && !alasanDipilih && (
             <div className="mt-4">
