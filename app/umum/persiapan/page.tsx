@@ -29,6 +29,9 @@ function KartuPerjalanan({ r, tamat = false, kodeMulai }: { r: RingkasanRencana;
           <div className="h-full rounded-full bg-green-500" style={{ width: `${Math.round((tamat ? 1 : r.bagianLewat) * 100)}%` }} />
         </div>
       )}
+      <Link href="/umum/persiapan/posisi" className="mt-3 inline-block text-sm font-medium text-blue-700 hover:underline">
+        Lihat posisimu
+      </Link>
       {r.cekAkhir.map((c) => (
         <div key={c.nomor} className="mt-4 rounded-xl bg-amber-50 p-3 ring-1 ring-amber-200">
           <p className="text-sm font-semibold text-amber-900">Tes Perkembangan {c.nomor}</p>

@@ -2,8 +2,9 @@ import { createAdminClient } from '@/lib/supabase/server-admin'
 import { bersihkanPembahasan } from '@/lib/tryout/bersihkan-pembahasan'
 import type { HasilPesertaRpc } from '@/lib/tryout/ringkas-hasil'
 import { HARI_TES_1, tesMenahanLatihan, tesPantas } from './tes'
-import { pilihSesi, pilihTantangan, prasyaratEfektif, urutanTerlemah, type Butir, type SkorTopik } from './pemilih'
+import { pilihSesi, pilihTantangan, prasyaratEfektif, topikAktif, urutanTerlemah, type Butir, type SkorTopik } from './pemilih'
 import { skorPerTopik, type BarisPeta } from './skor-topik'
+import { susunPosisi, type PaketNilai, type Posisi } from './posisi'
 import { nilaiButir, teksKunci } from './nilai'
 import { BUTIR_SESI_RINGAN, hitungWaktu, modeMenjelangTka } from './jadwal'
 import { hitungHasilCek, hitungKemajuan, MIN_DATA, type JawabanTopik, type Tahap } from './kemajuan'
@@ -628,4 +629,44 @@ export async function ringkasanUntukAdmin(learnerId: string): Promise<{ nama: st
   const r = rc as { id: string; hari_ke: number; mulai: string; tanggal_tka: string | null } | null
   if (!r) return null
   return { nama: lr.name, r: await ringkasan(lr.access_code, r.hari_ke, r.mulai, r.tanggal_tka, r.id) }
+}
+
+const JUDUL_TES = /^Tes Perkembangan (\d+) Matematika SD$/
+
+/**
+ * Bahan halaman Posisimu: patokan awal = Try Out 1, sekarang = Tes Perkembangan terbaru yang hasilnya
+ * dibuka. Topik yang sedang dilatih dihitung dengan aturan yang sama dengan pemilih sesi.
+ * Null bila anak belum punya hasil Try Out 1.
+ */
+export async function muatPosisi(kode: string): Promise<(Posisi & { nomorTes: number | null }) | null> {
+  const [hasil, peta, prasyarat, nama] = await Promise.all([muatHasilTryout(kode), muatPeta(), muatPrasyarat(), muatNamaTopik(TOPIK_BANK)])
+  const paket = (hasil?.paket ?? []) as (PaketNilai & { judul: string; dikirim: string })[]
+  const awal = paket.find((p) => p.judul === JUDUL_TRYOUT_1) ?? null
+  if (!awal) return null
+  let sekarang: (typeof paket)[number] | null = null
+  let nomorTes: number | null = null
+  for (const p of paket) {
+    const n = Number(JUDUL_TES.exec(p.judul)?.[1])
+    if (n && (nomorTes === null || n > nomorTes)) {
+      nomorTes = n
+      sekarang = p
+    }
+  }
+  const skor = skorPerTopik(paket, peta, KATA_SUMBER)
+  const learnerId = await learnerIdDariKode(kode)
+  const riwayat = new Map<string, boolean[]>()
+  if (learnerId) {
+    const { data: r } = await createAdminClient().from('tka_rencana').select('id').eq('learner_id', learnerId).eq('mapel', MAPEL).eq('status', 'aktif').maybeSingle()
+    const rencanaId = (r as { id: string } | null)?.id
+    if (rencanaId) {
+      const [bank, jawab] = await Promise.all([muatBank(), muatJawabanRencana(rencanaId)])
+      const topikDari = new Map(bank.map((b) => [b.id, b.topikId]))
+      for (const j of jawab.semua) {
+        const t = topikDari.get(j.butirId)
+        if (t) riwayat.set(t, [...(riwayat.get(t) ?? []), j.benar])
+      }
+    }
+  }
+  const aktif = topikAktif(skor, riwayat, prasyarat, TOPIK_BANK)
+  return { ...susunPosisi({ awal, sekarang, peta, kataSumber: KATA_SUMBER, topikAktif: aktif, namaTopik: nama }), nomorTes }
 }

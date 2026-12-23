@@ -104,7 +104,7 @@ function Batang({ s, tinggi = "h-2.5", netral = false }: { s: Simpul; tinggi?: s
   const p = Math.min(100, Math.max(0, s.persen ?? 0));
   return (
     <div className={`relative ${tinggi} rounded-full bg-gray-100`}>
-      <div className={`${tinggi} rounded-full ${netral ? "bg-[#2a6ab5]" : warna(p).bar}`} style={{ width: `${p}%` }} />
+      <div className={`${tinggi} rounded-full ${netral ? "bg-[#2563eb]" : warna(p).bar}`} style={{ width: `${p}%` }} />
       {s.pembanding !== null && (
         <span
           className="absolute -top-1 h-[calc(100%+8px)] w-[3px] -translate-x-1/2 rounded bg-slate-700 shadow-[0_0_0_1.5px_#fff]"
@@ -178,7 +178,7 @@ function Pilihan({ teks, dipilih, kunci, tampilKunci }: { teks: string; dipilih:
   return (
     <li
       className={`flex items-start justify-between gap-3 rounded-lg border px-3 py-2 text-sm ${
-        benar ? "border-emerald-300 bg-emerald-50" : salah ? "border-rose-300 bg-rose-50" : dipilih ? "border-[#2a6ab5]/40 bg-blue-50" : "border-gray-200 bg-white"
+        benar ? "border-emerald-300 bg-emerald-50" : salah ? "border-rose-300 bg-rose-50" : dipilih ? "border-[#2563eb]/40 bg-blue-50" : "border-gray-200 bg-white"
       }`}
     >
       <span className="min-w-0 flex-1 text-gray-900">
@@ -916,10 +916,10 @@ function GrafikMini({ nilai, tanggal }: { nilai: number[]; tanggal: string[] }) 
   return (
     <div className="mt-1">
       <svg viewBox={`0 0 ${W} ${H}`} className="mx-auto w-full max-w-sm" role="img" aria-label={`Grafik nilai: ${nilai.map((n) => f(n)).join(", ")}`}>
-        <path d={garis} fill="none" stroke="#2a6ab5" strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round" />
+        <path d={garis} fill="none" stroke="#2563eb" strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round" />
         {nilai.map((n, i) => (
           <g key={i}>
-            <circle cx={x(i)} cy={y(n)} r="5.5" fill="#fff" stroke="#2a6ab5" strokeWidth="3" />
+            <circle cx={x(i)} cy={y(n)} r="5.5" fill="#fff" stroke="#2563eb" strokeWidth="3" />
             <text x={x(i)} y={y(n) - 11} textAnchor="middle" fontSize="14" fontWeight="700" fill="#111827">
               {f(n)}
             </text>
@@ -1221,7 +1221,7 @@ export default function HasilView({
                   aria-selected={on}
                   onClick={() => keMapel(i)}
                   className={`shrink-0 rounded-full border px-4 py-2 text-sm font-medium transition ${
-                    on ? "border-[#1b4f94] bg-[#1b4f94] text-white" : "border-gray-300 bg-white text-gray-700 hover:border-[#2a6ab5]"
+                    on ? "border-[#1b4f94] bg-[#1b4f94] text-white" : "border-gray-300 bg-white text-gray-700 hover:border-[#2563eb]"
                   }`}
                 >
                   {namaPendek(nm)}
@@ -1237,7 +1237,7 @@ export default function HasilView({
       ))}
 
       {!tanpaAjakan && (
-      <div ref={kartuCta} className="rounded-2xl border border-[#2a6ab5]/30 bg-gradient-to-br from-blue-50 to-white p-5">
+      <div ref={kartuCta} className="rounded-2xl border border-[#2563eb]/30 bg-gradient-to-br from-blue-50 to-white p-5">
         <h3 className="text-base font-semibold text-[#1b4f94]">Rencana belajar menuju TKA untuk {kamu ? "kamu" : namaDepan}</h3>
         {topikPesan.length > 0 ? (
           <p className="mt-2 text-sm text-gray-700">
