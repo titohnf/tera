@@ -1,0 +1,817 @@
+{
+ "qs": [
+  {
+   "id": "ac882eed-8a9e-47d0-8cf4-8966b8248469",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "type": "mcq_multi",
+   "prompt": "Laundry Koin\n\nLaundry koin adalah tempat mencuci pakaian yang sangat mudah digunakan. Di sini, kita tidak perlu mencuci baju sendiri di rumah. Kita hanya perlu membawa baju kotor ke laundry koin. Di tempat ini, ada mesin cuci besar yang bisa digunakan oleh siapa saja.\n\nLinda dan Vidya mencuci baju kotor mereka di tempat laundry koin yang sama. Mereka memiliki jadwal berbeda untuk pergi ke laundry koin. Akan tetapi, keduanya memiliki jam kedatangan yang sama yaitu sekitar pukul 16.00. Perhatikan gambar berikut ini.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sd-mat/s12_s0.jpg]\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sd-mat/s12_s1.jpg]\n\n[pertanyaan]\n\nPada tanggal 10 Agustus 2024, Linda dan Vidya bertemu di tempat laundry tersebut. Kapankah mereka akan bertemu kembali?\n\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "3 September 2024",
+     "27 September 2024",
+     "21 October 2024"
+    ]
+   },
+   "correct_answer": [
+    "3 September 2024",
+    "27 September 2024",
+    "21 October 2024"
+   ],
+   "weight": 1,
+   "order_index": 11,
+   "branching": null,
+   "explanation": "Linda tiap 8 hari, Vidya tiap 6 hari: bertemu lagi tiap KPK(8, 6) = 24 hari. 10 Agustus + 24 hari = 3 September; + 48 hari = 27 September; + 72 hari = 21 Oktober. Ketiga pilihan benar (jarang sebuah soal memuat semua pilihan benar, jadi layak dicek ulang). [Kunci buatan Claude; PERIKSA.]",
+   "created_at": "2026-11-21T23:18:44.668695+00:00",
+   "stimulus_images": [],
+   "bank_item_id": "52dd01ed-a9de-4b4a-b73a-0c32f0058ceb",
+   "bloom_level": null,
+   "template": null,
+   "kompetensi": {
+    "elemen": {
+     "nama": "Bilangan",
+     "nasional": 43.13
+    },
+    "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SD Matematika 2025/2026 (nasional)",
+    "indikator": {
+     "nama": "Menentukan KPK dan FPB dari informasi.",
+     "nomor": 12,
+     "nasional": 48.77
+    },
+    "subelemen": {
+     "nama": "Bilangan Rasional",
+     "nasional": 43.13
+    },
+    "kompetensi": {
+     "nama": "Menentukan KPK dan FPB",
+     "nasional": 48.77
+    }
+   }
+  },
+  {
+   "bank": "52dd01ed-a9de-4b4a-b73a-0c32f0058ceb",
+   "correct_answer": [
+    "3 September 2024",
+    "27 September 2024",
+    "21 October 2024"
+   ],
+   "explanation": "Linda tiap 8 hari, Vidya tiap 6 hari: bertemu lagi tiap KPK(8, 6) = 24 hari. 10 Agustus + 24 hari = 3 September; + 48 hari = 27 September; + 72 hari = 21 Oktober. Ketiga pilihan benar (jarang sebuah soal memuat semua pilihan benar, jadi layak dicek ulang). [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "id": "5426e4da-6baf-4930-8557-91d8daff892c",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "type": "statement_grid",
+   "prompt": "Gambar berikut memperlihatkan sebuah segi banyak yang dibentuk dari gabungan beberapa bangun datar tanpa beririsan.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sd-mat/s14_s0.jpg]\n\n[pertanyaan]\n\nBerikut ini adalah pernyataan banyak segitiga dan segiempat yang menyusun segi banyak tersebut.\nTentukan Benar atau Salah pada setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "3 segitiga dan 1 persegi panjang.",
+     "4 segitiga dan 1 trapesium.",
+     "5 segitiga dan 1 layang-layang."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "order_index": 13,
+   "branching": null,
+   "explanation": "Gambar berpetak di atas hanya menunjukkan garis tepi luar, sehingga bagian tengah boleh dibagi dengan cara berbeda. (1) 3 segitiga luar + 1 persegi panjang 6 x 3 di tengah: benar. (2) Persegi panjang tengah dibelah dengan satu garis miring menjadi 1 segitiga dan 1 trapesium, ditambah 3 segitiga luar = 4 segitiga dan 1 trapesium: benar. (3) Persegi panjang tengah dibagi menjadi 1 layang-layang dan 2 segitiga, ditambah 3 segitiga luar = 5 segitiga dan 1 layang-layang: benar. Ketiganya dapat dibentuk. [Kunci diperbaiki 23 Des 2026 setelah diperiksa ulang; sebelumnya Benar-Salah-Salah.]",
+   "created_at": "2026-11-21T23:18:44.668695+00:00",
+   "stimulus_images": [],
+   "bank_item_id": "f42bc4ac-87ce-4145-a1e2-456e2e259716",
+   "bloom_level": null,
+   "template": null,
+   "kompetensi": {
+    "elemen": {
+     "nama": "Geometri dan Pengukuran",
+     "nasional": 41.91
+    },
+    "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SD Matematika 2025/2026 (nasional)",
+    "indikator": {
+     "nama": "Mengidentifikasi berbagai bangun datar penyusun suatu bangun segi banyak.",
+     "nomor": 14,
+     "nasional": 40.94
+    },
+    "subelemen": {
+     "nama": "Objek Geometri",
+     "nasional": 41.74
+    },
+    "kompetensi": {
+     "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait bentuk bangun datar",
+     "nasional": 41.89
+    }
+   }
+  },
+  {
+   "bank": "f42bc4ac-87ce-4145-a1e2-456e2e259716",
+   "correct_answer": {
+    "answers": [
+     true,
+     true,
+     true
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Gambar berpetak di atas hanya menunjukkan garis tepi luar, sehingga bagian tengah boleh dibagi dengan cara berbeda. (1) 3 segitiga luar + 1 persegi panjang 6 x 3 di tengah: benar. (2) Persegi panjang tengah dibelah dengan satu garis miring menjadi 1 segitiga dan 1 trapesium, ditambah 3 segitiga luar = 4 segitiga dan 1 trapesium: benar. (3) Persegi panjang tengah dibagi menjadi 1 layang-layang dan 2 segitiga, ditambah 3 segitiga luar = 5 segitiga dan 1 layang-layang: benar. Ketiganya dapat dibentuk. [Kunci diperbaiki 23 Des 2026 setelah diperiksa ulang; sebelumnya Benar-Salah-Salah.]"
+  },
+  {
+   "id": "0de86dbd-9b26-45c1-b882-eab7ea1147d9",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "type": "statement_grid",
+   "prompt": "Desa Makmur salah satu desa yang terkenal dengan pembuat kerajinan dari kain perca. Kain perca adalah kain sisa yang sudah tidak digunakan. Hal ini disebabkan di Desa Makmur terdapat industri konveksi (perusahaan pakaian). Kain-kain sisa produksi tersebut dimanfaatkan oleh warga Desa Makmur untuk membuat kerajinan. Salah satu produk yang dihasilkan adalah keset. Keset buatan warga Desa Makmur sudah terjual di berbagai daerah di Indonesia.\n\nKeset yang diproduksi terdapat tiga jenis. Berikut adalah bentuk, panjang, dan berat masing-masing jenis keset produksi Desa Makmur.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-sd-mat/s24_s0.jpg]\n\nKeset-keset ini akan dikirim ke berbagai daerah di Indonesia. Keset dikemas dalam sebuah kardus. Di dalam satu kardus, ada dua jenis keset yang berbeda. Banyak keset pada setiap kardus akan dimaksimalkan namun total berat tidak boleh melebihi 10 kg.\n\n[pertanyaan]\n\nBerapa banyak keset yang sebaiknya dimasukkan ke dalam kardus?\n\nPilih Benar atau Salah untuk setiap jumlah keset!",
+   "options": {
+    "statements": [
+     "12 buah keset.",
+     "7 buah keset.",
+     "6 buah keset."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "order_index": 23,
+   "branching": null,
+   "explanation": "Berat keset: jenis 1 = 800 g, jenis 2 = 1.200 g, jenis 3 = 1.500 g. Batas 10 kg = 10.000 g, memakai dua jenis berbeda dan jumlah dimaksimalkan. Jenis 1 + jenis 2: 11 x 800 + 1 x 1.200 = 10.000 g, jadi 12 keset. Jenis 1 + jenis 3 paling banyak 11 keset (10 x 800 + 1.500 = 9.500 g). 13 keset tidak mungkin. Jumlah maksimum 12, jadi hanya 12 yang benar; 7 dan 6 tidak maksimum. [Kunci buatan Claude; PERIKSA.]",
+   "created_at": "2026-11-21T23:18:44.668695+00:00",
+   "stimulus_images": [],
+   "bank_item_id": "15864d34-7877-41bb-91cd-117b952554d3",
+   "bloom_level": null,
+   "template": null,
+   "kompetensi": {
+    "elemen": {
+     "nama": "Geometri dan Pengukuran",
+     "nasional": 41.91
+    },
+    "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SD Matematika 2025/2026 (nasional)",
+    "indikator": {
+     "nama": "Menganalisis/mengevaluasi pernyataan berdasarkan konsep pengukuran panjang dan berat benda menggunakan satuan baku.",
+     "nomor": 24,
+     "nasional": 35.64
+    },
+    "subelemen": {
+     "nama": "Pengukuran",
+     "nasional": 41.98
+    },
+    "kompetensi": {
+     "nama": "Menentukan panjang dan berat benda menggunakan satuan baku (termasuk menentukan satuan yang tepat)",
+     "nasional": 35.64
+    }
+   }
+  },
+  {
+   "bank": "15864d34-7877-41bb-91cd-117b952554d3",
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Berat keset: jenis 1 = 800 g, jenis 2 = 1.200 g, jenis 3 = 1.500 g. Batas 10 kg = 10.000 g, memakai dua jenis berbeda dan jumlah dimaksimalkan. Jenis 1 + jenis 2: 11 x 800 + 1 x 1.200 = 10.000 g, jadi 12 keset. Jenis 1 + jenis 3 paling banyak 11 keset (10 x 800 + 1.500 = 9.500 g). 13 keset tidak mungkin. Jumlah maksimum 12, jadi hanya 12 yang benar; 7 dan 6 tidak maksimum. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "id": "ecd66e64-f5a8-4432-aa5c-73b791d3de5c",
+   "quiz_id": "03290d72-aa48-4536-9316-dd6fc6e9061f",
+   "type": "mcq_multi",
+   "prompt": "Laundry Koin\n\nLaundry koin adalah tempat mencuci pakaian yang sangat mudah digunakan. Di sini, kita tidak perlu mencuci baju sendiri di rumah. Kita hanya perlu membawa baju kotor ke laundry koin. Di tempat ini, ada mesin cuci besar yang bisa digunakan oleh siapa saja.\n\nLinda dan Vidya mencuci baju kotor mereka di tempat laundry koin yang sama. Mereka memiliki jadwal berbeda untuk pergi ke laundry koin. Akan tetapi, keduanya memiliki jam kedatangan yang sama yaitu sekitar pukul 16.00. Perhatikan gambar berikut ini.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/76761_26e91c758510147a09835be72a8cf3a9.jpg][gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/76761_8fbf631f59986778fbd14df4739d1d2b.jpg]\n\nPada tanggal 10 Agustus 2024, Linda dan Vidya bertemu di tempat laundry tersebut. Kapankah mereka akan bertemu kembali?\n\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+   "options": {
+    "choices": [
+     "3 September 2024",
+     "27 September 2024",
+     "21 October 2024"
+    ]
+   },
+   "correct_answer": [
+    "3 September 2024",
+    "27 September 2024",
+    "21 October 2024"
+   ],
+   "weight": 1,
+   "order_index": 9,
+   "branching": null,
+   "explanation": "KPK 8 dan 6 = 24 hari: 3 Sept, 27 Sept, 21 Okt. [Kunci buatan Claude.]",
+   "created_at": "2026-12-08T13:03:06.672525+00:00",
+   "stimulus_images": [],
+   "bank_item_id": "e76fe9c3-7e2d-4e76-a449-b374d2b6b333",
+   "bloom_level": null,
+   "template": null,
+   "kompetensi": {
+    "elemen": {
+     "nama": "Bilangan",
+     "nasional": 43.13
+    },
+    "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SD Matematika 2025/2026 (nasional) — butir dipetakan ke indikator oleh penyusun soal Tera (pencocokan isi soal)",
+    "indikator": {
+     "nama": "Menentukan KPK dan FPB dari informasi.",
+     "nomor": 12,
+     "nasional": 48.77
+    },
+    "subelemen": {
+     "nama": "Bilangan Rasional",
+     "nasional": 43.13
+    },
+    "kompetensi": {
+     "nama": "Menentukan KPK dan FPB",
+     "nasional": 48.77
+    }
+   }
+  },
+  {
+   "bank": "e76fe9c3-7e2d-4e76-a449-b374d2b6b333",
+   "correct_answer": [
+    "3 September 2024",
+    "27 September 2024",
+    "21 October 2024"
+   ],
+   "explanation": "KPK 8 dan 6 = 24 hari: 3 Sept, 27 Sept, 21 Okt. [Kunci buatan Claude.]"
+  },
+  {
+   "id": "1b8a8945-53ce-42d3-8418-275a5e6051d4",
+   "quiz_id": "03290d72-aa48-4536-9316-dd6fc6e9061f",
+   "type": "statement_grid",
+   "prompt": "Gambar berikut memperlihatkan sebuah segi banyak yang dibentuk dari gabungan beberapa bangun datar tanpa beririsan.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/04736_aa178941f11f4977bcb7578822969b05.jpg]\n\nBerikut ini adalah pernyataan banyak segitiga dan segiempat yang menyusun segi banyak tersebut.\nTentukan Benar atau Salah pada setiap pernyataan berikut!",
+   "options": {
+    "statements": [
+     "3 segitiga dan 1 persegi panjang.",
+     "4 segitiga dan 1 trapesium.",
+     "5 segitiga dan 1 layang-layang."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "order_index": 11,
+   "branching": null,
+   "explanation": "Tiga segitiga dan satu persegi panjang (bagian tengah digabung). PERIKSA: pemecahan bangun. [Kunci buatan Claude; PERIKSA.]",
+   "created_at": "2026-12-08T13:03:06.672525+00:00",
+   "stimulus_images": [],
+   "bank_item_id": "530eae66-9742-4b68-b7ec-42a83cf19af2",
+   "bloom_level": null,
+   "template": null,
+   "kompetensi": {
+    "elemen": {
+     "nama": "Geometri dan Pengukuran",
+     "nasional": 41.91
+    },
+    "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SD Matematika 2025/2026 (nasional) — butir dipetakan ke indikator oleh penyusun soal Tera (pencocokan isi soal)",
+    "indikator": {
+     "nama": "Mengidentifikasi berbagai bangun datar penyusun suatu bangun segi banyak.",
+     "nomor": 14,
+     "nasional": 40.94
+    },
+    "subelemen": {
+     "nama": "Objek Geometri",
+     "nasional": 41.74
+    },
+    "kompetensi": {
+     "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait bentuk bangun datar",
+     "nasional": 41.89
+    }
+   }
+  },
+  {
+   "bank": "530eae66-9742-4b68-b7ec-42a83cf19af2",
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Tiga segitiga dan satu persegi panjang (bagian tengah digabung). PERIKSA: pemecahan bangun. [Kunci buatan Claude; PERIKSA.]"
+  },
+  {
+   "id": "d247fe69-8409-4271-b883-42cafbd40a51",
+   "quiz_id": "03290d72-aa48-4536-9316-dd6fc6e9061f",
+   "type": "statement_grid",
+   "prompt": "Desa Makmur salah satu desa yang terkenal dengan pembuat kerajinan dari kain perca. Kain perca adalah kain sisa yang sudah tidak digunakan. Hal ini disebabkan di Desa Makmur terdapat industri konveksi (perusahaan pakaian). Kain-kain sisa produksi tersebut dimanfaatkan oleh warga Desa Makmur untuk membuat kerajinan. Salah satu produk yang dihasilkan adalah keset. Keset buatan warga Desa Makmur sudah terjual di berbagai daerah di Indonesia.\n\nKeset yang diproduksi terdapat tiga jenis. Berikut adalah bentuk, panjang, dan berat masing-masing jenis keset produksi Desa Makmur.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/83069_6a6bd1680bd8211c1e6bba0dc2c1b6b5.jpg]\n\n[pertanyaan]\n\nKeset-keset ini akan dikirim ke berbagai daerah di Indonesia. Keset dikemas dalam sebuah kardus. Di dalam satu kardus, ada dua jenis keset yang berbeda. Banyak keset pada setiap kardus akan dimaksimalkan namun total berat tidak boleh melebihi 10 kg.\n\nBerapa banyak keset yang sebaiknya dimasukkan ke dalam kardus?\n\nPilih Benar atau Salah untuk setiap jumlah keset!",
+   "options": {
+    "statements": [
+     "12 buah keset.",
+     "7 buah keset.",
+     "6 buah keset."
+    ],
+    "answer_labels": [
+     "Benar",
+     "Salah"
+    ],
+    "statement_label": "Pernyataan"
+   },
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "weight": 1,
+   "order_index": 19,
+   "branching": null,
+   "explanation": "Maksimum 12: 11 jenis 1 (800 g) + 1 jenis 2 (1.200 g) = 10 kg. [Kunci buatan Claude.]",
+   "created_at": "2026-12-08T13:03:06.672525+00:00",
+   "stimulus_images": [],
+   "bank_item_id": "e039ee86-6a34-4558-8cf4-5b2d34da5b09",
+   "bloom_level": null,
+   "template": null,
+   "kompetensi": {
+    "elemen": {
+     "nama": "Geometri dan Pengukuran",
+     "nasional": 41.91
+    },
+    "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SD Matematika 2025/2026 (nasional) — butir dipetakan ke indikator oleh penyusun soal Tera (pencocokan isi soal)",
+    "indikator": {
+     "nama": "Menganalisis/mengevaluasi pernyataan berdasarkan konsep pengukuran panjang dan berat benda menggunakan satuan baku.",
+     "nomor": 24,
+     "nasional": 35.64
+    },
+    "subelemen": {
+     "nama": "Pengukuran",
+     "nasional": 41.98
+    },
+    "kompetensi": {
+     "nama": "Menentukan panjang dan berat benda menggunakan satuan baku (termasuk menentukan satuan yang tepat)",
+     "nasional": 35.64
+    }
+   }
+  },
+  {
+   "bank": "e039ee86-6a34-4558-8cf4-5b2d34da5b09",
+   "correct_answer": {
+    "answers": [
+     true,
+     false,
+     false
+    ],
+    "grading_mode": "proportional"
+   },
+   "explanation": "Maksimum 12: 11 jenis 1 (800 g) + 1 jenis 2 (1.200 g) = 10 kg. [Kunci buatan Claude.]"
+  },
+  {
+   "id": "bc3629bb-8e81-468c-bb13-9c7fc69c60ca",
+   "quiz_id": "03290d72-aa48-4536-9316-dd6fc6e9061f",
+   "type": "mcq_single",
+   "prompt": "Gambar berikut memperlihatkan susunan kubus berukuran sama.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/tka-simulasi/57040_78d008c50756c91dcf4bef6ffefe5eda.jpg]\n\nBerdasarkan gambar tersebut, jumlah semua kubus yang mungkin adalah ....",
+   "options": {
+    "choices": [
+     "12",
+     "13",
+     "14",
+     "15"
+    ]
+   },
+   "correct_answer": "14",
+   "weight": 1,
+   "order_index": 12,
+   "branching": null,
+   "explanation": "Perkiraan hitungan kubus dari gambar (14). PERIKSA: paling goyah. [Kunci buatan Claude; PERIKSA.]",
+   "created_at": "2026-12-08T13:03:06.672525+00:00",
+   "stimulus_images": [],
+   "bank_item_id": "b8e34410-a4df-47e7-ab66-167f9f294603",
+   "bloom_level": null,
+   "template": null,
+   "kompetensi": {
+    "elemen": {
+     "nama": "Geometri dan Pengukuran",
+     "nasional": 41.91
+    },
+    "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SD Matematika 2025/2026 (nasional) — butir dipetakan ke indikator oleh penyusun soal Tera (pencocokan isi soal)",
+    "indikator": {
+     "nama": "Menyelesaikan masalah terkait konstruksi bangun ruang dan visualisasi spasial.",
+     "nomor": 15,
+     "nasional": 41.6
+    },
+    "subelemen": {
+     "nama": "Objek Geometri",
+     "nasional": 41.74
+    },
+    "kompetensi": {
+     "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait konstruksi bangun ruang dan visualisasi spasial (bagian depan, atas, dan samping)",
+     "nasional": 41.6
+    }
+   }
+  },
+  {
+   "bank": "b8e34410-a4df-47e7-ab66-167f9f294603",
+   "correct_answer": "14",
+   "explanation": "Perkiraan hitungan kubus dari gambar (14). PERIKSA: paling goyah. [Kunci buatan Claude; PERIKSA.]"
+  }
+ ],
+ "jawaban": [
+  {
+   "id": "9ec5593d-4cdd-40eb-b2e6-2ff8b201ce89",
+   "attempt_id": "01c9bd68-168a-43b5-95d3-d742e527fa4d",
+   "question_id": "ac882eed-8a9e-47d0-8cf4-8966b8248469",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    "3 September 2024",
+    "27 September 2024",
+    "21 October 2024"
+   ],
+   "auto_score": 1,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "ec140de7-0d03-471b-bba9-f7ef7a9bcfa6",
+   "attempt_id": "13ab35d1-bda4-4e91-b193-2b3f754019a2",
+   "question_id": "ac882eed-8a9e-47d0-8cf4-8966b8248469",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    "3 September 2024"
+   ],
+   "auto_score": 0,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "12eb3ff2-2d9d-4966-9adb-f7bd1d1483f1",
+   "attempt_id": "1d9607c2-4cf2-4ef9-a80e-7a3e9490f4bf",
+   "question_id": "ac882eed-8a9e-47d0-8cf4-8966b8248469",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    "3 September 2024"
+   ],
+   "auto_score": 0,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "f9827679-12b8-4928-8d9b-933052a0d485",
+   "attempt_id": "28dc62ae-afb9-4445-bc52-0f49c2412b71",
+   "question_id": "ac882eed-8a9e-47d0-8cf4-8966b8248469",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    "27 September 2024"
+   ],
+   "auto_score": 0,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "f8ccf217-ff7e-40cc-850f-280e96a9385c",
+   "attempt_id": "3c66e0fa-21b8-4a2b-9232-413a394e09ae",
+   "question_id": "ac882eed-8a9e-47d0-8cf4-8966b8248469",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    "3 September 2024",
+    "21 October 2024"
+   ],
+   "auto_score": 0,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "abb9fe7d-b6d9-4e17-9e32-8ba407be3e3d",
+   "attempt_id": "9a7b7217-3c12-45d4-b6fb-c691edf5d7e9",
+   "question_id": "ac882eed-8a9e-47d0-8cf4-8966b8248469",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    "3 September 2024",
+    "27 September 2024"
+   ],
+   "auto_score": 0,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "1534bb23-794b-47f9-b59f-19347b4d564d",
+   "attempt_id": "cb45eea9-23ba-45f2-9dbc-c767e74b3a10",
+   "question_id": "ac882eed-8a9e-47d0-8cf4-8966b8248469",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    "3 September 2024"
+   ],
+   "auto_score": 0,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "82ca6d28-17e4-43c6-8535-a187e6c7fd17",
+   "attempt_id": "fa8d0c45-39cc-4dbd-8d91-1a7289c5d6c6",
+   "question_id": "ac882eed-8a9e-47d0-8cf4-8966b8248469",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    "27 September 2024"
+   ],
+   "auto_score": 0,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "466cfd91-96b6-4f07-a3a2-00841458d887",
+   "attempt_id": "01c9bd68-168a-43b5-95d3-d742e527fa4d",
+   "question_id": "5426e4da-6baf-4930-8557-91d8daff892c",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    true,
+    false,
+    false
+   ],
+   "auto_score": 1,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "710a5938-fb3b-4fae-a51e-f9798d6e6831",
+   "attempt_id": "13ab35d1-bda4-4e91-b193-2b3f754019a2",
+   "question_id": "5426e4da-6baf-4930-8557-91d8daff892c",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    true,
+    false,
+    false
+   ],
+   "auto_score": 1,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "ac7a240f-0ecc-486b-9668-734c2315688d",
+   "attempt_id": "1d9607c2-4cf2-4ef9-a80e-7a3e9490f4bf",
+   "question_id": "5426e4da-6baf-4930-8557-91d8daff892c",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    true,
+    false,
+    false
+   ],
+   "auto_score": 1,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "9eec5fdb-fc97-4080-a1a7-837bf7e76840",
+   "attempt_id": "28dc62ae-afb9-4445-bc52-0f49c2412b71",
+   "question_id": "5426e4da-6baf-4930-8557-91d8daff892c",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    true,
+    false,
+    false
+   ],
+   "auto_score": 1,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "bc9a4986-7774-46ca-a864-8070ba8c2626",
+   "attempt_id": "3c66e0fa-21b8-4a2b-9232-413a394e09ae",
+   "question_id": "5426e4da-6baf-4930-8557-91d8daff892c",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    true,
+    false,
+    false
+   ],
+   "auto_score": 1,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "1cb9e69a-9746-42e9-aeab-c327ed4cb042",
+   "attempt_id": "9a7b7217-3c12-45d4-b6fb-c691edf5d7e9",
+   "question_id": "5426e4da-6baf-4930-8557-91d8daff892c",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    true,
+    false,
+    false
+   ],
+   "auto_score": 1,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "aec0d860-4678-480d-800c-7cad694f1f70",
+   "attempt_id": "cb45eea9-23ba-45f2-9dbc-c767e74b3a10",
+   "question_id": "5426e4da-6baf-4930-8557-91d8daff892c",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    true,
+    true,
+    false
+   ],
+   "auto_score": 0.6666666666666666,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "298b1855-8e7e-4f73-8975-ce77649f6884",
+   "attempt_id": "fa8d0c45-39cc-4dbd-8d91-1a7289c5d6c6",
+   "question_id": "5426e4da-6baf-4930-8557-91d8daff892c",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    true,
+    false,
+    false
+   ],
+   "auto_score": 1,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "e4853098-a4e1-4e77-84f6-c70f3d26a2bd",
+   "attempt_id": "01c9bd68-168a-43b5-95d3-d742e527fa4d",
+   "question_id": "0de86dbd-9b26-45c1-b882-eab7ea1147d9",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    false,
+    true,
+    true
+   ],
+   "auto_score": 0,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "c11c29a3-c41b-4909-b810-8791e2e2d88f",
+   "attempt_id": "13ab35d1-bda4-4e91-b193-2b3f754019a2",
+   "question_id": "0de86dbd-9b26-45c1-b882-eab7ea1147d9",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    false,
+    false,
+    true
+   ],
+   "auto_score": 0.3333333333333333,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "8641dad8-7d2c-4d0f-9144-d21dd8b26d47",
+   "attempt_id": "1d9607c2-4cf2-4ef9-a80e-7a3e9490f4bf",
+   "question_id": "0de86dbd-9b26-45c1-b882-eab7ea1147d9",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    false,
+    true,
+    true
+   ],
+   "auto_score": 0,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "01578479-b0c3-428b-b915-351885d547d2",
+   "attempt_id": "28dc62ae-afb9-4445-bc52-0f49c2412b71",
+   "question_id": "0de86dbd-9b26-45c1-b882-eab7ea1147d9",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    false,
+    true,
+    true
+   ],
+   "auto_score": 0,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "ef9fcde0-3348-4035-9507-ec3113b72870",
+   "attempt_id": "3c66e0fa-21b8-4a2b-9232-413a394e09ae",
+   "question_id": "0de86dbd-9b26-45c1-b882-eab7ea1147d9",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    false,
+    false,
+    true
+   ],
+   "auto_score": 0.3333333333333333,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "c9d0f862-39d4-45d0-a2e0-fc5663430f39",
+   "attempt_id": "9a7b7217-3c12-45d4-b6fb-c691edf5d7e9",
+   "question_id": "0de86dbd-9b26-45c1-b882-eab7ea1147d9",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    true,
+    false,
+    false
+   ],
+   "auto_score": 1,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "dcb50110-6853-4332-942c-5f570d88389f",
+   "attempt_id": "cb45eea9-23ba-45f2-9dbc-c767e74b3a10",
+   "question_id": "0de86dbd-9b26-45c1-b882-eab7ea1147d9",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    false,
+    true,
+    true
+   ],
+   "auto_score": 0,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  },
+  {
+   "id": "aa1a20b3-6f80-41f4-8893-dfe86b1d0cd0",
+   "attempt_id": "fa8d0c45-39cc-4dbd-8d91-1a7289c5d6c6",
+   "question_id": "0de86dbd-9b26-45c1-b882-eab7ea1147d9",
+   "quiz_id": "d23c8424-d6d7-45e8-9545-0498e60fbfba",
+   "response": [
+    false,
+    true,
+    true
+   ],
+   "auto_score": 0,
+   "manual_score": null,
+   "needs_manual_grading": false,
+   "tutor_feedback": null
+  }
+ ],
+ "attempts": [
+  {
+   "id": "01c9bd68-168a-43b5-95d3-d742e527fa4d",
+   "total_score": 25
+  },
+  {
+   "id": "13ab35d1-bda4-4e91-b193-2b3f754019a2",
+   "total_score": 14
+  },
+  {
+   "id": "1d9607c2-4cf2-4ef9-a80e-7a3e9490f4bf",
+   "total_score": 17
+  },
+  {
+   "id": "28dc62ae-afb9-4445-bc52-0f49c2412b71",
+   "total_score": 13.333333333333334
+  },
+  {
+   "id": "3c66e0fa-21b8-4a2b-9232-413a394e09ae",
+   "total_score": 18
+  },
+  {
+   "id": "9a7b7217-3c12-45d4-b6fb-c691edf5d7e9",
+   "total_score": 13
+  },
+  {
+   "id": "cb45eea9-23ba-45f2-9dbc-c767e74b3a10",
+   "total_score": 18
+  },
+  {
+   "id": "fa8d0c45-39cc-4dbd-8d91-1a7289c5d6c6",
+   "total_score": 12
+  }
+ ]
+}
