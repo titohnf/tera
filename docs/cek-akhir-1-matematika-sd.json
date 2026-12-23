@@ -2,7 +2,7 @@
  {
   "no": 1,
   "type": "statement_grid",
-  "prompt": "Ibu memotong sebuah kue lapis menjadi beberapa potong yang sama besar. Satu potong kue tersebut berbentuk persegi panjang dengan panjang 5 cm dan lebar 3 cm. Potongan itu merupakan 1/4 bagian dari kue utuh.\n\nBayangkan empat bentuk kue utuh berikut.\n\nKue 1: persegi panjang 15 cm x 3 cm yang dipotong menjadi 3 potong berukuran 5 cm x 3 cm.\n\nKue 2: persegi panjang 10 cm x 6 cm yang dipotong menjadi 4 potong berukuran 5 cm x 3 cm (2 potong di atas, 2 potong di bawah).\n\nKue 3: persegi panjang 10 cm x 6 cm yang dipotong menjadi 4 potong, yaitu 2 potong berukuran 5 cm x 3 cm, 1 potong berukuran 5 cm x 2 cm, dan 1 potong berukuran 5 cm x 4 cm.\n\nKue 4: persegi panjang 20 cm x 3 cm yang dipotong menjadi 4 potong berukuran 5 cm x 3 cm yang berjajar memanjang.\n\n[pertanyaan]\n\nManakah yang merupakan kue utuh tersebut?\n\nTentukan Benar atau Salah pada setiap pernyataan berikut!",
+  "prompt": "Ibu memotong sebuah kue lapis menjadi beberapa potong yang sama besar. Satu potong kue tersebut berbentuk persegi panjang dengan panjang 5 cm dan lebar 3 cm. Potongan itu merupakan 1/4 bagian dari kue utuh.\n\nBayangkan empat bentuk kue utuh berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-1.png]\n\n[pertanyaan]\n\nManakah yang merupakan kue utuh tersebut?\n\nTentukan Benar atau Salah pada setiap pernyataan berikut!",
   "options": {
    "statements": [
     "Kue 1 adalah kue utuh tersebut.",
@@ -208,7 +208,7 @@
  {
   "no": 13,
   "type": "statement_grid",
-  "prompt": "Seorang perajin kayu membuat papan nama berbentuk huruf F kapital yang tegas. Bentuknya terdiri atas satu batang tegak di sebelah kiri, satu lengan mendatar di bagian atas, dan satu lengan mendatar yang lebih pendek di bagian tengah. Semua tepinya berupa garis lurus mendatar atau tegak, tanpa lengkungan.\n\nBentuk huruf tersebut dianggap menjadi satu bidang datar.\n\n[pertanyaan]\n\nBagaimanakah ciri-ciri papan nama tersebut?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
+  "prompt": "Seorang perajin kayu membuat papan nama berbentuk huruf F kapital yang tegas. Perhatikan bentuk papan nama pada gambar berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-13.png]\n\nBentuk huruf tersebut dianggap menjadi satu bidang datar.\n\n[pertanyaan]\n\nBagaimanakah ciri-ciri papan nama tersebut?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
   "options": {
    "statements": [
     "Memiliki 10 sisi.",
@@ -235,7 +235,7 @@
  {
   "no": 14,
   "type": "statement_grid",
-  "prompt": "Kevin membuat hiasan berbentuk segi banyak dari empat potongan kertas yang ditempel berdampingan tanpa saling menumpuk. Ciri setiap potongan sebagai berikut.\n\nPotongan A | 4 sisi sama panjang dan 4 sudut siku-siku; diletakkan di tengah\nPotongan B | 3 sisi; ditempel pada sisi atas potongan A\nPotongan C | 4 sisi, hanya sepasang sisi yang sejajar dan panjang kedua sisi sejajar itu berbeda; ditempel pada sisi kiri potongan A\nPotongan D | 3 sisi, dua di antaranya sama panjang; ditempel pada sisi kanan potongan A\n\n[pertanyaan]\n\nBerikut ini adalah pernyataan tentang bangun datar yang menyusun segi banyak tersebut.\nTentukan Benar atau Salah pada setiap pernyataan berikut!",
+  "prompt": "Kevin membuat hiasan berbentuk segi banyak dari empat potongan kertas yang ditempel berdampingan tanpa saling menumpuk. Ciri setiap potongan sebagai berikut.\n\nPotongan A | 4 sisi sama panjang dan 4 sudut siku-siku; diletakkan di tengah\nPotongan B | 3 sisi; ditempel pada sisi atas potongan A\nPotongan C | 4 sisi, hanya sepasang sisi yang sejajar dan panjang kedua sisi sejajar itu berbeda; ditempel pada sisi kiri potongan A\nPotongan D | 3 sisi, dua di antaranya sama panjang; ditempel pada sisi kanan potongan A\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-14.png]\n\n[pertanyaan]\n\nBerikut ini adalah pernyataan tentang bangun datar yang menyusun segi banyak tersebut.\nTentukan Benar atau Salah pada setiap pernyataan berikut!",
   "options": {
    "statements": [
     "2 segitiga, 1 persegi, dan 1 trapesium.",
@@ -262,7 +262,7 @@
  {
   "no": 15,
   "type": "mcq_single",
-  "prompt": "Sinta menyusun kubus-kubus berukuran sama di atas lantai. Dilihat dari atas, susunannya menempati 2 baris dan 3 kolom. Tabel berikut menunjukkan banyak kubus yang ditumpuk pada setiap petak.\n\nBaris belakang | 3 | 1 | 2\nBaris depan | 2 | 1 | 1\n\nSinta ingin menambah kubus sehingga susunannya menjadi balok penuh dengan panjang 3 kubus, lebar 2 kubus, dan tinggi 3 kubus.\n\n[pertanyaan]\n\nBanyak kubus yang harus ditambahkan Sinta adalah ....",
+  "prompt": "Sinta menyusun kubus-kubus berukuran sama di atas lantai. Dilihat dari atas, susunannya menempati 2 baris dan 3 kolom. Tabel berikut menunjukkan banyak kubus yang ditumpuk pada setiap petak.\n\nBaris belakang | 3 | 1 | 2\nBaris depan | 2 | 1 | 1\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-15.png]\n\nSinta ingin menambah kubus sehingga susunannya menjadi balok penuh dengan panjang 3 kubus, lebar 2 kubus, dan tinggi 3 kubus.\n\n[pertanyaan]\n\nBanyak kubus yang harus ditambahkan Sinta adalah ....",
   "options": {
    "choices": [
     "6",
@@ -336,7 +336,7 @@
     "76 cm"
    ]
   },
-  "prompt": "Sebuah sketsa bangun datar segi enam memiliki ukuran sebagai berikut.\n\nSisi bawah | 24 cm\nSisi atas (sejajar sisi bawah) | 14 cm\nSisi tegak kiri dan sisi tegak kanan | sama panjang, masing-masing 6 cm\nSisi miring kiri dan sisi miring kanan | sama panjang, masing-masing 9 cm\n\nSisi tegak berdiri di kedua ujung sisi bawah, lalu sisi miring menghubungkan ujung atas sisi tegak dengan ujung sisi atas.\n\n[pertanyaan]\n\nKeliling bangun tersebut adalah ….",
+  "prompt": "Sebuah sketsa bangun datar segi enam memiliki ukuran sebagai berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-20.png]\n\n[pertanyaan]\n\nKeliling bangun tersebut adalah ….",
   "correct_answer": "68 cm",
   "explanation": "Keliling adalah jumlah panjang semua sisi, termasuk sisi yang sama panjang dihitung dua kali. Keliling = 24 + 14 + 6 + 6 + 9 + 9 = 68 cm. [Sumber soal: Tim penyusun soal Tera]",
   "catatan": "Kompromi: gambar sketsa dengan tanda sisi sama panjang diganti tabel ukuran dan deskripsi letak sisi."
@@ -368,7 +368,7 @@
     "Lukisan P dan Lukisan R"
    ]
   },
-  "prompt": "Nadia senang menggambar pemandangan. Pada suatu hari, ia mengunjungi pameran lukisan di sekolahnya. Di salah satu dinding terpajang 5 lukisan bertema pemandangan alam dengan ukuran berikut.\n\nLukisan P | 50 cm x 50 cm\nLukisan Q | 70 cm x 80 cm\nLukisan R | 40 cm x 60 cm\nLukisan S | 60 cm x 60 cm\nLukisan T | 30 cm x 70 cm\n\n[pertanyaan]\n\nNadia ingin membeli dua lukisan untuk dipajang di ruang tamu. Tempat yang tersedia luasnya 6.000 cm² dan ia ingin kedua lukisan itu menutupi tempat tersebut dengan pas. Lukisan manakah yang bisa dipajang Nadia?",
+  "prompt": "Nadia senang menggambar pemandangan. Pada suatu hari, ia mengunjungi pameran lukisan di sekolahnya. Di salah satu dinding terpajang 5 lukisan bertema pemandangan alam dengan ukuran berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-22.png]\n\n[pertanyaan]\n\nNadia ingin membeli dua lukisan untuk dipajang di ruang tamu. Tempat yang tersedia luasnya 6.000 cm² dan ia ingin kedua lukisan itu menutupi tempat tersebut dengan pas. Lukisan manakah yang bisa dipajang Nadia?",
   "correct_answer": "Lukisan R dan Lukisan S",
   "explanation": "Luas tiap lukisan: P 2.500, Q 5.600, R 2.400, S 3.600, dan T 2.100 cm². Pasangan yang jumlah luasnya tepat 6.000 cm² adalah R dan S, yaitu 2.400 + 3.600 = 6.000 cm². [Sumber soal: Tim penyusun soal Tera]",
   "catatan": "Kompromi: gambar dinding lukisan berukuran diganti daftar ukuran berbentuk teks; ditambahkan syarat dua lukisan agar jawaban tunggal."
@@ -384,7 +384,7 @@
     "7 rumbai"
    ]
   },
-  "prompt": "Desa Sukaraja terkenal sebagai desa pembuat kerajinan anyaman daun pandan. Di sekitar desa itu banyak tumbuh pohon pandan berduri yang daunnya panjang dan kuat. Daun pandan dijemur, diwarnai, lalu dianyam oleh warga menjadi berbagai barang. Salah satu produk yang paling laris adalah tatakan meja. Tatakan meja buatan warga Desa Sukaraja sudah dijual ke berbagai daerah di Indonesia.\n\nTatakan meja yang dibuat terdiri atas tiga jenis. Berikut ciri dan berat masing-masing jenis.\n\nJenis | Ciri bentuk | Berat\nJenis 1 | bundar, tepinya melengkung tanpa sudut, diameter 30 cm | 600 gram\nJenis 2 | seperti rumah tampak depan: bagian bawah berupa persegi bersisi 40 cm, di atasnya menempel segitiga sebagai atap yang alasnya tepat sama dengan sisi atas persegi | 900 gram\nJenis 3 | bangun datar dengan 6 sisi sama panjang, seperti bentuk sarang lebah | 1.400 gram\n\n[pertanyaan]\n\nSuatu hari, ada pesanan tatakan meja jenis 2 yang diberi rumbai pada setiap sudut bentuk luarnya. Berapa banyak rumbai yang ada pada satu tatakan tersebut?",
+  "prompt": "Desa Sukaraja terkenal sebagai desa pembuat kerajinan anyaman daun pandan. Di sekitar desa itu banyak tumbuh pohon pandan berduri yang daunnya panjang dan kuat. Daun pandan dijemur, diwarnai, lalu dianyam oleh warga menjadi berbagai barang. Salah satu produk yang paling laris adalah tatakan meja. Tatakan meja buatan warga Desa Sukaraja sudah dijual ke berbagai daerah di Indonesia.\n\nTatakan meja yang dibuat terdiri atas tiga jenis. Berikut ciri dan berat masing-masing jenis.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-tatakan.png]\n\n[pertanyaan]\n\nSuatu hari, ada pesanan tatakan meja jenis 2 yang diberi rumbai pada setiap sudut bentuk luarnya. Berapa banyak rumbai yang ada pada satu tatakan tersebut?",
   "correct_answer": "5 rumbai",
   "explanation": "Gabungan persegi dan segitiga atap membentuk segilima: 2 sudut di bawah, 2 sudut di tempat atap bertemu dinding, dan 1 sudut di puncak atap. Sisi atas persegi tertutup atap sehingga tidak dihitung, jadi ada 5 sudut dan 5 rumbai. [Sumber soal: Tim penyusun soal Tera]",
   "catatan": "Gambar bentuk keset diganti tabel ciri bentuk dalam teks; anak membayangkan segilima dari gabungan persegi dan segitiga."
@@ -404,7 +404,7 @@
    ],
    "statement_label": "Pernyataan"
   },
-  "prompt": "Desa Sukaraja terkenal sebagai desa pembuat kerajinan anyaman daun pandan. Di sekitar desa itu banyak tumbuh pohon pandan berduri yang daunnya panjang dan kuat. Daun pandan dijemur, diwarnai, lalu dianyam oleh warga menjadi berbagai barang. Salah satu produk yang paling laris adalah tatakan meja. Tatakan meja buatan warga Desa Sukaraja sudah dijual ke berbagai daerah di Indonesia.\n\nTatakan meja yang dibuat terdiri atas tiga jenis. Berikut ciri dan berat masing-masing jenis.\n\nJenis | Ciri bentuk | Berat\nJenis 1 | bundar, tepinya melengkung tanpa sudut, diameter 30 cm | 600 gram\nJenis 2 | seperti rumah tampak depan: bagian bawah berupa persegi bersisi 40 cm, di atasnya menempel segitiga sebagai atap yang alasnya tepat sama dengan sisi atas persegi | 900 gram\nJenis 3 | bangun datar dengan 6 sisi sama panjang, seperti bentuk sarang lebah | 1.400 gram\n\nTatakan-tatakan ini akan dikirim ke berbagai daerah di Indonesia dalam sebuah kotak. Di dalam satu kotak harus ada dua jenis tatakan yang berbeda. Banyak tatakan dalam setiap kotak dibuat sebanyak mungkin, tetapi total beratnya tidak boleh melebihi 9 kg.\n\n[pertanyaan]\n\nBerapa banyak tatakan yang sebaiknya dimasukkan ke dalam kotak?\n\nPilih Benar atau Salah untuk setiap jumlah tatakan!",
+  "prompt": "Desa Sukaraja terkenal sebagai desa pembuat kerajinan anyaman daun pandan. Di sekitar desa itu banyak tumbuh pohon pandan berduri yang daunnya panjang dan kuat. Daun pandan dijemur, diwarnai, lalu dianyam oleh warga menjadi berbagai barang. Salah satu produk yang paling laris adalah tatakan meja. Tatakan meja buatan warga Desa Sukaraja sudah dijual ke berbagai daerah di Indonesia.\n\nTatakan meja yang dibuat terdiri atas tiga jenis. Berikut ciri dan berat masing-masing jenis.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-tatakan.png]\n\nTatakan-tatakan ini akan dikirim ke berbagai daerah di Indonesia dalam sebuah kotak. Di dalam satu kotak harus ada dua jenis tatakan yang berbeda. Banyak tatakan dalam setiap kotak dibuat sebanyak mungkin, tetapi total beratnya tidak boleh melebihi 9 kg.\n\n[pertanyaan]\n\nBerapa banyak tatakan yang sebaiknya dimasukkan ke dalam kotak?\n\nPilih Benar atau Salah untuk setiap jumlah tatakan!",
   "correct_answer": {
    "answers": [
     false,

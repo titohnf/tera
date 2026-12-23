@@ -2,7 +2,7 @@
  {
   "no": 1,
   "type": "statement_grid",
-  "prompt": "Pak Hendra membagi lahan kebunnya menjadi beberapa petak yang sama besar dan sama bentuk. Satu petak berbentuk persegi dengan panjang sisi 2 m. Petak itu merupakan 1/8 bagian dari lahan utuh.\n\nBayangkan tiga bentuk lahan berikut.\n\nLahan 1: persegi panjang 6 m x 4 m yang dibagi menjadi 6 petak persegi bersisi 2 m (3 petak di baris atas, 3 petak di baris bawah).\n\nLahan 2: persegi panjang 8 m x 4 m yang dibagi menjadi 8 petak persegi bersisi 2 m (4 petak di baris atas, 4 petak di baris bawah).\n\nLahan 3: persegi panjang 8 m x 4 m yang dibagi menjadi 6 petak, yaitu 4 petak persegi bersisi 2 m dan 2 petak persegi panjang berukuran 4 m x 2 m.\n\n[pertanyaan]\n\nManakah yang merupakan lahan utuh milik Pak Hendra?\n\nTentukan Benar atau Salah pada setiap pernyataan berikut!",
+  "prompt": "Pak Hendra membagi lahan kebunnya menjadi beberapa petak yang sama besar dan sama bentuk. Satu petak berbentuk persegi dengan panjang sisi 2 m. Petak itu merupakan 1/8 bagian dari lahan utuh.\n\nBayangkan tiga bentuk lahan berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-1.png]\n\n[pertanyaan]\n\nManakah yang merupakan lahan utuh milik Pak Hendra?\n\nTentukan Benar atau Salah pada setiap pernyataan berikut!",
   "options": {
    "statements": [
     "Lahan 1 adalah lahan utuh milik Pak Hendra.",
@@ -206,7 +206,7 @@
  {
   "no": 13,
   "type": "statement_grid",
-  "prompt": "Pak Rudi membuat gantungan kunci dari lempeng logam berbentuk huruf T kapital. Bentuknya terdiri atas satu batang mendatar di bagian atas dan satu batang tegak yang menempel tepat di tengah bagian bawah batang mendatar itu. Batang tegak lebih sempit daripada batang mendatar. Semua tepinya berupa garis lurus mendatar atau tegak, tanpa lengkungan.\n\nBentuk huruf tersebut dianggap menjadi satu bidang datar.\n\n[pertanyaan]\n\nBagaimanakah ciri-ciri gantungan kunci tersebut?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
+  "prompt": "Pak Rudi membuat gantungan kunci dari lempeng logam berbentuk huruf T kapital. Perhatikan bentuk gantungan kunci pada gambar berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-13.png]\n\nBentuk huruf tersebut dianggap menjadi satu bidang datar.\n\n[pertanyaan]\n\nBagaimanakah ciri-ciri gantungan kunci tersebut?\n\nTentukan Benar atau Salah untuk setiap pernyataan berikut!",
   "options": {
    "statements": [
     "Terdapat 6 sudut siku-siku.",
@@ -233,7 +233,7 @@
  {
   "no": 14,
   "type": "statement_grid",
-  "prompt": "Ayu memiliki selembar karton berbentuk segi enam beraturan. Titik-titik sudutnya diberi nama A, B, C, D, E, dan F secara berurutan searah putaran jarum jam, dengan titik A berada paling atas dan titik D paling bawah.\n\nAyu menggambar dua garis lurus pada karton itu, yaitu garis dari titik B ke titik F dan garis dari titik C ke titik E. Kemudian, Ayu menggunting karton sepanjang kedua garis tersebut.\n\n[pertanyaan]\n\nBerikut ini adalah pernyataan tentang bangun datar yang diperoleh Ayu dari guntingan tersebut.\nTentukan Benar atau Salah pada setiap pernyataan berikut!",
+  "prompt": "Ayu memiliki selembar karton berbentuk segi enam beraturan. Titik-titik sudutnya diberi nama A, B, C, D, E, dan F secara berurutan searah putaran jarum jam, dengan titik A berada paling atas dan titik D paling bawah.\n\nAyu menggambar dua garis lurus pada karton itu, yaitu garis dari titik B ke titik F dan garis dari titik C ke titik E. Kemudian, Ayu menggunting karton sepanjang kedua garis tersebut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-14.png]\n\n[pertanyaan]\n\nBerikut ini adalah pernyataan tentang bangun datar yang diperoleh Ayu dari guntingan tersebut.\nTentukan Benar atau Salah pada setiap pernyataan berikut!",
   "options": {
    "statements": [
     "2 segitiga dan 1 trapesium.",
@@ -260,7 +260,7 @@
  {
   "no": 15,
   "type": "mcq_single",
-  "prompt": "Dodi menyusun kubus-kubus berukuran sama menjadi sebuah tangga. Lapisan paling bawah berisi 4 kubus berjajar dari kiri ke kanan. Di atasnya ada 3 kubus, lalu 2 kubus, dan paling atas 1 kubus. Setiap lapisan dimulai dari ujung kiri sehingga sisi kiri tangga rata.\n\nTangga itu dibuat setebal 2 kubus, artinya di belakang susunan tersebut ada susunan yang persis sama. Semua kubus menempel rapat tanpa ada rongga.\n\n[pertanyaan]\n\nBanyak kubus yang digunakan Dodi seluruhnya adalah ....",
+  "prompt": "Dodi menyusun kubus-kubus berukuran sama menjadi sebuah tangga. Lapisan paling bawah berisi 4 kubus berjajar dari kiri ke kanan. Di atasnya ada 3 kubus, lalu 2 kubus, dan paling atas 1 kubus. Setiap lapisan dimulai dari ujung kiri sehingga sisi kiri tangga rata.\n\nTangga itu dibuat setebal 2 kubus, artinya di belakang susunan tersebut ada susunan yang persis sama. Semua kubus menempel rapat tanpa ada rongga.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-15.png]\n\n[pertanyaan]\n\nBanyak kubus yang digunakan Dodi seluruhnya adalah ....",
   "options": {
    "choices": [
     "24",
@@ -326,7 +326,7 @@
  {
   "no": 20,
   "type": "mcq_single",
-  "prompt": "Dimas menggambar sketsa bangun datar segi lima yang bentuknya seperti rumah. Ukuran sisi-sisinya sebagai berikut.\n\nSisi alas | 18 cm\nDinding kiri dan dinding kanan (tegak) | sama panjang, masing-masing 7 cm\nAtap kiri dan atap kanan (miring) | sama panjang, masing-masing 11 cm\n\nKedua sisi atap bertemu di puncak rumah.\n\n[pertanyaan]\n\nKeliling bangun tersebut adalah ….",
+  "prompt": "Dimas menggambar sketsa bangun datar segi lima yang bentuknya seperti rumah. Ukuran sisi-sisinya sebagai berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-20.png]\n\n[pertanyaan]\n\nKeliling bangun tersebut adalah ….",
   "options": {
    "choices": [
     "36 cm",
@@ -342,7 +342,7 @@
  {
   "no": 21,
   "type": "mcq_single",
-  "prompt": "Pak Darto memasang ubin berbentuk segitiga sama sisi yang berukuran sama di halaman taman. Luas satu ubin adalah 15 cm².\n\nMula-mula ia menyusun 6 ubin mengelilingi satu titik sehingga membentuk segi enam. Kemudian pada setiap sisi luar segi enam itu ia menempelkan 1 ubin lagi sehingga susunannya berbentuk bintang bersudut enam.\n\nUbin-ubin itu tidak saling menumpuk.\n\n[pertanyaan]\n\nBerapakah luas bangun bintang tersebut?",
+  "prompt": "Pak Darto memasang ubin berbentuk segitiga sama sisi yang berukuran sama di halaman taman. Luas satu ubin adalah 15 cm².\n\nMula-mula ia menyusun 6 ubin mengelilingi satu titik sehingga membentuk segi enam. Kemudian pada setiap sisi luar segi enam itu ia menempelkan 1 ubin lagi sehingga susunannya berbentuk bintang bersudut enam.\n\nUbin-ubin itu tidak saling menumpuk.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-21.png]\n\n[pertanyaan]\n\nBerapakah luas bangun bintang tersebut?",
   "options": {
    "choices": [
     "180 cm².",
@@ -358,7 +358,7 @@
  {
   "no": 22,
   "type": "mcq_single",
-  "prompt": "Kelas 6 sedang menghias majalah dinding sekolah. Masih ada bagian kosong di papan majalah dinding dengan luas 5.400 cm². Tersedia lima poster berbentuk persegi panjang atau persegi dengan ukuran berikut.\n\nPoster K | 45 cm x 40 cm\nPoster L | 60 cm x 50 cm\nPoster M | 30 cm x 80 cm\nPoster N | 70 cm x 40 cm\nPoster O | 50 cm x 50 cm\n\n[pertanyaan]\n\nBayu akan menempelkan dua poster sehingga bagian kosong itu tertutup tepat penuh tanpa saling menumpuk. Poster manakah yang harus dipilih Bayu?",
+  "prompt": "Kelas 6 sedang menghias majalah dinding sekolah. Masih ada bagian kosong di papan majalah dinding dengan luas 5.400 cm². Tersedia lima poster berbentuk persegi panjang atau persegi dengan ukuran berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-22.png]\n\n[pertanyaan]\n\nBayu akan menempelkan dua poster sehingga bagian kosong itu tertutup tepat penuh tanpa saling menumpuk. Poster manakah yang harus dipilih Bayu?",
   "options": {
    "choices": [
     "Poster K dan Poster N",
@@ -382,7 +382,7 @@
     "10 manik-manik"
    ]
   },
-  "prompt": "Desa Tirtamulya dikenal sebagai desa perajin sabut kelapa. Di desa itu tumbuh banyak pohon kelapa, dan sabut dari buah yang sudah diambil dagingnya biasanya dibuang. Warga mengumpulkan sabut itu, merendam dan menjemurnya, lalu memintalnya menjadi tali untuk dijalin. Barang yang paling banyak dipesan adalah alas duduk. Alas duduk dari Desa Tirtamulya kini sudah dikirim ke banyak kota di Indonesia.\n\nAda tiga jenis alas duduk yang dibuat warga. Ciri bentuk dan berat setiap jenis tercatat sebagai berikut.\n\nJenis | Ciri bentuk | Berat\nJenis 1 | bangun datar dengan 3 sisi yang sama panjang, setiap sisinya 45 cm | 700 gram\nJenis 2 | bangun datar dengan 8 sisi yang sama panjang dan 8 titik pertemuan sisi | 1.100 gram\nJenis 3 | bulat seperti piring, tepinya melengkung tanpa sudut, diameter 35 cm | 500 gram\n\n[pertanyaan]\n\nSeorang pembeli memesan alas duduk jenis 2. Ia meminta agar setiap sudut alas duduk itu dipasangi satu manik-manik kayu. Berapa banyak manik-manik yang dipasang pada satu alas duduk tersebut?",
+  "prompt": "Desa Tirtamulya dikenal sebagai desa perajin sabut kelapa. Di desa itu tumbuh banyak pohon kelapa, dan sabut dari buah yang sudah diambil dagingnya biasanya dibuang. Warga mengumpulkan sabut itu, merendam dan menjemurnya, lalu memintalnya menjadi tali untuk dijalin. Barang yang paling banyak dipesan adalah alas duduk. Alas duduk dari Desa Tirtamulya kini sudah dikirim ke banyak kota di Indonesia.\n\nAda tiga jenis alas duduk yang dibuat warga. Ciri bentuk dan berat setiap jenis tercatat sebagai berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-alas.png]\n\n[pertanyaan]\n\nSeorang pembeli memesan alas duduk jenis 2. Ia meminta agar setiap sudut alas duduk itu dipasangi satu manik-manik kayu. Berapa banyak manik-manik yang dipasang pada satu alas duduk tersebut?",
   "correct_answer": "8 manik-manik",
   "explanation": "Alas duduk jenis 2 adalah segi delapan karena memiliki 8 sisi. Banyak sudut bangun datar segi banyak sama dengan banyak sisinya, jadi diperlukan 8 manik-manik. [Sumber soal: Tim penyusun soal Tera]",
   "catatan": "Gambar bentuk diganti deskripsi ciri dalam tabel teks."
@@ -402,7 +402,7 @@
    ],
    "statement_label": "Pernyataan"
   },
-  "prompt": "Desa Tirtamulya dikenal sebagai desa perajin sabut kelapa. Di desa itu tumbuh banyak pohon kelapa, dan sabut dari buah yang sudah diambil dagingnya biasanya dibuang. Warga mengumpulkan sabut itu, merendam dan menjemurnya, lalu memintalnya menjadi tali untuk dijalin. Barang yang paling banyak dipesan adalah alas duduk. Alas duduk dari Desa Tirtamulya kini sudah dikirim ke banyak kota di Indonesia.\n\nAda tiga jenis alas duduk yang dibuat warga. Ciri bentuk dan berat setiap jenis tercatat sebagai berikut.\n\nJenis | Ciri bentuk | Berat\nJenis 1 | bangun datar dengan 3 sisi yang sama panjang, setiap sisinya 45 cm | 700 gram\nJenis 2 | bangun datar dengan 8 sisi yang sama panjang dan 8 titik pertemuan sisi | 1.100 gram\nJenis 3 | bulat seperti piring, tepinya melengkung tanpa sudut, diameter 35 cm | 500 gram\n\nAlas duduk itu akan dikirim ke luar kota menggunakan karung besar. Setiap karung harus berisi tepat dua jenis alas duduk yang berbeda. Pengirim ingin memuat alas duduk sebanyak-banyaknya dalam satu karung, tetapi berat isi karung paling banyak 7 kg.\n\n[pertanyaan]\n\nBerapa banyak alas duduk yang sebaiknya dimuat dalam satu karung?\n\nPilih Benar atau Salah untuk setiap pernyataan!",
+  "prompt": "Desa Tirtamulya dikenal sebagai desa perajin sabut kelapa. Di desa itu tumbuh banyak pohon kelapa, dan sabut dari buah yang sudah diambil dagingnya biasanya dibuang. Warga mengumpulkan sabut itu, merendam dan menjemurnya, lalu memintalnya menjadi tali untuk dijalin. Barang yang paling banyak dipesan adalah alas duduk. Alas duduk dari Desa Tirtamulya kini sudah dikirim ke banyak kota di Indonesia.\n\nAda tiga jenis alas duduk yang dibuat warga. Ciri bentuk dan berat setiap jenis tercatat sebagai berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-alas.png]\n\nAlas duduk itu akan dikirim ke luar kota menggunakan karung besar. Setiap karung harus berisi tepat dua jenis alas duduk yang berbeda. Pengirim ingin memuat alas duduk sebanyak-banyaknya dalam satu karung, tetapi berat isi karung paling banyak 7 kg.\n\n[pertanyaan]\n\nBerapa banyak alas duduk yang sebaiknya dimuat dalam satu karung?\n\nPilih Benar atau Salah untuk setiap pernyataan!",
   "correct_answer": {
    "answers": [
     false,
