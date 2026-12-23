@@ -2,6 +2,7 @@ import { createAdminClient } from '@/lib/supabase/server-admin'
 import { bersihkanPembahasan } from '@/lib/tryout/bersihkan-pembahasan'
 import type { HasilPesertaRpc } from '@/lib/tryout/ringkas-hasil'
 import { HARI_TES_1, tesMenahanLatihan, tesPantas } from './tes'
+import { BUTIR_SESI_PENDEK, isiMengulangDasar, modeSesudahAbsen, soalLama, type ModeAbsen } from './absen'
 import { UKURAN_SESI, pilihSesi, pilihTantangan, prasyaratEfektif, topikAktif, type Butir, type SkorTopik } from './pemilih'
 import { skorPerTopik, type BarisPeta } from './skor-topik'
 import { susunPosisi, type PaketNilai, type Posisi } from './posisi'
@@ -103,9 +104,7 @@ export interface RingkasanRencana {
   cekAkhir: CekAkhirTampil[]
 }
 
-export type ModeAbsen = 'pendek' | 'ulang' | 'habis'
-/** Sesi pendek (3–6 hari tidak hadir) dan mengulang dasar (7 hari atau lebih): jumlah butir. */
-export const BUTIR_SESI_PENDEK = 5
+export type { ModeAbsen }
 
 export type Keadaan =
   | { jenis: 'tanpa_rencana' }
@@ -521,17 +520,14 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
     })
     // Sesudah tidak hadir: 3–6 hari = sesi pendek; 7 hari atau lebih = mengulang dasar (hanya soal yang pernah
     // dilihat, yang dulu salah didahulukan), tanpa soal baru. Menjelang TKA tetap memakai aturan ringan/tenang.
-    let modeAbsen: ModeAbsen | null =
-      mode !== 'biasa' || pilihanPenuh.jenis === 'istirahat' ? null : hariTertundaBaru >= 7 && sudahDilihat.size > 0 ? 'ulang' : hariTertundaBaru >= 3 ? 'pendek' : null
+    let modeAbsen = modeSesudahAbsen({ menjelangTka: mode, hariIstirahat: pilihanPenuh.jenis === 'istirahat', hariTertunda: hariTertundaBaru, adaRiwayat: sudahDilihat.size > 0 })
+    const salahId = new Set(semuaJawab.filter((j) => !j.benar).map((j) => j.butir_id))
     let pilihanAbsen: typeof pilihanPenuh | null = null
     if (modeAbsen === 'pendek') {
       const semua = [...pilihanPenuh.pemanasan, ...pilihanPenuh.inti, ...pilihanPenuh.ulang].slice(0, BUTIR_SESI_PENDEK)
       pilihanAbsen = { ...pilihanPenuh, cek: false, pemanasan: [], inti: semua, ulang: [], alasan: [...pilihanPenuh.alasan, `tidak hadir ${hariTertundaBaru} hari: sesi pendek ${semua.length} butir`] }
     } else if (modeAbsen === 'ulang') {
-      const salahId = new Set(semuaJawab.filter((j) => !j.benar).map((j) => j.butir_id))
-      const lama = bank.filter((b) => sudahDilihat.has(b.id)).sort((a, b) => Number(salahId.has(b.id)) - Number(salahId.has(a.id)))
-      const dasar = lama.filter((b) => (b.bloom) <= 4)
-      const semua = (dasar.length >= BUTIR_SESI_PENDEK ? dasar : lama).slice(0, BUTIR_SESI_PENDEK)
+      const semua = isiMengulangDasar(bank, sudahDilihat, salahId)
       pilihanAbsen = { ...pilihanPenuh, cek: false, pemanasan: [], inti: [], ulang: semua, alasan: [...pilihanPenuh.alasan, `tidak hadir ${hariTertundaBaru} hari: mengulang dasar ${semua.length} butir`] }
     }
     const pilihan =
@@ -550,9 +546,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
     // Soal baru habis: ulangi soal yang dulu salah (lalu yang lain) daripada berhenti.
     let pilihanFinal = pilihan
     if (pilihan.jenis !== 'istirahat' && urut.length === 0 && sudahDilihat.size > 0) {
-      const salahId = new Set(semuaJawab.filter((j) => !j.benar).map((j) => j.butir_id))
-      const lama = bank.filter((b) => sudahDilihat.has(b.id)).sort((a, b) => Number(salahId.has(b.id)) - Number(salahId.has(a.id)) || 0)
-      const semua = lama.slice(0, UKURAN_SESI)
+      const semua = soalLama(bank, sudahDilihat, salahId).slice(0, UKURAN_SESI)
       if (semua.length > 0) {
         modeAbsen = 'habis'
         pilihanFinal = { ...pilihan, cek: false, pemanasan: [], inti: [], ulang: semua, alasan: [...pilihan.alasan, `soal baru habis: mengulang ${semua.length} butir`] }
