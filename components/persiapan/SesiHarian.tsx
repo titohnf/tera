@@ -120,8 +120,8 @@ export default function SesiHarian({
             <p className="text-xs font-bold tracking-[.04em] text-slate-600">YANG KAMU LATIH HARI INI</p>
             <ul className="space-y-1.5 text-sm text-slate-800">
               {banyakTopik.map(([nama, v]) => (
-                <li key={nama} className="flex items-center justify-between gap-3">
-                  <span>{nama}</span>
+                <li key={nama} className="flex items-start justify-between gap-3">
+                  <span className="min-w-0 break-words">{nama}</span>
                   <span className="shrink-0 font-bold">
                     {v.benar} dari {v.total} benar
                   </span>

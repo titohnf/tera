@@ -146,7 +146,7 @@ function Daftar({ judul, butir }: { judul: string; butir: ButirTampil[] }) {
         {[...per.entries()].map(([nama, n]) => (
           <li key={nama} className="flex items-baseline gap-2 text-sm font-semibold leading-snug">
             <span className="font-extrabold text-slate-400">•</span>
-            <span className="flex-1">{nama}</span>
+            <span className="min-w-0 flex-1 break-words">{nama}</span>
             <span className="shrink-0 font-extrabold text-slate-900">{n}</span>
           </li>
         ))}

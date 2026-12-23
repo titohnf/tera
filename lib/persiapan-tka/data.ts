@@ -2,7 +2,7 @@ import { createAdminClient } from '@/lib/supabase/server-admin'
 import { bersihkanPembahasan } from '@/lib/tryout/bersihkan-pembahasan'
 import type { HasilPesertaRpc } from '@/lib/tryout/ringkas-hasil'
 import { HARI_TES_1, tesMenahanLatihan, tesPantas } from './tes'
-import { BUTIR_SESI_PENDEK, isiMengulangDasar, modeSesudahAbsen, soalLama, type ModeAbsen } from './absen'
+import { BUTIR_SESI_PENDEK, isiMengulangDasar, modeSesudahAbsen, soalLama, tesSelesaiHariIni, type ModeAbsen } from './absen'
 import { UKURAN_SESI, pilihSesi, pilihTantangan, prasyaratEfektif, topikAktif, type Butir, type SkorTopik } from './pemilih'
 import { skorPerTopik, type BarisPeta } from './skor-topik'
 import { susunPosisi, type PaketNilai, type Posisi } from './posisi'
@@ -474,7 +474,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
   if (!sesi) {
     const hasil = await muatHasilTryout(kode)
     // Tes Perkembangan yang selesai HARI INI mengisi hari itu: tanpa latihan lain (dicatat sebagai hari istirahat supaya hari ke maju).
-    const tesHariIni = ((hasil?.paket ?? []) as { judul: string; dikirim: string | null }[]).some((p) => /^Tes Perkembangan \d+ Matematika SD$/.test(p.judul) && p.dikirim && hariWib(p.dikirim) === hariIni)
+    const tesHariIni = tesSelesaiHariIni((hasil?.paket ?? []) as { judul: string; dikirim: string | null }[], hariIni, hariWib)
     if (tesHariIni) {
       const { data: tesSesi } = await admin.rpc('tka_simpan_sesi', {
         p_access_code: kode,

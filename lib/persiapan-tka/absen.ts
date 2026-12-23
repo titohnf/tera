@@ -26,3 +26,10 @@ export function isiMengulangDasar<T extends Butir>(bank: readonly T[], sudahDili
   const dasar = lama.filter((b) => b.bloom <= 4)
   return (dasar.length >= ukuran ? dasar : lama).slice(0, ukuran)
 }
+
+const JUDUL_TES = /^Tes Perkembangan \d+ Matematika SD$/
+
+/** Apakah ada Tes Perkembangan yang dikirim pada `hariIni` (WIB, YYYY-MM-DD)? `kePerWib` mengubah waktu kirim ke tanggal WIB. */
+export function tesSelesaiHariIni(paket: readonly { judul: string; dikirim: string | null }[], hariIni: string, kePerWib: (iso: string) => string): boolean {
+  return paket.some((p) => JUDUL_TES.test(p.judul) && !!p.dikirim && kePerWib(p.dikirim) === hariIni)
+}

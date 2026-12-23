@@ -2,7 +2,7 @@
 // @ts-nocheck
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { modeSesudahAbsen, soalLama, isiMengulangDasar, BUTIR_SESI_PENDEK } from './absen.ts'
+import { tesSelesaiHariIni, modeSesudahAbsen, soalLama, isiMengulangDasar, BUTIR_SESI_PENDEK } from './absen.ts'
 
 const dasar = { menjelangTka: 'biasa', hariIstirahat: false, adaRiwayat: true }
 const b = (id, bloom = 2) => ({ id, topikId: 'T', peruntukan: 'latihan', bloom, isian: false })
@@ -45,4 +45,13 @@ test('isiMengulangDasar: bila soal dasar kurang, ikut soal lama yang sulit', () 
   const bank = [b('d1', 2), b('s1', 5), b('s2', 6)]
   const r = isiMengulangDasar(bank, new Set(['d1', 's1', 's2']), new Set())
   assert.equal(r.length, 3)
+})
+
+test('tesSelesaiHariIni: hanya Tes Perkembangan yang dikirim hari ini (WIB)', () => {
+  const wib = (iso) => new Date(iso).toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' })
+  const p = [{ judul: 'Tes Perkembangan 1 Matematika SD', dikirim: '2026-12-23T18:00:00Z' }] // 24 Des 01:00 WIB
+  assert.equal(tesSelesaiHariIni(p, '2026-12-24', wib), true)
+  assert.equal(tesSelesaiHariIni(p, '2026-12-23', wib), false)
+  assert.equal(tesSelesaiHariIni([{ judul: 'Try Out 1 Matematika SD', dikirim: '2026-12-23T18:00:00Z' }], '2026-12-24', wib), false)
+  assert.equal(tesSelesaiHariIni([{ judul: 'Tes Perkembangan 2 Matematika SD', dikirim: null }], '2026-12-24', wib), false)
 })

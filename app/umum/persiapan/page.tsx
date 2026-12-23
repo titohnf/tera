@@ -26,7 +26,7 @@ function sapaan(r: RingkasanRencana, keadaan: 'latihan' | 'lanjut' | 'selesai' |
   if (keadaan === 'pendek') return { judul: 'Senang kamu kembali! 🌱', sub: 'Jeda beberapa hari itu wajar, dan yang sudah kamu pelajari tidak hilang. Hari ini cukup 10 menit, kita mulai pelan-pelan.' }
   if (keadaan === 'mepet') return { judul: 'Waktunya mepet, kita fokus 💪', sub: 'Waktu yang tersisa masih cukup. Kita pilih yang paling berpengaruh saja, dan itu sudah memadai.' }
   if (keadaan === 'tenang') return { judul: 'Kamu sudah siap! 🌟', sub: 'Kamu sudah melakukan bagianmu. Hari ini tidak ada soal baru, tinggal percaya pada dirimu sendiri.' }
-  if (keadaan === 'istirahat') return { judul: 'Hari ini istirahat 🌙', sub: 'Hari ini tidak ada soal. Istirahat juga bagian dari belajar, dan kamu masih di jalur yang tepat. Sampai ketemu besok.' }
+  if (keadaan === 'istirahat') return { judul: (() => { const m = Math.floor((r.hariKe - 1) / 7); const n = ['', '', 'Dua', 'Tiga', 'Empat', 'Lima', 'Enam', 'Tujuh', 'Delapan', 'Sembilan', 'Sepuluh', 'Sebelas', 'Dua belas'][m]; return n && r.hariKe % 7 === 1 ? `${n} minggu terlewati! 🌙` : 'Hari ini istirahat 🌙' })(), sub: 'Hari ini tidak ada soal. Istirahat juga bagian dari belajar, dan kamu masih di jalur yang tepat. Sampai ketemu besok.' }
   if (keadaan === 'selesai') return { judul: 'Terus lanjut! 🔥', sub: 'Kamu di jalur yang tepat. Latihan hari ini sudah selesai, sampai ketemu besok.' }
   if (keadaan === 'habisBaru') return { judul: 'Kamu luar biasa! 🌟', sub: 'Kamu sudah melewati semua soal baru di topik ini. Mengulang membuat yang kamu pelajari makin kuat.' }
   if (keadaan === 'dekat') return { judul: 'Tinggal sedikit lagi! 💪', sub: 'Kamu sudah di jalur yang tepat dan sudah menguasai banyak hal. Sekarang tinggal dirapikan supaya kamu makin yakin.' }
@@ -124,8 +124,8 @@ async function KartuTes({ r, kode }: { r: RingkasanRencana; kode: string }) {
                 <p className="mb-1.5 text-xs font-bold tracking-[.04em] text-slate-600">{labelNaik}</p>
                 <ul className="space-y-1 text-sm text-slate-800">
                   {naik.map((t) => (
-                    <li key={t.topikId} className="flex items-center justify-between gap-3">
-                      <span>{t.nama}</span>
+                    <li key={t.topikId} className="flex items-start justify-between gap-3">
+                      <span className="min-w-0 break-words">{t.nama}</span>
                       <span className="shrink-0 font-bold">{t.awal}% → {t.sekarang}%</span>
                     </li>
                   ))}
