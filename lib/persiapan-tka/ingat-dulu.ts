@@ -26,7 +26,7 @@ export const KARTU_INGAT: KartuIngat[] = [
       'Pandangan benda: lingkaran + persegi panjang → tabung; persegi + persegi → kubus; persegi panjang + persegi → balok. Bola tampak lingkaran dari sudut mana pun.',
       'Sumbu simetri: persegi 4, persegi panjang 2, belah ketupat 2, segitiga sama sisi 3, layang-layang 1, jajar genjang 0.',
       'Jaring-jaring: kubus = 6 persegi; tabung = 2 lingkaran + 1 persegi panjang; limas segiempat = 1 persegi + 4 segitiga.',
-      'Balok punya 4 rusuk panjang, 4 rusuk lebar, 4 rusuk tinggi. Titik pertemuan rusuk disebut titik sudut. Sudut berdekatan jajar genjang berjumlah 180°.',
+      'Balok punya 4 rusuk panjang, 4 rusuk lebar, 4 rusuk tinggi. Titik pertemuan rusuk disebut titik sudut. Sudut berdekatan jajar genjang berjumlah 180°. Jangan terjebak: diagonal jajar genjang tidak harus sama panjang (hanya persegi panjang yang diagonalnya sama). Segitiga tumpul tetap bisa sama kaki, asal dua sisinya sama panjang.',
     ],
     contoh: [
       { soal: 'Bangun datar yang keempat sisinya sama panjang?', jawab: 'Persegi dan belah ketupat' },
@@ -46,7 +46,7 @@ export const KARTU_INGAT: KartuIngat[] = [
       'Bangun ruang gabungan: sisi yang saling menempel tertutup, tidak terhitung (kubus + limas = 5 + 4 = 9 sisi terlihat). Bangun yang diputar atau dimiringkan tetap bangun yang sama.',
       'Jaring-jaring tabung: 2 lingkaran + 1 persegi panjang. Limas segiempat: 1 persegi + 4 segitiga. Banyak bidang jaring-jaring = banyak sisi bangun.',
       'Pandangan depan dan atas sama-sama persegi panjang → balok. Memotong balok menghasilkan dua balok kecil; memotong tabung atau kerucut mendatar menghasilkan bangun serupa yang lebih kecil.',
-      'Memuat kubus kecil ke dalam balok: bagi tiap ukuran balok dengan rusuk kubus, lalu kalikan.',
+      'Memuat kubus kecil ke dalam balok: bagi tiap ukuran balok dengan rusuk kubus, lalu kalikan. Susunan kubus bisa punya rongga di dalam yang tidak tampak dari luar, jadi tampak persegi panjang dari semua sisi belum tentu balok utuh: hitung dulu banyak kubusnya. Dadu: sisi yang berlawanan selalu berjumlah 7 (1–6, 2–5, 3–4).',
     ],
     contoh: [
       { soal: 'Balok dari kubus: 4 ke panjang, 3 ke lebar, 2 lapis.', jawab: '4 × 3 × 2 = 24 kubus' },
@@ -192,7 +192,7 @@ export const KARTU_INGAT: KartuIngat[] = [
       'Biasa ke campuran: bagi pembilang dengan penyebut; hasil bagi jadi bilangan bulat, sisa jadi pembilang (9/4 = 2 1/4).',
       'Biasa: pembilang < penyebut. Tidak wajar: pembilang ≥ penyebut. Bilangan bulat = pecahan berpenyebut 1 (5 = 5/1).',
       'Persen dan desimal ke pecahan: 120% = 120/100 = 6/5; 0,75 = 75/100 = 3/4. Penyebut berbeda: samakan dulu sebelum menjumlah atau mengurang.',
-      'Dibagi pecahan lebih dari 1: hasil mengecil (6 ÷ 3/2 = 4).',
+      'Dibagi pecahan lebih dari 1: hasil mengecil (6 ÷ 3/2 = 4). Diskon 10% berarti bayar 90% dari harga. Bila ada beberapa barang, jumlahkan harga dulu, baru dikurangi diskon. Bandingkan ukuran dulu: bila botol kecil setengah botol besar, 15 botol kecil setara 7,5 botol besar.',
     ],
     contoh: [
       { soal: '12 telur, 2/3 bagian dipakai, lalu membeli 5 butir. Sekarang?', jawab: 'dipakai 8, sisa 4, tambah 5 = 9 butir' },
@@ -298,6 +298,8 @@ export const KARTU_INGAT: KartuIngat[] = [
       'Kecepatan: waktu = jarak ÷ kecepatan. 0,5 jam = 30 menit.',
       'Notasi 24 jam: 15.55 adalah pukul 3.55 sore.',
       'Jumlah hari: April 30, Mei 31. 7 hari = 1 minggu (45 hari = 6 minggu 3 hari). Pecahan jam ke menit: 1,75 jam = 1 jam 45 menit.',
+      'Kejadian berulang yang bertemu lagi: pakai KPK dari selang waktunya (mis. tiap 6 dan tiap 8 menit bertemu lagi tiap 24 menit).',
+      'Pecahan dari jumlah: a/b dari N = N ÷ b × a. Sisa = 1 dikurangi bagian yang sudah diambil.',
     ],
     contoh: [
       { soal: '13.20 sampai 15.55 berapa lama?', jawab: '2 jam 35 menit' },
