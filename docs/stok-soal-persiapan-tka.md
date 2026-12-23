@@ -78,3 +78,6 @@ Hasil (bank 946 butir, 84 hari kalender):
 | Tidak belajar, absen 70% (0; 0,7) | 23 | 8,0 | 49% | 0 | 0 |
 Anak yang tidak belajar tidak macet di tiga topik yang sama: topik buntu bergeser dan seluruh 19 topik tetap tersentuh. Catatan: "hari berlatih" menghitung sesi,
 sehingga anak yang sering absen hanya melewati sebagian rencana (hariKe tidak maju saat absen). Yang belum disimulasikan: anak yang berhenti lama lalu kembali (lonjakan jatuh tempo).
+
+## Pemeriksa buta 24 butir lama (24 Des 2026)
+24 butir Tim Tera format TKA yang dibuat sebelum 23 Des diselesaikan ulang oleh pemeriksa independen tanpa kunci: 23 dari 24 sama. Satu kunci SALAH dan sudah dibetulkan (pernyataan 1 soal lampu 6 dan 8 detik: KPK 24 → detik 0, 24, 48 = 3 kali, jadi Benar). Satu pernyataan ambigu ("dipakai seluruhnya adalah 13 gelas", soal tepung 2/3) diperjelas kalimatnya; kunci tetap Salah.
