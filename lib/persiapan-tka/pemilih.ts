@@ -154,6 +154,8 @@ export interface Sesi {
 export const adalahHariCek = (hariKe: number) => hariKe % 14 === 13 && hariKe !== 27
 export const BUTIR_CEK_PER_TOPIK = 3
 export const TOPIK_CEK = 3
+/** Cek kemajuan yang isinya kurang dari ini (stok topik terlemah habis) diganti sesi campuran biasa, bukan sesi pendek. */
+export const MIN_BUTIR_CEK = 6
 
 export function jenisHari(hariKe: number): JenisHari {
   if (hariKe % 7 === 0) return 'istirahat'
@@ -343,7 +345,7 @@ export function pilihSesi(m: MasukanPemilih): Sesi {
   if (aktif.length > 0) sesi.alasan.push(`topik dilatih sekarang (prasyarat sudah kuat): ${aktif.join(', ')}`)
 
   if (jenis === 'campuran' && adalahHariCek(m.hariKe)) {
-    const tersediaCek = m.butir.filter((b) => b.peruntukan === 'latihan' && !m.sudahDilihat.has(b.id))
+    const tersediaCek = m.butir.filter((b) => b.peruntukan === 'latihan' && b.bloom < 5 && !m.sudahDilihat.has(b.id))
     const topikCek = urutanTerlemah(m.skorTopik).slice(0, TOPIK_CEK)
     const hasil: Butir[] = []
     for (const t of topikCek) {
@@ -351,7 +353,7 @@ export function pilihSesi(m: MasukanPemilih): Sesi {
       const ambilT = tersediaCek.filter((b) => b.topikId === t).sort((a, b) => Math.abs(a.bloom - 3) - Math.abs(b.bloom - 3)).slice(0, BUTIR_CEK_PER_TOPIK)
       hasil.push(...ambilT)
     }
-    if (hasil.length > 0) {
+    if (hasil.length >= MIN_BUTIR_CEK) {
       sesi.cek = true
       sesi.inti = hasil
       sesi.alasan.push(`hari ke-${m.hariKe}: cek kemajuan, ${hasil.length} butir baru dari ${topikCek.join(', ')}`)

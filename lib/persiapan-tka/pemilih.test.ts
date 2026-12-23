@@ -94,6 +94,13 @@ test('cek kemajuan: hari 13 dan 27, 3 butir baru dari tiap topik terlemah', () =
   assert.ok(s.inti.every((b) => b.peruntukan === 'latihan' && !lihat.has(b.id)))
   assert.equal(pilihSesi({ hariKe: 6, skorTopik: skor, butir, sudahDilihat: new Set(), terakhirDikerjakan: new Map(), jatuhTempo: [], benih: 1 }).cek, undefined)
 })
+test('cek kemajuan: stok topik terlemah hampir habis, diganti sesi campuran biasa', () => {
+  const butir = bank()
+  const lihat = new Set(butir.filter((b) => ['T1', 'T2', 'T3'].includes(b.topikId)).slice(0, -4).map((b) => b.id))
+  const s = pilihSesi({ hariKe: 13, skorTopik: skor, butir, sudahDilihat: lihat, terakhirDikerjakan: new Map(), jatuhTempo: [], benih: 1 })
+  if (s.cek) assert.ok(s.inti.length >= 6)
+  else assert.ok([...s.pemanasan, ...s.inti, ...s.ulang].length >= 6)
+})
 test('sama masukan, sama sesi', () => {
   const m = { hariKe: 3, skorTopik: skor, butir: bank(), sudahDilihat: new Set(), terakhirDikerjakan: new Map(), jatuhTempo: ['T2'], benih: 9 }
   assert.deepEqual(pilihSesi(m), pilihSesi(m))
