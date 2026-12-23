@@ -27,3 +27,15 @@ Tingkat Bloom per topik kira-kira: B1 6, B2 12-13, B3 4-7, B4 4-6, B5 7-17, B6 2
    Kelipatan, Keliling dan luas, Operasi hitung.
 2. Soal Bloom 3 dan 4, terutama pecahan dan geometri.
 3. Pemeriksa buta kedua untuk 24 butir Tim Tera.
+
+## Pembaruan 24 Des 2026: +40 butir format TKA untuk lima topik kunci
+Ditambahkan 40 butir (8 per topik: AC-13, AC-17, AC-18, AC-22, AC-26): 16 pilihan ganda, 11 pilih banyak, 13 kisi pernyataan,
+Bloom 3 (19 butir) dan Bloom 4 (21 butir). Teks dan kunci dibangkitkan oleh `docs/tka-simulasi/gen-butir-tka-sd-mat-tambahan-20261224.py`
+(kunci dihitung program dengan pemeriksa silang di dalam kode: pecahan dengan Fraction, rusuk dengan rumus Euler, dst.), lalu dibaca
+ulang dari teks yang tampil tanpa melihat kunci (40 dari 40 cocok). Cek duplikat prompt terhadap 2.171 butir bank: tidak ada.
+Data: `docs/tka-simulasi/butir-bergaya-tka-sd-mat-tambahan-20261224.json`. Status `aktif`, `kunci_ditinjau`, label sumber
+"Disusun Tim Tera · format TKA".
+
+Stok sesudahnya: 842 butir terpakai, 94 berformat TKA (53 pilih banyak atau kisi). Per topik berformat TKA:
+AC-13 10, AC-17 9, AC-18 10, AC-22 11, AC-26 12; topik lain masih 1 sampai 6 (AC-16, 20, 21, 25, 27, 29 hanya 1).
+Tanpa gambar: butir geometri yang memerlukan gambar belum ada. Pemeriksa buta kedua oleh orang lain belum dilakukan.
