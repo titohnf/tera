@@ -21,8 +21,12 @@ export const KARTU_INGAT: KartuIngat[] = [
       'Belah ketupat: keempat sisi sama, tetapi sudutnya tidak siku-siku (bukan persegi). Jajar genjang: sisi berhadapan sejajar dan sama panjang, sudut berhadapan sama besar. Trapesium: tepat 1 pasang sisi sejajar.',
       'Segitiga: jumlah sudut 180°. Sama sisi (3 sisi sama), sama kaki (2 sisi sama), siku-siku (1 sudut 90°).',
       'Bangun ruang: kubus dan balok punya 6 sisi, 12 rusuk, 8 titik sudut. Prisma segi-n: n + 2 sisi, 3n rusuk, 2n titik sudut. Limas segi-n: n + 1 sisi, 2n rusuk, n + 1 titik sudut.',
-      'Tabung: 3 sisi, tanpa titik sudut. Kerucut: 2 sisi dan 1 titik puncak. Bola: 1 sisi lengkung, tanpa rusuk dan titik sudut.',
+      'Tabung: 3 sisi, 2 rusuk (tepi alas dan tutup), tanpa titik sudut. Kerucut: 2 sisi, 1 rusuk, 1 titik puncak. Bola: 1 sisi lengkung, tanpa rusuk dan titik sudut.',
       'Soal "pilih semua": periksa tiap pilihan satu per satu. Bangun tetap sama walau diputar.',
+      'Pandangan benda: lingkaran + persegi panjang → tabung; persegi + persegi → kubus; persegi panjang + persegi → balok. Bola tampak lingkaran dari sudut mana pun.',
+      'Sumbu simetri: persegi 4, persegi panjang 2, belah ketupat 2, segitiga sama sisi 3, layang-layang 1, jajar genjang 0.',
+      'Jaring-jaring: kubus = 6 persegi; tabung = 2 lingkaran + 1 persegi panjang; limas segiempat = 1 persegi + 4 segitiga.',
+      'Balok punya 4 rusuk panjang, 4 rusuk lebar, 4 rusuk tinggi. Titik pertemuan rusuk disebut titik sudut. Sudut berdekatan jajar genjang berjumlah 180°.',
     ],
     contoh: [
       { soal: 'Bangun datar yang keempat sisinya sama panjang?', jawab: 'Persegi dan belah ketupat' },
@@ -39,6 +43,10 @@ export const KARTU_INGAT: KartuIngat[] = [
       'Pandangan atas atau depan tidak menunjukkan tinggi tumpukan; bayangkan bangun dari beberapa arah.',
       'Jaring-jaring: bayangkan dilipat. Kubus dari 6 persegi sama yang menutup semua sisi tanpa tumpang tindih.',
       'Kubus 3 × 3 × 3 dicat luarnya: 8 kubus kena 3 sisi (pojok), 12 kubus 2 sisi (rusuk), 6 kubus 1 sisi (tengah sisi), 1 kubus tidak kena.',
+      'Bangun ruang gabungan: sisi yang saling menempel tertutup, tidak terhitung (kubus + limas = 5 + 4 = 9 sisi terlihat). Bangun yang diputar atau dimiringkan tetap bangun yang sama.',
+      'Jaring-jaring tabung: 2 lingkaran + 1 persegi panjang. Limas segiempat: 1 persegi + 4 segitiga. Banyak bidang jaring-jaring = banyak sisi bangun.',
+      'Pandangan depan dan atas sama-sama persegi panjang → balok. Memotong balok menghasilkan dua balok kecil; memotong tabung atau kerucut mendatar menghasilkan bangun serupa yang lebih kecil.',
+      'Memuat kubus kecil ke dalam balok: bagi tiap ukuran balok dengan rusuk kubus, lalu kalikan.',
     ],
     contoh: [
       { soal: 'Balok dari kubus: 4 ke panjang, 3 ke lebar, 2 lapis.', jawab: '4 × 3 × 2 = 24 kubus' },
@@ -54,6 +62,8 @@ export const KARTU_INGAT: KartuIngat[] = [
       'Volume: 1 liter = 1.000 mL = 1.000 cm³.',
       'Kesetaraan berantai: 1 A = 2 B dan 1 B = 3 C, maka 1 A = 2 × 3 = 6 C.',
       'Selalu tulis satuan di jawaban. Pilih satuan yang cocok: m untuk jalan, kg untuk beras, liter untuk isi botol.',
+      'Patokan ukuran: pintu ± 2 m, pensil 15–20 cm, ayam 1–2 kg, botol minum ± 1 liter.',
+      'Menggeser koma: ke satuan yang tiga tingkat lebih kecil (km → m, kg → g, liter → mL) kali 1.000; sebaliknya bagi 1.000.',
     ],
     contoh: [
       { soal: '2,5 km ditambah 750 m, dalam meter?', jawab: '2.500 m + 750 m = 3.250 m' },
@@ -67,8 +77,9 @@ export const KARTU_INGAT: KartuIngat[] = [
       'Sumbu datar berisi kategori; sumbu tegak berisi nilai (skala). Angka di sumbu tegak menunjukkan nilai tiap batang.',
       'Selisih = batang tertinggi − batang terendah. Rata-rata = jumlah semua batang ÷ banyak batang.',
       'Diagram yang baik: sumbu tegak mulai dari 0, jarak antarlabel sama, cukup untuk nilai tertinggi, lebar batang sama.',
-      'Sumbu yang tidak mulai dari 0 membuat selisih tampak lebih besar dan bisa menyesatkan.',
+      'Sumbu boleh tidak mulai dari 0 bila datanya berdekatan, asalkan diberi tanda. Tanpa tanda, selisih tampak lebih besar dan bisa menyesatkan.',
       'Batang yang berhenti di antara dua garis label bernilai di antara kedua label itu.',
+      'Urutan kategori di sumbu datar boleh disesuaikan (misalnya menurut waktu).',
     ],
     contoh: [
       { soal: 'Penjualan: 24, 18, 30, 36, 12. Selisih tertinggi dan terendah? Rata-rata?', jawab: '36 − 12 = 24. Jumlah 120 ÷ 5 = 24' },
@@ -83,6 +94,7 @@ export const KARTU_INGAT: KartuIngat[] = [
       'Jumlah atau selisih dua kelipatan 6 tetap kelipatan 6. Hasil kali dua bilangan belum tentu KPK-nya.',
       'Cek kelipatan 4: dua angka terakhir habis dibagi 4 (1.324: 24 ÷ 4 = 6, ya).',
       'Genap habis dibagi 2; bilangan ganjil tidak punya faktor genap. Prima: tepat dua faktor.',
+      'Kelipatan adalah hasil kali dengan 1, 2, 3, ...; angka 0 tidak dihitung.',
     ],
     contoh: [
       { soal: 'Lonceng berbunyi tiap 4 dan 6 menit, bersamaan sekarang. Bersamaan lagi?', jawab: 'KPK(4, 6) = 12 menit lagi' },
@@ -97,6 +109,7 @@ export const KARTU_INGAT: KartuIngat[] = [
       'Membandingkan: samakan penyebut, lalu bandingkan pembilang. Pembilang sama: penyebut LEBIH besar berarti pecahan LEBIH kecil.',
       'Sisa = 1 − bagian yang sudah dipakai (1 − 3/5 = 2/5).',
       'Ke desimal: bagi pembilang dengan penyebut (3/5 = 0,6; 1/8 = 0,125). Ke persen: kali 100% (2/5 = 40%; 1/8 = 12,5%).',
+      'Perkalian silang: a/b dan c/d dibandingkan lewat a × d dan c × b (3/4 dan 4/5: 3 × 5 = 15 dan 4 × 4 = 16, jadi 4/5 lebih besar).',
     ],
     contoh: [
       { soal: 'Mana lebih besar, 3/4 atau 5/8?', jawab: '3/4 = 6/8, jadi 3/4 lebih besar' },
@@ -112,6 +125,9 @@ export const KARTU_INGAT: KartuIngat[] = [
       'Campuran ke biasa: bulat × penyebut + pembilang (2 1/3 = (2 × 3 + 1)/3 = 7/3). Sebaliknya: bagi pembilang dengan penyebut.',
       'Pecahan dari jumlah: 3/5 dari 40 = 40 ÷ 5 × 3 = 24.',
       'Penyebut sama dijumlah: pembilang ditambah, penyebut tetap (5/6 + 4/6 = 9/6 = 1 1/2).',
+      'Pecahan senilai dan menyederhanakan: kali atau bagi pembilang dan penyebut dengan bilangan sama (4/6 = 2/3; 3/4 = 6/8).',
+      'Pecahan ke desimal dan persen: 3/5 = 0,6 = 60%; 6/16 = 3/8 = 0,375 = 37,5%.',
+      'Pada garis bilangan, makin ke kanan nilainya makin besar.',
     ],
     contoh: [
       { soal: '9 dari 12 kue terjual. Bagian terjual?', jawab: '9/12 = 3/4. Sisanya 3/12 = 1/4' },
@@ -139,6 +155,9 @@ export const KARTU_INGAT: KartuIngat[] = [
       'Mencari KPK dan FPB: daftar kelipatan atau faktor, atau faktorisasi prima.',
       'FPB ≤ bilangan terkecil; KPK ≥ bilangan terbesar. FPB × KPK = hasil kali kedua bilangan. Kalau satu bilangan kelipatan yang lain: KPK = yang besar, FPB = yang kecil.',
       'Berulang dan bersamaan lagi → KPK. Dibagi sama banyak, kelompok sebesar mungkin → FPB.',
+      'Faktor = pembagi, selalu ≤ bilangan (faktor 12: 1, 2, 3, 4, 6, 12). Kelipatan = hasil kali, selalu ≥ bilangan. "3 faktor dari 12" benar; "24 kelipatan 12" benar; "20 faktor dari 5" salah.',
+      'Faktor prima = faktor yang prima (12 → 2 dan 3). Banyak faktor: daftar semua (28: 1, 2, 4, 7, 14, 28 = 6 faktor).',
+      'Tiga bilangan: faktorisasi prima masing-masing. FPB = prima yang ada di semuanya (pangkat terkecil); KPK = semua prima (pangkat terbesar).',
     ],
     contoh: [
       { soal: 'Lampu menyala tiap 6 dan 8 detik, bersamaan di detik 0. Bersamaan lagi?', jawab: 'KPK(6, 8) = 24, detik ke-24' },
@@ -155,6 +174,7 @@ export const KARTU_INGAT: KartuIngat[] = [
       'Pembagian bersusun: sisa lebih kecil dari pembagi (175 ÷ 4 = 43 sisa 3). Soal cerita (jumlah bus): bila ada sisa, tambah satu.',
       'Pengurangan bersusun: pinjam berantai bila ada angka nol (1.000 − 357 = 643). Perkalian bersusun: tiap baris bergeser satu tempat.',
       'Kembalian = uang yang dibayar − total harga. "Lebih dari" tidak termasuk angka batasnya.',
+      'Urutan hitung campuran: kurung dulu, lalu kali dan bagi, baru tambah dan kurang. Pengurangan tidak asosiatif: (10 − 5) − 2 = 3, tetapi 10 − (5 − 2) = 7.',
     ],
     contoh: [
       { soal: '3 karung Rp298.000, bayar Rp1.000.000. Perkiraan kembalian?', jawab: '3 × 300.000 = 900.000, kembalian ± 100.000' },
@@ -169,6 +189,10 @@ export const KARTU_INGAT: KartuIngat[] = [
       'Campuran ke biasa: bulat × penyebut + pembilang (1 3/4 = 7/4). Menjumlah dan mengurang campuran: ubah ke biasa dulu.',
       'Baca urutan kejadian: dipakai, dijual, diberikan berarti dikurangi dari semula; membeli lagi berarti ditambah.',
       'Kerjakan kali dan bagi dulu, baru tambah dan kurang.',
+      'Biasa ke campuran: bagi pembilang dengan penyebut; hasil bagi jadi bilangan bulat, sisa jadi pembilang (9/4 = 2 1/4).',
+      'Biasa: pembilang < penyebut. Tidak wajar: pembilang ≥ penyebut. Bilangan bulat = pecahan berpenyebut 1 (5 = 5/1).',
+      'Persen dan desimal ke pecahan: 120% = 120/100 = 6/5; 0,75 = 75/100 = 3/4. Penyebut berbeda: samakan dulu sebelum menjumlah atau mengurang.',
+      'Dibagi pecahan lebih dari 1: hasil mengecil (6 ÷ 3/2 = 4).',
     ],
     contoh: [
       { soal: '12 telur, 2/3 bagian dipakai, lalu membeli 5 butir. Sekarang?', jawab: 'dipakai 8, sisa 4, tambah 5 = 9 butir' },
@@ -197,6 +221,7 @@ export const KARTU_INGAT: KartuIngat[] = [
       'Persegi: luas = sisi × sisi, jadi sisi = akar dari luas. Kubus: volume = rusuk³, jadi rusuk = akar pangkat tiga dari volume.',
       'Bilangan antara 0 dan 1 kalau dikuadratkan menjadi LEBIH kecil (0,5² = 0,25).',
       'Hitung tiap pangkat dulu, baru jumlahkan.',
+      'Akar bilangan antara 0 dan 1 justru lebih besar (√0,25 = 0,5). Pangkat tiga bilangan itu lebih kecil lagi dari pangkat duanya (0,5³ = 0,125; 0,5² = 0,25).',
     ],
     contoh: [
       { soal: '12² + 5³?', jawab: '144 + 125 = 269' },
@@ -212,6 +237,7 @@ export const KARTU_INGAT: KartuIngat[] = [
       'Keliling gabungan: hanya sisi di tepi luar yang dihitung; sisi yang menempel tidak.',
       'Keliling persegi panjang = 2 × (p + l). Bangun L bersiku: kelilingnya sama dengan keliling persegi panjang yang melingkupinya.',
       'Perbandingan p = 2l: anggap l = 1 bagian, p = 2 bagian.',
+      'Menempelkan segitiga pada sisi persegi panjang menambah keliling: dua sisi miringnya lebih panjang dari alas yang tertutup.',
     ],
     contoh: [
       { soal: 'Persegi panjang 10 × 8 m, pojok 4 × 3 m diambil. Luas?', jawab: '80 − 12 = 68 m² (keliling tetap 36 m)' },
@@ -271,6 +297,7 @@ export const KARTU_INGAT: KartuIngat[] = [
       'Beberapa kegiatan: jumlahkan semua durasinya.',
       'Kecepatan: waktu = jarak ÷ kecepatan. 0,5 jam = 30 menit.',
       'Notasi 24 jam: 15.55 adalah pukul 3.55 sore.',
+      'Jumlah hari: April 30, Mei 31. 7 hari = 1 minggu (45 hari = 6 minggu 3 hari). Pecahan jam ke menit: 1,75 jam = 1 jam 45 menit.',
     ],
     contoh: [
       { soal: '13.20 sampai 15.55 berapa lama?', jawab: '2 jam 35 menit' },
@@ -283,8 +310,9 @@ export const KARTU_INGAT: KartuIngat[] = [
     langkah: [
       'Rata-rata = jumlah ÷ banyak data. Modus = nilai yang paling sering muncul. Median = nilai tengah setelah diurutkan (data genap: rata-rata dua nilai tengah). Jangkauan = terbesar − terkecil.',
       'Pencilan (nilai yang jauh berbeda) sangat memengaruhi rata-rata, tetapi hampir tidak memengaruhi median.',
-      'Diagram batang atau garis: sumbu tegak mulai dari 0, jarak sama, cukup untuk data terbesar; skala tidak boleh menyesatkan.',
+      'Diagram batang atau garis: jarak antarlabel sama dan cukup untuk data terbesar.',
       'Diagram lingkaran: banyak data = persen × jumlah seluruhnya.',
+      'Sumbu tegak boleh tidak mulai dari 0 bila datanya berdekatan, asalkan diberi tanda; tanpa tanda, perbedaannya tampak lebih besar dari aslinya. Sumbu datar berisi kategori, sumbu tegak berisi nilai atau frekuensi.',
     ],
     contoh: [
       { soal: 'Data 12, 18, 15, 21, 9. Rata-rata, median, jangkauan?', jawab: '75 ÷ 5 = 15. Urut 9, 12, 15, 18, 21 → median 15. 21 − 9 = 12' },
