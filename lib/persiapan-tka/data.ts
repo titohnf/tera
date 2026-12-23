@@ -50,6 +50,8 @@ export interface CekTampil {
 }
 
 export interface CekAkhirTampil {
+  /** 1 atau 2. */
+  nomor: number
   /** Kode kuis untuk tautan mulai (/tryout/q/<kode>). */
   kode: string
   selesai: boolean
@@ -69,8 +71,8 @@ export interface RingkasanRencana {
   kemajuan: KemajuanTampil[]
   /** Hasil cek kemajuan terakhir yang sudah selesai dikerjakan; null bila belum ada. */
   cek: CekTampil | null
-  /** Cek Akhir 1 (soal baru paralel Try Out 1): ada bila sudah terbit dan anak sudah di hari ke-28 atau lebih. */
-  cekAkhir: CekAkhirTampil | null
+  /** Cek Akhir (soal baru paralel Try Out 1) yang sedang waktunya dan sudah diterbitkan admin. */
+  cekAkhir: CekAkhirTampil[]
 }
 
 export type Keadaan =
@@ -144,7 +146,6 @@ async function skorTopikAnak(kode: string): Promise<SkorTopik[]> {
   return skorPerTopik(hasil?.paket ?? [], peta, KATA_SUMBER)
 }
 
-const JUDUL_CEK_AKHIR_1 = 'Cek Akhir 1 Matematika SD'
 const JUDUL_TRYOUT_1 = 'Try Out TKA Matematika SD Kelas 6'
 export const HARI_CEK_AKHIR_1 = 28
 /** Nomor soal Try Out 1 yang tidak punya padanan di Cek Akhir (indikator 7 dan 18). */
@@ -178,24 +179,34 @@ async function persenKuis(quizId: string, learnerId: string, tanpaNomor: Set<num
   return maks > 0 ? Math.round((dapat / maks) * 100) : null
 }
 
-async function muatCekAkhir(kode: string, hariKe: number, hariLagi: number | null): Promise<CekAkhirTampil | null> {
-  if (hariKe < HARI_CEK_AKHIR_1) return null
-  // Menjelang TKA (H-7 dan sesudahnya) tidak ada tes baru.
-  if (hariLagi !== null && hariLagi <= 7) return null
+/**
+ * Cek Akhir 1 muncul sejak hari ke-28 (selama masih lebih dari 7 hari menuju TKA); Cek Akhir 2 muncul
+ * kira-kira dua minggu sebelum TKA (H-16 sampai H-8). Keduanya baru tampil setelah admin menerbitkan kuisnya
+ * (judul persis "Cek Akhir N Matematika SD"). Menjelang TKA (H-7 dan sesudahnya) tidak ada tes baru.
+ */
+async function muatCekAkhir(kode: string, hariKe: number, hariLagi: number | null): Promise<CekAkhirTampil[]> {
+  const yangPantas: number[] = []
+  if (hariKe >= HARI_CEK_AKHIR_1 && (hariLagi === null || hariLagi > 7)) yangPantas.push(1)
+  if (hariLagi !== null && hariLagi >= 8 && hariLagi <= 16) yangPantas.push(2)
+  if (yangPantas.length === 0) return []
   const admin = createAdminClient()
   const learnerId = await learnerIdDariKode(kode)
-  if (!learnerId) return null
-  const { data: ck } = await admin.from('quizzes').select('id,share_code').eq('title', JUDUL_CEK_AKHIR_1).eq('status', 'published').limit(1).maybeSingle()
-  const cek = ck as { id: string; share_code: string | null } | null
-  if (!cek?.share_code) return null
-  const persenCek = await persenKuis(cek.id, learnerId, new Set())
-  let persenTryout: number | null = null
-  if (persenCek !== null) {
-    const { data: t1 } = await admin.from('quizzes').select('id').eq('title', JUDUL_TRYOUT_1).eq('kind', 'tryout').limit(1).maybeSingle()
-    const id1 = (t1 as { id: string } | null)?.id
-    if (id1) persenTryout = await persenKuis(id1, learnerId, NOMOR_TANPA_PADANAN)
+  if (!learnerId) return []
+  let persenTryout: number | null | undefined
+  const hasil: CekAkhirTampil[] = []
+  for (const nomor of yangPantas) {
+    const { data: ck } = await admin.from('quizzes').select('id,share_code').eq('title', `Cek Akhir ${nomor} Matematika SD`).eq('status', 'published').limit(1).maybeSingle()
+    const cek = ck as { id: string; share_code: string | null } | null
+    if (!cek?.share_code) continue
+    const persenCek = await persenKuis(cek.id, learnerId, new Set())
+    if (persenCek !== null && persenTryout === undefined) {
+      const { data: t1 } = await admin.from('quizzes').select('id').eq('title', JUDUL_TRYOUT_1).eq('kind', 'tryout').limit(1).maybeSingle()
+      const id1 = (t1 as { id: string } | null)?.id
+      persenTryout = id1 ? await persenKuis(id1, learnerId, NOMOR_TANPA_PADANAN) : null
+    }
+    hasil.push({ nomor, kode: cek.share_code, selesai: persenCek !== null, persenCek, persenTryout: persenCek !== null ? (persenTryout ?? null) : null })
   }
-  return { kode: cek.share_code, selesai: persenCek !== null, persenCek, persenTryout }
+  return hasil
 }
 
 async function ringkasan(kode: string, hariKe: number, mulai: string, tanggalTka: string | null, rencanaId: string): Promise<RingkasanRencana> {
