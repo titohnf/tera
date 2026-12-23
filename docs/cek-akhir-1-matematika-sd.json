@@ -426,7 +426,7 @@
         "84°"
       ]
     },
-    "prompt": "Rina dan Dodi masing-masing membuka sebuah kipas lipat. Kedua tepi kipas Rina membentuk sudut 40°. Kipas Dodi dibuka lebih lebar daripada kipas Rina, tetapi kedua tepi kipas Dodi masih membentuk sudut lancip.\n\n[pertanyaan]\n\nBerapa besar sudut yang mungkin dibentuk oleh kipas Dodi?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+    "prompt": "Rina dan Dodi masing-masing membuka sebuah kipas lipat. Kedua tepi kipas Rina membentuk sudut 40°. Kipas Dodi dibuka lebih lebar daripada kipas Rina, tetapi kedua tepi kipas Dodi masih membentuk sudut lancip.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-25.png]\n\n[pertanyaan]\n\nBerapa besar sudut yang mungkin dibentuk oleh kipas Dodi?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
     "correct_answer": [
       "62°",
       "84°"

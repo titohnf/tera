@@ -424,7 +424,7 @@
         "146°"
       ]
     },
-    "prompt": "Nadia dan Yusuf masing-masing membuka sebuah jangka untuk menggambar lingkaran. Kedua kaki jangka Nadia membentuk sudut 55°. Yusuf membuka jangkanya lebih lebar daripada jangka Nadia sehingga kedua kaki jangkanya membentuk sudut tumpul.\n\n[pertanyaan]\n\nBerapa besar sudut yang mungkin dibentuk oleh kedua kaki jangka Yusuf?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+    "prompt": "Nadia dan Yusuf masing-masing membuka sebuah jangka untuk menggambar lingkaran. Kedua kaki jangka Nadia membentuk sudut 55°. Yusuf membuka jangkanya lebih lebar daripada jangka Nadia sehingga kedua kaki jangkanya membentuk sudut tumpul.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c2-25.png]\n\n[pertanyaan]\n\nBerapa besar sudut yang mungkin dibentuk oleh kedua kaki jangka Yusuf?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
     "correct_answer": [
       "118°",
       "146°"

@@ -271,5 +271,6 @@ Gambar dibuat dua jalur: (a) diagram batang dan jam dibuat dengan kode (`docs/ce
 
 ### 6K. Gambar Cek Akhir, gelombang 3 (23 Des 2026)
 - Dipasang: C1 no. 17 (botol P/Q/R/S), C1 no. 21 (susunan segitiga), C2 no. 17 (gelas K/L/M/N). Skrip: `docs/cek-akhir-gambar/tambahan.mjs`.
-- Sisa tanpa gambar: no. 2–5, 9–12 (tabel teks, sudah terbaca), no. 25 (kipas/jangka), no. 26 (pilihan diagram).
+- Gelombang 4: C1 no. 25 (kipas) dan C2 no. 25 (jangka) dipasang (`sudut.mjs`).
+- Sisa tanpa gambar: no. 2–5, 9–12 (tabel teks, sudah terbaca), no. 26 (pilihan berupa teks tinggi batang; dibiarkan).
 - Catatan: nomor `no` di JSON tidak berurutan 1..28 dan tidak sama dengan `order_index` di DB (indeks ke-i JSON = order_index i). Cocokkan baris DB dengan JSON lewat indeks, bukan `no`.
