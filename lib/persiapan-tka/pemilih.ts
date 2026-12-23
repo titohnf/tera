@@ -150,8 +150,8 @@ export interface Sesi {
   alasan: string[]
 }
 
-/** Hari cek kemajuan: hari campuran, tiap dua minggu (13, 27, 41, …). */
-export const adalahHariCek = (hariKe: number) => hariKe % 14 === 13
+/** Hari cek kemajuan: hari campuran, tiap dua minggu (13, 27, 41, …), kecuali hari ke-27 yang terlalu dekat dengan Tes Perkembangan 1 (hari ke-28). */
+export const adalahHariCek = (hariKe: number) => hariKe % 14 === 13 && hariKe !== 27
 export const BUTIR_CEK_PER_TOPIK = 3
 export const TOPIK_CEK = 3
 

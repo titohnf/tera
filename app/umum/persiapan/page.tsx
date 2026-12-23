@@ -31,7 +31,7 @@ function KartuPerjalanan({ r, tamat = false, kodeMulai }: { r: RingkasanRencana;
       )}
       {r.cekAkhir.map((c) => (
         <div key={c.nomor} className="mt-4 rounded-xl bg-amber-50 p-3 ring-1 ring-amber-200">
-          <p className="text-sm font-semibold text-amber-900">Cek Akhir {c.nomor}</p>
+          <p className="text-sm font-semibold text-amber-900">Tes Perkembangan {c.nomor}</p>
           {c.selesai ? (
             <p className="mt-1 text-sm text-amber-900">
               Soal barunya kamu jawab benar <span className="font-semibold">{c.persenCek}%</span>
@@ -41,7 +41,7 @@ function KartuPerjalanan({ r, tamat = false, kodeMulai }: { r: RingkasanRencana;
             <>
               <p className="mt-1 text-sm text-amber-900">Saatnya melihat kemajuanmu dengan soal baru yang belum pernah kamu lihat. Kerjakan sekali saja, tanpa buru-buru.</p>
               <a href={`/tryout/q/${c.kode}${kodeMulai ? `?kode=${encodeURIComponent(kodeMulai)}` : '?akun=1'}`} className="mt-2 inline-block rounded-lg bg-amber-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-amber-700">
-                Mulai Cek Akhir {c.nomor}
+                Mulai Tes Perkembangan {c.nomor}
               </a>
             </>
           )}
@@ -143,6 +143,20 @@ export default async function PersiapanTka() {
         <Link href="/umum/tryout" className="mt-3 inline-block text-sm font-medium text-green-700 hover:underline">
           Ke Try Out
         </Link>
+      </div>
+    )
+  }
+  if (k.jenis === 'tes_menunggu') {
+    const nomor = k.ringkasan.cekAkhir.find((c) => !c.selesai)?.nomor
+    return (
+      <div className="space-y-4">
+        <div className="rounded-2xl bg-white p-5 shadow ring-1 ring-gray-900/5">
+          <p className="text-base font-semibold text-gray-900">Hari ini waktunya Tes Perkembangan{nomor ? ` ${nomor}` : ''}</p>
+          <p className="mt-1 text-sm text-gray-600">
+            Tidak ada latihan lain hari ini. Kerjakan tesnya dulu, santai saja: tidak ada lulus atau gagal, hasilnya hanya untuk menyusun latihanmu berikutnya.
+          </p>
+        </div>
+        <KartuPerjalanan r={k.ringkasan} kodeMulai={kode} />
       </div>
     )
   }

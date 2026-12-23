@@ -1,6 +1,7 @@
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { bersihkanPembahasan } from '@/lib/tryout/bersihkan-pembahasan'
 import type { HasilPesertaRpc } from '@/lib/tryout/ringkas-hasil'
+import { HARI_TES_1, tesMenahanLatihan, tesPantas } from './tes'
 import { pilihSesi, pilihTantangan, prasyaratEfektif, urutanTerlemah, type Butir, type SkorTopik } from './pemilih'
 import { skorPerTopik, type BarisPeta } from './skor-topik'
 import { nilaiButir, teksKunci } from './nilai'
@@ -57,7 +58,7 @@ export interface CekAkhirTampil {
   /** Kode kuis untuk tautan mulai (/tryout/q/<kode>). */
   kode: string
   selesai: boolean
-  /** Persen benar di Cek Akhir; null bila belum dikerjakan. */
+  /** Persen benar di Tes Perkembangan; null bila belum dikerjakan. */
   persenCek: number | null
   /** Persen benar di Try Out 1 pada indikator yang sama (tanpa indikator 7 dan 18). */
   persenTryout: number | null
@@ -73,13 +74,14 @@ export interface RingkasanRencana {
   kemajuan: KemajuanTampil[]
   /** Hasil cek kemajuan terakhir yang sudah selesai dikerjakan; null bila belum ada. */
   cek: CekTampil | null
-  /** Cek Akhir (soal baru paralel Try Out 1) yang sedang waktunya dan sudah diterbitkan admin. */
+  /** Tes Perkembangan (soal baru paralel Try Out 1) yang sedang waktunya dan sudah diterbitkan admin. */
   cekAkhir: CekAkhirTampil[]
 }
 
 export type Keadaan =
   | { jenis: 'tanpa_rencana' }
   | { jenis: 'belum_ada_hasil' }
+  | { jenis: 'tes_menunggu'; ringkasan: RingkasanRencana }
   | { jenis: 'habis'; ringkasan: RingkasanRencana }
   | { jenis: 'tamat'; ringkasan: RingkasanRencana }
   | { jenis: 'selesai_hari_ini'; ringkasan: RingkasanRencana; istirahat: boolean; tenang?: boolean; benar: number; total: number }
@@ -163,8 +165,8 @@ async function skorTopikAnak(kode: string): Promise<SkorTopik[]> {
 }
 
 const JUDUL_TRYOUT_1 = 'Try Out TKA Matematika SD Kelas 6'
-export const HARI_CEK_AKHIR_1 = 28
-/** Nomor soal Try Out 1 yang tidak punya padanan di Cek Akhir (indikator 7 dan 18). */
+export const HARI_CEK_AKHIR_1 = HARI_TES_1
+/** Nomor soal Try Out 1 yang tidak punya padanan di Tes Perkembangan (indikator 7 dan 18). */
 const NOMOR_TANPA_PADANAN = new Set([7, 18])
 
 async function persenKuis(quizId: string, learnerId: string, tanpaNomor: Set<number>): Promise<number | null> {
@@ -196,14 +198,12 @@ async function persenKuis(quizId: string, learnerId: string, tanpaNomor: Set<num
 }
 
 /**
- * Cek Akhir 1 muncul sejak hari ke-28 (selama masih lebih dari 7 hari menuju TKA); Cek Akhir 2 muncul
+ * Tes Perkembangan 1 muncul sejak hari ke-28 (selama masih lebih dari 7 hari menuju TKA); Tes Perkembangan 2 muncul
  * kira-kira dua minggu sebelum TKA (H-16 sampai H-8). Keduanya baru tampil setelah admin menerbitkan kuisnya
- * (judul persis "Cek Akhir N Matematika SD"). Menjelang TKA (H-7 dan sesudahnya) tidak ada tes baru.
+ * (judul persis "Tes Perkembangan N Matematika SD"). Menjelang TKA (H-7 dan sesudahnya) tidak ada tes baru.
  */
 async function muatCekAkhir(kode: string, hariKe: number, hariLagi: number | null): Promise<CekAkhirTampil[]> {
-  const yangPantas: number[] = []
-  if (hariKe >= HARI_CEK_AKHIR_1 && (hariLagi === null || hariLagi > 7)) yangPantas.push(1)
-  if (hariLagi !== null && hariLagi >= 8 && hariLagi <= 16) yangPantas.push(2)
+  const yangPantas = tesPantas(hariKe, hariLagi)
   if (yangPantas.length === 0) return []
   const admin = createAdminClient()
   const learnerId = await learnerIdDariKode(kode)
@@ -211,7 +211,7 @@ async function muatCekAkhir(kode: string, hariKe: number, hariLagi: number | nul
   let persenTryout: number | null | undefined
   const hasil: CekAkhirTampil[] = []
   for (const nomor of yangPantas) {
-    const { data: ck } = await admin.from('quizzes').select('id,share_code').eq('title', `Cek Akhir ${nomor} Matematika SD`).eq('status', 'published').limit(1).maybeSingle()
+    const { data: ck } = await admin.from('quizzes').select('id,share_code').eq('title', `Tes Perkembangan ${nomor} Matematika SD`).eq('status', 'published').limit(1).maybeSingle()
     const cek = ck as { id: string; share_code: string | null } | null
     if (!cek?.share_code) continue
     const persenCek = await persenKuis(cek.id, learnerId, new Set())
@@ -384,6 +384,14 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
   if (hitungWaktu(mulai, tanggalTka, hariIni).selesai) return { jenis: 'tamat', ringkasan: await rgk(hariKe) }
 
   let sesi = semuaSesi.find((s) => s.hari_ke === hariKe && !s.selesai_pada)
+  // Tes Perkembangan yang sudah diterbitkan dan belum dikerjakan menggantikan latihan (paling lama
+  // BATAS_TES_TERKUNCI_HARI hari). Sesi yang sudah dimulai boleh diselesaikan.
+  if (!sesi) {
+    const rk = await rgk(hariKe)
+    const terakhirSelesai = semuaSesi.filter((s) => s.selesai_pada).map((s) => hariWib(s.selesai_pada as string)).sort().pop()
+    const hariTertunda = terakhirSelesai ? Math.max(0, Math.round((Date.parse(hariIni) - Date.parse(terakhirSelesai)) / 86400000)) : 0
+    if (rk.cekAkhir.some((c) => !c.selesai && tesMenahanLatihan(c.nomor, hariKe, rk.hariLagi, hariTertunda))) return { jenis: 'tes_menunggu', ringkasan: rk }
+  }
   if (!sesi) {
     const hasil = await muatHasilTryout(kode)
     const skor = await skorTopikAnak(kode)

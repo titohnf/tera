@@ -84,7 +84,7 @@ test('simulasi 100 hari: isian habis, sesi tetap terisi (>= 6 butir) selama bank
   assert.equal(kurang, 0)
 })
 test('cek kemajuan: hari 13 dan 27, 3 butir baru dari tiap topik terlemah', () => {
-  assert.ok(adalahHariCek(13) && adalahHariCek(27) && !adalahHariCek(6) && !adalahHariCek(20))
+  assert.ok(adalahHariCek(13) && !adalahHariCek(27) && adalahHariCek(41) && !adalahHariCek(6) && !adalahHariCek(20))
   const butir = bank()
   const lihat = new Set([butir[0].id])
   const s = pilihSesi({ hariKe: 13, skorTopik: skor, butir, sudahDilihat: lihat, terakhirDikerjakan: new Map(), jatuhTempo: [], benih: 1 })
