@@ -80,7 +80,9 @@ export default function SesiHarian({
       <div className="rounded-2xl bg-white p-6 text-center shadow ring-1 ring-gray-900/5">
         <p className="text-xl font-bold text-gray-900">Selesai untuk hari ini 🎉</p>
         <p className="mt-2 text-sm text-gray-600">
-          {benarBaru} dari {butir.length} soal terakhir kamu jawab dengan benar. Besok kita lanjut lagi, ya.
+          {sudahDijawab > 0
+            ? `Kamu sudah mengerjakan ${total} soal hari ini. Hasil lengkapnya ada di ringkasan. Besok kita lanjut lagi, ya.`
+            : `${benarBaru} dari ${butir.length} soal terakhir kamu jawab dengan benar. Besok kita lanjut lagi, ya.`}
         </p>
         <a href="/umum/persiapan" className="mt-5 inline-block rounded-xl bg-green-600 px-5 py-2.5 text-sm font-semibold text-white">
           Lihat ringkasan
