@@ -1,6 +1,7 @@
 import { umumContext } from '@/lib/umum'
 import { muatKeadaan, muatPosisi, type RingkasanRencana } from '@/lib/persiapan-tka/data'
 import { pilihFakta } from '@/lib/persiapan-tka/fakta'
+import KartuIngat from '@/components/persiapan/KartuIngat'
 import SesiHarian from '@/components/persiapan/SesiHarian'
 import { tautanWaAdmin } from '@/lib/kontak'
 import {
@@ -358,7 +359,12 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
           <p className="text-[13px] leading-relaxed text-slate-700">Sisa {sisa} soal, sekitar {menitSesi(sisa)} menit. Jawabanmu tadi sudah tersimpan.</p>
         </Kartu>
       ) : (
-        <KartuLatihanHariIni butir={k.butir} judul={judulKartu} />
+        <>
+          {k.ingat.map((t) => (
+            <KartuIngat key={t} topikId={t} nama={k.butir.find((b) => b.topikId === t)?.topik ?? null} />
+          ))}
+          <KartuLatihanHariIni butir={k.butir} judul={judulKartu} />
+        </>
       )}
       {k.mode === 'ulang' && (
         <Kartu className="space-y-1.5 !py-4">

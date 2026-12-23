@@ -2,6 +2,7 @@ import { createAdminClient } from '@/lib/supabase/server-admin'
 import { bersihkanPembahasan } from '@/lib/tryout/bersihkan-pembahasan'
 import type { HasilPesertaRpc } from '@/lib/tryout/ringkas-hasil'
 import { HARI_TES_1, tesMenahanLatihan, tesPantas } from './tes'
+import { perluIngat } from './ingat-dulu'
 import { BUTIR_SESI_PENDEK, isiMengulangDasar, modeSesudahAbsen, soalLama, tesSelesaiHariIni, type ModeAbsen } from './absen'
 import { UKURAN_SESI, pilihSesi, pilihTantangan, prasyaratEfektif, topikAktif, type Butir, type SkorTopik } from './pemilih'
 import { skorPerTopik, type BarisPeta } from './skor-topik'
@@ -34,6 +35,7 @@ export interface ButirTampil {
   bagian: Bagian
   /** Nama topik soal, supaya anak tahu sedang melatih apa. */
   topik: string | null
+  topikId: string | null
   /** Nama topik yang bergantung pada topik soal ini (rantai prasyarat): untuk "kenapa soal ini penting" dan "berikutnya". */
   lanjutan: string[]
 }
@@ -116,7 +118,7 @@ export type Keadaan =
   | { jenis: 'habis'; ringkasan: RingkasanRencana }
   | { jenis: 'tamat'; ringkasan: RingkasanRencana }
   | { jenis: 'selesai_hari_ini'; ringkasan: RingkasanRencana; istirahat: boolean; tenang?: boolean; /** Hari ini diisi Tes Perkembangan: tanpa latihan lain. */ hasilTes?: boolean; benar: number; total: number }
-  | { jenis: 'sesi'; ringkasan: RingkasanRencana; sesiId: string; jenisHari: string; /** Sesi khusus sesudah anak lama tidak hadir. */ mode: ModeAbsen | null; butir: ButirTampil[]; sudahDijawab: number; total: number; sisaAlasan: number }
+  | { jenis: 'sesi'; ringkasan: RingkasanRencana; sesiId: string; jenisHari: string; /** Topik hari ini yang perlu kartu "Ingat dulu". */ ingat: string[]; /** Sesi khusus sesudah anak lama tidak hadir. */ mode: ModeAbsen | null; butir: ButirTampil[]; sudahDijawab: number; total: number; sisaAlasan: number }
 
 const hariWib = (iso: string) => new Date(iso).toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' })
 
@@ -613,10 +615,31 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
   const bagian = bagianDari(sesi.alasan)
   const butir: ButirTampil[] = belum.flatMap((id) => {
     const x = peta.get(id)
-    return x ? [{ id, tipe: x.type, prompt: x.prompt, opsi: x.options, sumber: x.sumber_soal, bagian: bagian[id] ?? 'inti', topik: x.topik_id ? (namaTopik.get(x.topik_id) ?? null) : null, lanjutan: lanjutanDari(x.topik_id, prasyaratSesi, namaSemua) }] : []
+    return x ? [{ id, tipe: x.type, prompt: x.prompt, opsi: x.options, sumber: x.sumber_soal, bagian: bagian[id] ?? 'inti', topikId: x.topik_id, topik: x.topik_id ? (namaTopik.get(x.topik_id) ?? null) : null, lanjutan: lanjutanDari(x.topik_id, prasyaratSesi, namaSemua) }] : []
   })
+  // Kartu "Ingat dulu": topik baru, atau topik yang pada sesi terakhirnya salah ≥ 2.
+  const idLama = [...new Set(semuaJawab.filter((j) => j.sesi_id !== sesi!.id).map((j) => j.butir_id))]
+  const topikLama = new Map<string, string>()
+  for (let i = 0; i < idLama.length; i += 200) {
+    const { data: tl } = await admin.from('question_bank_items').select('id,topik_id').in('id', idLama.slice(i, i + 200))
+    for (const x of (tl ?? []) as { id: string; topik_id: string | null }[]) if (x.topik_id) topikLama.set(x.id, x.topik_id)
+  }
+  const hariDari = new Map(semuaSesi.map((x) => [x.id, x.hari_ke]))
+  const perSesi = new Map<string, Map<string, { soal: number; salah: number }>>()
+  for (const j of semuaJawab) {
+    const t = topikLama.get(j.butir_id)
+    if (!t || j.sesi_id === sesi!.id) continue
+    const m = perSesi.get(t) ?? new Map<string, { soal: number; salah: number }>()
+    const c = m.get(j.sesi_id) ?? { soal: 0, salah: 0 }
+    m.set(j.sesi_id, { soal: c.soal + 1, salah: c.salah + (j.benar ? 0 : 1) })
+    perSesi.set(t, m)
+  }
+  const riwayatIngat = new Map<string, { soal: number; salah: number }[]>()
+  for (const [t, m] of perSesi) riwayatIngat.set(t, [...m.entries()].sort((a, b) => (hariDari.get(a[0]) ?? 0) - (hariDari.get(b[0]) ?? 0)).map(([, v]) => v))
+  const topikInti = [...peta.values()].filter((x) => bagian[x.id] !== 'pemanasan').map((x) => x.topik_id).filter((t): t is string => !!t)
   return {
     jenis: 'sesi',
+    ingat: perluIngat(topikInti, riwayatIngat),
     ringkasan: await rgk(hariKe),
     sesiId: sesi.id,
     jenisHari: (sesi.alasan as { cek?: boolean } | null)?.cek ? 'cek' : sesi.jenis,
@@ -734,7 +757,7 @@ export async function tambahTantangan(kode: string, sesiId: string): Promise<But
     .eq('id', sesiId)
     .eq('butir_ids', `{${s.butir_ids.join(',')}}`)
   if (error) return null
-  return { id: x.id, tipe: x.type, prompt: x.prompt, opsi: x.options, sumber: x.sumber_soal, bagian: 'tantangan', topik: x.topik_id ? (namaT.get(x.topik_id) ?? null) : null, lanjutan: lanjutanDari(x.topik_id, prasyaratT, namaSemuaT) }
+  return { id: x.id, tipe: x.type, prompt: x.prompt, opsi: x.options, sumber: x.sumber_soal, bagian: 'tantangan', topikId: x.topik_id, topik: x.topik_id ? (namaT.get(x.topik_id) ?? null) : null, lanjutan: lanjutanDari(x.topik_id, prasyaratT, namaSemuaT) }
 }
 
 /** Untuk admin: ringkasan kemajuan seorang peserta yang rencananya aktif atau dijeda. */

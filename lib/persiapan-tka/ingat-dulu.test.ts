@@ -1,0 +1,33 @@
+/* eslint-disable @typescript-eslint/ban-ts-comment */
+// @ts-nocheck
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { KARTU_INGAT, kartuIngat, perluIngat } from './ingat-dulu.ts'
+
+const kata = (k) => [k.inti, ...k.langkah, k.contoh.soal, k.contoh.jawab].join(' ').split(/\s+/).length
+
+test('19 topik AC-13..AC-31 masing-masing punya satu kartu', () => {
+  const ids = KARTU_INGAT.map((k) => k.topikId)
+  assert.equal(new Set(ids).size, 19)
+  for (let i = 13; i <= 31; i++) assert.ok(kartuIngat(`AC-${i}`), `AC-${i}`)
+})
+test('kartu singkat: ≤ 85 kata, 1–3 langkah, ada contoh', () => {
+  for (const k of KARTU_INGAT) {
+    assert.ok(kata(k) <= 85, `${k.topikId} ${kata(k)} kata`)
+    assert.ok(k.langkah.length >= 1 && k.langkah.length <= 3, k.topikId)
+    assert.ok(k.contoh.soal && k.contoh.jawab, k.topikId)
+  }
+})
+test('perluIngat: topik baru muncul; topik yang kemarin sulit muncul; selain itu tidak', () => {
+  const r = new Map([
+    ['AC-13', [{ soal: 3, salah: 0 }]],
+    ['AC-14', [{ soal: 3, salah: 1 }, { soal: 3, salah: 2 }]],
+    ['AC-15', [{ soal: 3, salah: 3 }, { soal: 3, salah: 0 }]],
+  ])
+  assert.deepEqual(perluIngat(['AC-13', 'AC-14', 'AC-15', 'AC-16'], r, 5), ['AC-14', 'AC-16'])
+})
+test('perluIngat: dibatasi maks dan tidak ganda; topik tanpa kartu dilewati', () => {
+  assert.equal(perluIngat(['AC-16', 'AC-17', 'AC-18'], new Map()).length, 2)
+  assert.deepEqual(perluIngat(['AC-16', 'AC-16'], new Map()), ['AC-16'])
+  assert.deepEqual(perluIngat(['AC-05'], new Map()), [])
+})

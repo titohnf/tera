@@ -2,6 +2,7 @@
 
 import { useState, useTransition } from 'react'
 import InputSoal from '@/components/belajar/InputSoal'
+import KartuIngat from '@/components/persiapan/KartuIngat'
 import IsiSoal from '@/components/belajar/IsiSoal'
 import type { SoalSesi } from '@/lib/belajar/sesi'
 import type { TipeSoal, OpsiSoal } from '@/lib/belajar/tipe-soal'
@@ -256,6 +257,8 @@ export default function SesiHarian({
           )}
         </div>
       )}
+
+      {umpan && !umpan.benar && <KartuIngat topikId={b.topikId} nama={b.topik} label="INGAT LAGI" />}
 
       {galat && <p className="text-sm text-red-600">Jawabanmu belum terkirim. Coba lagi sebentar.</p>}
 
