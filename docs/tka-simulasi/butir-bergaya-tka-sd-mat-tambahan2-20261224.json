@@ -1,0 +1,956 @@
+[
+ {
+  "topik": "AC-16",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Sebuah diagram batang menunjukkan banyak botol air mineral yang terjual di kantin sekolah selama lima hari: Senin 24, Selasa 18, Rabu 30, Kamis 36, Jumat 12 botol.\n\n[pertanyaan]\n\nSelisih penjualan hari tertinggi dan hari terendah adalah … botol.",
+  "options": {
+   "choices": [
+    "18",
+    "24",
+    "48",
+    "12"
+   ]
+  },
+  "ans": "24",
+  "ex": "Penjualan tertinggi 36 botol (Kamis) dan terendah 12 botol (Jumat). Selisihnya 36 - 12 = 24 botol."
+ },
+ {
+  "topik": "AC-16",
+  "type": "mcq_multi",
+  "bloom": 3,
+  "prompt": "Sebuah diagram batang menunjukkan banyak botol air mineral yang terjual di kantin sekolah selama lima hari: Senin 24, Selasa 18, Rabu 30, Kamis 36, Jumat 12 botol.\n\n[pertanyaan]\n\nPernyataan manakah yang benar?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Jumlah penjualan lima hari adalah 100 botol.",
+    "Penjualan hari Rabu lebih banyak daripada hari Selasa.",
+    "Penjualan hari Senin sama dengan hari Rabu.",
+    "Penjualan hari Kamis dua kali penjualan hari Selasa.",
+    "Penjualan hari Jumat paling sedikit."
+   ]
+  },
+  "ans": [
+   "Penjualan hari Rabu lebih banyak daripada hari Selasa.",
+   "Penjualan hari Kamis dua kali penjualan hari Selasa.",
+   "Penjualan hari Jumat paling sedikit."
+  ],
+  "ex": "Rabu (30) lebih banyak dari Selasa (18): benar. Kamis (36) = 2 x Selasa (18): benar. Jumat (12) paling sedikit: benar. Senin (24) tidak sama dengan Rabu (30). Jumlah seluruhnya 24 + 18 + 30 + 36 + 12 = 120, bukan 100."
+ },
+ {
+  "topik": "AC-16",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Sebuah diagram batang menunjukkan banyak botol air mineral yang terjual di kantin sekolah selama lima hari: Senin 24, Selasa 18, Rabu 30, Kamis 36, Jumat 12 botol.\n\n[pertanyaan]\n\nRata-rata penjualan botol per hari adalah ….",
+  "options": {
+   "choices": [
+    "30",
+    "22",
+    "25",
+    "24"
+   ]
+  },
+  "ans": "24",
+  "ex": "Jumlah seluruhnya 120 botol selama 5 hari. Rata-rata = 120 : 5 = 24 botol per hari."
+ },
+ {
+  "topik": "AC-16",
+  "type": "mcq_multi",
+  "bloom": 4,
+  "prompt": "Sebuah diagram batang menunjukkan banyak botol air mineral yang terjual di kantin sekolah selama lima hari: Senin 24, Selasa 18, Rabu 30, Kamis 36, Jumat 12 botol.\n\n[pertanyaan]\n\nPada hari apa saja penjualan lebih banyak daripada rata-rata?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Jumat",
+    "Senin",
+    "Kamis",
+    "Selasa",
+    "Rabu"
+   ]
+  },
+  "ans": [
+   "Kamis",
+   "Rabu"
+  ],
+  "ex": "Rata-rata 24 botol per hari. Hari dengan penjualan lebih dari 24 adalah Rabu (30) dan Kamis (36). Senin tepat 24, sama dengan rata-rata sehingga tidak lebih banyak. Selasa (18) dan Jumat (12) di bawah rata-rata."
+ },
+ {
+  "topik": "AC-16",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Sebuah diagram batang menunjukkan banyak botol air mineral yang terjual di kantin sekolah selama lima hari: Senin 24, Selasa 18, Rabu 30, Kamis 36, Jumat 12 botol.\n\n[pertanyaan]\n\nPenurunan penjualan terbesar dari satu hari ke hari berikutnya terjadi dari ….",
+  "options": {
+   "choices": [
+    "Senin ke Selasa",
+    "Selasa ke Rabu",
+    "Rabu ke Kamis",
+    "Kamis ke Jumat"
+   ]
+  },
+  "ans": "Kamis ke Jumat",
+  "ex": "Perubahan antarhari: Senin ke Selasa turun 6, Selasa ke Rabu naik 12, Rabu ke Kamis naik 6, Kamis ke Jumat turun 24. Penurunan terbesar 24 botol, dari Kamis ke Jumat."
+ },
+ {
+  "topik": "AC-16",
+  "type": "statement_grid",
+  "bloom": 4,
+  "prompt": "Seorang pedagang membuat diagram batang untuk membandingkan penjualan dua toko bulan ini: Toko A 60 pesanan dan Toko B 40 pesanan. Pada diagram itu, garis angka di sisi kiri dimulai dari 30 (bukan dari 0), sehingga batang Toko A tampak tiga kali setinggi batang Toko B.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Pesanan Toko A sebenarnya tiga kali pesanan Toko B.",
+    "Diagram itu dapat menyesatkan pembaca karena garis angkanya tidak dimulai dari 0.",
+    "Pesanan Toko A sebenarnya 20 lebih banyak daripada Toko B."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    false,
+    true,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Tinggi batang dihitung dari 30: Toko A 60 - 30 = 30 dan Toko B 40 - 30 = 10, sehingga tampak tiga kali. Padahal 60 bukan tiga kali 40 (tiga kali 40 adalah 120). Garis angka yang tidak dimulai dari 0 membuat diagram menyesatkan. Selisih sebenarnya 60 - 40 = 20 pesanan."
+ },
+ {
+  "topik": "AC-16",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Sebuah diagram batang menunjukkan banyak botol air mineral yang terjual di kantin sekolah selama lima hari: Senin 24, Selasa 18, Rabu 30, Kamis 36, Jumat 12 botol.\n\n[pertanyaan]\n\nBanyak botol yang terjual pada hari Rabu dan Kamis bersama adalah ….",
+  "options": {
+   "choices": [
+    "66",
+    "54",
+    "72",
+    "60"
+   ]
+  },
+  "ans": "66",
+  "ex": "Rabu 30 botol dan Kamis 36 botol. Jumlahnya 30 + 36 = 66 botol."
+ },
+ {
+  "topik": "AC-16",
+  "type": "statement_grid",
+  "bloom": 4,
+  "prompt": "Sebuah diagram batang menunjukkan banyak botol air mineral yang terjual di kantin sekolah selama lima hari: Senin 24, Selasa 18, Rabu 30, Kamis 36, Jumat 12 botol.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Penjualan hari Kamis adalah tiga kali penjualan hari Jumat.",
+    "Penjualan hari Senin dan Selasa jika digabung sama dengan penjualan hari Kamis.",
+    "Penjualan hari Selasa setengah dari penjualan hari Kamis."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Kamis 36 = 3 x 12 (Jumat): benar. Senin + Selasa = 24 + 18 = 42, tidak sama dengan 36: salah. Selasa 18 adalah setengah dari Kamis 36: benar. Jadi pernyataan 1 dan 3 benar, pernyataan 2 salah."
+ },
+ {
+  "topik": "AC-20",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Bu Nila menuliskan empat bilangan di papan tulis: 1/2, 48%, 2/5, dan 0,45.\n\n[pertanyaan]\n\nUrutan bilangan dari yang terkecil sampai terbesar adalah ….",
+  "options": {
+   "choices": [
+    "2/5, 0,45, 1/2, 48%",
+    "2/5, 0,45, 48%, 1/2",
+    "2/5, 48%, 0,45, 1/2",
+    "0,45, 2/5, 48%, 1/2"
+   ]
+  },
+  "ans": "2/5, 0,45, 48%, 1/2",
+  "ex": "Ubah semuanya ke desimal: 2/5 = 0,40; 0,45; 48% = 0,48; 1/2 = 0,50. Urutan terkecil ke terbesar: 2/5, 0,45, 48%, 1/2."
+ },
+ {
+  "topik": "AC-20",
+  "type": "mcq_multi",
+  "bloom": 3,
+  "prompt": "Dalam permainan kartu bilangan, Rio harus memilih semua kartu yang nilainya lebih besar dari 0,6.\n\n[pertanyaan]\n\nKartu manakah yang harus dipilih Rio?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "5/8",
+    "0,6",
+    "3/5",
+    "0,65",
+    "3/4",
+    "55%"
+   ]
+  },
+  "ans": [
+   "5/8",
+   "0,65",
+   "3/4"
+  ],
+  "ex": "0,6 = 3/5. Nilai kartu: 3/4 = 0,75; 55% = 0,55; 0,65; 5/8 = 0,625; 0,6; 3/5 = 0,6. Yang lebih besar dari 0,6 adalah 3/4, 0,65, dan 5/8. Kartu 55% lebih kecil, sedangkan 0,6 dan 3/5 sama dengan 0,6."
+ },
+ {
+  "topik": "AC-20",
+  "type": "statement_grid",
+  "bloom": 3,
+  "prompt": "Tiga murid membandingkan bilangan yang mereka dapat dari undian.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "0,35 lebih kecil daripada 3/8.",
+    "1/4 sama dengan 25%.",
+    "0,7 lebih besar daripada 3/4."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "3/8 = 0,375 sehingga 0,35 lebih kecil: benar. 1/4 = 0,25 = 25%: benar. 3/4 = 0,75 sehingga 0,7 lebih kecil dari 3/4: salah."
+ },
+ {
+  "topik": "AC-20",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Empat siswa melaporkan bagian tugas yang sudah mereka selesaikan: Adi 0,7 bagian, Beni 2/3 bagian, Cici 68% bagian, dan Dewi 5/8 bagian.\n\n[pertanyaan]\n\nSiswa yang paling banyak menyelesaikan tugasnya adalah ….",
+  "options": {
+   "choices": [
+    "Adi",
+    "Beni",
+    "Dewi",
+    "Cici"
+   ]
+  },
+  "ans": "Adi",
+  "ex": "Ubah ke desimal: Adi 0,70; Beni 2/3 = 0,667; Cici 0,68; Dewi 5/8 = 0,625. Nilai terbesar 0,70 milik Adi."
+ },
+ {
+  "topik": "AC-20",
+  "type": "mcq_multi",
+  "bloom": 3,
+  "prompt": "Pak Dodi membagi sebuah kebun. Bagian yang ditanami jagung adalah 3/4 dari seluruh kebun.\n\n[pertanyaan]\n\nBentuk manakah yang menyatakan bagian yang sama dengan 3/4?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "75%",
+    "0,7",
+    "0,75",
+    "6/8",
+    "34%",
+    "4/3"
+   ]
+  },
+  "ans": [
+   "75%",
+   "0,75",
+   "6/8"
+  ],
+  "ex": "3/4 = 0,75 = 75%. 6/8 juga sama dengan 3/4 (dibagi 2). 0,7 lebih kecil, 4/3 lebih dari satu, dan 34% jauh lebih kecil."
+ },
+ {
+  "topik": "AC-20",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Pada garis bilangan, Sari menandai titik 0,4 dan titik 3/5.\n\n[pertanyaan]\n\nBilangan yang terletak di antara 0,4 dan 3/5 adalah ….",
+  "options": {
+   "choices": [
+    "35%",
+    "0,65",
+    "55%",
+    "7/10"
+   ]
+  },
+  "ans": "55%",
+  "ex": "0,4 = 40% dan 3/5 = 60%. Bilangan di antaranya harus lebih dari 40% dan kurang dari 60%. 55% memenuhi. 35% kurang dari 40%, sedangkan 0,65 dan 7/10 (70%) lebih dari 60%."
+ },
+ {
+  "topik": "AC-20",
+  "type": "statement_grid",
+  "bloom": 3,
+  "prompt": "Tiga bilangan ditulis dalam bentuk berbeda: 1/5, 0,25, dan 30%.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Bilangan terkecil adalah 1/5.",
+    "Bilangan terbesar adalah 0,25.",
+    "Urutan dari terbesar adalah 30%, 0,25, 1/5."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "1/5 = 0,20; 0,25; 30% = 0,30. Terkecil 1/5 (benar). Terbesar 30%, bukan 0,25 (salah). Urutan dari terbesar: 30%, 0,25, 1/5 (benar)."
+ },
+ {
+  "topik": "AC-20",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Empat gelas yang sama besar berisi sirup: gelas P terisi 0,4 bagian, gelas Q terisi 3/8 bagian, gelas R terisi 35%, dan gelas S terisi 2/5 bagian.\n\n[pertanyaan]\n\nGelas yang isinya paling sedikit adalah ….",
+  "options": {
+   "choices": [
+    "gelas R",
+    "gelas P",
+    "gelas S",
+    "gelas Q"
+   ]
+  },
+  "ans": "gelas R",
+  "ex": "Ubah ke desimal: P = 0,40; Q = 3/8 = 0,375; R = 35% = 0,35; S = 2/5 = 0,40. Nilai terkecil 0,35, yaitu gelas R."
+ },
+ {
+  "topik": "AC-21",
+  "type": "mcq_multi",
+  "bloom": 3,
+  "prompt": "Dalam permainan kartu, Nina hanya boleh mengambil kartu bertuliskan bilangan prima.\n\n[pertanyaan]\n\nKartu manakah yang boleh diambil Nina?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "15",
+    "23",
+    "27",
+    "11",
+    "21",
+    "17"
+   ]
+  },
+  "ans": [
+   "23",
+   "11",
+   "17"
+  ],
+  "ex": "Bilangan prima hanya punya dua faktor, yaitu 1 dan bilangan itu sendiri. 11, 17, dan 23 prima. 15 = 3 x 5, 21 = 3 x 7, dan 27 = 3 x 9 bukan prima."
+ },
+ {
+  "topik": "AC-21",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Lampu merah menyala setiap 12 detik dan lampu kuning menyala setiap 18 detik. Keduanya baru saja menyala bersamaan.\n\n[pertanyaan]\n\nKeduanya akan menyala bersamaan lagi setelah … detik.",
+  "options": {
+   "choices": [
+    "36",
+    "72",
+    "54",
+    "6"
+   ]
+  },
+  "ans": "36",
+  "ex": "Waktu menyala bersamaan adalah KPK dari 12 dan 18. 12 = 2 x 2 x 3 dan 18 = 2 x 3 x 3, sehingga KPK = 2 x 2 x 3 x 3 = 36 detik."
+ },
+ {
+  "topik": "AC-21",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Ibu memiliki 24 kue cokelat dan 36 kue keju. Ibu ingin membuat bingkisan yang isinya sama persis, dan semua kue habis terpakai.\n\n[pertanyaan]\n\nBanyak bingkisan paling banyak yang dapat dibuat Ibu adalah ….",
+  "options": {
+   "choices": [
+    "72",
+    "12",
+    "6",
+    "24"
+   ]
+  },
+  "ans": "12",
+  "ex": "Banyak bingkisan paling banyak adalah FPB dari 24 dan 36. Faktor 24: 1, 2, 3, 4, 6, 8, 12, 24. Faktor 36: 1, 2, 3, 4, 6, 9, 12, 18, 36. Faktor persekutuan terbesar adalah 12."
+ },
+ {
+  "topik": "AC-21",
+  "type": "statement_grid",
+  "bloom": 3,
+  "prompt": "Pak Eko menuliskan beberapa pernyataan tentang bilangan 28.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "28 memiliki 6 faktor.",
+    "7 adalah faktor prima dari 28.",
+    "28 adalah bilangan prima."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Faktor 28 adalah 1, 2, 4, 7, 14, dan 28 (6 faktor): benar. 28 : 7 = 4 sehingga 7 faktor 28 dan 7 prima: benar. 28 punya lebih dari dua faktor sehingga bukan prima: salah."
+ },
+ {
+  "topik": "AC-21",
+  "type": "mcq_multi",
+  "bloom": 4,
+  "prompt": "Bu Mina mencari bilangan yang dapat membagi 24 dan 36 tanpa sisa.\n\n[pertanyaan]\n\nBilangan manakah yang merupakan faktor persekutuan dari 24 dan 36?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "18",
+    "9",
+    "8",
+    "12",
+    "4",
+    "6"
+   ]
+  },
+  "ans": [
+   "12",
+   "4",
+   "6"
+  ],
+  "ex": "Faktor persekutuan 24 dan 36 adalah 1, 2, 3, 4, 6, dan 12. Maka 4, 6, dan 12 benar. 8 faktor 24 tetapi bukan faktor 36. 9 dan 18 faktor 36 tetapi bukan faktor 24."
+ },
+ {
+  "topik": "AC-21",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Seorang pedagang memiliki 48 apel, 72 jeruk, dan 60 salak. Ia ingin menata ketiganya ke dalam keranjang yang isinya sama, tanpa sisa.\n\n[pertanyaan]\n\nBanyak keranjang paling banyak yang dapat dibuat adalah ….",
+  "options": {
+   "choices": [
+    "12",
+    "8",
+    "6",
+    "24"
+   ]
+  },
+  "ans": "12",
+  "ex": "Banyak keranjang adalah FPB dari 48, 72, dan 60. FPB 48 dan 72 adalah 24, lalu FPB 24 dan 60 adalah 12. Jadi paling banyak 12 keranjang."
+ },
+ {
+  "topik": "AC-21",
+  "type": "statement_grid",
+  "bloom": 3,
+  "prompt": "Dua bilangan yang dibahas di kelas adalah 8 dan 12.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "KPK dari 8 dan 12 adalah 24.",
+    "FPB dari 8 dan 12 adalah 2.",
+    "FPB dari 8 dan 12 adalah 4."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Kelipatan 8: 8, 16, 24; kelipatan 12: 12, 24. KPK = 24 (benar). Faktor persekutuan 8 dan 12 adalah 1, 2, 4, sehingga FPB = 4. Pernyataan FPB = 2 salah dan FPB = 4 benar."
+ },
+ {
+  "topik": "AC-21",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Bus A berangkat dari terminal setiap 8 menit dan bus B setiap 12 menit. Pada pukul 06.00 keduanya berangkat bersamaan.\n\n[pertanyaan]\n\nKeduanya berangkat bersamaan lagi pada pukul ….",
+  "options": {
+   "choices": [
+    "06.24",
+    "06.36",
+    "06.48",
+    "06.20"
+   ]
+  },
+  "ans": "06.24",
+  "ex": "Waktu berangkat bersama adalah KPK dari 8 dan 12, yaitu 24 menit. Jadi bus berangkat bersamaan lagi pada pukul 06.00 + 24 menit = 06.24."
+ },
+ {
+  "topik": "AC-25",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Dalam sebuah teka-teki, Wawan harus menghitung 12 pangkat dua ditambah 5 pangkat tiga.\n\n[pertanyaan]\n\nHasil perhitungan Wawan adalah ….",
+  "options": {
+   "choices": [
+    "149",
+    "269",
+    "159",
+    "174"
+   ]
+  },
+  "ans": "269",
+  "ex": "12 pangkat dua = 12 x 12 = 144. 5 pangkat tiga = 5 x 5 x 5 = 125. Jumlahnya 144 + 125 = 269."
+ },
+ {
+  "topik": "AC-25",
+  "type": "mcq_multi",
+  "bloom": 3,
+  "prompt": "Dalam permainan kartu, Eka harus memilih kartu yang bilangannya merupakan kuadrat dari suatu bilangan bulat.\n\n[pertanyaan]\n\nKartu manakah yang harus dipilih Eka?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "121",
+    "81",
+    "64",
+    "36",
+    "48",
+    "90"
+   ]
+  },
+  "ans": [
+   "121",
+   "81",
+   "64",
+   "36"
+  ],
+  "ex": "36 = 6 x 6, 64 = 8 x 8, 81 = 9 x 9, dan 121 = 11 x 11. 48 dan 90 tidak dapat ditulis sebagai bilangan bulat dikali dirinya sendiri."
+ },
+ {
+  "topik": "AC-25",
+  "type": "statement_grid",
+  "bloom": 3,
+  "prompt": "Dalam pelajaran akar, Bu Tuti menuliskan beberapa pernyataan di papan.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Akar pangkat dua dari 144 adalah 12.",
+    "Akar pangkat tiga dari 27 adalah 9.",
+    "Akar pangkat dua dari 49 ditambah akar pangkat dua dari 25 adalah 12."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "12 x 12 = 144 sehingga akarnya 12: benar. 9 pangkat tiga = 729, bukan 27, karena 3 x 3 x 3 = 27 sehingga akar pangkat tiganya 3: salah. Akar 49 = 7 dan akar 25 = 5, jumlahnya 12: benar."
+ },
+ {
+  "topik": "AC-25",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Sebuah kebun berbentuk persegi memiliki luas 196 m2. Kebun itu akan dipagari kawat di seluruh sisinya.\n\n[pertanyaan]\n\nPanjang kawat yang diperlukan adalah … m.",
+  "options": {
+   "choices": [
+    "14",
+    "49",
+    "28",
+    "56"
+   ]
+  },
+  "ans": "56",
+  "ex": "Luas persegi = sisi x sisi = 196, sehingga sisi = akar pangkat dua dari 196 = 14 m. Keliling = 4 x 14 = 56 m."
+ },
+ {
+  "topik": "AC-25",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Sebuah bak air berbentuk kubus berisi penuh 512 liter air. Satu liter sama dengan 1 dm3.\n\n[pertanyaan]\n\nPanjang rusuk bak itu adalah … dm.",
+  "options": {
+   "choices": [
+    "8",
+    "64",
+    "16",
+    "12"
+   ]
+  },
+  "ans": "8",
+  "ex": "Volume kubus = rusuk x rusuk x rusuk = 512 dm3. Karena 8 x 8 x 8 = 512, panjang rusuknya 8 dm (akar pangkat tiga dari 512)."
+ },
+ {
+  "topik": "AC-25",
+  "type": "mcq_multi",
+  "bloom": 3,
+  "prompt": "Dina mengerjakan latihan bilangan berpangkat dan menuliskan beberapa hasil.\n\n[pertanyaan]\n\nPernyataan manakah yang benar?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "10 pangkat dua sama dengan 100.",
+    "2 pangkat tiga sama dengan 8.",
+    "4 pangkat tiga sama dengan 64.",
+    "3 pangkat dua sama dengan 6.",
+    "5 pangkat dua sama dengan 10."
+   ]
+  },
+  "ans": [
+   "10 pangkat dua sama dengan 100.",
+   "2 pangkat tiga sama dengan 8.",
+   "4 pangkat tiga sama dengan 64."
+  ],
+  "ex": "2 x 2 x 2 = 8 (benar), 10 x 10 = 100 (benar), 4 x 4 x 4 = 64 (benar). 3 pangkat dua = 9, bukan 6, dan 5 pangkat dua = 25, bukan 10."
+ },
+ {
+  "topik": "AC-25",
+  "type": "statement_grid",
+  "bloom": 4,
+  "prompt": "Pak Rudi menghitung beberapa bilangan berpangkat dan akar untuk soal ujian.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Akar pangkat tiga dari 1.000 ditambah akar pangkat dua dari 144 hasilnya 22.",
+    "Kuadrat dari 15 adalah 225.",
+    "Akar pangkat dua dari 100 sama dengan akar pangkat tiga dari 125."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Akar pangkat tiga 1.000 = 10 dan akar pangkat dua 144 = 12, jumlahnya 22: benar. 15 x 15 = 225: benar. Akar pangkat dua dari 100 adalah 10, sedangkan akar pangkat tiga dari 125 adalah 5 (karena 5 x 5 x 5 = 125), sehingga keduanya tidak sama: salah."
+ },
+ {
+  "topik": "AC-25",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Dua kebun berbentuk persegi. Kebun pertama bersisi 15 m dan kebun kedua bersisi 12 m.\n\n[pertanyaan]\n\nSelisih luas kedua kebun itu adalah … m2.",
+  "options": {
+   "choices": [
+    "3",
+    "9",
+    "81",
+    "27"
+   ]
+  },
+  "ans": "81",
+  "ex": "Luas kebun pertama = 15 x 15 = 225 m2. Luas kebun kedua = 12 x 12 = 144 m2. Selisihnya 225 - 144 = 81 m2."
+ },
+ {
+  "topik": "AC-27",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Sebuah lapangan berbentuk persegi panjang memiliki luas 168 m2 dan lebar 12 m.\n\n[pertanyaan]\n\nPanjang lapangan itu adalah … m.",
+  "options": {
+   "choices": [
+    "156",
+    "12",
+    "21",
+    "14"
+   ]
+  },
+  "ans": "14",
+  "ex": "Luas = panjang x lebar, sehingga panjang = luas : lebar = 168 : 12 = 14 m."
+ },
+ {
+  "topik": "AC-27",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Sebuah segitiga memiliki luas 90 cm2 dan panjang alas 15 cm.\n\n[pertanyaan]\n\nTinggi segitiga itu adalah … cm.",
+  "options": {
+   "choices": [
+    "24",
+    "12",
+    "3",
+    "6"
+   ]
+  },
+  "ans": "12",
+  "ex": "Luas segitiga = 1/2 x alas x tinggi. 90 = 1/2 x 15 x tinggi, sehingga tinggi = (2 x 90) : 15 = 180 : 15 = 12 cm."
+ },
+ {
+  "topik": "AC-27",
+  "type": "statement_grid",
+  "bloom": 3,
+  "prompt": "Sebuah kolam renang berbentuk persegi panjang memiliki luas 300 m2 dan panjang 25 m.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Lebar kolam adalah 12 m.",
+    "Keliling kolam adalah 74 m.",
+    "Lebar kolam adalah 275 m."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Lebar = luas : panjang = 300 : 25 = 12 m (benar). Keliling = 2 x (25 + 12) = 74 m (benar). Lebar 275 m diperoleh dengan mengurangi, padahal harus membagi (salah)."
+ },
+ {
+  "topik": "AC-27",
+  "type": "mcq_multi",
+  "bloom": 3,
+  "prompt": "Sebuah petak sawah berbentuk persegi panjang memiliki luas 48 m2.\n\n[pertanyaan]\n\nPasangan panjang dan lebar manakah yang mungkin untuk petak itu?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "2 m x 25 m",
+    "3 m x 16 m",
+    "6 m x 8 m",
+    "5 m x 10 m",
+    "4 m x 12 m",
+    "7 m x 7 m"
+   ]
+  },
+  "ans": [
+   "3 m x 16 m",
+   "6 m x 8 m",
+   "4 m x 12 m"
+  ],
+  "ex": "Luas = panjang x lebar. 6 x 8 = 48, 4 x 12 = 48, dan 3 x 16 = 48. 5 x 10 = 50, 7 x 7 = 49, dan 2 x 25 = 50 tidak sama dengan 48."
+ },
+ {
+  "topik": "AC-27",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Sebuah lahan berbentuk persegi panjang luasnya 1,5 hektare dan lebarnya 100 m. (1 hektare = 10.000 m2)\n\n[pertanyaan]\n\nPanjang lahan itu adalah … m.",
+  "options": {
+   "choices": [
+    "150",
+    "50",
+    "15",
+    "1.500"
+   ]
+  },
+  "ans": "150",
+  "ex": "Luas = 1,5 x 10.000 = 15.000 m2. Panjang = luas : lebar = 15.000 : 100 = 150 m."
+ },
+ {
+  "topik": "AC-27",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Sebuah halaman berbentuk persegi panjang memiliki luas 360 m2 dan keliling 78 m. Panjangnya lebih dari lebarnya.\n\n[pertanyaan]\n\nPanjang halaman itu adalah … m.",
+  "options": {
+   "choices": [
+    "39",
+    "24",
+    "15",
+    "18"
+   ]
+  },
+  "ans": "24",
+  "ex": "Setengah keliling = 78 : 2 = 39 m, yaitu panjang ditambah lebar. Cari dua bilangan berjumlah 39 dan berhasil kali 360: 24 + 15 = 39 dan 24 x 15 = 360. Jadi panjangnya 24 m dan lebarnya 15 m."
+ },
+ {
+  "topik": "AC-27",
+  "type": "statement_grid",
+  "bloom": 4,
+  "prompt": "Sebuah jajargenjang memiliki luas 84 cm2 dan panjang alas 12 cm.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Tinggi jajargenjang itu adalah 7 cm.",
+    "Tinggi jajargenjang itu adalah 72 cm.",
+    "Jika alasnya diperpanjang menjadi 14 cm dengan luas tetap, tingginya menjadi 6 cm."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Luas jajargenjang = alas x tinggi, sehingga tinggi = 84 : 12 = 7 cm (benar). 72 diperoleh dengan mengurangi 84 - 12, padahal harus membagi (salah). Dengan alas 14 cm, tinggi = 84 : 14 = 6 cm (benar)."
+ },
+ {
+  "topik": "AC-27",
+  "type": "mcq_multi",
+  "bloom": 4,
+  "prompt": "Sebuah jajargenjang dari kertas karton akan dibuat dengan luas 84 cm2.\n\n[pertanyaan]\n\nUkuran alas dan tinggi manakah yang menghasilkan luas 84 cm2?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "alas 21 cm, tinggi 4 cm",
+    "alas 14 cm, tinggi 6 cm",
+    "alas 10 cm, tinggi 8 cm",
+    "alas 12 cm, tinggi 7 cm",
+    "alas 7 cm, tinggi 13 cm",
+    "alas 8 cm, tinggi 9 cm"
+   ]
+  },
+  "ans": [
+   "alas 21 cm, tinggi 4 cm",
+   "alas 14 cm, tinggi 6 cm",
+   "alas 12 cm, tinggi 7 cm"
+  ],
+  "ex": "Luas jajargenjang = alas x tinggi. 12 x 7 = 84, 14 x 6 = 84, dan 21 x 4 = 84. 10 x 8 = 80, 8 x 9 = 72, dan 7 x 13 = 91."
+ },
+ {
+  "topik": "AC-29",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Pada pukul 04.00 tepat, jarum pendek dan jarum panjang sebuah jam membentuk sudut. Satu putaran penuh jam adalah 360 derajat dan jarak antarangka adalah 30 derajat.\n\n[pertanyaan]\n\nBesar sudut terkecil yang dibentuk kedua jarum adalah ….",
+  "options": {
+   "choices": [
+    "120°",
+    "60°",
+    "90°",
+    "240°"
+   ]
+  },
+  "ans": "120°",
+  "ex": "Pukul 04.00, jarum panjang di angka 12 dan jarum pendek di angka 4. Jarak 4 angka x 30° = 120°."
+ },
+ {
+  "topik": "AC-29",
+  "type": "mcq_multi",
+  "bloom": 3,
+  "prompt": "Ani mengamati jam dinding. Pada jam tepat tertentu kedua jarum membentuk sudut siku-siku (90 derajat). Jarak antarangka pada jam adalah 30 derajat.\n\n[pertanyaan]\n\nPukul berapakah kedua jarum membentuk sudut siku-siku?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "03.00",
+    "02.00",
+    "06.00",
+    "09.00",
+    "04.00"
+   ]
+  },
+  "ans": [
+   "03.00",
+   "09.00"
+  ],
+  "ex": "Sudut 90° berarti jarak 3 angka. Pukul 03.00 dan 09.00 memberi jarak 3 angka (pukul 09.00: dari angka 9 ke angka 12 juga 3 angka). Pukul 02.00 = 60°, 04.00 = 120°, dan 06.00 = 180°."
+ },
+ {
+  "topik": "AC-29",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Sebatang kayu disandarkan pada sebuah tongkat lurus sehingga terbentuk dua sudut pada satu sisi tongkat. Salah satu sudutnya 125 derajat.\n\n[pertanyaan]\n\nBesar sudut yang satunya lagi adalah ….",
+  "options": {
+   "choices": [
+    "55°",
+    "45°",
+    "65°",
+    "235°"
+   ]
+  },
+  "ans": "55°",
+  "ex": "Dua sudut yang berpelurus jumlahnya 180°. Sudut lainnya = 180° - 125° = 55°."
+ },
+ {
+  "topik": "AC-29",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Atap sebuah rumah mainan berbentuk segitiga. Dua sudut pada kaki atap besarnya 65 derajat dan 50 derajat.\n\n[pertanyaan]\n\nBesar sudut puncak atap itu adalah ….",
+  "options": {
+   "choices": [
+    "115°",
+    "65°",
+    "45°",
+    "75°"
+   ]
+  },
+  "ans": "65°",
+  "ex": "Jumlah sudut dalam segitiga 180°. Sudut puncak = 180° - 65° - 50° = 65°."
+ },
+ {
+  "topik": "AC-29",
+  "type": "statement_grid",
+  "bloom": 3,
+  "prompt": "Jarak antarangka pada jam adalah 30 derajat. Seorang murid mengamati posisi jarum jam pada beberapa pukul.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Pukul 06.00 kedua jarum membentuk sudut 180°.",
+    "Pukul 05.00 kedua jarum membentuk sudut 120°.",
+    "Pukul 01.00 kedua jarum membentuk sudut 60°."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    false,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Sudut = jarak angka x 30°. Pukul 06.00: 6 x 30 = 180° (benar). Pukul 05.00: 5 x 30 = 150°, bukan 120° (salah). Pukul 01.00: 1 x 30 = 30°, bukan 60° (salah)."
+ },
+ {
+  "topik": "AC-29",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Jarum pendek sebuah jam bergerak dari angka 2 ke angka 7. Jarak antarangka pada jam adalah 30 derajat.\n\n[pertanyaan]\n\nBesar sudut yang ditempuh jarum pendek adalah ….",
+  "options": {
+   "choices": [
+    "180°",
+    "150°",
+    "210°",
+    "120°"
+   ]
+  },
+  "ans": "150°",
+  "ex": "Dari angka 2 ke angka 7 berjarak 5 angka. Sudutnya 5 x 30° = 150°."
+ },
+ {
+  "topik": "AC-29",
+  "type": "mcq_multi",
+  "bloom": 3,
+  "prompt": "Bu Wati menunjukkan berbagai sudut pada model bangun kepada murid kelas 6.\n\n[pertanyaan]\n\nPernyataan manakah yang benar?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Sudut 90° adalah sudut siku-siku.",
+    "Sudut 120° adalah sudut lancip.",
+    "Sudut 45° adalah sudut lancip.",
+    "Sudut 180° adalah sudut siku-siku.",
+    "Sudut 100° adalah sudut tumpul."
+   ]
+  },
+  "ans": [
+   "Sudut 90° adalah sudut siku-siku.",
+   "Sudut 45° adalah sudut lancip.",
+   "Sudut 100° adalah sudut tumpul."
+  ],
+  "ex": "Sudut kurang dari 90° adalah lancip, tepat 90° siku-siku, antara 90° dan 180° tumpul. Jadi 45° lancip, 90° siku-siku, dan 100° tumpul benar. 120° tumpul (bukan lancip) dan 180° adalah sudut lurus (bukan siku-siku)."
+ },
+ {
+  "topik": "AC-29",
+  "type": "statement_grid",
+  "bloom": 4,
+  "prompt": "Dua jalan lurus berpotongan di sebuah persimpangan. Salah satu sudut yang terbentuk besarnya 70 derajat.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Sudut yang berhadapan dengan sudut 70° juga 70°.",
+    "Sudut di sebelah sudut 70° (berpelurus) besarnya 110°.",
+    "Sudut di sebelah sudut 70° (berpelurus) besarnya 290°."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Dua garis lurus berpotongan membentuk sudut berhadapan yang sama besar, sehingga 70° benar. Sudut di sebelahnya berpelurus dengan 70°: 180° - 70° = 110° (benar). 290° salah karena sudut berpelurus jumlahnya 180°."
+ }
+]
