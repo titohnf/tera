@@ -1,0 +1,311 @@
+[
+ {
+  "topik": "AC-22",
+  "type": "statement_grid",
+  "bloom": 4,
+  "prompt": "Sebuah kalkulator mainan bekerja dengan langkah-langkah berikut.\n\nLangkah 1: Masukkan sebuah bilangan bulat.\nLangkah 2: Kalikan bilangan itu dengan 4.\nLangkah 3: Jika hasilnya lebih dari 30, kurangi hasil itu dengan 6. Jika tidak, tambahkan 5 pada hasil itu.\nLangkah 4: Tampilkan hasilnya.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Jika bilangan yang dimasukkan 5, hasil yang ditampilkan adalah 25.",
+    "Jika bilangan yang dimasukkan 9, hasil yang ditampilkan adalah 41.",
+    "Jika bilangan yang dimasukkan 12, hasil yang ditampilkan adalah 42."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "5 × 4 = 20, tidak lebih dari 30, jadi 20 + 5 = 25.; 9 × 4 = 36, lebih dari 30, jadi 36 − 6 = 30.; 12 × 4 = 48, lebih dari 30, jadi 48 − 6 = 42. Pernyataan kedua memakai cabang yang keliru, jadi salah."
+ },
+ {
+  "topik": "AC-22",
+  "type": "statement_grid",
+  "bloom": 4,
+  "prompt": "Sebuah program pembuat kode loker bekerja dengan langkah-langkah berikut.\n\nLangkah 1: Masukkan sebuah bilangan bulat.\nLangkah 2: Kalikan bilangan itu dengan 2.\nLangkah 3: Jika hasilnya lebih dari 50, kurangi hasil itu dengan 10. Jika tidak, tambahkan 7 pada hasil itu.\nLangkah 4: Tampilkan hasilnya.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Jika bilangan yang dimasukkan 20, hasil yang ditampilkan adalah 47.",
+    "Jika bilangan yang dimasukkan 30, hasil yang ditampilkan adalah 67.",
+    "Jika bilangan yang dimasukkan 25, hasil yang ditampilkan adalah 57."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "20 × 2 = 40, tidak lebih dari 50, jadi 40 + 7 = 47.; 30 × 2 = 60, lebih dari 50, jadi 60 − 10 = 50.; 25 × 2 = 50, tidak lebih dari 50, jadi 50 + 7 = 57. Pernyataan kedua memakai cabang yang keliru, jadi salah."
+ },
+ {
+  "topik": "AC-22",
+  "type": "statement_grid",
+  "bloom": 4,
+  "prompt": "Sebuah mesin penghitung tiket bekerja dengan langkah-langkah berikut.\n\nLangkah 1: Masukkan sebuah bilangan bulat.\nLangkah 2: Kalikan bilangan itu dengan 5.\nLangkah 3: Jika hasilnya lebih dari 40, kurangi hasil itu dengan 8. Jika tidak, tambahkan 3 pada hasil itu.\nLangkah 4: Tampilkan hasilnya.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Jika bilangan yang dimasukkan 6, hasil yang ditampilkan adalah 33.",
+    "Jika bilangan yang dimasukkan 8, hasil yang ditampilkan adalah 32.",
+    "Jika bilangan yang dimasukkan 10, hasil yang ditampilkan adalah 42."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "6 × 5 = 30, tidak lebih dari 40, jadi 30 + 3 = 33.; 8 × 5 = 40, tidak lebih dari 40, jadi 40 + 3 = 43.; 10 × 5 = 50, lebih dari 40, jadi 50 − 8 = 42. Pernyataan kedua memakai cabang yang keliru, jadi salah."
+ },
+ {
+  "topik": "AC-22",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Sebuah aplikasi pengubah angka bekerja dengan langkah-langkah berikut.\n\nLangkah 1: Masukkan sebuah bilangan bulat.\nLangkah 2: Kalikan bilangan itu dengan 3.\nLangkah 3: Jika hasilnya lebih dari 25, kurangi hasil itu dengan 4. Jika tidak, tambahkan 6 pada hasil itu.\nLangkah 4: Tampilkan hasilnya.\n\n[pertanyaan]\n\nJika bilangan yang dimasukkan 9, hasil yang ditampilkan adalah ….",
+  "options": {
+   "choices": [
+    "27",
+    "23",
+    "29",
+    "33"
+   ]
+  },
+  "ans": "23",
+  "ex": "9 × 3 = 27, lebih dari 25, jadi 27 − 4 = 23."
+ },
+ {
+  "topik": "AC-22",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Sebuah program penghitung skor bekerja dengan langkah-langkah berikut.\n\nLangkah 1: Masukkan sebuah bilangan bulat.\nLangkah 2: Kalikan bilangan itu dengan 6.\nLangkah 3: Jika hasilnya lebih dari 35, kurangi hasil itu dengan 9. Jika tidak, tambahkan 2 pada hasil itu.\nLangkah 4: Tampilkan hasilnya.\n\n[pertanyaan]\n\nJika bilangan yang dimasukkan 7, hasil yang ditampilkan adalah ….",
+  "options": {
+   "choices": [
+    "44",
+    "42",
+    "33",
+    "35"
+   ]
+  },
+  "ans": "33",
+  "ex": "7 × 6 = 42, lebih dari 35, jadi 42 − 9 = 33."
+ },
+ {
+  "topik": "AC-22",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Sebuah mesin penukar poin bekerja dengan langkah-langkah berikut.\n\nLangkah 1: Masukkan sebuah bilangan bulat.\nLangkah 2: Kalikan bilangan itu dengan 4.\nLangkah 3: Jika hasilnya lebih dari 40, kurangi hasil itu dengan 5. Jika tidak, tambahkan 8 pada hasil itu.\nLangkah 4: Tampilkan hasilnya.\n\n[pertanyaan]\n\nJika bilangan yang dimasukkan 12, hasil yang ditampilkan adalah ….",
+  "options": {
+   "choices": [
+    "51",
+    "56",
+    "48",
+    "43"
+   ]
+  },
+  "ans": "43",
+  "ex": "12 × 4 = 48, lebih dari 40, jadi 48 − 5 = 43."
+ },
+ {
+  "topik": "AC-22",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Sebuah program permainan bekerja dengan langkah-langkah berikut.\n\nLangkah 1: Masukkan sebuah bilangan bulat.\nLangkah 2: Kalikan bilangan itu dengan 7.\nLangkah 3: Jika hasilnya lebih dari 30, kurangi hasil itu dengan 10. Jika tidak, tambahkan 4 pada hasil itu.\nLangkah 4: Tampilkan hasilnya.\n\n[pertanyaan]\n\nJika bilangan yang dimasukkan 3, hasil yang ditampilkan adalah ….",
+  "options": {
+   "choices": [
+    "35",
+    "25",
+    "21",
+    "11"
+   ]
+  },
+  "ans": "25",
+  "ex": "3 × 7 = 21, tidak lebih dari 30, jadi 21 + 4 = 25."
+ },
+ {
+  "topik": "AC-22",
+  "type": "mcq_multi",
+  "bloom": 4,
+  "prompt": "Sebuah program pemberi nomor antrean bekerja dengan langkah-langkah berikut.\n\nLangkah 1: Masukkan sebuah bilangan bulat.\nLangkah 2: Kalikan bilangan itu dengan 3.\nLangkah 3: Jika hasilnya lebih dari 20, kurangi hasil itu dengan 5. Jika tidak, tambahkan 4 pada hasil itu.\nLangkah 4: Tampilkan hasilnya.\n\n[pertanyaan]\n\nBilangan masukan manakah yang menghasilkan bilangan genap?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "8",
+    "9",
+    "5",
+    "11",
+    "2",
+    "10"
+   ]
+  },
+  "ans": [
+   "9",
+   "11",
+   "2"
+  ],
+  "ex": "Hasil tiap bilangan: 2 → 10, 5 → 19, 8 → 19, 9 → 22, 10 → 25, 11 → 28. Yang berhasil genap: 2, 9, 11."
+ },
+ {
+  "topik": "AC-15",
+  "type": "statement_grid",
+  "bloom": 4,
+  "prompt": "Bu Tini menimbang buah dengan neraca dua lengan. Hasil penimbangan:\n\n- 1 melon seimbang dengan 2 nanas.\n- 3 nanas seimbang dengan 12 jambu.\n\nBagaimana hubungan berat buah-buah tersebut?\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "1 melon seimbang dengan 8 jambu.",
+    "1 melon seimbang dengan 9 jambu.",
+    "1 nanas seimbang dengan 4 jambu."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "3 nanas = 12 jambu, jadi 1 nanas = 12 : 3 = 4 jambu. 1 melon = 2 nanas = 2 × 4 = 8 jambu."
+ },
+ {
+  "topik": "AC-15",
+  "type": "statement_grid",
+  "bloom": 4,
+  "prompt": "Pak Rudi menimbang buah dengan neraca dua lengan. Hasil penimbangan:\n\n- 1 semangka seimbang dengan 3 melon.\n- 2 melon seimbang dengan 10 salak.\n\nBagaimana hubungan berat buah-buah tersebut?\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "1 semangka seimbang dengan 15 salak.",
+    "1 semangka seimbang dengan 16 salak.",
+    "1 melon seimbang dengan 5 salak."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "2 melon = 10 salak, jadi 1 melon = 10 : 2 = 5 salak. 1 semangka = 3 melon = 3 × 5 = 15 salak."
+ },
+ {
+  "topik": "AC-15",
+  "type": "statement_grid",
+  "bloom": 4,
+  "prompt": "Pak Ahmad menimbang buah dengan neraca dua lengan. Hasil penimbangan:\n\n- 1 nangka seimbang dengan 2 durian.\n- 2 durian seimbang dengan 6 kelapa.\n\nBagaimana hubungan berat buah-buah tersebut?\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "1 nangka seimbang dengan 6 kelapa.",
+    "1 nangka seimbang dengan 7 kelapa.",
+    "1 durian seimbang dengan 3 kelapa."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "2 durian = 6 kelapa, jadi 1 durian = 6 : 2 = 3 kelapa. 1 nangka = 2 durian = 2 × 3 = 6 kelapa."
+ },
+ {
+  "topik": "AC-15",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Bu Sari menimbang buah dengan neraca dua lengan. Hasil penimbangan:\n\n- 1 pepaya seimbang dengan 3 mangga.\n- 2 mangga seimbang dengan 8 leci.\n\n[pertanyaan]\n\n1 pepaya seimbang dengan berapa leci?",
+  "options": {
+   "choices": [
+    "12",
+    "7",
+    "11",
+    "15"
+   ]
+  },
+  "ans": "12",
+  "ex": "2 mangga = 8 leci, jadi 1 mangga = 4 leci. 1 pepaya = 3 mangga = 12 leci."
+ },
+ {
+  "topik": "AC-15",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Pak Hendra menimbang buah dengan neraca dua lengan. Hasil penimbangan:\n\n- 1 kelapa seimbang dengan 4 jeruk.\n- 3 jeruk seimbang dengan 9 kiwi.\n\n[pertanyaan]\n\n1 kelapa seimbang dengan berapa kiwi?",
+  "options": {
+   "choices": [
+    "11",
+    "12",
+    "16",
+    "7"
+   ]
+  },
+  "ans": "12",
+  "ex": "3 jeruk = 9 kiwi, jadi 1 jeruk = 3 kiwi. 1 kelapa = 4 jeruk = 12 kiwi."
+ },
+ {
+  "topik": "AC-15",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Bu Lina menimbang buah dengan neraca dua lengan. Hasil penimbangan:\n\n- 1 durian seimbang dengan 2 apel.\n- 5 apel seimbang dengan 10 plum.\n\n[pertanyaan]\n\n1 durian seimbang dengan berapa plum?",
+  "options": {
+   "choices": [
+    "5",
+    "3",
+    "6",
+    "4"
+   ]
+  },
+  "ans": "4",
+  "ex": "5 apel = 10 plum, jadi 1 apel = 2 plum. 1 durian = 2 apel = 4 plum."
+ },
+ {
+  "topik": "AC-15",
+  "type": "mcq_multi",
+  "bloom": 4,
+  "prompt": "Bu Yati menimbang buah dengan neraca dua lengan. Hasil penimbangan:\n\n- 1 semangka seimbang dengan 2 melon.\n- 3 melon seimbang dengan 15 jeruk.\n\n[pertanyaan]\n\nPernyataan manakah yang benar?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "2 semangka seimbang dengan 20 jeruk.",
+    "1 melon lebih ringan daripada 1 semangka.",
+    "1 semangka lebih ringan daripada 1 melon.",
+    "1 melon seimbang dengan 7 jeruk."
+   ]
+  },
+  "ans": [
+   "2 semangka seimbang dengan 20 jeruk.",
+   "1 melon lebih ringan daripada 1 semangka."
+  ],
+  "ex": "3 melon = 15 jeruk, jadi 1 melon = 5 jeruk; 1 semangka = 2 melon = 10 jeruk; 2 semangka = 20 jeruk. semangka lebih berat dari melon."
+ }
+]
