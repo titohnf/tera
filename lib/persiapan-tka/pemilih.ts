@@ -193,22 +193,42 @@ export function urutanTerlemah(skor: readonly SkorTopik[]): string[] {
 export const AMBANG_PRASYARAT = 0.7
 /** Paling banyak berapa topik dilatih bersamaan (keputusan desain 24 Des 2026: sesi 15 menit tidak sanggup lebih). */
 export const MAKS_TOPIK_AKTIF = 3
+/** Sebuah topik dengan sekian jawaban latihan tetapi akurasi masih di bawah AMBANG_TURUN dianggap buntu: giliran dipakai topik lain dulu, dan admin perlu membantu. */
+export const JAWABAN_BUNTU = 20
 /** Berapa jawaban terakhir di sebuah topik yang dihitung sebagai penguasaan latihan. */
 const JENDELA_PENGUASAAN = 5
 
+/** Jumlah jawaban latihan minimum sebelum jawaban latihan boleh menggantikan skor try out (simulasi 24 Des 2026: tiga jawaban benar terlalu cepat membuka topik berikutnya). */
+export const MIN_JAWABAN_PENGUASAAN = 5
+/** Topik yang tadinya kuat dari try out baru dianggap tidak kuat lagi bila akurasi latihan jatuh di bawah ini (soal makin sulit tidak langsung "mencabut" status kuat). */
+export const AMBANG_TURUN = 0.5
+
+function dariTryout(topikId: string, skor: readonly SkorTopik[]): number | undefined {
+  const sk = skor.find((x) => x.topikId === topikId)
+  return sk && sk.jumlahButir >= 1 ? (sk.skor * sk.jumlahButir + 0.5) / (sk.jumlahButir + 1) : undefined
+}
+function dariLatihan(topikId: string, riwayat?: ReadonlyMap<string, readonly boolean[]>): number | undefined {
+  const r = riwayat?.get(topikId) ?? []
+  if (r.length < MIN_JAWABAN_PENGUASAAN) return undefined
+  const akhir = r.slice(-JENDELA_PENGUASAAN)
+  return akhir.filter(Boolean).length / akhir.length
+}
+
 /**
- * Penguasaan sebuah topik 0–1: dari jawaban latihan terakhir bila sudah ada tiga atau lebih; kalau belum, dari skor
+ * Penguasaan sebuah topik 0–1: dari lima jawaban latihan terakhir bila sudah ada lima atau lebih; kalau belum, dari skor
  * try out DIPERHALUS ke arah 0,5 (benar + 0,5) / (soal + 1), karena try out hanya 1–3 soal per topik: satu soal
  * benar (0,75) cukup untuk dianggap kuat, dua dari tiga (0,63) belum, satu dari dua (0,5) belum. Tanpa data: `undefined`.
  */
 export function penguasaan(topikId: string, skor: readonly SkorTopik[], riwayat?: ReadonlyMap<string, readonly boolean[]>): number | undefined {
-  const r = riwayat?.get(topikId) ?? []
-  if (r.length >= 3) {
-    const akhir = r.slice(-JENDELA_PENGUASAAN)
-    return akhir.filter(Boolean).length / akhir.length
-  }
-  const sk = skor.find((x) => x.topikId === topikId)
-  return sk && sk.jumlahButir >= 1 ? (sk.skor * sk.jumlahButir + 0.5) / (sk.jumlahButir + 1) : undefined
+  return dariLatihan(topikId, riwayat) ?? dariTryout(topikId, skor)
+}
+
+/** Sudah cukup kuat untuk membuka topik yang bergantung padanya (dengan histeresis, lihat AMBANG_TURUN). */
+export function sudahKuat(topikId: string, skor: readonly SkorTopik[], riwayat?: ReadonlyMap<string, readonly boolean[]>): boolean {
+  const lat = dariLatihan(topikId, riwayat)
+  const to = dariTryout(topikId, skor)
+  if (lat !== undefined) return lat >= AMBANG_PRASYARAT || (lat >= AMBANG_TURUN && (to ?? 0) >= AMBANG_PRASYARAT)
+  return (to ?? 0) >= AMBANG_PRASYARAT
 }
 
 /**
@@ -266,14 +286,16 @@ export function topikAktif(
   semuaTopik: readonly string[],
   maks: number = MAKS_TOPIK_AKTIF,
 ): string[] {
-  const kuat = (t: string) => (penguasaan(t, skor, riwayat) ?? 0) >= AMBANG_PRASYARAT
+  const kuat = (t: string) => sudahKuat(t, skor, riwayat)
   const buka = jumlahKeturunan(prasyarat)
+  const buntu = (t: string) => (riwayat?.get(t)?.length ?? 0) >= JAWABAN_BUNTU && (dariLatihan(t, riwayat) ?? 1) < AMBANG_TURUN
   const layak = semuaTopik
     .map((t) => ({ t, p: penguasaan(t, skor, riwayat) }))
-    .filter(({ p }) => (p ?? 0) < AMBANG_PRASYARAT)
+    .filter(({ t }) => !kuat(t))
     .filter(({ t }) => (prasyarat.get(t) ?? []).every((q) => penguasaan(q, skor, riwayat) === undefined || kuat(q)))
   layak.sort(
     (a, b) =>
+      Number(buntu(a.t)) - Number(buntu(b.t)) ||
       (buka.get(b.t) ?? 0) - (buka.get(a.t) ?? 0) ||
       (a.p === undefined ? 2 : a.p) - (b.p === undefined ? 2 : b.p) ||
       a.t.localeCompare(b.t),
@@ -289,7 +311,7 @@ export function urutanFokus(m: Pick<MasukanPemilih, 'skorTopik' | 'riwayat' | 'p
   const aktif = topikAktif(m.skorTopik, m.riwayat, m.prasyarat, semua)
   // Topik yang masih lemah tetapi menunggu prasyaratnya (atau giliran) ditaruh paling belakang: hanya dipakai bila
   // topik aktif dan topik kuat kehabisan butir, supaya sesi tidak kosong.
-  const menunggu = (t: string) => !aktif.includes(t) && (penguasaan(t, m.skorTopik, m.riwayat) ?? 0) < AMBANG_PRASYARAT
+  const menunggu = (t: string) => !aktif.includes(t) && !sudahKuat(t, m.skorTopik, m.riwayat)
   const sisa = lemah.filter((t) => !aktif.includes(t))
   return { urutan: [...aktif, ...sisa.filter((t) => !menunggu(t)), ...sisa.filter(menunggu)], aktif }
 }
@@ -457,7 +479,9 @@ export function pilihSesi(m: MasukanPemilih): Sesi {
     const sudahSulit = [...sesi.pemanasan, ...sesi.inti].filter((b) => b.bloom >= 5).length
     const jatahSulit = Math.max(0, BATAS_SULIT_PER_HARI - sudahSulit)
     const sulit = pool.filter((b) => b.bloom >= 5 && siap(b.topikId))
-    const ringan = pool.filter((b) => b.bloom < 5 || !siap(b.topikId))
+    // Soal sulit (Bloom 5–6) di topik yang dasarnya belum terbukti TIDAK diberikan sama sekali (simulasi 24 Des 2026: sebelumnya
+    // lolos lewat sini dan melewati batas BATAS_SULIT_PER_HARI).
+    const ringan = pool.filter((b) => b.bloom < 5)
     const nSulit = Math.min(jatahSulit, sulit.length, ringan.length >= butuh ? Math.round(Math.max(0, q - 0.5) * 2 * jatahSulit) : butuh)
     const dapat = [...ambil(pilihKuantil(sulit, q, nSulit), nSulit), ...ambil(pilihKuantil(ringan, q, butuh - nSulit), butuh - nSulit)]
     if (dapat.length > 0) {
@@ -482,7 +506,12 @@ export function pilihSesi(m: MasukanPemilih): Sesi {
     const pengisi = sisaTopik.flatMap((t) =>
       dariTopik(t, () => true).sort((x, y) => (x.peruntukan === y.peruntukan ? x.bloom - y.bloom : x.peruntukan === 'latihan' ? -1 : 1)),
     )
-    const tambahan = ambil(pengisi, UKURAN_SESI - total)
+    // Soal sulit (Bloom 5–6) tetap dibatasi per hari: lebih baik sesi sedikit lebih pendek daripada penuh soal terberat
+    // (simulasi 24 Des 2026: menjelang akhir program butir mudah habis dan pengisi ini sebelumnya menambah 4–5 soal sulit).
+    let jatahS = Math.max(0, BATAS_SULIT_PER_HARI - [...sesi.pemanasan, ...sesi.inti, ...sesi.ulang].filter((b) => b.bloom >= 5).length)
+    const lolos = pengisi.filter((b) => b.bloom < 5 || jatahS-- > 0)
+    let tambahan = ambil(lolos, UKURAN_SESI - total)
+    if (total + tambahan.length === 0) tambahan = ambil(pengisi, UKURAN_SESI - total) // sesi tidak boleh kosong
     sesi.inti.push(...tambahan)
     if (tambahan.length > 0) sesi.alasan.push(`sesi dilengkapi ${tambahan.length} butir sisa bank`)
   }

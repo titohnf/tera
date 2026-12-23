@@ -3,7 +3,7 @@
 // Jalankan: node --test lib/persiapan-tka/
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { pilihSesi, jenisHari, urutanTerlemah, pilihTantangan, adalahHariCek, kuantilSasaran, pilihKuantil, jatahTka, prasyaratEfektif, topikAktif, penguasaan } from './pemilih.ts'
+import { sudahKuat, pilihSesi, jenisHari, urutanTerlemah, pilihTantangan, adalahHariCek, kuantilSasaran, pilihKuantil, jatahTka, prasyaratEfektif, topikAktif, penguasaan } from './pemilih.ts'
 
 // Bank sintetis seukuran bank Misi SD: 19 topik x (10 isian latihan, 12 PG latihan, 5 probe, 6 ujian), Bloom 1-6.
 function bank(jumlahTopik = 19) {
@@ -207,11 +207,12 @@ test('prasyarat yang belum diketahui tidak menghalangi (tidak ada bukti ia lemah
   const aktif = topikAktif([{ topikId: 'AC-21', skor: 0, jumlahButir: 3 }], undefined, PRA, ['AC-17', 'AC-21'])
   assert.ok(aktif.includes('AC-21'), 'AC-17 tanpa data tidak dianggap lemah, jadi AC-21 tidak terhalang')
 })
-test('penguasaan: jawaban latihan mengalahkan skor try out bila sudah ada tiga', () => {
+test('penguasaan: jawaban latihan mengalahkan skor try out bila sudah ada lima', () => {
   assert.equal(penguasaan('AC-17', SKOR_TO1, undefined), (2 + 0.5) / 4)
   assert.ok(penguasaan('AC-24', SKOR_TO1, undefined) >= 0.7, 'satu soal benar sudah dianggap kuat')
   assert.ok(penguasaan('AC-25', SKOR_TO1, undefined) < 0.7, 'satu soal salah belum kuat')
-  assert.equal(penguasaan('AC-17', SKOR_TO1, new Map([['AC-17', [true, true, true]]])), 1)
+  assert.equal(penguasaan('AC-17', SKOR_TO1, new Map([['AC-17', [true, true, true, true, true]]])), 1)
+  assert.equal(penguasaan('AC-17', SKOR_TO1, new Map([['AC-17', [true, true, true]]])), (2 + 0.5) / 4, 'tiga jawaban belum cukup menggantikan try out')
   assert.equal(penguasaan('AC-99', SKOR_TO1, undefined), undefined)
 })
 test('pilihSesi dengan rantai: inti hanya dari topik aktif, bukan topik yang menunggu', () => {
@@ -225,4 +226,12 @@ test('pilihSesi dengan rantai: inti hanya dari topik aktif, bukan topik yang men
   for (const t of topik) assert.ok(aktif.has(t) || (penguasaan(t, SKOR_TO1) ?? 0) >= 0.7, `${t} masih menunggu tetapi muncul di sesi`)
   assert.ok([...aktif].some((t) => topik.has(t)), 'sesi memuat topik aktif')
   assert.ok(sesi.alasan.some((a) => a.includes('topik dilatih sekarang')))
+})
+
+test('histeresis: topik kuat dari try out tidak dicabut hanya karena soal makin sulit', () => {
+  const r = (arr) => new Map([['AC-22', arr]])
+  assert.equal(sudahKuat('AC-22', SKOR_TO1, r([true, false, true, false, true])), true, '60%: masih kuat, try out 3/3')
+  assert.equal(sudahKuat('AC-22', SKOR_TO1, r([true, false, false, false, true])), false, '40%: turun di bawah 50%')
+  assert.equal(sudahKuat('AC-17', SKOR_TO1, r([true, true, true, true, true]).set('AC-17', [true, true, true, true, true])), true)
+  assert.equal(sudahKuat('AC-17', SKOR_TO1, new Map([['AC-17', [true, false, true, false, true]]])), false, 'tanpa try out kuat, 60% belum kuat')
 })
