@@ -81,3 +81,7 @@ sehingga anak yang sering absen hanya melewati sebagian rencana (hariKe tidak ma
 
 ## Pemeriksa buta 24 butir lama (24 Des 2026)
 24 butir Tim Tera format TKA yang dibuat sebelum 23 Des diselesaikan ulang oleh pemeriksa independen tanpa kunci: 23 dari 24 sama. Satu kunci SALAH dan sudah dibetulkan (pernyataan 1 soal lampu 6 dan 8 detik: KPK 24 → detik 0, 24, 48 = 3 kali, jadi Benar). Satu pernyataan ambigu ("dipakai seluruhnya adalah 13 gelas", soal tepung 2/3) diperjelas kalimatnya; kunci tetap Salah.
+
+## Pilot simulasi dengan profil anak nyata (24 Des 2026)
+Hasil Try Out 1 dari 8 anak nyata dibaca (tanpa menulis apa pun ke akun mereka), diubah jadi skor per topik, lalu dijalankan lewat `docs/tka-simulasi/simulasi-profil-20261224.mts` selama 84 hari (nilai awal rata-rata topik 0,30 sampai 0,78). Hasil di semua profil: 72 hari berlatih, 12 hari istirahat, tidak ada hari dengan lebih dari 2 butir sulit, 134-140 butir format TKA terpakai, 573-578 dari 954 butir terpakai (stok tidak habis), penguasaan akhir tiap topik 0,4-1,0. Dua profil menyisakan topik di 0,4 (ZDBDGB AC-26; 3RYEZK AC-22 dan AC-23): topik yang paling dasar bagi anak itu, wajar untuk dipantau pada pilot nyata.
+Uji manual di lokal dengan akun uji UJIPT3: pemanasan 1-3 (benar-salah), umpan balik benar, lanjut ke inti memuat butir Simulasi Pusmendik berbingkai TKA dengan gambar. Penghitung sesi naik dari "8" menjadi "9" saat masuk latihan (sesi dapat bertambah, perilaku tambahTantangan); sesi belum diselesaikan sampai layar penutup.
