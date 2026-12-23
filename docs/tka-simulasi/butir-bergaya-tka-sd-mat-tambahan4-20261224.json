@@ -1,0 +1,161 @@
+[
+ {
+  "topik": "AC-31",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Nilai ulangan tujuh siswa adalah 7, 8, 6, 8, 9, 8, dan 7.\n\n[pertanyaan]\n\nModus (nilai yang paling sering muncul) dari data itu adalah ….",
+  "options": {
+   "choices": [
+    "9",
+    "7",
+    "6",
+    "8"
+   ]
+  },
+  "ans": "8",
+  "ex": "Nilai 8 muncul tiga kali, nilai 7 dua kali, dan nilai lainnya satu kali. Jadi modusnya 8."
+ },
+ {
+  "topik": "AC-31",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Nilai ulangan lima siswa adalah 70, 80, 90, 60, dan 100.\n\n[pertanyaan]\n\nRata-rata nilai kelima siswa itu adalah ….",
+  "options": {
+   "choices": [
+    "90",
+    "70",
+    "400",
+    "80"
+   ]
+  },
+  "ans": "80",
+  "ex": "Jumlah nilai = 70 + 80 + 90 + 60 + 100 = 400. Rata-rata = 400 : 5 = 80."
+ },
+ {
+  "topik": "AC-31",
+  "type": "mcq_multi",
+  "bloom": 3,
+  "prompt": "Hasil survei buah kesukaan 60 siswa ditampilkan dalam tabel: Apel 12 siswa, Jeruk 9 siswa, Mangga 15 siswa, Pisang 6 siswa, dan Anggur 18 siswa.\n\n[pertanyaan]\n\nPernyataan manakah yang benar?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Banyak siswa yang menyukai mangga dan pisang bersama adalah 21 siswa.",
+    "Siswa yang menyukai jeruk lebih banyak daripada yang menyukai mangga.",
+    "Buah yang paling disukai adalah anggur.",
+    "Siswa yang menyukai apel dua kali lebih banyak daripada yang menyukai pisang.",
+    "Seperempat dari seluruh siswa menyukai mangga."
+   ]
+  },
+  "ans": [
+   "Banyak siswa yang menyukai mangga dan pisang bersama adalah 21 siswa.",
+   "Buah yang paling disukai adalah anggur.",
+   "Siswa yang menyukai apel dua kali lebih banyak daripada yang menyukai pisang.",
+   "Seperempat dari seluruh siswa menyukai mangga."
+  ],
+  "ex": "Anggur 18 adalah yang terbanyak (benar). Mangga + pisang = 15 + 6 = 21 (benar). Apel 12 = 2 x pisang 6 (benar). Mangga 15 = 1/4 dari 60 (benar). Jeruk 9 lebih sedikit dari mangga 15, sehingga pernyataan jeruk salah."
+ },
+ {
+  "topik": "AC-31",
+  "type": "statement_grid",
+  "bloom": 3,
+  "prompt": "Banyak buku yang dipinjam tujuh siswa dalam sebulan adalah 12, 15, 9, 20, 15, 11, dan 18.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Median data itu adalah 15.",
+    "Modus data itu adalah 15.",
+    "Jangkauan (selisih terbesar dan terkecil) data itu adalah 9."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Data terurut: 9, 11, 12, 15, 15, 18, 20. Nilai tengahnya (median) 15 (benar). Nilai 15 muncul dua kali sehingga modus 15 (benar). Jangkauan = 20 - 9 = 11, bukan 9 (salah)."
+ },
+ {
+  "topik": "AC-31",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Tabel nilai ulangan 30 siswa: nilai 50 diperoleh 3 siswa, nilai 60 diperoleh 5 siswa, nilai 70 diperoleh 9 siswa, nilai 80 diperoleh 7 siswa, nilai 90 diperoleh 4 siswa, dan nilai 100 diperoleh 2 siswa.\n\n[pertanyaan]\n\nBanyak siswa yang mendapat nilai paling sedikit 80 adalah … siswa.",
+  "options": {
+   "choices": [
+    "9",
+    "13",
+    "11",
+    "20"
+   ]
+  },
+  "ans": "13",
+  "ex": "Siswa dengan nilai 80 atau lebih: 7 + 4 + 2 = 13 siswa."
+ },
+ {
+  "topik": "AC-31",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Rata-rata nilai ulangan lima siswa adalah 70. Kemudian seorang siswa susulan mengerjakan ulangan dan mendapat nilai 100.\n\n[pertanyaan]\n\nRata-rata nilai keenam siswa itu sekarang adalah ….",
+  "options": {
+   "choices": [
+    "80",
+    "85",
+    "75",
+    "72"
+   ]
+  },
+  "ans": "75",
+  "ex": "Jumlah nilai lima siswa = 5 x 70 = 350. Setelah ditambah 100, jumlahnya 450. Rata-rata = 450 : 6 = 75."
+ },
+ {
+  "topik": "AC-31",
+  "type": "mcq_multi",
+  "bloom": 4,
+  "prompt": "Sebuah diagram lingkaran menunjukkan olahraga kesukaan 200 siswa: sepak bola 40%, basket 25%, renang 20%, dan voli 15%.\n\n[pertanyaan]\n\nPernyataan manakah yang benar tentang banyak siswa?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Sepak bola: 80 siswa",
+    "Voli: 30 siswa",
+    "Voli: 40 siswa",
+    "Renang: 50 siswa",
+    "Basket: 50 siswa"
+   ]
+  },
+  "ans": [
+   "Sepak bola: 80 siswa",
+   "Voli: 30 siswa",
+   "Basket: 50 siswa"
+  ],
+  "ex": "40% x 200 = 80 siswa sepak bola, 25% x 200 = 50 siswa basket, dan 15% x 200 = 30 siswa voli. Renang 20% x 200 = 40 siswa (bukan 50), dan voli 30 siswa (bukan 40)."
+ },
+ {
+  "topik": "AC-31",
+  "type": "statement_grid",
+  "bloom": 4,
+  "prompt": "Sebuah diagram lingkaran menunjukkan olahraga kesukaan 200 siswa: sepak bola 40%, basket 25%, renang 20%, dan voli 15%.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Siswa yang menyukai sepak bola dan basket bersama berjumlah 130 siswa.",
+    "Siswa yang menyukai renang lebih banyak daripada siswa yang menyukai voli.",
+    "Siswa yang menyukai basket dan voli bersama berjumlah 60 siswa."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Sepak bola 80 + basket 50 = 130 siswa (benar). Renang 40 siswa lebih banyak dari voli 30 siswa (benar). Basket 50 + voli 30 = 80 siswa, bukan 60 (salah)."
+ }
+]

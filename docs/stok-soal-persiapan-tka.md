@@ -55,3 +55,8 @@ Bloom 3 (30) dan Bloom 4 (26). Pembangkit: `docs/tka-simulasi/gen-butir-tka-sd-m
 Dibaca ulang dari teks yang tampil tanpa melihat kunci: 56 dari 56 cocok (dua perbaikan tampilan: angka "3250" diseragamkan ke "3.250",
 dan kalimat pita AC-23 yang ambigu ditulis ulang). Tanpa gambar (soal geometri berbentuk teks). Duplikat prompt terhadap seluruh bank (13.810): tidak ada.
 Stok sesudahnya: 946 butir terpakai, 198 berformat TKA. Sisa yang tipis: AC-31 (data) dan soal bergambar; semua topik lain sudah ≥ 8 butir format TKA.
+
+## Pembaruan 24 Des 2026 (keempat): +8 butir format TKA untuk AC-31 (data)
+8 butir (4 pilihan ganda, 2 pilih banyak, 2 kisi pernyataan; Bloom 3-4): modus, rata-rata, median, jangkauan, tabel dan diagram lingkaran
+(data disajikan sebagai teks, tanpa gambar). Pembangkit `gen-butir-tka-sd-mat-tambahan4-20261224.py`, data `butir-bergaya-tka-sd-mat-tambahan4-20261224.json`.
+Dibaca ulang tanpa melihat kunci: 8 dari 8 cocok; tanpa duplikat. Sekarang semua 19 topik punya ≥ 8 butir format TKA (total 206).
