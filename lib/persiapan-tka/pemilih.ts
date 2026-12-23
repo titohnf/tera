@@ -65,6 +65,11 @@ export interface MasukanPemilih {
   riwayat?: ReadonlyMap<string, readonly boolean[]>
   /** Hari yang tersisa sampai TKA; dipakai membagi jatah soal berformat TKA yang terbatas. */
   hariSisa?: number
+  /**
+   * Prasyarat efektif antar topik latihan (lihat `prasyaratEfektif`). Bila ada, latihan difokuskan ke topik yang
+   * prasyaratnya sudah kuat (`topikAktif`); bila kosong, perilaku lama: topik terlemah.
+   */
+  prasyarat?: ReadonlyMap<string, readonly string[]>
 }
 
 /** Skor try out sekurang-kurangnya ini (dengan data cukup) dianggap sudah kuat sejak awal. */
@@ -184,6 +189,111 @@ export function urutanTerlemah(skor: readonly SkorTopik[]): string[] {
   return [...cukup, ...kurang].map((s) => s.topikId)
 }
 
+/** Penguasaan topik 70% atau lebih (patokan "Baik" TKA) membuat topik itu cukup kuat untuk membuka topik yang bergantung padanya. */
+export const AMBANG_PRASYARAT = 0.7
+/** Paling banyak berapa topik dilatih bersamaan (keputusan desain 24 Des 2026: sesi 15 menit tidak sanggup lebih). */
+export const MAKS_TOPIK_AKTIF = 3
+/** Berapa jawaban terakhir di sebuah topik yang dihitung sebagai penguasaan latihan. */
+const JENDELA_PENGUASAAN = 5
+
+/**
+ * Penguasaan sebuah topik 0–1: dari jawaban latihan terakhir bila sudah ada tiga atau lebih; kalau belum, dari skor
+ * try out DIPERHALUS ke arah 0,5 (benar + 0,5) / (soal + 1), karena try out hanya 1–3 soal per topik: satu soal
+ * benar (0,75) cukup untuk dianggap kuat, dua dari tiga (0,63) belum, satu dari dua (0,5) belum. Tanpa data: `undefined`.
+ */
+export function penguasaan(topikId: string, skor: readonly SkorTopik[], riwayat?: ReadonlyMap<string, readonly boolean[]>): number | undefined {
+  const r = riwayat?.get(topikId) ?? []
+  if (r.length >= 3) {
+    const akhir = r.slice(-JENDELA_PENGUASAAN)
+    return akhir.filter(Boolean).length / akhir.length
+  }
+  const sk = skor.find((x) => x.topikId === topikId)
+  return sk && sk.jumlahButir >= 1 ? (sk.skor * sk.jumlahButir + 0.5) / (sk.jumlahButir + 1) : undefined
+}
+
+/**
+ * Prasyarat efektif antar topik latihan. Tabel `topik_prasyarat` mencakup juga topik kelas di bawahnya yang tidak
+ * dilatih di paket ini; prasyarat yang jatuh di luar `himpunan` dilompati sampai ke prasyarat di dalam himpunan,
+ * mis. AC-18 ← AC-05 (di luar) tidak punya prasyarat efektif, AC-23 ← AC-22 dan AC-19.
+ */
+export function prasyaratEfektif(
+  baris: readonly { topik_id: string; prasyarat_id: string }[],
+  himpunan: ReadonlySet<string>,
+): Map<string, string[]> {
+  const langsung = new Map<string, string[]>()
+  for (const b of baris) langsung.set(b.topik_id, [...(langsung.get(b.topik_id) ?? []), b.prasyarat_id])
+  const naik = (t: string, lihat: Set<string>): Set<string> => {
+    const hasil = new Set<string>()
+    for (const p of langsung.get(t) ?? []) {
+      if (himpunan.has(p)) hasil.add(p)
+      else if (!lihat.has(p)) for (const x of naik(p, new Set([...lihat, p]))) hasil.add(x)
+    }
+    return hasil
+  }
+  const peta = new Map<string, string[]>()
+  for (const t of himpunan) {
+    const e = [...naik(t, new Set([t]))].sort()
+    if (e.length > 0) peta.set(t, e)
+  }
+  return peta
+}
+
+/** Banyak topik yang bergantung (langsung atau tidak) pada tiap topik. */
+function jumlahKeturunan(prasyarat: ReadonlyMap<string, readonly string[]>): Map<string, number> {
+  const anak = new Map<string, string[]>()
+  for (const [t, ps] of prasyarat) for (const p of ps) anak.set(p, [...(anak.get(p) ?? []), t])
+  const hitung = (t: string): Set<string> => {
+    const hasil = new Set<string>()
+    for (const c of anak.get(t) ?? []) {
+      hasil.add(c)
+      for (const x of hitung(c)) hasil.add(x)
+    }
+    return hasil
+  }
+  return new Map([...anak.keys()].map((t) => [t, hitung(t).size]))
+}
+
+/**
+ * Topik yang dilatih sekarang: belum kuat (di bawah AMBANG_PRASYARAT atau belum diketahui) DAN semua prasyaratnya
+ * sudah kuat. Prasyarat yang penguasaannya belum diketahui tidak menghalangi (tidak ada bukti ia lemah). Paling banyak
+ * `maks` topik; yang paling banyak membuka topik lain didahulukan (kunci dulu: Ciri bangun datar membuka lima topik,
+ * Pangkat dan akar tidak membuka satu pun), lalu yang terlemah. Topik siap yang belum dapat giliran menunggu.
+ */
+export function topikAktif(
+  skor: readonly SkorTopik[],
+  riwayat: ReadonlyMap<string, readonly boolean[]> | undefined,
+  prasyarat: ReadonlyMap<string, readonly string[]>,
+  semuaTopik: readonly string[],
+  maks: number = MAKS_TOPIK_AKTIF,
+): string[] {
+  const kuat = (t: string) => (penguasaan(t, skor, riwayat) ?? 0) >= AMBANG_PRASYARAT
+  const buka = jumlahKeturunan(prasyarat)
+  const layak = semuaTopik
+    .map((t) => ({ t, p: penguasaan(t, skor, riwayat) }))
+    .filter(({ p }) => (p ?? 0) < AMBANG_PRASYARAT)
+    .filter(({ t }) => (prasyarat.get(t) ?? []).every((q) => penguasaan(q, skor, riwayat) === undefined || kuat(q)))
+  layak.sort(
+    (a, b) =>
+      (buka.get(b.t) ?? 0) - (buka.get(a.t) ?? 0) ||
+      (a.p === undefined ? 2 : a.p) - (b.p === undefined ? 2 : b.p) ||
+      a.t.localeCompare(b.t),
+  )
+  return layak.slice(0, maks).map((x) => x.t)
+}
+
+/** Urutan fokus latihan: topik aktif (menurut rantai prasyarat) dulu, lalu sisanya menurut urutan terlemah. */
+export function urutanFokus(m: Pick<MasukanPemilih, 'skorTopik' | 'riwayat' | 'prasyarat' | 'butir'>): { urutan: string[]; aktif: string[] } {
+  const lemah = urutanTerlemah(m.skorTopik)
+  if (!m.prasyarat) return { urutan: lemah, aktif: [] }
+  const semua = [...new Set([...m.skorTopik.map((s) => s.topikId), ...m.butir.map((b) => b.topikId)])]
+  const aktif = topikAktif(m.skorTopik, m.riwayat, m.prasyarat, semua)
+  // Topik yang masih lemah tetapi menunggu prasyaratnya (atau giliran) ditaruh paling belakang: hanya dipakai bila
+  // topik aktif dan topik kuat kehabisan butir, supaya sesi tidak kosong.
+  const menunggu = (t: string) => !aktif.includes(t) && (penguasaan(t, m.skorTopik, m.riwayat) ?? 0) < AMBANG_PRASYARAT
+  const sisa = lemah.filter((t) => !aktif.includes(t))
+  return { urutan: [...aktif, ...sisa.filter((t) => !menunggu(t)), ...sisa.filter(menunggu)], aktif }
+}
+
 export function pilihSesi(m: MasukanPemilih): Sesi {
   const jenis = jenisHari(m.hariKe)
   const sesi: Sesi = { jenis, pemanasan: [], inti: [], ulang: [], alasan: [] }
@@ -207,7 +317,8 @@ export function pilihSesi(m: MasukanPemilih): Sesi {
   }
   const dariTopik = (topik: string, saring: (b: Butir) => boolean) => tersedia.filter((b) => b.topikId === topik && saring(b))
 
-  const terlemah = urutanTerlemah(m.skorTopik)
+  const { urutan: terlemah, aktif } = urutanFokus(m)
+  if (aktif.length > 0) sesi.alasan.push(`topik dilatih sekarang (prasyarat sudah kuat): ${aktif.join(', ')}`)
 
   if (jenis === 'campuran' && adalahHariCek(m.hariKe)) {
     const tersediaCek = m.butir.filter((b) => b.peruntukan === 'latihan' && !m.sudahDilihat.has(b.id))

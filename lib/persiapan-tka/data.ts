@@ -1,7 +1,7 @@
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { bersihkanPembahasan } from '@/lib/tryout/bersihkan-pembahasan'
 import type { HasilPesertaRpc } from '@/lib/tryout/ringkas-hasil'
-import { pilihSesi, pilihTantangan, urutanTerlemah, type Butir, type SkorTopik } from './pemilih'
+import { pilihSesi, pilihTantangan, prasyaratEfektif, urutanTerlemah, type Butir, type SkorTopik } from './pemilih'
 import { skorPerTopik, type BarisPeta } from './skor-topik'
 import { nilaiButir, teksKunci } from './nilai'
 import { BUTIR_SESI_RINGAN, hitungWaktu, modeMenjelangTka } from './jadwal'
@@ -100,6 +100,12 @@ async function muatNamaTopik(ids: string[]): Promise<Map<string, string>> {
   if (ids.length === 0) return new Map()
   const { data } = await createAdminClient().from('topik').select('id,nama').in('id', ids)
   return new Map(((data ?? []) as { id: string; nama: string }[]).map((t) => [t.id, t.nama]))
+}
+
+/** Rantai prasyarat antar 19 topik latihan, dari `topik_prasyarat` (topik kelas bawah dilompati). */
+async function muatPrasyarat(): Promise<Map<string, string[]>> {
+  const { data } = await createAdminClient().from('topik_prasyarat').select('topik_id,prasyarat_id').limit(2000)
+  return prasyaratEfektif((data ?? []) as { topik_id: string; prasyarat_id: string }[], new Set(TOPIK_BANK))
 }
 
 async function muatBank(): Promise<Butir[]> {
@@ -383,7 +389,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
     const skor = await skorTopikAnak(kode)
     if (!hasil || skor.length === 0) return { jenis: 'belum_ada_hasil' }
 
-    const bank = await muatBank()
+    const [bank, prasyarat] = await Promise.all([muatBank(), muatPrasyarat()])
     const topikDari = new Map(bank.map((b) => [b.id, b.topikId]))
     const sudahDilihat = new Set<string>()
     for (const s of semuaSesi) for (const id of s.butir_ids) sudahDilihat.add(id)
@@ -423,6 +429,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
       benih: Number.parseInt(learnerId.replace(/-/g, '').slice(0, 7), 16),
       topikKuat,
       riwayat: perTopikRiwayat,
+      prasyarat,
       progres: hitungWaktu(mulai, tanggalTka, hariIni).bagianLewat ?? undefined,
       hariSisa: hitungWaktu(mulai, tanggalTka, hariIni).hariLagi ?? undefined,
     })

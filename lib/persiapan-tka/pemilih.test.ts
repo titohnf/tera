@@ -3,7 +3,7 @@
 // Jalankan: node --test lib/persiapan-tka/
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { pilihSesi, jenisHari, urutanTerlemah, pilihTantangan, adalahHariCek, kuantilSasaran, pilihKuantil, jatahTka } from './pemilih.ts'
+import { pilihSesi, jenisHari, urutanTerlemah, pilihTantangan, adalahHariCek, kuantilSasaran, pilihKuantil, jatahTka, prasyaratEfektif, topikAktif, penguasaan } from './pemilih.ts'
 
 // Bank sintetis seukuran bank Misi SD: 19 topik x (10 isian latihan, 12 PG latihan, 5 probe, 6 ujian), Bloom 1-6.
 function bank(jumlahTopik = 19) {
@@ -159,4 +159,70 @@ test('dasarSiap: dua dari tiga jawaban terakhir benar, atau skor try out kuat', 
   assert.equal(dasarSiap([true, false, false], undefined, undefined), false)
   assert.equal(dasarSiap(undefined, 0.8, 4), true)
   assert.equal(dasarSiap(undefined, 0.8, 1), false)
+})
+
+// ---- Rantai prasyarat (desain 24 Des 2026) ----
+const SEMUA = Array.from({ length: 19 }, (_, i) => `AC-${13 + i}`)
+// Salinan dari tabel topik_prasyarat (hanya baris yang menyangkut AC-13..AC-31).
+const BARIS = [
+  ['AC-03', 'AC-01'], ['AC-05', 'AC-03'], ['AC-06', 'AC-02'], ['AC-08', 'AC-01'], ['AC-09', 'AC-03'], ['AC-09', 'AC-08'],
+  ['AC-10', 'AC-09'], ['AC-11', 'AC-09'], ['AC-12', 'AC-04'], ['AC-13', 'AC-02'], ['AC-14', 'AC-13'], ['AC-15', 'AC-06'],
+  ['AC-16', 'AC-07'], ['AC-17', 'AC-10'], ['AC-18', 'AC-05'], ['AC-19', 'AC-18'], ['AC-20', 'AC-19'], ['AC-21', 'AC-17'],
+  ['AC-22', 'AC-10'], ['AC-23', 'AC-19'], ['AC-23', 'AC-22'], ['AC-24', 'AC-11'], ['AC-24', 'AC-22'], ['AC-25', 'AC-22'],
+  ['AC-26', 'AC-13'], ['AC-26', 'AC-22'], ['AC-27', 'AC-26'], ['AC-28', 'AC-26'], ['AC-29', 'AC-13'], ['AC-30', 'AC-15'],
+  ['AC-31', 'AC-16'], ['AC-31', 'AC-22'],
+].map(([topik_id, prasyarat_id]) => ({ topik_id, prasyarat_id }))
+const PRA = prasyaratEfektif(BARIS, new Set(SEMUA))
+// Contoh Try Out 1 di desain (nilai 53): [benar, total] per topik.
+const TO1 = {
+  'AC-13': [1, 2], 'AC-14': [0, 1], 'AC-15': [1, 1], 'AC-16': [2, 2], 'AC-17': [2, 3], 'AC-18': [1, 2], 'AC-19': [1, 2], 'AC-20': [1, 1],
+  'AC-21': [0, 2], 'AC-22': [3, 3], 'AC-23': [0, 2], 'AC-24': [1, 1], 'AC-25': [0, 1], 'AC-26': [0, 2], 'AC-27': [0, 1], 'AC-28': [1, 1],
+  'AC-29': [1, 1], 'AC-30': [1, 1], 'AC-31': [0, 1],
+}
+const SKOR_TO1 = Object.entries(TO1).map(([topikId, [b, n]]) => ({ topikId, skor: b / n, jumlahButir: n }))
+
+test('prasyarat efektif: topik kelas bawah dilompati, rantai antar 19 topik utuh', () => {
+  assert.deepEqual(PRA.get('AC-18'), undefined)
+  assert.deepEqual(PRA.get('AC-19'), ['AC-18'])
+  assert.deepEqual(PRA.get('AC-23'), ['AC-19', 'AC-22'])
+  assert.deepEqual(PRA.get('AC-26'), ['AC-13', 'AC-22'])
+  assert.deepEqual(PRA.get('AC-31'), ['AC-16', 'AC-22'])
+  assert.equal(PRA.get('AC-22'), undefined)
+})
+test('topik aktif dari contoh Try Out 1: topik kunci dulu (Ciri bangun datar, Bandingkan pecahan, Kelipatan)', () => {
+  assert.deepEqual(topikAktif(SKOR_TO1, undefined, PRA, SEMUA), ['AC-13', 'AC-18', 'AC-17'])
+  // Pangkat/akar dan Data siap juga (0%), tetapi tidak membuka topik lain: menunggu giliran.
+  const semua = topikAktif(SKOR_TO1, undefined, PRA, SEMUA, 19)
+  assert.ok(semua.includes('AC-25') && semua.includes('AC-31'))
+  assert.ok(!semua.includes('AC-21') && !semua.includes('AC-19') && !semua.includes('AC-26'), 'topik yang prasyaratnya belum kuat menunggu')
+  assert.ok(!semua.includes('AC-22'), 'Operasi hitung sudah kuat')
+})
+test('prasyarat yang naik ke kuat membuka topik berikutnya', () => {
+  const riwayat = new Map([['AC-17', [true, true, true, true, true]]])
+  const aktif = topikAktif(SKOR_TO1, riwayat, PRA, SEMUA, 19)
+  assert.ok(aktif.includes('AC-21'), 'Kelipatan sudah kuat, KPK/FPB terbuka')
+  assert.ok(!aktif.includes('AC-17'), 'topik yang sudah kuat tidak dilatih lagi')
+})
+test('prasyarat yang belum diketahui tidak menghalangi (tidak ada bukti ia lemah)', () => {
+  const aktif = topikAktif([{ topikId: 'AC-21', skor: 0, jumlahButir: 3 }], undefined, PRA, ['AC-17', 'AC-21'])
+  assert.ok(aktif.includes('AC-21'), 'AC-17 tanpa data tidak dianggap lemah, jadi AC-21 tidak terhalang')
+})
+test('penguasaan: jawaban latihan mengalahkan skor try out bila sudah ada tiga', () => {
+  assert.equal(penguasaan('AC-17', SKOR_TO1, undefined), (2 + 0.5) / 4)
+  assert.ok(penguasaan('AC-24', SKOR_TO1, undefined) >= 0.7, 'satu soal benar sudah dianggap kuat')
+  assert.ok(penguasaan('AC-25', SKOR_TO1, undefined) < 0.7, 'satu soal salah belum kuat')
+  assert.equal(penguasaan('AC-17', SKOR_TO1, new Map([['AC-17', [true, true, true]]])), 1)
+  assert.equal(penguasaan('AC-99', SKOR_TO1, undefined), undefined)
+})
+test('pilihSesi dengan rantai: inti hanya dari topik aktif, bukan topik yang menunggu', () => {
+  const butir = SEMUA.flatMap((t) => Array.from({ length: 30 }, (_, i) => ({ id: `${t}-${i}`, topikId: t, peruntukan: 'latihan', bloom: 1 + (i % 4), isian: false })))
+  const sesi = pilihSesi({
+    hariKe: 1, skorTopik: SKOR_TO1, butir, sudahDilihat: new Set(), terakhirDikerjakan: new Map(), jatuhTempo: [], benih: 5, prasyarat: PRA,
+  })
+  const topik = new Set([...sesi.pemanasan, ...sesi.inti].map((b) => b.topikId))
+  const aktif = new Set(topikAktif(SKOR_TO1, undefined, PRA, SEMUA))
+  // Boleh topik aktif atau topik yang sudah kuat (diulang); tidak boleh topik lemah yang masih menunggu.
+  for (const t of topik) assert.ok(aktif.has(t) || (penguasaan(t, SKOR_TO1) ?? 0) >= 0.7, `${t} masih menunggu tetapi muncul di sesi`)
+  assert.ok([...aktif].some((t) => topik.has(t)), 'sesi memuat topik aktif')
+  assert.ok(sesi.alasan.some((a) => a.includes('topik dilatih sekarang')))
 })
