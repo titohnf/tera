@@ -48,3 +48,10 @@ Dibaca ulang dari teks yang tampil tanpa melihat kunci: 48 dari 48 cocok. Cek du
 Soal AC-16 menyajikan data diagram batang sebagai angka dalam teks (belum bergambar). Status `aktif`, `kunci_ditinjau`, peruntukan latihan.
 Id baris tersimpan di scratchpad sesi (ids2.json); ambil ulang lewat `sumber_soal = 'Disusun Tim Tera · format TKA'` bila perlu.
 Stok sesudahnya: 890 butir terpakai, 142 berformat TKA. Topik yang masih tipis (1-6 butir format TKA): AC-14, 15, 19, 23, 24, 28, 30, 31.
+
+## Pembaruan 24 Des 2026 (ketiga): +56 butir format TKA untuk tujuh topik lagi
+Ditambahkan 56 butir (8 per topik: AC-14, AC-15, AC-19, AC-23, AC-24, AC-28, AC-30): 28 pilihan ganda, 14 pilih banyak, 14 kisi pernyataan,
+Bloom 3 (30) dan Bloom 4 (26). Pembangkit: `docs/tka-simulasi/gen-butir-tka-sd-mat-tambahan3-20261224.py`; data: `butir-bergaya-tka-sd-mat-tambahan3-20261224.json`.
+Dibaca ulang dari teks yang tampil tanpa melihat kunci: 56 dari 56 cocok (dua perbaikan tampilan: angka "3250" diseragamkan ke "3.250",
+dan kalimat pita AC-23 yang ambigu ditulis ulang). Tanpa gambar (soal geometri berbentuk teks). Duplikat prompt terhadap seluruh bank (13.810): tidak ada.
+Stok sesudahnya: 946 butir terpakai, 198 berformat TKA. Sisa yang tipis: AC-31 (data) dan soal bergambar; semua topik lain sudah ≥ 8 butir format TKA.

@@ -1,0 +1,1119 @@
+[
+ {
+  "topik": "AC-14",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Sebuah balok disusun dari kubus-kubus satuan yang sama besar. Alasnya terdiri dari 4 kubus ke arah panjang dan 3 kubus ke arah lebar, dan tingginya 2 lapis kubus.\n\n[pertanyaan]\n\nBanyak kubus satuan yang diperlukan seluruhnya adalah ….",
+  "options": {
+   "choices": [
+    "36",
+    "24",
+    "12",
+    "9"
+   ]
+  },
+  "ans": "24",
+  "ex": "Tiap lapis berisi 4 x 3 = 12 kubus. Ada 2 lapis, sehingga seluruhnya 12 x 2 = 24 kubus satuan."
+ },
+ {
+  "topik": "AC-14",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Sebuah kubus besar tersusun dari 27 kubus kecil yang sama besar (3 x 3 x 3). Seluruh permukaan luar kubus besar dicat merah, lalu kubus besar itu dibongkar menjadi 27 kubus kecil.\n\n[pertanyaan]\n\nBanyak kubus kecil yang tepat dua sisinya tercat merah adalah ….",
+  "options": {
+   "choices": [
+    "12",
+    "8",
+    "6",
+    "9"
+   ]
+  },
+  "ans": "12",
+  "ex": "Kubus kecil dengan tepat dua sisi tercat berada di tengah rusuk kubus besar. Kubus besar punya 12 rusuk dan tiap rusuk memuat 1 kubus kecil di tengahnya, sehingga ada 12 kubus. (Sudut: 8 kubus tiga sisi; pusat sisi: 6 kubus satu sisi; pusat kubus: 1 kubus tanpa cat; 8 + 12 + 6 + 1 = 27.)"
+ },
+ {
+  "topik": "AC-14",
+  "type": "mcq_multi",
+  "bloom": 3,
+  "prompt": "Rani menggambar jaring-jaring beberapa bangun ruang. Jaring-jaring itu masing-masing terdiri dari tepat 6 bidang datar.\n\n[pertanyaan]\n\nBangun ruang manakah yang jaring-jaringnya terdiri dari 6 bidang datar?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Limas segi lima",
+    "Prisma segitiga",
+    "Limas segi empat",
+    "Prisma segi lima",
+    "Prisma segi empat",
+    "Kubus"
+   ]
+  },
+  "ans": [
+   "Limas segi lima",
+   "Prisma segi empat",
+   "Kubus"
+  ],
+  "ex": "Banyak bidang pada jaring-jaring sama dengan banyak sisi bangun ruangnya. Kubus 6 sisi, prisma segi empat 4 + 2 = 6 sisi, dan limas segi lima 5 + 1 = 6 sisi. Prisma segitiga 5 sisi, limas segi empat 5 sisi, dan prisma segi lima 7 sisi."
+ },
+ {
+  "topik": "AC-14",
+  "type": "statement_grid",
+  "bloom": 3,
+  "prompt": "Sebuah balok disusun dari kubus satuan dengan ukuran 5 kubus (panjang), 4 kubus (lebar), dan 3 kubus (tinggi).\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Balok itu tersusun dari 60 kubus satuan.",
+    "Lapisan paling bawah berisi 20 kubus satuan.",
+    "Lapisan paling bawah berisi 12 kubus satuan."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Seluruhnya 5 x 4 x 3 = 60 kubus (benar). Tiap lapis berisi 5 x 4 = 20 kubus (benar), sehingga 12 salah (12 adalah banyak kubus pada satu sisi samping 4 x 3)."
+ },
+ {
+  "topik": "AC-14",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Rina menyusun 36 kubus satuan menjadi sebuah balok. Alas balok itu berukuran 6 kubus x 3 kubus.\n\n[pertanyaan]\n\nTinggi balok itu adalah … kubus.",
+  "options": {
+   "choices": [
+    "2",
+    "6",
+    "3",
+    "12"
+   ]
+  },
+  "ans": "2",
+  "ex": "Satu lapis berisi 6 x 3 = 18 kubus. Tinggi = 36 : 18 = 2 kubus."
+ },
+ {
+  "topik": "AC-14",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Sebuah kotak kardus berbentuk balok berukuran 10 cm x 6 cm x 4 cm akan diisi penuh dengan kubus mainan berusuk 2 cm.\n\n[pertanyaan]\n\nBanyak kubus mainan yang muat adalah ….",
+  "options": {
+   "choices": [
+    "15",
+    "60",
+    "120",
+    "30"
+   ]
+  },
+  "ans": "30",
+  "ex": "Ke arah panjang muat 10 : 2 = 5 kubus, ke arah lebar 6 : 2 = 3 kubus, dan ke arah tinggi 4 : 2 = 2 kubus. Banyaknya 5 x 3 x 2 = 30 kubus."
+ },
+ {
+  "topik": "AC-14",
+  "type": "statement_grid",
+  "bloom": 4,
+  "prompt": "Sebuah kubus besar tersusun dari 27 kubus kecil (3 x 3 x 3). Seluruh permukaannya dicat, lalu dibongkar kembali menjadi kubus-kubus kecil.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Ada 8 kubus kecil yang tiga sisinya tercat.",
+    "Ada 12 kubus kecil yang tepat satu sisinya tercat.",
+    "Ada 1 kubus kecil yang tidak tercat sama sekali."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Kubus tiga sisi tercat ada di 8 sudut (benar). Kubus tepat satu sisi tercat ada di pusat tiap sisi, yaitu 6 kubus, bukan 12 (salah). Kubus yang tidak tercat adalah satu kubus di pusat (benar)."
+ },
+ {
+  "topik": "AC-14",
+  "type": "mcq_multi",
+  "bloom": 4,
+  "prompt": "Dimas memiliki 24 kubus satuan dan ingin menyusunnya menjadi sebuah balok tanpa ada kubus yang tersisa.\n\n[pertanyaan]\n\nUkuran (panjang x lebar x tinggi, dalam banyak kubus) manakah yang dapat dibentuk Dimas?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "2 x 2 x 6",
+    "3 x 3 x 3",
+    "4 x 4 x 2",
+    "1 x 4 x 6",
+    "2 x 3 x 5",
+    "2 x 3 x 4"
+   ]
+  },
+  "ans": [
+   "2 x 2 x 6",
+   "1 x 4 x 6",
+   "2 x 3 x 4"
+  ],
+  "ex": "Perkalian ketiga ukuran harus 24. 2 x 3 x 4 = 24, 1 x 4 x 6 = 24, dan 2 x 2 x 6 = 24. 3 x 3 x 3 = 27, 2 x 3 x 5 = 30, dan 4 x 4 x 2 = 32 tidak sama dengan 24."
+ },
+ {
+  "topik": "AC-15",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Sebuah jalan setapak sepanjang 2,5 km diperpanjang sejauh 750 m.\n\n[pertanyaan]\n\nPanjang jalan setapak sekarang adalah … m.",
+  "options": {
+   "choices": [
+    "10.000",
+    "3.250",
+    "3.000",
+    "1.750"
+   ]
+  },
+  "ans": "3.250",
+  "ex": "2,5 km = 2.500 m. Panjang sekarang = 2.500 + 750 = 3.250 m."
+ },
+ {
+  "topik": "AC-15",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Ibu membeli gula 2,5 kg. Sebanyak 750 g dipakai untuk membuat kue.\n\n[pertanyaan]\n\nGula yang masih tersisa adalah … g.",
+  "options": {
+   "choices": [
+    "3.250",
+    "1.250",
+    "2.250",
+    "1.750"
+   ]
+  },
+  "ans": "1.750",
+  "ex": "2,5 kg = 2.500 g. Sisa gula = 2.500 - 750 = 1.750 g."
+ },
+ {
+  "topik": "AC-15",
+  "type": "mcq_multi",
+  "bloom": 3,
+  "prompt": "Sebuah botol berisi air sebanyak 2 liter. (1 liter = 1.000 mL = 1 dm3, dan 1 mL = 1 cm3)\n\n[pertanyaan]\n\nBentuk manakah yang sama dengan 2 liter?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "200 mL",
+    "20 cm3",
+    "2 m3",
+    "2.000 cm3",
+    "2 dm3",
+    "2.000 mL"
+   ]
+  },
+  "ans": [
+   "2.000 cm3",
+   "2 dm3",
+   "2.000 mL"
+  ],
+  "ex": "2 liter = 2.000 mL = 2.000 cm3 = 2 dm3. 200 mL dan 20 cm3 jauh lebih kecil. 2 m3 = 2.000 liter, jauh lebih besar."
+ },
+ {
+  "topik": "AC-15",
+  "type": "statement_grid",
+  "bloom": 3,
+  "prompt": "Siswa kelas 6 mengonversi satuan.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "3 kg 250 g sama dengan 3.250 g.",
+    "4,5 m sama dengan 45 cm.",
+    "0,75 liter sama dengan 750 mL."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "3 kg 250 g = 3.000 + 250 = 3.250 g (benar). 4,5 m = 4,5 x 100 = 450 cm, bukan 45 cm (salah). 0,75 liter = 0,75 x 1.000 = 750 mL (benar)."
+ },
+ {
+  "topik": "AC-15",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Pak Ali akan mengisi tangki berisi 6 liter air ke botol-botol berukuran 600 mL sampai habis.\n\n[pertanyaan]\n\nBanyak botol yang diperlukan adalah ….",
+  "options": {
+   "choices": [
+    "6",
+    "36",
+    "100",
+    "10"
+   ]
+  },
+  "ans": "10",
+  "ex": "6 liter = 6.000 mL. Banyak botol = 6.000 : 600 = 10 botol."
+ },
+ {
+  "topik": "AC-15",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Sehelai pita sepanjang 3,6 m dipotong-potong menjadi potongan yang sama panjang, masing-masing 45 cm, tanpa sisa.\n\n[pertanyaan]\n\nBanyak potongan pita adalah ….",
+  "options": {
+   "choices": [
+    "9",
+    "8",
+    "7",
+    "80"
+   ]
+  },
+  "ans": "8",
+  "ex": "3,6 m = 360 cm. Banyak potongan = 360 : 45 = 8 potongan."
+ },
+ {
+  "topik": "AC-15",
+  "type": "statement_grid",
+  "bloom": 4,
+  "prompt": "Budi menimbang tiga barang: buku 450 g, tas 1,2 kg, dan sepatu 800 g.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Berat ketiga barang adalah 2.450 g.",
+    "Berat tas lebih besar daripada berat buku dan sepatu digabung.",
+    "Berat ketiga barang adalah 2,45 kg."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Tas 1,2 kg = 1.200 g. Jumlah = 450 + 1.200 + 800 = 2.450 g = 2,45 kg (pernyataan 1 dan 3 benar). Buku + sepatu = 1.250 g, lebih besar dari 1.200 g, sehingga pernyataan 2 salah."
+ },
+ {
+  "topik": "AC-15",
+  "type": "mcq_multi",
+  "bloom": 4,
+  "prompt": "Sebuah kotak diisi barang yang beratnya harus lebih dari 2 kg agar mendapat tanda \"berat\".\n\n[pertanyaan]\n\nBerat manakah yang lebih dari 2 kg?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "2 kg",
+    "2,1 kg",
+    "2.001 g",
+    "1.900 g",
+    "2.500 g",
+    "1,5 kg"
+   ]
+  },
+  "ans": [
+   "2,1 kg",
+   "2.001 g",
+   "2.500 g"
+  ],
+  "ex": "2 kg = 2.000 g. 2.500 g, 2,1 kg (2.100 g), dan 2.001 g lebih dari 2.000 g. 1.900 g dan 1,5 kg lebih kecil, sedangkan 2 kg sama dengan 2 kg, bukan lebih."
+ },
+ {
+  "topik": "AC-19",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Sebatang cokelat terbagi menjadi 12 kotak yang sama besar. Rina memakan 5 kotak.\n\n[pertanyaan]\n\nPecahan yang menyatakan bagian cokelat yang dimakan Rina adalah ….",
+  "options": {
+   "choices": [
+    "12/5",
+    "5/12",
+    "7/12",
+    "5/7"
+   ]
+  },
+  "ans": "5/12",
+  "ex": "Bagian yang dimakan 5 dari 12 bagian yang sama, yaitu 5/12."
+ },
+ {
+  "topik": "AC-19",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Sebuah kebun dibagi menjadi 8 petak sama luas. Tiga petak ditanami cabai, 2 petak ditanami bayam, dan sisanya dibiarkan kosong.\n\n[pertanyaan]\n\nPecahan yang menyatakan bagian kebun yang dibiarkan kosong adalah ….",
+  "options": {
+   "choices": [
+    "5/8",
+    "3/5",
+    "3/8",
+    "2/8"
+   ]
+  },
+  "ans": "3/8",
+  "ex": "Petak kosong = 8 - 3 - 2 = 3 petak dari 8 petak, yaitu 3/8."
+ },
+ {
+  "topik": "AC-19",
+  "type": "mcq_multi",
+  "bloom": 3,
+  "prompt": "Sebuah persegi dibagi menjadi 12 bagian sama besar. Dari 12 bagian itu, 8 bagian diarsir.\n\n[pertanyaan]\n\nPecahan manakah yang menyatakan bagian yang diarsir?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "8/12",
+    "4/9",
+    "4/6",
+    "6/9",
+    "3/5",
+    "5/8"
+   ]
+  },
+  "ans": [
+   "8/12",
+   "4/6",
+   "6/9"
+  ],
+  "ex": "8/12 disederhanakan (dibagi 4) menjadi 2/3. 4/6 = 2/3 dan 6/9 = 2/3, sehingga ketiganya menyatakan bagian yang diarsir. 3/5, 4/9, dan 5/8 nilainya berbeda dari 2/3."
+ },
+ {
+  "topik": "AC-19",
+  "type": "statement_grid",
+  "bloom": 3,
+  "prompt": "Sebuah pizza dipotong menjadi 8 bagian sama besar. Andi memakan 3 potong dan Beni memakan 2 potong.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Andi memakan 3/8 bagian pizza.",
+    "Andi dan Beni bersama-sama memakan 5/8 bagian pizza.",
+    "Pizza yang tersisa adalah 3/5 bagian."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Andi 3/8. Bersama Beni: (3 + 2)/8 = 5/8 (benar). Sisa pizza = 8 - 5 = 3 potong dari 8, yaitu 3/8, bukan 3/5 (salah, karena penyebutnya selalu banyak seluruh potongan, yaitu 8)."
+ },
+ {
+  "topik": "AC-19",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Dalam sebuah kotak terdapat 40 kelereng. Tiga per lima bagian dari kelereng itu berwarna biru.\n\n[pertanyaan]\n\nBanyak kelereng biru adalah ….",
+  "options": {
+   "choices": [
+    "8",
+    "24",
+    "35",
+    "16"
+   ]
+  },
+  "ans": "24",
+  "ex": "3/5 dari 40 = (40 : 5) x 3 = 8 x 3 = 24 kelereng."
+ },
+ {
+  "topik": "AC-19",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Seutas tali panjangnya 1 meter. Tiga per delapan bagian dari tali itu dipakai untuk mengikat bungkusan.\n\n[pertanyaan]\n\nPanjang tali yang masih tersisa adalah … cm.",
+  "options": {
+   "choices": [
+    "62,5",
+    "65",
+    "60",
+    "37,5"
+   ]
+  },
+  "ans": "62,5",
+  "ex": "Bagian yang terpakai 3/8, sehingga sisa 1 - 3/8 = 5/8 bagian. 5/8 dari 100 cm = (100 : 8) x 5 = 12,5 x 5 = 62,5 cm."
+ },
+ {
+  "topik": "AC-19",
+  "type": "mcq_multi",
+  "bloom": 4,
+  "prompt": "Sebuah persegi dibagi menjadi 16 bagian sama besar, dan 6 bagian di antaranya diarsir.\n\n[pertanyaan]\n\nBentuk manakah yang menyatakan bagian yang diarsir?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "37,5%",
+    "3/8",
+    "1/3",
+    "0,375",
+    "6/16",
+    "6/10"
+   ]
+  },
+  "ans": [
+   "37,5%",
+   "3/8",
+   "0,375",
+   "6/16"
+  ],
+  "ex": "6/16 = 3/8 (dibagi 2). 3/8 = 0,375 = 37,5%. Jadi keempatnya menyatakan bagian yang diarsir. 6/10 = 0,6 dan 1/3 ≈ 0,33 tidak sama."
+ },
+ {
+  "topik": "AC-19",
+  "type": "statement_grid",
+  "bloom": 4,
+  "prompt": "Pak Budi memiliki sebidang tanah. Tanah itu dibagi menjadi 10 bagian sama luas: 4 bagian untuk rumah, 3 bagian untuk kebun, dan sisanya untuk kolam.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Bagian untuk kolam adalah 3/10.",
+    "Bagian untuk rumah dan kebun bersama adalah 7/10.",
+    "Bagian untuk kolam lebih besar daripada bagian untuk rumah."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Kolam = 10 - 4 - 3 = 3 bagian, yaitu 3/10 (benar). Rumah + kebun = 7 bagian = 7/10 (benar). Kolam 3/10 lebih kecil dari rumah 4/10 (salah)."
+ },
+ {
+  "topik": "AC-23",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Bu Sari memiliki 12 butir telur. Dua per tiga bagian dipakai untuk membuat kue, lalu ia membeli lagi 5 butir.\n\n[pertanyaan]\n\nBanyak telur Bu Sari sekarang adalah … butir.",
+  "options": {
+   "choices": [
+    "13",
+    "9",
+    "8",
+    "17"
+   ]
+  },
+  "ans": "9",
+  "ex": "2/3 dari 12 = 8 butir yang dipakai. Sisa 12 - 8 = 4. Setelah membeli 5 butir, jumlahnya 4 + 5 = 9 butir."
+ },
+ {
+  "topik": "AC-23",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Seorang pengrajin memiliki pita 20 m. Untuk hiasan, ia memakai pita sepanjang 3/4 dari 8 m.\n\n[pertanyaan]\n\nPanjang pita yang tersisa adalah … m.",
+  "options": {
+   "choices": [
+    "12",
+    "18",
+    "14",
+    "26"
+   ]
+  },
+  "ans": "14",
+  "ex": "3/4 dari 8 m = 6 m. Sisa = 20 - 6 = 14 m."
+ },
+ {
+  "topik": "AC-23",
+  "type": "mcq_multi",
+  "bloom": 4,
+  "prompt": "Dalam permainan kartu hitung, Tono harus memilih kartu yang hasilnya tepat 10. Kerjakan perkalian lebih dulu sebelum penjumlahan atau pengurangan.\n\n[pertanyaan]\n\nKartu manakah yang hasilnya 10?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "30 - 4/5 x 25",
+    "4 + 3/2 x 4",
+    "1/2 x 30 - 3",
+    "2/5 x 25",
+    "12 - 1/2 x 6",
+    "3/4 x 8 + 2"
+   ]
+  },
+  "ans": [
+   "30 - 4/5 x 25",
+   "4 + 3/2 x 4",
+   "2/5 x 25"
+  ],
+  "ex": "4 + (3/2 x 4) = 4 + 6 = 10. 2/5 x 25 = 10. 30 - (4/5 x 25) = 30 - 20 = 10. Kartu lain: 3/4 x 8 + 2 = 8, 12 - 1/2 x 6 = 9, 1/2 x 30 - 3 = 12."
+ },
+ {
+  "topik": "AC-23",
+  "type": "statement_grid",
+  "bloom": 3,
+  "prompt": "Pak Dedi memanen 24 kg jeruk. Satu per empat bagian dijual di pasar dan 6 kg dibagikan ke tetangga.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Jeruk yang dijual di pasar adalah 6 kg.",
+    "Jeruk yang tersisa adalah 12 kg.",
+    "Jeruk yang tersisa adalah 18 kg."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "1/4 dari 24 = 6 kg dijual (benar). Sisa = 24 - 6 - 6 = 12 kg (benar). 18 kg hanya mengurangi jeruk yang dijual dan lupa yang dibagikan (salah)."
+ },
+ {
+  "topik": "AC-23",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Pak Anto memiliki 36 kg beras. Pagi hari 1/4 bagiannya dijual. Siang hari 1/3 dari beras yang masih tersisa juga dijual.\n\n[pertanyaan]\n\nBeras yang masih tersisa sekarang adalah … kg.",
+  "options": {
+   "choices": [
+    "24",
+    "12",
+    "9",
+    "18"
+   ]
+  },
+  "ans": "18",
+  "ex": "Pagi dijual 1/4 x 36 = 9 kg, sisa 27 kg. Siang dijual 1/3 x 27 = 9 kg. Sisa akhir = 27 - 9 = 18 kg."
+ },
+ {
+  "topik": "AC-23",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Sebuah kotak berisi 4 bungkus gula, tiap bungkus berisi 3 1/2 kg. Dari seluruh gula itu 5 kg dipakai membuat kue.\n\n[pertanyaan]\n\nGula yang masih tersisa adalah … kg.",
+  "options": {
+   "choices": [
+    "9",
+    "12",
+    "19",
+    "14"
+   ]
+  },
+  "ans": "9",
+  "ex": "Seluruh gula = 4 x 3 1/2 = 4 x 7/2 = 14 kg. Sisa = 14 - 5 = 9 kg."
+ },
+ {
+  "topik": "AC-23",
+  "type": "mcq_multi",
+  "bloom": 3,
+  "prompt": "Kelas 6 mengerjakan latihan operasi hitung pecahan dan bilangan asli. Hasil yang ditulis adalah sebagai berikut.\n\n[pertanyaan]\n\nPernyataan manakah yang benar?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "20 - 3/4 x 8 = 12",
+    "15 - 2/5 x 10 = 11",
+    "3/4 x 16 = 12",
+    "1/2 x 14 + 3 = 9",
+    "2/3 x 18 + 4 = 16"
+   ]
+  },
+  "ans": [
+   "15 - 2/5 x 10 = 11",
+   "3/4 x 16 = 12",
+   "2/3 x 18 + 4 = 16"
+  ],
+  "ex": "3/4 x 16 = 12; 2/3 x 18 + 4 = 12 + 4 = 16; 15 - 2/5 x 10 = 15 - 4 = 11. Namun 1/2 x 14 + 3 = 7 + 3 = 10, bukan 9, dan 20 - 3/4 x 8 = 20 - 6 = 14, bukan 12."
+ },
+ {
+  "topik": "AC-23",
+  "type": "statement_grid",
+  "bloom": 4,
+  "prompt": "Nina membeli 3 kg tepung dengan harga Rp12.000,00 per kg. Ia mendapat potongan harga sebesar 1/4 dari seluruh harga tepung.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Harga tepung sebelum potongan adalah Rp36.000,00.",
+    "Besar potongan harga adalah Rp9.000,00.",
+    "Nina membayar Rp25.000,00."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Harga seluruhnya 3 x 12.000 = Rp36.000,00 (benar). Potongan = 1/4 x 36.000 = Rp9.000,00 (benar). Nina membayar 36.000 - 9.000 = Rp27.000,00, bukan Rp25.000,00 (salah)."
+ },
+ {
+  "topik": "AC-24",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Sebuah toko memiliki sejumlah buku. Setelah menerima kiriman 125 buku, jumlah buku di toko menjadi 340.\n\n[pertanyaan]\n\nBanyak buku di toko sebelum kiriman adalah ….",
+  "options": {
+   "choices": [
+    "225",
+    "465",
+    "115",
+    "215"
+   ]
+  },
+  "ans": "215",
+  "ex": "Misalkan banyak buku semula n. n + 125 = 340, sehingga n = 340 - 125 = 215."
+ },
+ {
+  "topik": "AC-24",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Pada sebuah persamaan, 6 x □ - 8 = 40.\n\n[pertanyaan]\n\nNilai □ yang memenuhi adalah ….",
+  "options": {
+   "choices": [
+    "7",
+    "48",
+    "8",
+    "5"
+   ]
+  },
+  "ans": "8",
+  "ex": "6 x □ - 8 = 40, maka 6 x □ = 48. Jadi □ = 48 : 6 = 8."
+ },
+ {
+  "topik": "AC-24",
+  "type": "mcq_multi",
+  "bloom": 3,
+  "prompt": "Bu Guru menuliskan beberapa persamaan di papan tulis dengan huruf x sebagai bilangan yang dicari.\n\n[pertanyaan]\n\nPersamaan manakah yang jawabannya x = 9?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "x + 6 = 15",
+    "x - 3 = 6",
+    "2 x x + 1 = 20",
+    "4 x x = 36",
+    "x : 3 = 2"
+   ]
+  },
+  "ans": [
+   "x + 6 = 15",
+   "x - 3 = 6",
+   "4 x x = 36"
+  ],
+  "ex": "x + 6 = 15 memberi x = 9. 4 x x = 36 memberi x = 9. x - 3 = 6 memberi x = 9. 2 x x + 1 = 20 memberi x = 9,5, dan x : 3 = 2 memberi x = 6."
+ },
+ {
+  "topik": "AC-24",
+  "type": "statement_grid",
+  "bloom": 3,
+  "prompt": "Rina memiliki uang. Setelah membeli buku seharga Rp15.000,00, uangnya tersisa Rp8.500,00. Misalkan uang Rina semula u rupiah, sehingga u - 15.000 = 8.500.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Uang Rina semula adalah Rp23.500,00.",
+    "Uang Rina semula adalah Rp6.500,00.",
+    "Persamaan u - 15.000 = 8.500 diselesaikan dengan menjumlahkan 15.000 dan 8.500."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "u - 15.000 = 8.500 sehingga u = 8.500 + 15.000 = 23.500 (benar). Rp6.500,00 diperoleh dengan mengurangi 15.000 - 8.500, padahal harus menjumlahkan (salah). Penyelesaiannya memang menjumlahkan 15.000 dan 8.500 (benar)."
+ },
+ {
+  "topik": "AC-24",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Ibu membeli 3 kg apel dan 2 kg jeruk. Harga 1 kg jeruk Rp18.000,00 dan seluruh belanjaannya Rp78.000,00. Misalkan harga 1 kg apel a rupiah, sehingga 3 x a + 2 x 18.000 = 78.000.\n\n[pertanyaan]\n\nHarga 1 kg apel adalah ….",
+  "options": {
+   "choices": [
+    "Rp26.000,00",
+    "Rp14.000,00",
+    "Rp42.000,00",
+    "Rp10.000,00"
+   ]
+  },
+  "ans": "Rp14.000,00",
+  "ex": "3 x a + 36.000 = 78.000, maka 3 x a = 42.000. Jadi a = 42.000 : 3 = 14.000."
+ },
+ {
+  "topik": "AC-24",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Sebuah bilangan ditambah 3, lalu hasilnya dikalikan 2, dan diperoleh 30.\n\n[pertanyaan]\n\nBilangan itu adalah ….",
+  "options": {
+   "choices": [
+    "12",
+    "27",
+    "15",
+    "9"
+   ]
+  },
+  "ans": "12",
+  "ex": "Misalkan bilangannya n: 2 x (n + 3) = 30, sehingga n + 3 = 15 dan n = 12."
+ },
+ {
+  "topik": "AC-24",
+  "type": "mcq_multi",
+  "bloom": 3,
+  "prompt": "Dalam permainan teka-teki, bilangan rahasia n adalah 18.\n\n[pertanyaan]\n\nPersamaan manakah yang benar jika n = 18?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "n : 3 = 5",
+    "2 x n = 36",
+    "n - 8 = 10",
+    "n + 12 = 30",
+    "n + 5 = 20"
+   ]
+  },
+  "ans": [
+   "2 x n = 36",
+   "n - 8 = 10",
+   "n + 12 = 30"
+  ],
+  "ex": "18 + 12 = 30, 2 x 18 = 36, dan 18 - 8 = 10 benar. 18 : 3 = 6 (bukan 5), dan 18 + 5 = 23 (bukan 20)."
+ },
+ {
+  "topik": "AC-24",
+  "type": "statement_grid",
+  "bloom": 4,
+  "prompt": "Pak Hadi membeli 5 buah buku dengan harga yang sama, lalu membayar dengan uang Rp100.000,00 dan menerima kembalian Rp15.000,00. Misalkan harga satu buku h rupiah.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Persamaan yang sesuai adalah 5 x h = 100.000 - 15.000.",
+    "Harga satu buku adalah Rp17.000,00.",
+    "Harga satu buku adalah Rp23.000,00."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Uang yang dipakai = 100.000 - 15.000 = 85.000, sehingga 5 x h = 85.000 dan h = 17.000 (pernyataan 1 dan 2 benar). Rp23.000,00 diperoleh dari 115.000 : 5, dengan salah menjumlahkan kembalian (salah)."
+ },
+ {
+  "topik": "AC-28",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Sebuah kubus mainan memiliki panjang rusuk 7 cm.\n\n[pertanyaan]\n\nVolume kubus itu adalah … cm3.",
+  "options": {
+   "choices": [
+    "21",
+    "343",
+    "49",
+    "294"
+   ]
+  },
+  "ans": "343",
+  "ex": "Volume kubus = rusuk x rusuk x rusuk = 7 x 7 x 7 = 343 cm3."
+ },
+ {
+  "topik": "AC-28",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Sebuah kotak berbentuk balok berukuran panjang 10 cm, lebar 6 cm, dan tinggi 4 cm. Kotak itu akan dibungkus kertas kado seluruh permukaannya.\n\n[pertanyaan]\n\nLuas kertas kado yang diperlukan paling sedikit adalah … cm2.",
+  "options": {
+   "choices": [
+    "248",
+    "496",
+    "240",
+    "124"
+   ]
+  },
+  "ans": "248",
+  "ex": "Luas permukaan balok = 2 x (pl + pt + lt) = 2 x (60 + 40 + 24) = 2 x 124 = 248 cm2."
+ },
+ {
+  "topik": "AC-28",
+  "type": "mcq_multi",
+  "bloom": 3,
+  "prompt": "Sebuah bak berbentuk balok harus memiliki volume 120 cm3.\n\n[pertanyaan]\n\nUkuran (panjang x lebar x tinggi) manakah yang menghasilkan volume 120 cm3?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "12 cm x 10 cm x 1 cm",
+    "8 cm x 5 cm x 4 cm",
+    "5 cm x 5 cm x 5 cm",
+    "6 cm x 5 cm x 4 cm",
+    "10 cm x 4 cm x 3 cm",
+    "6 cm x 6 cm x 4 cm"
+   ]
+  },
+  "ans": [
+   "12 cm x 10 cm x 1 cm",
+   "6 cm x 5 cm x 4 cm",
+   "10 cm x 4 cm x 3 cm"
+  ],
+  "ex": "Volume balok = panjang x lebar x tinggi. 6 x 5 x 4 = 120, 10 x 4 x 3 = 120, dan 12 x 10 x 1 = 120. Ukuran lain menghasilkan 160, 144, dan 125."
+ },
+ {
+  "topik": "AC-28",
+  "type": "statement_grid",
+  "bloom": 3,
+  "prompt": "Sebuah bak mandi berbentuk balok berukuran dalam 80 cm x 50 cm x 40 cm.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Volume bak adalah 160.000 cm3.",
+    "Bak itu dapat menampung 160 liter air bila penuh.",
+    "Bak itu dapat menampung 16 liter air bila penuh."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Volume = 80 x 50 x 40 = 160.000 cm3 (benar). 1 liter = 1.000 cm3, sehingga 160.000 cm3 = 160 liter (benar). 16 liter salah."
+ },
+ {
+  "topik": "AC-28",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Sebuah akuarium berbentuk balok berukuran dalam 40 cm x 30 cm x 25 cm. Akuarium itu diisi air sampai 3/5 bagian dari volumenya.\n\n[pertanyaan]\n\nBanyak air dalam akuarium adalah … liter.",
+  "options": {
+   "choices": [
+    "7,2",
+    "30",
+    "12",
+    "18"
+   ]
+  },
+  "ans": "18",
+  "ex": "Volume akuarium = 40 x 30 x 25 = 30.000 cm3 = 30 liter. Terisi 3/5 bagian: 3/5 x 30 = 18 liter."
+ },
+ {
+  "topik": "AC-28",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Dua kubus yang sama, masing-masing berusuk 4 cm, ditempelkan pada satu sisinya sehingga membentuk sebuah balok.\n\n[pertanyaan]\n\nLuas permukaan balok hasil penempelan itu adalah … cm2.",
+  "options": {
+   "choices": [
+    "160",
+    "192",
+    "96",
+    "224"
+   ]
+  },
+  "ans": "160",
+  "ex": "Balok hasil penempelan berukuran 8 cm x 4 cm x 4 cm. Luas permukaan = 2 x (8 x 4 + 8 x 4 + 4 x 4) = 2 x (32 + 32 + 16) = 160 cm2."
+ },
+ {
+  "topik": "AC-28",
+  "type": "statement_grid",
+  "bloom": 4,
+  "prompt": "Kubus A berusuk 3 cm dan kubus B berusuk 6 cm.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Volume kubus B adalah 8 kali volume kubus A.",
+    "Luas permukaan kubus B adalah 4 kali luas permukaan kubus A.",
+    "Volume kubus B adalah 2 kali volume kubus A."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Volume A = 27 cm3 dan volume B = 216 cm3, jadi B = 8 kali A (benar). Luas permukaan A = 6 x 9 = 54 cm2 dan B = 6 x 36 = 216 cm2, jadi B = 4 kali A (benar). Rusuk dua kali lebih panjang tidak membuat volume dua kali, melainkan 8 kali (salah)."
+ },
+ {
+  "topik": "AC-28",
+  "type": "mcq_multi",
+  "bloom": 4,
+  "prompt": "Sebuah wadah berbentuk balok harus muat tepat 72 kubus satuan berusuk 1 cm (volume 72 cm3).\n\n[pertanyaan]\n\nUkuran wadah manakah yang tepat?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "6 cm x 4 cm x 3 cm",
+    "6 cm x 6 cm x 3 cm",
+    "8 cm x 4 cm x 3 cm",
+    "9 cm x 8 cm x 1 cm",
+    "5 cm x 5 cm x 3 cm",
+    "12 cm x 3 cm x 2 cm"
+   ]
+  },
+  "ans": [
+   "6 cm x 4 cm x 3 cm",
+   "9 cm x 8 cm x 1 cm",
+   "12 cm x 3 cm x 2 cm"
+  ],
+  "ex": "Volume = panjang x lebar x tinggi = 72. 6 x 4 x 3 = 72, 9 x 8 x 1 = 72, dan 12 x 3 x 2 = 72. Ukuran lain menghasilkan 108, 96, dan 75."
+ },
+ {
+  "topik": "AC-30",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Latihan drama dimulai pukul 08.15 dan selesai pukul 10.45.\n\n[pertanyaan]\n\nLama latihan drama itu adalah ….",
+  "options": {
+   "choices": [
+    "2 jam 45 menit",
+    "2 jam 15 menit",
+    "2 jam 30 menit",
+    "3 jam 30 menit"
+   ]
+  },
+  "ans": "2 jam 30 menit",
+  "ex": "Dari 08.15 ke 10.15 ada 2 jam, lalu 10.15 ke 10.45 ada 30 menit. Jadi lamanya 2 jam 30 menit."
+ },
+ {
+  "topik": "AC-30",
+  "type": "mcq_single",
+  "bloom": 3,
+  "prompt": "Rapat kelas dimulai pukul 13.40 dan selesai pukul 16.05.\n\n[pertanyaan]\n\nLama rapat itu adalah ….",
+  "options": {
+   "choices": [
+    "2 jam 25 menit",
+    "2 jam 35 menit",
+    "3 jam 25 menit",
+    "2 jam 45 menit"
+   ]
+  },
+  "ans": "2 jam 25 menit",
+  "ex": "Dari 13.40 ke 16.00 ada 2 jam 20 menit, lalu 16.00 ke 16.05 ada 5 menit. Jumlahnya 2 jam 25 menit."
+ },
+ {
+  "topik": "AC-30",
+  "type": "mcq_multi",
+  "bloom": 3,
+  "prompt": "Sebuah sekolah mengadakan beberapa kegiatan. Kegiatan yang berlangsung selama 1 jam 30 menit (90 menit) akan mendapat nilai tambahan.\n\n[pertanyaan]\n\nKegiatan dengan waktu berikut manakah yang berlangsung selama 90 menit?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "10.15 - 11.45",
+    "16.20 - 17.40",
+    "07.00 - 08.30",
+    "09.00 - 11.00",
+    "13.30 - 15.00",
+    "14.15 - 15.30"
+   ]
+  },
+  "ans": [
+   "10.15 - 11.45",
+   "07.00 - 08.30",
+   "13.30 - 15.00"
+  ],
+  "ex": "07.00 - 08.30 = 1 jam 30 menit; 10.15 - 11.45 = 1 jam 30 menit; 13.30 - 15.00 = 1 jam 30 menit. Lainnya: 09.00 - 11.00 = 120 menit, 14.15 - 15.30 = 75 menit, 16.20 - 17.40 = 80 menit."
+ },
+ {
+  "topik": "AC-30",
+  "type": "statement_grid",
+  "bloom": 3,
+  "prompt": "Sebuah kegiatan wisata dimulai pukul 07.45 dan selesai pukul 11.15.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Kegiatan itu berlangsung 3 jam 30 menit.",
+    "Kegiatan itu berlangsung 210 menit.",
+    "Kegiatan itu berlangsung 4 jam 30 menit."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Dari 07.45 ke 11.15: 07.45 ke 10.45 = 3 jam, lalu 10.45 ke 11.15 = 30 menit, jadi 3 jam 30 menit = 210 menit (pernyataan 1 dan 2 benar). 4 jam 30 menit salah."
+ },
+ {
+  "topik": "AC-30",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Rombongan pendaki berangkat dari pos pukul 22.30 dan sampai di puncak pukul 05.15 pada hari berikutnya.\n\n[pertanyaan]\n\nLama perjalanan rombongan itu adalah ….",
+  "options": {
+   "choices": [
+    "7 jam 15 menit",
+    "5 jam 15 menit",
+    "17 jam 15 menit",
+    "6 jam 45 menit"
+   ]
+  },
+  "ans": "6 jam 45 menit",
+  "ex": "Dari 22.30 ke 24.00 ada 1 jam 30 menit. Dari 24.00 ke 05.15 ada 5 jam 15 menit. Jumlahnya 6 jam 45 menit."
+ },
+ {
+  "topik": "AC-30",
+  "type": "mcq_single",
+  "bloom": 4,
+  "prompt": "Sebuah film dimulai pukul 19.20 dan berdurasi 1 jam 55 menit.\n\n[pertanyaan]\n\nFilm itu selesai pada pukul ….",
+  "options": {
+   "choices": [
+    "21.05",
+    "21.35",
+    "21.15",
+    "21.25"
+   ]
+  },
+  "ans": "21.15",
+  "ex": "19.20 + 1 jam = 20.20. 20.20 + 55 menit = 21.15. Jadi film selesai pukul 21.15."
+ },
+ {
+  "topik": "AC-30",
+  "type": "mcq_multi",
+  "bloom": 4,
+  "prompt": "Beberapa kegiatan di sekolah memiliki waktu mulai dan lama berlangsung yang berbeda.\n\n[pertanyaan]\n\nKegiatan manakah yang selesai tepat pukul 10.20?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Mulai 08.00, berlangsung 2 jam 20 menit",
+    "Mulai 07.50, berlangsung 2 jam 30 menit",
+    "Mulai 09.40, berlangsung 50 menit",
+    "Mulai 09.10, berlangsung 1 jam 10 menit",
+    "Mulai 08.30, berlangsung 2 jam"
+   ]
+  },
+  "ans": [
+   "Mulai 08.00, berlangsung 2 jam 20 menit",
+   "Mulai 07.50, berlangsung 2 jam 30 menit",
+   "Mulai 09.10, berlangsung 1 jam 10 menit"
+  ],
+  "ex": "08.00 + 2 jam 20 menit = 10.20. 09.10 + 1 jam 10 menit = 10.20. 09.40 + 50 menit = 10.30, bukan 10.20. 07.50 + 2 jam 30 menit = 10.20. 08.30 + 2 jam = 10.30, bukan 10.20."
+ },
+ {
+  "topik": "AC-30",
+  "type": "statement_grid",
+  "bloom": 4,
+  "prompt": "Pelajaran Matematika di sekolah dibagi menjadi 2 jam pelajaran, tiap jam pelajaran berlangsung 35 menit. Pelajaran dimulai pukul 09.10.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Pelajaran Matematika berlangsung 70 menit.",
+    "Pelajaran selesai pukul 10.20.",
+    "Pelajaran selesai pukul 10.45."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "2 x 35 = 70 menit = 1 jam 10 menit (benar). 09.10 + 1 jam 10 menit = 10.20 (benar). 10.45 salah."
+ }
+]
