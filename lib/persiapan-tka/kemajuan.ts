@@ -92,6 +92,8 @@ export interface MasukanPesan {
   /** Nama topik + data kemajuannya, urut dari yang paling perlu perhatian. */
   topik: { nama: string; kemajuan: KemajuanTopik }[]
   cek: { hari: number; topik: { nama: string; persenTryout: number | null; persenCek: number }[] } | null
+  /** Tes Perkembangan yang sudah dikerjakan (soal baru, indikator sama dengan Try Out 1). */
+  tes?: { nomor: number; persenTes: number; persenTryout: number | null }[]
 }
 
 /** Teks WhatsApp untuk orang tua. Jujur bahwa ini kemajuan latihan, bukan nilai TKA. */
@@ -106,6 +108,10 @@ export function susunPesanKemajuan(m: MasukanPesan): string {
   if (m.cek && m.cek.topik.length > 0) {
     baris.push(`• Cek kemajuan (hari ke-${m.cek.hari}):`)
     for (const t of m.cek.topik) baris.push(`   - ${t.nama}: ${t.persenTryout !== null ? `${t.persenTryout}% di try out → ` : ''}${t.persenCek}% di cek`)
+  }
+  for (const t of m.tes ?? []) {
+    const banding = t.persenTryout === null ? '' : t.persenTes > t.persenTryout ? ` (di try out pertama: ${t.persenTryout}%, naik ${t.persenTes - t.persenTryout} poin)` : t.persenTes < t.persenTryout ? ` (di try out pertama: ${t.persenTryout}%; soalnya baru dan lebih bervariasi, jadi angkanya bisa bergerak naik turun)` : ` (sama dengan try out pertama: ${t.persenTryout}%)`
+    baris.push(`• Tes Perkembangan ${t.nomor}: soal baru dijawab benar ${t.persenTes}%${banding}.`)
   }
   baris.push('Catatan: ini gambaran kemajuan latihan dari soal-soal yang dikerjakan, bukan prediksi nilai TKA.')
   return baris.join('\n')

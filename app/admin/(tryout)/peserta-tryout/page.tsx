@@ -75,6 +75,7 @@ export default async function PesertaTryOutPage() {
               kemajuan: { topikId: k.nama, persenTryout: k.persenTryout, terlatih: k.terlatih, persenLatihan: k.persenLatihan, tahap: k.tahap },
             })),
             cek: h.r.cek,
+            tes: h.r.cekAkhir.filter((c) => c.selesai && c.persenCek !== null).map((c) => ({ nomor: c.nomor, persenTes: c.persenCek as number, persenTryout: c.persenTryout })),
           }),
         )
       }),

@@ -46,3 +46,15 @@ test('pesan WhatsApp: jujur dan memuat cek', () => {
   assert.match(teks, /8% di try out → 67% di cek/)
   assert.match(teks, /bukan prediksi nilai TKA/)
 })
+
+test('pesan WhatsApp memuat Tes Perkembangan: naik, sama, dan turun dengan bahasa jujur', () => {
+  const dasar = { nama: 'A', hariKe: 30, hariLagi: 60, topik: [], cek: null }
+  const naik = susunPesanKemajuan({ ...dasar, tes: [{ nomor: 1, persenTes: 70, persenTryout: 50 }] })
+  assert.match(naik, /Tes Perkembangan 1: soal baru dijawab benar 70%.*naik 20 poin/)
+  const turun = susunPesanKemajuan({ ...dasar, tes: [{ nomor: 2, persenTes: 40, persenTryout: 50 }] })
+  assert.match(turun, /Tes Perkembangan 2.*40%.*bisa bergerak naik turun/)
+  assert.doesNotMatch(turun, /turun \d+ poin/)
+  const sama = susunPesanKemajuan({ ...dasar, tes: [{ nomor: 1, persenTes: 50, persenTryout: 50 }] })
+  assert.match(sama, /sama dengan try out pertama: 50%/)
+  assert.doesNotMatch(susunPesanKemajuan(dasar), /Tes Perkembangan/)
+})
