@@ -91,7 +91,12 @@ export default function SesiHarian({
 
   const b = butir[i]
   const nomor = sudahDijawab + i + 1
-  const bisaPeriksa = nilai !== null && nilai !== undefined && String(nilai).trim() !== ''
+  const bisaPeriksa =
+    nilai !== null &&
+    nilai !== undefined &&
+    (Array.isArray(nilai)
+      ? nilai.length > 0 && (butir[i]?.tipe !== 'statement_grid' || (nilai.length >= ((butir[i]?.opsi as { statements?: string[] } | null)?.statements?.length ?? 0) && Array.from(nilai).every((x) => x === true || x === false)))
+      : String(nilai).trim() !== '')
 
   function periksa() {
     setGalat(false)

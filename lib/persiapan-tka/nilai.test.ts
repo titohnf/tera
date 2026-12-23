@@ -21,6 +21,21 @@ test('isian: memakai pembanding yang toleran', () => {
 })
 test('tipe lain tidak dinilai', () => {
   assert.ok(!nilaiButir('statement_grid', 'x', 'x'))
+  assert.ok(!nilaiButir('ordering', ['a'], ['a']))
+})
+test('pilih banyak: himpunan harus persis sama', () => {
+  assert.ok(nilaiButir('mcq_multi', ['A', 'C'], ['C', 'A']))
+  assert.ok(!nilaiButir('mcq_multi', ['A', 'C'], ['A']))
+  assert.ok(!nilaiButir('mcq_multi', ['A', 'C'], ['A', 'B', 'C']))
+  assert.ok(!nilaiButir('mcq_multi', ['A'], 'A'))
+})
+test('kisi pernyataan: semua baris harus tepat', () => {
+  const k = { answers: [true, false, true], grading_mode: 'proportional' }
+  assert.ok(nilaiButir('statement_grid', k, [true, false, true]))
+  assert.ok(!nilaiButir('statement_grid', k, [true, true, true]))
+  assert.ok(!nilaiButir('statement_grid', k, [true, false]))
+  assert.equal(teksKunci('statement_grid', k), '1. Benar; 2. Salah; 3. Benar')
+  assert.equal(teksKunci('mcq_multi', ['A', 'C']), 'A dan C')
 })
 test('teks kunci', () => {
   assert.equal(teksKunci('true_false', 'true'), 'Benar')

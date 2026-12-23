@@ -274,3 +274,10 @@ Gambar dibuat dua jalur: (a) diagram batang dan jam dibuat dengan kode (`docs/ce
 - Gelombang 4: C1 no. 25 (kipas) dan C2 no. 25 (jangka) dipasang (`sudut.mjs`).
 - Sisa tanpa gambar: no. 2–5, 9–12 (tabel teks, sudah terbaca), no. 26 (pilihan berupa teks tinggi batang; dibiarkan).
 - Catatan: nomor `no` di JSON tidak berurutan 1..28 dan tidak sama dengan `order_index` di DB (indeks ke-i JSON = order_index i). Cocokkan baris DB dengan JSON lewat indeks, bukan `no`.
+
+### 6L. Lapis bergaya TKA masuk bank latihan (23 Des 2026)
+- Kunci RESMI Simulasi Paket 1 SD Matematika diperoleh lewat Reviu Hasil Pusmendik: `docs/tka-simulasi/kunci-resmi-sd-mat-paket1-20261223.json`. Dibandingkan dengan database: **30 dari 30 cocok** (tidak ada kunci yang berubah).
+- 30 butir Paket 1 diaktifkan di bank: topik dari peta indikator, peruntukan latihan, bloom 5 (tingkat tantangan), `kunci_ditinjau=true`, label sumber "Simulasi TKA Pusmendik (Paket 1)", penanda PERIKSA diganti label kunci resmi. Cadangan baris lama: `docs/tka-simulasi/cadangan-bank-sd-mat-p1-20261223.json`. Efek samping: butir ini juga terlihat di Misi (topik AC-13..31).
+- Kode: sesi harian kini melayani pilih banyak (`mcq_multi`) dan kisi pernyataan (`statement_grid`), dinilai semua-atau-tidak (`lib/persiapan-tka/nilai.ts`, 7 tes lulus, tsc bersih; `SesiHarian.tsx` menunggu semua baris kisi terjawab).
+- Anak yang sudah mengerjakan Paket 1 tidak mendapat butir ini lagi (aturan "belum pernah dilihat"); manfaatnya terutama untuk anak baru. Penebalan lebih lanjut (Formative, Mini Try Out) tetap butuh bahan dari Drive dan izin unduh.
+- Konten layar dan templat WhatsApp: `docs/persiapan-tka-konten-layar.md` (bahan untuk Claude Design).

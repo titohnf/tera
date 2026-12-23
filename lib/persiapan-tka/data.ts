@@ -105,7 +105,7 @@ async function muatBank(): Promise<Butir[]> {
       .in('peruntukan', ['latihan', 'probe'])
       // Keputusan 23 Des 2026: soal isian tidak dipakai (TKA tidak punya isian), dan hanya butir yang kuncinya
       // sudah lulus pemeriksaan tiga lapis (kunci_ditinjau) yang boleh dipilih untuk anak.
-      .in('type', ['mcq_single', 'true_false'])
+      .in('type', ['mcq_single', 'true_false', 'mcq_multi', 'statement_grid'])
       .eq('kunci_ditinjau', true)
       .range(dari, dari + 999)
     const baris = (data ?? []) as BarisBank[]
