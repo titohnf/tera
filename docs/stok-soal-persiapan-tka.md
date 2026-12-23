@@ -60,3 +60,9 @@ Stok sesudahnya: 946 butir terpakai, 198 berformat TKA. Sisa yang tipis: AC-31 (
 8 butir (4 pilihan ganda, 2 pilih banyak, 2 kisi pernyataan; Bloom 3-4): modus, rata-rata, median, jangkauan, tabel dan diagram lingkaran
 (data disajikan sebagai teks, tanpa gambar). Pembangkit `gen-butir-tka-sd-mat-tambahan4-20261224.py`, data `butir-bergaya-tka-sd-mat-tambahan4-20261224.json`.
 Dibaca ulang tanpa melihat kunci: 8 dari 8 cocok; tanpa duplikat. Sekarang semua 19 topik punya ≥ 8 butir format TKA (total 206).
+
+## Pemeriksa buta kedua, 24 Des 2026
+Seluruh 152 butir buatan Tim Tera hari ini (40 + 48 + 56 + 8) diberikan tanpa kunci kepada satu agen terpisah (tanpa akses ke berkas kunci).
+Hasil: **152 dari 152 jawaban sama dengan kunci di bank**. Tiga catatan rumusan (bukan salah kunci): kalimat "diselesaikan dengan menjumlahkan 15.000 dan 8.500"
+(AC-24, agak longgar), tafsir "dua per tiga bagian dipakai" (AC-23), dan hitungan 6 bidang jaring-jaring (AC-14). Butir 24 butir pertama
+Tim Tera (sebelum 24 Des) belum melewati pemeriksa kedua ini.
