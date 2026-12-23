@@ -66,3 +66,15 @@ Seluruh 152 butir buatan Tim Tera hari ini (40 + 48 + 56 + 8) diberikan tanpa ku
 Hasil: **152 dari 152 jawaban sama dengan kunci di bank**. Tiga catatan rumusan (bukan salah kunci): kalimat "diselesaikan dengan menjumlahkan 15.000 dan 8.500"
 (AC-24, agak longgar), tafsir "dua per tiga bagian dipakai" (AC-23), dan hitungan 6 bidang jaring-jaring (AC-14). Butir 24 butir pertama
 Tim Tera (sebelum 24 Des) belum melewati pemeriksa kedua ini.
+
+## Simulasi anak lambat dan anak yang sering absen, 24 Des 2026
+`simulasi-pemilih-20261224.mts` kini menerima `BELAJAR` (pengali kecepatan belajar; 0 = tidak belajar sama sekali) dan `LEWAT` (peluang tidak berlatih pada suatu hari).
+Hasil (bank 946 butir, 84 hari kalender):
+| Skenario | Hari berlatih | Rata-rata soal | Akurasi | Sesi < 6 soal | Hari > 2 soal sulit |
+|---|---|---|---|---|---|
+| Belajar normal | 72 | 8,0 | 68% | 0 | 0 |
+| Tidak belajar (BELAJAR=0) | 72 | 8,0 | 49% | 0 | 0 |
+| Belajar lambat, absen 60% (0,3; 0,6) | 30 | 8,0 | 53% | 0 | 0 |
+| Tidak belajar, absen 70% (0; 0,7) | 23 | 8,0 | 49% | 0 | 0 |
+Anak yang tidak belajar tidak macet di tiga topik yang sama: topik buntu bergeser dan seluruh 19 topik tetap tersentuh. Catatan: "hari berlatih" menghitung sesi,
+sehingga anak yang sering absen hanya melewati sebagian rencana (hariKe tidak maju saat absen). Yang belum disimulasikan: anak yang berhenti lama lalu kembali (lonjakan jatuh tempo).

@@ -14,6 +14,7 @@ const skor=Object.entries(TO).map(([topikId,[b,n]])=>({topikId,skor:b/n,jumlahBu
 // kemampuan sebenarnya anak (tersembunyi): kuat di yang benar di TO, lemah di yang salah
 const kem:Record<string,number>={}
 for(const [t,[b,n]] of Object.entries(TO)) kem[t]=Math.min(0.9,Math.max(0.2,(b+0.5)/(n+1)))
+const BELAJAR=Number(process.env.BELAJAR??1),LEWAT=Number(process.env.LEWAT??0) // BELAJAR=0 anak tidak belajar; LEWAT=peluang anak tidak berlatih pada satu hari
 let seed=7;const rnd=()=>{seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296}
 const riwayat=new Map<string,boolean[]>(),terakhir=new Map<string,number>(),dilihat=new Set<string>()
 const tka0=new Date('2026-12-24'),tkaHari=new Date('2027-04-05')
@@ -23,6 +24,7 @@ const lap:string[]=[];const aktifPer:Record<number,string[]>={}
 let tkaTotal=0,habis=0
 while(hariKal<84){
   hariKal++
+  if(rnd()<LEWAT){lap.push(`h${String(hariKal).padStart(2)} tidak berlatih`);continue}
   const sisa=HARI_TOTAL-hariKal
   const topikKuat=new Set([...riwayat.entries()].filter(([,r])=>r.length>=3&&r.slice(-3).every(Boolean)).map(([t])=>t))
   const s=pilihSesi({hariKe,skorTopik:skor,butir,sudahDilihat:dilihat,terakhirDikerjakan:terakhir,jatuhTempo:[],benih:12345,topikKuat,riwayat,prasyarat:pra,progres:hariKal/HARI_TOTAL,hariSisa:sisa})
@@ -36,7 +38,7 @@ while(hariKal<84){
     const ok=rnd()<p
     benar+=ok?1:0
     riwayat.set(b.topikId,[...(riwayat.get(b.topikId)??[]),ok]);dilihat.add(b.id);terakhir.set(b.topikId,hariKe)
-    kem[b.topikId]=Math.min(0.95,kem[b.topikId]+(ok?0.035:0.02)) // belajar
+    kem[b.topikId]=Math.min(0.95,kem[b.topikId]+BELAJAR*(ok?0.035:0.02)) // belajar
     if(b.tka)tkaTotal++
   }
   const tp=[...new Set(semua.map(b=>b.topikId.replace('AC-','')))].join(',')
