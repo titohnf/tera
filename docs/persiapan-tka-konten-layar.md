@@ -15,7 +15,7 @@ Tanggal TKA SD 5–8 April 2027 masih dari media (belum rilis resmi); satu konst
 | 5 | Sesi harian: satu soal per layar | Hari biasa dan campuran | ✅ Judul bagian: Pemanasan, Latihan hari ini, Ingat lagi, Tantangan. Satu soal, tombol Periksa, lalu benar/salah + pembahasan |
 | 6 | Pembahasan soal | Sesudah menjawab | ✅ Jawaban benar, pembahasan, label "[Sumber soal: …]"; bila salah: pilih alasan (maks 2 per sesi): Kurang teliti / Lupa caranya / Tidak paham soalnya / Menebak |
 | 7 | Tantangan | Bila 5 butir pemanasan benar semua | ✅ Satu butir tambahan, tingkat lebih sulit (bergaya TKA) |
-| 8 | Sesi selesai | Akhir sesi | ✅ "Latihan hari ini selesai 🎉 — X dari Y soal kamu jawab dengan benar. Sampai ketemu besok." |
+| 8 | Sesi selesai | Akhir sesi | ✅ "Selesai untuk hari ini 🎉 — X dari Y soal terakhir kamu jawab dengan benar. Besok kita lanjut lagi, ya." + tombol Lihat ringkasan |
 | 9 | Hari istirahat (tiap hari ke-7) | Hari 7, 14, 21, … | ✅ "Hari ini istirahat 😴 — Tidak ada soal hari ini. Besok kita lanjut lagi." |
 | 10 | Hari campuran (hari ke-6, 13, …) | Sesi memakai semua topik | Sama dengan layar 5; judul bagian tetap |
 | 11 | Hari cek kemajuan (hari ke-28) | Kartu Cek Akhir 1 | ✅ "Cek Akhir 1 — Saatnya melihat kemajuanmu dengan soal baru yang belum pernah kamu lihat. Kerjakan sekali saja, tanpa buru-buru." + tombol "Mulai Cek Akhir 1" |

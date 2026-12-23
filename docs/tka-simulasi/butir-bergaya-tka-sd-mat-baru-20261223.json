@@ -58,7 +58,7 @@
    ],
    "grading_mode": "proportional"
   },
-  "ex": "Jumlah buku: 1.250 + 1.480 + 2.065 = 4.795. Selisih Rabu dan Selasa: 2.065 − 1.480 = 585. Hasil Senin: 1.250 × 3.000 = 3.750.000, kurang dari 4.000.000, jadi pernyataan ketiga salah."
+  "ex": "Jumlah buku: 1.250 + 1.480 + 2.065 = 4.795. Selisih Rabu dan Selasa: 2.065 − 1.480 = 585. Hasil Senin: 1.250 × 3.000 = 3.750.000, kurang dari 4.000.000, jadi pernyataan tentang hasil penjualan hari Senin lebih dari Rp4.000.000,00 salah."
  },
  {
   "topik": "AC-22",
@@ -323,7 +323,7 @@
    ],
    "grading_mode": "proportional"
   },
-  "ex": "Volume = 60 × 40 × 30 = 72.000 cm³ = 72 liter (1 liter = 1.000 cm³). Air setinggi 20 cm: 60 × 40 × 20 = 48.000 cm³, jadi pernyataan ketiga salah."
+  "ex": "Volume = 60 × 40 × 30 = 72.000 cm³ = 72 liter (1 liter = 1.000 cm³). Air setinggi 20 cm: 60 × 40 × 20 = 48.000 cm³, jadi pernyataan tentang air setinggi 20 cm menjadi 50.000 cm³ salah."
  },
  {
   "topik": "AC-29",

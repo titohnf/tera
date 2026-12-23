@@ -47,7 +47,10 @@ export function teksKunci(tipe: string, kunci: unknown): string {
     const a = (kunci as { answers?: (boolean | null)[] } | null)?.answers ?? []
     return a.map((x, i) => `${i + 1}. ${x === true ? 'Benar' : x === false ? 'Salah' : '—'}`).join('; ')
   }
-  if (tipe === 'mcq_multi') return (Array.isArray(kunci) ? kunci : [kunci]).map((k) => String(k ?? '')).filter(Boolean).join(' dan ')
+  if (tipe === 'mcq_multi') {
+    const d = (Array.isArray(kunci) ? kunci : [kunci]).map((k) => String(k ?? '')).filter(Boolean)
+    return d.length > 1 ? `${d.slice(0, -1).join(', ')} dan ${d[d.length - 1]}` : d.join('')
+  }
   const daftar = (Array.isArray(kunci) ? kunci : [kunci]).map((k) => String(k ?? '')).filter(Boolean)
   return daftar.join(' atau ')
 }

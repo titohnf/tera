@@ -36,6 +36,7 @@ test('kisi pernyataan: semua baris harus tepat', () => {
   assert.ok(!nilaiButir('statement_grid', k, [true, false]))
   assert.equal(teksKunci('statement_grid', k), '1. Benar; 2. Salah; 3. Benar')
   assert.equal(teksKunci('mcq_multi', ['A', 'C']), 'A dan C')
+  assert.equal(teksKunci('mcq_multi', ['A', 'B', 'C']), 'A, B dan C')
 })
 test('teks kunci', () => {
   assert.equal(teksKunci('true_false', 'true'), 'Benar')
