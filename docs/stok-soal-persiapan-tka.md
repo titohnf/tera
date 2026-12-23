@@ -95,3 +95,6 @@ Ditambah dua butir per tes untuk indikator 7 (program/diagram alir, ditulis seba
 
 ## Migrasi 281: peta indikator 7 dan 18 menjadi "langsung" (24 Des 2026)
 `supabase/migrations/281_peta_indikator_7_18_langsung.sql` (DIJALANKAN 24 Des 2026 lewat SQL Editor, terverifikasi). Dampak dicek pada Try Out 1 delapan anak nyata (hanya dibaca): skor AC-22 dan AC-15 bergeser antara -0,03 dan +0,26 (anak lemah naik karena bobot soal indikator 7 dan 18 naik dari 0,25 ke 1), tidak ada topik yang melewati ambang kuat 70%.
+
+## Beranda Persiapan mengikuti desain (24 Des 2026)
+`app/umum/persiapan/page.tsx` + `components/persiapan/BerandaPersiapan.tsx`: kartu Menuju TKA (lencana, bilah tanggal), Perjalananmu (judul menurut keadaan, pil hari lalui, pekan Sen-Min dengan status), Latihan hari ini (topik per bagian, jumlah soal, format), Tahukah kamu, tautan Posisimu/Peta, tombol Mulai/Lanjutkan latihan (layar soal di `?mulai=1`). Data baru di ringkasan: `mulai`, `tanggalTka`, `pekan`, `hariTerlewat`. Diperiksa di lokal (akun uji) pada lebar desktop, keadaan "selesai hari ini" dan "latihan hari ini"; belum di lebar 390.

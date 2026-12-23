@@ -1,98 +1,92 @@
-import Link from 'next/link'
 import { umumContext } from '@/lib/umum'
 import { muatKeadaan, type RingkasanRencana } from '@/lib/persiapan-tka/data'
 import SesiHarian from '@/components/persiapan/SesiHarian'
 import { tautanWaAdmin } from '@/lib/kontak'
-import { LABEL_TAHAP } from '@/lib/persiapan-tka/kemajuan'
+import {
+  BilahTombol,
+  Kartu,
+  KartuFakta,
+  KartuLatihanHariIni,
+  KartuMenuju,
+  KartuPerjalananDesain,
+  TautanDuaKartu,
+  TombolUtama,
+  menitSesi,
+} from '@/components/persiapan/BerandaPersiapan'
 
 export const metadata = { title: 'Persiapan TKA' }
 export const dynamic = 'force-dynamic'
 
-function teksMenujuTka(hariLagi: number | null): string | null {
-  if (hariLagi === null) return null
-  if (hariLagi > 0) return `${hariLagi} hari lagi menuju TKA`
-  if (hariLagi === 0) return 'Hari ini TKA dimulai. Semangat!'
-  return 'TKA sedang berlangsung. Semangat!'
+/** Judul dan kalimat penyemangat Perjalananmu menurut keadaan hari ini (nada: tenang, tanpa menyalahkan). */
+function sapaan(r: RingkasanRencana, keadaan: 'latihan' | 'lanjut' | 'selesai' | 'istirahat' | 'tenang' | 'tes' | 'habis' | 'tamat'): { judul: string; sub: string; pil?: string } {
+  if (keadaan === 'tamat') return { judul: 'Selamat, sudah lewat TKA! 🎉', sub: 'Apa pun hasilnya nanti, kamu sudah berusaha dengan baik. Kebiasaan belajar yang kamu bangun akan terus berguna.' }
+  if (keadaan === 'tenang') return { judul: 'Kamu sudah siap! 🌟', sub: 'Kamu sudah melakukan bagianmu. Hari ini tidak ada soal baru, tinggal percaya pada dirimu sendiri.' }
+  if (keadaan === 'istirahat') return { judul: 'Hari ini istirahat 🌙', sub: 'Hari ini tidak ada soal. Istirahat juga bagian dari belajar, dan kamu masih di jalur yang tepat. Sampai ketemu besok.' }
+  if (keadaan === 'selesai') return { judul: 'Terus lanjut! 🔥', sub: 'Kamu di jalur yang tepat. Latihan hari ini sudah selesai, sampai ketemu besok.' }
+  if (keadaan === 'tes') return { judul: 'Terus semangat! 💪', sub: 'Tes Perkembangan menunggu, tidak apa-apa. Setelah itu kita lanjut berlatih seperti biasa.' }
+  if (keadaan === 'habis') return { judul: 'Kerja bagus! 🌟', sub: 'Soal yang cocok untukmu sudah kamu kerjakan semua. Admin akan menambah soal baru.' }
+  if (keadaan === 'lanjut') return { judul: 'Tinggal sedikit lagi! 💪', sub: 'Kamu di jalur yang tepat, selesaikan lalu istirahat.' }
+  if (r.hariKe <= 1) return { judul: 'Selamat datang! Ini hari pertamamu 🌱', sub: 'Tidak perlu buru-buru. Hari ini soalnya ringan, kita mulai dari yang kamu bisa.', pil: 'Perjalanan latihanmu dimulai hari ini' }
+  const t = r.hariTerlewat ?? 0
+  if (t >= 7) return { judul: 'Yuk, kita mulai lagi pelan-pelan 🌱', sub: 'Tidak ada yang tertinggal. Kita awali pelan-pelan, sampai kamu merasa nyaman lagi.' }
+  if (t >= 3) return { judul: 'Senang kamu kembali! 🌱', sub: 'Jeda beberapa hari itu wajar, dan yang sudah kamu pelajari tidak hilang. Kita mulai pelan-pelan.' }
+  if (t >= 2) return { judul: 'Selamat datang kembali! 🌱', sub: 'Jeda sebentar itu wajar. Hari ini kita lanjut seperti biasa.' }
+  return { judul: 'Kamu hebat, terus lanjut! 🔥', sub: 'Kamu sudah di jalur yang tepat. Latihan 15 menit sehari seperti ini cukup untuk siap di hari TKA, tidak perlu ditambah.' }
 }
 
-function KartuPerjalanan({ r, tamat = false, kodeMulai }: { r: RingkasanRencana; tamat?: boolean; kodeMulai?: string }) {
-  const menuju = teksMenujuTka(r.hariLagi)
-  const lalui = Math.max(0, r.hariKe - 1)
+function Kepala({ r, tamat = false, ...sap }: { r: RingkasanRencana; tamat?: boolean; judul: string; sub: string; pil?: string }) {
   return (
-    <div className="rounded-2xl bg-white p-5 shadow ring-1 ring-gray-900/5">
-      <p className="text-base font-semibold text-gray-900">Perjalananmu</p>
-      <p className="mt-1 text-sm text-gray-600">
-        {lalui} hari latihan sudah kamu lalui{menuju && !tamat ? ` · ${menuju}` : ''}
-      </p>
-      {r.bagianLewat !== null && (
-        <div className="mt-2 h-2 overflow-hidden rounded-full bg-gray-200">
-          <div className="h-full rounded-full bg-green-500" style={{ width: `${Math.round((tamat ? 1 : r.bagianLewat) * 100)}%` }} />
-        </div>
-      )}
-      <Link href="/umum/persiapan/posisi" className="mt-3 inline-block text-sm font-medium text-blue-700 hover:underline">
-        Lihat posisimu
-      </Link>
-      <Link href="/umum/persiapan/peta" className="ml-4 mt-3 inline-block text-sm font-medium text-blue-700 hover:underline">
-        Peta jalanmu
-      </Link>
+    <>
+      <KartuMenuju r={r} tamat={tamat} />
+      <KartuPerjalananDesain r={r} {...sap} />
+    </>
+  )
+}
+
+/** Hasil dan ajakan Tes Perkembangan, serta hasil cek kemajuan, dalam kartu bergaya desain. */
+function KartuTes({ r, kodeMulai }: { r: RingkasanRencana; kodeMulai?: string }) {
+  return (
+    <>
       {r.cekAkhir.map((c) => (
-        <div key={c.nomor} className="mt-4 rounded-xl bg-amber-50 p-3 ring-1 ring-amber-200">
-          <p className="text-sm font-semibold text-amber-900">Tes Perkembangan {c.nomor}</p>
+        <Kartu key={c.nomor} className="space-y-2 !py-4">
+          <p className="text-xs font-bold tracking-[.04em] text-slate-600">TES PERKEMBANGAN {c.nomor}</p>
           {c.selesai ? (
-            <p className="mt-1 text-sm text-amber-900">
-              Soal barunya kamu jawab benar <span className="font-semibold">{c.persenCek}%</span>
-              {c.persenTryout !== null ? ` (di try out pertama: ${c.persenTryout}%)` : ''}. Hasil ini untuk melihat seberapa jauh kamu maju.
-            </p>
+            <>
+              <p className="text-base font-extrabold leading-snug">Soal barunya kamu jawab benar {c.persenCek}%</p>
+              <p className="text-[13px] leading-relaxed text-slate-700">
+                {c.persenTryout !== null ? `Di try out pertama: ${c.persenTryout}%. ` : ''}Hasil ini untuk melihat seberapa jauh kamu maju, bukan untuk menilai kamu.
+              </p>
+            </>
           ) : (
             <>
-              <p className="mt-1 text-sm text-amber-900">Saatnya melihat kemajuanmu dengan soal baru yang belum pernah kamu lihat. Kerjakan sekali saja, tanpa buru-buru.</p>
-              <a href={`/tryout/q/${c.kode}${kodeMulai ? `?kode=${encodeURIComponent(kodeMulai)}` : '?akun=1'}`} className="mt-2 inline-block rounded-lg bg-amber-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-amber-700">
-                Mulai Tes Perkembangan {c.nomor}
-              </a>
+              <p className="text-base font-extrabold leading-snug">Satu langkah lagi sebelum latihan berikutnya</p>
+              <p className="text-[13px] leading-relaxed text-slate-700">
+                Latihan harianmu terbuka lagi setelah soal ini selesai. Kerjakan kapan kamu siap, boleh sebagian dulu dan dilanjutkan nanti. Tidak ada lulus atau gagal, hanya untuk melihat posisimu.
+              </p>
             </>
           )}
-        </div>
+        </Kartu>
       ))}
       {r.cek && r.cek.topik.length > 0 && (
-        <div className="mt-4 rounded-xl bg-green-50 p-3 ring-1 ring-green-200">
-          <p className="text-sm font-semibold text-green-900">Cek kemajuan hari ke-{r.cek.hari}</p>
-          <ul className="mt-1 space-y-1 text-sm text-green-900">
+        <Kartu className="space-y-1.5 !py-4">
+          <p className="text-xs font-bold tracking-[.04em] text-slate-600">CEK KEMAJUAN HARI KE-{r.cek.hari}</p>
+          <ul className="space-y-1 text-sm text-slate-800">
             {r.cek.topik.map((t) => (
               <li key={t.nama}>
                 {t.nama}: {t.persenTryout !== null ? `${t.persenTryout}% di try out → ` : ''}
-                <span className="font-semibold">{t.persenCek}%</span> di cek
+                <span className="font-extrabold">{t.persenCek}%</span> di cek
               </li>
             ))}
           </ul>
-        </div>
+        </Kartu>
       )}
-      {r.kemajuan.length > 0 && (
-        <>
-          <p className="mt-4 text-sm font-medium text-gray-700">{tamat ? 'Posisimu sekarang:' : 'Posisimu di topik yang sedang kita perkuat:'}</p>
-          <ul className="mt-2 space-y-3">
-            {r.kemajuan.map((k) => (
-              <li key={k.nama}>
-                <div className="flex items-start justify-between gap-3">
-                  <span className="text-sm text-gray-800">{k.nama}</span>
-                  <span
-                    className={`shrink-0 rounded-full px-2 py-0.5 text-xs font-medium ${
-                      k.tahap === 'kuat' ? 'bg-green-100 text-green-800' : k.tahap === 'lancar' ? 'bg-sky-100 text-sky-800' : 'bg-gray-100 text-gray-600'
-                    }`}
-                  >
-                    {k.tahap ? LABEL_TAHAP[k.tahap] : 'Baru mulai'}
-                  </span>
-                </div>
-                <p className="mt-0.5 text-xs text-gray-500">
-                  {k.persenTryout !== null ? `Try out: ${k.persenTryout}%` : 'Belum ada di try out'}
-                  {k.persenLatihan !== null ? ` · Latihan terakhir: ${k.persenLatihan}%` : ` · ${k.terlatih} soal dilatih`}
-                </p>
-              </li>
-            ))}
-          </ul>
-        </>
-      )}
-    </div>
+    </>
   )
+}
+
+function tautanTes(r: RingkasanRencana, kode: string): { href: string; nomor: number } | null {
+  const c = r.cekAkhir.find((x) => !x.selesai)
+  return c ? { href: `/tryout/q/${c.kode}?kode=${encodeURIComponent(kode)}`, nomor: c.nomor } : null
 }
 
 const LEMBAR_SAKTI: { judul: string; isi: string[] }[] = [
@@ -124,93 +118,130 @@ function LembarSakti() {
   )
 }
 
-export default async function PersiapanTka() {
+export default async function PersiapanTka({ searchParams }: { searchParams: Promise<{ mulai?: string }> }) {
   const { kode, nama } = await umumContext()
+  const { mulai } = await searchParams
   const k = await muatKeadaan(kode)
 
   if (k.jenis === 'tanpa_rencana') {
     return (
-      <div className="rounded-2xl bg-white p-5 shadow ring-1 ring-gray-900/5">
-        <p className="font-semibold text-gray-900">Persiapan TKA belum dibuka</p>
-        <p className="mt-1 text-sm text-gray-600">
+      <Kartu className="space-y-1.5">
+        <p className="font-extrabold text-slate-900">Persiapan TKA belum dibuka</p>
+        <p className="text-sm text-slate-700">
           Latihan harian yang disesuaikan dengan hasil try out-mu dibuka oleh admin.{' '}
-          <a href={tautanWaAdmin(`Halo Bimbel Tera, saya ${nama} (kode peserta ${kode}). Saya ingin tahu rencana belajar menuju TKA di Tera.`)} target="_blank" rel="noopener noreferrer" className="font-medium text-green-700 hover:underline">
+          <a href={tautanWaAdmin(`Halo Bimbel Tera, saya ${nama} (kode peserta ${kode}). Saya ingin tahu rencana belajar menuju TKA di Tera.`)} target="_blank" rel="noopener noreferrer" className="font-bold text-green-700 hover:underline">
             Tanya admin lewat WhatsApp
           </a>
         </p>
-      </div>
+      </Kartu>
     )
   }
   if (k.jenis === 'belum_ada_hasil') {
     return (
-      <div className="rounded-2xl bg-white p-5 shadow ring-1 ring-gray-900/5">
-        <p className="font-semibold text-gray-900">Kerjakan try out dulu</p>
-        <p className="mt-1 text-sm text-gray-600">Latihan harianmu disusun dari hasil try out Matematika SD. Setelah hasilnya ada, latihan akan muncul di sini.</p>
-        <Link href="/umum/tryout" className="mt-3 inline-block text-sm font-medium text-green-700 hover:underline">
-          Ke Try Out
-        </Link>
+      <div className="space-y-3.5">
+        <Kartu className="space-y-2">
+          <p className="text-xs font-bold tracking-[.04em] text-slate-600">LANGKAH PERTAMA</p>
+          <p className="text-[22px] font-extrabold leading-tight">Kerjakan Try Out 1 dulu</p>
+          <p className="text-[13px] leading-relaxed text-slate-700">Hasilnya dipakai untuk mengetahui posisi awalmu, supaya latihan harianmu pas. Belum ada soal latihan sebelum itu.</p>
+          <TombolUtama href="/umum/tryout">Buka Try Out 1</TombolUtama>
+        </Kartu>
+        <Kartu className="space-y-1.5 !py-4">
+          <p className="text-xs font-bold tracking-[.04em] text-slate-600">BELUM BISA DIKERJAKAN?</p>
+          <p className="text-[13px] text-slate-700">Tanya admin lewat WhatsApp. Kami bantu.</p>
+          <a href={tautanWaAdmin(`Halo Bimbel Tera, saya ${nama} (kode peserta ${kode}). Saya belum bisa mengerjakan Try Out 1.`)} target="_blank" rel="noopener noreferrer" className="text-sm font-bold text-green-700 hover:underline">
+            Tanya admin lewat WhatsApp
+          </a>
+        </Kartu>
       </div>
     )
   }
   if (k.jenis === 'tes_menunggu') {
-    const nomor = k.ringkasan.cekAkhir.find((c) => !c.selesai)?.nomor
+    const t = tautanTes(k.ringkasan, kode)
     return (
-      <div className="space-y-4">
-        <div className="rounded-2xl bg-white p-5 shadow ring-1 ring-gray-900/5">
-          <p className="text-base font-semibold text-gray-900">Hari ini waktunya Tes Perkembangan{nomor ? ` ${nomor}` : ''}</p>
-          <p className="mt-1 text-sm text-gray-600">
-            Tidak ada latihan lain hari ini. Kerjakan tesnya dulu, santai saja: tidak ada lulus atau gagal, hasilnya hanya untuk menyusun latihanmu berikutnya.
-          </p>
-        </div>
-        <KartuPerjalanan r={k.ringkasan} kodeMulai={kode} />
+      <div className="space-y-3.5">
+        <Kepala r={k.ringkasan} {...sapaan(k.ringkasan, 'tes')} />
+        <KartuTes r={k.ringkasan} kodeMulai={kode} />
+        <TautanDuaKartu />
+        {t && (
+          <BilahTombol>
+            <TombolUtama href={t.href}>Mulai Tes Perkembangan {t.nomor}</TombolUtama>
+          </BilahTombol>
+        )}
       </div>
     )
   }
   if (k.jenis === 'habis') {
     return (
-      <div className="space-y-4">
-        <div className="rounded-2xl bg-white p-5 shadow ring-1 ring-gray-900/5">
-          <p className="font-semibold text-gray-900">Belum ada soal baru hari ini</p>
-          <p className="mt-1 text-sm text-gray-600">Soal yang cocok untukmu sudah kamu kerjakan semua. Admin akan menambah soal baru.</p>
-        </div>
-        <KartuPerjalanan r={k.ringkasan} kodeMulai={kode} />
+      <div className="space-y-3.5">
+        <Kepala r={k.ringkasan} {...sapaan(k.ringkasan, 'habis')} />
+        <KartuTes r={k.ringkasan} />
+        <TautanDuaKartu />
       </div>
     )
   }
   if (k.jenis === 'tamat') {
     return (
-      <div className="space-y-4">
-        <div className="rounded-2xl bg-white p-6 text-center shadow ring-1 ring-gray-900/5">
-          <p className="text-xl font-bold text-gray-900">Latihanmu sudah selesai 🎉</p>
-          <p className="mt-2 text-sm text-gray-600">Kamu sudah menjalani {Math.max(0, k.ringkasan.hariKe - 1)} hari latihan menuju TKA. Hebat! Terima kasih sudah berjuang.</p>
-        </div>
-        <KartuPerjalanan r={k.ringkasan} tamat />
+      <div className="space-y-3.5">
+        <Kepala r={k.ringkasan} tamat {...sapaan(k.ringkasan, 'tamat')} />
+        <KartuTes r={k.ringkasan} />
+        <Kartu className="space-y-1.5 !py-4">
+          <p className="text-xs font-bold tracking-[.04em] text-slate-600">LEMBAR SAKTI TETAP BISA DIBUKA</p>
+          <p className="text-[13px] text-slate-700">Rumus ringkas masih tersedia kalau kamu ingin mengulang.</p>
+        </Kartu>
+        <LembarSakti />
+        <TautanDuaKartu />
       </div>
     )
   }
   if (k.jenis === 'selesai_hari_ini') {
+    const keadaan = k.tenang ? 'tenang' : k.istirahat ? 'istirahat' : 'selesai'
     return (
-      <div className="space-y-4">
-        <div className="rounded-2xl bg-white p-6 text-center shadow ring-1 ring-gray-900/5">
-          <p className="text-xl font-bold text-gray-900">{k.tenang ? 'Kamu sudah siap 🌟' : k.istirahat ? 'Hari ini istirahat 😴' : 'Latihan hari ini selesai 🎉'}</p>
-          <p className="mt-2 text-sm text-gray-600">
-            {k.tenang ? 'Hari ini tidak ada soal baru. Tidur yang cukup, sarapan dulu, dan percaya pada dirimu. Semangat!' : k.istirahat ? 'Tidak ada soal hari ini. Besok kita lanjut lagi.' : `${k.benar} dari ${k.total} soal kamu jawab dengan benar. Sampai ketemu besok.`}
-          </p>
-        </div>
+      <div className="space-y-3.5">
+        <Kepala r={k.ringkasan} {...sapaan(k.ringkasan, keadaan)} />
+        {!k.istirahat && (
+          <Kartu className="space-y-1.5 !py-4">
+            <p className="text-xs font-bold tracking-[.04em] text-slate-600">LATIHAN HARI INI SELESAI</p>
+            <p className="text-lg font-extrabold">{k.benar} dari {k.total} soal benar</p>
+            <p className="text-[13px] leading-relaxed text-slate-700">Kerja bagus. Besok kita lanjut dengan soal berikutnya.</p>
+          </Kartu>
+        )}
+        <KartuTes r={k.ringkasan} />
         {k.tenang && k.ringkasan.hariLagi !== null && k.ringkasan.hariLagi >= 1 && <LembarSakti />}
-        <KartuPerjalanan r={k.ringkasan} kodeMulai={kode} />
+        <KartuFakta hariKe={k.ringkasan.hariKe} tenang={k.tenang} />
+        <TautanDuaKartu />
       </div>
     )
   }
+  // Sesi berjalan. Layar soal hanya muncul setelah anak menekan "Mulai latihan" (?mulai=1).
+  if (mulai === '1') {
+    return (
+      <div className="space-y-4">
+        <SesiHarian sesiId={k.sesiId} butir={k.butir} sudahDijawab={k.sudahDijawab} total={k.total} sisaAlasan={k.sisaAlasan} cek={k.jenisHari === 'cek'} />
+      </div>
+    )
+  }
+  const lanjut = k.sudahDijawab > 0
+  const sisa = k.butir.length
+  const judulKartu = k.jenisHari === 'cek' ? 'Cek kemajuan' : k.jenisHari === 'campuran' ? 'Latihan campuran' : 'Latihan hari ini'
   return (
-    <div className="space-y-4">
-      {k.sudahDijawab === 0 && (
-        <div>
-          <h1 className="text-xl font-bold tracking-tight text-gray-900">{k.jenisHari === 'cek' ? 'Cek kemajuan' : k.jenisHari === 'campuran' ? 'Latihan campuran' : 'Latihan hari ini'}</h1>
-          <p className="mt-0.5 text-sm text-gray-500">Hari ke-{k.ringkasan.hariKe}{k.ringkasan.hariLagi !== null && k.ringkasan.hariLagi > 0 ? ` · ${k.ringkasan.hariLagi} hari lagi menuju TKA` : ''} · sekitar 15 menit, pelan-pelan saja.{k.jenisHari === 'cek' ? ' Soalnya baru semua, dari topik yang tadinya paling sulit. Ini untuk melihat seberapa jauh kamu sudah maju.' : ''}</p>
-        </div>
+    <div className="space-y-3.5">
+      <Kepala r={k.ringkasan} {...sapaan(k.ringkasan, lanjut ? 'lanjut' : 'latihan')} />
+      <KartuTes r={k.ringkasan} />
+      {lanjut ? (
+        <Kartu className="space-y-1.5 !py-4">
+          <p className="text-xs font-bold tracking-[.04em] text-slate-600">LATIHAN HARI INI</p>
+          <p className="text-lg font-extrabold">Kamu sudah {k.sudahDijawab} dari {k.total} soal</p>
+          <p className="text-[13px] leading-relaxed text-slate-700">Sisa {sisa} soal, sekitar {menitSesi(sisa)} menit. Jawabanmu tadi sudah tersimpan.</p>
+        </Kartu>
+      ) : (
+        <KartuLatihanHariIni butir={k.butir} judul={judulKartu} />
       )}
-      <SesiHarian sesiId={k.sesiId} butir={k.butir} sudahDijawab={k.sudahDijawab} total={k.total} sisaAlasan={k.sisaAlasan} cek={k.jenisHari === 'cek'} />
+      <KartuFakta hariKe={k.ringkasan.hariKe} />
+      <TautanDuaKartu />
+      <BilahTombol>
+        {lanjut ? <p className="mb-1.5 text-center text-xs font-semibold text-slate-600">Sisa {sisa} soal</p> : null}
+        <TombolUtama href="/umum/persiapan?mulai=1">{lanjut ? 'Lanjutkan latihan' : k.ringkasan.hariKe <= 1 ? 'Mulai latihan pertamaku' : 'Mulai latihan'}</TombolUtama>
+      </BilahTombol>
     </div>
   )
 }

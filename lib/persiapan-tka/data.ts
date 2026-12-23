@@ -65,7 +65,26 @@ export interface CekAkhirTampil {
   persenTryout: number | null
 }
 
+export type StatusHariPekan = 'selesai' | 'istirahat' | 'hariIni' | 'lewat' | 'depan'
+
+export interface HariPekan {
+  /** Tanggal WIB (YYYY-MM-DD). */
+  tanggal: string
+  /** Singkatan hari: Sen, Sel, ... */
+  nama: string
+  /** Tanggal dalam bulan, untuk lingkaran. */
+  angka: number
+  status: StatusHariPekan
+}
+
 export interface RingkasanRencana {
+  /** Hari pertama rencana (YYYY-MM-DD) dan hari pertama TKA, untuk bilah "Menuju TKA". */
+  mulai: string
+  tanggalTka: string | null
+  /** Senin sampai Minggu pekan ini (WIB) dengan status tiap hari. */
+  pekan: HariPekan[]
+  /** Hari kalender sejak sesi terakhir selesai (0 bila hari ini; null bila belum pernah selesai). */
+  hariTerlewat: number | null
   hariKe: number
   /** Hari menuju hari pertama TKA; null bila tanggal TKA belum diisi. */
   hariLagi: number | null
@@ -89,6 +108,21 @@ export type Keadaan =
   | { jenis: 'sesi'; ringkasan: RingkasanRencana; sesiId: string; jenisHari: string; butir: ButirTampil[]; sudahDijawab: number; total: number; sisaAlasan: number }
 
 const hariWib = (iso: string) => new Date(iso).toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' })
+
+const NAMA_HARI = ['Min', 'Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab']
+
+/** Senin sampai Minggu pekan yang memuat `hariIni` (YYYY-MM-DD, WIB). `selesaiPer`: tanggal -> 'latihan' | 'istirahat'. */
+export function susunPekan(hariIni: string, selesaiPer: Map<string, string>): HariPekan[] {
+  const d = new Date(`${hariIni}T00:00:00Z`)
+  const sejakSenin = (d.getUTCDay() + 6) % 7
+  return Array.from({ length: 7 }, (_, i) => {
+    const t = new Date(d.getTime() + (i - sejakSenin) * 86400000)
+    const tanggal = t.toISOString().slice(0, 10)
+    const jenis = selesaiPer.get(tanggal)
+    const status: StatusHariPekan = jenis === 'istirahat' ? 'istirahat' : jenis ? 'selesai' : tanggal === hariIni ? 'hariIni' : tanggal < hariIni ? 'lewat' : 'depan'
+    return { tanggal, nama: NAMA_HARI[t.getUTCDay()], angka: t.getUTCDate(), status }
+  })
+}
 
 interface BarisBank {
   id: string
@@ -265,7 +299,19 @@ async function ringkasan(kode: string, hariKe: number, mulai: string, tanggalTka
       topik: hitungHasilCek(jc, skor).map((h) => ({ nama: nama.get(h.topikId) ?? h.topikId, persenTryout: h.persenTryout, persenCek: h.persenCek })),
     }
   }
+  const hariIniWib = hariWib(new Date().toISOString())
+  const { data: sesiSelesai } = await createAdminClient().from('tka_sesi_harian').select('jenis,selesai_pada').eq('rencana_id', rencanaId).not('selesai_pada', 'is', null)
+  const selesaiPer = new Map<string, string>()
+  for (const x of (sesiSelesai ?? []) as { jenis: string; selesai_pada: string }[]) {
+    const h = hariWib(x.selesai_pada)
+    if (selesaiPer.get(h) !== 'latihan') selesaiPer.set(h, x.jenis === 'istirahat' ? 'istirahat' : 'latihan')
+  }
+  const terakhirSel = [...selesaiPer.keys()].sort().pop()
   return {
+    mulai,
+    tanggalTka,
+    pekan: susunPekan(hariIniWib, selesaiPer),
+    hariTerlewat: terakhirSel ? Math.max(0, Math.round((Date.parse(hariIniWib) - Date.parse(terakhirSel)) / 86400000)) : null,
     hariKe,
     hariLagi: waktu.hariLagi,
     bagianLewat: waktu.bagianLewat,
