@@ -146,3 +146,17 @@ test('jatah soal berformat TKA: naik per minggu tetapi dibagi rata dengan persed
   assert.equal(jatahTka(50, 0, 100), 0)
   assert.ok(jatahTka(50, 1000, 100) <= 5)
 })
+
+import { batasBloom, dasarSiap } from './pemilih.ts'
+test('batasBloom: tangga per bagian program', () => {
+  assert.equal(batasBloom(0), 3)
+  assert.equal(batasBloom(0.2), 4)
+  assert.equal(batasBloom(0.5), 6)
+})
+test('dasarSiap: dua dari tiga jawaban terakhir benar, atau skor try out kuat', () => {
+  assert.equal(dasarSiap([true, true], undefined, undefined), false)
+  assert.equal(dasarSiap([false, true, true, false, true], undefined, undefined), true)
+  assert.equal(dasarSiap([true, false, false], undefined, undefined), false)
+  assert.equal(dasarSiap(undefined, 0.8, 4), true)
+  assert.equal(dasarSiap(undefined, 0.8, 1), false)
+})

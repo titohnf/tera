@@ -162,6 +162,7 @@ export default function SesiHarian({
       </div>
 
       <div className="rounded-2xl bg-white p-5 shadow ring-1 ring-gray-900/5">
+        {b.topik && <p className="mb-3 inline-block rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">Topik: {b.topik}</p>}
         <InputSoal key={b.id} soal={keSoal(b)} nilai={nilai} onChange={umpan ? () => {} : setNilai} tampilanTka />
       </div>
 

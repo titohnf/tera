@@ -29,6 +29,8 @@ export interface ButirTampil {
   opsi: unknown
   sumber: string | null
   bagian: Bagian
+  /** Nama topik soal, supaya anak tahu sedang melatih apa. */
+  topik: string | null
 }
 
 export interface TopikLemah {
@@ -92,6 +94,12 @@ interface BarisBank {
   peruntukan: string
   bloom_level: number | null
   sumber_soal: string | null
+}
+
+async function muatNamaTopik(ids: string[]): Promise<Map<string, string>> {
+  if (ids.length === 0) return new Map()
+  const { data } = await createAdminClient().from('topik').select('id,nama').in('id', ids)
+  return new Map(((data ?? []) as { id: string; nama: string }[]).map((t) => [t.id, t.nama]))
 }
 
 async function muatBank(): Promise<Butir[]> {
@@ -414,6 +422,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
       jatuhTempo,
       benih: Number.parseInt(learnerId.replace(/-/g, '').slice(0, 7), 16),
       topikKuat,
+      riwayat: perTopikRiwayat,
       progres: hitungWaktu(mulai, tanggalTka, hariIni).bagianLewat ?? undefined,
       hariSisa: hitungWaktu(mulai, tanggalTka, hariIni).hariLagi ?? undefined,
     })
@@ -456,13 +465,14 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
   const sisaAlasan = Math.max(0, 2 - semuaJawab.filter((j) => j.sesi_id === sesi!.id && j.alasan_salah).length)
   const belum = sesi.butir_ids.filter((id) => !dijawab.has(id))
   const { data: isi } = belum.length
-    ? await admin.from('question_bank_items').select('id,type,prompt,options,sumber_soal').in('id', belum)
+    ? await admin.from('question_bank_items').select('id,type,prompt,options,sumber_soal,topik_id').in('id', belum)
     : { data: [] }
-  const peta = new Map(((isi ?? []) as { id: string; type: string; prompt: string; options: unknown; sumber_soal: string | null }[]).map((x) => [x.id, x]))
+  const peta = new Map(((isi ?? []) as { id: string; type: string; prompt: string; options: unknown; sumber_soal: string | null; topik_id: string | null }[]).map((x) => [x.id, x]))
+  const namaTopik = await muatNamaTopik([...new Set([...peta.values()].map((x) => x.topik_id).filter((t): t is string => !!t))])
   const bagian = bagianDari(sesi.alasan)
   const butir: ButirTampil[] = belum.flatMap((id) => {
     const x = peta.get(id)
-    return x ? [{ id, tipe: x.type, prompt: x.prompt, opsi: x.options, sumber: x.sumber_soal, bagian: bagian[id] ?? 'inti' }] : []
+    return x ? [{ id, tipe: x.type, prompt: x.prompt, opsi: x.options, sumber: x.sumber_soal, bagian: bagian[id] ?? 'inti', topik: x.topik_id ? (namaTopik.get(x.topik_id) ?? null) : null }] : []
   })
   return {
     jenis: 'sesi',
@@ -571,9 +581,10 @@ export async function tambahTantangan(kode: string, sesiId: string): Promise<But
   )
   if (!pilih) return null
 
-  const { data: isi } = await admin.from('question_bank_items').select('id,type,prompt,options,sumber_soal').eq('id', pilih.id).maybeSingle()
-  const x = isi as { id: string; type: string; prompt: string; options: unknown; sumber_soal: string | null } | null
+  const { data: isi } = await admin.from('question_bank_items').select('id,type,prompt,options,sumber_soal,topik_id').eq('id', pilih.id).maybeSingle()
+  const x = isi as { id: string; type: string; prompt: string; options: unknown; sumber_soal: string | null; topik_id: string | null } | null
   if (!x) return null
+  const namaT = await muatNamaTopik(x.topik_id ? [x.topik_id] : [])
   const alasanBaru = { ...(s.alasan as object), bagian: { ...bagian, [x.id]: 'tantangan' as Bagian } }
   const { error } = await admin
     .from('tka_sesi_harian')
@@ -581,7 +592,7 @@ export async function tambahTantangan(kode: string, sesiId: string): Promise<But
     .eq('id', sesiId)
     .eq('butir_ids', `{${s.butir_ids.join(',')}}`)
   if (error) return null
-  return { id: x.id, tipe: x.type, prompt: x.prompt, opsi: x.options, sumber: x.sumber_soal, bagian: 'tantangan' }
+  return { id: x.id, tipe: x.type, prompt: x.prompt, opsi: x.options, sumber: x.sumber_soal, bagian: 'tantangan', topik: x.topik_id ? (namaT.get(x.topik_id) ?? null) : null }
 }
 
 /** Untuk admin: ringkasan kemajuan seorang peserta yang rencananya aktif atau dijeda. */

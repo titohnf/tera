@@ -61,6 +61,8 @@ export interface MasukanPemilih {
   topikKuat?: ReadonlySet<string>
   /** Bagian program yang sudah lewat, 0–1 (dari tanggal). Bila kosong dipakai hariKe / 95. */
   progres?: number
+  /** Jawaban anak per topik di sesi harian, urut waktu (true = benar). Dipakai aturan "dasar dulu" sebelum soal TKA. */
+  riwayat?: ReadonlyMap<string, readonly boolean[]>
   /** Hari yang tersisa sampai TKA; dipakai membagi jatah soal berformat TKA yang terbatas. */
   hariSisa?: number
 }
@@ -77,9 +79,36 @@ export const AMBANG_KUAT_AWAL = 0.75
  */
 export function kuantilSasaran(progres: number, kuat: boolean, pemanasan: boolean): number {
   const p = Math.min(1, Math.max(0, progres))
-  const dasar = pemanasan ? 0.2 + 0.5 * p : 0.45 + 0.55 * p
+  const dasar = pemanasan ? 0.2 + 0.5 * p : 0.75 + 0.25 * p
   return Math.min(1, dasar + (kuat ? 0.15 : 0))
 }
+
+/**
+ * Batas atas tingkat soal menurut bagian program (keputusan 23 Des 2026, setelah uji hari 1 terasa berat): dua minggu
+ * pertama paling tinggi Bloom 3, dua minggu berikutnya Bloom 4, sesudahnya semua tingkat. Bank soal tidak punya
+ * banyak butir menengah, jadi tanpa batas ini sesi awal sudah berisi banyak soal Bloom 5.
+ */
+export function batasBloom(progres: number): number {
+  const p = Math.min(1, Math.max(0, progres))
+  if (p < 0.15) return 3
+  if (p < 0.3) return 4
+  return 6
+}
+/**
+ * Aturan "dasar dulu" (permintaan pemilik 23 Des 2026): soal berformat TKA dan soal sulit (Bloom 5–6) di sebuah topik
+ * hanya diberikan setelah dasar topik itu terbukti: dari tiga jawaban terakhir di topik itu sekurang-kurangnya dua
+ * benar (butuh minimal tiga jawaban), atau skor try out topik itu sudah kuat sejak awal. Soal dasar yang mendahuluinya
+ * dipilih dari topik yang sama, sehingga latihan mudah memang menjadi tangga ke soal TKA, bukan latihan acak.
+ */
+export function dasarSiap(riwayat: readonly boolean[] | undefined, skorTryout: number | undefined, jumlahButir: number | undefined): boolean {
+  if (skorTryout !== undefined && (jumlahButir ?? 0) >= AMBANG_BUTIR && skorTryout >= AMBANG_KUAT_AWAL) return true
+  const r = riwayat ?? []
+  return r.length >= 3 && r.slice(-3).filter(Boolean).length >= 2
+}
+/** Paling banyak soal Bloom 5–6 dalam satu sesi, termasuk soal berformat TKA. */
+export const BATAS_SULIT_PER_HARI = 2
+/** Soal berformat TKA (yang rata-rata Bloom 5) baru muncul sesudah bagian program ini. */
+export const MULAI_TKA = 0.15
 
 /** Ambil n butir di sekitar kuantil q dari daftar yang diurutkan menurut tingkat (naik); meluas ke dua arah. */
 export function pilihKuantil<T extends { bloom: number; id: string }>(daftar: readonly T[], q: number, n: number): T[] {
@@ -198,23 +227,39 @@ export function pilihSesi(m: MasukanPemilih): Sesi {
   }
 
   if (jenis === 'campuran') {
-    const semua = kocok(tersedia.filter((b) => b.peruntukan === 'latihan'), rnd)
+    const batasCampur = batasBloom(m.progres ?? Math.min(1, (m.hariKe - 1) / 95))
+    const layakCampur = tersedia.filter((b) => b.peruntukan === 'latihan' && b.bloom <= batasCampur)
+    // Soal sulit (Bloom 5–6) paling banyak BATAS_SULIT_PER_HARI; sisanya dari tingkat di bawahnya.
+    const sulitCampur = kocok(layakCampur.filter((b) => b.bloom >= 5), rnd).slice(0, BATAS_SULIT_PER_HARI)
+    const semua = kocok(layakCampur.filter((b) => b.bloom < 5), rnd)
     // Selang-seling antartopik supaya benar-benar campuran.
     const perTopik = new Map<string, Butir[]>()
     for (const b of semua) perTopik.set(b.topikId, [...(perTopik.get(b.topikId) ?? []), b])
     const antrean = kocok([...perTopik.keys()], rnd)
     const hasil: Butir[] = []
-    for (let putaran = 0; hasil.length < 8; putaran++) {
+    for (let putaran = 0; hasil.length < 8 - sulitCampur.length; putaran++) {
       let tambah = false
       for (const t of antrean) {
         const b = perTopik.get(t)?.[putaran]
-        if (b && hasil.length < 8) {
+        if (b && hasil.length < 8 - sulitCampur.length) {
           hasil.push(b)
           dipakai.add(b.id)
           tambah = true
         }
       }
       if (!tambah) break
+    }
+    for (const b of sulitCampur.slice(0, hasil.length < 8 ? 8 - hasil.length : 0)) {
+      hasil.push(b)
+      dipakai.add(b.id)
+    }
+    // Bank menipis: lengkapi dengan butir apa pun yang belum dipakai, tingkat terendah dulu, supaya sesi tidak menyusut.
+    if (hasil.length < 8) {
+      const sisa = tersedia.filter((b) => !dipakai.has(b.id)).sort((x, y) => x.bloom - y.bloom)
+      for (const b of sisa.slice(0, 8 - hasil.length)) {
+        hasil.push(b)
+        dipakai.add(b.id)
+      }
     }
     sesi.inti = hasil
     sesi.alasan.push(`hari ke-${m.hariKe}: campuran, ${hasil.length} butir dari ${new Set(hasil.map((b) => b.topikId)).size} topik`)
@@ -223,7 +268,12 @@ export function pilihSesi(m: MasukanPemilih): Sesi {
 
   const progres = m.progres ?? Math.min(1, (m.hariKe - 1) / 95)
   const tkaTersisa = tersedia.filter((b) => b.tka && b.peruntukan === 'latihan').length
-  const jatah = jatahTka(m.hariKe, tkaTersisa, m.hariSisa ?? Math.max(1, 95 - m.hariKe))
+  const jatah = progres < MULAI_TKA ? 0 : jatahTka(m.hariKe, tkaTersisa, m.hariSisa ?? Math.max(1, 95 - m.hariKe))
+  const batas = batasBloom(progres)
+  const siap = (t: string) => {
+    const sk = m.skorTopik.find((x) => x.topikId === t)
+    return dasarSiap(m.riwayat?.get(t), sk?.skor, sk?.jumlahButir)
+  }
   // Pemanasan singkat (3 butir, sedikit lebih ringan); sisanya inti, tempat soal berformat TKA dan tanjakan tingkat.
   const jumlahPemanasan = JUMLAH_PEMANASAN
   const ukuranInti = Math.max(jatah, UKURAN_SESI - jumlahPemanasan)
@@ -257,7 +307,7 @@ export function pilihSesi(m: MasukanPemilih): Sesi {
     for (let putaran = 0; tambahan.length < jumlahPemanasan - sesi.pemanasan.length && putaran < 4; putaran++) {
       for (const t of urutanSumber) {
         if (tambahan.length >= jumlahPemanasan - sesi.pemanasan.length) break
-        const kandidat = dariTopik(t, (b) => b.peruntukan === 'latihan' && !b.isian && !b.tka && !dipakai.has(b.id))
+        const kandidat = dariTopik(t, (b) => b.peruntukan === 'latihan' && !b.isian && !b.tka && b.bloom <= Math.min(batas, 4) && !dipakai.has(b.id))
         const [satu] = pilihKuantil(kandidat, kuantilSasaran(progres, kuat(t), true), 1)
         if (satu) {
           dipakai.add(satu.id)
@@ -276,8 +326,8 @@ export function pilihSesi(m: MasukanPemilih): Sesi {
 
   // Inti: jatah soal berformat TKA minggu ini dulu (dari topik terlemah), lalu sisanya dari topik terlemah pada
   // tingkat Bloom sasaran minggu ini (naik satu tingkat bila topiknya sudah kuat).
-  const kumpulTka = terlemah.flatMap((t) => dariTopik(t, (b) => !!b.tka && b.peruntukan === 'latihan'))
-  const tkaDapat = ambil(kumpulTka, jatah)
+  const kumpulTka = terlemah.filter(siap).flatMap((t) => dariTopik(t, (b) => !!b.tka && b.peruntukan === 'latihan'))
+  const tkaDapat = ambil(kumpulTka, Math.min(jatah, BATAS_SULIT_PER_HARI))
   if (tkaDapat.length > 0) {
     sesi.inti.push(...tkaDapat)
     sesi.alasan.push(`inti: ${tkaDapat.length} butir berformat TKA (jatah hari ini ${jatah})`)
@@ -286,10 +336,19 @@ export function pilihSesi(m: MasukanPemilih): Sesi {
   // tetap naik walau satu topik tinggal sedikit butir. Topik terlemah dan yang sudah kuat hanya bergeser sedikit.
   const butuh = ukuranInti - sesi.inti.length
   if (butuh > 0) {
-    const topikPool = terlemah.filter((t) => dariTopik(t, (b) => b.peruntukan === 'latihan' && !b.isian && !b.tka && !dipakai.has(b.id)).length > 0).slice(0, 4)
-    const pool = topikPool.flatMap((t) => dariTopik(t, (b) => b.peruntukan === 'latihan' && !b.isian && !b.tka && !dipakai.has(b.id)))
+    const layak = (b: Butir) => b.peruntukan === 'latihan' && !b.isian && !b.tka && b.bloom <= batas && !dipakai.has(b.id)
+    // Topik soal TKA hari ini didahulukan: soal dasarnya dari topik yang sama menjadi tangga ke soal itu.
+    const urutPool = [...new Set([...tkaDapat.map((b) => b.topikId), ...terlemah])]
+    const topikPool = urutPool.filter((t) => dariTopik(t, layak).length > 0).slice(0, 4)
+    const pool = topikPool.flatMap((t) => dariTopik(t, layak))
     const q = kuantilSasaran(progres, topikPool.some(kuat), false)
-    const dapat = ambil(pilihKuantil(pool, q, butuh), butuh)
+    // Soal sulit (Bloom 5–6) dibatasi per hari; sisanya dari tingkat di bawahnya.
+    const sudahSulit = [...sesi.pemanasan, ...sesi.inti].filter((b) => b.bloom >= 5).length
+    const jatahSulit = Math.max(0, BATAS_SULIT_PER_HARI - sudahSulit)
+    const sulit = pool.filter((b) => b.bloom >= 5 && siap(b.topikId))
+    const ringan = pool.filter((b) => b.bloom < 5 || !siap(b.topikId))
+    const nSulit = Math.min(jatahSulit, sulit.length, ringan.length >= butuh ? Math.round(Math.max(0, q - 0.5) * 2 * jatahSulit) : butuh)
+    const dapat = [...ambil(pilihKuantil(sulit, q, nSulit), nSulit), ...ambil(pilihKuantil(ringan, q, butuh - nSulit), butuh - nSulit)]
     if (dapat.length > 0) {
       sesi.inti.push(...dapat)
       sesi.alasan.push(`inti dari ${[...new Set(dapat.map((b) => b.topikId))].join(', ')}: ${dapat.length} butir (kuantil ${q.toFixed(2)})`)
