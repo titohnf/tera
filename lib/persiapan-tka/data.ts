@@ -2,7 +2,7 @@ import { createAdminClient } from '@/lib/supabase/server-admin'
 import { bersihkanPembahasan } from '@/lib/tryout/bersihkan-pembahasan'
 import type { HasilPesertaRpc } from '@/lib/tryout/ringkas-hasil'
 import { HARI_TES_1, tesMenahanLatihan, tesPantas } from './tes'
-import { pilihSesi, pilihTantangan, prasyaratEfektif, topikAktif, urutanTerlemah, type Butir, type SkorTopik } from './pemilih'
+import { pilihSesi, pilihTantangan, prasyaratEfektif, topikAktif, type Butir, type SkorTopik } from './pemilih'
 import { skorPerTopik, type BarisPeta } from './skor-topik'
 import { susunPosisi, type PaketNilai, type Posisi } from './posisi'
 import { nilaiButir, teksKunci } from './nilai'
@@ -227,11 +227,10 @@ async function muatCekAkhir(kode: string, hariKe: number, hariLagi: number | nul
 }
 
 async function ringkasan(kode: string, hariKe: number, mulai: string, tanggalTka: string | null, rencanaId: string): Promise<RingkasanRencana> {
-  const [skor, bank, jawab] = await Promise.all([skorTopikAnak(kode), muatBank(), muatJawabanRencana(rencanaId)])
+  const [skor, bank, jawab, prasyarat] = await Promise.all([skorTopikAnak(kode), muatBank(), muatJawabanRencana(rencanaId), muatPrasyarat()])
   const nama = new Map<string, string>()
   const { data } = await createAdminClient().from('topik').select('id,nama').in('id', TOPIK_BANK)
   for (const t of (data ?? []) as { id: string; nama: string }[]) nama.set(t.id, t.nama)
-  const urut = urutanTerlemah(skor).slice(0, 3)
   const waktu = hitungWaktu(mulai, tanggalTka, hariWib(new Date().toISOString()))
 
   const topikDari = new Map(bank.map((b) => [b.id, b.topikId]))
@@ -240,6 +239,10 @@ async function ringkasan(kode: string, hariKe: number, mulai: string, tanggalTka
     const t = topikDari.get(j.butirId)
     if (t) semua.push({ topikId: t, benar: j.benar })
   }
+  // Topik yang "sedang diperkuat" = topik aktif menurut rantai prasyarat, sama dengan yang dipilih untuk sesi dan tampil di Posisimu.
+  const riwayat = new Map<string, boolean[]>()
+  for (const j of semua) riwayat.set(j.topikId, [...(riwayat.get(j.topikId) ?? []), j.benar])
+  const urut = topikAktif(skor, riwayat, prasyarat, TOPIK_BANK)
   const dipantau = new Set(urut)
   const kem = hitungKemajuan(semua, skor)
   for (const k of kem) if (k.terlatih >= MIN_DATA) dipantau.add(k.topikId)
