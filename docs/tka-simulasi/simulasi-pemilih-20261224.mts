@@ -1,4 +1,5 @@
-import { pilihSesi, prasyaratEfektif, topikAktif, penguasaan, urutanFokus } from '/Users/titohanafi/Documents/GitHub/tera/lib/persiapan-tka/pemilih.ts'
+// @ts-nocheck
+import { pilihSesi, prasyaratEfektif, topikAktif, penguasaan, urutanFokus } from '../../lib/persiapan-tka/pemilih.ts'
 import fs from 'node:fs'
 const env = Object.fromEntries(fs.readFileSync('/Users/titohanafi/Documents/GitHub/tera/.env.local','utf8').split('\n').filter(l=>l.includes('=')&&!l.startsWith('#')).map(l=>{const i=l.indexOf('=');return [l.slice(0,i).trim(),l.slice(i+1).trim().replace(/^"|"$/g,'')]}))
 const U=env.NEXT_PUBLIC_SUPABASE_URL, K=env.SUPABASE_SERVICE_ROLE_KEY
