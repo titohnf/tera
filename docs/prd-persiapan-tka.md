@@ -286,3 +286,6 @@ Gambar dibuat dua jalur: (a) diagram batang dan jam dibuat dengan kode (`docs/ce
 - 24 butir baru (7 PG tunggal, 7 pilih banyak, 10 kisi pernyataan; konteks cerita dan tabel teks, tanpa gambar) disusun Claude lintas topik AC-13..31, kunci dihitung dengan program (asersi di skrip), posisi kunci PG disebar, urutan pernyataan kisi diacak. Masuk bank: peruntukan latihan, bloom 5, label "Tim penyusun soal Tera (bergaya TKA)". Berkas: `docs/tka-simulasi/butir-bergaya-tka-sd-mat-baru-20261223.json`. Pemeriksaan buta oleh penyelesai kedua BELUM dilakukan (hanya kode dan hitung ulang oleh penyusun).
 - Bank pemilih kini ±800 butir (PG, benar-salah, pilih banyak, kisi). Simulasi 95 hari: lihat angka di laporan sesi; tidak habis.
 - Cek Akhir no. 26 dan tabel no. 2–5, 9–12 tetap teks (sengaja).
+
+### 6N. Tabel Cek Akhir jadi gambar; pemeriksaan gambar (23 Des 2026)
+Tabel data C1/C2 no. 2, 3, 4, 9, 10, 11 diganti gambar tabel (12 gambar; no. 12 tanpa judul kolom dan no. 26 tetap teks). Pemeriksaan: 42 gambar di 56 soal draf dimuat dari penyimpanan publik tanpa gagal. Tampilan di layar anak sebenarnya belum dilihat (soal masih draf).
