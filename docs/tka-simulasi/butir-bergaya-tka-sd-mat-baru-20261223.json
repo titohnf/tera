@@ -1,0 +1,499 @@
+[
+ {
+  "topik": "AC-20",
+  "type": "mcq_single",
+  "prompt": "Empat sahabat menanam bunga di kebun sekolah. Bagian kebun yang sudah ditanami masing-masing: Dini 3/4 bagian, Edo 0,8 bagian, Fani 70% bagian, dan Gita 7/8 bagian.\n\n[pertanyaan]\n\nUrutan anak dari yang bagian tanamannya paling sedikit sampai paling banyak adalah ….",
+  "options": {
+   "choices": [
+    "Fani, Edo, Dini, Gita",
+    "Gita, Edo, Dini, Fani",
+    "Fani, Dini, Edo, Gita",
+    "Dini, Fani, Edo, Gita"
+   ]
+  },
+  "ans": "Fani, Dini, Edo, Gita",
+  "ex": "Samakan bentuknya menjadi desimal: Fani 0,70; Dini 0,75; Edo 0,80; Gita 0,875. Urutan dari bagian terkecil: Fani, Dini, Edo, Gita."
+ },
+ {
+  "topik": "AC-18",
+  "type": "mcq_multi",
+  "prompt": "Bu Rini membagi satu lembar kain menjadi beberapa bagian sama besar. Ani mendapat 3/5 bagian kain.\n\n[pertanyaan]\n\nPecahan manakah yang nilainya sama dengan bagian kain yang diterima Ani?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "9/15",
+    "5/3",
+    "12/20",
+    "6/10",
+    "6/15",
+    "3/10"
+   ]
+  },
+  "ans": [
+   "6/10",
+   "9/15",
+   "12/20"
+  ],
+  "ex": "3/5 = 6/10 = 9/15 = 12/20 (pembilang dan penyebut dikali bilangan yang sama: 2, 3, 4). 3/10, 6/15 (=2/5), dan 5/3 tidak sama."
+ },
+ {
+  "topik": "AC-22",
+  "type": "statement_grid",
+  "prompt": "Toko Maju Jaya menjual buku tulis selama tiga hari. Hari Senin terjual 1.250 buku, hari Selasa 1.480 buku, dan hari Rabu 2.065 buku. Setiap buku dijual Rp3.000,00.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Hari Rabu terjual 585 buku lebih banyak daripada hari Selasa.",
+    "Uang hasil penjualan hari Senin lebih dari Rp4.000.000,00.",
+    "Buku yang terjual selama tiga hari ada 4.795 buku."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Jumlah buku: 1.250 + 1.480 + 2.065 = 4.795. Selisih Rabu dan Selasa: 2.065 − 1.480 = 585. Hasil Senin: 1.250 × 3.000 = 3.750.000, kurang dari 4.000.000, jadi pernyataan ketiga salah."
+ },
+ {
+  "topik": "AC-22",
+  "type": "mcq_single",
+  "prompt": "Pak Anton membeli 3 karung beras seharga Rp298.000,00 per karung dan membayar dengan uang Rp1.000.000,00. Ia memperkirakan uang kembaliannya dengan membulatkan harga per karung ke ratusan ribu terdekat.\n\n[pertanyaan]\n\nPerkiraan uang kembalian Pak Anton adalah ….",
+  "options": {
+   "choices": [
+    "Rp100.000,00",
+    "Rp10.000,00",
+    "Rp300.000,00",
+    "Rp700.000,00"
+   ]
+  },
+  "ans": "Rp100.000,00",
+  "ex": "298.000 dibulatkan 300.000. 3 × 300.000 = 900.000. Perkiraan kembalian 1.000.000 − 900.000 = 100.000. (Hitungan tepat: 1.000.000 − 894.000 = 106.000.)"
+ },
+ {
+  "topik": "AC-23",
+  "type": "statement_grid",
+  "prompt": "Bu Sari membuat kue. Ia menyiapkan 12 gelas tepung. Untuk adonan dasar dipakai 2/3 dari seluruh tepung, lalu ia menambah 5 gelas tepung dari toko dan mengurangi 1/2 gelas untuk taburan.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Tepung yang dipakai seluruhnya adalah 13 gelas.",
+    "Tepung untuk adonan dasar sebanyak 8 gelas.",
+    "Tepung yang dipakai seluruhnya (adonan dasar ditambah 5 gelas, dikurangi 1/2 gelas) adalah 12,5 gelas."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    false,
+    true,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "2/3 × 12 = 8. 8 + 5 − 1/2 = 12 1/2 = 12,5 gelas."
+ },
+ {
+  "topik": "AC-24",
+  "type": "mcq_multi",
+  "prompt": "Dina mempunyai sejumlah kelereng. Setelah diberi temannya 275 kelereng, jumlah kelerengnya menjadi 1.040.\n\n[pertanyaan]\n\nPersamaan manakah yang benar untuk mencari banyak kelereng Dina mula-mula (n)?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "n + 275 = 1.040",
+    "1.040 − n = 275",
+    "n × 275 = 1.040",
+    "1.040 + 275 = n",
+    "n − 275 = 1.040"
+   ]
+  },
+  "ans": [
+   "n + 275 = 1.040",
+   "1.040 − n = 275"
+  ],
+  "ex": "Kelereng mula-mula ditambah 275 sama dengan 1.040: n + 275 = 1.040. Bentuk ini sama maknanya dengan 1.040 − n = 275 (selisih keduanya 275). n = 765."
+ },
+ {
+  "topik": "AC-24",
+  "type": "statement_grid",
+  "prompt": "Perhatikan persamaan 4 × p − 15 = 65.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "4 × p sama dengan 65.",
+    "Nilai p adalah 20.",
+    "Jika p = 15, hasil 4 × p − 15 adalah 45."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    false,
+    true,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "4 × p = 65 + 15 = 80, sehingga p = 20. Untuk p = 15: 60 − 15 = 45."
+ },
+ {
+  "topik": "AC-21",
+  "type": "statement_grid",
+  "prompt": "Lampu merah di perempatan menyala tiap 6 detik dan lampu hijau menyala tiap 8 detik. Keduanya menyala bersamaan pada detik ke-0.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Dalam 1 menit pertama (sampai detik ke-60), keduanya menyala bersamaan 3 kali termasuk detik ke-0.",
+    "Keduanya menyala bersamaan lagi pada detik ke-24.",
+    "FPB dari 6 dan 8 adalah 4."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    false,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "KPK 6 dan 8 = 24, jadi keduanya bersamaan pada detik ke-24. Dalam 60 detik: detik 0, 24, 48 = 3 kali termasuk detik ke-0. FPB 6 dan 8 = 2."
+ },
+ {
+  "topik": "AC-17",
+  "type": "mcq_multi",
+  "prompt": "Pak Hadi akan membagi 36 buku sama banyak kepada beberapa kelompok tanpa sisa.\n\n[pertanyaan]\n\nBanyak kelompok manakah yang memungkinkan?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "6",
+    "7",
+    "5",
+    "8",
+    "4",
+    "9"
+   ]
+  },
+  "ans": [
+   "4",
+   "6",
+   "9"
+  ],
+  "ex": "Faktor 36: 1, 2, 3, 4, 6, 9, 12, 18, 36. Yang ada di pilihan: 4, 6, 9. Angka 5, 7, 8 tidak habis membagi 36."
+ },
+ {
+  "topik": "AC-15",
+  "type": "statement_grid",
+  "prompt": "Pak Guru meminta murid memperkirakan ukuran benda sehari-hari.\n\n[pertanyaan]\n\nTentukan benar atau salah pernyataan tentang ukuran yang masuk akal berikut.",
+  "options": {
+   "statements": [
+    "Tinggi pintu rumah kira-kira 20 cm.",
+    "Berat seekor ayam kampung kira-kira 2 kg.",
+    "Panjang pensil baru kira-kira 17 cm."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    false,
+    true,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Pensil baru ±17 cm dan ayam ±2 kg masuk akal. Pintu rumah tingginya ±2 m (200 cm), bukan 20 cm."
+ },
+ {
+  "topik": "AC-30",
+  "type": "statement_grid",
+  "prompt": "Ayu berlatih menari mulai pukul 13.20 dan selesai pukul 15.55. Setelah itu ia beristirahat 25 menit, lalu belajar sampai pukul 17.30.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Ayu mulai belajar pukul 16.30.",
+    "Ayu belajar selama 1 jam 10 menit.",
+    "Ayu berlatih menari selama 2 jam 35 menit."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    false,
+    true,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Menari: 13.20 → 15.55 = 2 jam 35 menit. Setelah istirahat 25 menit, belajar mulai 16.20 (bukan 16.30); belajar 16.20 → 17.30 = 1 jam 10 menit."
+ },
+ {
+  "topik": "AC-30",
+  "type": "mcq_single",
+  "prompt": "Kereta api berangkat dari Stasiun Kota pukul 08.45 dan tiba di Stasiun Tujuan pukul 12.10.\n\n[pertanyaan]\n\nLama perjalanan kereta api tersebut adalah ….",
+  "options": {
+   "choices": [
+    "3 jam 65 menit",
+    "3 jam 35 menit",
+    "4 jam 25 menit",
+    "3 jam 25 menit"
+   ]
+  },
+  "ans": "3 jam 25 menit",
+  "ex": "08.45 → 11.45 = 3 jam; 11.45 → 12.10 = 25 menit. Total 3 jam 25 menit."
+ },
+ {
+  "topik": "AC-26",
+  "type": "mcq_single",
+  "prompt": "Taman sekolah berbentuk huruf L. Ukuran persegi panjang besar yang melingkupi taman itu adalah 10 m × 8 m. Bagian pojok berukuran 4 m × 3 m diambil sebagai kolam sehingga taman berbentuk L. Semua sisinya bersiku-siku.\n\n[pertanyaan]\n\nKeliling taman berbentuk L tersebut adalah ….",
+  "options": {
+   "choices": [
+    "44 m",
+    "36 m",
+    "40 m",
+    "30 m"
+   ]
+  },
+  "ans": "36 m",
+  "ex": "Keliling bangun L yang bersiku-siku sama dengan keliling persegi panjang pembungkusnya: 2 × (10 + 8) = 36 m."
+ },
+ {
+  "topik": "AC-26",
+  "type": "mcq_single",
+  "prompt": "Lantai ruang pertemuan berbentuk huruf L. Lantai itu berasal dari persegi panjang 10 m × 8 m yang pojoknya 4 m × 3 m tidak dipasang keramik.\n\n[pertanyaan]\n\nLuas lantai yang dipasang keramik adalah ….",
+  "options": {
+   "choices": [
+    "68 m²",
+    "92 m²",
+    "80 m²",
+    "12 m²"
+   ]
+  },
+  "ans": "68 m²",
+  "ex": "Luas = 10 × 8 − 4 × 3 = 80 − 12 = 68 m²."
+ },
+ {
+  "topik": "AC-27",
+  "type": "mcq_single",
+  "prompt": "Sebidang kebun berbentuk persegi panjang luasnya 144 m². Lebar kebun itu 8 m.\n\n[pertanyaan]\n\nPanjang kebun tersebut adalah ….",
+  "options": {
+   "choices": [
+    "16 m",
+    "1.152 m",
+    "18 m",
+    "136 m"
+   ]
+  },
+  "ans": "18 m",
+  "ex": "Panjang = luas ÷ lebar = 144 ÷ 8 = 18 m."
+ },
+ {
+  "topik": "AC-28",
+  "type": "statement_grid",
+  "prompt": "Sebuah akuarium berbentuk balok berukuran panjang 60 cm, lebar 40 cm, dan tinggi 30 cm. Akuarium diisi air sampai penuh.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Jika air dikurangi sampai tinggi 20 cm, volume air menjadi 50.000 cm³.",
+    "Volume akuarium sama dengan 72 liter.",
+    "Volume akuarium adalah 72.000 cm³."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    false,
+    true,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Volume = 60 × 40 × 30 = 72.000 cm³ = 72 liter (1 liter = 1.000 cm³). Air setinggi 20 cm: 60 × 40 × 20 = 48.000 cm³, jadi pernyataan ketiga salah."
+ },
+ {
+  "topik": "AC-29",
+  "type": "mcq_multi",
+  "prompt": "Jarum pendek dan jarum panjang sebuah jam dinding dapat membentuk sudut siku-siku (90°) pada pukul-pukul tertentu.\n\n[pertanyaan]\n\nPukul berapakah yang jarum jamnya membentuk sudut siku-siku?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "03.00",
+    "06.00",
+    "12.00",
+    "04.00",
+    "09.00"
+   ]
+  },
+  "ans": [
+   "03.00",
+   "09.00"
+  ],
+  "ex": "Pukul 03.00 dan 09.00 jarumnya membentuk 90°. Pukul 06.00 membentuk 180°, 12.00 membentuk 0°, dan 04.00 membentuk 120°."
+ },
+ {
+  "topik": "AC-31",
+  "type": "statement_grid",
+  "prompt": "Banyak pengunjung perpustakaan sekolah dalam satu minggu dicatat sebagai berikut.\n\nHari | Banyak pengunjung\nSenin | 12\nSelasa | 18\nRabu | 15\nKamis | 21\nJumat | 9\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Rata-rata pengunjung per hari adalah 15 orang.",
+    "Pengunjung hari Kamis dua kali lebih banyak daripada hari Jumat.",
+    "Jumlah pengunjung selama lima hari adalah 75 orang."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Jumlah 12 + 18 + 15 + 21 + 9 = 75; rata-rata 75 ÷ 5 = 15. Kamis 21 dan Jumat 9: 21 bukan 2 × 9 = 18, jadi salah."
+ },
+ {
+  "topik": "AC-31",
+  "type": "mcq_multi",
+  "prompt": "Tabel berikut menunjukkan banyak buku yang dipinjam siswa kelas 6 dalam empat bulan.\n\nBulan | Fiksi | Nonfiksi\nAgustus | 40 | 25\nSeptember | 35 | 30\nOktober | 50 | 45\nNovember | 45 | 20\n\n[pertanyaan]\n\nPernyataan manakah yang benar berdasarkan tabel?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Buku fiksi paling banyak dipinjam pada bulan Oktober.",
+    "Jumlah peminjaman nonfiksi selalu lebih banyak daripada fiksi.",
+    "Jumlah buku fiksi dan nonfiksi yang dipinjam pada bulan September adalah 65.",
+    "Peminjaman buku nonfiksi paling sedikit terjadi pada bulan November.",
+    "Pada bulan Agustus, buku fiksi yang dipinjam kurang dari buku nonfiksi."
+   ]
+  },
+  "ans": [
+   "Buku fiksi paling banyak dipinjam pada bulan Oktober.",
+   "Jumlah buku fiksi dan nonfiksi yang dipinjam pada bulan September adalah 65.",
+   "Peminjaman buku nonfiksi paling sedikit terjadi pada bulan November."
+  ],
+  "ex": "Fiksi tertinggi 50 (Oktober). September: 35 + 30 = 65. Nonfiksi terendah 20 (November). Nonfiksi tidak selalu lebih banyak (mis. Agustus 25 < 40), dan di Agustus fiksi 40 lebih dari nonfiksi 25."
+ },
+ {
+  "topik": "AC-25",
+  "type": "statement_grid",
+  "prompt": "Bu Guru menuliskan beberapa bentuk pangkat dan akar di papan tulis.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "∛64 = 8",
+    "√81 = 9",
+    "7² = 49",
+    "3³ = 9"
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "7² = 49 benar. 3³ = 27, bukan 9. √81 = 9 benar. ∛64 = 4 karena 4³ = 64, bukan 8."
+ },
+ {
+  "topik": "AC-13",
+  "type": "mcq_multi",
+  "prompt": "Siswa mengamati ciri-ciri beberapa bangun datar.\n\n[pertanyaan]\n\nBangun datar manakah yang keempat sisinya sama panjang?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Layang-layang",
+    "Persegi",
+    "Belah ketupat",
+    "Persegi panjang",
+    "Trapesium"
+   ]
+  },
+  "ans": [
+   "Persegi",
+   "Belah ketupat"
+  ],
+  "ex": "Persegi dan belah ketupat memiliki empat sisi sama panjang. Persegi panjang hanya sisi berhadapan yang sama, layang-layang dua pasang sisi berdekatan, trapesium tidak harus."
+ },
+ {
+  "topik": "AC-19",
+  "type": "mcq_multi",
+  "prompt": "Dalam sebuah kotak ada 12 kue. Sebanyak 9 kue sudah terjual.\n\n[pertanyaan]\n\nPecahan manakah yang menyatakan bagian kue yang sudah terjual?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "4/3",
+    "3/4",
+    "12/9",
+    "9/3",
+    "9/12",
+    "6/8"
+   ]
+  },
+  "ans": [
+   "9/12",
+   "3/4",
+   "6/8"
+  ],
+  "ex": "9/12 = 3/4 = 6/8. Pecahan lain tidak sama dengan 9 dari 12."
+ },
+ {
+  "topik": "AC-14",
+  "type": "statement_grid",
+  "prompt": "Sebuah balok disusun dari kubus-kubus satuan: 4 kubus ke arah panjang, 3 kubus ke arah lebar, dan 2 lapis ke arah tinggi.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Lapisan paling atas terdiri atas 6 kubus satuan.",
+    "Satu lapis balok terdiri atas 12 kubus satuan.",
+    "Balok itu terdiri atas 24 kubus satuan."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "ans": {
+   "answers": [
+    false,
+    true,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "ex": "Satu lapis: 4 × 3 = 12 kubus. Dua lapis: 24 kubus. Lapisan paling atas juga 12 kubus, bukan 6."
+ },
+ {
+  "topik": "AC-28",
+  "type": "mcq_single",
+  "prompt": "Rina akan membungkus kotak hadiah berbentuk kubus dengan kertas kado. Panjang rusuk kotak itu 5 cm. Kertas kado menutup seluruh permukaan kotak tanpa sisa.\n\n[pertanyaan]\n\nLuas kertas kado yang dibutuhkan adalah ….",
+  "options": {
+   "choices": [
+    "25 cm²",
+    "150 cm²",
+    "125 cm²",
+    "100 cm²"
+   ]
+  },
+  "ans": "150 cm²",
+  "ex": "Luas permukaan kubus = 6 × sisi × sisi = 6 × 5 × 5 = 150 cm²."
+ }
+]

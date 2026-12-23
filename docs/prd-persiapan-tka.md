@@ -281,3 +281,8 @@ Gambar dibuat dua jalur: (a) diagram batang dan jam dibuat dengan kode (`docs/ce
 - Kode: sesi harian kini melayani pilih banyak (`mcq_multi`) dan kisi pernyataan (`statement_grid`), dinilai semua-atau-tidak (`lib/persiapan-tka/nilai.ts`, 7 tes lulus, tsc bersih; `SesiHarian.tsx` menunggu semua baris kisi terjawab).
 - Anak yang sudah mengerjakan Paket 1 tidak mendapat butir ini lagi (aturan "belum pernah dilihat"); manfaatnya terutama untuk anak baru. Penebalan lebih lanjut (Formative, Mini Try Out) tetap butuh bahan dari Drive dan izin unduh.
 - Konten layar dan templat WhatsApp: `docs/persiapan-tka-konten-layar.md` (bahan untuk Claude Design).
+
+### 6M. 24 butir baru bergaya TKA dan simulasi kapasitas (23 Des 2026)
+- 24 butir baru (7 PG tunggal, 7 pilih banyak, 10 kisi pernyataan; konteks cerita dan tabel teks, tanpa gambar) disusun Claude lintas topik AC-13..31, kunci dihitung dengan program (asersi di skrip), posisi kunci PG disebar, urutan pernyataan kisi diacak. Masuk bank: peruntukan latihan, bloom 5, label "Tim penyusun soal Tera (bergaya TKA)". Berkas: `docs/tka-simulasi/butir-bergaya-tka-sd-mat-baru-20261223.json`. Pemeriksaan buta oleh penyelesai kedua BELUM dilakukan (hanya kode dan hitung ulang oleh penyusun).
+- Bank pemilih kini ±800 butir (PG, benar-salah, pilih banyak, kisi). Simulasi 95 hari: lihat angka di laporan sesi; tidak habis.
+- Cek Akhir no. 26 dan tabel no. 2–5, 9–12 tetap teks (sengaja).
