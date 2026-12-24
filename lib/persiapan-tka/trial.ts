@@ -8,8 +8,8 @@
 import { selisihHari } from './jadwal.ts'
 
 export const LAMA_TRIAL_HARI = 14
-/** Harga sekali bayar sampai TKA, dalam rupiah. BELUM DITETAPKAN pemilik: selama null, pesan yang menyebut harga ditahan. */
-export const HARGA_PAKET: number | null = null
+/** Harga sekali bayar sampai TKA, dalam rupiah (arahan pemilik 24 Des 2026: 90 ribuan, di bawah 100 ribu). null = pesan yang menyebut harga ditahan. */
+export const HARGA_PAKET: number | null = 99000
 
 const BULAN = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember']
 
