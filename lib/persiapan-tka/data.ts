@@ -3,7 +3,7 @@ import { bersihkanPembahasan } from '@/lib/tryout/bersihkan-pembahasan'
 import type { HasilPesertaRpc } from '@/lib/tryout/ringkas-hasil'
 import { HARI_TES_1, tesMenahanLatihan, tesPantas } from './tes'
 import { perluIngat } from './ingat-dulu'
-import { BUTIR_SESI_PENDEK, isiMengulangDasar, modeSesudahAbsen, soalLama, tesSelesaiHariIni, type ModeAbsen } from './absen'
+import { BUTIR_SESI_PENDEK, hariUntukPemilih, isiMengulangDasar, modeSesudahAbsen, soalLama, tesSelesaiHariIni, type ModeAbsen } from './absen'
 import { UKURAN_SESI, pilihSesi, pilihTantangan, prasyaratEfektif, topikAktif, type Butir, type SkorTopik } from './pemilih'
 import { skorPerTopik, type BarisPeta } from './skor-topik'
 import { susunPosisi, type PaketNilai, type Posisi } from './posisi'
@@ -391,6 +391,7 @@ interface BarisJawab {
   butir_id: string
   benar: boolean
   alasan_salah: string | null
+  dijawab_pada: string
 }
 
 function bagianDari(alasan: unknown): Record<string, Bagian> {
@@ -442,9 +443,24 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
   const semuaSesi = (sesiData ?? []) as BarisSesi[]
   const sesiIds = semuaSesi.map((s) => s.id)
   const { data: jawabData } = sesiIds.length
-    ? await admin.from('tka_jawaban').select('sesi_id,butir_id,benar,alasan_salah').in('sesi_id', sesiIds)
+    ? await admin.from('tka_jawaban').select('sesi_id,butir_id,benar,alasan_salah,dijawab_pada').in('sesi_id', sesiIds)
     : { data: [] }
   const semuaJawab = (jawabData ?? []) as BarisJawab[]
+
+  // Semua soal sudah dijawab tetapi anak menutup aplikasi sebelum menekan "Selesai": sesinya ditutup di sini. Tanpa ini
+  // layar soal kosong dan harinya tidak pernah maju. Dicatat pada waktu jawaban terakhir, supaya sesi kemarin tidak
+  // menghabiskan jatah hari ini.
+  const terbuka = semuaSesi.find((s) => s.hari_ke === hariKe && !s.selesai_pada && s.butir_ids.length > 0)
+  if (terbuka) {
+    const punya = semuaJawab.filter((j) => j.sesi_id === terbuka.id)
+    const terjawab = new Set(punya.map((j) => j.butir_id))
+    if (terbuka.butir_ids.every((id) => terjawab.has(id))) {
+      const waktuAkhir = punya.map((j) => j.dijawab_pada).sort().pop() as string
+      await selesaikan(kode, terbuka.id)
+      await admin.from('tka_sesi_harian').update({ selesai_pada: waktuAkhir }).eq('id', terbuka.id)
+      return muatKeadaan(kode)
+    }
+  }
 
   // Sesi yang selesai HARI INI (WIB): satu sesi per hari, sisanya menunggu besok.
   const hariIni = hariWib(new Date().toISOString())
@@ -529,7 +545,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
     // Ringan (H-7..H-4): hanya topik yang sudah pernah dikerjakan, tanpa topik baru. Tenang (H-3..ujian): tanpa soal.
     const bankSesi = mode === 'ringan' && terakhir.size > 0 ? bank.filter((b) => terakhir.has(b.topikId)) : bank
     const pilihanPenuh = pilihSesi({
-      hariKe: mode === 'tenang' ? 7 : hariKe,
+      hariKe: mode === 'tenang' ? 7 : mode === 'biasa' ? hariUntukPemilih(hariKe, hariTertundaBaru) : hariKe,
       skorTopik: skor,
       butir: bankSesi,
       sudahDilihat,
@@ -617,6 +633,12 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
     const x = peta.get(id)
     return x ? [{ id, tipe: x.type, prompt: x.prompt, opsi: x.options, sumber: x.sumber_soal, bagian: bagian[id] ?? 'inti', topikId: x.topik_id, topik: x.topik_id ? (namaTopik.get(x.topik_id) ?? null) : null, lanjutan: lanjutanDari(x.topik_id, prasyaratSesi, namaSemua) }] : []
   })
+  // Soal yang tersisa sudah ditarik dari bank: tutup sesinya daripada menampilkan layar soal kosong.
+  if (butir.length === 0) {
+    await selesaikan(kode, sesi.id)
+    const j = semuaJawab.filter((x) => x.sesi_id === sesi!.id)
+    return { jenis: 'selesai_hari_ini', ringkasan: await rgk(hariKe + 1), istirahat: false, benar: j.filter((x) => x.benar).length, total: j.length }
+  }
   // Kartu "Ingat dulu": topik baru, atau topik yang pada sesi terakhirnya salah ≥ 2.
   const idLama = [...new Set(semuaJawab.filter((j) => j.sesi_id !== sesi!.id).map((j) => j.butir_id))]
   const topikLama = new Map<string, string>()
@@ -654,6 +676,8 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
 export interface HasilJawaban {
   benar: boolean
   kunci: string
+  /** Kunci mentah untuk menandai pilihan yang benar; baru dikirim SESUDAH anak menjawab. */
+  kunciAsli: unknown
   pembahasan: string | null
 }
 
@@ -680,7 +704,7 @@ export async function nilaiDanSimpan(kode: string, sesiId: string, butirId: stri
   if (!b) return null
   const benar = nilaiButir(b.type, b.correct_answer, jawaban)
   const bagian = bagianDari(s.alasan)[butirId] ?? 'inti'
-  await admin.rpc('tka_catat_jawaban', {
+  const { error: galatSimpan } = await admin.rpc('tka_catat_jawaban', {
     p_access_code: kode,
     p_learner_id: null,
     p_sesi: sesiId,
@@ -689,7 +713,9 @@ export async function nilaiDanSimpan(kode: string, sesiId: string, butirId: stri
     p_jawaban: typeof jawaban === 'string' ? jawaban : JSON.stringify(jawaban),
     p_benar: benar,
   })
-  return { benar, kunci: teksKunci(b.type, b.correct_answer), pembahasan: bersihkanPembahasan(b.explanation) }
+  // Jangan menampilkan benar/salah untuk jawaban yang tidak tersimpan: layar meminta anak mengirim ulang.
+  if (galatSimpan) return null
+  return { benar, kunci: teksKunci(b.type, b.correct_answer), kunciAsli: b.correct_answer, pembahasan: bersihkanPembahasan(b.explanation) }
 }
 
 export async function catatAlasan(kode: string, sesiId: string, butirId: string, alasan: string): Promise<void> {
@@ -700,7 +726,8 @@ export async function catatAlasan(kode: string, sesiId: string, butirId: string,
 }
 
 export async function selesaikan(kode: string, sesiId: string): Promise<void> {
-  await createAdminClient().rpc('tka_selesaikan_sesi', { p_access_code: kode, p_learner_id: null, p_sesi: sesiId })
+  const { error } = await createAdminClient().rpc('tka_selesaikan_sesi', { p_access_code: kode, p_learner_id: null, p_sesi: sesiId })
+  if (error) throw new Error(`Sesi gagal diselesaikan: ${error.message}`)
 }
 
 /**

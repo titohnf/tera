@@ -32,13 +32,26 @@ export default function InputSoal({
   nilai,
   onChange,
   tampilanTka = false,
+  kunci,
 }: {
   soal: SoalSesi
   nilai: unknown
   onChange: (nilai: unknown) => void
   /** Kisi pernyataan ditampilkan sebagai tabel seperti soal TKA asli (kolom pernyataan, kolom Benar, kolom Salah). */
   tampilanTka?: boolean
+  /**
+   * Kunci mentah, HANYA diisi sesudah jawaban diperiksa: pilihan ditandai benar/salah dan tidak bisa diubah lagi.
+   * `undefined` = soal masih dikerjakan. Berlaku untuk pilihan ganda, pilih banyak, benar-salah, dan kisi pernyataan.
+   */
+  kunci?: unknown
 }) {
+  const diperiksa = kunci !== undefined
+  const daftarKunci = new Set((Array.isArray(kunci) ? kunci : [kunci]).map(k => String(k ?? '').trim().toLowerCase()))
+  const tandai = (pilihan: string, terpilih: boolean): Tanda | undefined => {
+    if (!diperiksa) return undefined
+    if (daftarKunci.has(pilihan.trim().toLowerCase())) return terpilih ? 'benar' : 'terlewat'
+    return terpilih ? 'salah' : undefined
+  }
   const opsiPilihan = (soal.opsi as OpsiPilihan | null)?.choices ?? []
 
   // `fieldset` tanpa `disabled`: dulu ia mengunci jawaban sesudah diperiksa,
@@ -61,6 +74,8 @@ export default function InputSoal({
               key={pilihan}
               huruf={tampilanTka ? undefined : String.fromCharCode(65 + i)}
               terpilih={nilai === pilihan}
+              tanda={tandai(pilihan, nilai === pilihan)}
+              terkunci={diperiksa}
               onClick={() => onChange(pilihan)}
             >
               <IsiSoal text={pilihan} />
@@ -71,7 +86,7 @@ export default function InputSoal({
 
       {soal.tipe === 'mcq_multi' && (
         <div className="mt-4 flex flex-col gap-2">
-          <p className="text-xs text-gray-400">Jawaban benar bisa lebih dari satu.</p>
+          <p className="text-sm text-gray-600">Jawaban benar bisa lebih dari satu.</p>
           {opsiPilihan.map(pilihan => {
             const dipilih = Array.isArray(nilai) ? (nilai as string[]) : []
             const aktif = dipilih.includes(pilihan)
@@ -79,6 +94,8 @@ export default function InputSoal({
               <PilihanKartu
                 key={pilihan}
                 terpilih={aktif}
+                tanda={tandai(pilihan, aktif)}
+                terkunci={diperiksa}
                 kotak
                 onClick={() =>
                   onChange(aktif ? dipilih.filter(p => p !== pilihan) : [...dipilih, pilihan])
@@ -94,7 +111,7 @@ export default function InputSoal({
       {soal.tipe === 'true_false' && (
         <div className="mt-4 flex flex-col gap-2">
           {(['true', 'false'] as const).map(v => (
-            <PilihanKartu key={v} terpilih={nilai === v} onClick={() => onChange(v)}>
+            <PilihanKartu key={v} terpilih={nilai === v} tanda={tandai(v, nilai === v)} terkunci={diperiksa} onClick={() => onChange(v)}>
               {v === 'true' ? 'Benar' : 'Salah'}
             </PilihanKartu>
           ))}
@@ -124,7 +141,7 @@ export default function InputSoal({
       )}
 
       {soal.tipe === 'statement_grid' && (
-        <KisiPernyataan soal={soal} nilai={nilai} onChange={onChange} tabel={tampilanTka} />
+        <KisiPernyataan soal={soal} nilai={nilai} onChange={onChange} tabel={tampilanTka} kunci={(kunci as { answers?: (boolean | null)[] } | undefined)?.answers} />
       )}
 
       {soal.tipe === 'matching' && (
@@ -200,6 +217,15 @@ function DuaTingkat({
   )
 }
 
+/** Hasil sebuah pilihan sesudah diperiksa. 'terlewat' = benar tetapi tidak dipilih. */
+type Tanda = 'benar' | 'salah' | 'terlewat'
+// `!`: aturan `button { border-color }` di globals.css tidak berlapis, jadi mengalahkan utility biasa.
+const GAYA_TANDA: Record<Tanda, { kartu: string; label: string; teks: string }> = {
+  benar: { kartu: 'border-green-600! bg-green-50 text-gray-900', label: 'text-green-800', teks: '✓ Benar' },
+  salah: { kartu: 'border-red-500! bg-red-50 text-gray-900', label: 'text-red-700', teks: '✕ Belum tepat' },
+  terlewat: { kartu: 'border-dashed border-green-600! bg-white text-gray-900', label: 'text-green-800', teks: '✓ Jawaban benar' },
+}
+
 /**
  * Satu pilihan sebagai kartu yang bisa diketuk seluruh badannya, bukan sebagai
  * radio kecil di samping teks. Permukaan ini dipakai di ponsel oleh anak SD;
@@ -209,12 +235,16 @@ function PilihanKartu({
   terpilih,
   kotak,
   huruf,
+  tanda,
+  terkunci = false,
   onClick,
   children,
 }: {
   terpilih: boolean
   kotak?: boolean
   huruf?: string
+  tanda?: Tanda
+  terkunci?: boolean
   onClick: () => void
   children: React.ReactNode
 }) {
@@ -224,12 +254,15 @@ function PilihanKartu({
     <button
       type="button"
       onClick={onClick}
+      disabled={terkunci}
       aria-pressed={terpilih}
       className={`flex w-full items-center gap-3 rounded-xl border-2 px-3 py-2.5 text-left text-base leading-snug transition ${
-        terpilih
-          ? 'border-[#3b6fd8] bg-[#eef3ff] text-gray-900'
-          : 'border-gray-200 bg-white text-gray-800 active:bg-gray-50'
-      } disabled:opacity-70`}
+        tanda
+          ? GAYA_TANDA[tanda].kartu
+          : terpilih
+            ? 'border-[#3b6fd8] bg-[#eef3ff] text-gray-900'
+            : 'border-gray-200 bg-white text-gray-800 enabled:active:bg-gray-50'
+      }`}
     >
       {huruf ? (
         <span
@@ -256,7 +289,10 @@ function PilihanKartu({
           )}
         </span>
       )}
-      <span className="min-w-0 flex-1">{children}</span>
+      <span className="min-w-0 flex-1">
+        {children}
+        {tanda && <span className={`mt-1 block text-sm font-bold ${GAYA_TANDA[tanda].label}`}>{GAYA_TANDA[tanda].teks}</span>}
+      </span>
     </button>
   )
 }
@@ -266,11 +302,14 @@ function KisiPernyataan({
   nilai,
   onChange,
   tabel = false,
+  kunci,
 }: {
   soal: SoalSesi
   nilai: unknown
   onChange: (nilai: unknown) => void
   tabel?: boolean
+  /** Jawaban per baris, hanya sesudah diperiksa. */
+  kunci?: (boolean | null)[]
 }) {
   const opsi = soal.opsi as OpsiPernyataan | null
   const pernyataan = opsi?.statements ?? []
@@ -289,14 +328,14 @@ function KisiPernyataan({
   if (tabel) {
     return (
       <div className="mt-4 overflow-hidden rounded-xl border border-gray-300">
-        <table className="w-full border-collapse text-sm">
+        <table className="w-full border-collapse text-base">
           <thead>
             <tr className="bg-gray-100 text-gray-700">
               <th scope="col" className="px-3 py-2 text-left font-semibold">
                 {judulBaris ? <RumusTeks text={judulBaris} /> : 'Pernyataan'}
               </th>
-              <th scope="col" className="w-20 border-l border-gray-300 px-2 py-2 text-center font-semibold">{labelBenar}</th>
-              <th scope="col" className="w-20 border-l border-gray-300 px-2 py-2 text-center font-semibold">{labelSalah}</th>
+              <th scope="col" className="w-[4.5rem] border-l border-gray-300 px-1 py-2 text-center font-semibold">{labelBenar}</th>
+              <th scope="col" className="w-[4.5rem] border-l border-gray-300 px-1 py-2 text-center font-semibold">{labelSalah}</th>
             </tr>
           </thead>
           <tbody>
@@ -304,15 +343,21 @@ function KisiPernyataan({
               <tr key={i} className="border-t border-gray-300">
                 <th scope="row" className="px-3 py-3 text-left align-middle font-normal text-gray-800">
                   <RumusTeks text={p} />
+                  {kunci && kunci[i] != null && (
+                    <span className={`mt-1 block text-sm font-bold ${jawaban[i] === kunci[i] ? 'text-green-800' : 'text-red-700'}`}>
+                      {jawaban[i] === kunci[i] ? '✓ Tepat' : `✕ Seharusnya ${kunci[i] ? labelBenar : labelSalah}`}
+                    </span>
+                  )}
                 </th>
                 {([true, false] as const).map(v => (
-                  <td key={String(v)} className="border-l border-gray-300 text-center align-middle">
+                  <td key={String(v)} className={`border-l border-gray-300 text-center align-middle ${!kunci || kunci[i] == null ? '' : kunci[i] === v ? 'bg-green-100' : jawaban[i] === v ? 'bg-red-50' : ''}`}>
                     <label className="flex h-full min-h-12 cursor-pointer items-center justify-center">
                       <input
                         type="radio"
                         name={`${soal.id}-pernyataan-${i}`}
                         checked={jawaban[i] === v}
                         onChange={() => set(i, v)}
+                        disabled={!!kunci}
                         aria-label={`${v ? labelBenar : labelSalah}: ${p}`}
                         className="h-5 w-5 accent-blue-600"
                       />

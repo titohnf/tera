@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { usePathname } from 'next/navigation'
+import { usePathname, useSearchParams } from 'next/navigation'
 
 /**
  * Ikon solid sederhana (rumah digambar sendiri, orang dari Heroicons, MIT) berisi GRADASI: biru bergradasi saat aktif,
@@ -43,6 +43,9 @@ function Ikon({ kunci, aktif }: { kunci: 'beranda' | 'profil'; aktif: boolean })
  */
 export default function BilahBawah({ dasar, profil }: { dasar: string; profil: string }) {
   const pathname = usePathname()
+  const params = useSearchParams()
+  // Saat mengerjakan soal Persiapan TKA bilah ini diganti bilah jawaban: satu soal, satu tombol.
+  if (pathname === `${dasar}/persiapan` && params.get('mulai') === '1') return null
   const diProfil = pathname === profil || pathname.startsWith(profil + '/')
   const tab = [
     { kunci: 'beranda' as const, label: 'Beranda', href: dasar, aktif: !diProfil },

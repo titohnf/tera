@@ -104,3 +104,12 @@ Dikodekan, belum dilihat di browser (kecuali yang tertulis). "Tes" = fungsi murn
 | Galat memuat | `error.tsx` | Galat |
 "Tahukah kamu" memilih pola dengan `pilihFakta` (Tes): strategi, salah itu wajar, kemajuanmu, kaitan TKA, kebiasaan, rotasi.
 Belum: istirahat khusus "Dua minggu terlewati" (memakai kalimat istirahat umum); tampilan nama topik panjang belum dilihat.
+
+## Pembaruan 24 Des 2026 (audit UX, menggantikan teks dan susunan di atas bila berbeda)
+- Beranda Persiapan: hitung mundur + sapaan, satu kartu biru tugas hari ini dengan tombolnya, pekan ini, dua tautan. "Tahukah kamu" hanya di hari selesai/istirahat.
+- Sapaan tidak lagi memuji atau menjanjikan tanpa data ("di jalur yang tepat", "cukup untuk siap TKA" dihapus).
+- "Ingat dulu" tampil di dalam sesi, tepat sebelum soal pertama topiknya.
+- Layar soal: bilah jawaban tetap di dasar layar, pilihan ditandai benar/salah, kunci merender rumus, koneksi putus bisa dikirim ulang.
+- Sesi yang semua soalnya terjawab ditutup otomatis di `muatKeadaan` memakai waktu jawaban terakhir.
+- Hari istirahat dilewati bila anak baru melewatkan ≥ 1 hari penuh (`hariUntukPemilih`).
+- Peserta tanpa paket yang punya hasil Try Out Matematika SD melihat halaman tawaran berisi topik terlemahnya.

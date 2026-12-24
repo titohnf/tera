@@ -15,6 +15,8 @@ function judulLayar(segmen: string[]): string {
     case 'tryout':
       if (sisa[0] === 'laporan') return sisa.length > 1 ? 'Perkembangan per topik' : 'Laporan Try Out TKA'
       return sisa.length > 0 ? 'Pembahasan' : 'Try Out'
+    case 'persiapan':
+      return sisa[0] === 'posisi' ? 'Posisimu' : sisa[0] === 'peta' ? 'Peta jalanmu' : 'Persiapan TKA'
     case 'akun':
       return 'Akun'
     case 'langganan':
@@ -58,15 +60,17 @@ export default function BilahAtas({
     )
   }
 
+  // Layar soal Persiapan TKA hidup di `?mulai=1`: kembalinya ke halaman Persiapan, bukan melompat ke Beranda.
+  const diSoal = sisa[0] === 'persiapan' && sisa.length === 1 && params.get('mulai') === '1'
   const induk =
-    sisa.length === 1 && params.get('mapel') ? pathname : `${dasar}${sisa.length > 1 ? '/' + sisa.slice(0, -1).join('/') : ''}`
+    diSoal || (sisa.length === 1 && params.get('mapel')) ? pathname : `${dasar}${sisa.length > 1 ? '/' + sisa.slice(0, -1).join('/') : ''}`
   return (
     <header className={KELAS_BILAH}>
       <div className={ISI_BILAH}>
         <Link href={induk} aria-label="Kembali" className={GAYA_KEMBALI}>
           <PanahKiri />
         </Link>
-        <JudulBilah>{judulLayar(sisa)}</JudulBilah>
+        <JudulBilah>{diSoal ? 'Latihan hari ini' : judulLayar(sisa)}</JudulBilah>
       </div>
     </header>
   )

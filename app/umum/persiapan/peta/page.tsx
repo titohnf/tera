@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { KARTU_TEKAN, TombolTebing } from '@/components/ui/desain'
 import { umumContext } from '@/lib/umum'
 import { muatPosisi } from '@/lib/persiapan-tka/data'
 import { faseSekarang, kelompokkanTopik, susunFase, tambahHari, type TopikMenunggu } from '@/lib/persiapan-tka/peta'
@@ -14,13 +15,13 @@ type Status = 'kuat' | 'dilatih' | 'menunggu'
 function Titik({ s }: { s: Status }) {
   if (s === 'kuat')
     return (
-      <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#2563eb" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" className="mt-0.5 shrink-0" aria-label="kuat">
+      <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#0060f0" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" className="mt-0.5 shrink-0" aria-label="kuat">
         <path d="M4 10.5l4 4 8-9" />
       </svg>
     )
   return (
     <span className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center" aria-label={s === 'dilatih' ? 'sedang dilatih' : 'menunggu'}>
-      <span className="h-2.5 w-2.5 rounded-full" style={s === 'dilatih' ? { background: '#2563eb' } : { border: '2px solid #94a3b8' }} />
+      <span className="h-2.5 w-2.5 rounded-full" style={s === 'dilatih' ? { background: '#0060f0' } : { border: '2px solid #94a3b8' }} />
     </span>
   )
 }
@@ -31,7 +32,7 @@ function Baris({ s, nama, sub, kanan }: { s: Status; nama: string; sub?: string;
       <Titik s={s} />
       <div className="min-w-0 flex-1">
         <p className="text-sm font-semibold leading-snug text-gray-900">{nama}</p>
-        {sub && <p className="mt-0.5 text-xs text-gray-500">{sub}</p>}
+        {sub && <p className="mt-0.5 text-xs text-gray-600">{sub}</p>}
       </div>
       {kanan && <span className="shrink-0 text-xs font-semibold text-gray-700">{kanan}</span>}
     </li>
@@ -42,9 +43,9 @@ const subMenunggu = (m: TopikMenunggu) => (m.menunggu.length > 0 ? `Menunggu: ${
 
 function Tes({ judul, tanggal }: { judul: string; tanggal: string }) {
   return (
-    <div className="my-1 mb-4 ml-[26px] flex items-center gap-2 rounded-xl border-[1.5px] border-dashed border-gray-400 px-3 py-2 text-[13px] font-bold text-gray-700">
+    <div className="my-1 mb-4 ml-[26px] flex items-center gap-2 rounded-xl border-[1.5px] border-dashed border-gray-400 px-3 py-2 text-sm font-bold text-gray-700">
       <span className="flex-1">{judul}</span>
-      <span className="text-xs font-semibold text-gray-500">{tanggal}</span>
+      <span className="text-xs font-semibold text-gray-600">{tanggal}</span>
     </div>
   )
 }
@@ -53,13 +54,13 @@ function Fase({ no, tanggal, judul, isi, sekarang, terakhir, children }: { no: n
   return (
     <div className="flex gap-3">
       <div className="flex w-3.5 shrink-0 flex-col items-center pt-1">
-        {sekarang ? <span className="h-3.5 w-3.5 rounded-full" style={{ background: '#2563eb', boxShadow: '0 0 0 4px #dbe5ef' }} /> : <span className="h-3.5 w-3.5 rounded-full border-2 border-gray-400 bg-white" />}
+        {sekarang ? <span className="h-3.5 w-3.5 rounded-full" style={{ background: '#0060f0', boxShadow: '0 0 0 4px #dbe5ef' }} /> : <span className="h-3.5 w-3.5 rounded-full border-2 border-gray-400 bg-white" />}
         {!terakhir && <div className="mt-1 w-0.5 flex-1 bg-gray-300" />}
       </div>
       <div className="min-w-0 flex-1 pb-4">
-        <p className="text-xs font-bold tracking-wide text-gray-500">
+        <p className="text-xs font-bold tracking-wide text-gray-600">
           FASE {no} · {tanggal.toUpperCase()}
-          {sekarang && <span className="ml-2 font-bold" style={{ color: '#2563eb' }}>Kamu di sini</span>}
+          {sekarang && <span className="ml-2 font-bold" style={{ color: '#0060f0' }}>Kamu di sini</span>}
         </p>
         <p className="mt-0.5 text-base font-bold text-gray-900">{judul}</p>
         <p className="mt-0.5 text-sm text-gray-600">{isi}</p>
@@ -78,7 +79,7 @@ export default async function PetaPage() {
       <div className="rounded-2xl bg-white p-5 shadow ring-1 ring-gray-900/5">
         <p className="font-semibold text-gray-900">Peta jalanmu belum bisa ditampilkan</p>
         <p className="mt-1 text-sm text-gray-600">Peta disusun dari hasil Try Out pertama dan tanggal TKA. Salah satunya belum ada.</p>
-        <Link href="/umum/persiapan" className="mt-3 inline-block text-sm font-medium text-blue-700 hover:underline">Kembali ke latihan</Link>
+        <Link href="/umum/persiapan" className="mt-3 inline-block text-sm font-medium text-tera-tua hover:underline">Kembali ke latihan</Link>
       </div>
     )
   }
@@ -92,10 +93,14 @@ export default async function PetaPage() {
   return (
     <div className="space-y-4">
       <div>
-        <h1 className="text-xl font-bold tracking-tight text-gray-900">Peta jalanmu</h1>
-        <p className="mt-0.5 text-sm text-gray-500">Dari posisimu sekarang sampai hari TKA, {tgl(p.tanggalTka)}.</p>
+        <p className="mt-0.5 text-sm text-gray-600">Dari posisimu sekarang sampai hari TKA, {tgl(p.tanggalTka)}.</p>
       </div>
 
+      <div className="flex items-center gap-4 px-1 text-sm text-gray-600">
+        <span className="flex items-center gap-1"><Titik s="kuat" />kuat</span>
+        <span className="flex items-center gap-1"><Titik s="dilatih" />sedang dilatih</span>
+        <span className="flex items-center gap-1"><Titik s="menunggu" />menunggu</span>
+      </div>
       <div className="rounded-2xl bg-white p-5 shadow ring-1 ring-gray-900/5">
         <Fase no={1} tanggal={rentang(1)} judul={fase[0].judul} isi={fase[0].isi} sekarang={kini === 1}>
           {k.dilatih.map((t) => (
@@ -122,17 +127,12 @@ export default async function PetaPage() {
         </Fase>
       </div>
 
-      <div className="flex items-center gap-4 px-1 text-xs text-gray-600">
-        <span className="flex items-center gap-1"><Titik s="kuat" />kuat</span>
-        <span className="flex items-center gap-1"><Titik s="dilatih" />sedang dilatih</span>
-        <span className="flex items-center gap-1"><Titik s="menunggu" />menunggu</span>
-      </div>
-      <p className="px-1 text-xs leading-relaxed text-gray-500">
+      <p className="px-1 text-sm leading-relaxed text-gray-600">
         Urutan menyesuaikan hasilmu. Topik dibuka saat prasyaratnya sudah kuat (70% atau lebih). Paling banyak tiga topik dilatih bersamaan, sisanya menunggu giliran.
       </p>
       <div className="flex gap-3">
-        <Link href="/umum/persiapan/posisi" className="flex-1 rounded-xl bg-white py-3 text-center text-sm font-semibold text-gray-800 shadow ring-1 ring-gray-900/10">Lihat posisimu</Link>
-        <Link href="/umum/persiapan" className="flex-1 rounded-xl py-3 text-center text-sm font-semibold text-white" style={{ background: '#2563eb' }}>Mulai berlatih</Link>
+        <Link href="/umum/persiapan/posisi" className={`flex w-full items-center justify-center text-base font-bold text-slate-800 ${KARTU_TEKAN}`}>Lihat posisimu</Link>
+        <TombolTebing href="/umum/persiapan">Mulai berlatih</TombolTebing>
       </div>
     </div>
   )

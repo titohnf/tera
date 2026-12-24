@@ -15,6 +15,14 @@ export function modeSesudahAbsen(a: { menjelangTka: 'biasa' | 'ringan' | 'tenang
   return null
 }
 
+/**
+ * Hari ke- yang dipakai memilih isi sesi. Hari istirahat (kelipatan 7) dilewati bila anak baru saja melewatkan
+ * paling sedikit satu hari penuh (`hariTertunda` ≥ 2): ia sudah beristirahat, dan yang kembali jangan disuruh libur lagi.
+ */
+export function hariUntukPemilih(hariKe: number, hariTertunda: number): number {
+  return hariKe % 7 === 0 && hariTertunda >= 2 ? hariKe + 1 : hariKe
+}
+
 /** Soal yang pernah dilihat, yang dulu salah lebih dulu; urutan lain dipertahankan. */
 export function soalLama<T extends Butir>(bank: readonly T[], sudahDilihat: ReadonlySet<string>, salahId: ReadonlySet<string>): T[] {
   return bank.filter((b) => sudahDilihat.has(b.id)).sort((x, y) => Number(salahId.has(y.id)) - Number(salahId.has(x.id)))

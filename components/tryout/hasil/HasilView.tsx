@@ -1113,6 +1113,7 @@ export default function HasilView({
   sapaan = "nama",
   awal,
   hrefPerkembangan,
+  sudahLangganan = false,
 }: {
   nama: string;
   kode: string;
@@ -1132,9 +1133,11 @@ export default function HasilView({
   awal?: { jenjang?: string; mapel?: string };
   /** Alamat dasar halaman perkembangan per topik (tanpa query); `?mapel=<nama mapel>` ditambahkan. Tanpa ini, tombolnya tidak tampil. */
   hrefPerkembangan?: string;
+  /** Paket Persiapan TKA peserta ini sudah aktif: jangan diajak berlangganan lagi. */
+  sudahLangganan?: boolean;
 }) {
   const tanpaJudul = mode !== "peserta";
-  const tanpaAjakan = mode === "keluarga" || mode === "langganan";
+  const tanpaAjakan = sudahLangganan || mode === "keluarga" || mode === "langganan";
   const keluarga = mode === "keluarga";
   const namaDepan = nama.trim().split(/\s+/)[0] || nama;
   // Kelompokkan per mapel, tiap kelompok diurut dari pengerjaan paling awal.
@@ -1267,7 +1270,7 @@ export default function HasilView({
       )}
 
       {!tanpaAjakan && !ctaTerlihat && (
-        <div className="fixed inset-x-0 bottom-0 z-20 border-t border-gray-200 bg-white/95 px-4 py-3 shadow-[0_-4px_16px_rgba(0,0,0,0.06)] backdrop-blur">
+        <div className={`fixed inset-x-0 z-20 ${mode === "umum" ? "bottom-[calc(4rem+2px+env(safe-area-inset-bottom))]" : "bottom-0"} border-t border-gray-200 bg-white/95 px-4 py-3 shadow-[0_-4px_16px_rgba(0,0,0,0.06)] backdrop-blur`}>
           <div className="mx-auto flex max-w-3xl items-center justify-between gap-3">
             <p className="min-w-0 text-sm text-gray-800">
               {kamu ? "Ingin lebih siap TKA?" : `Ingin ${namaDepan} lebih siap TKA?`} <span className="hidden sm:inline">Tanya rencana belajarnya.</span>

@@ -1,8 +1,11 @@
 'use client'
 
-import { useState, useTransition } from 'react'
+import { useEffect, useRef, useState, useTransition } from 'react'
 import InputSoal from '@/components/belajar/InputSoal'
-import KartuIngat from '@/components/persiapan/KartuIngat'
+import KartuIngat, { LayarIngat } from '@/components/persiapan/KartuIngat'
+import Ikon3D from '@/components/ui/Ikon3D'
+import { KARTU } from '@/components/ui/desain'
+import RumusTeks from '@/components/belajar/RumusTeks'
 import IsiSoal from '@/components/belajar/IsiSoal'
 import type { SoalSesi } from '@/lib/belajar/sesi'
 import type { TipeSoal, OpsiSoal } from '@/lib/belajar/tipe-soal'
@@ -12,6 +15,7 @@ import { alasanSalahPersiapan, jawabPersiapan, kemajuanSesudahSesi, mintaTantang
 interface Umpan {
   benar: boolean
   kunci: string
+  kunciAsli: unknown
   pembahasan: string | null
 }
 
@@ -44,6 +48,17 @@ function keSoal(b: ButirTampil): SoalSesi {
   }
 }
 
+const TOMBOL = 'tebing flex min-h-12 w-full items-center justify-center rounded-xl bg-tera px-5 py-3 text-base font-extrabold text-white disabled:opacity-40'
+
+/** Bilah di dasar layar: tombol selalu di tempat yang sama, dan hasil jawaban langsung terlihat tanpa menggulir. */
+function BilahJawaban({ warna = 'border-slate-200 bg-white', children }: { warna?: string; children: React.ReactNode }) {
+  return (
+    <div className={`fixed inset-x-0 bottom-0 z-40 border-t-2 pb-[env(safe-area-inset-bottom)] ${warna}`}>
+      <div className="mx-auto max-w-xl space-y-3 px-4 pb-4 pt-3 sm:px-6">{children}</div>
+    </div>
+  )
+}
+
 /**
  * Satu sesi latihan harian: satu soal per layar, jawaban langsung diperiksa server, lalu pembahasan.
  * Kunci tidak ada di browser sebelum anak menjawab. Bahasa layar sengaja polos (tanpa istilah penilaian).
@@ -54,6 +69,7 @@ export default function SesiHarian({
   sudahDijawab,
   total: totalAwal,
   sisaAlasan,
+  ingat = [],
   cek = false,
 }: {
   sesiId: string
@@ -61,6 +77,8 @@ export default function SesiHarian({
   sudahDijawab: number
   total: number
   sisaAlasan: number
+  /** Topik yang ringkasannya ditampilkan tepat sebelum soal pertamanya. */
+  ingat?: string[]
   cek?: boolean
 }) {
   const [butir, setButir] = useState(butirAwal)
@@ -75,90 +93,47 @@ export default function SesiHarian({
   const [selesai, setSelesai] = useState(false)
   const [hasil, setHasil] = useState<{ topik: string; benar: boolean; lanjutan: string[] }[]>([])
   const [kemajuan, setKemajuan] = useState<{ nama: string; persenTryout: number | null; persenLatihan: number | null }[]>([])
-  const [galat, setGalat] = useState(false)
+  const [sudahIngat, setSudahIngat] = useState<string[]>([])
+  const [galat, setGalat] = useState<string | null>(null)
   const [sibuk, mulai] = useTransition()
+  const pembahasan = useRef<HTMLDivElement>(null)
 
-  if (selesai) {
-    const perTopik = new Map<string, { benar: number; total: number }>()
-    for (const h of hasil) {
-      const x = perTopik.get(h.topik) ?? { benar: 0, total: 0 }
-      perTopik.set(h.topik, { benar: x.benar + (h.benar ? 1 : 0), total: x.total + 1 })
-    }
-    const banyakTopik = [...perTopik.entries()].sort((p, q) => q[1].total - p[1].total)
-    const utama = banyakTopik[0]?.[0]
-    const km = kemajuan.find((x) => x.nama === utama)
-    const adaTurunTopik = utama ? perTopik.get(utama)! : null
-    const salah = hasil.length - benarBaru
+  // Soal berikutnya selalu dimulai dari atas; tanpa ini layar tertinggal di posisi pembahasan soal sebelumnya.
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [i, selesai, sudahIngat])
+
+  if (selesai) return <LayarSelesai hasil={hasil} benar={benarBaru} total={total} kemajuan={kemajuan} adaSebelumnya={sudahDijawab > 0} />
+
+  const b: ButirTampil | undefined = butir[i]
+  if (!b) {
     return (
-      <div className="space-y-3.5">
-        <div className="rounded-[18px] border border-[#e6edf5] bg-white p-5">
-          <p className="text-[22px] font-extrabold leading-tight text-slate-900">Selesai untuk hari ini 🎉</p>
-          <p className="mt-1.5 text-[13px] leading-relaxed text-slate-700">
-            {hasil.length > 0 ? `Kamu menjawab benar ${benarBaru} dari ${hasil.length} soal hari ini.` : `Kamu sudah mengerjakan ${total} soal hari ini.`}
-            {sudahDijawab > 0 && hasil.length > 0 ? ' Jawabanmu sebelumnya sudah tersimpan juga.' : ''}
-          </p>
-        </div>
-        {utama && km && km.persenLatihan !== null && (
-          <div className="space-y-2 rounded-[18px] border border-[#e6edf5] bg-white p-5">
-            <p className="text-xs font-bold tracking-[.04em] text-slate-600">ARTINYA BUATMU</p>
-            <p className="text-base font-extrabold leading-snug">{utama}</p>
-            <p className="text-[13px] leading-relaxed text-slate-700">
-              {km.persenTryout !== null ? `Ketepatanmu di topik ini ${km.persenTryout}% di try out, dan ${km.persenLatihan}% di latihan sekarang. ` : `Ketepatanmu di topik ini ${km.persenLatihan}% di latihan sekarang. `}
-              Ketika sudah 70%, topik ini kita anggap kuat dan kamu lanjut ke topik berikutnya.
-            </p>
-            <div className="flex items-center gap-2.5">
-              <div className="relative h-2 flex-1 overflow-hidden rounded-full bg-slate-200">
-                <div className="h-full rounded-full bg-blue-600" style={{ width: `${Math.min(100, km.persenLatihan)}%` }} />
-              </div>
-              <span className="text-xs font-bold text-slate-700">Sekarang {km.persenLatihan}%</span>
-            </div>
-            <p className="text-[11px] text-slate-500">Siap di 70%</p>
-            {salah > 0 && adaTurunTopik && <p className="text-[13px] leading-relaxed text-slate-700">Soal yang salah tadi akan muncul lagi dalam beberapa hari, supaya kamu makin hafal.</p>}
-          </div>
-        )}
-        {banyakTopik.length > 0 && (
-          <div className="space-y-2 rounded-[18px] border border-[#e6edf5] bg-white p-5">
-            <p className="text-xs font-bold tracking-[.04em] text-slate-600">YANG KAMU LATIH HARI INI</p>
-            <ul className="space-y-1.5 text-sm text-slate-800">
-              {banyakTopik.map(([nama, v]) => (
-                <li key={nama} className="flex items-start justify-between gap-3">
-                  <span className="min-w-0 break-words">{nama}</span>
-                  <span className="shrink-0 font-bold">
-                    {v.benar} dari {v.total} benar
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
-        {utama && (hasil.find((h) => h.topik === utama)?.lanjutan.length ?? 0) > 0 && (
-          <div className="space-y-1.5 rounded-[18px] border border-[#e6edf5] bg-white p-5">
-            <p className="text-xs font-bold tracking-[.04em] text-slate-600">BERIKUTNYA</p>
-            <p className="text-base font-extrabold leading-snug">Setelah {utama} kuat, kita lanjut ke {hasil.find((h) => h.topik === utama)!.lanjutan.join(' dan ')}</p>
-            <p className="text-[13px] leading-relaxed text-slate-700">Topik ini jadi dasar untuk itu, jadi tidak perlu buru-buru. Kita pindah setelah kamu siap, bukan menurut tanggal.</p>
-          </div>
-        )}
-        <a href="/umum/persiapan" className="block w-full rounded-2xl bg-blue-600 px-5 py-3.5 text-center text-[15px] font-extrabold text-white">
-          Kembali ke Beranda
-        </a>
+      <div className={`${KARTU} space-y-3 p-5`}>
+        <p className="text-xl font-extrabold text-slate-900">Semua soal hari ini sudah kamu jawab</p>
+        <a href="/umum/persiapan" className={TOMBOL}>Lihat hasilnya</a>
       </div>
     )
   }
 
-  const b = butir[i]
   const nomor = sudahDijawab + i + 1
+  const perluIngat = b.bagian !== 'pemanasan' && !!b.topikId && ingat.includes(b.topikId) && !sudahIngat.includes(b.topikId)
+  const jumlahPernyataan = (b.opsi as { statements?: string[] } | null)?.statements?.length ?? 0
   const bisaPeriksa =
     nilai !== null &&
     nilai !== undefined &&
     (Array.isArray(nilai)
-      ? nilai.length > 0 && (butir[i]?.tipe !== 'statement_grid' || (nilai.length >= ((butir[i]?.opsi as { statements?: string[] } | null)?.statements?.length ?? 0) && Array.from(nilai).every((x) => x === true || x === false)))
+      ? nilai.length > 0 && (b.tipe !== 'statement_grid' || (nilai.length >= jumlahPernyataan && Array.from(nilai).every((x) => x === true || x === false)))
       : String(nilai).trim() !== '')
+  // "Kenapa ini penting" cukup sekali per topik dalam satu sesi (hasil soal ini sudah masuk daftar saat umpan tampil).
+  const pertamaDiTopik = hasil.filter((h) => h.topik === b.topik).length <= 1
 
   function periksa() {
-    setGalat(false)
+    if (!b) return
+    setGalat(null)
     mulai(async () => {
-      const r = await jawabPersiapan(sesiId, b.id, nilai)
-      if (!r) return setGalat(true)
+      // Koneksi putus melempar galat; tanpa penangkap ini seluruh layar soal diganti layar galat.
+      const r = await jawabPersiapan(sesiId, b.id, nilai).catch(() => null)
+      if (!r) return setGalat('Jawabanmu belum terkirim. Periksa internetmu, lalu tekan Periksa lagi.')
       setUmpan(r)
       setHasil((h) => [...h, { topik: b.topik ?? 'Latihan', benar: r.benar, lanjutan: b.lanjutan }])
       if (r.benar) setBenarBaru((n) => n + 1)
@@ -167,10 +142,12 @@ export default function SesiHarian({
   }
 
   function lanjut() {
+    if (!b) return
+    setGalat(null)
     // Ujung pemanasan dan semuanya benar: tawarkan satu tantangan (server memeriksa syaratnya lagi).
     if (b.bagian === 'pemanasan' && butir[i + 1]?.bagian !== 'pemanasan' && pemanasanBenar && !butir.some((x) => x.bagian === 'tantangan')) {
       mulai(async () => {
-        const t = await mintaTantangan(sesiId)
+        const t = await mintaTantangan(sesiId).catch(() => null)
         if (t) {
           setButir((daftar) => [...daftar, t])
           setTotal((n) => n + 1)
@@ -191,88 +168,217 @@ export default function SesiHarian({
       return
     }
     mulai(async () => {
-      await selesaiPersiapan(sesiId)
+      try {
+        await selesaiPersiapan(sesiId)
+      } catch {
+        return setGalat('Semua jawabanmu sudah tersimpan, tetapi sesinya belum tertutup. Periksa internetmu, lalu tekan Selesai lagi.')
+      }
       setKemajuan(await kemajuanSesudahSesi().catch(() => []))
       setSelesai(true)
     })
   }
 
   function pilihAlasan(kode: string) {
+    if (!b) return
     setAlasanDipilih(kode)
     setAlasanSisa((n) => Math.max(0, n - 1))
     mulai(async () => {
-      await alasanSalahPersiapan(sesiId, b.id, kode)
+      await alasanSalahPersiapan(sesiId, b.id, kode).catch(() => {})
     })
   }
 
-  return (
-    <div className="space-y-4">
-      <div>
-        <div className="flex items-center justify-between text-xs font-medium text-gray-500">
-          <span>{cek ? 'Cek kemajuan' : (JUDUL_BAGIAN[b.bagian] ?? 'Latihan')}</span>
-          <span>
-            Soal {nomor} dari {total}
-          </span>
-        </div>
-        <div className="mt-1.5 h-2 overflow-hidden rounded-full bg-gray-200">
-          <div className="h-full rounded-full bg-blue-600 transition-all" style={{ width: `${((nomor - (umpan ? 0 : 1)) / total) * 100}%` }} />
-        </div>
+  const kemajuanSesi = (
+    <div>
+      <div className="flex items-center justify-between text-sm font-bold text-slate-600">
+        <span>{cek ? 'Cek kemajuan' : (JUDUL_BAGIAN[b.bagian] ?? 'Latihan')}</span>
+        <span className="tabular-nums">
+          Soal {nomor} dari {total}
+        </span>
       </div>
+      <div className="mt-1.5 h-2.5 overflow-hidden rounded-full bg-slate-200">
+        <div className="h-full rounded-full bg-tosca transition-all" style={{ width: `${((nomor - (umpan ? 0 : 1)) / total) * 100}%` }} />
+      </div>
+    </div>
+  )
 
-      <div className="rounded-[18px] border border-[#e6edf5] bg-white p-5">
-        {b.topik && <p className="mb-3 inline-block rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">Topik: {b.topik}</p>}
-        <InputSoal key={b.id} soal={keSoal(b)} nilai={nilai} onChange={umpan ? () => {} : setNilai} tampilanTka />
+  if (perluIngat && !umpan) {
+    return (
+      <div className="space-y-4 pb-8">
+        {kemajuanSesi}
+        <LayarIngat topikId={b.topikId!} nama={b.topik} />
+        <BilahJawaban>
+          <button type="button" onClick={() => setSudahIngat((x) => [...x, b.topikId!])} className={TOMBOL}>
+            Siap, lanjut ke soal
+          </button>
+        </BilahJawaban>
+      </div>
+    )
+  }
+
+  return (
+    <div className={`space-y-4 ${umpan ? 'pb-44' : 'pb-8'}`}>
+      {kemajuanSesi}
+
+      <div className={`${KARTU} p-5`}>
+        {b.topik && <p className="mb-2 text-sm font-semibold text-slate-600">{b.topik}</p>}
+        <InputSoal key={b.id} soal={keSoal(b)} nilai={nilai} onChange={umpan ? () => {} : setNilai} tampilanTka kunci={umpan ? umpan.kunciAsli : undefined} />
       </div>
 
       {umpan && (
-        <div className={`rounded-2xl p-5 ring-1 ${umpan.benar ? 'bg-green-50 ring-green-200' : 'bg-amber-50 ring-amber-200'}`}>
-          <p className={`font-semibold ${umpan.benar ? 'text-green-800' : 'text-amber-900'}`}>{umpan.benar ? 'Benar! 👏' : 'Belum tepat, tidak apa-apa.'}</p>
-          {!umpan.benar && (
-            <p className="mt-1 text-sm text-gray-800">
-              Jawaban yang benar: <span className="font-semibold">{umpan.kunci}</span>
+        <div ref={pembahasan} className={`${KARTU} scroll-mt-20 space-y-4 p-5`}>
+          <div>
+            <p className="text-base font-extrabold text-slate-900">Pembahasan</p>
+            {umpan.pembahasan ? (
+              <IsiSoal text={umpan.pembahasan} className="mt-2 text-base leading-relaxed text-slate-800" />
+            ) : (
+              <p className="mt-2 text-base text-slate-700">Pembahasan soal ini belum tersedia.</p>
+            )}
+          </div>
+
+          {b.topik && pertamaDiTopik && b.lanjutan.length > 0 && (
+            <p className="border-t border-slate-200 pt-3 text-sm leading-relaxed text-slate-700">
+              <span className="font-bold">Kenapa ini penting?</span> Topik ini jadi dasar untuk {b.lanjutan.join(' dan ')}.
             </p>
           )}
-          {umpan.pembahasan && <IsiSoal text={umpan.pembahasan} className="mt-2 text-sm leading-relaxed text-gray-700" />}
 
-          {b.topik && b.lanjutan.length > 0 && (
-            <div className="mt-3 border-t border-black/10 pt-3">
-              <p className="text-xs font-bold text-slate-700">Kenapa soal ini penting?</p>
-              <p className="mt-1 text-[13px] leading-relaxed text-slate-700">
-                {b.topik} jadi dasar untuk {b.lanjutan.join(' dan ')}. Kalau ini sudah mantap, kamu siap melangkah ke sana.
-              </p>
-            </div>
-          )}
-
-          {!umpan.benar && alasanSisa > 0 && !alasanDipilih && (
-            <div className="mt-4">
-              <p className="text-xs font-medium text-gray-600">Menurutmu kenapa salah? (boleh dilewati)</p>
-              <div className="mt-2 flex flex-wrap gap-2">
-                {ALASAN.map((a) => (
-                  <button key={a.kode} type="button" onClick={() => pilihAlasan(a.kode)} className="rounded-full bg-white px-3 py-1.5 text-xs font-medium text-gray-700 ring-1 ring-gray-300">
-                    {a.teks}
-                  </button>
-                ))}
-              </div>
+          {!umpan.benar && (alasanSisa > 0 || alasanDipilih) && (
+            <div className="border-t border-slate-200 pt-3">
+              <p className="text-sm font-bold text-slate-700">{alasanDipilih ? 'Terima kasih, sudah dicatat.' : 'Menurutmu kenapa belum tepat? (boleh dilewati)'}</p>
+              {!alasanDipilih && (
+                <div className="mt-2 grid grid-cols-2 gap-2">
+                  {ALASAN.map((a) => (
+                    <button key={a.kode} type="button" onClick={() => pilihAlasan(a.kode)} className="min-h-11 rounded-xl border-2 border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-slate-800 active:bg-slate-100">
+                      {a.teks}
+                    </button>
+                  ))}
+                </div>
+              )}
             </div>
           )}
         </div>
       )}
 
-      {umpan && !umpan.benar && <KartuIngat topikId={b.topikId} nama={b.topik} label="INGAT LAGI" />}
+      {umpan && !umpan.benar && <KartuIngat topikId={b.topikId} nama={b.topik} />}
 
-      {galat && <p className="text-sm text-red-600">Jawabanmu belum terkirim. Coba lagi sebentar.</p>}
-
-      <div className="flex justify-end">
+      <BilahJawaban warna={!umpan ? undefined : umpan.benar ? 'border-green-300 bg-green-50' : 'border-red-200 bg-red-50'}>
+        <div aria-live="polite">
+          {umpan && (
+            <div className="flex items-start justify-between gap-3">
+              <div className="min-w-0">
+                <p className={`text-lg font-extrabold ${umpan.benar ? 'text-green-800' : 'text-red-800'}`}>{umpan.benar ? '✓ Benar!' : 'Belum tepat, tidak apa-apa'}</p>
+                {!umpan.benar && (
+                  <div className="max-h-20 overflow-y-auto text-base leading-snug text-slate-900">
+                    {b.tipe === 'mcq_single' || b.tipe === 'true_false' ? (
+                      <>
+                        Jawabannya: <span className="font-bold"><RumusTeks text={umpan.kunci} /></span>
+                      </>
+                    ) : (
+                      'Lihat tanda ✓ dan ✕ di soal.'
+                    )}
+                  </div>
+                )}
+              </div>
+              <button type="button" onClick={() => pembahasan.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })} className="min-h-11 shrink-0 px-1 text-sm font-bold text-tera-tua underline underline-offset-4">
+                Pembahasan
+              </button>
+            </div>
+          )}
+          {galat && <p className="text-sm font-semibold text-red-700">{galat}</p>}
+        </div>
         {!umpan ? (
-          <button type="button" disabled={!bisaPeriksa || sibuk} onClick={periksa} className="rounded-xl bg-blue-600 px-6 py-3 text-sm font-bold text-white disabled:opacity-40">
-            Periksa
+          <button type="button" disabled={!bisaPeriksa || sibuk} onClick={periksa} className={TOMBOL}>
+            {sibuk ? 'Memeriksa…' : 'Periksa'}
           </button>
         ) : (
-          <button type="button" disabled={sibuk} onClick={lanjut} className="rounded-xl bg-blue-600 px-6 py-3 text-sm font-bold text-white disabled:opacity-40">
+          <button type="button" disabled={sibuk} onClick={lanjut} className={TOMBOL}>
             {i + 1 < butir.length ? 'Lanjut' : 'Selesai'}
           </button>
         )}
+      </BilahJawaban>
+    </div>
+  )
+}
+
+/** Penutup sesi: hasil dulu, lalu satu arti (menuju 70%), rincian topik, dan langkah berikutnya. */
+function LayarSelesai({
+  hasil,
+  benar,
+  total,
+  kemajuan,
+  adaSebelumnya,
+}: {
+  hasil: { topik: string; benar: boolean; lanjutan: string[] }[]
+  benar: number
+  total: number
+  kemajuan: { nama: string; persenTryout: number | null; persenLatihan: number | null }[]
+  adaSebelumnya: boolean
+}) {
+  const perTopik = new Map<string, { benar: number; total: number }>()
+  for (const h of hasil) {
+    const x = perTopik.get(h.topik) ?? { benar: 0, total: 0 }
+    perTopik.set(h.topik, { benar: x.benar + (h.benar ? 1 : 0), total: x.total + 1 })
+  }
+  const daftar = [...perTopik.entries()].sort((p, q) => q[1].total - p[1].total)
+  // Topik yang dibahas: paling banyak dilatih hari ini DAN punya angka kemajuan (topik pemanasan sering tidak punya).
+  const utama = daftar.find(([t]) => kemajuan.some((x) => x.nama === t && x.persenLatihan !== null))?.[0]
+  const km = kemajuan.find((x) => x.nama === utama)
+  const lanjutan = hasil.find((h) => h.topik === utama)?.lanjutan ?? []
+  const kuat = (km?.persenLatihan ?? 0) >= 70
+  return (
+    <div className="space-y-4">
+      <div className={`${KARTU} p-6 text-center`}>
+        <Ikon3D nama="star" ukuran={88} kelas="mx-auto" />
+        <h2 className="mt-3 text-2xl leading-tight text-slate-900">Latihan hari ini selesai!</h2>
+        {hasil.length > 0 ? (
+          <>
+            <p className="mt-3 text-5xl font-extrabold tabular-nums text-slate-900">
+              {benar}
+              <span className="text-2xl text-slate-500"> / {hasil.length}</span>
+            </p>
+            <p className="mt-1 text-base text-slate-700">soal kamu jawab benar{adaSebelumnya ? ' di bagian ini' : ''}</p>
+          </>
+        ) : (
+          <p className="mt-2 text-base text-slate-700">Kamu sudah mengerjakan {total} soal.</p>
+        )}
       </div>
+
+      {utama && km && km.persenLatihan !== null && (
+        <div className={`${KARTU} space-y-3 p-5`}>
+          <div className="flex items-start justify-between gap-3">
+            <p className="min-w-0 text-base font-extrabold leading-snug">{utama}</p>
+            <p className="shrink-0 text-xl font-extrabold tabular-nums">{km.persenLatihan}%</p>
+          </div>
+          <div className="relative h-2.5 rounded-full bg-slate-200">
+            <div className="h-full rounded-full bg-tosca" style={{ width: `${Math.min(100, km.persenLatihan)}%` }} />
+            <span className="absolute -top-1 h-[18px] w-0.5 bg-slate-900" style={{ left: '70%' }} />
+          </div>
+          <p className="text-sm leading-relaxed text-slate-700">
+            {km.persenTryout !== null && `Di try out: ${km.persenTryout}%. `}
+            {kuat ? 'Sudah melewati garis 70%, jadi topik ini kita anggap kuat.' : 'Garis hitam di 70% adalah tanda topik ini sudah kuat.'}
+            {!kuat && lanjutan.length > 0 && ` Setelah itu kita lanjut ke ${lanjutan.join(' dan ')}.`}
+          </p>
+        </div>
+      )}
+
+      {daftar.length > 0 && (
+        <div className={`${KARTU} p-5`}>
+          <p className="text-base font-extrabold text-slate-900">Yang kamu latih</p>
+          <ul className="mt-2 divide-y divide-slate-100 text-base text-slate-800">
+            {daftar.map(([nama, v]) => (
+              <li key={nama} className="flex items-start justify-between gap-3 py-2">
+                <span className="min-w-0 break-words">{nama}</span>
+                <span className="shrink-0 font-bold tabular-nums">
+                  {v.benar} dari {v.total}
+                </span>
+              </li>
+            ))}
+          </ul>
+          {benar < hasil.length && <p className="mt-2 text-sm leading-relaxed text-slate-700">Topik yang belum tepat akan muncul lagi dengan soal baru.</p>}
+        </div>
+      )}
+      <a href="/umum/persiapan" className={TOMBOL}>
+        Kembali ke Persiapan TKA
+      </a>
     </div>
   )
 }

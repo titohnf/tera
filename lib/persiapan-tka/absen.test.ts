@@ -2,7 +2,7 @@
 // @ts-nocheck
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { tesSelesaiHariIni, modeSesudahAbsen, soalLama, isiMengulangDasar, BUTIR_SESI_PENDEK } from './absen.ts'
+import { hariUntukPemilih, tesSelesaiHariIni, modeSesudahAbsen, soalLama, isiMengulangDasar, BUTIR_SESI_PENDEK } from './absen.ts'
 
 const dasar = { menjelangTka: 'biasa', hariIstirahat: false, adaRiwayat: true }
 const b = (id, bloom = 2) => ({ id, topikId: 'T', peruntukan: 'latihan', bloom, isian: false })
@@ -14,6 +14,13 @@ test('mode sesudah absen: 0–2 hari biasa, 3–6 pendek, 7+ mengulang', () => {
   assert.equal(modeSesudahAbsen({ ...dasar, hariTertunda: 6 }), 'pendek')
   assert.equal(modeSesudahAbsen({ ...dasar, hariTertunda: 7 }), 'ulang')
   assert.equal(modeSesudahAbsen({ ...dasar, hariTertunda: 30 }), 'ulang')
+})
+
+test('hari istirahat dilewati bila anak baru saja melewatkan hari', () => {
+  assert.equal(hariUntukPemilih(7, 1), 7)
+  assert.equal(hariUntukPemilih(7, 2), 8)
+  assert.equal(hariUntukPemilih(14, 5), 15)
+  assert.equal(hariUntukPemilih(10, 5), 10)
 })
 
 test('tanpa riwayat soal, 7+ hari jatuh ke sesi pendek (tidak ada yang bisa diulang)', () => {

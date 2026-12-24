@@ -11,7 +11,7 @@ export interface Fakta {
 
 const UMUM: Fakta[] = [
   { isi: 'Belajar sedikit tiap hari lebih awet daripada belajar lama sekali dalam sehari.', sebab: 'Itu sebabnya latihanmu hanya sekitar 15 menit.' },
-  { isi: 'Soal yang pernah kamu salah akan muncul lagi beberapa hari kemudian, sampai kamu mantap.', sebab: 'Itu sebabnya ada soal ulang di latihanmu.' },
+  { isi: 'Topik yang belum kamu kuasai akan muncul lagi di latihan berikutnya, dengan soal yang baru.', sebab: 'Jadi kamu belajar caranya, bukan menghafal jawabannya.' },
   { isi: 'Salah itu bagian dari belajar. Otak paling banyak belajar justru dari soal yang belum bisa.', sebab: 'Jadi tidak apa-apa kalau ada yang belum tepat.' },
 ]
 
