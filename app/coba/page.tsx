@@ -39,6 +39,10 @@ export default async function Coba() {
             <li key={x}>{x}</li>
           ))}
         </ol>
+        <div className="space-y-1 rounded-xl bg-blue-50 px-5 py-4 text-base leading-relaxed text-slate-900">
+          <p className="font-extrabold">Anak pernah ikut Try Out di Tera?</p>
+          <p>Tidak perlu mendaftar lagi. <a href="/login" className="font-bold text-tera-tua underline underline-offset-4">Masuk dengan kode lamanya</a> supaya hasil try out-nya langsung dipakai.</p>
+        </div>
         <div className={`${KARTU} p-5`}>
           {terbuka ? (
             <FormDaftar />

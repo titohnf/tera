@@ -23,6 +23,8 @@ test('tes menahan latihan paling lama lima hari kalender', () => {
   assert.equal(tesMenahanLatihan(1, 28, 70, 0), true)
   assert.equal(tesMenahanLatihan(1, 28, 70, 4), true)
   assert.equal(tesMenahanLatihan(1, 28, 70, 5), false, 'lima hari tak dikerjakan: latihan dibuka lagi')
+  assert.equal(tesMenahanLatihan(1, 29, 69, 1), false, 'sesudah latihan dibuka lagi, tes tidak mengunci ulang')
+  assert.equal(tesMenahanLatihan(1, 45, 50, 1), false)
   assert.equal(tesMenahanLatihan(2, 85, 16, 0), true)
   assert.equal(tesMenahanLatihan(2, 89, 12, 3), true)
   assert.equal(tesMenahanLatihan(2, 90, 11, 0), false)

@@ -19,10 +19,11 @@ export function tesPantas(hariKe: number, hariLagi: number | null): number[] {
 /**
  * Apakah tes `nomor` yang belum dikerjakan masih menahan latihan harian. `hariKe` menghitung sesi yang SELESAI (bukan
  * tanggal), jadi selama anak tertahan di tes hari ke tidak maju; batas lima hari dihitung dari kalender:
- * `hariTertunda` = hari sejak sesi terakhir selesai (0 bila belum ada).
+ * `hariTertunda` = hari sejak sesi terakhir selesai (0 bila belum ada). Tes 1 hanya menahan TEPAT di hari ke-28: begitu
+ * latihan sempat terbuka lagi hari ke maju, dan tesnya tinggal ditawarkan (dulu kuncinya berulang tiap lima hari).
  */
 export function tesMenahanLatihan(nomor: number, hariKe: number, hariLagi: number | null, hariTertunda: number): boolean {
-  if (nomor === 1) return hariKe >= HARI_TES_1 && hariTertunda < BATAS_TES_TERKUNCI_HARI
+  if (nomor === 1) return hariKe === HARI_TES_1 && hariTertunda < BATAS_TES_TERKUNCI_HARI
   if (nomor === 2) return hariLagi !== null && hariLagi >= 16 - (BATAS_TES_TERKUNCI_HARI - 1)
   return false
 }

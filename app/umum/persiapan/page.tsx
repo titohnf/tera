@@ -84,7 +84,19 @@ async function KartuTes({ r, kode, ringkas = false }: { r: RingkasanRencana; kod
     <>
       {r.cekAkhir.map((c) => {
         if (!c.selesai) {
-          const tunda = (r.hariTerlewat ?? 0) >= 1 && r.hariKe > 28
+          // Latihan sudah terbuka lagi: tesnya ditawarkan, tidak menahan, dan bisa dimulai dari sini.
+          if (ringkas) {
+            return (
+              <Kartu key={c.nomor} className="space-y-3">
+                <p className="text-base font-extrabold leading-snug">Tes Perkembangan {c.nomor} belum kamu kerjakan</p>
+                <p className="text-sm leading-relaxed text-slate-700">30 soal, paling lama 75 menit. Pilih hari yang lowong. Latihan harianmu tetap terbuka.</p>
+                <a href={`/tryout/q/${c.kode}?kode=${encodeURIComponent(kode)}`} className={`flex min-h-12 items-center justify-center px-5 text-base font-extrabold text-tera-tua ${KARTU_TEKAN}`}>
+                  Kerjakan tesnya
+                </a>
+              </Kartu>
+            )
+          }
+          const tunda = (r.hariTerlewat ?? 0) >= 2
           return (
             <Kartu key={c.nomor} className="space-y-2">
               <p className="text-sm font-bold text-slate-600">Tes Perkembangan {c.nomor}</p>
@@ -109,8 +121,9 @@ async function KartuTes({ r, kode, ringkas = false }: { r: RingkasanRencana; kod
           )
         }
         const awal = posisi?.nilaiAwal ?? c.persenTryout
-        const kini = posisi?.nilaiSekarang ?? c.persenCek
-        if (ringkas) {
+        const kini = posisi?.nilaiTes.get(c.nomor) ?? c.persenCek
+        // Rincian hanya untuk tes terakhir; hasil tes yang lebih lama, atau saat tes berikutnya sudah menunggu, cukup satu baris.
+        if (ringkas || r.cekAkhir.some((x) => x.nomor > c.nomor)) {
           return (
             <Link key={c.nomor} href="/umum/persiapan/posisi" className={`flex min-h-12 items-center justify-between gap-3 px-5 py-3 text-base text-slate-900 ${KARTU_TEKAN}`}>
               <span className="font-semibold">Tes Perkembangan {c.nomor}</span>
@@ -336,7 +349,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
     const t = tautanTes(k.ringkasan, kode)
     return (
       <div className="space-y-4">
-        <KepalaPersiapan r={k.ringkasan} {...sapaan(k.ringkasan, (k.ringkasan.hariTerlewat ?? 0) >= 1 && k.ringkasan.hariKe > 28 ? 'tes' : (tautanTes(k.ringkasan, kode)?.nomor ?? 1) === 2 ? 'tes2' : 'tes1')} />
+        <KepalaPersiapan r={k.ringkasan} {...sapaan(k.ringkasan, (k.ringkasan.hariTerlewat ?? 0) >= 2 ? 'tes' : (tautanTes(k.ringkasan, kode)?.nomor ?? 1) === 2 ? 'tes2' : 'tes1')} />
         <KartuTes r={k.ringkasan} kode={kode} />
         {t && <TombolUtama href={t.href}>Mulai Tes Perkembangan {t.nomor}</TombolUtama>}
         <KartuPekan r={k.ringkasan} />

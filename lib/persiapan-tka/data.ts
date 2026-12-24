@@ -6,7 +6,7 @@ import { perluIngat } from './ingat-dulu'
 import { BUTIR_SESI_PENDEK, hariUntukPemilih, isiMengulangDasar, modeSesudahAbsen, soalLama, tesSelesaiHariIni, type ModeAbsen } from './absen'
 import { UKURAN_SESI, pilihSesi, pilihTantangan, prasyaratEfektif, topikAktif, type Butir, type SkorTopik } from './pemilih'
 import { skorPerTopik, type BarisPeta } from './skor-topik'
-import { susunPosisi, type PaketNilai, type Posisi } from './posisi'
+import { nilaiPaket, susunPosisi, type PaketNilai, type Posisi } from './posisi'
 import { namaUntukAnak } from './nama-topik'
 import { nilaiButir, teksKunci } from './nilai'
 import { BUTIR_SESI_RINGAN, hitungWaktu, modeMenjelangTka } from './jadwal'
@@ -321,7 +321,8 @@ async function muatCekAkhir(kode: string, hariKe: number, hariLagi: number | nul
     }
     hasil.push({ nomor, kode: cek.share_code, quizId: cek.id, selesai: persenCek !== null, persenCek, persenTryout: persenCek !== null ? (persenTryout ?? null) : null })
   }
-  return hasil
+  // Tes 1 yang terlewat tidak ditagih lagi begitu Tes 2 tiba: dua tes 75 menit berturut-turut menjelang TKA terlalu berat.
+  return hasil.some((c) => c.nomor === 2) ? hasil.filter((c) => c.nomor === 2 || c.selesai) : hasil
 }
 
 /** Hari yang diisi Tes Perkembangan disimpan berjenis 'istirahat' (tanpa soal latihan), tetapi bagi anak itu hari belajar. */
@@ -881,15 +882,17 @@ const JUDUL_TES = /^Tes Perkembangan (\d+) Matematika SD$/
  * dibuka. Topik yang sedang dilatih dihitung dengan aturan yang sama dengan pemilih sesi.
  * Null bila anak belum punya hasil Try Out 1.
  */
-export async function muatPosisi(kode: string): Promise<(Posisi & { nomorTes: number | null; prasyarat: Map<string, string[]>; mulai: string | null; tanggalTka: string | null }) | null> {
+export async function muatPosisi(kode: string): Promise<(Posisi & { nomorTes: number | null; /** Nilai tiap Tes Perkembangan yang sudah dikerjakan, supaya kartu Tes 1 tidak memakai nilai Tes 2. */ nilaiTes: Map<number, number | null>; prasyarat: Map<string, string[]>; mulai: string | null; tanggalTka: string | null }) | null> {
   const [hasil, peta, prasyarat, nama] = await Promise.all([muatHasilTryout(kode), muatPeta(), muatPrasyarat(), muatNamaTopik(TOPIK_BANK)])
   const paket = (hasil?.paket ?? []) as (PaketNilai & { judul: string; dikirim: string })[]
   const awal = paket.find((p) => p.judul === JUDUL_TRYOUT_1) ?? null
   if (!awal) return null
   let sekarang: (typeof paket)[number] | null = null
   let nomorTes: number | null = null
+  const nilaiTes = new Map<number, number | null>()
   for (const p of paket) {
     const n = Number(JUDUL_TES.exec(p.judul)?.[1])
+    if (n && !nilaiTes.has(n)) nilaiTes.set(n, nilaiPaket(p))
     if (n && (nomorTes === null || n > nomorTes)) {
       nomorTes = n
       sekarang = p
@@ -916,5 +919,5 @@ export async function muatPosisi(kode: string): Promise<(Posisi & { nomorTes: nu
     }
   }
   const aktif = topikAktif(skor, riwayat, prasyarat, TOPIK_BANK)
-  return { ...susunPosisi({ awal, sekarang, peta, kataSumber: KATA_SUMBER, topikAktif: aktif, namaTopik: nama }), nomorTes, prasyarat: new Map([...prasyarat].map(([k, v]) => [k, [...v]])), mulai, tanggalTka }
+  return { ...susunPosisi({ awal, sekarang, peta, kataSumber: KATA_SUMBER, topikAktif: aktif, namaTopik: nama }), nomorTes, nilaiTes, prasyarat: new Map([...prasyarat].map(([k, v]) => [k, [...v]])), mulai, tanggalTka }
 }
