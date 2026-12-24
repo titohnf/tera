@@ -1,0 +1,180 @@
+import { tesSelesaiHariIni } from './absen.ts'
+import { bagianDari, CATATAN_TES, hariTes, KATA_SUMBER, lanjutanDari, selisihTanggal, tanggalSelesaiTerakhir, tanggalWibIso, type BarisSesi, type IsiSoal, type Sumber } from './dasar.ts'
+import { hitungWaktu, modeMenjelangTka } from './jadwal.ts'
+import { susunRingkasan } from './ringkasan.ts'
+import { skorPerTopik } from './skor-topik.ts'
+import { susunSesiBaru, topikPerluIngat } from './susun-sesi.ts'
+import { tesMenahanLatihan, tesPantas } from './tes.ts'
+import type { ButirTampil, CekAkhirTampil, Keadaan, ModeAbsen } from './tipe.ts'
+import { trialHabis } from './trial.ts'
+
+/** Nomor soal Try Out 1 yang tidak punya padanan di Tes Perkembangan (indikator 7 dan 18). */
+const NOMOR_TANPA_PADANAN = new Set([7, 18])
+
+/**
+ * Tes Perkembangan 1 muncul sejak hari ke-28 (selama masih lebih dari 7 hari menuju TKA); Tes Perkembangan 2 muncul
+ * kira-kira dua minggu sebelum TKA (H-16 sampai H-8). Keduanya baru tampil setelah admin menerbitkan kuisnya
+ * (judul persis "Tes Perkembangan N Matematika SD"). Menjelang TKA (H-7 dan sesudahnya) tidak ada tes baru.
+ */
+export async function susunCekAkhir(sumber: Pick<Sumber, 'kuisTes' | 'persenKuis'>, learnerId: string, hariKe: number, hariLagi: number | null): Promise<CekAkhirTampil[]> {
+  const pantas = tesPantas(hariKe, hariLagi)
+  if (pantas.length === 0) return []
+  const kuis = await sumber.kuisTes()
+  const ada = pantas.flatMap((nomor) => {
+    const k = kuis.tes.get(nomor)
+    return k ? [{ nomor, ...k }] : []
+  })
+  if (ada.length === 0) return []
+  const [persenTryout, ...persen] = await Promise.all([
+    kuis.tryout1 ? sumber.persenKuis(kuis.tryout1, learnerId, NOMOR_TANPA_PADANAN) : null,
+    ...ada.map((k) => sumber.persenKuis(k.id, learnerId, new Set())),
+  ])
+  const hasil = ada.map((k, i) => {
+    const selesai = persen[i] !== null
+    return { nomor: k.nomor, kode: k.kode, quizId: k.id, selesai, persenCek: persen[i], persenTryout: selesai ? persenTryout : null }
+  })
+  // Tes 1 yang terlewat tidak ditagih lagi begitu Tes 2 tiba: dua tes 75 menit berturut-turut menjelang TKA terlalu berat.
+  return hasil.some((c) => c.nomor === 2) ? hasil.filter((c) => c.nomor === 2 || c.selesai) : hasil
+}
+
+/**
+ * Keadaan Persiapan TKA hari ini. Semua data anak dibaca SEKALI di awal; tulisan yang dibuat di sini (menutup sesi,
+ * menyusun sesi baru) langsung dicatat di salinan `sesi`, jadi tidak ada yang dibaca ulang.
+ */
+export async function susunKeadaan(kode: string, sumber: Sumber, kini: number = Date.now()): Promise<Keadaan> {
+  const [anak, statik, hasil] = await Promise.all([sumber.anak(kode), sumber.statik(), sumber.hasil(kode)])
+  const rencana = anak?.rencana.find((r) => r.status === 'aktif')
+  if (!anak || !rencana) return { jenis: anak?.rencana.some((r) => r.status === 'jeda') ? 'jeda' : 'tanpa_rencana' }
+
+  const { mulai, tanggal_tka: tanggalTka, trial_sampai: trialSampai, jawab } = rencana
+  const sesi: BarisSesi[] = rencana.sesi.map((s) => ({ ...s }))
+  const hariIni = tanggalWibIso(kini)
+  const waktu = hitungWaktu(mulai, tanggalTka, hariIni)
+  const sekarang = new Date(kini).toISOString()
+  let hariKe = rencana.hari_ke
+  const cekAkhir = () => susunCekAkhir(sumber, anak.learnerId, hariKe, waktu.hariLagi)
+  const ringkas = (cek: CekAkhirTampil[]) => susunRingkasan({ hariKe, mulai, tanggalTka, trialSampai, sesi, jawab, hasil, statik, cekAkhir: cek, hariIni })
+  const ringkasan = async () => ringkas(await cekAkhir())
+  const jawabanSesi = (id: string) => jawab.filter((j) => j.sesi_id === id)
+
+  // Semua soal sudah dijawab tetapi anak menutup aplikasi sebelum menekan "Selesai": sesinya ditutup di sini. Tanpa ini
+  // layar soal kosong dan harinya tidak pernah maju. Dicatat pada waktu jawaban terakhir, supaya sesi kemarin tidak
+  // menghabiskan jatah hari ini.
+  const terbuka = sesi.find((s) => s.hari_ke === hariKe && !s.selesai_pada && s.butir_ids.length > 0)
+  if (terbuka) {
+    const punya = jawabanSesi(terbuka.id)
+    const terjawab = new Set(punya.map((j) => j.butir_id))
+    if (terbuka.butir_ids.every((id) => terjawab.has(id))) {
+      const waktuAkhir = punya.map((j) => j.dijawab_pada).sort().pop() as string
+      await sumber.tutupSesi(kode, terbuka.id, waktuAkhir)
+      terbuka.selesai_pada = waktuAkhir
+      hariKe += 1
+    }
+  }
+
+  // TKA sudah lewat: penutup, juga bagi yang masa gratisnya habis (jangan menawarkan paket sesudah ujiannya selesai).
+  if (waktu.selesai) return { jenis: 'tamat', ringkasan: await ringkasan() }
+  // Masa gratis lewat dan belum lanjut: latihan baru berhenti, kemajuan tetap bisa dilihat.
+  if (trialHabis(trialSampai, hariIni)) return { jenis: 'trial_habis', ringkasan: await ringkasan() }
+  // Sesi yang selesai HARI INI (WIB): satu sesi per hari, sisanya menunggu besok.
+  const selesaiHariIni = sesi.find((s) => s.selesai_pada && tanggalWibIso(s.selesai_pada) === hariIni)
+  if (selesaiHariIni) {
+    const istirahat = selesaiHariIni.jenis === 'istirahat'
+    return {
+      jenis: 'selesai_hari_ini',
+      ringkasan: await ringkasan(),
+      istirahat,
+      hasilTes: hariTes(selesaiHariIni.alasan),
+      tenang: istirahat && modeMenjelangTka(waktu.hariLagi) === 'tenang',
+      benar: jawabanSesi(selesaiHariIni.id).filter((x) => x.benar).length,
+      total: selesaiHariIni.butir_ids.length,
+    }
+  }
+
+  let sesiIni = sesi.find((s) => s.hari_ke === hariKe && !s.selesai_pada)
+  if (!sesiIni) {
+    // Tes Perkembangan yang sudah diterbitkan dan belum dikerjakan menggantikan latihan (paling lama
+    // BATAS_TES_TERKUNCI_HARI hari). Sesi yang sudah dimulai boleh diselesaikan.
+    const cek = await cekAkhir()
+    const selesaiTerakhir = tanggalSelesaiTerakhir(sesi)
+    const hariTertunda = selesaiTerakhir ? selisihTanggal(selesaiTerakhir, hariIni) : 0
+    if (cek.some((c) => !c.selesai && tesMenahanLatihan(c.nomor, hariKe, waktu.hariLagi, hariTertunda))) return { jenis: 'tes_menunggu', ringkasan: ringkas(cek) }
+
+    // Tes Perkembangan yang selesai HARI INI mengisi hari itu: tanpa latihan lain (dicatat sebagai hari istirahat supaya hari ke maju).
+    if (tesSelesaiHariIni((hasil?.paket ?? []) as { judul: string; dikirim: string | null }[], hariIni, tanggalWibIso)) {
+      const alasan = { catatan: [`${CATATAN_TES}: tanpa latihan lain`], bagian: {}, mode: null }
+      const id = await sumber.simpanSesi(kode, { rencanaId: rencana.id, hariKe, jenis: 'istirahat', butirIds: [], alasan })
+      await sumber.tutupSesi(kode, id)
+      sesi.push({ id, hari_ke: hariKe, jenis: 'istirahat', butir_ids: [], alasan, selesai_pada: sekarang })
+      hariKe += 1
+      return { jenis: 'selesai_hari_ini', ringkasan: await ringkasan(), istirahat: true, hasilTes: true, benar: 0, total: 0 }
+    }
+    const skor = skorPerTopik(hasil?.paket ?? [], statik.peta, KATA_SUMBER)
+    if (!hasil || skor.length === 0) return { jenis: 'belum_ada_hasil' }
+
+    const baru = susunSesiBaru({ learnerId: anak.learnerId, hariKe, hariIni, mulai, tanggalTka, sesi, jawab, skor, statik })
+    if (!baru) return { jenis: 'habis', ringkasan: ringkas(cek) }
+    const alasan = { catatan: baru.catatan, bagian: baru.bagian, mode: baru.mode }
+    const id = await sumber.simpanSesi(kode, { rencanaId: rencana.id, hariKe, jenis: baru.jenis, butirIds: baru.butirIds, alasan })
+    const rancangan: BarisSesi = { id, hari_ke: hariKe, jenis: baru.jenis, butir_ids: baru.butirIds, alasan, selesai_pada: null }
+    if (baru.jenis === 'istirahat') {
+      await sumber.tutupSesi(kode, id)
+      sesi.push({ ...rancangan, selesai_pada: sekarang })
+      hariKe += 1
+      return { jenis: 'selesai_hari_ini', ringkasan: await ringkasan(), istirahat: true, tenang: baru.tenang, benar: 0, total: 0 }
+    }
+    // Dibaca lagi dari database: bila dua layar membuka hari yang sama bersamaan, yang tersimpan adalah pilihan layar
+    // pertama, dan soal di luar pilihan itu akan ditolak saat dijawab.
+    sesiIni = (await sumber.bacaSesi(id)) ?? rancangan
+    sesi.push(sesiIni)
+  }
+
+  const ini = sesiIni
+  const punya = jawabanSesi(ini.id)
+  const dijawab = new Set(punya.map((j) => j.butir_id))
+  const belum = ini.butir_ids.filter((id) => !dijawab.has(id))
+  // Topik soal lama hampir selalu ada di bank; yang sudah ditarik dari bank dibaca bersama soal hari ini.
+  const lamaTanpaTopik = [...new Set(jawab.filter((j) => j.sesi_id !== ini.id && !statik.topikDari.has(j.butir_id)).map((j) => j.butir_id))]
+  const [isi, isiLama, cek] = await Promise.all([sumber.isiSoal(belum), sumber.topikSoal(lamaTanpaTopik), cekAkhir()])
+  const soal = new Map(isi.map((x) => [x.id, x]))
+  const bagian = bagianDari(ini.alasan)
+  const butir = belum.flatMap((id) => {
+    const x = soal.get(id)
+    return x ? [tampilkanButir(x, bagian[id] ?? 'inti', statik)] : []
+  })
+  // Soal yang tersisa sudah ditarik dari bank: tutup sesinya daripada menampilkan layar soal kosong.
+  if (butir.length === 0) {
+    await sumber.tutupSesi(kode, ini.id)
+    ini.selesai_pada = sekarang
+    hariKe += 1
+    return { jenis: 'selesai_hari_ini', ringkasan: await ringkasan(), istirahat: false, benar: punya.filter((x) => x.benar).length, total: punya.length }
+  }
+  const topikInti = isi.filter((x) => bagian[x.id] !== 'pemanasan').map((x) => x.topik_id).filter((t): t is string => !!t)
+  return {
+    jenis: 'sesi',
+    ingat: topikPerluIngat(topikInti, ini.id, sesi, jawab, isiLama.size > 0 ? new Map([...statik.topikDari, ...isiLama]) : statik.topikDari),
+    ringkasan: ringkas(cek),
+    sesiId: ini.id,
+    jenisHari: ini.jenis,
+    mode: ((ini.alasan as { mode?: ModeAbsen | null } | null)?.mode ?? null) as ModeAbsen | null,
+    butir,
+    sudahDijawab: dijawab.size,
+    // Soal yang ditarik dari bank di tengah sesi tidak ikut dihitung, supaya "Soal 5 dari 8" berakhir di angka yang benar.
+    total: dijawab.size + butir.length,
+    sisaAlasan: Math.max(0, 2 - punya.filter((j) => j.alasan_salah).length),
+  }
+}
+
+export function tampilkanButir(x: IsiSoal, bagian: ButirTampil['bagian'], statik: { nama: Map<string, string>; prasyarat: Map<string, string[]> }): ButirTampil {
+  return {
+    id: x.id,
+    tipe: x.type,
+    prompt: x.prompt,
+    opsi: x.options,
+    sumber: x.sumber_soal,
+    bagian,
+    topikId: x.topik_id,
+    topik: x.topik_id ? (statik.nama.get(x.topik_id) ?? null) : null,
+    lanjutan: lanjutanDari(x.topik_id, statik.prasyarat, statik.nama),
+  }
+}

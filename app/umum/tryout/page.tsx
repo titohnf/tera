@@ -14,8 +14,7 @@ export default async function TryOutUmum() {
   const { kode, studentId } = await umumContext()
   await alihkanKeTampilanSiswa(studentId, (id) => `/siswa/${id}/tryout`)
   const supabase = await createClient()
-  const selesaiJadwal = await jadwalSudahDikirim(await learnerDariKode(kode))
-  const [semuaPaket, { data }, { data: penguji }, jenjang] = await Promise.all([paketTryOutTerbit(supabase), supabase.rpc('hasil_peserta_tryout', { p_kode: kode }), supabase.rpc('peserta_penguji', { p_kode: kode }), jenjangPeserta(kode)])
+  const [selesaiJadwal, semuaPaket, { data }, { data: penguji }, jenjang] = await Promise.all([learnerDariKode(kode).then(jadwalSudahDikirim), paketTryOutTerbit(supabase), supabase.rpc('hasil_peserta_tryout', { p_kode: kode }), supabase.rpc('peserta_penguji', { p_kode: kode }), jenjangPeserta(kode)])
   // Hanya try out yang ditujukan untuk jenjang peserta; jenjang yang belum diisi menampilkan semuanya.
   const paket = semuaPaket.filter((p) => !jenjang || p.jenjang === jenjang || p.jenjang === 'Lainnya')
   return (

@@ -3,7 +3,7 @@ import { KartuPekan, Kartu } from '@/components/persiapan/BerandaPersiapan'
 import IsiSoal from '@/components/belajar/IsiSoal'
 import { tanpaPenandaPertanyaan } from '@/lib/belajar/teks-soal'
 import { tautanWaAdmin } from '@/lib/kontak'
-import { learnerIdDariKode, muatPosisi, ringkasanUntukAdmin } from '@/lib/persiapan-tka/data'
+import { muatPosisi, ringkasanDariKode } from '@/lib/persiapan-tka/data'
 import { tanggalPanjang, trialHabis } from '@/lib/persiapan-tka/trial'
 import { KARTU_TEKAN } from '@/components/ui/desain'
 import { tanggalWib } from '@/lib/tryout/paket'
@@ -18,8 +18,7 @@ export const dynamic = 'force-dynamic'
  */
 export default async function UntukOrangTua() {
   const { kode, nama, namaPendek } = await umumContext()
-  const learnerId = await learnerIdDariKode(kode)
-  const [data, posisi] = await Promise.all([learnerId ? ringkasanUntukAdmin(learnerId) : null, muatPosisi(kode)])
+  const [data, posisi] = await Promise.all([ringkasanDariKode(kode), muatPosisi(kode)])
   if (!data) {
     return (
       <Kartu>

@@ -20,6 +20,8 @@ export interface PaketTersedia extends InfoPaket {
 
 /** Try out yang sudah terbit. Dibaca dengan klien biasa; kebijakan "Public reads published quizzes" yang berlaku. */
 export async function paketTryOutTerbit(supabase: { from: (t: string) => any }): Promise<PaketTersedia[]> { // eslint-disable-line @typescript-eslint/no-explicit-any
+  // Dimulai bersamaan dengan daftar paketnya; dipakai di bawah.
+  const jadwalAktif = entriJadwalAktif()
   const { data } = await supabase
     .from('quizzes')
     .select('id, title, share_code, settings')
@@ -40,7 +42,7 @@ export async function paketTryOutTerbit(supabase: { from: (t: string) => any }):
 
   // Paket yang ada di jadwal aktif tampil sekali per jadwal, dengan jam dari jadwal itu. Paket yang tidak ada
   // di jadwal mana pun tampil seperti dulu (jam dari pengaturan paket).
-  const jadwal = await entriJadwalAktif()
+  const jadwal = await jadwalAktif
   const perPaket = new Map<string, typeof jadwal>()
   for (const e of jadwal) perPaket.set(e.quizId, [...(perPaket.get(e.quizId) ?? []), e])
   return terbit.flatMap((q) => {

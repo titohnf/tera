@@ -1,0 +1,130 @@
+import type { ModeAbsen } from './absen.ts'
+import type { JenisKabar } from './kabar.ts'
+import type { Tahap } from './kemajuan.ts'
+
+/** Bentuk data Persiapan TKA yang dipakai halaman, komponen, dan aksi. Tanpa logika. */
+
+export type { ModeAbsen }
+
+export type Bagian = 'pemanasan' | 'inti' | 'ulang' | 'tantangan'
+
+export interface ButirTampil {
+  id: string
+  tipe: string
+  prompt: string
+  opsi: unknown
+  sumber: string | null
+  bagian: Bagian
+  /** Nama topik soal, supaya anak tahu sedang melatih apa. */
+  topik: string | null
+  topikId: string | null
+  /** Nama topik yang bergantung pada topik soal ini (rantai prasyarat): untuk "kenapa soal ini penting" dan "berikutnya". */
+  lanjutan: string[]
+}
+
+export interface TopikLemah {
+  nama: string
+  persen: number
+}
+
+export interface KemajuanTampil {
+  nama: string
+  persenTryout: number | null
+  persenLatihan: number | null
+  tahap: Tahap | null
+  terlatih: number
+}
+
+/** Topik yang sedang dilatih beserta (paling banyak) lima jawaban terakhirnya, terlama dulu. */
+export interface TopikDilatih {
+  nama: string
+  terakhir: boolean[]
+}
+
+export interface KabarTampil {
+  jenis: JenisKabar
+  nama: string
+}
+
+export interface CekAkhirTampil {
+  /** 1 atau 2. */
+  nomor: number
+  /** Kode kuis untuk tautan mulai (/tryout/q/<kode>). */
+  kode: string
+  /** Id kuis untuk tautan pembahasan (/umum/tryout/<id>). */
+  quizId: string
+  selesai: boolean
+  /** Persen benar di Tes Perkembangan; null bila belum dikerjakan. */
+  persenCek: number | null
+  /** Persen benar di Try Out 1 pada indikator yang sama (tanpa indikator 7 dan 18). */
+  persenTryout: number | null
+}
+
+export type StatusHariPekan = 'selesai' | 'istirahat' | 'hariIni' | 'lewat' | 'depan'
+
+export interface HariPekan {
+  /** Tanggal WIB (YYYY-MM-DD). */
+  tanggal: string
+  /** Singkatan hari: Sen, Sel, ... */
+  nama: string
+  /** Tanggal dalam bulan, untuk lingkaran. */
+  angka: number
+  status: StatusHariPekan
+}
+
+export interface RingkasanRencana {
+  /** Hari pertama rencana (YYYY-MM-DD) dan hari pertama TKA, untuk bilah "Menuju TKA". */
+  mulai: string
+  tanggalTka: string | null
+  /** Senin sampai Minggu pekan ini (WIB) dengan status tiap hari. */
+  pekan: HariPekan[]
+  /** Hari kalender sejak sesi terakhir selesai (0 bila hari ini; null bila belum pernah selesai). */
+  hariTerlewat: number | null
+  /** Jumlah hari latihan (bukan istirahat) yang selesai dan jumlah soal yang pernah dijawab. */
+  hariLatihan: number
+  soalDikerjakan: number
+  /** Jawaban salah berturut-turut yang paling akhir (0 bila jawaban terakhir benar). */
+  salahBeruntun: number
+  hariKe: number
+  /** Hari menuju hari pertama TKA; null bila tanggal TKA belum diisi. */
+  hariLagi: number | null
+  /** Bagian waktu rencana yang sudah lewat (0–1), untuk bilah kemajuan; null bila tanggal TKA belum diisi. */
+  bagianLewat: number | null
+  topikLemah: TopikLemah[]
+  kemajuan: KemajuanTampil[]
+  dilatih: TopikDilatih[]
+  /** Banyak topik yang sudah kuat (aturan yang sama dengan pemilih soal), dari `jumlahTopik`. */
+  jumlahKuat: number
+  jumlahTopik: number
+  soalBenar: number
+  /** Yang bertambah hari ini; kosong bila hari ini belum ada jawaban atau tidak ada yang berubah. */
+  kabar: KabarTampil[]
+  /** Hari terakhir masa gratis (YYYY-MM-DD); null bila paket penuh. */
+  trialSampai: string | null
+  /** Tes Perkembangan (soal baru paralel Try Out 1) yang sedang waktunya dan sudah diterbitkan admin. */
+  cekAkhir: CekAkhirTampil[]
+}
+
+export type Keadaan =
+  | { jenis: 'tanpa_rencana' }
+  | { jenis: 'belum_ada_hasil' }
+  | { jenis: 'jeda' }
+  | { jenis: 'tes_menunggu'; ringkasan: RingkasanRencana }
+  | { jenis: 'habis'; ringkasan: RingkasanRencana }
+  | { jenis: 'tamat'; ringkasan: RingkasanRencana }
+  | { jenis: 'trial_habis'; ringkasan: RingkasanRencana }
+  | { jenis: 'selesai_hari_ini'; ringkasan: RingkasanRencana; istirahat: boolean; tenang?: boolean; /** Hari ini diisi Tes Perkembangan: tanpa latihan lain. */ hasilTes?: boolean; benar: number; total: number }
+  | { jenis: 'sesi'; ringkasan: RingkasanRencana; sesiId: string; jenisHari: string; /** Topik hari ini yang perlu kartu "Ingat dulu". */ ingat: string[]; /** Sesi khusus sesudah anak lama tidak hadir. */ mode: ModeAbsen | null; butir: ButirTampil[]; sudahDijawab: number; total: number; sisaAlasan: number }
+
+export interface HasilJawaban {
+  benar: boolean
+  kunci: string
+  /** Kunci mentah untuk menandai pilihan yang benar; baru dikirim SESUDAH anak menjawab. */
+  kunciAsli: unknown
+  pembahasan: string | null
+}
+
+export interface ContohSoal {
+  prompt: string
+  topik: string
+}

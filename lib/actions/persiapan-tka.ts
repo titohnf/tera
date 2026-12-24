@@ -1,14 +1,17 @@
 'use server'
 
-import { umumContext } from '@/lib/umum'
+import { kodeCookie, umumContext } from '@/lib/umum'
 import { muatKeadaan, catatAlasan, nilaiDanSimpan, selesaikan, tambahTantangan, type ButirTampil, type HasilJawaban, type RingkasanRencana } from '@/lib/persiapan-tka/data'
 
 const ALASAN = new Set(['ceroboh', 'lupa_cara', 'tidak_paham_soal', 'menebak'])
 
 /** Semua aksi memeriksa kode dari cookie (httpOnly) — bukan dari argumen browser. */
 export async function jawabPersiapan(sesiId: string, butirId: string, jawaban: unknown): Promise<HasilJawaban | null> {
-  const { kode } = await umumContext()
-  return nilaiDanSimpan(kode, sesiId, butirId, jawaban)
+  // Tombol yang paling sering ditekan: kodenya diperiksa `nilaiDanSimpan` dan fungsi databasenya sendiri, jadi pemeriksaan
+  // terpisah hanya perlu bila gagal (kode yang sudah tidak berlaku diantar ke halaman masuk).
+  const hasil = await nilaiDanSimpan(await kodeCookie(), sesiId, butirId, jawaban)
+  if (!hasil) await umumContext()
+  return hasil
 }
 
 export async function alasanSalahPersiapan(sesiId: string, butirId: string, alasan: string): Promise<void> {

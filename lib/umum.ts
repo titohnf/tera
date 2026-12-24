@@ -1,3 +1,4 @@
+import { cache } from 'react'
 import { cookies } from 'next/headers'
 import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
@@ -39,9 +40,18 @@ export interface KonteksUmum {
   studentId: string | null
 }
 
-export async function umumContext(): Promise<KonteksUmum> {
+/** Kode dari cookie, BELUM diperiksa ke database: hanya untuk bacaan yang memeriksa kodenya sendiri. */
+export async function kodeCookie(): Promise<string> {
   const kode = (await cookies()).get(COOKIE_KODE)?.value
   if (!kode) redirect('/login?tab=kode')
+  return kode
+}
+
+/** `cache`: rangka dan halaman sama-sama memanggilnya, tetapi database cukup ditanya sekali per tampilan. */
+export const umumContext = cache(async (): Promise<KonteksUmum> => {
+  const kode = await kodeCookie()
+  // Pemilik akun dibaca bersamaan dengan pemeriksaan kode; hasilnya baru dipakai sesudah kodenya terbukti benar.
+  const akun = bacaAkun(kode)
   const supabase = await createClient()
   let nama: unknown = null
   for (let percobaan = 0; ; percobaan++) {
@@ -53,16 +63,16 @@ export async function umumContext(): Promise<KonteksUmum> {
     await new Promise((r) => setTimeout(r, 250 * (percobaan + 1)))
   }
   if (!nama) redirect('/login?tab=kode&galat=1')
-  const admin = createAdminClient()
-  const { data: baris } = await admin.from('learners').select('profile_id').eq('access_code', kode).maybeSingle()
-  const profilId = (baris as { profile_id: string | null } | null)?.profile_id ?? null
-  const punyaAkun = !!profilId
-  let studentId: string | null = null
-  if (profilId) {
-    const { data: profil } = await admin.from('profiles').select('role').eq('id', profilId).maybeSingle()
-    if ((profil as { role: string } | null)?.role === 'student') studentId = profilId
-  }
-  return { kode, nama: nama as string, namaPendek: namaPendek({ full_name: nama as string, nickname: null }), punyaAkun, studentId }
+  const { profilId, siswa } = await akun
+  return { kode, nama: nama as string, namaPendek: namaPendek({ full_name: nama as string, nickname: null }), punyaAkun: !!profilId, studentId: siswa ? profilId : null }
+})
+
+async function bacaAkun(kode: string): Promise<{ profilId: string | null; siswa: boolean }> {
+  // Nama hubungannya wajib disebut: `learners` dan `profiles` terhubung lewat lebih dari satu jalan.
+  const { data, error } = await createAdminClient().from('learners').select('profile_id,profiles!learners_profile_id_fkey(role)').eq('access_code', kode).maybeSingle()
+  if (error) console.error('Akun pemilik kode gagal dibaca:', error.message)
+  const l = data as unknown as { profile_id: string | null; profiles: { role: string } | null } | null
+  return { profilId: l?.profile_id ?? null, siswa: l?.profiles?.role === 'student' }
 }
 
 /**

@@ -3,7 +3,7 @@ import { Kartu } from '@/components/persiapan/BerandaPersiapan'
 import TombolSalin from '@/components/persiapan/TombolSalin'
 import { TombolTebing } from '@/components/ui/desain'
 import { tautanWaAdmin } from '@/lib/kontak'
-import { learnerIdDariKode, ringkasanUntukAdmin } from '@/lib/persiapan-tka/data'
+import { ringkasanDariKode } from '@/lib/persiapan-tka/data'
 import { QRIS, REKENING } from '@/lib/persiapan-tka/pembayaran'
 import { HARGA_PAKET, rupiah, tanggalPanjang } from '@/lib/persiapan-tka/trial'
 import { umumContext } from '@/lib/umum'
@@ -14,8 +14,7 @@ export const dynamic = 'force-dynamic'
 /** Cara melanjutkan paket sesudah trial, untuk orang tua. Pembayaran diperiksa admin; halaman ini tidak mengubah apa pun. */
 export default async function CaraBayar() {
   const { kode, nama, namaPendek } = await umumContext()
-  const learnerId = await learnerIdDariKode(kode)
-  const r = (learnerId ? await ringkasanUntukAdmin(learnerId) : null)?.r ?? null
+  const r = (await ringkasanDariKode(kode))?.r ?? null
   const tka = r?.tanggalTka ? tanggalPanjang(r.tanggalTka) : null
 
   const lewat = r?.hariLagi !== null && r?.hariLagi !== undefined && r.hariLagi <= 0
