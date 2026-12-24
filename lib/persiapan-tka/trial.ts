@@ -5,7 +5,7 @@
  *   hampir selalu tampak naik walaupun kemampuan tetap);
  * - contoh soal selalu berpasangan: yang terbaru benar dan yang terbaru belum tepat, bukan yang terbaik.
  */
-import { selisihHari } from './jadwal.ts'
+import { selisihHari, TANGGAL_TKA_SD_2027 } from './jadwal.ts'
 import { REKENING } from './pembayaran.ts'
 
 export const LAMA_TRIAL_HARI = 14
@@ -113,4 +113,10 @@ export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PA
 export function pesanSekarang(daftar: readonly PesanTrial[], mulai: string, hariIni: string): PesanTrial {
   const n = selisihHari(mulai, hariIni)
   return [...daftar].reverse().find((p) => p.hari <= n) ?? daftar[0]
+}
+
+/** Apakah masa gratis penuh masih muat sebelum TKA, menurut kalender WIB. */
+export function masihBisaTrial(kini: Date): boolean {
+  const hariIni = new Date(kini.getTime() + 7 * 3600e3).toISOString().slice(0, 10)
+  return selisihHari(hariIni, TANGGAL_TKA_SD_2027) >= HARI_MINIMAL_TRIAL
 }

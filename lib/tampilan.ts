@@ -42,3 +42,6 @@ export function hostUntuk(host: string | null | undefined, ke: Tampilan): string
   if (h === `sora-${HOST_VERCEL_APP}`) return HOST_VERCEL_APP
   return null
 }
+
+/** Alamat paket TKA. Hanya di sini pendaftaran mandiri dan halaman depannya ditampilkan. */
+export const diTka = (host: string | null | undefined) => /^tka([.-]|$)/i.test(host ?? '')

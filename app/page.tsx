@@ -1,21 +1,33 @@
+import type { Metadata } from 'next'
 import { cookies, headers } from 'next/headers'
 import { redirect } from 'next/navigation'
 import { COOKIE_KODE } from '@/lib/umum'
-import { tampilanDariHost } from '@/lib/tampilan'
+import { diTka, tampilanDariHost } from '@/lib/tampilan'
+import HalamanDepan from '@/components/persiapan/HalamanDepan'
 import { createClient } from '@/lib/supabase/server'
+import { LAMA_TRIAL_HARI } from '@/lib/persiapan-tka/trial'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import type { UserRole } from '@/lib/types/database'
+
+export async function generateMetadata(): Promise<Metadata> {
+  const h = await headers()
+  if (!diTka(h.get('x-forwarded-host') ?? h.get('host'))) return {}
+  return { title: 'Persiapan TKA Matematika SD · Bimbel Tera', description: `Try out dan latihan harian Matematika kelas 6, gratis ${LAMA_TRIAL_HARI} hari.` }
+}
 
 export default async function RootPage() {
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
 
   const h = await headers()
-  const diSora = tampilanDariHost(h.get('x-forwarded-host') ?? h.get('host')) === 'sora'
+  const host = h.get('x-forwarded-host') ?? h.get('host')
+  const diSora = tampilanDariHost(host) === 'sora'
 
   if (!user) {
     // Peserta umum hanya membawa cookie kode, tanpa sesi akun.
     if (diSora && (await cookies()).get(COOKIE_KODE)) redirect('/umum')
+    // Alamat yang disebar ke orang tua: jelaskan dulu, baru masuk atau daftar.
+    if (diTka(host)) return <HalamanDepan />
     redirect('/login')
   }
 

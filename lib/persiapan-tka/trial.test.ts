@@ -2,7 +2,7 @@
 // @ts-nocheck
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { akhirTrial, pesanSekarang, susunPesanTrial, trialHabis } from './trial.ts'
+import { akhirTrial, pesanSekarang, susunPesanTrial, trialHabis, masihBisaTrial } from './trial.ts'
 
 const m = { nama: 'Rani', namaWali: null, kode: 'ABC123', alamatMasuk: 'https://contoh.test/login', mulai: '2027-01-01', sampai: '2027-01-14', tanggalTka: '2027-04-05', nilaiTryout: 67, topik: ['Pecahan'], sesi: 9, soal: 72, contoh: { bisa: 'Pecahan', belum: 'Satuan' } }
 
@@ -39,4 +39,9 @@ test('cara bayar hanya di pesan tawaran dan hari terakhir; izin data di pesan pe
   const p = susunPesanTrial(m, 99000)
   assert.deepEqual(p.map((x) => x.teks.includes('7253105202')), [false, false, false, true, true])
   assert.match(p[0].teks, /https:\/\/contoh\.test\/privasi/)
+})
+
+test('masa gratis ditawarkan sampai 14 hari sebelum TKA, menurut tanggal WIB', () => {
+  assert.equal(masihBisaTrial(new Date('2027-03-22T10:00:00Z')), true) // 14 hari lagi
+  assert.equal(masihBisaTrial(new Date('2027-03-22T17:30:00Z')), false) // sudah 23 Maret di WIB
 })

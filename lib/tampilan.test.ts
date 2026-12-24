@@ -2,7 +2,7 @@
 // @ts-nocheck
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { hostUntuk, tampilanDariHost } from './tampilan.ts'
+import { diTka, hostUntuk, tampilanDariHost } from './tampilan.ts'
 
 test('tka. dan sora. sama-sama tampilan siswa; lainnya tampilan app', () => {
   for (const h of ['tka.bimbeltera.com', 'sora.bimbeltera.com', 'sora-bimbeltera.vercel.app', 'tka.localhost:3000', 'TKA.bimbeltera.com']) assert.equal(tampilanDariHost(h), 'sora', h)
@@ -15,4 +15,9 @@ test('pasangan alamat: anak di tka. tetap di tka., admin diantar ke app.', () =>
   assert.equal(hostUntuk('app.bimbeltera.com', 'sora'), 'sora.bimbeltera.com')
   assert.equal(hostUntuk('tka.localhost:3000', 'app'), 'localhost:3000')
   assert.equal(hostUntuk('sora-bimbeltera.vercel.app', 'app'), 'bimbeltera.vercel.app')
+})
+
+test('halaman depan dan pendaftaran hanya di alamat tka.', () => {
+  for (const h of ['tka.bimbeltera.com', 'TKA.bimbeltera.com', 'tka.localhost:3000']) assert.equal(diTka(h), true, h)
+  for (const h of ['sora.bimbeltera.com', 'app.bimbeltera.com', 'tkabimbel.com', '', null]) assert.equal(diTka(h), false, String(h))
 })

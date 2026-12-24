@@ -79,7 +79,7 @@ function FormLogin({ tampilan, hrefLawan, daftar }: { tampilan: Tampilan; hrefLa
   }
 
   return (
-    <div className={tab === 'kode' ? 'tampilan-siswa flex min-h-screen items-center justify-center bg-slate-100 px-4 py-8' : 'min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 via-gray-50 to-blue-50/30'}>
+    <div className={tab === 'kode' ? 'tampilan-siswa flex min-h-screen flex-col items-center justify-center bg-slate-100 px-4 py-8' : 'min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 via-gray-50 to-blue-50/30'}>
       <div className={tab === 'kode' ? `${KARTU} w-full max-w-md p-6` : 'w-full max-w-md bg-white rounded-2xl shadow-xl shadow-gray-200/80 p-8'}>
         <div className="mb-6">
           <div className="flex items-center gap-2">
@@ -127,9 +127,6 @@ function FormLogin({ tampilan, hrefLawan, daftar }: { tampilan: Tampilan; hrefLa
               >
                 Hubungi admin
               </a>
-            </p>
-            <p className="text-center text-sm text-slate-600">
-              <a href="/privasi" className="inline-flex min-h-11 items-center underline underline-offset-4">Privasi peserta</a>
             </p>
           </form>
         ) : (
@@ -213,6 +210,9 @@ function FormLogin({ tampilan, hrefLawan, daftar }: { tampilan: Tampilan; hrefLa
           </div>
         )}
       </div>
+      {tab === 'kode' && (
+        <a href="/privasi" className="mt-2 inline-flex min-h-11 items-center text-sm text-slate-600 underline underline-offset-4">Privasi peserta</a>
+      )}
     </div>
   )
 }
