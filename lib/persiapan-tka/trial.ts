@@ -6,6 +6,7 @@
  * - contoh soal selalu berpasangan: yang terbaru benar dan yang terbaru belum tepat, bukan yang terbaik.
  */
 import { selisihHari } from './jadwal.ts'
+import { REKENING } from './pembayaran.ts'
 
 export const LAMA_TRIAL_HARI = 14
 /** Harga sekali bayar sampai TKA, dalam rupiah (arahan pemilik 24 Des 2026: 90 ribuan, di bawah 100 ribu). null = pesan yang menyebut harga ditahan. */
@@ -71,6 +72,7 @@ export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PA
   const biaya = `${harga === null ? '[HARGA BELUM DIISI]' : rupiah(harga)}, sekali bayar sampai ${tka}`
   const fakta = m.sesi > 0 ? `Sejak ${tanggalPanjang(m.mulai)}, ${m.nama} menyelesaikan ${m.sesi} sesi latihan dan mengerjakan ${m.soal} soal.` : `Sejak ${tanggalPanjang(m.mulai)}, ${m.nama} belum sempat menyelesaikan latihan.`
   const contoh = kalimatContoh(m.contoh)
+  const caraBayar = `Pembayaran lewat transfer ${REKENING.bank} ${REKENING.nomor} a.n. ${REKENING.atasNama}, atau QRIS di aplikasi: Persiapan TKA > Kemajuan untuk orang tua. Setelah itu kirim buktinya ke nomor ini.`
   const tulis = (...b: (string | null)[]) => b.filter(Boolean).join('\n\n')
   const pesan = (hari: number, judul: string, butuhHarga: boolean, teks: string): PesanTrial => ({ hari, judul, tanggal: tambahHari(m.mulai, hari), teks, butuhHarga })
   return [
@@ -79,6 +81,7 @@ export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PA
       m.nilaiTryout !== null ? `Hasil Try Out 1: ${m.nilaiTryout} dari 100.${m.topik.length > 0 ? ` Yang dilatih lebih dulu: ${m.topik.join('; ')}. Ini petunjuk awal, karena tiap topik hanya diuji beberapa soal.` : ''}` : null,
       `Masuk di ${m.alamatMasuk} dengan kode ${m.kode}, lalu buka Persiapan TKA.`,
       `Kalau cocok dan ingin lanjut, biayanya ${biaya}. Kalau tidak, latihannya berhenti sendiri dan tidak ada tagihan.`,
+      `Dengan masuk memakai kode ini, Bapak/Ibu mengizinkan kami menyimpan data latihan ${m.nama}. Penjelasannya di ${new URL('/privasi', m.alamatMasuk).href}.`,
     )),
     pesan(3, 'Bantu mulai', false, tulis(
       `${salam} ${fakta}`,
@@ -93,11 +96,12 @@ export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PA
       `${salam} ${fakta}`,
       contoh,
       `Masa gratisnya sampai ${akhir}. Apakah ${m.nama} ingin lanjut sampai ${tka}? Biayanya ${biaya}, termasuk Tes Perkembangan berisi 30 soal baru. Hasil tes bisa naik atau turun, dan dipakai untuk mengatur latihan berikutnya.`,
-      'Kalau ingin lanjut, balas pesan ini, nanti kami kirim cara pembayarannya.',
+      caraBayar,
     )),
     pesan(LAMA_TRIAL_HARI - 1, 'Hari terakhir', true, tulis(
       `${salam} Hari ini hari terakhir masa gratis Persiapan TKA ${m.nama}. ${fakta}`,
-      `Untuk lanjut, biayanya ${biaya}. Balas "lanjut" dan kami kirim cara pembayarannya.`,
+      `Untuk lanjut, biayanya ${biaya}.`,
+      caraBayar,
       'Kalau belum, tidak apa-apa. Latihannya berhenti, tidak ada tagihan, dan catatan kemajuannya tetap bisa dibuka.',
     )),
   ]

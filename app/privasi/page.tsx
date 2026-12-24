@@ -1,0 +1,61 @@
+import type { Metadata } from 'next'
+import Image from 'next/image'
+import { NOMOR_WA_ADMIN, tautanWaAdmin } from '@/lib/kontak'
+
+export const metadata: Metadata = { title: 'Privasi · Bimbel Tera' }
+
+const BAGIAN: [string, string[]][] = [
+  ['Data yang kami simpan', [
+    'Nama anak, jenjang, dan sekolah bila diisi.',
+    'Nama dan nomor WhatsApp orang tua atau wali.',
+    'Jawaban, nilai, dan waktu pengerjaan try out serta latihan.',
+    'Catatan pembayaran paket: jumlah, tanggal, dan caranya. Kami tidak menyimpan nomor kartu atau PIN.',
+  ]],
+  ['Untuk apa', [
+    'Menyusun latihan yang sesuai kemampuan anak dan menampilkan hasilnya.',
+    'Mengabari orang tua tentang latihan, hasil, dan paket lewat WhatsApp.',
+    'Memperbaiki soal, misalnya soal yang terlalu banyak dijawab salah.',
+  ]],
+  ['Siapa yang bisa melihat', [
+    'Siapa pun yang memegang kode peserta anak. Simpan kodenya seperti kata sandi.',
+    'Admin dan tutor Bimbel Tera yang mengurus peserta.',
+    'Penyedia layanan tempat aplikasi dan datanya disimpan, hanya untuk menjalankan aplikasi. Servernya bisa berada di luar Indonesia.',
+    'Kami tidak menjual data anak dan tidak memakainya untuk iklan pihak lain.',
+  ]],
+  ['Hak orang tua', [
+    'Data anak didaftarkan oleh atau dengan izin orang tua atau walinya.',
+    'Orang tua boleh meminta melihat, membetulkan, atau menghapus data anaknya, juga meminta kode baru bila kodenya tersebar.',
+    'Data yang dihapus tidak bisa dikembalikan. Catatan pembayaran bisa tetap kami simpan untuk pembukuan.',
+  ]],
+]
+
+/** Penjelasan privasi untuk orang tua. Publik, tanpa login. Isinya harus sesuai dengan yang benar-benar disimpan. */
+export default function Privasi() {
+  return (
+    <div className="min-h-screen bg-slate-100">
+      <main className="mx-auto max-w-xl space-y-6 px-4 py-8 text-slate-800 sm:px-6">
+        <div className="flex items-center gap-2">
+          <Image src="/logo-icon.png" alt="" width={28} height={28} />
+          <p className="text-lg font-bold text-slate-900">Bimbel Tera</p>
+        </div>
+        <div>
+          <h1 className="text-2xl font-extrabold text-slate-900">Privasi peserta</h1>
+          <p className="mt-1 text-base leading-relaxed">Berlaku untuk try out dan Persiapan TKA. Diperbarui 24 Desember 2026.</p>
+        </div>
+        {BAGIAN.map(([judul, isi]) => (
+          <section key={judul}>
+            <h2 className="text-lg font-extrabold text-slate-900">{judul}</h2>
+            <ul className="mt-2 list-disc space-y-1.5 pl-5 text-base leading-relaxed">
+              {isi.map((x) => (
+                <li key={x}>{x}</li>
+              ))}
+            </ul>
+          </section>
+        ))}
+        <p className="text-base leading-relaxed">
+          Pertanyaan atau permintaan: <a className="font-bold text-tera-tua underline underline-offset-4" href={tautanWaAdmin('Halo Bimbel Tera, saya ingin bertanya tentang data anak saya.')} target="_blank" rel="noopener noreferrer">WhatsApp +{NOMOR_WA_ADMIN}</a>
+        </p>
+      </main>
+    </div>
+  )
+}

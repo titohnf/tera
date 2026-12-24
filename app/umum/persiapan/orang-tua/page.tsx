@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { KartuPekan, Kartu } from '@/components/persiapan/BerandaPersiapan'
 import IsiSoal from '@/components/belajar/IsiSoal'
 import { tautanWaAdmin } from '@/lib/kontak'
@@ -58,9 +59,9 @@ export default async function UntukOrangTua() {
         <Kartu className="space-y-3">
           <p className="text-base font-extrabold text-slate-900">{habis ? 'Masa coba gratis sudah selesai' : `Coba gratis sampai ${tanggalPanjang(r.trialSampai)}`}</p>
           <p className="text-base leading-relaxed text-slate-700">{habis ? 'Latihan baru berhenti, catatannya tetap bisa dibuka.' : 'Sesudah itu latihannya berhenti sendiri.'} Tidak ada tagihan bila tidak dilanjutkan. Paket ini khusus Matematika.</p>
-          <a href={tautanWaAdmin(`Halo Bimbel Tera, saya orang tua ${nama} (kode peserta ${kode}). Saya ingin melanjutkan Persiapan TKA Matematika sampai hari TKA. Mohon info biaya dan cara pembayarannya.`)} target="_blank" rel="noopener noreferrer" className={`flex min-h-12 items-center justify-center px-5 text-center text-base font-extrabold text-tera-tua ${KARTU_TEKAN}`}>
-            Lanjut sampai TKA
-          </a>
+          <Link href="/umum/persiapan/bayar" className={`flex min-h-12 items-center justify-center px-5 text-center text-base font-extrabold text-tera-tua ${KARTU_TEKAN}`}>
+            Lanjut sampai TKA: biaya dan cara bayar
+          </Link>
         </Kartu>
       )}
 

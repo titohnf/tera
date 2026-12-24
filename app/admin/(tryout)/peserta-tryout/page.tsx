@@ -1,9 +1,10 @@
 import { createAdminClient } from '@/lib/supabase/server-admin'
-import { buatKodeSiswaBimbel, tambahPesertaTryOut, tautkanPesertaKeSiswa, ubahRencanaTka } from '@/lib/actions/admin/peserta-tryout'
+import { buatKodeSiswaBimbel, catatPembayaranTka, tambahPesertaTryOut, tautkanPesertaKeSiswa, ubahRencanaTka } from '@/lib/actions/admin/peserta-tryout'
 import { TRYOUT_URL_PUBLIK } from '@/lib/tryout/alamat'
 import { muatPosisi, ringkasanUntukAdmin } from '@/lib/persiapan-tka/data'
 import PesanTrialAdmin from '@/components/persiapan/PesanTrialAdmin'
-import { kalimatContoh, LAMA_TRIAL_HARI, pesanSekarang, susunPesanTrial, trialHabis, type PesanTrial } from '@/lib/persiapan-tka/trial'
+import { METODE, type Metode } from '@/lib/persiapan-tka/pembayaran'
+import { HARGA_PAKET, rupiah, tanggalPanjang, kalimatContoh, LAMA_TRIAL_HARI, pesanSekarang, susunPesanTrial, trialHabis, type PesanTrial } from '@/lib/persiapan-tka/trial'
 import { susunPesanKemajuan } from '@/lib/persiapan-tka/kemajuan'
 
 export const metadata = { title: 'Peserta Try Out' }
@@ -56,6 +57,12 @@ export default async function PesertaTryOutPage() {
   if (ids.length > 0) {
     const { data: rc } = await admin.from('tka_rencana').select('learner_id,status,hari_ke').eq('mapel', 'Matematika').in('learner_id', ids)
     for (const r of (rc ?? []) as { learner_id: string; status: string; hari_ke: number }[]) statusTka.set(r.learner_id, `${r.status}:${r.hari_ke}`)
+  }
+
+  const bayar = new Map<string, { nominal: number; metode: Metode; dibayar_pada: string }>()
+  if (ids.length > 0) {
+    const { data: by } = await admin.from('tka_pembayaran').select('learner_id,nominal,metode,dibayar_pada').in('learner_id', ids).order('dibuat_pada')
+    for (const b of (by ?? []) as { learner_id: string; nominal: number; metode: Metode; dibayar_pada: string }[]) bayar.set(b.learner_id, b)
   }
 
   // Pesan ringkasan kemajuan untuk orang tua, hanya untuk rencana yang sudah berjalan (ada sesi).
@@ -260,11 +267,6 @@ export default async function PesertaTryOutPage() {
                         Kirim ringkasan kemajuan lewat WhatsApp
                       </a>
                     )}
-                    {trial.has(p.id) && (
-                      <button name="aksi" value="bayar" type="submit" className="rounded-lg bg-green-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-green-700">
-                        Sudah bayar, lanjutkan
-                      </button>
-                    )}
                     {!statusTka.has(p.id) && (
                       <button name="aksi" value="trial" type="submit" className="rounded-lg bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700">
                         Mulai trial {LAMA_TRIAL_HARI} hari
@@ -279,6 +281,33 @@ export default async function PesertaTryOutPage() {
                         {statusTka.has(p.id) ? 'Lanjutkan yang dijeda' : 'Buka paket penuh'}
                       </button>
                     )}
+                  </form>
+                )}
+                {bayar.has(p.id) && (
+                  <p className="mt-2 text-sm font-medium text-green-700">
+                    Lunas {rupiah(bayar.get(p.id)!.nominal)}, {tanggalPanjang(bayar.get(p.id)!.dibayar_pada)} ({METODE[bayar.get(p.id)!.metode]})
+                  </p>
+                )}
+                {trial.has(p.id) && (
+                  <form action={catatPembayaranTka} className="mt-3 flex flex-wrap items-end gap-3 rounded-xl bg-green-50 p-4 text-sm">
+                    <input type="hidden" name="learner_id" value={p.id} />
+                    <label className="text-gray-700">
+                      Jumlah (Rp)
+                      <input name="nominal" required inputMode="numeric" defaultValue={HARGA_PAKET ?? ''} className="mt-1 block w-28 rounded-lg border border-slate-300 bg-white px-3 py-1.5" />
+                    </label>
+                    <label className="text-gray-700">
+                      Cara
+                      <select name="metode" defaultValue="transfer" className="mt-1 block rounded-lg border border-slate-300 bg-white px-3 py-1.5">
+                        {Object.entries(METODE).map(([k, v]) => (
+                          <option key={k} value={k}>{v}</option>
+                        ))}
+                      </select>
+                    </label>
+                    <label className="text-gray-700">
+                      Tanggal bayar
+                      <input name="tanggal" type="date" required defaultValue={hariIni} max={hariIni} className="mt-1 block rounded-lg border border-slate-300 bg-white px-3 py-1.5" />
+                    </label>
+                    <button type="submit" className="rounded-lg bg-green-600 px-3 py-2 font-medium text-white hover:bg-green-700">Uang sudah masuk, lanjutkan paket</button>
                   </form>
                 )}
                 {trial.has(p.id) && <PesanTrialAdmin t={trial.get(p.id)!} wa={p.wa} />}

@@ -35,3 +35,8 @@ test('pesan yang jatuh tempo mengikuti kalender', () => {
   const h = (t) => pesanSekarang(p, m.mulai, t).hari
   assert.deepEqual(['2027-01-01', '2027-01-03', '2027-01-04', '2027-01-08', '2027-01-11', '2027-01-14', '2027-01-20'].map(h), [0, 0, 3, 7, 10, 13, 13])
 })
+test('cara bayar hanya di pesan tawaran dan hari terakhir; izin data di pesan pertama', () => {
+  const p = susunPesanTrial(m, 99000)
+  assert.deepEqual(p.map((x) => x.teks.includes('7253105202')), [false, false, false, true, true])
+  assert.match(p[0].teks, /https:\/\/contoh\.test\/privasi/)
+})

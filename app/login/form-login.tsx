@@ -118,6 +118,9 @@ function FormLogin({ tampilan, hrefLawan }: { tampilan: Tampilan; hrefLawan: str
                 Hubungi admin
               </a>
             </p>
+            <p className="text-center text-sm text-gray-500">
+              <a href="/privasi" className="hover:underline">Privasi peserta</a>
+            </p>
           </form>
         ) : (
         <>

@@ -6,6 +6,7 @@ import { revalidatePath } from 'next/cache'
 import { akhirHariWib } from '@/lib/tryout/paket'
 import { TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
 import { akhirTrial } from '@/lib/persiapan-tka/trial'
+import { bacaIsianBayar } from '@/lib/persiapan-tka/pembayaran'
 
 /**
  * Peserta try out dari luar bimbel: dibuatkan kode, dan ditautkan ke akun
@@ -174,7 +175,7 @@ export async function ubahRencanaTka(formData: FormData): Promise<void> {
   if (!ctx) return
   const learnerId = String(formData.get('learner_id') ?? '')
   const aksi = String(formData.get('aksi') ?? '')
-  if (!learnerId || !['trial', 'buka', 'jeda', 'bayar'].includes(aksi)) return
+  if (!learnerId || !['trial', 'buka', 'jeda'].includes(aksi)) return
   const { data: ada } = await ctx.admin
     .from('tka_rencana')
     .select('id,status')
@@ -193,16 +194,48 @@ export async function ubahRencanaTka(formData: FormData): Promise<void> {
       const { error } = await ctx.admin.from('tka_rencana').insert({ learner_id: learnerId, mapel: 'Matematika', jenjang: 'SD', tanggal_tka: TANGGAL_TKA_SD_2027, mulai, trial_sampai: akhirTrial(mulai) })
       if (error) throw new Error(`Trial gagal dibuka: ${error.message}`)
     }
-  } else if (aksi === 'bayar') {
-    if (r) {
-      const { error } = await ctx.admin.from('tka_rencana').update({ trial_sampai: null, status: 'aktif' }).eq('id', r.id)
-      if (error) throw new Error(`Paket gagal dilanjutkan: ${error.message}`)
-    }
   } else if (aksi === 'buka') {
     if (r && r.status === 'jeda') await ctx.admin.from('tka_rencana').update({ status: 'aktif' }).eq('id', r.id)
     else if (!r) await ctx.admin.from('tka_rencana').insert({ learner_id: learnerId, mapel: 'Matematika', jenjang: 'SD', tanggal_tka: TANGGAL_TKA_SD_2027 })
   } else if (r && r.status === 'aktif') {
     await ctx.admin.from('tka_rencana').update({ status: 'jeda' }).eq('id', r.id)
+  }
+  revalidatePath('/admin/peserta-tryout')
+}
+
+/**
+ * Mencatat uang masuk dan mengubah trial menjadi paket penuh. Trial dilepas lebih dulu dengan syarat "masih trial",
+ * jadi tombol yang terkirim dua kali tidak menggandakan catatan; bila catatannya gagal, trialnya dikembalikan.
+ */
+export async function catatPembayaranTka(formData: FormData): Promise<void> {
+  const ctx = await verifyAdmin()
+  if (!ctx) return
+  const learnerId = String(formData.get('learner_id') ?? '')
+  const hariIni = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10)
+  const isian = bacaIsianBayar(String(formData.get('nominal') ?? ''), String(formData.get('metode') ?? ''), String(formData.get('tanggal') ?? ''), hariIni)
+  if (!learnerId) return
+  if (!isian) throw new Error('Pembayaran belum dicatat: periksa jumlah, cara bayar, dan tanggalnya.')
+  const { data: ada } = await ctx.admin
+    .from('tka_rencana')
+    .select('id,status,trial_sampai')
+    .eq('learner_id', learnerId)
+    .eq('mapel', 'Matematika')
+    .in('status', ['aktif', 'jeda'])
+    .not('trial_sampai', 'is', null)
+    .order('dibuat_pada', { ascending: false })
+    .limit(1)
+    .maybeSingle()
+  const r = ada as { id: string; status: string; trial_sampai: string } | null
+  if (!r) return
+  const { data: dilepas, error } = await ctx.admin.from('tka_rencana').update({ trial_sampai: null, status: 'aktif' }).eq('id', r.id).not('trial_sampai', 'is', null).select('id')
+  if (error) throw new Error(`Paket gagal dilanjutkan: ${error.message}`)
+  if ((dilepas ?? []).length === 0) return
+  const { error: galat } = await ctx.admin
+    .from('tka_pembayaran')
+    .insert({ learner_id: learnerId, rencana_id: r.id, nominal: isian.nominal, metode: isian.metode, dibayar_pada: isian.tanggal, dicatat_oleh: ctx.user.id })
+  if (galat) {
+    await ctx.admin.from('tka_rencana').update({ trial_sampai: r.trial_sampai, status: r.status }).eq('id', r.id)
+    throw new Error(`Pembayaran belum tercatat: ${galat.message}`)
   }
   revalidatePath('/admin/peserta-tryout')
 }
