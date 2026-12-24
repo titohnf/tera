@@ -34,7 +34,7 @@ const nextConfig: NextConfig = {
    * '/tryout'`, jadi jalurnya diteruskan apa adanya.
    */
   async rewrites() {
-    const sora = (process.env.SORA_ORIGIN ?? 'https://sora-bimbeltera.vercel.app').replace(/\/$/, '')
+    const sora = (process.env.SORA_ORIGIN ?? 'https://sora-teralearningcenter.vercel.app').replace(/\/$/, '')
     return {
       // Halaman hasil peserta (/tryout/hasil) kini dilayani Tera sendiri, supaya tampilannya satu kode
       // dengan hasil di akun keluarga. Sisanya (/tryout/q, /tryout/dashboard, dan seterusnya) tetap ke Sora.
@@ -49,6 +49,8 @@ const nextConfig: NextConfig = {
       // Tautan try out lama yang beredar di alamat Sora ("sora.bimbeltera.com/q/<kode>"): alamat itu
       // kini dilayani Tera, dan Sora tinggal di bawah /tryout (lihat rewrites di atas).
       { source: '/q/:path*', destination: '/tryout/q/:path*', permanent: false },
+      // Peserta tanpa identitas: Sora mengalihkan ke /tryout/masuk, dan di sini diantar ke /login pada alamat yang sama.
+      { source: '/tryout/masuk', destination: '/login', permanent: false },
       { source: '/hasil', destination: '/tryout/hasil', permanent: false },
       { source: '/hasil/:path*', destination: '/tryout/hasil/:path*', permanent: false },
       { source: '/dashboard/:path*', destination: '/tryout/dashboard/:path*', permanent: false },
