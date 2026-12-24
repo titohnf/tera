@@ -10,6 +10,7 @@ import { sudahDibayar, type PayslipPaidRow } from '@/lib/payslip-bayar'
 import { getSessionCompletionStatus } from '@/lib/actions/session-completion'
 import { splitClassName, splitClassPrefix } from '@/lib/format-class-name'
 import { sesiBermateriKurikulum } from '@/lib/materi-sesi'
+import { sesiMilikTutor } from '@/lib/sesi-tutor'
 import { semuaHalaman } from '@/lib/curriculum-topics-semua'
 
 type ClassRow = {
@@ -208,7 +209,7 @@ export default async function TutorClassesPage({
   const classIds = allClasses.map(c => c.id)
 
   type StudentCountRow = { class_id: string; profiles: { nickname: string | null; full_name: string } | null }
-  type SessionRow = { class_id: string; subject_id: string | null; status: string }
+  type SessionRow = { class_id: string; subject_id: string | null; tutor_id: string; status: string }
   type SlotRow = { class_id: string; day_of_week: number | null; subject_ids: string[] }
 
   // Batch 3: depends on teachingSessionIds/classIds from batches 1-2, but
@@ -247,7 +248,7 @@ export default async function TutorClassesPage({
     classIds.length > 0
       ? semuaHalaman((dari, sampai) => admin
           .from('sessions')
-          .select('class_id, subject_id, status')
+          .select('class_id, subject_id, tutor_id, status')
           .in('class_id', classIds)
           .neq('status', 'cancelled')
           .order('id')
@@ -364,8 +365,7 @@ export default async function TutorClassesPage({
 
   // Kemajuan dihitung dari sesi yang benar-benar dijadwalkan, bukan perkiraan
   // slot per minggu x jumlah minggu. Aturannya sama dengan halaman detail
-  // kelas: hanya mapel yang dipegang tutor ini (semua mapel bila slotnya tidak
-  // mencatat tutor), termasuk sesi yang digantikan, tanpa sesi yang dibatalkan.
+  // kelas (`sesiMilikTutor`), tanpa sesi yang dibatalkan.
   const mapelTutorPerKelas = new Map<string, Set<string>>()
   for (const slot of tutorSlots) {
     const mapel = mapelTutorPerKelas.get(slot.class_id) ?? new Set<string>()
@@ -374,8 +374,7 @@ export default async function TutorClassesPage({
   }
   const kemajuanPerKelas = new Map<string, { completed: number; target: number }>()
   for (const s of sesiKelas ?? []) {
-    const mapel = mapelTutorPerKelas.get(s.class_id)
-    if (mapel?.size && !(s.subject_id && mapel.has(s.subject_id))) continue
+    if (!sesiMilikTutor(s, mapelTutorPerKelas.get(s.class_id), user.id)) continue
     const k = kemajuanPerKelas.get(s.class_id) ?? { completed: 0, target: 0 }
     k.target += 1
     if (s.status === 'completed') k.completed += 1

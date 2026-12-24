@@ -7,6 +7,7 @@ import ClassDetailLayout from '@/components/classes/ClassDetailLayout'
 import HorizontalScrollShadow from '@/components/classes/HorizontalScrollShadow'
 import type { SessionCounts } from '@/components/sessions/SessionStatusChips'
 import { sesiBermateriKurikulum } from '@/lib/materi-sesi'
+import { sesiMilikTutor } from '@/lib/sesi-tutor'
 import { getSessionDisplayStatus } from '@/lib/session-status'
 import { getSessionCompletionStatus } from '@/lib/actions/session-completion'
 import { sudahDibayar, type PayslipPaidRow } from '@/lib/payslip-bayar'
@@ -376,9 +377,7 @@ export default async function TutorClassDetailPage({
     for (const s of sessionsRaw ?? []) {
       addTutorSubject(s.subject_id, s.tutor_id, s.profiles?.full_name ?? null, s.profiles?.avatar_url ?? null, s.profiles?.is_active ?? true)
     }
-    const sessions = ownSubjectIds.size > 0
-      ? (sessionsRaw ?? []).filter(s => s.subject_id && ownSubjectIds.has(s.subject_id))
-      : sessionsRaw ?? []
+    const sessions = (sessionsRaw ?? []).filter(s => sesiMilikTutor(s, ownSubjectIds, user.id))
     const sessionIds = sessions.map(s => s.id)
 
     const coveredByTutorName = new Map(
