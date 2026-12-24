@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { createCurriculumResource, deleteCurriculumResource } from '@/lib/actions/admin/curriculum-resources'
 import { extractDriveFileId } from '@/lib/curriculum-resource-links'
@@ -314,6 +315,7 @@ async function semuaBaris<T>(
 }
 
 export default async function MateriLatihanSoalPage() {
+  await wajibAdmin()
   const admin = createAdminClient()
 
   // Boleh kosong: Sora adalah aplikasi terpisah, dan tanpa alamatnya baris

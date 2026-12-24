@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import Link from 'next/link'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { getTutorGroupsForDate, buildDailyMessageText, formatDateLabel, todayWib } from '@/lib/daily-message'
@@ -8,6 +9,7 @@ export default async function DailyMessagePage({
 }: {
   searchParams: Promise<{ date?: string }>
 }) {
+  await wajibAdmin()
   const { date: dateParam } = await searchParams
   const date = dateParam ?? todayWib()
 

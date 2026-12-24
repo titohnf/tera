@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import Link from 'next/link'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import TautanLaporanSiswa from '@/components/admin/laporan-bulanan/TautanLaporanSiswa'
@@ -14,6 +15,7 @@ export default async function LaporanBulananPage({
 }: {
   searchParams: Promise<{ student_id?: string; month?: string; periode?: string }>
 }) {
+  await wajibAdmin()
   const { student_id, month, periode } = await searchParams
   const now = new Date()
   const selectedMonth = month ?? `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}`

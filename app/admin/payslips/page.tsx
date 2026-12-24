@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import Link from 'next/link'
 import MetricCard from '@/components/dashboard/MetricCard'
@@ -17,6 +18,7 @@ export default async function PayslipsPage({
 }: {
   searchParams: Promise<{ month?: string; status?: string; q?: string }>
 }) {
+  await wajibAdmin()
   const { month = '', status = '', q = '' } = await searchParams
   const now = new Date()
   const currentYear = now.getFullYear()

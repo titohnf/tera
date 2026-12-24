@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { createSession } from '@/lib/actions/admin/sessions'
 import SessionForm from '@/components/admin/sessions/SessionForm'
@@ -5,6 +6,7 @@ import { semuaHalaman } from '@/lib/curriculum-topics-semua'
 import Link from 'next/link'
 
 export default async function NewSessionPage() {
+  await wajibAdmin()
   const admin = createAdminClient()
 
   const [{ data: classes }, { data: tutors }, { data: subjects }, { data: curriculumTopics }] = await Promise.all([

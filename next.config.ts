@@ -23,7 +23,21 @@ const nextConfig: NextConfig = {
     return [
       {
         source: '/:path*',
-        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }],
+        headers: [
+          { key: 'X-Robots-Tag', value: 'noindex, nofollow' },
+          // Halaman kita tidak boleh dibingkai situs lain (penipuan klik), dan alamatnya, yang bisa memuat kode
+          // peserta (`?kode=`), tidak ikut terkirim ke situs luar.
+          { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'Strict-Transport-Security', value: 'max-age=31536000' },
+          { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=()' },
+        ],
+      },
+      {
+        // Berkas materi membawa kebijakannya sendiri yang lebih ketat, jadi dikecualikan.
+        source: '/((?!api/materi/).*)',
+        headers: [{ key: 'Content-Security-Policy', value: "frame-ancestors 'self'; base-uri 'self'; object-src 'none'" }],
       },
     ]
   },

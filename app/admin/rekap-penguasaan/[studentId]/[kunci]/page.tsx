@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import RincianTopikAdmin from '@/components/admin/laporan-bulanan/RincianTopikAdmin'
 
 export const metadata = { title: 'Rincian Topik' }
@@ -8,6 +9,7 @@ export default async function RincianAdminPage({
 }: {
   params: Promise<{ studentId: string; kunci: string }>
 }) {
+  await wajibAdmin()
   const { studentId, kunci } = await params
   return <RincianTopikAdmin studentId={studentId} kunci={kunci} dari="mandiri" />
 }

@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import Link from 'next/link'
 import MetricCard from '@/components/dashboard/MetricCard'
@@ -26,6 +27,7 @@ export default async function ClassesPage({
 }: {
   searchParams: Promise<{ level?: string; status?: string; type?: string; q?: string; bulan?: string }>
 }) {
+  await wajibAdmin()
   const {
     level: levelFilter = '',
     status: rawStatus,

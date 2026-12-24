@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import Link from 'next/link'
 import MonthSelect from '@/components/admin/attendance/MonthSelect'
@@ -12,6 +13,7 @@ export default async function AttendancePage({
 }: {
   searchParams: Promise<{ class_id?: string; month?: string }>
 }) {
+  await wajibAdmin()
   const { class_id, month } = await searchParams
   const admin = createAdminClient()
   const now = new Date()

@@ -1,3 +1,4 @@
+import { adminAtauNull } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { type NextRequest, NextResponse } from 'next/server'
 
@@ -14,6 +15,8 @@ function row(cells: (string | null | undefined)[]): string {
 }
 
 export async function GET(req: NextRequest) {
+  // Rute tidak dilindungi rangka `app/admin/layout.tsx`: berkas ini memuat kontak seluruh siswa, jadi diperiksa di sini.
+  if (!(await adminAtauNull())) return new Response('Tidak berhak', { status: 403 })
   const { searchParams } = req.nextUrl
   const q           = searchParams.get('q') ?? ''
   const status      = searchParams.get('status') ?? ''

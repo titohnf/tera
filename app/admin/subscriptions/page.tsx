@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import LanggananManager, {
   type AkunRow,
@@ -21,6 +22,7 @@ export const metadata = { title: 'Langganan' }
  * tempat yang bisa tidak sinkron.
  */
 export default async function SubscriptionsPage() {
+  await wajibAdmin()
   const admin = createAdminClient()
 
   const [{ data: akun }, { data: langganan }] = await Promise.all([

@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { fetchCriticalEvaluationData } from '@/lib/supabase/studentCriticalQueries'
 import { evaluateBatchCritical } from '@/lib/studentCritical'
@@ -67,7 +68,8 @@ function KerangkaBagian({ tinggi }: { tinggi: string }) {
 
 // Kerangka halaman tampil seketika; bagian yang berat dimuat bertahap lewat
 // Suspense, dan kedua bagian mengambil datanya bersamaan.
-export default function AdminDashboard({ searchParams }: DashboardProps) {
+export default async function AdminDashboard({ searchParams }: DashboardProps) {
+  await wajibAdmin()
   const lastUpdatedAt = new Date().toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })
   return (
     <div className="space-y-5">

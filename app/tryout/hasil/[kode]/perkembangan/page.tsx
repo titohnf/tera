@@ -1,7 +1,7 @@
 import Link from "next/link";
-import { createClient } from "@/lib/supabase/server";
+import { hasilDariKode } from "@/lib/tryout/hasil-kode";
 import { PerkembanganHalaman } from "@/components/tryout/hasil/HasilView";
-import { ringkas, type HasilPesertaRpc } from "@/lib/tryout/ringkas-hasil";
+import { ringkas } from "@/lib/tryout/ringkas-hasil";
 
 export const metadata = { title: "Perkembangan per topik" };
 export const dynamic = "force-dynamic";
@@ -11,8 +11,7 @@ export default async function PerkembanganKodePage({ params, searchParams }: { p
   const { kode: mentah } = await params;
   const { mapel } = await searchParams;
   const kode = decodeURIComponent(mentah).toUpperCase();
-  const { data } = await (await createClient()).rpc("hasil_peserta_tryout", { p_kode: kode });
-  const hasil = (data as HasilPesertaRpc | null) ?? null;
+  const hasil = await hasilDariKode(kode);
 
   if (!hasil || hasil.paket.length === 0 || !mapel) {
     return (

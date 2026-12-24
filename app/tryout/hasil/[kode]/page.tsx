@@ -1,18 +1,16 @@
 import Link from "next/link";
-import { createClient } from "@/lib/supabase/server";
+import { hasilDariKode } from "@/lib/tryout/hasil-kode";
 import PitaBiru from "@/components/tryout/hasil/PitaBiru";
 import { NOMOR_WA_ADMIN } from "@/lib/kontak";
 import HasilView from "@/components/tryout/hasil/HasilView";
-import { ringkas, type HasilPesertaRpc } from "@/lib/tryout/ringkas-hasil";
+import { ringkas } from "@/lib/tryout/ringkas-hasil";
 
 export const metadata = { title: "Hasil Try Out" };
 export const dynamic = "force-dynamic";
 
 export default async function HasilKodePage({ params }: { params: Promise<{ kode: string }> }) {
   const { kode } = await params;
-  const supabase = await createClient();
-  const { data } = await supabase.rpc("hasil_peserta_tryout", { p_kode: decodeURIComponent(kode) });
-  const hasil = (data as HasilPesertaRpc | null) ?? null;
+  const hasil = await hasilDariKode(decodeURIComponent(kode));
 
   return (
     <div className="flex min-h-screen flex-col bg-[#eef3f8]">

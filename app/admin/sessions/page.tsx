@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import Link from 'next/link'
 import SessionCalendar from '@/components/sessions/SessionCalendar'
@@ -8,6 +9,7 @@ export default async function SessionsPage({
 }: {
   searchParams: Promise<{ year?: string; month?: string }>
 }) {
+  await wajibAdmin()
   const params = await searchParams
   const now = new Date()
   const year  = params.year  ? parseInt(params.year)  : now.getFullYear()

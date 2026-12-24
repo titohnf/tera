@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import InvoiceForm from '@/components/admin/invoices/InvoiceForm'
 
@@ -36,6 +37,7 @@ export default async function NewInvoicePage({
 }: {
   searchParams: Promise<{ student_id?: string }>
 }) {
+  await wajibAdmin()
   const { student_id: initialStudentId } = await searchParams
   const admin = createAdminClient()
 

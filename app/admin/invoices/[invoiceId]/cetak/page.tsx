@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { notFound } from 'next/navigation'
 import Letterhead from '@/components/admin/print/Letterhead'
@@ -40,6 +41,7 @@ export async function generateMetadata({
 }: {
   params: Promise<{ invoiceId: string }>
 }): Promise<Metadata> {
+  await wajibAdmin()
   const { invoiceId } = await params
   const admin = createAdminClient()
   const { data: invoice } = await admin
@@ -58,6 +60,7 @@ export default async function PrintInvoicePage({
   params: Promise<{ invoiceId: string }>
   searchParams: Promise<{ preview?: string; print?: string }>
 }) {
+  await wajibAdmin()
   const { invoiceId } = await params
   const { preview, print } = await searchParams
   const isPreview = preview === '1'

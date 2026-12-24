@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import Link from 'next/link'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { buatJadwal } from '@/lib/actions/admin/jadwal-tryout'
@@ -21,6 +22,7 @@ interface BarisJadwal {
  * Isi dan jam diatur di halaman jadwalnya. Jam diisi dalam WIB.
  */
 export default async function JadwalTryOutPage({ searchParams }: { searchParams: Promise<{ galat?: string }> }) {
+  await wajibAdmin()
   const { galat } = await searchParams
   const admin = createAdminClient()
   const { data, error } = await admin

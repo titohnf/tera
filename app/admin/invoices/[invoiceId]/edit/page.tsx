@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
@@ -8,6 +9,7 @@ export default async function InvoiceEditPage({
 }: {
   params: Promise<{ invoiceId: string }>
 }) {
+  await wajibAdmin()
   const { invoiceId } = await params
   const admin = createAdminClient()
 

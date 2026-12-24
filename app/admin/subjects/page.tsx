@@ -1,7 +1,9 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import SubjectManager from '@/components/admin/subjects/SubjectManager'
 
 export default async function SubjectsPage() {
+  await wajibAdmin()
   const admin = createAdminClient()
 
   const [{ data: subjects }, { data: classes }] = await Promise.all([

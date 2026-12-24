@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import Link from 'next/link'
 import MonthSelect from '@/components/admin/attendance/MonthSelect'
@@ -32,6 +33,7 @@ export default async function FinancePage({
 }: {
   searchParams: Promise<{ month?: string; tren?: string; proyeksi?: string }>
 }) {
+  await wajibAdmin()
   const { month: rawMonth, tren: rawTren, proyeksi: rawProyeksi } = await searchParams
   const period = parseFinancePeriod(rawMonth)
   const isAllTime = period.kind === 'all'

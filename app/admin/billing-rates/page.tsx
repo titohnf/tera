@@ -1,8 +1,10 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import BillingRatesPageClient from '@/components/admin/billing-rates/BillingRatesPageClient'
 import type { BillingRate, BillingRatePeriod } from '@/lib/actions/admin/billing-rates'
 
 export default async function BillingRatesPage() {
+  await wajibAdmin()
   const admin = createAdminClient()
 
   const [{ data: periods }, { data: allRates }] = await Promise.all([

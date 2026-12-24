@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import Link from 'next/link'
 
@@ -20,6 +21,7 @@ type SchemeRow = {
 }
 
 export default async function PricingPage() {
+  await wajibAdmin()
   const admin = createAdminClient()
 
   const [{ data: classes }, { data: schemes }] = await Promise.all([

@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { semuaHalaman } from '@/lib/curriculum-topics-semua'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import Link from 'next/link'
@@ -58,6 +59,7 @@ function SectionHeader({ title }: { title: string }) {
 }
 
 export default async function AnalyticsPage() {
+  await wajibAdmin()
   const admin = createAdminClient()
   const now = new Date()
   const month = currentMonthWib(now)

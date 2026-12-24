@@ -1,8 +1,5 @@
 import { createAdminClient } from '@/lib/supabase/server-admin'
-
-// Tanpa 0/O, 1/I/L: kode diketik anak dari kertas atau pesan WhatsApp.
-const ALFABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789'
-const buatKode = () => Array.from({ length: 6 }, () => ALFABET[Math.floor(Math.random() * ALFABET.length)]).join('')
+import { buatKode } from '@/lib/kode-peserta'
 
 /**
  * Kode try out seorang siswa bimbel, dibuatkan bila belum ada (dan baris `learners`-nya

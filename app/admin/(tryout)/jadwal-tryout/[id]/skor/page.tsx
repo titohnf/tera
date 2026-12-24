@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { createAdminClient } from '@/lib/supabase/server-admin'
@@ -26,6 +27,7 @@ export default async function SkorLangsungJadwalPage({
   params: Promise<{ id: string }>
   searchParams: Promise<{ jenjang?: string; mapel?: string; urut?: string }>
 }) {
+  await wajibAdmin()
   const { id } = await params
   const { jenjang: fJenjang, mapel: fMapel, urut } = await searchParams
   const admin = createAdminClient()

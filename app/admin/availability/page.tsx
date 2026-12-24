@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import Link from 'next/link'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import AvailabilityFilter from '@/components/admin/availability/AvailabilityFilter'
@@ -24,6 +25,7 @@ export default async function AvailabilityPage({
 }: {
   searchParams: Promise<{ subject_id?: string; days?: string; time?: string; level?: string; q?: string }>
 }) {
+  await wajibAdmin()
   const { subject_id, days: daysParam, time, level, q } = await searchParams
   const admin = createAdminClient()
 

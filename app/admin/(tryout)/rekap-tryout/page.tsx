@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import Link from 'next/link'
 import { muatRekap, saring } from '@/lib/reports/rekap-tryout'
 import { urutMapel } from '@/lib/tryout/paket'
@@ -19,6 +20,7 @@ export default async function RekapTryOutPage({
 }: {
   searchParams: Promise<{ jenjang?: string; urut?: string; arah?: string }>
 }) {
+  await wajibAdmin()
   const sp = await searchParams
   const rekap = await muatRekap()
   const jenjang = sp.jenjang && rekap.jenjang.includes(sp.jenjang) ? sp.jenjang : null

@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import Link from 'next/link'
 import { getSessionCompletionStatus } from '@/lib/actions/session-completion'
 import { createAdminClient } from '@/lib/supabase/server-admin'
@@ -24,6 +25,7 @@ export default async function PayrollReviewPage({
 }: {
   searchParams: Promise<{ month?: string; status?: string }>
 }) {
+  await wajibAdmin()
   const { month, status } = await searchParams
   const now = new Date()
   const selectedMonth = month ?? `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}`

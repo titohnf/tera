@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
@@ -6,6 +7,7 @@ import SalarySchemeForm from '@/components/admin/pricing/SalarySchemeForm'
 import type { SalarySchemeRow } from '@/lib/types/database'
 
 export default async function ClassPricingPage({ params }: { params: Promise<{ classId: string }> }) {
+  await wajibAdmin()
   const { classId } = await params
   const admin = createAdminClient()
 

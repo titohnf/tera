@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { notFound } from 'next/navigation'
 import PrintButton from '@/components/admin/invoices/PrintButton'
@@ -17,6 +18,7 @@ export default async function PrintPayslipPage({
 }: {
   params: Promise<{ payslipId: string }>
 }) {
+  await wajibAdmin()
   const { payslipId } = await params
   const admin = createAdminClient()
 

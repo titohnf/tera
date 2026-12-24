@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
@@ -5,6 +6,7 @@ import MarkPaidForm from '@/components/admin/payments/MarkPaidForm'
 import { cancelPayment } from '@/lib/actions/admin/payments'
 
 export default async function PaymentDetailPage({ params }: { params: Promise<{ paymentId: string }> }) {
+  await wajibAdmin()
   const { paymentId } = await params
   const admin = createAdminClient()
 

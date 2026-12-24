@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { updateClass } from '@/lib/actions/admin/classes'
 import { notFound } from 'next/navigation'
@@ -16,6 +17,7 @@ type EnrollmentRow = {
 }
 
 export default async function EditClassPage({ params }: { params: Promise<{ classId: string }> }) {
+  await wajibAdmin()
   const { classId } = await params
   const admin = createAdminClient()
 

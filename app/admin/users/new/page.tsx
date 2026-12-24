@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import CreateUserForm from '@/components/admin/users/CreateUserForm'
 import Link from 'next/link'
 import { createAdminClient } from '@/lib/supabase/server-admin'
@@ -13,6 +14,7 @@ export default async function NewUserPage({
 }: {
   searchParams: Promise<{ from?: string; role?: string }>
 }) {
+  await wajibAdmin()
   const { from, role } = await searchParams
   const cfg = from ? FROM_CONFIG[from] : null
   const initialRole = cfg?.role ?? role ?? 'student'

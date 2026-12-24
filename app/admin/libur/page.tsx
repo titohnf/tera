@@ -1,8 +1,10 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import HolidayManager from '@/components/admin/holidays/HolidayManager'
 import type { Holiday } from '@/lib/holidays'
 
 export default async function LiburPage() {
+  await wajibAdmin()
   const admin = createAdminClient()
 
   const { data: holidays } = await admin

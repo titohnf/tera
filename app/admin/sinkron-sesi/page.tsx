@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import Link from 'next/link'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { semuaHalaman } from '@/lib/curriculum-topics-semua'
@@ -26,6 +27,7 @@ export default async function SinkronSesiPage({
 }: {
   searchParams: Promise<{ bulan?: string; hanya?: string }>
 }) {
+  await wajibAdmin()
   const { bulan: bulanParam, hanya } = await searchParams
 
   // Bulan berjalan menurut WIB, bukan jam server (UTC): admin yang membuka

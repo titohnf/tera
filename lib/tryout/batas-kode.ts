@@ -1,36 +1,38 @@
+import { createHash } from 'node:crypto'
 import { headers } from 'next/headers'
+import { createAdminClient } from '@/lib/supabase/server-admin'
 
 /**
- * Pembatas percobaan salah di login kode, per alamat IP.
+ * Pemeriksaan kode peserta dengan batas tebakan, per alamat jaringan.
  *
- * Sejak kode siswa bimbel membuka akun keluarga mereka, menebak kode berarti menebak
- * kata sandi. Ruang kodenya 31^6 (sekitar 887 juta) dengan puluhan kode sah, jadi menebak
- * lewat internet nyaris mustahil, dan pembatas ini menambah lapisan: sesudah 40 tebakan salah
- * dalam 10 menit, IP itu ditolak sampai jendelanya lewat. Angkanya 40, bukan 8, karena satu sekolah
- * memakai satu IP: sekelas anak yang salah ketik tidak boleh mengunci kelas lain. Disimpan di memori instance
- * (tanpa tabel baru), jadi ia hanya pembatas sebisanya: instance serverless yang berbeda
- * punya hitungan sendiri. Pembatas yang mutlak butuh tabel di database (migrasi).
+ * Kode siswa bimbel membuka akun keluarganya, jadi menebak kode berarti menebak kata sandi. Hitungan salahnya disimpan di
+ * database (migrasi 286), sehingga berlaku di semua server. Sesudah 40 kode salah dalam 10 menit, alamat itu ditolak
+ * sampai jendelanya lewat. Angkanya 40, bukan 8, karena satu sekolah memakai satu alamat: sekelas anak yang salah ketik
+ * tidak boleh mengunci kelas lain.
+ *
+ * `pintu` memisahkan hitungan layar masuk dari cookie: anak yang sudah masuk tidak ikut terkunci karena temannya
+ * berkali-kali salah mengetik di layar masuk.
  */
-const JENDELA_MS = 10 * 60 * 1000
 const MAKS_SALAH = 40
-const salah = new Map<string, number[]>()
 
-async function ip(): Promise<string> {
+export type HasilKode = { nama: string | null; terbatas: boolean }
+
+/** Alamat jaringan pengunjung. Tiap penyedia punya header sendiri yang tidak bisa dipalsukan pengunjung. */
+export async function alamatPengunjung(): Promise<string> {
   const h = await headers()
-  return (h.get('x-forwarded-for') ?? '').split(',')[0].trim() || 'tak-dikenal'
+  const depan = (h.get('x-forwarded-for') ?? '').split(',')[0].trim()
+  return (process.env.VERCEL ? depan : (h.get('x-nf-client-connection-ip') ?? depan)) || 'tak-dikenal'
 }
 
-export async function terlaluBanyakSalah(): Promise<boolean> {
-  const k = await ip()
-  const sekarang = Date.now()
-  const baru = (salah.get(k) ?? []).filter((t) => sekarang - t < JENDELA_MS)
-  salah.set(k, baru)
-  return baru.length >= MAKS_SALAH
-}
-
-export async function catatSalah(): Promise<void> {
-  const k = await ip()
-  salah.set(k, [...(salah.get(k) ?? []), Date.now()])
-  // Tebakan salah juga dilambatkan sedikit.
-  await new Promise((r) => setTimeout(r, 400))
+/** Melempar galat bila database tidak menjawab: gangguan jaringan bukan "kode tidak dikenal". */
+export async function periksaKode(kode: string, pintu: 'masuk' | 'cookie'): Promise<HasilKode> {
+  const admin = createAdminClient()
+  const kunci = `${pintu}:${createHash('sha256').update(await alamatPengunjung()).digest('hex').slice(0, 32)}`
+  const { data, error } = await admin.rpc('periksa_kode_peserta', { p_kode: kode, p_kunci: kunci, p_batas: MAKS_SALAH })
+  if (!error) return data as HasilKode
+  // Migrasi 286 belum dijalankan: periksa tanpa batas seperti dulu, supaya urutan terbit tidak mengunci siapa pun.
+  if (error.code !== 'PGRST202') throw new Error(`Kode peserta gagal diperiksa: ${error.message}`)
+  const lama = await admin.rpc('masuk_peserta', { p_kode: kode })
+  if (lama.error) throw new Error(`Kode peserta gagal diperiksa: ${lama.error.message}`)
+  return { nama: (lama.data as string | null) ?? null, terbatas: false }
 }

@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import Link from 'next/link'
 import { TRYOUT_PATH } from '@/lib/tryout/alamat'
 import { createAdminClient } from '@/lib/supabase/server-admin'
@@ -36,6 +37,7 @@ export default async function HasilTryOutAdminPage({
 }: {
   searchParams: Promise<{ quiz?: string; attempt?: string; jadwal?: string }>
 }) {
+  await wajibAdmin()
   const { quiz, attempt, jadwal } = await searchParams
 
   if (!quiz) {

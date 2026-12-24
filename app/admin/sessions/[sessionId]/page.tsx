@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
@@ -22,6 +23,7 @@ import { allowedCurriculumGradeLevels } from '@/lib/curriculum-grade'
 import type { AttendanceStatus } from '@/lib/types/database'
 
 export default async function SessionDetailPage({ params }: { params: Promise<{ sessionId: string }> }) {
+  await wajibAdmin()
   const { sessionId } = await params
   const admin = createAdminClient()
 

@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { selisihHari } from '@/lib/persiapan-tka/jadwal'
 
@@ -24,6 +25,7 @@ interface Baris {
  * atau lebih tidak ada sesi yang selesai: saatnya admin menghubungi orang tua.
  */
 export default async function KehadiranPersiapan() {
+  await wajibAdmin()
   const admin = createAdminClient()
   const { data: rc } = await admin
     .from('tka_rencana')

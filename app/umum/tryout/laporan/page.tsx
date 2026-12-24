@@ -1,5 +1,5 @@
 import { alihkanKeTampilanSiswa, umumContext } from '@/lib/umum'
-import { createClient } from '@/lib/supabase/server'
+import { createAdminClient } from '@/lib/supabase/server-admin'
 import { NOMOR_WA_ADMIN } from '@/lib/kontak'
 import { muatPosisi, statusRencana } from '@/lib/persiapan-tka/data'
 import HasilView from '@/components/tryout/hasil/HasilView'
@@ -15,7 +15,7 @@ export const dynamic = 'force-dynamic'
 export default async function LaporanUmum() {
   const { kode, nama, studentId } = await umumContext()
   await alihkanKeTampilanSiswa(studentId, (id) => `/siswa/${id}/tryout`)
-  const { data } = await (await createClient()).rpc('hasil_peserta_tryout', { p_kode: kode })
+  const { data } = await createAdminClient().rpc('hasil_peserta_tryout', { p_kode: kode })
   const hasil = (data as HasilPesertaRpc | null) ?? null
   const paket = (hasil?.paket ?? []).map((p) => ringkas(p, nama, kode))
   if (paket.length === 0) {

@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import Link from 'next/link'
 import TautanLaporanSiswa from '@/components/admin/laporan-bulanan/TautanLaporanSiswa'
@@ -41,6 +42,7 @@ export default async function LatihanMandiriAdminPage({
 }: {
   searchParams: Promise<{ student_id?: string }>
 }) {
+  await wajibAdmin()
   const { student_id } = await searchParams
   const admin = createAdminClient()
 

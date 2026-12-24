@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { notFound, redirect } from 'next/navigation'
 import Link from 'next/link'
@@ -145,6 +146,7 @@ export default async function UserDetailPage({
   params: Promise<{ userId: string }>
   searchParams: Promise<{ tab?: string; month?: string }>
 }) {
+  await wajibAdmin()
   const { userId } = await params
   const { tab = 'jadwal', month } = await searchParams
   const admin = createAdminClient()

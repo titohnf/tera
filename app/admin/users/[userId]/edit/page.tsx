@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
@@ -10,6 +11,7 @@ import TutorAvailabilityPicker from '@/components/tutor/profile/TutorAvailabilit
 import { adminUpdateTutorSubjects, adminUpdateTutorAvailability } from '@/lib/actions/admin/users'
 
 export default async function EditUserPage({ params }: { params: Promise<{ userId: string }> }) {
+  await wajibAdmin()
   const { userId } = await params
   const admin = createAdminClient()
 

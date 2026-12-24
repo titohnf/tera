@@ -1,9 +1,10 @@
 'use server'
 
-import { cookies, headers } from 'next/headers'
+import { cookies } from 'next/headers'
 import { redirect } from 'next/navigation'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { buatKode } from '@/lib/kode-peserta'
+import { alamatPengunjung } from '@/lib/tryout/batas-kode'
 import { COOKIE_KODE, opsiCookieKode, umumContext } from '@/lib/umum'
 import { learnerIdDariKode, muatPosisi, tryOut1Terbuka } from '@/lib/persiapan-tka/data'
 import { hitungWaktu, TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
@@ -34,7 +35,7 @@ export async function daftarMandiri(_: KeadaanDaftar, formData: FormData): Promi
   const d = bacaPendaftaran({ ...isi, setuju: formData.get('setuju') === 'on' })
   if ('galat' in d) return { galat: d.galat, isi }
 
-  const ip = ((await headers()).get('x-forwarded-for') ?? '').split(',')[0].trim() || 'tak-dikenal'
+  const ip = await alamatPengunjung()
   const kini = Date.now()
   const baruIni = (daftarPerIp.get(ip) ?? []).filter((t) => kini - t < JENDELA_MS)
   if (baruIni.length >= MAKS_PER_IP) return { galat: 'Terlalu banyak pendaftaran dari jaringan ini. Coba lagi satu jam lagi, atau hubungi admin.', isi }

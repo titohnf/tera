@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import AnnouncementManager from '@/components/admin/announcements/AnnouncementManager'
 
@@ -12,6 +13,7 @@ type AnnouncementRow = {
 }
 
 export default async function AnnouncementsPage() {
+  await wajibAdmin()
   const admin = createAdminClient()
   const { data } = await admin
     .from('announcements')

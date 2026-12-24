@@ -134,6 +134,10 @@ export async function submitGrades(assessmentId: string, sessionId: string, data
 
   const admin = createAdminClient()
 
+  // Asesmennya harus milik sesi itu, dan sesinya milik tutor yang login: dulu siapa pun yang login bisa menulis nilai.
+  const { data: asesmen } = await admin.from('assessments').select('id').eq('id', assessmentId).eq('session_id', sessionId).maybeSingle()
+  if (!asesmen || !(await isSessionTutor(admin, sessionId, user.id))) return { error: 'Tidak diizinkan' }
+
   const rows = parsed.data
     .filter(r => r.score !== null)
     .map(r => ({

@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import Link from 'next/link'
 
@@ -42,6 +43,7 @@ export default async function PaymentsPage({
 }: {
   searchParams: Promise<{ status?: string }>
 }) {
+  await wajibAdmin()
   const { status = '' } = await searchParams
   const admin = createAdminClient()
 

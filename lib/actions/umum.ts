@@ -5,7 +5,7 @@ import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { COOKIE_KODE, opsiCookieKode } from '@/lib/umum'
-import { catatSalah, terlaluBanyakSalah } from '@/lib/tryout/batas-kode'
+import { periksaKode, type HasilKode } from '@/lib/tryout/batas-kode'
 
 /**
  * Membuka sesi akun sungguhan untuk pemilik kode yang SUDAH punya akun, tanpa email dan password.
@@ -78,22 +78,16 @@ async function masukSebagaiAkun(kode: string): Promise<string | null> {
 export async function masukDenganKode(formData: FormData): Promise<void> {
   const kode = String(formData.get('kode') ?? '').replace(/[^A-Za-z0-9]/g, '').toUpperCase()
   if (!kode) redirect('/login?tab=kode&galat=1')
-  if (await terlaluBanyakSalah()) redirect('/login?tab=kode&galat=2')
-  const supabase = await createClient()
-  let nama: unknown = null
-  let gangguan = false
-  for (let percobaan = 0; percobaan < 3 && !nama; percobaan++) {
-    const { data, error } = await supabase.rpc('masuk_peserta', { p_kode: kode })
-    nama = data
-    gangguan = !!error
-    if (!error) break // jawaban sah (nama atau tidak dikenal); hanya galat jaringan yang diulang
-    await new Promise((r) => setTimeout(r, 300 * (percobaan + 1)))
+  let hasil: HasilKode | null = null
+  for (let percobaan = 0; percobaan < 3 && !hasil; percobaan++) {
+    try {
+      hasil = await periksaKode(kode, 'masuk') // hanya gangguan jaringan yang diulang
+    } catch {
+      await new Promise((r) => setTimeout(r, 300 * (percobaan + 1)))
+    }
   }
-  if (gangguan) redirect('/login?tab=kode&galat=3')
-  if (!nama) {
-    await catatSalah()
-    redirect('/login?tab=kode&galat=1')
-  }
+  if (!hasil) redirect('/login?tab=kode&galat=3')
+  if (!hasil.nama) redirect(`/login?tab=kode&galat=${hasil.terbatas ? 2 : 1}`)
   // Cookie kode disimpan di kedua jalur. Sora memakainya untuk melewati layar "Selamat Datang" dan
   // untuk tombol Kembali ke Beranda Try Out; tanpanya anak yang masuk lewat akun keluarga bisa
   // jatuh ke layar masuk Sora yang lama setelah selesai mengerjakan satu mata pelajaran.
@@ -121,6 +115,7 @@ export async function keluarUmum(): Promise<void> {
 export async function buatAkunDariKode(formData: FormData): Promise<void> {
   const kode = (await cookies()).get(COOKIE_KODE)?.value
   if (!kode) redirect('/login?tab=kode')
+  if (!(await periksaKode(kode, 'cookie')).nama) redirect('/login?tab=kode&galat=1')
 
   const email = String(formData.get('email') ?? '').trim().toLowerCase()
   const password = String(formData.get('password') ?? '')

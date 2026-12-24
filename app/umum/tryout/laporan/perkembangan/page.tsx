@@ -1,5 +1,5 @@
 import { alihkanKeTampilanSiswa, umumContext } from '@/lib/umum'
-import { createClient } from '@/lib/supabase/server'
+import { createAdminClient } from '@/lib/supabase/server-admin'
 import { PerkembanganHalaman } from '@/components/tryout/hasil/HasilView'
 import { ringkas, type HasilPesertaRpc } from '@/lib/tryout/ringkas-hasil'
 
@@ -11,7 +11,7 @@ export default async function PerkembanganUmum({ searchParams }: { searchParams:
   const { kode, nama, studentId } = await umumContext()
   await alihkanKeTampilanSiswa(studentId, (id) => `/siswa/${id}/tryout`)
   const { mapel } = await searchParams
-  const { data } = await (await createClient()).rpc('hasil_peserta_tryout', { p_kode: kode })
+  const { data } = await createAdminClient().rpc('hasil_peserta_tryout', { p_kode: kode })
   const paket = (((data as HasilPesertaRpc | null) ?? null)?.paket ?? []).map((p) => ringkas(p, nama, kode))
   if (!mapel || paket.length === 0) return <p className="rounded-xl bg-white p-4 text-sm text-gray-600 shadow ring-1 ring-gray-900/5">Perkembangan belum bisa ditampilkan.</p>
   return <PerkembanganHalaman paket={paket} mapel={mapel} kembali="/umum/tryout/laporan" />

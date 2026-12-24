@@ -4,6 +4,7 @@ import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { namaPendek } from '@/lib/nama'
+import { periksaKode, type HasilKode } from '@/lib/tryout/batas-kode'
 
 /**
  * Peserta umum yang masuk dengan KODE (tanpa akun).
@@ -52,19 +53,20 @@ export const umumContext = cache(async (): Promise<KonteksUmum> => {
   const kode = await kodeCookie()
   // Pemilik akun dibaca bersamaan dengan pemeriksaan kode; hasilnya baru dipakai sesudah kodenya terbukti benar.
   const akun = bacaAkun(kode)
-  const supabase = await createClient()
-  let nama: unknown = null
-  for (let percobaan = 0; ; percobaan++) {
-    const { data, error } = await supabase.rpc('masuk_peserta', { p_kode: kode })
-    nama = data
-    if (!error) break
-    // Gangguan jaringan bukan "kode tidak dikenal": anak tidak boleh dilempar ke halaman masuk karenanya.
-    if (percobaan >= 2) throw new Error(`Kode peserta gagal diperiksa: ${error.message}`)
-    await new Promise((r) => setTimeout(r, 250 * (percobaan + 1)))
+  let hasil: HasilKode | null = null
+  for (let percobaan = 0; !hasil; percobaan++) {
+    try {
+      hasil = await periksaKode(kode, 'cookie')
+    } catch (e) {
+      // Gangguan jaringan bukan "kode tidak dikenal": anak tidak boleh dilempar ke halaman masuk karenanya.
+      if (percobaan >= 2) throw e
+      await new Promise((r) => setTimeout(r, 250 * (percobaan + 1)))
+    }
   }
-  if (!nama) redirect('/login?tab=kode&galat=1')
+  const { nama } = hasil
+  if (!nama) redirect(`/login?tab=kode&galat=${hasil.terbatas ? 2 : 1}`)
   const { profilId, siswa } = await akun
-  return { kode, nama: nama as string, namaPendek: namaPendek({ full_name: nama as string, nickname: null }), punyaAkun: !!profilId, studentId: siswa ? profilId : null }
+  return { kode, nama, namaPendek: namaPendek({ full_name: nama, nickname: null }), punyaAkun: !!profilId, studentId: siswa ? profilId : null }
 })
 
 async function bacaAkun(kode: string): Promise<{ profilId: string | null; siswa: boolean }> {

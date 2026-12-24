@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
@@ -18,6 +19,7 @@ export default async function ClassDetailPage({
   params: Promise<{ classId: string }>
   searchParams: Promise<{ sesiDilewati?: string; sesiLampau?: string }>
 }) {
+  await wajibAdmin()
   const { classId } = await params
   // Dikirim oleh createSession saat pola pengulangan melewati hari libur atau
   // tanggal yang sudah punya sesi — lihat lib/actions/admin/sessions.ts.

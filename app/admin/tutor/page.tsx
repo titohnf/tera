@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -69,6 +70,7 @@ export default async function TutorPage({
 }: {
   searchParams: Promise<{ q?: string; status?: string; sort?: string; dir?: string }>
 }) {
+  await wajibAdmin()
   const { q = '', status = '', sort = '', dir = 'asc' } = await searchParams
   const admin = createAdminClient()
   const now = new Date()

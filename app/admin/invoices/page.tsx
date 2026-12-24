@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import InvoicePageFilters from '@/components/admin/invoices/InvoicePageFilters'
 import MetricCard from '@/components/dashboard/MetricCard'
@@ -78,6 +79,7 @@ export default async function InvoicesPage({
 }: {
   searchParams: Promise<{ q?: string; status?: string; semester?: string; tahunAjaran?: string; bulan?: string }>
 }) {
+  await wajibAdmin()
   const {
     q = '',
     status: statusFilter = '',

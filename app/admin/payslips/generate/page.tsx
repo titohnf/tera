@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import GeneratePayslipForm from '@/components/admin/payslips/GeneratePayslipForm'
 import type { ProfileRow } from '@/lib/types/database'
@@ -7,6 +8,7 @@ export default async function GeneratePayslipPage({
 }: {
   searchParams: Promise<{ month?: string; tutor_id?: string }>
 }) {
+  await wajibAdmin()
   const { month, tutor_id } = await searchParams
   const now = new Date()
   const defaultMonth = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}`

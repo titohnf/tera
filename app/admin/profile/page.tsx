@@ -1,9 +1,11 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { getUser } from '@/lib/supabase/get-user'
 import { redirect } from 'next/navigation'
 import ProfileForm from '@/components/admin/profile/ProfileForm'
 
 export default async function ProfilePage() {
+  await wajibAdmin()
   const user = await getUser()
   if (!user) redirect('/login')
 

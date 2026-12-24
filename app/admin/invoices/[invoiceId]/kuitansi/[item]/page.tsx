@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { notFound } from 'next/navigation'
 import Letterhead from '@/components/admin/print/Letterhead'
@@ -51,6 +52,7 @@ export default async function KuitansiPage({
   params: Promise<{ invoiceId: string; item: string }>
   searchParams: Promise<{ preview?: string }>
 }) {
+  await wajibAdmin()
   const { invoiceId, item: paymentId } = await params
   const { preview } = await searchParams
   const isPreview = preview === '1'

@@ -1,9 +1,11 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { createClass } from '@/lib/actions/admin/classes'
 import ClassForm, { type TutorWithMeta } from '@/components/admin/classes/ClassForm'
 import Link from 'next/link'
 
 export default async function NewClassPage() {
+  await wajibAdmin()
   const admin = createAdminClient()
 
   const [

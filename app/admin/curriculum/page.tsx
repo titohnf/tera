@@ -1,9 +1,11 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { createCurriculumTopic, createCurriculumThemes, createCurriculumTopics, createCurriculumCPs, updateCurriculumTopic, deleteCurriculumTopic, renameTheme, deleteTheme, moveTheme, renameTopic, deleteTopic } from '@/lib/actions/admin/curriculum'
 import { semuaHalaman } from '@/lib/curriculum-topics-semua'
 import CurriculumClient from '@/components/admin/curriculum/CurriculumClient'
 
 export default async function CurriculumPage() {
+  await wajibAdmin()
   const admin = createAdminClient()
 
   const [{ data: topics }, { data: subjects }] = await Promise.all([

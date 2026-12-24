@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { createAdminClient } from '@/lib/supabase/server-admin'
@@ -19,6 +20,7 @@ interface Kuis { id: string; title: string; status: string; settings: Record<str
 interface BarisPaket { id: string; quiz_id: string; urutan: number; opens_at: string | null; closes_at: string | null; created_at: string; hasil_dibuka: boolean }
 
 export default async function DetailJadwalTryOutPage({ params }: { params: Promise<{ id: string }> }) {
+  await wajibAdmin()
   const { id } = await params
   const admin = createAdminClient()
   const { data: j } = await admin.from('jadwal_tryout').select('id, nama, catatan, status').eq('id', id).maybeSingle()

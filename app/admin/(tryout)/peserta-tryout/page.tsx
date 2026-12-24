@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { buatKodeSiswaBimbel, catatPembayaranTka, tambahPesertaTryOut, tautkanPesertaKeSiswa, ubahRencanaTka } from '@/lib/actions/admin/peserta-tryout'
 import { TRYOUT_URL_PUBLIK } from '@/lib/tryout/alamat'
@@ -35,6 +36,7 @@ interface Peserta {
  * ada pencocokan nama.
  */
 export default async function PesertaTryOutPage() {
+  await wajibAdmin()
   const admin = createAdminClient()
 
   const { data: pesertaMentah } = await admin

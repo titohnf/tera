@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { fetchCriticalEvaluationData } from '@/lib/supabase/studentCriticalQueries'
 import { evaluateBatchCritical, getCriticalStudentIds } from '@/lib/studentCritical'
@@ -92,6 +93,7 @@ export default async function SiswaPage({
     page?: string
   }>
 }) {
+  await wajibAdmin()
   const params = await searchParams
   const q = params.q ?? ''
   const status = params.status ?? ''

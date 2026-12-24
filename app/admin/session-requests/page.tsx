@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import Link from 'next/link'
 import RequestActions from '@/components/admin/session-requests/RequestActions'
@@ -48,6 +49,7 @@ export default async function SessionRequestsPage({
 }: {
   searchParams: Promise<{ status?: string; all?: string; date?: string }>
 }) {
+  await wajibAdmin()
   const { status: statusFilter = 'pending', all, date: dateParam } = await searchParams
   const admin = createAdminClient()
   const showAll = all === '1'

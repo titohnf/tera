@@ -1,3 +1,4 @@
+import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
@@ -154,6 +155,7 @@ export default async function SiswaDetailPage({
   params: Promise<{ id: string }>
   searchParams: Promise<{ tab?: string }>
 }) {
+  await wajibAdmin()
   const { id } = await params
   const { tab: rawTab } = await searchParams
   const activeTab: Tab = (TABS.some(t => t.key === rawTab) ? rawTab : 'jadwal') as Tab
