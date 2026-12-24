@@ -1,5 +1,5 @@
 /**
- * Halaman "Posisimu": nilai, kategori, dan persen per bidang/topik dari Try Out 1 (patokan awal) dan
+ * Halaman "Perjalananmu": nilai, kategori, dan persen per bidang/topik dari Try Out 1 (patokan awal) dan
  * Tes Perkembangan terbaru — fungsi MURNI. Target hanya diberikan pada topik yang sedang dilatih
  * (maks. 3, dari `topikAktif`); topik lain berstatus "menunggu".
  */
@@ -71,6 +71,8 @@ export function susunPosisi(a: {
   peta: readonly BarisPeta[]
   kataSumber: string
   topikAktif: readonly string[]
+  /** Topik yang sudah kuat menurut pemilih soal (try out DAN latihan). Tanpa ini, hanya persen tes yang dilihat. */
+  topikKuat?: readonly string[]
   namaTopik: ReadonlyMap<string, string>
 }): Posisi {
   const peta = (p: PaketNilai | null) =>
@@ -78,6 +80,7 @@ export function susunPosisi(a: {
   const awal = peta(a.awal)
   const kini = peta(a.sekarang)
   const aktif = new Set(a.topikAktif)
+  const kuat = a.topikKuat ? new Set(a.topikKuat) : null
   const persen = (x: number | undefined) => (x === undefined ? null : Math.round(x * 100))
 
   const rata = (ids: string[], dari: Map<string, { skor: number; jumlahButir: number }>) => {
@@ -102,8 +105,9 @@ export function susunPosisi(a: {
       const ps = persen(kini.get(id)?.skor)
       const acuan = ps ?? pa
       let status: TopikPosisi['status']
-      if (acuan === null) status = 'belum-ada-data'
-      else if (acuan >= AMBANG_TARGET) status = 'tercapai'
+      // Topik yang menguat lewat latihan tetap terhitung kuat walau persen tes terakhirnya masih rendah.
+      if (acuan === null && !aktif.has(id) && !kuat?.has(id)) status = 'belum-ada-data'
+      else if (kuat ? kuat.has(id) : (acuan ?? 0) >= AMBANG_TARGET) status = 'tercapai'
       else status = aktif.has(id) ? 'dilatih' : 'menunggu'
       return {
         topikId: id,

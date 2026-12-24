@@ -7,6 +7,7 @@ import { useSearchParams } from 'next/navigation'
 import { createClient } from '@/lib/supabase/client'
 import { tautanWaAdmin } from '@/lib/kontak'
 import { masukDenganKode } from '@/lib/actions/umum'
+import { KARTU, KARTU_TEKAN } from '@/components/ui/desain'
 import type { Tampilan } from '@/lib/tampilan'
 
 /**
@@ -32,7 +33,7 @@ function TombolMasukKode() {
       type="submit"
       disabled={pending}
       aria-busy={pending}
-      className="w-full flex items-center justify-center gap-2 bg-blue-600 text-white py-2.5 px-4 rounded-lg text-sm font-medium hover:bg-blue-700 transition-colors disabled:cursor-not-allowed disabled:bg-blue-400"
+      className="tebing flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-tera px-5 py-3 text-base font-extrabold text-white disabled:cursor-not-allowed disabled:opacity-60"
     >
       {pending && <span className="h-4 w-4 animate-spin rounded-full border-2 border-white/40 border-t-white" aria-hidden />}
       {pending ? 'Memproses...' : 'Masuk'}
@@ -78,8 +79,8 @@ function FormLogin({ tampilan, hrefLawan, daftar }: { tampilan: Tampilan; hrefLa
   }
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 via-gray-50 to-blue-50/30">
-      <div className="w-full max-w-md bg-white rounded-2xl shadow-xl shadow-gray-200/80 p-8">
+    <div className={tab === 'kode' ? 'tampilan-siswa flex min-h-screen items-center justify-center bg-slate-100 px-4 py-8' : 'min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 via-gray-50 to-blue-50/30'}>
+      <div className={tab === 'kode' ? `${KARTU} w-full max-w-md p-6` : 'w-full max-w-md bg-white rounded-2xl shadow-xl shadow-gray-200/80 p-8'}>
         <div className="mb-6">
           <div className="flex items-center gap-2">
             <Image src="/logo-icon.png" alt="Bimbel Tera" width={32} height={32} />
@@ -90,7 +91,7 @@ function FormLogin({ tampilan, hrefLawan, daftar }: { tampilan: Tampilan; hrefLa
         {tab === 'kode' ? (
           <form action={masukDenganKode} className="space-y-4">
             <div>
-              <label htmlFor="kode" className="block text-sm font-medium text-gray-700 mb-1">Kode siswa</label>
+              <label htmlFor="kode" className="mb-1.5 block text-base font-bold text-slate-900">Kode siswa</label>
               <input
                 id="kode"
                 name="kode"
@@ -98,37 +99,37 @@ function FormLogin({ tampilan, hrefLawan, daftar }: { tampilan: Tampilan; hrefLa
                 autoComplete="off"
                 autoCapitalize="characters"
                 placeholder="6 huruf dan angka"
-                className="w-full px-3 py-2 border border-gray-200 rounded-lg bg-gray-50/50 focus:bg-white text-sm tracking-widest uppercase focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="min-h-12 w-full rounded-xl border-2 border-slate-300 bg-white px-4 text-lg font-bold uppercase tracking-widest text-slate-900 placeholder:text-base placeholder:font-semibold placeholder:normal-case placeholder:tracking-normal placeholder:text-slate-500 focus:border-tera focus:outline-none"
               />
             </div>
             {terlaluSering && (
-              <p className="text-sm text-red-600 bg-red-50 px-3 py-2 rounded-lg">Terlalu banyak percobaan. Tunggu beberapa menit, lalu coba lagi.</p>
+              <p className="rounded-xl bg-red-50 px-4 py-3 text-base font-semibold text-red-700">Terlalu banyak percobaan. Tunggu beberapa menit, lalu coba lagi.</p>
             )}
             {gangguan && (
-              <p className="text-sm text-red-600 bg-red-50 px-3 py-2 rounded-lg">Sambungan sedang terganggu. Kodemu belum diperiksa, coba masuk lagi.</p>
+              <p className="rounded-xl bg-red-50 px-4 py-3 text-base font-semibold text-red-700">Sambungan sedang terganggu. Kodemu belum diperiksa, coba masuk lagi.</p>
             )}
             {galatKode && (
-              <p className="text-sm text-red-600 bg-red-50 px-3 py-2 rounded-lg">Kode tidak dikenal. Periksa lagi kodenya, atau tanya tutor.</p>
+              <p className="rounded-xl bg-red-50 px-4 py-3 text-base font-semibold text-red-700">Kode tidak dikenal. Periksa lagi kodenya, atau tanya tutor.</p>
             )}
             <TombolMasukKode />
             {daftar && (
-              <a href="/coba" className="flex min-h-11 w-full items-center justify-center rounded-lg border border-blue-200 px-4 text-sm font-medium text-blue-700 hover:bg-blue-50">
+              <a href="/coba" className={`flex min-h-12 w-full items-center justify-center px-5 text-base font-extrabold text-tera-tua ${KARTU_TEKAN}`}>
                 Belum punya kode? Daftar gratis
               </a>
             )}
-            <p className="text-center text-sm text-gray-500">
+            <p className="text-center text-base text-slate-700">
               Lupa kode?{' '}
               <a
                 href={tautanWaAdmin('Halo admin Bimbel Tera, saya lupa kode siswa saya.')}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-medium text-blue-600 hover:text-blue-700 hover:underline"
+                className="inline-flex min-h-11 items-center font-bold text-tera-tua underline underline-offset-4"
               >
                 Hubungi admin
               </a>
             </p>
-            <p className="text-center text-sm text-gray-500">
-              <a href="/privasi" className="hover:underline">Privasi peserta</a>
+            <p className="text-center text-sm text-slate-600">
+              <a href="/privasi" className="inline-flex min-h-11 items-center underline underline-offset-4">Privasi peserta</a>
             </p>
           </form>
         ) : (

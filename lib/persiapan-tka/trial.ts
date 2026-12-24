@@ -64,7 +64,7 @@ export const rupiah = (n: number) => `Rp${n.toLocaleString('id-ID')}`
 
 export function kalimatContoh(c: ContohTopik): string | null {
   const isi = [c.bisa ? `yang terakhir dijawab benar tentang ${c.bisa}` : null, c.belum ? `yang terakhir belum tepat tentang ${c.belum}` : null].filter(Boolean)
-  return isi.length > 0 ? `Contoh soal: ${isi.join(', ')}. Soal lengkapnya ada di menu "Kemajuan untuk orang tua".` : null
+  return isi.length > 0 ? `Contoh soal: ${isi.join(', ')}. Soal lengkapnya ada di menu Profil, "Kemajuan untuk orang tua".` : null
 }
 
 export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PAKET): PesanTrial[] {
@@ -74,7 +74,7 @@ export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PA
   const biaya = `${harga === null ? '[HARGA BELUM DIISI]' : rupiah(harga)}, sekali bayar sampai ${tka}`
   const fakta = m.sesi > 0 ? `Sejak ${tanggalPanjang(m.mulai)}, ${m.nama} menyelesaikan ${m.sesi} sesi latihan dan mengerjakan ${m.soal} soal.` : `Sejak ${tanggalPanjang(m.mulai)}, ${m.nama} belum sempat menyelesaikan latihan.`
   const contoh = kalimatContoh(m.contoh)
-  const caraBayar = `Pembayaran lewat transfer ${REKENING.bank} ${REKENING.nomor} a.n. ${REKENING.atasNama}, atau QRIS di aplikasi: Persiapan TKA > Kemajuan untuk orang tua. Setelah itu kirim buktinya ke nomor ini. Pembayaran tidak dapat dikembalikan, jadi pastikan ${m.nama} memang cocok dengan latihannya.`
+  const caraBayar = `Pembayaran lewat transfer ${REKENING.bank} ${REKENING.nomor} a.n. ${REKENING.atasNama}, atau QRIS di aplikasi: Profil > Kemajuan untuk orang tua. Setelah itu kirim buktinya ke nomor ini. Pembayaran tidak dapat dikembalikan, jadi pastikan ${m.nama} memang cocok dengan latihannya.`
   const tulis = (...b: (string | null)[]) => b.filter(Boolean).join('\n\n')
   const pesan = (hari: number, judul: string, butuhHarga: boolean, teks: string): PesanTrial => ({ hari, judul, tanggal: tambahHari(m.mulai, hari), teks, butuhHarga })
   return [

@@ -1,7 +1,7 @@
 import { alihkanKeTampilanSiswa, umumContext } from '@/lib/umum'
 import { createClient } from '@/lib/supabase/server'
 import { NOMOR_WA_ADMIN } from '@/lib/kontak'
-import { statusRencana } from '@/lib/persiapan-tka/data'
+import { muatPosisi, statusRencana } from '@/lib/persiapan-tka/data'
 import HasilView from '@/components/tryout/hasil/HasilView'
 import { ringkas, type HasilPesertaRpc } from '@/lib/tryout/ringkas-hasil'
 
@@ -30,5 +30,8 @@ export default async function LaporanUmum() {
       </div>
     )
   }
-  return <HasilView mode="umum" sudahLangganan={(await statusRencana(kode)) === 'aktif'} sapaan="kamu" nama={nama} kode={kode} paket={paket} waAdmin={NOMOR_WA_ADMIN} hrefPerkembangan="/umum/tryout/laporan/perkembangan" />
+  const status = await statusRencana(kode)
+  // Punya hasil Try Out 1 Matematika SD: tawarannya latihan harian yang bisa dimulai sendiri, bukan bertanya ke admin.
+  const adaPintu = status !== 'aktif' && (await muatPosisi(kode)) !== null
+  return <HasilView mode="umum" sudahLangganan={status === 'aktif'} hrefPersiapan={adaPintu ? '/umum/persiapan' : undefined} sapaan="kamu" nama={nama} kode={kode} paket={paket} waAdmin={NOMOR_WA_ADMIN} hrefPerkembangan="/umum/tryout/laporan/perkembangan" />
 }

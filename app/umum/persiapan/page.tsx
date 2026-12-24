@@ -15,9 +15,9 @@ import {
   KartuPekan,
   KartuTugas,
   KepalaPersiapan,
-  TautanDuaKartu,
   TombolUtama,
 } from '@/components/persiapan/BerandaPersiapan'
+import { KartuKabar, KartuKemajuan, TautanPerjalanan } from '@/components/persiapan/Kemajuan'
 import Ikon3D, { type NamaIkon3D } from '@/components/ui/Ikon3D'
 import { KARTU, KARTU_TEKAN } from '@/components/ui/desain'
 
@@ -38,9 +38,9 @@ interface Sapa {
 function sapaan(r: RingkasanRencana, keadaan: KeadaanSapa): Sapa {
   switch (keadaan) {
     case 'tamat':
-      return { ikon: 'star', judul: 'Selamat, kamu sudah melewati TKA!', sub: 'Apa pun hasilnya nanti, kebiasaan belajar yang kamu bangun akan terus berguna.' }
+      return { ikon: 'graduation-cap', judul: 'Selamat, kamu sudah melewati TKA!', sub: 'Apa pun hasilnya nanti, kebiasaan belajar yang kamu bangun akan terus berguna.' }
     case 'ujian':
-      return { ikon: 'star', judul: 'Hari ini TKA', sub: 'Tidak ada latihan. Tarik napas, lalu kerjakan yang kamu bisa dulu.' }
+      return { ikon: 'rocket-biru', judul: 'Hari ini TKA', sub: 'Tidak ada latihan. Tarik napas, lalu kerjakan yang kamu bisa dulu.' }
     case 'ulang':
       return { ikon: 'seedling', judul: 'Yuk, mulai lagi pelan-pelan', sub: 'Kita awali dengan mengulang soal yang pernah kamu kerjakan, tanpa soal baru.' }
     case 'pendek':
@@ -48,7 +48,7 @@ function sapaan(r: RingkasanRencana, keadaan: KeadaanSapa): Sapa {
     case 'mepet':
       return { ikon: 'rocket-biru', judul: 'Kita fokus ke yang penting', sub: 'Waktunya tinggal sedikit, jadi latihannya dipilih yang paling kamu perlukan.' }
     case 'tenang':
-      return { ikon: 'star', judul: 'Waktunya tenang', sub: 'Tidak ada soal baru hari ini. Tidur cukup dan simpan tenagamu.' }
+      return { ikon: 'seedling', judul: 'Waktunya tenang', sub: 'Tidak ada soal baru hari ini. Tidur cukup dan simpan tenagamu.' }
     case 'istirahat':
       return { ikon: 'seedling', judul: 'Hari ini istirahat', sub: 'Tidak ada soal. Istirahat juga bagian dari belajar. Sampai ketemu besok!' }
     case 'selesai':
@@ -64,7 +64,7 @@ function sapaan(r: RingkasanRencana, keadaan: KeadaanSapa): Sapa {
     case 'tes2':
       return { ikon: 'trophy-bk', judul: 'Tes terakhir sebelum TKA', sub: 'Supaya kita tahu bagian mana yang masih perlu dirapikan.' }
     case 'hasil':
-      return { ikon: 'star', judul: 'Tes selesai, terima kasih sudah berusaha', sub: 'Hasilnya dipakai untuk menyusun latihanmu berikutnya.' }
+      return { ikon: 'trophy-bk', judul: 'Tes selesai, terima kasih sudah berusaha', sub: 'Hasilnya dipakai untuk menyusun latihanmu berikutnya.' }
     case 'tes':
       return { ikon: 'trophy-bk', judul: 'Tes Perkembangan menunggumu', sub: 'Kerjakan saat kamu siap. Setelah itu latihan harian terbuka lagi.' }
     case 'lanjut':
@@ -125,9 +125,9 @@ async function KartuTes({ r, kode, ringkas = false }: { r: RingkasanRencana; kod
         // Rincian hanya untuk tes terakhir; hasil tes yang lebih lama, atau saat tes berikutnya sudah menunggu, cukup satu baris.
         if (ringkas || r.cekAkhir.some((x) => x.nomor > c.nomor)) {
           return (
-            <Link key={c.nomor} href="/umum/persiapan/posisi" className={`flex min-h-12 items-center justify-between gap-3 px-5 py-3 text-base text-slate-900 ${KARTU_TEKAN}`}>
+            <Link key={c.nomor} href="/umum/persiapan/perjalanan" className={`flex min-h-12 items-center justify-between gap-3 px-5 py-3 text-base text-slate-900 ${KARTU_TEKAN}`}>
               <span className="font-semibold">Tes Perkembangan {c.nomor}</span>
-              <span className="shrink-0 font-extrabold tabular-nums">{kini}%</span>
+              <span className="shrink-0 font-extrabold tabular-nums">{kini}</span>
             </Link>
           )
         }
@@ -135,7 +135,7 @@ async function KartuTes({ r, kode, ringkas = false }: { r: RingkasanRencana; kod
         const arah = d === null ? 'stabil' : d >= 3 ? 'naik' : d <= -3 ? 'turun' : 'stabil'
         const topik = (posisi?.bidang ?? []).flatMap((x) => x.topik).filter((t) => t.awal !== null && t.sekarang !== null)
         const perlu = topik.filter((t) => (t.sekarang ?? 100) < 70).sort((p, q) => (p.sekarang ?? 0) - (q.sekarang ?? 0)).slice(0, 3)
-        const judul = arah === 'naik' ? `Naik ${d} poin dari Try Out 1` : arah === 'stabil' ? `Kamu stabil di ${kini}%` : `Kamu di ${kini}%, dan itu informasi yang berguna`
+        const judul = arah === 'naik' ? `Naik ${d} poin dari Try Out 1` : arah === 'stabil' ? `Kamu stabil di ${kini}` : `Kali ini ${kini} dari 100`
         const isi =
           arah === 'naik'
             ? 'Kamu mengerjakan soal-soal baru dan hasil kali ini lebih tinggi. Satu tes bisa naik turun beberapa poin, jadi teruskan latihannya.'
@@ -151,21 +151,26 @@ async function KartuTes({ r, kode, ringkas = false }: { r: RingkasanRencana; kod
               <div className="flex gap-2.5">
                 <div className="flex-1 rounded-xl bg-slate-100 px-3 py-2.5">
                   <p className="text-xs font-semibold text-slate-600">Try Out 1</p>
-                  <p className="text-xl font-extrabold">{awal}%</p>
+                  <p className="text-xl font-extrabold tabular-nums">{awal}</p>
                 </div>
                 <div className="flex-1 rounded-xl bg-blue-50 px-3 py-2.5">
                   <p className="text-xs font-semibold text-tera-tua">Tes Perkembangan {c.nomor}</p>
-                  <p className="text-xl font-extrabold text-tera-tua">{kini}%</p>
+                  <p className="text-xl font-extrabold tabular-nums text-tera-tua">{kini}</p>
                 </div>
               </div>
             )}
             {perlu.length > 0 && (
               <div className="border-t border-slate-200 pt-2.5">
                 <p className="mb-1 text-sm font-bold text-slate-600">Yang kita kuatkan berikutnya</p>
-                <p className="text-sm leading-relaxed text-slate-700">{perlu.map((t) => t.nama).join(', ')}. Latihanmu berikutnya kita arahkan ke sini{c.nomor === 1 ? ', dan kita lihat lagi di Tes Perkembangan 2' : ''}.</p>
+                <ul className="list-disc space-y-1 pl-5 text-base leading-snug text-slate-800">
+                  {perlu.map((t) => (
+                    <li key={t.nama}>{t.nama}</li>
+                  ))}
+                </ul>
+                <p className="mt-2 text-sm leading-relaxed text-slate-700">Latihanmu berikutnya kita arahkan ke sini{c.nomor === 1 ? ', dan kita lihat lagi di Tes Perkembangan 2' : ''}.</p>
               </div>
             )}
-            <p className="text-sm leading-relaxed text-slate-600">Tiap topik hanya diuji beberapa soal, jadi persen per topik adalah gambaran kasar.</p>
+            <p className="text-sm leading-relaxed text-slate-600">Tiap topik hanya diuji beberapa soal, jadi ini gambaran kasar.</p>
             <Link href={`/umum/tryout/${c.quizId}`} className={`flex min-h-12 items-center justify-center px-5 text-base font-extrabold text-tera-tua ${KARTU_TEKAN}`}>
               Lihat pembahasan tesnya
             </Link>
@@ -225,10 +230,14 @@ async function TawaranPersiapan({ kode, nama, siswaBimbel }: { kode: string; nam
   const sisa = hitungWaktu(hariIni, TANGGAL_TKA_SD_2027, hariIni).hariLagi ?? 0
   const bisaTrial = sisa >= HARI_MINIMAL_TRIAL
   const posisi = await muatPosisi(kode)
-  const lemah = (posisi?.bidang ?? [])
-    .flatMap((b) => b.topik)
-    .filter((t) => t.awal !== null && (t.sekarang ?? t.awal) < 70)
-    .sort((p, q) => (p.sekarang ?? p.awal ?? 0) - (q.sekarang ?? q.awal ?? 0))
+  const teruji = (posisi?.bidang ?? []).flatMap((b) => b.topik).flatMap((t) => (t.awal === null ? [] : [{ ...t, persen: t.sekarang ?? t.awal }]))
+  // Yang sudah bisa disebut lebih dulu. Belum ada yang kuat: topik terbaiknya, asal memang ada yang benar.
+  const urutBaik = [...teruji].sort((p, q) => q.persen - p.persen)
+  const kuat = urutBaik.filter((t) => t.status === 'tercapai')
+  const bisa = (kuat.length > 0 ? kuat : urutBaik.filter((t) => t.persen >= 40).slice(0, 2)).slice(0, 3)
+  const lemah = teruji
+    .filter((t) => t.status !== 'tercapai' && !bisa.includes(t))
+    .sort((p, q) => p.persen - q.persen)
     .slice(0, 3)
   const pesan = `Halo Bimbel Tera, saya ${nama} (kode peserta ${kode}). Saya ingin bertanya tentang paket Persiapan TKA Matematika SD.${lemah.length > 0 ? ` Topik yang masih lemah: ${lemah.map((t) => t.nama).join('; ')}.` : ''}`
   return (
@@ -240,18 +249,32 @@ async function TawaranPersiapan({ kode, nama, siswaBimbel }: { kode: string; nam
           <p className="mt-1 text-sm leading-relaxed text-slate-700">Khusus Matematika SD, sekitar 15 menit sehari, disusun dari hasil try out-mu.</p>
         </div>
       </div>
-      {lemah.length > 0 && (
+      {bisa.length > 0 && (
         <Kartu>
-          <p className="text-base font-extrabold text-slate-900">Latihanmu akan mulai dari topik seperti ini</p>
-          <ul className="mt-2 divide-y divide-slate-100">
-            {lemah.map((t) => (
-              <li key={t.topikId} className="flex items-start justify-between gap-3 py-2 text-base text-slate-800">
+          <div className="flex items-center gap-3">
+            <Ikon3D nama="star" ukuran={36} />
+            <p className="text-base font-extrabold leading-snug text-slate-900">{kuat.length > 0 ? `${kuat.length} topik sudah kamu kuasai` : 'Yang paling kamu kuasai sejauh ini'}</p>
+          </div>
+          <ul className="mt-3 space-y-2">
+            {bisa.map((t) => (
+              <li key={t.topikId} className="flex gap-2.5 text-base leading-snug text-slate-800">
+                <span className="font-extrabold text-teal-700" aria-hidden>✓</span>
                 <span className="min-w-0 break-words">{t.nama}</span>
-                <span className="shrink-0 font-bold tabular-nums">{t.sekarang ?? t.awal}%</span>
               </li>
             ))}
           </ul>
-          <p className="mt-2 text-sm text-slate-600">Persen benar di hasil terakhirmu. Tiap topik hanya beberapa soal, jadi ini gambaran awal.</p>
+          {kuat.length > bisa.length && <p className="mt-2 pl-6 text-sm font-semibold text-slate-600">dan {kuat.length - bisa.length} topik lain</p>}
+        </Kartu>
+      )}
+      {lemah.length > 0 && (
+        <Kartu>
+          <p className="text-base font-extrabold text-slate-900">Yang akan kita kuatkan bersama</p>
+          <ul className="mt-2 list-disc space-y-1.5 pl-5 text-base leading-snug text-slate-800">
+            {lemah.map((t) => (
+              <li key={t.topikId}>{t.nama}</li>
+            ))}
+          </ul>
+          <p className="mt-3 text-sm leading-relaxed text-slate-600">Tiap topik hanya diuji beberapa soal, jadi ini gambaran awal.</p>
         </Kartu>
       )}
       <Kartu>
@@ -306,8 +329,8 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
           <p className="text-base leading-relaxed text-slate-700">Ajak orang tuamu melihat catatan latihanmu dulu. Catatannya tetap tersimpan, dan latihannya bisa dilanjutkan dari tempat terakhir.</p>
         </Kartu>
         <TombolUtama href="/umum/persiapan/orang-tua">Tunjukkan ke orang tua</TombolUtama>
+        <KartuKemajuan r={r} />
         <KartuPekan r={r} />
-        <TautanDuaKartu />
       </div>
     )
   }
@@ -322,7 +345,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
             Kabari admin lewat WhatsApp
           </a>
         </Kartu>
-        <TautanDuaKartu />
+        <TautanPerjalanan />
       </div>
     )
   }
@@ -352,8 +375,8 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
         <KepalaPersiapan r={k.ringkasan} {...sapaan(k.ringkasan, (k.ringkasan.hariTerlewat ?? 0) >= 2 ? 'tes' : (tautanTes(k.ringkasan, kode)?.nomor ?? 1) === 2 ? 'tes2' : 'tes1')} />
         <KartuTes r={k.ringkasan} kode={kode} />
         {t && <TombolUtama href={t.href}>Mulai Tes Perkembangan {t.nomor}</TombolUtama>}
+        <KartuKemajuan r={k.ringkasan} />
         <KartuPekan r={k.ringkasan} />
-        <TautanDuaKartu />
       </div>
     )
   }
@@ -362,8 +385,8 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
       <div className="space-y-4">
         <KepalaPersiapan r={k.ringkasan} {...sapaan(k.ringkasan, 'habis')} />
         <KartuTes r={k.ringkasan} kode={kode} />
+        <KartuKemajuan r={k.ringkasan} />
         <KartuPekan r={k.ringkasan} />
-        <TautanDuaKartu />
       </div>
     )
   }
@@ -378,7 +401,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
           <div className="flex justify-between text-sm"><span>Soal dikerjakan</span><span className="font-extrabold">{k.ringkasan.soalDikerjakan} soal</span></div>
         </Kartu>
         <LembarSakti />
-        <TautanDuaKartu />
+        <TautanPerjalanan />
       </div>
     )
   }
@@ -394,6 +417,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
             <p className="text-sm leading-relaxed text-slate-700">Besok kita lanjut dengan soal berikutnya.</p>
           </Kartu>
         )}
+        {!k.istirahat && <KartuKabar kabar={k.ringkasan.kabar} />}
         <KartuTes r={k.ringkasan} kode={kode} ringkas={!k.hasilTes} />
         {k.tenang && k.ringkasan.hariLagi !== null && k.ringkasan.hariLagi >= 1 && <LembarSakti />}
         {k.tenang && k.ringkasan.hariLagi === 0 && (
@@ -407,9 +431,9 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
           </Kartu>
         )}
         <KartuFakta fakta={pilihFakta({ hariKe: k.ringkasan.hariKe, hariLagi: k.ringkasan.hariLagi, tenang: !!k.tenang, ujian: !!k.tenang && k.ringkasan.hariLagi === 0, istirahat: k.istirahat, sesiPendek: false, salahBeruntun: k.ringkasan.salahBeruntun, intiTopik: null })} />
+        {k.tenang ? <TautanPerjalanan /> : <KartuKemajuan r={k.ringkasan} />}
         <KartuPekan r={k.ringkasan} />
         <BarisTrial sampai={k.ringkasan.trialSampai} />
-        <TautanDuaKartu />
       </div>
     )
   }
@@ -441,9 +465,9 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
           </a>
         </Kartu>
       )}
+      <KartuKemajuan r={k.ringkasan} />
       <KartuPekan r={k.ringkasan} />
       <BarisTrial sampai={k.ringkasan.trialSampai} />
-      <TautanDuaKartu />
     </div>
   )
 }

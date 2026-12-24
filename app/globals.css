@@ -238,6 +238,28 @@ button:active > .relative > .misi-simpul, button:active .misi-simpul { transform
   .misi-denyut { display: none; }
 }
 
+/* Persiapan TKA: tiga gerak kecil, masing-masing sekali saja (jawaban benar, kabar kemajuan, sesi selesai). */
+@keyframes tka-muncul {
+  0% { transform: scale(0.4); opacity: 0; }
+  60% { transform: scale(1.15); opacity: 1; }
+  100% { transform: scale(1); }
+}
+@keyframes tka-naik {
+  from { transform: translateY(10px); opacity: 0; }
+}
+@keyframes tka-tabur {
+  0% { transform: translateY(-16px) rotate(0); opacity: 1; }
+  80% { opacity: 1; }
+  100% { transform: translateY(300px) rotate(400deg); opacity: 0; }
+}
+.tka-muncul { animation: tka-muncul 380ms ease-out backwards; }
+.tka-naik { animation: tka-naik 320ms ease-out backwards; }
+.tka-tabur { position: absolute; top: 0; width: 8px; height: 12px; opacity: 0; animation: tka-tabur 1.7s ease-in; }
+@media (prefers-reduced-motion: reduce) {
+  .tka-muncul, .tka-naik { animation: none; }
+  .tka-tabur { display: none; }
+}
+
 /* Tera Siswa: huruf satu keluarga untuk seluruh permukaan siswa. */
 .tampilan-siswa {
   font-family: var(--font-jakarta), var(--font-geist-sans), system-ui, sans-serif;

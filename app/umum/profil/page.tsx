@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { umumContext } from '@/lib/umum'
+import { statusRencana } from '@/lib/persiapan-tka/data'
 import TombolKeluar from '@/components/siswa/TombolKeluar'
 
 export const metadata = { title: 'Profil' }
@@ -7,6 +8,7 @@ export const metadata = { title: 'Profil' }
 /** Tab Profil peserta umum (masuk dengan kode): nama, kode peserta, ajakan mengamankan akun, dan Keluar. */
 export default async function ProfilUmumPage() {
   const { nama, namaPendek, kode, punyaAkun } = await umumContext()
+  const punyaRencana = (await statusRencana(kode)) !== null
   return (
     <div className="space-y-4">
       <div className="flex items-center gap-3 rounded-xl bg-white p-4 shadow-kartu">
@@ -18,6 +20,12 @@ export default async function ProfilUmumPage() {
           <span className="block text-sm font-medium text-slate-500">Kode peserta {kode}</span>
         </span>
       </div>
+      {punyaRencana && (
+        <Link href="/umum/persiapan/orang-tua" className="block rounded-xl bg-white p-4 shadow-kartu transition hover:bg-slate-50">
+          <span className="block text-base font-semibold text-gray-900">Kemajuan untuk orang tua</span>
+          <span className="block text-sm font-medium text-slate-600">Catatan latihan, hasil tes, dan cara bayar.</span>
+        </Link>
+      )}
       {!punyaAkun && (
         <Link
           href="/umum/akun"

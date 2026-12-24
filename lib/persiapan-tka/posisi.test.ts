@@ -47,3 +47,10 @@ test('susunPosisi: nilai turun dan semua tercapai terdeteksi', () => {
   const p2 = susunPosisi({ awal, sekarang: awal, peta, kataSumber: SUMBER, topikAktif: [], namaTopik: nama })
   assert.equal(p2.semuaTercapai, true)
 })
+
+test('susunPosisi: topik yang kuat lewat latihan tidak lagi tertulis menunggu', () => {
+  const awal = { soal: [soal(1, 0), soal(2, 0), soal(3, 1)] } as PaketNilai
+  const p = susunPosisi({ awal, sekarang: null, peta, kataSumber: SUMBER, topikAktif: ['AC-22'], topikKuat: ['AC-13', 'AC-16'], namaTopik: nama })
+  const t = Object.fromEntries(p.bidang.flatMap((b) => b.topik).map((x) => [x.topikId, x.status]))
+  assert.deepEqual([t['AC-13'], t['AC-22'], t['AC-16'], t['AC-14']], ['tercapai', 'dilatih', 'tercapai', 'belum-ada-data'])
+})

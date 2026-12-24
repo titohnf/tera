@@ -5,6 +5,7 @@ import { kategoriNilai } from "@/lib/tryout/kategori-nilai";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { KARTU, TombolTebing } from "@/components/ui/desain";
 import type { Simpul } from "@/lib/reports/kompetensi-tryout";
 
 /** Data satu try out yang sudah dihitung di server; semuanya bisa diserialkan. */
@@ -82,10 +83,14 @@ const GAYA_KATEGORI = {
   Kurang: { teks: "text-rose-700", latar: "bg-rose-50", berikut: { label: "Memadai", selisih: 55 } },
 } as const;
 
-/** Kategori nilai TKA: batasnya satu sumber di `lib/tryout/kategori-nilai.ts`. */
-function kategoriTka(nilai: number) {
+/**
+ * Kategori nilai TKA: batasnya satu sumber di `lib/tryout/kategori-nilai.ts`. Di laporan yang dibaca anaknya sendiri
+ * (`kamu`), kategori terbawah ditulis sebagai jarak ke kategori berikutnya, bukan cap; laporan orang tua tidak berubah.
+ */
+function kategoriTka(nilai: number, kamu = false) {
   const n = Math.round(nilai);
   const label = kategoriNilai(n) ?? "Kurang";
+  if (kamu && label === "Kurang") return { label: `${55 - n} poin lagi menuju Memadai`, teks: "text-[#1b4f94]", latar: "bg-blue-50", berikut: { label: "Memadai", selisih: 55 - n } };
   const g = GAYA_KATEGORI[label];
   return { label, teks: g.teks, latar: g.latar, berikut: g.berikut ? { label: g.berikut.label, selisih: g.berikut.selisih - n } : null };
 }
@@ -713,7 +718,7 @@ function BidangRata({ titik }: { titik: RingkasanPaket[] }) {
 }
 
 /** Satu kartu per mapel, dengan tab: Ringkasan (grafik + titik lemah) lalu satu tab per try out. */
-function BagianMapel({ id, nama, titik, ringkasan, hrefPerkembangan }: { id: string; nama: string; titik: RingkasanPaket[]; ringkasan: RingkasanMapel; hrefPerkembangan?: string }) {
+function BagianMapel({ id, nama, titik, ringkasan, hrefPerkembangan, kamu = false }: { id: string; nama: string; titik: RingkasanPaket[]; ringkasan: RingkasanMapel; hrefPerkembangan?: string; /** Dibaca anaknya sendiri: tanpa cap "Kurang" merah. */ kamu?: boolean }) {
   const [tab, setTab] = useState<string>("ringkasan");
   const p = titik.find((x) => x.id === tab);
   const label = (pid: string) => `Try Out ${titik.findIndex((x) => x.id === pid) + 1}`;
@@ -747,7 +752,7 @@ function BagianMapel({ id, nama, titik, ringkasan, hrefPerkembangan }: { id: str
 
       <div className="p-4 sm:p-5">
         {!p ? (
-          <IsiRingkasan r={ringkasan} titik={titik} hrefPerkembangan={hrefPerkembangan} />
+          <IsiRingkasan r={ringkasan} titik={titik} hrefPerkembangan={hrefPerkembangan} kamu={kamu} />
         ) : (
           <div>
           <div>
@@ -756,11 +761,11 @@ function BagianMapel({ id, nama, titik, ringkasan, hrefPerkembangan }: { id: str
             </p>
             <div className="mt-2 flex items-center justify-between gap-3">
               <div>
-                <span className={`text-5xl font-bold leading-none ${kategoriTka(p.nilai).teks}`}>{f(p.nilai, 0)}</span>
+                <span className={`text-5xl font-bold leading-none ${kategoriTka(p.nilai, kamu).teks}`}>{f(p.nilai, 0)}</span>
                 <span className="ml-2 text-sm text-gray-500">dari 100</span>
               </div>
-              <span className={`rounded-full px-2.5 py-1 text-sm font-semibold ${kategoriTka(p.nilai).latar} ${kategoriTka(p.nilai).teks}`}>
-                {kategoriTka(p.nilai).label}
+              <span className={`rounded-full px-2.5 py-1 text-sm font-semibold ${kategoriTka(p.nilai, kamu).latar} ${kategoriTka(p.nilai, kamu).teks}`}>
+                {kategoriTka(p.nilai, kamu).label}
               </span>
             </div>
             <p className="mt-2 text-sm text-gray-700">
@@ -841,7 +846,7 @@ interface RingkasanMapel {
   kalimat: string;
 }
 
-function susunRingkasan(nama: string, namaDepan: string, titik: RingkasanPaket[]): RingkasanMapel {
+function susunRingkasan(nama: string, namaDepan: string, titik: RingkasanPaket[], kamu = false): RingkasanMapel {
   const rataNilai = titik.reduce((a, t) => a + t.nilai, 0) / titik.length;
   const terakhir = titik[titik.length - 1].nilai;
   const selisih = titik.length > 1 ? terakhir - titik[0].nilai : null;
@@ -871,6 +876,15 @@ function susunRingkasan(nama: string, namaDepan: string, titik: RingkasanPaket[]
   if (bagian.length >= 2 && bagian[0].rata - bagian[bagian.length - 1].rata >= 10) {
     const lemah = bagian[bagian.length - 1];
     kalimat += ` Bagian yang paling perlu didampingi: ${lemah.nama} (${f(lemah.rata)}%).`;
+  }
+  // Dibaca anaknya sendiri: yang sudah bisa disebut lebih dulu, lalu yang dikuatkan.
+  if (kamu) {
+    const atas = bagian[0];
+    const bawah = bagian[bagian.length - 1];
+    const beda = bagian.length >= 2 && atas.rata - bawah.rata >= 10;
+    kalimat = `Nilai${titik.length > 1 ? " rata-rata" : ""}mu di ${namaPendek(nama)} ${f(rataNilai)}.`;
+    if (atas && atas.rata > 0 && (beda || bagian.length === 1)) kalimat += ` Yang paling kamu kuasai: ${atas.nama} (${f(atas.rata)}%).`;
+    if (beda) kalimat += ` Yang perlu dikuatkan: ${bawah.nama} (${f(bawah.rata)}%).`;
   }
   return {
     nama,
@@ -996,7 +1010,7 @@ function Akordeon({ judul, ket, children }: { judul: string; ket?: string; child
   );
 }
 
-function IsiRingkasan({ r, titik, hrefPerkembangan }: { r: RingkasanMapel; titik: RingkasanPaket[]; hrefPerkembangan?: string }) {
+function IsiRingkasan({ r, titik, hrefPerkembangan, kamu = false }: { r: RingkasanMapel; titik: RingkasanPaket[]; hrefPerkembangan?: string; kamu?: boolean }) {
   const totalSoal = titik.reduce((a, t) => a + t.pohon.reduce((b, e) => b + e.jumlahSoal, 0), 0);
   const kecil = "rounded-full px-2.5 py-1 text-sm font-semibold";
   // Pembanding se-Indonesia hanya dipakai di ringkasan bila berlaku untuk semua try out; kalau sebagian, ada di tab try out terkait.
@@ -1016,21 +1030,21 @@ function IsiRingkasan({ r, titik, hrefPerkembangan }: { r: RingkasanMapel; titik
               <div className="min-w-0">
                 <p className="text-sm text-gray-500">Rata-rata {r.jumlah} try out</p>
                 <p className="flex items-baseline gap-1.5">
-                  <span className={`text-4xl font-bold leading-none ${kategoriTka(r.rataNilai).teks}`}>{f(r.rataNilai)}</span>
+                  <span className={`text-4xl font-bold leading-none ${kategoriTka(r.rataNilai, kamu).teks}`}>{f(r.rataNilai)}</span>
                   <span className="text-sm text-gray-500">dari 100</span>
                 </p>
               </div>
-              <span className={`${kecil} shrink-0 ${kategoriTka(r.rataNilai).latar} ${kategoriTka(r.rataNilai).teks}`}>{kategoriTka(r.rataNilai).label}</span>
+              <span className={`${kecil} shrink-0 ${kategoriTka(r.rataNilai, kamu).latar} ${kategoriTka(r.rataNilai, kamu).teks}`}>{kategoriTka(r.rataNilai, kamu).label}</span>
             </div>
           </>
         ) : (
           <>
             <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">Nilai try out</p>
             <div className="mt-1.5">
-              <span className={`${kecil} ${kategoriTka(r.rataNilai).latar} ${kategoriTka(r.rataNilai).teks}`}>{kategoriTka(r.rataNilai).label}</span>
+              <span className={`${kecil} ${kategoriTka(r.rataNilai, kamu).latar} ${kategoriTka(r.rataNilai, kamu).teks}`}>{kategoriTka(r.rataNilai, kamu).label}</span>
             </div>
             <p className="mt-2 flex items-baseline gap-1.5">
-              <span className={`text-6xl font-bold leading-none ${kategoriTka(r.rataNilai).teks}`}>{f(r.rataNilai)}</span>
+              <span className={`text-6xl font-bold leading-none ${kategoriTka(r.rataNilai, kamu).teks}`}>{f(r.rataNilai)}</span>
               <span className="text-sm text-gray-500">dari 100</span>
             </p>
           </>
@@ -1061,10 +1075,10 @@ function IsiRingkasan({ r, titik, hrefPerkembangan }: { r: RingkasanMapel; titik
             <p className="text-sm leading-snug text-gray-500">*Rata-rata siswa se-Indonesia, dari data portal TKA.</p>
           </div>
         )}
-        {!r.peserta && !tampilNasional && (
+        {!r.peserta && !tampilNasional && !(kamu && Math.round(r.rataNilai) < 55) && (
           <p className="mt-4 text-sm text-gray-700">
-            {kategoriTka(r.rataNilai).berikut
-              ? `${f((kategoriTka(r.rataNilai).berikut as { selisih: number }).selisih)} poin lagi menuju ${(kategoriTka(r.rataNilai).berikut as { label: string }).label}.`
+            {kategoriTka(r.rataNilai, kamu).berikut
+              ? `${f((kategoriTka(r.rataNilai, kamu).berikut as { selisih: number }).selisih)} poin lagi menuju ${(kategoriTka(r.rataNilai, kamu).berikut as { label: string }).label}.`
               : "Sudah di kategori tertinggi. Tinggal dijaga."}
           </p>
         )}
@@ -1076,7 +1090,7 @@ function IsiRingkasan({ r, titik, hrefPerkembangan }: { r: RingkasanMapel; titik
             <BidangRata titik={titik} />
           </Akordeon>
         )}
-        <Akordeon judul="Paling perlu didampingi" ket={jumlahLemah > 0 ? `${jumlahLemah} topik` : undefined}>
+        <Akordeon judul={kamu ? "Yang perlu dikuatkan" : "Paling perlu didampingi"} ket={jumlahLemah > 0 && !kamu ? `${jumlahLemah} topik` : undefined}>
           <PanelLemah titik={titik} />
         </Akordeon>
       </div>
@@ -1095,13 +1109,14 @@ const judulAtas = (nm: string) => {
 };
 
 /** Satu kalimat gambaran besar lintas mapel. */
-function kalimatGabungan(namaDepan: string, r: RingkasanMapel[]) {
+function kalimatGabungan(namaDepan: string, r: RingkasanMapel[], kamu = false) {
+  if (r.length === 1 && kamu) return r[0].kalimat;
   if (r.length === 1) return `${namaDepan} ${TINGKAT_KALIMAT[kategoriTka(r[0].rataNilai).label]} di ${namaPendek(r[0].nama)}.`;
   const urut = [...r].sort((a, b) => b.rataNilai - a.rataNilai);
   const atas = urut[0];
   const bawah = urut[urut.length - 1];
   if (atas.rataNilai - bawah.rataNilai < 8) return `${namaDepan} punya kesiapan yang seimbang di ${r.map((x) => namaPendek(x.nama)).join(" dan ")}.`;
-  return `${namaDepan} paling kuat di ${namaPendek(atas.nama)} (${f(atas.rataNilai)}) dan paling perlu didampingi di ${namaPendek(bawah.nama)} (${f(bawah.rataNilai)}).`;
+  return `${namaDepan} paling kuat di ${namaPendek(atas.nama)} (${f(atas.rataNilai)}) dan paling perlu ${kamu ? "dikuatkan" : "didampingi"} di ${namaPendek(bawah.nama)} (${f(bawah.rataNilai)}).`;
 }
 
 export default function HasilView({
@@ -1114,6 +1129,7 @@ export default function HasilView({
   awal,
   hrefPerkembangan,
   sudahLangganan = false,
+  hrefPersiapan,
 }: {
   nama: string;
   kode: string;
@@ -1135,9 +1151,11 @@ export default function HasilView({
   hrefPerkembangan?: string;
   /** Paket Persiapan TKA peserta ini sudah aktif: jangan diajak berlangganan lagi. */
   sudahLangganan?: boolean;
+  /** Paket latihan harian yang bisa dimulai sendiri: menggantikan ajakan bertanya lewat WhatsApp, supaya tawarannya satu. */
+  hrefPersiapan?: string;
 }) {
   const tanpaJudul = mode !== "peserta";
-  const tanpaAjakan = sudahLangganan || mode === "keluarga" || mode === "langganan";
+  const tanpaAjakan = sudahLangganan || Boolean(hrefPersiapan) || mode === "keluarga" || mode === "langganan";
   const keluarga = mode === "keluarga";
   const namaDepan = nama.trim().split(/\s+/)[0] || nama;
   // Kelompokkan per mapel, tiap kelompok diurut dari pengerjaan paling awal.
@@ -1155,7 +1173,7 @@ export default function HasilView({
   const kamu = sapaan === "kamu";
   const subjek = kamu ? "Kamu" : namaDepan;
   const mapel = keluarga && semuaMapel.some(([nm]) => cocokAwal(nm, awal)) ? semuaMapel.filter(([nm]) => cocokAwal(nm, awal)) : semuaMapel;
-  const ringkasan = mapel.map(([nm, t]) => susunRingkasan(nm, subjek, t));
+  const ringkasan = mapel.map(([nm, t]) => susunRingkasan(nm, subjek, t, kamu));
   const adaSmaSmk = mapel.some(([nm]) => /^(?:.*\s)?(SMA|SMK|MA)(?:\s.*)?$/i.test(nm));
 
   const [aktifMapel, setAktifMapel] = useState("0");
@@ -1209,7 +1227,7 @@ export default function HasilView({
       </div>
       )}
 
-      {!(tanpaJudul && mapel.length === 1) && <p className="rounded-2xl bg-[#1b4f94] px-5 py-4 text-base font-semibold leading-snug text-white shadow-sm">{kalimatGabungan(subjek, ringkasan)}</p>}
+      {!(tanpaJudul && mapel.length === 1) && <p className="rounded-2xl bg-[#1b4f94] px-5 py-4 text-base font-semibold leading-snug text-white shadow-sm">{kalimatGabungan(subjek, ringkasan, kamu)}</p>}
 
       {mapel.length > 1 && (
         <nav aria-label="Pilih mapel" className={`sticky ${mode === "umum" || mode === "langganan" ? "top-14" : "top-0"} z-10 -mx-4 border-b border-gray-200 bg-[#eef3f8]/95 px-4 py-3 backdrop-blur`}>
@@ -1236,8 +1254,16 @@ export default function HasilView({
       )}
 
       {mapel.map(([nm, titik], i) => (
-        <BagianMapel key={nm} id={String(i)} nama={nm} titik={titik} ringkasan={ringkasan[i]} hrefPerkembangan={hrefPerkembangan ? `${hrefPerkembangan}?mapel=${encodeURIComponent(nm)}` : undefined} />
+        <BagianMapel key={nm} kamu={kamu} id={String(i)} nama={nm} titik={titik} ringkasan={ringkasan[i]} hrefPerkembangan={hrefPerkembangan ? `${hrefPerkembangan}?mapel=${encodeURIComponent(nm)}` : undefined} />
       ))}
+
+      {hrefPersiapan && !sudahLangganan && (
+        <div className={`${KARTU} p-5`}>
+          <p className="text-base font-bold text-slate-900">Latihan harian dari hasil ini</p>
+          <p className="mt-1 text-base leading-relaxed text-slate-700">Sekitar 15 menit sehari, khusus Matematika SD, dimulai dari topik yang perlu kamu kuatkan.</p>
+          <TombolTebing href={hrefPersiapan} kelas="mt-4">Lihat latihannya</TombolTebing>
+        </div>
+      )}
 
       {!tanpaAjakan && (
       <div ref={kartuCta} className="rounded-2xl border border-[#2563eb]/30 bg-gradient-to-br from-blue-50 to-white p-5">

@@ -32,7 +32,7 @@ const BAGIAN: [string, string[]][] = [
 /** Penjelasan privasi untuk orang tua. Publik, tanpa login. Isinya harus sesuai dengan yang benar-benar disimpan. */
 export default function Privasi() {
   return (
-    <div className="min-h-screen bg-slate-100">
+    <div className="tampilan-siswa min-h-screen bg-slate-100">
       <main className="mx-auto max-w-xl space-y-6 px-4 py-8 text-slate-800 sm:px-6">
         <div className="flex items-center gap-2">
           <Image src="/logo-icon.png" alt="" width={28} height={28} />

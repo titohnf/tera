@@ -4,7 +4,8 @@ import type { HasilPesertaRpc } from '@/lib/tryout/ringkas-hasil'
 import { HARI_TES_1, tesMenahanLatihan, tesPantas } from './tes'
 import { perluIngat } from './ingat-dulu'
 import { BUTIR_SESI_PENDEK, hariUntukPemilih, isiMengulangDasar, modeSesudahAbsen, soalLama, tesSelesaiHariIni, type ModeAbsen } from './absen'
-import { UKURAN_SESI, pilihSesi, pilihTantangan, prasyaratEfektif, topikAktif, type Butir, type SkorTopik } from './pemilih'
+import { riwayatTopik, susunKabar, TITIK_TERAKHIR, type JawabanBertanggal, type JenisKabar } from './kabar'
+import { UKURAN_SESI, pilihSesi, pilihTantangan, prasyaratEfektif, sudahKuat, topikAktif, type Butir, type SkorTopik } from './pemilih'
 import { skorPerTopik, type BarisPeta } from './skor-topik'
 import { nilaiPaket, susunPosisi, type PaketNilai, type Posisi } from './posisi'
 import { namaUntukAnak } from './nama-topik'
@@ -64,6 +65,17 @@ export interface KemajuanTampil {
   terlatih: number
 }
 
+/** Topik yang sedang dilatih beserta (paling banyak) lima jawaban terakhirnya, terlama dulu. */
+export interface TopikDilatih {
+  nama: string
+  terakhir: boolean[]
+}
+
+export interface KabarTampil {
+  jenis: JenisKabar
+  nama: string
+}
+
 export interface CekAkhirTampil {
   /** 1 atau 2. */
   nomor: number
@@ -110,6 +122,13 @@ export interface RingkasanRencana {
   bagianLewat: number | null
   topikLemah: TopikLemah[]
   kemajuan: KemajuanTampil[]
+  dilatih: TopikDilatih[]
+  /** Banyak topik yang sudah kuat (aturan yang sama dengan pemilih soal), dari `jumlahTopik`. */
+  jumlahKuat: number
+  jumlahTopik: number
+  soalBenar: number
+  /** Yang bertambah hari ini; kosong bila hari ini belum ada jawaban atau tidak ada yang berubah. */
+  kabar: KabarTampil[]
   /** Hari terakhir masa gratis (YYYY-MM-DD); null bila paket penuh. */
   trialSampai: string | null
   /** Tes Perkembangan (soal baru paralel Try Out 1) yang sedang waktunya dan sudah diterbitkan admin. */
@@ -340,15 +359,19 @@ async function ringkasan(kode: string, hariKe: number, mulai: string, tanggalTka
   const waktu = hitungWaktu(mulai, tanggalTka, hariWib(new Date().toISOString()))
 
   const topikDari = new Map(bank.map((b) => [b.id, b.topikId]))
-  const semua: JawabanTopik[] = []
+  const hariIni = hariWib(new Date().toISOString())
+  const semua: (JawabanTopik & JawabanBertanggal)[] = []
   for (const j of jawab.semua) {
     const t = topikDari.get(j.butirId)
-    if (t) semua.push({ topikId: t, benar: j.benar })
+    if (t) semua.push({ topikId: t, benar: j.benar, hariIni: hariWib(j.dijawabPada) === hariIni })
   }
-  // Topik yang "sedang diperkuat" = topik aktif menurut rantai prasyarat, sama dengan yang dipilih untuk sesi dan tampil di Posisimu.
-  const riwayat = new Map<string, boolean[]>()
-  for (const j of semua) riwayat.set(j.topikId, [...(riwayat.get(j.topikId) ?? []), j.benar])
+  // Topik yang "sedang diperkuat" = topik aktif menurut rantai prasyarat, sama dengan yang dipilih untuk sesi dan tampil di Perjalananmu.
+  const riwayat = riwayatTopik(semua)
   const urut = topikAktif(skor, riwayat, prasyarat, TOPIK_BANK)
+  const riwayatLama = riwayatTopik(semua, false)
+  const kuatDari = (r: Map<string, boolean[]>) => new Set(TOPIK_BANK.filter((t) => sudahKuat(t, skor, r)))
+  const kuat = kuatDari(riwayat)
+  const kabar = susunKabar({ jawaban: semua, kuatSebelum: kuatDari(riwayatLama), kuatSesudah: kuat, aktifSebelum: topikAktif(skor, riwayatLama, prasyarat, TOPIK_BANK), aktifSesudah: urut })
   const dipantau = new Set(urut)
   const kem = hitungKemajuan(semua, skorAwal)
   for (const k of kem) if (k.terlatih >= MIN_DATA) dipantau.add(k.topikId)
@@ -382,6 +405,11 @@ async function ringkasan(kode: string, hariKe: number, mulai: string, tanggalTka
       persen: Math.round((skor.find((s) => s.topikId === id)?.skor ?? 0) * 100),
     })),
     kemajuan,
+    dilatih: urut.map((id) => ({ nama: nama.get(id) ?? id, terakhir: (riwayat.get(id) ?? []).slice(-TITIK_TERAKHIR) })),
+    jumlahKuat: kuat.size,
+    jumlahTopik: TOPIK_BANK.length,
+    soalBenar: jawab.semua.filter((j) => j.benar).length,
+    kabar: kabar.map((x) => ({ jenis: x.jenis, nama: nama.get(x.topikId) ?? x.topikId })),
     trialSampai: await muatTrialSampai(rencanaId),
     cekAkhir: await muatCekAkhir(kode, hariKe, waktu.hariLagi),
   }
@@ -406,7 +434,7 @@ async function muatJawabanSesi(sesiIds: string[]): Promise<BarisJawab[]> {
 
 /** Seluruh jawaban sebuah rencana, kronologis. */
 async function muatJawabanRencana(rencanaId: string): Promise<{
-  semua: { butirId: string; benar: boolean }[]
+  semua: { butirId: string; benar: boolean; dijawabPada: string }[]
 }> {
   const admin = createAdminClient()
   const ss = wajib(await admin.from('tka_sesi_harian').select('id,hari_ke,alasan,selesai_pada').eq('rencana_id', rencanaId).order('hari_ke'), 'Sesi')
@@ -414,7 +442,7 @@ async function muatJawabanRencana(rencanaId: string): Promise<{
   if (sesi.length === 0) return { semua: [] }
   const jawab = await muatJawabanSesi(sesi.map((x) => x.id))
   return {
-    semua: jawab.map((j) => ({ butirId: j.butir_id, benar: j.benar })),
+    semua: jawab.map((j) => ({ butirId: j.butir_id, benar: j.benar, dijawabPada: j.dijawab_pada })),
   }
 }
 
@@ -878,11 +906,11 @@ export async function ringkasanUntukAdmin(learnerId: string): Promise<{ nama: st
 const JUDUL_TES = /^Tes Perkembangan (\d+) Matematika SD$/
 
 /**
- * Bahan halaman Posisimu: patokan awal = Try Out 1, sekarang = Tes Perkembangan terbaru yang hasilnya
+ * Bahan halaman Perjalananmu: patokan awal = Try Out 1, sekarang = Tes Perkembangan terbaru yang hasilnya
  * dibuka. Topik yang sedang dilatih dihitung dengan aturan yang sama dengan pemilih sesi.
  * Null bila anak belum punya hasil Try Out 1.
  */
-export async function muatPosisi(kode: string): Promise<(Posisi & { nomorTes: number | null; /** Nilai tiap Tes Perkembangan yang sudah dikerjakan, supaya kartu Tes 1 tidak memakai nilai Tes 2. */ nilaiTes: Map<number, number | null>; prasyarat: Map<string, string[]>; mulai: string | null; tanggalTka: string | null }) | null> {
+export async function muatPosisi(kode: string): Promise<(Posisi & { nomorTes: number | null; /** Nilai tiap Tes Perkembangan yang sudah dikerjakan, supaya kartu Tes 1 tidak memakai nilai Tes 2. */ nilaiTes: Map<number, number | null>; prasyarat: Map<string, string[]>; /** Paling banyak lima jawaban latihan terakhir per topik. */ terakhir: Map<string, boolean[]>; mulai: string | null; tanggalTka: string | null }) | null> {
   const [hasil, peta, prasyarat, nama] = await Promise.all([muatHasilTryout(kode), muatPeta(), muatPrasyarat(), muatNamaTopik(TOPIK_BANK)])
   const paket = (hasil?.paket ?? []) as (PaketNilai & { judul: string; dikirim: string })[]
   const awal = paket.find((p) => p.judul === JUDUL_TRYOUT_1) ?? null
@@ -919,5 +947,5 @@ export async function muatPosisi(kode: string): Promise<(Posisi & { nomorTes: nu
     }
   }
   const aktif = topikAktif(skor, riwayat, prasyarat, TOPIK_BANK)
-  return { ...susunPosisi({ awal, sekarang, peta, kataSumber: KATA_SUMBER, topikAktif: aktif, namaTopik: nama }), nomorTes, nilaiTes, prasyarat: new Map([...prasyarat].map(([k, v]) => [k, [...v]])), mulai, tanggalTka }
+  return { ...susunPosisi({ awal, sekarang, peta, kataSumber: KATA_SUMBER, topikAktif: aktif, topikKuat: TOPIK_BANK.filter((t) => sudahKuat(t, skor, riwayat)), namaTopik: nama }), terakhir: new Map([...riwayat].map(([t, r]) => [t, r.slice(-TITIK_TERAKHIR)])), nomorTes, nilaiTes, prasyarat: new Map([...prasyarat].map(([k, v]) => [k, [...v]])), mulai, tanggalTka }
 }

@@ -18,7 +18,7 @@ function judulLayar(segmen: string[]): string {
     case 'mulai':
       return 'Kode peserta'
     case 'persiapan':
-      return sisa[0] === 'posisi' ? 'Posisimu' : sisa[0] === 'peta' ? 'Peta jalanmu' : sisa[0] === 'orang-tua' ? 'Untuk orang tua' : sisa[0] === 'bayar' ? 'Cara bayar' : 'Persiapan TKA'
+      return sisa[0] === 'perjalanan' ? 'Perjalananmu' : sisa[0] === 'orang-tua' ? 'Untuk orang tua' : sisa[0] === 'bayar' ? 'Cara bayar' : 'Persiapan TKA'
     case 'akun':
       return 'Akun'
     case 'langganan':

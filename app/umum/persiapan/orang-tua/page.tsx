@@ -6,7 +6,7 @@ import { tautanWaAdmin } from '@/lib/kontak'
 import { learnerIdDariKode, muatPosisi, ringkasanUntukAdmin } from '@/lib/persiapan-tka/data'
 import { tanggalPanjang, trialHabis } from '@/lib/persiapan-tka/trial'
 import { KARTU_TEKAN } from '@/components/ui/desain'
-import { hariWib } from '@/lib/tryout/paket'
+import { tanggalWib } from '@/lib/tryout/paket'
 import { umumContext } from '@/lib/umum'
 
 export const metadata = { title: 'Untuk orang tua · Persiapan TKA' }
@@ -29,7 +29,7 @@ export default async function UntukOrangTua() {
     )
   }
   const r = data.r
-  const habis = trialHabis(r.trialSampai, hariWib(new Date().toISOString()))
+  const habis = trialHabis(r.trialSampai, tanggalWib(new Date()))
   const absen = r.hariTerlewat
   // TKA sudah lewat: catatannya tetap, ajakan berlatih dan daftar topik tidak lagi relevan.
   const lewat = r.hariLagi !== null && r.hariLagi < 0

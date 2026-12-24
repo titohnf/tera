@@ -1,6 +1,5 @@
-import Link from 'next/link'
 import Ikon3D, { type NamaIkon3D } from '@/components/ui/Ikon3D'
-import { KARTU, KARTU_TEKAN } from '@/components/ui/desain'
+import { KARTU } from '@/components/ui/desain'
 import type { ButirTampil, HariPekan, RingkasanRencana } from '@/lib/persiapan-tka/data'
 
 /**
@@ -82,25 +81,6 @@ export function KartuPekan({ r }: { r: RingkasanRencana }) {
         ))}
       </div>
     </Kartu>
-  )
-}
-
-export function TautanDuaKartu() {
-  const kelas = `flex min-h-14 flex-1 items-center justify-center px-2 text-center text-sm font-bold text-tera-tua ${KARTU_TEKAN}`
-  return (
-    <div>
-    <div className="flex gap-3">
-      <Link href="/umum/persiapan/posisi" className={kelas}>
-        Posisimu sekarang
-      </Link>
-      <Link href="/umum/persiapan/peta" className={kelas}>
-        Peta jalanmu
-      </Link>
-    </div>
-      <Link href="/umum/persiapan/orang-tua" className={`mt-3 ${kelas}`}>
-        Kemajuan untuk orang tua
-      </Link>
-    </div>
   )
 }
 
