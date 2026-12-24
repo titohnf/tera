@@ -5,6 +5,8 @@
  *   email dan password.
  * - `sora.bimbeltera.com` (cadangan: `sora-bimbeltera.vercel.app`): siswa, pelanggan langganan, dan
  *   peserta umum. Masuk dengan kode.
+ * - `tka.bimbeltera.com`: alamat yang dikenalkan untuk paket dan try out TKA. Tampilannya sama persis
+ *   dengan `sora.`; alamat sora tetap hidup karena tautan dan kodenya sudah beredar.
  *
  * Tampilan ditentukan dari hostname, jadi halaman login hanya menampilkan SATU cara masuk dan
  * orang tua tidak tersasar ke tampilan siswa (atau sebaliknya). Kodenya sama untuk keduanya.
@@ -16,7 +18,7 @@ const HOST_VERCEL_APP = 'bimbeltera.vercel.app'
 
 export function tampilanDariHost(host: string | null | undefined): Tampilan {
   const h = (host ?? '').toLowerCase()
-  return /^sora([.-]|$)/.test(h) ? 'sora' : 'app'
+  return /^(sora|tka)([.-]|$)/.test(h) ? 'sora' : 'app'
 }
 
 /**
@@ -35,7 +37,8 @@ export function hostUntuk(host: string | null | undefined, ke: Tampilan): string
     if (h.startsWith('localhost')) return `sora.${h}`
     return null
   }
-  if (h.startsWith('sora.')) return h.slice(5) === 'localhost' || h.slice(5).startsWith('localhost:') ? h.slice(5) : `app.${h.slice(5)}`
+  const induk = h.match(/^(?:sora|tka)\.(.+)$/)?.[1]
+  if (induk) return induk === 'localhost' || induk.startsWith('localhost:') ? induk : `app.${induk}`
   if (h === `sora-${HOST_VERCEL_APP}`) return HOST_VERCEL_APP
   return null
 }
