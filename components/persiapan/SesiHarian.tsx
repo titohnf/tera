@@ -267,13 +267,13 @@ export default function SesiHarian({
               <div className="min-w-0">
                 <p className={`text-lg font-extrabold ${umpan.benar ? 'text-green-800' : 'text-red-800'}`}>{umpan.benar ? '✓ Benar!' : 'Belum tepat, tidak apa-apa'}</p>
                 {!umpan.benar && (
-                  <div className="max-h-20 overflow-y-auto text-base leading-snug text-slate-900">
-                    {b.tipe === 'mcq_single' || b.tipe === 'true_false' ? (
+                  <div className="text-base leading-snug text-slate-900">
+                    {(b.tipe === 'mcq_single' || b.tipe === 'true_false') && umpan.kunci.length <= 60 ? (
                       <>
                         Jawabannya: <span className="font-bold"><RumusTeks text={umpan.kunci} /></span>
                       </>
                     ) : (
-                      'Lihat tanda ✓ dan ✕ di soal.'
+                      'Jawaban yang benar sudah ditandai ✓ di soal.'
                     )}
                   </div>
                 )}

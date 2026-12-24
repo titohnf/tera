@@ -7,6 +7,7 @@ import { BUTIR_SESI_PENDEK, hariUntukPemilih, isiMengulangDasar, modeSesudahAbse
 import { UKURAN_SESI, pilihSesi, pilihTantangan, prasyaratEfektif, topikAktif, type Butir, type SkorTopik } from './pemilih'
 import { skorPerTopik, type BarisPeta } from './skor-topik'
 import { susunPosisi, type PaketNilai, type Posisi } from './posisi'
+import { namaUntukAnak } from './nama-topik'
 import { nilaiButir, teksKunci } from './nilai'
 import { BUTIR_SESI_RINGAN, hitungWaktu, modeMenjelangTka } from './jadwal'
 import { hitungHasilCek, hitungKemajuan, MIN_DATA, type JawabanTopik, type Tahap } from './kemajuan'
@@ -149,7 +150,7 @@ interface BarisBank {
 async function muatNamaTopik(ids: string[]): Promise<Map<string, string>> {
   if (ids.length === 0) return new Map()
   const { data } = await createAdminClient().from('topik').select('id,nama').in('id', ids)
-  return new Map(((data ?? []) as { id: string; nama: string }[]).map((t) => [t.id, t.nama]))
+  return new Map(((data ?? []) as { id: string; nama: string }[]).map((t) => [t.id, namaUntukAnak(t.id, t.nama)]))
 }
 
 /** Rantai prasyarat antar 19 topik latihan, dari `topik_prasyarat` (topik kelas bawah dilompati). */
@@ -288,7 +289,7 @@ async function ringkasan(kode: string, hariKe: number, mulai: string, tanggalTka
   const [skor, bank, jawab, prasyarat] = await Promise.all([skorTopikAnak(kode), muatBank(), muatJawabanRencana(rencanaId), muatPrasyarat()])
   const nama = new Map<string, string>()
   const { data } = await createAdminClient().from('topik').select('id,nama').in('id', TOPIK_BANK)
-  for (const t of (data ?? []) as { id: string; nama: string }[]) nama.set(t.id, t.nama)
+  for (const t of (data ?? []) as { id: string; nama: string }[]) nama.set(t.id, namaUntukAnak(t.id, t.nama))
   const waktu = hitungWaktu(mulai, tanggalTka, hariWib(new Date().toISOString()))
 
   const topikDari = new Map(bank.map((b) => [b.id, b.topikId]))
@@ -432,7 +433,8 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
     const { data: jeda } = await admin.from('tka_rencana').select('id').eq('learner_id', learnerId).eq('mapel', MAPEL).eq('status', 'jeda').limit(1).maybeSingle()
     return jeda ? { jenis: 'jeda' } : { jenis: 'tanpa_rencana' }
   }
-  const { id: rencanaId, hari_ke: hariKe, mulai, tanggal_tka: tanggalTka } = rencana as { id: string; hari_ke: number; mulai: string; tanggal_tka: string | null }
+  const { id: rencanaId, mulai, tanggal_tka: tanggalTka } = rencana as { id: string; hari_ke: number; mulai: string; tanggal_tka: string | null }
+  let hariKe = (rencana as { hari_ke: number }).hari_ke
   const rgk = (hari: number) => ringkasan(kode, hari, mulai, tanggalTka, rencanaId)
 
   const { data: sesiData } = await admin
@@ -458,7 +460,10 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
       const waktuAkhir = punya.map((j) => j.dijawab_pada).sort().pop() as string
       await selesaikan(kode, terbuka.id)
       await admin.from('tka_sesi_harian').update({ selesai_pada: waktuAkhir }).eq('id', terbuka.id)
-      return muatKeadaan(kode)
+      // Lanjut dengan data di tangan, JANGAN memanggil muatKeadaan lagi: Next.js mengingat hasil GET yang sama dalam satu
+      // render, jadi pembacaan ulang tetap melihat sesi yang terbuka dan pemanggilan itu berputar.
+      terbuka.selesai_pada = waktuAkhir
+      hariKe += 1
     }
   }
 

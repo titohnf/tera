@@ -1,3 +1,4 @@
+import { redirect } from 'next/navigation'
 import { umumContext } from '@/lib/umum'
 import { muatKeadaan, muatPosisi, type RingkasanRencana } from '@/lib/persiapan-tka/data'
 import { pilihFakta } from '@/lib/persiapan-tka/fakta'
@@ -270,6 +271,8 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
   const { kode, nama } = await umumContext()
   const { mulai } = await searchParams
   const k = await muatKeadaan(kode)
+  // Alamat soal yang dibuka lagi sesudah sesinya selesai: kembali ke halaman biasa (bilah bawah disembunyikan di alamat soal).
+  if (mulai === '1' && k.jenis !== 'sesi') redirect('/umum/persiapan')
 
   if (k.jenis === 'tanpa_rencana') return <TawaranPersiapan kode={kode} nama={nama} />
   if (k.jenis === 'jeda') {
