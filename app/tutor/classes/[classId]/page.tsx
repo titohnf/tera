@@ -521,8 +521,9 @@ export default async function TutorClassDetailPage({
             />
           </div>
 
-          {sessions.length > 0 && (() => {
-            const totalSessions = sessions.length
+          {sessions.some(s => s.status !== 'cancelled') && (() => {
+            // Sesi yang dibatalkan tidak pernah jadi selesai, jadi tidak ikut penyebut.
+            const totalSessions = sessions.filter(s => s.status !== 'cancelled').length
             const completedSessions = sessions.filter(s => s.status === 'completed').length
             const sessionPct = totalSessions > 0 ? Math.round((completedSessions / totalSessions) * 100) : 0
             return (

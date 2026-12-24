@@ -10,6 +10,7 @@ import { sudahDibayar, type PayslipPaidRow } from '@/lib/payslip-bayar'
 import { getSessionCompletionStatus } from '@/lib/actions/session-completion'
 import { splitClassName, splitClassPrefix } from '@/lib/format-class-name'
 import { sesiBermateriKurikulum } from '@/lib/materi-sesi'
+import { semuaHalaman } from '@/lib/curriculum-topics-semua'
 
 type ClassRow = {
   id: string
@@ -207,7 +208,7 @@ export default async function TutorClassesPage({
   const classIds = allClasses.map(c => c.id)
 
   type StudentCountRow = { class_id: string; profiles: { nickname: string | null; full_name: string } | null }
-  type SessionRow = { class_id: string; scheduled_at: string; status: string }
+  type SessionRow = { class_id: string; subject_id: string | null; status: string }
   type SlotRow = { class_id: string; day_of_week: number | null; subject_ids: string[] }
 
   // Batch 3: depends on teachingSessionIds/classIds from batches 1-2, but
@@ -216,7 +217,7 @@ export default async function TutorClassesPage({
     { data: teachingGradedData },
     { data: pendingRequestsRaw },
     { data: students },
-    { data: completed },
+    { data: sesiKelas },
     { data: slotsData },
     { data: tutorSlotsData },
     { data: subjectsData },
@@ -244,12 +245,13 @@ export default async function TutorClassesPage({
           .eq('is_active', true) as unknown as Promise<{ data: StudentCountRow[] | null }>
       : Promise.resolve({ data: [] as StudentCountRow[] }),
     classIds.length > 0
-      ? admin
+      ? semuaHalaman((dari, sampai) => admin
           .from('sessions')
-          .select('class_id, scheduled_at, status')
+          .select('class_id, subject_id, status')
           .in('class_id', classIds)
-          .eq('tutor_id', user.id)
-          .eq('status', 'completed') as unknown as Promise<{ data: SessionRow[] | null }>
+          .neq('status', 'cancelled')
+          .order('id')
+          .range(dari, sampai)) as unknown as Promise<{ data: SessionRow[] | null }>
       : Promise.resolve({ data: [] as SessionRow[] }),
     classIds.length > 0
       ? admin
@@ -346,7 +348,6 @@ export default async function TutorClassesPage({
   const stillCompleteMap = new Map(pendingReviewIds.map((id, i) => [id, pendingReviewChecks[i]?.canComplete ?? false]))
 
   const studentCounts = students ?? []
-  const completedSessions: SessionRow[] = completed ?? []
   const slots: SlotRow[] = slotsData ?? []
   const tutorSlots: SlotRow[] = tutorSlotsData ?? []
   const subjects = subjectsData ?? []
@@ -361,15 +362,24 @@ export default async function TutorClassesPage({
     }
   }
 
-  const completedCountByClass: Record<string, number> = {}
-  for (const s of completedSessions) {
-    completedCountByClass[s.class_id] = (completedCountByClass[s.class_id] ?? 0) + 1
-  }
-
-  const slotsPerWeekByClass: Record<string, number> = {}
+  // Kemajuan dihitung dari sesi yang benar-benar dijadwalkan, bukan perkiraan
+  // slot per minggu x jumlah minggu. Aturannya sama dengan halaman detail
+  // kelas: hanya mapel yang dipegang tutor ini (semua mapel bila slotnya tidak
+  // mencatat tutor), termasuk sesi yang digantikan, tanpa sesi yang dibatalkan.
+  const mapelTutorPerKelas = new Map<string, Set<string>>()
   for (const slot of tutorSlots) {
-    if (slot.day_of_week == null) continue
-    slotsPerWeekByClass[slot.class_id] = (slotsPerWeekByClass[slot.class_id] ?? 0) + 1
+    const mapel = mapelTutorPerKelas.get(slot.class_id) ?? new Set<string>()
+    for (const id of slot.subject_ids ?? []) mapel.add(id)
+    mapelTutorPerKelas.set(slot.class_id, mapel)
+  }
+  const kemajuanPerKelas = new Map<string, { completed: number; target: number }>()
+  for (const s of sesiKelas ?? []) {
+    const mapel = mapelTutorPerKelas.get(s.class_id)
+    if (mapel?.size && !(s.subject_id && mapel.has(s.subject_id))) continue
+    const k = kemajuanPerKelas.get(s.class_id) ?? { completed: 0, target: 0 }
+    k.target += 1
+    if (s.status === 'completed') k.completed += 1
+    kemajuanPerKelas.set(s.class_id, k)
   }
 
   const subjectNameMap = new Map(subjects.map(s => [s.id, s.name]))
@@ -384,15 +394,9 @@ export default async function TutorClassesPage({
   }
 
   function getProgress(cls: ClassRow): { completed: number; target: number | null; pct: number | null } {
-    const completed = completedCountByClass[cls.id] ?? 0
-    const slotsPerWeek = slotsPerWeekByClass[cls.id] ?? 0
-    if (!cls.end_date || slotsPerWeek === 0) return { completed, target: null, pct: null }
-    const start = new Date(cls.start_date ?? cls.end_date)
-    const end = new Date(cls.end_date)
-    const totalWeeks = Math.max(1, Math.round((end.getTime() - start.getTime()) / (7 * 86400000)))
-    const target = slotsPerWeek * totalWeeks
-    const pct = Math.min(100, Math.round((completed / target) * 100))
-    return { completed, target, pct }
+    const k = kemajuanPerKelas.get(cls.id)
+    if (!k) return { completed: 0, target: null, pct: null }
+    return { ...k, pct: Math.round((k.completed / k.target) * 100) }
   }
 
   let filtered = allClasses

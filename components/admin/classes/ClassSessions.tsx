@@ -83,7 +83,8 @@ export default function ClassSessions({
     .filter(s => !subjectFilter || s.subjects?.name === subjectFilter)
     .filter(s => !payrollFilter || payrollKeyOf(s) === payrollFilter)
 
-  const totalSessions = filteredSessions.length
+  // Sesi yang dibatalkan tidak pernah jadi selesai, jadi tidak ikut penyebut.
+  const totalSessions = filteredSessions.filter(s => s.status !== 'cancelled').length
   const completedSessions = filteredSessions.filter(s => s.status === 'completed').length
   const sessionPct = totalSessions > 0 ? Math.round((completedSessions / totalSessions) * 100) : 0
 
