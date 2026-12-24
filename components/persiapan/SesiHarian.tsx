@@ -79,7 +79,6 @@ export default function SesiHarian({
   total: totalAwal,
   sisaAlasan,
   ingat = [],
-  cek = false,
 }: {
   sesiId: string
   butir: ButirTampil[]
@@ -88,7 +87,6 @@ export default function SesiHarian({
   sisaAlasan: number
   /** Topik yang ringkasannya ditampilkan tepat sebelum soal pertamanya. */
   ingat?: string[]
-  cek?: boolean
 }) {
   const [butir, setButir] = useState(butirAwal)
   const [total, setTotal] = useState(totalAwal)
@@ -199,7 +197,7 @@ export default function SesiHarian({
   const kemajuanSesi = (
     <div>
       <div className="flex items-center justify-between text-sm font-bold text-slate-600">
-        <span>{cek ? 'Cek kemajuan' : (JUDUL_BAGIAN[b.bagian] ?? 'Latihan')}</span>
+        <span>{JUDUL_BAGIAN[b.bagian] ?? 'Latihan'}</span>
         <span className="tabular-nums">
           Soal {nomor} dari {total}
         </span>
@@ -386,7 +384,7 @@ function LayarSelesai({
             <span className="absolute -top-1 h-[18px] w-0.5 bg-slate-900" style={{ left: '70%' }} />
           </div>
           <p className="text-sm leading-relaxed text-slate-700">
-            {km.persenTryout !== null && `Di try out: ${km.persenTryout}%. `}
+            {'Persen benar dari soal-soal terakhirmu. '}
             {kuat ? 'Sudah melewati garis 70%, jadi topik ini kita anggap kuat.' : 'Garis hitam di 70% adalah tanda topik ini sudah kuat.'}
             {!kuat && lanjutan.length > 0 && ` Setelah itu kita lanjut ke ${lanjutan.join(' dan ')}.`}
           </p>

@@ -10,7 +10,8 @@ import { susunPosisi, type PaketNilai, type Posisi } from './posisi'
 import { namaUntukAnak } from './nama-topik'
 import { nilaiButir, teksKunci } from './nilai'
 import { BUTIR_SESI_RINGAN, hitungWaktu, modeMenjelangTka } from './jadwal'
-import { hitungHasilCek, hitungKemajuan, MIN_DATA, type JawabanTopik, type Tahap } from './kemajuan'
+import { trialHabis } from './trial'
+import { hitungKemajuan, MIN_DATA, type JawabanTopik, type Tahap } from './kemajuan'
 
 /**
  * Sisi server Persiapan TKA (Matematika SD): menyusun sesi harian dari hasil try out, menyimpannya, dan
@@ -21,7 +22,7 @@ import { hitungHasilCek, hitungKemajuan, MIN_DATA, type JawabanTopik, type Tahap
 
 export const MAPEL = 'Matematika'
 export const JENJANG = 'SD'
-export const VERSI_PEMILIH = 1
+export const VERSI_PEMILIH = 2
 const KATA_SUMBER = 'SD Matematika'
 const TOPIK_BANK = Array.from({ length: 19 }, (_, i) => `AC-${13 + i}`)
 
@@ -52,11 +53,6 @@ export interface KemajuanTampil {
   persenLatihan: number | null
   tahap: Tahap | null
   terlatih: number
-}
-
-export interface CekTampil {
-  hari: number
-  topik: { nama: string; persenTryout: number | null; persenCek: number }[]
 }
 
 export interface CekAkhirTampil {
@@ -105,8 +101,8 @@ export interface RingkasanRencana {
   bagianLewat: number | null
   topikLemah: TopikLemah[]
   kemajuan: KemajuanTampil[]
-  /** Hasil cek kemajuan terakhir yang sudah selesai dikerjakan; null bila belum ada. */
-  cek: CekTampil | null
+  /** Hari terakhir masa gratis (YYYY-MM-DD); null bila paket penuh. */
+  trialSampai: string | null
   /** Tes Perkembangan (soal baru paralel Try Out 1) yang sedang waktunya dan sudah diterbitkan admin. */
   cekAkhir: CekAkhirTampil[]
 }
@@ -120,6 +116,7 @@ export type Keadaan =
   | { jenis: 'tes_menunggu'; ringkasan: RingkasanRencana }
   | { jenis: 'habis'; ringkasan: RingkasanRencana }
   | { jenis: 'tamat'; ringkasan: RingkasanRencana }
+  | { jenis: 'trial_habis'; ringkasan: RingkasanRencana }
   | { jenis: 'selesai_hari_ini'; ringkasan: RingkasanRencana; istirahat: boolean; tenang?: boolean; /** Hari ini diisi Tes Perkembangan: tanpa latihan lain. */ hasilTes?: boolean; benar: number; total: number }
   | { jenis: 'sesi'; ringkasan: RingkasanRencana; sesiId: string; jenisHari: string; /** Topik hari ini yang perlu kartu "Ingat dulu". */ ingat: string[]; /** Sesi khusus sesudah anak lama tidak hadir. */ mode: ModeAbsen | null; butir: ButirTampil[]; sudahDijawab: number; total: number; sisaAlasan: number }
 
@@ -221,6 +218,37 @@ async function muatPeta(): Promise<BarisPeta[]> {
   }))
 }
 
+/** Dibaca terpisah: selama migrasi 282 belum dijalankan, kolomnya belum ada dan hasilnya null (dianggap paket penuh). */
+async function muatTrialSampai(rencanaId: string): Promise<string | null> {
+  const { data, error } = await createAdminClient().from('tka_rencana').select('trial_sampai').eq('id', rencanaId).maybeSingle()
+  return error ? null : ((data as { trial_sampai: string | null } | null)?.trial_sampai ?? null)
+}
+
+export interface ContohSoal {
+  prompt: string
+  topik: string
+}
+
+/**
+ * Dua contoh untuk orang tua: soal TERBARU yang dijawab benar dan soal TERBARU yang belum tepat. Aturannya tetap (bukan
+ * dipilih karena bagus), supaya contohnya tidak memberi kesan kemajuan yang tidak terbukti.
+ */
+export async function muatContohSoal(rencanaId: string): Promise<{ bisa: ContohSoal | null; belum: ContohSoal | null }> {
+  const { semua } = await muatJawabanRencana(rencanaId)
+  const akhir = (benar: boolean) => [...semua].reverse().find((j) => j.benar === benar)?.butirId ?? null
+  const id = { bisa: akhir(true), belum: akhir(false) }
+  const ids = [id.bisa, id.belum].filter((x): x is string => !!x)
+  if (ids.length === 0) return { bisa: null, belum: null }
+  const { data } = await createAdminClient().from('question_bank_items').select('id,prompt,topik_id').in('id', ids)
+  const isi = (data ?? []) as { id: string; prompt: string; topik_id: string | null }[]
+  const nama = await muatNamaTopik(isi.map((x) => x.topik_id).filter((x): x is string => !!x))
+  const ambil = (x: string | null): ContohSoal | null => {
+    const b = isi.find((y) => y.id === x)
+    return b?.topik_id ? { prompt: b.prompt, topik: nama.get(b.topik_id) ?? '' } : null
+  }
+  return { bisa: ambil(id.bisa), belum: ambil(id.belum) }
+}
+
 async function skorTopikAnak(kode: string): Promise<SkorTopik[]> {
   const [hasil, peta] = await Promise.all([muatHasilTryout(kode), muatPeta()])
   return skorPerTopik(hasil?.paket ?? [], peta, KATA_SUMBER)
@@ -320,19 +348,6 @@ async function ringkasan(kode: string, hariKe: number, mulai: string, tanggalTka
     .slice(0, 6)
     .map((k) => ({ nama: nama.get(k.topikId) ?? k.topikId, persenTryout: k.persenTryout, persenLatihan: k.persenLatihan, tahap: k.tahap, terlatih: k.terlatih }))
 
-  let cek: CekTampil | null = null
-  const cekSelesai = jawab.cek.filter((c) => c.selesai).sort((a, b) => b.hari - a.hari)[0]
-  if (cekSelesai) {
-    const jc: JawabanTopik[] = []
-    for (const j of cekSelesai.jawaban) {
-      const t = topikDari.get(j.butirId)
-      if (t) jc.push({ topikId: t, benar: j.benar })
-    }
-    cek = {
-      hari: cekSelesai.hari,
-      topik: hitungHasilCek(jc, skorAwal).map((h) => ({ nama: nama.get(h.topikId) ?? h.topikId, persenTryout: h.persenTryout, persenCek: h.persenCek })),
-    }
-  }
   const hariIniWib = hariWib(new Date().toISOString())
   const { data: sesiSelesai } = await createAdminClient().from('tka_sesi_harian').select('jenis,alasan,selesai_pada').eq('rencana_id', rencanaId).not('selesai_pada', 'is', null)
   const selesaiPer = new Map<string, string>()
@@ -357,34 +372,27 @@ async function ringkasan(kode: string, hariKe: number, mulai: string, tanggalTka
       persen: Math.round((skor.find((s) => s.topikId === id)?.skor ?? 0) * 100),
     })),
     kemajuan,
-    cek,
+    trialSampai: await muatTrialSampai(rencanaId),
     cekAkhir: await muatCekAkhir(kode, hariKe, waktu.hariLagi),
   }
 }
 
-/** Seluruh jawaban sebuah rencana, kronologis, dan jawaban per sesi cek. */
+/** Seluruh jawaban sebuah rencana, kronologis. */
 async function muatJawabanRencana(rencanaId: string): Promise<{
   semua: { butirId: string; benar: boolean }[]
-  cek: { hari: number; selesai: boolean; jawaban: { butirId: string; benar: boolean }[] }[]
 }> {
   const admin = createAdminClient()
   const { data: ss } = await admin.from('tka_sesi_harian').select('id,hari_ke,alasan,selesai_pada').eq('rencana_id', rencanaId).order('hari_ke')
   const sesi = (ss ?? []) as { id: string; hari_ke: number; alasan: unknown; selesai_pada: string | null }[]
-  if (sesi.length === 0) return { semua: [], cek: [] }
+  if (sesi.length === 0) return { semua: [] }
   const { data: jj } = await admin
     .from('tka_jawaban')
     .select('sesi_id,butir_id,benar,dijawab_pada')
     .in('sesi_id', sesi.map((x) => x.id))
     .order('dijawab_pada')
   const jawab = (jj ?? []) as { sesi_id: string; butir_id: string; benar: boolean }[]
-  const cekIds = new Map(sesi.filter((x) => (x.alasan as { cek?: boolean } | null)?.cek === true).map((x) => [x.id, x]))
   return {
     semua: jawab.map((j) => ({ butirId: j.butir_id, benar: j.benar })),
-    cek: [...cekIds.values()].map((x) => ({
-      hari: x.hari_ke,
-      selesai: !!x.selesai_pada,
-      jawaban: jawab.filter((j) => j.sesi_id === x.id).map((j) => ({ butirId: j.butir_id, benar: j.benar })),
-    })),
   }
 }
 
@@ -476,8 +484,10 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
     }
   }
 
-  // Sesi yang selesai HARI INI (WIB): satu sesi per hari, sisanya menunggu besok.
   const hariIni = hariWib(new Date().toISOString())
+  // Masa gratis lewat dan belum lanjut: latihan baru berhenti, kemajuan tetap bisa dilihat.
+  if (trialHabis(await muatTrialSampai(rencanaId), hariIni)) return { jenis: 'trial_habis', ringkasan: await rgk(hariKe) }
+  // Sesi yang selesai HARI INI (WIB): satu sesi per hari, sisanya menunggu besok.
   const selesaiHariIni = semuaSesi.find((s) => s.selesai_pada && hariWib(s.selesai_pada) === hariIni)
   if (selesaiHariIni) {
     const j = semuaJawab.filter((x) => x.sesi_id === selesaiHariIni.id)
@@ -515,7 +525,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
         p_hari_ke: hariKe,
         p_jenis: 'istirahat',
         p_butir: [],
-        p_alasan: { catatan: [`${CATATAN_TES}: tanpa latihan lain`], bagian: {}, cek: false, mode: null },
+        p_alasan: { catatan: [`${CATATAN_TES}: tanpa latihan lain`], bagian: {}, mode: null },
         p_versi: VERSI_PEMILIH,
       })
       if (tesSesi) {
@@ -583,17 +593,17 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
     let pilihanAbsen: typeof pilihanPenuh | null = null
     if (modeAbsen === 'pendek') {
       const semua = [...pilihanPenuh.pemanasan, ...pilihanPenuh.inti, ...pilihanPenuh.ulang].slice(0, BUTIR_SESI_PENDEK)
-      pilihanAbsen = { ...pilihanPenuh, cek: false, pemanasan: [], inti: semua, ulang: [], alasan: [...pilihanPenuh.alasan, `tidak hadir ${hariTertundaBaru} hari: sesi pendek ${semua.length} butir`] }
+      pilihanAbsen = { ...pilihanPenuh, pemanasan: [], inti: semua, ulang: [], alasan: [...pilihanPenuh.alasan, `tidak hadir ${hariTertundaBaru} hari: sesi pendek ${semua.length} butir`] }
     } else if (modeAbsen === 'ulang') {
       const semua = isiMengulangDasar(bank, sudahDilihat, salahId)
-      pilihanAbsen = { ...pilihanPenuh, cek: false, pemanasan: [], inti: [], ulang: semua, alasan: [...pilihanPenuh.alasan, `tidak hadir ${hariTertundaBaru} hari: mengulang dasar ${semua.length} butir`] }
+      pilihanAbsen = { ...pilihanPenuh, pemanasan: [], inti: [], ulang: semua, alasan: [...pilihanPenuh.alasan, `tidak hadir ${hariTertundaBaru} hari: mengulang dasar ${semua.length} butir`] }
     }
     const pilihan =
       pilihanAbsen ??
       (mode === 'ringan' && pilihanPenuh.jenis !== 'istirahat'
         ? (() => {
             const semua = [...pilihanPenuh.pemanasan, ...pilihanPenuh.inti, ...pilihanPenuh.ulang].slice(0, BUTIR_SESI_RINGAN)
-            return { ...pilihanPenuh, cek: false, pemanasan: [], inti: semua, ulang: [], alasan: [...pilihanPenuh.alasan, `menjelang TKA: sesi ringan ${semua.length} butir`] }
+            return { ...pilihanPenuh, pemanasan: [], inti: semua, ulang: [], alasan: [...pilihanPenuh.alasan, `menjelang TKA: sesi ringan ${semua.length} butir`] }
           })()
         : pilihanPenuh)
     let urut = [
@@ -607,7 +617,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
       const semua = soalLama(bank, sudahDilihat, salahId).slice(0, UKURAN_SESI)
       if (semua.length > 0) {
         modeAbsen = 'habis'
-        pilihanFinal = { ...pilihan, cek: false, pemanasan: [], inti: [], ulang: semua, alasan: [...pilihan.alasan, `soal baru habis: mengulang ${semua.length} butir`] }
+        pilihanFinal = { ...pilihan, pemanasan: [], inti: [], ulang: semua, alasan: [...pilihan.alasan, `soal baru habis: mengulang ${semua.length} butir`] }
         urut = semua.map((b) => ({ b, bagian: 'ulang' as Bagian }))
       }
     }
@@ -623,7 +633,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
       p_hari_ke: hariKe,
       p_jenis: pilihanFinal.jenis,
       p_butir: urut.map((x) => x.b.id),
-      p_alasan: { catatan: pilihanFinal.alasan, bagian, cek: !!pilihanFinal.cek, mode: modeAbsen },
+      p_alasan: { catatan: pilihanFinal.alasan, bagian, mode: modeAbsen },
       p_versi: VERSI_PEMILIH,
     })
     if (!sesiId) return { jenis: 'tanpa_rencana' }
@@ -631,7 +641,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
       await admin.rpc('tka_selesaikan_sesi', { p_access_code: kode, p_learner_id: null, p_sesi: sesiId })
       return { jenis: 'selesai_hari_ini', ringkasan: await rgk(hariKe + 1), istirahat: true, tenang: mode === 'tenang', benar: 0, total: 0 }
     }
-    sesi = { id: sesiId as string, hari_ke: hariKe, jenis: pilihanFinal.jenis, butir_ids: urut.map((x) => x.b.id), alasan: { bagian, cek: !!pilihanFinal.cek, mode: modeAbsen }, selesai_pada: null }
+    sesi = { id: sesiId as string, hari_ke: hariKe, jenis: pilihanFinal.jenis, butir_ids: urut.map((x) => x.b.id), alasan: { bagian, mode: modeAbsen }, selesai_pada: null }
   }
 
   const dijawab = new Set(semuaJawab.filter((j) => j.sesi_id === sesi!.id).map((j) => j.butir_id))
@@ -682,7 +692,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
     ingat: perluIngat(topikInti, riwayatIngat),
     ringkasan: await rgk(hariKe),
     sesiId: sesi.id,
-    jenisHari: (sesi.alasan as { cek?: boolean } | null)?.cek ? 'cek' : sesi.jenis,
+    jenisHari: sesi.jenis,
     mode: ((sesi.alasan as { mode?: ModeAbsen | null } | null)?.mode ?? null) as ModeAbsen | null,
     butir,
     sudahDijawab: dijawab.size,
@@ -806,7 +816,7 @@ export async function tambahTantangan(kode: string, sesiId: string): Promise<But
 }
 
 /** Untuk admin: ringkasan kemajuan seorang peserta yang rencananya aktif atau dijeda. */
-export async function ringkasanUntukAdmin(learnerId: string): Promise<{ nama: string; r: RingkasanRencana } | null> {
+export async function ringkasanUntukAdmin(learnerId: string): Promise<{ nama: string; kode: string; r: RingkasanRencana; contoh: { bisa: ContohSoal | null; belum: ContohSoal | null } } | null> {
   const admin = createAdminClient()
   const { data: l } = await admin.from('learners').select('name,access_code').eq('id', learnerId).maybeSingle()
   const lr = l as { name: string; access_code: string | null } | null
@@ -822,7 +832,8 @@ export async function ringkasanUntukAdmin(learnerId: string): Promise<{ nama: st
     .maybeSingle()
   const r = rc as { id: string; hari_ke: number; mulai: string; tanggal_tka: string | null } | null
   if (!r) return null
-  return { nama: lr.name, r: await ringkasan(lr.access_code, r.hari_ke, r.mulai, r.tanggal_tka, r.id) }
+  const [rk, contoh] = await Promise.all([ringkasan(lr.access_code, r.hari_ke, r.mulai, r.tanggal_tka, r.id), muatContohSoal(r.id)])
+  return { nama: lr.name, kode: lr.access_code, r: rk, contoh }
 }
 
 const JUDUL_TES = /^Tes Perkembangan (\d+) Matematika SD$/

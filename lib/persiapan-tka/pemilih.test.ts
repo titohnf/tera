@@ -3,7 +3,7 @@
 // Jalankan: node --test lib/persiapan-tka/
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { sudahKuat, pilihSesi, jenisHari, urutanTerlemah, pilihTantangan, adalahHariCek, kuantilSasaran, pilihKuantil, jatahTka, prasyaratEfektif, topikAktif, penguasaan } from './pemilih.ts'
+import { sudahKuat, pilihSesi, jenisHari, urutanTerlemah, pilihTantangan, kuantilSasaran, pilihKuantil, jatahTka, prasyaratEfektif, topikAktif, penguasaan } from './pemilih.ts'
 
 // Bank sintetis seukuran bank Misi SD: 19 topik x (10 isian latihan, 12 PG latihan, 5 probe, 6 ujian), Bloom 1-6.
 function bank(jumlahTopik = 19) {
@@ -83,24 +83,6 @@ test('simulasi 100 hari: isian habis, sesi tetap terisi (>= 6 butir) selama bank
   }
   assert.equal(kurang, 0)
 })
-test('cek kemajuan: hari 13 dan 27, 3 butir baru dari tiap topik terlemah', () => {
-  assert.ok(adalahHariCek(13) && !adalahHariCek(27) && adalahHariCek(41) && !adalahHariCek(6) && !adalahHariCek(20))
-  const butir = bank()
-  const lihat = new Set([butir[0].id])
-  const s = pilihSesi({ hariKe: 13, skorTopik: skor, butir, sudahDilihat: lihat, terakhirDikerjakan: new Map(), jatuhTempo: [], benih: 1 })
-  assert.equal(s.cek, true)
-  assert.equal(s.inti.length, 9)
-  assert.deepEqual([...new Set(s.inti.map((b) => b.topikId))].sort(), ['T1', 'T2', 'T3'])
-  assert.ok(s.inti.every((b) => b.peruntukan === 'latihan' && !lihat.has(b.id)))
-  assert.equal(pilihSesi({ hariKe: 6, skorTopik: skor, butir, sudahDilihat: new Set(), terakhirDikerjakan: new Map(), jatuhTempo: [], benih: 1 }).cek, undefined)
-})
-test('cek kemajuan: stok topik terlemah hampir habis, diganti sesi campuran biasa', () => {
-  const butir = bank()
-  const lihat = new Set(butir.filter((b) => ['T1', 'T2', 'T3'].includes(b.topikId)).slice(0, -4).map((b) => b.id))
-  const s = pilihSesi({ hariKe: 13, skorTopik: skor, butir, sudahDilihat: lihat, terakhirDikerjakan: new Map(), jatuhTempo: [], benih: 1 })
-  if (s.cek) assert.ok(s.inti.length >= 6)
-  else assert.ok([...s.pemanasan, ...s.inti, ...s.ulang].length >= 6)
-})
 test('sama masukan, sama sesi', () => {
   const m = { hariKe: 3, skorTopik: skor, butir: bank(), sudahDilihat: new Set(), terakhirDikerjakan: new Map(), jatuhTempo: ['T2'], benih: 9 }
   assert.deepEqual(pilihSesi(m), pilihSesi(m))
@@ -133,6 +115,9 @@ test('tantangan: Bloom tertinggi dari topik terlemah, bukan yang sudah dipakai',
   assert.equal(t.bloom, 6)
 })
 
+test('hari ke-13 adalah campuran biasa, bukan sesi pembanding', () => {
+  assert.equal(jenisHari(13), 'campuran')
+})
 test('tanjakan: kuantil sasaran naik bersama kemajuan program, topik kuat lebih cepat, pemanasan lebih ringan', () => {
   assert.ok(kuantilSasaran(0, false, false) >= 0.4)
   assert.ok(kuantilSasaran(1, false, false) > kuantilSasaran(0, false, false))

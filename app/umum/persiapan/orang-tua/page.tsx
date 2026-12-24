@@ -1,7 +1,10 @@
 import { KartuPekan, Kartu } from '@/components/persiapan/BerandaPersiapan'
+import IsiSoal from '@/components/belajar/IsiSoal'
 import { tautanWaAdmin } from '@/lib/kontak'
 import { learnerIdDariKode, muatPosisi, ringkasanUntukAdmin } from '@/lib/persiapan-tka/data'
-import { LABEL_TAHAP } from '@/lib/persiapan-tka/kemajuan'
+import { tanggalPanjang, trialHabis } from '@/lib/persiapan-tka/trial'
+import { KARTU_TEKAN } from '@/components/ui/desain'
+import { hariWib } from '@/lib/tryout/paket'
 import { umumContext } from '@/lib/umum'
 
 export const metadata = { title: 'Untuk orang tua · Persiapan TKA' }
@@ -24,22 +27,23 @@ export default async function UntukOrangTua() {
     )
   }
   const r = data.r
+  const habis = trialHabis(r.trialSampai, hariWib(new Date().toISOString()))
   const absen = r.hariTerlewat
   const kabar =
     r.hariLatihan === 0
       ? `${namaPendek} belum memulai latihan pertamanya.`
-      : absen !== null && absen >= 3
+      : !habis && absen !== null && absen >= 3
         ? `${namaPendek} belum berlatih ${absen} hari terakhir. Ajakan ringan dari rumah biasanya cukup untuk memulai lagi.`
         : `${namaPendek} sudah berlatih ${r.hariLatihan} hari dan mengerjakan ${r.soalDikerjakan} soal.`
   const awal = posisi?.nilaiAwal ?? null
   const kini = posisi?.nilaiSekarang ?? null
-  const topik = r.kemajuan.filter((k) => k.terlatih > 0 || k.persenTryout !== null)
+  const topik = r.topikLemah.map((t) => t.nama)
   const pesan = [
     `Kemajuan Persiapan TKA Matematika ${nama}`,
     kabar,
     ...(awal !== null ? [kini !== null ? `Try Out 1: ${awal}, Tes Perkembangan ${posisi?.nomorTes}: ${kini} (dari 100).` : `Try Out 1: ${awal} dari 100.`] : []),
-    ...(topik.length > 0 ? [`Sedang dilatih: ${topik.slice(0, 3).map((k) => k.nama).join('; ')}.`] : []),
-    'Ini gambaran kemajuan latihan, bukan perkiraan nilai TKA.',
+    ...(topik.length > 0 ? [`Sedang dilatih: ${topik.join('; ')}.`] : []),
+    'Ini gambaran latihan, bukan perkiraan nilai TKA.',
   ].join('\n')
 
   return (
@@ -49,6 +53,16 @@ export default async function UntukOrangTua() {
         <p className="mt-1 text-base leading-relaxed text-slate-700">{kabar}</p>
         {r.hariLagi !== null && r.hariLagi > 0 && <p className="mt-1 text-sm font-semibold text-slate-600">{r.hariLagi} hari lagi menuju TKA</p>}
       </div>
+
+      {r.trialSampai && (
+        <Kartu className="space-y-3">
+          <p className="text-base font-extrabold text-slate-900">{habis ? 'Masa coba gratis sudah selesai' : `Coba gratis sampai ${tanggalPanjang(r.trialSampai)}`}</p>
+          <p className="text-base leading-relaxed text-slate-700">{habis ? 'Latihan baru berhenti, catatannya tetap bisa dibuka.' : 'Sesudah itu latihannya berhenti sendiri.'} Tidak ada tagihan bila tidak dilanjutkan. Paket ini khusus Matematika.</p>
+          <a href={tautanWaAdmin(`Halo Bimbel Tera, saya orang tua ${nama} (kode peserta ${kode}). Saya ingin melanjutkan Persiapan TKA Matematika sampai hari TKA. Mohon info biaya dan cara pembayarannya.`)} target="_blank" rel="noopener noreferrer" className={`flex min-h-12 items-center justify-center px-5 text-center text-base font-extrabold text-tera-tua ${KARTU_TEKAN}`}>
+            Lanjut sampai TKA
+          </a>
+        </Kartu>
+      )}
 
       <KartuPekan r={r} />
 
@@ -69,20 +83,27 @@ export default async function UntukOrangTua() {
       {topik.length > 0 && (
         <Kartu>
           <p className="text-base font-extrabold text-slate-900">Topik yang sedang dilatih</p>
-          <ul className="mt-2 divide-y divide-slate-100">
-            {topik.map((k) => (
-              <li key={k.nama} className="py-2.5">
-                <p className="text-base font-semibold leading-snug text-slate-900">{k.nama}</p>
-                <p className="mt-0.5 text-sm text-slate-700">
-                  {k.persenTryout !== null && `Try Out 1: ${k.persenTryout}%`}
-                  {k.persenTryout !== null && k.persenLatihan !== null && ', '}
-                  {k.persenLatihan !== null ? `latihan ${k.persenLatihan}%` : k.persenTryout !== null ? ', latihannya belum cukup untuk dinilai' : 'Latihannya belum cukup untuk dinilai'}
-                  {k.tahap && ` (${LABEL_TAHAP[k.tahap].toLowerCase()})`}
-                </p>
-              </li>
+          <ul className="mt-2 list-disc space-y-1 pl-5 text-base leading-relaxed text-slate-800">
+            {topik.map((t) => (
+              <li key={t}>{t}</li>
             ))}
           </ul>
-          <p className="mt-2 text-sm leading-relaxed text-slate-600">Persen dihitung dari beberapa soal terakhir, jadi wajar bila naik turun. Ini gambaran kemajuan latihan, bukan perkiraan nilai TKA.</p>
+        </Kartu>
+      )}
+
+      {(data.contoh.bisa || data.contoh.belum) && (
+        <Kartu className="space-y-4">
+          <p className="text-base font-extrabold text-slate-900">Contoh soal terakhir</p>
+          {([['Dijawab benar', data.contoh.bisa, 'text-green-800'], ['Belum tepat', data.contoh.belum, 'text-red-700']] as const).map(
+            ([label, c, warna]) =>
+              c && (
+                <div key={label} className="border-t border-slate-200 pt-3">
+                  <p className="text-sm font-bold text-slate-600"><span className={warna}>{label}</span> · {c.topik}</p>
+                  <IsiSoal text={c.prompt} className="mt-1 text-base leading-relaxed text-slate-800" />
+                </div>
+              ),
+          )}
+          <p className="text-sm leading-relaxed text-slate-600">Ini contoh, bukan ukuran kemajuan. Minta {namaPendek} menjelaskan cara mengerjakannya.</p>
         </Kartu>
       )}
 

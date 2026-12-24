@@ -1,0 +1,34 @@
+import { HARGA_PAKET, tanggalPanjang, type PesanTrial } from '@/lib/persiapan-tka/trial'
+
+/** Pesan trial untuk orang tua: yang jatuh tempo ditonjolkan. Pesan yang menyebut harga ditahan selama harga belum ditetapkan. */
+export default function PesanTrialAdmin({ t, wa }: { t: { sampai: string; habis: boolean; pesan: PesanTrial[]; sekarang: PesanTrial }; wa: string | null }) {
+  return (
+    <div className="mt-3 rounded-xl bg-slate-50 p-4 text-sm text-gray-700">
+      <p className="font-medium text-gray-900">{t.habis ? `Trial selesai ${tanggalPanjang(t.sampai)}` : `Trial sampai ${tanggalPanjang(t.sampai)}`}</p>
+      {HARGA_PAKET === null && <p className="mt-1 text-amber-800">Harga paket belum ditetapkan, jadi pesan yang menyebut harga belum bisa dikirim.</p>}
+      {!wa && <p className="mt-1 text-amber-800">Nomor WhatsApp orang tua belum diisi.</p>}
+      <ul className="mt-2 divide-y divide-slate-200">
+        {t.pesan.map((x) => {
+          const kini = x === t.sekarang
+          const bisa = !!wa && !(x.butuhHarga && HARGA_PAKET === null)
+          return (
+            <li key={x.hari} className="py-2">
+              <details>
+                <summary className="cursor-pointer">
+                  <span className={kini ? 'font-semibold text-gray-900' : ''}>{tanggalPanjang(x.tanggal)}: {x.judul}</span>
+                  {kini && <span className="ml-2 rounded-full bg-blue-100 px-2 py-0.5 text-xs font-semibold text-blue-800">giliran ini</span>}
+                </summary>
+                <p className="mt-2 whitespace-pre-line rounded-lg bg-white p-3 leading-relaxed ring-1 ring-slate-200">{x.teks}</p>
+              </details>
+              {bisa && (
+                <a href={`https://wa.me/${wa}?text=${encodeURIComponent(x.teks)}`} target="_blank" rel="noopener noreferrer" className="mt-1 inline-block font-medium text-green-700 hover:underline">
+                  Kirim lewat WhatsApp
+                </a>
+              )}
+            </li>
+          )
+        })}
+      </ul>
+    </div>
+  )
+}

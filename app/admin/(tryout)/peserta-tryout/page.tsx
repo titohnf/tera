@@ -1,7 +1,9 @@
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { buatKodeSiswaBimbel, tambahPesertaTryOut, tautkanPesertaKeSiswa, ubahRencanaTka } from '@/lib/actions/admin/peserta-tryout'
 import { TRYOUT_URL_PUBLIK } from '@/lib/tryout/alamat'
-import { ringkasanUntukAdmin } from '@/lib/persiapan-tka/data'
+import { muatPosisi, ringkasanUntukAdmin } from '@/lib/persiapan-tka/data'
+import PesanTrialAdmin from '@/components/persiapan/PesanTrialAdmin'
+import { kalimatContoh, LAMA_TRIAL_HARI, pesanSekarang, susunPesanTrial, trialHabis, type PesanTrial } from '@/lib/persiapan-tka/trial'
 import { susunPesanKemajuan } from '@/lib/persiapan-tka/kemajuan'
 
 export const metadata = { title: 'Peserta Try Out' }
@@ -58,23 +60,31 @@ export default async function PesertaTryOutPage() {
 
   // Pesan ringkasan kemajuan untuk orang tua, hanya untuk rencana yang sudah berjalan (ada sesi).
   const pesanKemajuan = new Map<string, string>()
+  const trial = new Map<string, { sampai: string; habis: boolean; pesan: PesanTrial[]; sekarang: PesanTrial }>()
+  const hariIni = new Date(new Date().getTime() + 7 * 3600e3).toISOString().slice(0, 10)
   await Promise.all(
     peserta
       .filter((p) => statusTka.has(p.id))
       .map(async (p) => {
         const h = await ringkasanUntukAdmin(p.id)
-        if (!h || h.r.hariKe <= 1) return
+        if (!h) return
+        const contoh = { bisa: h.contoh.bisa?.topik ?? null, belum: h.contoh.belum?.topik ?? null }
+        const topik = h.r.topikLemah.map((t) => t.nama)
+        if (h.r.trialSampai) {
+          const posisi = await muatPosisi(h.kode)
+          const daftar = susunPesanTrial({ nama: h.nama, namaWali: p.nama_wali, kode: h.kode, alamatMasuk: `${new URL(SORA_URL).origin}/login?tab=kode`, mulai: h.r.mulai, sampai: h.r.trialSampai, tanggalTka: h.r.tanggalTka, nilaiTryout: posisi?.nilaiAwal ?? null, topik, sesi: h.r.hariLatihan, soal: h.r.soalDikerjakan, contoh })
+          trial.set(p.id, { sampai: h.r.trialSampai, habis: trialHabis(h.r.trialSampai, hariIni), pesan: daftar, sekarang: pesanSekarang(daftar, h.r.mulai, hariIni) })
+        }
+        if (h.r.soalDikerjakan === 0) return
         pesanKemajuan.set(
           p.id,
           susunPesanKemajuan({
             nama: h.nama,
-            hariKe: h.r.hariKe,
+            hariLatihan: h.r.hariLatihan,
+            soal: h.r.soalDikerjakan,
             hariLagi: h.r.hariLagi,
-            topik: h.r.kemajuan.map((k) => ({
-              nama: k.nama,
-              kemajuan: { topikId: k.nama, persenTryout: k.persenTryout, terlatih: k.terlatih, persenLatihan: k.persenLatihan, tahap: k.tahap },
-            })),
-            cek: h.r.cek,
+            topik,
+            contoh: kalimatContoh(contoh),
             tes: h.r.cekAkhir.filter((c) => c.selesai && c.persenCek !== null).map((c) => ({ nomor: c.nomor, persenTes: c.persenCek as number, persenTryout: c.persenTryout })),
           }),
         )
@@ -250,17 +260,28 @@ export default async function PesertaTryOutPage() {
                         Kirim ringkasan kemajuan lewat WhatsApp
                       </a>
                     )}
+                    {trial.has(p.id) && (
+                      <button name="aksi" value="bayar" type="submit" className="rounded-lg bg-green-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-green-700">
+                        Sudah bayar, lanjutkan
+                      </button>
+                    )}
+                    {!statusTka.has(p.id) && (
+                      <button name="aksi" value="trial" type="submit" className="rounded-lg bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700">
+                        Mulai trial {LAMA_TRIAL_HARI} hari
+                      </button>
+                    )}
                     {statusTka.get(p.id)?.startsWith('aktif') ? (
                       <button name="aksi" value="jeda" type="submit" className="rounded-lg border border-slate-300 px-3 py-1.5 text-sm font-medium text-gray-700 hover:bg-slate-50">
                         Jeda
                       </button>
                     ) : (
-                      <button name="aksi" value="buka" type="submit" className="rounded-lg bg-green-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-green-700">
-                        Buka paket
+                      <button name="aksi" value="buka" type="submit" className="rounded-lg border border-slate-300 px-3 py-1.5 text-sm font-medium text-gray-700 hover:bg-slate-50">
+                        {statusTka.has(p.id) ? 'Lanjutkan yang dijeda' : 'Buka paket penuh'}
                       </button>
                     )}
                   </form>
                 )}
+                {trial.has(p.id) && <PesanTrialAdmin t={trial.get(p.id)!} wa={p.wa} />}
 
                 {!p.profile_id && (
                   <form action={tautkanPesertaKeSiswa} className="mt-4 flex flex-wrap items-center gap-2 border-t border-slate-100 pt-4">

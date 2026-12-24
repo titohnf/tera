@@ -2,7 +2,7 @@
 // @ts-nocheck
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { hitungKemajuan, hitungHasilCek, tentukanTahap, susunPesanKemajuan } from './kemajuan.ts'
+import { hitungKemajuan, tentukanTahap, susunPesanKemajuan } from './kemajuan.ts'
 
 const jw = (topikId, pola) => [...pola].map((c) => ({ topikId, benar: c === '1' }))
 
@@ -26,35 +26,11 @@ test('topik tanpa latihan tetap tampil dengan data try out', () => {
   assert.equal(k.persenLatihan, null)
   assert.equal(k.persenTryout, 40)
 })
-test('hasil cek dibandingkan dengan try out', () => {
-  const r = hitungHasilCek(jw('A', '110'), [{ topikId: 'A', skor: 0.24, jumlahButir: 5 }])
-  assert.deepEqual(r, [{ topikId: 'A', persenTryout: 24, persenCek: 67, soal: 3 }])
-})
-test('pesan WhatsApp: jujur dan memuat cek', () => {
-  const teks = susunPesanKemajuan({
-    nama: 'Gervasius',
-    hariKe: 15,
-    hariLagi: 80,
-    topik: [
-      { nama: 'Pecahan campuran', kemajuan: { topikId: 'A', persenTryout: 8, terlatih: 12, persenLatihan: 75, tahap: 'lancar' } },
-      { nama: 'Satuan baku', kemajuan: { topikId: 'B', persenTryout: 40, terlatih: 3, persenLatihan: null, tahap: null } },
-    ],
-    cek: { hari: 13, topik: [{ nama: 'Pecahan campuran', persenTryout: 8, persenCek: 67 }] },
-  })
-  assert.match(teks, /14 hari latihan, 80 hari lagi menuju TKA/)
-  assert.match(teks, /Mulai lancar: Pecahan campuran/)
-  assert.match(teks, /8% di try out → 67% di cek/)
-  assert.match(teks, /bukan prediksi nilai TKA/)
-})
-
-test('pesan WhatsApp memuat Tes Perkembangan: naik, sama, dan turun dengan bahasa jujur', () => {
-  const dasar = { nama: 'A', hariKe: 30, hariLagi: 60, topik: [], cek: null }
-  const naik = susunPesanKemajuan({ ...dasar, tes: [{ nomor: 1, persenTes: 70, persenTryout: 50 }] })
-  assert.match(naik, /Tes Perkembangan 1: soal baru dijawab benar 70%.*naik 20 poin/)
-  const turun = susunPesanKemajuan({ ...dasar, tes: [{ nomor: 2, persenTes: 40, persenTryout: 50 }] })
-  assert.match(turun, /Tes Perkembangan 2.*40%.*bisa bergerak naik turun/)
-  assert.doesNotMatch(turun, /turun \d+ poin/)
-  const sama = susunPesanKemajuan({ ...dasar, tes: [{ nomor: 1, persenTes: 50, persenTryout: 50 }] })
-  assert.match(sama, /sama dengan try out pertama: 50%/)
-  assert.doesNotMatch(susunPesanKemajuan(dasar), /Tes Perkembangan/)
+test('pesan WhatsApp: hanya fakta latihan, tanpa persen per topik', () => {
+  const dasar = { nama: 'Rani', hariLatihan: 9, soal: 72, hariLagi: 80, topik: ['Pecahan'], contoh: 'Contoh soal: X.' }
+  const teks = susunPesanKemajuan(dasar)
+  assert.match(teks, /9 hari dan mengerjakan 72 soal, 80 hari lagi/)
+  assert.doesNotMatch(teks, /%|naik \d|Tes Perkembangan/)
+  const tes = susunPesanKemajuan({ ...dasar, tes: [{ nomor: 1, persenTes: 70, persenTryout: 50 }] })
+  assert.match(tes, /70 dari 100, Try Out 1: 50\. Satu tes bisa naik atau turun/)
 })

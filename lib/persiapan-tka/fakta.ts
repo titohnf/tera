@@ -1,6 +1,6 @@
 /**
  * Pemilih kalimat "Tahukah kamu?" — fungsi MURNI. Pola (urut prioritas): strategi (Hari-H dan hari tenang, mulai H-30),
- * salah itu wajar (≥3 salah berturut-turut), kemajuanmu (naik ≥15 poin dari try out), kaitan dengan TKA (topik inti punya
+ * salah itu wajar (≥3 salah berturut-turut), kaitan dengan TKA (topik inti punya
  * topik lanjutan), kebiasaan belajar (hari istirahat dan sesi pendek), lalu rotasi umum. Tidak ada kalimat yang dikarang
  * dari data yang tidak ada: pola yang datanya kosong dilewati.
  */
@@ -24,16 +24,11 @@ export function pilihFakta(a: {
   istirahat: boolean
   sesiPendek: boolean
   salahBeruntun: number
-  kemajuan: { nama: string; persenTryout: number | null; persenLatihan: number | null }[]
   intiTopik: { nama: string; lanjutan: string[] } | null
 }): Fakta {
   if (a.ujian) return { isi: 'Soal yang terasa sulit bisa dilewati dulu lalu dikerjakan di akhir.', sebab: 'Itu strategi, bukan menyerah. Kerjakan yang pasti bisa lebih dulu.' }
   if (a.tenang) return { isi: 'Tidur cukup dan sarapan sebelum ujian membuat kamu lebih fokus daripada belajar sampai larut.', sebab: 'Percaya pada dirimu. Semangat!' }
   if (a.salahBeruntun >= 3) return { isi: 'Salah pada soal baru itu normal.', sebab: 'Yang penting kamu tahu bagian mana yang perlu dilatih.' }
-  const naik = a.kemajuan
-    .filter((k) => k.persenTryout !== null && k.persenLatihan !== null && k.persenLatihan - k.persenTryout >= 15)
-    .sort((p, q) => q.persenLatihan! - q.persenTryout! - (p.persenLatihan! - p.persenTryout!))[0]
-  if (naik) return { isi: `Di try out, ${naik.nama} baru benar ${naik.persenTryout}%. Sekarang di latihan sudah ${naik.persenLatihan}%.`, sebab: 'Itu hasil latihanmu sendiri.' }
   if (a.hariLagi !== null && a.hariLagi <= 30) return { isi: 'Soal yang terasa sulit bisa dilewati dulu, lalu dikerjakan di akhir.', sebab: 'Kerjakan yang pasti bisa lebih dulu, itu strategi yang baik di hari TKA.' }
   if (a.sesiPendek) return { isi: 'Belajar sedikit tiap hari lebih awet daripada belajar lama sekali dalam sehari.', sebab: 'Itu sebabnya hari ini cukup sesi pendek.' }
   if (a.istirahat) return UMUM[0]

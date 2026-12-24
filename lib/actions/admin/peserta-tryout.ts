@@ -5,6 +5,7 @@ import { getUser } from '@/lib/supabase/get-user'
 import { revalidatePath } from 'next/cache'
 import { akhirHariWib } from '@/lib/tryout/paket'
 import { TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
+import { akhirTrial } from '@/lib/persiapan-tka/trial'
 
 /**
  * Peserta try out dari luar bimbel: dibuatkan kode, dan ditautkan ke akun
@@ -173,7 +174,7 @@ export async function ubahRencanaTka(formData: FormData): Promise<void> {
   if (!ctx) return
   const learnerId = String(formData.get('learner_id') ?? '')
   const aksi = String(formData.get('aksi') ?? '')
-  if (!learnerId || !['buka', 'jeda'].includes(aksi)) return
+  if (!learnerId || !['trial', 'buka', 'jeda', 'bayar'].includes(aksi)) return
   const { data: ada } = await ctx.admin
     .from('tka_rencana')
     .select('id,status')
@@ -184,7 +185,20 @@ export async function ubahRencanaTka(formData: FormData): Promise<void> {
     .limit(1)
     .maybeSingle()
   const r = ada as { id: string; status: string } | null
-  if (aksi === 'buka') {
+  if (aksi === 'trial') {
+    // Satu kali per anak: tidak dibuka lagi bila pernah punya rencana apa pun.
+    const { count } = await ctx.admin.from('tka_rencana').select('id', { count: 'exact', head: true }).eq('learner_id', learnerId).eq('mapel', 'Matematika')
+    if (count === 0) {
+      const mulai = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10)
+      const { error } = await ctx.admin.from('tka_rencana').insert({ learner_id: learnerId, mapel: 'Matematika', jenjang: 'SD', tanggal_tka: TANGGAL_TKA_SD_2027, mulai, trial_sampai: akhirTrial(mulai) })
+      if (error) throw new Error(`Trial gagal dibuka: ${error.message}`)
+    }
+  } else if (aksi === 'bayar') {
+    if (r) {
+      const { error } = await ctx.admin.from('tka_rencana').update({ trial_sampai: null, status: 'aktif' }).eq('id', r.id)
+      if (error) throw new Error(`Paket gagal dilanjutkan: ${error.message}`)
+    }
+  } else if (aksi === 'buka') {
     if (r && r.status === 'jeda') await ctx.admin.from('tka_rencana').update({ status: 'aktif' }).eq('id', r.id)
     else if (!r) await ctx.admin.from('tka_rencana').insert({ learner_id: learnerId, mapel: 'Matematika', jenjang: 'SD', tanggal_tka: TANGGAL_TKA_SD_2027 })
   } else if (r && r.status === 'aktif') {
