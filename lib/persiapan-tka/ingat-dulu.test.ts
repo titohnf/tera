@@ -18,6 +18,14 @@ test('kartu ringkas: ≤ 330 kata, 4–10 langkah, 1–3 contoh', () => {
     assert.ok(k.contoh.length >= 1 && k.contoh.length <= 3 && k.contoh.every((c) => c.soal && c.jawab), k.topikId)
   }
 })
+test('yang langsung terlihat: tepat 3 langkah berbeda, paling banyak 85 kata', () => {
+  for (const k of KARTU_INGAT) {
+    assert.equal(new Set(k.utama).size, 3, k.topikId)
+    assert.ok(k.utama.every((i) => k.langkah[i]), k.topikId)
+    const n = k.utama.map((i) => k.langkah[i]).join(' ').split(/\s+/).length
+    assert.ok(n <= 85, `${k.topikId} ${n} kata`)
+  }
+})
 test('perluIngat: topik baru muncul; topik yang kemarin sulit muncul; selain itu tidak', () => {
   const r = new Map([
     ['AC-13', [{ soal: 3, salah: 0 }]],

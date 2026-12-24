@@ -1,27 +1,44 @@
+import GambarIngat from './GambarIngat'
 import RumusTeks from '@/components/belajar/RumusTeks'
 import { KARTU } from '@/components/ui/desain'
 import { kartuIngat } from '@/lib/persiapan-tka/ingat-dulu'
 
-/** Isi ringkasan satu topik: langkah lalu contoh. */
+const Daftar = ({ isi }: { isi: string[] }) => (
+  <ul className="list-disc space-y-2 pl-5 text-base leading-relaxed text-slate-800">
+    {isi.map((l) => (
+      <li key={l}><RumusTeks text={l} /></li>
+    ))}
+  </ul>
+)
+
+/** Isi ringkasan satu topik: gambar dan contoh, tiga langkah terpenting, sisanya bila anak memintanya. */
 function IsiIngat({ topikId }: { topikId: string | null }) {
   const k = kartuIngat(topikId)
   if (!k) return null
+  const sisa = k.langkah.filter((_, i) => !k.utama.includes(i))
   return (
-    <div className="space-y-3">
+    <div className="space-y-4">
       <div className="rounded-xl bg-blue-50 px-4 py-3 text-base leading-relaxed text-slate-900">
-        <p className="text-sm font-bold text-tera-tua">Contoh</p>
-        {k.contoh.map((c) => (
-          <div key={c.soal} className="mt-1.5">
+        <GambarIngat topikId={topikId} />
+        {k.contoh.slice(0, 1).map((c) => (
+          <div key={c.soal} className="mt-2">
             <p><RumusTeks text={c.soal} /></p>
             <p className="font-bold"><RumusTeks text={c.jawab} /></p>
           </div>
         ))}
       </div>
-      <ul className="list-disc space-y-2 pl-5 text-base leading-relaxed text-slate-800">
-        {k.langkah.map((l) => (
-          <li key={l}><RumusTeks text={l} /></li>
-        ))}
-      </ul>
+      <Daftar isi={k.utama.map((i) => k.langkah[i])} />
+      <details className="group/sisa">
+        <summary className="flex min-h-11 cursor-pointer list-none items-center text-base font-bold text-tera-tua underline underline-offset-4 group-open/sisa:hidden">Lihat selengkapnya</summary>
+        <div className="space-y-3">
+          {k.contoh.slice(1).map((c) => (
+            <p key={c.soal} className="text-base leading-relaxed text-slate-900">
+              <RumusTeks text={c.soal} /> <span className="font-bold"><RumusTeks text={c.jawab} /></span>
+            </p>
+          ))}
+          <Daftar isi={sisa} />
+        </div>
+      </details>
     </div>
   )
 }

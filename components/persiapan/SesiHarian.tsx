@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, useTransition } from 'react'
 import InputSoal from '@/components/belajar/InputSoal'
 import KartuIngat, { LayarIngat } from '@/components/persiapan/KartuIngat'
 import Ikon3D from '@/components/ui/Ikon3D'
-import { KARTU } from '@/components/ui/desain'
+import { KARTU, KARTU_TEKAN } from '@/components/ui/desain'
 import RumusTeks from '@/components/belajar/RumusTeks'
 import IsiSoal from '@/components/belajar/IsiSoal'
 import type { SoalSesi } from '@/lib/belajar/sesi'
@@ -17,6 +17,15 @@ interface Umpan {
   kunci: string
   kunciAsli: unknown
   pembahasan: string | null
+}
+
+interface Hasil {
+  topik: string
+  benar: boolean
+  lanjutan: string[]
+  butir: ButirTampil
+  nilai: unknown
+  umpan: Umpan
 }
 
 const ALASAN = [
@@ -91,7 +100,7 @@ export default function SesiHarian({
   const [alasanSisa, setAlasanSisa] = useState(sisaAlasan)
   const [alasanDipilih, setAlasanDipilih] = useState<string | null>(null)
   const [selesai, setSelesai] = useState(false)
-  const [hasil, setHasil] = useState<{ topik: string; benar: boolean; lanjutan: string[] }[]>([])
+  const [hasil, setHasil] = useState<Hasil[]>([])
   const [kemajuan, setKemajuan] = useState<{ nama: string; persenTryout: number | null; persenLatihan: number | null }[]>([])
   const [sudahIngat, setSudahIngat] = useState<string[]>([])
   const [galat, setGalat] = useState<string | null>(null)
@@ -135,7 +144,7 @@ export default function SesiHarian({
       const r = await jawabPersiapan(sesiId, b.id, nilai).catch(() => null)
       if (!r) return setGalat('Jawabanmu belum terkirim. Periksa internetmu, lalu tekan Periksa lagi.')
       setUmpan(r)
-      setHasil((h) => [...h, { topik: b.topik ?? 'Latihan', benar: r.benar, lanjutan: b.lanjutan }])
+      setHasil((h) => [...h, { topik: b.topik ?? 'Latihan', benar: r.benar, lanjutan: b.lanjutan, butir: b, nilai, umpan: r }])
       if (r.benar) setBenarBaru((n) => n + 1)
       else if (b.bagian === 'pemanasan') setPemanasanBenar(false)
     })
@@ -307,7 +316,7 @@ function LayarSelesai({
   kemajuan,
   adaSebelumnya,
 }: {
-  hasil: { topik: string; benar: boolean; lanjutan: string[] }[]
+  hasil: Hasil[]
   benar: number
   total: number
   kemajuan: { nama: string; persenTryout: number | null; persenLatihan: number | null }[]
@@ -324,23 +333,47 @@ function LayarSelesai({
   const km = kemajuan.find((x) => x.nama === utama)
   const lanjutan = hasil.find((h) => h.topik === utama)?.lanjutan ?? []
   const kuat = (km?.persenLatihan ?? 0) >= 70
+  const salah = hasil.filter((h) => !h.benar)
+  const [tinjau, setTinjau] = useState(false)
+  // Nada mengikuti hasil: bintang hanya bila sebagian besar benar, dan sesi yang berat diakui berat, bukan dipuji.
+  const bagian = hasil.length > 0 ? benar / hasil.length : 1
+  const nada =
+    bagian >= 0.75
+      ? { ikon: 'star' as const, judul: 'Hebat, latihanmu selesai!', isi: salah.length === 0 ? 'Semua soalnya kamu jawab benar.' : 'Sebagian besar soalnya sudah kamu kuasai.' }
+      : bagian >= 0.4
+        ? { ikon: 'memo-bk' as const, judul: 'Latihan hari ini selesai', isi: 'Sebagian sudah kamu bisa, sebagian lagi sedang kamu pelajari.' }
+        : { ikon: 'seedling' as const, judul: 'Selesai. Soalnya memang tidak mudah', isi: 'Kamu tetap menyelesaikannya. Sekarang kita tahu apa yang perlu dilatih.' }
   return (
     <div className="space-y-4">
       <div className={`${KARTU} p-6 text-center`}>
-        <Ikon3D nama="star" ukuran={88} kelas="mx-auto" />
-        <h2 className="mt-3 text-2xl leading-tight text-slate-900">Latihan hari ini selesai!</h2>
-        {hasil.length > 0 ? (
-          <>
-            <p className="mt-3 text-5xl font-extrabold tabular-nums text-slate-900">
-              {benar}
-              <span className="text-2xl text-slate-500"> / {hasil.length}</span>
-            </p>
-            <p className="mt-1 text-base text-slate-700">soal kamu jawab benar{adaSebelumnya ? ' di bagian ini' : ''}</p>
-          </>
-        ) : (
-          <p className="mt-2 text-base text-slate-700">Kamu sudah mengerjakan {total} soal.</p>
+        <Ikon3D nama={nada.ikon} ukuran={80} kelas="mx-auto" />
+        <h2 className="mt-3 text-2xl leading-tight text-slate-900">{nada.judul}</h2>
+        <p className="mt-2 text-base leading-relaxed text-slate-700">{hasil.length > 0 ? nada.isi : `Kamu sudah mengerjakan ${total} soal.`}</p>
+        {hasil.length > 0 && (
+          <p className="mt-3 text-xl font-extrabold tabular-nums text-slate-900">
+            {benar} dari {hasil.length} soal benar{adaSebelumnya ? ' di bagian ini' : ''}
+          </p>
         )}
       </div>
+
+      {salah.length > 0 && !tinjau && (
+        <button type="button" onClick={() => setTinjau(true)} className={TOMBOL}>
+          Lihat lagi {salah.length} soal yang belum tepat
+        </button>
+      )}
+      {tinjau &&
+        salah.map((h) => (
+          <div key={h.butir.id} className={`${KARTU} space-y-4 p-5`}>
+            <p className="text-sm font-semibold text-slate-600">{h.topik}</p>
+            <InputSoal soal={keSoal(h.butir)} nilai={h.nilai} onChange={() => {}} tampilanTka kunci={h.umpan.kunciAsli} />
+            {h.umpan.pembahasan && (
+              <div className="border-t border-slate-200 pt-3">
+                <p className="text-base font-extrabold text-slate-900">Pembahasan</p>
+                <IsiSoal text={h.umpan.pembahasan} className="mt-2 text-base leading-relaxed text-slate-800" />
+              </div>
+            )}
+          </div>
+        ))}
 
       {utama && km && km.persenLatihan !== null && (
         <div className={`${KARTU} space-y-3 p-5`}>
@@ -376,7 +409,7 @@ function LayarSelesai({
           {benar < hasil.length && <p className="mt-2 text-sm leading-relaxed text-slate-700">Topik yang belum tepat akan muncul lagi dengan soal baru.</p>}
         </div>
       )}
-      <a href="/umum/persiapan" className={TOMBOL}>
+      <a href="/umum/persiapan" className={salah.length > 0 && !tinjau ? `flex min-h-12 w-full items-center justify-center px-5 text-base font-extrabold text-tera-tua ${KARTU_TEKAN}` : TOMBOL}>
         Kembali ke Persiapan TKA
       </a>
     </div>

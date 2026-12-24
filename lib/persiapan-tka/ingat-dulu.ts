@@ -9,6 +9,8 @@ export interface KartuIngat {
   inti: string
   /** Aturan, istilah, dan cara yang diuji soal TKA di topik ini. */
   langkah: string[]
+  /** Tiga langkah terpenting (indeks `langkah`) yang langsung terlihat; sisanya di balik "Lihat selengkapnya". */
+  utama: [number, number, number]
   contoh: { soal: string; jawab: string }[]
 }
 
@@ -16,6 +18,7 @@ export const KARTU_INGAT: KartuIngat[] = [
   {
     topikId: 'AC-13',
     inti: 'Kenali bangun lewat sisi, sudut, rusuk, dan sumbu simetrinya.',
+    utama: [0, 3, 7],
     langkah: [
       'Persegi panjang: sisi berhadapan sama panjang, 4 sudut siku-siku. Persegi: keempat sisi sama dan 4 sudut siku-siku, jadi persegi adalah persegi panjang khusus.',
       'Belah ketupat: keempat sisi sama, tetapi sudutnya tidak siku-siku (bukan persegi). Jajar genjang: sisi berhadapan sejajar dan sama panjang, sudut berhadapan sama besar. Trapesium: tepat 1 pasang sisi sejajar.',
@@ -36,6 +39,7 @@ export const KARTU_INGAT: KartuIngat[] = [
   {
     topikId: 'AC-14',
     inti: 'Hitung kubus satuan lapis demi lapis.',
+    utama: [0, 1, 2],
     langkah: [
       'Balok penuh: kubus satu lapis (panjang × lebar) dikali banyak lapis (tinggi), jadi p × l × t.',
       'Kalau tiap lapis berbeda (tangga, menara), hitung tiap lapis lalu JUMLAHKAN, jangan dikalikan.',
@@ -56,6 +60,7 @@ export const KARTU_INGAT: KartuIngat[] = [
   {
     topikId: 'AC-15',
     inti: 'Samakan satuan dulu. Ke satuan lebih kecil dikali, ke lebih besar dibagi.',
+    utama: [0, 1, 2],
     langkah: [
       'Panjang: 1 km = 1.000 m, 1 m = 100 cm = 1.000 mm, jadi 1 km = 1.000.000 mm.',
       'Berat: 1 ton = 1.000 kg, 1 kg = 10 hg = 1.000 g, 1 hg = 100 g.',
@@ -73,6 +78,7 @@ export const KARTU_INGAT: KartuIngat[] = [
   {
     topikId: 'AC-16',
     inti: 'Baca sumbu dulu, lalu nilai tiap batang.',
+    utama: [0, 1, 4],
     langkah: [
       'Sumbu datar berisi kategori; sumbu tegak berisi nilai (skala). Angka di sumbu tegak menunjukkan nilai tiap batang.',
       'Selisih = batang tertinggi − batang terendah. Rata-rata = jumlah semua batang ÷ banyak batang.',
@@ -88,6 +94,7 @@ export const KARTU_INGAT: KartuIngat[] = [
   {
     topikId: 'AC-17',
     inti: '"Dibagi sama banyak tanpa sisa" berarti faktor. "Berulang bersamaan" berarti kelipatan persekutuan.',
+    utama: [0, 1, 5],
     langkah: [
       'Faktor 36: 1, 2, 3, 4, 6, 9, 12, 18, 36. Faktor persekutuan adalah faktor yang dimiliki dua bilangan sekaligus.',
       'Kelipatan 4: 4, 8, 12, 16, ... Kelipatan persekutuan 4 dan 6: 12, 24, 36, ...; yang terkecil 12 (KPK).',
@@ -103,6 +110,7 @@ export const KARTU_INGAT: KartuIngat[] = [
   {
     topikId: 'AC-18',
     inti: 'Pecahan senilai: kali atau bagi pembilang dan penyebut dengan bilangan yang sama.',
+    utama: [1, 2, 3],
     langkah: [
       'Pembilang = bagian yang diambil. Penyebut = banyak bagian sama besar.',
       '3/5 = 6/10 = 9/15. Menyederhanakan: bagi dengan faktor persekutuan sampai tidak bisa lagi.',
@@ -118,6 +126,7 @@ export const KARTU_INGAT: KartuIngat[] = [
   {
     topikId: 'AC-19',
     inti: 'Pecahan = bagian ÷ seluruh, dengan bagian yang SAMA besar.',
+    utama: [0, 4, 5],
     langkah: [
       'Kalau bagiannya tidak sama besar, itu bukan pecahan.',
       'Garis bilangan dari 0 sampai N dibagi sama besar: hitung banyak bagian, nilai tiap bagian, lalu posisi titik.',
@@ -136,6 +145,7 @@ export const KARTU_INGAT: KartuIngat[] = [
   {
     topikId: 'AC-20',
     inti: 'Ubah semua bilangan ke bentuk yang sama sebelum mengurutkan.',
+    utama: [0, 1, 3],
     langkah: [
       'Pecahan ke desimal: pembilang ÷ penyebut. Persen ke desimal: ÷ 100 (65% = 0,65).',
       '"Persen" berarti per seratus. Desimal ke persen: kali 100 (0,8 = 80%). Persen ke pecahan: 65% = 65/100 = 13/20.',
@@ -149,6 +159,7 @@ export const KARTU_INGAT: KartuIngat[] = [
   {
     topikId: 'AC-21',
     inti: 'Prima: tepat dua faktor. KPK: kapan bersamaan lagi. FPB: dibagi sama banyak terbesar.',
+    utama: [0, 4, 1],
     langkah: [
       'Prima: 2, 3, 5, 7, 11, 13, ... (1 bukan prima). Komposit: lebih dari dua faktor.',
       'Faktorisasi prima (pohon faktor): pecah terus sampai semuanya prima. 36 = 2 × 2 × 3 × 3.',
@@ -167,6 +178,7 @@ export const KARTU_INGAT: KartuIngat[] = [
   {
     topikId: 'AC-22',
     inti: 'Tulis dulu operasinya dari kalimat soal, hitung, lalu cek masuk akal.',
+    utama: [1, 3, 5],
     langkah: [
       'Pembulatan: lihat angka di kanan tempat yang dibulatkan; 5 ke atas naik, kurang dari 5 tetap. 298.000 ke ratusan ribu = 300.000.',
       'Memperkirakan: bulatkan dulu, baru hitung.',
@@ -183,6 +195,7 @@ export const KARTU_INGAT: KartuIngat[] = [
   {
     topikId: 'AC-23',
     inti: '"Dari" berarti kali. "Dipakai" atau "dijual" berarti dikurangi.',
+    utama: [0, 3, 4],
     langkah: [
       '2/3 dari 12 = 12 ÷ 3 × 2 = 8.',
       'Bulat × pecahan: hanya pembilang dikali (4 × 3/5 = 12/5). Bulat ÷ pecahan: kali kebalikannya (6 ÷ 2/3 = 6 × 3/2 = 9). Dibagi pecahan kurang dari 1: hasil membesar. Dikali pecahan kurang dari 1: mengecil.',
@@ -201,6 +214,7 @@ export const KARTU_INGAT: KartuIngat[] = [
   {
     topikId: 'AC-24',
     inti: 'Cari yang belum diketahui dengan membalik operasinya di kedua ruas.',
+    utama: [1, 3, 4],
     langkah: [
       'Persamaan: kalimat dengan tanda = dan bilangan yang belum diketahui (huruf, kotak, atau gambar).',
       'Balik: tambah ↔ kurang, kali ↔ bagi.',
@@ -215,6 +229,7 @@ export const KARTU_INGAT: KartuIngat[] = [
   {
     topikId: 'AC-25',
     inti: 'Pangkat dua = dikali dirinya sendiri (bukan dikali 2).',
+    utama: [0, 2, 4],
     langkah: [
       'n² = n × n. n³ = n × n × n. Akar adalah kebalikannya.',
       'Kuadrat 1–15: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225. Pangkat tiga 1–10: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1.000.',
@@ -231,6 +246,7 @@ export const KARTU_INGAT: KartuIngat[] = [
   {
     topikId: 'AC-26',
     inti: 'Pecah bangun menjadi bagian yang kamu kenal, atau kurangi dari bangun besar.',
+    utama: [0, 1, 2],
     langkah: [
       'Luas persegi panjang = p × l. Segitiga = ½ × alas × tinggi (tinggi tegak lurus alas). Jajar genjang = alas × tinggi. Trapesium = ½ × (jumlah sisi sejajar) × tinggi.',
       'Gabungan: luas bagian-bagiannya DIJUMLAHKAN, atau luas bangun besar dikurangi bagian yang diambil.',
@@ -247,6 +263,7 @@ export const KARTU_INGAT: KartuIngat[] = [
   {
     topikId: 'AC-27',
     inti: 'Dari luas, cari ukuran dengan membagi.',
+    utama: [0, 1, 2],
     langkah: [
       'Persegi panjang: panjang = luas ÷ lebar (lebar = luas ÷ panjang).',
       'Segitiga: alas atau tinggi = 2 × luas ÷ ukuran yang lain.',
@@ -262,6 +279,7 @@ export const KARTU_INGAT: KartuIngat[] = [
   {
     topikId: 'AC-28',
     inti: 'Luas permukaan = bahan pembungkus. Volume = isi.',
+    utama: [0, 3, 2],
     langkah: [
       'Kubus: luas permukaan = 6 × s × s; volume = s × s × s. Balok: luas permukaan = 2 × (pl + pt + lt); volume = p × l × t.',
       'Balok punya 6 sisi persegi panjang. Kubus adalah balok yang semua rusuknya sama.',
@@ -276,6 +294,7 @@ export const KARTU_INGAT: KartuIngat[] = [
   {
     topikId: 'AC-29',
     inti: 'Kenali jenis sudut dan hubungan antarsudut.',
+    utama: [0, 1, 2],
     langkah: [
       'Lancip < 90°, siku-siku = 90°, tumpul antara 90° dan 180°, lurus = 180°, satu putaran = 360°. Besar sudut ditentukan bukaannya, bukan panjang kakinya.',
       'Bertolak belakang: sama besar. Berpelurus: jumlah 180°. Berpenyiku: jumlah 90°.',
@@ -291,6 +310,7 @@ export const KARTU_INGAT: KartuIngat[] = [
   {
     topikId: 'AC-30',
     inti: 'Durasi = selesai − mulai. Menit kurang, pinjam 1 jam = 60 menit.',
+    utama: [0, 1, 4],
     langkah: [
       'Selesai = mulai + durasi. Mulai = selesai − durasi. Menit 60 atau lebih diubah ke jam (75 menit = 1 jam 15 menit).',
       'Melewati tengah malam: pecah di pukul 24.00 (22.30 sampai 02.00 = 1 jam 30 menit + 2 jam = 3 jam 30 menit).',
@@ -309,6 +329,7 @@ export const KARTU_INGAT: KartuIngat[] = [
   {
     topikId: 'AC-31',
     inti: 'Baca judul, sumbu, dan tiap baris tabel sebelum menjawab.',
+    utama: [0, 3, 2],
     langkah: [
       'Rata-rata = jumlah ÷ banyak data. Modus = nilai yang paling sering muncul. Median = nilai tengah setelah diurutkan (data genap: rata-rata dua nilai tengah). Jangkauan = terbesar − terkecil.',
       'Pencilan (nilai yang jauh berbeda) sangat memengaruhi rata-rata, tetapi hampir tidak memengaruhi median.',

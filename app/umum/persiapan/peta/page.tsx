@@ -32,14 +32,14 @@ function Baris({ s, nama, sub, kanan }: { s: Status; nama: string; sub?: string;
       <Titik s={s} />
       <div className="min-w-0 flex-1">
         <p className="text-sm font-semibold leading-snug text-gray-900">{nama}</p>
-        {sub && <p className="mt-0.5 text-xs text-gray-600">{sub}</p>}
+        {sub && <p className="mt-0.5 text-sm text-gray-600">{sub}</p>}
       </div>
       {kanan && <span className="shrink-0 text-xs font-semibold text-gray-700">{kanan}</span>}
     </li>
   )
 }
 
-const subMenunggu = (m: TopikMenunggu) => (m.menunggu.length > 0 ? `Menunggu: ${m.menunggu.join(', ')}` : 'Menunggu giliran')
+const subMenunggu = (m: TopikMenunggu) => (m.menunggu.length > 0 ? `Dibuka setelah ${m.menunggu.join(' dan ')}` : 'Menunggu giliran')
 
 function Tes({ judul, tanggal }: { judul: string; tanggal: string }) {
   return (
@@ -58,13 +58,22 @@ function Fase({ no, tanggal, judul, isi, sekarang, terakhir, children }: { no: n
         {!terakhir && <div className="mt-1 w-0.5 flex-1 bg-gray-300" />}
       </div>
       <div className="min-w-0 flex-1 pb-4">
-        <p className="text-xs font-bold tracking-wide text-gray-600">
-          FASE {no} · {tanggal.toUpperCase()}
+        <p className="text-sm font-bold text-gray-600">
+          Langkah {no} · {tanggal}
           {sekarang && <span className="ml-2 font-bold" style={{ color: '#0060f0' }}>Kamu di sini</span>}
         </p>
         <p className="mt-0.5 text-base font-bold text-gray-900">{judul}</p>
         <p className="mt-0.5 text-sm text-gray-600">{isi}</p>
-        {children && <ul className="mt-2">{children}</ul>}
+        {children && sekarang && <ul className="mt-2">{children}</ul>}
+        {children && !sekarang && (
+          <details className="group">
+            <summary className="flex min-h-11 cursor-pointer list-none items-center text-sm font-bold text-tera-tua">
+              <span className="group-open:hidden">Lihat isinya</span>
+              <span className="hidden group-open:inline">Tutup</span>
+            </summary>
+            <ul>{children}</ul>
+          </details>
+        )}
       </div>
     </div>
   )
@@ -121,14 +130,14 @@ export default async function PetaPage() {
         </Fase>
         <Tes judul="Tes Perkembangan 2" tanggal={`± ${tgl(tambahHari(p.tanggalTka, -16))}`} />
         <Fase no={4} tanggal={rentang(4)} judul={fase[3].judul} isi={fase[3].isi} sekarang={kini === 4} terakhir>
-          <Baris s="menunggu" nama="Menutup topik lemah dari Tes 2" sub="Tiga sampai empat hari pertama" />
+          <Baris s="menunggu" nama="Menguatkan topik yang masih lemah" sub="Tiga sampai empat hari pertama" />
           <Baris s="menunggu" nama="Mengulang yang sudah kuat" sub="Lalu ringan dan tenang" />
           <Baris s="menunggu" nama="Lembar sakti: rumus ringkas" sub="Tiga hari terakhir, tanpa soal" />
         </Fase>
       </div>
 
       <p className="px-1 text-sm leading-relaxed text-gray-600">
-        Urutan menyesuaikan hasilmu. Topik dibuka saat prasyaratnya sudah kuat (70% atau lebih). Paling banyak tiga topik dilatih bersamaan, sisanya menunggu giliran.
+        Urutannya mengikuti hasil latihanmu. Topik disebut kuat bila sudah benar 70% atau lebih.
       </p>
       <div className="flex gap-3">
         <Link href="/umum/persiapan/posisi" className={`flex w-full items-center justify-center text-base font-bold text-slate-800 ${KARTU_TEKAN}`}>Lihat posisimu</Link>

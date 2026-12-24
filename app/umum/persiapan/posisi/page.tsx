@@ -92,7 +92,7 @@ export default async function PosisiPage() {
 
       <div className="rounded-2xl bg-white p-5 shadow ring-1 ring-gray-900/5">
         <div className="flex items-baseline justify-between">
-          <p className="text-4xl font-bold tabular-nums text-gray-900">{nilai}</p>
+          <p className="text-4xl font-bold tabular-nums text-gray-900">{nilai}<span className="text-lg text-gray-600"> dari 100</span></p>
           <p className="text-sm font-semibold text-gray-700">{kategori}</p>
         </div>
         <div className="mt-3">
@@ -103,7 +103,7 @@ export default async function PosisiPage() {
         )}
         {p.turun && (
           <p className="mt-3 text-sm text-gray-600">
-            Nilai kali ini lebih rendah dari patokan awal. Itu wajar: soalnya baru dan tingkatnya naik. Latihan harian tetap jalan, dan topik yang masih lemah akan dilatih lagi.
+            Nilai kali ini lebih rendah dari patokan awal. Itu bisa terjadi karena semua soalnya baru. Topik yang masih lemah akan dilatih lagi.
           </p>
         )}
         {p.semuaTercapai && <p className="mt-3 text-sm text-gray-600">Semua topik yang diujikan sudah kuat. Latihan berikutnya untuk menjaga dan mengasah soal format TKA.</p>}
@@ -130,7 +130,7 @@ export default async function PosisiPage() {
         </div>
       )}
 
-      <TombolTebing href="/umum/persiapan">Mulai berlatih sekarang</TombolTebing>
+      <TombolTebing href="/umum/persiapan">Ke latihan hari ini</TombolTebing>
     </div>
   )
 }

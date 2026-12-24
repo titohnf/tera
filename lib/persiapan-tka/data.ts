@@ -64,6 +64,8 @@ export interface CekAkhirTampil {
   nomor: number
   /** Kode kuis untuk tautan mulai (/tryout/q/<kode>). */
   kode: string
+  /** Id kuis untuk tautan pembahasan (/umum/tryout/<id>). */
+  quizId: string
   selesai: boolean
   /** Persen benar di Tes Perkembangan; null bila belum dikerjakan. */
   persenCek: number | null
@@ -280,13 +282,20 @@ async function muatCekAkhir(kode: string, hariKe: number, hariLagi: number | nul
       const id1 = (t1 as { id: string } | null)?.id
       persenTryout = id1 ? await persenKuis(id1, learnerId, NOMOR_TANPA_PADANAN) : null
     }
-    hasil.push({ nomor, kode: cek.share_code, selesai: persenCek !== null, persenCek, persenTryout: persenCek !== null ? (persenTryout ?? null) : null })
+    hasil.push({ nomor, kode: cek.share_code, quizId: cek.id, selesai: persenCek !== null, persenCek, persenTryout: persenCek !== null ? (persenTryout ?? null) : null })
   }
   return hasil
 }
 
+/** Hari yang diisi Tes Perkembangan disimpan berjenis 'istirahat' (tanpa soal latihan), tetapi bagi anak itu hari belajar. */
+const CATATAN_TES = 'Tes Perkembangan selesai hari ini'
+const hariTes = (alasan: unknown) => JSON.stringify(alasan ?? {}).includes(CATATAN_TES)
+
 async function ringkasan(kode: string, hariKe: number, mulai: string, tanggalTka: string | null, rencanaId: string): Promise<RingkasanRencana> {
-  const [skor, bank, jawab, prasyarat] = await Promise.all([skorTopikAnak(kode), muatBank(), muatJawabanRencana(rencanaId), muatPrasyarat()])
+  const [skor, bank, jawab, prasyarat, hasilTo, peta] = await Promise.all([skorTopikAnak(kode), muatBank(), muatJawabanRencana(rencanaId), muatPrasyarat(), muatHasilTryout(kode), muatPeta()])
+  // Angka yang DITAMPILKAN sebagai "try out" hanya dari Try Out 1; `skor` mencampur semua tes dan dipakai memilih soal.
+  const awal = ((hasilTo?.paket ?? []) as (PaketNilai & { judul: string })[]).filter((p) => p.judul === JUDUL_TRYOUT_1)
+  const skorAwal = awal.length > 0 ? skorPerTopik(awal, peta, KATA_SUMBER) : skor
   const nama = new Map<string, string>()
   const { data } = await createAdminClient().from('topik').select('id,nama').in('id', TOPIK_BANK)
   for (const t of (data ?? []) as { id: string; nama: string }[]) nama.set(t.id, namaUntukAnak(t.id, t.nama))
@@ -303,7 +312,7 @@ async function ringkasan(kode: string, hariKe: number, mulai: string, tanggalTka
   for (const j of semua) riwayat.set(j.topikId, [...(riwayat.get(j.topikId) ?? []), j.benar])
   const urut = topikAktif(skor, riwayat, prasyarat, TOPIK_BANK)
   const dipantau = new Set(urut)
-  const kem = hitungKemajuan(semua, skor)
+  const kem = hitungKemajuan(semua, skorAwal)
   for (const k of kem) if (k.terlatih >= MIN_DATA) dipantau.add(k.topikId)
   const kemajuan: KemajuanTampil[] = kem
     .filter((k) => dipantau.has(k.topikId))
@@ -321,15 +330,15 @@ async function ringkasan(kode: string, hariKe: number, mulai: string, tanggalTka
     }
     cek = {
       hari: cekSelesai.hari,
-      topik: hitungHasilCek(jc, skor).map((h) => ({ nama: nama.get(h.topikId) ?? h.topikId, persenTryout: h.persenTryout, persenCek: h.persenCek })),
+      topik: hitungHasilCek(jc, skorAwal).map((h) => ({ nama: nama.get(h.topikId) ?? h.topikId, persenTryout: h.persenTryout, persenCek: h.persenCek })),
     }
   }
   const hariIniWib = hariWib(new Date().toISOString())
-  const { data: sesiSelesai } = await createAdminClient().from('tka_sesi_harian').select('jenis,selesai_pada').eq('rencana_id', rencanaId).not('selesai_pada', 'is', null)
+  const { data: sesiSelesai } = await createAdminClient().from('tka_sesi_harian').select('jenis,alasan,selesai_pada').eq('rencana_id', rencanaId).not('selesai_pada', 'is', null)
   const selesaiPer = new Map<string, string>()
-  for (const x of (sesiSelesai ?? []) as { jenis: string; selesai_pada: string }[]) {
+  for (const x of (sesiSelesai ?? []) as { jenis: string; alasan: unknown; selesai_pada: string }[]) {
     const h = hariWib(x.selesai_pada)
-    if (selesaiPer.get(h) !== 'latihan') selesaiPer.set(h, x.jenis === 'istirahat' ? 'istirahat' : 'latihan')
+    if (selesaiPer.get(h) !== 'latihan') selesaiPer.set(h, x.jenis === 'istirahat' && !hariTes(x.alasan) ? 'istirahat' : 'latihan')
   }
   const terakhirSel = [...selesaiPer.keys()].sort().pop()
   return {
@@ -476,7 +485,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
       jenis: 'selesai_hari_ini',
       ringkasan: await rgk(hariKe),
       istirahat: selesaiHariIni.jenis === 'istirahat',
-      hasilTes: JSON.stringify(selesaiHariIni.alasan ?? {}).includes('Tes Perkembangan selesai hari ini'),
+      hasilTes: hariTes(selesaiHariIni.alasan),
       tenang: selesaiHariIni.jenis === 'istirahat' && modeMenjelangTka(hitungWaktu(mulai, tanggalTka, hariIni).hariLagi) === 'tenang',
       benar: j.filter((x) => x.benar).length,
       total: selesaiHariIni.butir_ids.length,
@@ -506,12 +515,16 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
         p_hari_ke: hariKe,
         p_jenis: 'istirahat',
         p_butir: [],
-        p_alasan: { catatan: ['Tes Perkembangan selesai hari ini: tanpa latihan lain'], bagian: {}, cek: false, mode: null },
+        p_alasan: { catatan: [`${CATATAN_TES}: tanpa latihan lain`], bagian: {}, cek: false, mode: null },
         p_versi: VERSI_PEMILIH,
       })
       if (tesSesi) {
         await admin.rpc('tka_selesaikan_sesi', { p_access_code: kode, p_learner_id: null, p_sesi: tesSesi })
-        return { jenis: 'selesai_hari_ini', ringkasan: await rgk(hariKe + 1), istirahat: true, hasilTes: true, benar: 0, total: 0 }
+        // Sesi yang baru ditulis belum terbaca di render ini (GET yang sama diingat Next), jadi hari ini ditandai di sini.
+        const rk = await rgk(hariKe + 1)
+        const baru = rk.pekan.some((h) => h.tanggal === hariIni && h.status === 'hariIni')
+        const pekan = rk.pekan.map((h) => (h.tanggal === hariIni ? { ...h, status: 'selesai' as const } : h))
+        return { jenis: 'selesai_hari_ini', ringkasan: { ...rk, pekan, hariLatihan: rk.hariLatihan + (baru ? 1 : 0) }, istirahat: true, hasilTes: true, benar: 0, total: 0 }
       }
     }
     const skor = await skorTopikAnak(kode)
