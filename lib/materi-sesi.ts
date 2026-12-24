@@ -31,6 +31,7 @@
  * di bawah lewat cast eksplisit pada hasilnya, bukan lewat tipe parameternya.
  */
 import { materiInteraktif } from '@/lib/materi-interaktif'
+import { materiCocokCp } from '@/lib/materi-cp'
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type Klien = { from: (tabel: string) => any }
@@ -63,6 +64,27 @@ async function materiInteraktifGrup(db: Klien, grup: string[]): Promise<MateriSe
   return hasil
 }
 
+type BarisMateri = { id: string; title: string; group_id: string; cp_ids?: string[] | null }
+
+/**
+ * Materi berkas yang siap dibaca untuk sekumpulan grup topik, beserta CP yang
+ * dibahasnya. Selama migrasi 288 belum dijalankan kolom `cp_ids` belum ada dan
+ * kuerinya gagal; dibaca ulang tanpa kolom itu supaya materi tidak lenyap.
+ */
+export async function materiBerkasGrup(db: Klien, grup: string[]): Promise<BarisMateri[]> {
+  if (grup.length === 0) return []
+  const baca = (kolom: string) => db
+    .from('curriculum_resources')
+    .select(kolom)
+    .in('group_id', grup)
+    .eq('kind', 'materi')
+    .not('readable_at', 'is', null)
+    .order('title')
+  let { data, error } = await baca('id, title, group_id, cp_ids')
+  if (error) ({ data, error } = await baca('id, title, group_id'))
+  return (data as BarisMateri[] | null) ?? []
+}
+
 export async function materiKurikulumSesi(
   db: Klien,
   curriculumTopicId: string | null,
@@ -81,17 +103,9 @@ export async function materiKurikulumSesi(
   ]
   if (grup.length === 0) return []
 
-  const { data } = await db
-    .from('curriculum_resources')
-    .select('id, title, group_id')
-    .in('group_id', grup)
-    .eq('kind', 'materi')
-    .not('readable_at', 'is', null)
-    .order('title')
-
-  const berkas = ((data as { id: string; title: string; group_id: string | null }[] | null) ?? [])
-    .filter((r) => r.group_id)
-    .map((r) => ({ id: r.id, title: r.title, groupId: r.group_id as string }))
+  const berkas = (await materiBerkasGrup(db, grup))
+    .filter((r) => materiCocokCp(r.cp_ids, selectedCpIds))
+    .map((r) => ({ id: r.id, title: r.title, groupId: r.group_id }))
   // Dua grup bisa menunjuk topik mastery yang sama, sehingga materi interaktif
   // yang sama muncul dua kali dengan id kembar — id ini dipakai sebagai `key`
   // di daftar materi, dan materi yang sama memang tidak perlu ditampilkan ulang.
@@ -133,21 +147,21 @@ export async function sesiBermateriKurikulum(
   const grup = [...new Set([...grupPerCp.values()])]
   if (grup.length === 0) return new Set()
 
-  const { data: resRows } = await db
-    .from('curriculum_resources')
-    .select('group_id')
-    .in('group_id', grup)
-    .eq('kind', 'materi')
-    .not('readable_at', 'is', null)
-  const grupBermateri = new Set(
-    ((resRows as { group_id: string | null }[] | null) ?? []).map((r) => r.group_id).filter((g): g is string => !!g),
-  )
-
-  for (const m of await materiInteraktifGrup(db, grup)) grupBermateri.add(m.groupId)
-
   const hasil = new Set<string>()
-  for (const [sesiId, cpIds] of cpPerSesi) {
-    if (cpIds.some((cp) => { const g = grupPerCp.get(cp); return g && grupBermateri.has(g) })) hasil.add(sesiId)
+  const berkasPerGrup = new Map<string, BarisMateri[]>()
+  for (const r of await materiBerkasGrup(db, grup)) {
+    berkasPerGrup.set(r.group_id, [...(berkasPerGrup.get(r.group_id) ?? []), r])
+  }
+  const grupInteraktif = new Set((await materiInteraktifGrup(db, grup)).map((m) => m.groupId))
+
+  for (const s of sesi) {
+    const bermateri = (cpPerSesi.get(s.id) ?? []).some((cp) => {
+      const g = grupPerCp.get(cp)
+      if (!g) return false
+      return grupInteraktif.has(g)
+        || (berkasPerGrup.get(g) ?? []).some((r) => materiCocokCp(r.cp_ids, s.selected_cp_ids))
+    })
+    if (bermateri) hasil.add(s.id)
   }
   return hasil
 }

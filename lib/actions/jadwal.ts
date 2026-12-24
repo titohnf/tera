@@ -2,6 +2,8 @@
 
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { bolehBacaMurid } from '@/lib/akses'
+import { materiBerkasGrup } from '@/lib/materi-sesi'
+import { materiCocokCp } from '@/lib/materi-cp'
 
 export type JadwalSessionDetail = {
   tema: string | null
@@ -185,16 +187,10 @@ export async function getJadwalSessionDetail(
   // memerlukan akses" lebih buruk daripada tidak ada tautan.
   let materi_list: JadwalSessionDetail['materi_list'] = []
   if (grupTopik.size > 0) {
-    const { data: mRows } = await (admin
-      .from('curriculum_resources')
-      .select('id, title, group_id')
-      .eq('kind', 'materi')
-      .not('readable_at', 'is', null)
-      .in('group_id', [...grupTopik])
-      .order('title') as unknown as Promise<{ data: { id: string; title: string; group_id: string | null }[] | null }>)
-    materi_list = (mRows ?? [])
-      .filter(r => r.group_id)
-      .map(r => ({ id: r.id, title: r.title, groupId: r.group_id as string }))
+    materi_list = (await materiBerkasGrup(admin, [...grupTopik]))
+      // Penyaring yang sama dengan jurnal tutor: materi untuk CP lain tidak ikut.
+      .filter(r => materiCocokCp(r.cp_ids, selectedIds))
+      .map(r => ({ id: r.id, title: r.title, groupId: r.group_id }))
   }
 
   return {
