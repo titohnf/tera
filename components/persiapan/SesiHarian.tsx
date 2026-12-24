@@ -102,6 +102,8 @@ export default function SesiHarian({
   const [kemajuan, setKemajuan] = useState<{ nama: string; persenTryout: number | null; persenLatihan: number | null }[]>([])
   const [sudahIngat, setSudahIngat] = useState<string[]>([])
   const [galat, setGalat] = useState<string | null>(null)
+  /** Kiriman yang gagal berturut-turut: sesudah dua kali, tawarkan muat ulang (jaringan pulih atau aplikasi baru diperbarui). */
+  const [gagal, setGagal] = useState(0)
   const [sibuk, mulai] = useTransition()
   const pembahasan = useRef<HTMLDivElement>(null)
 
@@ -140,7 +142,11 @@ export default function SesiHarian({
     mulai(async () => {
       // Koneksi putus melempar galat; tanpa penangkap ini seluruh layar soal diganti layar galat.
       const r = await jawabPersiapan(sesiId, b.id, nilai).catch(() => null)
-      if (!r) return setGalat('Jawabanmu belum terkirim. Periksa internetmu, lalu tekan Periksa lagi.')
+      if (!r) {
+        setGagal((n) => n + 1)
+        return setGalat('Jawabanmu belum terkirim. Periksa internetmu, lalu tekan Periksa lagi.')
+      }
+      setGagal(0)
       setUmpan(r)
       setHasil((h) => [...h, { topik: b.topik ?? 'Latihan', benar: r.benar, lanjutan: b.lanjutan, butir: b, nilai, umpan: r }])
       if (r.benar) setBenarBaru((n) => n + 1)
@@ -178,6 +184,7 @@ export default function SesiHarian({
       try {
         await selesaiPersiapan(sesiId)
       } catch {
+        setGagal((n) => n + 1)
         return setGalat('Semua jawabanmu sudah tersimpan, tetapi sesinya belum tertutup. Periksa internetmu, lalu tekan Selesai lagi.')
       }
       setKemajuan(await kemajuanSesudahSesi().catch(() => []))
@@ -291,6 +298,11 @@ export default function SesiHarian({
             </div>
           )}
           {galat && <p className="text-sm font-semibold text-red-700">{galat}</p>}
+          {galat && gagal >= 2 && (
+            <button type="button" onClick={() => window.location.reload()} className="min-h-11 text-sm font-bold text-tera-tua underline underline-offset-4">
+              Masih gagal? Muat ulang halaman. Jawaban sebelumnya aman.
+            </button>
+          )}
         </div>
         {!umpan ? (
           <button type="button" disabled={!bisaPeriksa || sibuk} onClick={periksa} className={TOMBOL}>

@@ -26,6 +26,15 @@ export const VERSI_PEMILIH = 2
 const KATA_SUMBER = 'SD Matematika'
 const TOPIK_BANK = Array.from({ length: 19 }, (_, i) => `AC-${13 + i}`)
 
+/**
+ * Pembacaan yang gagal (jaringan, batas layanan) TIDAK boleh dianggap "datanya kosong": anak bisa melihat "paketmu belum
+ * aktif" atau sesinya tertutup sendiri. Galat dilempar, dan layar galat meminta mencoba lagi.
+ */
+function wajib<T>(h: { data: T; error: { message: string } | null }, apa: string): T {
+  if (h.error) throw new Error(`${apa} gagal dibaca: ${h.error.message}`)
+  return h.data
+}
+
 export type Bagian = 'pemanasan' | 'inti' | 'ulang' | 'tantangan'
 
 export interface ButirTampil {
@@ -154,7 +163,7 @@ async function muatNamaTopik(ids: string[]): Promise<Map<string, string>> {
 
 /** Rantai prasyarat antar 19 topik latihan, dari `topik_prasyarat` (topik kelas bawah dilompati). */
 async function muatPrasyarat(): Promise<Map<string, string[]>> {
-  const { data } = await createAdminClient().from('topik_prasyarat').select('topik_id,prasyarat_id').limit(2000)
+  const data = wajib(await createAdminClient().from('topik_prasyarat').select('topik_id,prasyarat_id').limit(1000), 'Prasyarat')
   return prasyaratEfektif((data ?? []) as { topik_id: string; prasyarat_id: string }[], new Set(TOPIK_BANK))
 }
 
@@ -173,7 +182,7 @@ async function muatBank(): Promise<Butir[]> {
   const admin = createAdminClient()
   const hasil: Butir[] = []
   for (let dari = 0; ; dari += 1000) {
-    const { data } = await admin
+    const data = wajib(await admin
       .from('question_bank_items')
       .select('id,type,topik_id,peruntukan,bloom_level,sumber_soal')
       .in('topik_id', TOPIK_BANK)
@@ -183,7 +192,8 @@ async function muatBank(): Promise<Butir[]> {
       // sudah lulus pemeriksaan tiga lapis (kunci_ditinjau) yang boleh dipilih untuk anak.
       .in('type', ['mcq_single', 'true_false', 'mcq_multi', 'statement_grid'])
       .eq('kunci_ditinjau', true)
-      .range(dari, dari + 999)
+      .order('id')
+      .range(dari, dari + 999), 'Bank soal')
     const baris = (data ?? []) as BarisBank[]
     for (const b of baris) {
       hasil.push({
@@ -201,16 +211,16 @@ async function muatBank(): Promise<Butir[]> {
 }
 
 async function muatHasilTryout(kode: string): Promise<HasilPesertaRpc | null> {
-  const { data } = await createAdminClient().rpc('hasil_peserta_tryout', { p_kode: kode })
+  const data = wajib(await createAdminClient().rpc('hasil_peserta_tryout', { p_kode: kode }), 'Hasil try out')
   return (data as HasilPesertaRpc | null) ?? null
 }
 
 async function muatPeta(): Promise<BarisPeta[]> {
-  const { data } = await createAdminClient()
+  const data = wajib(await createAdminClient()
     .from('tka_peta_indikator_topik')
     .select('indikator,topik_id,kekuatan')
     .eq('mapel', MAPEL)
-    .eq('jenjang', JENJANG)
+    .eq('jenjang', JENJANG), 'Peta indikator')
   return ((data ?? []) as { indikator: number; topik_id: string; kekuatan: BarisPeta['kekuatan'] }[]).map((b) => ({
     indikator: b.indikator,
     topikId: b.topik_id,
@@ -218,10 +228,9 @@ async function muatPeta(): Promise<BarisPeta[]> {
   }))
 }
 
-/** Dibaca terpisah: selama migrasi 282 belum dijalankan, kolomnya belum ada dan hasilnya null (dianggap paket penuh). */
 async function muatTrialSampai(rencanaId: string): Promise<string | null> {
-  const { data, error } = await createAdminClient().from('tka_rencana').select('trial_sampai').eq('id', rencanaId).maybeSingle()
-  return error ? null : ((data as { trial_sampai: string | null } | null)?.trial_sampai ?? null)
+  const data = wajib(await createAdminClient().from('tka_rencana').select('trial_sampai').eq('id', rencanaId).maybeSingle(), 'Masa coba')
+  return (data as { trial_sampai: string | null } | null)?.trial_sampai ?? null
 }
 
 export interface ContohSoal {
@@ -377,20 +386,32 @@ async function ringkasan(kode: string, hariKe: number, mulai: string, tanggalTka
   }
 }
 
+/**
+ * Semua jawaban dari sesi-sesi ini, kronologis. Dibaca per 1.000 baris: itu batas satu permintaan, dan anak yang berlatih
+ * tiap hari sampai TKA bisa mendekati atau melewatinya.
+ */
+async function muatJawabanSesi(sesiIds: string[]): Promise<BarisJawab[]> {
+  if (sesiIds.length === 0) return []
+  const admin = createAdminClient()
+  const semua: BarisJawab[] = []
+  for (let dari = 0; ; dari += 1000) {
+    const data = wajib(await admin.from('tka_jawaban').select('sesi_id,butir_id,benar,alasan_salah,dijawab_pada').in('sesi_id', sesiIds).order('sesi_id').order('butir_id').range(dari, dari + 999), 'Jawaban')
+    const baris = (data ?? []) as BarisJawab[]
+    semua.push(...baris)
+    if (baris.length < 1000) break
+  }
+  return semua.sort((a, b) => (a.dijawab_pada < b.dijawab_pada ? -1 : a.dijawab_pada > b.dijawab_pada ? 1 : 0))
+}
+
 /** Seluruh jawaban sebuah rencana, kronologis. */
 async function muatJawabanRencana(rencanaId: string): Promise<{
   semua: { butirId: string; benar: boolean }[]
 }> {
   const admin = createAdminClient()
-  const { data: ss } = await admin.from('tka_sesi_harian').select('id,hari_ke,alasan,selesai_pada').eq('rencana_id', rencanaId).order('hari_ke')
+  const ss = wajib(await admin.from('tka_sesi_harian').select('id,hari_ke,alasan,selesai_pada').eq('rencana_id', rencanaId).order('hari_ke'), 'Sesi')
   const sesi = (ss ?? []) as { id: string; hari_ke: number; alasan: unknown; selesai_pada: string | null }[]
   if (sesi.length === 0) return { semua: [] }
-  const { data: jj } = await admin
-    .from('tka_jawaban')
-    .select('sesi_id,butir_id,benar,dijawab_pada')
-    .in('sesi_id', sesi.map((x) => x.id))
-    .order('dijawab_pada')
-  const jawab = (jj ?? []) as { sesi_id: string; butir_id: string; benar: boolean }[]
+  const jawab = await muatJawabanSesi(sesi.map((x) => x.id))
   return {
     semua: jawab.map((j) => ({ butirId: j.butir_id, benar: j.benar })),
   }
@@ -418,53 +439,68 @@ function bagianDari(alasan: unknown): Record<string, Bagian> {
 }
 
 export async function learnerIdDariKode(kode: string): Promise<string | null> {
-  const { data } = await createAdminClient().from('learners').select('id').eq('access_code', kode).maybeSingle()
+  const data = wajib(await createAdminClient().from('learners').select('id').eq('access_code', kode).maybeSingle(), 'Peserta')
   return (data as { id: string } | null)?.id ?? null
 }
 
-export async function adaRencana(kode: string): Promise<boolean> {
+/** Status rencana Persiapan TKA anak ini, atau null bila belum pernah dibuka. */
+export async function statusRencana(kode: string): Promise<'aktif' | 'jeda' | null> {
   const id = await learnerIdDariKode(kode)
+  if (!id) return null
+  const data = wajib(await createAdminClient().from('tka_rencana').select('status').eq('learner_id', id).eq('mapel', MAPEL).in('status', ['aktif', 'jeda']), 'Rencana')
+  const status = ((data ?? []) as { status: 'aktif' | 'jeda' }[]).map((x) => x.status)
+  return status.includes('aktif') ? 'aktif' : (status[0] ?? null)
+}
+
+/**
+ * Apakah peserta baru bisa mengerjakan Try Out 1 SEKARANG (terbit dan jadwalnya sedang terbuka). Pendaftaran mandiri
+ * hanya dibuka selama ini benar: tanpa Try Out 1, pendaftar tidak punya langkah berikutnya. Gagal dibaca = dianggap tutup.
+ */
+export async function tryOut1Terbuka(): Promise<boolean> {
+  const admin = createAdminClient()
+  const { data: q } = await admin.from('quizzes').select('id').eq('title', JUDUL_TRYOUT_1).eq('kind', 'tryout').eq('status', 'published').limit(1).maybeSingle()
+  const id = (q as { id: string } | null)?.id
   if (!id) return false
-  const { data } = await createAdminClient()
-    .from('tka_rencana')
-    .select('id')
-    .eq('learner_id', id)
-    .eq('mapel', MAPEL)
-    .eq('status', 'aktif')
-    .maybeSingle()
-  return !!data
+  const { data, error } = await admin.rpc('jadwal_paket_berlaku', { p_quiz: id })
+  if (error) return false
+  const j = ((data ?? []) as { opens_at: string | null; closes_at: string | null }[])[0]
+  const kini = Date.now()
+  return !j || ((!j.opens_at || Date.parse(j.opens_at) <= kini) && (!j.closes_at || Date.parse(j.closes_at) >= kini))
+}
+
+/** Tautan langsung ke Try Out 1; daftar try out bila paketnya sedang tidak terbit. */
+export async function tautanTryOut1(kode: string): Promise<string> {
+  const { data } = await createAdminClient().from('quizzes').select('share_code').eq('title', JUDUL_TRYOUT_1).eq('kind', 'tryout').eq('status', 'published').limit(1).maybeSingle()
+  const berbagi = (data as { share_code: string | null } | null)?.share_code
+  return berbagi ? `/tryout/q/${berbagi}?kode=${encodeURIComponent(kode)}` : '/umum/tryout'
 }
 
 export async function muatKeadaan(kode: string): Promise<Keadaan> {
   const admin = createAdminClient()
   const learnerId = await learnerIdDariKode(kode)
   if (!learnerId) return { jenis: 'tanpa_rencana' }
-  const { data: rencana } = await admin
+  const rencana = wajib(await admin
     .from('tka_rencana')
     .select('id,hari_ke,mulai,tanggal_tka')
     .eq('learner_id', learnerId)
     .eq('mapel', MAPEL)
     .eq('status', 'aktif')
-    .maybeSingle()
+    .maybeSingle(), 'Rencana')
   if (!rencana) {
-    const { data: jeda } = await admin.from('tka_rencana').select('id').eq('learner_id', learnerId).eq('mapel', MAPEL).eq('status', 'jeda').limit(1).maybeSingle()
+    const jeda = wajib(await admin.from('tka_rencana').select('id').eq('learner_id', learnerId).eq('mapel', MAPEL).eq('status', 'jeda').limit(1).maybeSingle(), 'Rencana')
     return jeda ? { jenis: 'jeda' } : { jenis: 'tanpa_rencana' }
   }
   const { id: rencanaId, mulai, tanggal_tka: tanggalTka } = rencana as { id: string; hari_ke: number; mulai: string; tanggal_tka: string | null }
   let hariKe = (rencana as { hari_ke: number }).hari_ke
   const rgk = (hari: number) => ringkasan(kode, hari, mulai, tanggalTka, rencanaId)
 
-  const { data: sesiData } = await admin
+  const sesiData = wajib(await admin
     .from('tka_sesi_harian')
     .select('id,hari_ke,jenis,butir_ids,alasan,selesai_pada')
     .eq('rencana_id', rencanaId)
-    .order('hari_ke')
+    .order('hari_ke'), 'Sesi')
   const semuaSesi = (sesiData ?? []) as BarisSesi[]
-  const sesiIds = semuaSesi.map((s) => s.id)
-  const { data: jawabData } = sesiIds.length
-    ? await admin.from('tka_jawaban').select('sesi_id,butir_id,benar,alasan_salah,dijawab_pada').in('sesi_id', sesiIds)
-    : { data: [] }
-  const semuaJawab = (jawabData ?? []) as BarisJawab[]
+  const semuaJawab = await muatJawabanSesi(semuaSesi.map((s) => s.id))
 
   // Semua soal sudah dijawab tetapi anak menutup aplikasi sebelum menekan "Selesai": sesinya ditutup di sini. Tanpa ini
   // layar soal kosong dan harinya tidak pernah maju. Dicatat pada waktu jawaban terakhir, supaya sesi kemarin tidak
@@ -485,6 +521,8 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
   }
 
   const hariIni = hariWib(new Date().toISOString())
+  // TKA sudah lewat: penutup, juga bagi yang masa gratisnya habis (jangan menawarkan paket sesudah ujiannya selesai).
+  if (hitungWaktu(mulai, tanggalTka, hariIni).selesai) return { jenis: 'tamat', ringkasan: await rgk(hariKe) }
   // Masa gratis lewat dan belum lanjut: latihan baru berhenti, kemajuan tetap bisa dilihat.
   if (trialHabis(await muatTrialSampai(rencanaId), hariIni)) return { jenis: 'trial_habis', ringkasan: await rgk(hariKe) }
   // Sesi yang selesai HARI INI (WIB): satu sesi per hari, sisanya menunggu besok.
@@ -501,8 +539,6 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
       total: selesaiHariIni.butir_ids.length,
     }
   }
-
-  if (hitungWaktu(mulai, tanggalTka, hariIni).selesai) return { jenis: 'tamat', ringkasan: await rgk(hariKe) }
 
   let sesi = semuaSesi.find((s) => s.hari_ke === hariKe && !s.selesai_pada)
   // Tes Perkembangan yang sudah diterbitkan dan belum dikerjakan menggantikan latihan (paling lama
@@ -626,7 +662,7 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
     }
     const bagian: Record<string, Bagian> = {}
     for (const x of urut) bagian[x.b.id] = x.bagian
-    const { data: sesiId } = await admin.rpc('tka_simpan_sesi', {
+    const sesiId = wajib(await admin.rpc('tka_simpan_sesi', {
       p_access_code: kode,
       p_learner_id: null,
       p_rencana: rencanaId,
@@ -635,21 +671,22 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
       p_butir: urut.map((x) => x.b.id),
       p_alasan: { catatan: pilihanFinal.alasan, bagian, mode: modeAbsen },
       p_versi: VERSI_PEMILIH,
-    })
-    if (!sesiId) return { jenis: 'tanpa_rencana' }
+    }), 'Sesi baru')
+    if (!sesiId) throw new Error('Sesi baru gagal disimpan')
     if (pilihan.jenis === 'istirahat') {
       await admin.rpc('tka_selesaikan_sesi', { p_access_code: kode, p_learner_id: null, p_sesi: sesiId })
       return { jenis: 'selesai_hari_ini', ringkasan: await rgk(hariKe + 1), istirahat: true, tenang: mode === 'tenang', benar: 0, total: 0 }
     }
-    sesi = { id: sesiId as string, hari_ke: hariKe, jenis: pilihanFinal.jenis, butir_ids: urut.map((x) => x.b.id), alasan: { bagian, mode: modeAbsen }, selesai_pada: null }
+    // Dibaca lagi dari database: bila dua layar membuka hari yang sama bersamaan, yang tersimpan adalah pilihan layar
+    // pertama, dan soal di luar pilihan itu akan ditolak saat dijawab.
+    const tersimpan = wajib(await admin.from('tka_sesi_harian').select('id,hari_ke,jenis,butir_ids,alasan,selesai_pada').eq('id', sesiId as string).maybeSingle(), 'Sesi baru')
+    sesi = (tersimpan as BarisSesi | null) ?? { id: sesiId as string, hari_ke: hariKe, jenis: pilihanFinal.jenis, butir_ids: urut.map((x) => x.b.id), alasan: { bagian, mode: modeAbsen }, selesai_pada: null }
   }
 
   const dijawab = new Set(semuaJawab.filter((j) => j.sesi_id === sesi!.id).map((j) => j.butir_id))
   const sisaAlasan = Math.max(0, 2 - semuaJawab.filter((j) => j.sesi_id === sesi!.id && j.alasan_salah).length)
   const belum = sesi.butir_ids.filter((id) => !dijawab.has(id))
-  const { data: isi } = belum.length
-    ? await admin.from('question_bank_items').select('id,type,prompt,options,sumber_soal,topik_id').in('id', belum)
-    : { data: [] }
+  const isi = belum.length ? wajib(await admin.from('question_bank_items').select('id,type,prompt,options,sumber_soal,topik_id').in('id', belum), 'Soal') : []
   const peta = new Map(((isi ?? []) as { id: string; type: string; prompt: string; options: unknown; sumber_soal: string | null; topik_id: string | null }[]).map((x) => [x.id, x]))
   const [namaTopik, prasyaratSesi, namaSemua] = await Promise.all([
     muatNamaTopik([...new Set([...peta.values()].map((x) => x.topik_id).filter((t): t is string => !!t))]),
@@ -696,7 +733,8 @@ export async function muatKeadaan(kode: string): Promise<Keadaan> {
     mode: ((sesi.alasan as { mode?: ModeAbsen | null } | null)?.mode ?? null) as ModeAbsen | null,
     butir,
     sudahDijawab: dijawab.size,
-    total: sesi.butir_ids.length,
+    // Soal yang ditarik dari bank di tengah sesi tidak ikut dihitung, supaya "Soal 5 dari 8" berakhir di angka yang benar.
+    total: dijawab.size + butir.length,
     sisaAlasan,
   }
 }

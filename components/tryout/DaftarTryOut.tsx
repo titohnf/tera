@@ -4,6 +4,7 @@ import type { HasilTryOut } from '@/components/tryout/HasilPeserta'
 import DaftarBerjadwal, { type ItemBerjadwal } from '@/components/tryout/DaftarBerjadwal'
 import { judulDenganSeri, nomorSeri } from '@/lib/tryout/judul'
 import { akhirHariWib, infoPaket, type InfoPaket } from '@/lib/tryout/paket'
+import { saringPintuMasuk } from '@/lib/tryout/pintu-masuk'
 import { entriJadwalAktif, type JadwalDikirim } from '@/lib/tryout/jadwal'
 
 export interface PaketTersedia extends InfoPaket {
@@ -57,7 +58,7 @@ export async function paketTryOutTerbit(supabase: { from: (t: string) => any }):
  * atau akun).
  */
 export default function DaftarTryOut({
-  paket,
+  paket: semuaPaket,
   hasil,
   petunjukMasuk,
   hrefHasil,
@@ -79,6 +80,7 @@ export default function DaftarTryOut({
   /** Paket-di-jadwal yang sudah dikirim orang ini: paket yang sama di jadwal lain tetap "belum dikerjakan". */
   selesaiJadwal?: JadwalDikirim[]
 }) {
+  const paket = saringPintuMasuk(semuaPaket, new Set(selesaiJadwal.map((d) => d.id)))
   const selesaiBuka = new Set((hasil?.paket ?? []).map((p) => p.quiz_id))
   const selesaiTunggu = new Set((hasil?.menunggu ?? []).map((m) => m.quiz_id).filter(Boolean) as string[])
   const judulTunggu = new Set((hasil?.menunggu ?? []).map((m) => m.judul))

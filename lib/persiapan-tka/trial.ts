@@ -9,6 +9,8 @@ import { selisihHari } from './jadwal.ts'
 import { REKENING } from './pembayaran.ts'
 
 export const LAMA_TRIAL_HARI = 14
+/** Trial tidak dibuka lagi bila TKA kurang dari sekian hari: masa gratisnya akan melewati ujiannya. */
+export const HARI_MINIMAL_TRIAL = LAMA_TRIAL_HARI
 /** Harga sekali bayar sampai TKA, dalam rupiah (arahan pemilik 24 Des 2026: 90 ribuan, di bawah 100 ribu). null = pesan yang menyebut harga ditahan. */
 export const HARGA_PAKET: number | null = 99000
 
@@ -72,7 +74,7 @@ export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PA
   const biaya = `${harga === null ? '[HARGA BELUM DIISI]' : rupiah(harga)}, sekali bayar sampai ${tka}`
   const fakta = m.sesi > 0 ? `Sejak ${tanggalPanjang(m.mulai)}, ${m.nama} menyelesaikan ${m.sesi} sesi latihan dan mengerjakan ${m.soal} soal.` : `Sejak ${tanggalPanjang(m.mulai)}, ${m.nama} belum sempat menyelesaikan latihan.`
   const contoh = kalimatContoh(m.contoh)
-  const caraBayar = `Pembayaran lewat transfer ${REKENING.bank} ${REKENING.nomor} a.n. ${REKENING.atasNama}, atau QRIS di aplikasi: Persiapan TKA > Kemajuan untuk orang tua. Setelah itu kirim buktinya ke nomor ini.`
+  const caraBayar = `Pembayaran lewat transfer ${REKENING.bank} ${REKENING.nomor} a.n. ${REKENING.atasNama}, atau QRIS di aplikasi: Persiapan TKA > Kemajuan untuk orang tua. Setelah itu kirim buktinya ke nomor ini. Pembayaran tidak dapat dikembalikan, jadi pastikan ${m.nama} memang cocok dengan latihannya.`
   const tulis = (...b: (string | null)[]) => b.filter(Boolean).join('\n\n')
   const pesan = (hari: number, judul: string, butuhHarga: boolean, teks: string): PesanTrial => ({ hari, judul, tanggal: tambahHari(m.mulai, hari), teks, butuhHarga })
   return [

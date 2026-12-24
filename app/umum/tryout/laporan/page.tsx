@@ -1,7 +1,7 @@
 import { alihkanKeTampilanSiswa, umumContext } from '@/lib/umum'
 import { createClient } from '@/lib/supabase/server'
 import { NOMOR_WA_ADMIN } from '@/lib/kontak'
-import { adaRencana } from '@/lib/persiapan-tka/data'
+import { statusRencana } from '@/lib/persiapan-tka/data'
 import HasilView from '@/components/tryout/hasil/HasilView'
 import { ringkas, type HasilPesertaRpc } from '@/lib/tryout/ringkas-hasil'
 
@@ -30,5 +30,5 @@ export default async function LaporanUmum() {
       </div>
     )
   }
-  return <HasilView mode="umum" sudahLangganan={await adaRencana(kode)} sapaan="kamu" nama={nama} kode={kode} paket={paket} waAdmin={NOMOR_WA_ADMIN} hrefPerkembangan="/umum/tryout/laporan/perkembangan" />
+  return <HasilView mode="umum" sudahLangganan={(await statusRencana(kode)) === 'aktif'} sapaan="kamu" nama={nama} kode={kode} paket={paket} waAdmin={NOMOR_WA_ADMIN} hrefPerkembangan="/umum/tryout/laporan/perkembangan" />
 }

@@ -1,7 +1,8 @@
+import { jenjangPeserta } from '@/lib/tryout/jenjang-anak'
 import { alihkanKeTampilanSiswa, umumContext } from '@/lib/umum'
 import { tautanWaAdmin } from '@/lib/kontak'
 import KartuAplikasi from '@/components/apps/KartuAplikasi'
-import { adaRencana, muatPosisi } from '@/lib/persiapan-tka/data'
+import { muatPosisi, statusRencana } from '@/lib/persiapan-tka/data'
 
 /**
  * Beranda peserta umum (masuk dengan kode): khusus persiapan TKA: latihan harian (atau tawarannya) dan Try Out
@@ -10,9 +11,10 @@ import { adaRencana, muatPosisi } from '@/lib/persiapan-tka/data'
 export default async function BerandaUmum() {
   const { namaPendek, punyaAkun, studentId, kode, nama } = await umumContext()
   await alihkanKeTampilanSiswa(studentId, (id) => `/siswa/${id}`)
-  const punyaRencana = await adaRencana(kode)
-  // Paketnya baru untuk Matematika SD, jadi hanya ditawarkan kepada peserta yang punya hasil Try Out itu.
-  const bisaDitawari = !punyaRencana && (await muatPosisi(kode)) !== null
+  const [status, jenjang] = await Promise.all([statusRencana(kode), jenjangPeserta(kode)])
+  const punyaRencana = status === 'aktif'
+  // Paketnya baru untuk Matematika SD: ditawarkan kepada peserta SD, atau siapa pun yang punya hasil Try Out itu.
+  const bisaDitawari = !punyaRencana && (status === 'jeda' || jenjang === 'SD' || (await muatPosisi(kode)) !== null)
   return (
     <div className="space-y-4">
       <div>
@@ -24,7 +26,7 @@ export default async function BerandaUmum() {
         <KartuAplikasi nama="Persiapan TKA" teks="Latihan harian 15 menit yang disesuaikan dengan hasil try out-mu." href="/umum/persiapan" ikon="memo-bk" />
       )}
       {bisaDitawari && (
-        <KartuAplikasi nama="Persiapan TKA" keterangan="Belum aktif" teks="Latihan harian yang disusun dari hasil try out-mu. Lihat isinya." href="/umum/persiapan" ikon="memo-bk" />
+        <KartuAplikasi nama="Persiapan TKA" keterangan={status === 'jeda' ? 'Dijeda' : 'Coba gratis'} teks="Latihan harian Matematika yang disusun dari hasil try out-mu." href="/umum/persiapan" ikon="memo-bk" />
       )}
       <KartuAplikasi nama="Try Out" teks="Uji kemampuanmu lewat try out TKA." href="/umum/tryout" ikon="trophy-bk" />
 

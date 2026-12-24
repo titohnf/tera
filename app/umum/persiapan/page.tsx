@@ -1,9 +1,12 @@
 import Link from 'next/link'
 import { redirect } from 'next/navigation'
 import { umumContext } from '@/lib/umum'
-import { muatKeadaan, muatPosisi, type RingkasanRencana } from '@/lib/persiapan-tka/data'
-import { LAMA_TRIAL_HARI, tanggalPanjang } from '@/lib/persiapan-tka/trial'
+import { muatKeadaan, muatPosisi, tautanTryOut1, type RingkasanRencana } from '@/lib/persiapan-tka/data'
+import { HARGA_PAKET, HARI_MINIMAL_TRIAL, LAMA_TRIAL_HARI, rupiah, tanggalPanjang } from '@/lib/persiapan-tka/trial'
 import { pilihFakta } from '@/lib/persiapan-tka/fakta'
+import { hitungWaktu, TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
+import { mulaiTrialSendiri } from '@/lib/actions/daftar-tka'
+import TombolAksi from '@/components/persiapan/TombolAksi'
 import SesiHarian from '@/components/persiapan/SesiHarian'
 import { tautanWaAdmin } from '@/lib/kontak'
 import {
@@ -203,15 +206,18 @@ function BarisTrial({ sampai }: { sampai: string | null }) {
   return <p className="text-center text-sm font-semibold text-slate-600">Coba gratis sampai {tanggalPanjang(sampai)}</p>
 }
 
-/** Halaman paket untuk peserta yang belum berlangganan: dimulai dari hasil anaknya sendiri, lalu isi paket. Harga dijawab admin. */
-async function TawaranPersiapan({ kode, nama }: { kode: string; nama: string }) {
+/** Halaman paket untuk peserta yang belum berlangganan: dimulai dari hasil anaknya sendiri, lalu isi paket. Tanpa hasil Try Out 1, langkahnya adalah try out itu. */
+async function TawaranPersiapan({ kode, nama, siswaBimbel }: { kode: string; nama: string; siswaBimbel: boolean }) {
+  const hariIni = new Date(new Date().getTime() + 7 * 3600e3).toISOString().slice(0, 10)
+  const sisa = hitungWaktu(hariIni, TANGGAL_TKA_SD_2027, hariIni).hariLagi ?? 0
+  const bisaTrial = sisa >= HARI_MINIMAL_TRIAL
   const posisi = await muatPosisi(kode)
   const lemah = (posisi?.bidang ?? [])
     .flatMap((b) => b.topik)
     .filter((t) => t.awal !== null && (t.sekarang ?? t.awal) < 70)
     .sort((p, q) => (p.sekarang ?? p.awal ?? 0) - (q.sekarang ?? q.awal ?? 0))
     .slice(0, 3)
-  const pesan = `Halo Bimbel Tera, saya ${nama} (kode peserta ${kode}). Saya ingin mencoba gratis paket Persiapan TKA Matematika SD.${lemah.length > 0 ? ` Topik yang masih lemah: ${lemah.map((t) => t.nama).join('; ')}.` : ''}`
+  const pesan = `Halo Bimbel Tera, saya ${nama} (kode peserta ${kode}). Saya ingin bertanya tentang paket Persiapan TKA Matematika SD.${lemah.length > 0 ? ` Topik yang masih lemah: ${lemah.map((t) => t.nama).join('; ')}.` : ''}`
   return (
     <div className="space-y-4">
       <div className="flex items-center gap-3">
@@ -244,22 +250,39 @@ async function TawaranPersiapan({ kode, nama }: { kode: string; nama: string }) 
           <li>Dua Tes Perkembangan untuk melihat kemajuan</li>
         </ul>
       </Kartu>
-      <a href={tautanWaAdmin(pesan)} target="_blank" rel="noopener noreferrer" className="tebing flex min-h-12 w-full items-center justify-center rounded-xl bg-green-700 px-5 py-3 text-center text-base font-extrabold text-white" style={{ ['--tebing' as string]: '#14532d' }}>
-        Coba gratis {LAMA_TRIAL_HARI} hari
-      </a>
-      <p className="text-center text-sm text-slate-600">Tunjukkan halaman ini ke orang tuamu dulu, ya. Admin akan membukakannya lewat WhatsApp dan memberi tahu biaya bila ingin lanjut.</p>
+      {!posisi ? (
+        <>
+          <TombolUtama href={await tautanTryOut1(kode)}>Kerjakan Try Out 1 dulu</TombolUtama>
+          <p className="text-center text-sm leading-relaxed text-slate-600">30 soal, paling lama 75 menit. Hasilnya dipakai untuk menyusun latihanmu{bisaTrial ? `, lalu kamu bisa mencobanya gratis ${LAMA_TRIAL_HARI} hari` : ''}.</p>
+        </>
+      ) : bisaTrial && !siswaBimbel ? (
+        <form action={mulaiTrialSendiri} className="space-y-3">
+          <TombolAksi>Mulai coba gratis {LAMA_TRIAL_HARI} hari</TombolAksi>
+          <p className="text-center text-sm leading-relaxed text-slate-600">
+            Tunjukkan halaman ini ke orang tuamu dulu, ya. Masa gratisnya dihitung mulai hari ini dan berhenti sendiri.
+            {HARGA_PAKET !== null ? ` Bila ingin lanjut, biayanya ${rupiah(HARGA_PAKET)} sekali bayar sampai TKA.` : ''}
+          </p>
+        </form>
+      ) : (
+        <>
+          <a href={tautanWaAdmin(pesan)} target="_blank" rel="noopener noreferrer" className="tebing flex min-h-12 w-full items-center justify-center rounded-xl bg-green-700 px-5 py-3 text-center text-base font-extrabold text-white" style={{ ['--tebing' as string]: '#14532d' }}>
+            Tanya admin lewat WhatsApp
+          </a>
+          {!bisaTrial && <p className="text-center text-sm leading-relaxed text-slate-600">{sisa > 0 ? `TKA tinggal ${sisa} hari, jadi masa coba gratis sudah ditutup.` : 'TKA tahun ini sudah berlangsung.'}</p>}
+        </>
+      )}
     </div>
   )
 }
 
 export default async function PersiapanTka({ searchParams }: { searchParams: Promise<{ mulai?: string }> }) {
-  const { kode, nama } = await umumContext()
+  const { kode, nama, studentId } = await umumContext()
   const { mulai } = await searchParams
   const k = await muatKeadaan(kode)
   // Alamat soal yang dibuka lagi sesudah sesinya selesai: kembali ke halaman biasa (bilah bawah disembunyikan di alamat soal).
   if (mulai === '1' && k.jenis !== 'sesi') redirect('/umum/persiapan')
 
-  if (k.jenis === 'tanpa_rencana') return <TawaranPersiapan kode={kode} nama={nama} />
+  if (k.jenis === 'tanpa_rencana') return <TawaranPersiapan kode={kode} nama={nama} siswaBimbel={!!studentId} />
   if (k.jenis === 'trial_habis') {
     const r = k.ringkasan
     return (
@@ -297,7 +320,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
           <p className="text-sm font-bold text-slate-600">Langkah pertama</p>
           <p className="text-xl font-extrabold leading-tight">Kerjakan Try Out 1 dulu</p>
           <p className="text-sm leading-relaxed text-slate-700">Hasilnya dipakai untuk mengetahui posisi awalmu, supaya latihan harianmu pas. Belum ada soal latihan sebelum itu.</p>
-          <TombolUtama href="/umum/tryout">Buka Try Out 1</TombolUtama>
+          <TombolUtama href={await tautanTryOut1(kode)}>Kerjakan Try Out 1</TombolUtama>
         </Kartu>
         <Kartu className="space-y-1.5">
           <p className="text-sm font-bold text-slate-600">Belum bisa dikerjakan?</p>

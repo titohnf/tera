@@ -5,8 +5,6 @@ export const REKENING = { bank: 'BSI (Bank Syariah Indonesia)', nomor: '72531052
  * dibuat ulang (dijaga tes). `gambarAsli` adalah QRIS cetak tanpa nominal, cadangan bila aplikasi pembayar menolak.
  */
 export const QRIS = { gambar: '/qris-tera-99000.png', nominal: 99000, gambarAsli: '/qris-tera.jpg', nama: 'YYS TERA INSPIRASI BANGSA' }
-/** Batas hari meminta uang kembali penuh setelah bayar. BELUM DITETAPKAN pemilik: selama null, tidak ditampilkan. */
-export const HARI_UANG_KEMBALI: number | null = null
 
 export const METODE = { transfer: 'Transfer', qris: 'QRIS', tunai: 'Tunai' } as const
 export type Metode = keyof typeof METODE

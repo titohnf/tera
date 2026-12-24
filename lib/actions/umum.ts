@@ -4,7 +4,7 @@ import { cookies } from 'next/headers'
 import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/server-admin'
-import { COOKIE_KODE } from '@/lib/umum'
+import { COOKIE_KODE, opsiCookieKode } from '@/lib/umum'
 import { catatSalah, terlaluBanyakSalah } from '@/lib/tryout/batas-kode'
 
 /**
@@ -68,19 +68,11 @@ async function masukSebagaiAkun(kode: string): Promise<string | null> {
   return null
 }
 
-const opsiCookieKode = {
-  httpOnly: true,
-  secure: true,
-  sameSite: 'lax' as const,
-  path: '/',
-  maxAge: 60 * 60 * 24 * 30,
-}
-
 /**
  * Masuk dengan kode peserta. Siswa bimbel (kodenya milik siswa yang tertaut akun keluarga) dimasukkan
  * ke akun keluarganya dan mendarat di berandanya, tempat SEMUA kartu terbuka (Belajar, Laporan, Jadwal,
  * Try Out, Tagihan). Siswa mandiri ke /mandiri. Peserta dari luar bimbel, yang belum punya akun,
- * mendapat cookie httpOnly 30 hari dan beranda peserta kode (`/umum`). Bila sesi akun gagal dibuat,
+ * mendapat cookie httpOnly 180 hari dan beranda peserta kode (`/umum`). Bila sesi akun gagal dibuat,
  * pemilik kode tetap masuk lewat cookie kode (Try Out saja).
  */
 export async function masukDenganKode(formData: FormData): Promise<void> {
@@ -89,12 +81,15 @@ export async function masukDenganKode(formData: FormData): Promise<void> {
   if (await terlaluBanyakSalah()) redirect('/login?tab=kode&galat=2')
   const supabase = await createClient()
   let nama: unknown = null
+  let gangguan = false
   for (let percobaan = 0; percobaan < 3 && !nama; percobaan++) {
     const { data, error } = await supabase.rpc('masuk_peserta', { p_kode: kode })
     nama = data
+    gangguan = !!error
     if (!error) break // jawaban sah (nama atau tidak dikenal); hanya galat jaringan yang diulang
     await new Promise((r) => setTimeout(r, 300 * (percobaan + 1)))
   }
+  if (gangguan) redirect('/login?tab=kode&galat=3')
   if (!nama) {
     await catatSalah()
     redirect('/login?tab=kode&galat=1')

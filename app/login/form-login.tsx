@@ -40,7 +40,7 @@ function TombolMasukKode() {
   )
 }
 
-function FormLogin({ tampilan, hrefLawan }: { tampilan: Tampilan; hrefLawan: string | null }) {
+function FormLogin({ tampilan, hrefLawan, daftar }: { tampilan: Tampilan; hrefLawan: string | null; daftar: boolean }) {
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [loading, setLoading] = useState(false)
@@ -54,6 +54,7 @@ function FormLogin({ tampilan, hrefLawan }: { tampilan: Tampilan; hrefLawan: str
   const tab: 'email' | 'kode' = tampilan === 'sora' ? 'kode' : 'email'
   const galatKode = params.get('galat') === '1'
   const terlaluSering = params.get('galat') === '2'
+  const gangguan = params.get('galat') === '3'
   const akunBaru = params.get('info') === 'akun'
   const supabase = createClient()
 
@@ -103,10 +104,18 @@ function FormLogin({ tampilan, hrefLawan }: { tampilan: Tampilan; hrefLawan: str
             {terlaluSering && (
               <p className="text-sm text-red-600 bg-red-50 px-3 py-2 rounded-lg">Terlalu banyak percobaan. Tunggu beberapa menit, lalu coba lagi.</p>
             )}
+            {gangguan && (
+              <p className="text-sm text-red-600 bg-red-50 px-3 py-2 rounded-lg">Sambungan sedang terganggu. Kodemu belum diperiksa, coba masuk lagi.</p>
+            )}
             {galatKode && (
               <p className="text-sm text-red-600 bg-red-50 px-3 py-2 rounded-lg">Kode tidak dikenal. Periksa lagi kodenya, atau tanya tutor.</p>
             )}
             <TombolMasukKode />
+            {daftar && (
+              <a href="/coba" className="flex min-h-11 w-full items-center justify-center rounded-lg border border-blue-200 px-4 text-sm font-medium text-blue-700 hover:bg-blue-50">
+                Belum punya kode? Daftar gratis
+              </a>
+            )}
             <p className="text-center text-sm text-gray-500">
               Lupa kode?{' '}
               <a
@@ -207,10 +216,10 @@ function FormLogin({ tampilan, hrefLawan }: { tampilan: Tampilan; hrefLawan: str
   )
 }
 
-export default function FormLoginHalaman({ tampilan, hrefLawan }: { tampilan: Tampilan; hrefLawan: string | null }) {
+export default function FormLoginHalaman({ tampilan, hrefLawan, daftar }: { tampilan: Tampilan; hrefLawan: string | null; /** Tampilkan pintu daftar mandiri (hanya di alamat tka.). */ daftar: boolean }) {
   return (
     <Suspense fallback={null}>
-      <FormLogin tampilan={tampilan} hrefLawan={hrefLawan} />
+      <FormLogin tampilan={tampilan} hrefLawan={hrefLawan} daftar={daftar} />
     </Suspense>
   )
 }

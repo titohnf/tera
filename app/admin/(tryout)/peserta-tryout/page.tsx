@@ -19,6 +19,8 @@ interface Peserta {
   sekolah: string | null
   jenjang: string | null
   nama_wali: string | null
+  /** Terisi bila orang tuanya mendaftar sendiri lewat /coba. */
+  setuju_privasi_pada: string | null
   wa: string | null
   profile_id: string | null
   created_at: string
@@ -37,7 +39,7 @@ export default async function PesertaTryOutPage() {
 
   const { data: pesertaMentah } = await admin
     .from('learners')
-    .select('id, name, access_code, sekolah, jenjang, nama_wali, wa, profile_id, created_at')
+    .select('id, name, access_code, sekolah, jenjang, nama_wali, wa, profile_id, created_at, setuju_privasi_pada')
     .or('profile_id.is.null,wa.not.is.null')
     .order('created_at', { ascending: false })
   const peserta = (pesertaMentah ?? []) as Peserta[]
@@ -213,6 +215,7 @@ export default async function PesertaTryOutPage() {
                     <p className="mt-0.5 text-sm text-gray-500">
                       {[p.sekolah, p.jenjang].filter(Boolean).join(' · ') || 'Sekolah belum diisi'}
                       {p.nama_wali ? ` · wali: ${p.nama_wali}` : ''}
+                      {p.setuju_privasi_pada ? ' · daftar sendiri' : ''}
                     </p>
                     <p className="mt-0.5 text-sm text-gray-500">
                       {n} try out selesai{tertaut ? ` · tertaut ke ${tertaut}` : ''}

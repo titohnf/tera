@@ -4,7 +4,7 @@ import TombolSalin from '@/components/persiapan/TombolSalin'
 import { TombolTebing } from '@/components/ui/desain'
 import { tautanWaAdmin } from '@/lib/kontak'
 import { learnerIdDariKode, ringkasanUntukAdmin } from '@/lib/persiapan-tka/data'
-import { HARI_UANG_KEMBALI, QRIS, REKENING } from '@/lib/persiapan-tka/pembayaran'
+import { QRIS, REKENING } from '@/lib/persiapan-tka/pembayaran'
 import { HARGA_PAKET, rupiah, tanggalPanjang } from '@/lib/persiapan-tka/trial'
 import { umumContext } from '@/lib/umum'
 
@@ -18,12 +18,13 @@ export default async function CaraBayar() {
   const r = (learnerId ? await ringkasanUntukAdmin(learnerId) : null)?.r ?? null
   const tka = r?.tanggalTka ? tanggalPanjang(r.tanggalTka) : null
 
-  if (!r || !r.trialSampai || HARGA_PAKET === null) {
+  const lewat = r?.hariLagi !== null && r?.hariLagi !== undefined && r.hariLagi <= 0
+  if (!r || !r.trialSampai || HARGA_PAKET === null || lewat) {
     return (
       <Kartu className="space-y-2">
-        <p className="text-base font-extrabold text-slate-900">{r && !r.trialSampai ? `Paket ${namaPendek} sudah aktif` : 'Belum perlu membayar'}</p>
+        <p className="text-base font-extrabold text-slate-900">{lewat ? 'Paket ini sudah berakhir' : r && !r.trialSampai ? `Paket ${namaPendek} sudah aktif` : 'Belum perlu membayar'}</p>
         <p className="text-base leading-relaxed text-slate-700">
-          {r && !r.trialSampai ? `Tidak ada yang perlu dibayar lagi${tka ? ` sampai TKA ${tka}` : ''}.` : 'Coba gratis dulu. Admin akan membukakan masa coba, dan cara bayar muncul di sini sesudahnya.'}
+          {lewat ? 'TKA sudah berlangsung, jadi tidak ada yang perlu dibayar.' : r && !r.trialSampai ? `Tidak ada yang perlu dibayar lagi${tka ? ` sampai TKA ${tka}` : ''}.` : 'Mulai masa gratisnya dulu di halaman Persiapan TKA. Cara bayar muncul di sini sesudahnya.'}
         </p>
         <a href={tautanWaAdmin(`Halo Bimbel Tera, saya orang tua ${nama} (kode peserta ${kode}). Saya ingin bertanya tentang paket Persiapan TKA.`)} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center text-base font-bold text-tera-tua underline underline-offset-4">
           Tanya admin
@@ -46,6 +47,13 @@ export default async function CaraBayar() {
           <p className="text-2xl font-extrabold tabular-nums text-slate-900">{rupiah(HARGA_PAKET)}</p>
         </div>
         <TombolSalin nilai={String(HARGA_PAKET)} label="Salin jumlah pembayaran" />
+      </Kartu>
+
+      <Kartu className="space-y-1.5">
+        <p className="text-base font-extrabold text-slate-900">Baca dulu sebelum membayar</p>
+        <p className="text-base leading-relaxed text-slate-700">
+          <b>Pembayaran tidak dapat dikembalikan.</b> Pastikan {namaPendek} cocok dengan latihannya selama masa gratis.{r.hariLagi !== null ? ` TKA tinggal ${r.hariLagi} hari lagi.` : ''}
+        </p>
       </Kartu>
 
       <Kartu className="space-y-3">
@@ -75,7 +83,6 @@ export default async function CaraBayar() {
       <Kartu className="space-y-2">
         <p className="text-base font-extrabold text-slate-900">Setelah membayar</p>
         <p className="text-base leading-relaxed text-slate-700">Kirim bukti pembayarannya ke admin. Paket dilanjutkan setelah admin memeriksa uangnya masuk, dan latihannya mulai dari tempat terakhir.</p>
-        {HARI_UANG_KEMBALI !== null && <p className="text-base leading-relaxed text-slate-700">Tidak cocok? Uang kembali penuh bila diminta dalam {HARI_UANG_KEMBALI} hari setelah membayar.</p>}
       </Kartu>
 
       <a href={tautanWaAdmin(pesan)} target="_blank" rel="noopener noreferrer" className="block">

@@ -3,6 +3,8 @@
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { getUser } from '@/lib/supabase/get-user'
 import { revalidatePath } from 'next/cache'
+import { buatKode } from '@/lib/kode-peserta'
+import { nomorWa } from '@/lib/nomor-wa'
 import { akhirHariWib } from '@/lib/tryout/paket'
 import { TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
 import { akhirTrial } from '@/lib/persiapan-tka/trial'
@@ -24,19 +26,6 @@ async function verifyAdmin() {
   const { data: profile } = await admin.from('profiles').select('role').eq('id', user.id).single()
   if (profile?.role !== 'admin') return null
   return { user, admin }
-}
-
-// Tanpa 0/O, 1/I/L: kode diketik anak dari pesan WhatsApp.
-const ALFABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789'
-const buatKode = () => Array.from({ length: 6 }, () => ALFABET[Math.floor(Math.random() * ALFABET.length)]).join('')
-
-/** 0812… / +62812… / 62812… → 62812… (untuk tautan wa.me). */
-function nomorWa(mentah: string): string | null {
-  const angka = mentah.replace(/\D/g, '')
-  if (angka.length < 8) return null
-  if (angka.startsWith('62')) return angka
-  if (angka.startsWith('0')) return '62' + angka.slice(1)
-  return '62' + angka
 }
 
 export async function tambahPesertaTryOut(formData: FormData): Promise<void> {
@@ -196,7 +185,7 @@ export async function ubahRencanaTka(formData: FormData): Promise<void> {
     }
   } else if (aksi === 'buka') {
     if (r && r.status === 'jeda') await ctx.admin.from('tka_rencana').update({ status: 'aktif' }).eq('id', r.id)
-    else if (!r) await ctx.admin.from('tka_rencana').insert({ learner_id: learnerId, mapel: 'Matematika', jenjang: 'SD', tanggal_tka: TANGGAL_TKA_SD_2027 })
+    else if (!r) await ctx.admin.from('tka_rencana').insert({ learner_id: learnerId, mapel: 'Matematika', jenjang: 'SD', tanggal_tka: TANGGAL_TKA_SD_2027, mulai: new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10) })
   } else if (r && r.status === 'aktif') {
     await ctx.admin.from('tka_rencana').update({ status: 'jeda' }).eq('id', r.id)
   }

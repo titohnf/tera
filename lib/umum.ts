@@ -16,6 +16,15 @@ import { namaPendek } from '@/lib/nama'
  */
 export const COOKIE_KODE = 'kode_peserta'
 
+/** 180 hari: cukup sampai TKA, supaya anak yang berlatih tiap hari tidak tiba-tiba diminta mengetik kode lagi. */
+export const opsiCookieKode = {
+  httpOnly: true,
+  secure: true,
+  sameSite: 'lax' as const,
+  path: '/',
+  maxAge: 60 * 60 * 24 * 180,
+}
+
 export interface KonteksUmum {
   kode: string
   nama: string
@@ -34,7 +43,15 @@ export async function umumContext(): Promise<KonteksUmum> {
   const kode = (await cookies()).get(COOKIE_KODE)?.value
   if (!kode) redirect('/login?tab=kode')
   const supabase = await createClient()
-  const { data: nama } = await supabase.rpc('masuk_peserta', { p_kode: kode })
+  let nama: unknown = null
+  for (let percobaan = 0; ; percobaan++) {
+    const { data, error } = await supabase.rpc('masuk_peserta', { p_kode: kode })
+    nama = data
+    if (!error) break
+    // Gangguan jaringan bukan "kode tidak dikenal": anak tidak boleh dilempar ke halaman masuk karenanya.
+    if (percobaan >= 2) throw new Error(`Kode peserta gagal diperiksa: ${error.message}`)
+    await new Promise((r) => setTimeout(r, 250 * (percobaan + 1)))
+  }
   if (!nama) redirect('/login?tab=kode&galat=1')
   const admin = createAdminClient()
   const { data: baris } = await admin.from('learners').select('profile_id').eq('access_code', kode).maybeSingle()
