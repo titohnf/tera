@@ -9,9 +9,10 @@ const TAB = [
   { href: '/admin/hasil-tryout', label: 'Hasil' },
   { href: '/admin/rekap-tryout', label: 'Rekap Skor' },
   { href: '/admin/kehadiran-persiapan', label: 'Kehadiran Persiapan' },
+  { href: '/admin/peminat-tka', label: 'Peminat TKA' },
 ]
 
-/** Tab bersama keempat halaman Try Out admin; tab aktif dari awalan alamatnya. */
+/** Tab bersama halaman Try Out admin; tab aktif dari awalan alamatnya. */
 export default function TabTryOut() {
   const pathname = usePathname()
   return (

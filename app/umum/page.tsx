@@ -3,6 +3,7 @@ import { alihkanKeTampilanSiswa, umumContext } from '@/lib/umum'
 import { tautanWaAdmin } from '@/lib/kontak'
 import KartuAplikasi from '@/components/apps/KartuAplikasi'
 import { muatPosisi, statusRencana } from '@/lib/persiapan-tka/data'
+import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 
 /**
  * Beranda peserta umum (masuk dengan kode): khusus persiapan TKA: latihan harian (atau tawarannya) dan Try Out
@@ -23,10 +24,10 @@ export default async function BerandaUmum() {
       </div>
 
       {punyaRencana && (
-        <KartuAplikasi nama="Persiapan TKA" teks="Latihan harian 15 menit yang disesuaikan dengan hasil try out-mu." href="/umum/persiapan" ikon="memo-bk" />
+        <KartuAplikasi nama={NAMA_PRODUK} teks="Latihan harian 15 menit yang disesuaikan dengan hasil try out-mu." href="/umum/persiapan" ikon="memo-bk" />
       )}
       {bisaDitawari && (
-        <KartuAplikasi nama="Persiapan TKA" keterangan={status === 'jeda' ? 'Dijeda' : 'Coba gratis'} teks="Latihan harian Matematika yang disusun dari hasil try out-mu." href="/umum/persiapan" ikon="memo-bk" />
+        <KartuAplikasi nama={NAMA_PRODUK} keterangan={status === 'jeda' ? 'Dijeda' : 'Coba gratis'} teks="Latihan harian Matematika yang disusun dari hasil try out-mu." href="/umum/persiapan" ikon="memo-bk" />
       )}
       <KartuAplikasi nama="Try Out" teks="Uji kemampuanmu lewat try out TKA." href="/umum/tryout" ikon="trophy-bk" />
 

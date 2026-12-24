@@ -35,10 +35,11 @@ export default function FormDaftar() {
         </label>
       </div>
       <label className="flex items-start gap-3 text-base leading-relaxed text-slate-800">
-        <input name="setuju" type="checkbox" required className="mt-1 h-5 w-5 shrink-0 accent-[#0061f2]" />
+        <input name="setuju" type="checkbox" required className="mt-1 h-5 w-5 shrink-0 accent-tera" />
         <span>
           Saya orang tua atau wali anak ini, dan mengizinkan Bimbel Tera menyimpan datanya sesuai{' '}
-          <a href="/privasi" target="_blank" className="font-bold text-tera-tua underline underline-offset-4">penjelasan privasi</a>.
+          <a href="/privasi" target="_blank" className="font-bold text-tera-tua underline underline-offset-4">Kebijakan Privasi</a>. Saya juga menyetujui{' '}
+          <a href="/syarat" target="_blank" className="font-bold text-tera-tua underline underline-offset-4">Syarat dan Ketentuan</a>.
         </span>
       </label>
       <div aria-live="polite">

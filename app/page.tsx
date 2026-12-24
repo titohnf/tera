@@ -5,14 +5,26 @@ import { COOKIE_KODE } from '@/lib/umum'
 import { diTka, tampilanDariHost } from '@/lib/tampilan'
 import HalamanDepan from '@/components/persiapan/HalamanDepan'
 import { createClient } from '@/lib/supabase/server'
-import { LAMA_TRIAL_HARI } from '@/lib/persiapan-tka/trial'
+import { ALAMAT_PRODUK, NAMA_PRODUK, NAMA_PRODUK_LENGKAP } from '@/lib/persiapan-tka/merek'
+import { HARGA_PAKET, LAMA_TRIAL_HARI, masihBisaTrial, rupiah } from '@/lib/persiapan-tka/trial'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import type { UserRole } from '@/lib/types/database'
 
 export async function generateMetadata(): Promise<Metadata> {
   const h = await headers()
   if (!diTka(h.get('x-forwarded-host') ?? h.get('host'))) return {}
-  return { title: 'Persiapan TKA Matematika SD · Bimbel Tera', description: `Try out dan latihan harian Matematika kelas 6, gratis ${LAMA_TRIAL_HARI} hari.` }
+  const title = `Latihan Soal TKA Matematika SD Kelas 6 | ${NAMA_PRODUK_LENGKAP}`
+  const description = masihBisaTrial(new Date())
+    ? `Latihan soal TKA Matematika SD 15 menit sehari, dengan 3 try out, pembahasan, dan laporan untuk orang tua. Coba gratis ${LAMA_TRIAL_HARI} hari${HARGA_PAKET === null ? '' : `, lanjut ${rupiah(HARGA_PAKET)}`}.`
+    : 'Try out TKA Matematika SD untuk siswa kelas 6, lengkap dengan hasil dan pembahasannya.'
+  return {
+    metadataBase: new URL(ALAMAT_PRODUK),
+    title,
+    description,
+    alternates: { canonical: '/' },
+    openGraph: { type: 'website', locale: 'id_ID', url: '/', siteName: NAMA_PRODUK, title, description, images: [{ url: '/tka/pratinjau.jpg', width: 1200, height: 630, alt: `${NAMA_PRODUK_LENGKAP}, latihan soal TKA Matematika SD` }] },
+    twitter: { card: 'summary_large_image' },
+  }
 }
 
 export default async function RootPage() {

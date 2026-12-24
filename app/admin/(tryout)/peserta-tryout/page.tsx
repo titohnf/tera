@@ -7,6 +7,7 @@ import PesanTrialAdmin from '@/components/persiapan/PesanTrialAdmin'
 import { METODE, type Metode } from '@/lib/persiapan-tka/pembayaran'
 import { HARGA_PAKET, rupiah, tanggalPanjang, kalimatContoh, LAMA_TRIAL_HARI, pesanSekarang, susunPesanTrial, trialHabis, type PesanTrial } from '@/lib/persiapan-tka/trial'
 import { susunPesanKemajuan } from '@/lib/persiapan-tka/kemajuan'
+import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 
 export const metadata = { title: 'Peserta Try Out' }
 export const dynamic = 'force-dynamic'
@@ -256,7 +257,7 @@ export default async function PesertaTryOutPage() {
                   <form action={ubahRencanaTka} className="mt-4 flex flex-wrap items-center gap-3 border-t border-slate-100 pt-4">
                     <input type="hidden" name="learner_id" value={p.id} />
                     <span className="text-sm text-gray-600">
-                      Persiapan TKA (Matematika SD):{' '}
+                      {NAMA_PRODUK} (Matematika SD):{' '}
                       {(() => {
                         const [st, hari] = (statusTka.get(p.id) ?? '').split(':')
                         return st === 'aktif' ? `aktif, hari ke-${hari}` : st === 'jeda' ? `dijeda di hari ke-${hari}` : 'belum dibuka'

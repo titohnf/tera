@@ -3,6 +3,7 @@
  * 3–6 hari tidak hadir: sesi pendek. 7 hari atau lebih: mengulang dasar (hanya soal yang pernah dilihat,
  * yang dulu salah didahulukan). Menjelang TKA ('ringan'/'tenang') tetap memakai aturannya sendiri.
  */
+import { nomorTesDari } from './judul-tes.ts'
 import type { Butir } from './pemilih.ts'
 
 export type ModeAbsen = 'pendek' | 'ulang' | 'habis'
@@ -35,9 +36,7 @@ export function isiMengulangDasar<T extends Butir>(bank: readonly T[], sudahDili
   return (dasar.length >= ukuran ? dasar : lama).slice(0, ukuran)
 }
 
-const JUDUL_TES = /^Tes Perkembangan \d+ Matematika SD$/
-
 /** Apakah ada Tes Perkembangan yang dikirim pada `hariIni` (WIB, YYYY-MM-DD)? `kePerWib` mengubah waktu kirim ke tanggal WIB. */
 export function tesSelesaiHariIni(paket: readonly { judul: string; dikirim: string | null }[], hariIni: string, kePerWib: (iso: string) => string): boolean {
-  return paket.some((p) => JUDUL_TES.test(p.judul) && !!p.dikirim && kePerWib(p.dikirim) === hariIni)
+  return paket.some((p) => nomorTesDari(p.judul) !== null && !!p.dikirim && kePerWib(p.dikirim) === hariIni)
 }

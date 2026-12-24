@@ -70,7 +70,7 @@ export default function TombolMulai({
       href={href}
       onClick={() => setMembuka(true)}
       aria-busy={membuka}
-      className={`inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium text-white ${membuka ? 'pointer-events-none bg-blue-400' : 'bg-blue-600 hover:bg-blue-700'}`}
+      className={`inline-flex min-h-11 items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-extrabold text-white ${membuka ? 'pointer-events-none bg-blue-400' : 'bg-blue-600 hover:bg-blue-700'}`}
     >
       {membuka && <span className="h-4 w-4 animate-spin rounded-full border-2 border-white/40 border-t-white" aria-hidden />}
       {membuka ? 'Membuka…' : 'Kerjakan Sekarang'}

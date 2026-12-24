@@ -19,12 +19,15 @@ const nextConfig: NextConfig = {
   // di app ini dirender di server — terbukti hilang di respons /login setelah
   // deploy pertama. Ini kerapian, bukan pengaman; aksesnya dijaga RLS +
   // proxy.ts.
+  // Satu-satunya yang boleh muncul di mesin pencari: halaman publik SiapTKA di tka.bimbeltera.com.
   async headers() {
+    const noindex = [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }]
     return [
+      { source: '/:path((?!(?:coba|privasi|syarat)$).+)', headers: noindex },
+      ...['/', '/coba', '/privasi', '/syarat'].map((source) => ({ source, missing: [{ type: 'host' as const, value: 'tka\\.bimbeltera\\.com' }], headers: noindex })),
       {
         source: '/:path*',
         headers: [
-          { key: 'X-Robots-Tag', value: 'noindex, nofollow' },
           // Halaman kita tidak boleh dibingkai situs lain (penipuan klik), dan alamatnya, yang bisa memuat kode
           // peserta (`?kode=`), tidak ikut terkirim ke situs luar.
           { key: 'X-Frame-Options', value: 'SAMEORIGIN' },

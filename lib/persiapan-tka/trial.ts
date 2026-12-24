@@ -7,6 +7,8 @@
  */
 import { selisihHari, TANGGAL_TKA_SD_2027 } from './jadwal.ts'
 import { REKENING } from './pembayaran.ts'
+import { NAMA_PRODUK } from './merek.ts'
+import { namaTes } from './judul-tes.ts'
 
 export const LAMA_TRIAL_HARI = 14
 /** Trial tidak dibuka lagi bila TKA kurang dari sekian hari: masa gratisnya akan melewati ujiannya. */
@@ -79,9 +81,9 @@ export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PA
   const pesan = (hari: number, judul: string, butuhHarga: boolean, teks: string): PesanTrial => ({ hari, judul, tanggal: tambahHari(m.mulai, hari), teks, butuhHarga })
   return [
     pesan(0, 'Mulai trial', true, tulis(
-      `${salam} ${m.nama} bisa mencoba latihan Persiapan TKA dari Bimbel Tera, gratis sampai ${akhir}. Khusus Matematika SD, sekitar 15 menit sehari.`,
+      `${salam} ${m.nama} bisa mencoba latihan ${NAMA_PRODUK} dari Bimbel Tera, gratis sampai ${akhir}. Khusus Matematika SD, sekitar 15 menit sehari.`,
       m.nilaiTryout !== null ? `Hasil Try Out 1: ${m.nilaiTryout} dari 100.${m.topik.length > 0 ? ` Yang dilatih lebih dulu: ${m.topik.join('; ')}. Ini petunjuk awal, karena tiap topik hanya diuji beberapa soal.` : ''}` : null,
-      `Masuk di ${m.alamatMasuk} dengan kode ${m.kode}, lalu buka Persiapan TKA.`,
+      `Masuk di ${m.alamatMasuk} dengan kode ${m.kode}, lalu buka ${NAMA_PRODUK}.`,
       `Kalau cocok dan ingin lanjut, biayanya ${biaya}. Kalau tidak, latihannya berhenti sendiri dan tidak ada tagihan.`,
       `Dengan masuk memakai kode ini, Bapak/Ibu mengizinkan kami menyimpan data latihan ${m.nama}. Penjelasannya di ${new URL('/privasi', m.alamatMasuk).href}.`,
     )),
@@ -97,11 +99,11 @@ export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PA
     pesan(10, 'Tawaran lanjut', true, tulis(
       `${salam} ${fakta}`,
       contoh,
-      `Masa gratisnya sampai ${akhir}. Apakah ${m.nama} ingin lanjut sampai ${tka}? Biayanya ${biaya}, termasuk Tes Perkembangan berisi 30 soal baru. Hasil tes bisa naik atau turun, dan dipakai untuk mengatur latihan berikutnya.`,
+      `Masa gratisnya sampai ${akhir}. Apakah ${m.nama} ingin lanjut sampai ${tka}? Biayanya ${biaya}, termasuk ${namaTes(1)} dan ${namaTes(2)}, masing-masing 30 soal baru. Hasilnya bisa naik atau turun, dan dipakai untuk mengatur latihan berikutnya.`,
       caraBayar,
     )),
     pesan(LAMA_TRIAL_HARI - 1, 'Hari terakhir', true, tulis(
-      `${salam} Hari ini hari terakhir masa gratis Persiapan TKA ${m.nama}. ${fakta}`,
+      `${salam} Hari ini hari terakhir masa gratis ${NAMA_PRODUK} ${m.nama}. ${fakta}`,
       `Untuk lanjut, biayanya ${biaya}.`,
       caraBayar,
       'Kalau belum, tidak apa-apa. Latihannya berhenti, tidak ada tagihan, dan catatan kemajuannya tetap bisa dibuka.',

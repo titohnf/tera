@@ -24,7 +24,7 @@ Warna fitur (Latihan, Misi, Materi, Try Out) hanya muncul di blok ikon pintu
 beranda. Jangan memakainya untuk hal lain.
 
 ## Huruf
-Plus Jakarta Sans (bobot 500–800), satu keluarga. Angka (persen, skor, jumlah
+Nunito, satu keluarga, sama dengan halaman depan SiapTKA (diseragamkan 25 Des 2026). Angka (persen, skor, jumlah
 soal) memakai `tabular-nums` dan ukuran besar — angkalah yang jadi bintangnya.
 
 ## Bentuk dan rasa tekan

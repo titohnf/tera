@@ -12,6 +12,7 @@ import { susunRingkasan } from './ringkasan'
 import { skorPerTopik } from './skor-topik'
 import { anakDariId, anakDariKode, hasilTryout, isiSoal, statik, sumberSupabase, tutupSesi, wajib } from './sumber'
 import type { Bagian, ButirTampil, ContohSoal, HasilJawaban, Keadaan, RingkasanRencana } from './tipe'
+import { nomorTesDari } from './judul-tes'
 
 /**
  * Pintu Persiapan TKA (Matematika SD) untuk halaman dan aksi. Bacaan database ada di `sumber.ts`; aturannya murni dan
@@ -182,8 +183,6 @@ export async function ringkasanDariKode(kode: string): Promise<RingkasanAnak | n
 /** Untuk admin: ringkasan yang sama, dari id peserta. */
 export const ringkasanUntukAdmin = async (learnerId: string): Promise<RingkasanAnak | null> => ringkasanAnak(await anakDariId(learnerId), hasilTryout)
 
-const JUDUL_TES = /^Tes Perkembangan (\d+) Matematika SD$/
-
 export type PosisiAnak = Posisi & {
   nomorTes: number | null
   /** Nilai tiap Tes Perkembangan yang sudah dikerjakan, supaya kartu Tes 1 tidak memakai nilai Tes 2. */
@@ -209,7 +208,7 @@ export async function muatPosisi(kode: string): Promise<PosisiAnak | null> {
   let nomorTes: number | null = null
   const nilaiTes = new Map<number, number | null>()
   for (const p of paket) {
-    const n = Number(JUDUL_TES.exec(p.judul)?.[1])
+    const n = nomorTesDari(p.judul)
     if (n && !nilaiTes.has(n)) nilaiTes.set(n, nilaiPaket(p))
     if (n && (nomorTes === null || n > nomorTes)) {
       nomorTes = n

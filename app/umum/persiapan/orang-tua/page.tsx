@@ -8,8 +8,10 @@ import { tanggalPanjang, trialHabis } from '@/lib/persiapan-tka/trial'
 import { KARTU_TEKAN } from '@/components/ui/desain'
 import { tanggalWib } from '@/lib/tryout/paket'
 import { umumContext } from '@/lib/umum'
+import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
+import { namaTes } from '@/lib/persiapan-tka/judul-tes'
 
-export const metadata = { title: 'Untuk orang tua · Persiapan TKA' }
+export const metadata = { title: `Untuk orang tua · ${NAMA_PRODUK}` }
 export const dynamic = 'force-dynamic'
 
 /**
@@ -23,7 +25,7 @@ export default async function UntukOrangTua() {
     return (
       <Kartu>
         <p className="text-base font-extrabold text-slate-900">Belum ada kemajuan yang bisa ditampilkan</p>
-        <p className="mt-1 text-sm leading-relaxed text-slate-700">Halaman ini terisi setelah paket Persiapan TKA {namaPendek} aktif.</p>
+        <p className="mt-1 text-sm leading-relaxed text-slate-700">Halaman ini terisi setelah paket {NAMA_PRODUK} {namaPendek} aktif.</p>
       </Kartu>
     )
   }
@@ -42,9 +44,9 @@ export default async function UntukOrangTua() {
   const kini = posisi?.nilaiSekarang ?? null
   const topik = lewat ? [] : r.topikLemah.map((t) => t.nama)
   const pesan = [
-    `Kemajuan Persiapan TKA Matematika ${nama}`,
+    `Kemajuan ${NAMA_PRODUK} Matematika ${nama}`,
     kabar,
-    ...(awal !== null ? [kini !== null ? `Try Out 1: ${awal}, Tes Perkembangan ${posisi?.nomorTes}: ${kini} (dari 100).` : `Try Out 1: ${awal} dari 100.`] : []),
+    ...(awal !== null ? [kini !== null ? `Try Out 1: ${awal}, ${namaTes(posisi?.nomorTes ?? 1)}: ${kini} (dari 100).` : `Try Out 1: ${awal} dari 100.`] : []),
     ...(topik.length > 0 ? [`Sedang dilatih: ${topik.join('; ')}.`] : []),
     'Ini gambaran latihan, bukan perkiraan nilai TKA.',
   ].join('\n')
@@ -75,9 +77,9 @@ export default async function UntukOrangTua() {
           <div className="mt-2 divide-y divide-slate-100 text-base text-slate-800">
             <p className="flex justify-between gap-3 py-2"><span>Try Out 1</span><span className="font-extrabold tabular-nums">{awal} dari 100</span></p>
             {kini !== null ? (
-              <p className="flex justify-between gap-3 py-2"><span>Tes Perkembangan {posisi?.nomorTes}</span><span className="font-extrabold tabular-nums">{kini} dari 100</span></p>
+              <p className="flex justify-between gap-3 py-2"><span>{namaTes(posisi?.nomorTes ?? 1)}</span><span className="font-extrabold tabular-nums">{kini} dari 100</span></p>
             ) : (
-              <p className="py-2 text-sm leading-relaxed text-slate-700">Pembandingnya, Tes Perkembangan 1, terbuka setelah sekitar empat minggu latihan.</p>
+              <p className="py-2 text-sm leading-relaxed text-slate-700">Pembandingnya, {namaTes(1)}, terbuka setelah sekitar empat minggu latihan.</p>
             )}
           </div>
         </Kartu>
@@ -124,7 +126,7 @@ export default async function UntukOrangTua() {
       <a href={`https://wa.me/?text=${encodeURIComponent(pesan)}`} target="_blank" rel="noopener noreferrer" className="tebing flex min-h-12 w-full items-center justify-center rounded-xl bg-green-700 px-5 py-3 text-center text-base font-extrabold text-white" style={{ ['--tebing' as string]: '#14532d' }}>
         Bagikan ringkasan lewat WhatsApp
       </a>
-      <a href={tautanWaAdmin(`Halo Bimbel Tera, saya orang tua ${nama} (kode peserta ${kode}). Saya ingin bertanya tentang latihan Persiapan TKA.`)} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center justify-center text-base font-bold text-tera-tua underline underline-offset-4">
+      <a href={tautanWaAdmin(`Halo Bimbel Tera, saya orang tua ${nama} (kode peserta ${kode}). Saya ingin bertanya tentang latihan ${NAMA_PRODUK}.`)} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center justify-center text-base font-bold text-tera-tua underline underline-offset-4">
         Tanya admin
       </a>
     </div>

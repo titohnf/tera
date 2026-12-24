@@ -3,6 +3,8 @@
 import Link from 'next/link'
 import { useState } from 'react'
 import TombolMulai from '@/components/tryout/TombolMulai'
+import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
+import { JADWAL_PINTU_MASUK } from '@/lib/tryout/pintu-masuk'
 import { WARNA } from '@/components/belajar/IkonMapel'
 import Ikon3D, { IKON_GOLONGAN } from '@/components/ui/Ikon3D'
 import { tahunAjaran } from '@/lib/tryout/judul'
@@ -166,7 +168,7 @@ export default function DaftarBerjadwal({
                         {p.jenjang}
                         {p.kelas ? ` · Kelas ${p.kelas}` : ''} · TA {tahunAjaran(p.bukaPada ?? sekarangServer)}
                       </Kapsul>
-                      {p.jadwalNama && <Kapsul>{p.jadwalNama}</Kapsul>}
+                      {p.jadwalNama && <Kapsul>{p.jadwalNama === JADWAL_PINTU_MASUK ? `${NAMA_PRODUK} Matematika SD` : p.jadwalNama}</Kapsul>}
                       {(p.menit || p.jumlahSoal) && (
                         <Kapsul>{[p.menit ? `${p.menit} menit` : null, p.jumlahSoal ? `${p.jumlahSoal} soal` : null].filter(Boolean).join(' · ')}</Kapsul>
                       )}
@@ -190,7 +192,7 @@ export default function DaftarBerjadwal({
                         {p.keadaan === 'belum' ? (
                           <TombolMulai href={p.hrefMulai} bukaPada={p.bukaPada} tutupPada={p.tutupPada} sekarangServer={sekarangServer} lewati={lewatiJadwal} />
                         ) : (
-                          <Link href={p.hrefHasil} className="whitespace-nowrap rounded-xl bg-blue-600 px-4 py-2.5 text-sm font-extrabold text-white">
+                          <Link href={p.hrefHasil} className="inline-flex min-h-11 items-center whitespace-nowrap rounded-xl bg-blue-600 px-4 py-2.5 text-sm font-extrabold text-white">
                             Cek Pembahasan
                           </Link>
                         )}

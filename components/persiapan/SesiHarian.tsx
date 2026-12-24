@@ -13,6 +13,7 @@ import { adalahSoalTka } from '@/lib/belajar/teks-soal'
 import type { TipeSoal, OpsiSoal } from '@/lib/belajar/tipe-soal'
 import type { ButirTampil } from '@/lib/persiapan-tka/data'
 import { alasanSalahPersiapan, jawabPersiapan, kemajuanSesudahSesi, mintaTantangan, selesaiPersiapan, type KemajuanSesi } from '@/lib/actions/persiapan-tka'
+import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 
 interface Umpan {
   benar: boolean
@@ -403,7 +404,7 @@ function LayarSelesai({ hasil, benar, total, kemajuan, adaSebelumnya }: { hasil:
         </div>
       )}
       <a href="/umum/persiapan" className={salah.length > 0 && !tinjau ? `flex min-h-12 w-full items-center justify-center px-5 text-base font-extrabold text-tera-tua ${KARTU_TEKAN}` : TOMBOL}>
-        Kembali ke Persiapan TKA
+        Kembali ke {NAMA_PRODUK}
       </a>
     </div>
   )

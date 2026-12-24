@@ -1,14 +1,16 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
+import Link from 'next/link'
 import { NOMOR_WA_ADMIN, tautanWaAdmin } from '@/lib/kontak'
 
-export const metadata: Metadata = { title: 'Privasi · Bimbel Tera' }
+export const metadata: Metadata = { title: 'Kebijakan Privasi · Bimbel Tera' }
 
 const BAGIAN: [string, string[]][] = [
   ['Data yang kami simpan', [
     'Nama anak, jenjang, dan sekolah bila diisi.',
     'Nama dan nomor WhatsApp orang tua atau wali.',
     'Jawaban, nilai, dan waktu pengerjaan try out serta latihan.',
+    'Nomor WhatsApp dan jenjang anak, bila Anda minta dikabari saat pelajaran lain siap.',
     'Catatan pembayaran paket: jumlah, tanggal, dan caranya. Kami tidak menyimpan nomor kartu atau PIN.',
   ]],
   ['Untuk apa', [
@@ -32,15 +34,15 @@ const BAGIAN: [string, string[]][] = [
 /** Penjelasan privasi untuk orang tua. Publik, tanpa login. Isinya harus sesuai dengan yang benar-benar disimpan. */
 export default function Privasi() {
   return (
-    <div className="tampilan-siswa min-h-screen bg-slate-100">
+    <div className="tampilan-siswa min-h-screen bg-white">
       <main className="mx-auto max-w-xl space-y-6 px-4 py-8 text-slate-800 sm:px-6">
-        <div className="flex items-center gap-2">
+        <Link href="/" className="inline-flex min-h-11 items-center gap-2">
           <Image src="/logo-icon.png" alt="" width={28} height={28} />
-          <p className="text-lg font-bold text-slate-900">Bimbel Tera</p>
-        </div>
+          <span className="text-lg font-bold text-slate-900">Bimbel Tera</span>
+        </Link>
         <div>
-          <h1 className="text-2xl font-extrabold text-slate-900">Privasi peserta</h1>
-          <p className="mt-1 text-base leading-relaxed">Berlaku untuk try out dan Persiapan TKA. Diperbarui 24 Desember 2026.</p>
+          <h1 className="text-2xl font-extrabold text-slate-900">Kebijakan Privasi</h1>
+          <p className="mt-1 text-base leading-relaxed">Berlaku untuk try out dan SiapTKA. Diperbarui 24 Desember 2026.</p>
         </div>
         {BAGIAN.map(([judul, isi]) => (
           <section key={judul}>

@@ -7,8 +7,9 @@ import { ringkasanDariKode } from '@/lib/persiapan-tka/data'
 import { QRIS, REKENING } from '@/lib/persiapan-tka/pembayaran'
 import { HARGA_PAKET, rupiah, tanggalPanjang } from '@/lib/persiapan-tka/trial'
 import { umumContext } from '@/lib/umum'
+import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 
-export const metadata = { title: 'Cara bayar · Persiapan TKA' }
+export const metadata = { title: `Cara bayar · ${NAMA_PRODUK}` }
 export const dynamic = 'force-dynamic'
 
 /** Cara melanjutkan paket sesudah trial, untuk orang tua. Pembayaran diperiksa admin; halaman ini tidak mengubah apa pun. */
@@ -23,21 +24,21 @@ export default async function CaraBayar() {
       <Kartu className="space-y-2">
         <p className="text-base font-extrabold text-slate-900">{lewat ? 'Paket ini sudah berakhir' : r && !r.trialSampai ? `Paket ${namaPendek} sudah aktif` : 'Belum perlu membayar'}</p>
         <p className="text-base leading-relaxed text-slate-700">
-          {lewat ? 'TKA sudah berlangsung, jadi tidak ada yang perlu dibayar.' : r && !r.trialSampai ? `Tidak ada yang perlu dibayar lagi${tka ? ` sampai TKA ${tka}` : ''}.` : 'Mulai masa gratisnya dulu di halaman Persiapan TKA. Cara bayar muncul di sini sesudahnya.'}
+          {lewat ? 'TKA sudah berlangsung, jadi tidak ada yang perlu dibayar.' : r && !r.trialSampai ? `Tidak ada yang perlu dibayar lagi${tka ? ` sampai TKA ${tka}` : ''}.` : `Mulai masa gratisnya dulu di halaman ${NAMA_PRODUK}. Cara bayar muncul di sini sesudahnya.`}
         </p>
-        <a href={tautanWaAdmin(`Halo Bimbel Tera, saya orang tua ${nama} (kode peserta ${kode}). Saya ingin bertanya tentang paket Persiapan TKA.`)} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center text-base font-bold text-tera-tua underline underline-offset-4">
+        <a href={tautanWaAdmin(`Halo Bimbel Tera, saya orang tua ${nama} (kode peserta ${kode}). Saya ingin bertanya tentang paket ${NAMA_PRODUK}.`)} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center text-base font-bold text-tera-tua underline underline-offset-4">
           Tanya admin
         </a>
       </Kartu>
     )
   }
 
-  const pesan = `Halo Bimbel Tera, saya orang tua ${nama} (kode peserta ${kode}). Saya sudah membayar paket Persiapan TKA Matematika ${rupiah(HARGA_PAKET)}. Berikut bukti pembayarannya.`
+  const pesan = `Halo Bimbel Tera, saya orang tua ${nama} (kode peserta ${kode}). Saya sudah membayar paket ${NAMA_PRODUK} Matematika ${rupiah(HARGA_PAKET)}. Berikut bukti pembayarannya.`
   return (
     <div className="space-y-4">
       <div>
-        <h2 className="text-xl leading-tight text-slate-900">Lanjutkan Persiapan TKA {namaPendek}</h2>
-        <p className="mt-1 text-base leading-relaxed text-slate-700">Latihan harian Matematika SD dan Tes Perkembangan{tka ? `, sampai TKA ${tka}` : ''}. Belum termasuk Bahasa Indonesia.</p>
+        <h2 className="text-xl leading-tight text-slate-900">Lanjutkan {NAMA_PRODUK} {namaPendek}</h2>
+        <p className="mt-1 text-base leading-relaxed text-slate-700">Latihan harian Matematika SD, Try Out 2, dan Try Out 3{tka ? `, sampai TKA ${tka}` : ''}. Belum termasuk Bahasa Indonesia.</p>
       </div>
 
       <Kartu className="flex items-center justify-between gap-3">

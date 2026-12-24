@@ -9,6 +9,7 @@ import { tautanWaAdmin } from '@/lib/kontak'
 import { masukDenganKode } from '@/lib/actions/umum'
 import { KARTU, KARTU_TEKAN } from '@/components/ui/desain'
 import type { Tampilan } from '@/lib/tampilan'
+import { NAMA_PRODUK, PEMILIK_PRODUK } from '@/lib/persiapan-tka/merek'
 
 /**
  * Tujuan yang aman untuk dituju setelah masuk.
@@ -41,7 +42,7 @@ function TombolMasukKode() {
   )
 }
 
-function FormLogin({ tampilan, hrefLawan, daftar }: { tampilan: Tampilan; hrefLawan: string | null; daftar: boolean }) {
+function FormLogin({ tampilan, hrefLawan, daftar, tka }: { tampilan: Tampilan; hrefLawan: string | null; daftar: boolean; tka: boolean }) {
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [loading, setLoading] = useState(false)
@@ -84,7 +85,7 @@ function FormLogin({ tampilan, hrefLawan, daftar }: { tampilan: Tampilan; hrefLa
         <div className="mb-6">
           <div className="flex items-center gap-2">
             <Image src="/logo-icon.png" alt="Bimbel Tera" width={32} height={32} />
-            <h1 className="text-2xl font-bold text-gray-900">Bimbel Tera</h1>
+            <h1 className="text-2xl font-bold text-gray-900">{tka ? NAMA_PRODUK : 'Bimbel Tera'}{tka && <span className="ml-1.5 text-sm font-semibold text-slate-600">{PEMILIK_PRODUK}</span>}</h1>
           </div>
         </div>
 
@@ -113,8 +114,8 @@ function FormLogin({ tampilan, hrefLawan, daftar }: { tampilan: Tampilan; hrefLa
             )}
             <TombolMasukKode />
             {daftar && (
-              <a href="/coba" className={`flex min-h-12 w-full items-center justify-center px-5 text-base font-extrabold text-tera-tua ${KARTU_TEKAN}`}>
-                Belum punya kode? Daftar gratis
+              <a href="/coba" className={`flex min-h-12 w-full items-center justify-center px-3 text-center text-base font-extrabold text-tera-tua ${KARTU_TEKAN}`}>
+                Daftar gratis
               </a>
             )}
             <p className="text-center text-base text-slate-700">
@@ -211,16 +212,19 @@ function FormLogin({ tampilan, hrefLawan, daftar }: { tampilan: Tampilan; hrefLa
         )}
       </div>
       {tab === 'kode' && (
-        <a href="/privasi" className="mt-2 inline-flex min-h-11 items-center text-sm text-slate-600 underline underline-offset-4">Privasi peserta</a>
+        <p className="mt-2 flex flex-wrap justify-center gap-x-5 text-sm text-slate-600">
+          <a href="/privasi" className="inline-flex min-h-11 items-center underline underline-offset-4">Kebijakan Privasi</a>
+          {tka && <a href="/syarat" className="inline-flex min-h-11 items-center underline underline-offset-4">Syarat dan Ketentuan</a>}
+        </p>
       )}
     </div>
   )
 }
 
-export default function FormLoginHalaman({ tampilan, hrefLawan, daftar }: { tampilan: Tampilan; hrefLawan: string | null; /** Tampilkan pintu daftar mandiri (hanya di alamat tka.). */ daftar: boolean }) {
+export default function FormLoginHalaman({ tampilan, hrefLawan, daftar, tka }: { tampilan: Tampilan; hrefLawan: string | null; /** Tampilkan pintu daftar mandiri (hanya di alamat tka.). */ daftar: boolean; /** Halaman dibuka dari alamat tka. */ tka: boolean }) {
   return (
     <Suspense fallback={null}>
-      <FormLogin tampilan={tampilan} hrefLawan={hrefLawan} daftar={daftar} />
+      <FormLogin tampilan={tampilan} hrefLawan={hrefLawan} daftar={daftar} tka={tka} />
     </Suspense>
   )
 }

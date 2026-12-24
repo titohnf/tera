@@ -5,8 +5,10 @@ import { TombolTebing } from '@/components/ui/desain'
 import { umumContext } from '@/lib/umum'
 import { muatPosisi } from '@/lib/persiapan-tka/data'
 import { faseSekarang, kelompokkanTopik, susunFase, tambahHari } from '@/lib/persiapan-tka/peta'
+import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
+import { namaTes } from '@/lib/persiapan-tka/judul-tes'
 
-export const metadata = { title: 'Perjalananmu · Persiapan TKA' }
+export const metadata = { title: `Perjalananmu · ${NAMA_PRODUK}` }
 export const dynamic = 'force-dynamic'
 
 const BULAN = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des']
@@ -42,7 +44,7 @@ export default async function PerjalananPage() {
       <Kartu className="space-y-2">
         <p className="text-base font-extrabold text-slate-900">Perjalananmu dimulai dari Try Out 1</p>
         <p className="text-base leading-relaxed text-slate-700">Selesaikan Try Out 1 dulu, lalu kembali ke sini.</p>
-        <Link href="/umum/persiapan" className="flex min-h-11 items-center text-base font-bold text-tera-tua underline underline-offset-4">Kembali ke Persiapan TKA</Link>
+        <Link href="/umum/persiapan" className="flex min-h-11 items-center text-base font-bold text-tera-tua underline underline-offset-4">Kembali ke {NAMA_PRODUK}</Link>
       </Kartu>
     )
   }
@@ -60,16 +62,16 @@ export default async function PerjalananPage() {
   return (
     <div className="space-y-4">
       <Kartu>
-        <p className="text-sm font-bold text-slate-600">Nilai {p.nomorTes ? `Tes Perkembangan ${p.nomorTes}` : 'Try Out 1'}</p>
+        <p className="text-sm font-bold text-slate-600">Nilai {p.nomorTes ? namaTes(p.nomorTes) : 'Try Out 1'}</p>
         <div className="mt-1 flex items-baseline justify-between gap-3">
-          <p className="text-4xl font-extrabold tabular-nums text-slate-900">{nilai}<span className="text-base font-semibold text-slate-600"> dari 100</span></p>
+          <p className="shrink-0 whitespace-nowrap text-4xl font-extrabold tabular-nums text-slate-900">{nilai}<span className="text-base font-semibold text-slate-600"> dari 100</span></p>
           <p className="text-right text-sm font-bold text-slate-700">{menuju(nilai)}</p>
         </div>
         <div className="mt-3"><Batang persen={nilai} awal={p.nilaiSekarang !== null ? p.nilaiAwal : null} /></div>
         <p className="mt-3 text-sm leading-relaxed text-slate-700">
           {p.nilaiSekarang !== null && `Garis hitam: nilai Try Out 1, ${p.nilaiAwal}. `}
           {p.turun && 'Kali ini lebih rendah, dan itu bisa terjadi karena semua soalnya baru. '}
-          {!lewat && (p.nomorTes === null ? 'Angka ini berubah sesudah Tes Perkembangan 1. Kemajuan harianmu ada di bawah.' : p.nomorTes === 1 ? 'Angka ini berubah lagi sesudah Tes Perkembangan 2.' : '')}
+          {!lewat && (p.nomorTes === null ? `Angka ini berubah sesudah ${namaTes(1)}. Kemajuan harianmu ada di bawah.` : p.nomorTes === 1 ? `Angka ini berubah lagi sesudah ${namaTes(2)}.` : '')}
         </p>
       </Kartu>
 
@@ -118,7 +120,7 @@ export default async function PerjalananPage() {
             {fase.map((f) => {
               const sekarang = !lewat && f.no === kini
               const sudah = lewat || f.no < kini
-              const tes = f.no === 2 ? `Tes Perkembangan 1, ${tgl(f.sampai)}` : f.no === 3 ? `Tes Perkembangan 2, sekitar ${tgl(tes2)}` : null
+              const tes = f.no === 2 ? `${namaTes(1)}, ${tgl(f.sampai)}` : f.no === 3 ? `${namaTes(2)}, sekitar ${tgl(tes2)}` : null
               return (
                 <li key={f.no} className="flex gap-3">
                   <div className="flex w-6 shrink-0 flex-col items-center">
@@ -156,7 +158,7 @@ export default async function PerjalananPage() {
         </details>
       </Kartu>
 
-      <TombolTebing href="/umum/persiapan">{lewat ? 'Kembali ke Persiapan TKA' : 'Ke latihan hari ini'}</TombolTebing>
+      <TombolTebing href="/umum/persiapan">{lewat ? `Kembali ke ${NAMA_PRODUK}` : 'Ke latihan hari ini'}</TombolTebing>
     </div>
   )
 }

@@ -3,6 +3,7 @@ import { createAdminClient } from '@/lib/supabase/server-admin'
 import { jenjangAnak } from '@/lib/tryout/jenjang-anak'
 import { akhirHariWib, hariWib, infoPaket, jamWib, tanggalWib } from '@/lib/tryout/paket'
 import { entriJadwalAktif, jadwalSudahDikirim } from '@/lib/tryout/jadwal'
+import { nomorTesDari } from '@/lib/persiapan-tka/judul-tes'
 
 export interface TryOutTerdekat {
   /** Penanda singkat di samping nama kartu: "Hari ini", "Sedang dibuka", atau tanggalnya. */
@@ -53,7 +54,7 @@ export async function tryOutTerdekat(studentId: string): Promise<TryOutTerdekat 
     for (const e of entri) perPaket.set(e.quizId, [...(perPaket.get(e.quizId) ?? []), e])
     // Paket di jadwal aktif dihitung per jadwal (dikirim di jadwal lain tidak menutupnya); paket tanpa jadwal seperti dulu.
     const kandidat = ((kuis ?? []) as { id: string; title: string; share_code: string | null; settings: Record<string, unknown> | null }[])
-      .filter((q) => q.share_code && !q.title.startsWith('Cek Akhir') && !q.title.startsWith('Tes Perkembangan'))
+      .filter((q) => q.share_code && !q.title.startsWith('Cek Akhir') && nomorTesDari(q.title) === null)
       .flatMap((q) => {
         const dasar = infoPaket(q.title, q.settings)
         const di = perPaket.get(q.id)

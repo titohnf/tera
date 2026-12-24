@@ -45,7 +45,7 @@ export default function LayarGalat({
         </button>
         <Link
           href={beranda}
-          className="rounded-lg border border-gray-200 px-4 py-2.5 text-sm font-medium text-gray-600 hover:bg-gray-50"
+          className="rounded-xl border-2 border-slate-300 px-4 py-2.5 text-sm font-extrabold text-tera-tua active:bg-slate-100"
         >
           Ke beranda
         </Link>

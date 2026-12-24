@@ -90,10 +90,10 @@ export default function HasilPeserta({ p, nama, ctaHref, kode }: { p: PaketHasil
           yang masih lemah, lengkap dengan laporan kemajuannya. Semua riwayat try out ini ikut tersimpan.
         </p>
         <div className="mt-4 flex flex-wrap gap-2">
-          <a href={ctaHref} className="rounded-full bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-700">
+          <a href={ctaHref} className="rounded-xl bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-700">
             Lihat langganan
           </a>
-          <a href={wa} target="_blank" rel="noopener noreferrer" className="rounded-full bg-green-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-green-700">
+          <a href={wa} target="_blank" rel="noopener noreferrer" className="rounded-xl bg-green-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-green-700">
             Tanya lewat WhatsApp
           </a>
         </div>

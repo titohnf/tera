@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { usePathname, useSearchParams } from 'next/navigation'
 import { GAYA_KEMBALI, ISI_BILAH, JudulBilah, KELAS_BILAH, PanahKiri } from './BilahJudul'
+import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 
 /** Judul layar dari segmen rute di bawah beranda rangka. */
 function judulLayar(segmen: string[]): string {
@@ -18,7 +19,7 @@ function judulLayar(segmen: string[]): string {
     case 'mulai':
       return 'Kode peserta'
     case 'persiapan':
-      return sisa[0] === 'perjalanan' ? 'Perjalananmu' : sisa[0] === 'orang-tua' ? 'Untuk orang tua' : sisa[0] === 'bayar' ? 'Cara bayar' : 'Persiapan TKA'
+      return sisa[0] === 'perjalanan' ? 'Perjalananmu' : sisa[0] === 'orang-tua' ? 'Untuk orang tua' : sisa[0] === 'bayar' ? 'Cara bayar' : NAMA_PRODUK
     case 'akun':
       return 'Akun'
     case 'langganan':

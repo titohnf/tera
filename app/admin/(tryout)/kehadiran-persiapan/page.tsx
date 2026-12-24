@@ -1,8 +1,9 @@
 import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { selisihHari } from '@/lib/persiapan-tka/jadwal'
+import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 
-export const metadata = { title: 'Kehadiran Persiapan TKA' }
+export const metadata = { title: `Kehadiran ${NAMA_PRODUK}` }
 export const dynamic = 'force-dynamic'
 
 const hariWib = (iso: string) => new Date(new Date(iso).getTime() + 7 * 3600e3).toISOString().slice(0, 10)
@@ -76,7 +77,7 @@ export default async function KehadiranPersiapan() {
   return (
     <div className="space-y-4">
       <div>
-        <h1 className="text-xl font-bold tracking-tight text-gray-900">Kehadiran Persiapan TKA</h1>
+        <h1 className="text-xl font-bold tracking-tight text-gray-900">Kehadiran {NAMA_PRODUK}</h1>
         <p className="mt-0.5 text-sm text-gray-500">Matematika SD. Merah bila tiga hari atau lebih tidak ada sesi yang selesai.</p>
       </div>
       {baris.length === 0 ? (

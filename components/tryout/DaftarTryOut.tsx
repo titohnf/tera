@@ -6,6 +6,7 @@ import { judulDenganSeri, nomorSeri } from '@/lib/tryout/judul'
 import { akhirHariWib, infoPaket, type InfoPaket } from '@/lib/tryout/paket'
 import { saringPintuMasuk } from '@/lib/tryout/pintu-masuk'
 import { entriJadwalAktif, type JadwalDikirim } from '@/lib/tryout/jadwal'
+import { nomorTesDari } from '@/lib/persiapan-tka/judul-tes'
 
 export interface PaketTersedia extends InfoPaket {
   id: string
@@ -28,7 +29,7 @@ export async function paketTryOutTerbit(supabase: { from: (t: string) => any }):
     .eq('kind', 'tryout')
     .eq('status', 'published')
     .order('created_at', { ascending: false })
-  const terbit = ((data ?? []) as { id: string; title: string; share_code: string | null; settings: Record<string, unknown> | null }[]).filter((q) => q.share_code && !q.title.startsWith('Cek Akhir') && !q.title.startsWith('Tes Perkembangan'))
+  const terbit = ((data ?? []) as { id: string; title: string; share_code: string | null; settings: Record<string, unknown> | null }[]).filter((q) => q.share_code && !q.title.startsWith('Cek Akhir') && nomorTesDari(q.title) === null)
 
   // Jumlah soal tiap try out: hanya hitungannya yang dibaca (klien admin), bukan isi soalnya.
   const admin = createAdminClient()

@@ -29,20 +29,20 @@ export default async function AkunUmumPage({ searchParams }: { searchParams: Pro
         </p>
       </div>
       <form action={buatAkunDariKode} className="max-w-md space-y-4 rounded-xl bg-white p-5 shadow ring-1 ring-gray-900/5">
-        <label className="block text-sm font-medium text-gray-700">
+        <label className="block text-base font-bold text-slate-900">
           Email
-          <input name="email" type="email" required autoComplete="email" className="mt-1 w-full rounded-lg border border-gray-200 px-3 py-2 text-sm" />
+          <input name="email" type="email" required autoComplete="email" className="mt-1 w-full min-h-12 rounded-xl border-2 border-slate-300 px-4 text-base focus:border-tera focus:outline-none" />
         </label>
-        <label className="block text-sm font-medium text-gray-700">
+        <label className="block text-base font-bold text-slate-900">
           Password (minimal 8 karakter)
-          <input name="password" type="password" required minLength={8} autoComplete="new-password" className="mt-1 w-full rounded-lg border border-gray-200 px-3 py-2 text-sm" />
+          <input name="password" type="password" required minLength={8} autoComplete="new-password" className="mt-1 w-full min-h-12 rounded-xl border-2 border-slate-300 px-4 text-base focus:border-tera focus:outline-none" />
         </label>
-        <label className="block text-sm font-medium text-gray-700">
+        <label className="block text-base font-bold text-slate-900">
           Ulangi password
-          <input name="ulang" type="password" required minLength={8} autoComplete="new-password" className="mt-1 w-full rounded-lg border border-gray-200 px-3 py-2 text-sm" />
+          <input name="ulang" type="password" required minLength={8} autoComplete="new-password" className="mt-1 w-full min-h-12 rounded-xl border-2 border-slate-300 px-4 text-base focus:border-tera focus:outline-none" />
         </label>
         {galat && PESAN[galat] && <p className="rounded-lg bg-red-50 px-3 py-2 text-sm text-red-600">{PESAN[galat]}</p>}
-        <button type="submit" className="rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-medium text-white hover:bg-blue-700">
+        <button type="submit" className="min-h-12 w-full rounded-xl bg-blue-600 px-4 text-base font-extrabold text-white hover:bg-blue-700">
           Buat akun
         </button>
         <p className="text-xs text-gray-500">Lupa password nanti? Hubungi admin; password direset dari panel admin.</p>

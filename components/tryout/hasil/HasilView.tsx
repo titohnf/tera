@@ -6,6 +6,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { KARTU, TombolTebing } from "@/components/ui/desain";
+import { namaTes, nomorTesDari } from "@/lib/persiapan-tka/judul-tes";
 import type { Simpul } from "@/lib/reports/kompetensi-tryout";
 
 /** Data satu try out yang sudah dihitung di server; semuanya bisa diserialkan. */
@@ -60,6 +61,9 @@ function cocokAwal(nama: string, awal?: { jenjang?: string; mapel?: string }) {
 
 /** "Try Out TKA Matematika SD Kelas 6 (Simulasi Paket 1)" → { nama, ket }. */
 function pecahJudul(judul: string) {
+  // Try Out 2 dan 3 paket SiapTKA satu mapel dengan Try Out 1-nya, supaya perkembangannya terbaca berurutan.
+  const tes = nomorTesDari(judul);
+  if (tes) return { nama: "Matematika SD Kelas 6", ket: namaTes(tes) };
   const bersih = judul.replace(/^Try Out TKA\s+/i, "");
   const m = bersih.match(/^(.*?)\s*\((.*)\)\s*$/);
   return m ? { nama: m[1], ket: m[2] } : { nama: bersih, ket: "Paket kisi-kisi" };
@@ -90,7 +94,7 @@ const GAYA_KATEGORI = {
 function kategoriTka(nilai: number, kamu = false) {
   const n = Math.round(nilai);
   const label = kategoriNilai(n) ?? "Kurang";
-  if (kamu && label === "Kurang") return { label: `${55 - n} poin lagi menuju Memadai`, teks: "text-[#1b4f94]", latar: "bg-blue-50", berikut: { label: "Memadai", selisih: 55 - n } };
+  if (kamu && label === "Kurang") return { label: `${55 - n} poin lagi menuju Memadai`, teks: "text-tera-tua", latar: "bg-blue-50", berikut: { label: "Memadai", selisih: 55 - n } };
   const g = GAYA_KATEGORI[label];
   return { label, teks: g.teks, latar: g.latar, berikut: g.berikut ? { label: g.berikut.label, selisih: g.berikut.selisih - n } : null };
 }
@@ -109,7 +113,7 @@ function Batang({ s, tinggi = "h-2.5", netral = false }: { s: Simpul; tinggi?: s
   const p = Math.min(100, Math.max(0, s.persen ?? 0));
   return (
     <div className={`relative ${tinggi} rounded-full bg-gray-100`}>
-      <div className={`${tinggi} rounded-full ${netral ? "bg-[#2563eb]" : warna(p).bar}`} style={{ width: `${p}%` }} />
+      <div className={`${tinggi} rounded-full ${netral ? "bg-tera" : warna(p).bar}`} style={{ width: `${p}%` }} />
       {s.pembanding !== null && (
         <span
           className="absolute -top-1 h-[calc(100%+8px)] w-[3px] -translate-x-1/2 rounded bg-slate-700 shadow-[0_0_0_1.5px_#fff]"
@@ -183,14 +187,14 @@ function Pilihan({ teks, dipilih, kunci, tampilKunci }: { teks: string; dipilih:
   return (
     <li
       className={`flex items-start justify-between gap-3 rounded-lg border px-3 py-2 text-sm ${
-        benar ? "border-emerald-300 bg-emerald-50" : salah ? "border-rose-300 bg-rose-50" : dipilih ? "border-[#2563eb]/40 bg-blue-50" : "border-gray-200 bg-white"
+        benar ? "border-emerald-300 bg-emerald-50" : salah ? "border-rose-300 bg-rose-50" : dipilih ? "border-tera/40 bg-blue-50" : "border-gray-200 bg-white"
       }`}
     >
       <span className="min-w-0 flex-1 text-gray-900">
         <IsiSoal text={bersihkanPenanda(teks)} />
       </span>
       <span className="flex shrink-0 gap-1">
-        {dipilih && <Tanda kelas={salah ? "bg-rose-600 text-white" : benar ? "bg-emerald-600 text-white" : "bg-[#1b4f94] text-white"}>Jawabanmu</Tanda>}
+        {dipilih && <Tanda kelas={salah ? "bg-rose-600 text-white" : benar ? "bg-emerald-600 text-white" : "bg-tera-tua text-white"}>Jawabanmu</Tanda>}
         {benar && !dipilih && <Tanda kelas="bg-emerald-100 text-emerald-800">Kunci</Tanda>}
         {benar && dipilih && <Tanda kelas="bg-emerald-100 text-emerald-800">Kunci</Tanda>}
       </span>
@@ -256,7 +260,7 @@ function SoalKartu({ b, sembunyikanJudul }: { b: Butir; sembunyikanJudul?: boole
                 <IsiSoal text={bersihkanPenanda(s)} />
               </div>
               <div className="mt-1.5 flex flex-wrap gap-1.5">
-                <Tanda kelas={keliru ? "bg-rose-600 text-white" : cocok ? "bg-emerald-600 text-white" : "bg-[#1b4f94] text-white"}>Jawabanmu: {nama(dip[i])}</Tanda>
+                <Tanda kelas={keliru ? "bg-rose-600 text-white" : cocok ? "bg-emerald-600 text-white" : "bg-tera-tua text-white"}>Jawabanmu: {nama(dip[i])}</Tanda>
                 {tampilKunci && <Tanda kelas="bg-emerald-100 text-emerald-800">Kunci: {nama(kun[i])}</Tanda>}
               </div>
             </li>
@@ -386,7 +390,7 @@ function PopupSoal({ judul, butir, onTutup }: { judul: string; butir: Butir[]; o
               onClick={() => setIdx(i)}
               aria-label={`Soal ${b.nomor}`}
               aria-current={i === idx}
-              className={`h-9 min-w-9 rounded-lg border px-2 text-sm font-semibold ${gaya(b)} ${i === idx ? "ring-2 ring-[#1b4f94]" : ""}`}
+              className={`h-9 min-w-9 rounded-lg border px-2 text-sm font-semibold ${gaya(b)} ${i === idx ? "ring-2 ring-tera-tua" : ""}`}
             >
               {b.nomor}
             </button>
@@ -465,7 +469,7 @@ function RincianTry({ p }: { p: RingkasanPaket }) {
                             {x.benar === 0 && x.persen > 0 ? "Benar sebagian" : `${x.benar} dari ${x.total} soal benar`}
                             {x.total >= 3 && <span className="text-gray-600"> ({f(x.persen)}%)</span>}
                           </span>
-                          <span className="shrink-0 text-sm font-medium text-[#1b4f94]">Cek soal ›</span>
+                          <span className="shrink-0 text-sm font-medium text-tera-tua">Cek soal ›</span>
                         </button>
                       )}
                     </li>
@@ -490,9 +494,9 @@ function TautanPerkembangan({ href }: { href: string }) {
       href={href}
       // Menandai bahwa halaman perkembangan dibuka dari laporan ini, supaya tombol Kembali di sana boleh memakai riwayat.
       onClick={() => sessionStorage.setItem(PENANDA_DARI_LAPORAN, window.location.pathname + window.location.search)}
-      className="mt-4 block w-full rounded-xl border border-[#1b4f94] px-4 py-2.5 text-center text-sm font-semibold text-[#1b4f94] hover:bg-blue-50"
+      className="mt-4 flex min-h-12 w-full items-center justify-center rounded-xl border-2 border-slate-300 bg-white px-4 text-center text-sm font-extrabold text-tera-tua active:bg-slate-100"
     >
-      Lihat perkembangan lengkap per topik
+      Lihat perkembangan per topik
     </Link>
   );
 }
@@ -725,9 +729,9 @@ function BagianMapel({ id, nama, titik, ringkasan, hrefPerkembangan, kamu = fals
   const semuaTab = [{ id: "ringkasan", nama: "Ringkasan" }, ...titik.map((x) => ({ id: x.id, nama: label(x.id) }))];
 
   return (
-    <section id={`mapel-${id}`} aria-label={nama} className="scroll-mt-16 rounded-2xl border border-gray-200 bg-white shadow-sm">
+    <section id={`mapel-${id}`} aria-label={nama} className={`scroll-mt-16 ${KARTU}`}>
       <div className="border-b border-gray-300 px-4 pt-4 sm:px-5">
-        <p className="text-sm font-semibold uppercase tracking-wide text-[#1b4f94]">{judulAtas(nama)}</p>
+        <p className="text-sm font-bold text-tera-tua">{judulAtas(nama)}</p>
         <h2 className="text-lg font-semibold leading-snug text-gray-900">{namaPendek(nama)}</h2>
         <div role="tablist" aria-label={`Tampilan ${nama}`} className="-mb-px mt-3 flex gap-1 overflow-x-auto">
           {semuaTab.map((t) => {
@@ -740,7 +744,7 @@ function BagianMapel({ id, nama, titik, ringkasan, hrefPerkembangan, kamu = fals
                 aria-selected={on}
                 onClick={() => setTab(t.id)}
                 className={`shrink-0 border-b-2 px-4 py-2.5 text-sm font-medium transition ${
-                  on ? "border-[#1b4f94] text-[#1b4f94]" : "border-transparent text-gray-500 hover:text-gray-800"
+                  on ? "border-tera-tua text-tera-tua" : "border-transparent text-gray-500 hover:text-gray-800"
                 }`}
               >
                 {t.nama}
@@ -756,7 +760,7 @@ function BagianMapel({ id, nama, titik, ringkasan, hrefPerkembangan, kamu = fals
         ) : (
           <div>
           <div>
-            <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">
+            <p className="text-sm font-bold text-gray-500">
               {label(p.id)} <span className="font-normal normal-case tracking-normal">· dikerjakan {p.tanggal}</span>
             </p>
             <div className="mt-2 flex items-center justify-between gap-3">
@@ -930,10 +934,10 @@ function GrafikMini({ nilai, tanggal }: { nilai: number[]; tanggal: string[] }) 
   return (
     <div className="mt-1">
       <svg viewBox={`0 0 ${W} ${H}`} className="mx-auto w-full max-w-sm" role="img" aria-label={`Grafik nilai: ${nilai.map((n) => f(n)).join(", ")}`}>
-        <path d={garis} fill="none" stroke="#2563eb" strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round" />
+        <path d={garis} fill="none" stroke="#0060f0" strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round" />
         {nilai.map((n, i) => (
           <g key={i}>
-            <circle cx={x(i)} cy={y(n)} r="5.5" fill="#fff" stroke="#2563eb" strokeWidth="3" />
+            <circle cx={x(i)} cy={y(n)} r="5.5" fill="#fff" stroke="#0060f0" strokeWidth="3" />
             <text x={x(i)} y={y(n) - 11} textAnchor="middle" fontSize="14" fontWeight="700" fill="#111827">
               {f(n)}
             </text>
@@ -997,7 +1001,7 @@ function Akordeon({ judul, ket, children }: { judul: string; ket?: string; child
   return (
     <details className="group py-4">
       <summary className="flex cursor-pointer list-none items-center justify-between gap-3 [&::-webkit-details-marker]:hidden">
-        <span className="text-sm font-semibold uppercase tracking-wide text-gray-700">
+        <span className="text-sm font-bold text-gray-700">
           {judul}
           {ket && <span className="ml-2 font-normal normal-case tracking-normal text-gray-500">· {ket}</span>}
         </span>
@@ -1024,14 +1028,14 @@ function IsiRingkasan({ r, titik, hrefPerkembangan, kamu = false }: { r: Ringkas
       <div className="mt-4 border-t border-gray-300 pt-4">
         {r.nilaiPer.length > 1 ? (
           <>
-            <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">Perkembangan nilai</p>
+            <p className="text-sm font-bold text-gray-500">Perkembangan nilai</p>
             <GrafikMini nilai={r.nilaiPer} tanggal={r.tanggalPer} />
-            <div className="mt-4 flex items-center justify-between gap-3 border-t border-gray-300 pt-4">
-              <div className="min-w-0">
+            <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-gray-300 pt-4">
+              <div className="shrink-0">
                 <p className="text-sm text-gray-500">Rata-rata {r.jumlah} try out</p>
                 <p className="flex items-baseline gap-1.5">
                   <span className={`text-4xl font-bold leading-none ${kategoriTka(r.rataNilai, kamu).teks}`}>{f(r.rataNilai)}</span>
-                  <span className="text-sm text-gray-500">dari 100</span>
+                  <span className="whitespace-nowrap text-sm text-gray-500">dari 100</span>
                 </p>
               </div>
               <span className={`${kecil} shrink-0 ${kategoriTka(r.rataNilai, kamu).latar} ${kategoriTka(r.rataNilai, kamu).teks}`}>{kategoriTka(r.rataNilai, kamu).label}</span>
@@ -1039,13 +1043,13 @@ function IsiRingkasan({ r, titik, hrefPerkembangan, kamu = false }: { r: Ringkas
           </>
         ) : (
           <>
-            <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">Nilai try out</p>
+            <p className="text-sm font-bold text-gray-500">Nilai try out</p>
             <div className="mt-1.5">
               <span className={`${kecil} ${kategoriTka(r.rataNilai, kamu).latar} ${kategoriTka(r.rataNilai, kamu).teks}`}>{kategoriTka(r.rataNilai, kamu).label}</span>
             </div>
             <p className="mt-2 flex items-baseline gap-1.5">
               <span className={`text-6xl font-bold leading-none ${kategoriTka(r.rataNilai, kamu).teks}`}>{f(r.rataNilai)}</span>
-              <span className="text-sm text-gray-500">dari 100</span>
+              <span className="whitespace-nowrap text-sm text-gray-500">dari 100</span>
             </p>
           </>
         )}
@@ -1227,7 +1231,7 @@ export default function HasilView({
       </div>
       )}
 
-      {!(tanpaJudul && mapel.length === 1) && <p className="rounded-2xl bg-[#1b4f94] px-5 py-4 text-base font-semibold leading-snug text-white shadow-sm">{kalimatGabungan(subjek, ringkasan, kamu)}</p>}
+      {!(tanpaJudul && mapel.length === 1) && <p className="rounded-2xl border-b-4 border-tera-tua bg-tera px-5 py-4 text-base font-semibold leading-snug text-white">{kalimatGabungan(subjek, ringkasan, kamu)}</p>}
 
       {mapel.length > 1 && (
         <nav aria-label="Pilih mapel" className={`sticky ${mode === "umum" || mode === "langganan" ? "top-14" : "top-0"} z-10 -mx-4 border-b border-gray-200 bg-[#eef3f8]/95 px-4 py-3 backdrop-blur`}>
@@ -1241,8 +1245,8 @@ export default function HasilView({
                   type="button"
                   aria-selected={on}
                   onClick={() => keMapel(i)}
-                  className={`shrink-0 rounded-full border px-4 py-2 text-sm font-medium transition ${
-                    on ? "border-[#1b4f94] bg-[#1b4f94] text-white" : "border-gray-300 bg-white text-gray-700 hover:border-[#2563eb]"
+                  className={`shrink-0 rounded-full border-2 px-4 py-1.5 text-sm font-extrabold transition ${
+                    on ? "border-tera bg-tera text-white" : "border-slate-200 bg-white text-slate-700"
                   }`}
                 >
                   {namaPendek(nm)}
@@ -1266,8 +1270,8 @@ export default function HasilView({
       )}
 
       {!tanpaAjakan && (
-      <div ref={kartuCta} className="rounded-2xl border border-[#2563eb]/30 bg-gradient-to-br from-blue-50 to-white p-5">
-        <h3 className="text-base font-semibold text-[#1b4f94]">Rencana belajar menuju TKA untuk {kamu ? "kamu" : namaDepan}</h3>
+      <div ref={kartuCta} className="rounded-2xl border border-tera/30 bg-gradient-to-br from-blue-50 to-white p-5">
+        <h3 className="text-base font-semibold text-tera-tua">Rencana belajar menuju TKA untuk {kamu ? "kamu" : namaDepan}</h3>
         {topikPesan.length > 0 ? (
           <p className="mt-2 text-sm text-gray-700">
             Admin Tera bisa menyusun rencana persiapan TKA yang langsung difokuskan ke {topikPesan.length} topik yang paling perlu {kamu ? "kamu perkuat" : "didampingi"} (tercantum di atas).
@@ -1280,7 +1284,7 @@ export default function HasilView({
           href={hrefWa}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-4 inline-block rounded-full bg-green-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-green-700"
+          className="mt-4 inline-block rounded-xl bg-green-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-green-700"
         >
           Tanyakan rencana belajar TKA lewat WhatsApp
         </a>
@@ -1305,7 +1309,7 @@ export default function HasilView({
               href={hrefWa}
               target="_blank"
               rel="noopener noreferrer"
-              className="shrink-0 rounded-full bg-green-600 px-4 py-2 text-sm font-semibold text-white hover:bg-green-700"
+              className="shrink-0 rounded-xl bg-green-600 px-4 py-2 text-sm font-semibold text-white hover:bg-green-700"
             >
               Tanya via WhatsApp
             </a>

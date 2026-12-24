@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { KARTU_TEKAN } from '@/components/ui/desain'
 
 /**
  * Pintu ke laporan hasil try out, ditaruh di halaman Try Out (bukan kartu sendiri di beranda): laporan itu
@@ -8,7 +9,7 @@ export default function TautanLaporan({ href }: { href: string }) {
   return (
     <Link
       href={href}
-      className="flex items-center justify-between gap-3 rounded-xl border border-[#1b4f94] bg-white px-4 py-3 text-[#1b4f94] shadow-sm transition-colors hover:bg-blue-50"
+      className={`flex items-center justify-between gap-3 px-4 py-3 text-tera-tua ${KARTU_TEKAN}`}
     >
       <span>
         <span className="block text-base font-semibold">Laporan hasil try out</span>

@@ -5,6 +5,7 @@ import { JENJANG, JUDUL_TRYOUT_1, MAPEL, TOPIK_BANK, VERSI_PEMILIH, type Anak, t
 import { namaUntukAnak } from './nama-topik'
 import { prasyaratEfektif, type Butir } from './pemilih'
 import type { BarisPeta } from './skor-topik'
+import { judulTes, nomorTesDari } from './judul-tes'
 
 /**
  * Semua bacaan dan tulisan database Persiapan TKA. Berjalan dengan klien admin SESUDAH pemanggil membuktikan kodenya
@@ -123,15 +124,13 @@ export const statik = ingatSebentar(async (): Promise<Statik> => {
   return { bank, topikDari: new Map(bank.map((b) => [b.id, b.topikId])), peta, prasyarat, nama }
 }, 5 * 60_000)
 
-const judulTes = (n: number) => `Tes Perkembangan ${n} Matematika SD`
-
 /** Kuis Try Out 1 dan Tes Perkembangan. Umurnya pendek supaya tes yang baru diterbitkan admin cepat muncul. */
 export const kuisTes = ingatSebentar(async (): Promise<KuisTes> => {
-  const data = wajib(await createAdminClient().from('quizzes').select('id,title,share_code,status,kind').in('title', [JUDUL_TRYOUT_1, judulTes(1), judulTes(2)]), 'Daftar tes')
+  const data = wajib(await createAdminClient().from('quizzes').select('id,title,share_code,status,kind').in('title', [JUDUL_TRYOUT_1, ...judulTes(1), ...judulTes(2)]), 'Daftar tes')
   const semua = (data ?? []) as { id: string; title: string; share_code: string | null; status: string; kind: string }[]
   const tes: KuisTes['tes'] = new Map()
   for (const n of [1, 2]) {
-    const k = semua.find((x) => x.title === judulTes(n) && x.status === 'published')
+    const k = semua.find((x) => nomorTesDari(x.title) === n && x.status === 'published')
     if (k?.share_code) tes.set(n, { id: k.id, kode: k.share_code })
   }
   const to1 = semua.filter((x) => x.title === JUDUL_TRYOUT_1 && x.kind === 'tryout')

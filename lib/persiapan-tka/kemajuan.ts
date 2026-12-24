@@ -5,6 +5,8 @@
  * per topik; ambangnya konstanta di bawah supaya mudah disetel pemilik.
  */
 import type { SkorTopik } from './pemilih'
+import { NAMA_PRODUK } from './merek.ts'
+import { namaTes } from './judul-tes.ts'
 
 export const JENDELA = 10
 /** Kurang dari ini: data terlalu sedikit untuk menyebut tahap apa pun. */
@@ -81,11 +83,11 @@ export interface MasukanPesan {
  * hanya diuji 1–3 soal dan yang dilatih justru yang terendah, jadi angkanya hampir selalu tampak naik walau kemampuan tetap.
  */
 export function susunPesanKemajuan(m: MasukanPesan): string {
-  const baris: string[] = [`Assalamu'alaikum Bapak/Ibu. Ringkasan latihan Persiapan TKA Matematika ${m.nama}:`]
+  const baris: string[] = [`Assalamu'alaikum Bapak/Ibu. Ringkasan latihan ${NAMA_PRODUK} Matematika ${m.nama}:`]
   baris.push(`• Sudah berlatih ${m.hariLatihan} hari dan mengerjakan ${m.soal} soal${m.hariLagi !== null && m.hariLagi > 0 ? `, ${m.hariLagi} hari lagi menuju TKA` : ''}.`)
   if (m.topik.length > 0) baris.push(`• Sedang dilatih: ${m.topik.join('; ')}.`)
   if (m.contoh) baris.push(`• ${m.contoh}`)
-  for (const t of m.tes ?? []) baris.push(`• Tes Perkembangan ${t.nomor} (soal baru): ${t.persenTes} dari 100${t.persenTryout === null ? '' : `, Try Out 1: ${t.persenTryout}`}. Satu tes bisa naik atau turun beberapa poin karena kebetulan.`)
+  for (const t of m.tes ?? []) baris.push(`• ${namaTes(t.nomor)} (soal baru): ${t.persenTes} dari 100${t.persenTryout === null ? '' : `, Try Out 1: ${t.persenTryout}`}. Satu tes bisa naik atau turun beberapa poin karena kebetulan.`)
   baris.push('Catatan: ini gambaran latihan, bukan perkiraan nilai TKA.')
   return baris.join('\n')
 }
