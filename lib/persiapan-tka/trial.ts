@@ -11,8 +11,8 @@ import { REKENING } from './pembayaran.ts'
 export const LAMA_TRIAL_HARI = 14
 /** Trial tidak dibuka lagi bila TKA kurang dari sekian hari: masa gratisnya akan melewati ujiannya. */
 export const HARI_MINIMAL_TRIAL = LAMA_TRIAL_HARI
-/** Harga sekali bayar sampai TKA, dalam rupiah (arahan pemilik 24 Des 2026: 90 ribuan, di bawah 100 ribu). null = pesan yang menyebut harga ditahan. */
-export const HARGA_PAKET: number | null = 99000
+/** Harga sekali bayar sampai TKA, dalam rupiah (keputusan pemilik 24 Des 2026: Rp49.000 per pelajaran, turun dari Rp99.000). null = pesan yang menyebut harga ditahan. */
+export const HARGA_PAKET: number | null = 49000
 
 const BULAN = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember']
 

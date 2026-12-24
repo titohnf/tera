@@ -4,7 +4,7 @@ export const REKENING = { bank: 'BSI (Bank Syariah Indonesia)', nomor: '72531052
  * `gambar` sudah memuat nominalnya, jadi jumlahnya langsung muncul saat dipindai. Bila harga berubah, gambarnya wajib
  * dibuat ulang (dijaga tes). `gambarAsli` adalah QRIS cetak tanpa nominal, cadangan bila aplikasi pembayar menolak.
  */
-export const QRIS = { gambar: '/qris-tera-99000.png', nominal: 99000, gambarAsli: '/qris-tera.jpg', nama: 'YYS TERA INSPIRASI BANGSA' }
+export const QRIS = { gambar: '/qris-tera-49000.png', nominal: 49000, gambarAsli: '/qris-tera.jpg', nama: 'YYS TERA INSPIRASI BANGSA' }
 
 export const METODE = { transfer: 'Transfer', qris: 'QRIS', tunai: 'Tunai' } as const
 export type Metode = keyof typeof METODE
