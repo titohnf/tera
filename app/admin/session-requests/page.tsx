@@ -57,7 +57,7 @@ export default async function SessionRequestsPage({
   const date = dateParam ?? today
 
   function fmtDate(iso: string) {
-    return new Date(iso).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })
+    return new Date(iso).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' })
   }
 
   return (
@@ -145,7 +145,7 @@ async function renderPengajuanSegment(
                     <p className="text-xs text-gray-500 mt-0.5">Diajukan oleh: {req.requester?.full_name ?? '—'}</p>
                     {req.request_type === 'reschedule' && req.new_scheduled_at && (
                       <p className="text-xs text-gray-500">
-                        Ke: {new Date(req.new_scheduled_at).toLocaleString('id-ID', { dateStyle: 'long', timeStyle: 'short' })}
+                        Ke: {new Date(req.new_scheduled_at).toLocaleString('id-ID', { dateStyle: 'long', timeStyle: 'short', timeZone: 'Asia/Jakarta' })}
                       </p>
                     )}
                     {req.request_type === 'change_tutor' && req.new_tutor && (

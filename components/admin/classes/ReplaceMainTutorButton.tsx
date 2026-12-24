@@ -57,7 +57,7 @@ export default function ReplaceMainTutorButton({ classId, className, currentTuto
     }
     const oldName = currentTutors.find(t => t.id === oldTutorId)?.full_name ?? 'tutor ini'
     const newName = allTutors.find(t => t.id === newTutorId)?.full_name ?? 'tutor pengganti'
-    const effectiveLabel = new Date(`${effectiveDate}T00:00:00`).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })
+    const effectiveLabel = new Date(`${effectiveDate}T00:00:00`).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })
     if (!confirm(`Ganti ${oldName} dengan ${newName} sebagai tutor kelas "${className}", berlaku mulai ${effectiveLabel}? Sesi terjadwal mulai tanggal itu yang belum diisi jurnal akan dipindah ke ${newName}.`)) return
 
     setError(null)

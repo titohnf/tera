@@ -136,6 +136,7 @@ export default function SessionChangeRequestPanel({
             <p className="text-xs text-gray-600">
               Ke: {new Date(existingRequest.new_scheduled_at).toLocaleString('id-ID', {
                 dateStyle: 'long', timeStyle: 'short',
+                timeZone: 'Asia/Jakarta',
               })}
             </p>
           )}

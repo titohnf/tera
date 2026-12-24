@@ -25,6 +25,7 @@ function formatDay(iso: string | null): string {
   if (!iso) return '—'
   return new Date(`${day(iso)}T00:00:00`).toLocaleDateString('id-ID', {
     day: 'numeric', month: 'short', year: 'numeric',
+    timeZone: 'Asia/Jakarta',
   })
 }
 

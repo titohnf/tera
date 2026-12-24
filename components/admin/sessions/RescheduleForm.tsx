@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useActionState, useTransition } from 'react'
+import { isianWib } from '@/lib/waktu'
 import { rescheduleSession } from '@/lib/actions/admin/sessions'
 import DatePicker from '@/components/ui/DatePicker'
 import TimePicker from '@/components/ui/TimePicker'
@@ -31,9 +32,7 @@ export default function RescheduleForm({
   }
   const [, startTransition] = useTransition()
 
-  const parsed = new Date(currentScheduledAt)
-  const defaultDate = parsed.toISOString().split('T')[0]
-  const defaultTime = parsed.toTimeString().slice(0, 5)
+  const { tanggal: defaultDate, jam: defaultTime } = isianWib(currentScheduledAt)
 
   const [date, setDate] = useState(defaultDate)
   const [time, setTime] = useState(defaultTime)

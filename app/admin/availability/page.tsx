@@ -1,4 +1,5 @@
 import { wajibAdmin } from '@/lib/wajib-admin'
+import { isianWib } from '@/lib/waktu'
 import Link from 'next/link'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import AvailabilityFilter from '@/components/admin/availability/AvailabilityFilter'
@@ -253,9 +254,8 @@ export default async function AvailabilityPage({
 
     for (const day of requestedDays) {
       const hasSessionConflict = requestedTimeMinutes === null ? false : sessions.some(s => {
-        const d = new Date(s.scheduled_at)
-        if (String(d.getDay()) !== day) return false
-        const start = d.getHours() * 60 + d.getMinutes()
+        const { hari, menit: start } = isianWib(s.scheduled_at)
+        if (String(hari) !== day) return false
         const end = start + s.duration_minutes
         return requestedTimeMinutes >= start && requestedTimeMinutes < end
       })

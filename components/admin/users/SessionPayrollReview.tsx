@@ -5,7 +5,7 @@ import { useRouter } from 'next/navigation'
 import { approveSessionPayroll, rejectSessionPayroll } from '@/lib/actions/admin/payroll-review'
 
 function formatTimestamp(iso: string): string {
-  return new Date(iso).toLocaleString('id-ID', { dateStyle: 'medium', timeStyle: 'short' })
+  return new Date(iso).toLocaleString('id-ID', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Jakarta' })
 }
 
 export default function SessionPayrollReview({

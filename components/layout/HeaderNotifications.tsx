@@ -24,7 +24,7 @@ function loadSeenIds(): Set<string> {
 }
 
 function formatTimestamp(iso: string): string {
-  return new Date(iso).toLocaleString('id-ID', { dateStyle: 'medium', timeStyle: 'short' })
+  return new Date(iso).toLocaleString('id-ID', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Jakarta' })
 }
 
 export default function HeaderNotifications({ items }: { items: NotificationItem[] }) {

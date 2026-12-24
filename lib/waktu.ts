@@ -24,8 +24,8 @@ export async function sekarangIso(): Promise<string> {
  * sekarang bulan berapa.
  */
 export async function bulanIni(): Promise<{ tahun: number; bulan: number }> {
-  const d = new Date()
-  return { tahun: d.getFullYear(), bulan: d.getMonth() + 1 }
+  const [tahun, bulan] = isianWib(new Date()).tanggal.split('-').map(Number)
+  return { tahun, bulan }
 }
 
 /** Nama hari, jam, dan tanggal sebuah sesi — dibaca dalam WIB. */
@@ -119,4 +119,26 @@ export function waktuWib(iso: string): string {
 export function labelBulan(bulan: string): string {
   const [tahun, nomor] = bulan.split('-').map(Number)
   return new Date(tahun, nomor - 1, 1).toLocaleDateString('id-ID', { month: 'long', year: 'numeric' })
+}
+
+/**
+ * Tanggal, jam, hari, dan menit-ke-berapa sebuah waktu menurut WIB.
+ *
+ * `tanggal` (YYYY-MM-DD) dan `jam` (HH:MM) berbentuk isian formulir. Formulir
+ * ubah sesi dulu mengisinya dari `toTimeString()`, yang di server produksi
+ * berarti UTC: sesi pukul 15.00 terisi 08:00, lalu disimpan sebagai 08.00 WIB.
+ * Admin yang hanya mengganti tutor ikut memundurkan jadwalnya 7 jam.
+ *
+ * `hari` mengikuti `Date.getDay()`: 0 = Minggu.
+ */
+export function isianWib(waktu: string | Date): { tanggal: string; jam: string; hari: number; menit: number } {
+  // WIB selalu UTC+7 tanpa waktu musim panas, jadi menggeser lalu membaca UTC cukup.
+  const d = new Date(new Date(waktu).getTime() + 7 * 60 * 60 * 1000)
+  const iso = d.toISOString()
+  return {
+    tanggal: iso.slice(0, 10),
+    jam: iso.slice(11, 16),
+    hari: d.getUTCDay(),
+    menit: d.getUTCHours() * 60 + d.getUTCMinutes(),
+  }
 }

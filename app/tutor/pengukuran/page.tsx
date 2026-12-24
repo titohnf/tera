@@ -5,7 +5,7 @@ import KartuEskalasi from '@/components/pengukuran/KartuEskalasi'
 export const metadata = { title: 'Pengukuran' }
 
 const tanggal = (iso: string) =>
-  new Date(iso).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })
+  new Date(iso).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' })
 
 /**
  * Permukaan tutor untuk pilot Tahap 0 (PRD FR7 & FR8).

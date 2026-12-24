@@ -25,7 +25,7 @@ const MONTHS: { value: string; label: string }[] = (() => {
   while (cursor >= SEMESTER_START) {
     result.push({
       value: `${cursor.getFullYear()}-${String(cursor.getMonth() + 1).padStart(2, '0')}`,
-      label: cursor.toLocaleDateString('id-ID', { month: 'long', year: 'numeric' }),
+      label: cursor.toLocaleDateString('id-ID', { month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' }),
     })
     cursor.setMonth(cursor.getMonth() - 1)
   }
@@ -41,7 +41,7 @@ function formatRupiah(amount: number) {
 }
 
 function formatDate(s: string) {
-  return new Date(s).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })
+  return new Date(s).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })
 }
 
 const PAYSLIP_STATUS_LABEL: Record<string, string> = { sent: 'Menunggu Pembayaran', paid: 'Dibayar' }
@@ -264,7 +264,7 @@ function groupByMonth(breakdown: SalaryBreakdownItem[]): RekapMonthBreakdown[] {
       const [year, mon] = monthKey.split('-').map(Number)
       return {
         monthKey,
-        label: new Date(year, mon - 1, 1).toLocaleDateString('id-ID', { month: 'long', year: 'numeric' }),
+        label: new Date(year, mon - 1, 1).toLocaleDateString('id-ID', { month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' }),
         sessionCount: items.length,
         grandTotal: items.reduce((sum, i) => sum + i.totalAmount, 0),
         classes: groupByClass(items),
@@ -397,7 +397,7 @@ async function SlipGajiTab({ userId }: { userId: string }) {
         <div className="space-y-2">
           {list.map(p => {
             const [year, mon] = p.month.split('-').map(Number)
-            const workMonthLabel = new Date(year, mon - 1, 1).toLocaleDateString('id-ID', { month: 'long', year: 'numeric' })
+            const workMonthLabel = new Date(year, mon - 1, 1).toLocaleDateString('id-ID', { month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })
             return (
               <Link
                 key={p.id}

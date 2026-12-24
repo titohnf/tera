@@ -26,15 +26,15 @@ export default async function PayslipsPage({
   const activeMonth = month || currentMonth
 
   const [year, mon] = activeMonth.split('-').map(Number)
-  const workMonthLabel = new Date(year, mon - 1, 1).toLocaleDateString('id-ID', { month: 'long', year: 'numeric' })
-  const payDate = new Date(year, mon, 1).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })
+  const workMonthLabel = new Date(year, mon - 1, 1).toLocaleDateString('id-ID', { month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })
+  const payDate = new Date(year, mon, 1).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })
 
   // 12 bulan terakhir, sama seperti dropdown di halaman review gaji sesi.
   const monthOptions = Array.from({ length: 12 }, (_, i) => {
     const d = new Date(now.getFullYear(), now.getMonth() - i, 1)
     return {
       value: `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`,
-      label: d.toLocaleDateString('id-ID', { month: 'long', year: 'numeric' }),
+      label: d.toLocaleDateString('id-ID', { month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' }),
     }
   })
 

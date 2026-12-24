@@ -279,7 +279,7 @@ export default async function InvoicesPage({
       ? allRowPayments.reduce((latest, p) => new Date(p.paid_at) > new Date(latest.paid_at) ? p : latest)
       : null
     const lastPaymentMonth = lastPayment
-      ? new Date(lastPayment.paid_at).toLocaleDateString('id-ID', { month: 'long' })
+      ? new Date(lastPayment.paid_at).toLocaleDateString('id-ID', { month: 'long', timeZone: 'Asia/Jakarta' })
       : null
 
     return {
@@ -292,7 +292,7 @@ export default async function InvoicesPage({
       totalPaid,
       status: computeStatus(statusInvs),
       invoiceId: activeInv?.id ?? null,
-      bulanLabel: activeInv ? new Date(activeInv.issued_at).toLocaleDateString('id-ID', { month: 'long', year: 'numeric' }) : '',
+      bulanLabel: activeInv ? new Date(activeInv.issued_at).toLocaleDateString('id-ID', { month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' }) : '',
       hasExisting: invs.length > 0,
       semester: e.classes?.semester ?? null,
       academicYear: e.classes?.academic_year ?? null,

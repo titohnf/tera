@@ -48,7 +48,7 @@ function timeToMinutes(time: string): number {
 function formatMonth(yyyyMM: string): string {
   const [y, m] = yyyyMM.split('-')
   const date = new Date(Number(y), Number(m) - 1, 1)
-  return date.toLocaleDateString('id-ID', { month: 'long', year: 'numeric' })
+  return date.toLocaleDateString('id-ID', { month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })
 }
 
 function formatRupiah(amount: number): string {
@@ -160,7 +160,7 @@ export default async function UserDetailPage({
     const d = new Date(now.getFullYear(), now.getMonth() - i, 1)
     return {
       value: `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`,
-      label: d.toLocaleDateString('id-ID', { month: 'long', year: 'numeric' }),
+      label: d.toLocaleDateString('id-ID', { month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' }),
     }
   })
 
@@ -591,7 +591,7 @@ export default async function UserDetailPage({
                 </Link>
               </div>
               <p className="text-sm text-gray-400">
-                Bergabung {new Date(user.created_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}
+                Bergabung {new Date(user.created_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })}
               </p>
             </div>
           )}
@@ -822,10 +822,10 @@ export default async function UserDetailPage({
                                     {taughtClasses.filter(c => !c.is_active).map(cls => {
                                       const stats = historicalSessionStats.get(cls.id)
                                       const firstDate = stats?.firstDate
-                                        ? new Date(stats.firstDate).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })
+                                        ? new Date(stats.firstDate).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' })
                                         : '—'
                                       const lastDate = stats?.lastDate
-                                        ? new Date(stats.lastDate).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })
+                                        ? new Date(stats.lastDate).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' })
                                         : '—'
                                       return (
                                         <tr key={cls.id} className="hover:bg-slate-50 transition-colors">
@@ -923,7 +923,7 @@ export default async function UserDetailPage({
                               </td>
                               <td className="px-4 py-3 text-gray-700 whitespace-nowrap">
                                 <Link href={`/admin/sessions/${s.id}`} className="block">
-                                  {new Date(s.scheduled_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })}
+                                  {new Date(s.scheduled_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' })}
                                 </Link>
                               </td>
                               <td className="px-4 py-3">
@@ -1168,7 +1168,7 @@ export default async function UserDetailPage({
                                 const score = result?.score ?? null
                                 const pct = score !== null ? Math.round((score / a.max_score) * 100) : null
                                 const sessionDate = a.sessions?.scheduled_at
-                                  ? new Date(a.sessions.scheduled_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })
+                                  ? new Date(a.sessions.scheduled_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', timeZone: 'Asia/Jakarta' })
                                   : null
                                 return (
                                   <div key={a.id} className="flex items-center justify-between px-3 py-2.5">
@@ -1231,8 +1231,8 @@ export default async function UserDetailPage({
                       {studentNotes.map(note => {
                         const cls = enrolledClasses.find(c => c.id === note.sessions?.class_id)
                         const date = note.sessions?.scheduled_at
-                          ? new Date(note.sessions.scheduled_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })
-                          : new Date(note.created_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })
+                          ? new Date(note.sessions.scheduled_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' })
+                          : new Date(note.created_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' })
                         return (
                           <div key={note.id} className="px-5 py-4">
                             <div className="flex items-center justify-between mb-1.5">
@@ -1367,7 +1367,7 @@ export default async function UserDetailPage({
                 <div className="flex items-center justify-between">
                   <span className="text-sm text-gray-500">Bergabung</span>
                   <span className="text-sm text-gray-700">
-                    {new Date(user.created_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })}
+                    {new Date(user.created_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' })}
                   </span>
                 </div>
                 <div className="flex items-center justify-between">

@@ -47,6 +47,7 @@ export default async function TutorAnnouncementsPage() {
                   <p className="text-xs text-gray-400 mt-2">
                     {new Date(a.published_at).toLocaleDateString('id-ID', {
                       day: 'numeric', month: 'long', year: 'numeric',
+                      timeZone: 'Asia/Jakarta',
                     })}
                     {a.profiles?.full_name ? ` · ${a.profiles.full_name}` : ''}
                   </p>

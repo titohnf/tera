@@ -127,7 +127,7 @@ export default function AnnouncementManager({ announcements }: { announcements: 
                         </div>
                         <p className="text-sm text-gray-600 whitespace-pre-wrap">{a.body}</p>
                         <p className="text-xs text-gray-400 mt-1.5">
-                          {new Date(a.published_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}
+                          {new Date(a.published_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })}
                           {a.profiles?.full_name ? ` · ${a.profiles.full_name}` : ''}
                         </p>
                       </div>

@@ -1,4 +1,5 @@
 import { wajibAdmin } from '@/lib/wajib-admin'
+import { isianWib } from '@/lib/waktu'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
@@ -175,8 +176,8 @@ export default async function SessionDetailPage({ params }: { params: Promise<{ 
   const filteredCurriculumTopics = (curriculumTopics ?? []).filter(t =>
     allowedGradeLevels == null || allowedGradeLevels.includes(t.grade_level)
   )
-  const dateStr = date.toISOString().split('T')[0]
-  const timeStr = date.toTimeString().slice(0, 5)
+  // Dibaca dalam WIB, sama seperti `updateSession` menyimpannya.
+  const { tanggal: dateStr, jam: timeStr } = isianWib(session.scheduled_at)
   const updateWithId = updateSession.bind(null, sessionId)
   const displayStatus = getSessionDisplayStatus(session.status, !!pendingRequest)
   const allowCustomTopic = session.classes?.class_type === 'private' || session.classes?.class_type === 'yayasan'
@@ -223,7 +224,7 @@ export default async function SessionDetailPage({ params }: { params: Promise<{ 
           </>
         )}
         <span className="text-gray-900 font-medium">
-          {date.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })}
+          {date.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' })}
         </span>
       </div>
 
@@ -232,7 +233,7 @@ export default async function SessionDetailPage({ params }: { params: Promise<{ 
         <div className="space-y-4 min-w-0">
           <SessionHeader
             subject={session.subjects?.name ?? null}
-            dateStr={date.toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}
+            dateStr={date.toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })}
             displayStatus={displayStatus}
             sessionId={sessionId}
             status={session.status}

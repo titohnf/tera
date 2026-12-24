@@ -35,13 +35,13 @@ export default async function PayrollReviewPage({
   const [year, mon] = selectedMonth.split('-').map(Number)
   const monthStart = new Date(year, mon - 1, 1).toISOString()
   const monthEnd = new Date(year, mon, 1).toISOString()
-  const monthLabel = new Date(year, mon - 1, 1).toLocaleDateString('id-ID', { month: 'long', year: 'numeric' })
+  const monthLabel = new Date(year, mon - 1, 1).toLocaleDateString('id-ID', { month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })
 
   const monthOptions = Array.from({ length: 12 }, (_, i) => {
     const d = new Date(now.getFullYear(), now.getMonth() - i, 1)
     return {
       value: `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`,
-      label: d.toLocaleDateString('id-ID', { month: 'long', year: 'numeric' }),
+      label: d.toLocaleDateString('id-ID', { month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' }),
     }
   })
 

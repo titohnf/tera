@@ -147,7 +147,7 @@ export default async function ReportsPage({
             const highest = scored.length > 0 ? Math.max(...scored.map(r => r.score ?? 0)) : null
             const lowest = scored.length > 0 ? Math.min(...scored.map(r => r.score ?? 0)) : null
             const sessionDate = assessment.sessions?.scheduled_at
-              ? new Date(assessment.sessions.scheduled_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })
+              ? new Date(assessment.sessions.scheduled_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' })
               : null
 
             return (

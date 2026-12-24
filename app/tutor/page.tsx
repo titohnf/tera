@@ -255,12 +255,12 @@ export default async function TutorDashboard() {
                   <div className="flex items-stretch pl-5 pr-4 py-4 grow">
                     <div className="w-16 shrink-0 flex flex-col justify-center">
                       <p className="text-xs text-gray-400">
-                        {date.toLocaleDateString('id-ID', { weekday: 'short' })}
+                        {date.toLocaleDateString('id-ID', { weekday: 'short', timeZone: 'Asia/Jakarta' })}
                       </p>
                       <p className="text-sm font-semibold text-gray-900 mt-0.5">
-                        {date.toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })}{' '}
+                        {date.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', timeZone: 'Asia/Jakarta' })}{' '}
                         <span className="text-xs font-normal text-gray-400">·{' '}
-                          {date.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })}
+                          {date.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jakarta' })}
                         </span>
                       </p>
                     </div>
@@ -360,7 +360,7 @@ export default async function TutorDashboard() {
                     <p className="text-xs text-gray-500 mt-0.5 truncate">
                       {item.type === 'rejected'
                         ? (item.note ?? 'Perbaiki dan ajukan peninjauan ulang')
-                        : `Sesi ${item.date.toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })} — lengkapi presensi, catatan, materi, dan asesmen`}
+                        : `Sesi ${item.date.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', timeZone: 'Asia/Jakarta' })} — lengkapi presensi, catatan, materi, dan asesmen`}
                     </p>
                   </div>
                   <svg className="w-4 h-4 text-gray-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">

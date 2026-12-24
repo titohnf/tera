@@ -18,10 +18,10 @@ export default function SessionInfoCard({
   location,
   subjects,
 }: Props) {
-  const startStr = date.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })
+  const startStr = date.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jakarta' })
   const endStr = new Date(date.getTime() + durationMinutes * 60_000)
-    .toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })
-  const dateStr = date.toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
+    .toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jakarta' })
+  const dateStr = date.toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })
   const timeRange = `${startStr} – ${endStr} (${durationMinutes} menit)`
 
   const infoRows = [

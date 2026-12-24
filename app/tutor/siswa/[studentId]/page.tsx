@@ -222,7 +222,7 @@ export default async function TutorStudentDetailPage({
                         <div className="min-w-0">
                           <p className="text-sm text-gray-900 truncate">{r.title}</p>
                           <p className="text-xs text-gray-400 mt-0.5">
-                            {new Date(r.date).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })}
+                            {new Date(r.date).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' })}
                           </p>
                         </div>
                         <span className={`shrink-0 text-sm font-semibold ${pct < KKM ? 'text-red-600' : 'text-green-600'}`}>
@@ -247,7 +247,7 @@ export default async function TutorStudentDetailPage({
                       <div className="flex items-center justify-between gap-2 mb-1">
                         <span className="text-xs font-semibold text-gray-500 capitalize">{n.category}</span>
                         <span className="text-xs text-gray-400 shrink-0">
-                          {new Date(n.date).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })}
+                          {new Date(n.date).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' })}
                         </span>
                       </div>
                       <p className="text-sm text-gray-700">{n.body}</p>

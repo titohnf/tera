@@ -127,7 +127,7 @@ export default async function PaymentsPage({
                   </div>
                   <p className="text-sm text-gray-500 mt-0.5">
                     {p.sessions?.classes?.name ?? '-'}
-                    {sessionDate ? ` · ${sessionDate.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })}` : ''}
+                    {sessionDate ? ` · ${sessionDate.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' })}` : ''}
                     {p.sessions?.topic ? ` · ${p.sessions.topic}` : ''}
                   </p>
                   {p.payment_reference && (

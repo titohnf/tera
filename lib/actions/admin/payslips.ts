@@ -70,7 +70,9 @@ function computePayslipData(params: {
   const { tutorId, tutorName, month, adminUserId, sessions, schemeByKey, attendancesBySession, studentNamesByClass, rateMap } = params
 
   const [year, mon] = month.split('-').map(Number)
-  const payDate = new Date(year, mon, 1)
+  // Tanggal 1 bulan berikutnya, dirakit di UTC: tanggal lokal yang diubah ke ISO
+  // mundur sehari di mesin WIB, dan gajinya tercatat sebagai biaya bulan lalu.
+  const payDate = new Date(Date.UTC(year, mon, 1))
 
   const lineItems: PayslipLineItem[] = sessions.map(session => {
     // Keyed by class_id+tutor_id, not class_id alone — a class can have

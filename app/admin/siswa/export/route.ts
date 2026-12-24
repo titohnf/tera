@@ -152,7 +152,7 @@ export async function GET(req: NextRequest) {
     const dates = classIds.map(cid => classLastSessionMap.get(cid)).filter((d): d is string => !!d)
     if (dates.length === 0) return '—'
     const iso = dates.reduce((a, b) => (a > b ? a : b))
-    return new Date(iso).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })
+    return new Date(iso).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' })
   }
 
   // Apply filters (same logic as list page)
@@ -195,7 +195,7 @@ export async function GET(req: NextRequest) {
       getKelas(s.id),
       getLastSession(s.id),
       getTagihan(s.id),
-      new Date(s.created_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }),
+      new Date(s.created_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' }),
     ])
   )
 

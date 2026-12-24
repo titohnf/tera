@@ -43,7 +43,7 @@ function capitalize(s: string) {
 }
 
 const formatDate = (dateStr: string) =>
-  new Date(dateStr).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })
+  new Date(dateStr).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })
 
 export default async function KuitansiPage({
   params,

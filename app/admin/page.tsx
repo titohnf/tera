@@ -70,7 +70,7 @@ function KerangkaBagian({ tinggi }: { tinggi: string }) {
 // Suspense, dan kedua bagian mengambil datanya bersamaan.
 export default async function AdminDashboard({ searchParams }: DashboardProps) {
   await wajibAdmin()
-  const lastUpdatedAt = new Date().toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })
+  const lastUpdatedAt = new Date().toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jakarta' })
   return (
     <div className="space-y-5">
       <StatusSummary lastUpdatedAt={lastUpdatedAt} />
@@ -372,8 +372,8 @@ async function RingkasanDashboard({ searchParams }: DashboardProps) {
   function buildBuckets(): { key: string; label: string }[] {
     const fmtDate = (d: Date) =>
       chartGranularity === 'weekly'
-        ? d.toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })
-        : d.toLocaleDateString('id-ID', { month: 'short', year: '2-digit' })
+        ? d.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', timeZone: 'Asia/Jakarta' })
+        : d.toLocaleDateString('id-ID', { month: 'short', year: '2-digit', timeZone: 'Asia/Jakarta' })
     const buckets: { key: string; label: string }[] = []
     if (chartGranularity === 'weekly') {
       const cur = new Date(periodStart); let w = 0

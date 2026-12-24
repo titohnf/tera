@@ -342,7 +342,7 @@ export default function HolidayManager({
             <div className="bg-gray-50 rounded-lg p-3 mb-4 space-y-1.5">
               {confirmCancel.sessions.map(s => (
                 <p key={s.id} className="text-sm text-gray-700">
-                  <span className="text-gray-500">{new Date(s.scheduled_at).toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })}</span>
+                  <span className="text-gray-500">{new Date(s.scheduled_at).toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jakarta' })}</span>
                   {' · '}{s.className}
                   <span className="text-gray-400"> · {s.tutorName}</span>
                 </p>

@@ -111,7 +111,7 @@ export default function SessionCalendar({ sessions, year, month, navBase = '/adm
               </p>
               <div className="space-y-0.5">
                 {daySessions.slice(0, 3).map(s => {
-                  const time = new Date(s.scheduled_at).toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })
+                  const time = new Date(s.scheduled_at).toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jakarta' })
                   const displayStatus = getSessionDisplayStatus(s.status, !!s.hasPendingChangeRequest)
                   const color = s.classId ? classColorClass(s.classId) : displayStatus.color
                   return (

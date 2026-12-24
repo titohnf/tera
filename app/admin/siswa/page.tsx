@@ -294,7 +294,7 @@ export default async function SiswaPage({
   }
 
   function formatShortDate(iso: string): string {
-    return new Date(iso).toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })
+    return new Date(iso).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', timeZone: 'Asia/Jakarta' })
   }
 
   function getStudentMonthsJoined(id: string): string | null {

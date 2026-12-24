@@ -100,6 +100,7 @@ export default function RekapDetailTable({ classes }: { classes: RekapClassBreak
                       )}
                       {new Date(s.scheduledAt).toLocaleDateString('id-ID', {
                         day: 'numeric', month: 'long', year: 'numeric',
+                        timeZone: 'Asia/Jakarta',
                       })}
                       {s.subject && <span className="text-gray-400"> &bull; {s.subject}</span>}
                     </td>

@@ -29,7 +29,7 @@ import { splitClassName } from '@/lib/format-class-name'
 import type { AttendanceStatus } from '@/lib/types/database'
 
 function formatPayrollTimestamp(iso: string): string {
-  return new Date(iso).toLocaleString('id-ID', { dateStyle: 'medium', timeStyle: 'short' })
+  return new Date(iso).toLocaleString('id-ID', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Jakarta' })
 }
 
 type SessionDetail = {

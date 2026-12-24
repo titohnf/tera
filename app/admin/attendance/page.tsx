@@ -73,7 +73,7 @@ export default async function AttendancePage({
     const d = new Date(now.getFullYear(), now.getMonth() - i, 1)
     return {
       value: `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`,
-      label: d.toLocaleDateString('id-ID', { month: 'long', year: 'numeric' }),
+      label: d.toLocaleDateString('id-ID', { month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' }),
     }
   })
 
@@ -192,7 +192,7 @@ export default async function AttendancePage({
               const total = att.present + att.late + att.absent + att.excused
               const rate = total > 0 ? Math.round(((att.present + att.late) / total) * 100) : null
               return {
-                tanggal: new Date(session.scheduled_at).toLocaleDateString('id-ID'),
+                tanggal: new Date(session.scheduled_at).toLocaleDateString('id-ID', { timeZone: 'Asia/Jakarta' }),
                 topik: session.topic ?? '',
                 hadir: att.present,
                 terlambat: att.late,
@@ -232,7 +232,7 @@ export default async function AttendancePage({
                           <tr key={session.id} className="hover:bg-gray-50">
                             <td className="px-5 py-3">
                               <p className="font-medium text-gray-800">
-                                {date.toLocaleDateString('id-ID', { weekday: 'short', day: 'numeric', month: 'short' })}
+                                {date.toLocaleDateString('id-ID', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'Asia/Jakarta' })}
                               </p>
                               <p className="text-sm text-gray-400">{session.topic ?? '—'}</p>
                             </td>

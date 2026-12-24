@@ -27,7 +27,7 @@ export default function TombolWaAkses({
   const [, mulai] = useTransition()
 
   if (terkirim && !kirimUlang) {
-    const tgl = new Date(terkirim).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })
+    const tgl = new Date(terkirim).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' })
     return (
       <p className="text-xs text-gray-400">
         Akses portal sudah dikirim ke orang tua ({tgl}).{' '}

@@ -108,7 +108,7 @@ export default async function ClassPricingPage({ params }: { params: Promise<{ c
                 </>
               )}
               <p className="text-xs text-gray-400 pt-1">
-                Berlaku sejak {new Date(scheme.effective_from).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}
+                Berlaku sejak {new Date(scheme.effective_from).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })}
               </p>
             </div>
           )}

@@ -10,7 +10,7 @@ import {
 import RatesReadOnly from './RatesReadOnly'
 
 function formatDate(d: string) {
-  return new Date(d).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })
+  return new Date(d).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })
 }
 
 export default function RatesPageClient({

@@ -14,7 +14,7 @@ function formatRupiah(n: number) {
 }
 
 function formatDate(s: string) {
-  return new Date(s).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })
+  return new Date(s).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })
 }
 
 
@@ -36,7 +36,7 @@ export default async function PayslipDetailPage({
   if (!payslip) notFound()
 
   const [year, mon] = payslip.month.split('-').map(Number)
-  const workMonthLabel = new Date(year, mon - 1, 1).toLocaleDateString('id-ID', { month: 'long', year: 'numeric' })
+  const workMonthLabel = new Date(year, mon - 1, 1).toLocaleDateString('id-ID', { month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })
 
   const classRows = buildClassBreakdown(payslip.line_items)
   const journalByTutor = await fetchJournalStatusByTutor(admin, payslip.month)

@@ -49,10 +49,10 @@ export default function GeneratePayslipForm({ tutors, monthOptions, defaultMonth
 
   const [year, mon] = month.split('-').map(Number)
   const payDate = month
-    ? new Date(year, mon, 1).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })
+    ? new Date(year, mon, 1).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })
     : ''
   const workMonthLabel = month
-    ? new Date(year, mon - 1, 1).toLocaleDateString('id-ID', { month: 'long', year: 'numeric' })
+    ? new Date(year, mon - 1, 1).toLocaleDateString('id-ID', { month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })
     : ''
 
   return (

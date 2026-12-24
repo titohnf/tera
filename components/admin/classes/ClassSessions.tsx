@@ -204,10 +204,10 @@ export default function ClassSessions({
                     <td className="px-4 py-3">
                       <Link href={`/admin/sessions/${session.id}`} className="block">
                         <p className={`font-medium ${session.status === 'cancelled' ? 'text-gray-400 line-through' : 'text-gray-900'}`}>
-                          {date.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })}
+                          {date.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' })}
                         </p>
                         <p className="text-sm text-gray-400">
-                          {date.toLocaleDateString('id-ID', { weekday: 'long' })} · {date.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })}
+                          {date.toLocaleDateString('id-ID', { weekday: 'long', timeZone: 'Asia/Jakarta' })} · {date.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jakarta' })}
                         </p>
                       </Link>
                     </td>

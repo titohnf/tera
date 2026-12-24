@@ -218,7 +218,7 @@ export default async function TutorClassDetailPage({
   }
 
   function fmtDate(iso: string) {
-    return new Date(iso).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })
+    return new Date(iso).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' })
   }
 
   const jenisLabel = cls.jenis === 'reguler'
@@ -311,12 +311,12 @@ export default async function TutorClassDetailPage({
                     >
                       <div className="w-16 shrink-0">
                         <p className="text-xs text-gray-400">
-                          {date.toLocaleDateString('id-ID', { weekday: 'short' })}
+                          {date.toLocaleDateString('id-ID', { weekday: 'short', timeZone: 'Asia/Jakarta' })}
                         </p>
                         <p className="text-sm font-semibold text-gray-900 mt-0.5">
-                          {date.toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })}{' '}
+                          {date.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', timeZone: 'Asia/Jakarta' })}{' '}
                           <span className="text-xs font-normal text-gray-400">·
-                            {date.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })}
+                            {date.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jakarta' })}
                           </span>
                         </p>
                       </div>
@@ -566,12 +566,12 @@ export default async function TutorClassDetailPage({
                       <div className="absolute inset-0 bg-blue-50/50 opacity-0 group-hover:opacity-100 rounded-l-xl pointer-events-none" />
                       <div className="relative w-16 shrink-0 flex flex-col justify-center">
                         <p className="text-xs text-gray-400">
-                          {date.toLocaleDateString('id-ID', { weekday: 'short' })}
+                          {date.toLocaleDateString('id-ID', { weekday: 'short', timeZone: 'Asia/Jakarta' })}
                         </p>
                         <p className="text-sm font-semibold text-gray-900 mt-0.5">
-                          {date.toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })}{' '}
+                          {date.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', timeZone: 'Asia/Jakarta' })}{' '}
                           <span className="text-xs font-normal text-gray-400">· 
-                            {date.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })}
+                            {date.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jakarta' })}
                           </span>
                         </p>
                       </div>
@@ -805,12 +805,12 @@ export default async function TutorClassDetailPage({
                     <div className="absolute inset-0 bg-blue-50/50 opacity-0 group-hover:opacity-100 rounded-l-xl pointer-events-none" />
                     <div className="relative w-16 shrink-0 flex flex-col justify-center">
                       <p className="text-xs text-gray-400">
-                        {date.toLocaleDateString('id-ID', { weekday: 'short' })}
+                        {date.toLocaleDateString('id-ID', { weekday: 'short', timeZone: 'Asia/Jakarta' })}
                       </p>
                       <p className="text-sm font-semibold text-gray-900 mt-0.5">
-                        {date.toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })}{' '}
+                        {date.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', timeZone: 'Asia/Jakarta' })}{' '}
                         <span className="text-xs font-normal text-gray-400">· 
-                          {date.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })}
+                          {date.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jakarta' })}
                         </span>
                       </p>
                     </div>

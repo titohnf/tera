@@ -1,4 +1,5 @@
 import { wajibAdmin } from '@/lib/wajib-admin'
+import { semuaHalaman } from '@/lib/curriculum-topics-semua'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
@@ -129,13 +130,15 @@ export default async function ClassDetailPage({
           }
       : Promise.resolve({ data: null }),
     subjectIds.length > 0
-      ? admin
+      // Per halaman: mapel satu kelas bisa berjumlah lebih dari 1000 CP.
+      ? semuaHalaman((dari, sampai) => admin
           .from('curriculum_topics')
           .select('id, subject_id, grade_level, semester, theme, topic')
           .in('subject_id', subjectIds)
-          .order('grade_level').order('semester').order('sort_order') as unknown as {
+          .order('grade_level').order('semester').order('sort_order').order('id')
+          .range(dari, sampai)) as unknown as Promise<{
             data: { id: string; subject_id: string; grade_level: string; semester: number; theme: string | null; topic: string | null }[] | null
-          }
+          }>
       : Promise.resolve({ data: null }),
     sessionIds.length > 0
       ? admin
@@ -205,7 +208,7 @@ export default async function ClassDetailPage({
   const endDate = (cls as any).end_date as string | null
 
   function fmtDate(iso: string) {
-    return new Date(iso).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })
+    return new Date(iso).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' })
   }
 
   const jenisLabel = cls.jenis === 'reguler'

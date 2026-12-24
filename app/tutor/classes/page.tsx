@@ -618,11 +618,11 @@ export default async function TutorClassesPage({
                 >
                   <div className="text-center w-12 shrink-0 flex flex-col justify-center">
                     <p className="text-xs text-gray-500">
-                      {date.toLocaleDateString('id-ID', { month: 'short' })}
+                      {date.toLocaleDateString('id-ID', { month: 'short', timeZone: 'Asia/Jakarta' })}
                     </p>
                     <p className="text-xl font-bold text-gray-900">{date.getDate()}</p>
                     <p className="text-xs text-gray-500">
-                      {date.toLocaleDateString('id-ID', { weekday: 'short' })}
+                      {date.toLocaleDateString('id-ID', { weekday: 'short', timeZone: 'Asia/Jakarta' })}
                     </p>
                   </div>
 
@@ -648,7 +648,7 @@ export default async function TutorClassesPage({
                       )
                     })()}
                     <p className="text-xs text-gray-500 mt-1">
-                      {date.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })}
+                      {date.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jakarta' })}
                       {session.subjects?.name ? ` • ${session.subjects.name}` : ''}
                       {session.location ? ` • ${session.location}` : ''}
                       {session.topic ? ` • ${session.topic}` : ''}

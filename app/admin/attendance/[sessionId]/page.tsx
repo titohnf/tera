@@ -68,7 +68,7 @@ export default async function SessionAttendanceDetail({
         <h1 className="text-xl font-semibold text-gray-900">Detail Kehadiran Sesi</h1>
         <p className="text-sm text-gray-500 mt-1">
           {session.classes?.name} ·{' '}
-          {date.toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}
+          {date.toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })}
           {session.topic ? ` · ${session.topic}` : ''}
         </p>
       </div>
@@ -116,7 +116,7 @@ export default async function SessionAttendanceDetail({
                     </td>
                     <td className="px-4 py-3 text-gray-500 text-sm">{a.notes ?? '—'}</td>
                     <td className="text-right px-5 py-3 text-sm text-gray-400">
-                      {new Date(a.marked_at).toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })}
+                      {new Date(a.marked_at).toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jakarta' })}
                     </td>
                   </tr>
                 )

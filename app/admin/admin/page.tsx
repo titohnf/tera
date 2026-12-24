@@ -111,7 +111,7 @@ export default async function AdminPage({
                     </td>
                     <td className="px-4 py-3 hidden lg:table-cell">
                       <Link href={`/admin/users/${user.id}`} className="block text-gray-500">
-                        {new Date(user.created_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })}
+                        {new Date(user.created_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' })}
                       </Link>
                     </td>
                     <td className="px-4 py-3 text-right">
