@@ -16,8 +16,9 @@ export default async function BerandaUmum() {
   const pulang = await pulangDariTryOut(kode)
   if (pulang) redirect(pulang)
   const h = await headers()
-  if (!diTka(h.get('x-forwarded-host') ?? h.get('host'))) await alihkanKeTampilanSiswa(studentId, (id) => `/siswa/${id}`)
-  if (await pesertaSiapTka(kode, studentId)) redirect('/umum/persiapan')
+  const siapTka = await pesertaSiapTka(kode, studentId)
+  if (!siapTka || !diTka(h.get('x-forwarded-host') ?? h.get('host'))) await alihkanKeTampilanSiswa(studentId, (id) => `/siswa/${id}`)
+  if (siapTka) redirect('/umum/persiapan')
   return (
     <div className="space-y-4">
       <div>

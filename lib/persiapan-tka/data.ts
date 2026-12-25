@@ -2,7 +2,7 @@ import { cookies } from 'next/headers'
 import { ingatSebentar } from '@/lib/ingat-sebentar'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { bersihkanPembahasan } from '@/lib/tryout/bersihkan-pembahasan'
-import { jenjangPeserta } from '@/lib/tryout/jenjang-anak'
+import { jenjangAnak, jenjangPeserta } from '@/lib/tryout/jenjang-anak'
 import { bagianDari, JUDUL_TRYOUT_1, KATA_SUMBER, MAPEL, riwayatPerTopik, tanggalWibIso, TOPIK_BANK, type Anak, type HasilTryout, type Rencana, type Statik } from './dasar'
 import { hitungWaktu } from './jadwal'
 import { TITIK_TERAKHIR } from './kabar'
@@ -62,8 +62,8 @@ const jadwalTryOut1 = ingatSebentar(async (): Promise<{ buka: string | null; tut
 
 /** Apakah berandanya SiapTKA (bukan beranda peserta try out jenjang lain). Paketnya baru untuk Matematika SD. */
 export async function pesertaSiapTka(kode: string, studentId: string | null): Promise<boolean> {
-  if (studentId) return true
-  const [status, jenjang] = await Promise.all([statusRencana(kode), jenjangPeserta(kode)])
+  // Siswa bimbel: jenjangnya dari kelas di profilnya, supaya siswa SMP dan SMA tidak mendarat di Matematika SD.
+  const [status, jenjang] = await Promise.all([statusRencana(kode), studentId ? jenjangAnak(studentId) : jenjangPeserta(kode)])
   return status !== null || jenjang === 'SD' || (await muatPosisi(kode)) !== null
 }
 

@@ -4,6 +4,7 @@ import { cookies, headers } from 'next/headers'
 import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/server-admin'
+import { pesertaSiapTka } from '@/lib/persiapan-tka/data'
 import { diTka } from '@/lib/tampilan'
 import { COOKIE_KODE, opsiCookieKode } from '@/lib/umum'
 import { periksaKode, type HasilKode } from '@/lib/tryout/batas-kode'
@@ -95,10 +96,14 @@ export async function masukDenganKode(formData: FormData): Promise<void> {
   // untuk tombol Kembali ke Beranda Try Out; tanpanya anak yang masuk lewat akun keluarga bisa
   // jatuh ke layar masuk Sora yang lama setelah selesai mengerjakan satu mata pelajaran.
   ;(await cookies()).set(COOKIE_KODE, kode, opsiCookieKode)
-  // Alamat SiapTKA khusus TKA: siswa bimbel pun langsung ke SiapTKA. Pintu bimbelnya tetap di sora.
+  // Alamat SiapTKA khusus TKA: siswa bimbel SD pun langsung ke SiapTKA (paketnya baru Matematika SD). Siswa jenjang lain
+  // tetap masuk ke tampilan siswanya. Pintu bimbelnya sendiri tetap di sora.
   const h = await headers()
-  const { data: pemilik } = diTka(h.get('x-forwarded-host') ?? h.get('host')) ? await createAdminClient().from('learners').select('profiles!learners_profile_id_fkey(role)').eq('access_code', kode).maybeSingle() : { data: null }
-  if ((pemilik as unknown as { profiles: { role: string } | null } | null)?.profiles?.role === 'student') redirect('/umum')
+  if (diTka(h.get('x-forwarded-host') ?? h.get('host'))) {
+    const { data } = await createAdminClient().from('learners').select('profile_id,profiles!learners_profile_id_fkey(role)').eq('access_code', kode).maybeSingle()
+    const pemilik = data as unknown as { profile_id: string | null; profiles: { role: string } | null } | null
+    if (pemilik?.profiles?.role === 'student' && (await pesertaSiapTka(kode, pemilik.profile_id))) redirect('/umum')
+  }
   const tujuanAkun = await masukSebagaiAkun(kode)
   if (tujuanAkun) redirect(tujuanAkun)
   redirect('/umum')
