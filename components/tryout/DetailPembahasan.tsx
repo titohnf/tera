@@ -1,8 +1,8 @@
 import { Check, Lightbulb, X } from 'lucide-react'
 import IsiSoal from '@/components/belajar/IsiSoal'
-import RumusTeks from '@/components/belajar/RumusTeks'
 import { RincianJawaban } from '@/components/belajar/TinjauanSesi'
 import { LABEL_HASIL, type HasilButir } from '@/components/tryout/hasil-butir'
+import TabelPernyataan from '@/components/tryout/TabelPernyataan'
 import PenelusurSoal, { type ItemSoal } from '@/components/tryout/PenelusurSoal'
 import type { OpsiSoal, TipeSoal } from '@/lib/belajar/tipe-soal'
 import type { DataTryOut, TeksSoal } from '@/lib/reports/tryout-data'
@@ -79,18 +79,21 @@ export function IsiKartu({ teks, hasil, id, bobot }: { teks: TeksSoal; hasil: Ha
   // Kisi pernyataan: tiap pernyataan dengan jawaban anak dan kuncinya (Benar/Salah menurut `answer_labels`).
   const kisi = (() => {
     if (teks.tipe !== 'statement_grid') return null
-    const o = teks.opsi as { statements?: unknown; answer_labels?: unknown } | null
+    const o = teks.opsi as { statements?: unknown; answer_labels?: unknown; statement_label?: unknown } | null
     const pernyataan = Array.isArray(o?.statements) ? (o.statements as unknown[]).filter((v): v is string => typeof v === 'string') : []
     const label = Array.isArray(o?.answer_labels) && o.answer_labels.length >= 2 ? (o.answer_labels as string[]) : ['Benar', 'Salah']
     const kunciBaris = (teks.kunci as { answers?: unknown } | null)?.answers
     if (pernyataan.length === 0 || !Array.isArray(kunciBaris) || !Array.isArray(teks.jawaban)) return null
-    const nama = (v: unknown) => (v === true ? label[0] : v === false ? label[1] : '—')
-    return pernyataan.map((pernyataan, i) => ({
-      pernyataan,
-      anak: nama((teks.jawaban as unknown[])[i]),
-      kunci: nama(kunciBaris[i]),
-      cocok: (teks.jawaban as unknown[])[i] === kunciBaris[i],
-    }))
+    const pilihan = (v: unknown) => (typeof v === 'boolean' ? v : null)
+    return {
+      label,
+      judul: typeof o?.statement_label === 'string' ? o.statement_label : undefined,
+      baris: pernyataan.map((p, i) => ({
+        isi: <IsiSoal text={p} className={GAMBAR_PILIHAN} />,
+        jawaban: pilihan((teks.jawaban as unknown[])[i]),
+        kunci: pilihan(kunciBaris[i]),
+      })),
+    }
   })()
 
   return (
@@ -99,22 +102,9 @@ export function IsiKartu({ teks, hasil, id, bobot }: { teks: TeksSoal; hasil: Ha
 
       {kisi ? (
         <>
-          <ul className="mt-4 space-y-2">
-            {kisi.map((r, i) => (
-              <li key={i} className={`rounded-xl border p-3 ${r.cocok ? 'border-emerald-300 bg-emerald-50/70' : 'border-rose-300 bg-rose-50/70'}`}>
-                <div className="flex items-start gap-3">
-                  <p className="min-w-0 flex-1 text-[15px] leading-relaxed text-gray-800">
-                    <RumusTeks text={r.pernyataan} />
-                  </p>
-                  {r.cocok ? <Check size={20} strokeWidth={2.5} className="mt-0.5 shrink-0 text-emerald-600" aria-label="Benar" /> : <X size={20} strokeWidth={2.5} className="mt-0.5 shrink-0 text-rose-600" aria-label="Salah" />}
-                </div>
-                <p className="mt-2 flex flex-wrap gap-1.5">
-                  <span className="rounded-md bg-white px-2 py-0.5 text-xs font-semibold text-gray-700 ring-1 ring-gray-200">Jawaban anak: {r.anak}</span>
-                  {!r.cocok && <span className="rounded-md bg-white px-2 py-0.5 text-xs font-semibold text-emerald-700 ring-1 ring-emerald-200">Jawaban benar: {r.kunci}</span>}
-                </p>
-              </li>
-            ))}
-          </ul>
+          <div className="mt-4">
+            <TabelPernyataan baris={kisi.baris} label={kisi.label} judul={kisi.judul} tampilKunci milik="Jawaban anak" />
+          </div>
           <Pembahasan teks={teks.pembahasan} />
         </>
       ) : bisaDitandai ? (

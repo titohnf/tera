@@ -1,6 +1,7 @@
 "use client";
 
 import IsiSoal from "@/components/belajar/IsiSoal";
+import TabelPernyataan from "@/components/tryout/TabelPernyataan";
 import { kategoriNilai } from "@/lib/tryout/kategori-nilai";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -246,27 +247,16 @@ function SoalKartu({ b, sembunyikanJudul }: { b: Butir; sembunyikanJudul?: boole
     );
   } else if (b.tipe === "statement_grid") {
     const label = opsi.answer_labels && opsi.answer_labels.length >= 2 ? opsi.answer_labels : ["Benar", "Salah"];
-    const dip = Array.isArray(b.jawaban) ? (b.jawaban as boolean[]) : [];
+    const dip = Array.isArray(b.jawaban) ? (b.jawaban as (boolean | null)[]) : [];
     const kun = ((b.kunci as { answers?: boolean[] } | null)?.answers ?? []) as boolean[];
-    const nama = (v: boolean | undefined) => (v === undefined || v === null ? "Tidak dijawab" : v ? label[0] : label[1]);
     isi = (
-      <ul className="space-y-2">
-        {(opsi.statements ?? []).map((s, i) => {
-          const cocok = tampilKunci && dip[i] !== undefined && dip[i] === kun[i];
-          const keliru = tampilKunci && dip[i] !== undefined && dip[i] !== kun[i];
-          return (
-            <li key={i} className={`rounded-lg border px-3 py-2 text-sm ${cocok ? "border-emerald-300 bg-emerald-50" : keliru ? "border-rose-300 bg-rose-50" : "border-gray-200 bg-white"}`}>
-              <div className="text-gray-900">
-                <IsiSoal text={bersihkanPenanda(s)} />
-              </div>
-              <div className="mt-1.5 flex flex-wrap gap-1.5">
-                <Tanda kelas={keliru ? "bg-rose-600 text-white" : cocok ? "bg-emerald-600 text-white" : "bg-tera-tua text-white"}>Jawabanmu: {nama(dip[i])}</Tanda>
-                {tampilKunci && <Tanda kelas="bg-emerald-100 text-emerald-800">Kunci: {nama(kun[i])}</Tanda>}
-              </div>
-            </li>
-          );
-        })}
-      </ul>
+      <TabelPernyataan
+        baris={(opsi.statements ?? []).map((s, i) => ({ isi: <IsiSoal text={bersihkanPenanda(s)} />, jawaban: dip[i], kunci: kun[i] }))}
+        label={label}
+        judul={opsi.statement_label}
+        tampilKunci={tampilKunci}
+        milik="Jawabanmu"
+      />
     );
   } else {
     isi = <p className="text-sm text-gray-500">Tipe soal ini belum bisa ditampilkan.</p>;
