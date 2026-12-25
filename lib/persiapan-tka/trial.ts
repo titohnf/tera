@@ -1,5 +1,5 @@
 /**
- * Trial 14 hari KALENDER dan pesan WhatsApp-nya — fungsi MURNI. Aturan (council 24 Des 2026):
+ * Masa gratis 14 hari KALENDER, dihitung sejak latihan harian PERTAMA dikerjakan, dan pesan WhatsApp-nya — fungsi MURNI. Aturan (council 24 Des 2026):
  * - tanggal akhir dan harga disebut sejak pesan pertama;
  * - yang disampaikan hanya fakta latihan, TIDAK ada klaim "naik sekian poin" (angka per topik dari 1–3 soal
  *   hampir selalu tampak naik walaupun kemampuan tetap);
@@ -9,6 +9,7 @@ import { selisihHari, TANGGAL_TKA_SD_2027 } from './jadwal.ts'
 import { REKENING } from './pembayaran.ts'
 import { NAMA_PRODUK } from './merek.ts'
 import { namaTes } from './judul-tes.ts'
+import { HARI_TES_1 } from './tes.ts'
 
 export const LAMA_TRIAL_HARI = 14
 /** Trial tidak dibuka lagi bila TKA kurang dari sekian hari: masa gratisnya akan melewati ujiannya. */
@@ -27,7 +28,7 @@ export function tambahHari(iso: string, n: number): string {
   return new Date(Date.parse(`${iso}T00:00:00Z`) + n * 86400000).toISOString().slice(0, 10)
 }
 
-/** Hari terakhir gratis: hari mulai dihitung sebagai hari pertama. */
+/** Hari terakhir gratis: hari mulai dihitung sebagai hari pertama. Angka yang sama dipakai `tka_mulai_gratis` (migrasi 293). */
 export const akhirTrial = (mulai: string) => tambahHari(mulai, LAMA_TRIAL_HARI - 1)
 
 export const trialHabis = (sampai: string | null, hariIni: string) => sampai !== null && hariIni > sampai
@@ -37,24 +38,39 @@ export interface ContohTopik {
   belum: string | null
 }
 
+/** Boleh meracik rencana baru? Peserta umum: masa gratisnya masih muat sebelum TKA. Siswa bimbel: masih ada hari berlatih (H-4 ke atas). */
+export const bisaRacik = (hariLagi: number, siswaBimbel: boolean) => hariLagi >= (siswaBimbel ? 4 : HARI_MINIMAL_TRIAL)
+
+/** Masa gratis yang berakhir tiga hari atau kurang sebelum TKA tidak perlu dilanjutkan: latihannya memang sudah selesai. */
+export const masihPerluTawaran = (hariLagi: number | null) => hariLagi === null || hariLagi > 3
+
 export interface MasukanTrial {
   nama: string
   namaWali: string | null
   kode: string
+  /** Alamat masuk SiapTKA, mis. https://tka.bimbeltera.com */
   alamatMasuk: string
+  /** Tanggal rencananya diracik. */
+  dibuat: string
+  /** Tanggal latihan pertamanya dibuka; setelah dikerjakan = tanggal ia mulai. */
   mulai: string
-  sampai: string
+  /** Hari terakhir gratis; null bila latihan pertamanya belum dikerjakan. */
+  sampai: string | null
   tanggalTka: string | null
   nilaiTryout: number | null
   topik: string[]
   sesi: number
   soal: number
   contoh: ContohTopik
+  /** Banyak soal sesi pertamanya. */
+  soalPertama?: number
+  siswaBimbel?: boolean
+  /** Hari status siswa bimbelnya dicabut. Masa gratisnya dihitung dari hari itu. */
+  berhentiBimbel?: string | null
 }
 
 export interface PesanTrial {
-  /** Jarak hari dari tanggal mulai. */
-  hari: number
+  kunci: string
   judul: string
   tanggal: string
   teks: string
@@ -69,52 +85,132 @@ export function kalimatContoh(c: ContohTopik): string | null {
   return isi.length > 0 ? `Contoh soal: ${isi.join(', ')}. Soal lengkapnya ada di menu Profil, "Kemajuan untuk orang tua".` : null
 }
 
+/**
+ * Pesan WhatsApp untuk orang tua menurut keadaan anaknya:
+ * - belum memulai: rencana siap, lalu pengingat hari ke-2 dan ke-7 (sesudah itu berhenti mengingatkan);
+ * - sedang masa gratis: hari ke-4, 8, 11, dan 14 sejak latihan PERTAMA;
+ * - siswa bimbel: satu pesan tanpa harga;
+ * - baru berhenti bimbel: 14 hari gratis sejak statusnya dicabut, lalu tawaran seperti biasa.
+ * Pesan yang menyebut harga tidak dikirim bila masa gratisnya berakhir tiga hari atau kurang sebelum TKA.
+ */
 export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PAKET): PesanTrial[] {
   const salam = `Assalamu'alaikum Bapak/Ibu${m.namaWali ? ` ${m.namaWali}` : ''}.`
-  const akhir = tanggalPanjang(m.sampai)
   const tka = m.tanggalTka ? `TKA ${tanggalPanjang(m.tanggalTka)}` : 'TKA'
-  const biaya = `${harga === null ? '[HARGA BELUM DIISI]' : rupiah(harga)}, sekali bayar sampai ${tka}`
-  const fakta = m.sesi > 0 ? `Sejak ${tanggalPanjang(m.mulai)}, ${m.nama} menyelesaikan ${m.sesi} sesi latihan dan mengerjakan ${m.soal} soal.` : `Sejak ${tanggalPanjang(m.mulai)}, ${m.nama} belum sempat menyelesaikan latihan.`
+  const rp = harga === null ? '[HARGA BELUM DIISI]' : rupiah(harga)
+  const biaya = `${rp}, sekali bayar sampai ${tka}`
+  const tulis = (...b: (string | null)[]) => b.filter(Boolean).join('\n\n')
+  const pesan = (kunci: string, judul: string, tanggal: string, butuhHarga: boolean, teks: string): PesanTrial => ({ kunci, judul, tanggal, teks, butuhHarga })
+  const hasil =
+    m.nilaiTryout !== null
+      ? `Hasil Try Out 1: ${m.nilaiTryout} dari 100.${m.topik.length > 0 ? ` Yang dilatih lebih dulu: ${m.topik.join('; ')}. Ini petunjuk awal, karena tiap topik hanya diuji beberapa soal.` : ''}`
+      : null
+  const privasi = new URL('/privasi', m.alamatMasuk).href
+  const masuk = `Masuk di ${m.alamatMasuk} dengan kode ${m.kode}.`
+
+  if (m.siswaBimbel) {
+    return [
+      pesan('bimbel', 'Rencananya siap', m.dibuat, false, tulis(
+        `${salam} Selama menjadi siswa Bimbel Tera, ${m.nama} bisa memakai latihan ${NAMA_PRODUK} gratis. Khusus Matematika SD, sekitar 15 menit sehari.`,
+        hasil,
+        `Caranya: buka Sora seperti biasa, lalu pilih kartu ${NAMA_PRODUK}. Tidak perlu mendaftar lagi.`,
+        `Dengan memakai ${NAMA_PRODUK}, Bapak/Ibu mengizinkan kami menyimpan data latihan ${m.nama}. Penjelasannya di ${privasi}.`,
+      )),
+    ]
+  }
+
+  if (m.sampai === null) {
+    // Masa gratis paling cepat berakhir 13 hari sesudah latihan pertamanya dibuka.
+    const adaTawaran = m.tanggalTka === null || masihPerluTawaran(selisihHari(akhirTrial(m.mulai), m.tanggalTka))
+    const soal = m.soalPertama ?? 8
+    return [
+      pesan('siap', 'Rencananya siap', m.dibuat, adaTawaran, tulis(
+        `${salam} ${m.nama} bisa mencoba latihan ${NAMA_PRODUK} dari Bimbel Tera, gratis ${LAMA_TRIAL_HARI} hari sejak latihan pertamanya. Khusus Matematika SD, sekitar 15 menit sehari.`,
+        hasil,
+        `${masuk} Latihan pertamanya sudah bisa dikerjakan mulai ${m.mulai > m.dibuat ? 'besok' : 'hari ini'}.`,
+        adaTawaran ? `Kalau cocok dan ingin lanjut, biayanya ${biaya}. Kalau tidak, latihannya berhenti sendiri dan tidak ada tagihan.` : null,
+        `Dengan masuk memakai kode ini, Bapak/Ibu mengizinkan kami menyimpan data latihan ${m.nama}. Penjelasannya di ${privasi}.`,
+      )),
+      pesan('belum2', 'Belum mulai, hari ke-2', tambahHari(m.mulai, 1), false, tulis(
+        `${salam} Rencana latihan ${m.nama} sudah siap, tetapi latihan pertamanya belum dikerjakan. Tidak apa-apa. Gratis ${LAMA_TRIAL_HARI} harinya baru dihitung saat ${m.nama} mulai.`,
+        `Latihan pertamanya ${soal} soal, sekitar 15 menit. Pilih jam yang sama setiap hari supaya mudah diingat.`,
+        masuk,
+      )),
+      pesan('belum7', 'Belum mulai, hari ke-7', tambahHari(m.mulai, 6), false, tulis(
+        `${salam} ${m.nama} belum sempat memulai latihan ${NAMA_PRODUK}. Boleh kami tahu kendalanya? Misalnya kodenya hilang, HP dipakai bergantian, atau waktunya belum cocok. Balas pesan ini, kami bantu.`,
+        `Kalau ${m.nama} siap, sesi pertamanya kami buat lebih singkat: 5 soal, sekitar 10 menit. Rencananya masih tersimpan, dan gratis ${LAMA_TRIAL_HARI} harinya belum berjalan.`,
+        masuk,
+        `Kami tidak akan mengingatkan lagi soal ini, jadi ${m.nama} bisa mulai kapan pun ia siap.`,
+      )),
+    ]
+  }
+
+  const awal = tambahHari(m.sampai, 1 - LAMA_TRIAL_HARI)
+  const akhir = tanggalPanjang(m.sampai)
+  const adaTawaran = m.tanggalTka === null || masihPerluTawaran(selisihHari(m.sampai, m.tanggalTka))
+  // Mulai mendekati TKA: Try Out 2 (hari latihan ke-28) tidak sempat dikerjakan, jadi tidak dijanjikan.
+  const mepet = m.tanggalTka !== null && selisihHari(m.mulai, m.tanggalTka) < HARI_TES_1 + 8
+  const sejak = `Sejak ${tanggalPanjang(m.mulai)}, ${m.nama}`
+  const fakta = m.sesi > 0 ? `${sejak} menyelesaikan ${m.sesi} sesi latihan dan mengerjakan ${m.soal} soal.` : `${sejak} belum sempat menyelesaikan latihan.`
   const contoh = kalimatContoh(m.contoh)
   const caraBayar = `Pembayaran lewat transfer ${REKENING.bank} ${REKENING.nomor} a.n. ${REKENING.atasNama}, atau QRIS di aplikasi: Profil > Kemajuan untuk orang tua. Setelah itu kirim buktinya ke nomor ini. Pembayaran tidak dapat dikembalikan, jadi pastikan ${m.nama} memang cocok dengan latihannya.`
-  const tulis = (...b: (string | null)[]) => b.filter(Boolean).join('\n\n')
-  const pesan = (hari: number, judul: string, butuhHarga: boolean, teks: string): PesanTrial => ({ hari, judul, tanggal: tambahHari(m.mulai, hari), teks, butuhHarga })
+  const tawaran: PesanTrial[] = adaTawaran
+    ? [
+        pesan('tawaran', 'Hari ke-11: Tawaran lanjut', tambahHari(awal, 10), true, tulis(
+          `${salam} ${fakta}`,
+          contoh,
+          mepet
+            ? `Masa gratisnya sampai ${akhir}. Apakah ${m.nama} ingin lanjut sampai ${tka}? Biayanya ${rp}, sekali bayar.`
+            : `Masa gratisnya sampai ${akhir}. Apakah ${m.nama} ingin lanjut sampai ${tka}? Biayanya ${rp}, sekali bayar, termasuk ${namaTes(1)} dan ${namaTes(2)}, masing-masing 30 soal baru. Hasilnya bisa naik atau turun, dan dipakai untuk mengatur latihan berikutnya.`,
+          mepet ? `Yang didapat sampai TKA: latihan harian dan satu try out terakhir, 30 soal baru. Karena mulainya sudah dekat TKA, ${namaTes(1)} tidak sempat dikerjakan.` : null,
+          caraBayar,
+        )),
+        pesan('akhir', 'Hari ke-14: Hari terakhir', m.sampai, true, tulis(
+          `${salam} Hari ini hari terakhir masa gratis ${NAMA_PRODUK} ${m.nama}. ${fakta}`,
+          `Untuk lanjut, biayanya ${biaya}.`,
+          caraBayar,
+          'Kalau belum, tidak apa-apa. Latihannya berhenti, tidak ada tagihan, dan catatan kemajuannya tetap bisa dibuka.',
+        )),
+      ]
+    : []
+
+  if (m.berhentiBimbel) {
+    return [
+      pesan('berhenti', 'Berhenti bimbel: latihannya bisa lanjut', m.berhentiBimbel, adaTawaran, tulis(
+        `${salam} Terima kasih, ${m.nama} sudah belajar bersama Bimbel Tera.`,
+        `Walaupun ${m.nama} sudah tidak ikut bimbel, latihan ${NAMA_PRODUK}-nya tetap bisa dilanjutkan. Nilai, catatan, dan rencana latihannya tersimpan, jadi tidak mengulang dari awal.`,
+        `Mulai hari ini ${m.nama} mendapat ${LAMA_TRIAL_HARI} hari gratis, ${adaTawaran ? `sampai ${akhir}` : `cukup sampai ${tka}`}. Masuknya sekarang di ${m.alamatMasuk} dengan kode yang sama: ${m.kode}.`,
+        adaTawaran ? `Kalau ingin lanjut sampai ${tka}, biayanya ${rp}, sekali bayar. Kalau tidak, latihannya berhenti sendiri dan tidak ada tagihan.` : `Semoga ${m.nama} mengerjakan TKA dengan tenang.`,
+      )),
+      ...tawaran,
+    ]
+  }
+
   return [
-    pesan(0, 'Mulai trial', true, tulis(
-      `${salam} ${m.nama} bisa mencoba latihan ${NAMA_PRODUK} dari Bimbel Tera, gratis sampai ${akhir}. Khusus Matematika SD, sekitar 15 menit sehari.`,
-      m.nilaiTryout !== null ? `Hasil Try Out 1: ${m.nilaiTryout} dari 100.${m.topik.length > 0 ? ` Yang dilatih lebih dulu: ${m.topik.join('; ')}. Ini petunjuk awal, karena tiap topik hanya diuji beberapa soal.` : ''}` : null,
-      `Masuk di ${m.alamatMasuk} dengan kode ${m.kode}, lalu buka ${NAMA_PRODUK}.`,
-      `Kalau cocok dan ingin lanjut, biayanya ${biaya}. Kalau tidak, latihannya berhenti sendiri dan tidak ada tagihan.`,
-      `Dengan masuk memakai kode ini, Bapak/Ibu mengizinkan kami menyimpan data latihan ${m.nama}. Penjelasannya di ${new URL('/privasi', m.alamatMasuk).href}.`,
-    )),
-    pesan(3, 'Bantu mulai', false, tulis(
+    pesan('hari4', 'Hari ke-4: Bantu mulai', tambahHari(awal, 3), false, tulis(
       `${salam} ${fakta}`,
-      m.sesi > 0 ? 'Awal yang baik. Kalau ada kendala, balas pesan ini, kami bantu.' : `Apakah ada kendala masuk atau waktunya belum pas? Balas pesan ini, kami bantu. Masuknya di ${m.alamatMasuk} dengan kode ${m.kode}.`,
+      m.sesi > 0 ? 'Awal yang baik. Kalau ada kendala, balas pesan ini, kami bantu.' : `Apakah ada kendala? Balas pesan ini, kami bantu. ${masuk}`,
     )),
-    pesan(7, 'Kabar pekan pertama', false, tulis(
+    pesan('hari8', 'Hari ke-8: Kabar pekan pertama', tambahHari(awal, 7), false, tulis(
       `${salam} Kabar pekan pertama. ${fakta}`,
       contoh,
       `Boleh kami tahu pendapat ${m.nama}: latihannya terlalu mudah, pas, atau terlalu sulit?`,
     )),
-    pesan(10, 'Tawaran lanjut', true, tulis(
-      `${salam} ${fakta}`,
-      contoh,
-      `Masa gratisnya sampai ${akhir}. Apakah ${m.nama} ingin lanjut sampai ${tka}? Biayanya ${biaya}, termasuk ${namaTes(1)} dan ${namaTes(2)}, masing-masing 30 soal baru. Hasilnya bisa naik atau turun, dan dipakai untuk mengatur latihan berikutnya.`,
-      caraBayar,
-    )),
-    pesan(LAMA_TRIAL_HARI - 1, 'Hari terakhir', true, tulis(
-      `${salam} Hari ini hari terakhir masa gratis ${NAMA_PRODUK} ${m.nama}. ${fakta}`,
-      `Untuk lanjut, biayanya ${biaya}.`,
-      caraBayar,
-      'Kalau belum, tidak apa-apa. Latihannya berhenti, tidak ada tagihan, dan catatan kemajuannya tetap bisa dibuka.',
-    )),
+    ...tawaran,
   ]
 }
 
-/** Pesan yang waktunya paling baru tiba (hari ini atau sebelumnya). */
-export function pesanSekarang(daftar: readonly PesanTrial[], mulai: string, hariIni: string): PesanTrial {
-  const n = selisihHari(mulai, hariIni)
-  return [...daftar].reverse().find((p) => p.hari <= n) ?? daftar[0]
+/** Balasan admin bila bukti sudah dikirim tetapi uangnya belum terlihat di rekening. */
+export function pesanBelumMasuk(m: { nama: string; namaWali: string | null }): string {
+  return [
+    `Assalamu'alaikum Bapak/Ibu${m.namaWali ? ` ${m.namaWali}` : ''}. Terima kasih sudah mengirim bukti pembayaran ${NAMA_PRODUK} ${m.nama}. Kami sudah memeriksa, tetapi uangnya belum terlihat masuk.`,
+    'Boleh kirim ulang foto buktinya, yang terlihat tanggal, jumlah, dan nama penerimanya? Mohon jangan membayar lagi dulu, supaya tidak terbayar dua kali.',
+    'Kami periksa lagi begitu fotonya kami terima.',
+  ].join('\n\n')
+}
+
+/** Pesan yang waktunya paling baru tiba (hari ini atau sebelumnya); null bila belum ada yang jatuh tempo. */
+export function pesanSekarang(daftar: readonly PesanTrial[], hariIni: string): PesanTrial | null {
+  return [...daftar].reverse().find((p) => p.tanggal <= hariIni) ?? null
 }
 
 /** Apakah masa gratis penuh masih muat sebelum TKA, menurut kalender WIB. */

@@ -1,12 +1,15 @@
-import { tesSelesaiHariIni } from './absen.ts'
-import { bagianDari, CATATAN_TES, hariTes, KATA_SUMBER, lanjutanDari, selisihTanggal, tanggalSelesaiTerakhir, tanggalWibIso, type BarisSesi, type IsiSoal, type Sumber } from './dasar.ts'
+import { BUTIR_SESI_PENDEK, tesSelesaiHariIni } from './absen.ts'
+import { bagianDari, CATATAN_TES, hariTes, JUDUL_TRYOUT_1, KATA_SUMBER, lanjutanDari, selisihTanggal, tanggalSelesaiTerakhir, tanggalWibIso, type BarisSesi, type IsiSoal, type Sumber } from './dasar.ts'
 import { hitungWaktu, modeMenjelangTka } from './jadwal.ts'
 import { susunRingkasan } from './ringkasan.ts'
 import { skorPerTopik } from './skor-topik.ts'
 import { susunSesiBaru, topikPerluIngat } from './susun-sesi.ts'
 import { tesMenahanLatihan, tesPantas } from './tes.ts'
 import type { ButirTampil, CekAkhirTampil, Keadaan, ModeAbsen } from './tipe.ts'
-import { trialHabis } from './trial.ts'
+import { masihPerluTawaran, trialHabis } from './trial.ts'
+
+/** Sejak hari ke berapa sesudah tanggal mulai sesi pertama dipendekkan. */
+export const HARI_MULAI_PENDEK = 6
 
 /** Nomor soal Try Out 1 yang tidak punya padanan di Tes Perkembangan (indikator 7 dan 18). */
 const NOMOR_TANPA_PADANAN = new Set([7, 18])
@@ -44,16 +47,19 @@ export async function susunCekAkhir(sumber: Pick<Sumber, 'kuisTes' | 'persenKuis
 export async function susunKeadaan(kode: string, sumber: Sumber, kini: number = Date.now()): Promise<Keadaan> {
   const [anak, statik, hasil] = await Promise.all([sumber.anak(kode), sumber.statik(), sumber.hasil(kode)])
   const rencana = anak?.rencana.find((r) => r.status === 'aktif')
-  if (!anak || !rencana) return { jenis: anak?.rencana.some((r) => r.status === 'jeda') ? 'jeda' : 'tanpa_rencana' }
+  const ditahan = !(hasil?.paket ?? []).some((p) => p.judul === JUDUL_TRYOUT_1) && (hasil?.menunggu ?? []).some((p) => p.judul === JUDUL_TRYOUT_1)
+  if (!anak || !rencana) return { jenis: anak?.rencana.some((r) => r.status === 'jeda') ? 'jeda' : ditahan ? 'hasil_ditahan' : 'tanpa_rencana' }
 
-  const { mulai, tanggal_tka: tanggalTka, trial_sampai: trialSampai, jawab } = rencana
+  const { mulai, tanggal_tka: tanggalTka, jawab, menunggu_mulai: belumMulai } = rencana
+  // Selama masih siswa bimbel tidak ada masa coba, walaupun rencananya dulu dibuat sebagai peserta umum.
+  const trialSampai = anak.siswaBimbel ? null : rencana.trial_sampai
   const sesi: BarisSesi[] = rencana.sesi.map((s) => ({ ...s }))
   const hariIni = tanggalWibIso(kini)
   const waktu = hitungWaktu(mulai, tanggalTka, hariIni)
   const sekarang = new Date(kini).toISOString()
   let hariKe = rencana.hari_ke
   const cekAkhir = () => susunCekAkhir(sumber, anak.learnerId, hariKe, waktu.hariLagi)
-  const ringkas = (cek: CekAkhirTampil[]) => susunRingkasan({ hariKe, mulai, tanggalTka, trialSampai, sesi, jawab, hasil, statik, cekAkhir: cek, hariIni })
+  const ringkas = (cek: CekAkhirTampil[]) => susunRingkasan({ hariKe, mulai, tanggalTka, trialSampai, belumMulai, siswaBimbel: anak.siswaBimbel, buktiDikirim: !!rencana.bukti_dikirim_pada, sesi, jawab, hasil, statik, cekAkhir: cek, hariIni })
   const ringkasan = async () => ringkas(await cekAkhir())
   const jawabanSesi = (id: string) => jawab.filter((j) => j.sesi_id === id)
 
@@ -75,7 +81,8 @@ export async function susunKeadaan(kode: string, sumber: Sumber, kini: number = 
   // TKA sudah lewat: penutup, juga bagi yang masa gratisnya habis (jangan menawarkan paket sesudah ujiannya selesai).
   if (waktu.selesai) return { jenis: 'tamat', ringkasan: await ringkasan() }
   // Masa gratis lewat dan belum lanjut: latihan baru berhenti, kemajuan tetap bisa dilihat.
-  if (trialHabis(trialSampai, hariIni)) return { jenis: 'trial_habis', ringkasan: await ringkasan() }
+  // Tiga hari terakhir memang tanpa latihan: tidak ada yang perlu ditawarkan lagi, jadi anak melihat layar "tenang".
+  if (trialHabis(trialSampai, hariIni) && masihPerluTawaran(waktu.hariLagi)) return { jenis: 'trial_habis', ringkasan: await ringkasan() }
   // Sesi yang selesai HARI INI (WIB): satu sesi per hari, sisanya menunggu besok.
   const selesaiHariIni = sesi.find((s) => s.selesai_pada && tanggalWibIso(s.selesai_pada) === hariIni)
   if (selesaiHariIni) {
@@ -110,7 +117,7 @@ export async function susunKeadaan(kode: string, sumber: Sumber, kini: number = 
       return { jenis: 'selesai_hari_ini', ringkasan: await ringkasan(), istirahat: true, hasilTes: true, benar: 0, total: 0 }
     }
     const skor = skorPerTopik(hasil?.paket ?? [], statik.peta, KATA_SUMBER)
-    if (!hasil || skor.length === 0) return { jenis: 'belum_ada_hasil' }
+    if (!hasil || skor.length === 0) return { jenis: ditahan ? 'hasil_ditahan' : 'belum_ada_hasil' }
 
     const baru = susunSesiBaru({ learnerId: anak.learnerId, hariKe, hariIni, mulai, tanggalTka, sesi, jawab, skor, statik })
     if (!baru) return { jenis: 'habis', ringkasan: ringkas(cek) }
@@ -127,6 +134,16 @@ export async function susunKeadaan(kode: string, sumber: Sumber, kini: number = 
     // pertama, dan soal di luar pilihan itu akan ditolak saat dijawab.
     sesiIni = (await sumber.bacaSesi(id)) ?? rancangan
     sesi.push(sesiIni)
+  }
+
+  // Seminggu lebih belum memulai: sesi pertamanya dipendekkan supaya langkah awalnya ringan.
+  if (belumMulai && jawab.length === 0 && hariIni > mulai && selisihTanggal(mulai, hariIni) >= HARI_MULAI_PENDEK && sesiIni.butir_ids.length > BUTIR_SESI_PENDEK) {
+    const lama = (sesiIni.alasan ?? {}) as { catatan?: string[] }
+    const pendek = sesiIni.butir_ids.slice(0, BUTIR_SESI_PENDEK)
+    const alasan = { catatan: [...(lama.catatan ?? []), `belum mulai ${selisihTanggal(mulai, hariIni)} hari: sesi pertama ${pendek.length} butir`], bagian: bagianDari(sesiIni.alasan), mode: null }
+    await sumber.ubahSesi(sesiIni.id, pendek, alasan)
+    sesiIni.butir_ids = pendek
+    sesiIni.alasan = alasan
   }
 
   const ini = sesiIni
@@ -149,6 +166,7 @@ export async function susunKeadaan(kode: string, sumber: Sumber, kini: number = 
     hariKe += 1
     return { jenis: 'selesai_hari_ini', ringkasan: await ringkasan(), istirahat: false, benar: punya.filter((x) => x.benar).length, total: punya.length }
   }
+  if (belumMulai && hariIni < mulai) return { jenis: 'menunggu_besok', ringkasan: ringkas(cek), butir }
   const topikInti = isi.filter((x) => bagian[x.id] !== 'pemanasan').map((x) => x.topik_id).filter((t): t is string => !!t)
   return {
     jenis: 'sesi',

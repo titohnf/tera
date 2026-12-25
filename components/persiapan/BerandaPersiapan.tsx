@@ -1,5 +1,7 @@
 import Ikon3D, { type NamaIkon3D } from '@/components/ui/Ikon3D'
 import { KARTU } from '@/components/ui/desain'
+import { HARI_UJIAN } from '@/lib/persiapan-tka/jadwal'
+import { tambahHari } from '@/lib/persiapan-tka/trial'
 import type { ButirTampil, HariPekan, RingkasanRencana } from '@/lib/persiapan-tka/data'
 
 /**
@@ -19,25 +21,31 @@ export function Kartu({ children, className = '' }: { children: React.ReactNode;
   return <div className={`${KARTU} p-5 ${className}`}>{children}</div>
 }
 
+/** Hitung mundur menuju TKA: teks, tanggalnya, dan bilah waktu yang sudah lewat. */
+export function HitungMundur({ hariLagi, tanggalTka, persen, tamat = false }: { hariLagi: number | null; tanggalTka: string | null; persen: number | null; tamat?: boolean }) {
+  const berlangsung = !tamat && hariLagi !== null && hariLagi < 0
+  const teks = tamat ? 'TKA sudah lewat' : berlangsung ? 'TKA sedang berlangsung' : hariLagi === 0 ? 'Hari ini TKA dimulai' : `${hariLagi} hari lagi menuju TKA`
+  return (
+    <div>
+      <div className="flex items-baseline justify-between gap-3 text-sm">
+        <p className="font-extrabold text-slate-900">{teks}</p>
+        {tanggalTka && <p className="font-semibold text-slate-600">{berlangsung ? `${Number(tanggalTka.slice(8))}–${tglPendek(tambahHari(tanggalTka, HARI_UJIAN - 1))}` : tglPendek(tanggalTka)}</p>}
+      </div>
+      {persen !== null && (
+        <div className="mt-1.5 h-2.5 overflow-hidden rounded-full bg-slate-200">
+          <div className="h-full rounded-full bg-tosca" style={{ width: `${persen}%` }} />
+        </div>
+      )}
+    </div>
+  )
+}
+
 /** Kepala layar: hitung mundur satu baris, lalu sapaan. Bukan kartu, supaya kartu pertama yang terlihat adalah tugas hari ini. */
 export function KepalaPersiapan({ r, judul, sub, ikon, tamat = false }: { r: RingkasanRencana; judul: string; sub: string; ikon: NamaIkon3D; tamat?: boolean }) {
   const persen = Math.round((tamat ? 1 : (r.bagianLewat ?? 0)) * 100)
-  const teks = tamat ? 'TKA sudah lewat' : r.hariLagi === null ? null : r.hariLagi > 0 ? `${r.hariLagi} hari lagi menuju TKA` : r.hariLagi === 0 ? 'Hari ini TKA dimulai' : 'TKA sedang berlangsung'
   return (
     <div className="space-y-4">
-      {teks && (
-        <div>
-          <div className="flex items-baseline justify-between gap-3 text-sm">
-            <p className="font-extrabold text-slate-900">{teks}</p>
-            {r.tanggalTka && <p className="font-semibold text-slate-600">{tglPendek(r.tanggalTka)}</p>}
-          </div>
-          {r.bagianLewat !== null && (
-            <div className="mt-1.5 h-2.5 overflow-hidden rounded-full bg-slate-200">
-              <div className="h-full rounded-full bg-tosca" style={{ width: `${persen}%` }} />
-            </div>
-          )}
-        </div>
-      )}
+      {(tamat || r.hariLagi !== null) && <HitungMundur hariLagi={r.hariLagi} tanggalTka={r.tanggalTka} persen={r.bagianLewat === null ? null : persen} tamat={tamat} />}
       <div className="flex items-center gap-3">
         <Ikon3D nama={ikon} ukuran={52} />
         <div className="min-w-0">
@@ -98,10 +106,15 @@ export function menitSesi(jumlah: number): number {
   return Math.max(5, Math.round((jumlah * 15) / 8 / 5) * 5)
 }
 
+/** Nama topik soal hari ini; pemanasan (mengulang topik lama) tidak disebut bila ada soal intinya. */
+export function topikTugas(butir: ButirTampil[]): string[] {
+  const inti = butir.filter((b) => b.bagian !== 'pemanasan')
+  return [...new Set((inti.length > 0 ? inti : butir).map((b) => b.topik).filter((t): t is string => !!t))]
+}
+
 /** Satu-satunya elemen berani di layar: tugas hari ini beserta tombolnya, terlihat tanpa menggulir. */
 export function KartuTugas({ judul, butir, sudah = 0, tombol, href }: { judul: string; butir: ButirTampil[]; sudah?: number; tombol: string; href: string }) {
-  const inti = butir.filter((b) => b.bagian !== 'pemanasan')
-  const topik = [...new Set((inti.length > 0 ? inti : butir).map((b) => b.topik).filter((t): t is string => !!t))]
+  const topik = topikTugas(butir)
   const total = sudah + butir.length
   return (
     <div className="space-y-4 rounded-2xl border-b-4 border-tera-tua bg-tera p-5 text-white">

@@ -33,6 +33,9 @@ export interface BahanRingkasan {
   mulai: string
   tanggalTka: string | null
   trialSampai: string | null
+  belumMulai?: boolean
+  siswaBimbel?: boolean
+  buktiDikirim?: boolean
   sesi: readonly BarisSesi[]
   jawab: readonly BarisJawab[]
   hasil: HasilTryout
@@ -101,7 +104,10 @@ export function susunRingkasan(b: BahanRingkasan): RingkasanRencana {
     jumlahTopik: TOPIK_BANK.length,
     soalBenar: b.jawab.filter((j) => j.benar).length,
     kabar: kabar.map((x) => ({ jenis: x.jenis, nama: nama.get(x.topikId) ?? x.topikId })),
-    trialSampai: b.trialSampai,
+    trialSampai: b.siswaBimbel ? null : b.trialSampai,
+    belumMulai: !!b.belumMulai,
+    siswaBimbel: !!b.siswaBimbel,
+    buktiDikirim: !!b.buktiDikirim,
     cekAkhir: b.cekAkhir,
   }
 }

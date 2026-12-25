@@ -417,7 +417,7 @@ function PopupSoal({ judul, butir, onTutup }: { judul: string; butir: Butir[]; o
 const TITIK_KATEGORI: Record<string, string> = { Istimewa: "bg-emerald-500", Baik: "bg-sky-500", Memadai: "bg-amber-500", Kurang: "bg-rose-500" };
 
 /** Rincian satu try out: bidang (diketuk untuk membuka topiknya), tiap topik satu baris yang membuka soal, jawaban anak, dan kunci. */
-function RincianTry({ p }: { p: RingkasanPaket }) {
+function RincianTry({ p, buka = false }: { p: RingkasanPaket; /** Semua bidang terbuka sejak awal. */ buka?: boolean }) {
   const bidang = susunRincian([p]);
   const [pilih, setPilih] = useState<{ judul: string; butir: Butir[] } | null>(null);
   return (
@@ -426,7 +426,7 @@ function RincianTry({ p }: { p: RingkasanPaket }) {
         {bidang.map((bd, bi) => {
           const simpul = p.pohon.find((x) => x.nama === bd.nama);
           return (
-            <details key={bd.nama} className="group/bd py-4">
+            <details key={bd.nama} open={buka} className="group/bd py-4">
               <summary className="relative block cursor-pointer list-none [&::-webkit-details-marker]:hidden">
                 <span className="relative block pl-6 pr-8 text-sm font-semibold text-gray-900">
                   <span className="absolute left-0 top-0 tabular-nums">{bi + 1}.</span>
@@ -469,7 +469,7 @@ function RincianTry({ p }: { p: RingkasanPaket }) {
                             {x.benar === 0 && x.persen > 0 ? "Benar sebagian" : `${x.benar} dari ${x.total} soal benar`}
                             {x.total >= 3 && <span className="text-gray-600"> ({f(x.persen)}%)</span>}
                           </span>
-                          <span className="shrink-0 text-sm font-medium text-tera-tua">Cek soal ›</span>
+                          <span className="shrink-0 text-sm font-medium text-tera-tua">Cek Soal ›</span>
                         </button>
                       )}
                     </li>
@@ -722,8 +722,9 @@ function BidangRata({ titik }: { titik: RingkasanPaket[] }) {
 }
 
 /** Satu kartu per mapel, dengan tab: Ringkasan (grafik + titik lemah) lalu satu tab per try out. */
-function BagianMapel({ id, nama, titik, ringkasan, hrefPerkembangan, kamu = false }: { id: string; nama: string; titik: RingkasanPaket[]; ringkasan: RingkasanMapel; hrefPerkembangan?: string; /** Dibaca anaknya sendiri: tanpa cap "Kurang" merah. */ kamu?: boolean }) {
-  const [tab, setTab] = useState<string>("ringkasan");
+function BagianMapel({ id, nama, titik, ringkasan, hrefPerkembangan, kamu = false, langsung = false }: { id: string; nama: string; titik: RingkasanPaket[]; ringkasan: RingkasanMapel; hrefPerkembangan?: string; /** Baru satu try out: langsung ke hasil per topiknya, tanpa tab. */ langsung?: boolean; /** Dibaca anaknya sendiri: tanpa cap "Kurang" merah. */ kamu?: boolean }) {
+  const satu = langsung && titik.length === 1;
+  const [tab, setTab] = useState<string>(satu ? titik[0].id : "ringkasan");
   const p = titik.find((x) => x.id === tab);
   const label = (pid: string) => `Try Out ${titik.findIndex((x) => x.id === pid) + 1}`;
   const semuaTab = [{ id: "ringkasan", nama: "Ringkasan" }, ...titik.map((x) => ({ id: x.id, nama: label(x.id) }))];
@@ -733,7 +734,7 @@ function BagianMapel({ id, nama, titik, ringkasan, hrefPerkembangan, kamu = fals
       <div className="border-b border-gray-300 px-4 pt-4 sm:px-5">
         <p className="text-sm font-bold text-tera-tua">{judulAtas(nama)}</p>
         <h2 className="text-lg font-semibold leading-snug text-gray-900">{namaPendek(nama)}</h2>
-        <div role="tablist" aria-label={`Tampilan ${nama}`} className="-mb-px mt-3 flex gap-1 overflow-x-auto">
+        {satu ? <div className="pb-4" /> : <div role="tablist" aria-label={`Tampilan ${nama}`} className="-mb-px mt-3 flex gap-1 overflow-x-auto">
           {semuaTab.map((t) => {
             const on = tab === t.id;
             return (
@@ -751,7 +752,7 @@ function BagianMapel({ id, nama, titik, ringkasan, hrefPerkembangan, kamu = fals
               </button>
             );
           })}
-        </div>
+        </div>}
       </div>
 
       <div className="p-4 sm:p-5">
@@ -763,8 +764,8 @@ function BagianMapel({ id, nama, titik, ringkasan, hrefPerkembangan, kamu = fals
             <p className="text-sm font-bold text-gray-500">
               {label(p.id)} <span className="font-normal normal-case tracking-normal">· dikerjakan {p.tanggal}</span>
             </p>
-            <div className="mt-2 flex items-center justify-between gap-3">
-              <div>
+            <div className="mt-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+              <div className="whitespace-nowrap">
                 <span className={`text-5xl font-bold leading-none ${kategoriTka(p.nilai, kamu).teks}`}>{f(p.nilai, 0)}</span>
                 <span className="ml-2 text-sm text-gray-500">dari 100</span>
               </div>
@@ -790,7 +791,7 @@ function BagianMapel({ id, nama, titik, ringkasan, hrefPerkembangan, kamu = fals
             <div className="mt-5 border-t border-gray-300 pt-5">
               <h3 className="text-sm font-semibold text-gray-900">Persentase benar per bagian materi</h3>
               <div className="mt-3">
-                <RincianTry p={p} />
+                <RincianTry p={p} buka={satu} />
               </div>
               {p.jumlahBerpeta < p.jumlahSoal && (
                 <p className="mt-3 text-sm text-gray-500">
@@ -1134,6 +1135,7 @@ export default function HasilView({
   hrefPerkembangan,
   sudahLangganan = false,
   hrefPersiapan,
+  langsung = false,
 }: {
   nama: string;
   kode: string;
@@ -1151,12 +1153,14 @@ export default function HasilView({
   sapaan?: "nama" | "kamu";
   /** Mapel yang ditampilkan paling depan (dari tautan rapor), mis. { jenjang: "SMP", mapel: "Matematika" }. */
   awal?: { jenjang?: string; mapel?: string };
-  /** Alamat dasar halaman perkembangan per topik (tanpa query); `?mapel=<nama mapel>` ditambahkan. Tanpa ini, tombolnya tidak tampil. */
+  /** Alamat dasar halaman perkembangan per topik ; `mapel=<nama mapel>` ditambahkan ke query-nya. Tanpa ini, tombolnya tidak tampil. */
   hrefPerkembangan?: string;
   /** Paket Persiapan TKA peserta ini sudah aktif: jangan diajak berlangganan lagi. */
   sudahLangganan?: boolean;
   /** Paket latihan harian yang bisa dimulai sendiri: menggantikan ajakan bertanya lewat WhatsApp, supaya tawarannya satu. */
   hrefPersiapan?: string;
+  /** Mapel yang baru punya satu try out dibuka langsung di hasil per topik, tanpa tab. */
+  langsung?: boolean;
 }) {
   const tanpaJudul = mode !== "peserta";
   const tanpaAjakan = sudahLangganan || Boolean(hrefPersiapan) || mode === "keluarga" || mode === "langganan";
@@ -1258,14 +1262,14 @@ export default function HasilView({
       )}
 
       {mapel.map(([nm, titik], i) => (
-        <BagianMapel key={nm} kamu={kamu} id={String(i)} nama={nm} titik={titik} ringkasan={ringkasan[i]} hrefPerkembangan={hrefPerkembangan ? `${hrefPerkembangan}?mapel=${encodeURIComponent(nm)}` : undefined} />
+        <BagianMapel key={nm} kamu={kamu} langsung={langsung} id={String(i)} nama={nm} titik={titik} ringkasan={ringkasan[i]} hrefPerkembangan={hrefPerkembangan ? `${hrefPerkembangan}${hrefPerkembangan.includes("?") ? "&" : "?"}mapel=${encodeURIComponent(nm)}` : undefined} />
       ))}
 
       {hrefPersiapan && !sudahLangganan && (
         <div className={`${KARTU} p-5`}>
           <p className="text-base font-bold text-slate-900">Latihan harian dari hasil ini</p>
           <p className="mt-1 text-base leading-relaxed text-slate-700">Sekitar 15 menit sehari, khusus Matematika SD, dimulai dari topik yang perlu kamu kuatkan.</p>
-          <TombolTebing href={hrefPersiapan} kelas="mt-4">Lihat latihannya</TombolTebing>
+          <TombolTebing href={hrefPersiapan} kelas="mt-4">Racik Latihanku</TombolTebing>
         </div>
       )}
 

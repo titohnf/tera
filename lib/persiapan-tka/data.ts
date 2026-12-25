@@ -1,11 +1,13 @@
+import { cookies } from 'next/headers'
 import { ingatSebentar } from '@/lib/ingat-sebentar'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { bersihkanPembahasan } from '@/lib/tryout/bersihkan-pembahasan'
+import { jenjangPeserta } from '@/lib/tryout/jenjang-anak'
 import { bagianDari, JUDUL_TRYOUT_1, KATA_SUMBER, MAPEL, riwayatPerTopik, tanggalWibIso, TOPIK_BANK, type Anak, type HasilTryout, type Rencana, type Statik } from './dasar'
 import { hitungWaktu } from './jadwal'
 import { TITIK_TERAKHIR } from './kabar'
 import { susunCekAkhir, susunKeadaan, tampilkanButir } from './keadaan'
-import { nilaiButir, teksKunci } from './nilai'
+import { bagianTepat, nilaiButir, teksKunci } from './nilai'
 import { pilihTantangan, sudahKuat, topikAktif } from './pemilih'
 import { nilaiPaket, susunPosisi, type PaketNilai, type Posisi } from './posisi'
 import { susunRingkasan } from './ringkasan'
@@ -58,6 +60,63 @@ const jadwalTryOut1 = ingatSebentar(async (): Promise<{ buka: string | null; tut
   return { buka: j?.opens_at ?? null, tutup: j?.closes_at ?? null }
 }, 60_000)
 
+/** Apakah berandanya SiapTKA (bukan beranda peserta try out jenjang lain). Paketnya baru untuk Matematika SD. */
+export async function pesertaSiapTka(kode: string, studentId: string | null): Promise<boolean> {
+  if (studentId) return true
+  const [status, jenjang] = await Promise.all([statusRencana(kode), jenjangPeserta(kode)])
+  return status !== null || jenjang === 'SD' || (await muatPosisi(kode)) !== null
+}
+
+/** Penanda "berangkat ke try out dari SiapTKA", berisi waktu berangkatnya. */
+export const COOKIE_BERANGKAT = 'siaptka_berangkat'
+
+/**
+ * Aplikasi try out mengantar anak kembali ke halaman try out umum. Bila ia berangkat dari SiapTKA dan sudah mengirim
+ * jawabannya, antar ke layar SiapTKA berikutnya: hasil Try Out 1, atau beranda dengan hasil Try Out 2 dan 3.
+ */
+export async function pulangDariTryOut(kode: string): Promise<string | null> {
+  const berangkat = Number((await cookies()).get(COOKIE_BERANGKAT)?.value)
+  if (!Number.isFinite(berangkat) || berangkat <= 0) return null
+  const hasil = await hasilTryout(kode)
+  const terkirim = (hasil?.paket ?? []).some((p) => (p.judul === JUDUL_TRYOUT_1 || nomorTesDari(p.judul) !== null) && Date.parse(p.dikirim) >= berangkat)
+  const ditahan = (hasil?.menunggu ?? []).some((p) => p.judul === JUDUL_TRYOUT_1)
+  return terkirim || ditahan ? '/umum/persiapan' : null
+}
+
+/** Punya hasil try out lain, tetapi belum Try Out 1 Matematika. */
+export async function pernahTryOutLain(kode: string): Promise<boolean> {
+  return ((await hasilTryout(kode))?.paket ?? []).length > 0
+}
+
+export interface TryOutBerjalan {
+  dijawab: number
+  jumlahSoal: number
+  sisaMenit: number
+}
+
+/** Try Out 1 yang sudah dimulai, belum dikirim, dan waktunya masih ada; null bila tidak ada (atau gagal dibaca: anak tetap bisa mulai). */
+export async function tryOut1Berjalan(kode: string): Promise<TryOutBerjalan | null> {
+  try {
+    const admin = createAdminClient()
+    const { data } = await admin
+      .from('attempts')
+      .select('started_at,answers(count),quizzes!inner(title,settings,questions(count)),learners!inner(access_code)')
+      .eq('learners.access_code', kode)
+      .eq('quizzes.title', JUDUL_TRYOUT_1)
+      .is('submitted_at', null)
+      .order('started_at', { ascending: false })
+      .limit(1)
+      .maybeSingle()
+    const a = data as unknown as { started_at: string; answers: { count: number }[]; quizzes: { settings: { time_limit_minutes?: number | null } | null; questions: { count: number }[] } } | null
+    const batas = a?.quizzes.settings?.time_limit_minutes
+    if (!a || !batas) return null
+    const sisaMenit = Math.floor((Date.parse(a.started_at) + batas * 60_000 - Date.now()) / 60_000)
+    return sisaMenit > 0 ? { dijawab: a.answers[0]?.count ?? 0, jumlahSoal: a.quizzes.questions[0]?.count ?? 0, sisaMenit } : null
+  } catch {
+    return null
+  }
+}
+
 /** Tautan langsung ke Try Out 1; daftar try out bila paketnya sedang tidak terbit. */
 export async function tautanTryOut1(kode: string): Promise<string> {
   const { data } = await createAdminClient().from('quizzes').select('share_code').eq('title', JUDUL_TRYOUT_1).eq('kind', 'tryout').eq('status', 'published').limit(1).maybeSingle()
@@ -95,7 +154,7 @@ export async function nilaiDanSimpan(kode: string, sesiId: string, butirId: stri
   })
   // Jangan menampilkan benar/salah untuk jawaban yang tidak tersimpan: layar meminta anak mengirim ulang.
   if (error) return null
-  return { benar, kunci: teksKunci(b.type, b.correct_answer), kunciAsli: b.correct_answer, pembahasan: bersihkanPembahasan(b.explanation) }
+  return { benar, sebagian: benar ? null : bagianTepat(b.type, b.correct_answer, jawaban), kunci: teksKunci(b.type, b.correct_answer), kunciAsli: b.correct_answer, pembahasan: bersihkanPembahasan(b.explanation) }
 }
 
 export async function catatAlasan(kode: string, sesiId: string, butirId: string, alasan: string): Promise<void> {
@@ -158,6 +217,9 @@ export interface RingkasanAnak {
   kode: string
   r: RingkasanRencana
   contoh: { bisa: ContohSoal | null; belum: ContohSoal | null }
+  /** Tanggal rencananya diracik (WIB). */
+  dibuat: string
+  berhentiBimbel: string | null
 }
 
 async function ringkasanAnak(anak: Anak | null, hasilDari: (kode: string) => Promise<HasilTryout>): Promise<RingkasanAnak | null> {
@@ -171,7 +233,7 @@ async function ringkasanAnak(anak: Anak | null, hasilDari: (kode: string) => Pro
     contohSoal(rencana, st),
     susunCekAkhir(sumberSupabase, anak.learnerId, hariKe, hitungWaktu(mulai, tanggalTka, hariIni).hariLagi),
   ])
-  return { nama: anak.nama, kode: anak.kode, r: susunRingkasan({ hariKe, mulai, tanggalTka, trialSampai, sesi, jawab, hasil, statik: st, cekAkhir, hariIni }), contoh }
+  return { nama: anak.nama, kode: anak.kode, r: susunRingkasan({ hariKe, mulai, tanggalTka, trialSampai, belumMulai: rencana.menunggu_mulai, siswaBimbel: anak.siswaBimbel, buktiDikirim: !!rencana.bukti_dikirim_pada, sesi, jawab, hasil, statik: st, cekAkhir, hariIni }), contoh, dibuat: tanggalWibIso(rencana.dibuat_pada), berhentiBimbel: rencana.berhenti_bimbel_pada }
 }
 
 /** Untuk halaman orang tua: ringkasan kemajuan pemilik kode yang rencananya aktif atau dijeda. Hanya membaca. */
@@ -192,6 +254,10 @@ export type PosisiAnak = Posisi & {
   terakhir: Map<string, boolean[]>
   mulai: string | null
   tanggalTka: string | null
+  /** Belum ada latihan yang dikerjakan: langkahnya ditampilkan tanpa tanggal. */
+  belumMulai: boolean
+  /** Tanggal WIB Try Out 1 dikirim. */
+  tryOut1Pada: string
 }
 
 /**
@@ -233,6 +299,8 @@ export async function muatPosisi(kode: string): Promise<PosisiAnak | null> {
     nilaiTes,
     prasyarat: new Map([...st.prasyarat].map(([k, v]) => [k, [...v]])),
     mulai: rencana?.mulai ?? null,
+    belumMulai: rencana?.menunggu_mulai ?? false,
+    tryOut1Pada: tanggalWibIso(awal.dikirim),
     tanggalTka: rencana?.tanggal_tka ?? null,
   }
 }

@@ -20,7 +20,7 @@ export function wajib<T>(h: { data: T; error: { message: string } | null }, apa:
 }
 
 const KOLOM_ANAK =
-  'id,name,access_code,tka_rencana(id,status,hari_ke,mulai,tanggal_tka,trial_sampai,dibuat_pada,' +
+  'id,name,access_code,profiles!learners_profile_id_fkey(role,is_active),tka_rencana(id,status,hari_ke,mulai,tanggal_tka,trial_sampai,dibuat_pada,menunggu_mulai,bukti_dikirim_pada,berhenti_bimbel_pada,' +
   'tka_sesi_harian(id,hari_ke,jenis,butir_ids,alasan,selesai_pada,tka_jawaban(sesi_id,butir_id,benar,alasan_salah,dijawab_pada)))'
 
 type BarisRencana = Omit<Rencana, 'sesi' | 'jawab'> & { tka_sesi_harian: (BarisSesi & { tka_jawaban: BarisJawab[] })[] }
@@ -36,12 +36,13 @@ async function bacaAnak(kolom: 'access_code' | 'id', nilai: string): Promise<Ana
     .eq('tka_rencana.mapel', MAPEL)
     .in('tka_rencana.status', ['aktif', 'jeda'])
     .maybeSingle(), 'Peserta')
-  const l = data as unknown as { id: string; name: string; access_code: string | null; tka_rencana: BarisRencana[] } | null
+  const l = data as unknown as { id: string; name: string; access_code: string | null; profiles: { role: string; is_active: boolean } | null; tka_rencana: BarisRencana[] } | null
   if (!l) return null
   return {
     learnerId: l.id,
     nama: l.name,
     kode: l.access_code,
+    siswaBimbel: l.profiles?.role === 'student' && l.profiles.is_active,
     rencana: l.tka_rencana
       .map(({ tka_sesi_harian: sesi, ...r }) => ({
         ...r,
@@ -205,6 +206,10 @@ export const sumberSupabase: Sumber = {
     }), 'Sesi baru')
     if (!id) throw new Error('Sesi baru gagal disimpan')
     return id as string
+  },
+  async ubahSesi(id, butirIds, alasan) {
+    const { error } = await createAdminClient().from('tka_sesi_harian').update({ butir_ids: butirIds, alasan }).eq('id', id)
+    if (error) throw new Error(`Sesi pertama gagal dipendekkan: ${error.message}`)
   },
   async bacaSesi(id) {
     return wajib(await createAdminClient().from('tka_sesi_harian').select('id,hari_ke,jenis,butir_ids,alasan,selesai_pada').eq('id', id).maybeSingle(), 'Sesi baru') as BarisSesi | null

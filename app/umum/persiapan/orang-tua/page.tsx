@@ -4,10 +4,11 @@ import IsiSoal from '@/components/belajar/IsiSoal'
 import { tanpaPenandaPertanyaan } from '@/lib/belajar/teks-soal'
 import { tautanWaAdmin } from '@/lib/kontak'
 import { muatPosisi, ringkasanDariKode } from '@/lib/persiapan-tka/data'
-import { tanggalPanjang, trialHabis } from '@/lib/persiapan-tka/trial'
+import { LAMA_TRIAL_HARI, masihPerluTawaran, tanggalPanjang, trialHabis } from '@/lib/persiapan-tka/trial'
 import { KARTU_TEKAN } from '@/components/ui/desain'
 import { tanggalWib } from '@/lib/tryout/paket'
 import { umumContext } from '@/lib/umum'
+import { rencanaRingkas } from '@/lib/persiapan-tka/peta'
 import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 import { namaTes } from '@/lib/persiapan-tka/judul-tes'
 
@@ -31,6 +32,7 @@ export default async function UntukOrangTua() {
   }
   const r = data.r
   const habis = trialHabis(r.trialSampai, tanggalWib(new Date()))
+  const adaTawaran = masihPerluTawaran(r.hariLagi)
   const absen = r.hariTerlewat
   // TKA sudah lewat: catatannya tetap, ajakan berlatih dan daftar topik tidak lagi relevan.
   const lewat = r.hariLagi !== null && r.hariLagi < 0
@@ -59,12 +61,27 @@ export default async function UntukOrangTua() {
         {r.hariLagi !== null && r.hariLagi > 0 && <p className="mt-1 text-sm font-semibold text-slate-600">{r.hariLagi} hari lagi menuju TKA</p>}
       </div>
 
-      {r.trialSampai && (r.hariLagi === null || r.hariLagi > 0) && (
+      {r.belumMulai && !r.siswaBimbel && !lewat && (
+        <Kartu className="space-y-2">
+          <p className="text-base font-extrabold text-slate-900">Gratis {LAMA_TRIAL_HARI} hari sejak latihan pertama</p>
+          <p className="text-base leading-relaxed text-slate-700">Masa gratisnya belum berjalan. Sesudah itu latihannya berhenti sendiri, tanpa tagihan bila tidak dilanjutkan.</p>
+        </Kartu>
+      )}
+
+      {r.trialSampai && r.buktiDikirim && adaTawaran && (
+        <Kartu className="space-y-2">
+          <p className="text-base font-extrabold text-slate-900">Pembayaran sedang kami periksa</p>
+          <p className="text-base leading-relaxed text-slate-700">Tidak perlu membayar lagi. Kami kabari lewat WhatsApp begitu paketnya aktif.</p>
+          <Link href="/umum/persiapan/bayar" className="flex min-h-11 items-center text-base font-bold text-tera-tua underline underline-offset-4">Buktinya belum terkirim?</Link>
+        </Kartu>
+      )}
+
+      {r.trialSampai && !r.buktiDikirim && adaTawaran && (
         <Kartu className="space-y-3">
           <p className="text-base font-extrabold text-slate-900">{habis ? 'Masa coba gratis sudah selesai' : `Coba gratis sampai ${tanggalPanjang(r.trialSampai)}`}</p>
           <p className="text-base leading-relaxed text-slate-700">{habis ? 'Latihan baru berhenti, catatannya tetap bisa dibuka.' : 'Sesudah itu latihannya berhenti sendiri.'} Tidak ada tagihan bila tidak dilanjutkan. Paket ini khusus Matematika.</p>
           <Link href="/umum/persiapan/bayar" className={`flex min-h-12 items-center justify-center px-5 py-2.5 text-center text-base font-extrabold text-tera-tua ${KARTU_TEKAN}`}>
-            Lanjut sampai TKA: biaya dan cara bayar
+            Lanjut Sampai TKA: Biaya Dan Cara Bayar
           </Link>
         </Kartu>
       )}
@@ -79,7 +96,7 @@ export default async function UntukOrangTua() {
             {kini !== null ? (
               <p className="flex justify-between gap-3 py-2"><span>{namaTes(posisi?.nomorTes ?? 1)}</span><span className="font-extrabold tabular-nums">{kini} dari 100</span></p>
             ) : (
-              <p className="py-2 text-sm leading-relaxed text-slate-700">Pembandingnya, {namaTes(1)}, terbuka setelah sekitar empat minggu latihan.</p>
+              <p className="py-2 text-sm leading-relaxed text-slate-700">{r.tanggalTka && rencanaRingkas(r.mulai, r.tanggalTka) ? 'Pembandingnya, try out terakhir, terbuka sekitar dua minggu sebelum TKA.' : `Pembandingnya, ${namaTes(1)}, terbuka setelah sekitar empat minggu latihan.`}</p>
             )}
           </div>
         </Kartu>
@@ -124,10 +141,10 @@ export default async function UntukOrangTua() {
       )}
 
       <a href={`https://wa.me/?text=${encodeURIComponent(pesan)}`} target="_blank" rel="noopener noreferrer" className="tebing flex min-h-12 w-full items-center justify-center rounded-xl bg-green-700 px-5 py-3 text-center text-base font-extrabold text-white" style={{ ['--tebing' as string]: '#14532d' }}>
-        Bagikan ringkasan lewat WhatsApp
+        Bagikan Ringkasan Lewat WhatsApp
       </a>
       <a href={tautanWaAdmin(`Halo Bimbel Tera, saya orang tua ${nama} (kode peserta ${kode}). Saya ingin bertanya tentang latihan ${NAMA_PRODUK}.`)} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center justify-center text-base font-bold text-tera-tua underline underline-offset-4">
-        Tanya admin
+        Tanya Admin
       </a>
     </div>
   )

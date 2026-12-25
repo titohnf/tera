@@ -34,6 +34,7 @@ export type NamaIkon3D =
   | 'laptop'
   | 'graduation-cap'
   | 'star'
+  | 'kalender'
 
 /** Ikon sebuah golongan mapel. */
 export const IKON_GOLONGAN: Record<GolonganMapel, NamaIkon3D> = {
@@ -56,7 +57,7 @@ export const IKON_GOLONGAN: Record<GolonganMapel, NamaIkon3D> = {
 }
 
 /** Ikon yang digambar sendiri (SVG), bukan dari Fluent Emoji (PNG). */
-const IKON_SVG = new Set<NamaIkon3D>(['layar-360'])
+const IKON_SVG = new Set<NamaIkon3D>(['layar-360', 'kalender'])
 
 export default function Ikon3D({
   nama,

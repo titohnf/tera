@@ -6,9 +6,13 @@
 import type { TopikPosisi } from './posisi'
 
 export interface FasePeta {
-  no: 1 | 2 | 3 | 4
+  no: number
   judul: string
   isi: string
+  /** Lamanya dalam kata, untuk layar yang belum boleh menyebut tanggal (latihan pertama belum dikerjakan). */
+  rentang: string
+  /** Try out di ujung fase ini: 1 = Try Out 2, 2 = Try Out 3. */
+  tes?: 1 | 2
   /** Tanggal "YYYY-MM-DD", inklusif. */
   dari: string
   sampai: string
@@ -20,21 +24,44 @@ const hari = (t: string) => {
 }
 export const tambahHari = (t: string, n: number) => new Date(hari(t) + n * 86400000).toISOString().slice(0, 10)
 
+/** Fase tenang dimulai H-11. */
+const HARI_TENANG = 11
+/** Kurang dari ini, empat fase tidak muat: dipakai rencana ringkas. */
+export const HARI_RENCANA_PENUH = 28 + HARI_TENANG + 1
+
+/** Apakah waktunya terlalu pendek untuk rencana empat langkah (Try Out 2 tidak sempat dikerjakan). */
+export const rencanaRingkas = (mulai: string, tanggalTka: string) => (hari(tanggalTka) - hari(mulai)) / 86400000 < HARI_RENCANA_PENUH
+
+const lama = (n: number) => (n % 7 === 0 ? `${n / 7} minggu` : `${n} hari`)
+const TENANG = 'Tanpa topik baru, dan latihannya makin ringan.'
+
 export function susunFase(mulai: string, tanggalTka: string): FasePeta[] {
+  const akhir = tambahHari(tanggalTka, -1)
+  const tenangDari = tambahHari(tanggalTka, -HARI_TENANG)
+  if (rencanaRingkas(mulai, tanggalTka)) {
+    // Sisa waktu sebelum fase tenang dibagi kira-kira 60 : 40. Fase yang tidak kebagian hari tidak ditulis.
+    const sisa = Math.max(0, Math.round((hari(tenangDari) - hari(mulai)) / 86400000))
+    const satu = Math.ceil(sisa * 0.55)
+    const dua = sisa - satu
+    const fase: Omit<FasePeta, 'no'>[] = []
+    if (satu > 0) fase.push({ judul: 'Menguatkan yang paling perlu', isi: 'Kita mulai dari topik yang paling kamu perlukan.', rentang: `${lama(satu)} pertama`, dari: mulai, sampai: tambahHari(mulai, satu - 1) })
+    if (dua > 0) fase.push({ judul: 'Latihan soal format TKA', isi: 'Makin sering bertemu bentuk soal seperti di TKA.', rentang: `${lama(dua)} berikutnya`, tes: 2, dari: tambahHari(mulai, satu), sampai: tambahHari(tenangDari, -1) })
+    fase.push({ judul: 'Tenang menuju TKA', isi: TENANG, rentang: sisa > 0 ? 'Sekitar 10 hari terakhir' : 'Sampai hari TKA', dari: sisa > 0 ? tenangDari : mulai, sampai: akhir })
+    return fase.map((f, i) => ({ no: i + 1, ...f }))
+  }
   const f2dari = tambahHari(mulai, 14)
-  const f4dari = tambahHari(tanggalTka, -11)
   return [
-    { no: 1, judul: 'Menguatkan dasar', isi: 'Kita mulai dari dasar yang dipakai di banyak soal.', dari: mulai, sampai: tambahHari(f2dari, -1) },
-    { no: 2, judul: 'Membuka topik lanjutan', isi: 'Topik baru dibuka satu per satu setelah dasarnya kuat.', dari: f2dari, sampai: tambahHari(mulai, 27) },
-    { no: 3, judul: 'Latihan soal format TKA', isi: 'Makin sering bertemu bentuk soal seperti di TKA.', dari: tambahHari(mulai, 28), sampai: tambahHari(f4dari, -1) },
-    { no: 4, judul: 'Tenang menuju TKA', isi: 'Tanpa topik baru, dan latihannya makin ringan.', dari: f4dari, sampai: tambahHari(tanggalTka, -1) },
+    { no: 1, judul: 'Menguatkan dasar', isi: 'Kita mulai dari dasar yang dipakai di banyak soal.', rentang: '2 minggu pertama', dari: mulai, sampai: tambahHari(f2dari, -1) },
+    { no: 2, judul: 'Membuka topik lanjutan', isi: 'Topik baru dibuka satu per satu setelah dasarnya kuat.', rentang: '2 minggu berikutnya', tes: 1, dari: f2dari, sampai: tambahHari(mulai, 27) },
+    { no: 3, judul: 'Latihan soal format TKA', isi: 'Makin sering bertemu bentuk soal seperti di TKA.', rentang: 'Sampai menjelang TKA', tes: 2, dari: tambahHari(mulai, 28), sampai: tambahHari(tenangDari, -1) },
+    { no: 4, judul: 'Tenang menuju TKA', isi: TENANG, rentang: 'Sekitar 10 hari terakhir', dari: tenangDari, sampai: akhir },
   ]
 }
 
 /** Nomor fase yang sedang berjalan pada `hariIni` (sebelum rencana mulai = 1, sesudahnya = 4). */
 export function faseSekarang(fase: readonly FasePeta[], hariIni: string): number {
   for (const f of fase) if (hariIni <= f.sampai) return f.no
-  return 4
+  return fase.length
 }
 
 export interface TopikMenunggu {

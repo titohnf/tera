@@ -18,11 +18,12 @@ const BAGIAN: [string, string[]][] = [
     'Satu kode peserta dipakai untuk satu anak. Simpan kodenya dan jangan dibagikan ke orang lain.',
   ]],
   ['Masa coba gratis', [
-    `Latihan bisa dicoba gratis selama ${LAMA_TRIAL_HARI} hari sejak paket latihannya dimulai.`,
+    `Latihan bisa dicoba gratis selama ${LAMA_TRIAL_HARI} hari, dihitung sejak anak mengerjakan latihan harian pertamanya.`,
     'Setelah masa coba selesai, latihan berhenti sendiri. Tidak ada tagihan otomatis.',
   ]],
   ['Pembayaran', [
     ...(HARGA_PAKET === null ? [] : [`Harga paket Matematika SD ${rupiah(HARGA_PAKET)}, dibayar sekali dan berlaku sampai TKA.`]),
+    `${NAMA_PRODUK} gratis selama anak masih menjadi siswa Bimbel Tera.`,
     'Pembayaran lewat QRIS atau transfer bank. Paket dilanjutkan setelah admin memeriksa pembayarannya.',
     'Pembayaran tidak dapat dikembalikan. Pastikan anak cocok dengan latihannya selama masa coba gratis.',
   ]],

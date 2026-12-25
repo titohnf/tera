@@ -254,9 +254,18 @@ button:active > .relative > .misi-simpul, button:active .misi-simpul { transform
 }
 .tka-muncul { animation: tka-muncul 380ms ease-out backwards; }
 .tka-naik { animation: tka-naik 320ms ease-out backwards; }
+@keyframes tka-aduk {
+  0%, 100% { transform: rotate(-10deg); }
+  50% { transform: rotate(12deg); }
+}
+@keyframes tka-lompat {
+  50% { transform: translateY(-10px); }
+}
+.tka-sendok { transform-box: fill-box; transform-origin: 20% 90%; animation: tka-aduk 1.2s ease-in-out infinite; }
+.tka-simbol { animation: tka-lompat 1.2s ease-in-out infinite; }
 .tka-tabur { position: absolute; top: 0; width: 8px; height: 12px; opacity: 0; animation: tka-tabur 1.7s ease-in; }
 @media (prefers-reduced-motion: reduce) {
-  .tka-muncul, .tka-naik { animation: none; }
+  .tka-muncul, .tka-naik, .tka-sendok, .tka-simbol { animation: none; }
   .tka-tabur { display: none; }
 }
 

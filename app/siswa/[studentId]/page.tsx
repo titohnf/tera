@@ -12,6 +12,8 @@ import {
   BarisMateri,
   BarisMisi,
   BarisMisiData,
+  BarisSiapTka,
+  BarisSiapTkaData,
   BarisTryOut,
   BarisTryOutData,
   HeroSiswa,
@@ -59,6 +61,11 @@ export default async function BerandaSiswa({ params }: { params: Promise<{ stude
       </Suspense>
 
       <div className="space-y-3">
+        {kelas === 'Kelas 6' && (
+          <Suspense fallback={<BarisSiapTka studentId={studentId} />}>
+            <BarisSiapTkaData studentId={studentId} learnerIdP={learnerIdP} />
+          </Suspense>
+        )}
         <Suspense fallback={<BarisLatihan studentId={studentId} />}>
           <BarisLatihanData studentId={studentId} tugasP={tugasP} />
         </Suspense>

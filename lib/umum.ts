@@ -37,7 +37,7 @@ export interface KonteksUmum {
    * dan Latihan, Misi, serta Materi dibuka dengan masuk lewat email.
    */
   punyaAkun: boolean
-  /** Id profil siswa bimbel pemilik kode ini, atau null (peserta luar, atau pelanggan mandiri). */
+  /** Id profil siswa bimbel AKTIF pemilik kode ini, atau null (peserta luar, pelanggan mandiri, atau yang sudah berhenti bimbel). */
   studentId: string | null
 }
 
@@ -71,10 +71,10 @@ export const umumContext = cache(async (): Promise<KonteksUmum> => {
 
 async function bacaAkun(kode: string): Promise<{ profilId: string | null; siswa: boolean }> {
   // Nama hubungannya wajib disebut: `learners` dan `profiles` terhubung lewat lebih dari satu jalan.
-  const { data, error } = await createAdminClient().from('learners').select('profile_id,profiles!learners_profile_id_fkey(role)').eq('access_code', kode).maybeSingle()
+  const { data, error } = await createAdminClient().from('learners').select('profile_id,profiles!learners_profile_id_fkey(role,is_active)').eq('access_code', kode).maybeSingle()
   if (error) console.error('Akun pemilik kode gagal dibaca:', error.message)
-  const l = data as unknown as { profile_id: string | null; profiles: { role: string } | null } | null
-  return { profilId: l?.profile_id ?? null, siswa: l?.profiles?.role === 'student' }
+  const l = data as unknown as { profile_id: string | null; profiles: { role: string; is_active: boolean } | null } | null
+  return { profilId: l?.profile_id ?? null, siswa: l?.profiles?.role === 'student' && l.profiles.is_active }
 }
 
 /**

@@ -1,9 +1,10 @@
 'use server'
 
-import { cookies } from 'next/headers'
+import { cookies, headers } from 'next/headers'
 import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/server-admin'
+import { diTka } from '@/lib/tampilan'
 import { COOKIE_KODE, opsiCookieKode } from '@/lib/umum'
 import { periksaKode, type HasilKode } from '@/lib/tryout/batas-kode'
 
@@ -22,12 +23,14 @@ async function masukSebagaiAkunSekali(kode: string): Promise<string | null> {
   const { data: l } = await admin.from('learners').select('profile_id').eq('access_code', kode).maybeSingle()
   const profilId = (l as { profile_id: string | null } | null)?.profile_id
   if (!profilId) return null
-  const { data: profil } = await admin.from('profiles').select('role').eq('id', profilId).single()
-  const peran = (profil as { role: string } | null)?.role
+  const { data: profil } = await admin.from('profiles').select('role, is_active').eq('id', profilId).single()
+  const { role: peran, is_active: aktif } = (profil ?? {}) as { role?: string; is_active?: boolean }
 
   let akunId: string | null = null
   let tujuan: string | null = null
   if (peran === 'student') {
+    // Sudah berhenti bimbel: orang biasa lagi. Ia masuk lewat cookie kode, dan riwayatnya tetap karena kodenya sama.
+    if (!aktif) return null
     const { data: keluarga } = await admin.from('family_students').select('family_id').eq('student_id', profilId).order('created_at').limit(1)
     akunId = (keluarga as { family_id: string }[] | null)?.[0]?.family_id ?? null
     tujuan = `/siswa/${profilId}`
@@ -92,6 +95,10 @@ export async function masukDenganKode(formData: FormData): Promise<void> {
   // untuk tombol Kembali ke Beranda Try Out; tanpanya anak yang masuk lewat akun keluarga bisa
   // jatuh ke layar masuk Sora yang lama setelah selesai mengerjakan satu mata pelajaran.
   ;(await cookies()).set(COOKIE_KODE, kode, opsiCookieKode)
+  // Alamat SiapTKA khusus TKA: siswa bimbel pun langsung ke SiapTKA. Pintu bimbelnya tetap di sora.
+  const h = await headers()
+  const { data: pemilik } = diTka(h.get('x-forwarded-host') ?? h.get('host')) ? await createAdminClient().from('learners').select('profiles!learners_profile_id_fkey(role)').eq('access_code', kode).maybeSingle() : { data: null }
+  if ((pemilik as unknown as { profiles: { role: string } | null } | null)?.profiles?.role === 'student') redirect('/umum')
   const tujuanAkun = await masukSebagaiAkun(kode)
   if (tujuanAkun) redirect(tujuanAkun)
   redirect('/umum')

@@ -99,8 +99,13 @@ export interface RingkasanRencana {
   soalBenar: number
   /** Yang bertambah hari ini; kosong bila hari ini belum ada jawaban atau tidak ada yang berubah. */
   kabar: KabarTampil[]
-  /** Hari terakhir masa gratis (YYYY-MM-DD); null bila paket penuh. */
+  /** Hari terakhir masa gratis (YYYY-MM-DD); null bila paket penuh, siswa bimbel, atau latihan pertamanya belum dikerjakan. */
   trialSampai: string | null
+  /** Latihan pertama belum dikerjakan: 14 hari gratisnya belum dihitung. */
+  belumMulai: boolean
+  siswaBimbel: boolean
+  /** Bukti bayar sudah dikirim, menunggu diperiksa admin. */
+  buktiDikirim: boolean
   /** Tes Perkembangan (soal baru paralel Try Out 1) yang sedang waktunya dan sudah diterbitkan admin. */
   cekAkhir: CekAkhirTampil[]
 }
@@ -109,6 +114,10 @@ export type Keadaan =
   | { jenis: 'tanpa_rencana' }
   | { jenis: 'belum_ada_hasil' }
   | { jenis: 'jeda' }
+  /** Try Out 1 sudah dikirim, tetapi hasilnya belum dibuka admin. */
+  | { jenis: 'hasil_ditahan' }
+  /** Rencana sudah diracik dan latihan pertamanya baru dibuka besok. */
+  | { jenis: 'menunggu_besok'; ringkasan: RingkasanRencana; butir: ButirTampil[] }
   | { jenis: 'tes_menunggu'; ringkasan: RingkasanRencana }
   | { jenis: 'habis'; ringkasan: RingkasanRencana }
   | { jenis: 'tamat'; ringkasan: RingkasanRencana }
@@ -118,6 +127,8 @@ export type Keadaan =
 
 export interface HasilJawaban {
   benar: boolean
+  /** Soal berjawaban lebih dari satu yang sebagian sudah tepat; null bila benar semua atau belum ada yang tepat. */
+  sebagian: { tepat: number; dari: number } | null
   kunci: string
   /** Kunci mentah untuk menandai pilihan yang benar; baru dikirim SESUDAH anak menjawab. */
   kunciAsli: unknown

@@ -110,12 +110,12 @@ function FormLogin({ tampilan, hrefLawan, daftar, tka }: { tampilan: Tampilan; h
               <p className="rounded-xl bg-red-50 px-4 py-3 text-base font-semibold text-red-700">Sambungan sedang terganggu. Kodemu belum diperiksa, coba masuk lagi.</p>
             )}
             {galatKode && (
-              <p className="rounded-xl bg-red-50 px-4 py-3 text-base font-semibold text-red-700">Kode tidak dikenal. Periksa lagi kodenya, atau tanya tutor.</p>
+              <p className="rounded-xl bg-red-50 px-4 py-3 text-base font-semibold text-red-700">Kode tidak dikenal. Periksa lagi kodenya, atau hubungi admin.</p>
             )}
             <TombolMasukKode />
             {daftar && (
               <a href="/coba" className={`flex min-h-12 w-full items-center justify-center px-3 text-center text-base font-extrabold text-tera-tua ${KARTU_TEKAN}`}>
-                Daftar gratis
+                Daftar Gratis
               </a>
             )}
             <p className="text-center text-base text-slate-700">

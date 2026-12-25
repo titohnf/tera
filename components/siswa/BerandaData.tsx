@@ -1,6 +1,8 @@
 import KartuAplikasi from '@/components/apps/KartuAplikasi'
 import KartuMisiHariIni from '@/components/belajar/misi/KartuMisiHariIni'
 import HeroBeranda, { type IsiHero } from '@/components/siswa/HeroBeranda'
+import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
+import { kabarSiapTka, type KabarSiapTka } from '@/lib/persiapan-tka/kabar-sora'
 import { sesiTertunda } from '@/lib/belajar/sesi'
 import { misiAktif } from '@/lib/siswa/misi-aktif'
 import type { TryOutTerdekat } from '@/lib/tryout/terdekat'
@@ -95,6 +97,16 @@ export function BarisTryOut({ studentId, tryOut }: { studentId: string; tryOut?:
       ikon="trophy-bk"
     />
   )
+}
+
+/** Pintu SiapTKA, untuk siswa kelas 6. Alamatnya memasang kode anak, jadi dibuka sebagai tautan biasa. */
+export function BarisSiapTka({ studentId, kabar }: { studentId: string; kabar?: KabarSiapTka }) {
+  return <KartuAplikasi nama={NAMA_PRODUK} teks={kabar?.teks ?? 'Latihan 15 menit sehari menuju TKA.'} href={`/siswa/${studentId}/siaptka`} ikon="kalender" lencana={kabar?.lencana} muatPenuh />
+}
+
+export async function BarisSiapTkaData({ studentId, learnerIdP }: { studentId: string; learnerIdP: Promise<string | null> }) {
+  const learnerId = await learnerIdP
+  return <BarisSiapTka studentId={studentId} kabar={await kabarSiapTka(learnerId)} />
 }
 
 export async function BarisLatihanData({ studentId, tugasP }: { studentId: string; tugasP: Promise<number> }) {
