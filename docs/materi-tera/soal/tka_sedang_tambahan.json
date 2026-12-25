@@ -1,0 +1,743 @@
+[
+ {
+  "topik_id": "AC-25",
+  "bloom_level": 3,
+  "type": "mcq_single",
+  "prompt": "Lantai sebuah aula berbentuk persegi. Lantai itu ditutup rapat dengan 225 ubin persegi yang sama besar. Banyak baris ubin sama dengan banyak ubin di tiap baris.\n\n[pertanyaan]\n\nBanyak ubin di satu baris adalah …",
+  "options": {
+   "choices": [
+    "15",
+    "75",
+    "45",
+    "25"
+   ]
+  },
+  "correct_answer": "15",
+  "explanation": "Banyak baris sama dengan banyak ubin di tiap baris, jadi kita mencari bilangan yang dikali dirinya sendiri hasilnya 225.\n15 × 15 = 225, jadi √225 = 15.\nAda 15 ubin di satu baris. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-25",
+  "bloom_level": 3,
+  "type": "mcq_single",
+  "prompt": "Sebuah kubus besar disusun dari 729 kubus kecil yang sama besar, tanpa rongga.\n\n[pertanyaan]\n\nBanyak kubus kecil di sepanjang satu rusuk kubus besar adalah …",
+  "options": {
+   "choices": [
+    "27",
+    "81",
+    "243",
+    "9"
+   ]
+  },
+  "correct_answer": "9",
+  "explanation": "Panjang, lebar, dan tinggi kubus besar sama, jadi kita mencari bilangan yang dikali tiga kali hasilnya 729.\n9 × 9 × 9 = 729, jadi akar pangkat tiga dari 729 adalah 9.\nAda 9 kubus kecil di satu rusuk. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-25",
+  "bloom_level": 4,
+  "type": "mcq_single",
+  "prompt": "Sari mempunyai 150 kancing. Ia menyusun kancing itu menjadi bentuk persegi penuh yang sebesar mungkin, dengan banyak baris sama dengan banyak kancing di tiap baris.\n\n[pertanyaan]\n\nBanyak kancing yang tersisa adalah …",
+  "options": {
+   "choices": [
+    "29",
+    "6",
+    "0",
+    "12"
+   ]
+  },
+  "correct_answer": "6",
+  "explanation": "Cari bilangan kuadrat terbesar yang tidak lebih dari 150.\n12 × 12 = 144, sedangkan 13 × 13 = 169 sudah terlalu banyak.\nSisa kancing = 150 − 144 = 6. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-25",
+  "bloom_level": 4,
+  "type": "statement_grid",
+  "prompt": "Kebun A dan kebun B berbentuk persegi. Luas kebun A 144 m² dan luas kebun B 36 m².\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Panjang sisi kebun A empat kali panjang sisi kebun B.",
+    "Keliling kebun A dua kali keliling kebun B.",
+    "Jika sisi kebun B ditambah 2 m, luasnya menjadi 64 m²."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "correct_answer": {
+   "answers": [
+    false,
+    true,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "explanation": "Sisi kebun A = √144 = 12 m dan sisi kebun B = √36 = 6 m.\n12 = 2 × 6, jadi sisi A dua kali sisi B, bukan empat kali: pernyataan pertama salah. Yang empat kali adalah luasnya.\nKeliling A = 4 × 12 = 48 m dan keliling B = 4 × 6 = 24 m, jadi dua kali: pernyataan kedua benar.\nSisi B menjadi 6 + 2 = 8 m, luasnya 8 × 8 = 64 m²: pernyataan ketiga benar. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-25",
+  "bloom_level": 4,
+  "type": "mcq_multi",
+  "prompt": "Bu Lina menulis lima hitungan di papan. Murid diminta mencari hitungan yang hasilnya 25.\n\n[pertanyaan]\n\nHitungan manakah yang hasilnya 25?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "10² : 5",
+    "3² + 4²",
+    "√625",
+    "√100 + 10",
+    "5³ : 5"
+   ]
+  },
+  "correct_answer": [
+   "3² + 4²",
+   "√625",
+   "5³ : 5"
+  ],
+  "explanation": "Hitung satu per satu.\n10² : 5 = 100 : 5 = 20.\n3² + 4² = 9 + 16 = 25.\n√625 = 25 karena 25 × 25 = 625.\n√100 + 10 = 10 + 10 = 20.\n5³ : 5 = 125 : 5 = 25. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-25",
+  "bloom_level": 2,
+  "type": "mcq_single",
+  "prompt": "Berapa hasil dari 15²?",
+  "options": {
+   "choices": [
+    "225",
+    "255",
+    "150",
+    "30"
+   ]
+  },
+  "correct_answer": "225",
+  "explanation": "15² artinya 15 × 15.\n15 × 15 = 225. [Sumber soal: Sora (Bank Soal)]",
+  "sumber_soal": "Sora (Bank Soal)"
+ },
+ {
+  "topik_id": "AC-26",
+  "bloom_level": 3,
+  "type": "mcq_single",
+  "prompt": "Selembar karton berbentuk persegi panjang berukuran 40 cm × 25 cm. Di setiap pojoknya dipotong sebuah persegi dengan sisi 5 cm.\n\n[pertanyaan]\n\nLuas karton yang tersisa adalah … cm².",
+  "options": {
+   "choices": [
+    "950",
+    "800",
+    "975",
+    "900"
+   ]
+  },
+  "correct_answer": "900",
+  "explanation": "Luas karton semula = 40 × 25 = 1.000 cm².\nAda 4 pojok, jadi luas yang dipotong = 4 × 5 × 5 = 100 cm².\nSisa = 1.000 − 100 = 900 cm². [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-26",
+  "bloom_level": 3,
+  "type": "mcq_single",
+  "prompt": "Sebuah papan nama berbentuk jajargenjang. Panjang alasnya 18 cm dan tingginya 7 cm.\n\n[pertanyaan]\n\nLuas papan nama itu adalah … cm².",
+  "options": {
+   "choices": [
+    "25",
+    "126",
+    "50",
+    "63"
+   ]
+  },
+  "correct_answer": "126",
+  "explanation": "Luas jajargenjang = alas × tinggi.\n18 × 7 = 126 cm².\nTidak dibagi 2, karena yang dibagi 2 adalah luas segitiga. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-26",
+  "bloom_level": 3,
+  "type": "mcq_multi",
+  "prompt": "Dimas mempunyai kawat sepanjang 24 cm. Seluruh kawat dibentuk menjadi satu bangun datar tanpa sisa.\n\n[pertanyaan]\n\nBangun manakah yang dapat dibuat Dimas?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Persegi dengan sisi 6 cm",
+    "Persegi panjang 6 cm × 4 cm",
+    "Persegi panjang 8 cm × 4 cm",
+    "Segitiga sama sisi dengan sisi 8 cm",
+    "Persegi dengan sisi 4 cm"
+   ]
+  },
+  "correct_answer": [
+   "Persegi dengan sisi 6 cm",
+   "Persegi panjang 8 cm × 4 cm",
+   "Segitiga sama sisi dengan sisi 8 cm"
+  ],
+  "explanation": "Panjang kawat sama dengan keliling bangun, jadi kelilingnya harus 24 cm.\nPersegi sisi 6 cm: 4 × 6 = 24 cm.\nPersegi panjang 6 cm × 4 cm: 2 × (6 + 4) = 20 cm. Yang 24 adalah luasnya, bukan kelilingnya.\nPersegi panjang 8 cm × 4 cm: 2 × (8 + 4) = 24 cm.\nSegitiga sama sisi 8 cm: 3 × 8 = 24 cm.\nPersegi sisi 4 cm: 4 × 4 = 16 cm. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-26",
+  "bloom_level": 4,
+  "type": "statement_grid",
+  "prompt": "Sebuah taman berbentuk persegi dengan sisi 12 m. Di sekeliling bagian luar taman dibuat jalan selebar 1 m, sehingga tepi luar jalan juga berbentuk persegi.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Luas taman tanpa jalan adalah 144 m².",
+    "Keliling tepi luar jalan adalah 56 m.",
+    "Luas jalan adalah 48 m²."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "correct_answer": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "explanation": "Luas taman = 12 × 12 = 144 m²: benar.\nJalan menambah 1 m di kiri dan 1 m di kanan, jadi sisi luarnya 12 + 2 = 14 m. Kelilingnya 4 × 14 = 56 m: benar.\nLuas jalan = 14 × 14 − 12 × 12 = 196 − 144 = 52 m², bukan 48 m²: salah. Keempat pojok jalan juga dihitung. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-26",
+  "bloom_level": 4,
+  "type": "mcq_single",
+  "prompt": "Kertas berbentuk belah ketupat mempunyai diagonal 16 cm dan 12 cm. Kertas itu dipotong tepat di kedua diagonalnya sehingga menjadi 4 segitiga yang sama besar.\n\n[pertanyaan]\n\nLuas satu segitiga adalah … cm².",
+  "options": {
+   "choices": [
+    "48",
+    "96",
+    "192",
+    "24"
+   ]
+  },
+  "correct_answer": "24",
+  "explanation": "Luas belah ketupat = 16 × 12 : 2 = 96 cm².\nLuas satu segitiga = 96 : 4 = 24 cm². [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-26",
+  "bloom_level": 2,
+  "type": "mcq_single",
+  "prompt": "Sebuah ubin berbentuk persegi dengan sisi 9 cm. Berapa cm keliling ubin itu?",
+  "options": {
+   "choices": [
+    "45",
+    "36",
+    "18",
+    "81"
+   ]
+  },
+  "correct_answer": "36",
+  "explanation": "Keliling persegi = 4 × sisi.\n4 × 9 = 36 cm. [Sumber soal: Sora (Bank Soal)]",
+  "sumber_soal": "Sora (Bank Soal)"
+ },
+ {
+  "topik_id": "AC-26",
+  "bloom_level": 2,
+  "type": "mcq_single",
+  "prompt": "Sebuah spanduk berbentuk persegi panjang berukuran 12 dm × 5 dm. Berapa dm² luas spanduk itu?",
+  "options": {
+   "choices": [
+    "120",
+    "60",
+    "17",
+    "34"
+   ]
+  },
+  "correct_answer": "60",
+  "explanation": "Luas persegi panjang = panjang × lebar.\n12 × 5 = 60 dm². [Sumber soal: Sora (Bank Soal)]",
+  "sumber_soal": "Sora (Bank Soal)"
+ },
+ {
+  "topik_id": "AC-27",
+  "bloom_level": 3,
+  "type": "mcq_single",
+  "prompt": "Sebuah hiasan dinding berbentuk jajargenjang. Luasnya 135 cm² dan tingginya 9 cm.\n\n[pertanyaan]\n\nPanjang alas hiasan itu adalah … cm.",
+  "options": {
+   "choices": [
+    "126",
+    "144",
+    "30",
+    "15"
+   ]
+  },
+  "correct_answer": "15",
+  "explanation": "Luas jajargenjang = alas × tinggi, jadi alas = luas : tinggi.\n135 : 9 = 15 cm. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-27",
+  "bloom_level": 3,
+  "type": "mcq_single",
+  "prompt": "Sebuah taplak berbentuk persegi mempunyai luas 81 dm². Seluruh tepi taplak akan dipasangi renda.\n\n[pertanyaan]\n\nPanjang renda yang dibutuhkan paling sedikit adalah … dm.",
+  "options": {
+   "choices": [
+    "18",
+    "324",
+    "36",
+    "9"
+   ]
+  },
+  "correct_answer": "36",
+  "explanation": "Cari sisi taplak dulu: 9 × 9 = 81, jadi sisinya 9 dm.\nPanjang renda sama dengan keliling taplak = 4 × 9 = 36 dm. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-27",
+  "bloom_level": 3,
+  "type": "statement_grid",
+  "prompt": "Sebuah segitiga mempunyai luas 60 cm² dan panjang alas 15 cm.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Tinggi segitiga itu 8 cm.",
+    "Segitiga lain dengan alas 15 cm dan tinggi 4 cm juga luasnya 60 cm².",
+    "Persegi panjang yang luasnya 60 cm² dan panjangnya 15 cm mempunyai lebar 4 cm."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "correct_answer": {
+   "answers": [
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "explanation": "Tinggi segitiga = 2 × luas : alas = 2 × 60 : 15 = 8 cm: benar.\nSegitiga dengan alas 15 cm dan tinggi 4 cm luasnya 15 × 4 : 2 = 30 cm²: salah.\nLebar persegi panjang = 60 : 15 = 4 cm: benar. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-27",
+  "bloom_level": 4,
+  "type": "mcq_single",
+  "prompt": "Dinding seluas 24 m² akan ditutup kertas dinding yang lebarnya 50 cm. Kertas dipasang rapat, tidak bertumpuk, dan tidak ada yang terbuang.\n\n[pertanyaan]\n\nPanjang kertas dinding yang dibutuhkan adalah … m.",
+  "options": {
+   "choices": [
+    "48",
+    "480",
+    "12",
+    "24"
+   ]
+  },
+  "correct_answer": "48",
+  "explanation": "Samakan satuannya: 50 cm = 0,5 m.\nPanjang = luas : lebar = 24 : 0,5 = 48 m.\nPeriksa: 48 × 0,5 = 24 m². [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-27",
+  "bloom_level": 4,
+  "type": "mcq_single",
+  "prompt": "Sebuah meja berbentuk trapesium mempunyai luas 84 dm². Panjang dua sisi yang sejajar adalah 9 dm dan 12 dm.\n\n[pertanyaan]\n\nJarak antara kedua sisi sejajar itu adalah … dm.",
+  "options": {
+   "choices": [
+    "8",
+    "7",
+    "16",
+    "4"
+   ]
+  },
+  "correct_answer": "8",
+  "explanation": "Luas trapesium = jumlah sisi sejajar × tinggi : 2.\nJadi tinggi = 2 × luas : jumlah sisi sejajar.\n2 × 84 = 168 dan 9 + 12 = 21.\n168 : 21 = 8 dm. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-27",
+  "bloom_level": 2,
+  "type": "mcq_single",
+  "prompt": "Sebuah poster berbentuk persegi panjang. Luasnya 40 dm² dan panjangnya 8 dm. Berapa dm lebarnya?",
+  "options": {
+   "choices": [
+    "32",
+    "4",
+    "5",
+    "48"
+   ]
+  },
+  "correct_answer": "5",
+  "explanation": "Lebar = luas : panjang.\n40 : 8 = 5 dm. [Sumber soal: Sora (Bank Soal)]",
+  "sumber_soal": "Sora (Bank Soal)"
+ },
+ {
+  "topik_id": "AC-28",
+  "bloom_level": 3,
+  "type": "mcq_single",
+  "prompt": "Seluruh permukaan sebuah kotak berbentuk kubus dilapisi kertas. Luas kertas yang tepat menutup kotak itu 294 cm².\n\n[pertanyaan]\n\nPanjang rusuk kotak itu adalah … cm.",
+  "options": {
+   "choices": [
+    "42",
+    "14",
+    "7",
+    "49"
+   ]
+  },
+  "correct_answer": "7",
+  "explanation": "Kubus mempunyai 6 sisi yang sama luas.\nLuas satu sisi = 294 : 6 = 49 cm².\nKarena 7 × 7 = 49, panjang rusuknya 7 cm. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-28",
+  "bloom_level": 3,
+  "type": "mcq_single",
+  "prompt": "Sebuah kardus berukuran dalam 30 cm × 20 cm × 20 cm. Kardus itu diisi penuh dengan kotak kecil berbentuk kubus yang rusuknya 5 cm.\n\n[pertanyaan]\n\nBanyak kotak kecil di dalam kardus adalah …",
+  "options": {
+   "choices": [
+    "2.400",
+    "120",
+    "48",
+    "96"
+   ]
+  },
+  "correct_answer": "96",
+  "explanation": "Hitung banyak kubus di tiap arah.\nPanjang: 30 : 5 = 6. Lebar: 20 : 5 = 4. Tinggi: 20 : 5 = 4.\nBanyak kubus = 6 × 4 × 4 = 96. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-28",
+  "bloom_level": 3,
+  "type": "statement_grid",
+  "prompt": "Sebuah kotak tisu berbentuk balok dengan panjang 20 cm, lebar 12 cm, dan tinggi 10 cm.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Luas alas kotak itu 200 cm².",
+    "Volume kotak itu 2.400 cm³.",
+    "Luas seluruh permukaan kotak itu 1.120 cm²."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "correct_answer": {
+   "answers": [
+    false,
+    true,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "explanation": "Luas alas = panjang × lebar = 20 × 12 = 240 cm², bukan 200 cm²: salah.\nVolume = 20 × 12 × 10 = 2.400 cm³: benar.\nLuas permukaan = 2 × (20 × 12 + 20 × 10 + 12 × 10) = 2 × (240 + 200 + 120) = 1.120 cm²: benar. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-28",
+  "bloom_level": 4,
+  "type": "mcq_single",
+  "prompt": "Sebuah bak berbentuk balok berukuran dalam 60 cm × 40 cm × 50 cm (tinggi 50 cm). Bak itu sudah berisi air setinggi 20 cm. (1 liter = 1.000 cm³)\n\n[pertanyaan]\n\nAir yang harus ditambahkan sampai bak penuh adalah … liter.",
+  "options": {
+   "choices": [
+    "72",
+    "120",
+    "48",
+    "30"
+   ]
+  },
+  "correct_answer": "72",
+  "explanation": "Tinggi bagian yang masih kosong = 50 − 20 = 30 cm.\nVolume bagian kosong = 60 × 40 × 30 = 72.000 cm³.\n72.000 : 1.000 = 72 liter. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-28",
+  "bloom_level": 4,
+  "type": "mcq_multi",
+  "prompt": "Rina ingin membuat kotak tertutup dari karton. Luas seluruh permukaan kotak itu harus tepat 96 cm².\n\n[pertanyaan]\n\nKotak manakah yang luas permukaannya 96 cm²?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Balok 8 cm × 4 cm × 3 cm",
+    "Kubus dengan rusuk 4 cm",
+    "Balok 6 cm × 6 cm × 1 cm",
+    "Balok 6 cm × 4 cm × 4 cm",
+    "Balok 11 cm × 2 cm × 2 cm"
+   ]
+  },
+  "correct_answer": [
+   "Kubus dengan rusuk 4 cm",
+   "Balok 6 cm × 6 cm × 1 cm",
+   "Balok 11 cm × 2 cm × 2 cm"
+  ],
+  "explanation": "Luas permukaan balok = 2 × (p × l + p × t + l × t).\nBalok 8 × 4 × 3: 2 × (32 + 24 + 12) = 136 cm². Yang 96 adalah volumenya.\nKubus rusuk 4 cm: 6 × 4 × 4 = 96 cm².\nBalok 6 × 6 × 1: 2 × (36 + 6 + 6) = 96 cm².\nBalok 6 × 4 × 4: 2 × (24 + 24 + 16) = 128 cm². Yang 96 adalah volumenya.\nBalok 11 × 2 × 2: 2 × (22 + 22 + 4) = 96 cm². [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-28",
+  "bloom_level": 2,
+  "type": "mcq_single",
+  "prompt": "Sebuah dadu besar berbentuk kubus dengan rusuk 3 cm. Berapa cm³ volume dadu itu?",
+  "options": {
+   "choices": [
+    "9",
+    "54",
+    "18",
+    "27"
+   ]
+  },
+  "correct_answer": "27",
+  "explanation": "Volume kubus = rusuk × rusuk × rusuk.\n3 × 3 × 3 = 27 cm³. [Sumber soal: Sora (Bank Soal)]",
+  "sumber_soal": "Sora (Bank Soal)"
+ },
+ {
+  "topik_id": "AC-28",
+  "bloom_level": 2,
+  "type": "mcq_single",
+  "prompt": "Sebuah penghapus berbentuk balok berukuran 5 cm × 4 cm × 2 cm. Berapa cm³ volume penghapus itu?",
+  "options": {
+   "choices": [
+    "11",
+    "76",
+    "40",
+    "20"
+   ]
+  },
+  "correct_answer": "40",
+  "explanation": "Volume balok = panjang × lebar × tinggi.\n5 × 4 × 2 = 40 cm³. [Sumber soal: Sora (Bank Soal)]",
+  "sumber_soal": "Sora (Bank Soal)"
+ },
+ {
+  "topik_id": "AC-29",
+  "bloom_level": 3,
+  "type": "mcq_single",
+  "prompt": "Sebuah layar perahu berbentuk segitiga sama kaki. Sudut puncaknya, yaitu sudut di antara dua sisi yang sama panjang, besarnya 40°.\n\n[pertanyaan]\n\nBesar tiap sudut alasnya adalah …",
+  "options": {
+   "choices": [
+    "70°",
+    "50°",
+    "40°",
+    "140°"
+   ]
+  },
+  "correct_answer": "70°",
+  "explanation": "Jumlah sudut segitiga 180°.\nKedua sudut alas bersama-sama = 180° − 40° = 140°.\nPada segitiga sama kaki kedua sudut alas sama besar, jadi masing-masing 140° : 2 = 70°. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-29",
+  "bloom_level": 3,
+  "type": "mcq_single",
+  "prompt": "Sebuah bingkai berbentuk jajargenjang. Salah satu sudutnya besarnya 65°.\n\n[pertanyaan]\n\nBesar sudut yang berdekatan dengan sudut itu adalah …",
+  "options": {
+   "choices": [
+    "25°",
+    "65°",
+    "115°",
+    "295°"
+   ]
+  },
+  "correct_answer": "115°",
+  "explanation": "Dua sudut yang berdekatan pada jajargenjang berjumlah 180°.\n180° − 65° = 115°.\nYang besarnya sama, yaitu 65°, adalah sudut yang berhadapan. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-29",
+  "bloom_level": 3,
+  "type": "statement_grid",
+  "prompt": "Sebuah sudut lurus (180°) dibagi menjadi tiga sudut. Sudut pertama 50° dan sudut kedua 60°.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Besar sudut ketiga adalah 70°.",
+    "Jumlah sudut kedua dan sudut ketiga adalah 130°.",
+    "Salah satu dari ketiga sudut itu adalah sudut tumpul."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "correct_answer": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "explanation": "Sudut ketiga = 180° − 50° − 60° = 70°: benar.\nSudut kedua ditambah sudut ketiga = 60° + 70° = 130°: benar.\n50°, 60°, dan 70° semuanya kurang dari 90°, jadi semuanya lancip dan tidak ada yang tumpul: salah. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-29",
+  "bloom_level": 4,
+  "type": "mcq_single",
+  "prompt": "Andi berdiri menghadap utara. Ia berputar searah jarum jam sebesar 90°, lalu berputar lagi searah jarum jam sebesar 135°.\n\n[pertanyaan]\n\nAgar kembali menghadap utara, Andi harus berputar lagi searah jarum jam paling sedikit …",
+  "options": {
+   "choices": [
+    "45°",
+    "135°",
+    "225°",
+    "315°"
+   ]
+  },
+  "correct_answer": "135°",
+  "explanation": "Andi sudah berputar 90° + 135° = 225°.\nSatu putaran penuh 360°.\nSisanya 360° − 225° = 135°. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-29",
+  "bloom_level": 4,
+  "type": "mcq_single",
+  "prompt": "Sebuah segitiga mempunyai sudut A, B, dan C. Besar sudut B dua kali sudut A, dan besar sudut C tiga kali sudut A.\n\n[pertanyaan]\n\nBesar sudut C adalah …",
+  "options": {
+   "choices": [
+    "30°",
+    "60°",
+    "90°",
+    "120°"
+   ]
+  },
+  "correct_answer": "90°",
+  "explanation": "Sudut A = 1 bagian, sudut B = 2 bagian, dan sudut C = 3 bagian. Semuanya 6 bagian.\nSatu bagian = 180° : 6 = 30°.\nSudut C = 3 × 30° = 90°. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-29",
+  "bloom_level": 4,
+  "type": "mcq_multi",
+  "prompt": "Setiap pilihan berikut menyebutkan besar dua sudut sebuah segitiga.\n\n[pertanyaan]\n\nSegitiga manakah yang sudut ketiganya tumpul?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "50° dan 45°",
+    "30° dan 40°",
+    "25° dan 60°",
+    "45° dan 45°",
+    "20° dan 15°"
+   ]
+  },
+  "correct_answer": [
+   "30° dan 40°",
+   "25° dan 60°",
+   "20° dan 15°"
+  ],
+  "explanation": "Sudut tumpul lebih dari 90° dan kurang dari 180°. Sudut ketiga = 180° dikurangi dua sudut yang diketahui.\n50° dan 45°: 85°, lancip.\n30° dan 40°: 110°, tumpul.\n25° dan 60°: 95°, tumpul.\n45° dan 45°: 90°, siku-siku.\n20° dan 15°: 145°, tumpul. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-31",
+  "bloom_level": 3,
+  "type": "mcq_single",
+  "prompt": "Banyak pengunjung perpustakaan dari Senin sampai Jumat berturut-turut adalah 28, 30, 18, 36, dan 38 orang.\n\n[pertanyaan]\n\nRata-rata pengunjung tiap hari adalah … orang.",
+  "options": {
+   "choices": [
+    "20",
+    "30",
+    "150",
+    "38"
+   ]
+  },
+  "correct_answer": "30",
+  "explanation": "Jumlah pengunjung = 28 + 30 + 18 + 36 + 38 = 150 orang.\nAda 5 hari, jadi rata-ratanya 150 : 5 = 30 orang. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-31",
+  "bloom_level": 3,
+  "type": "mcq_multi",
+  "prompt": "Sebanyak 40 siswa masing-masing memilih satu kegiatan: pramuka 14 siswa, futsal 10 siswa, tari 6 siswa, dan paduan suara 10 siswa.\n\n[pertanyaan]\n\nPernyataan manakah yang benar?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Seperempat dari seluruh siswa memilih futsal.",
+    "Lebih dari setengah siswa memilih pramuka.",
+    "Peminat futsal sama banyak dengan peminat paduan suara.",
+    "Selisih peminat pramuka dan tari adalah 6 siswa.",
+    "Pramuka paling banyak dipilih."
+   ]
+  },
+  "correct_answer": [
+   "Seperempat dari seluruh siswa memilih futsal.",
+   "Peminat futsal sama banyak dengan peminat paduan suara.",
+   "Pramuka paling banyak dipilih."
+  ],
+  "explanation": "Seperempat dari 40 adalah 40 : 4 = 10, sama dengan peminat futsal: benar.\nSetengah dari 40 adalah 20, sedangkan peminat pramuka hanya 14: salah.\nFutsal dan paduan suara sama-sama 10 siswa: benar.\nSelisih pramuka dan tari = 14 − 6 = 8 siswa, bukan 6: salah.\n14 adalah bilangan terbesar, jadi pramuka paling banyak dipilih: benar. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-31",
+  "bloom_level": 3,
+  "type": "statement_grid",
+  "prompt": "Tujuh kelompok siswa mengumpulkan botol plastik bekas. Beratnya berturut-turut 4 kg, 7 kg, 5 kg, 7 kg, 9 kg, 10 kg, dan 7 kg.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Selisih berat terbanyak dan paling sedikit adalah 6 kg.",
+    "Rata-rata berat tiap kelompok adalah 7 kg.",
+    "Median (nilai tengah) data itu adalah 8 kg."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "correct_answer": {
+   "answers": [
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "explanation": "Selisih = 10 − 4 = 6 kg: benar.\nJumlahnya 4 + 7 + 5 + 7 + 9 + 10 + 7 = 49 kg, jadi rata-ratanya 49 : 7 = 7 kg: benar.\nData diurutkan: 4, 5, 7, 7, 7, 9, 10. Nilai yang di tengah adalah 7 kg, bukan 8 kg: salah. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-31",
+  "bloom_level": 4,
+  "type": "mcq_single",
+  "prompt": "Rata-rata berat badan empat anak adalah 32 kg. Berat tiga anak di antaranya 29 kg, 31 kg, dan 34 kg.\n\n[pertanyaan]\n\nBerat anak keempat adalah … kg.",
+  "options": {
+   "choices": [
+    "94",
+    "32",
+    "34",
+    "30"
+   ]
+  },
+  "correct_answer": "34",
+  "explanation": "Jumlah berat empat anak = 4 × 32 = 128 kg.\nJumlah berat tiga anak = 29 + 31 + 34 = 94 kg.\nBerat anak keempat = 128 − 94 = 34 kg. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-31",
+  "bloom_level": 4,
+  "type": "mcq_single",
+  "prompt": "Diagram lingkaran menunjukkan kegemaran 120 siswa. Bagian \"membaca\" mempunyai sudut pusat 90°. (Satu lingkaran penuh 360°)\n\n[pertanyaan]\n\nBanyak siswa yang gemar membaca adalah … siswa.",
+  "options": {
+   "choices": [
+    "60",
+    "30",
+    "40",
+    "90"
+   ]
+  },
+  "correct_answer": "30",
+  "explanation": "Bagian membaca = 90 : 360 = 1/4 dari seluruh siswa.\n1/4 × 120 = 30 siswa. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ },
+ {
+  "topik_id": "AC-31",
+  "bloom_level": 4,
+  "type": "statement_grid",
+  "prompt": "Pada sebuah diagram gambar, satu gambar buku mewakili 8 buku yang dipinjam. Kelas 4 mempunyai 5 gambar, kelas 5 mempunyai 3 gambar utuh dan setengah gambar, dan kelas 6 mempunyai 6 gambar.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "Kelas 5 meminjam 28 buku.",
+    "Kelas 6 meminjam 1 buku lebih banyak daripada kelas 4.",
+    "Ketiga kelas bersama-sama meminjam 116 buku."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "correct_answer": {
+   "answers": [
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "explanation": "Kelas 5: 3 × 8 = 24 dan setengah gambar = 4, jadi 28 buku: benar.\nKelas 6 lebih banyak 1 gambar, artinya 8 buku, bukan 1 buku: salah.\nKelas 4 = 40, kelas 5 = 28, dan kelas 6 = 48. Jumlahnya 116 buku: benar. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "sumber_soal": "Disusun Tim Tera · format TKA"
+ }
+]
