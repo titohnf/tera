@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import type { BarisJawab } from './dasar.ts'
-import { giliran, keadaanTopik, statusTopik, susunTopik } from './putaran.ts'
+import { giliran, keadaanTopik, perluDibantu, statusTopik, susunTopik } from './putaran.ts'
 
 const hari = (n: number) => new Date(Date.UTC(2027, 0, 1 + n, 5)).toISOString()
 const tgl = (n: number) => hari(n).slice(0, 10)
@@ -89,4 +89,13 @@ test('soal lama tidak pernah dihitung sebagai cek ingatan, dan soal ulangan tida
   assert.deepEqual([statusTopik(t), t.cek.soal], ['lulus', 0])
   const gagal = seri('1100000000', 0)
   assert.equal(topik(gagal, lagi(gagal.slice(0, 1), 30, { bagian: 'ulang' })).putaran.length, 1)
+})
+
+test('kabar untuk admin: topik yang diganti, dua minggu, hilang begitu lulus', () => {
+  const gagal = [...seri('0000000000', 0), ...seri('0000000000', 1)]
+  const kabar = (jawab: BarisJawab[], n: number) => perluDibantu(susunTopik({ jawab, statik: { topikDari: new Map(), nama: new Map([['AC-13', 'Ciri']]) }, hariIni: tgl(n) }), tgl(n))
+  assert.deepEqual(kabar(gagal, 2), [{ nama: 'Ciri', pada: tgl(1) }])
+  assert.equal(kabar(gagal.slice(0, 10), 2).length, 0, 'baru gagal sekali')
+  assert.deepEqual([14, 15].map((n) => kabar(gagal, n).length), [1, 0])
+  assert.equal(kabar([...gagal, ...seri(LULUS, 9)], 10).length, 0)
 })

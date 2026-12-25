@@ -147,7 +147,7 @@ export type Keadaan =
   | { jenis: 'habis'; ringkasan: RingkasanRencana }
   | { jenis: 'tamat'; ringkasan: RingkasanRencana }
   | { jenis: 'trial_habis'; ringkasan: RingkasanRencana }
-  | { jenis: 'selesai_hari_ini'; ringkasan: RingkasanRencana; istirahat: boolean; tenang?: boolean; /** Hari ini diisi Tes Perkembangan: tanpa latihan lain. */ hasilTes?: boolean; benar: number; total: number }
+  | { jenis: 'selesai_hari_ini'; ringkasan: RingkasanRencana; istirahat: boolean; tenang?: boolean; /** Hari ini diisi Tes Perkembangan: tanpa latihan lain. */ hasilTes?: boolean; tryOut1?: boolean; benar: number; total: number }
   | { jenis: 'sesi'; ringkasan: RingkasanRencana; sesiId: string; jenisHari: string; /** Topik hari ini yang perlu kartu "Ingat dulu". */ ingat: string[]; /** Sesi khusus sesudah anak lama tidak hadir. */ mode: ModeAbsen | null; butir: ButirTampil[]; sudahDijawab: number; total: number; sisaAlasan: number }
 
 export interface HasilJawaban {

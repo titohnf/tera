@@ -150,6 +150,16 @@ export function keadaanTopik(jawab: readonly BarisJawab[], topikDari: ReadonlyMa
   return per
 }
 
+/** Berapa hari admin melihat bahwa sebuah topik diganti. */
+export const HARI_KABAR_ADMIN = 14
+
+/** Topik yang diganti karena belum membaik dalam dua minggu terakhir dan belum lulus sejak itu, terbaru dulu: anaknya perlu dibantu. */
+export function perluDibantu(topik: readonly TopikTampil[], hariIni: string): { nama: string; pada: string }[] {
+  return topik
+    .flatMap((t) => (t.status === 'sedang' && t.digantiPada && selisihTanggal(t.digantiPada, hariIni) < HARI_KABAR_ADMIN ? [{ nama: t.nama, pada: t.digantiPada }] : []))
+    .sort((a, b) => (a.pada > b.pada ? -1 : a.pada < b.pada ? 1 : 0))
+}
+
 /** Isi garis kemajuan: yang sedang berjalan, atau putaran terakhir bila tidak ada yang berjalan. */
 function garis(t: KeadaanTopik, hariIni: string): TopikTampil['garis'] {
   const g = giliran(t, hariIni)

@@ -325,3 +325,14 @@ test('rencana aktif tetapi baru ikut Simulasi: Try Out 1 dulu, tanpa mengubah la
   assert.deepEqual(pasti(sudah.k, 'sesi').butir.map((b) => b.id), ['AC-13-2'], 'dilanjutkan dari soal berikutnya')
   pasti((await jalankan({ rencana: { ...rencana, tanggal_tka: '2027-01-26' }, hasil: { paket: [simulasi] } as unknown as HasilTryout })).k, 'sesi')
 })
+
+test('Try Out 1 dikerjakan hari ini saat rencananya sudah aktif: latihan lanjut besok, sesinya tidak disentuh', async () => {
+  const rencana = { sesi: [sesi(1, DUA, null, { dibuat_pada: lalu(3) })], jawab: jawab(1, ['AC-13-1'], lalu(2)) }
+  const hasil = (dikirim: string) => ({ paket: [paket(JUDUL_TRYOUT_1, 0, dikirim)] }) as unknown as HasilTryout
+  const { k, catat } = await jalankan({ rencana, hasil: hasil(lalu(0, 1)) })
+  assert.equal(pasti(k, 'selesai_hari_ini').tryOut1, true)
+  assert.deepEqual([catat.simpan.length, catat.ganti.length, catat.tutup.length], [0, 0, 0])
+  assert.deepEqual(pasti((await jalankan({ rencana, hasil: hasil(lalu(1)) })).k, 'sesi').butir.map((b) => b.id), ['AC-13-2'])
+  // Anak baru: rencananya baru diracik sesudah Try Out 1, layarnya tetap "besok mulai".
+  pasti((await jalankan({ rencana: menunggu('2027-01-21'), hasil: hasil(lalu(0, 1)) })).k, 'menunggu_besok')
+})

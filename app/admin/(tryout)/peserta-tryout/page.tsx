@@ -7,6 +7,7 @@ import { muatPosisi, ringkasanUntukAdmin } from '@/lib/persiapan-tka/data'
 import PesanTrialAdmin, { type KeadaanPesan } from '@/components/persiapan/PesanTrialAdmin'
 import { METODE, type Metode } from '@/lib/persiapan-tka/pembayaran'
 import { HARGA_PAKET, rupiah, tanggalPanjang, kalimatContoh, pesanBelumMasuk, pesanSekarang, susunPesanTrial, trialHabis } from '@/lib/persiapan-tka/trial'
+import { perluDibantu } from '@/lib/persiapan-tka/putaran'
 import { susunPesanKemajuan } from '@/lib/persiapan-tka/kemajuan'
 import { ALAMAT_PRODUK, NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 
@@ -82,6 +83,7 @@ export default async function PesertaTryOutPage() {
 
   // Pesan ringkasan kemajuan untuk orang tua, hanya untuk rencana yang sudah berjalan (ada sesi).
   const pesanKemajuan = new Map<string, string>()
+  const bantu = new Map<string, { nama: string; pada: string }[]>()
   const trial = new Map<string, KeadaanPesan & { bukti: boolean; bisaBayar: boolean }>()
   const hariIni = new Date(new Date().getTime() + 7 * 3600e3).toISOString().slice(0, 10)
   await Promise.all(
@@ -90,6 +92,8 @@ export default async function PesertaTryOutPage() {
       .map(async (p) => {
         const h = await ringkasanUntukAdmin(p.id)
         if (!h) return
+        const macet = perluDibantu(h.r.topik, hariIni)
+        if (macet.length > 0) bantu.set(p.id, macet)
         const contoh = { bisa: h.contoh.bisa?.topik ?? null, belum: h.contoh.belum?.topik ?? null }
         const topik = h.r.topikLemah.map((t) => t.nama)
         if (h.r.trialSampai || h.r.belumMulai || h.r.siswaBimbel) {
@@ -175,6 +179,7 @@ export default async function PesertaTryOutPage() {
     `(atau buka ${SORA_URL}/hasil dan masukkan kode ${p.access_code}). Terima kasih.`
 
   const menungguBukti = peserta.filter((p) => trial.get(p.id)?.bukti)
+  const perluBantuan = peserta.filter((p) => bantu.has(p.id))
 
   return (
     <div className="space-y-5">
@@ -225,6 +230,12 @@ export default async function PesertaTryOutPage() {
       {menungguBukti.length > 0 && (
         <p className="rounded-2xl border border-amber-300 bg-amber-50 p-4 text-sm font-medium text-amber-950">
           Menunggu diperiksa: {menungguBukti.map((p) => p.name).join(', ')}
+        </p>
+      )}
+
+      {perluBantuan.length > 0 && (
+        <p className="rounded-2xl border border-slate-300 bg-slate-50 p-4 text-sm font-medium text-slate-900">
+          Perlu dibantu di {NAMA_PRODUK}: {perluBantuan.map((p) => p.name).join(', ')}
         </p>
       )}
 
@@ -314,6 +325,16 @@ export default async function PesertaTryOutPage() {
                       </button>
                     )}
                   </form>
+                )}
+                {bantu.has(p.id) && (
+                  <div className="mt-3 rounded-xl border border-slate-300 bg-slate-50 p-4 text-sm text-slate-900">
+                    <p className="font-medium">Perlu dibantu. Topik ini diganti dulu karena hasilnya belum membaik:</p>
+                    <ul className="mt-1 list-disc pl-5">
+                      {bantu.get(p.id)!.map((t) => (
+                        <li key={t.nama}>{t.nama}, {tanggalPanjang(t.pada)}</li>
+                      ))}
+                    </ul>
+                  </div>
                 )}
                 {bayar.has(p.id) && (
                   <p className="mt-2 text-sm font-medium text-green-700">

@@ -420,6 +420,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
           </Kartu>
         )}
         {!k.istirahat && <KartuKabar kabar={k.ringkasan.kabar} />}
+        {k.tryOut1 && <BarisTautan href="/umum/tryout/laporan?dari=siaptka" judul="Hasil Try Out 1" isi="Lihat nilai dan pembahasannya" />}
         <KartuTes r={k.ringkasan} kode={kode} ringkas={!k.hasilTes} />
         {k.tenang && k.ringkasan.hariLagi !== null && k.ringkasan.hariLagi >= 1 && <LembarSakti />}
         {ujian && (

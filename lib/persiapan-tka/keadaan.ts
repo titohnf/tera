@@ -100,7 +100,14 @@ export async function susunKeadaan(kode: string, sumber: Sumber, kini: number = 
 
   // Rencana yang dibuka dari hasil Simulasi saja: Try Out 1 dulu, supaya ada nilai awal untuk dibandingkan dengan Try Out 2
   // dan 3. Rencana dan jawabannya tetap tersimpan. Seminggu terakhir sebelum TKA tidak diminta lagi.
-  if (!(hasil?.paket ?? []).some((p) => p.judul === JUDUL_TRYOUT_1) && modeMenjelangTka(waktu.hariLagi) === 'biasa') return { jenis: ditahan ? 'hasil_ditahan' : 'belum_ada_hasil' }
+  const tryOut1 = ((hasil?.paket ?? []) as { judul: string; dikirim: string | null }[]).find((p) => p.judul === JUDUL_TRYOUT_1)
+  const menjelang = modeMenjelangTka(waktu.hariLagi)
+  if (!tryOut1 && menjelang === 'biasa') return { jenis: ditahan ? 'hasil_ditahan' : 'belum_ada_hasil' }
+  // Try Out 1 dikerjakan hari ini padahal latihannya sudah boleh dibuka: hari ini cukup, latihan lanjut besok. Sesinya tidak
+  // disentuh, jadi yang baru dikerjakan sebagian tetap bisa dilanjutkan.
+  if (tryOut1?.dikirim && tanggalWibIso(tryOut1.dikirim) === hariIni && menjelang !== 'tenang' && !(belumMulai && hariIni < mulai)) {
+    return { jenis: 'selesai_hari_ini', ringkasan: await ringkasan(), istirahat: true, hasilTes: true, tryOut1: true, benar: 0, total: 0 }
+  }
 
   let sesiIni = sesi.find((s) => s.hari_ke === hariKe && !s.selesai_pada)
   const tesHariIni = tesSelesaiHariIni((hasil?.paket ?? []) as { judul: string; dikirim: string | null }[], hariIni, tanggalWibIso)
