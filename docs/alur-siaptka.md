@@ -8,7 +8,7 @@ Sumber desain: kanvas "SiapTKA: alur dan layar kunci". Nomor di kurung = nomor l
    Sesudah dikirim, aplikasi try out mengantar kembali ke `/umum/persiapan`; bila anak mendarat di daftar try out umum,
    `pulangDariTryOut` yang mengantarnya.
 3. `/umum/persiapan/hasil` hasil Try Out 1 hari ini (A12). Hasil dari dulu tampil di beranda (B2).
-4. "Racik Latihanku" → `racikLatihan()` → `/umum/persiapan/rencana` (A14, B4, C5).
+4. "Racik Latihan" → `racikLatihan()` → `/umum/persiapan/rencana` (A14, B4, C5).
 5. `/umum/persiapan` = beranda untuk semua keadaan (`susunKeadaan`). `/umum` mengalihkan peserta Matematika SD ke sini.
 
 ## Aturan

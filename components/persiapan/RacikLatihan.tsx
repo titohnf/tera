@@ -8,7 +8,7 @@ import { TOMBOL_BESAR } from './LayarPenuh'
 /** Lama satu baris bahan tampil. Rencananya sendiri jadi dalam sekejap; layarnya menunggu sampai bahannya terbaca. */
 const JEDA_MS = 1300
 
-/** Tombol "Racik Latihanku" dan layar meraciknya: topik anak dimasukkan satu per satu, lalu pindah ke rencananya. */
+/** Tombol "Racik Latihan" dan layar meraciknya: topik anak dimasukkan satu per satu, lalu pindah ke rencananya. */
 export default function RacikLatihan({ topik }: { topik: string[] }) {
   const router = useRouter()
   const [tahap, setTahap] = useState<'siap' | 'racik' | 'galat'>('siap')
@@ -35,7 +35,7 @@ export default function RacikLatihan({ topik }: { topik: string[] }) {
     <>
       {tahap === 'galat' && <p role="alert" className="mb-3 text-base font-semibold text-red-700">Latihanmu belum jadi. Periksa internetmu, lalu coba lagi.</p>}
       <button type="button" onClick={racik} disabled={tahap === 'racik'} className={TOMBOL_BESAR}>
-        {tahap === 'galat' ? 'Coba Lagi' : 'Racik Latihanku'}
+        {tahap === 'galat' ? 'Coba Lagi' : 'Racik Latihan'}
       </button>
       {tahap === 'racik' && (
         <div className="fixed inset-0 z-[60] flex flex-col items-center justify-center bg-tera px-8 text-center text-white">

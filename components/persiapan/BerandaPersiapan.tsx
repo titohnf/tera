@@ -162,10 +162,7 @@ export function KartuTugas({ judul, butir, sudah = 0, tombol, href }: { judul: s
           )}
         </div>
       )}
-      <a href={href} className="tebing flex min-h-12 items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-base font-extrabold text-slate-900" style={{ ['--tebing' as string]: 'rgba(15,23,42,0.28)' }}>
-        <svg aria-hidden width="16" height="16" viewBox="0 0 16 16">
-          <path d="M4 2.5v11l9.5-5.5z" fill="#0f2344" stroke="#0f2344" strokeWidth="1.5" strokeLinejoin="round" />
-        </svg>
+      <a href={href} className="tebing flex min-h-12 items-center justify-center rounded-xl bg-white px-5 py-3 text-base font-extrabold text-slate-900" style={{ ['--tebing' as string]: 'rgba(15,23,42,0.28)' }}>
         {tombol}
       </a>
     </div>

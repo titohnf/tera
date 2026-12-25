@@ -455,7 +455,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
   return (
     <div className="space-y-4">
       <KepalaPersiapan r={k.ringkasan} {...sapaan(k.ringkasan, keadaanSapa)} />
-      <KartuTugas judul={judulKartu} butir={k.butir} sudah={k.sudahDijawab} tombol={lanjut ? 'Lanjutkan Latihan' : k.ringkasan.hariKe <= 1 ? 'Mulai Latihan Pertamaku' : 'Mulai Latihan'} href="/umum/persiapan?mulai=1" />
+      <KartuTugas judul={judulKartu} butir={k.butir} sudah={k.sudahDijawab} tombol={lanjut ? 'Lanjutkan Latihan' : k.ringkasan.hariKe <= 1 ? 'Mulai Latihan Pertama' : 'Mulai Latihan'} href="/umum/persiapan?mulai=1" />
       <KartuTes r={k.ringkasan} kode={kode} ringkas />
       {(k.mode === 'ulang' || keadaanSapa === 'menungguLama') && (
         <Kartu className="space-y-1">

@@ -69,7 +69,7 @@ export async function daftarMandiri(_: KeadaanDaftar, formData: FormData): Promi
 }
 
 /**
- * "Racik Latihanku": membuat rencana latihan dari hasil Try Out 1. Satu kali per anak. Masa gratisnya BELUM berjalan di
+ * "Racik Latihan": membuat rencana latihan dari hasil Try Out 1. Satu kali per anak. Masa gratisnya BELUM berjalan di
  * sini; ia baru dihitung saat soal latihan pertamanya dijawab (migrasi 293).
  *
  * Yang baru menyelesaikan Try Out 1 hari ini mulai besok (30 soal sudah cukup untuk sehari); yang hasilnya sudah ada

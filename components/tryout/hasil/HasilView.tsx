@@ -1269,7 +1269,7 @@ export default function HasilView({
         <div className={`${KARTU} p-5`}>
           <p className="text-base font-bold text-slate-900">Latihan harian dari hasil ini</p>
           <p className="mt-1 text-base leading-relaxed text-slate-700">Sekitar 15 menit sehari, khusus Matematika SD, dimulai dari topik yang perlu kamu kuatkan.</p>
-          <TombolTebing href={hrefPersiapan} kelas="mt-4">Racik Latihanku</TombolTebing>
+          <TombolTebing href={hrefPersiapan} kelas="mt-4">Racik Latihan</TombolTebing>
         </div>
       )}
 
