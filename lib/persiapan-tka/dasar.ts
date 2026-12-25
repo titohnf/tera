@@ -12,8 +12,11 @@ export const KATA_SUMBER = 'SD Matematika'
 export const JUDUL_TRYOUT_1 = 'Try Out TKA Matematika SD Kelas 6'
 export const TOPIK_BANK = Array.from({ length: 19 }, (_, i) => `AC-${13 + i}`)
 
-/** Tanggal WIB (YYYY-MM-DD), bisa dibandingkan dan diurutkan sebagai teks. */
-export const tanggalWibIso = (waktu: string | number) => new Date(waktu).toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' })
+/**
+ * Tanggal WIB (YYYY-MM-DD), bisa dibandingkan dan diurutkan sebagai teks. Dipanggil sekali per jawaban, jadi memakai geseran
+ * tetap UTC+7 (WIB tidak mengenal jam musim panas), bukan `toLocaleDateString` yang puluhan kali lebih lambat.
+ */
+export const tanggalWibIso = (waktu: string | number) => new Date(new Date(waktu).getTime() + 7 * 3600000).toISOString().slice(0, 10)
 
 export const selisihTanggal = (dari: string, sampai: string) => Math.max(0, Math.round((Date.parse(sampai) - Date.parse(dari)) / 86400000))
 
@@ -32,6 +35,9 @@ export interface BarisJawab {
   benar: boolean
   alasan_salah: string | null
   dijawab_pada: string
+  bagian?: string
+  /** Topik soalnya, juga untuk soal yang sudah ditarik dari bank. */
+  topik_id?: string | null
 }
 
 export interface Rencana {

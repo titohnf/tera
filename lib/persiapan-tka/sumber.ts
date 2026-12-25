@@ -21,9 +21,9 @@ export function wajib<T>(h: { data: T; error: { message: string } | null }, apa:
 
 const KOLOM_ANAK =
   'id,name,access_code,profiles!learners_profile_id_fkey(role,is_active),tka_rencana(id,status,hari_ke,mulai,tanggal_tka,trial_sampai,dibuat_pada,menunggu_mulai,bukti_dikirim_pada,berhenti_bimbel_pada,' +
-  'tka_sesi_harian(id,hari_ke,jenis,butir_ids,alasan,selesai_pada,tka_jawaban(sesi_id,butir_id,benar,alasan_salah,dijawab_pada)))'
+  'tka_sesi_harian(id,hari_ke,jenis,butir_ids,alasan,selesai_pada,tka_jawaban(sesi_id,butir_id,benar,alasan_salah,dijawab_pada,bagian,question_bank_items(topik_id))))'
 
-type BarisRencana = Omit<Rencana, 'sesi' | 'jawab'> & { tka_sesi_harian: (BarisSesi & { tka_jawaban: BarisJawab[] })[] }
+type BarisRencana = Omit<Rencana, 'sesi' | 'jawab'> & { tka_sesi_harian: (BarisSesi & { tka_jawaban: (Omit<BarisJawab, 'topik_id'> & { question_bank_items: { topik_id: string | null } | null })[] })[] }
 
 const banding = (a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0)
 
@@ -48,7 +48,7 @@ async function bacaAnak(kolom: 'access_code' | 'id', nilai: string): Promise<Ana
         ...r,
         sesi: sesi.map((s) => ({ id: s.id, hari_ke: s.hari_ke, jenis: s.jenis, butir_ids: s.butir_ids, alasan: s.alasan, selesai_pada: s.selesai_pada })).sort((a, b) => a.hari_ke - b.hari_ke),
         jawab: sesi
-          .flatMap((s) => s.tka_jawaban)
+          .flatMap((s) => s.tka_jawaban.map(({ question_bank_items: soal, ...j }): BarisJawab => ({ ...j, topik_id: soal?.topik_id ?? null })))
           .sort((a, b) => banding(a.dijawab_pada, b.dijawab_pada) || banding(a.sesi_id, b.sesi_id) || banding(a.butir_id, b.butir_id)),
       }))
       .sort((a, b) => banding(b.dibuat_pada, a.dibuat_pada)),
@@ -99,6 +99,7 @@ async function bacaBank(): Promise<Butir[]> {
     peruntukan: b.peruntukan as Butir['peruntukan'],
     bloom: b.bloom_level ?? 1,
     isian: b.type === 'short_answer',
+    benarSalah: b.type === 'true_false',
     tka: b.type === 'mcq_multi' || b.type === 'statement_grid' || /\bTKA\b/.test(b.sumber_soal ?? ''),
   }))
 }

@@ -41,6 +41,27 @@ export interface TopikDilatih {
   terakhir: boolean[]
 }
 
+/** Status topik yang tampil. Aturannya di `putaran.ts`; try out tidak ikut menentukan. */
+export type StatusTopik = 'belum' | 'sedang' | 'lulus' | 'kuat'
+
+export interface TopikTampil {
+  topikId: string
+  nama: string
+  status: StatusTopik
+  /** Garis kemajuan: 10 bagian untuk putaran, 3 untuk cek ingatan, 5 untuk latihan sesudah cek gagal. */
+  garis: { jenis: 'putaran' | 'cek' | 'latihan'; benar: number; soal: number; dari: number } | null
+  /** Semua putaran, terlama dulu; `selesai` null berarti masih berjalan. */
+  putaran: { nomor: number; benar: number; soal: number; selesai: string | null }[]
+  /** Tanggal WIB terakhir dilatih. */
+  terakhir: string | null
+  tambahHariIni: number
+  lulusHariIni: boolean
+  kuatHariIni: boolean
+  /** Untuk admin: terakhir kali topiknya diganti karena putarannya gagal dan belum membaik, dan sudah berapa kali. */
+  digantiPada: string | null
+  kaliDiganti: number
+}
+
 export interface KabarTampil {
   jenis: JenisKabar
   nama: string
@@ -92,6 +113,10 @@ export interface RingkasanRencana {
   bagianLewat: number | null
   topikLemah: TopikLemah[]
   kemajuan: KemajuanTampil[]
+  /** Semua 19 topik dengan status latihannya. */
+  topik: TopikTampil[]
+  /** Hasil awalnya sangat rendah: tampilan bantuannya berbeda. Namanya jangan ditampilkan. */
+  jalurDasar: boolean
   dilatih: TopikDilatih[]
   /** Banyak topik yang sudah kuat (aturan yang sama dengan pemilih soal), dari `jumlahTopik`. */
   jumlahKuat: number

@@ -2,7 +2,9 @@ import { hitungWaktu } from './jadwal.ts'
 import { riwayatTopik, susunKabar, TITIK_TERAKHIR, type JawabanBertanggal } from './kabar.ts'
 import { hitungKemajuan, MIN_DATA, type JawabanTopik } from './kemajuan.ts'
 import { sudahKuat, topikAktif } from './pemilih.ts'
-import type { PaketNilai } from './posisi.ts'
+import { jalurDasar } from './jalur-dasar.ts'
+import { nilaiPaket, type PaketNilai } from './posisi.ts'
+import { keadaanTopik, susunTopik } from './putaran.ts'
 import { skorPerTopik } from './skor-topik.ts'
 import { hariTes, JUDUL_TRYOUT_1, KATA_SUMBER, selisihTanggal, tanggalWibIso, TOPIK_BANK, type BarisJawab, type BarisSesi, type HasilTryout, type Statik } from './dasar.ts'
 import type { CekAkhirTampil, HariPekan, KemajuanTampil, RingkasanRencana, StatusHariPekan } from './tipe.ts'
@@ -99,6 +101,8 @@ export function susunRingkasan(b: BahanRingkasan): RingkasanRencana {
       persen: Math.round((skor.find((s) => s.topikId === id)?.skor ?? 0) * 100),
     })),
     kemajuan,
+    topik: susunTopik(b),
+    jalurDasar: jalurDasar({ nilaiAwal: nilaiPaket(awal[0] ?? null), sesi: b.sesi, jawab: b.jawab, topik: keadaanTopik(b.jawab, topikDari) }),
     dilatih: urut.map((id) => ({ nama: nama.get(id) ?? id, terakhir: (riwayat.get(id) ?? []).slice(-TITIK_TERAKHIR) })),
     jumlahKuat: kuat.size,
     jumlahTopik: TOPIK_BANK.length,

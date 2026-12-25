@@ -243,3 +243,12 @@ test('Try Out 1 sudah dikirim tetapi hasilnya belum dibuka: tidak disuruh menger
   assert.equal((await jalankan({ rencana: null, hasil })).k.jenis, 'hasil_ditahan')
   assert.equal((await jalankan({ rencana: null })).k.jenis, 'tanpa_rencana')
 })
+
+test('status topik tidak berubah karena try out, walau nilainya sempurna', async () => {
+  const semua = (skor: number) => ({ paket: [paket(JUDUL_TRYOUT_1, skor, lalu(40))] }) as unknown as HasilTryout
+  const rencana = { hari_ke: 2, sesi: [sesi(1, DUA, lalu(1))], jawab: jawab(1, DUA, lalu(1)) }
+  const status = async (skor: number) => pasti((await jalankan({ rencana, hasil: semua(skor) })).k, 'sesi').ringkasan.topik.map((t) => t.status)
+  const nol = await status(0)
+  assert.deepEqual(await status(1), nol)
+  assert.deepEqual([nol.length, nol.filter((x) => x === 'belum').length, nol.filter((x) => x === 'sedang').length], [19, 18, 1])
+})

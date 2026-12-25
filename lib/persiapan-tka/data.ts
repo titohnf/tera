@@ -10,10 +10,11 @@ import { susunCekAkhir, susunKeadaan, tampilkanButir } from './keadaan'
 import { bagianTepat, nilaiButir, teksKunci } from './nilai'
 import { pilihTantangan, sudahKuat, topikAktif } from './pemilih'
 import { nilaiPaket, susunPosisi, type PaketNilai, type Posisi } from './posisi'
+import { susunTopik } from './putaran'
 import { susunRingkasan } from './ringkasan'
 import { skorPerTopik } from './skor-topik'
 import { anakDariId, anakDariKode, hasilTryout, isiSoal, statik, sumberSupabase, tutupSesi, wajib } from './sumber'
-import type { Bagian, ButirTampil, ContohSoal, HasilJawaban, Keadaan, RingkasanRencana } from './tipe'
+import type { Bagian, ButirTampil, ContohSoal, HasilJawaban, Keadaan, RingkasanRencana, TopikTampil } from './tipe'
 import { nomorTesDari } from './judul-tes'
 
 /**
@@ -252,6 +253,8 @@ export type PosisiAnak = Posisi & {
   prasyarat: Map<string, string[]>
   /** Paling banyak lima jawaban latihan terakhir per topik. */
   terakhir: Map<string, boolean[]>
+  /** Semua topik dengan status latihannya. */
+  topik: TopikTampil[]
   mulai: string | null
   tanggalTka: string | null
   /** Belum ada latihan yang dikerjakan: langkahnya ditampilkan tanpa tanggal. */
@@ -295,6 +298,7 @@ export async function muatPosisi(kode: string): Promise<PosisiAnak | null> {
       namaTopik: st.nama,
     }),
     terakhir: new Map([...riwayat].map(([t, r]) => [t, r.slice(-TITIK_TERAKHIR)])),
+    topik: susunTopik({ jawab: rencana?.jawab ?? [], statik: st, hariIni: tanggalWibIso(Date.now()) }),
     nomorTes,
     nilaiTes,
     prasyarat: new Map([...st.prasyarat].map(([k, v]) => [k, [...v]])),

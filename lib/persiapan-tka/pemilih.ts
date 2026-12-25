@@ -35,6 +35,8 @@ export interface Butir {
   isian: boolean
   /** Berformat TKA: soal cerita panjang, pilih banyak, atau kisi pernyataan (bukan keterampilan dasar). */
   tka?: boolean
+  /** Soal benar/salah: separuhnya bisa ditebak, jadi tidak dipakai untuk cek ingatan. */
+  benarSalah?: boolean
 }
 
 export interface SkorTopik {
@@ -174,6 +176,9 @@ function kocok<T>(isi: readonly T[], rnd: () => number): T[] {
   }
   return a
 }
+
+/** Urutan acak yang selalu sama untuk benih yang sama. */
+export const kocokBenih = <T>(isi: readonly T[], benih: number): T[] => kocok(isi, acak(benih))
 
 /** Topik terlemah dulu; topik berdata kurang diletakkan sesudah yang berdata cukup. */
 export function urutanTerlemah(skor: readonly SkorTopik[]): string[] {

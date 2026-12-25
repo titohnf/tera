@@ -1,6 +1,9 @@
 import { BUTIR_SESI_PENDEK, hariUntukPemilih, isiMengulangDasar, modeSesudahAbsen, soalLama, type ModeAbsen } from './absen.ts'
 import { BUTIR_SESI_RINGAN, hitungWaktu, modeMenjelangTka } from './jadwal.ts'
 import { perluIngat } from './ingat-dulu.ts'
+import { rapikanIsi, soalLamaBoleh } from './isi-putaran.ts'
+import { jalurDasar } from './jalur-dasar.ts'
+import { keadaanTopik } from './putaran.ts'
 import { pilihSesi, UKURAN_SESI, type SkorTopik } from './pemilih.ts'
 import { riwayatPerTopik, selisihTanggal, tanggalSelesaiTerakhir, type BarisJawab, type BarisSesi, type Statik } from './dasar.ts'
 import type { Bagian } from './tipe.ts'
@@ -14,6 +17,8 @@ export interface BahanSesi {
   sesi: readonly BarisSesi[]
   jawab: readonly BarisJawab[]
   skor: SkorTopik[]
+  /** Nilai Try Out 1 (0–100), penentu jalur dasar. */
+  nilaiAwal: number | null
   statik: Statik
 }
 
@@ -55,15 +60,19 @@ export function susunSesiBaru(m: BahanSesi): RancanganSesi | null {
   const menjelang = modeMenjelangTka(waktu.hariLagi)
   const selesaiTerakhir = tanggalSelesaiTerakhir(m.sesi)
   const hariTertunda = selesaiTerakhir ? selisihTanggal(selesaiTerakhir, m.hariIni) : 0
+  const topik = keadaanTopik(m.jawab, topikDari)
+  const soalLamaLagi = soalLamaBoleh({ bank, jawab: m.jawab, sudahDilihat, topik, hariIni: m.hariIni })
+  const tertutup = new Set([...sudahDilihat].filter((id) => !soalLamaLagi.has(id)))
+  const benih = Number.parseInt(m.learnerId.replace(/-/g, '').slice(0, 7), 16)
   let pilihan = pilihSesi({
     hariKe: menjelang === 'tenang' ? 7 : menjelang === 'biasa' ? hariUntukPemilih(m.hariKe, hariTertunda) : m.hariKe,
     skorTopik: m.skor,
     // Ringan (H-7..H-4): hanya topik yang sudah pernah dikerjakan, tanpa topik baru. Tenang (H-3..ujian): tanpa soal.
     butir: menjelang === 'ringan' && terakhir.size > 0 ? bank.filter((b) => terakhir.has(b.topikId)) : bank,
-    sudahDilihat,
+    sudahDilihat: tertutup,
     terakhirDikerjakan: terakhir,
     jatuhTempo,
-    benih: Number.parseInt(m.learnerId.replace(/-/g, '').slice(0, 7), 16),
+    benih,
     topikKuat,
     riwayat,
     prasyarat,
@@ -86,6 +95,25 @@ export function susunSesiBaru(m: BahanSesi): RancanganSesi | null {
   } else if (menjelang === 'ringan' && !istirahat) {
     const isi = semuaPilihan().slice(0, BUTIR_SESI_RINGAN)
     pilihan = { ...pilihan, pemanasan: [], inti: isi, ulang: [], alasan: [...pilihan.alasan, `menjelang TKA: sesi ringan ${isi.length} butir`] }
+  }
+  // Soal baru ditukar supaya tingkatnya cocok dengan tempatnya di putaran atau cek ingatan. Sesi mengulang dibiarkan.
+  if (!istirahat && mode !== 'ulang' && semuaPilihan().length > 0) {
+    const { butir, asal, catatan } = rapikanIsi({
+      pilihan: semuaPilihan(),
+      bank,
+      sudahDilihat: tertutup,
+      soalLama: soalLamaLagi,
+      topik,
+      riwayat,
+      hariIni: m.hariIni,
+      progres: waktu.bagianLewat ?? Math.min(1, (m.hariKe - 1) / 95),
+      batasiTerbuka: pilihan.jenis === 'biasa' && !jalurDasar({ nilaiAwal: m.nilaiAwal, sesi: m.sesi, jawab: m.jawab, topik }),
+      benih: benih + m.hariKe,
+    })
+    const a = pilihan.pemanasan.length
+    const i = a + pilihan.inti.length
+    const bagianDi = (dari: number, sampai: number) => butir.filter((_, k) => asal[k] >= dari && asal[k] < sampai)
+    pilihan = { ...pilihan, pemanasan: bagianDi(0, a), inti: bagianDi(a, i), ulang: bagianDi(i, Infinity), alasan: [...pilihan.alasan, ...catatan] }
   }
   // Soal baru habis: ulangi soal yang dulu salah (lalu yang lain) daripada berhenti.
   if (!istirahat && semuaPilihan().length === 0) {
