@@ -19,6 +19,7 @@ import {
   KartuPekan,
   KartuTugas,
   KepalaPersiapan,
+  Sapaan,
   TombolUtama,
 } from '@/components/persiapan/BerandaPersiapan'
 import { KartuKabar, KartuKemajuan, TautanPerjalanan } from '@/components/persiapan/Kemajuan'
@@ -326,26 +327,26 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
     if (r.buktiDikirim) {
       return (
         <div className="space-y-4">
-          <KepalaPersiapan r={r} judul={`Sebentar lagi lanjut, ${namaPendek}`} sub="Admin sedang memeriksa pembayaran dari orang tuamu." />
+          <KartuPekan r={r} hitung />
+          <Sapaan judul={`Sebentar lagi lanjut, ${namaPendek}`} sub="Admin sedang memeriksa pembayaran dari orang tuamu." />
           <Kartu className="space-y-1.5">
             <p className="text-base font-extrabold text-slate-900">Latihanmu segera terbuka lagi</p>
             <p className="text-base leading-relaxed text-slate-700">Catatanmu tersimpan. Nanti kamu lanjut dari tempat terakhir.</p>
           </Kartu>
           <KartuKemajuan r={r} />
-          <KartuPekan r={r} />
         </div>
       )
     }
     return (
       <div className="space-y-4">
-        <KepalaPersiapan r={r} judul="Masa coba gratismu sudah selesai" sub={r.hariLatihan > 0 ? `Kamu sudah berlatih ${r.hariLatihan} hari dan mengerjakan ${r.soalDikerjakan} soal.` : 'Kamu belum sempat berlatih. Tidak apa-apa.'} />
+        <KartuPekan r={r} hitung />
+        <Sapaan judul="Masa coba gratismu sudah selesai" sub={r.hariLatihan > 0 ? `Kamu sudah berlatih ${r.hariLatihan} hari dan mengerjakan ${r.soalDikerjakan} soal.` : 'Kamu belum sempat berlatih. Tidak apa-apa.'} />
         <Kartu className="space-y-2">
           <p className="text-base font-extrabold text-slate-900">Mau lanjut sampai TKA?</p>
           <p className="text-base leading-relaxed text-slate-700">Ajak orang tuamu melihat catatan latihanmu dulu. Catatannya tetap tersimpan, dan latihannya bisa dilanjutkan dari tempat terakhir.</p>
         </Kartu>
         <TombolUtama href="/umum/persiapan/orang-tua">Tunjukkan Ke Orang Tua</TombolUtama>
         <KartuKemajuan r={r} />
-        <KartuPekan r={r} />
       </div>
     )
   }
@@ -366,25 +367,25 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
     const t = tautanTes(k.ringkasan)
     return (
       <div className="space-y-4">
-        <KepalaPersiapan r={k.ringkasan} {...sapaan(k.ringkasan, (k.ringkasan.hariTerlewat ?? 0) >= 2 ? 'tes' : (tautanTes(k.ringkasan)?.nomor ?? 1) === 2 ? 'tes2' : 'tes1')} />
+        <KartuPekan r={k.ringkasan} hitung />
+        <Sapaan {...sapaan(k.ringkasan, (k.ringkasan.hariTerlewat ?? 0) >= 2 ? 'tes' : (tautanTes(k.ringkasan)?.nomor ?? 1) === 2 ? 'tes2' : 'tes1')} />
         <KartuTes r={k.ringkasan} kode={kode} />
         {t && <TombolUtama href={t.href}>Mulai {namaTes(t.nomor)}</TombolUtama>}
         <KartuKemajuan r={k.ringkasan} />
-        <KartuPekan r={k.ringkasan} />
       </div>
     )
   }
   if (k.jenis === 'habis') {
     return (
       <div className="space-y-4">
-        <KepalaPersiapan r={k.ringkasan} {...sapaan(k.ringkasan, 'habis')} />
+        <KartuPekan r={k.ringkasan} hitung />
+        <Sapaan {...sapaan(k.ringkasan, 'habis')} />
         <Kartu className="space-y-1.5">
           <p className="text-base font-extrabold text-slate-900">Hari ini tidak ada latihan</p>
           <p className="text-base leading-relaxed text-slate-700">Begitu soal barunya siap, latihanmu muncul lagi di sini.</p>
         </Kartu>
         <KartuTes r={k.ringkasan} kode={kode} />
         <KartuKemajuan r={k.ringkasan} />
-        <KartuPekan r={k.ringkasan} />
       </div>
     )
   }
@@ -409,7 +410,8 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
     const keadaan = ujian ? (hariLagi === 0 ? 'ujian' : 'ujianLanjut') : k.tenang ? 'tenang' : k.hasilTes ? 'hasil' : k.istirahat ? 'istirahat' : 'selesai'
     return (
       <div className="space-y-4">
-        <KepalaPersiapan r={k.ringkasan} {...sapaan(k.ringkasan, keadaan)} />
+        <KartuPekan r={k.ringkasan} hitung />
+        <Sapaan {...sapaan(k.ringkasan, keadaan)} />
         {!k.istirahat && (
           <Kartu className="space-y-1.5">
             <p className="text-sm font-bold text-slate-600">Hasil latihan hari ini</p>
@@ -432,7 +434,6 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
         )}
         <KartuFakta fakta={pilihFakta({ hariKe: k.ringkasan.hariKe, hariLagi: k.ringkasan.hariLagi, tenang: !!k.tenang, ujian, istirahat: k.istirahat, sesiPendek: false, salahBeruntun: k.ringkasan.salahBeruntun, intiTopik: null })} />
         {k.tenang ? <TautanPerjalanan /> : <KartuKemajuan r={k.ringkasan} />}
-        <KartuPekan r={k.ringkasan} />
         {!k.tenang && <BarisTrial r={k.ringkasan} />}
       </div>
     )
@@ -451,11 +452,10 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
   const dekat = hl !== null && hl <= 21 && hl > 0
   const telat = k.ringkasan.belumMulai ? selisihHari(k.ringkasan.mulai, tanggalWibIso(new Date().getTime())) : 0
   const keadaanSapa = lanjut ? 'lanjut' : telat >= HARI_MULAI_PENDEK ? 'menungguLama' : telat > 0 ? 'menunggu' : k.mode === 'habis' ? 'habisBaru' : mepet ? 'mepet' : k.mode === 'ulang' ? 'ulang' : k.mode === 'pendek' ? 'pendek' : dekat && (k.ringkasan.hariTerlewat ?? 0) < 2 ? 'dekat' : 'latihan'
-  const judulKartu = telat > 0 && !lanjut ? 'Latihan pertamamu' : k.mode === 'habis' ? 'Mengulang soal lama' : k.mode === 'ulang' ? 'Mengulang dasar' : k.mode === 'pendek' ? 'Sesi pendek' : k.jenisHari === 'campuran' ? 'Latihan campuran' : 'Latihan hari ini'
   return (
     <div className="space-y-4">
-      <KepalaPersiapan r={k.ringkasan} {...sapaan(k.ringkasan, keadaanSapa)} />
-      <KartuTugas judul={judulKartu} butir={k.butir} sudah={k.sudahDijawab} tombol={lanjut ? 'Lanjutkan Latihan' : k.ringkasan.hariKe <= 1 ? 'Mulai Latihan Pertama' : 'Mulai Latihan'} href="/umum/persiapan?mulai=1" />
+      <KartuPekan r={k.ringkasan} hitung />
+      <KartuTugas {...sapaan(k.ringkasan, keadaanSapa)} butir={k.butir} sudah={k.sudahDijawab} tombol={lanjut ? 'Lanjutkan Latihan' : k.ringkasan.hariKe <= 1 ? 'Mulai Latihan Pertama' : 'Mulai Latihan'} href="/umum/persiapan?mulai=1" />
       <KartuTes r={k.ringkasan} kode={kode} ringkas />
       {(k.mode === 'ulang' || keadaanSapa === 'menungguLama') && (
         <Kartu className="space-y-1">
@@ -465,7 +465,6 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
         </Kartu>
       )}
       <KartuKemajuan r={k.ringkasan} />
-      <KartuPekan r={k.ringkasan} />
       <BarisTrial r={k.ringkasan} />
     </div>
   )

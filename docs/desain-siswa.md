@@ -70,9 +70,11 @@ Layar aplikasi SiapTKA lebih datar daripada layar siswa lain. Aturan di atas tet
 - **Tepi bawah 4px hanya milik tombol utama** (`.tebing`: biru, hijau WhatsApp, putih di dalam kartu biru).
 - **Tombol kedua** ("Kembali", "Keluar", "Lihat Perjalananmu") putih, garis `#CAD5E2` 2px, datar.
 - **Panel tombol** di bawah layar: garis atas `#E2E8F0` 2px, tanpa bayangan.
-- **Hitung mundur** berupa pil putih berikon jam kuning `#FDB913`, tanpa tanggal dan garis kemajuan. Jadi emas di SiapTKA
-  tidak hanya berarti "tuntas".
-- **Sapaan** beranda teks saja, tanpa ikon 3D. Latihan yang belum bisa dikerjakan: kartu putih berlabel biru "Besok".
+- **Beranda**: kartu "Pekan ini" paling atas dan memuat hitung mundur (ikon jam kuning `#FDB913` dan teks, tanpa pil): di
+  kanan judul, atau di baris bawahnya bila ada total hari latihan. Layar tanpa kartu itu memakai pil putih. Tanpa tanggal
+  dan garis kemajuan. Jadi emas di SiapTKA tidak hanya berarti "tuntas".
+- **Sapaan** teks saja, tanpa ikon 3D. Bila ada kartu latihan, sapaannya menjadi judul kartu biru itu; bila tidak, di bawah
+  "Pekan ini". Latihan yang belum bisa dikerjakan: kartu putih berlabel biru "Besok".
 - Lingkaran di belakang gambar status `#E2E8F0`.
 
 Di kode: `components/persiapan/gaya.ts` (`KARTU_TKA`, `KARTU_TKA_TEKAN`, `TOMBOL_KEDUA`) dan `PanahKartu`. Layar yang dipakai

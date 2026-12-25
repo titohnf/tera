@@ -13,11 +13,11 @@ export function Kartu({ children, className = '' }: { children: React.ReactNode;
   return <div className={`${KARTU_TKA} p-5 ${className}`}>{children}</div>
 }
 
-/** Hitung mundur menuju TKA: satu pil putih berikon jam, tanpa tanggal dan tanpa garis kemajuan. */
-export function HitungMundur({ hariLagi, tamat = false }: { hariLagi: number | null; tamat?: boolean }) {
+/** Hitung mundur menuju TKA: ikon jam dan teks, tanpa tanggal dan tanpa garis kemajuan. Berupa pil putih, kecuali `polos` (di dalam kartu "Pekan ini"). */
+export function HitungMundur({ hariLagi, tamat = false, polos = false }: { hariLagi: number | null; tamat?: boolean; polos?: boolean }) {
   const teks = tamat ? 'TKA sudah lewat' : hariLagi !== null && hariLagi < 0 ? 'TKA sedang berlangsung' : hariLagi === 0 ? 'Hari ini TKA dimulai' : null
   return (
-    <p className="flex w-fit items-center gap-[7px] rounded-full border-2 border-slate-200 bg-white py-1.5 pl-2 pr-3.5 text-sm text-slate-900">
+    <p className={`flex w-fit items-center text-sm ${polos ? 'gap-1.5 whitespace-nowrap text-slate-700' : 'gap-[7px] rounded-full border-2 border-slate-200 bg-white py-1.5 pl-2 pr-3.5 text-slate-900'}`}>
       <svg width="20" height="20" viewBox="0 0 24 24" className="shrink-0" fill="none" strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
         <circle cx="12" cy="12" r="9.5" stroke="#fdb913" />
         <path d="M12 7v5.3l3.3 2" stroke="#0f2344" />
@@ -37,7 +37,7 @@ export function Sapaan({ judul, sub }: { judul: string; sub: string }) {
   )
 }
 
-/** Kepala layar: hitung mundur, lalu sapaan. Bukan kartu, supaya kartu pertama yang terlihat adalah tugas hari ini. */
+/** Kepala layar yang tidak punya kartu "Pekan ini": pil hitung mundur, lalu sapaan. */
 export function KepalaPersiapan({ r, judul, sub, tamat = false }: { r: RingkasanRencana; judul: string; sub: string; tamat?: boolean }) {
   return (
     <div className="space-y-4">
@@ -66,12 +66,18 @@ function Lingkaran({ h }: { h: HariPekan }) {
   )
 }
 
-export function KartuPekan({ r }: { r: RingkasanRencana }) {
+/** Di Beranda (`hitung`) kartu ini paling atas dan memuat hitung mundur TKA: di kanan judul, atau di bawahnya bila ada total. */
+export function KartuPekan({ r, hitung = false }: { r: RingkasanRencana; hitung?: boolean }) {
+  const mundur = hitung && r.hariLagi !== null && <HitungMundur hariLagi={r.hariLagi} polos />
+  const total = r.hariLatihan > 0
   return (
     <Kartu className="space-y-3">
-      <div className="flex items-baseline justify-between gap-3">
-        <p className="text-base font-extrabold text-slate-900">Pekan ini</p>
-        {r.hariLatihan > 0 && <p className={LABEL}>Total {r.hariLatihan} hari latihan</p>}
+      <div className="space-y-1">
+        <div className="flex items-center justify-between gap-3">
+          <p className="text-base font-extrabold text-slate-900">Pekan ini</p>
+          {total ? <p className={LABEL}>Total {r.hariLatihan} hari latihan</p> : mundur}
+        </div>
+        {total && mundur}
       </div>
       <div className="flex justify-between">
         {r.pekan.map((h) => (
@@ -115,15 +121,16 @@ function BarisTopik({ id, nama }: { id: string | null; nama: string }) {
 
 const PIL_KARTU = 'rounded-full bg-[#fdb913] px-3 py-[3px] text-sm font-extrabold text-[#0f2344]'
 
-/** Satu-satunya elemen berani di layar: tugas hari ini beserta tombolnya, terlihat tanpa menggulir. */
-export function KartuTugas({ judul, butir, sudah = 0, tombol, href }: { judul: string; butir: ButirTampil[]; sudah?: number; tombol: string; href: string }) {
+/** Satu-satunya elemen berani di layar: sapaan, tugas hari ini, dan tombolnya, terlihat tanpa menggulir. */
+export function KartuTugas({ judul, sub, butir, sudah = 0, tombol, href }: { judul: string; sub: string; butir: ButirTampil[]; sudah?: number; tombol: string; href: string }) {
   const topik = topikTugas(butir)
   const sisa = topik.slice(3)
   const total = sudah + butir.length
   return (
     <div className="space-y-4 rounded-2xl bg-tera p-5 text-white">
       <div>
-        <p className="text-2xl font-extrabold leading-tight">{judul}</p>
+        <h2 className="text-2xl font-extrabold leading-[30px]">{judul}</h2>
+        <p className="mt-1 text-base">{sub}</p>
         <p className="mt-2.5 flex flex-wrap gap-2">
           <span className={PIL_KARTU}>{sudah > 0 ? `Tinggal ${butir.length} soal` : `${butir.length} soal`}</span>
           <span className={PIL_KARTU}>{menitSesi(butir.length)} menit</span>
