@@ -1,6 +1,7 @@
 import { BUTIR_SESI_PENDEK, hariUntukPemilih, isiMengulangDasar, modeSesudahAbsen, soalLama, type ModeAbsen } from './absen.ts'
 import { BUTIR_SESI_RINGAN, hitungWaktu, modeMenjelangTka } from './jadwal.ts'
 import { rapikanIsi, soalLamaBoleh } from './isi-putaran.ts'
+import { SOAL_ULANGAN_KUAT } from './hasil-tryout.ts'
 import { jalurDasar } from './jalur-dasar.ts'
 import { keadaanTopik } from './putaran.ts'
 import { pilihSesi, UKURAN_SESI, type Butir, type SkorTopik } from './pemilih.ts'
@@ -19,6 +20,8 @@ export interface BahanSesi {
   /** Nilai Try Out 1 (0–100), penentu jalur dasar. */
   nilaiAwal: number | null
   statik: Statik
+  /** Topik kuat yang hasilnya di try out terbaru di bawah setengah: beberapa soalnya muncul sekali lagi. */
+  ulangTryout?: readonly string[]
 }
 
 export interface RancanganSesi {
@@ -29,6 +32,15 @@ export interface RancanganSesi {
   mode: ModeAbsen | null
   /** Tiga hari terakhir sebelum TKA: tanpa soal. */
   tenang: boolean
+}
+
+/** Soal ulangan sebuah topik kuat: yang belum pernah dilihat, tingkat sedang dulu. */
+function soalUlangan(bank: readonly Butir[], tertutup: ReadonlySet<string>, topikId: string): Butir[] {
+  const jauh = (b: Butir) => (b.bloom === 3 || b.bloom === 4 ? 0 : b.bloom <= 2 ? 1 : 2)
+  return bank
+    .filter((b) => b.topikId === topikId && b.peruntukan !== 'ujian' && !tertutup.has(b.id))
+    .sort((a, b) => jauh(a) - jauh(b) || (a.id < b.id ? -1 : 1))
+    .slice(0, SOAL_ULANGAN_KUAT)
 }
 
 /** Menyusun isi sesi hari ini dari riwayat anak: MURNI. Null bila benar-benar tidak ada soal yang bisa diberikan. */
@@ -94,6 +106,13 @@ export function susunSesiBaru(m: BahanSesi): RancanganSesi | null {
   } else if (menjelang === 'ringan' && !istirahat) {
     const isi = semuaPilihan().slice(0, BUTIR_SESI_RINGAN)
     pilihan = { ...pilihan, pemanasan: [], inti: isi, ulang: [], alasan: [...pilihan.alasan, `menjelang TKA: sesi ringan ${isi.length} butir`] }
+  }
+  // Topik kuat yang meleset di try out: 3 soal baru di ujung sesi, satu topik per sesi. Tidak dihitung ke putaran.
+  const soalUlang = !istirahat && mode === null && menjelang === 'biasa' ? (m.ulangTryout ?? []).map((t) => soalUlangan(bank, tertutup, t)).find((x) => x.length > 0) : undefined
+  if (soalUlang) {
+    const simpan = semuaPilihan().filter((b) => b.topikId !== soalUlang[0].topikId).slice(0, UKURAN_SESI - soalUlang.length)
+    const milik = (l: Butir[]) => l.filter((b) => simpan.includes(b))
+    pilihan = { ...pilihan, pemanasan: milik(pilihan.pemanasan), inti: [...milik(pilihan.inti), ...milik(pilihan.ulang), ...soalUlang], ulang: [], alasan: [...pilihan.alasan, `${soalUlang[0].topikId}: ${soalUlang.length} soal ulangan sesudah try out`] }
   }
   // Soal baru ditukar supaya tingkatnya cocok dengan tempatnya di putaran atau cek ingatan. Sesi mengulang dibiarkan.
   if (!istirahat && mode !== 'ulang' && semuaPilihan().length > 0) {

@@ -348,3 +348,25 @@ test('sesi: hasil yang sudah dijawab, tanda cek ingatan, dan contoh sesudah sesi
   const berat = pasti((await jalankan({ rencana: { hari_ke: 2, sesi: [sesi(1, [...kemarin, 'AC-14-0'], lalu(1)), sesi(2, ['AC-13-10', 'AC-13-11', 'AC-14-10'], null, { dibuat_pada: lalu(0, 1) })], jawab: [...jawab(1, kemarin, lalu(1), false), ...jawab(1, ['AC-14-0'], lalu(1))] } })).k, 'sesi')
   assert.deepEqual(berat.contoh, [{ topikId: 'AC-13', nama: 'Topik AC-13', ke: 0 }])
 })
+
+test('topik kuat yang meleset di Try Out 2 mendapat 3 soal ulangan di sesi berikutnya, sekali saja', async () => {
+  const sepuluh = (t: string) => Array.from({ length: 10 }, (_, i) => `${t}-${i}`)
+  const riwayat = [
+    ...['AC-13', 'AC-15', 'AC-16'].flatMap((t) => jawab(1, sepuluh(t), lalu(20))),
+    ...jawab(2, ['AC-13-10', 'AC-13-11', 'AC-13-12'], lalu(10)),
+  ]
+  const soal = Array.from({ length: 30 }, (_, i) => ({ nomor: i + 1, bobot: 1, skor: [13, 14, 23].includes(i + 1) ? 0 : 1, kompetensi: null }))
+  const hasil = { paket: [...(hasilTo1 as { paket: unknown[] }).paket, { judul: 'Try Out 2 Matematika SD', dikirim: lalu(1), soal }] } as unknown as HasilTryout
+  const sesiLama = [sesi(1, [...new Set(riwayat.filter((j) => j.sesi_id === 's1').map((j) => j.butir_id))], lalu(20)), sesi(2, ['AC-13-10', 'AC-13-11', 'AC-13-12'], lalu(1))]
+  const besar: Butir[] = TOPIK.flatMap((topikId) => Array.from({ length: 60 }, (_, i) => ({ id: `${topikId}-${i}`, topikId, peruntukan: 'latihan', bloom: 1 + (i % 4), isian: false, tka: i % 3 === 0 }) as Butir))
+  const atur = (tambahan: BarisJawab[] = []) => ({ bank: besar, hasil, rencana: { hari_ke: 3, sesi: sesiLama, jawab: [...riwayat, ...tambahan] } })
+
+  const { catat } = await jalankan(atur())
+  const ulang = catat.simpan[0].butirIds.filter((id) => id.startsWith('AC-13'))
+  assert.equal(catat.simpan[0].butirIds.length, 8)
+  assert.equal(ulang.length, 3)
+  assert.ok(ulang.every((id) => Number(id.slice(6)) > 12), 'soalnya belum pernah dilihat')
+
+  const sesudah = (await jalankan(atur(jawab(2, ulang, lalu(0, 30 / 60))))).catat
+  assert.equal(sesudah.simpan[0].butirIds.filter((id) => id.startsWith('AC-13')).length < 3, true)
+})

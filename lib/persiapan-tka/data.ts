@@ -11,6 +11,7 @@ import { perkiraanTryOut2, rencanaRingkas } from './peta'
 import { soalPerPutaran, type KelompokSoal } from './progres'
 import { pilihTantangan, sudahKuat, topikAktif, urutanTopik } from './pemilih'
 import { nilaiPaket, susunPosisi, type Posisi } from './posisi'
+import { topikLulusDiTryout, type TopikLulusDiTryout } from './hasil-tryout'
 import { susunTopik } from './putaran'
 import { hariSelesai, jumlahHariLatihan, susunRingkasan } from './ringkasan'
 import { bankUntukAnak } from './soal-simulasi'
@@ -75,15 +76,18 @@ export const COOKIE_BERANGKAT = 'siaptka_berangkat'
 
 /**
  * Aplikasi try out mengantar anak kembali ke halaman try out umum. Bila ia berangkat dari SiapTKA dan sudah mengirim
- * jawabannya, antar ke layar SiapTKA berikutnya: hasil Try Out 1, atau beranda dengan hasil Try Out 2 dan 3.
+ * jawabannya, antar ke layar hasilnya di SiapTKA.
  */
 export async function pulangDariTryOut(kode: string): Promise<string | null> {
   const berangkat = Number((await cookies()).get(COOKIE_BERANGKAT)?.value)
   if (!Number.isFinite(berangkat) || berangkat <= 0) return null
   const hasil = await hasilTryout(kode)
-  const terkirim = (hasil?.paket ?? []).some((p) => (p.judul === JUDUL_TRYOUT_1 || nomorTesDari(p.judul) !== null) && Date.parse(p.dikirim) >= berangkat)
+  const terkirim = (hasil?.paket ?? []).find((p) => (p.judul === JUDUL_TRYOUT_1 || nomorTesDari(p.judul) !== null) && Date.parse(p.dikirim) >= berangkat)
   const ditahan = (hasil?.menunggu ?? []).some((p) => p.judul === JUDUL_TRYOUT_1)
-  return terkirim || ditahan ? '/umum/persiapan' : null
+  if (!terkirim) return ditahan ? '/umum/persiapan' : null
+  // Hasilnya diantar sekali, tepat sesudah dikirim. Membuka aplikasi lagi nanti mendarat di beranda.
+  const baru = Date.now() - Date.parse(terkirim.dikirim) < 15 * 60_000
+  return baru ? `/umum/persiapan/hasil?n=${(nomorTesDari(terkirim.judul) ?? 0) + 1}` : '/umum/persiapan'
 }
 
 /** Simulasi Matematika SD terbaru yang pernah dikerjakan anak. */
@@ -95,6 +99,12 @@ export async function tryOutLain(kode: string): Promise<{ simulasi: { nilai: num
   if ((hasil?.paket ?? []).length === 0) return null
   const s = simulasiDari(hasil)
   return { simulasi: s && { nilai: nilaiPaket(s) } }
+}
+
+/** Simulasi Matematika SD terbaru anak ini, dengan soalnya. */
+export async function simulasiAnak(kode: string): Promise<{ quizId: string; nilai: number | null; soal: SoalHasil[] } | null> {
+  const s = simulasiDari(await hasilTryout(kode))
+  return s && { quizId: s.quiz_id, nilai: nilaiPaket(s), soal: s.soal }
 }
 
 export interface TryOutBerjalan {
@@ -325,6 +335,8 @@ export interface TryOutSelesai {
   /** Tanggal WIB dikirim. */
   tanggal: string
   soal: SoalHasil[]
+  /** Hasilnya di topik yang sudah lulus latihan pada hari itu; null untuk Try Out 1 atau bila soalnya terlalu sedikit. */
+  lulus: TopikLulusDiTryout | null
 }
 
 export type PosisiAnak = Posisi & {
@@ -375,10 +387,14 @@ export async function muatPosisi(kode: string): Promise<PosisiAnak | null> {
   const rencana = anak?.rencana.find((r) => r.status === 'aktif') ?? anak?.rencana[0]
   const hariIni = tanggalWibIso(Date.now())
   const selesai = hariSelesai(rencana?.sesi ?? [])
+  const ringkas = !!rencana?.tanggal_tka && rencanaRingkas(rencana.mulai, rencana.tanggal_tka)
+  const statusPada = (tanggal: string) => new Map(susunTopik({ jawab: (rencana?.jawab ?? []).filter((j) => tanggalWibIso(j.dijawab_pada) <= tanggal), statik: st, hariIni: tanggal }).map((t) => [t.topikId, t.status]))
   const tryOut = ([1, 2, 3] as const).flatMap((n): TryOutSelesai[] => {
     const p = n === 1 ? awal : paket.find((x) => nomorTesDari(x.judul) === n - 1)
     const nilai = p ? nilaiPaket(p) : null
-    return p && nilai !== null ? [{ n, nama: `Try Out ${n}`, quizId: p.quiz_id, nilai, tanggal: tanggalWibIso(p.dikirim), soal: p.soal }] : []
+    if (!p || nilai === null) return []
+    const tanggal = tanggalWibIso(p.dikirim)
+    return [{ n, nama: n === 3 && ringkas ? 'Try out terakhir' : `Try Out ${n}`, quizId: p.quiz_id, nilai, tanggal, soal: p.soal, lulus: n === 1 ? null : topikLulusDiTryout(p.soal, statusPada(tanggal)) }]
   })
   const simulasi = simulasiDari(hasil)
   const riwayat = riwayatPerTopik(rencana?.jawab ?? [], st.topikDari)
@@ -399,7 +415,7 @@ export async function muatPosisi(kode: string): Promise<PosisiAnak | null> {
     urutanTopik: urutanTopik(skor, riwayat, st.prasyarat, TOPIK_BANK),
     aktif,
     hariLatihan: jumlahHariLatihan(selesai),
-    tryOut2Pada: !rencana?.tanggal_tka || rencanaRingkas(rencana.mulai, rencana.tanggal_tka) ? null : (tryOut.find((t) => t.n === 2)?.tanggal ?? perkiraanTryOut2({ hariIni, mulai: rencana.mulai, hariKe: rencana.hari_ke, selesaiHariIni: selesai.has(hariIni), tanggalTka: rencana.tanggal_tka })),
+    tryOut2Pada: !rencana?.tanggal_tka || ringkas ? null : (tryOut.find((t) => t.n === 2)?.tanggal ?? perkiraanTryOut2({ hariIni, mulai: rencana.mulai, hariKe: rencana.hari_ke, selesaiHariIni: selesai.has(hariIni), tanggalTka: rencana.tanggal_tka })),
     nomorTes,
     nilaiTes,
     mulai: rencana?.mulai ?? null,

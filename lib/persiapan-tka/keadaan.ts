@@ -7,7 +7,8 @@ import { susunRingkasan } from './ringkasan.ts'
 import { skorPerTopik } from './skor-topik.ts'
 import { bankUntukAnak } from './soal-simulasi.ts'
 import { contohTertunda, sesiBerat, type PintuContoh } from './layar-hasil.ts'
-import { giliran, keadaanTopik, SOAL_CEK } from './putaran.ts'
+import { masihBerlaku, ulanganSesudahTryout, type SoalBernilai } from './hasil-tryout.ts'
+import { giliran, keadaanTopik, SOAL_CEK, statusTopik } from './putaran.ts'
 import { susunSesiBaru } from './susun-sesi.ts'
 import { tesMenahanLatihan, tesPantas } from './tes.ts'
 import type { ButirTampil, CekAkhirTampil, Keadaan, ModeAbsen } from './tipe.ts'
@@ -148,7 +149,8 @@ export async function susunKeadaan(kode: string, sumber: Sumber, kini: number = 
     if (!hasil || skor.length === 0) return { jenis: ditahan ? 'hasil_ditahan' : 'belum_ada_hasil' }
 
     const nilaiAwal = nilaiPaket(((hasil.paket ?? []) as (PaketNilai & { judul: string })[]).find((p) => p.judul === JUDUL_TRYOUT_1) ?? null)
-    const baru = susunSesiBaru({ learnerId: anak.learnerId, hariKe, hariIni, mulai, tanggalTka, sesi, jawab, skor, nilaiAwal, statik: { ...statik, bank: bankUntukAnak(statik.bank, hasil, KATA_SUMBER) } })
+    const ulangTryout = ulanganDari((hasil.paket ?? []) as PaketUlangan[], jawab, statik, hariIni)
+    const baru = susunSesiBaru({ ulangTryout, learnerId: anak.learnerId, hariKe, hariIni, mulai, tanggalTka, sesi, jawab, skor, nilaiAwal, statik: { ...statik, bank: bankUntukAnak(statik.bank, hasil, KATA_SUMBER) } })
     if (!baru) return { jenis: 'habis', ringkasan: ringkas(cek) }
     const alasan = { catatan: baru.catatan, bagian: baru.bagian, mode: baru.mode }
     const id = await simpan({ jenis: baru.jenis, butirIds: baru.butirIds, alasan })
@@ -210,6 +212,21 @@ export async function susunKeadaan(kode: string, sumber: Sumber, kini: number = 
     total: dijawab.size + butir.length,
     sisaAlasan: Math.max(0, 2 - punya.filter((j) => j.alasan_salah).length),
   }
+}
+
+type PaketUlangan = { judul: string; dikirim: string | null; soal: SoalBernilai[] }
+
+/** Topik kuat yang diulang karena hasilnya di Try Out 2 atau 3 terbaru di bawah setengah (aturannya di `hasil-tryout.ts`). */
+function ulanganDari(paket: readonly PaketUlangan[], jawab: readonly BarisJawab[], statik: Statik, hariIni: string): string[] {
+  const [t] = paket.flatMap((p) => (p.dikirim && nomorTesDari(p.judul) !== null ? [{ soal: p.soal, tanggal: tanggalWibIso(p.dikirim) }] : [])).sort((a, b) => (a.tanggal < b.tanggal ? 1 : -1))
+  if (!t || !masihBerlaku(t.tanggal, hariIni)) return []
+  const hariItu = keadaanTopik(jawab.filter((j) => tanggalWibIso(j.dijawab_pada) <= t.tanggal), statik.topikDari)
+  const soalSesudah = new Map<string, number>()
+  for (const j of jawab) {
+    const id = tanggalWibIso(j.dijawab_pada) > t.tanggal ? (j.topik_id ?? statik.topikDari.get(j.butir_id)) : null
+    if (id) soalSesudah.set(id, (soalSesudah.get(id) ?? 0) + 1)
+  }
+  return ulanganSesudahTryout({ soal: t.soal, statusSaatItu: new Map([...hariItu].map(([id, k]) => [id, statusTopik(k)])), soalSesudah })
 }
 
 /**

@@ -3,7 +3,7 @@
 import { useRouter } from 'next/navigation'
 import { useEffect, useState } from 'react'
 import { racikLatihan } from '@/lib/actions/daftar-tka'
-import { TOMBOL_BESAR } from './LayarPenuh'
+import { TOMBOL_UTAMA } from './gaya'
 
 /** Lama satu baris bahan tampil. Rencananya sendiri jadi dalam sekejap; layarnya menunggu sampai bahannya terbaca. */
 const JEDA_MS = 1300
@@ -34,7 +34,7 @@ export default function RacikLatihan({ topik }: { topik: string[] }) {
   return (
     <>
       {tahap === 'galat' && <p role="alert" className="mb-3 text-base font-semibold text-red-700">Latihanmu belum jadi. Periksa internetmu, lalu coba lagi.</p>}
-      <button type="button" onClick={racik} disabled={tahap === 'racik'} className={TOMBOL_BESAR}>
+      <button type="button" onClick={racik} disabled={tahap === 'racik'} className={TOMBOL_UTAMA}>
         {tahap === 'galat' ? 'Coba Lagi' : 'Racik Latihan'}
       </button>
       {tahap === 'racik' && (

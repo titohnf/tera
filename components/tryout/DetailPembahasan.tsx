@@ -167,6 +167,26 @@ export function IsiKartu({ teks, hasil, id, bobot }: { teks: TeksSoal; hasil: Ha
   )
 }
 
+/** Soal satu percobaan urut nomor, dengan hasil dan isinya. `hanya`: id soal yang ditampilkan. */
+export function susunItem(data: DataTryOut, attemptId: string, hanya?: ReadonlySet<string>): ItemSoal[] {
+  const skorSoal = new Map<string, number>()
+  for (const s of data.skor) if (s.attemptId === attemptId) skorSoal.set(s.questionId, (skorSoal.get(s.questionId) ?? 0) + s.skor)
+  return data.soal
+    .filter((s) => !hanya || hanya.has(s.id))
+    .sort((a, b) => a.nomor - b.nomor)
+    .map((s) => {
+      const teks = data.teks[s.id]
+      const dijawab = teks && teks.jawaban !== null && teks.jawaban !== undefined
+      const skor = skorSoal.get(s.id) ?? 0
+      const hasil: HasilButir = !dijawab ? 'belum' : skor >= s.bobot - EPS ? 'benar' : skor <= EPS ? 'salah' : 'sebagian'
+      return {
+        nomor: s.nomor,
+        hasil,
+        isi: teks ? <IsiKartu teks={teks} hasil={hasil} id={s.id} bobot={s.bobot} /> : <p className="text-sm text-gray-400">Soal ini tidak dapat ditampilkan.</p>,
+      }
+    })
+}
+
 /**
  * Detail dan pembahasan satu try out: ringkasan hasil, lalu soal satu per nomor dengan jawaban anak,
  * jawaban benar, dan pembahasannya. Tanpa analisis per topik (itu di Laporan Try Out keluarga).
@@ -185,24 +205,9 @@ export default function DetailPembahasan({
   /** Saat anak mulai mengerjakan; bersama `dikirim` memberi lama pengerjaan. */
   mulai?: string | null
 }) {
-  const skorSoal = new Map<string, number>()
-  for (const s of data.skor) if (s.attemptId === attemptId) skorSoal.set(s.questionId, (skorSoal.get(s.questionId) ?? 0) + s.skor)
-
+  const items = susunItem(data, attemptId)
   const hitung = { benar: 0, sebagian: 0, salah: 0, belum: 0 }
-  const items: ItemSoal[] = [...data.soal]
-    .sort((a, b) => a.nomor - b.nomor)
-    .map((s) => {
-      const teks = data.teks[s.id]
-      const dijawab = teks && teks.jawaban !== null && teks.jawaban !== undefined
-      const skor = skorSoal.get(s.id) ?? 0
-      const hasil: HasilButir = !dijawab ? 'belum' : skor >= s.bobot - EPS ? 'benar' : skor <= EPS ? 'salah' : 'sebagian'
-      hitung[hasil] += 1
-      return {
-        nomor: s.nomor,
-        hasil,
-        isi: teks ? <IsiKartu teks={teks} hasil={hasil} id={s.id} bobot={s.bobot} /> : <p className="text-sm text-gray-400">Soal ini tidak dapat ditampilkan.</p>,
-      }
-    })
+  for (const x of items) hitung[x.hasil] += 1
 
   const ringkas: { kunci: HasilButir; n: number; kelas: string }[] = [
     { kunci: 'benar', n: hitung.benar, kelas: 'bg-emerald-50 text-emerald-700' },

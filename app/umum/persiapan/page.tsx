@@ -7,9 +7,9 @@ import { pilihFakta } from '@/lib/persiapan-tka/fakta'
 import { selisihHari, TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
 import { tanggalWibIso } from '@/lib/persiapan-tka/dasar'
 import { HARI_MULAI_PENDEK } from '@/lib/persiapan-tka/keadaan'
-import { ringkasHasilAwal } from '@/lib/persiapan-tka/hasil-awal'
+import { daftarHasil, namaDiKalimat } from '@/lib/persiapan-tka/hasil-tryout'
 import { BarisGratisMenunggu, BarisTautan, KartuBesok, KartuPekanPertama, KartuSetelahItu, KartuTryOut, KepalaAwal } from '@/components/persiapan/BerandaAwal'
-import { ajakanRacik, KartuHasilAwal } from '@/components/persiapan/HasilAwal'
+import { ajakanRacik, KartuHasil, topikRacik } from '@/components/persiapan/HasilTryOut'
 import RacikLatihan from '@/components/persiapan/RacikLatihan'
 import SesiHarian from '@/components/persiapan/SesiHarian'
 import { tautanWaAdmin } from '@/lib/kontak'
@@ -100,7 +100,7 @@ async function NilaiHariIni({ r, kode }: { r: RingkasanRencana; kode: string }) 
   if (!t) return null
   return (
     <Link href={`/umum/persiapan/hasil?n=${t.n}&lihat=1`} className={`flex min-h-12 items-center justify-between gap-3 px-5 py-3 text-base text-slate-900 ${KARTU_TKA_TEKAN}`}>
-      <span className="font-bold">Nilai {t.nama}</span>
+      <span className="font-bold">Nilai {namaDiKalimat(t.nama)}</span>
       <span className="flex shrink-0 items-center gap-2.5 font-extrabold tabular-nums">{t.nilai}<PanahKartu /></span>
     </Link>
   )
@@ -184,28 +184,31 @@ async function BerandaTanpaRencana({ kode, nama, namaPendek, siswaBimbel }: { ko
   const sisa = selisihHari(hariIni, TANGGAL_TKA_SD_2027)
   const bisa = bisaRacik(sisa, siswaBimbel)
   const posisi = await muatPosisi(kode)
-  if (!posisi || posisi.nilaiAwal === null) {
+  const t = posisi?.tryOut.find((x) => x.n === 1)
+  if (!posisi || !t) {
     const [lama, berjalan] = await Promise.all([tryOutLain(kode), tryOut1Berjalan(kode)])
     return (
       <div className="space-y-4">
         <KepalaAwal hariLagi={sisa} judul={berjalan ? 'Try out-mu belum selesai' : lama ? `Halo lagi, ${namaPendek}` : `Halo, ${namaPendek}`} sub={berjalan ? 'Jawabanmu yang tadi sudah tersimpan.' : lama?.simulasi ? 'Kamu sudah ikut Simulasi. Sekarang kerjakan Try Out 1 untuk nilai awalmu.' : lama ? 'Try out-mu yang dulu belum Matematika, jadi kita mulai dari sini.' : bisa ? 'Latihan harianmu dimulai dari Try Out 1.' : 'Kerjakan Try Out 1, lalu lihat hasil dan pembahasannya.'} />
         <KartuTryOut berjalan={berjalan} />
-        {lama?.simulasi && <BarisTautan href="/umum/persiapan/laporan?n=simulasi" judul="Hasil Simulasi" isi={lama.simulasi.nilai === null ? 'Lihat nilai dan pembahasannya' : `Nilaimu ${lama.simulasi.nilai} dari 100`} />}
+        {lama?.simulasi && <BarisTautan href="/umum/persiapan/laporan?n=simulasi&lihat=1" judul="Hasil Simulasi" isi={lama.simulasi.nilai === null ? 'Lihat nilai dan pembahasannya' : `Nilaimu ${lama.simulasi.nilai} dari 100`} />}
         <KartuSetelahItu latihan={!bisa ? null : siswaBimbel ? 'Sekitar 15 menit sehari' : `Sekitar 15 menit sehari, gratis ${LAMA_TRIAL_HARI} hari`} />
       </div>
     )
   }
-  if (bisa && posisi.tryOut1Pada === hariIni) redirect('/umum/persiapan/hasil')
-  const h = ringkasHasilAwal(posisi.bidang.flatMap((b) => b.topik))
+  if (bisa && t.tanggal === hariIni) redirect('/umum/persiapan/hasil?n=1')
+  const h = daftarHasil(t.soal, posisi.aktif)
+  const daftarNama = new Map(posisi.topik.map((x) => [x.topikId, x.nama]))
+  const namaTopik = (id: string) => daftarNama.get(id) ?? id
   return (
     <div className={`space-y-4 ${bisa ? 'pb-36' : ''}`}>
       <KepalaAwal hariLagi={sisa} judul={`Halo lagi, ${namaPendek}`} sub={bisa ? 'Hasil Try Out 1-mu masih tersimpan, jadi tidak perlu mengulang.' : 'Ini hasil Try Out 1-mu. Pembahasannya bisa kamu baca kapan saja.'} />
-      <KartuHasilAwal nilai={posisi.nilaiAwal} h={h} />
+      <KartuHasil t={t} semua={[t]} h={h} nama={namaTopik} href="/umum/persiapan/laporan?n=1&lihat=1" />
       {bisa ? (
         <div className="fixed inset-x-0 bottom-[calc(4rem+2px+env(safe-area-inset-bottom))] z-30 border-t-2 border-slate-200 bg-white has-[[role=status]]:z-50">
           <div className="mx-auto max-w-xl px-4 pb-4 pt-3.5 text-center">
             <p className="mb-3 text-lg font-extrabold leading-snug text-slate-900">{ajakanRacik(h)}</p>
-            <RacikLatihan topik={h.latih.length > 0 ? h.latih : h.kuat} />
+            <RacikLatihan topik={topikRacik(h, namaTopik)} />
           </div>
         </div>
       ) : (

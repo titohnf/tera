@@ -1,3 +1,4 @@
+import { redirect } from 'next/navigation'
 import { alihkanKeTampilanSiswa, umumContext } from '@/lib/umum'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { NOMOR_WA_ADMIN } from '@/lib/kontak'
@@ -14,9 +15,9 @@ export const dynamic = 'force-dynamic'
  */
 export default async function LaporanUmum({ searchParams }: { searchParams: Promise<{ dari?: string }> }) {
   const { kode, nama, studentId } = await umumContext()
-  // Dibuka dari SiapTKA: siswa bimbel pun tetap di SiapTKA, tidak dilempar ke daftar try out Sora.
-  const dariSiapTka = (await searchParams).dari === 'siaptka'
-  if (!dariSiapTka) await alihkanKeTampilanSiswa(studentId, (id) => `/siswa/${id}/tryout`)
+  // Alamat lama dari SiapTKA: laporannya punya layar sendiri.
+  if ((await searchParams).dari === 'siaptka') redirect('/umum/persiapan')
+  await alihkanKeTampilanSiswa(studentId, (id) => `/siswa/${id}/tryout`)
   const { data } = await createAdminClient().rpc('hasil_peserta_tryout', { p_kode: kode })
   const hasil = (data as HasilPesertaRpc | null) ?? null
   const paket = (hasil?.paket ?? []).map((p) => ringkas(p, nama, kode))
@@ -35,6 +36,5 @@ export default async function LaporanUmum({ searchParams }: { searchParams: Prom
   const status = await statusRencana(kode)
   // Punya hasil Try Out 1 Matematika SD: tawarannya latihan harian yang bisa dimulai sendiri, bukan bertanya ke admin.
   const adaPintu = status !== 'aktif' && (await muatPosisi(kode)) !== null
-  if (dariSiapTka) return <HasilView langsung mode="langganan" sapaan="kamu" nama={nama} kode={kode} paket={paket} waAdmin={NOMOR_WA_ADMIN} hrefPerkembangan="/umum/tryout/laporan/perkembangan?dari=siaptka" />
   return <HasilView mode="umum" sudahLangganan={status === 'aktif'} hrefPersiapan={adaPintu ? '/umum/persiapan' : undefined} sapaan="kamu" nama={nama} kode={kode} paket={paket} waAdmin={NOMOR_WA_ADMIN} hrefPerkembangan="/umum/tryout/laporan/perkembangan" />
 }

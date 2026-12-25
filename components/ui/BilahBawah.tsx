@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { usePathname, useSearchParams } from 'next/navigation'
-import { layarPenuh } from '@/lib/persiapan-tka/alur'
+import { tanpaBilahBawah } from '@/lib/persiapan-tka/alur'
 
 /**
  * Ikon solid sederhana (rumah digambar sendiri, orang dari Heroicons, MIT) berisi GRADASI: biru bergradasi saat aktif,
@@ -46,7 +46,7 @@ export default function BilahBawah({ dasar, profil, beranda = dasar }: { dasar: 
   const pathname = usePathname()
   const params = useSearchParams()
   // Saat mengerjakan soal Persiapan TKA bilah ini diganti bilah jawaban: satu soal, satu tombol.
-  if (layarPenuh(pathname)) return null
+  if (tanpaBilahBawah(pathname, params.get('lihat') === '1')) return null
   if (pathname === `${dasar}/persiapan` && params.get('mulai') === '1') return null
   const diProfil = pathname === profil || pathname.startsWith(profil + '/')
   const tab = [

@@ -2,7 +2,7 @@
 // @ts-nocheck
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { nilaiButir, teksKunci } from './nilai.ts'
+import { bagianTepat, nilaiButir, teksKunci } from './nilai.ts'
 
 test('pilihan ganda: harus sama persis', () => {
   assert.ok(nilaiButir('mcq_single', 'segitiga', 'segitiga'))
@@ -41,4 +41,11 @@ test('kisi pernyataan: semua baris harus tepat', () => {
 test('teks kunci', () => {
   assert.equal(teksKunci('true_false', 'true'), 'Benar')
   assert.equal(teksKunci('short_answer', ['1/2', '0,5']), '1/2 atau 0,5')
+})
+test('benar sebagian: dihitung bagian yang tepat, nilainya tetap semua atau tidak', () => {
+  assert.deepEqual(bagianTepat('mcq_multi', ['a', 'b', 'c'], ['a', 'c', 'x']), { tepat: 2, dari: 3 })
+  assert.equal(nilaiButir('mcq_multi', ['a', 'b', 'c'], ['a', 'c', 'x']), false)
+  assert.deepEqual(bagianTepat('statement_grid', { answers: [true, false, null] }, [true, true, false]), { tepat: 1, dari: 2 })
+  assert.equal(bagianTepat('mcq_multi', ['a'], ['x']), null)
+  assert.equal(bagianTepat('mcq_single', 'a', 'b'), null)
 })

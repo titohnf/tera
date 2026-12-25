@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { usePathname, useSearchParams } from 'next/navigation'
 import { GAYA_KEMBALI, ISI_BILAH, JudulBilah, KELAS_BILAH, PanahKiri } from './BilahJudul'
-import { layarPenuh } from '@/lib/persiapan-tka/alur'
+import { kembaliHasil, layarPenuh } from '@/lib/persiapan-tka/alur'
 import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 
 /** Judul layar dari segmen rute di bawah beranda rangka. */
@@ -20,7 +20,7 @@ function judulLayar(segmen: string[]): string {
     case 'mulai':
       return 'Kode peserta'
     case 'persiapan':
-      return sisa[0] === 'perjalanan' ? (sisa.length > 1 ? 'Soal yang sudah kamu kerjakan' : 'Detail Progres') : sisa[0] === 'hari' ? 'Soal yang belum tepat' : sisa[0] === 'orang-tua' ? 'Untuk orang tua' : sisa[0] === 'bayar' ? 'Cara bayar' : NAMA_PRODUK
+      return sisa[0] === 'perjalanan' ? (sisa.length > 1 ? 'Soal yang sudah kamu kerjakan' : 'Detail Progres') : sisa[0] === 'hari' ? 'Soal yang belum tepat' : sisa[0] === 'hasil' ? 'Hasil Try Out' : sisa[0] === 'laporan' ? 'Laporan Try Out TKA' : sisa[0] === 'orang-tua' ? 'Untuk orang tua' : sisa[0] === 'bayar' ? 'Cara bayar' : NAMA_PRODUK
     case 'akun':
       return 'Akun'
     case 'langganan':
@@ -53,7 +53,7 @@ export default function BilahAtas({
   const pathname = usePathname()
   const params = useSearchParams()
   const sisa = pathname.startsWith(dasar) ? pathname.slice(dasar.length).split('/').filter(Boolean) : []
-  if (layarPenuh(pathname)) return null
+  if (layarPenuh(pathname, params.get('lihat') === '1')) return null
   // Layar soal Persiapan TKA hidup di `?mulai=1`: kembalinya ke halaman Persiapan, bukan melompat ke Beranda.
   const diSoal = sisa[0] === 'persiapan' && sisa.length === 1 && params.get('mulai') === '1'
   // Beranda SiapTKA adalah beranda rangkanya: berlogo, tanpa panah kembali.
@@ -68,8 +68,8 @@ export default function BilahAtas({
     )
   }
 
-  const induk =
-    params.get('dari') === 'siaptka' || (sisa[0] === 'persiapan' && sisa[1] === 'hari') ? `${dasar}/persiapan` : diSoal || (sisa.length === 1 && params.get('mapel')) ? pathname : `${dasar}${sisa.length > 1 ? '/' + sisa.slice(0, -1).join('/') : ''}`
+  const induk = kembaliHasil(pathname, params) ?? (
+    params.get('dari') === 'siaptka' || (sisa[0] === 'persiapan' && sisa[1] === 'hari') ? `${dasar}/persiapan` : diSoal || (sisa.length === 1 && params.get('mapel')) ? pathname : `${dasar}${sisa.length > 1 ? '/' + sisa.slice(0, -1).join('/') : ''}`)
   return (
     <header className={KELAS_BILAH}>
       <div className={ISI_BILAH}>

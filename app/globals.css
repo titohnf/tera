@@ -313,6 +313,15 @@ button:active > .relative > .misi-simpul, button:active .misi-simpul { transform
   border-bottom-width: 0;
 }
 
+/* Warna hasil di pembahasan mengikuti layar SiapTKA lain. */
+.siaptka .bg-emerald-50, .siaptka .bg-emerald-100 { background-color: #d2f3ef; }
+.siaptka :is(.text-emerald-600, .text-emerald-700, .text-emerald-800) { color: #00786f; }
+.siaptka .bg-emerald-600 { background-color: #00786f; }
+.siaptka .bg-amber-50, .siaptka .bg-amber-100 { background-color: #fef3c7; }
+.siaptka :is(.text-amber-700, .text-amber-800) { color: #bb4d00; }
+.siaptka .bg-rose-50, .siaptka .bg-rose-100 { background-color: #fee2e2; }
+.siaptka .text-rose-700 { color: #c70036; }
+
 /* Satu bentuk tombol aksi: sudut 12px, huruf 800, tepi bawah 4px. Tab dan pil (rounded-full) tidak ikut. */
 .tampilan-siswa :is(a, button):is(.bg-blue-600, .bg-green-600, .bg-green-700):not([role="tab"], .rounded-full) {
   --tebing: #0048b8;

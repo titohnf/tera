@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { arahNilai, BIDANG_TRYOUT, daftarHasil, hasilPerBidang, hasilPerTopik, menujuKategori, topikLulusDiTryout, ulanganSesudahTryout } from './hasil-tryout.ts'
+import { arahNilai, BIDANG_TRYOUT, daftarHasil, hasilPerBidang, hasilPerTopik, kalimatBenar, menujuKategori, namaDiKalimat, nasionalDari, topikLulusDiTryout, ulanganSesudahTryout } from './hasil-tryout.ts'
 import type { StatusTopik } from './tipe.ts'
 
 /** 30 soal; `benar`: nomor yang benar penuh, `sebagian`: setengah skor. */
@@ -44,4 +44,17 @@ test('topik lulus di try out: minimal delapan soal; yang di bawah setengah dicek
   assert.deepEqual(ulanganSesudahTryout({ ...isi, statusSaatItu: lulus }), ['AC-15'])
   assert.deepEqual(ulanganSesudahTryout({ ...isi, statusSaatItu: status(['AC-15', 'AC-31'], 'lulus') }), [], 'cek ingatannya sudah terjadwal')
   assert.deepEqual(ulanganSesudahTryout({ ...isi, statusSaatItu: lulus, soalSesudah: new Map([['AC-15', 3]]) }), [], 'sekali saja')
+})
+
+test('patokan nasional hanya bila datanya mencakup separuh bobot', () => {
+  const soal = (nasional: number | null, bobot = 1) => ({ nomor: 1, bobot, skor: 0, kompetensi: { indikator: { nasional } } })
+  assert.equal(nasionalDari([soal(40), soal(60), soal(null)]), 50)
+  assert.equal(nasionalDari([soal(40), soal(null), soal(null)]), null)
+  assert.equal(nasionalDari([]), null)
+})
+
+test('kalimat jumlah benar dan nama di tengah kalimat', () => {
+  assert.equal(kalimatBenar(paket([1, 2], [3])), '2 dari 30 soal benar, 1 benar sebagian')
+  assert.equal(kalimatBenar(paket([1])), '1 dari 30 soal benar')
+  assert.deepEqual(['Try Out 2', 'Try out terakhir'].map(namaDiKalimat), ['Try Out 2', 'try out terakhir'])
 })

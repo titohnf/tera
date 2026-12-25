@@ -50,7 +50,7 @@ export default async function DetailProgres() {
   const namaTo = (n: number) => (n === 3 && ringkas ? 'Try out terakhir' : `Try Out ${n}`)
   const titik = [1, 2, 3]
     .filter((n) => kerjakan(n) || (!lewat && !(ringkas && n === 2)))
-    .map((n) => ({ nama: namaTo(n), nilai: kerjakan(n)?.nilai ?? null, href: `/umum/persiapan/hasil?n=${n}&lihat=1` }))
+    .map((n) => ({ nama: namaTo(n), nilai: kerjakan(n)?.nilai ?? null, href: `/umum/persiapan/hasil?n=${n}&lihat=1&dari=progres` }))
   const awalBidang = new Map(hasilPerBidang(p.tryOut[0].soal).map((b) => [b.nama, b.persen]))
   const labelTes = (tes: 1 | 2) => {
     const t = kerjakan(tes + 1)
@@ -118,7 +118,7 @@ export default async function DetailProgres() {
         </details>
       </Kartu>
 
-      {p.simulasi && <BarisTautan href="/umum/persiapan/laporan?n=simulasi" judul="Hasil Simulasi" isi={p.simulasi.nilai === null ? 'Lihat nilai dan pembahasannya' : `Nilaimu ${p.simulasi.nilai} dari 100`} />}
+      {p.simulasi && <BarisTautan href="/umum/persiapan/laporan?n=simulasi&lihat=1&dari=progres" judul="Hasil Simulasi" isi={p.simulasi.nilai === null ? 'Lihat nilai dan pembahasannya' : `Nilaimu ${p.simulasi.nilai} dari 100`} />}
     </div>
   )
 }

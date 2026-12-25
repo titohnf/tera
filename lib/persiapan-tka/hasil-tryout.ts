@@ -57,6 +57,35 @@ export function hasilPerBidang(soal: readonly SoalBernilai[]): HasilBidang[] {
   })
 }
 
+export interface SoalNasional extends SoalBernilai {
+  kompetensi: { indikator: { nasional: number | null } } | null
+}
+
+/** Rata-rata siswa se-Indonesia untuk soal-soal ini (persen); null bila datanya mencakup kurang dari separuh bobotnya. */
+export function nasionalDari(soal: readonly SoalNasional[]): number | null {
+  let jumlah = 0
+  let punya = 0
+  let semua = 0
+  for (const s of soal) {
+    semua += s.bobot
+    const n = s.kompetensi?.indikator.nasional
+    if (n == null) continue
+    jumlah += s.bobot * n
+    punya += s.bobot
+  }
+  return semua > 0 && punya / semua >= 0.5 ? Math.round(jumlah / punya) : null
+}
+
+/** "14 dari 30 soal benar, 2 benar sebagian". */
+export function kalimatBenar(soal: readonly SoalBernilai[]): string {
+  const benar = soal.filter(benarPenuh).length
+  const sebagian = soal.filter((s) => s.skor > EPS && !benarPenuh(s)).length
+  return `${benar} dari ${soal.length} soal benar${sebagian > 0 ? `, ${sebagian} benar sebagian` : ''}`
+}
+
+/** Nama try out di tengah kalimat: "Nilai Try Out 2", "Nilai try out terakhir". */
+export const namaDiKalimat = (nama: string) => (/\d$/.test(nama) ? nama : nama.toLowerCase())
+
 export const hasilPerTopik = (soal: readonly SoalBernilai[]): Map<string, HasilTopik> => new Map(hasilPerBidang(soal).flatMap((b) => b.topik.map((t): [string, HasilTopik] => [t.topikId, t])))
 
 /** `nol`: nilainya 0. `rendah`: paling banyak satu topik yang semua soalnya benar. */
