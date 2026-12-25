@@ -79,7 +79,7 @@ test('daftar topik selalu 19, dengan tambahan hari ini', () => {
   assert.equal(semua.length, 19)
   assert.equal(semua.filter((t) => t.status === 'belum').length, 18)
   const t = semua.find((x) => x.topikId === 'AC-13')!
-  assert.deepEqual([t.status, t.tambahHariIni, t.lulusHariIni, t.garis], ['lulus', 5, true, { jenis: 'putaran', benar: 8, soal: 10, dari: 10 }])
+  assert.deepEqual([t.status, t.tambahHariIni, t.lulusHariIni, t.garis], ['lulus', 5, true, { jenis: 'putaran', benar: 8, soal: 10, dari: 10, tanda: [] }])
 })
 
 test('soal lama tidak pernah dihitung sebagai cek ingatan, dan soal ulangan tidak masuk putaran', () => {

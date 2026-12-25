@@ -38,6 +38,19 @@ export interface Putaran extends Hitungan {
   selesai: string | null
 }
 
+/**
+ * Yang berakhir di sebuah topik pada satu tanggal, untuk layar hasil dan baris "Latihanmu tadi".
+ * - `gagal`: putaran belum lulus dan topiknya dilanjutkan. `sebelumnya`: benar di putaran sebelumnya; null bila ini putaran
+ *   pertama, atau yang pertama sesudah topiknya istirahat.
+ * - `ganti`: putaran belum lulus dan topiknya diistirahatkan.
+ * - `lupa`: cek ingatan belum berhasil, yang pertama atau kedua (`ke`). `latihan`: 5 soal sesudahnya selesai.
+ */
+export type Peristiwa =
+  | { jenis: 'lulus' | 'ganti'; tanggal: string; nomor: number; benar: number }
+  | { jenis: 'gagal'; tanggal: string; nomor: number; benar: number; sebelumnya: number | null }
+  | { jenis: 'kuat' | 'latihan'; tanggal: string; tanda: boolean[] }
+  | { jenis: 'lupa'; tanggal: string; ke: number; tanda: boolean[] }
+
 export interface KeadaanTopik {
   /** `tunggu`: sudah lulus, menunggu atau sedang dicek ingatannya. */
   fase: 'putaran' | 'tunggu' | 'latihan' | 'kuat'
@@ -55,13 +68,17 @@ export interface KeadaanTopik {
   /** Terakhir kali topiknya diganti karena belum membaik, dan sudah berapa kali. */
   digantiPada: string | null
   kaliDiganti: number
-  /** Banyak jawaban yang dihitung, dan tanggal yang terakhir. */
+  /** Hasil tiap soal di cek ingatan atau latihan 5 soal yang sedang berjalan, urut. */
+  tanda: boolean[]
+  peristiwa: Peristiwa[]
+  /** Banyak soal baru yang dijawab, berapa di antaranya yang masuk putaran, cek, atau latihan, dan tanggal yang terakhir. */
   dijawab: number
+  dihitung: number
   terakhir: string | null
 }
 
 export const topikBaru = (): KeadaanTopik => ({
-  fase: 'putaran', putaran: [], cek: { benar: 0, soal: 0 }, latihan: { benar: 0, soal: 0 }, gagalCek: 0, lulusPada: null, kuatPada: null, dasarCek: null, gagalBeruntun: 0, digantiPada: null, kaliDiganti: 0, dijawab: 0, terakhir: null,
+  fase: 'putaran', putaran: [], cek: { benar: 0, soal: 0 }, latihan: { benar: 0, soal: 0 }, gagalCek: 0, lulusPada: null, kuatPada: null, dasarCek: null, gagalBeruntun: 0, digantiPada: null, kaliDiganti: 0, tanda: [], peristiwa: [], dijawab: 0, dihitung: 0, terakhir: null,
 })
 
 /** Soal berikutnya di topik ini dihitung sebagai apa, dan sudah berapa soal di dalamnya. `ulasan`: tidak dihitung. */
@@ -80,6 +97,7 @@ export function catatJawaban(t: KeadaanTopik, benar: boolean, tanggal: string): 
   const { jenis } = giliran(t, tanggal)
   t.dijawab++
   t.terakhir = tanggal
+  if (jenis !== 'ulasan') t.dihitung++
   if (jenis === 'putaran') {
     let p = t.putaran.at(-1)
     if (!p || p.selesai) t.putaran.push((p = { nomor: t.putaran.length + 1, benar: 0, soal: 0, selesai: null }))
@@ -93,6 +111,7 @@ export function catatJawaban(t: KeadaanTopik, benar: boolean, tanggal: string): 
       t.fase = 'tunggu'
       t.gagalCek = 0
       t.gagalBeruntun = 0
+      t.peristiwa.push({ jenis: 'lulus', tanggal, nomor: p.nomor, benar: p.benar })
     } else {
       t.gagalBeruntun++
       const sebelumnya = t.putaran.at(-2)?.benar ?? 0
@@ -100,25 +119,36 @@ export function catatJawaban(t: KeadaanTopik, benar: boolean, tanggal: string): 
         t.digantiPada = tanggal
         t.kaliDiganti++
         t.gagalBeruntun = 0
+        t.peristiwa.push({ jenis: 'ganti', tanggal, nomor: p.nomor, benar: p.benar })
+      } else {
+        t.peristiwa.push({ jenis: 'gagal', tanggal, nomor: p.nomor, benar: p.benar, sebelumnya: t.gagalBeruntun > 1 ? sebelumnya : null })
       }
     }
   } else if (jenis === 'latihan') {
     t.latihan.soal++
+    t.tanda.push(benar)
     if (benar) t.latihan.benar++
     if (t.latihan.soal < SOAL_LATIHAN_CEK) return
     t.latihan = { benar: 0, soal: 0 }
     t.fase = 'tunggu'
+    t.peristiwa.push({ jenis: 'latihan', tanggal, tanda: t.tanda })
+    t.tanda = []
   } else if (jenis === 'cek') {
     t.cek.soal++
+    t.tanda.push(benar)
     if (benar) t.cek.benar++
     if (t.cek.soal < SOAL_CEK) return
     if (t.cek.benar >= BENAR_CEK) {
       t.kuatPada = tanggal
       t.fase = 'kuat'
+      t.peristiwa.push({ jenis: 'kuat', tanggal, tanda: t.tanda })
+      t.tanda = []
       return
     }
     t.cek = { benar: 0, soal: 0 }
     t.gagalCek++
+    t.peristiwa.push({ jenis: 'lupa', tanggal, ke: t.gagalCek, tanda: t.tanda })
+    t.tanda = []
     t.fase = t.gagalCek === 1 ? 'latihan' : 'putaran'
   }
 }
@@ -163,10 +193,10 @@ export function perluDibantu(topik: readonly TopikTampil[], hariIni: string): { 
 /** Isi garis kemajuan: yang sedang berjalan, atau putaran terakhir bila tidak ada yang berjalan. */
 function garis(t: KeadaanTopik, hariIni: string): TopikTampil['garis'] {
   const g = giliran(t, hariIni)
-  if (g.jenis === 'cek') return { jenis: 'cek', ...t.cek, dari: SOAL_CEK }
-  if (g.jenis === 'latihan') return { jenis: 'latihan', ...t.latihan, dari: SOAL_LATIHAN_CEK }
+  if (g.jenis === 'cek') return { jenis: 'cek', ...t.cek, dari: SOAL_CEK, tanda: t.tanda }
+  if (g.jenis === 'latihan') return { jenis: 'latihan', ...t.latihan, dari: SOAL_LATIHAN_CEK, tanda: t.tanda }
   const p = t.putaran.at(-1)
-  return p ? { jenis: 'putaran', benar: p.benar, soal: p.soal, dari: SOAL_PUTARAN } : null
+  return p ? { jenis: 'putaran', benar: p.benar, soal: p.soal, dari: SOAL_PUTARAN, tanda: [] } : null
 }
 
 /** Semua topik dengan status dan garis kemajuannya, untuk Beranda, Perjalananmu, akhir sesi, dan halaman orang tua. */
@@ -183,7 +213,8 @@ export function susunTopik(b: { jawab: readonly BarisJawab[]; statik: Pick<Stati
       garis: t ? garis(t, b.hariIni) : null,
       putaran: t?.putaran ?? [],
       terakhir: t?.terakhir ?? null,
-      tambahHariIni: (t?.dijawab ?? 0) - (lama.get(topikId)?.dijawab ?? 0),
+      tambahHariIni: (t?.dihitung ?? 0) - (lama.get(topikId)?.dihitung ?? 0),
+      hasilHariIni: t?.peristiwa.findLast((p) => p.tanggal === b.hariIni) ?? null,
       lulusHariIni: t?.lulusPada === b.hariIni,
       kuatHariIni: t?.kuatPada === b.hariIni,
       digantiPada: t?.digantiPada ?? null,

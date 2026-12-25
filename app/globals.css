@@ -27,6 +27,8 @@
   --color-tera-tua: #0048b8;
   --color-tosca: #20c0b0;
   --color-tosca-tua: #14867b;
+  /* Satu-satunya hijau "benar" di latihan SiapTKA. */
+  --color-teal-tka: #00786f;
   --shadow-kartu: 0 1px 2px rgba(15, 23, 42, 0.08), 0 3px 10px rgba(15, 23, 42, 0.06);
   --shadow-kartu-naik: 0 1px 3px rgba(15, 23, 42, 0.1), 0 6px 18px rgba(15, 23, 42, 0.09);
 }
@@ -333,3 +335,24 @@ button:active > .relative > .misi-simpul, button:active .misi-simpul { transform
 .tampilan-siswa .font-medium { font-weight: 600; }
 .tampilan-siswa .font-semibold { font-weight: 700; }
 .tampilan-siswa .font-bold { font-weight: 800; }
+
+/* Ikon SiapTKA (`components/persiapan/IkonTka.tsx`), dari kanvas. Bergerak sebentar lalu diam. */
+@keyframes ik-muncul{0%{transform:scale(.5);opacity:0}60%{transform:scale(1.12);opacity:1}100%{transform:scale(1);opacity:1}}
+@keyframes ik-ayun{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}
+@keyframes ik-gambar{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes ik-kelip{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.55);opacity:.45}}
+@keyframes ik-tumbuh{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes ik-daun{from{transform:scale(0)}to{transform:scale(1)}}
+@keyframes ik-tulis{0%,100%{transform:translate(0,0)}25%{transform:translate(-9px,-3px)}50%{transform:translate(0,3px)}75%{transform:translate(-7px,7px)}}
+@keyframes ik-loncat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.ik [class]{transform-box:fill-box;transform-origin:center}
+.ik .m{animation:ik-muncul .6s ease-out both}
+.ik .a{transform-origin:50% 0;animation:ik-ayun 1.6s ease-in-out .7s 3}
+.ik .g{stroke-dasharray:1;animation:ik-gambar .5s ease-out .5s both}
+.ik .k{animation:ik-kelip 1.4s ease-in-out .6s 4}
+.ik .t{transform-origin:50% 100%;animation:ik-tumbuh .55s ease-out .15s both}
+.ik .p{animation:ik-tulis 1.6s ease-in-out .6s 3}
+.ik .l{animation:ik-loncat 1.4s ease-in-out .7s 3}
+.ik .dk{transform-origin:100% 100%;animation:ik-daun .5s ease-out .6s both}
+.ik .dn{transform-origin:0 100%;animation:ik-daun .5s ease-out .8s both}
+@media (prefers-reduced-motion:reduce){.ik *{animation:none!important}}

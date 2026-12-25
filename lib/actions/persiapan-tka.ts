@@ -1,7 +1,8 @@
 'use server'
 
 import { kodeCookie, umumContext } from '@/lib/umum'
-import { muatKeadaan, catatAlasan, nilaiDanSimpan, selesaikan, tambahTantangan, type ButirTampil, type HasilJawaban, type RingkasanRencana } from '@/lib/persiapan-tka/data'
+import { muatKeadaan, catatAlasan, nilaiDanSimpan, selesaikan, tambahTantangan, type ButirTampil, type HasilJawaban, soalTerjawab, type SoalTerjawab, type TopikTampil } from '@/lib/persiapan-tka/data'
+import type { LayarHasil } from '@/lib/persiapan-tka/layar-hasil'
 
 const ALASAN = new Set(['ceroboh', 'lupa_cara', 'tidak_paham_soal', 'menebak'])
 
@@ -30,13 +31,20 @@ export async function mintaTantangan(sesiId: string): Promise<ButirTampil | null
   return tambahTantangan(kode, sesiId)
 }
 
-export type KemajuanSesi = Pick<RingkasanRencana, 'dilatih' | 'kabar' | 'soalBenar' | 'jumlahKuat' | 'jumlahTopik'>
+export interface KemajuanSesi {
+  layarHasil: LayarHasil | null
+  /** Topik yang soalnya masuk putaran, cek, atau latihan hari ini. */
+  topik: TopikTampil[]
+  ulangan: number
+  /** Soal sesi ini yang belum tepat, juga yang dijawab sebelum layarnya dibuka lagi. */
+  salah: SoalTerjawab[]
+}
 
 /** Kemajuan sesudah sesi ditutup, untuk layar penutup. Null bila belum bisa dihitung: layarnya tetap utuh tanpa ini. */
-export async function kemajuanSesudahSesi(): Promise<KemajuanSesi | null> {
+export async function kemajuanSesudahSesi(sesiId: string): Promise<KemajuanSesi | null> {
   const { kode } = await umumContext()
-  const k = await muatKeadaan(kode)
+  const [k, soal] = await Promise.all([muatKeadaan(kode), soalTerjawab(kode, (j) => j.sesi_id === sesiId && !j.benar)])
   if (k.jenis !== 'selesai_hari_ini') return null
-  const { dilatih, kabar, soalBenar, jumlahKuat, jumlahTopik } = k.ringkasan
-  return { dilatih, kabar, soalBenar, jumlahKuat, jumlahTopik }
+  const { layarHasil, topik, ulanganHariIni } = k.ringkasan
+  return { layarHasil, topik: topik.filter((t) => t.tambahHariIni > 0), ulangan: ulanganHariIni, salah: soal }
 }

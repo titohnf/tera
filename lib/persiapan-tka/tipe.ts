@@ -1,6 +1,8 @@
 import type { ModeAbsen } from './absen.ts'
 import type { JenisKabar } from './kabar.ts'
 import type { Tahap } from './kemajuan.ts'
+import type { LayarHasil, PintuContoh } from './layar-hasil.ts'
+import type { Peristiwa } from './putaran.ts'
 
 /** Bentuk data Persiapan TKA yang dipakai halaman, komponen, dan aksi. Tanpa logika. */
 
@@ -15,6 +17,8 @@ export interface ButirTampil {
   opsi: unknown
   sumber: string | null
   bagian: Bagian
+  /** Soal ini bagian dari cek ingatan topiknya. */
+  cek?: boolean
   /** Nama topik soal, supaya anak tahu sedang melatih apa. */
   topik: string | null
   topikId: string | null
@@ -49,12 +53,15 @@ export interface TopikTampil {
   nama: string
   status: StatusTopik
   /** Garis kemajuan: 10 bagian untuk putaran, 3 untuk cek ingatan, 5 untuk latihan sesudah cek gagal. */
-  garis: { jenis: 'putaran' | 'cek' | 'latihan'; benar: number; soal: number; dari: number } | null
+  garis: { jenis: 'putaran' | 'cek' | 'latihan'; benar: number; soal: number; dari: number; /** Hasil tiap soal, hanya untuk cek dan latihan. */ tanda: boolean[] } | null
   /** Semua putaran, terlama dulu; `selesai` null berarti masih berjalan. */
   putaran: { nomor: number; benar: number; soal: number; selesai: string | null }[]
   /** Tanggal WIB terakhir dilatih. */
   terakhir: string | null
+  /** Soal hari ini yang masuk putaran, cek ingatan, atau latihan sesudah cek (tanpa ulangan). */
   tambahHariIni: number
+  /** Yang berakhir di topik ini hari ini. */
+  hasilHariIni: Peristiwa | null
   lulusHariIni: boolean
   kuatHariIni: boolean
   /** Untuk admin: terakhir kali topiknya diganti karena putarannya gagal dan belum membaik, dan sudah berapa kali. */
@@ -115,6 +122,10 @@ export interface RingkasanRencana {
   kemajuan: KemajuanTampil[]
   /** Semua 19 topik dengan status latihannya. */
   topik: TopikTampil[]
+  /** Layar hasil untuk soal yang dijawab hari ini; null bila tidak ada yang berakhir. */
+  layarHasil: LayarHasil | null
+  /** Soal hari ini yang tidak masuk putaran mana pun (ulangan). */
+  ulanganHariIni: number
   /** Hasil awalnya sangat rendah: tampilan bantuannya berbeda. Namanya jangan ditampilkan. */
   jalurDasar: boolean
   dilatih: TopikDilatih[]
@@ -148,7 +159,7 @@ export type Keadaan =
   | { jenis: 'tamat'; ringkasan: RingkasanRencana }
   | { jenis: 'trial_habis'; ringkasan: RingkasanRencana }
   | { jenis: 'selesai_hari_ini'; ringkasan: RingkasanRencana; istirahat: boolean; tenang?: boolean; /** Hari ini diisi Tes Perkembangan: tanpa latihan lain. */ hasilTes?: boolean; tryOut1?: boolean; benar: number; total: number }
-  | { jenis: 'sesi'; ringkasan: RingkasanRencana; sesiId: string; jenisHari: string; /** Topik hari ini yang perlu kartu "Ingat dulu". */ ingat: string[]; /** Sesi khusus sesudah anak lama tidak hadir. */ mode: ModeAbsen | null; butir: ButirTampil[]; sudahDijawab: number; total: number; sisaAlasan: number }
+  | { jenis: 'sesi'; ringkasan: RingkasanRencana; sesiId: string; jenisHari: string; /** Topik yang contoh caranya tampil sebelum soal pertamanya. */ contoh: PintuContoh[]; /** Hasil soal yang sudah dijawab di sesi ini, urut. */ tanda: boolean[]; /** Sesi khusus sesudah anak lama tidak hadir. */ mode: ModeAbsen | null; butir: ButirTampil[]; sudahDijawab: number; total: number; sisaAlasan: number }
 
 export interface HasilJawaban {
   benar: boolean

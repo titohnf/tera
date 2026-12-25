@@ -443,7 +443,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
   if (mulai === '1') {
     return (
       <div className="space-y-4">
-        <SesiHarian sesiId={k.sesiId} butir={k.butir} sudahDijawab={k.sudahDijawab} total={k.total} sisaAlasan={k.sisaAlasan} ingat={k.ingat} />
+        <SesiHarian sesiId={k.sesiId} butir={k.butir} sudahDijawab={k.sudahDijawab} total={k.total} sisaAlasan={k.sisaAlasan} contoh={k.contoh} tanda={k.tanda} />
       </div>
     )
   }

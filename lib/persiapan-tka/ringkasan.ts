@@ -3,6 +3,7 @@ import { riwayatTopik, susunKabar, TITIK_TERAKHIR, type JawabanBertanggal } from
 import { hitungKemajuan, MIN_DATA, type JawabanTopik } from './kemajuan.ts'
 import { sudahKuat, topikAktif } from './pemilih.ts'
 import { jalurDasar } from './jalur-dasar.ts'
+import { pilihLayarHasil } from './layar-hasil.ts'
 import { nilaiPaket, type PaketNilai } from './posisi.ts'
 import { keadaanTopik, susunTopik } from './putaran.ts'
 import { skorPerTopik } from './skor-topik.ts'
@@ -85,6 +86,8 @@ export function susunRingkasan(b: BahanRingkasan): RingkasanRencana {
     if (selesaiPer.get(h) !== 'latihan') selesaiPer.set(h, x.jenis === 'istirahat' && !hariTes(x.alasan) ? 'istirahat' : 'latihan')
   }
   const terakhir = [...selesaiPer.keys()].sort().pop()
+  const keadaan = keadaanTopik(b.jawab, topikDari)
+  const topik = susunTopik(b)
   return {
     mulai: b.mulai,
     tanggalTka: b.tanggalTka,
@@ -101,8 +104,10 @@ export function susunRingkasan(b: BahanRingkasan): RingkasanRencana {
       persen: Math.round((skor.find((s) => s.topikId === id)?.skor ?? 0) * 100),
     })),
     kemajuan,
-    topik: susunTopik(b),
-    jalurDasar: jalurDasar({ nilaiAwal: nilaiPaket(awal[0] ?? null), sesi: b.sesi, jawab: b.jawab, topik: keadaanTopik(b.jawab, topikDari) }),
+    topik,
+    layarHasil: pilihLayarHasil({ topik: keadaan, hariIni: b.hariIni, nama, aktif: urut }),
+    ulanganHariIni: Math.max(0, b.jawab.filter((j) => j.bagian !== 'tantangan' && tanggalWibIso(j.dijawab_pada) === b.hariIni).length - topik.reduce((n, t) => n + t.tambahHariIni, 0)),
+    jalurDasar: jalurDasar({ nilaiAwal: nilaiPaket(awal[0] ?? null), sesi: b.sesi, jawab: b.jawab, topik: keadaan }),
     dilatih: urut.map((id) => ({ nama: nama.get(id) ?? id, terakhir: (riwayat.get(id) ?? []).slice(-TITIK_TERAKHIR) })),
     jumlahKuat: kuat.size,
     jumlahTopik: TOPIK_BANK.length,

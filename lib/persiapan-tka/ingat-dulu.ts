@@ -1,7 +1,7 @@
 /**
  * Kartu "Ingat dulu": ringkasan singkat (±2 menit baca; cakupannya diuji dengan pemeriksa buta terhadap seluruh soal topik) per topik jalur Persiapan TKA, disusun dari
  * apa yang diminta soal TKA di topik itu. Angka contoh dihitung dengan kode saat penulisan. Bukan pengganti materi
- * Belajar; hanya penyegar sebelum latihan. Muncul hanya saat perlu (lihat `perluIngat`).
+ * Belajar; hanya penyegar sebelum latihan. Muncul sesudah jawaban belum tepat, dan sebelum soal di jalur dasar bila topiknya belum punya contoh cara.
  */
 export interface KartuIngat {
   topikId: string
@@ -345,21 +345,4 @@ export const KARTU_INGAT: KartuIngat[] = [
 
 export function kartuIngat(topikId: string | null | undefined): KartuIngat | null {
   return KARTU_INGAT.find((k) => k.topikId === topikId) ?? null
-}
-
-/**
- * Topik mana yang perlu kartu hari ini — fungsi MURNI. Kartu muncul bila topik itu BARU pertama kali dilatih,
- * atau pada sesi terakhirnya anak salah ≥ 2 soal di topik itu. Selain itu tidak muncul (tidak jadi beban).
- * `riwayat`: topik → daftar hasil per sesi lama (urut waktu), tiap sesi berupa jumlah soal dan jumlah salah.
- */
-export function perluIngat(topikHariIni: readonly string[], riwayat: ReadonlyMap<string, readonly { soal: number; salah: number }[]>, maks = 2): string[] {
-  const hasil: string[] = []
-  for (const t of new Set(topikHariIni)) {
-    if (!kartuIngat(t)) continue
-    const r = riwayat.get(t) ?? []
-    const baru = r.length === 0
-    const kemarinSulit = r.length > 0 && r[r.length - 1].salah >= 2
-    if (baru || kemarinSulit) hasil.push(t)
-  }
-  return hasil.slice(0, maks)
 }

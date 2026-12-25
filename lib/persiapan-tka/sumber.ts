@@ -172,13 +172,6 @@ export async function isiSoal(ids: string[]): Promise<IsiSoal[]> {
   return (wajib(await createAdminClient().from('question_bank_items').select('id,type,prompt,options,sumber_soal,topik_id').in('id', ids), 'Soal') ?? []) as IsiSoal[]
 }
 
-async function topikSoal(ids: string[]): Promise<Map<string, string>> {
-  const potongan: string[][] = []
-  for (let i = 0; i < ids.length; i += 200) potongan.push(ids.slice(i, i + 200))
-  const isi = await Promise.all(potongan.map(async (p) => (wajib(await createAdminClient().from('question_bank_items').select('id,topik_id').in('id', p), 'Topik soal') ?? []) as { id: string; topik_id: string | null }[]))
-  return new Map(isi.flat().flatMap((x) => (x.topik_id ? [[x.id, x.topik_id] as const] : [])))
-}
-
 export async function tutupSesi(kode: string, id: string, pada?: string): Promise<void> {
   const admin = createAdminClient()
   const { error } = await admin.rpc('tka_selesaikan_sesi', { p_access_code: kode, p_learner_id: null, p_sesi: id })
@@ -193,7 +186,6 @@ export const sumberSupabase: Sumber = {
   kuisTes,
   persenKuis,
   isiSoal,
-  topikSoal,
   tutupSesi,
   async simpanSesi(kode, s) {
     const id = wajib(await createAdminClient().rpc('tka_simpan_sesi', {

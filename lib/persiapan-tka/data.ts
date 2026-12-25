@@ -3,7 +3,7 @@ import { ingatSebentar } from '@/lib/ingat-sebentar'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { bersihkanPembahasan } from '@/lib/tryout/bersihkan-pembahasan'
 import { jenjangAnak, jenjangPeserta } from '@/lib/tryout/jenjang-anak'
-import { bagianDari, JENJANG, JUDUL_TRYOUT_1, KATA_SUMBER, MAPEL, riwayatPerTopik, tanggalWibIso, TOPIK_BANK, type Anak, type HasilTryout, type Rencana, type Statik } from './dasar'
+import { bagianDari, JENJANG, JUDUL_TRYOUT_1, KATA_SUMBER, MAPEL, riwayatPerTopik, tanggalWibIso, TOPIK_BANK, type Anak, type BarisJawab, type IsiSoal, type HasilTryout, type Rencana, type Statik } from './dasar'
 import { TITIK_TERAKHIR } from './kabar'
 import { susunCekAkhir, susunKeadaan, tampilkanButir } from './keadaan'
 import { bagianTepat, nilaiButir, teksKunci } from './nilai'
@@ -158,6 +158,50 @@ export async function nilaiDanSimpan(kode: string, sesiId: string, butirId: stri
   // Jangan menampilkan benar/salah untuk jawaban yang tidak tersimpan: layar meminta anak mengirim ulang.
   if (error) return null
   return { benar, sebagian: benar ? null : bagianTepat(b.type, b.correct_answer, jawaban), kunci: teksKunci(b.type, b.correct_answer), kunciAsli: b.correct_answer, pembahasan: bersihkanPembahasan(b.explanation) }
+}
+
+export interface SoalTerjawab {
+  butir: ButirTampil
+  nilai: unknown
+  umpan: HasilJawaban
+  /** Tanggal WIB dijawab. */
+  tanggal: string
+}
+
+const nilaiTersimpan = (tipe: string, teks: string | null): unknown => {
+  if (teks === null || tipe === 'mcq_single' || tipe === 'true_false') return teks
+  try {
+    return JSON.parse(teks)
+  } catch {
+    return teks
+  }
+}
+
+/** Soal yang SUDAH dijawab anak ini (jadi kuncinya boleh dikirim), beserta jawabannya, urut waktu menjawab. */
+export async function soalTerjawab(kode: string, pilih: (j: BarisJawab) => boolean): Promise<SoalTerjawab[]> {
+  const [anak, st] = await Promise.all([anakDariKode(kode), statik()])
+  const jawab = (anak?.rencana.find((r) => r.status === 'aktif') ?? anak?.rencana[0])?.jawab.filter(pilih) ?? []
+  if (jawab.length === 0) return []
+  const admin = createAdminClient()
+  const baris = <T,>(tabel: 'tka_jawaban' | 'question_bank_items', kolom: string, kunci: string, id: string[]) =>
+    Promise.all(Array.from({ length: Math.ceil(id.length / 100) }, (_, i) => admin.from(tabel).select(kolom).in(kunci, id.slice(i * 100, (i + 1) * 100)))).then((h) => h.flatMap((x) => (wajib(x, 'Soal yang sudah dikerjakan') ?? []) as unknown as T[]))
+  const [isi, tersimpan] = await Promise.all([
+    baris<IsiSoal & { correct_answer: unknown; explanation: string | null }>('question_bank_items', 'id,type,prompt,options,sumber_soal,topik_id,correct_answer,explanation', 'id', [...new Set(jawab.map((j) => j.butir_id))]),
+    baris<{ sesi_id: string; butir_id: string; jawaban: string | null }>('tka_jawaban', 'sesi_id,butir_id,jawaban', 'sesi_id', [...new Set(jawab.map((j) => j.sesi_id))]),
+  ])
+  const soal = new Map(isi.map((x) => [x.id, x]))
+  const teks = new Map(tersimpan.map((x) => [`${x.sesi_id}:${x.butir_id}`, x.jawaban]))
+  return jawab.flatMap((j) => {
+    const x = soal.get(j.butir_id)
+    if (!x) return []
+    const nilai = nilaiTersimpan(x.type, teks.get(`${j.sesi_id}:${j.butir_id}`) ?? null)
+    return [{
+      butir: tampilkanButir(x, (j.bagian as Bagian | undefined) ?? 'inti', st),
+      nilai,
+      umpan: { benar: j.benar, sebagian: j.benar ? null : bagianTepat(x.type, x.correct_answer, nilai), kunci: teksKunci(x.type, x.correct_answer), kunciAsli: x.correct_answer, pembahasan: bersihkanPembahasan(x.explanation) },
+      tanggal: tanggalWibIso(j.dijawab_pada),
+    }]
+  })
 }
 
 export async function catatAlasan(kode: string, sesiId: string, butirId: string, alasan: string): Promise<void> {

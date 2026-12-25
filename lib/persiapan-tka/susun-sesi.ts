@@ -1,6 +1,5 @@
 import { BUTIR_SESI_PENDEK, hariUntukPemilih, isiMengulangDasar, modeSesudahAbsen, soalLama, type ModeAbsen } from './absen.ts'
 import { BUTIR_SESI_RINGAN, hitungWaktu, modeMenjelangTka } from './jadwal.ts'
-import { perluIngat } from './ingat-dulu.ts'
 import { rapikanIsi, soalLamaBoleh } from './isi-putaran.ts'
 import { jalurDasar } from './jalur-dasar.ts'
 import { keadaanTopik } from './putaran.ts'
@@ -133,20 +132,4 @@ export function susunSesiBaru(m: BahanSesi): RancanganSesi | null {
   const bagian: Record<string, Bagian> = {}
   for (const nama of ['pemanasan', 'inti', 'ulang'] as const) for (const b of pilihan[nama]) bagian[b.id] = nama
   return { jenis: pilihan.jenis, butirIds: semuaPilihan().map((b) => b.id), bagian, catatan: pilihan.alasan, mode, tenang: menjelang === 'tenang' }
-}
-
-/** Topik hari ini yang perlu kartu "Ingat dulu": topik baru, atau yang pada sesi terakhirnya salah ≥ 2. */
-export function topikPerluIngat(topikInti: string[], sesiId: string, sesi: readonly BarisSesi[], jawab: readonly BarisJawab[], topikDari: Map<string, string>): string[] {
-  const hariDari = new Map(sesi.map((x) => [x.id, x.hari_ke]))
-  const perTopik = new Map<string, Map<string, { soal: number; salah: number }>>()
-  for (const j of jawab) {
-    const t = topikDari.get(j.butir_id)
-    if (!t || j.sesi_id === sesiId) continue
-    const m = perTopik.get(t) ?? new Map<string, { soal: number; salah: number }>()
-    const c = m.get(j.sesi_id) ?? { soal: 0, salah: 0 }
-    m.set(j.sesi_id, { soal: c.soal + 1, salah: c.salah + (j.benar ? 0 : 1) })
-    perTopik.set(t, m)
-  }
-  const riwayat = new Map([...perTopik].map(([t, m]) => [t, [...m.entries()].sort((a, b) => (hariDari.get(a[0]) ?? 0) - (hariDari.get(b[0]) ?? 0)).map(([, v]) => v)]))
-  return perluIngat(topikInti, riwayat)
 }

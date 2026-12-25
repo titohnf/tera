@@ -55,7 +55,6 @@ function tiruan(a: Atur = {}) {
     kuisTes: async () => a.kuis ?? { tes: new Map(), tryout1: null },
     persenKuis: async (id) => a.persen?.[id] ?? null,
     isiSoal: async (ids) => ids.filter((id) => !a.ditarik?.includes(id)).map((id) => ({ id, type: 'mcq_single', prompt: `Soal ${id}`, options: ['1', '2'], sumber_soal: null, topik_id: id.slice(0, 5), correct_answer: 'RAHASIA' })),
-    topikSoal: async () => new Map(),
     simpanSesi: async (_, s) => {
       catat.simpan.push({ jenis: s.jenis, butirIds: s.butirIds })
       tersimpan = { id: 'baru', hari_ke: s.hariKe, jenis: s.jenis, butir_ids: a.sesiLayarLain ?? s.butirIds, alasan: s.alasan, selesai_pada: null }
@@ -335,4 +334,17 @@ test('Try Out 1 dikerjakan hari ini saat rencananya sudah aktif: latihan lanjut 
   assert.deepEqual(pasti((await jalankan({ rencana, hasil: hasil(lalu(1)) })).k, 'sesi').butir.map((b) => b.id), ['AC-13-2'])
   // Anak baru: rencananya baru diracik sesudah Try Out 1, layarnya tetap "besok mulai".
   pasti((await jalankan({ rencana: menunggu('2027-01-21'), hasil: hasil(lalu(0, 1)) })).k, 'menunggu_besok')
+})
+
+test('sesi: hasil yang sudah dijawab, tanda cek ingatan, dan contoh sesudah sesi yang berat', async () => {
+  const ids = (t: string, a: number, b: number) => Array.from({ length: b - a }, (_, i) => `${t}-${a + i}`)
+  // Hari ke-1: lulus di AC-13 delapan hari lalu. Sesi hari ini berisi satu soal terjawab, tiga cek, dan satu soal sesudahnya.
+  const isi = [...ids('AC-14', 0, 1), ...ids('AC-13', 10, 14)]
+  const lulus = { sesi: [sesi(1, ids('AC-13', 0, 10), lalu(8)), sesi(2, isi, null, { dibuat_pada: lalu(0, 1) })], hari_ke: 2 }
+  const s = pasti((await jalankan({ rencana: { ...lulus, jawab: [...jawab(1, ids('AC-13', 0, 10), lalu(8)), ...jawab(2, isi.slice(0, 1), lalu(0, 1), false)] } })).k, 'sesi')
+  assert.deepEqual([s.tanda, s.butir.map((b) => !!b.cek)], [[false], [true, true, true, false]])
+  // Kemarin 1 dari 8 benar: topik yang belum tepat dibuka dengan contoh, topik yang benar tidak.
+  const kemarin = ids('AC-13', 0, 7)
+  const berat = pasti((await jalankan({ rencana: { hari_ke: 2, sesi: [sesi(1, [...kemarin, 'AC-14-0'], lalu(1)), sesi(2, ['AC-13-10', 'AC-13-11', 'AC-14-10'], null, { dibuat_pada: lalu(0, 1) })], jawab: [...jawab(1, kemarin, lalu(1), false), ...jawab(1, ['AC-14-0'], lalu(1))] } })).k, 'sesi')
+  assert.deepEqual(berat.contoh, [{ topikId: 'AC-13', nama: 'Topik AC-13', ke: 0 }])
 })

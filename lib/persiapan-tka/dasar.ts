@@ -114,8 +114,6 @@ export interface Sumber {
   kuisTes(): Promise<KuisTes>
   persenKuis(quizId: string, learnerId: string): Promise<number | null>
   isiSoal(ids: string[]): Promise<IsiSoal[]>
-  /** Id soal -> id topik, untuk soal lama yang sudah tidak ada di bank. */
-  topikSoal(ids: string[]): Promise<Map<string, string>>
   /** Hari yang sudah punya sesi mengembalikan sesi yang ada. */
   simpanSesi(kode: string, s: SesiBaru): Promise<string>
   bacaSesi(id: string): Promise<BarisSesi | null>

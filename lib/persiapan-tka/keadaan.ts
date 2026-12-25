@@ -1,12 +1,14 @@
 import { BUTIR_SESI_PENDEK, tesSelesaiHariIni } from './absen.ts'
-import { bagianDari, CATATAN_TES, hariTes, JUDUL_TRYOUT_1, KATA_SUMBER, lanjutanDari, selisihTanggal, tanggalSelesaiTerakhir, tanggalWibIso, type BarisSesi, type IsiSoal, type SesiBaru, type Sumber } from './dasar.ts'
+import { bagianDari, CATATAN_TES, hariTes, JUDUL_TRYOUT_1, KATA_SUMBER, lanjutanDari, selisihTanggal, tanggalSelesaiTerakhir, tanggalWibIso, type BarisJawab, type BarisSesi, type IsiSoal, type SesiBaru, type Statik, type Sumber } from './dasar.ts'
 import { hitungWaktu, modeMenjelangTka, selisihHari } from './jadwal.ts'
 import { nomorTesDari } from './judul-tes.ts'
 import { nilaiPaket, type PaketNilai } from './posisi.ts'
 import { susunRingkasan } from './ringkasan.ts'
 import { skorPerTopik } from './skor-topik.ts'
 import { bankUntukAnak } from './soal-simulasi.ts'
-import { susunSesiBaru, topikPerluIngat } from './susun-sesi.ts'
+import { contohTertunda, sesiBerat, type PintuContoh } from './layar-hasil.ts'
+import { giliran, keadaanTopik, SOAL_CEK } from './putaran.ts'
+import { susunSesiBaru } from './susun-sesi.ts'
 import { tesMenahanLatihan, tesPantas } from './tes.ts'
 import type { ButirTampil, CekAkhirTampil, Keadaan, ModeAbsen } from './tipe.ts'
 import { masihPerluTawaran, trialHabis } from './trial.ts'
@@ -177,9 +179,7 @@ export async function susunKeadaan(kode: string, sumber: Sumber, kini: number = 
   const punya = jawabanSesi(ini.id)
   const dijawab = new Set(punya.map((j) => j.butir_id))
   const belum = ini.butir_ids.filter((id) => !dijawab.has(id))
-  // Topik soal lama hampir selalu ada di bank; yang sudah ditarik dari bank dibaca bersama soal hari ini.
-  const lamaTanpaTopik = [...new Set(jawab.filter((j) => j.sesi_id !== ini.id && !statik.topikDari.has(j.butir_id)).map((j) => j.butir_id))]
-  const [isi, isiLama, cek] = await Promise.all([sumber.isiSoal(belum), sumber.topikSoal(lamaTanpaTopik), cekAkhir()])
+  const [isi, cek] = await Promise.all([sumber.isiSoal(belum), cekAkhir()])
   const soal = new Map(isi.map((x) => [x.id, x]))
   const bagian = bagianDari(ini.alasan)
   const butir = belum.flatMap((id) => {
@@ -194,20 +194,51 @@ export async function susunKeadaan(kode: string, sumber: Sumber, kini: number = 
     return { jenis: 'selesai_hari_ini', ringkasan: await ringkasan(), istirahat: false, benar: punya.filter((x) => x.benar).length, total: punya.length }
   }
   if (belumMulai && hariIni < mulai) return { jenis: 'menunggu_besok', ringkasan: ringkas(cek), butir }
-  const topikInti = isi.filter((x) => bagian[x.id] !== 'pemanasan').map((x) => x.topik_id).filter((t): t is string => !!t)
+  const ringkasanSesi = ringkas(cek)
+  const { contoh, idCek } = bantuanSesi({ butir, jawab, sesi, sesiIni: ini.id, statik, hariIni, jalurDasar: ringkasanSesi.jalurDasar })
   return {
     jenis: 'sesi',
-    ingat: topikPerluIngat(topikInti, ini.id, sesi, jawab, isiLama.size > 0 ? new Map([...statik.topikDari, ...isiLama]) : statik.topikDari),
-    ringkasan: ringkas(cek),
+    contoh,
+    ringkasan: ringkasanSesi,
     sesiId: ini.id,
     jenisHari: ini.jenis,
     mode: ((ini.alasan as { mode?: ModeAbsen | null } | null)?.mode ?? null) as ModeAbsen | null,
-    butir,
+    butir: butir.map((b) => (idCek.has(b.id) ? { ...b, cek: true } : b)),
     sudahDijawab: dijawab.size,
+    tanda: ini.butir_ids.flatMap((id) => punya.find((j) => j.butir_id === id)?.benar ?? []),
     // Soal yang ditarik dari bank di tengah sesi tidak ikut dihitung, supaya "Soal 5 dari 8" berakhir di angka yang benar.
     total: dijawab.size + butir.length,
     sisaAlasan: Math.max(0, 2 - punya.filter((j) => j.alasan_salah).length),
   }
+}
+
+/**
+ * Untuk soal yang belum dijawab di sesi ini: topik yang contohnya ditampilkan tepat sebelum soal pertamanya, dan soal mana
+ * yang termasuk cek ingatan. Contoh tampil di jalur dasar untuk topik yang belum pernah dilatih, dan untuk siapa pun bila
+ * contoh sesudah putaran terakhirnya tidak sempat tampil, atau bila sesi sebelumnya hampir semuanya belum tepat (layar
+ * penutupnya menjanjikan "Besok kita ulang dari sini, dengan contoh").
+ */
+function bantuanSesi(m: { butir: readonly ButirTampil[]; jawab: readonly BarisJawab[]; sesi: readonly BarisSesi[]; sesiIni: string; statik: Statik; hariIni: string; jalurDasar: boolean }): { contoh: PintuContoh[]; idCek: Set<string> } {
+  const topik = keadaanTopik(m.jawab, m.statik.topikDari)
+  const sesiLalu = m.sesi.findLast((s) => s.selesai_pada && s.butir_ids.length > 0)
+  const topikSesi = (id: string | undefined, salahSaja: boolean) => new Set(m.jawab.filter((j) => j.sesi_id === id && !(salahSaja && j.benar)).map((j) => j.topik_id ?? m.statik.topikDari.get(j.butir_id)))
+  const jawabLalu = m.jawab.filter((j) => j.sesi_id === sesiLalu?.id)
+  const dijanjikan = sesiBerat(jawabLalu.filter((j) => j.benar).length, jawabLalu.length) ? topikSesi(sesiLalu?.id, true) : new Set<string | undefined>()
+  const sudahDiSini = topikSesi(m.sesiIni, false)
+  const contoh = new Map<string, PintuContoh>()
+  const idCek = new Set<string>()
+  const sisaCek = new Map<string, number>()
+  for (const { id, topikId, bagian, topik: nama } of m.butir) {
+    if (!topikId || bagian === 'ulang' || bagian === 'tantangan') continue
+    const t = topik.get(topikId)
+    const ke = contohTertunda(topik, topikId) ?? (m.jalurDasar && !t ? 0 : dijanjikan.has(topikId) && !sudahDiSini.has(topikId) ? (t?.putaran.filter((p) => p.selesai).length ?? 0) : null)
+    if (ke !== null && !contoh.has(topikId)) contoh.set(topikId, { topikId, nama: nama ?? topikId, ke })
+    if (!t || giliran(t, m.hariIni).jenis !== 'cek') continue
+    const sisa = sisaCek.get(topikId) ?? SOAL_CEK - t.cek.soal
+    if (sisa > 0) idCek.add(id)
+    sisaCek.set(topikId, sisa - 1)
+  }
+  return { contoh: [...contoh.values()], idCek }
 }
 
 export function tampilkanButir(x: IsiSoal, bagian: ButirTampil['bagian'], statik: { nama: Map<string, string>; prasyarat: Map<string, string[]> }): ButirTampil {
