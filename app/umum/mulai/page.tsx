@@ -1,4 +1,4 @@
-import { GambarKunci, JUDUL_BIRU, Konfeti, LayarBiru, TOMBOL_BESAR } from '@/components/persiapan/LayarPenuh'
+import { GambarKunci, JUDUL_LANGKAH, Konfeti, LayarLangkah, TOMBOL_BESAR } from '@/components/persiapan/LayarPenuh'
 import TombolSalin from '@/components/persiapan/TombolSalin'
 import UnduhKode from '@/components/persiapan/UnduhKode'
 import { ALAMAT_PRODUK, NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
@@ -12,7 +12,7 @@ export default async function KodeMasuk() {
   const { kode, nama, namaPendek } = await umumContext()
   const pesan = `Kode masuk ${NAMA_PRODUK} untuk ${nama}: ${kode}\nMasuk di ${ALAMAT_PRODUK}`
   return (
-    <LayarBiru
+    <LayarLangkah
       dasar={
         <>
           <UnduhKode kode={kode} nama={namaPendek} lanjut="/umum/mulai/giliran" className={TOMBOL_BESAR}>Unduh Kode Dan Lanjut</UnduhKode>
@@ -22,16 +22,16 @@ export default async function KodeMasuk() {
     >
       <Konfeti />
       <GambarKunci />
-      <h1 className={JUDUL_BIRU}>Hore, {namaPendek} terdaftar!</h1>
+      <h1 className={JUDUL_LANGKAH}>Hore, {namaPendek} terdaftar!</h1>
       <div className="relative mt-6 w-full rounded-3xl bg-white text-slate-900">
         <div className="px-5 pb-4 pt-5">
           <p className="text-base font-extrabold text-slate-600">Kode masuk {namaPendek}</p>
           <p className="mt-1 pl-[5px] text-[clamp(2.25rem,13vw,3.25rem)] font-black leading-tight tracking-[5px] text-tera-tua">{kode}</p>
         </div>
         <div className="relative flex h-6 items-center" aria-hidden>
-          <span className="absolute -left-3 h-6 w-6 rounded-full bg-tera" />
+          <span className="absolute -left-3 h-6 w-6 rounded-full bg-blue-100" />
           <span className="mx-6 flex-1 border-t-[3px] border-dashed border-slate-300" />
-          <span className="absolute -right-3 h-6 w-6 rounded-full bg-tera" />
+          <span className="absolute -right-3 h-6 w-6 rounded-full bg-blue-100" />
         </div>
         <div className="px-5 pb-5 pt-3">
           <div className="flex gap-2.5">
@@ -43,6 +43,6 @@ export default async function KodeMasuk() {
           <p className="mt-3.5 text-base text-slate-600">Rahasia, jangan dibagikan ke grup.</p>
         </div>
       </div>
-    </LayarBiru>
+    </LayarLangkah>
   )
 }

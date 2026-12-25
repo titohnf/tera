@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { redirect } from 'next/navigation'
 import LangkahTka from '@/components/persiapan/LangkahTka'
-import { GambarKalender, JUDUL_BIRU, LayarBiru, TautanBesar, TOMBOL_TEKS } from '@/components/persiapan/LayarPenuh'
+import { GambarKalender, JUDUL_LANGKAH, LayarLangkah, TautanBesar, TOMBOL_TEKS } from '@/components/persiapan/LayarPenuh'
 import { muatKeadaan, muatPosisi } from '@/lib/persiapan-tka/data'
 import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 import { rencanaRingkas, susunFase } from '@/lib/persiapan-tka/peta'
@@ -22,7 +22,7 @@ export default async function RencanaLatihan() {
   const topik = (posisi?.bidang ?? []).flatMap((b) => b.topik).filter((t) => t.status === 'dilatih')
   const ringkas = rencanaRingkas(r.mulai, tka)
   return (
-    <LayarBiru
+    <LayarLangkah
       dasar={
         <>
           <p className="text-lg font-extrabold leading-snug">{besok ? 'Latihan pertamamu mulai besok' : r.siswaBimbel ? `Latihan pertamamu ${k.butir.length} soal` : 'Beri tahu orang tuamu dulu, ya'}</p>
@@ -41,8 +41,8 @@ export default async function RencanaLatihan() {
       }
     >
       <GambarKalender />
-      <h1 className={JUDUL_BIRU}>Ini rencana latihanmu!</h1>
-      <p className="mt-2 text-lg leading-snug">{ringkas && r.hariLagi !== null ? `TKA tinggal ${r.hariLagi} hari, jadi kita pilih yang paling kamu perlukan.` : 'Diracik dari hasil Try Out 1 kamu.'}</p>
+      <h1 className={JUDUL_LANGKAH}>Ini rencana latihanmu!</h1>
+      <p className="mt-2 text-lg leading-snug text-slate-700">{ringkas && r.hariLagi !== null ? `TKA tinggal ${r.hariLagi} hari, jadi kita pilih yang paling kamu perlukan.` : 'Diracik dari hasil Try Out 1 kamu.'}</p>
       <div className="mt-5 w-full rounded-3xl bg-white p-5 text-left text-slate-900">
         <h2 className="mb-3 text-base">Langkah menuju TKA, {tanggalPanjang(tka)}</h2>
         <LangkahTka
@@ -58,6 +58,6 @@ export default async function RencanaLatihan() {
           }
         />
       </div>
-    </LayarBiru>
+    </LayarLangkah>
   )
 }
