@@ -1,58 +1,47 @@
-import Ikon3D, { type NamaIkon3D } from '@/components/ui/Ikon3D'
-import { KARTU } from '@/components/ui/desain'
-import { HARI_UJIAN } from '@/lib/persiapan-tka/jadwal'
-import { tambahHari } from '@/lib/persiapan-tka/trial'
 import type { ButirTampil, HariPekan, RingkasanRencana } from '@/lib/persiapan-tka/data'
+import { KARTU_TKA } from './gaya'
 
 /**
  * Beranda Persiapan TKA (disederhanakan 24 Des 2026): hitung mundur + sapaan, satu kartu tugas hari ini dengan
- * tombolnya, lalu pekan ini. Kartu dan warna mengikuti `docs/desain-siswa.md`. Komponen server murni.
+ * tombolnya, lalu pekan ini. Kartu dan warna mengikuti `./gaya` (pengecualian SiapTKA di `docs/desain-siswa.md`). Komponen server murni.
  */
-
-const BULAN = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des']
-function tglPendek(iso: string): string {
-  const [, m, d] = iso.split('-').map(Number)
-  return `${d} ${BULAN[m - 1]}`
-}
 
 const LABEL = 'text-sm font-bold text-slate-600'
 
 export function Kartu({ children, className = '' }: { children: React.ReactNode; className?: string }) {
-  return <div className={`${KARTU} p-5 ${className}`}>{children}</div>
+  return <div className={`${KARTU_TKA} p-5 ${className}`}>{children}</div>
 }
 
-/** Hitung mundur menuju TKA: teks, tanggalnya, dan bilah waktu yang sudah lewat. */
-export function HitungMundur({ hariLagi, tanggalTka, persen, tamat = false }: { hariLagi: number | null; tanggalTka: string | null; persen: number | null; tamat?: boolean }) {
-  const berlangsung = !tamat && hariLagi !== null && hariLagi < 0
-  const teks = tamat ? 'TKA sudah lewat' : berlangsung ? 'TKA sedang berlangsung' : hariLagi === 0 ? 'Hari ini TKA dimulai' : `${hariLagi} hari lagi menuju TKA`
+/** Hitung mundur menuju TKA: satu pil putih berikon jam, tanpa tanggal dan tanpa garis kemajuan. */
+export function HitungMundur({ hariLagi, tamat = false }: { hariLagi: number | null; tamat?: boolean }) {
+  const teks = tamat ? 'TKA sudah lewat' : hariLagi !== null && hariLagi < 0 ? 'TKA sedang berlangsung' : hariLagi === 0 ? 'Hari ini TKA dimulai' : null
+  return (
+    <p className="flex w-fit items-center gap-[7px] rounded-full border-2 border-slate-200 bg-white py-1.5 pl-2 pr-3.5 text-sm text-slate-900">
+      <svg width="20" height="20" viewBox="0 0 24 24" className="shrink-0" fill="none" strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+        <circle cx="12" cy="12" r="9.5" stroke="#fdb913" />
+        <path d="M12 7v5.3l3.3 2" stroke="#0f2344" />
+      </svg>
+      {teks ? <span className="font-extrabold">{teks}</span> : <span className="font-[600]"><span className="font-extrabold">{hariLagi} hari lagi</span> menuju TKA</span>}
+    </p>
+  )
+}
+
+/** Sapaan: teks saja, tanpa ikon. */
+export function Sapaan({ judul, sub }: { judul: string; sub: string }) {
   return (
     <div>
-      <div className="flex items-baseline justify-between gap-3 text-sm">
-        <p className="font-extrabold text-slate-900">{teks}</p>
-        {tanggalTka && <p className="font-semibold text-slate-600">{berlangsung ? `${Number(tanggalTka.slice(8))}–${tglPendek(tambahHari(tanggalTka, HARI_UJIAN - 1))}` : tglPendek(tanggalTka)}</p>}
-      </div>
-      {persen !== null && (
-        <div className="mt-1.5 h-2.5 overflow-hidden rounded-full bg-slate-200">
-          <div className="h-full rounded-full bg-tosca" style={{ width: `${persen}%` }} />
-        </div>
-      )}
+      <h2 className="text-2xl leading-[30px] text-slate-900">{judul}</h2>
+      <p className="mt-1 text-base text-slate-700">{sub}</p>
     </div>
   )
 }
 
-/** Kepala layar: hitung mundur satu baris, lalu sapaan. Bukan kartu, supaya kartu pertama yang terlihat adalah tugas hari ini. */
-export function KepalaPersiapan({ r, judul, sub, ikon, tamat = false }: { r: RingkasanRencana; judul: string; sub: string; ikon: NamaIkon3D; tamat?: boolean }) {
-  const persen = Math.round((tamat ? 1 : (r.bagianLewat ?? 0)) * 100)
+/** Kepala layar: hitung mundur, lalu sapaan. Bukan kartu, supaya kartu pertama yang terlihat adalah tugas hari ini. */
+export function KepalaPersiapan({ r, judul, sub, tamat = false }: { r: RingkasanRencana; judul: string; sub: string; tamat?: boolean }) {
   return (
     <div className="space-y-4">
-      {(tamat || r.hariLagi !== null) && <HitungMundur hariLagi={r.hariLagi} tanggalTka={r.tanggalTka} persen={r.bagianLewat === null ? null : persen} tamat={tamat} />}
-      <div className="flex items-center gap-3">
-        <Ikon3D nama={ikon} ukuran={52} />
-        <div className="min-w-0">
-          <h2 className="text-xl leading-tight text-slate-900">{judul}</h2>
-          <p className="mt-1 text-sm leading-relaxed text-slate-700">{sub}</p>
-        </div>
-      </div>
+      {(tamat || r.hariLagi !== null) && <HitungMundur hariLagi={r.hariLagi} tamat={tamat} />}
+      <Sapaan judul={judul} sub={sub} />
     </div>
   )
 }
@@ -117,7 +106,7 @@ export function KartuTugas({ judul, butir, sudah = 0, tombol, href }: { judul: s
   const topik = topikTugas(butir)
   const total = sudah + butir.length
   return (
-    <div className="space-y-4 rounded-2xl border-b-4 border-tera-tua bg-tera p-5 text-white">
+    <div className="space-y-4 rounded-2xl bg-tera p-5 text-white">
       <div>
         <p className="text-2xl font-extrabold leading-tight">{judul}</p>
         <p className="mt-1 text-base font-semibold">

@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import Ikon3D, { type NamaIkon3D } from '@/components/ui/Ikon3D'
-import { KARTU, KARTU_TEKAN } from '@/components/ui/desain'
+import { KARTU_TKA, TOMBOL_KEDUA } from './gaya'
 import type { KabarTampil, RingkasanRencana, TopikDilatih } from '@/lib/persiapan-tka/data'
 
 /**
@@ -58,7 +58,7 @@ export function KartuKemajuan({ r }: { r: RingkasanRencana }) {
   // Hari pertama: deretan lingkaran kosong belum menceritakan apa-apa.
   if (r.soalDikerjakan === 0) return <TautanPerjalanan />
   return (
-    <div className={`${KARTU} p-5`}>
+    <div className={`${KARTU_TKA} p-5`}>
       <p className="text-base font-extrabold text-slate-900">Kemajuanmu</p>
       <div className="mt-3 flex gap-2.5">
         {([[r.soalBenar, 'soal dijawab benar'], [r.jumlahKuat, `dari ${r.jumlahTopik} topik sudah kuat`]] as const).map(([n, teks]) => (
@@ -75,7 +75,7 @@ export function KartuKemajuan({ r }: { r: RingkasanRencana }) {
           <p className="mt-3 text-sm leading-relaxed text-slate-600">{ATURAN_KUAT}</p>
         </div>
       )}
-      <Link href="/umum/persiapan/perjalanan" className={`mt-4 flex min-h-12 items-center justify-center px-5 text-base font-extrabold text-tera-tua ${KARTU_TEKAN}`}>
+      <Link href="/umum/persiapan/perjalanan" className={`mt-4 ${TOMBOL_KEDUA}`}>
         Lihat Perjalananmu
       </Link>
     </div>
@@ -84,7 +84,7 @@ export function KartuKemajuan({ r }: { r: RingkasanRencana }) {
 
 export function TautanPerjalanan() {
   return (
-    <Link href="/umum/persiapan/perjalanan" className={`flex min-h-14 items-center justify-center px-5 text-base font-extrabold text-tera-tua ${KARTU_TEKAN}`}>
+    <Link href="/umum/persiapan/perjalanan" className={TOMBOL_KEDUA}>
       Lihat Perjalananmu
     </Link>
   )
@@ -102,7 +102,7 @@ export function KartuKabar({ kabar }: { kabar: KabarTampil[] }) {
   // Keterangan yang sama tidak diulang: topik dengan kabar sejenis berkumpul di satu baris.
   const kelompok = [...new Set(kabar.map((k) => k.jenis))].map((jenis) => ({ jenis, nama: kabar.filter((k) => k.jenis === jenis).map((k) => k.nama) }))
   return (
-    <div className={`${KARTU} p-5`}>
+    <div className={`${KARTU_TKA} p-5`}>
       <p className="text-base font-extrabold text-slate-900">Yang bertambah hari ini</p>
       <ul className="mt-3 space-y-3">
         {kelompok.map((k, i) => (

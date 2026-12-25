@@ -59,3 +59,23 @@ berani per layar (hero beranda atau kartu mapel Misi), sisanya tenang.
 
 ## Komponen
 `components/ui/desain.tsx`: `KARTU`, `TombolTebing`, `PitaKemajuan`.
+
+## Pengecualian SiapTKA (25 Des 2026)
+Layar aplikasi SiapTKA lebih datar daripada layar siswa lain. Aturan di atas tetap berlaku untuk bimbel dan Sora.
+
+- **Latar** `#F1F5F9` di semua layar aplikasi. Halaman depan, Kebijakan Privasi, dan Syarat tetap putih; layar Meracik biru penuh.
+- **Kartu** putih, garis `#E2E8F0` 2px di semua sisi, tanpa tepi bawah tebal dan tanpa bayangan. Kartu biru (tugas hari ini,
+  Try Out 1) polos `#0060F0`.
+- **Kartu yang seluruhnya bisa ditekan** sama dengan kartu biasa, selalu berpanah › di kanan.
+- **Tepi bawah 4px hanya milik tombol utama** (`.tebing`: biru, hijau WhatsApp, putih di dalam kartu biru).
+- **Tombol kedua** ("Kembali", "Keluar", "Lihat Perjalananmu") putih, garis `#CAD5E2` 2px, datar.
+- **Panel tombol** di bawah layar: garis atas `#E2E8F0` 2px, tanpa bayangan.
+- **Hitung mundur** berupa pil putih berikon jam kuning `#FDB913`, tanpa tanggal dan garis kemajuan. Jadi emas di SiapTKA
+  tidak hanya berarti "tuntas".
+- **Sapaan** beranda teks saja, tanpa ikon 3D. Latihan yang belum bisa dikerjakan: kartu putih berlabel biru "Besok".
+- Lingkaran di belakang gambar status `#E2E8F0`.
+
+Di kode: `components/persiapan/gaya.ts` (`KARTU_TKA`, `KARTU_TKA_TEKAN`, `TOMBOL_KEDUA`) dan `PanahKartu`. Layar yang dipakai
+bersama (masuk, daftar try out, hasil per topik, pembahasan) didatarkan oleh kelas `.siaptka` di `app/globals.css`, yang dipasang
+`app/umum/layout.tsx` dan `app/login/form-login.tsx` hanya untuk SiapTKA. `KARTU` dan `.tampilan-siswa` tidak diubah. Di
+aplikasi try out (repo `form`), layar konfirmasi dan layar kirim memakainya hanya untuk paket SiapTKA (`paketSiapTka`).

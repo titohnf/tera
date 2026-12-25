@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { Kartu } from '@/components/persiapan/BerandaPersiapan'
 import TombolSalin from '@/components/persiapan/TombolSalin'
 import KirimBukti from '@/components/persiapan/KirimBukti'
-import { KARTU_TEKAN } from '@/components/ui/desain'
+import { TOMBOL_KEDUA } from '@/components/persiapan/gaya'
 import { rencanaRingkas } from '@/lib/persiapan-tka/peta'
 import { tautanWaAdmin } from '@/lib/kontak'
 import { ringkasanDariKode } from '@/lib/persiapan-tka/data'
@@ -54,7 +54,7 @@ export default async function CaraBayar({ searchParams }: { searchParams: Promis
         <Kartu className="space-y-3">
           <p className="text-base font-extrabold text-slate-900">Buktinya belum terkirim?</p>
           <p className="text-base leading-relaxed text-slate-700">Kirim lagi lewat WhatsApp. Admin melayani Senin–Sabtu, 09.00–21.00.</p>
-          <KirimBukti href={tautanWaAdmin(pesan)} tandai={false} className={`flex min-h-[52px] items-center justify-center px-4 text-center text-base font-extrabold text-tera-tua ${KARTU_TEKAN}`} />
+          <KirimBukti href={tautanWaAdmin(pesan)} tandai={false} className={TOMBOL_KEDUA} />
         </Kartu>
       </div>
     )

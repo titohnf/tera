@@ -8,6 +8,7 @@ import { createClient } from '@/lib/supabase/client'
 import { tautanWaAdmin } from '@/lib/kontak'
 import { masukDenganKode } from '@/lib/actions/umum'
 import { KARTU, KARTU_TEKAN } from '@/components/ui/desain'
+import { TOMBOL_KEDUA } from '@/components/persiapan/gaya'
 import type { Tampilan } from '@/lib/tampilan'
 import { NAMA_PRODUK, PEMILIK_PRODUK } from '@/lib/persiapan-tka/merek'
 
@@ -80,7 +81,7 @@ function FormLogin({ tampilan, hrefLawan, daftar, tka }: { tampilan: Tampilan; h
   }
 
   return (
-    <div className={tab === 'kode' ? 'tampilan-siswa flex min-h-screen flex-col items-center justify-center bg-slate-100 px-4 py-8' : 'min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 via-gray-50 to-blue-50/30'}>
+    <div className={tab === 'kode' ? `tampilan-siswa flex min-h-screen flex-col items-center justify-center bg-slate-100 px-4 py-8 ${tka ? 'siaptka' : ''}` : 'min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 via-gray-50 to-blue-50/30'}>
       <div className={tab === 'kode' ? `${KARTU} w-full max-w-md p-6` : 'w-full max-w-md bg-white rounded-2xl shadow-xl shadow-gray-200/80 p-8'}>
         <div className="mb-6">
           <div className="flex items-center gap-2">
@@ -114,7 +115,7 @@ function FormLogin({ tampilan, hrefLawan, daftar, tka }: { tampilan: Tampilan; h
             )}
             <TombolMasukKode />
             {daftar && (
-              <a href="/coba" className={`flex min-h-12 w-full items-center justify-center px-3 text-center text-base font-extrabold text-tera-tua ${KARTU_TEKAN}`}>
+              <a href="/coba" className={tka ? TOMBOL_KEDUA : `flex min-h-12 w-full items-center justify-center px-3 text-center text-base font-extrabold text-tera-tua ${KARTU_TEKAN}`}>
                 Daftar Gratis
               </a>
             )}

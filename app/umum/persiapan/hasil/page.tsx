@@ -20,7 +20,7 @@ export default async function HasilTryOut1() {
   if (!posisi || posisi.nilaiAwal === null || status || !bisaRacik(selisihHari(tanggalWibIso(new Date().getTime()), TANGGAL_TKA_SD_2027), !!studentId)) redirect('/umum/persiapan')
   const h = ringkasHasilAwal(posisi.bidang.flatMap((b) => b.topik))
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-white">
+    <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-100">
       <div className="mx-auto flex min-h-full max-w-xl flex-col">
         <div className="flex-1 px-4 pb-8 pt-8">
           <div className="text-center">
@@ -30,7 +30,7 @@ export default async function HasilTryOut1() {
           </div>
           <KartuHasilAwal nilai={posisi.nilaiAwal} h={h} />
         </div>
-        <div className="sticky bottom-0 rounded-t-3xl border-t-2 border-slate-200 bg-white px-4 pb-[calc(1rem+env(safe-area-inset-bottom))] pt-4 text-center shadow-[0_-6px_16px_rgba(15,23,42,0.08)]">
+        <div className="sticky bottom-0 rounded-t-3xl border-t-2 border-slate-200 bg-white px-4 pb-[calc(1rem+env(safe-area-inset-bottom))] pt-4 text-center">
           <p className="mb-3.5 text-lg font-extrabold leading-snug text-slate-900">{ajakanRacik(h)}</p>
           <RacikLatihan topik={h.latih.length > 0 ? h.latih : h.kuat} />
         </div>

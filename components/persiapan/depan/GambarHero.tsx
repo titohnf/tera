@@ -9,7 +9,7 @@ export default function GambarHero() {
       <div aria-hidden="true" style={{ position: 'relative', height: '113cqw', color: '#0f2344', fontWeight: '800' }}>
         <BentukHero />
         <img src="/tka/ibu-anak.webp" alt="" width={1080} height={1440} fetchPriority="high" style={{ position: 'absolute', left: '11cqw', top: '0', width: '78cqw', height: 'auto', borderRadius: '7cqw' }} />
-        <div className="h-muncul" style={{ '--r': '-4deg', animationDelay: '.35s', position: 'absolute', left: 'var(--kx)', top: 'var(--ky)', boxSizing: 'border-box', padding: '2.600cqw 3cqw 3cqw', borderRadius: '4.500cqw', backgroundColor: '#ffffff', boxShadow: '0 14px 32px -8px rgba(15,50,120,.34)', transform: 'rotate(-4deg)' } as CSSProperties}>
+        <div className="h-muncul" style={{ '--r': '-4deg', animationDelay: '.35s', position: 'absolute', left: 'var(--kx)', top: 'var(--ky)', boxSizing: 'border-box', padding: '2.600cqw 3cqw 3cqw', borderRadius: '4.500cqw', backgroundColor: '#ffffff', border: '2px solid #e2e8f0', transform: 'rotate(-4deg)' } as CSSProperties}>
           <p style={{ margin: '0', whiteSpace: 'nowrap', fontSize: '6.200cqw', lineHeight: '7cqw', letterSpacing: '-.03em' }}>15 menit</p>
           <p style={{ margin: '0 0 1.800cqw', fontSize: '4cqw', fontWeight: '700', lineHeight: '5cqw', color: '#4a5a73' }}>sehari</p>
           <div style={{ display: 'flex', gap: '.7cqw' }}>
@@ -24,7 +24,7 @@ export default function GambarHero() {
             ))}
           </div>
         </div>
-        <div className="h-muncul" style={{ '--r': '0deg', animationDelay: '.6s', position: 'absolute', right: 'var(--px)', bottom: 'var(--py)', width: '60cqw', boxSizing: 'border-box', padding: '3.400cqw 4.600cqw 4.200cqw', borderRadius: '5.500cqw', backgroundColor: '#ffffff', boxShadow: '0 0 0 1px rgba(40,110,230,.08),0 18px 40px -8px rgba(15,50,120,.34)' } as CSSProperties}>
+        <div className="h-muncul" style={{ '--r': '0deg', animationDelay: '.6s', position: 'absolute', right: 'var(--px)', bottom: 'var(--py)', width: '60cqw', boxSizing: 'border-box', padding: '3.400cqw 4.600cqw 4.200cqw', borderRadius: '5.500cqw', backgroundColor: '#ffffff', border: '2px solid #e2e8f0' } as CSSProperties}>
           <p style={{ margin: '0 0 2cqw', fontSize: '4.400cqw', fontWeight: '700', lineHeight: '5.600cqw', color: '#4a5a73' }}>Rencana minggu ini</p>
           <div style={{ display: 'flex', alignItems: 'center', gap: '4cqw' }}>
             <span style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: '0', width: '14cqw', height: '14cqw', borderRadius: '3.92cqw', backgroundColor: '#ffe9c7' }}>

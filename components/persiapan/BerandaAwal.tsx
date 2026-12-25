@@ -1,37 +1,25 @@
 import Link from 'next/link'
-import Ikon3D, { type NamaIkon3D } from '@/components/ui/Ikon3D'
-import { KARTU_TEKAN } from '@/components/ui/desain'
 import { LAMA_TRIAL_HARI, tambahHari } from '@/lib/persiapan-tka/trial'
-import { TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
 import type { ButirTampil, TryOutBerjalan } from '@/lib/persiapan-tka/data'
-import { HitungMundur, Kartu, menitSesi, topikTugas } from './BerandaPersiapan'
+import { HitungMundur, Kartu, menitSesi, Sapaan, topikTugas } from './BerandaPersiapan'
+import { KARTU_TKA_TEKAN } from './gaya'
+import { GambarKalender } from './LayarPenuh'
+import PanahKartu from './PanahKartu'
 
 /** Beranda sebelum latihan harian berjalan: belum try out, hasil belum dibuka, atau menunggu latihan besok. */
 
-export function KepalaAwal({ hariLagi, judul, sub, ikon = 'memo-bk' }: { hariLagi: number; judul: string; sub: string; ikon?: NamaIkon3D }) {
+export function KepalaAwal({ hariLagi, judul, sub }: { hariLagi: number; judul: string; sub: string }) {
   return (
     <div className="space-y-4">
-      <HitungMundur hariLagi={hariLagi} tanggalTka={TANGGAL_TKA_SD_2027} persen={0} />
-      <Sapaan judul={judul} sub={sub} ikon={ikon} />
-    </div>
-  )
-}
-
-export function Sapaan({ judul, sub, ikon }: { judul: string; sub: string; ikon: NamaIkon3D }) {
-  return (
-    <div className="flex items-center gap-3">
-      <Ikon3D nama={ikon} ukuran={52} />
-      <div className="min-w-0">
-        <h2 className="text-xl leading-tight text-slate-900">{judul}</h2>
-        <p className="mt-1 text-sm leading-relaxed text-slate-700">{sub}</p>
-      </div>
+      <HitungMundur hariLagi={hariLagi} />
+      <Sapaan judul={judul} sub={sub} />
     </div>
   )
 }
 
 export function KartuTryOut1({ berjalan = null }: { berjalan?: TryOutBerjalan | null }) {
   return (
-    <div className="rounded-2xl border-b-4 border-tera-tua bg-tera p-5 text-white">
+    <div className="rounded-2xl bg-tera p-5 text-white">
       <p className="text-2xl font-extrabold leading-tight">Try Out 1</p>
       <p className="mt-1 text-base font-bold">{berjalan ? `Sudah ${berjalan.dijawab} dari ${berjalan.jumlahSoal} soal, sisa ${berjalan.sisaMenit} menit` : '30 soal, paling lama 75 menit'}</p>
       <p className="mb-4 mt-3 text-base leading-relaxed">{berjalan ? 'Waktunya tetap berjalan walaupun halamannya ditutup.' : 'Dari hasilnya, kami tahu topik mana yang perlu kamu latih.'}</p>
@@ -65,24 +53,29 @@ export function KartuSetelahItu({ latihan }: { latihan: string | null }) {
 export function KartuBesok({ butir }: { butir: ButirTampil[] }) {
   const topik = topikTugas(butir)
   return (
-    <div className="rounded-2xl border-2 border-blue-200 bg-blue-50 p-5 text-slate-900">
-      <span className="inline-block rounded-full bg-tera px-3 py-1 text-sm font-extrabold text-white">Besok</span>
-      <p className="mt-2.5 text-2xl font-extrabold leading-tight">Latihan pertamamu</p>
-      <p className="mb-3 mt-1 text-base font-bold">{butir.length} soal, sekitar {menitSesi(butir.length)} menit</p>
+    <Kartu className="text-slate-900">
+      <div className="mb-3 flex items-start justify-between gap-3">
+        <div className="min-w-0">
+          <span className="inline-block rounded-full bg-tera px-3 py-1 text-sm font-extrabold text-white">Besok</span>
+          <p className="mt-2.5 text-2xl font-extrabold leading-tight">Latihan pertamamu</p>
+          <p className="mt-1 text-base font-bold">{butir.length} soal, sekitar {menitSesi(butir.length)} menit</p>
+        </div>
+        <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-slate-200"><GambarKalender ukuran={46} /></span>
+      </div>
       <ul className="list-disc pl-[18px] text-base leading-relaxed">{topik.slice(0, 3).map((t) => <li key={t}>{t}</li>)}</ul>
       {topik.length > 3 && <p className="ml-[18px] mt-0.5 text-sm font-bold text-slate-700">dan {topik.length - 3} topik lain</p>}
-    </div>
+    </Kartu>
   )
 }
 
 export function BarisTautan({ href, judul, isi }: { href: string; judul: string; isi: string }) {
   return (
-    <Link href={href} className={`flex items-center gap-3 px-4 py-3.5 ${KARTU_TEKAN}`}>
+    <Link href={href} className={`flex items-center gap-3 px-4 py-3.5 ${KARTU_TKA_TEKAN}`}>
       <span className="min-w-0 flex-1">
         <span className="block text-base font-extrabold text-slate-900">{judul}</span>
         <span className="block text-sm text-slate-600">{isi}</span>
       </span>
-      <svg viewBox="0 0 24 24" className="h-[18px] w-[18px] shrink-0 text-slate-500" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="m9 5 7 7-7 7" /></svg>
+      <PanahKartu />
     </Link>
   )
 }

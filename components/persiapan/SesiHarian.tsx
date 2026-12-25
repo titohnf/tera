@@ -5,7 +5,7 @@ import InputSoal from '@/components/belajar/InputSoal'
 import KartuIngat, { LayarIngat } from '@/components/persiapan/KartuIngat'
 import { ATURAN_KUAT, DaftarDilatih, KartuKabar } from '@/components/persiapan/Kemajuan'
 import Ikon3D from '@/components/ui/Ikon3D'
-import { KARTU, KARTU_TEKAN } from '@/components/ui/desain'
+import { KARTU_TKA, TOMBOL_KEDUA } from './gaya'
 import RumusTeks from '@/components/belajar/RumusTeks'
 import IsiSoal from '@/components/belajar/IsiSoal'
 import type { SoalSesi } from '@/lib/belajar/sesi'
@@ -128,7 +128,7 @@ export default function SesiHarian({
   const b: ButirTampil | undefined = butir[i]
   if (!b) {
     return (
-      <div className={`${KARTU} space-y-3 p-5`}>
+      <div className={`${KARTU_TKA} space-y-3 p-5`}>
         <p className="text-xl font-extrabold text-slate-900">Semua soal hari ini sudah kamu jawab</p>
         <a href="/umum/persiapan" className={TOMBOL}>Lihat Hasilnya</a>
       </div>
@@ -247,13 +247,13 @@ export default function SesiHarian({
     <div className={`space-y-4 ${umpan ? 'pb-44' : 'pb-8'}`}>
       {kemajuanSesi}
 
-      <div className={`${KARTU} p-5`}>
+      <div className={`${KARTU_TKA} p-5`}>
         {b.topik && <p className="mb-2 text-sm font-semibold text-slate-600">{b.topik}</p>}
         <InputSoal key={b.id} soal={keSoal(b)} nilai={nilai} onChange={umpan ? () => {} : setNilai} tampilanTka kunci={umpan ? umpan.kunciAsli : undefined} />
       </div>
 
       {umpan && (
-        <div ref={pembahasan} className={`${KARTU} scroll-mt-20 space-y-4 p-5`}>
+        <div ref={pembahasan} className={`${KARTU_TKA} scroll-mt-20 space-y-4 p-5`}>
           <div>
             <p className="text-base font-extrabold text-slate-900">Pembahasan</p>
             {umpan.pembahasan ? (
@@ -372,7 +372,7 @@ function LayarSelesai({ hasil, benar, total, kemajuan, adaSebelumnya }: { hasil:
   const dilatihHariIni = (kemajuan?.dilatih ?? []).filter((t) => hasil.some((h) => h.topik === t.nama))
   return (
     <div className="space-y-4">
-      <div className={`${KARTU} relative p-6 text-center`}>
+      <div className={`${KARTU_TKA} relative p-6 text-center`}>
         {bagian >= 0.75 && hasil.length > 0 && <Taburan />}
         <Ikon3D nama={nada.ikon} ukuran={80} kelas="tka-muncul mx-auto" />
         <h2 className="mt-3 text-2xl leading-tight text-slate-900">{nada.judul}</h2>
@@ -396,7 +396,7 @@ function LayarSelesai({ hasil, benar, total, kemajuan, adaSebelumnya }: { hasil:
       )}
       {tinjau &&
         salah.map((h) => (
-          <div key={h.butir.id} className={`${KARTU} space-y-4 p-5`}>
+          <div key={h.butir.id} className={`${KARTU_TKA} space-y-4 p-5`}>
             <p className="text-sm font-semibold text-slate-600">{h.topik}</p>
             <InputSoal soal={keSoal(h.butir)} nilai={h.nilai} onChange={() => {}} tampilanTka kunci={h.umpan.kunciAsli} />
             {h.umpan.pembahasan && (
@@ -409,19 +409,19 @@ function LayarSelesai({ hasil, benar, total, kemajuan, adaSebelumnya }: { hasil:
         ))}
 
       {berat && topikSalah.length > 0 && (
-        <div className={`${KARTU} p-5`}>
+        <div className={`${KARTU_TKA} p-5`}>
           <p className="text-base font-extrabold text-slate-900">Besok kita ulang dari sini</p>
           <ul className="mt-2 list-disc space-y-1 pl-5 text-base leading-snug text-slate-800">{topikSalah.map((t) => <li key={t}>{t}</li>)}</ul>
         </div>
       )}
       {!berat && dilatihHariIni.length > 0 && (
-        <div className={`${KARTU} p-5`}>
+        <div className={`${KARTU_TKA} p-5`}>
           <p className="mb-3 text-base font-extrabold text-slate-900">Topik yang sedang kamu latih</p>
           <DaftarDilatih topik={dilatihHariIni} />
           <p className="mt-3 text-sm leading-relaxed text-slate-700">{ATURAN_KUAT}{salah.length > 0 && ' Topik yang belum tepat akan muncul lagi dengan soal baru.'}</p>
         </div>
       )}
-      <a href="/umum/persiapan" className={salah.length > 0 && !tinjau ? `flex min-h-12 w-full items-center justify-center px-5 text-base font-extrabold text-tera-tua ${KARTU_TEKAN}` : TOMBOL}>
+      <a href="/umum/persiapan" className={salah.length > 0 && !tinjau ? TOMBOL_KEDUA : TOMBOL}>
         Kembali Ke {NAMA_PRODUK}
       </a>
     </div>

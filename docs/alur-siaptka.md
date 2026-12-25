@@ -29,3 +29,7 @@ Sumber desain: kanvas "SiapTKA: alur dan layar kunci". Nomor di kurung = nomor l
 1. Jalankan migrasi `293_siaptka_alur_baru.sql` (aplikasi membaca kolom barunya).
 2. Terbitkan aplikasi ini.
 3. Terbitkan aplikasi try out (repo `form`, cabang yang sama).
+
+## Tampilan
+Kartu, tombol, latar, dan hitung mundurnya mengikuti "Pengecualian SiapTKA" di `docs/desain-siswa.md`. Try out bimbel dan Sora
+memakai aturan umum, termasuk di layar yang komponennya dipakai bersama.

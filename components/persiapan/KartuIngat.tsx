@@ -1,6 +1,6 @@
 import GambarIngat from './GambarIngat'
 import RumusTeks from '@/components/belajar/RumusTeks'
-import { KARTU } from '@/components/ui/desain'
+import { KARTU_TKA } from './gaya'
 import { kartuIngat } from '@/lib/persiapan-tka/ingat-dulu'
 
 const Daftar = ({ isi }: { isi: string[] }) => (
@@ -48,7 +48,7 @@ export function LayarIngat({ topikId, nama }: { topikId: string; nama: string | 
   const k = kartuIngat(topikId)
   if (!k) return null
   return (
-    <div className={`${KARTU} space-y-4 p-5`}>
+    <div className={`${KARTU_TKA} space-y-4 p-5`}>
       <div>
         <p className="text-sm font-bold text-tera">Ingat dulu sebelum mulai</p>
         {nama && <h2 className="mt-1 text-xl leading-snug text-slate-900">{nama}</h2>}
@@ -64,7 +64,7 @@ export default function KartuIngat({ topikId, nama }: { topikId: string | null; 
   const k = kartuIngat(topikId)
   if (!k) return null
   return (
-    <details className={`group ${KARTU} px-5 py-4`}>
+    <details className={`group ${KARTU_TKA} px-5 py-4`}>
       <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3">
         <span className="min-w-0">
           <span className="block text-base font-extrabold leading-snug text-slate-900">Baca lagi ringkasannya</span>

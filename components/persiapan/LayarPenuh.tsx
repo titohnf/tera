@@ -6,10 +6,10 @@ import Link from 'next/link'
  */
 export function LayarLangkah({ children, dasar }: { children: React.ReactNode; dasar: React.ReactNode }) {
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-blue-100 text-slate-900">
+    <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-100 text-slate-900">
       <div className="mx-auto flex min-h-full max-w-xl flex-col">
         <div className="relative flex flex-1 flex-col items-center px-5 pb-6 pt-8 text-center">{children}</div>
-        <div className="sticky bottom-0 rounded-t-[28px] border-t-2 border-slate-200 bg-white shadow-[0_-6px_16px_rgba(15,23,42,0.08)] px-5 pb-[calc(1rem+env(safe-area-inset-bottom))] pt-5 text-center text-slate-900">{dasar}</div>
+        <div className="sticky bottom-0 rounded-t-[28px] border-t-2 border-slate-200 bg-white px-5 pb-[calc(1rem+env(safe-area-inset-bottom))] pt-5 text-center text-slate-900">{dasar}</div>
       </div>
     </div>
   )
@@ -72,9 +72,9 @@ export function GambarTugas() {
 }
 
 /** Kalender: rencana latihan. */
-export function GambarKalender() {
+export function GambarKalender({ ukuran = 104 }: { ukuran?: number }) {
   return (
-    <svg className="tka-muncul" width="104" height="104" viewBox="0 0 136 136" aria-hidden>
+    <svg className="tka-muncul" width={ukuran} height={ukuran} viewBox="0 0 136 136" aria-hidden>
       <rect x="20" y="28" width="96" height="92" rx="16" fill="#a9c8f5" /><rect x="20" y="22" width="96" height="92" rx="16" fill="#fff" />
       <path d="M20 46V38a16 16 0 0 1 16-16h64a16 16 0 0 1 16 16v8Z" fill="#ffd02e" />
       <g fill="#0f172b"><rect x="42" y="12" width="9" height="22" rx="4.5" /><rect x="85" y="12" width="9" height="22" rx="4.5" /></g>

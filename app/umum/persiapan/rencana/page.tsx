@@ -43,7 +43,7 @@ export default async function RencanaLatihan() {
       <GambarKalender />
       <h1 className={JUDUL_LANGKAH}>Ini rencana latihanmu!</h1>
       <p className="mt-2 text-lg leading-snug text-slate-700">{ringkas && r.hariLagi !== null ? `TKA tinggal ${r.hariLagi} hari, jadi kita pilih yang paling kamu perlukan.` : 'Diracik dari hasil Try Out 1 kamu.'}</p>
-      <div className="mt-5 w-full rounded-3xl bg-white p-5 text-left text-slate-900">
+      <div className="mt-5 w-full rounded-3xl border-2 border-slate-200 bg-white p-5 text-left text-slate-900">
         <h2 className="mb-3 text-base">Langkah menuju TKA, {tanggalPanjang(tka)}</h2>
         <LangkahTka
           fase={susunFase(r.mulai, tka)}

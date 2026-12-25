@@ -5,7 +5,7 @@ import { tanpaPenandaPertanyaan } from '@/lib/belajar/teks-soal'
 import { tautanWaAdmin } from '@/lib/kontak'
 import { muatPosisi, ringkasanDariKode } from '@/lib/persiapan-tka/data'
 import { LAMA_TRIAL_HARI, masihPerluTawaran, tanggalPanjang, trialHabis } from '@/lib/persiapan-tka/trial'
-import { KARTU_TEKAN } from '@/components/ui/desain'
+import { TOMBOL_KEDUA } from '@/components/persiapan/gaya'
 import { tanggalWib } from '@/lib/tryout/paket'
 import { umumContext } from '@/lib/umum'
 import { rencanaRingkas } from '@/lib/persiapan-tka/peta'
@@ -80,7 +80,7 @@ export default async function UntukOrangTua() {
         <Kartu className="space-y-3">
           <p className="text-base font-extrabold text-slate-900">{habis ? 'Masa coba gratis sudah selesai' : `Coba gratis sampai ${tanggalPanjang(r.trialSampai)}`}</p>
           <p className="text-base leading-relaxed text-slate-700">{habis ? 'Latihan baru berhenti, catatannya tetap bisa dibuka.' : 'Sesudah itu latihannya berhenti sendiri.'} Tidak ada tagihan bila tidak dilanjutkan. Paket ini khusus Matematika.</p>
-          <Link href="/umum/persiapan/bayar" className={`flex min-h-12 items-center justify-center px-5 py-2.5 text-center text-base font-extrabold text-tera-tua ${KARTU_TEKAN}`}>
+          <Link href="/umum/persiapan/bayar" className={TOMBOL_KEDUA}>
             Lanjut Sampai TKA: Biaya Dan Cara Bayar
           </Link>
         </Kartu>

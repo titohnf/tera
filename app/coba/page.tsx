@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import FormDaftar from '@/components/persiapan/FormDaftar'
-import { KARTU } from '@/components/ui/desain'
+import { KARTU_TKA } from '@/components/persiapan/gaya'
 import { tautanWaAdmin } from '@/lib/kontak'
 import { tryOut1Terbuka } from '@/lib/persiapan-tka/data'
 import { ALAMAT_PRODUK, NAMA_PRODUK, NAMA_PRODUK_LENGKAP, PEMILIK_PRODUK } from '@/lib/persiapan-tka/merek'
@@ -31,7 +31,7 @@ export default async function Coba() {
           <h1 className="text-2xl font-extrabold leading-tight text-slate-900">Daftar {NAMA_PRODUK}</h1>
           <p className="mt-1 text-base leading-relaxed text-slate-700">Matematika SD kelas 6. Diisi oleh orang tua atau wali.</p>
         </div>
-        <div className={`${KARTU} p-5`}>
+        <div className={`${KARTU_TKA} p-5`}>
           {terbuka ? (
             <>
               <FormDaftar />

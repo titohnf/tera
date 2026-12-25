@@ -60,7 +60,7 @@ summary::-webkit-details-marker{display:none}
 .n-atas>div,.n-isi{max-width:576px;margin:0 auto}
 .n-atas>div{display:flex;align-items:center;gap:12px;height:54px}
 .n-isi{box-sizing:border-box;padding:20px 16px 24px}
-.n-kartu{margin-bottom:16px;padding:18px;border:2px solid #e2e8f0;border-bottom:4px solid #cad5e2;border-radius:16px;background-color:#fff}
+.n-kartu{margin-bottom:16px;padding:18px;border:2px solid #e2e8f0;border-radius:16px;background-color:#fff}
 .n-kartu>p,.n-kepala p{margin-top:4px;color:#314158;font-size:14px;line-height:22px}
 .n-kartu>p{margin-top:12px}
 .n-kartu>p.n-lain{margin-top:4px;padding-left:24px;font-weight:700}
@@ -77,9 +77,12 @@ summary::-webkit-details-marker{display:none}
 .n-tombol[data-tekan]{transform:translateY(3px);box-shadow:#0048b8 0 1px 0}
 .n-hijau{background-color:#008236;box-shadow:none}
 .n-putih{margin-top:16px;background-color:#fff;box-shadow:rgba(14,22,43,.28) 0 4px 0;color:#0f172b}
-.n-tepi{margin-top:14px;border:2px solid #e2e8f0;border-bottom:4px solid #cad5e2;background-color:#fff;box-shadow:none;color:#0048b8}
+.n-tepi{margin-top:14px;border:2px solid #cad5e2;background-color:#fff;box-shadow:none;color:#0048b8}
 .n-tepi[data-tekan]{box-shadow:none;background-color:#eef3ff}
-.n-birumuda{border:0;border-bottom:4px solid #0048b8;background-color:#0060f0;color:#fff}
+.n-birumuda{border:0;background-color:#0060f0;color:#fff}
+.n-hitung{display:flex;align-items:center;gap:7px;width:fit-content;margin:0 0 16px;padding:6px 14px 6px 8px;border:2px solid #e2e8f0;border-radius:99px;background-color:#fff;color:#0f172b;font-size:14px;font-weight:600;line-height:20px}
+.n-sapa{margin-bottom:16px}
+.n-sapa p{margin-top:4px;color:#314158;font-size:16px;line-height:24px}
 .n-antara{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;line-height:20px}
 .n-antara>span{color:#45556c;font-weight:700}
 .n-garis{position:relative;height:10px;margin:6px 0 16px;overflow:hidden;border-radius:9px;background-color:#e2e8f0}

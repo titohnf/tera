@@ -23,15 +23,15 @@ export default async function KodeMasuk() {
       <Konfeti />
       <GambarKunci />
       <h1 className={JUDUL_LANGKAH}>Hore, {namaPendek} terdaftar!</h1>
-      <div className="relative mt-6 w-full rounded-3xl bg-white text-slate-900">
+      <div className="relative mt-6 w-full rounded-3xl border-2 border-slate-200 bg-white text-slate-900">
         <div className="px-5 pb-4 pt-5">
           <p className="text-base font-extrabold text-slate-600">Kode masuk {namaPendek}</p>
           <p className="mt-1 pl-[5px] text-[clamp(2.25rem,13vw,3.25rem)] font-black leading-tight tracking-[5px] text-tera-tua">{kode}</p>
         </div>
         <div className="relative flex h-6 items-center" aria-hidden>
-          <span className="absolute -left-3 h-6 w-6 rounded-full bg-blue-100" />
+          <span className="absolute -left-0.5 h-6 w-[13px] rounded-r-full border-2 border-l-0 border-slate-200 bg-slate-100" />
           <span className="mx-6 flex-1 border-t-[3px] border-dashed border-slate-300" />
-          <span className="absolute -right-3 h-6 w-6 rounded-full bg-blue-100" />
+          <span className="absolute -right-0.5 h-6 w-[13px] rounded-l-full border-2 border-r-0 border-slate-200 bg-slate-100" />
         </div>
         <div className="px-5 pb-5 pt-3">
           <div className="flex gap-2.5">

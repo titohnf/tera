@@ -10,7 +10,7 @@ export default function KeluarDenganKode({ kode, nama }: { kode: string; nama: s
   const lembar = useRef<HTMLDialogElement>(null)
   return (
     <>
-      <button type="button" onClick={() => lembar.current?.showModal()} className="min-h-12 w-full rounded-xl bg-white px-4 py-3 text-base font-semibold text-red-700 shadow-kartu transition hover:bg-red-50">
+      <button type="button" onClick={() => lembar.current?.showModal()} className="min-h-12 w-full rounded-xl bg-white px-4 py-3 text-base font-semibold text-red-700 shadow-kartu transition in-[.siaptka]:border-slate-300! hover:bg-red-50">
         Keluar
       </button>
       <dialog

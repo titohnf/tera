@@ -102,9 +102,9 @@ export default function HalamanDepan() {
           <section className="ld-isi ld-buka">
             <div style={{ display: 'flex', flexDirection: 'column', gap: 22, minWidth: 0 }}>
               {sisa > 0 && (
-                <p style={{ alignSelf: 'flex-start', display: 'flex', alignItems: 'center', gap: 9, margin: 0, padding: '9px 18px 9px 13px', borderRadius: 99, backgroundColor: '#ffffff', boxShadow: '0 1px 3px rgba(15,35,68,.10),0 8px 22px -6px rgba(15,50,120,.20)', fontSize: 17, fontWeight: 600, lineHeight: '24px' }}>
+                <p style={{ alignSelf: 'flex-start', display: 'flex', alignItems: 'center', gap: 9, margin: 0, padding: '9px 18px 9px 13px', borderRadius: 99, backgroundColor: '#ffffff', border: '2px solid #e2e8f0', fontSize: 17, fontWeight: 600, lineHeight: '24px' }}>
                   <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4" style={{ flexShrink: 0 }}>
-                    <circle cx="12" cy="12" r="9.5" stroke="#20c5b5" />
+                    <circle cx="12" cy="12" r="9.5" stroke="#fdb913" />
                     <path d="M12 7v5.3l3.3 2" stroke="#0f2344" />
                   </svg>
                   <span><strong style={{ fontWeight: 800 }}>{sisa} hari lagi</strong> menuju TKA SD</span>

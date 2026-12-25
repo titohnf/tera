@@ -27,12 +27,12 @@ export default async function GiliranAnak() {
       <GambarTugas />
       <h1 className={JUDUL_LANGKAH}>Halo, {namaPendek}!</h1>
       <p className="mt-2 text-lg leading-snug text-slate-700">Sebelum mulai latihan, kerjakan Try Out 1 dulu. Dari hasilnya, kami tahu materi mana yang perlu kamu latih.</p>
-      <ol className="mt-6 w-full rounded-3xl bg-white p-5 text-left text-slate-900">
+      <ol className="mt-6 w-full rounded-3xl border-2 border-slate-200 bg-white p-5 text-left text-slate-900">
         {LANGKAH.map(([judul, isi], i) => (
           <li key={judul} className="flex gap-3.5">
             <span className="flex flex-col items-center" aria-hidden>
-              <span className={`flex h-9 w-9 items-center justify-center rounded-full text-lg font-extrabold ${i === 0 ? 'bg-tera text-white' : 'bg-blue-100 text-tera-tua'}`}>{i + 1}</span>
-              {i < 2 && <span className="my-1 w-[3px] flex-1 rounded bg-blue-100" />}
+              <span className={`flex h-9 w-9 items-center justify-center rounded-full text-lg font-extrabold ${i === 0 ? 'bg-tera text-white' : 'bg-slate-100 text-slate-600'}`}>{i + 1}</span>
+              {i < 2 && <span className="my-1 w-[3px] flex-1 rounded bg-slate-200" />}
             </span>
             <span className={`pt-1 ${i < 2 ? 'pb-4' : ''}`}>
               <span className="block text-lg font-extrabold leading-snug">{judul}</span>

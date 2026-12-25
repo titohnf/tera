@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { KARTU } from '@/components/ui/desain'
+import { KARTU_TKA } from './gaya'
 import type { HasilAwal as Hasil } from '@/lib/persiapan-tka/hasil-awal'
 
 const TAMPIL = 3
@@ -26,7 +26,7 @@ function Bagian({ judul, topik, naik = false, catatan }: { judul: string; topik:
 export function KartuHasilAwal({ nilai, h }: { nilai: number; h: Hasil }) {
   const rendah = h.ragam === 'rendah'
   return (
-    <div className={`${KARTU} px-5 pt-6 text-center`}>
+    <div className={`${KARTU_TKA} px-5 pt-6 text-center`}>
       <p className="text-base font-bold text-slate-600">Titik awalmu</p>
       <p className="text-6xl font-extrabold tabular-nums text-tera-tua">{nilai}</p>
       <p className="mt-1 text-base text-slate-600">dari 100</p>

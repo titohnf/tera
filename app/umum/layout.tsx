@@ -12,7 +12,7 @@ export default async function UmumLayout({ children }: { children: React.ReactNo
   const siapTka = await pesertaSiapTka(kode, studentId)
   const beranda = siapTka ? '/umum/persiapan' : '/umum'
   return (
-    <div className="tampilan-siswa min-h-screen bg-slate-100">
+    <div className={`tampilan-siswa min-h-screen bg-slate-100 ${siapTka ? 'siaptka' : ''}`}>
       <BilahAtas
         dasar={'/umum'}
         akar={{ profil: 'Profil' }}

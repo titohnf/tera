@@ -301,6 +301,16 @@ button:active > .relative > .misi-simpul, button:active .misi-simpul { transform
   background-color: #f1f5f9;
 }
 
+/* SiapTKA: kartunya datar, garis 2px di semua sisi. Kelas `.siaptka` dipasang pembungkus layar yang komponennya dipakai
+   bersama (masuk, daftar try out, hasil per topik, pembahasan), jadi bimbel dan Sora tidak ikut berubah.
+   Komponen milik SiapTKA sendiri memakai `components/persiapan/gaya.ts`. */
+.siaptka.tampilan-siswa :is(.shadow-kartu, [class*="ring-gray-900/5"], .border-b-4.border-b-slate-300) {
+  border-bottom: 2px solid #e2e8f0;
+}
+.siaptka .border-b-4.border-tera-tua {
+  border-bottom-width: 0;
+}
+
 /* Satu bentuk tombol aksi: sudut 12px, huruf 800, tepi bawah 4px. Tab dan pil (rounded-full) tidak ikut. */
 .tampilan-siswa :is(a, button):is(.bg-blue-600, .bg-green-600, .bg-green-700):not([role="tab"], .rounded-full) {
   --tebing: #0048b8;

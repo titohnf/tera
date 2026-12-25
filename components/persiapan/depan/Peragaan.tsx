@@ -169,19 +169,16 @@ export default function Peragaan() {
                         </div>
                       </div>
                       <div className="n-isi">
-                        <div className="n-antara">
-                          <b>97 hari lagi menuju TKA</b>
-                          <span>5 Apr</span>
-                        </div>
-                        <div className="n-garis">
-                          <i style={{ width: '2%', minWidth: '5px' }} />
-                        </div>
-                        <div className="n-kepala">
-                          <img loading="lazy" src="/tka/memo.webp" alt="" style={{ width: '52px', height: '52px' }} />
-                          <div>
-                            <b className="n-j20">Siap latihan hari ini?</b>
-                            <p>Soalnya dipilih dari topik yang paling perlu kamu kuatkan.</p>
-                          </div>
+                        <p className="n-hitung">
+                          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+                            <circle cx="12" cy="12" r="9.5" stroke="#fdb913" />
+                            <path d="M12 7v5.3l3.3 2" stroke="#0f2344" />
+                          </svg>
+                          <span><b>97 hari lagi</b> menuju TKA</span>
+                        </p>
+                        <div className="n-sapa">
+                          <b className="n-j24">Siap latihan hari ini?</b>
+                          <p>Soalnya dipilih dari topik yang paling perlu kamu kuatkan.</p>
                         </div>
                         <div className="n-kartu n-birumuda" data-ke="hariini">
                           <b className="n-j24">Latihan hari ini</b>
@@ -497,12 +494,9 @@ export default function Peragaan() {
                         </div>
                       </div>
                       <div className="n-isi">
-                        <div className="n-kepala">
-                          <img loading="lazy" src="/tka/star.webp" alt="" style={{ width: '52px', height: '52px' }} />
-                          <div>
-                            <b className="n-j20">Saatnya melihat kemajuanmu</b>
-                            <p>Hari ini cukup Try Out 2, tanpa latihan lain.</p>
-                          </div>
+                        <div className="n-sapa">
+                          <b className="n-j24">Saatnya melihat kemajuanmu</b>
+                          <p>Hari ini cukup Try Out 2, tanpa latihan lain.</p>
                         </div>
                         <div className="n-kartu" data-ke="tes">
                           <b className="n-abu">Try Out 2</b>
