@@ -9,7 +9,7 @@ import { selisihHari, TANGGAL_TKA_SD_2027 } from './jadwal.ts'
 import { REKENING } from './pembayaran.ts'
 import { NAMA_PRODUK } from './merek.ts'
 import { namaTes } from './judul-tes.ts'
-import { HARI_TES_1 } from './tes.ts'
+import { MIN_PROGRAM_TES_1 } from './tes.ts'
 
 export const LAMA_TRIAL_HARI = 14
 /** Trial tidak dibuka lagi bila TKA kurang dari sekian hari: masa gratisnya akan melewati ujiannya. */
@@ -147,8 +147,8 @@ export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PA
   const awal = tambahHari(m.sampai, 1 - LAMA_TRIAL_HARI)
   const akhir = tanggalPanjang(m.sampai)
   const adaTawaran = m.tanggalTka === null || masihPerluTawaran(selisihHari(m.sampai, m.tanggalTka))
-  // Mulai mendekati TKA: Try Out 2 (hari latihan ke-28) tidak sempat dikerjakan, jadi tidak dijanjikan.
-  const mepet = m.tanggalTka !== null && selisihHari(m.mulai, m.tanggalTka) < HARI_TES_1 + 8
+  // Mulai mendekati TKA: Try Out 2 tidak dibuka, jadi tidak dijanjikan. Batasnya sama dengan yang dipakai `tesPantas`.
+  const mepet = m.tanggalTka !== null && selisihHari(m.mulai, m.tanggalTka) < MIN_PROGRAM_TES_1
   const sejak = `Sejak ${tanggalPanjang(m.mulai)}, ${m.nama}`
   const fakta = m.sesi > 0 ? `${sejak} menyelesaikan ${m.sesi} sesi latihan dan mengerjakan ${m.soal} soal.` : `${sejak} belum sempat menyelesaikan latihan.`
   const contoh = kalimatContoh(m.contoh)

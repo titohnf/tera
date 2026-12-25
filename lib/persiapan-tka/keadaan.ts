@@ -1,6 +1,7 @@
 import { BUTIR_SESI_PENDEK, tesSelesaiHariIni } from './absen.ts'
-import { bagianDari, CATATAN_TES, hariTes, JUDUL_TRYOUT_1, KATA_SUMBER, lanjutanDari, selisihTanggal, tanggalSelesaiTerakhir, tanggalWibIso, type BarisSesi, type IsiSoal, type Sumber } from './dasar.ts'
-import { hitungWaktu, modeMenjelangTka } from './jadwal.ts'
+import { bagianDari, CATATAN_TES, hariTes, JUDUL_TRYOUT_1, KATA_SUMBER, lanjutanDari, selisihTanggal, tanggalSelesaiTerakhir, tanggalWibIso, type BarisSesi, type IsiSoal, type SesiBaru, type Sumber } from './dasar.ts'
+import { hitungWaktu, modeMenjelangTka, selisihHari } from './jadwal.ts'
+import { nomorTesDari } from './judul-tes.ts'
 import { nilaiPaket, type PaketNilai } from './posisi.ts'
 import { susunRingkasan } from './ringkasan.ts'
 import { skorPerTopik } from './skor-topik.ts'
@@ -13,16 +14,12 @@ import { masihPerluTawaran, trialHabis } from './trial.ts'
 /** Sejak hari ke berapa sesudah tanggal mulai sesi pertama dipendekkan. */
 export const HARI_MULAI_PENDEK = 6
 
-/** Nomor soal Try Out 1 yang tidak punya padanan di Tes Perkembangan (indikator 7 dan 18). */
-const NOMOR_TANPA_PADANAN = new Set([7, 18])
-
 /**
- * Tes Perkembangan 1 muncul sejak hari ke-28 (selama masih lebih dari 7 hari menuju TKA); Tes Perkembangan 2 muncul
- * kira-kira dua minggu sebelum TKA (H-16 sampai H-8). Keduanya baru tampil setelah admin menerbitkan kuisnya
- * (judul persis "Tes Perkembangan N Matematika SD"). Menjelang TKA (H-7 dan sesudahnya) tidak ada tes baru.
+ * Try Out 2 dan 3 yang waktunya sudah tiba (jadwalnya di `tes.ts`) dan sudah diterbitkan admin. Nilai Try Out 1 di sini
+ * dihitung dari SEMUA soalnya, sama dengan yang dilihat anak dan orang tua di layar lain.
  */
-export async function susunCekAkhir(sumber: Pick<Sumber, 'kuisTes' | 'persenKuis'>, learnerId: string, hariKe: number, hariLagi: number | null): Promise<CekAkhirTampil[]> {
-  const pantas = tesPantas(hariKe, hariLagi)
+export async function susunCekAkhir(sumber: Pick<Sumber, 'kuisTes' | 'persenKuis'>, learnerId: string, r: { hariKe: number; mulai: string; tanggalTka: string | null; hariIni: string }): Promise<CekAkhirTampil[]> {
+  const pantas = tesPantas(r.hariKe, hitungWaktu(r.mulai, r.tanggalTka, r.hariIni).hariLagi, r.tanggalTka ? selisihHari(r.mulai, r.tanggalTka) : null)
   if (pantas.length === 0) return []
   const kuis = await sumber.kuisTes()
   const ada = pantas.flatMap((nomor) => {
@@ -31,8 +28,8 @@ export async function susunCekAkhir(sumber: Pick<Sumber, 'kuisTes' | 'persenKuis
   })
   if (ada.length === 0) return []
   const [persenTryout, ...persen] = await Promise.all([
-    kuis.tryout1 ? sumber.persenKuis(kuis.tryout1, learnerId, NOMOR_TANPA_PADANAN) : null,
-    ...ada.map((k) => sumber.persenKuis(k.id, learnerId, new Set())),
+    kuis.tryout1 ? sumber.persenKuis(kuis.tryout1, learnerId) : null,
+    ...ada.map((k) => sumber.persenKuis(k.id, learnerId)),
   ])
   const hasil = ada.map((k, i) => {
     const selesai = persen[i] !== null
@@ -60,7 +57,7 @@ export async function susunKeadaan(kode: string, sumber: Sumber, kini: number = 
   const waktu = hitungWaktu(mulai, tanggalTka, hariIni)
   const sekarang = new Date(kini).toISOString()
   let hariKe = rencana.hari_ke
-  const cekAkhir = () => susunCekAkhir(sumber, anak.learnerId, hariKe, waktu.hariLagi)
+  const cekAkhir = () => susunCekAkhir(sumber, anak.learnerId, { hariKe, mulai, tanggalTka, hariIni })
   const ringkas = (cek: CekAkhirTampil[]) => susunRingkasan({ hariKe, mulai, tanggalTka, trialSampai, belumMulai, siswaBimbel: anak.siswaBimbel, buktiDikirim: !!rencana.bukti_dikirim_pada, sesi, jawab, hasil, statik, cekAkhir: cek, hariIni })
   const ringkasan = async () => ringkas(await cekAkhir())
   const jawabanSesi = (id: string) => jawab.filter((j) => j.sesi_id === id)
@@ -72,7 +69,8 @@ export async function susunKeadaan(kode: string, sumber: Sumber, kini: number = 
   if (terbuka) {
     const punya = jawabanSesi(terbuka.id)
     const terjawab = new Set(punya.map((j) => j.butir_id))
-    if (terbuka.butir_ids.every((id) => terjawab.has(id))) {
+    // Menjelang TKA tidak ada soal lagi: sesi yang baru dikerjakan sebagian juga ditutup.
+    if (terbuka.butir_ids.every((id) => terjawab.has(id)) || (terjawab.size > 0 && modeMenjelangTka(waktu.hariLagi) === 'tenang')) {
       const waktuAkhir = punya.map((j) => j.dijawab_pada).sort().pop() as string
       await sumber.tutupSesi(kode, terbuka.id, waktuAkhir)
       terbuka.selesai_pada = waktuAkhir
@@ -101,18 +99,33 @@ export async function susunKeadaan(kode: string, sumber: Sumber, kini: number = 
   }
 
   let sesiIni = sesi.find((s) => s.hari_ke === hariKe && !s.selesai_pada)
+  const tesHariIni = tesSelesaiHariIni((hasil?.paket ?? []) as { judul: string; dikirim: string | null }[], hariIni, tanggalWibIso)
+  // Sesi tersimpan begitu Beranda dibuka. Yang belum disentuh dan disusun di hari lain sudah tidak cocok (anak absen,
+  // masa tenang, waktunya try out), jadi disusun ulang. Begitu juga bila hari ini anak mengerjakan Try Out 2 atau 3.
+  const usang = sesiIni && jawabanSesi(sesiIni.id).length === 0 && (tesHariIni || (!!sesiIni.dibuat_pada && tanggalWibIso(sesiIni.dibuat_pada) < hariIni)) ? sesiIni : null
+  if (usang) {
+    sesi.splice(sesi.indexOf(usang), 1)
+    sesiIni = undefined
+  }
+  const simpan = async (baru: Pick<SesiBaru, 'jenis' | 'butirIds' | 'alasan'>): Promise<string> => {
+    if (!usang) return sumber.simpanSesi(kode, { rencanaId: rencana.id, hariKe, ...baru })
+    await sumber.gantiSesi(usang.id, usang.butir_ids, baru)
+    return usang.id
+  }
   if (!sesiIni) {
     // Tes Perkembangan yang sudah diterbitkan dan belum dikerjakan menggantikan latihan (paling lama
     // BATAS_TES_TERKUNCI_HARI hari). Sesi yang sudah dimulai boleh diselesaikan.
     const cek = await cekAkhir()
     const selesaiTerakhir = tanggalSelesaiTerakhir(sesi)
+    const tes1 = ((hasil?.paket ?? []) as { judul: string; dikirim: string | null }[]).find((p) => nomorTesDari(p.judul) === 1 && p.dikirim)
+    const hariSejakTes1 = tes1?.dikirim ? selisihTanggal(tanggalWibIso(tes1.dikirim), hariIni) : null
     const hariTertunda = selesaiTerakhir ? selisihTanggal(selesaiTerakhir, hariIni) : 0
-    if (cek.some((c) => !c.selesai && tesMenahanLatihan(c.nomor, hariKe, waktu.hariLagi, hariTertunda))) return { jenis: 'tes_menunggu', ringkasan: ringkas(cek) }
+    if (cek.some((c) => !c.selesai && tesMenahanLatihan(c.nomor, { hariKe, hariLagi: waktu.hariLagi, hariTertunda, hariSejakTes1 }))) return { jenis: 'tes_menunggu', ringkasan: ringkas(cek) }
 
     // Tes Perkembangan yang selesai HARI INI mengisi hari itu: tanpa latihan lain (dicatat sebagai hari istirahat supaya hari ke maju).
-    if (tesSelesaiHariIni((hasil?.paket ?? []) as { judul: string; dikirim: string | null }[], hariIni, tanggalWibIso)) {
+    if (tesHariIni) {
       const alasan = { catatan: [`${CATATAN_TES}: tanpa latihan lain`], bagian: {}, mode: null }
-      const id = await sumber.simpanSesi(kode, { rencanaId: rencana.id, hariKe, jenis: 'istirahat', butirIds: [], alasan })
+      const id = await simpan({ jenis: 'istirahat', butirIds: [], alasan })
       await sumber.tutupSesi(kode, id)
       sesi.push({ id, hari_ke: hariKe, jenis: 'istirahat', butir_ids: [], alasan, selesai_pada: sekarang })
       hariKe += 1
@@ -125,7 +138,7 @@ export async function susunKeadaan(kode: string, sumber: Sumber, kini: number = 
     const baru = susunSesiBaru({ learnerId: anak.learnerId, hariKe, hariIni, mulai, tanggalTka, sesi, jawab, skor, nilaiAwal, statik: { ...statik, bank: bankUntukAnak(statik.bank, hasil, KATA_SUMBER) } })
     if (!baru) return { jenis: 'habis', ringkasan: ringkas(cek) }
     const alasan = { catatan: baru.catatan, bagian: baru.bagian, mode: baru.mode }
-    const id = await sumber.simpanSesi(kode, { rencanaId: rencana.id, hariKe, jenis: baru.jenis, butirIds: baru.butirIds, alasan })
+    const id = await simpan({ jenis: baru.jenis, butirIds: baru.butirIds, alasan })
     const rancangan: BarisSesi = { id, hari_ke: hariKe, jenis: baru.jenis, butir_ids: baru.butirIds, alasan, selesai_pada: null }
     if (baru.jenis === 'istirahat') {
       await sumber.tutupSesi(kode, id)

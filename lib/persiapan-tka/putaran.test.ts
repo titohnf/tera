@@ -81,3 +81,12 @@ test('daftar topik selalu 19, dengan tambahan hari ini', () => {
   const t = semua.find((x) => x.topikId === 'AC-13')!
   assert.deepEqual([t.status, t.tambahHariIni, t.lulusHariIni, t.garis], ['lulus', 5, true, { jenis: 'putaran', benar: 8, soal: 10, dari: 10 }])
 })
+
+test('soal lama tidak pernah dihitung sebagai cek ingatan, dan soal ulangan tidak masuk putaran', () => {
+  const lulus = seri(LULUS, 0)
+  const lagi = (asal: BarisJawab[], n: number, tambahan: Partial<BarisJawab> = {}) => asal.map((j) => ({ ...j, sesi_id: `s${n}`, dijawab_pada: hari(n), ...tambahan }))
+  const t = topik(lulus, lagi(lulus.slice(0, 3), 30))
+  assert.deepEqual([statusTopik(t), t.cek.soal], ['lulus', 0])
+  const gagal = seri('1100000000', 0)
+  assert.equal(topik(gagal, lagi(gagal.slice(0, 1), 30, { bagian: 'ulang' })).putaran.length, 1)
+})

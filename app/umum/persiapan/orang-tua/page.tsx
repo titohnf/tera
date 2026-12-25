@@ -96,7 +96,7 @@ export default async function UntukOrangTua() {
             {kini !== null ? (
               <p className="flex justify-between gap-3 py-2"><span>{namaTes(posisi?.nomorTes ?? 1)}</span><span className="font-extrabold tabular-nums">{kini} dari 100</span></p>
             ) : (
-              <p className="py-2 text-sm leading-relaxed text-slate-700">{r.tanggalTka && rencanaRingkas(r.mulai, r.tanggalTka) ? 'Pembandingnya, try out terakhir, terbuka sekitar dua minggu sebelum TKA.' : `Pembandingnya, ${namaTes(1)}, terbuka setelah sekitar empat minggu latihan.`}</p>
+              <p className="py-2 text-sm leading-relaxed text-slate-700">{r.tanggalTka && rencanaRingkas(r.mulai, r.tanggalTka) ? 'Pembandingnya, try out terakhir, terbuka sekitar dua minggu sebelum TKA.' : `Pembandingnya, ${namaTes(1)}, terbuka setelah dua sampai empat minggu latihan.`}</p>
             )}
           </div>
         </Kartu>

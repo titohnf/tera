@@ -47,6 +47,9 @@ test('mulai dekat TKA: Try Out 2 tidak dijanjikan', () => {
   const t = susunPesanTrial({ ...m, mulai: '2027-03-09', sampai: '2027-03-22' }).find((x) => x.kunci === 'tawaran')
   assert.match(t.teks, /satu try out terakhir/)
   assert.doesNotMatch(t.teks, /termasuk Try Out 2/)
+  const tawaran = (mulai) => susunPesanTrial({ ...m, mulai, sampai: akhirTrial(mulai) }).find((x) => x.kunci === 'tawaran').teks
+  assert.match(tawaran('2027-02-20'), /termasuk Try Out 2/, 'H-44')
+  assert.match(tawaran('2027-02-21'), /satu try out terakhir/, 'H-43')
 })
 test('harga hanya di pesan yang ditandai, di semua ragam', () => {
   for (const x of semuaRagam) {

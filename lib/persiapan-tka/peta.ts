@@ -1,9 +1,10 @@
 /**
  * Peta jalan: empat fase menurut tanggal rencana dan pengelompokan topik — fungsi MURNI.
- * Fase 1 Menguatkan dasar (2 minggu pertama), 2 Membuka topik lanjutan (sampai Tes Perkembangan 1, hari ke-28),
+ * Fase 1 Menguatkan dasar (sampai 2 minggu), 2 Membuka topik lanjutan (sampai Tes Perkembangan 1, hari ke-28 atau H-30),
  * 3 Latihan soal format TKA (sampai ±12 hari sebelum TKA; Tes 2 di H-16), 4 Tenang menuju TKA (H-11 sampai H-1).
  */
 import type { TopikPosisi } from './posisi'
+import { H_TES_1, HARI_TES_1, MIN_PROGRAM_TES_1 } from './tes.ts'
 
 export interface FasePeta {
   no: number
@@ -26,8 +27,8 @@ export const tambahHari = (t: string, n: number) => new Date(hari(t) + n * 86400
 
 /** Fase tenang dimulai H-11. */
 const HARI_TENANG = 11
-/** Kurang dari ini, empat fase tidak muat: dipakai rencana ringkas. */
-export const HARI_RENCANA_PENUH = 28 + HARI_TENANG + 1
+/** Kurang dari ini tidak ada Try Out 2: dipakai rencana ringkas. Sama dengan syarat di `tes.ts`, supaya layar tidak menjanjikan yang tidak dibuka. */
+export const HARI_RENCANA_PENUH = MIN_PROGRAM_TES_1
 
 /** Apakah waktunya terlalu pendek untuk rencana empat langkah (Try Out 2 tidak sempat dikerjakan). */
 export const rencanaRingkas = (mulai: string, tanggalTka: string) => (hari(tanggalTka) - hari(mulai)) / 86400000 < HARI_RENCANA_PENUH
@@ -49,11 +50,14 @@ export function susunFase(mulai: string, tanggalTka: string): FasePeta[] {
     fase.push({ judul: 'Tenang menuju TKA', isi: TENANG, rentang: sisa > 0 ? 'Sekitar 10 hari terakhir' : 'Sampai hari TKA', dari: sisa > 0 ? tenangDari : mulai, sampai: akhir })
     return fase.map((f, i) => ({ no: i + 1, ...f }))
   }
-  const f2dari = tambahHari(mulai, 14)
+  // Dua fase pertama berakhir saat Try Out 2 dibuka: hari ke-28 atau H-30, mana yang lebih dulu.
+  const sebelumTes = Math.min(HARI_TES_1, Math.round((hari(tanggalTka) - hari(mulai)) / 86400000) - H_TES_1)
+  const satu = Math.ceil(sebelumTes / 2)
+  const f2dari = tambahHari(mulai, satu)
   return [
-    { no: 1, judul: 'Menguatkan dasar', isi: 'Kita mulai dari dasar yang dipakai di banyak soal.', rentang: '2 minggu pertama', dari: mulai, sampai: tambahHari(f2dari, -1) },
-    { no: 2, judul: 'Membuka topik lanjutan', isi: 'Topik baru dibuka satu per satu setelah dasarnya kuat.', rentang: '2 minggu berikutnya', tes: 1, dari: f2dari, sampai: tambahHari(mulai, 27) },
-    { no: 3, judul: 'Latihan soal format TKA', isi: 'Makin sering bertemu bentuk soal seperti di TKA.', rentang: 'Sampai menjelang TKA', tes: 2, dari: tambahHari(mulai, 28), sampai: tambahHari(tenangDari, -1) },
+    { no: 1, judul: 'Menguatkan dasar', isi: 'Kita mulai dari dasar yang dipakai di banyak soal.', rentang: `${lama(satu)} pertama`, dari: mulai, sampai: tambahHari(f2dari, -1) },
+    { no: 2, judul: 'Membuka topik lanjutan', isi: 'Topik baru dibuka satu per satu setelah dasarnya kuat.', rentang: `${lama(sebelumTes - satu)} berikutnya`, tes: 1, dari: f2dari, sampai: tambahHari(mulai, sebelumTes - 1) },
+    { no: 3, judul: 'Latihan soal format TKA', isi: 'Makin sering bertemu bentuk soal seperti di TKA.', rentang: 'Sampai menjelang TKA', tes: 2, dari: tambahHari(mulai, sebelumTes), sampai: tambahHari(tenangDari, -1) },
     { no: 4, judul: 'Tenang menuju TKA', isi: TENANG, rentang: 'Sekitar 10 hari terakhir', dari: tenangDari, sampai: akhir },
   ]
 }

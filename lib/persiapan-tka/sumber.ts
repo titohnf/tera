@@ -22,7 +22,7 @@ export function wajib<T>(h: { data: T; error: { message: string } | null }, apa:
 
 const KOLOM_ANAK =
   'id,name,access_code,profiles!learners_profile_id_fkey(role,is_active),tka_rencana(id,status,hari_ke,mulai,tanggal_tka,trial_sampai,dibuat_pada,menunggu_mulai,bukti_dikirim_pada,berhenti_bimbel_pada,' +
-  'tka_sesi_harian(id,hari_ke,jenis,butir_ids,alasan,selesai_pada,tka_jawaban(sesi_id,butir_id,benar,alasan_salah,dijawab_pada,bagian,question_bank_items(topik_id))))'
+  'tka_sesi_harian(id,hari_ke,jenis,butir_ids,alasan,selesai_pada,dibuat_pada,tka_jawaban(sesi_id,butir_id,benar,alasan_salah,dijawab_pada,bagian,question_bank_items(topik_id))))'
 
 type BarisRencana = Omit<Rencana, 'sesi' | 'jawab'> & { tka_sesi_harian: (BarisSesi & { tka_jawaban: (Omit<BarisJawab, 'topik_id'> & { question_bank_items: { topik_id: string | null } | null })[] })[] }
 
@@ -47,7 +47,7 @@ async function bacaAnak(kolom: 'access_code' | 'id', nilai: string): Promise<Ana
     rencana: l.tka_rencana
       .map(({ tka_sesi_harian: sesi, ...r }) => ({
         ...r,
-        sesi: sesi.map((s) => ({ id: s.id, hari_ke: s.hari_ke, jenis: s.jenis, butir_ids: s.butir_ids, alasan: s.alasan, selesai_pada: s.selesai_pada })).sort((a, b) => a.hari_ke - b.hari_ke),
+        sesi: sesi.map((s) => ({ id: s.id, hari_ke: s.hari_ke, jenis: s.jenis, butir_ids: s.butir_ids, alasan: s.alasan, selesai_pada: s.selesai_pada, dibuat_pada: s.dibuat_pada })).sort((a, b) => a.hari_ke - b.hari_ke),
         jawab: sesi
           .flatMap((s) => s.tka_jawaban.map(({ question_bank_items: soal, ...j }): BarisJawab => ({ ...j, topik_id: soal?.topik_id ?? null })))
           .sort((a, b) => banding(a.dijawab_pada, b.dijawab_pada) || banding(a.sesi_id, b.sesi_id) || banding(a.butir_id, b.butir_id)),
@@ -141,7 +141,7 @@ export const kuisTes = ingatSebentar(async (): Promise<KuisTes> => {
   return { tes, tryout1: (to1.find((x) => x.status === 'published') ?? to1[0])?.id ?? null }
 }, 60_000)
 
-async function persenKuis(quizId: string, learnerId: string, tanpaNomor: Set<number>): Promise<number | null> {
+async function persenKuis(quizId: string, learnerId: string): Promise<number | null> {
   const admin = createAdminClient()
   const [percobaan, soal] = await Promise.all([
     admin
@@ -160,8 +160,7 @@ async function persenKuis(quizId: string, learnerId: string, tanpaNomor: Set<num
   const skorPer = new Map(at.answers.map((a) => [a.question_id, a.manual_score ?? a.auto_score ?? 0]))
   let dapat = 0
   let maks = 0
-  ;((wajib(soal, 'Soal tes') ?? []) as { id: string; weight: number | null }[]).forEach((q, i) => {
-    if (tanpaNomor.has(i + 1)) return
+  ;((wajib(soal, 'Soal tes') ?? []) as { id: string; weight: number | null }[]).forEach((q) => {
     maks += q.weight ?? 1
     dapat += skorPer.get(q.id) ?? 0
   })
@@ -210,11 +209,20 @@ export const sumberSupabase: Sumber = {
     if (!id) throw new Error('Sesi baru gagal disimpan')
     return id as string
   },
+  async gantiSesi(id, lama, baru) {
+    const { error } = await createAdminClient()
+      .from('tka_sesi_harian')
+      .update({ jenis: baru.jenis, butir_ids: baru.butirIds, alasan: baru.alasan, versi_pemilih: VERSI_PEMILIH, dibuat_pada: new Date().toISOString() })
+      .eq('id', id)
+      .is('selesai_pada', null)
+      .eq('butir_ids', `{${lama.join(',')}}`)
+    if (error) throw new Error(`Sesi gagal disusun ulang: ${error.message}`)
+  },
   async ubahSesi(id, butirIds, alasan) {
     const { error } = await createAdminClient().from('tka_sesi_harian').update({ butir_ids: butirIds, alasan }).eq('id', id)
     if (error) throw new Error(`Sesi pertama gagal dipendekkan: ${error.message}`)
   },
   async bacaSesi(id) {
-    return wajib(await createAdminClient().from('tka_sesi_harian').select('id,hari_ke,jenis,butir_ids,alasan,selesai_pada').eq('id', id).maybeSingle(), 'Sesi baru') as BarisSesi | null
+    return wajib(await createAdminClient().from('tka_sesi_harian').select('id,hari_ke,jenis,butir_ids,alasan,selesai_pada,dibuat_pada').eq('id', id).maybeSingle(), 'Sesi baru') as BarisSesi | null
   },
 }

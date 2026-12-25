@@ -39,7 +39,7 @@ interface Atur {
 }
 
 function tiruan(a: Atur = {}) {
-  const catat = { baca: { anak: 0, hasil: 0, statik: 0 }, simpan: [] as { jenis: string; butirIds: string[] }[], tutup: [] as { id: string; pada?: string }[], ubah: [] as string[][] }
+  const catat = { baca: { anak: 0, hasil: 0, statik: 0 }, simpan: [] as { jenis: string; butirIds: string[] }[], tutup: [] as { id: string; pada?: string }[], ubah: [] as string[][], ganti: [] as { id: string; jenis: string; butirIds: string[] }[] }
   const rencana: Rencana = { id: 'r1', status: 'aktif', hari_ke: 1, mulai: '2027-01-10', tanggal_tka: '2027-04-10', trial_sampai: null, dibuat_pada: lalu(10), menunggu_mulai: false, bukti_dikirim_pada: null, berhenti_bimbel_pada: null, sesi: [], jawab: [], ...a.rencana }
   let tersimpan: BarisSesi | null = null
   const sumber: Sumber = {
@@ -60,6 +60,10 @@ function tiruan(a: Atur = {}) {
       catat.simpan.push({ jenis: s.jenis, butirIds: s.butirIds })
       tersimpan = { id: 'baru', hari_ke: s.hariKe, jenis: s.jenis, butir_ids: a.sesiLayarLain ?? s.butirIds, alasan: s.alasan, selesai_pada: null }
       return 'baru'
+    },
+    gantiSesi: async (id, _, s) => {
+      catat.ganti.push({ id, jenis: s.jenis, butirIds: s.butirIds })
+      tersimpan = { id, hari_ke: rencana.hari_ke, jenis: s.jenis, butir_ids: s.butirIds, alasan: s.alasan, selesai_pada: null, dibuat_pada: new Date(KINI).toISOString() }
     },
     bacaSesi: async () => tersimpan,
     ubahSesi: async (_, ids) => void catat.ubah.push(ids),
@@ -265,4 +269,48 @@ test('soal dari simulasi yang sudah dikerjakan anak tidak masuk latihannya', asy
   assert.ok(tanpa.catat.simpan[0].butirIds.some((id) => dariSimulasi.has(id)))
   assert.ok(dengan.catat.simpan[0].butirIds.length > 0)
   assert.equal(dengan.catat.simpan[0].butirIds.some((id) => dariSimulasi.has(id)), false)
+})
+
+/** Sesi hari ke-2 berisi 8 soal yang tersimpan `umur` hari lalu saat Beranda dibuka; latihan terakhir selesai `terakhir` hari lalu. */
+const DELAPAN = Array.from({ length: 8 }, (_, i) => `AC-13-${i + 1}`)
+const terbuka = (umur: number, terakhir: number, r: Partial<Rencana> = {}): Partial<Rencana> => ({ hari_ke: 2, sesi: [sesi(1, ['AC-14-1'], lalu(terakhir)), sesi(2, DELAPAN, null, { dibuat_pada: lalu(umur) })], jawab: jawab(1, ['AC-14-1'], lalu(terakhir)), ...r })
+
+test('sesi hari ini yang belum disentuh tetap sama setiap kali Beranda dibuka', async () => {
+  const { k, catat } = await jalankan({ rencana: terbuka(0, 1) })
+  assert.deepEqual(pasti(k, 'sesi').butir.map((b) => b.id), DELAPAN)
+  assert.deepEqual([catat.ganti.length, catat.simpan.length], [0, 0])
+})
+
+test('sesi lama yang belum disentuh disusun ulang: absen 4 hari dapat sesi pendek', async () => {
+  const { k, catat } = await jalankan({ rencana: terbuka(3, 4) })
+  const s = pasti(k, 'sesi')
+  assert.deepEqual([s.mode, s.butir.length, s.sesiId], ['pendek', 5, 's2'])
+  assert.deepEqual([catat.ganti.length, catat.simpan.length], [1, 0], 'baris yang sama dipakai lagi')
+})
+
+test('masa tenang dan hari TKA: tanpa soal, juga bila ada sesi yang belum atau baru sebagian dikerjakan', async () => {
+  for (const tanggal_tka of ['2027-01-23', '2027-01-20', '2027-01-18']) {
+    const utuh = await jalankan({ rencana: terbuka(3, 4, { tanggal_tka }) })
+    assert.equal(pasti(utuh.k, 'selesai_hari_ini').tenang, true, tanggal_tka)
+    assert.deepEqual(utuh.catat.tutup.map((x) => x.id), ['s2'])
+    const r = terbuka(3, 4, { tanggal_tka })
+    const sebagian = await jalankan({ rencana: { ...r, jawab: [...r.jawab!, ...jawab(2, ['AC-13-1'], lalu(2))] } })
+    assert.equal(pasti(sebagian.k, 'selesai_hari_ini').tenang, true, tanggal_tka)
+    assert.deepEqual(sebagian.catat.tutup[0], { id: 's2', pada: lalu(2) })
+  }
+})
+
+test('Try Out 2 dikerjakan hari ini: tidak ada latihan lagi, walau sesinya sudah tersusun tadi pagi', async () => {
+  const hasil = { paket: [paket('Tes Perkembangan 1 Matematika SD', 1, lalu(0, 1)), paket(JUDUL_TRYOUT_1, 0, lalu(40))] } as unknown as HasilTryout
+  const { k, catat } = await jalankan({ hasil, kuis, persen: { q1: 80, to1: 50 }, rencana: terbuka(0, 1) })
+  assert.equal(pasti(k, 'selesai_hari_ini').hasilTes, true)
+  assert.deepEqual([catat.ganti[0].jenis, catat.tutup.length], ['istirahat', 1])
+})
+
+test('absen 25 hari lalu mengulang soal lama: ulangannya berlabel ulangan, jadi tidak menaikkan status', async () => {
+  const ids = Array.from({ length: 10 }, (_, i) => `AC-13-${i}`)
+  const { k } = await jalankan({ rencana: { hari_ke: 2, sesi: [sesi(1, ids, lalu(25))], jawab: jawab(1, ids, lalu(25)) } })
+  const s = pasti(k, 'sesi')
+  assert.equal(s.mode, 'ulang')
+  assert.ok(s.butir.length > 0 && s.butir.every((b) => b.bagian === 'ulang'))
 })

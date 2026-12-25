@@ -79,3 +79,23 @@ test('jalur dasar: masuk dari nilai atau tiga sesi pertama, keluar sesudah dua t
   assert.equal(jalurDasar({ ...m, nilaiAwal: 0, topik: new Map([['A', lulus]]) }), true)
   assert.equal(jalurDasar({ ...m, nilaiAwal: 0, topik: new Map([['A', lulus], ['B', lulus]]) }), false)
 })
+
+test('cek ingatan yang jatuh tempo didahulukan sesudah satu soal pembuka, satu topik per sesi', () => {
+  const topik = new Map([['A', setelah('1111111111', '2027-01-25')], ['B', setelah('1111111111', '2027-01-20')], ['C', setelah('1')]])
+  const { butir } = rapikan({ pilihan: [...dari('C', 6)], topik })
+  assert.deepEqual(butir.slice(0, 4).map((b) => b.topikId), ['C', 'B', 'B', 'B'], 'yang paling lama menunggu')
+  assert.equal(butir.filter((b) => b.topikId === 'A').length, 0)
+  const belum = rapikan({ pilihan: dari('C', 6), topik: new Map([['A', setelah('1111111111', '2027-01-26')]]) })
+  assert.equal(belum.butir.some((b) => b.topikId === 'A'), false, 'hari ke-6: belum waktunya')
+})
+
+test('cek gagal: latihan 5 soal lebih dulu, ceknya di sesi berikutnya', () => {
+  const t = setelah('100', '2027-01-31', setelah('1111111111', '2027-01-20'))
+  assert.equal(rapikan({ pilihan: dari('C', 8), topik: new Map([['A', t]]) }).butir.filter((b) => b.topikId === 'A').length, 5)
+})
+
+test('putaran yang berakhir di sesi ini tidak disambung putaran baru di sesi yang sama', () => {
+  const topik = new Map([['A', setelah('00000000')], ['B', setelah('1')]])
+  const { butir } = rapikan({ pilihan: dari('A', 5), topik })
+  assert.deepEqual(butir.map((b) => b.topikId), ['A', 'A', 'B', 'B', 'B'])
+})

@@ -3,6 +3,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { faseSekarang, kelompokkanTopik, rencanaRingkas, susunFase, tambahHari } from './peta.ts'
+import { tesPantas } from './tes.ts'
 
 test('susunFase: tanggal mengikuti rencana 24 Des 2026 - TKA 5 April 2027', () => {
   const f = susunFase('2026-12-24', '2027-04-05')
@@ -44,5 +45,16 @@ test('berapa pun sisa harinya, fase bersambung tanpa celah dan berakhir sehari s
       if (i > 0) assert.equal(x.dari, tambahHari(f[i - 1].sampai, 1), `H-${sisa} fase ${x.no}`)
     })
     assert.equal(f.length === 4, !rencanaRingkas(mulai, tka))
+  }
+})
+
+test('rencana empat langkah menjanjikan Try Out 2 tepat bila memang dibuka, pada hari dibukanya', () => {
+  const tka = '2027-04-05'
+  for (let sisa = 14; sisa <= 120; sisa++) {
+    const mulai = tambahHari(tka, -sisa)
+    const dua = susunFase(mulai, tka).find((f) => f.tes === 1)
+    const buka = Array.from({ length: sisa }, (_, d) => d).find((d) => tesPantas(d + 1, sisa - d, sisa).includes(1))
+    assert.equal(!!dua, buka !== undefined, `H-${sisa}`)
+    if (dua) assert.ok(Math.abs((Date.parse(dua.sampai) - Date.parse(mulai)) / 86400000 - buka) <= 1, `H-${sisa}`)
   }
 })

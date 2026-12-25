@@ -9,6 +9,12 @@
  *
  * Pada hari biasa paling banyak MAKS_TERBUKA putaran berjalan bersamaan (simulasi 25 Des 2026: topik lulus di hari ke-14
  * naik dari ±2,4 ke ±3,6 untuk anak sedang). Tidak berlaku di jalur dasar, karena di sana hasil akhirnya justru turun.
+ *
+ * Dua aturan sejak 26 Des 2026:
+ * - Satu topik per sesi didahulukan bila cek ingatannya sudah jatuh tempo (atau latihan sesudah cek gagal belum selesai),
+ *   supaya janji "minggu depan kita cek ingatanmu" ditepati.
+ * - Topik yang putaran atau ceknya berakhir di sesi ini tidak muncul lagi di sesi yang sama: hasilnya belum diketahui saat
+ *   sesi disusun, dan anak perlu melihat contoh cara (atau topiknya istirahat) sebelum putaran berikutnya.
  */
 import { selisihTanggal, tanggalWibIso, type BarisJawab } from './dasar.ts'
 import { BATAS_SULIT_PER_HARI, batasBloom, dasarSiap, kocokBenih, MULAI_TKA, type Butir } from './pemilih.ts'
@@ -115,21 +121,32 @@ export function rapikanIsi(m: MasukanIsi): { butir: Butir[]; asal: number[]; cat
     return !bebas(id).some(tingkat)
   }
 
-  /** Topik pengganti bila putaran `id` kehabisan soal, sedang diistirahatkan, atau akan dibuka padahal sudah cukup banyak yang berjalan. */
-  const alihkan = (id: string): string => {
+  /** Topik yang putaran, latihan, atau ceknya berakhir di sesi ini. */
+  const tutup = new Set<string>()
+  const bolehDibuka = [...new Set([...m.pilihan.map((b) => b.topikId), ...m.topik.keys()])]
+
+  /**
+   * Topik pengganti bila putaran `id` kehabisan soal, berakhir di sesi ini, sedang diistirahatkan, atau akan dibuka padahal
+   * sudah cukup banyak yang berjalan. Null: tidak ada, isi dengan ulangan.
+   */
+  const alihkan = (id: string): string | null => {
     const g = tempatDi(id)
-    if (g.jenis !== 'putaran') return id
-    const jalan = semuaTopik.filter((t) => t !== id && terbuka(t) && !kehabisan(t))
+    const berakhir = tutup.has(id)
+    if (g.jenis !== 'putaran' && !berakhir) return id
+    const jalan = semuaTopik.filter((t) => t !== id && !tutup.has(t) && terbuka(t) && !kehabisan(t))
     const penuh = m.batasiTerbuka && jalan.length >= MAKS_TERBUKA
-    if (!kehabisan(id) && !(g.soal === 0 && (penuh || istirahat(id)))) return id
-    const [ganti] = jalan
-      .filter((t) => bebas(t).length > 0 && hasil.filter((b) => b.topikId === t).length < MAKS_PER_TOPIK)
-      .sort((a, b) => tempatDi(b).soal - tempatDi(a).soal || (a < b ? -1 : 1))
-    return ganti ?? id
+    const rehat = g.soal === 0 && istirahat(id)
+    if (!berakhir && !kehabisan(id) && !rehat && !(g.soal === 0 && penuh)) return id
+    const muat = (t: string) => bebas(t).length > 0 && hasil.filter((b) => b.topikId === t).length < MAKS_PER_TOPIK
+    const [ganti] = jalan.filter(muat).sort((a, b) => tempatDi(b).soal - tempatDi(a).soal || (a < b ? -1 : 1))
+    if (ganti) return ganti
+    if (!berakhir && !rehat) return id
+    // Tidak ada putaran lain yang berjalan: buka topik lain yang memang sudah boleh dilatih, atau ulangan saja.
+    return bolehDibuka.find((t) => t !== id && !tutup.has(t) && tempatDi(t).jenis === 'putaran' && !istirahat(t) && !kehabisan(t) && muat(t)) ?? null
   }
 
   /** Tidak ada soal yang cocok: soal topik yang sudah lulus, atau soal lama (hanya ulangan, tidak dihitung ke putaran). */
-  const ulangan = (id: string, asli: Butir): Butir => {
+  const ulangan = (id: string | null, asli: Butir): Butir => {
     for (const t of semuaTopik) {
       const b = tempatDi(t).jenis === 'ulasan' ? bebas(t).find((x) => !cadanganDi(t).has(x.id)) : undefined
       if (b) return b
@@ -170,20 +187,30 @@ export function rapikanIsi(m: MasukanIsi): { butir: Butir[]; asal: number[]; cat
   const maju = (id: string) => {
     const g = tempatDi(id)
     const soal = g.soal + 1
+    if (soal >= { putaran: SOAL_PUTARAN, latihan: SOAL_LATIHAN_CEK, cek: SOAL_CEK, ulasan: Infinity }[g.jenis]) tutup.add(id)
     if (g.jenis === 'putaran') tempat.set(id, { jenis: 'putaran', soal: soal % SOAL_PUTARAN })
     else if (g.jenis === 'latihan') tempat.set(id, soal < SOAL_LATIHAN_CEK ? { jenis: 'latihan', soal } : { jenis: 'cek', soal: 0 })
     else if (g.jenis === 'cek') tempat.set(id, soal < SOAL_CEK ? { jenis: 'cek', soal } : { jenis: 'latihan', soal: 0 })
   }
 
+  // Cek ingatan yang jatuh tempo, sesudah satu soal pembuka. Yang sudah setengah jalan dulu, lalu yang paling lama menunggu.
+  const [cekDulu] = [...m.topik]
+    .map(([id, t]) => ({ id, g: tempatDi(id), sejak: t.dasarCek ?? '' }))
+    .filter(({ id, g }) => (g.jenis === 'latihan' || g.jenis === 'cek') && bebas(id).some((b) => !sulit(b)))
+    .sort((a, b) => Number(b.g.jenis === 'latihan' || b.g.soal > 0) - Number(a.g.jenis === 'latihan' || a.g.soal > 0) || (a.sejak < b.sejak ? -1 : a.sejak > b.sejak ? 1 : a.id < b.id ? -1 : 1))
+  const jatahCek = cekDulu ? (cekDulu.g.jenis === 'cek' ? SOAL_CEK : SOAL_LATIHAN_CEK) - cekDulu.g.soal : 0
+  if (cekDulu) catatan.push(`${cekDulu.id}: ${cekDulu.g.jenis === 'cek' ? 'cek ingatan' : 'latihan sesudah cek'} didahulukan`)
+
   m.pilihan.forEach((asli, nomor) => {
-    const id = alihkan(asli.topikId)
-    const b = pilih(id, asli)
+    const awal = nomor >= 1 && nomor <= jatahCek ? cekDulu.id : asli.topikId
+    const id = alihkan(awal)
+    const b = id === null ? ulangan(id, asli) : pilih(id, asli)
     if (dipakai.has(b.id)) return // satu soal tidak boleh muncul dua kali dalam satu sesi
-    if (id !== asli.topikId) catatan.push(`${asli.topikId} ditunda, melanjutkan putaran ${id}`)
+    if (id !== awal) catatan.push(`${awal} ditunda, ${id ? `melanjutkan putaran ${id}` : 'diisi ulangan'}`)
     dipakai.add(b.id)
     hasil.push(b)
     asal.push(nomor)
-    if (b.topikId === id && !m.sudahDilihat.has(b.id)) maju(id)
+    if (id !== null && b.topikId === id && !m.sudahDilihat.has(b.id)) maju(id)
   })
   return { butir: hasil, asal, catatan }
 }

@@ -4,7 +4,6 @@ import { createAdminClient } from '@/lib/supabase/server-admin'
 import { bersihkanPembahasan } from '@/lib/tryout/bersihkan-pembahasan'
 import { jenjangAnak, jenjangPeserta } from '@/lib/tryout/jenjang-anak'
 import { bagianDari, JUDUL_TRYOUT_1, KATA_SUMBER, MAPEL, riwayatPerTopik, tanggalWibIso, TOPIK_BANK, type Anak, type HasilTryout, type Rencana, type Statik } from './dasar'
-import { hitungWaktu } from './jadwal'
 import { TITIK_TERAKHIR } from './kabar'
 import { susunCekAkhir, susunKeadaan, tampilkanButir } from './keadaan'
 import { bagianTepat, nilaiButir, teksKunci } from './nilai'
@@ -233,7 +232,7 @@ async function ringkasanAnak(anak: Anak | null, hasilDari: (kode: string) => Pro
   const [hasil, contoh, cekAkhir] = await Promise.all([
     hasilDari(anak.kode),
     contohSoal(rencana, st),
-    susunCekAkhir(sumberSupabase, anak.learnerId, hariKe, hitungWaktu(mulai, tanggalTka, hariIni).hariLagi),
+    susunCekAkhir(sumberSupabase, anak.learnerId, { hariKe, mulai, tanggalTka, hariIni }),
   ])
   return { nama: anak.nama, kode: anak.kode, r: susunRingkasan({ hariKe, mulai, tanggalTka, trialSampai, belumMulai: rencana.menunggu_mulai, siswaBimbel: anak.siswaBimbel, buktiDikirim: !!rencana.bukti_dikirim_pada, sesi, jawab, hasil, statik: st, cekAkhir, hariIni }), contoh, dibuat: tanggalWibIso(rencana.dibuat_pada), berhentiBimbel: rencana.berhenti_bimbel_pada }
 }

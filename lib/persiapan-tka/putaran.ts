@@ -6,8 +6,8 @@
  * - Satu putaran selalu 10 soal; benar 8 atau lebih = lulus latihan. Tiap putaran dihitung dari 0.
  * - Mulai 7 hari sesudah lulus, 3 soal berikutnya adalah cek ingatan; benar 2 atau lebih = sudah kuat.
  * - Cek gagal: latihan 5 soal, lalu cek sekali lagi. Gagal lagi: putaran baru. Lulus tidak pernah dicabut.
- * - Yang dihitung hanya soal baru, atau soal lama yang terakhir dikerjakan 21 hari lalu atau lebih. Ulangan yang lebih
- *   cepat dan soal tantangan tidak dihitung. Try out tidak ikut sama sekali.
+ * - Yang dihitung hanya soal baru. Soal lama ikut hanya di dalam putaran, bila terakhir dikerjakan 21 hari lalu atau lebih
+ *   dan bukan soal ulangan; tidak pernah untuk cek ingatan. Soal tantangan dan try out tidak ikut sama sekali.
  * - Putaran kedua gagal dan benarnya tidak naik, atau putaran ketiga gagal: topiknya diganti dulu, lalu hitungan gagalnya
  *   mulai dari 0.
  *
@@ -139,11 +139,12 @@ export function keadaanTopik(jawab: readonly BarisJawab[], topikDari: ReadonlyMa
     const tanggal = tanggalWibIso(j.dijawab_pada)
     const lalu = terakhir.get(j.butir_id)
     terakhir.set(j.butir_id, tanggal)
-    if (lalu && selisihTanggal(lalu, tanggal) < HARI_SOAL_LAMA) continue
     const id = j.topik_id ?? topikDari.get(j.butir_id)
     if (!id || j.bagian === 'tantangan') continue
     let t = per.get(id)
     if (!t) per.set(id, (t = topikBaru()))
+    // Soal lama hanya boleh melanjutkan putaran. Cek ingatan harus soal baru, dan soal berlabel ulangan tidak pernah dihitung.
+    if (lalu && (selisihTanggal(lalu, tanggal) < HARI_SOAL_LAMA || j.bagian === 'ulang' || giliran(t, tanggal).jenis !== 'putaran')) continue
     catatJawaban(t, j.benar, tanggal)
   }
   return per

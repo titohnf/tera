@@ -27,6 +27,8 @@ export interface BarisSesi {
   butir_ids: string[]
   alasan: unknown
   selesai_pada: string | null
+  /** Kapan isinya disusun; diperbarui bila disusun ulang. */
+  dibuat_pada?: string
 }
 
 export interface BarisJawab {
@@ -110,13 +112,15 @@ export interface Sumber {
   statik(): Promise<Statik>
   hasil(kode: string): Promise<HasilTryout>
   kuisTes(): Promise<KuisTes>
-  persenKuis(quizId: string, learnerId: string, tanpaNomor: Set<number>): Promise<number | null>
+  persenKuis(quizId: string, learnerId: string): Promise<number | null>
   isiSoal(ids: string[]): Promise<IsiSoal[]>
   /** Id soal -> id topik, untuk soal lama yang sudah tidak ada di bank. */
   topikSoal(ids: string[]): Promise<Map<string, string>>
   /** Hari yang sudah punya sesi mengembalikan sesi yang ada. */
   simpanSesi(kode: string, s: SesiBaru): Promise<string>
   bacaSesi(id: string): Promise<BarisSesi | null>
+  /** Menyusun ulang sesi yang belum disentuh. `lama`: isi yang digantikan; bila layar lain sudah menggantinya lebih dulu, tidak ada yang berubah. */
+  gantiSesi(id: string, lama: string[], baru: Pick<SesiBaru, 'jenis' | 'butirIds' | 'alasan'>): Promise<void>
   /** Mengganti isi sesi yang belum dikerjakan sama sekali. */
   ubahSesi(id: string, butirIds: string[], alasan: SesiBaru['alasan']): Promise<void>
   /** Menutup sesi dan memajukan hari. `pada`: waktu selesai yang sebenarnya, bila sesinya ditutup belakangan. */

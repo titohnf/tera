@@ -4,7 +4,7 @@ import { perluIngat } from './ingat-dulu.ts'
 import { rapikanIsi, soalLamaBoleh } from './isi-putaran.ts'
 import { jalurDasar } from './jalur-dasar.ts'
 import { keadaanTopik } from './putaran.ts'
-import { pilihSesi, UKURAN_SESI, type SkorTopik } from './pemilih.ts'
+import { pilihSesi, UKURAN_SESI, type Butir, type SkorTopik } from './pemilih.ts'
 import { riwayatPerTopik, selisihTanggal, tanggalSelesaiTerakhir, type BarisJawab, type BarisSesi, type Statik } from './dasar.ts'
 import type { Bagian } from './tipe.ts'
 
@@ -113,7 +113,15 @@ export function susunSesiBaru(m: BahanSesi): RancanganSesi | null {
     const a = pilihan.pemanasan.length
     const i = a + pilihan.inti.length
     const bagianDi = (dari: number, sampai: number) => butir.filter((_, k) => asal[k] >= dari && asal[k] < sampai)
-    pilihan = { ...pilihan, pemanasan: bagianDi(0, a), inti: bagianDi(a, i), ulang: bagianDi(i, Infinity), alasan: [...pilihan.alasan, ...catatan] }
+    // Label "ulang" = soal lama yang tidak dihitung ke putaran. Soal lama yang memang boleh dihitung lagi masuk bagian inti.
+    const hanyaUlangan = (b: Butir) => tertutup.has(b.id)
+    pilihan = {
+      ...pilihan,
+      pemanasan: bagianDi(0, a).filter((b) => !hanyaUlangan(b)),
+      inti: [...bagianDi(a, i).filter((b) => !hanyaUlangan(b)), ...bagianDi(i, Infinity).filter((b) => soalLamaLagi.has(b.id))],
+      ulang: [...bagianDi(i, Infinity).filter((b) => !hanyaUlangan(b) && !soalLamaLagi.has(b.id)), ...butir.filter(hanyaUlangan)],
+      alasan: [...pilihan.alasan, ...catatan],
+    }
   }
   // Soal baru habis: ulangi soal yang dulu salah (lalu yang lain) daripada berhenti.
   if (!istirahat && semuaPilihan().length === 0) {
