@@ -1,5 +1,6 @@
 import type { ButirTampil, HariPekan, RingkasanRencana } from '@/lib/persiapan-tka/data'
 import { KARTU_TKA } from './gaya'
+import SimbolTopik from './SimbolTopik'
 
 /**
  * Beranda Persiapan TKA (disederhanakan 24 Des 2026): hitung mundur + sapaan, satu kartu tugas hari ini dengan
@@ -95,22 +96,37 @@ export function menitSesi(jumlah: number): number {
   return Math.max(5, Math.round((jumlah * 15) / 8 / 5) * 5)
 }
 
-/** Nama topik soal hari ini; pemanasan (mengulang topik lama) tidak disebut bila ada soal intinya. */
-export function topikTugas(butir: ButirTampil[]): string[] {
+/** Topik soal hari ini; pemanasan (mengulang topik lama) tidak disebut bila ada soal intinya. */
+export function topikTugas(butir: ButirTampil[]): { id: string | null; nama: string }[] {
   const inti = butir.filter((b) => b.bagian !== 'pemanasan')
-  return [...new Set((inti.length > 0 ? inti : butir).map((b) => b.topik).filter((t): t is string => !!t))]
+  const topik = new Map<string, string | null>()
+  for (const b of inti.length > 0 ? inti : butir) if (b.topik && !topik.has(b.topik)) topik.set(b.topik, b.topikId)
+  return [...topik].map(([nama, id]) => ({ id, nama }))
 }
+
+function BarisTopik({ id, nama }: { id: string | null; nama: string }) {
+  return (
+    <li className="flex min-h-[52px] items-center gap-3 rounded-xl bg-white/[0.14] px-2.5 py-2">
+      <SimbolTopik topikId={id} />
+      <span className="min-w-0 break-words text-base font-bold leading-[21px]">{nama}</span>
+    </li>
+  )
+}
+
+const PIL_KARTU = 'rounded-full bg-[#fdb913] px-3 py-[3px] text-sm font-extrabold text-[#0f2344]'
 
 /** Satu-satunya elemen berani di layar: tugas hari ini beserta tombolnya, terlihat tanpa menggulir. */
 export function KartuTugas({ judul, butir, sudah = 0, tombol, href }: { judul: string; butir: ButirTampil[]; sudah?: number; tombol: string; href: string }) {
   const topik = topikTugas(butir)
+  const sisa = topik.slice(3)
   const total = sudah + butir.length
   return (
     <div className="space-y-4 rounded-2xl bg-tera p-5 text-white">
       <div>
         <p className="text-2xl font-extrabold leading-tight">{judul}</p>
-        <p className="mt-1 text-base font-semibold">
-          {sudah > 0 ? `Tinggal ${butir.length} soal` : `${butir.length} soal`}, sekitar {menitSesi(butir.length)} menit
+        <p className="mt-2.5 flex flex-wrap gap-2">
+          <span className={PIL_KARTU}>{sudah > 0 ? `Tinggal ${butir.length} soal` : `${butir.length} soal`}</span>
+          <span className={PIL_KARTU}>{menitSesi(butir.length)} menit</span>
         </p>
       </div>
       {sudah > 0 && (
@@ -119,17 +135,37 @@ export function KartuTugas({ judul, butir, sudah = 0, tombol, href }: { judul: s
         </div>
       )}
       {topik.length > 0 && (
-        <ul className="space-y-1 text-base leading-snug">
-          {topik.slice(0, 3).map((t) => (
-            <li key={t} className="flex gap-2">
-              <span aria-hidden>•</span>
-              <span className="min-w-0 break-words">{t}</span>
-            </li>
-          ))}
-          {topik.length > 3 && <li className="pl-4 text-sm font-semibold">dan {topik.length - 3} topik lain</li>}
-        </ul>
+        // `details` supaya buka-tutupnya jalan tanpa JavaScript; topik sisanya muncul di atas tombolnya.
+        <div className="group/topik">
+          <ul className="space-y-2">
+            {topik.slice(0, 3).map((t) => (
+              <BarisTopik key={t.nama} {...t} />
+            ))}
+          </ul>
+          {sisa.length > 0 && (
+            <>
+              <ul className="mt-2 hidden space-y-2 group-has-[details[open]]/topik:block">
+                {sisa.map((t) => (
+                  <BarisTopik key={t.nama} {...t} />
+                ))}
+              </ul>
+              <details className="group/lain mt-2">
+                <summary className="flex min-h-11 cursor-pointer list-none items-center gap-1.5 text-sm font-bold [&::-webkit-details-marker]:hidden">
+                  <span className="group-open/lain:hidden">dan {sisa.length} topik lain</span>
+                  <span className="hidden group-open/lain:inline">Tampilkan lebih sedikit</span>
+                  <svg aria-hidden width="12" height="12" viewBox="0 0 12 12" className="group-open/lain:rotate-180">
+                    <path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </summary>
+              </details>
+            </>
+          )}
+        </div>
       )}
-      <a href={href} className="tebing flex min-h-12 items-center justify-center rounded-xl bg-white px-5 py-3 text-base font-extrabold text-slate-900" style={{ ['--tebing' as string]: 'rgba(15,23,42,0.28)' }}>
+      <a href={href} className="tebing flex min-h-12 items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-base font-extrabold text-slate-900" style={{ ['--tebing' as string]: 'rgba(15,23,42,0.28)' }}>
+        <svg aria-hidden width="16" height="16" viewBox="0 0 16 16">
+          <path d="M4 2.5v11l9.5-5.5z" fill="#0f2344" stroke="#0f2344" strokeWidth="1.5" strokeLinejoin="round" />
+        </svg>
         {tombol}
       </a>
     </div>

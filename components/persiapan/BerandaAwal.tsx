@@ -62,7 +62,7 @@ export function KartuBesok({ butir }: { butir: ButirTampil[] }) {
         </div>
         <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-slate-200"><GambarKalender ukuran={46} /></span>
       </div>
-      <ul className="list-disc pl-[18px] text-base leading-relaxed">{topik.slice(0, 3).map((t) => <li key={t}>{t}</li>)}</ul>
+      <ul className="list-disc pl-[18px] text-base leading-relaxed">{topik.slice(0, 3).map((t) => <li key={t.nama}>{t.nama}</li>)}</ul>
       {topik.length > 3 && <p className="ml-[18px] mt-0.5 text-sm font-bold text-slate-700">dan {topik.length - 3} topik lain</p>}
     </Kartu>
   )
