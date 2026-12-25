@@ -314,3 +314,14 @@ test('absen 25 hari lalu mengulang soal lama: ulangannya berlabel ulangan, jadi 
   assert.equal(s.mode, 'ulang')
   assert.ok(s.butir.length > 0 && s.butir.every((b) => b.bagian === 'ulang'))
 })
+
+test('rencana aktif tetapi baru ikut Simulasi: Try Out 1 dulu, tanpa mengubah latihan yang tersimpan', async () => {
+  const simulasi = paket('Try Out TKA Matematika SD Kelas 6 (Simulasi Paket 1)', 0, lalu(20))
+  const rencana = { sesi: [sesi(1, DUA, null)], jawab: jawab(1, ['AC-13-1'], lalu(2)) }
+  const { k, catat } = await jalankan({ rencana, hasil: { paket: [simulasi] } as unknown as HasilTryout })
+  pasti(k, 'belum_ada_hasil')
+  assert.deepEqual([catat.simpan.length, catat.ganti.length, catat.tutup.length], [0, 0, 0])
+  const sudah = await jalankan({ rencana, hasil: { paket: [simulasi, paket(JUDUL_TRYOUT_1, 0, lalu(1))] } as unknown as HasilTryout })
+  assert.deepEqual(pasti(sudah.k, 'sesi').butir.map((b) => b.id), ['AC-13-2'], 'dilanjutkan dari soal berikutnya')
+  pasti((await jalankan({ rencana: { ...rencana, tanggal_tka: '2027-01-26' }, hasil: { paket: [simulasi] } as unknown as HasilTryout })).k, 'sesi')
+})

@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { redirect } from 'next/navigation'
 import { umumContext } from '@/lib/umum'
-import { muatKeadaan, muatPosisi, pernahTryOutLain, tryOut1Berjalan, type RingkasanRencana } from '@/lib/persiapan-tka/data'
+import { muatKeadaan, muatPosisi, tryOut1Berjalan, tryOutLain, type RingkasanRencana } from '@/lib/persiapan-tka/data'
 import { bisaRacik, LAMA_TRIAL_HARI, tanggalPanjang } from '@/lib/persiapan-tka/trial'
 import { pilihFakta } from '@/lib/persiapan-tka/fakta'
 import { selisihHari, TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
@@ -255,10 +255,10 @@ async function BerandaTanpaRencana({ kode, nama, namaPendek, siswaBimbel }: { ko
   const bisa = bisaRacik(sisa, siswaBimbel)
   const posisi = await muatPosisi(kode)
   if (!posisi || posisi.nilaiAwal === null) {
-    const [lama, berjalan] = await Promise.all([pernahTryOutLain(kode), tryOut1Berjalan(kode)])
+    const [lama, berjalan] = await Promise.all([tryOutLain(kode), tryOut1Berjalan(kode)])
     return (
       <div className="space-y-4">
-        <KepalaAwal hariLagi={sisa} judul={berjalan ? 'Try out-mu belum selesai' : lama ? `Halo lagi, ${namaPendek}` : `Halo, ${namaPendek}`} sub={berjalan ? 'Jawabanmu yang tadi sudah tersimpan.' : lama ? 'Try out-mu yang dulu belum Matematika, jadi kita mulai dari sini.' : bisa ? 'Latihan harianmu dimulai dari Try Out 1.' : 'Kerjakan Try Out 1, lalu lihat hasil dan pembahasannya.'} />
+        <KepalaAwal hariLagi={sisa} judul={berjalan ? 'Try out-mu belum selesai' : lama ? `Halo lagi, ${namaPendek}` : `Halo, ${namaPendek}`} sub={berjalan ? 'Jawabanmu yang tadi sudah tersimpan.' : lama === 'matematika' ? 'Kamu sudah ikut Simulasi. Sekarang kerjakan Try Out 1 untuk nilai awalmu.' : lama ? 'Try out-mu yang dulu belum Matematika, jadi kita mulai dari sini.' : bisa ? 'Latihan harianmu dimulai dari Try Out 1.' : 'Kerjakan Try Out 1, lalu lihat hasil dan pembahasannya.'} />
         <KartuTryOut1 berjalan={berjalan} />
         <KartuSetelahItu latihan={!bisa ? null : siswaBimbel ? 'Sekitar 15 menit sehari' : `Sekitar 15 menit sehari, gratis ${LAMA_TRIAL_HARI} hari`} />
       </div>

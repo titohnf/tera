@@ -3,7 +3,7 @@ import { ingatSebentar } from '@/lib/ingat-sebentar'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { bersihkanPembahasan } from '@/lib/tryout/bersihkan-pembahasan'
 import { jenjangAnak, jenjangPeserta } from '@/lib/tryout/jenjang-anak'
-import { bagianDari, JUDUL_TRYOUT_1, KATA_SUMBER, MAPEL, riwayatPerTopik, tanggalWibIso, TOPIK_BANK, type Anak, type HasilTryout, type Rencana, type Statik } from './dasar'
+import { bagianDari, JENJANG, JUDUL_TRYOUT_1, KATA_SUMBER, MAPEL, riwayatPerTopik, tanggalWibIso, TOPIK_BANK, type Anak, type HasilTryout, type Rencana, type Statik } from './dasar'
 import { TITIK_TERAKHIR } from './kabar'
 import { susunCekAkhir, susunKeadaan, tampilkanButir } from './keadaan'
 import { bagianTepat, nilaiButir, teksKunci } from './nilai'
@@ -84,9 +84,11 @@ export async function pulangDariTryOut(kode: string): Promise<string | null> {
   return terkirim || ditahan ? '/umum/persiapan' : null
 }
 
-/** Punya hasil try out lain, tetapi belum Try Out 1 Matematika. */
-export async function pernahTryOutLain(kode: string): Promise<boolean> {
-  return ((await hasilTryout(kode))?.paket ?? []).length > 0
+/** Untuk anak yang belum Try Out 1: try out lain yang pernah dikerjakannya. 'matematika' = Simulasi Matematika SD. */
+export async function tryOutLain(kode: string): Promise<'matematika' | 'lain' | null> {
+  const paket = (await hasilTryout(kode))?.paket ?? []
+  if (paket.length === 0) return null
+  return paket.some((p) => p.judul.includes(`${MAPEL} ${JENJANG}`)) ? 'matematika' : 'lain'
 }
 
 export interface TryOutBerjalan {

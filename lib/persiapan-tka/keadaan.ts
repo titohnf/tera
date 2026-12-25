@@ -98,6 +98,10 @@ export async function susunKeadaan(kode: string, sumber: Sumber, kini: number = 
     }
   }
 
+  // Rencana yang dibuka dari hasil Simulasi saja: Try Out 1 dulu, supaya ada nilai awal untuk dibandingkan dengan Try Out 2
+  // dan 3. Rencana dan jawabannya tetap tersimpan. Seminggu terakhir sebelum TKA tidak diminta lagi.
+  if (!(hasil?.paket ?? []).some((p) => p.judul === JUDUL_TRYOUT_1) && modeMenjelangTka(waktu.hariLagi) === 'biasa') return { jenis: ditahan ? 'hasil_ditahan' : 'belum_ada_hasil' }
+
   let sesiIni = sesi.find((s) => s.hari_ke === hariKe && !s.selesai_pada)
   const tesHariIni = tesSelesaiHariIni((hasil?.paket ?? []) as { judul: string; dikirim: string | null }[], hariIni, tanggalWibIso)
   // Sesi tersimpan begitu Beranda dibuka. Yang belum disentuh dan disusun di hari lain sudah tidak cocok (anak absen,
