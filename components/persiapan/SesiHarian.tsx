@@ -17,6 +17,7 @@ import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 
 interface Umpan {
   benar: boolean
+  sebagian: { tepat: number; dari: number } | null
   kunci: string
   kunciAsli: unknown
   pembahasan: string | null
@@ -62,6 +63,12 @@ function keSoal(b: ButirTampil): SoalSesi {
 }
 
 const TOMBOL = 'tebing flex min-h-12 w-full items-center justify-center rounded-xl bg-tera px-5 py-3 text-base font-extrabold text-white disabled:opacity-40'
+
+/** Soal berjawaban lebih dari satu: apa yang sudah tepat, tanpa menyebutnya salah semua. */
+function kalimatSebagian(tipe: string, s: { tepat: number; dari: number }): string {
+  if (tipe === 'statement_grid') return `${s.tepat} dari ${s.dari} pernyataan sudah tepat.`
+  return s.tepat === s.dari ? 'Semua jawaban benar sudah kamu pilih, tetapi ada pilihan yang keliru.' : `Baru ${s.tepat} dari ${s.dari} jawaban benar.`
+}
 
 /** Bilah di dasar layar: tombol selalu di tempat yang sama, dan hasil jawaban langsung terlihat tanpa menggulir. */
 function BilahJawaban({ warna = 'border-slate-200 bg-white', children }: { warna?: string; children: React.ReactNode }) {
@@ -123,7 +130,7 @@ export default function SesiHarian({
     return (
       <div className={`${KARTU} space-y-3 p-5`}>
         <p className="text-xl font-extrabold text-slate-900">Semua soal hari ini sudah kamu jawab</p>
-        <a href="/umum/persiapan" className={TOMBOL}>Lihat hasilnya</a>
+        <a href="/umum/persiapan" className={TOMBOL}>Lihat Hasilnya</a>
       </div>
     )
   }
@@ -229,7 +236,7 @@ export default function SesiHarian({
         <LayarIngat topikId={b.topikId!} nama={b.topik} />
         <BilahJawaban>
           <button type="button" onClick={() => setSudahIngat((x) => [...x, b.topikId!])} className={TOMBOL}>
-            Siap, lanjut ke soal
+            Siap, Lanjut Ke Soal
           </button>
         </BilahJawaban>
       </div>
@@ -254,6 +261,7 @@ export default function SesiHarian({
             ) : (
               <p className="mt-2 text-base text-slate-700">Pembahasan soal ini belum tersedia.</p>
             )}
+            {!umpan.benar && (b.tipe === 'mcq_multi' || b.tipe === 'statement_grid') && <p className="mt-3 text-sm text-slate-600">Soal seperti ini dihitung benar kalau semua jawabannya tepat.</p>}
             {b.sumber && !adalahSoalTka(b.sumber) && <p className="mt-2 text-xs text-slate-500">Sumber soal: {b.sumber}</p>}
           </div>
 
@@ -282,7 +290,7 @@ export default function SesiHarian({
 
       {umpan && !umpan.benar && <KartuIngat topikId={b.topikId} nama={b.topik} />}
 
-      <BilahJawaban warna={!umpan ? undefined : umpan.benar ? 'border-green-300 bg-green-50' : 'border-red-200 bg-red-50'}>
+      <BilahJawaban warna={!umpan ? undefined : umpan.benar ? 'border-green-300 bg-green-50' : umpan.sebagian ? 'border-amber-300 bg-amber-50' : 'border-red-200 bg-red-50'}>
         <div aria-live="polite">
           {umpan && (
             <div className="flex items-start justify-between gap-3">
@@ -293,11 +301,13 @@ export default function SesiHarian({
                     {pujian}
                   </p>
                 ) : (
-                  <p className="text-lg font-extrabold text-red-800">Belum tepat, tidak apa-apa</p>
+                  <p className={`text-lg font-extrabold ${umpan.sebagian ? 'text-amber-900' : 'text-red-800'}`}>{umpan.sebagian ? 'Hampir tepat' : 'Belum tepat, tidak apa-apa'}</p>
                 )}
                 {!umpan.benar && (
                   <div className="text-base leading-snug text-slate-900">
-                    {(b.tipe === 'mcq_single' || b.tipe === 'true_false') && umpan.kunci.length <= 60 ? (
+                    {umpan.sebagian ? (
+                      kalimatSebagian(b.tipe, umpan.sebagian)
+                    ) : (b.tipe === 'mcq_single' || b.tipe === 'true_false') && umpan.kunci.length <= 60 ? (
                       <>
                         Jawabannya: <span className="font-bold"><RumusTeks text={umpan.kunci} /></span>
                       </>
@@ -357,6 +367,8 @@ function LayarSelesai({ hasil, benar, total, kemajuan, adaSebelumnya }: { hasil:
       : bagian >= 0.4
         ? { ikon: 'memo-bk' as const, judul: 'Latihan hari ini selesai', isi: 'Sebagian sudah kamu bisa, sebagian lagi sedang kamu pelajari.' }
         : { ikon: 'seedling' as const, judul: 'Selesai. Soalnya memang tidak mudah', isi: 'Kamu tetap menyelesaikannya. Sekarang kita tahu apa yang perlu dilatih.' }
+  const berat = hasil.length > 0 && bagian < 0.4
+  const topikSalah = [...new Set(salah.map((h) => h.topik))].slice(0, 3)
   const dilatihHariIni = (kemajuan?.dilatih ?? []).filter((t) => hasil.some((h) => h.topik === t.nama))
   return (
     <div className="space-y-4">
@@ -379,7 +391,7 @@ function LayarSelesai({ hasil, benar, total, kemajuan, adaSebelumnya }: { hasil:
 
       {salah.length > 0 && !tinjau && (
         <button type="button" onClick={() => setTinjau(true)} className={TOMBOL}>
-          Lihat lagi {salah.length} soal yang belum tepat
+          Lihat Lagi {salah.length} Soal Yang Belum Tepat
         </button>
       )}
       {tinjau &&
@@ -396,7 +408,13 @@ function LayarSelesai({ hasil, benar, total, kemajuan, adaSebelumnya }: { hasil:
           </div>
         ))}
 
-      {dilatihHariIni.length > 0 && (
+      {berat && topikSalah.length > 0 && (
+        <div className={`${KARTU} p-5`}>
+          <p className="text-base font-extrabold text-slate-900">Besok kita ulang dari sini</p>
+          <ul className="mt-2 list-disc space-y-1 pl-5 text-base leading-snug text-slate-800">{topikSalah.map((t) => <li key={t}>{t}</li>)}</ul>
+        </div>
+      )}
+      {!berat && dilatihHariIni.length > 0 && (
         <div className={`${KARTU} p-5`}>
           <p className="mb-3 text-base font-extrabold text-slate-900">Topik yang sedang kamu latih</p>
           <DaftarDilatih topik={dilatihHariIni} />
@@ -404,7 +422,7 @@ function LayarSelesai({ hasil, benar, total, kemajuan, adaSebelumnya }: { hasil:
         </div>
       )}
       <a href="/umum/persiapan" className={salah.length > 0 && !tinjau ? `flex min-h-12 w-full items-center justify-center px-5 text-base font-extrabold text-tera-tua ${KARTU_TEKAN}` : TOMBOL}>
-        Kembali ke {NAMA_PRODUK}
+        Kembali Ke {NAMA_PRODUK}
       </a>
     </div>
   )

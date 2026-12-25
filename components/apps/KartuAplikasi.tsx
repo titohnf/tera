@@ -33,6 +33,7 @@ export default function KartuAplikasi({
   terkunci = false,
   satuBaris = false,
   lencana,
+  muatPenuh = false,
 }: {
   nama: string
   /** Catatan kecil di samping nama, mis. "Segera hadir". */
@@ -46,6 +47,8 @@ export default function KartuAplikasi({
   satuBaris?: boolean
   /** Penanda kecil di ujung kanan, mis. "2 tugas": ada yang menunggu di dalam. */
   lencana?: string
+  /** Tautan biasa, tanpa prefetch: untuk alamat yang memasang sesuatu di server saat dibuka. */
+  muatPenuh?: boolean
 }) {
   const isi = (
     <>
@@ -80,7 +83,7 @@ export default function KartuAplikasi({
 
   const kelas = `${dasar} transition active:bg-slate-100`
 
-  if (href.startsWith('/')) {
+  if (href.startsWith('/') && !muatPenuh) {
     return (
       <Link href={href} className={kelas}>
         {isi}

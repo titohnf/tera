@@ -1,44 +1,69 @@
 import Image from 'next/image'
+import Link from 'next/link'
 import { Kartu } from '@/components/persiapan/BerandaPersiapan'
 import TombolSalin from '@/components/persiapan/TombolSalin'
-import { TombolTebing } from '@/components/ui/desain'
+import KirimBukti from '@/components/persiapan/KirimBukti'
+import { KARTU_TEKAN } from '@/components/ui/desain'
+import { rencanaRingkas } from '@/lib/persiapan-tka/peta'
 import { tautanWaAdmin } from '@/lib/kontak'
 import { ringkasanDariKode } from '@/lib/persiapan-tka/data'
 import { QRIS, REKENING } from '@/lib/persiapan-tka/pembayaran'
-import { HARGA_PAKET, rupiah, tanggalPanjang } from '@/lib/persiapan-tka/trial'
+import { HARGA_PAKET, LAMA_TRIAL_HARI, masihPerluTawaran, rupiah, tanggalPanjang } from '@/lib/persiapan-tka/trial'
 import { umumContext } from '@/lib/umum'
 import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 
 export const metadata = { title: `Cara bayar · ${NAMA_PRODUK}` }
 export const dynamic = 'force-dynamic'
 
-/** Cara melanjutkan paket sesudah trial, untuk orang tua. Pembayaran diperiksa admin; halaman ini tidak mengubah apa pun. */
-export default async function CaraBayar() {
+/** Cara melanjutkan paket sesudah trial, untuk orang tua. Pembayaran diperiksa admin; halaman ini hanya menandai bahwa buktinya sudah dikirim. */
+export default async function CaraBayar({ searchParams }: { searchParams: Promise<{ qris?: string }> }) {
+  const tanpaJumlah = (await searchParams).qris === 'tanpa-jumlah'
   const { kode, nama, namaPendek } = await umumContext()
   const r = (await ringkasanDariKode(kode))?.r ?? null
   const tka = r?.tanggalTka ? tanggalPanjang(r.tanggalTka) : null
 
-  const lewat = r?.hariLagi !== null && r?.hariLagi !== undefined && r.hariLagi <= 0
+  // Tiga hari terakhir memang tanpa latihan: tidak ada yang perlu dibayar.
+  const lewat = r?.hariLagi !== null && r?.hariLagi !== undefined && !masihPerluTawaran(r.hariLagi)
   if (!r || !r.trialSampai || HARGA_PAKET === null || lewat) {
     return (
       <Kartu className="space-y-2">
-        <p className="text-base font-extrabold text-slate-900">{lewat ? 'Paket ini sudah berakhir' : r && !r.trialSampai ? `Paket ${namaPendek} sudah aktif` : 'Belum perlu membayar'}</p>
+        <p className="text-base font-extrabold text-slate-900">{r?.siswaBimbel ? `Gratis untuk ${namaPendek}` : lewat ? 'Tidak ada yang perlu dibayar' : r && !r.trialSampai && !r.belumMulai ? `Paket ${namaPendek} sudah aktif` : 'Belum perlu membayar'}</p>
         <p className="text-base leading-relaxed text-slate-700">
-          {lewat ? 'TKA sudah berlangsung, jadi tidak ada yang perlu dibayar.' : r && !r.trialSampai ? `Tidak ada yang perlu dibayar lagi${tka ? ` sampai TKA ${tka}` : ''}.` : `Mulai masa gratisnya dulu di halaman ${NAMA_PRODUK}. Cara bayar muncul di sini sesudahnya.`}
+          {r?.siswaBimbel ? `${NAMA_PRODUK} gratis selama ${namaPendek} menjadi siswa Bimbel Tera.` : lewat ? 'Latihan hariannya memang sudah selesai menjelang TKA.' : r && !r.trialSampai && !r.belumMulai ? `Tidak ada yang perlu dibayar lagi${tka ? ` sampai TKA ${tka}` : ''}.` : `${LAMA_TRIAL_HARI} hari gratisnya mulai dihitung saat ${namaPendek} mengerjakan latihan pertamanya. Cara bayar muncul di sini sesudah itu.`}
         </p>
         <a href={tautanWaAdmin(`Halo Bimbel Tera, saya orang tua ${nama} (kode peserta ${kode}). Saya ingin bertanya tentang paket ${NAMA_PRODUK}.`)} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center text-base font-bold text-tera-tua underline underline-offset-4">
-          Tanya admin
+          Tanya Admin
         </a>
       </Kartu>
     )
   }
 
   const pesan = `Halo Bimbel Tera, saya orang tua ${nama} (kode peserta ${kode}). Saya sudah membayar paket ${NAMA_PRODUK} Matematika ${rupiah(HARGA_PAKET)}. Berikut bukti pembayarannya.`
+  if (r.buktiDikirim) {
+    return (
+      <div className="space-y-4">
+        <Kartu className="space-y-2">
+          <p className="text-base font-extrabold text-slate-900">Pembayaran sedang kami periksa</p>
+          <p className="text-base leading-relaxed text-slate-700">Terima kasih. Admin sedang mencocokkan bukti dari Anda dengan uang yang masuk.</p>
+          <ul className="list-disc space-y-1 pl-5 text-base leading-relaxed text-slate-700">
+            <li>Tidak perlu membayar lagi.</li>
+            <li>Kami kabari lewat WhatsApp begitu paketnya aktif.</li>
+            <li>Latihan {namaPendek} lanjut dari tempat terakhir.</li>
+          </ul>
+        </Kartu>
+        <Kartu className="space-y-3">
+          <p className="text-base font-extrabold text-slate-900">Buktinya belum terkirim?</p>
+          <p className="text-base leading-relaxed text-slate-700">Kirim lagi lewat WhatsApp. Admin melayani Senin–Sabtu, 09.00–21.00.</p>
+          <KirimBukti href={tautanWaAdmin(pesan)} tandai={false} className={`flex min-h-[52px] items-center justify-center px-4 text-center text-base font-extrabold text-tera-tua ${KARTU_TEKAN}`} />
+        </Kartu>
+      </div>
+    )
+  }
   return (
     <div className="space-y-4">
       <div>
         <h2 className="text-xl leading-tight text-slate-900">Lanjutkan {NAMA_PRODUK} {namaPendek}</h2>
-        <p className="mt-1 text-base leading-relaxed text-slate-700">Latihan harian Matematika SD, Try Out 2, dan Try Out 3{tka ? `, sampai TKA ${tka}` : ''}. Belum termasuk Bahasa Indonesia.</p>
+        <p className="mt-1 text-base leading-relaxed text-slate-700">{rencanaRingkas(r.mulai, r.tanggalTka ?? r.mulai) ? 'Latihan harian Matematika SD dan satu try out terakhir' : 'Latihan harian Matematika SD, Try Out 2, dan Try Out 3'}{tka ? `, sampai TKA ${tka}` : ''}. Belum termasuk Bahasa Indonesia.</p>
       </div>
 
       <Kartu className="flex items-center justify-between gap-3">
@@ -57,17 +82,17 @@ export default async function CaraBayar() {
       </Kartu>
 
       <Kartu className="space-y-3">
-        <p className="text-base font-extrabold text-slate-900">Bayar dengan QRIS</p>
-        <a href={QRIS.gambar} download="QRIS-Bimbel-Tera.png" className="block" aria-label="Simpan gambar QRIS">
-          <Image src={QRIS.gambar} alt={`Kode QRIS ${rupiah(QRIS.nominal)} atas nama ${QRIS.nama}`} width={826} height={826} priority unoptimized className="mx-auto h-auto w-full max-w-64" />
+        <p className="text-base font-extrabold text-slate-900">{tanpaJumlah ? 'QRIS tanpa jumlah' : 'Bayar dengan QRIS'}</p>
+        <a href={tanpaJumlah ? QRIS.gambarAsli : QRIS.gambar} download="QRIS-Bimbel-Tera.png" className="block" aria-label="Simpan gambar QRIS">
+          <Image src={tanpaJumlah ? QRIS.gambarAsli : QRIS.gambar} alt={`Kode QRIS ${tanpaJumlah ? 'tanpa jumlah' : rupiah(QRIS.nominal)} atas nama ${QRIS.nama}`} width={826} height={826} priority unoptimized className="mx-auto h-auto w-full max-w-64" />
         </a>
         <p className="text-center text-sm font-bold text-slate-900">{QRIS.nama}</p>
         <p className="text-sm leading-relaxed text-slate-700">
-          Jumlah <b>{rupiah(QRIS.nominal)}</b> langsung muncul saat dipindai. Periksa nama penerimanya sebelum membayar. Memakai HP yang sama? Ketuk gambarnya untuk menyimpan, lalu pilih dari galeri di aplikasi bank atau dompet digital.
+          {tanpaJumlah ? <>Ketik sendiri jumlahnya: <b>{rupiah(QRIS.nominal)}</b>.</> : <>Jumlah <b>{rupiah(QRIS.nominal)}</b> langsung muncul saat dipindai.</>} Periksa nama penerimanya sebelum membayar. Memakai HP yang sama? Ketuk gambarnya untuk menyimpan, lalu pilih dari galeri di aplikasi bank atau dompet digital.
         </p>
-        <a href={QRIS.gambarAsli} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center text-sm font-bold text-tera-tua underline underline-offset-4">
-          Kodenya ditolak? Pakai QRIS tanpa jumlah
-        </a>
+        <Link href={tanpaJumlah ? '/umum/persiapan/bayar' : '/umum/persiapan/bayar?qris=tanpa-jumlah'} scroll={false} className="flex min-h-11 items-center text-sm font-bold text-tera-tua underline underline-offset-4">
+          {tanpaJumlah ? 'Kembali ke QRIS dengan jumlah' : 'Kodenya ditolak? Pakai QRIS tanpa jumlah'}
+        </Link>
       </Kartu>
 
       <Kartu className="space-y-1">
@@ -85,9 +110,7 @@ export default async function CaraBayar() {
         <p className="text-base leading-relaxed text-slate-700">Kirim bukti pembayarannya ke admin. Paket dilanjutkan setelah admin memeriksa uangnya masuk, dan latihannya mulai dari tempat terakhir.</p>
       </Kartu>
 
-      <a href={tautanWaAdmin(pesan)} target="_blank" rel="noopener noreferrer" className="block">
-        <TombolTebing kelas="w-full">Kirim bukti lewat WhatsApp</TombolTebing>
-      </a>
+      <KirimBukti href={tautanWaAdmin(pesan)} className="tebing flex min-h-[52px] w-full items-center justify-center rounded-xl bg-tera px-5 py-3 text-center text-base font-extrabold text-white" />
     </div>
   )
 }

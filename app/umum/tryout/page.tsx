@@ -1,6 +1,8 @@
 import { jenjangPeserta } from '@/lib/tryout/jenjang-anak'
 import { jadwalSudahDikirim, learnerDariKode } from '@/lib/tryout/jadwal'
 import { alihkanKeTampilanSiswa, umumContext } from '@/lib/umum'
+import { redirect } from 'next/navigation'
+import { pulangDariTryOut } from '@/lib/persiapan-tka/data'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { createClient } from '@/lib/supabase/server'
 import { nilaiDariHasil } from '@/lib/tryout/nilai-hasil'
@@ -13,6 +15,8 @@ export const dynamic = 'force-dynamic'
 
 export default async function TryOutUmum() {
   const { kode, studentId } = await umumContext()
+  const pulang = await pulangDariTryOut(kode)
+  if (pulang) redirect(pulang)
   await alihkanKeTampilanSiswa(studentId, (id) => `/siswa/${id}/tryout`)
   const supabase = await createClient()
   const [selesaiJadwal, semuaPaket, { data }, { data: penguji }, jenjang] = await Promise.all([learnerDariKode(kode).then(jadwalSudahDikirim), paketTryOutTerbit(supabase), createAdminClient().rpc('hasil_peserta_tryout', { p_kode: kode }), supabase.rpc('peserta_penguji', { p_kode: kode }), jenjangPeserta(kode)])

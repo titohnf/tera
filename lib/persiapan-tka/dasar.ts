@@ -42,6 +42,12 @@ export interface Rencana {
   tanggal_tka: string | null
   trial_sampai: string | null
   dibuat_pada: string
+  /** Belum ada satu soal pun yang dijawab: masa gratis belum berjalan (migrasi 293). */
+  menunggu_mulai: boolean
+  /** Orang tua sudah menekan "Kirim Bukti"; admin belum mencatat uangnya. */
+  bukti_dikirim_pada: string | null
+  /** Hari status siswa bimbelnya dicabut (YYYY-MM-DD), bila pernah. */
+  berhenti_bimbel_pada: string | null
   /** Urut hari ke. */
   sesi: BarisSesi[]
   /** Semua jawaban rencana ini, kronologis. */
@@ -52,6 +58,8 @@ export interface Anak {
   learnerId: string
   nama: string
   kode: string | null
+  /** Masih siswa bimbel: seluruh SiapTKA gratis, tanpa masa coba. */
+  siswaBimbel: boolean
   /** Rencana aktif dan jeda, terbaru dulu. */
   rencana: Rencana[]
 }
@@ -103,6 +111,8 @@ export interface Sumber {
   /** Hari yang sudah punya sesi mengembalikan sesi yang ada. */
   simpanSesi(kode: string, s: SesiBaru): Promise<string>
   bacaSesi(id: string): Promise<BarisSesi | null>
+  /** Mengganti isi sesi yang belum dikerjakan sama sekali. */
+  ubahSesi(id: string, butirIds: string[], alasan: SesiBaru['alasan']): Promise<void>
   /** Menutup sesi dan memajukan hari. `pada`: waktu selesai yang sebenarnya, bila sesinya ditutup belakangan. */
   tutupSesi(kode: string, id: string, pada?: string): Promise<void>
 }

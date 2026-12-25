@@ -34,6 +34,8 @@ export default async function RootPage() {
   const h = await headers()
   const host = h.get('x-forwarded-host') ?? h.get('host')
   const diSora = tampilanDariHost(host) === 'sora'
+  // Di alamat SiapTKA, pemegang kode selalu ke SiapTKA, juga bila ada sesi akun keluarga di peramban ini.
+  if (diTka(host) && (await cookies()).get(COOKIE_KODE)) redirect('/umum')
 
   if (!user) {
     // Peserta umum hanya membawa cookie kode, tanpa sesi akun.

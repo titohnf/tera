@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { usePathname, useSearchParams } from 'next/navigation'
+import { layarPenuh } from '@/lib/persiapan-tka/alur'
 
 /**
  * Ikon solid sederhana (rumah digambar sendiri, orang dari Heroicons, MIT) berisi GRADASI: biru bergradasi saat aktif,
@@ -41,14 +42,15 @@ function Ikon({ kunci, aktif }: { kunci: 'beranda' | 'profil'; aktif: boolean })
  * tab Profil. Tab aktif dihitung dari alamat: Profil bila alamat berada di
  * bawahnya, selain itu Beranda. Aktif = ikon dan teks berwarna biru; tidak aktif = abu-abu.
  */
-export default function BilahBawah({ dasar, profil }: { dasar: string; profil: string }) {
+export default function BilahBawah({ dasar, profil, beranda = dasar }: { dasar: string; profil: string; /** Alamat tab Beranda bila bukan `dasar`. */ beranda?: string }) {
   const pathname = usePathname()
   const params = useSearchParams()
   // Saat mengerjakan soal Persiapan TKA bilah ini diganti bilah jawaban: satu soal, satu tombol.
+  if (layarPenuh(pathname)) return null
   if (pathname === `${dasar}/persiapan` && params.get('mulai') === '1') return null
   const diProfil = pathname === profil || pathname.startsWith(profil + '/')
   const tab = [
-    { kunci: 'beranda' as const, label: 'Beranda', href: dasar, aktif: !diProfil },
+    { kunci: 'beranda' as const, label: 'Beranda', href: beranda, aktif: !diProfil },
     { kunci: 'profil' as const, label: 'Profil', href: profil, aktif: diProfil },
   ]
   return (

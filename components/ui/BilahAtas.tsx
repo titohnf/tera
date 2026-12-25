@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { usePathname, useSearchParams } from 'next/navigation'
 import { GAYA_KEMBALI, ISI_BILAH, JudulBilah, KELAS_BILAH, PanahKiri } from './BilahJudul'
+import { layarPenuh } from '@/lib/persiapan-tka/alur'
 import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 
 /** Judul layar dari segmen rute di bawah beranda rangka. */
@@ -52,7 +53,11 @@ export default function BilahAtas({
   const pathname = usePathname()
   const params = useSearchParams()
   const sisa = pathname.startsWith(dasar) ? pathname.slice(dasar.length).split('/').filter(Boolean) : []
-  if (sisa.length === 0) return <>{beranda}</>
+  if (layarPenuh(pathname)) return null
+  // Layar soal Persiapan TKA hidup di `?mulai=1`: kembalinya ke halaman Persiapan, bukan melompat ke Beranda.
+  const diSoal = sisa[0] === 'persiapan' && sisa.length === 1 && params.get('mulai') === '1'
+  // Beranda SiapTKA adalah beranda rangkanya: berlogo, tanpa panah kembali.
+  if (sisa.length === 0 || (sisa[0] === 'persiapan' && sisa.length === 1 && !diSoal)) return <>{beranda}</>
   if (sisa.length === 1 && akar[sisa[0]]) {
     return (
       <header className={KELAS_BILAH}>
@@ -63,10 +68,8 @@ export default function BilahAtas({
     )
   }
 
-  // Layar soal Persiapan TKA hidup di `?mulai=1`: kembalinya ke halaman Persiapan, bukan melompat ke Beranda.
-  const diSoal = sisa[0] === 'persiapan' && sisa.length === 1 && params.get('mulai') === '1'
   const induk =
-    diSoal || (sisa.length === 1 && params.get('mapel')) ? pathname : `${dasar}${sisa.length > 1 ? '/' + sisa.slice(0, -1).join('/') : ''}`
+    params.get('dari') === 'siaptka' ? `${dasar}/persiapan` : diSoal || (sisa.length === 1 && params.get('mapel')) ? pathname : `${dasar}${sisa.length > 1 ? '/' + sisa.slice(0, -1).join('/') : ''}`
   return (
     <header className={KELAS_BILAH}>
       <div className={ISI_BILAH}>

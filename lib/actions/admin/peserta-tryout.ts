@@ -7,7 +7,6 @@ import { buatKode } from '@/lib/kode-peserta'
 import { nomorWa } from '@/lib/nomor-wa'
 import { akhirHariWib } from '@/lib/tryout/paket'
 import { TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
-import { akhirTrial } from '@/lib/persiapan-tka/trial'
 import { bacaIsianBayar } from '@/lib/persiapan-tka/pembayaran'
 
 /**
@@ -176,11 +175,11 @@ export async function ubahRencanaTka(formData: FormData): Promise<void> {
     .maybeSingle()
   const r = ada as { id: string; status: string } | null
   if (aksi === 'trial') {
-    // Satu kali per anak: tidak dibuka lagi bila pernah punya rencana apa pun.
+    // Satu kali per anak: tidak dibuka lagi bila pernah punya rencana apa pun. Masa gratisnya baru dihitung saat ia mengerjakan latihan pertamanya.
     const { count } = await ctx.admin.from('tka_rencana').select('id', { count: 'exact', head: true }).eq('learner_id', learnerId).eq('mapel', 'Matematika')
     if (count === 0) {
       const mulai = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10)
-      const { error } = await ctx.admin.from('tka_rencana').insert({ learner_id: learnerId, mapel: 'Matematika', jenjang: 'SD', tanggal_tka: TANGGAL_TKA_SD_2027, mulai, trial_sampai: akhirTrial(mulai) })
+      const { error } = await ctx.admin.from('tka_rencana').insert({ learner_id: learnerId, mapel: 'Matematika', jenjang: 'SD', tanggal_tka: TANGGAL_TKA_SD_2027, mulai, menunggu_mulai: true })
       if (error) throw new Error(`Trial gagal dibuka: ${error.message}`)
     }
   } else if (aksi === 'buka') {
@@ -216,7 +215,7 @@ export async function catatPembayaranTka(formData: FormData): Promise<void> {
     .maybeSingle()
   const r = ada as { id: string; status: string; trial_sampai: string } | null
   if (!r) return
-  const { data: dilepas, error } = await ctx.admin.from('tka_rencana').update({ trial_sampai: null, status: 'aktif' }).eq('id', r.id).not('trial_sampai', 'is', null).select('id')
+  const { data: dilepas, error } = await ctx.admin.from('tka_rencana').update({ trial_sampai: null, status: 'aktif', bukti_dikirim_pada: null }).eq('id', r.id).not('trial_sampai', 'is', null).select('id')
   if (error) throw new Error(`Paket gagal dilanjutkan: ${error.message}`)
   if ((dilepas ?? []).length === 0) return
   const { error: galat } = await ctx.admin
@@ -226,5 +225,16 @@ export async function catatPembayaranTka(formData: FormData): Promise<void> {
     await ctx.admin.from('tka_rencana').update({ trial_sampai: r.trial_sampai, status: r.status }).eq('id', r.id)
     throw new Error(`Pembayaran belum tercatat: ${galat.message}`)
   }
+  revalidatePath('/admin/peserta-tryout')
+}
+
+/** Bukti sudah dikirim orang tua, tetapi uangnya tidak ada di rekening: layar "sedang kami periksa" dikembalikan ke cara bayar. */
+export async function buktiBelumMasukTka(formData: FormData): Promise<void> {
+  const ctx = await verifyAdmin()
+  if (!ctx) return
+  const learnerId = String(formData.get('learner_id') ?? '')
+  if (!learnerId) return
+  const { error } = await ctx.admin.from('tka_rencana').update({ bukti_dikirim_pada: null }).eq('learner_id', learnerId).eq('mapel', 'Matematika').in('status', ['aktif', 'jeda'])
+  if (error) throw new Error(`Tanda bukti gagal dihapus: ${error.message}`)
   revalidatePath('/admin/peserta-tryout')
 }

@@ -2,14 +2,15 @@
 
 import { cookies } from 'next/headers'
 import { redirect } from 'next/navigation'
+import { revalidatePath } from 'next/cache'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { buatKode } from '@/lib/kode-peserta'
 import { alamatPengunjung } from '@/lib/tryout/batas-kode'
 import { COOKIE_KODE, opsiCookieKode, umumContext } from '@/lib/umum'
 import { learnerIdDariKode, muatPosisi, tryOut1Terbuka } from '@/lib/persiapan-tka/data'
-import { hitungWaktu, TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
+import { selisihHari, TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
 import { bacaPendaftaran, MAKS_ANAK_PER_WA, namaBanding } from '@/lib/persiapan-tka/pendaftaran'
-import { akhirTrial, HARI_MINIMAL_TRIAL } from '@/lib/persiapan-tka/trial'
+import { bisaRacik, tambahHari } from '@/lib/persiapan-tka/trial'
 
 export interface KeadaanDaftar {
   galat: string | null
@@ -67,21 +68,48 @@ export async function daftarMandiri(_: KeadaanDaftar, formData: FormData): Promi
   redirect('/umum/mulai')
 }
 
-/** Trial 14 hari yang dimulai sendiri. Satu kali per anak, sesudah Try Out 1, dan selama TKA belum terlalu dekat. */
-export async function mulaiTrialSendiri(): Promise<void> {
+/**
+ * "Racik Latihanku": membuat rencana latihan dari hasil Try Out 1. Satu kali per anak. Masa gratisnya BELUM berjalan di
+ * sini; ia baru dihitung saat soal latihan pertamanya dijawab (migrasi 293).
+ *
+ * Yang baru menyelesaikan Try Out 1 hari ini mulai besok (30 soal sudah cukup untuk sehari); yang hasilnya sudah ada
+ * dari dulu boleh mulai hari ini. Siswa bimbel melewati jalan yang sama, tanpa batas "terlalu dekat TKA".
+ */
+export async function racikLatihan(): Promise<{ ok: boolean }> {
   const { kode, studentId } = await umumContext()
-  const learnerId = await learnerIdDariKode(kode)
-  const mulai = hariWib()
-  const sisa = hitungWaktu(mulai, TANGGAL_TKA_SD_2027, mulai).hariLagi ?? 0
-  if (learnerId && !studentId && sisa >= HARI_MINIMAL_TRIAL && (await muatPosisi(kode))) {
-    const admin = createAdminClient()
-    const { count, error } = await admin.from('tka_rencana').select('id', { count: 'exact', head: true }).eq('learner_id', learnerId).eq('mapel', 'Matematika')
-    if (error) throw new Error(`Trial belum bisa dibuka: ${error.message}`)
-    if (count === 0) {
-      const { error: galat } = await admin.from('tka_rencana').insert({ learner_id: learnerId, mapel: 'Matematika', jenjang: 'SD', tanggal_tka: TANGGAL_TKA_SD_2027, mulai, trial_sampai: akhirTrial(mulai) })
-      // Tombol tertekan dua kali: indeks unik menolak yang kedua, dan rencananya memang sudah ada.
-      if (galat && galat.code !== '23505') throw new Error(`Trial belum bisa dibuka: ${galat.message}`)
-    }
+  const [learnerId, posisi] = await Promise.all([learnerIdDariKode(kode), muatPosisi(kode)])
+  if (!learnerId || !posisi) return { ok: false }
+  const hariIni = hariWib()
+  const sisa = selisihHari(hariIni, TANGGAL_TKA_SD_2027)
+  if (!bisaRacik(sisa, !!studentId)) return { ok: false }
+  const admin = createAdminClient()
+  const { count, error } = await admin.from('tka_rencana').select('id', { count: 'exact', head: true }).eq('learner_id', learnerId).eq('mapel', 'Matematika')
+  if (error) return { ok: false }
+  if ((count ?? 0) > 0) return { ok: true }
+  const mulai = posisi.tryOut1Pada === hariIni ? tambahHari(hariIni, 1) : hariIni
+  const { error: galat } = await admin
+    .from('tka_rencana')
+    .insert({ learner_id: learnerId, mapel: 'Matematika', jenjang: 'SD', tanggal_tka: TANGGAL_TKA_SD_2027, mulai, trial_sampai: null, menunggu_mulai: true })
+  // Tombol tertekan dua kali: indeks unik menolak yang kedua, dan rencananya memang sudah ada.
+  if (galat && galat.code !== '23505') {
+    console.error('Rencana gagal dibuat:', galat.message)
+    return { ok: false }
   }
-  redirect('/umum/persiapan')
+  return { ok: true }
+}
+
+/** Orang tua menekan "Kirim Bukti Lewat WhatsApp": layar bayar dan beranda anak berubah menjadi "sedang diperiksa". */
+export async function tandaiBuktiDikirim(): Promise<void> {
+  const { kode } = await umumContext()
+  const learnerId = await learnerIdDariKode(kode)
+  if (!learnerId) return
+  const { error } = await createAdminClient()
+    .from('tka_rencana')
+    .update({ bukti_dikirim_pada: new Date().toISOString() })
+    .eq('learner_id', learnerId)
+    .eq('mapel', 'Matematika')
+    .in('status', ['aktif', 'jeda'])
+    .not('trial_sampai', 'is', null)
+  if (error) console.error('Tanda bukti gagal disimpan:', error.message)
+  revalidatePath('/umum/persiapan', 'layout')
 }

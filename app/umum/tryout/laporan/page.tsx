@@ -12,9 +12,11 @@ export const dynamic = 'force-dynamic'
  * Laporan hasil try out untuk peserta luar yang masuk dengan kode. Komponen dan datanya sama dengan halaman hasil
  * berkode (`/tryout/hasil/<kode>`), akun keluarga, dan akun langganan; bedanya hanya ajakan berlangganan yang tetap ada.
  */
-export default async function LaporanUmum() {
+export default async function LaporanUmum({ searchParams }: { searchParams: Promise<{ dari?: string }> }) {
   const { kode, nama, studentId } = await umumContext()
-  await alihkanKeTampilanSiswa(studentId, (id) => `/siswa/${id}/tryout`)
+  // Dibuka dari SiapTKA: siswa bimbel pun tetap di SiapTKA, tidak dilempar ke daftar try out Sora.
+  const dariSiapTka = (await searchParams).dari === 'siaptka'
+  if (!dariSiapTka) await alihkanKeTampilanSiswa(studentId, (id) => `/siswa/${id}/tryout`)
   const { data } = await createAdminClient().rpc('hasil_peserta_tryout', { p_kode: kode })
   const hasil = (data as HasilPesertaRpc | null) ?? null
   const paket = (hasil?.paket ?? []).map((p) => ringkas(p, nama, kode))
@@ -33,5 +35,6 @@ export default async function LaporanUmum() {
   const status = await statusRencana(kode)
   // Punya hasil Try Out 1 Matematika SD: tawarannya latihan harian yang bisa dimulai sendiri, bukan bertanya ke admin.
   const adaPintu = status !== 'aktif' && (await muatPosisi(kode)) !== null
+  if (dariSiapTka) return <HasilView langsung mode="langganan" sapaan="kamu" nama={nama} kode={kode} paket={paket} waAdmin={NOMOR_WA_ADMIN} hrefPerkembangan="/umum/tryout/laporan/perkembangan?dari=siaptka" />
   return <HasilView mode="umum" sudahLangganan={status === 'aktif'} hrefPersiapan={adaPintu ? '/umum/persiapan' : undefined} sapaan="kamu" nama={nama} kode={kode} paket={paket} waAdmin={NOMOR_WA_ADMIN} hrefPerkembangan="/umum/tryout/laporan/perkembangan" />
 }

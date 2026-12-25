@@ -31,16 +31,17 @@ interface Atur {
   kuis?: KuisTes
   persen?: Record<string, number>
   ditarik?: string[]
+  bimbel?: boolean
   /** Isi sesi yang ternyata sudah disimpan layar lain lebih dulu. */
   sesiLayarLain?: string[]
 }
 
 function tiruan(a: Atur = {}) {
-  const catat = { baca: { anak: 0, hasil: 0, statik: 0 }, simpan: [] as { jenis: string; butirIds: string[] }[], tutup: [] as { id: string; pada?: string }[] }
-  const rencana: Rencana = { id: 'r1', status: 'aktif', hari_ke: 1, mulai: '2027-01-10', tanggal_tka: '2027-04-10', trial_sampai: null, dibuat_pada: lalu(10), sesi: [], jawab: [], ...a.rencana }
+  const catat = { baca: { anak: 0, hasil: 0, statik: 0 }, simpan: [] as { jenis: string; butirIds: string[] }[], tutup: [] as { id: string; pada?: string }[], ubah: [] as string[][] }
+  const rencana: Rencana = { id: 'r1', status: 'aktif', hari_ke: 1, mulai: '2027-01-10', tanggal_tka: '2027-04-10', trial_sampai: null, dibuat_pada: lalu(10), menunggu_mulai: false, bukti_dikirim_pada: null, berhenti_bimbel_pada: null, sesi: [], jawab: [], ...a.rencana }
   let tersimpan: BarisSesi | null = null
   const sumber: Sumber = {
-    anak: async (kode) => (catat.baca.anak++, a.rencana === null ? { learnerId: 'abcdef12', nama: 'Anak', kode, rencana: [] } : { learnerId: 'abcdef12', nama: 'Anak', kode, rencana: [rencana] }),
+    anak: async (kode) => (catat.baca.anak++, a.rencana === null ? { learnerId: 'abcdef12', nama: 'Anak', kode, siswaBimbel: !!a.bimbel, rencana: [] } : { learnerId: 'abcdef12', nama: 'Anak', kode, siswaBimbel: !!a.bimbel, rencana: [rencana] }),
     statik: async () => (catat.baca.statik++, {
       bank,
       topikDari: new Map(bank.map((b) => [b.id, b.topikId])),
@@ -59,6 +60,7 @@ function tiruan(a: Atur = {}) {
       return 'baru'
     },
     bacaSesi: async () => tersimpan,
+    ubahSesi: async (_, ids) => void catat.ubah.push(ids),
     tutupSesi: async (_, id, pada) => void catat.tutup.push({ id, pada }),
   }
   return { sumber, catat, rencana }
@@ -195,4 +197,49 @@ test('semua soal baru sudah pernah dikerjakan: mengulang soal lama, didahului ya
 test('gagal membaca data anak: dilempar sebagai galat, bukan "paket belum aktif"', async () => {
   const { sumber } = tiruan()
   await assert.rejects(susunKeadaan('KODE01', { ...sumber, anak: async () => { throw new Error('Peserta gagal dibaca') } }, KINI), /gagal dibaca/)
+})
+
+const menunggu = (mulai: string, r: Partial<Rencana> = {}) => ({ mulai, menunggu_mulai: true, ...r })
+
+test('baru diracik sesudah Try Out 1: latihannya sudah tersusun, tetapi baru dibuka besok', async () => {
+  const { k, catat } = await jalankan({ rencana: menunggu('2027-01-21') })
+  const s = pasti(k, 'menunggu_besok')
+  assert.ok(s.butir.length > 5)
+  assert.equal(s.ringkasan.belumMulai, true)
+  assert.equal(catat.simpan.length, 1)
+  pasti((await jalankan({ rencana: menunggu('2027-01-20') })).k, 'sesi')
+})
+
+test('belum mulai: sesi utuh sampai hari ke-6, sesudah itu dipendekkan jadi 5 soal', async () => {
+  const biasa = await jalankan({ rencana: menunggu('2027-01-15') })
+  assert.ok(pasti(biasa.k, 'sesi').butir.length > 5)
+  assert.deepEqual(biasa.catat.ubah, [])
+  const lama = await jalankan({ rencana: menunggu('2027-01-14') })
+  const s = pasti(lama.k, 'sesi')
+  assert.deepEqual([s.butir.length, s.total, lama.catat.ubah.length], [5, 5, 1])
+  // Sudah lima soal: tidak ditulis ulang setiap kali halamannya dibuka.
+  const lagi = await jalankan({ rencana: menunggu('2027-01-10', { sesi: [sesi(1, lama.catat.ubah[0], null)] }) })
+  assert.deepEqual(lagi.catat.ubah, [])
+})
+
+test('siswa bimbel: masa coba yang tersisa dari dulu diabaikan', async () => {
+  const k = pasti((await jalankan({ bimbel: true, rencana: { trial_sampai: '2027-01-01' } })).k, 'sesi')
+  assert.deepEqual([k.ringkasan.trialSampai, k.ringkasan.siswaBimbel], [null, true])
+})
+
+test('masa gratis habis tiga hari atau kurang sebelum TKA: layar tenang, bukan tawaran bayar', async () => {
+  const r = { trial_sampai: '2027-01-19', sesi: [sesi(1, DUA, lalu(2))], jawab: jawab(1, DUA, lalu(2)), hari_ke: 2 }
+  assert.equal(pasti((await jalankan({ rencana: { ...r, tanggal_tka: '2027-01-23' } })).k, 'selesai_hari_ini').tenang, true)
+  pasti((await jalankan({ rencana: { ...r, tanggal_tka: '2027-01-24' } })).k, 'trial_habis')
+})
+
+test('bukti bayar yang sudah dikirim ikut terbaca di layar masa gratis habis', async () => {
+  const k = pasti((await jalankan({ rencana: { trial_sampai: '2027-01-19', bukti_dikirim_pada: lalu(0, 1) } })).k, 'trial_habis')
+  assert.equal(k.ringkasan.buktiDikirim, true)
+})
+
+test('Try Out 1 sudah dikirim tetapi hasilnya belum dibuka: tidak disuruh mengerjakan lagi', async () => {
+  const hasil = { paket: [], menunggu: [{ judul: JUDUL_TRYOUT_1 }] } as unknown as HasilTryout
+  assert.equal((await jalankan({ rencana: null, hasil })).k.jenis, 'hasil_ditahan')
+  assert.equal((await jalankan({ rencana: null })).k.jenis, 'tanpa_rencana')
 })

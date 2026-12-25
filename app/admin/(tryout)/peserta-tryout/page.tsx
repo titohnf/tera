@@ -1,13 +1,14 @@
+import { nomorWa } from '@/lib/nomor-wa'
 import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
-import { buatKodeSiswaBimbel, catatPembayaranTka, tambahPesertaTryOut, tautkanPesertaKeSiswa, ubahRencanaTka } from '@/lib/actions/admin/peserta-tryout'
+import { buatKodeSiswaBimbel, buktiBelumMasukTka, catatPembayaranTka, tambahPesertaTryOut, tautkanPesertaKeSiswa, ubahRencanaTka } from '@/lib/actions/admin/peserta-tryout'
 import { TRYOUT_URL_PUBLIK } from '@/lib/tryout/alamat'
 import { muatPosisi, ringkasanUntukAdmin } from '@/lib/persiapan-tka/data'
-import PesanTrialAdmin from '@/components/persiapan/PesanTrialAdmin'
+import PesanTrialAdmin, { type KeadaanPesan } from '@/components/persiapan/PesanTrialAdmin'
 import { METODE, type Metode } from '@/lib/persiapan-tka/pembayaran'
-import { HARGA_PAKET, rupiah, tanggalPanjang, kalimatContoh, LAMA_TRIAL_HARI, pesanSekarang, susunPesanTrial, trialHabis, type PesanTrial } from '@/lib/persiapan-tka/trial'
+import { HARGA_PAKET, rupiah, tanggalPanjang, kalimatContoh, pesanBelumMasuk, pesanSekarang, susunPesanTrial, trialHabis } from '@/lib/persiapan-tka/trial'
 import { susunPesanKemajuan } from '@/lib/persiapan-tka/kemajuan'
-import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
+import { ALAMAT_PRODUK, NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 
 export const metadata = { title: 'Peserta Try Out' }
 export const dynamic = 'force-dynamic'
@@ -45,7 +46,16 @@ export default async function PesertaTryOutPage() {
     .select('id, name, access_code, sekolah, jenjang, nama_wali, wa, profile_id, created_at, setuju_privasi_pada')
     .or('profile_id.is.null,wa.not.is.null')
     .order('created_at', { ascending: false })
-  const peserta = (pesertaMentah ?? []) as Peserta[]
+  // Siswa bimbel yang memakai SiapTKA, dan yang baru berhenti bimbel: pesannya juga dikirim dari sini.
+  const { data: rencanaSiswa } = await admin
+    .from('tka_rencana')
+    .select('learners!inner(id, name, access_code, sekolah, jenjang, nama_wali, wa, profile_id, created_at, setuju_privasi_pada, profiles!learners_profile_id_fkey(role, is_active, parent_name, parent_phone))')
+    .eq('mapel', 'Matematika')
+    .in('status', ['aktif', 'jeda'])
+    .not('learners.profile_id', 'is', null)
+  const dariBimbel = ((rencanaSiswa ?? []) as unknown as { learners: Peserta & { profiles: { role: string; is_active: boolean; parent_name: string | null; parent_phone: string | null } | null } }[]).map(({ learners: { profiles: pr, ...l } }) => ({ ...l, wa: l.wa ?? nomorWa(pr?.parent_phone ?? ''), nama_wali: l.nama_wali ?? pr?.parent_name ?? null, siswaBimbel: pr?.role === 'student' && pr.is_active }))
+  const adaDi = new Set(dariBimbel.map((p) => p.id))
+  const peserta: (Peserta & { siswaBimbel?: boolean })[] = [...((pesertaMentah ?? []) as Peserta[]).filter((p) => !adaDi.has(p.id)), ...dariBimbel].sort((a, b) => b.created_at.localeCompare(a.created_at))
 
   const ids = peserta.map((p) => p.id)
   const selesai = new Map<string, number>()
@@ -72,7 +82,7 @@ export default async function PesertaTryOutPage() {
 
   // Pesan ringkasan kemajuan untuk orang tua, hanya untuk rencana yang sudah berjalan (ada sesi).
   const pesanKemajuan = new Map<string, string>()
-  const trial = new Map<string, { sampai: string; habis: boolean; pesan: PesanTrial[]; sekarang: PesanTrial }>()
+  const trial = new Map<string, KeadaanPesan & { bukti: boolean; bisaBayar: boolean }>()
   const hariIni = new Date(new Date().getTime() + 7 * 3600e3).toISOString().slice(0, 10)
   await Promise.all(
     peserta
@@ -82,10 +92,17 @@ export default async function PesertaTryOutPage() {
         if (!h) return
         const contoh = { bisa: h.contoh.bisa?.topik ?? null, belum: h.contoh.belum?.topik ?? null }
         const topik = h.r.topikLemah.map((t) => t.nama)
-        if (h.r.trialSampai) {
+        if (h.r.trialSampai || h.r.belumMulai || h.r.siswaBimbel) {
           const posisi = await muatPosisi(h.kode)
-          const daftar = susunPesanTrial({ nama: h.nama, namaWali: p.nama_wali, kode: h.kode, alamatMasuk: `${new URL(SORA_URL).origin}/login?tab=kode`, mulai: h.r.mulai, sampai: h.r.trialSampai, tanggalTka: h.r.tanggalTka, nilaiTryout: posisi?.nilaiAwal ?? null, topik, sesi: h.r.hariLatihan, soal: h.r.soalDikerjakan, contoh })
-          trial.set(p.id, { sampai: h.r.trialSampai, habis: trialHabis(h.r.trialSampai, hariIni), pesan: daftar, sekarang: pesanSekarang(daftar, h.r.mulai, hariIni) })
+          const pesan = susunPesanTrial({ nama: h.nama, namaWali: p.nama_wali, kode: h.kode, alamatMasuk: ALAMAT_PRODUK, dibuat: h.dibuat, mulai: h.r.mulai, sampai: h.r.trialSampai, tanggalTka: h.r.tanggalTka, nilaiTryout: posisi?.nilaiAwal ?? null, topik, sesi: h.r.hariLatihan, soal: h.r.soalDikerjakan, contoh, siswaBimbel: h.r.siswaBimbel, berhentiBimbel: h.berhentiBimbel })
+          const habis = trialHabis(h.r.trialSampai, hariIni)
+          trial.set(p.id, {
+            judul: h.r.siswaBimbel ? 'Siswa bimbel: gratis' : h.r.trialSampai === null ? 'Latihan pertamanya belum dikerjakan, masa gratis belum berjalan' : habis ? `Masa gratis selesai ${tanggalPanjang(h.r.trialSampai)}` : `Masa gratis sampai ${tanggalPanjang(h.r.trialSampai)}`,
+            pesan: h.r.buktiDikirim ? [{ kunci: 'belum-masuk', judul: 'Uangnya belum terlihat masuk', tanggal: hariIni, teks: pesanBelumMasuk({ nama: h.nama, namaWali: p.nama_wali }), butuhHarga: false }, ...pesan] : pesan,
+            sekarang: h.r.buktiDikirim ? null : pesanSekarang(pesan, hariIni),
+            bukti: h.r.buktiDikirim,
+            bisaBayar: h.r.trialSampai !== null,
+          })
         }
         if (h.r.soalDikerjakan === 0) return
         pesanKemajuan.set(
@@ -157,6 +174,8 @@ export default async function PesertaTryOutPage() {
     `Assalamu'alaikum Bapak/Ibu${p.nama_wali ? ' ' + p.nama_wali : ''}. Hasil Try Out TKA Bimbel Tera untuk ${p.name} sudah bisa dilihat di ${SORA_URL}/hasil/${p.access_code} ` +
     `(atau buka ${SORA_URL}/hasil dan masukkan kode ${p.access_code}). Terima kasih.`
 
+  const menungguBukti = peserta.filter((p) => trial.get(p.id)?.bukti)
+
   return (
     <div className="space-y-5">
       <div>
@@ -203,6 +222,12 @@ export default async function PesertaTryOutPage() {
         </form>
       </details>
 
+      {menungguBukti.length > 0 && (
+        <p className="rounded-2xl border border-amber-300 bg-amber-50 p-4 text-sm font-medium text-amber-950">
+          Menunggu diperiksa: {menungguBukti.map((p) => p.name).join(', ')}
+        </p>
+      )}
+
       {peserta.length === 0 ? (
         <p className="rounded-2xl border border-slate-200 bg-white p-6 text-sm text-gray-500">Belum ada peserta dari luar bimbel.</p>
       ) : (
@@ -219,6 +244,7 @@ export default async function PesertaTryOutPage() {
                       {[p.sekolah, p.jenjang].filter(Boolean).join(' · ') || 'Sekolah belum diisi'}
                       {p.nama_wali ? ` · wali: ${p.nama_wali}` : ''}
                       {p.setuju_privasi_pada ? ' · daftar sendiri' : ''}
+                      {p.siswaBimbel ? ' · siswa bimbel' : ''}
                     </p>
                     <p className="mt-0.5 text-sm text-gray-500">
                       {n} try out selesai{tertaut ? ` · tertaut ke ${tertaut}` : ''}
@@ -275,7 +301,7 @@ export default async function PesertaTryOutPage() {
                     )}
                     {!statusTka.has(p.id) && (
                       <button name="aksi" value="trial" type="submit" className="rounded-lg bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700">
-                        Mulai trial {LAMA_TRIAL_HARI} hari
+                        Siapkan rencana latihannya
                       </button>
                     )}
                     {statusTka.get(p.id)?.startsWith('aktif') ? (
@@ -294,7 +320,15 @@ export default async function PesertaTryOutPage() {
                     Lunas {rupiah(bayar.get(p.id)!.nominal)}, {tanggalPanjang(bayar.get(p.id)!.dibayar_pada)} ({METODE[bayar.get(p.id)!.metode]})
                   </p>
                 )}
-                {trial.has(p.id) && (
+                {trial.get(p.id)?.bukti && (
+                  <form action={buktiBelumMasukTka} className="mt-3 flex flex-wrap items-center gap-3 rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-950">
+                    <input type="hidden" name="learner_id" value={p.id} />
+                    <span className="font-medium">Orang tua sudah mengirim bukti bayar. Cocokkan dengan rekening, lalu catat di bawah.</span>
+                    <button type="submit" className="rounded-lg border border-amber-400 bg-white px-3 py-1.5 font-medium">Uangnya belum masuk</button>
+                  </form>
+                )}
+                {/* Hanya masa gratis yang sudah berjalan yang bisa dilanjutkan dengan pembayaran. */}
+                {trial.get(p.id)?.bisaBayar && (
                   <form action={catatPembayaranTka} className="mt-3 flex flex-wrap items-end gap-3 rounded-xl bg-green-50 p-4 text-sm">
                     <input type="hidden" name="learner_id" value={p.id} />
                     <label className="text-gray-700">

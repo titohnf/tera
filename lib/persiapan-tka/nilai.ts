@@ -54,3 +54,26 @@ export function teksKunci(tipe: string, kunci: unknown): string {
   const daftar = (Array.isArray(kunci) ? kunci : [kunci]).map((k) => String(k ?? '')).filter(Boolean)
   return daftar.join(' atau ')
 }
+
+/**
+ * Untuk dua bentuk soal TKA yang jawabannya lebih dari satu: berapa bagian yang sudah tepat. Null bila soalnya bukan
+ * bentuk itu, atau tidak ada bagian yang tepat (disebut "belum tepat" saja). Penilaiannya tetap semua-atau-tidak.
+ */
+export function bagianTepat(tipe: string, kunci: unknown, jawaban: unknown): { tepat: number; dari: number } | null {
+  if (!Array.isArray(jawaban)) return null
+  let tepat = 0
+  let dari = 0
+  if (tipe === 'mcq_multi' && Array.isArray(kunci)) {
+    const k = new Set(kunci.map((x) => String(x).trim()))
+    dari = k.size
+    tepat = new Set(jawaban.map((x) => String(x).trim()).filter((x) => k.has(x))).size
+  } else if (tipe === 'statement_grid') {
+    const daftar = (kunci as { answers?: (boolean | null)[] } | null)?.answers ?? []
+    daftar.forEach((k, i) => {
+      if (k === null || k === undefined) return
+      dari++
+      if (jawaban[i] === k) tepat++
+    })
+  }
+  return tepat > 0 ? { tepat, dari } : null
+}

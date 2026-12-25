@@ -291,7 +291,7 @@ function PilihanKartu({
       )}
       <span className="min-w-0 flex-1">
         {children}
-        {tanda && <span className={`mt-1 block text-sm font-bold ${GAYA_TANDA[tanda].label}`}>{GAYA_TANDA[tanda].teks}</span>}
+        {tanda && <span className={`mt-1 block text-sm font-bold ${GAYA_TANDA[tanda].label}`}>{kotak && tanda === 'terlewat' ? '✓ Benar, belum kamu pilih' : GAYA_TANDA[tanda].teks}</span>}
       </span>
     </button>
   )
@@ -345,7 +345,7 @@ function KisiPernyataan({
                   <RumusTeks text={p} />
                   {kunci && kunci[i] != null && (
                     <span className={`mt-1 block text-sm font-bold ${jawaban[i] === kunci[i] ? 'text-green-800' : 'text-red-700'}`}>
-                      {jawaban[i] === kunci[i] ? '✓ Tepat' : `✕ Seharusnya ${kunci[i] ? labelBenar : labelSalah}`}
+                      {jawaban[i] === kunci[i] ? '✓ Tepat' : `✕ Belum tepat, jawabannya ${kunci[i] ? labelBenar : labelSalah}`}
                     </span>
                   )}
                 </th>

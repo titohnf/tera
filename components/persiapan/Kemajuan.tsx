@@ -76,7 +76,7 @@ export function KartuKemajuan({ r }: { r: RingkasanRencana }) {
         </div>
       )}
       <Link href="/umum/persiapan/perjalanan" className={`mt-4 flex min-h-12 items-center justify-center px-5 text-base font-extrabold text-tera-tua ${KARTU_TEKAN}`}>
-        Lihat perjalananmu
+        Lihat Perjalananmu
       </Link>
     </div>
   )
@@ -85,7 +85,7 @@ export function KartuKemajuan({ r }: { r: RingkasanRencana }) {
 export function TautanPerjalanan() {
   return (
     <Link href="/umum/persiapan/perjalanan" className={`flex min-h-14 items-center justify-center px-5 text-base font-extrabold text-tera-tua ${KARTU_TEKAN}`}>
-      Lihat perjalananmu
+      Lihat Perjalananmu
     </Link>
   )
 }

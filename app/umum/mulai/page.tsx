@@ -1,38 +1,48 @@
-import { Kartu, TombolUtama } from '@/components/persiapan/BerandaPersiapan'
+import { GambarKunci, JUDUL_BIRU, Konfeti, LayarBiru, TOMBOL_BESAR } from '@/components/persiapan/LayarPenuh'
 import TombolSalin from '@/components/persiapan/TombolSalin'
-import { tautanTryOut1 } from '@/lib/persiapan-tka/data'
+import UnduhKode from '@/components/persiapan/UnduhKode'
+import { ALAMAT_PRODUK, NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 import { umumContext } from '@/lib/umum'
 
-export const metadata = { title: 'Kode peserta' }
+export const metadata = { title: 'Kode masuk' }
 export const dynamic = 'force-dynamic'
 
-/** Layar pertama sesudah mendaftar sendiri: kodenya harus tersimpan dulu, karena itu satu-satunya jalan masuk lagi. */
-export default async function MulaiPeserta() {
+/** Layar pertama sesudah mendaftar: kodenya harus tersimpan dulu, karena itu satu-satunya jalan masuk lagi. */
+export default async function KodeMasuk() {
   const { kode, nama, namaPendek } = await umumContext()
-  const tautan = await tautanTryOut1(kode)
-  const pesan = `Kode peserta Bimbel Tera untuk ${nama}: ${kode}\nMasuk di https://tka.bimbeltera.com`
+  const pesan = `Kode masuk ${NAMA_PRODUK} untuk ${nama}: ${kode}\nMasuk di ${ALAMAT_PRODUK}`
   return (
-    <div className="space-y-4">
-      <div>
-        <h1 className="text-2xl leading-tight text-slate-900">Pendaftaran {namaPendek} berhasil</h1>
-        <p className="mt-1 text-base leading-relaxed text-slate-700">Simpan kode ini. Kodenya dipakai setiap kali masuk, juga di HP lain.</p>
-      </div>
-      <Kartu className="space-y-3">
-        <div className="flex items-center justify-between gap-3">
-          <p className="text-3xl font-extrabold tracking-widest text-slate-900">{kode}</p>
-          <TombolSalin nilai={kode} label="Salin kode peserta" />
+    <LayarBiru
+      dasar={
+        <>
+          <UnduhKode kode={kode} nama={namaPendek} lanjut="/umum/mulai/giliran" className={TOMBOL_BESAR}>Unduh Kode Dan Lanjut</UnduhKode>
+          <p className="mb-1 mt-4 text-base text-slate-600">Kode ini juga ada di menu Profil.</p>
+        </>
+      }
+    >
+      <Konfeti />
+      <GambarKunci />
+      <h1 className={JUDUL_BIRU}>Hore, {namaPendek} terdaftar!</h1>
+      <div className="relative mt-6 w-full rounded-3xl bg-white text-slate-900">
+        <div className="px-5 pb-4 pt-5">
+          <p className="text-base font-extrabold text-slate-600">Kode masuk {namaPendek}</p>
+          <p className="mt-1 pl-[5px] text-[clamp(2.25rem,13vw,3.25rem)] font-black leading-tight tracking-[5px] text-tera-tua">{kode}</p>
         </div>
-        <a href={`https://wa.me/?text=${encodeURIComponent(pesan)}`} target="_blank" rel="noopener noreferrer" className="tebing flex min-h-12 items-center justify-center rounded-xl bg-green-700 px-5 py-3 text-center text-base font-extrabold text-white" style={{ ['--tebing' as string]: '#14532d' }}>
-          Simpan kode ke WhatsApp
-        </a>
-        <p className="text-sm leading-relaxed text-slate-600">Siapa pun yang memegang kode ini bisa membuka latihan {namaPendek}, jadi jangan dibagikan ke grup.</p>
-      </Kartu>
-      <Kartu className="space-y-3">
-        <p className="text-xl font-extrabold leading-tight text-slate-900">Langkah pertama: Try Out 1</p>
-        <p className="text-base leading-relaxed text-slate-700">30 soal Matematika, paling lama 75 menit. Siapkan kertas coret-coret dan tempat yang tenang. Kalau waktunya belum pas, kerjakan nanti: cukup masuk lagi dengan kode tadi.</p>
-        <TombolUtama href={tautan}>Kerjakan sekarang</TombolUtama>
-      </Kartu>
-      <a href="/umum" className="flex min-h-11 items-center justify-center text-base font-bold text-tera-tua underline underline-offset-4">Nanti saja, ke beranda</a>
-    </div>
+        <div className="relative flex h-6 items-center" aria-hidden>
+          <span className="absolute -left-3 h-6 w-6 rounded-full bg-tera" />
+          <span className="mx-6 flex-1 border-t-[3px] border-dashed border-slate-300" />
+          <span className="absolute -right-3 h-6 w-6 rounded-full bg-tera" />
+        </div>
+        <div className="px-5 pb-5 pt-3">
+          <div className="flex gap-2.5">
+            <a href={`https://wa.me/?text=${encodeURIComponent(pesan)}`} target="_blank" rel="noopener noreferrer" className="flex min-h-12 flex-1 items-center justify-center rounded-xl border-2 border-slate-300 text-base font-extrabold text-tera-tua active:bg-slate-100">
+              Kirim Ke WhatsApp
+            </a>
+            <TombolSalin nilai={kode} label="Salin kode masuk" />
+          </div>
+          <p className="mt-3.5 text-base text-slate-600">Rahasia, jangan dibagikan ke grup.</p>
+        </div>
+      </div>
+    </LayarBiru>
   )
 }

@@ -54,8 +54,9 @@ export default function FormDaftar() {
           </div>
         )}
       </div>
-      <button type="submit" disabled={sibuk} className="tebing flex min-h-12 w-full items-center justify-center rounded-xl bg-tera px-5 py-3 text-base font-extrabold text-white disabled:opacity-50">
-        {sibuk ? 'Mendaftarkan…' : 'Daftar gratis'}
+      <button type="submit" disabled={sibuk} className="tebing flex min-h-12 w-full items-center justify-center rounded-xl bg-tera px-5 py-3 text-base font-extrabold text-white disabled:opacity-80">
+        {sibuk && <span className="mr-2.5 h-5 w-5 animate-spin rounded-full border-[3px] border-white/40 border-t-white" aria-hidden />}
+        {sibuk ? 'Mendaftarkan…' : 'Daftar Gratis'}
       </button>
     </form>
   )

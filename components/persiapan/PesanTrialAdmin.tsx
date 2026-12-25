@@ -1,10 +1,17 @@
 import { HARGA_PAKET, tanggalPanjang, type PesanTrial } from '@/lib/persiapan-tka/trial'
 
-/** Pesan trial untuk orang tua: yang jatuh tempo ditonjolkan. Pesan yang menyebut harga ditahan selama harga belum ditetapkan. */
-export default function PesanTrialAdmin({ t, wa }: { t: { sampai: string; habis: boolean; pesan: PesanTrial[]; sekarang: PesanTrial }; wa: string | null }) {
+export interface KeadaanPesan {
+  judul: string
+  pesan: PesanTrial[]
+  /** Pesan yang gilirannya sekarang; null bila belum ada yang jatuh tempo. */
+  sekarang: PesanTrial | null
+}
+
+/** Pesan SiapTKA untuk orang tua: yang jatuh tempo ditonjolkan. Pesan yang menyebut harga ditahan selama harga belum ditetapkan. */
+export default function PesanTrialAdmin({ t, wa }: { t: KeadaanPesan; wa: string | null }) {
   return (
     <div className="mt-3 rounded-xl bg-slate-50 p-4 text-sm text-gray-700">
-      <p className="font-medium text-gray-900">{t.habis ? `Trial selesai ${tanggalPanjang(t.sampai)}` : `Trial sampai ${tanggalPanjang(t.sampai)}`}</p>
+      <p className="font-medium text-gray-900">{t.judul}</p>
       {HARGA_PAKET === null && <p className="mt-1 text-amber-800">Harga paket belum ditetapkan, jadi pesan yang menyebut harga belum bisa dikirim.</p>}
       {!wa && <p className="mt-1 text-amber-800">Nomor WhatsApp orang tua belum diisi.</p>}
       <ul className="mt-2 divide-y divide-slate-200">
@@ -12,7 +19,7 @@ export default function PesanTrialAdmin({ t, wa }: { t: { sampai: string; habis:
           const kini = x === t.sekarang
           const bisa = !!wa && !(x.butuhHarga && HARGA_PAKET === null)
           return (
-            <li key={x.hari} className="py-2">
+            <li key={x.kunci} className="py-2">
               <details>
                 <summary className="cursor-pointer">
                   <span className={kini ? 'font-semibold text-gray-900' : ''}>{tanggalPanjang(x.tanggal)}: {x.judul}</span>
