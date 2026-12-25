@@ -12,6 +12,7 @@ import { pilihTantangan, sudahKuat, topikAktif } from './pemilih'
 import { nilaiPaket, susunPosisi, type PaketNilai, type Posisi } from './posisi'
 import { susunTopik } from './putaran'
 import { susunRingkasan } from './ringkasan'
+import { bankUntukAnak } from './soal-simulasi'
 import { skorPerTopik } from './skor-topik'
 import { anakDariId, anakDariKode, hasilTryout, isiSoal, statik, sumberSupabase, tutupSesi, wajib } from './sumber'
 import type { Bagian, ButirTampil, ContohSoal, HasilJawaban, Keadaan, RingkasanRencana, TopikTampil } from './tipe'
@@ -184,7 +185,7 @@ export async function tambahTantangan(kode: string, sesiId: string): Promise<But
   if (pemanasan.length === 0 || !pemanasan.every((id) => benar.has(id))) return null
 
   const pilih = pilihTantangan(
-    { hariKe: 0, skorTopik: skorPerTopik(hasil?.paket ?? [], st.peta, KATA_SUMBER), butir: st.bank, sudahDilihat: new Set(rencana.sesi.flatMap((x) => x.butir_ids)), terakhirDikerjakan: new Map(), jatuhTempo: [], benih: 0 },
+    { hariKe: 0, skorTopik: skorPerTopik(hasil?.paket ?? [], st.peta, KATA_SUMBER), butir: bankUntukAnak(st.bank, hasil, KATA_SUMBER), sudahDilihat: new Set(rencana.sesi.flatMap((x) => x.butir_ids)), terakhirDikerjakan: new Map(), jatuhTempo: [], benih: 0 },
     new Set(),
   )
   const x = pilih ? (await isiSoal([pilih.id]))[0] : undefined

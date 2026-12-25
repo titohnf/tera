@@ -37,6 +37,8 @@ export interface Butir {
   tka?: boolean
   /** Soal benar/salah: separuhnya bisa ditebak, jadi tidak dipakai untuk cek ingatan. */
   benarSalah?: boolean
+  /** Diambil dari Simulasi Paket N, yang juga dibagikan sebagai try out. */
+  simulasi?: number
 }
 
 export interface SkorTopik {

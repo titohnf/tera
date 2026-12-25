@@ -5,6 +5,7 @@ import { JENJANG, JUDUL_TRYOUT_1, MAPEL, TOPIK_BANK, VERSI_PEMILIH, type Anak, t
 import { namaUntukAnak } from './nama-topik'
 import { prasyaratEfektif, type Butir } from './pemilih'
 import type { BarisPeta } from './skor-topik'
+import { paketSumber } from './soal-simulasi'
 import { judulTes, nomorTesDari } from './judul-tes'
 
 /**
@@ -101,6 +102,7 @@ async function bacaBank(): Promise<Butir[]> {
     isian: b.type === 'short_answer',
     benarSalah: b.type === 'true_false',
     tka: b.type === 'mcq_multi' || b.type === 'statement_grid' || /\bTKA\b/.test(b.sumber_soal ?? ''),
+    simulasi: paketSumber(b.sumber_soal),
   }))
 }
 

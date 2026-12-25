@@ -31,6 +31,8 @@ interface Atur {
   kuis?: KuisTes
   persen?: Record<string, number>
   ditarik?: string[]
+  /** Bank pengganti. */
+  bank?: Butir[]
   bimbel?: boolean
   /** Isi sesi yang ternyata sudah disimpan layar lain lebih dulu. */
   sesiLayarLain?: string[]
@@ -43,8 +45,8 @@ function tiruan(a: Atur = {}) {
   const sumber: Sumber = {
     anak: async (kode) => (catat.baca.anak++, a.rencana === null ? { learnerId: 'abcdef12', nama: 'Anak', kode, siswaBimbel: !!a.bimbel, rencana: [] } : { learnerId: 'abcdef12', nama: 'Anak', kode, siswaBimbel: !!a.bimbel, rencana: [rencana] }),
     statik: async () => (catat.baca.statik++, {
-      bank,
-      topikDari: new Map(bank.map((b) => [b.id, b.topikId])),
+      bank: a.bank ?? bank,
+      topikDari: new Map((a.bank ?? bank).map((b) => [b.id, b.topikId])),
       peta: TOPIK.map((topikId, i) => ({ indikator: i + 1, topikId, kekuatan: 'langsung' as const })),
       prasyarat: new Map(),
       nama: new Map(TOPIK.map((t) => [t, `Topik ${t}`])),
@@ -251,4 +253,16 @@ test('status topik tidak berubah karena try out, walau nilainya sempurna', async
   const nol = await status(0)
   assert.deepEqual(await status(1), nol)
   assert.deepEqual([nol.length, nol.filter((x) => x === 'belum').length, nol.filter((x) => x === 'sedang').length], [19, 18, 1])
+})
+
+test('soal dari simulasi yang sudah dikerjakan anak tidak masuk latihannya', async () => {
+  // Separuh tiap topik berasal dari Simulasi Paket 1.
+  const campur = bank.map((b, i) => ({ ...b, simulasi: i % 2 === 0 ? 1 : undefined }))
+  const dariSimulasi = new Set(campur.filter((b) => b.simulasi).map((b) => b.id))
+  const ikut = { paket: [paket(JUDUL_TRYOUT_1, 0, lalu(40)), paket('Try Out TKA Matematika SD Kelas 6 (Simulasi Paket 1)', 0, lalu(20))] } as unknown as HasilTryout
+  const tanpa = await jalankan({ bank: campur })
+  const dengan = await jalankan({ bank: campur, hasil: ikut })
+  assert.ok(tanpa.catat.simpan[0].butirIds.some((id) => dariSimulasi.has(id)))
+  assert.ok(dengan.catat.simpan[0].butirIds.length > 0)
+  assert.equal(dengan.catat.simpan[0].butirIds.some((id) => dariSimulasi.has(id)), false)
 })

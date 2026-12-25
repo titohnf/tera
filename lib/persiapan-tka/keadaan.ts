@@ -4,6 +4,7 @@ import { hitungWaktu, modeMenjelangTka } from './jadwal.ts'
 import { nilaiPaket, type PaketNilai } from './posisi.ts'
 import { susunRingkasan } from './ringkasan.ts'
 import { skorPerTopik } from './skor-topik.ts'
+import { bankUntukAnak } from './soal-simulasi.ts'
 import { susunSesiBaru, topikPerluIngat } from './susun-sesi.ts'
 import { tesMenahanLatihan, tesPantas } from './tes.ts'
 import type { ButirTampil, CekAkhirTampil, Keadaan, ModeAbsen } from './tipe.ts'
@@ -121,7 +122,7 @@ export async function susunKeadaan(kode: string, sumber: Sumber, kini: number = 
     if (!hasil || skor.length === 0) return { jenis: ditahan ? 'hasil_ditahan' : 'belum_ada_hasil' }
 
     const nilaiAwal = nilaiPaket(((hasil.paket ?? []) as (PaketNilai & { judul: string })[]).find((p) => p.judul === JUDUL_TRYOUT_1) ?? null)
-    const baru = susunSesiBaru({ learnerId: anak.learnerId, hariKe, hariIni, mulai, tanggalTka, sesi, jawab, skor, nilaiAwal, statik })
+    const baru = susunSesiBaru({ learnerId: anak.learnerId, hariKe, hariIni, mulai, tanggalTka, sesi, jawab, skor, nilaiAwal, statik: { ...statik, bank: bankUntukAnak(statik.bank, hasil, KATA_SUMBER) } })
     if (!baru) return { jenis: 'habis', ringkasan: ringkas(cek) }
     const alasan = { catatan: baru.catatan, bagian: baru.bagian, mode: baru.mode }
     const id = await sumber.simpanSesi(kode, { rencanaId: rencana.id, hariKe, jenis: baru.jenis, butirIds: baru.butirIds, alasan })
