@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { GambarTugas, JUDUL_BIRU, LayarBiru, TautanBesar, TOMBOL_TEKS } from '@/components/persiapan/LayarPenuh'
+import { GambarTugas, JUDUL_LANGKAH, LayarLangkah, TautanBesar, TOMBOL_TEKS } from '@/components/persiapan/LayarPenuh'
 import { umumContext } from '@/lib/umum'
 
 export const metadata = { title: 'Mulai dari Try Out 1' }
@@ -15,7 +15,7 @@ const LANGKAH = [
 export default async function GiliranAnak() {
   const { namaPendek } = await umumContext()
   return (
-    <LayarBiru
+    <LayarLangkah
       dasar={
         <>
           <p className="mb-3.5 text-base text-slate-600">Siapkan kertas, pensil, dan tempat yang tenang.</p>
@@ -25,8 +25,8 @@ export default async function GiliranAnak() {
       }
     >
       <GambarTugas />
-      <h1 className={JUDUL_BIRU}>Halo, {namaPendek}!</h1>
-      <p className="mt-2 text-lg leading-snug">Sebelum mulai latihan, kerjakan Try Out 1 dulu. Dari hasilnya, kami tahu materi mana yang perlu kamu latih.</p>
+      <h1 className={JUDUL_LANGKAH}>Halo, {namaPendek}!</h1>
+      <p className="mt-2 text-lg leading-snug text-slate-700">Sebelum mulai latihan, kerjakan Try Out 1 dulu. Dari hasilnya, kami tahu materi mana yang perlu kamu latih.</p>
       <ol className="mt-6 w-full rounded-3xl bg-white p-5 text-left text-slate-900">
         {LANGKAH.map(([judul, isi], i) => (
           <li key={judul} className="flex gap-3.5">
@@ -41,6 +41,6 @@ export default async function GiliranAnak() {
           </li>
         ))}
       </ol>
-    </LayarBiru>
+    </LayarLangkah>
   )
 }
