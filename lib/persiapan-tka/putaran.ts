@@ -162,7 +162,12 @@ export function statusTopik(t: KeadaanTopik | undefined): StatusTopik {
  * Keadaan tiap topik yang pernah dilatih. `jawab` kronologis. Soal yang sudah ditarik dari bank tetap dihitung (lewat
  * `topik_id` di barisnya): kalau dibuang, batas putaran yang sudah lewat bergeser dan status anak bisa berubah sendiri.
  */
-export function keadaanTopik(jawab: readonly BarisJawab[], topikDari: ReadonlyMap<string, string>): Map<string, KeadaanTopik> {
+export function keadaanTopik(
+  jawab: readonly BarisJawab[],
+  topikDari: ReadonlyMap<string, string>,
+  /** Dipanggil untuk tiap jawaban baru sebelum dicatat: masuk hitungan apa, dan bila putaran, nomor berapa. */
+  amati?: (j: BarisJawab, topikId: string, g: ReturnType<typeof giliran>, nomor: number) => void,
+): Map<string, KeadaanTopik> {
   const per = new Map<string, KeadaanTopik>()
   const terakhir = new Map<string, string>()
   for (const j of jawab) {
@@ -175,6 +180,10 @@ export function keadaanTopik(jawab: readonly BarisJawab[], topikDari: ReadonlyMa
     if (!t) per.set(id, (t = topikBaru()))
     // Soal lama hanya boleh melanjutkan putaran. Cek ingatan harus soal baru, dan soal berlabel ulangan tidak pernah dihitung.
     if (lalu && (selisihTanggal(lalu, tanggal) < HARI_SOAL_LAMA || j.bagian === 'ulang' || giliran(t, tanggal).jenis !== 'putaran')) continue
+    if (amati) {
+      const g = giliran(t, tanggal)
+      amati(j, id, g, t.putaran.length + (g.soal === 0 ? 1 : 0))
+    }
     catatJawaban(t, j.benar, tanggal)
   }
   return per

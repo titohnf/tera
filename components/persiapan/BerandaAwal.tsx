@@ -17,21 +17,23 @@ export function KepalaAwal({ hariLagi, judul, sub }: { hariLagi: number; judul: 
   )
 }
 
-export function KartuTryOut1({ berjalan = null }: { berjalan?: TryOutBerjalan | null }) {
+/** Kartu biru untuk try out yang waktunya dikerjakan sekarang. */
+export function KartuTryOut({ n = 1, nama = `Try Out ${n}`, isi = 'Dari hasilnya, kami tahu topik mana yang perlu kamu latih.', berjalan = null }: { n?: number; nama?: string; isi?: string; berjalan?: TryOutBerjalan | null }) {
+  const tombol = nama.replace(/(^|\s)\p{Ll}/gu, (x) => x.toUpperCase())
   return (
     <div className="rounded-2xl bg-tera p-5 text-white">
-      <p className="text-2xl font-extrabold leading-tight">Try Out 1</p>
+      <p className="text-2xl font-extrabold leading-tight">{nama}</p>
       <p className="mt-1 text-base font-bold">{berjalan ? `Sudah ${berjalan.dijawab} dari ${berjalan.jumlahSoal} soal, sisa ${berjalan.sisaMenit} menit` : '30 soal, paling lama 75 menit'}</p>
-      <p className="mb-4 mt-3 text-base leading-relaxed">{berjalan ? 'Waktunya tetap berjalan walaupun halamannya ditutup.' : 'Dari hasilnya, kami tahu topik mana yang perlu kamu latih.'}</p>
-      <a href="/umum/persiapan/mulai-tryout" className="tebing flex min-h-12 items-center justify-center rounded-xl bg-white px-5 py-3 text-base font-extrabold text-slate-900" style={{ ['--tebing' as string]: 'rgba(15,23,42,0.28)' }}>
-        {berjalan ? 'Lanjutkan Try Out 1' : 'Kerjakan Try Out 1'}
+      <p className="mb-4 mt-3 text-base leading-relaxed">{berjalan ? 'Waktunya tetap berjalan walaupun halamannya ditutup.' : isi}</p>
+      <a href={`/umum/persiapan/mulai-tryout?n=${n}`} className="tebing flex min-h-12 items-center justify-center rounded-xl bg-white px-5 py-3 text-base font-extrabold text-slate-900" style={{ ['--tebing' as string]: 'rgba(15,23,42,0.28)' }}>
+        {berjalan ? 'Lanjutkan' : 'Kerjakan'} {tombol}
       </a>
     </div>
   )
 }
 
 export function KartuSetelahItu({ latihan }: { latihan: string | null }) {
-  const langkah = [['Lihat hasilmu', 'Mana yang sudah kuat, mana yang belum'], ...(latihan ? [['Mulai latihan harian', latihan]] : [])]
+  const langkah = [['Lihat hasilmu', 'Mana yang sudah benar, mana yang perlu dilatih'], ...(latihan ? [['Mulai latihan harian', latihan]] : [])]
   return (
     <Kartu>
       <p className="mb-3 text-base font-extrabold text-slate-900">Setelah itu</p>

@@ -1,19 +1,21 @@
 import { hitungWaktu } from './jadwal.ts'
 import { riwayatTopik, susunKabar, TITIK_TERAKHIR, type JawabanBertanggal } from './kabar.ts'
 import { hitungKemajuan, MIN_DATA, type JawabanTopik } from './kemajuan.ts'
-import { sudahKuat, topikAktif } from './pemilih.ts'
+import { sudahKuat, topikAktif, urutanTopik } from './pemilih.ts'
 import { jalurDasar } from './jalur-dasar.ts'
 import { pilihLayarHasil } from './layar-hasil.ts'
 import { nilaiPaket, type PaketNilai } from './posisi.ts'
 import { keadaanTopik, susunTopik } from './putaran.ts'
 import { skorPerTopik } from './skor-topik.ts'
 import { hariTes, JUDUL_TRYOUT_1, KATA_SUMBER, selisihTanggal, tanggalWibIso, TOPIK_BANK, type BarisJawab, type BarisSesi, type HasilTryout, type Statik } from './dasar.ts'
-import type { CekAkhirTampil, HariPekan, KemajuanTampil, RingkasanRencana, StatusHariPekan } from './tipe.ts'
+import { hasilHari } from './progres.ts'
+import { nomorTesDari } from './judul-tes.ts'
+import type { CekAkhirTampil, HariPekan, HasilHari, KemajuanTampil, RingkasanRencana, StatusHariPekan } from './tipe.ts'
 
 const NAMA_HARI = ['Min', 'Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab']
 
 /** Senin sampai Minggu pekan yang memuat `hariIni` (YYYY-MM-DD, WIB). `selesaiPer`: tanggal -> 'latihan' | 'istirahat'. */
-export function susunPekan(hariIni: string, selesaiPer: Map<string, string>): HariPekan[] {
+export function susunPekan(hariIni: string, selesaiPer: ReadonlyMap<string, string>, isi: { hasil?: (tanggal: string) => HasilHari | null; tryOut?: ReadonlySet<string> } = {}): HariPekan[] {
   const d = new Date(`${hariIni}T00:00:00Z`)
   const sejakSenin = (d.getUTCDay() + 6) % 7
   return Array.from({ length: 7 }, (_, i) => {
@@ -21,9 +23,21 @@ export function susunPekan(hariIni: string, selesaiPer: Map<string, string>): Ha
     const tanggal = t.toISOString().slice(0, 10)
     const jenis = selesaiPer.get(tanggal)
     const status: StatusHariPekan = jenis === 'istirahat' ? 'istirahat' : jenis ? 'selesai' : tanggal === hariIni ? 'hariIni' : tanggal < hariIni ? 'lewat' : 'depan'
-    return { tanggal, nama: NAMA_HARI[t.getUTCDay()], angka: t.getUTCDate(), status }
+    return { tanggal, nama: NAMA_HARI[t.getUTCDay()], angka: t.getUTCDate(), status, ini: tanggal === hariIni, hasil: isi.hasil?.(tanggal) ?? null, tryOut: isi.tryOut?.has(tanggal) ?? false }
   })
 }
+
+/** Tanggal WIB yang sesinya selesai, dan isinya. Hari yang diisi try out terhitung hari latihan. */
+export function hariSelesai(sesi: readonly BarisSesi[]): Map<string, 'latihan' | 'istirahat'> {
+  const per = new Map<string, 'latihan' | 'istirahat'>()
+  for (const x of sesi) {
+    if (!x.selesai_pada) continue
+    const h = tanggalWibIso(x.selesai_pada)
+    if (per.get(h) !== 'latihan') per.set(h, x.jenis === 'istirahat' && !hariTes(x.alasan) ? 'istirahat' : 'latihan')
+  }
+  return per
+}
+export const jumlahHariLatihan = (per: ReadonlyMap<string, string>) => [...per.values()].filter((v) => v === 'latihan').length
 
 function salahBeruntun(jawab: readonly BarisJawab[]): number {
   let n = 0
@@ -79,20 +93,16 @@ export function susunRingkasan(b: BahanRingkasan): RingkasanRencana {
     .slice(0, 6)
     .map((k) => ({ nama: nama.get(k.topikId) ?? k.topikId, persenTryout: k.persenTryout, persenLatihan: k.persenLatihan, tahap: k.tahap, terlatih: k.terlatih }))
 
-  const selesaiPer = new Map<string, string>()
-  for (const x of b.sesi) {
-    if (!x.selesai_pada) continue
-    const h = tanggalWibIso(x.selesai_pada)
-    if (selesaiPer.get(h) !== 'latihan') selesaiPer.set(h, x.jenis === 'istirahat' && !hariTes(x.alasan) ? 'istirahat' : 'latihan')
-  }
+  const selesaiPer = hariSelesai(b.sesi)
   const terakhir = [...selesaiPer.keys()].sort().pop()
+  const hariTryOut = new Set((paket as { judul: string; dikirim: string | null }[]).flatMap((p) => (p.dikirim && (p.judul === JUDUL_TRYOUT_1 || nomorTesDari(p.judul)) ? [tanggalWibIso(p.dikirim)] : [])))
   const keadaan = keadaanTopik(b.jawab, topikDari)
   const topik = susunTopik(b)
   return {
     mulai: b.mulai,
     tanggalTka: b.tanggalTka,
-    pekan: susunPekan(b.hariIni, selesaiPer),
-    hariLatihan: [...selesaiPer.values()].filter((v) => v === 'latihan').length,
+    pekan: susunPekan(b.hariIni, selesaiPer, { hasil: (t) => hasilHari(b.jawab, t, topikDari, nama), tryOut: hariTryOut }),
+    hariLatihan: jumlahHariLatihan(selesaiPer),
     soalDikerjakan: b.jawab.length,
     salahBeruntun: salahBeruntun(b.jawab),
     hariTerlewat: terakhir ? selisihTanggal(terakhir, b.hariIni) : null,
@@ -105,6 +115,7 @@ export function susunRingkasan(b: BahanRingkasan): RingkasanRencana {
     })),
     kemajuan,
     topik,
+    urutanTopik: urutanTopik(skor, riwayat, prasyarat, TOPIK_BANK),
     layarHasil: pilihLayarHasil({ topik: keadaan, hariIni: b.hariIni, nama, aktif: urut }),
     ulanganHariIni: Math.max(0, b.jawab.filter((j) => j.bagian !== 'tantangan' && tanggalWibIso(j.dijawab_pada) === b.hariIni).length - topik.reduce((n, t) => n + t.tambahHariIni, 0)),
     jalurDasar: jalurDasar({ nilaiAwal: nilaiPaket(awal[0] ?? null), sesi: b.sesi, jawab: b.jawab, topik: keadaan }),

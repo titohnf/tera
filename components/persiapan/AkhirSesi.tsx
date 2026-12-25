@@ -161,9 +161,9 @@ export function SoalDibaca({ h, denganTopik = true }: { h: HasilSoal; denganTopi
       {denganTopik && h.butir.topik && <p className="mb-2 text-sm font-bold text-slate-600">{h.butir.topik}</p>}
       <SoalTka butir={h.butir} nilai={h.nilai} kunci={h.umpan.kunciAsli} />
       {h.umpan.pembahasan && (
-        <div className="mt-4 border-t border-slate-200 pt-3">
+        <div className="mt-2 rounded-xl bg-slate-100 px-4 py-3.5">
           <p className="text-base font-extrabold text-slate-900">Pembahasan</p>
-          <IsiSoal text={h.umpan.pembahasan} className="mt-2 text-base leading-[26px] text-slate-700" />
+          <IsiSoal text={h.umpan.pembahasan} className="mt-1 text-base leading-[26px] text-slate-800" />
         </div>
       )}
     </>

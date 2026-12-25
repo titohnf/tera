@@ -303,6 +303,13 @@ export function topikAktif(
   return layak.slice(0, maks).map((x) => x.t)
 }
 
+/** Giliran semua topik untuk ditampilkan: yang boleh dilatih sekarang dulu, lalu yang menunggu prasyaratnya, yang sudah cukup kuat paling akhir. */
+export function urutanTopik(skor: readonly SkorTopik[], riwayat: ReadonlyMap<string, readonly boolean[]>, prasyarat: ReadonlyMap<string, readonly string[]>, semua: readonly string[]): string[] {
+  const siap = topikAktif(skor, riwayat, prasyarat, semua, semua.length)
+  const sisa = semua.filter((t) => !siap.includes(t))
+  return [...siap, ...sisa.filter((t) => !sudahKuat(t, skor, riwayat)), ...sisa.filter((t) => sudahKuat(t, skor, riwayat))]
+}
+
 /** Urutan fokus latihan: topik aktif (menurut rantai prasyarat) dulu, lalu sisanya menurut urutan terlemah. */
 export function urutanFokus(m: Pick<MasukanPemilih, 'skorTopik' | 'riwayat' | 'prasyarat' | 'butir'>): { urutan: string[]; aktif: string[] } {
   const lemah = urutanTerlemah(m.skorTopik)

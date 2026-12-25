@@ -2,7 +2,7 @@
 // @ts-nocheck
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { faseSekarang, kelompokkanTopik, rencanaRingkas, susunFase, tambahHari } from './peta.ts'
+import { faseSekarang, perkiraanTryOut2, rencanaRingkas, susunFase, tambahHari } from './peta.ts'
 import { tesPantas } from './tes.ts'
 
 test('susunFase: tanggal mengikuti rencana 24 Des 2026 - TKA 5 April 2027', () => {
@@ -17,16 +17,6 @@ test('susunFase: tanggal mengikuti rencana 24 Des 2026 - TKA 5 April 2027', () =
   assert.equal(faseSekarang(f, '2027-01-20'), 2)
   assert.equal(faseSekarang(f, '2027-02-01'), 3)
   assert.equal(faseSekarang(f, '2027-04-03'), 4)
-})
-
-test('kelompokkanTopik: menunggu dipilah menurut prasyarat', () => {
-  const t = (id, status) => ({ topikId: id, nama: id, awal: 10, sekarang: null, target: null, status })
-  const topik = [t('A', 'dilatih'), t('B', 'menunggu'), t('C', 'menunggu'), t('D', 'tercapai'), t('E', 'menunggu')]
-  const pras = new Map([['B', ['A']], ['C', ['B']], ['E', ['D']]])
-  const k = kelompokkanTopik(topik, pras)
-  assert.deepEqual(k.kuat.map((x) => x.topikId), ['D'])
-  assert.deepEqual(k.fase2.map((x) => x.topik.topikId).sort(), ['B', 'E'])
-  assert.deepEqual(k.fase3.map((x) => x.topik.topikId), ['C'])
 })
 
 test('rencana ringkas: TKA 28 hari lagi menjadi tiga langkah', () => {
@@ -57,4 +47,23 @@ test('rencana empat langkah menjanjikan Try Out 2 tepat bila memang dibuka, pada
     assert.equal(!!dua, buka !== undefined, `H-${sisa}`)
     if (dua) assert.ok(Math.abs((Date.parse(dua.sampai) - Date.parse(mulai)) / 86400000 - buka) <= 1, `H-${sisa}`)
   }
+})
+
+test('perkiraan Try Out 2 mundur bila anak absen, paling lambat H-30, dan fasenya mengikuti', () => {
+  const a = { mulai: '2026-12-28', tanggalTka: '2027-04-05' }
+  assert.equal(perkiraanTryOut2({ ...a, hariIni: '2026-12-28', hariKe: 1, selesaiHariIni: false }), '2027-01-24')
+  assert.equal(perkiraanTryOut2({ ...a, hariIni: '2026-12-28', hariKe: 2, selesaiHariIni: true }), '2027-01-24', 'tidak bergeser sesudah latihan')
+  assert.equal(perkiraanTryOut2({ ...a, hariIni: '2027-01-05', hariKe: 2, selesaiHariIni: false }), '2027-01-31')
+  assert.equal(perkiraanTryOut2({ ...a, hariIni: '2027-03-01', hariKe: 2, selesaiHariIni: false }), '2027-03-06')
+  assert.equal(perkiraanTryOut2({ ...a, hariIni: '2027-02-10', hariKe: 28, selesaiHariIni: false }), '2027-02-10', 'sudah terbuka')
+  assert.equal(susunFase(a.mulai, a.tanggalTka, '2027-01-31')[1].sampai, '2027-01-31')
+  for (let n = 0; n < 95; n++) {
+    const f = susunFase(a.mulai, a.tanggalTka, tambahHari(a.mulai, n))
+    assert.ok(f.every((x, i) => x.dari <= x.sampai && (i === 0 || x.dari === tambahHari(f[i - 1].sampai, 1))), `hari ${n}`)
+  }
+})
+
+test('lama fase sebelum mulai ditulis dibulatkan', () => {
+  assert.deepEqual(susunFase('2027-02-20', '2027-04-05').slice(0, 2).map((f) => f.rentang), ['1 minggu pertama', '1 minggu berikutnya'])
+  assert.deepEqual(susunFase('2027-02-14', '2027-04-05').slice(0, 2).map((f) => f.rentang), ['10 hari pertama', '10 hari berikutnya'])
 })

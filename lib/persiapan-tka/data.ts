@@ -4,13 +4,15 @@ import { createAdminClient } from '@/lib/supabase/server-admin'
 import { bersihkanPembahasan } from '@/lib/tryout/bersihkan-pembahasan'
 import { jenjangAnak, jenjangPeserta } from '@/lib/tryout/jenjang-anak'
 import { bagianDari, JENJANG, JUDUL_TRYOUT_1, KATA_SUMBER, MAPEL, riwayatPerTopik, tanggalWibIso, TOPIK_BANK, type Anak, type BarisJawab, type IsiSoal, type HasilTryout, type Rencana, type Statik } from './dasar'
-import { TITIK_TERAKHIR } from './kabar'
 import { susunCekAkhir, susunKeadaan, tampilkanButir } from './keadaan'
 import { bagianTepat, nilaiButir, teksKunci } from './nilai'
-import { pilihTantangan, sudahKuat, topikAktif } from './pemilih'
-import { nilaiPaket, susunPosisi, type PaketNilai, type Posisi } from './posisi'
+import type { SoalHasil } from '@/lib/tryout/ringkas-hasil'
+import { perkiraanTryOut2, rencanaRingkas } from './peta'
+import { soalPerPutaran, type KelompokSoal } from './progres'
+import { pilihTantangan, sudahKuat, topikAktif, urutanTopik } from './pemilih'
+import { nilaiPaket, susunPosisi, type Posisi } from './posisi'
 import { susunTopik } from './putaran'
-import { susunRingkasan } from './ringkasan'
+import { hariSelesai, jumlahHariLatihan, susunRingkasan } from './ringkasan'
 import { bankUntukAnak } from './soal-simulasi'
 import { skorPerTopik } from './skor-topik'
 import { anakDariId, anakDariKode, hasilTryout, isiSoal, statik, sumberSupabase, tutupSesi, wajib } from './sumber'
@@ -84,11 +86,15 @@ export async function pulangDariTryOut(kode: string): Promise<string | null> {
   return terkirim || ditahan ? '/umum/persiapan' : null
 }
 
-/** Untuk anak yang belum Try Out 1: try out lain yang pernah dikerjakannya. 'matematika' = Simulasi Matematika SD. */
-export async function tryOutLain(kode: string): Promise<'matematika' | 'lain' | null> {
-  const paket = (await hasilTryout(kode))?.paket ?? []
-  if (paket.length === 0) return null
-  return paket.some((p) => p.judul.includes(`${MAPEL} ${JENJANG}`)) ? 'matematika' : 'lain'
+/** Simulasi Matematika SD terbaru yang pernah dikerjakan anak. */
+const simulasiDari = (hasil: HasilTryout) => (hasil?.paket ?? []).find((p) => p.judul !== JUDUL_TRYOUT_1 && nomorTesDari(p.judul) === null && p.judul.includes(`${MAPEL} ${JENJANG}`)) ?? null
+
+/** Untuk anak yang belum Try Out 1: pernahkah ia mengerjakan try out lain, dan nilai Simulasi Matematika SD-nya. */
+export async function tryOutLain(kode: string): Promise<{ simulasi: { nilai: number | null } | null } | null> {
+  const hasil = await hasilTryout(kode)
+  if ((hasil?.paket ?? []).length === 0) return null
+  const s = simulasiDari(hasil)
+  return { simulasi: s && { nilai: nilaiPaket(s) } }
 }
 
 export interface TryOutBerjalan {
@@ -161,6 +167,7 @@ export async function nilaiDanSimpan(kode: string, sesiId: string, butirId: stri
 }
 
 export interface SoalTerjawab {
+  sesiId: string
   butir: ButirTampil
   nilai: unknown
   umpan: HasilJawaban
@@ -196,12 +203,30 @@ export async function soalTerjawab(kode: string, pilih: (j: BarisJawab) => boole
     if (!x) return []
     const nilai = nilaiTersimpan(x.type, teks.get(`${j.sesi_id}:${j.butir_id}`) ?? null)
     return [{
+      sesiId: j.sesi_id,
       butir: tampilkanButir(x, (j.bagian as Bagian | undefined) ?? 'inti', st),
       nilai,
       umpan: { benar: j.benar, sebagian: j.benar ? null : bagianTepat(x.type, x.correct_answer, nilai), kunci: teksKunci(x.type, x.correct_answer), kunciAsli: x.correct_answer, pembahasan: bersihkanPembahasan(x.explanation) },
       tanggal: tanggalWibIso(j.dijawab_pada),
     }]
   })
+}
+
+export interface KelompokTerjawab extends Omit<KelompokSoal, 'jawab'> {
+  /** Yang belum tepat dulu. */
+  soal: SoalTerjawab[]
+}
+
+/** Soal satu topik yang sudah dijawab, per putaran, terbaru dulu. Null bila topiknya tidak dikenal. */
+export async function soalTopik(kode: string, topikId: string): Promise<{ nama: string; kelompok: KelompokTerjawab[] } | null> {
+  const [anak, st] = await Promise.all([anakDariKode(kode), statik()])
+  const nama = TOPIK_BANK.includes(topikId) ? st.nama.get(topikId) : undefined
+  if (!nama) return null
+  const kelompok = soalPerPutaran((anak?.rencana.find((r) => r.status === 'aktif') ?? anak?.rencana[0])?.jawab ?? [], st.topikDari, topikId)
+  const kunci = (j: BarisJawab) => `${j.sesi_id}:${j.butir_id}`
+  const milik = new Set(kelompok.flatMap((k) => k.jawab.map(kunci)))
+  const isi = new Map((await soalTerjawab(kode, (j) => milik.has(kunci(j)))).map((s) => [`${s.sesiId}:${s.butir.id}`, s]))
+  return { nama, kelompok: kelompok.map(({ jawab, ...k }) => ({ ...k, soal: jawab.flatMap((j) => isi.get(kunci(j)) ?? []).sort((a, b) => Number(a.umpan.benar) - Number(b.umpan.benar)) })) }
 }
 
 export async function catatAlasan(kode: string, sesiId: string, butirId: string, alasan: string): Promise<void> {
@@ -292,15 +317,31 @@ export async function ringkasanDariKode(kode: string): Promise<RingkasanAnak | n
 /** Untuk admin: ringkasan yang sama, dari id peserta. */
 export const ringkasanUntukAdmin = async (learnerId: string): Promise<RingkasanAnak | null> => ringkasanAnak(await anakDariId(learnerId), hasilTryout)
 
+export interface TryOutSelesai {
+  n: 1 | 2 | 3
+  nama: string
+  quizId: string
+  nilai: number
+  /** Tanggal WIB dikirim. */
+  tanggal: string
+  soal: SoalHasil[]
+}
+
 export type PosisiAnak = Posisi & {
   nomorTes: number | null
   /** Nilai tiap Tes Perkembangan yang sudah dikerjakan, supaya kartu Tes 1 tidak memakai nilai Tes 2. */
   nilaiTes: Map<number, number | null>
-  prasyarat: Map<string, string[]>
-  /** Paling banyak lima jawaban latihan terakhir per topik. */
-  terakhir: Map<string, boolean[]>
-  /** Semua topik dengan status latihannya. */
+  /** Try Out 1, 2, dan 3 yang sudah dikerjakan dan hasilnya sudah dibuka, urut. */
+  tryOut: TryOutSelesai[]
+  /** Simulasi Matematika SD terbaru yang pernah dikerjakan. */
+  simulasi: { quizId: string; nilai: number | null } | null
+  /** Semua topik dengan status latihannya, dan gilirannya. */
   topik: TopikTampil[]
+  urutanTopik: string[]
+  aktif: string[]
+  hariLatihan: number
+  /** Perkiraan tanggal Try Out 2, atau tanggalnya bila sudah dikerjakan; null bila rencananya tanpa Try Out 2. */
+  tryOut2Pada: string | null
   mulai: string | null
   tanggalTka: string | null
   /** Belum ada latihan yang dikerjakan: langkahnya ditampilkan tanpa tanggal. */
@@ -316,7 +357,7 @@ export type PosisiAnak = Posisi & {
  */
 export async function muatPosisi(kode: string): Promise<PosisiAnak | null> {
   const [hasil, st, anak] = await Promise.all([hasilTryout(kode), statik(), anakDariKode(kode)])
-  const paket = (hasil?.paket ?? []) as (PaketNilai & { judul: string; dikirim: string })[]
+  const paket = hasil?.paket ?? []
   const awal = paket.find((p) => p.judul === JUDUL_TRYOUT_1) ?? null
   if (!awal) return null
   let sekarang: (typeof paket)[number] | null = null
@@ -331,25 +372,38 @@ export async function muatPosisi(kode: string): Promise<PosisiAnak | null> {
     }
   }
   const skor = skorPerTopik(paket, st.peta, KATA_SUMBER)
-  const rencana = anak?.rencana.find((r) => r.status === 'aktif')
+  const rencana = anak?.rencana.find((r) => r.status === 'aktif') ?? anak?.rencana[0]
+  const hariIni = tanggalWibIso(Date.now())
+  const selesai = hariSelesai(rencana?.sesi ?? [])
+  const tryOut = ([1, 2, 3] as const).flatMap((n): TryOutSelesai[] => {
+    const p = n === 1 ? awal : paket.find((x) => nomorTesDari(x.judul) === n - 1)
+    const nilai = p ? nilaiPaket(p) : null
+    return p && nilai !== null ? [{ n, nama: `Try Out ${n}`, quizId: p.quiz_id, nilai, tanggal: tanggalWibIso(p.dikirim), soal: p.soal }] : []
+  })
+  const simulasi = simulasiDari(hasil)
   const riwayat = riwayatPerTopik(rencana?.jawab ?? [], st.topikDari)
+  const aktif = topikAktif(skor, riwayat, st.prasyarat, TOPIK_BANK)
   return {
     ...susunPosisi({
       awal,
       sekarang,
       peta: st.peta,
       kataSumber: KATA_SUMBER,
-      topikAktif: topikAktif(skor, riwayat, st.prasyarat, TOPIK_BANK),
+      topikAktif: aktif,
       topikKuat: TOPIK_BANK.filter((t) => sudahKuat(t, skor, riwayat)),
       namaTopik: st.nama,
     }),
-    terakhir: new Map([...riwayat].map(([t, r]) => [t, r.slice(-TITIK_TERAKHIR)])),
-    topik: susunTopik({ jawab: rencana?.jawab ?? [], statik: st, hariIni: tanggalWibIso(Date.now()) }),
+    tryOut,
+    simulasi: simulasi && { quizId: simulasi.quiz_id, nilai: nilaiPaket(simulasi) },
+    topik: susunTopik({ jawab: rencana?.jawab ?? [], statik: st, hariIni }),
+    urutanTopik: urutanTopik(skor, riwayat, st.prasyarat, TOPIK_BANK),
+    aktif,
+    hariLatihan: jumlahHariLatihan(selesai),
+    tryOut2Pada: !rencana?.tanggal_tka || rencanaRingkas(rencana.mulai, rencana.tanggal_tka) ? null : (tryOut.find((t) => t.n === 2)?.tanggal ?? perkiraanTryOut2({ hariIni, mulai: rencana.mulai, hariKe: rencana.hari_ke, selesaiHariIni: selesai.has(hariIni), tanggalTka: rencana.tanggal_tka })),
     nomorTes,
     nilaiTes,
-    prasyarat: new Map([...st.prasyarat].map(([k, v]) => [k, [...v]])),
     mulai: rencana?.mulai ?? null,
-    belumMulai: rencana?.menunggu_mulai ?? false,
+    belumMulai: rencana?.menunggu_mulai ?? true,
     tryOut1Pada: tanggalWibIso(awal.dikirim),
     tanggalTka: rencana?.tanggal_tka ?? null,
   }

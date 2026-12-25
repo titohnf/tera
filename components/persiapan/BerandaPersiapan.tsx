@@ -1,10 +1,11 @@
-import type { ButirTampil, HariPekan, RingkasanRencana } from '@/lib/persiapan-tka/data'
+import type { ButirTampil, HariPekan, RingkasanRencana } from '@/lib/persiapan-tka/tipe'
+import { tanggalLengkap } from '@/lib/persiapan-tka/tanggal'
 import { KARTU_TKA } from './gaya'
 import SimbolTopik from './SimbolTopik'
 
 /**
  * Beranda Persiapan TKA (disederhanakan 24 Des 2026): hitung mundur + sapaan, satu kartu tugas hari ini dengan
- * tombolnya, lalu pekan ini. Kartu dan warna mengikuti `./gaya` (pengecualian SiapTKA di `docs/desain-siswa.md`). Komponen server murni.
+ * tombolnya, lalu progres topik. Kartu dan warna mengikuti `./gaya` (pengecualian SiapTKA di `docs/desain-siswa.md`). Komponen server murni.
  */
 
 const LABEL = 'text-sm font-bold text-slate-600'
@@ -47,44 +48,41 @@ export function KepalaPersiapan({ r, judul, sub, tamat = false }: { r: Ringkasan
   )
 }
 
-function Lingkaran({ h }: { h: HariPekan }) {
-  const gaya =
-    h.status === 'selesai'
-      ? 'bg-green-100 text-green-800'
-      : h.status === 'istirahat'
-        ? 'bg-violet-100 text-violet-800'
-        : h.status === 'hariIni'
-          ? 'bg-tera text-white'
-          : h.status === 'lewat'
-            ? 'bg-slate-100 text-slate-500'
-            : 'border-2 border-[#b6c4d8] font-bold text-slate-500'
+const GAYA_HARI: Record<HariPekan['status'], string> = {
+  selesai: 'bg-[#d2f3ef] text-teal-tka',
+  istirahat: 'bg-violet-100 text-violet-800',
+  hariIni: 'bg-tera text-white',
+  lewat: 'bg-slate-100 text-slate-600',
+  depan: 'border-2 border-[#b6c4d8] text-slate-500',
+}
+const SEBUT_HARI: Record<HariPekan['status'], string> = { selesai: ', latihan selesai', istirahat: ', istirahat', hariIni: '', lewat: ', terlewat', depan: '' }
+
+function Lingkaran({ h, dipilih }: { h: HariPekan; dipilih: boolean }) {
   return (
-    <div className="flex flex-col items-center gap-[5px]">
-      <span className={`flex h-9 w-9 items-center justify-center rounded-full text-sm font-extrabold ${gaya}`}>{h.angka}</span>
-      <span className={`text-xs ${h.status === 'hariIni' ? 'font-extrabold text-tera' : 'font-bold text-slate-600'}`}>{h.nama}</span>
-    </div>
+    <>
+      <span className={`flex h-9 w-9 items-center justify-center rounded-full text-sm font-extrabold ${GAYA_HARI[h.status]} ${dipilih ? 'shadow-[0_0_0_2px_#fff,0_0_0_4px_#0f2344]' : ''}`}>{h.angka}</span>
+      <span className={`text-xs font-extrabold leading-4 ${h.ini ? 'text-tera' : 'text-slate-600'}`}>{h.nama}</span>
+    </>
   )
 }
 
-/** Di Beranda (`hitung`) kartu ini paling atas dan memuat hitung mundur TKA: di kanan judul, atau di bawahnya bila ada total. */
-export function KartuPekan({ r, hitung = false }: { r: RingkasanRencana; hitung?: boolean }) {
-  const mundur = hitung && r.hariLagi !== null && <HitungMundur hariLagi={r.hariLagi} polos />
-  const total = r.hariLatihan > 0
+/** Senin sampai Minggu pekan ini. Di Beranda (`hitung`) judulnya hitung mundur TKA, dan tanggalnya bisa ditekan (`onPilih`). */
+export function KartuPekan({ r, hitung = false, dipilih = null, onPilih }: { r: RingkasanRencana; hitung?: boolean; dipilih?: string | null; onPilih?: (tanggal: string) => void }) {
+  const kelas = 'flex min-w-0 flex-1 flex-col items-center gap-[7px] py-1'
   return (
-    <Kartu className="space-y-3">
-      <div className="space-y-1">
-        <div className="flex items-center justify-between gap-3">
-          <p className="text-base font-extrabold text-slate-900">Pekan ini</p>
-          {total ? <p className={LABEL}>Total {r.hariLatihan} hari latihan</p> : mundur}
-        </div>
-        {total && mundur}
+    <div className={`${KARTU_TKA} space-y-2.5 px-3.5 py-4`}>
+      <div className="px-1.5">{hitung && r.hariLagi !== null ? <HitungMundur hariLagi={r.hariLagi} polos /> : <p className="text-base font-extrabold text-slate-900">Pekan ini</p>}</div>
+      <div className="flex justify-between" role={onPilih ? 'group' : undefined} aria-label={onPilih ? 'Pilih tanggal' : undefined}>
+        {r.pekan.map((h) => {
+          const aktif = h.tanggal === dipilih
+          return onPilih ? (
+            <button key={h.tanggal} type="button" aria-pressed={h.ini ? dipilih === null : aktif} aria-label={`${tanggalLengkap(h.tanggal)}${h.ini ? ', hari ini' : ''}${SEBUT_HARI[h.status]}`} onClick={() => onPilih(h.tanggal)} className={kelas}><Lingkaran h={h} dipilih={aktif} /></button>
+          ) : (
+            <div key={h.tanggal} className={kelas}><Lingkaran h={h} dipilih={false} /></div>
+          )
+        })}
       </div>
-      <div className="flex justify-between">
-        {r.pekan.map((h) => (
-          <Lingkaran key={h.tanggal} h={h} />
-        ))}
-      </div>
-    </Kartu>
+    </div>
   )
 }
 
@@ -112,7 +110,7 @@ export function topikTugas(butir: ButirTampil[]): { id: string | null; nama: str
 
 function BarisTopik({ id, nama }: { id: string | null; nama: string }) {
   return (
-    <li className="flex min-h-[52px] items-center gap-3 rounded-xl bg-white/[0.14] px-2.5 py-2">
+    <li className="flex min-h-[52px] items-center gap-3 rounded-xl bg-white/[0.09] px-2.5 py-2">
       <SimbolTopik topikId={id} />
       <span className="min-w-0 break-words text-base font-bold leading-[21px]">{nama}</span>
     </li>
@@ -130,7 +128,7 @@ export function KartuTugas({ judul, sub, butir, sudah = 0, tombol, href }: { jud
     <div className="space-y-4 rounded-2xl bg-tera p-5 text-white">
       <div>
         <h2 className="text-2xl font-extrabold leading-[30px]">{judul}</h2>
-        <p className="mt-1 text-base">{sub}</p>
+        <p className="mt-1.5 text-base leading-6 text-[#e4eeff]">{sub}</p>
         <p className="mt-2.5 flex flex-wrap gap-2">
           <span className={PIL_KARTU}>{sudah > 0 ? `Tinggal ${butir.length} soal` : `${butir.length} soal`}</span>
           <span className={PIL_KARTU}>{menitSesi(butir.length)} menit</span>

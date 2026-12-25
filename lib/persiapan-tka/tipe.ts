@@ -90,6 +90,12 @@ export interface CekAkhirTampil {
 
 export type StatusHariPekan = 'selesai' | 'istirahat' | 'hariIni' | 'lewat' | 'depan'
 
+/** Hasil soal pada satu tanggal, urut, dan rinciannya per topik. */
+export interface HasilHari {
+  tanda: boolean[]
+  topik: { nama: string; benar: number; soal: number }[]
+}
+
 export interface HariPekan {
   /** Tanggal WIB (YYYY-MM-DD). */
   tanggal: string
@@ -98,6 +104,12 @@ export interface HariPekan {
   /** Tanggal dalam bulan, untuk lingkaran. */
   angka: number
   status: StatusHariPekan
+  /** Hari ini, apa pun statusnya. */
+  ini: boolean
+  /** Hasil latihannya; null bila tidak ada soal yang dijawab. */
+  hasil: HasilHari | null
+  /** Hari yang diisi try out, tanpa latihan. */
+  tryOut: boolean
 }
 
 export interface RingkasanRencana {
@@ -122,6 +134,8 @@ export interface RingkasanRencana {
   kemajuan: KemajuanTampil[]
   /** Semua 19 topik dengan status latihannya. */
   topik: TopikTampil[]
+  /** Id topik menurut giliran dilatihnya. */
+  urutanTopik: string[]
   /** Layar hasil untuk soal yang dijawab hari ini; null bila tidak ada yang berakhir. */
   layarHasil: LayarHasil | null
   /** Soal hari ini yang tidak masuk putaran mana pun (ulangan). */

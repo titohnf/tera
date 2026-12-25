@@ -20,7 +20,7 @@ function judulLayar(segmen: string[]): string {
     case 'mulai':
       return 'Kode peserta'
     case 'persiapan':
-      return sisa[0] === 'perjalanan' ? 'Perjalananmu' : sisa[0] === 'orang-tua' ? 'Untuk orang tua' : sisa[0] === 'bayar' ? 'Cara bayar' : NAMA_PRODUK
+      return sisa[0] === 'perjalanan' ? (sisa.length > 1 ? 'Soal yang sudah kamu kerjakan' : 'Detail Progres') : sisa[0] === 'hari' ? 'Soal yang belum tepat' : sisa[0] === 'orang-tua' ? 'Untuk orang tua' : sisa[0] === 'bayar' ? 'Cara bayar' : NAMA_PRODUK
     case 'akun':
       return 'Akun'
     case 'langganan':
@@ -69,7 +69,7 @@ export default function BilahAtas({
   }
 
   const induk =
-    params.get('dari') === 'siaptka' ? `${dasar}/persiapan` : diSoal || (sisa.length === 1 && params.get('mapel')) ? pathname : `${dasar}${sisa.length > 1 ? '/' + sisa.slice(0, -1).join('/') : ''}`
+    params.get('dari') === 'siaptka' || (sisa[0] === 'persiapan' && sisa[1] === 'hari') ? `${dasar}/persiapan` : diSoal || (sisa.length === 1 && params.get('mapel')) ? pathname : `${dasar}${sisa.length > 1 ? '/' + sisa.slice(0, -1).join('/') : ''}`
   return (
     <header className={KELAS_BILAH}>
       <div className={ISI_BILAH}>
