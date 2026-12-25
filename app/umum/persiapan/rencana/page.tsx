@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { redirect } from 'next/navigation'
 import LangkahTka from '@/components/persiapan/LangkahTka'
-import { GambarKalender, JUDUL_LANGKAH, LayarLangkah, TautanBesar, TOMBOL_TEKS } from '@/components/persiapan/LayarPenuh'
+import { GambarKalender, JUDUL_LANGKAH, LayarLangkah, TautanUtama, TOMBOL_TEKS } from '@/components/persiapan/LayarPenuh'
 import { muatKeadaan, muatPosisi } from '@/lib/persiapan-tka/data'
 import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 import { rencanaRingkas, susunFase } from '@/lib/persiapan-tka/peta'
@@ -19,7 +19,7 @@ export default async function RencanaLatihan() {
   if ((k.jenis !== 'sesi' && k.jenis !== 'menunggu_besok') || !k.ringkasan.belumMulai || !k.ringkasan.tanggalTka) redirect('/umum/persiapan')
   const r = k.ringkasan
   const tka = k.ringkasan.tanggalTka
-  const topik = (posisi?.bidang ?? []).flatMap((b) => b.topik).filter((t) => t.status === 'dilatih')
+  const topik = (posisi?.aktif ?? []).flatMap((id) => posisi?.topik.find((t) => t.topikId === id) ?? [])
   const ringkas = rencanaRingkas(r.mulai, tka)
   return (
     <LayarLangkah
@@ -30,10 +30,10 @@ export default async function RencanaLatihan() {
             {r.siswaBimbel ? (besok ? `${k.butir.length} soal, sekitar 15 menit.` : 'Kerjakan sekarang, atau nanti lewat Sora.') : `Gratis ${LAMA_TRIAL_HARI} hari. Setelah itu, lanjut kalau ${besok ? 'orang tuamu' : 'mereka'} setuju.`}
           </p>
           {besok ? (
-            <TautanBesar href="/umum/persiapan">Ke Beranda</TautanBesar>
+            <TautanUtama href="/umum/persiapan">Ke Beranda</TautanUtama>
           ) : (
             <>
-              <TautanBesar href="/umum/persiapan?mulai=1">Mulai Berlatih Sekarang</TautanBesar>
+              <TautanUtama href="/umum/persiapan?mulai=1">Mulai Berlatih Sekarang</TautanUtama>
               <Link href="/umum/persiapan" className={TOMBOL_TEKS}>Nanti Saja</Link>
             </>
           )}
@@ -46,7 +46,7 @@ export default async function RencanaLatihan() {
       <div className="mt-5 w-full rounded-3xl border-2 border-slate-200 bg-white p-5 text-left text-slate-900">
         <h2 className="mb-3 text-base">Langkah menuju TKA, {tanggalPanjang(tka)}</h2>
         <LangkahTka
-          fase={susunFase(r.mulai, tka)}
+          fase={susunFase(r.mulai, tka, posisi?.tryOut2Pada)}
           awalan={besok ? 'mulai besok' : 'mulai hari ini'}
           isi={
             topik.length > 0 && (

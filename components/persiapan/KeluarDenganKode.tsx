@@ -3,7 +3,7 @@
 import { useRef } from 'react'
 import TombolKeluar from '@/components/siswa/TombolKeluar'
 import UnduhKode from './UnduhKode'
-import { TOMBOL_BESAR } from './LayarPenuh'
+import { TOMBOL_UTAMA } from './gaya'
 
 /** Keluar dari akun berkode: kodenya satu-satunya jalan masuk lagi, jadi ditunjukkan dulu. */
 export default function KeluarDenganKode({ kode, nama }: { kode: string; nama: string }) {
@@ -23,7 +23,7 @@ export default function KeluarDenganKode({ kode, nama }: { kode: string; nama: s
           <h2 id="judul-keluar" className="text-[1.375rem] leading-tight text-slate-900">Sudah simpan kodemu?</h2>
           <p className="mb-4 mt-1.5 text-base text-slate-700">Kamu perlu kode ini untuk masuk lagi.</p>
           <p className="mb-4 rounded-2xl bg-blue-50 p-3.5 text-3xl font-extrabold tracking-[5px] text-tera-tua">{kode}</p>
-          <UnduhKode kode={kode} nama={nama} className={TOMBOL_BESAR}>Unduh Kode</UnduhKode>
+          <UnduhKode kode={kode} nama={nama} className={TOMBOL_UTAMA}>Unduh Kode</UnduhKode>
           <TombolKeluar className="mt-3 min-h-12 w-full text-base font-extrabold text-red-700 disabled:opacity-60">Ya, Keluar</TombolKeluar>
           <button type="button" onClick={() => lembar.current?.close()} className="min-h-11 w-full text-base font-extrabold text-tera-tua underline underline-offset-4">Tidak Jadi</button>
         </div>

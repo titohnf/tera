@@ -115,6 +115,15 @@ export function menujuKategori(nilai: number): string {
   return b ? `${b[0] - nilai} poin lagi menuju ${b[1]}` : 'Kategori Istimewa'
 }
 
+/** Titik grafik nilai: yang sudah dikerjakan, dan yang masih akan datang. Rencana ringkas tidak punya Try Out 2. */
+export function titikTryOut(tryOut: readonly { n: number; nama: string; nilai: number }[], m: { ringkas: boolean; lewat: boolean }): { n: number; nama: string; nilai: number | null }[] {
+  return [1, 2, 3].flatMap((n) => {
+    const t = tryOut.find((x) => x.n === n)
+    if (!t && (m.lewat || (m.ringkas && n === 2))) return []
+    return [{ n, nama: t?.nama ?? (n === 3 && m.ringkas ? 'Try out terakhir' : `Try Out ${n}`), nilai: t?.nilai ?? null }]
+  })
+}
+
 /** Beda nilai yang masih disebut sama. */
 export const BATAS_BERUBAH = 3
 export const arahNilai = (awal: number, kini: number): 'naik' | 'tetap' | 'turun' => (kini - awal >= BATAS_BERUBAH ? 'naik' : awal - kini >= BATAS_BERUBAH ? 'turun' : 'tetap')

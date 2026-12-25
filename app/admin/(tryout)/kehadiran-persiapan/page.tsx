@@ -17,7 +17,6 @@ interface Baris {
   selesaiDuaMinggu: number
   persenIsi: number
   hariTakMengerjakan: number
-  menit: number | null
 }
 
 /**
@@ -36,24 +35,12 @@ export default async function KehadiranPersiapan() {
   const rencana = (rc ?? []) as unknown as { id: string; learner_id: string; status: string; hari_ke: number; mulai: string; learner: { name: string } | { name: string }[] | null }[]
   const ids = rencana.map((r) => r.id)
   const { data: ss } = ids.length
-    ? await admin.from('tka_sesi_harian').select('id,rencana_id,selesai_pada').in('rencana_id', ids).not('selesai_pada', 'is', null)
+    ? await admin.from('tka_sesi_harian').select('rencana_id,selesai_pada').in('rencana_id', ids).not('selesai_pada', 'is', null)
     : { data: [] }
   const sesi = new Map<string, string[]>()
   for (const s of (ss ?? []) as { rencana_id: string; selesai_pada: string }[]) sesi.set(s.rencana_id, [...(sesi.get(s.rencana_id) ?? []), hariWib(s.selesai_pada)])
 
   const hariIni = hariWib(new Date().toISOString())
-  // Lama pengerjaan (jawaban pertama sampai terakhir) sesi 14 hari terakhir: sesi yang selesai terlalu cepat bisa berarti asal klik.
-  const sesiBaru = ((ss ?? []) as { id: string; rencana_id: string; selesai_pada: string }[]).filter((s) => selisihHari(hariWib(s.selesai_pada), hariIni) < 14)
-  const waktu = new Map<string, number[]>()
-  for (let dari = 0; sesiBaru.length > 0; dari += 1000) {
-    const { data: jj } = await admin.from('tka_jawaban').select('sesi_id,butir_id,dijawab_pada').in('sesi_id', sesiBaru.map((s) => s.id)).order('sesi_id').order('butir_id').range(dari, dari + 999)
-    for (const j of (jj ?? []) as { sesi_id: string; dijawab_pada: string }[]) waktu.set(j.sesi_id, [...(waktu.get(j.sesi_id) ?? []), Date.parse(j.dijawab_pada)])
-    if ((jj ?? []).length < 1000) break
-  }
-  const menitTengah = (rencanaId: string): number | null => {
-    const m = sesiBaru.filter((s) => s.rencana_id === rencanaId).map((s) => waktu.get(s.id) ?? []).filter((w) => w.length >= 2).map((w) => (Math.max(...w) - Math.min(...w)) / 60000).sort((a, b) => a - b)
-    return m.length > 0 ? Math.round(m[Math.floor((m.length - 1) / 2)]) : null
-  }
   const baris: Baris[] = rencana
     .map((r) => {
       const hari = sesi.get(r.id) ?? []
@@ -68,7 +55,6 @@ export default async function KehadiranPersiapan() {
         selesaiTerakhir: terakhir,
         selesaiDuaMinggu: hari.filter((h) => selisihHari(h, hariIni) < 14).length,
         persenIsi: Math.min(100, Math.round((new Set(hari).size / lama) * 100)),
-        menit: menitTengah(r.id),
         hariTakMengerjakan: terakhir ? selisihHari(terakhir, hariIni) : lama,
       }
     })
@@ -93,7 +79,6 @@ export default async function KehadiranPersiapan() {
                 <th className="px-4 py-2">Terakhir selesai</th>
                 <th className="px-4 py-2">Sesi 14 hari</th>
                 <th className="px-4 py-2">Hari terisi</th>
-                <th className="px-4 py-2">Menit per sesi</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-100">
@@ -109,7 +94,6 @@ export default async function KehadiranPersiapan() {
                     </td>
                     <td className="px-4 py-2 text-gray-700">{b.selesaiDuaMinggu}</td>
                     <td className="px-4 py-2 text-gray-700">{b.persenIsi}%</td>
-                    <td className={`px-4 py-2 ${b.menit !== null && b.menit < 4 ? 'font-semibold text-amber-800' : 'text-gray-700'}`}>{b.menit === null ? '-' : b.menit < 4 ? `${b.menit} (terlalu cepat?)` : b.menit}</td>
                   </tr>
                 )
               })}

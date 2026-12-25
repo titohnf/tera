@@ -1,4 +1,5 @@
-import { GambarKunci, JUDUL_LANGKAH, Konfeti, LayarLangkah, TOMBOL_BESAR } from '@/components/persiapan/LayarPenuh'
+import { GambarKunci, JUDUL_LANGKAH, Konfeti, LayarLangkah } from '@/components/persiapan/LayarPenuh'
+import { TOMBOL_UTAMA } from '@/components/persiapan/gaya'
 import TombolSalin from '@/components/persiapan/TombolSalin'
 import UnduhKode from '@/components/persiapan/UnduhKode'
 import { ALAMAT_PRODUK, NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
@@ -15,7 +16,7 @@ export default async function KodeMasuk() {
     <LayarLangkah
       dasar={
         <>
-          <UnduhKode kode={kode} nama={namaPendek} lanjut="/umum/mulai/giliran" className={TOMBOL_BESAR}>Unduh Kode Dan Lanjut</UnduhKode>
+          <UnduhKode kode={kode} nama={namaPendek} lanjut="/umum/persiapan/mulai-tryout" className={TOMBOL_UTAMA}>Unduh Kode Dan Lanjut</UnduhKode>
           <p className="mb-1 mt-4 text-base text-slate-600">Kode ini juga ada di menu Profil.</p>
         </>
       }

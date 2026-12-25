@@ -1,6 +1,6 @@
 'use client'
 
-import { KARTU_TKA } from '@/components/persiapan/gaya'
+import { KARTU_TKA, TOMBOL_UTAMA } from '@/components/persiapan/gaya'
 import { tautanWaAdmin } from '@/lib/kontak'
 
 /** Muat ulang penuh, bukan `reset`: data halaman berasal dari server, dan tab lama sesudah pembaruan aplikasi juga tertolong. */
@@ -9,7 +9,7 @@ export default function GalatPersiapan() {
     <div className={`${KARTU_TKA} space-y-3.5 p-5`}>
       <p className="text-xl font-extrabold leading-tight text-slate-900">Latihan hari ini belum bisa dibuka</p>
       <p className="text-sm leading-relaxed text-slate-700">Jawabanmu yang sudah masuk aman. Coba lagi sebentar lagi.</p>
-      <button type="button" onClick={() => window.location.reload()} className="w-full tebing rounded-xl bg-tera px-4 py-3 text-base font-extrabold text-white">
+      <button type="button" onClick={() => window.location.reload()} className={TOMBOL_UTAMA}>
         Coba Lagi
       </button>
       <p className="text-center text-base text-slate-700">

@@ -39,7 +39,7 @@ export interface Manfaat {
 
 /** Isi segmen selama belum ada cerita asli. Bukan kutipan siapa pun; tiap kalimat harus benar di aplikasi. */
 export const MANFAAT: readonly Manfaat[] = [
-  { ikon: 'topik', judul: 'Tahu apa yang perlu dibantu', isi: 'Hasil try out menunjukkan topik yang sudah kuat dan yang masih lemah, jadi Anda tahu harus mulai dari mana.', warna: '#cfe0fb' },
+  { ikon: 'topik', judul: 'Tahu apa yang perlu dibantu', isi: 'Hasil try out menunjukkan topik yang sudah benar dan yang perlu dilatih, jadi Anda tahu harus mulai dari mana.', warna: '#cfe0fb' },
   { ikon: 'waktu', judul: 'Tidak perlu menyusun latihan', isi: 'Soal setiap latihan sudah dipilihkan sesuai kemampuan anak. Anda cukup mengingatkan dan menemani.', warna: '#ffe6bf' },
   { ikon: 'pembahasan', judul: 'Anak bisa belajar sendiri', isi: 'Setelah menjawab, anak langsung bisa membaca pembahasannya, juga saat Anda belum pulang kerja.', warna: '#cdebe4' },
   { ikon: 'laporan', judul: 'Kemajuannya bisa dipantau', isi: 'Di halaman khusus orang tua, Anda bisa melihat hasil try out, topik yang sedang dilatih, dan contoh soalnya.', warna: '#cfe0fb' },

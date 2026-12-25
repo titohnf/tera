@@ -1,6 +1,5 @@
 'use client'
 
-import { useRouter } from 'next/navigation'
 import { useState } from 'react'
 import { ALAMAT_PRODUK, NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 
@@ -52,13 +51,13 @@ export async function unduhKode(kode: string, nama: string): Promise<void> {
 
 /** Menyimpan gambar kode, lalu (bila `lanjut` diisi) pindah ke langkah berikutnya. Unduhan yang gagal tidak menahan anak. */
 export default function UnduhKode({ kode, nama, lanjut, className, children }: { kode: string; nama: string; lanjut?: string; className: string; children: React.ReactNode }) {
-  const router = useRouter()
   const [sibuk, setSibuk] = useState(false)
   async function tekan() {
     if (sibuk) return
     setSibuk(true)
     await unduhKode(kode, nama).catch(() => {})
-    if (lanjut) router.push(lanjut)
+    // Muat penuh: tujuannya aplikasi try out, di luar router ini.
+    if (lanjut) window.location.assign(lanjut)
     else setSibuk(false)
   }
   return (

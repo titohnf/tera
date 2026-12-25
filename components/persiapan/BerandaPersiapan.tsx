@@ -71,7 +71,9 @@ export function KartuPekan({ r, hitung = false, dipilih = null, onPilih }: { r: 
   const kelas = 'flex min-w-0 flex-1 flex-col items-center gap-[7px] py-1'
   return (
     <div className={`${KARTU_TKA} space-y-2.5 px-3.5 py-4`}>
-      <div className="px-1.5">{hitung && r.hariLagi !== null ? <HitungMundur hariLagi={r.hariLagi} polos /> : <p className="text-base font-extrabold text-slate-900">Pekan ini</p>}</div>
+      <div className="px-1.5">{hitung && r.hariLagi !== null ? <HitungMundur hariLagi={r.hariLagi} polos /> : (
+        <p className="flex items-baseline justify-between gap-3 text-slate-900"><span className="text-base font-extrabold">Pekan ini</span><span className="text-sm font-extrabold text-slate-600">Total {r.hariLatihan} hari latihan</span></p>
+      )}</div>
       <div className="flex justify-between" role={onPilih ? 'group' : undefined} aria-label={onPilih ? 'Pilih tanggal' : undefined}>
         {r.pekan.map((h) => {
           const aktif = h.tanggal === dipilih

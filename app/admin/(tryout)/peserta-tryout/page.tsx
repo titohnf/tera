@@ -95,7 +95,7 @@ export default async function PesertaTryOutPage() {
         const macet = perluDibantu(h.r.topik, hariIni)
         if (macet.length > 0) bantu.set(p.id, macet)
         const contoh = { bisa: h.contoh.bisa?.topik ?? null, belum: h.contoh.belum?.topik ?? null }
-        const topik = h.r.topikLemah.map((t) => t.nama)
+        const topik = h.r.topikAktif
         if (h.r.trialSampai || h.r.belumMulai || h.r.siswaBimbel) {
           const posisi = await muatPosisi(h.kode)
           const pesan = susunPesanTrial({ nama: h.nama, namaWali: p.nama_wali, kode: h.kode, alamatMasuk: ALAMAT_PRODUK, dibuat: h.dibuat, mulai: h.r.mulai, sampai: h.r.trialSampai, tanggalTka: h.r.tanggalTka, nilaiTryout: posisi?.nilaiAwal ?? null, topik, sesi: h.r.hariLatihan, soal: h.r.soalDikerjakan, contoh, siswaBimbel: h.r.siswaBimbel, berhentiBimbel: h.berhentiBimbel })

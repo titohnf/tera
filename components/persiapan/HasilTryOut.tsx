@@ -90,17 +90,17 @@ export function KartuHasil({ t, semua, h, nama, href }: { t: TryOutSelesai; semu
 }
 
 /** Try out sebagai pemeriksa: apakah topik yang lulus di latihan juga benar di sini. `masihDiulang`: soalnya memang akan muncul lagi. */
-export function KartuLulusDiTryOut({ t, nama, masihDiulang }: { t: TryOutSelesai; nama: Nama; masihDiulang: boolean }) {
+export function KartuLulusDiTryOut({ t, nama, masihDiulang, anak }: { t: TryOutSelesai; nama: Nama; masihDiulang: boolean; /** Nama anak, bila yang membaca orang tuanya. */ anak?: string }) {
   if (!t.lulus) return null
   return (
     <section className={`${KARTU_TKA} p-5`}>
       <h2 className={JUDUL_KARTU}>Topik yang sudah lulus, di {namaDiKalimat(t.nama)}</h2>
-      <p className="mt-3.5 text-base leading-6 text-slate-800">Kamu <strong className="font-extrabold">benar {t.lulus.benar}</strong> dari {t.lulus.soal} soal.</p>
+      <p className="mt-3.5 text-base leading-6 text-slate-800">{anak ?? 'Kamu'} <strong className="font-extrabold">benar {t.lulus.benar}</strong> dari {t.lulus.soal} soal.</p>
       {t.lulus.cekLagi.length > 0 && (
         <>
           <h3 className="mt-3 text-base leading-6 text-slate-900">Perlu dicek lagi</h3>
           <ul className="mt-1 list-disc space-y-1 pl-[18px] text-base leading-6 text-slate-700">{t.lulus.cekLagi.map((x) => <li key={x.topikId}>{nama(x.topikId)}: benar {x.benar} dari {x.soal} soal</li>)}</ul>
-          {masihDiulang && <p className="mt-2 text-sm leading-[22px] text-slate-600">Soal topik ini akan muncul lagi di latihanmu.</p>}
+          {masihDiulang && <p className="mt-2 text-sm leading-[22px] text-slate-600">Soal topik ini akan muncul lagi di {anak ? 'latihannya' : 'latihanmu'}.</p>}
         </>
       )}
     </section>

@@ -13,13 +13,13 @@ export interface TitikNilai {
 }
 
 /** Nilai Try Out 1, 2, dan 3 sebagai garis. Angkanya selalu tertulis; nama di bawahnya membuka layar hasil. */
-export default function GrafikNilai({ titik, catatan = [] }: { titik: TitikNilai[]; /** Di bawah garis: "13 poin lagi menuju Baik", lalu keterangan biasa. */ catatan?: string[] }) {
+export default function GrafikNilai({ judul = 'Nilai try out', titik, catatan = [] }: { judul?: string; titik: TitikNilai[]; /** Di bawah garis: "13 poin lagi menuju Baik", lalu keterangan biasa. */ catatan?: string[] }) {
   const lebar = 310 / titik.length
   const isi = titik.flatMap((t, i) => (t.nilai === null ? [] : [{ ...t, nilai: t.nilai, x: lebar * (i + 0.5), y: Y(t.nilai) }]))
   return (
     <section className={`${KARTU_TKA} px-5 pt-5 ${catatan.length > 0 ? 'pb-2' : 'pb-3'}`}>
       <h2 className={`${JUDUL_KARTU} flex items-baseline justify-between gap-3`}>
-        <span>Nilai try out</span>
+        <span>{judul}</span>
         <span className="text-sm font-normal text-slate-600">dari 100</span>
       </h2>
       <svg role="img" aria-label={`Grafik garis nilai try out dari 100. ${isi.map((t) => `${t.nama}: ${t.nilai}`).join(', ')}.`} viewBox="0 12 310 144" className="mt-3 block h-auto w-full">

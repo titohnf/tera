@@ -1,4 +1,46 @@
 /* eslint-disable @next/next/no-img-element -- gambar kecil yang sudah diperkecil sendiri (public/tka) */
+const Centang = () => (
+  <svg aria-hidden="true" width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M4 10.5l4 4 8-9" />
+  </svg>
+)
+
+const Atas = ({ judul }: { judul: string }) => (
+  <div className="n-atas">
+    <div>
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6a7282" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="m15 6-6 6 6 6" />
+      </svg>
+      <b>{judul}</b>
+    </div>
+  </div>
+)
+
+const EmpatStatus = () => (
+  <div className="n-empat">
+    {([[16, 'Belum mulai'], [3, 'Sedang dilatih'], [0, 'Lulus latihan'], [0, 'Sudah kuat']] as const).map(([n, nama]) => (
+      <span key={nama} data-kini={nama === 'Sedang dilatih' || undefined}><b>{n}</b>{nama}</span>
+    ))}
+  </div>
+)
+
+/** Topik yang sedang dilatih dengan bar putarannya: hijau benar, merah belum tepat, abu-abu belum dikerjakan. */
+const TigaTopik = ({ panah = false }: { panah?: boolean }) => (
+  <>
+    {([['Kelipatan dan faktor', 3, 0], ['Operasi hitung bilangan cacah', 2, 0], ['Membandingkan dan mengurutkan pecahan', 1, 2]] as const).map(([nama, benar, salah]) => (
+      <div key={nama} className="n-putaran">
+        <b>{nama}{panah && <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#62748e" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M7.5 5l5 5-5 5" /></svg>}</b>
+        <span><span>Putaran 1</span><span><b>{benar} benar</b> dari {benar + salah} soal</span></span>
+        <div>
+          <i style={{ flex: benar, background: '#00786f' }} />
+          {salah > 0 && <i style={{ flex: salah, background: '#ef6b6b' }} />}
+          <i style={{ flex: 10 - benar - salah, background: '#dbe3ec' }} />
+        </div>
+      </div>
+    ))}
+  </>
+)
+
 /** Peragaan tablet empat langkah. Markup saja; yang menggerakkannya `gerak-peragaan.ts`. Isinya meniru layar anak yang sebenarnya. */
 export default function Peragaan() {
   return (
@@ -14,7 +56,7 @@ export default function Peragaan() {
                 <span>tka.bimbeltera.com</span>
               </div>
               <div className="f-rel">
-                <div className="f-layar" role="img" aria-label="Peragaan layar aplikasi: anak menjawab soal try out, mengirim jawaban, lalu melihat topik yang sudah dikuasai dan yang akan dikuatkan" data-s="14">
+                <div className="f-layar" role="img" aria-label="Peragaan layar aplikasi: anak menjawab soal try out, mengirim jawaban, lalu melihat topik yang sudah benar dan yang akan dilatih" data-s="14">
                   <div className="n-hal" data-d="0" data-k="7">
                     <div className="n-gulir" data-y="1:soal">
                       <div className="n-biru">
@@ -114,15 +156,8 @@ export default function Peragaan() {
                     </div>
                   </div>
                   <div className="n-hal" data-d="13" data-on="">
-                    <div className="n-gulir" data-y="14:kuatkan">
-                      <div className="n-atas">
-                        <div>
-                          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6a7282" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                            <path d="m15 6-6 6 6 6" />
-                          </svg>
-                          <b>SiapTKA</b>
-                        </div>
-                      </div>
+                    <div className="n-gulir" data-y="14:latihan">
+                      <Atas judul="SiapTKA" />
                       <div className="n-isi">
                         <div className="n-kepala">
                           <img loading="lazy" src="/tka/memo.webp" alt="" style={{ width: '56px', height: '56px' }} />
@@ -134,17 +169,17 @@ export default function Peragaan() {
                         <div className="n-kartu">
                           <div className="n-kepala" style={{ marginBottom: '12px' }}>
                             <img loading="lazy" src="/tka/star.webp" alt="" style={{ width: '36px', height: '36px' }} />
-                            <b>5 topik sudah kamu kuasai</b>
+                            <b>5 topik sudah benar di try out</b>
                           </div>
                           <ul className="n-cek">
                             <li>Menghitung lama waktu</li>
                             <li>Pecahan sebagai bagian dari benda utuh</li>
-                            <li>Luas permukaan dan volume kubus atau balok</li>
+                            <li>Menghitung besar sudut</li>
                           </ul>
                           <p className="n-lain">dan 2 topik lain</p>
                         </div>
-                        <div className="n-kartu" data-ke="kuatkan">
-                          <b>Yang akan kita kuatkan bersama</b>
+                        <div className="n-kartu" data-ke="latihan">
+                          <b>Yang akan kita latih bersama</b>
                           <ul className="n-titik">
                             <li>Kelipatan dan faktor</li>
                             <li>Membandingkan dan mengurutkan pecahan</li>
@@ -157,17 +192,10 @@ export default function Peragaan() {
                   </div>
                   <span className="f-sentuh" />
                 </div>
-                <div className="f-layar" role="img" aria-label="Peragaan layar aplikasi: beranda latihan dibuka, lalu halaman perjalanan menampilkan topik yang dilatih dan langkah menuju TKA" data-s="7">
+                <div className="f-layar" role="img" aria-label="Peragaan layar aplikasi: beranda latihan dibuka, lalu halaman Detail Progres menampilkan topik yang dilatih dan langkah menuju TKA" data-s="7">
                   <div className="n-hal" data-d="0" data-k="5">
                     <div className="n-gulir" data-y="2:kemajuan">
-                      <div className="n-atas">
-                        <div>
-                          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6a7282" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                            <path d="m15 6-6 6 6 6" />
-                          </svg>
-                          <b>SiapTKA</b>
-                        </div>
-                      </div>
+                      <Atas judul="SiapTKA" />
                       <div className="n-isi">
                         <p className="n-hitung">
                           <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
@@ -176,9 +204,12 @@ export default function Peragaan() {
                           </svg>
                           <span><b>97 hari lagi</b> menuju TKA</span>
                         </p>
-                        <div className="n-sapa">
-                          <b className="n-j24">Siap latihan hari ini?</b>
-                          <p>Soalnya dipilih dari topik yang paling perlu kamu kuatkan.</p>
+                        <div className="n-kepala">
+                          <img loading="lazy" src="/tka/memo.webp" alt="" style={{ width: '52px', height: '52px' }} />
+                          <div>
+                            <b className="n-j20">Siap latihan hari ini?</b>
+                            <p>Soalnya dipilih dari topik yang perlu kamu latih.</p>
+                          </div>
                         </div>
                         <div className="n-kartu n-birumuda" data-ke="hariini">
                           <b className="n-j24">Latihan hari ini</b>
@@ -188,103 +219,45 @@ export default function Peragaan() {
                             <li>Membandingkan dan mengurutkan pecahan</li>
                             <li>Operasi hitung bilangan cacah</li>
                           </ul>
-                          <div className="n-tombol n-putih">Mulai latihan</div>
+                          <div className="n-tombol n-putih">Mulai Latihan</div>
                         </div>
                         <div className="n-kartu" data-ke="kemajuan">
-                          <b>Kemajuanmu</b>
-                          <div className="n-dua">
-                            <span><b>5</b>soal dijawab benar</span>
-                            <span><b>5</b>dari 19 topik sudah kuat</span>
-                          </div>
-                          <div className="n-tombol n-tepi" data-sasar="perjalanan">Lihat perjalananmu</div>
+                          <b className="n-judul">Progres topik</b>
+                          <EmpatStatus />
+                          <div className="n-tombol n-tepi" data-sasar="perjalanan">Lihat Detail Progres</div>
                         </div>
                       </div>
                     </div>
                   </div>
                   <div className="n-hal" data-d="5" data-on="">
                     <div className="n-gulir" data-y="6:latih|7:langkah">
-                      <div className="n-atas">
-                        <div>
-                          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6a7282" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                            <path d="m15 6-6 6 6 6" />
-                          </svg>
-                          <b>Perjalananmu</b>
-                        </div>
-                      </div>
+                      <Atas judul="Detail Progres" />
                       <div className="n-isi">
                         <div className="n-kartu">
-                          <b className="n-abu">Nilai Try Out 1</b>
-                          <div className="n-nilai">
-                            <b>49<small> dari 100</small></b>
-                            <span>6 poin lagi menuju Memadai</span>
-                          </div>
-                          <div className="n-garis" style={{ margin: '12px 0' }}>
-                            <i style={{ width: '49%', background: '#0060f0' }} />
-                          </div>
-                          <p>Angka ini berubah sesudah Try Out 2. Kemajuan harianmu ada di bawah.</p>
+                          <b className="n-antara"><span>Total hari latihan</span><span>1 hari</span></b>
+                        </div>
+                        <div className="n-kartu">
+                          <b className="n-judul"><span>Nilai try out</span><small>dari 100</small></b>
+                          <svg aria-hidden="true" viewBox="0 12 310 144" style={{ display: 'block', width: '100%', height: 'auto', marginTop: '12px' }}>
+                            <line x1="0" y1="150" x2="310" y2="150" stroke="#cbd5e1" strokeWidth="1.5" />
+                            {([[78.5, 'Memadai 55'], [59, 'Baik 70'], [39.5, 'Istimewa 85']] as const).map(([y, nama]) => (
+                              <g key={nama}>
+                                <line x1="0" y1={y} x2="310" y2={y} stroke="#cbd5e1" strokeDasharray="4 4" />
+                                <text x="0" y={y - 5} fill="#45556c" fontSize="12">{nama}</text>
+                              </g>
+                            ))}
+                            <circle cx="52" cy="86.3" r="7" fill="#0060f0" stroke="#fff" strokeWidth="2" />
+                            <text x="52" y="116.3" textAnchor="middle" fill="#0048b8" fontSize="24" fontWeight="800">49</text>
+                          </svg>
+                          <div className="n-to"><b>Try Out 1</b><span>Try Out 2</span><span>Try Out 3</span></div>
+                          <p style={{ paddingTop: '12px', borderTop: '1px solid #e2e8f0', fontWeight: '700' }}>6 poin lagi menuju Memadai</p>
                         </div>
                         <div className="n-kartu" data-ke="latih">
-                          <b>Sedang kamu latih</b>
-                          <div className="n-topik">
-                            <b>Kelipatan dan faktor</b>
-                            <div>
-                              <span className="n-lima">
-                                <i className="n-ya">
-                                  <svg aria-hidden="true" width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
-                                    <path d="M4 10.5l4 4 8-9" />
-                                  </svg>
-                                </i>
-                                <i className="n-tdk" />
-                                <i className="n-ya">
-                                  <svg aria-hidden="true" width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
-                                    <path d="M4 10.5l4 4 8-9" />
-                                  </svg>
-                                </i>
-                                <i />
-                                <i />
-                              </span>
-                              <span>2 dari 3 soal pertama benar</span>
-                            </div>
-                          </div>
-                          <div className="n-topik">
-                            <b>Membandingkan dan mengurutkan pecahan</b>
-                            <div>
-                              <span className="n-lima">
-                                <i className="n-tdk" />
-                                <i className="n-ya">
-                                  <svg aria-hidden="true" width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
-                                    <path d="M4 10.5l4 4 8-9" />
-                                  </svg>
-                                </i>
-                                <i />
-                                <i />
-                                <i />
-                              </span>
-                              <span>1 dari 2 soal pertama benar</span>
-                            </div>
-                          </div>
-                          <div className="n-topik">
-                            <b>Operasi hitung bilangan cacah</b>
-                            <div>
-                              <span className="n-lima">
-                                <i className="n-ya">
-                                  <svg aria-hidden="true" width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
-                                    <path d="M4 10.5l4 4 8-9" />
-                                  </svg>
-                                </i>
-                                <i className="n-ya">
-                                  <svg aria-hidden="true" width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
-                                    <path d="M4 10.5l4 4 8-9" />
-                                  </svg>
-                                </i>
-                                <i />
-                                <i />
-                                <i />
-                              </span>
-                              <span>2 dari 2 soal pertama benar</span>
-                            </div>
-                          </div>
-                          <p>Topik menjadi kuat saat 4 dari 5 soal terakhirnya benar.</p>
+                          <b className="n-judul">Progres topik</b>
+                          <EmpatStatus />
+                          <span className="n-pisah">Topik yang sedang dilatih</span>
+                          <TigaTopik panah />
+                          <p>1 putaran = 10 soal. Target lulus: 8 soal benar.</p>
                         </div>
                         <div className="n-kartu" data-ke="langkah">
                           <b>Langkah menuju TKA, 5 Apr</b>
@@ -308,7 +281,7 @@ export default function Peragaan() {
                               <div>
                                 <b>Membuka topik lanjutan</b>
                                 <span>11 Jan – 24 Jan</span>
-                                <em>Try Out 2, 24 Jan</em>
+                                <em>Try Out 2, sekitar 24 Jan</em>
                               </div>
                             </div>
                             <div className="n-tahap">
@@ -338,33 +311,29 @@ export default function Peragaan() {
                   </div>
                   <span className="f-sentuh" />
                 </div>
-                <div className="f-layar" role="img" aria-label="Peragaan layar aplikasi: satu soal latihan dijawab, diperiksa, dibahas, lalu muncul hasil latihan dan kemajuan tiap topik" data-s="8">
+                <div className="f-layar" role="img" aria-label="Peragaan layar aplikasi: satu soal latihan dijawab, diperiksa, dibahas, lalu muncul hasil latihan tiap topik" data-s="8">
                   <div className="n-hal" data-d="0" data-k="11" data-on="">
                     <div className="n-gulir" data-y="1:tanya|8:bahas">
-                      <div className="n-atas">
-                        <div>
-                          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6a7282" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                            <path d="m15 6-6 6 6 6" />
-                          </svg>
-                          <b>Latihan hari ini</b>
-                        </div>
-                      </div>
+                      <Atas judul="Latihan hari ini" />
                       <div className="n-isi">
-                        <div className="n-antara n-abu">
-                          <b>Pemanasan</b>
-                          <b>Soal 3 dari 8</b>
-                        </div>
-                        <div className="n-garis">
-                          <i style={{ width: '25%' }} />
-                          <i className="n-naik" style={{ width: '37.5%' }} data-d="7" data-on="" />
+                        <b style={{ display: 'block', lineHeight: '24px' }}>No. 3 Kelipatan dan faktor</b>
+                        <div className="n-kotak">
+                          <i className="n-ya"><Centang /></i>
+                          <i className="n-ya"><Centang /></i>
+                          <i className="n-kini"><i className="n-ya" data-d="7" data-on=""><Centang /></i></i>
+                          <i /><i /><i /><i /><i />
                         </div>
                         <div className="n-kartu">
-                          <b className="n-abu">Kelipatan dan faktor</b>
-                          <p className="n-tanya" data-ke="tanya">Manakah dari bilangan berikut yang merupakan kelipatan 5?</p>
-                          <div className="n-pil"><i />22</div>
-                          <div className="n-pil" data-sasar="opsi"><i />20<div className="n-pil n-dipilih" data-d="4" data-on=""><i><svg aria-hidden="true" width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round"><path d="M4 10.5l4 4 8-9" /></svg></i>20</div><div className="n-pil n-benar" data-d="7" data-on=""><i><svg aria-hidden="true" width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round"><path d="M4 10.5l4 4 8-9" /></svg></i>20<span>✓ Benar</span></div></div>
-                          <div className="n-pil"><i />13</div>
-                          <div className="n-pil"><i />17</div>
+                          <p className="n-tanya" data-ke="tanya" style={{ marginTop: '0' }}>Manakah dari bilangan berikut yang merupakan kelipatan 5?</p>
+                          <div className="n-radio"><i /><span>22</span></div>
+                          <div className="n-radio" data-sasar="opsi">
+                            <i />
+                            <i className="n-dot" data-d="4" data-on="" />
+                            <span>20</span>
+                            <b data-d="7" data-on="" style={{ color: '#016630', fontSize: '14px' }}>✓ Jawaban benar</b>
+                          </div>
+                          <div className="n-radio"><i /><span>13</span></div>
+                          <div className="n-radio"><i /><span>17</span></div>
                         </div>
                         <div data-ke="bahas" data-d="7" data-on="">
                           <div className="n-kartu">
@@ -387,155 +356,77 @@ export default function Peragaan() {
                   </div>
                   <div className="n-hal" data-d="11">
                     <div className="n-gulir" data-y="12:topik">
-                      <div className="n-atas">
-                        <div>
-                          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6a7282" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                            <path d="m15 6-6 6 6 6" />
-                          </svg>
-                          <b>Latihan hari ini</b>
-                        </div>
-                      </div>
+                      <Atas judul="Latihan hari ini" />
                       <div className="n-isi">
                         <div className="n-kartu n-tengah">
                           <img loading="lazy" src="/tka/star.webp" alt="" style={{ width: '80px', height: '80px' }} />
                           <b className="n-j24">Hebat, latihanmu selesai!</b>
-                          <p>Sebagian besar soalnya sudah kamu kuasai.</p>
+                          <p>Sebagian besar jawabanmu tepat.</p>
                           <b className="n-j20">6 dari 8 soal benar</b>
                         </div>
                         <div className="n-kartu" data-ke="topik">
-                          <b>Topik yang sedang kamu latih</b>
-                          <div className="n-topik">
-                            <b>Kelipatan dan faktor</b>
-                            <div>
-                              <span className="n-lima">
-                                <i className="n-tdk" />
-                                <i className="n-tdk" />
-                                <i className="n-ya">
-                                  <svg aria-hidden="true" width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
-                                    <path d="M4 10.5l4 4 8-9" />
-                                  </svg>
-                                </i>
-                                <i className="n-ya">
-                                  <svg aria-hidden="true" width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
-                                    <path d="M4 10.5l4 4 8-9" />
-                                  </svg>
-                                </i>
-                                <i className="n-ya">
-                                  <svg aria-hidden="true" width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
-                                    <path d="M4 10.5l4 4 8-9" />
-                                  </svg>
-                                </i>
-                              </span>
-                              <span>3 dari 5 soal terakhir benar</span>
-                            </div>
-                          </div>
-                          <div className="n-topik">
-                            <b>Membandingkan dan mengurutkan pecahan</b>
-                            <div>
-                              <span className="n-lima">
-                                <i className="n-tdk" />
-                                <i className="n-ya">
-                                  <svg aria-hidden="true" width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
-                                    <path d="M4 10.5l4 4 8-9" />
-                                  </svg>
-                                </i>
-                                <i className="n-tdk" />
-                                <i className="n-ya">
-                                  <svg aria-hidden="true" width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
-                                    <path d="M4 10.5l4 4 8-9" />
-                                  </svg>
-                                </i>
-                                <i />
-                              </span>
-                              <span>2 dari 4 soal pertama benar</span>
-                            </div>
-                          </div>
-                          <div className="n-topik">
-                            <b>Operasi hitung bilangan cacah</b>
-                            <div>
-                              <span className="n-lima">
-                                <i className="n-ya">
-                                  <svg aria-hidden="true" width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
-                                    <path d="M4 10.5l4 4 8-9" />
-                                  </svg>
-                                </i>
-                                <i className="n-ya">
-                                  <svg aria-hidden="true" width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
-                                    <path d="M4 10.5l4 4 8-9" />
-                                  </svg>
-                                </i>
-                                <i className="n-tdk" />
-                                <i className="n-ya">
-                                  <svg aria-hidden="true" width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
-                                    <path d="M4 10.5l4 4 8-9" />
-                                  </svg>
-                                </i>
-                                <i />
-                              </span>
-                              <span>3 dari 4 soal pertama benar</span>
-                            </div>
-                          </div>
-                          <p>Topik menjadi kuat saat 4 dari 5 soal terakhirnya benar. Topik yang belum tepat akan muncul lagi dengan soal baru.</p>
+                          <b className="n-judul">Latihanmu tadi</b>
+                          <TigaTopik />
+                          <p>1 putaran = 10 soal. Target lulus: 8 soal benar.</p>
                         </div>
                       </div>
                     </div>
                   </div>
                   <span className="f-sentuh" />
                 </div>
-                <div className="f-layar" role="img" aria-label="Peragaan layar aplikasi: anak membuka Try Out 2, lalu melihat hasilnya dibandingkan dengan try out awal" data-s="4">
+                <div className="f-layar" role="img" aria-label="Peragaan layar aplikasi: anak membuka Try Out 2, lalu melihat nilainya naik dan topik yang perlu dilatih" data-s="4">
                   <div className="n-hal" data-d="0" data-k="4">
                     <div className="n-gulir" data-y="1:tes">
-                      <div className="n-atas">
-                        <div>
-                          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6a7282" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                            <path d="m15 6-6 6 6 6" />
-                          </svg>
-                          <b>SiapTKA</b>
-                        </div>
-                      </div>
+                      <Atas judul="SiapTKA" />
                       <div className="n-isi">
-                        <div className="n-sapa">
-                          <b className="n-j24">Saatnya melihat kemajuanmu</b>
-                          <p>Hari ini cukup Try Out 2, tanpa latihan lain.</p>
+                        <div className="n-kepala">
+                          <img loading="lazy" src="/tka/star.webp" alt="" style={{ width: '52px', height: '52px' }} />
+                          <div>
+                            <b className="n-j20">Saatnya melihat kemajuanmu</b>
+                            <p>Hari ini cukup Try Out 2, tanpa latihan lain.</p>
+                          </div>
                         </div>
                         <div className="n-kartu" data-ke="tes">
                           <b className="n-abu">Try Out 2</b>
                           <b className="n-j18" style={{ display: 'block', marginTop: '6px' }}>Yuk, kerjakan soal baru untuk melihat kemajuanmu</b>
                           <p>Ada 30 soal yang belum pernah kamu lihat. Tidak ada lulus atau gagal.</p>
                           <div style={{ marginTop: '12px' }}>
-                            <div className="n-tombol" data-sasar="tes">Mulai Try Out 2</div>
+                            <div className="n-tombol" data-sasar="tes">Kerjakan Try Out 2</div>
                           </div>
                         </div>
                       </div>
                     </div>
                   </div>
                   <div className="n-hal" data-d="4" data-on="">
-                    <div className="n-gulir" data-y="5:kuatkan">
-                      <div className="n-atas">
-                        <div>
-                          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6a7282" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                            <path d="m15 6-6 6 6 6" />
-                          </svg>
-                          <b>SiapTKA</b>
-                        </div>
-                      </div>
+                    <div className="n-gulir" data-y="5:latihan">
+                      <Atas judul="SiapTKA" />
                       <div className="n-isi">
                         <div className="n-kartu">
-                          <b className="n-abu">Hasil Try Out 2</b>
-                          <b className="n-j20" style={{ display: 'block', marginTop: '6px' }}>Naik 8 poin dari Try Out 1</b>
-                          <p>Kamu mengerjakan soal-soal baru dan hasil kali ini lebih tinggi. Teruskan latihannya.</p>
-                          <div style={{ display: 'flex', gap: '10px', marginTop: '14px' }}>
-                            <span style={{ flex: '1', padding: '10px 12px', borderRadius: '12px', backgroundColor: '#f1f5f9', color: '#45556c', fontSize: '13px', fontWeight: '700', lineHeight: '18px' }}>Try Out 1<b style={{ display: 'block', fontSize: '26px', lineHeight: '32px' }}>49</b></span>
-                            <span style={{ flex: '1', padding: '10px 12px', borderRadius: '12px', backgroundColor: '#eff6ff', color: '#0048b8', fontSize: '13px', fontWeight: '700', lineHeight: '18px' }}>Try Out 2<b style={{ display: 'block', fontSize: '26px', lineHeight: '32px' }}>57</b></span>
+                          <div style={{ textAlign: 'center' }}>
+                            <b className="n-abu">Nilai Try Out 2</b>
+                            <b style={{ display: 'block', color: '#0048b8', fontSize: '52px', lineHeight: '56px' }}>57</b>
+                            <span style={{ color: '#45556c', fontSize: '14px' }}>dari 100</span>
+                            <b className="n-j18" style={{ display: 'block', marginTop: '8px', color: '#016630' }}>Naik 8 poin dari Try Out 1</b>
+                          </div>
+                          <div style={{ marginTop: '14px', paddingTop: '14px', borderTop: '1px solid #d1d5dc' }}>
+                            <b>Sudah benar di try out</b>
+                            <ul className="n-cek" style={{ marginTop: '8px' }}>
+                              <li>Operasi hitung bilangan cacah</li>
+                              <li>Pecahan sebagai bagian dari benda utuh</li>
+                              <li>Menghitung besar sudut</li>
+                            </ul>
+                            <p className="n-lain">dan 2 topik lain</p>
                           </div>
                         </div>
-                        <div className="n-kartu" data-ke="kuatkan">
-                          <b>Yang kita kuatkan berikutnya</b>
-                          <ul className="n-titik">
+                        <div className="n-kartu" data-ke="latihan">
+                          <b>Perlu dilatih</b>
+                          <ul className="n-titik" style={{ marginTop: '8px' }}>
+                            <li>Satuan panjang, volume, dan berat</li>
+                            <li>Bilangan prima, KPK, dan FPB</li>
                             <li>Membandingkan dan mengurutkan pecahan</li>
-                            <li>Operasi hitung bilangan cacah</li>
                           </ul>
-                          <p>Latihanmu berikutnya kita arahkan ke sini.</p>
+                          <p style={{ marginTop: '4px', paddingLeft: '18px', fontWeight: '700' }}>dan 7 topik lain</p>
+                          <p>Latihanmu berikutnya kita arahkan ke topik yang perlu dilatih.</p>
                         </div>
                       </div>
                     </div>

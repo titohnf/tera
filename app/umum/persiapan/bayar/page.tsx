@@ -110,7 +110,7 @@ export default async function CaraBayar({ searchParams }: { searchParams: Promis
         <p className="text-base leading-relaxed text-slate-700">Kirim bukti pembayarannya ke admin. Paket dilanjutkan setelah admin memeriksa uangnya masuk, dan latihannya mulai dari tempat terakhir.</p>
       </Kartu>
 
-      <KirimBukti href={tautanWaAdmin(pesan)} className="tebing flex min-h-[52px] w-full items-center justify-center rounded-xl bg-tera px-5 py-3 text-center text-base font-extrabold text-white" />
+      <KirimBukti href={tautanWaAdmin(pesan)} className="tebing flex min-h-12 w-full items-center justify-center rounded-xl bg-tera px-5 py-3 text-center text-base font-extrabold text-white" />
     </div>
   )
 }

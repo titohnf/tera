@@ -8,7 +8,7 @@ import LangkahTka from '@/components/persiapan/LangkahTka'
 import { umumContext } from '@/lib/umum'
 import { tanggalWibIso } from '@/lib/persiapan-tka/dasar'
 import { muatPosisi } from '@/lib/persiapan-tka/data'
-import { hasilPerBidang, hasilPerTopik, menujuKategori } from '@/lib/persiapan-tka/hasil-tryout'
+import { hasilPerBidang, hasilPerTopik, menujuKategori, titikTryOut } from '@/lib/persiapan-tka/hasil-tryout'
 import { faseSekarang, susunFase, tambahHari } from '@/lib/persiapan-tka/peta'
 import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 import { tanggalPendek } from '@/lib/persiapan-tka/tanggal'
@@ -48,9 +48,7 @@ export default async function DetailProgres() {
   const ringkas = !!fase && !fase.some((f) => f.tes === 1)
   const kerjakan = (n: number) => p.tryOut.find((t) => t.n === n)
   const namaTo = (n: number) => (n === 3 && ringkas ? 'Try out terakhir' : `Try Out ${n}`)
-  const titik = [1, 2, 3]
-    .filter((n) => kerjakan(n) || (!lewat && !(ringkas && n === 2)))
-    .map((n) => ({ nama: namaTo(n), nilai: kerjakan(n)?.nilai ?? null, href: `/umum/persiapan/hasil?n=${n}&lihat=1&dari=progres` }))
+  const titik = titikTryOut(p.tryOut, { ringkas, lewat }).map((t) => ({ ...t, href: `/umum/persiapan/hasil?n=${t.n}&lihat=1&dari=progres` }))
   const awalBidang = new Map(hasilPerBidang(p.tryOut[0].soal).map((b) => [b.nama, b.persen]))
   const labelTes = (tes: 1 | 2) => {
     const t = kerjakan(tes + 1)

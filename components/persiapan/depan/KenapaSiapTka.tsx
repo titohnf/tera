@@ -67,7 +67,7 @@ const METODE: Metode[] = [
   {
     label: 'Mastery learning',
     judul: 'Mulai dari yang mudah',
-    isi: 'Dasarnya dikuatkan dulu, baru masuk ke soal TKA.',
+    isi: 'Dasarnya dilatih dulu, baru masuk ke soal TKA.',
     teori: 'Materi Matematika saling bersambung. Kalau dasarnya belum kuat, materi berikutnya terasa makin sulit. Karena itu anak menguasai satu tahap dulu sebelum naik ke tahap berikutnya.',
     terapan: [
       'Try out pertama menunjukkan topik mana yang belum kuat.',

@@ -75,7 +75,7 @@ export default function Kenyataannya() {
                 <div className="m-memo" style={{ clipPath: sobek('bawah', 301, 6) }}>
                   <h4>Orang tua ingin membantu, tapi…</h4>
                   <ul>
-                    {['pulang kerja sudah malam', 'belum tahu topik yang masih lemah', 'ragu harus mulai dari mana'].map((x) => (
+                    {['pulang kerja sudah malam', 'belum tahu topik mana yang perlu dibantu', 'ragu harus mulai dari mana'].map((x) => (
                       <li key={x}>
                         <svg aria-hidden="true" viewBox="0 0 28 28" fill="none"><rect x="3" y="5" width="20" height="20" rx="4" /><path d="M8 14l5 6L26 3" /></svg>
                         {x}

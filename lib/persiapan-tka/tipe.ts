@@ -1,6 +1,4 @@
 import type { ModeAbsen } from './absen.ts'
-import type { JenisKabar } from './kabar.ts'
-import type { Tahap } from './kemajuan.ts'
 import type { LayarHasil, PintuContoh } from './layar-hasil.ts'
 import type { Peristiwa } from './putaran.ts'
 
@@ -26,25 +24,6 @@ export interface ButirTampil {
   lanjutan: string[]
 }
 
-export interface TopikLemah {
-  nama: string
-  persen: number
-}
-
-export interface KemajuanTampil {
-  nama: string
-  persenTryout: number | null
-  persenLatihan: number | null
-  tahap: Tahap | null
-  terlatih: number
-}
-
-/** Topik yang sedang dilatih beserta (paling banyak) lima jawaban terakhirnya, terlama dulu. */
-export interface TopikDilatih {
-  nama: string
-  terakhir: boolean[]
-}
-
 /** Status topik yang tampil. Aturannya di `putaran.ts`; try out tidak ikut menentukan. */
 export type StatusTopik = 'belum' | 'sedang' | 'lulus' | 'kuat'
 
@@ -67,11 +46,6 @@ export interface TopikTampil {
   /** Untuk admin: terakhir kali topiknya diganti karena putarannya gagal dan belum membaik, dan sudah berapa kali. */
   digantiPada: string | null
   kaliDiganti: number
-}
-
-export interface KabarTampil {
-  jenis: JenisKabar
-  nama: string
 }
 
 export interface CekAkhirTampil {
@@ -130,8 +104,8 @@ export interface RingkasanRencana {
   hariLagi: number | null
   /** Bagian waktu rencana yang sudah lewat (0–1), untuk bilah kemajuan; null bila tanggal TKA belum diisi. */
   bagianLewat: number | null
-  topikLemah: TopikLemah[]
-  kemajuan: KemajuanTampil[]
+  /** Nama topik yang sedang dilatih. */
+  topikAktif: string[]
   /** Semua 19 topik dengan status latihannya. */
   topik: TopikTampil[]
   /** Id topik menurut giliran dilatihnya. */
@@ -142,13 +116,6 @@ export interface RingkasanRencana {
   ulanganHariIni: number
   /** Hasil awalnya sangat rendah: tampilan bantuannya berbeda. Namanya jangan ditampilkan. */
   jalurDasar: boolean
-  dilatih: TopikDilatih[]
-  /** Banyak topik yang sudah kuat (aturan yang sama dengan pemilih soal), dari `jumlahTopik`. */
-  jumlahKuat: number
-  jumlahTopik: number
-  soalBenar: number
-  /** Yang bertambah hari ini; kosong bila hari ini belum ada jawaban atau tidak ada yang berubah. */
-  kabar: KabarTampil[]
   /** Hari terakhir masa gratis (YYYY-MM-DD); null bila paket penuh, siswa bimbel, atau latihan pertamanya belum dikerjakan. */
   trialSampai: string | null
   /** Latihan pertama belum dikerjakan: 14 hari gratisnya belum dihitung. */
