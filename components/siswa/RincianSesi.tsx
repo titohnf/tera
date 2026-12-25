@@ -86,6 +86,9 @@ export default function RincianSesi({
   // untuk dikerjakan sesudah membacanya. Membuka PDF telanjang di tab baru
   // memutus semua itu — anak selesai membaca lalu berhenti, karena tidak ada
   // apa pun di halaman itu yang menawarkan langkah berikutnya.
+  //
+  // Kecuali tempelan tutor (`href`): ia tidak ada di `/belajar`, jadi dibuka
+  // langsung di tab baru.
   if ((detail.materi_list?.length ?? 0) > 0)
     items.push({
       label: 'Materi',
@@ -94,7 +97,8 @@ export default function RincianSesi({
           {detail.materi_list.map(m => (
             <Link
               key={m.id}
-              href={`/belajar?topik=${m.groupId}${anakId ? `&anak=${anakId}` : ''}`}
+              href={m.href ?? `/belajar?topik=${m.groupId}${anakId ? `&anak=${anakId}` : ''}`}
+              {...(m.href ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
               onClick={e => e.stopPropagation()}
               className={chipCls}
             >

@@ -22,11 +22,25 @@ export type JadwalSessionDetail = {
    * yang `readable_at`-nya terisi. Tutor tidak perlu menempel apa pun; materi
    * yang ditaruh admin di folder bimbel muncul dengan sendirinya di sesi mana
    * pun yang membahas topik itu.
+   *
+   * Pengecualian: sesi yang tidak mendapat satu pun materi perpustakaan
+   * memakai tautan tempelan tutor (`href` terisi, `groupId` kosong). Tanpa itu
+   * topik yang materinya memang diisi tutor sendiri tampak tidak bermateri.
    */
-  materi_list: { id: string; title: string; groupId: string }[]
+  materi_list: { id: string; title: string; groupId: string | null; href?: string }[]
   assessments: { id: string; title: string; score: number | null; max_score: number; link_url: string | null; level: string | null; dariSora: boolean }[]
   catatan: string | null
   attendance_notes: string | null
+}
+
+/** Isian lama seperti "https://Buku Cetak" bukan alamat; tidak ditautkan. */
+function tautanSah(url: string): boolean {
+  try {
+    const u = new URL(url)
+    return /^https?:$/.test(u.protocol) && u.hostname.includes('.')
+  } catch {
+    return false
+  }
 }
 
 /** Kosong, dipakai saat pemanggil tidak berhak — bukan melempar, supaya baris
@@ -191,6 +205,20 @@ export async function getJadwalSessionDetail(
       // Penyaring yang sama dengan jurnal tutor: materi untuk CP lain tidak ikut.
       .filter(r => materiCocokCp(r.cp_ids, selectedIds))
       .map(r => ({ id: r.id, title: r.title, groupId: r.group_id }))
+  }
+  if (materi_list.length === 0) {
+    const { data: tempelan } = await admin
+      .from('materials')
+      .select('id, title, link_url')
+      .eq('session_id', sessionId)
+      .order('created_at', { ascending: true })
+      .order('title') as unknown as {
+        data: { id: string; title: string; link_url: string | null }[] | null
+      }
+    materi_list = (tempelan ?? []).flatMap(m =>
+      m.link_url && tautanSah(m.link_url)
+        ? [{ id: m.id, title: m.title, groupId: null, href: m.link_url }]
+        : [])
   }
 
   return {
