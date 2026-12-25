@@ -14,7 +14,7 @@ const pendek = (l: string) => l.length <= 14 && l.split(/\s+/).every((k) => k.le
 /**
  * Pembahasan soal pernyataan (Benar/Salah dan sejenisnya) sebagai tabel, juga di HP. Jawaban siswa
  * berupa lingkaran terisi bertanda centang atau silang; jawaban benar yang tidak dipilih berupa
- * lingkaran hijau bergaris. Tanpa kunci (masih diverifikasi) jawaban siswa ditandai titik biru.
+ * lingkaran hijau putus-putus. Tanpa kunci (masih diverifikasi) jawaban siswa ditandai titik biru.
  */
 export default function TabelPernyataan({
   baris,
@@ -34,8 +34,7 @@ export default function TabelPernyataan({
   const nama = (v: boolean) => (v ? label[0] : label[1])
   const lebar = pendek(label[0]) && pendek(label[1]) ? 'w-14 sm:w-24' : 'w-[76px] sm:w-36'
   const dijawab = (r: BarisPernyataan) => typeof r.jawaban === 'boolean'
-  const adaTepat = tampilKunci && baris.some((r) => dijawab(r) && r.jawaban === r.kunci)
-  const adaKeliru = tampilKunci && baris.some((r) => dijawab(r) && r.jawaban !== r.kunci)
+  const adaJawaban = tampilKunci && baris.some(dijawab)
   const adaKunciLain = tampilKunci && baris.some((r) => typeof r.kunci === 'boolean' && r.jawaban !== r.kunci)
 
   return (
@@ -77,22 +76,12 @@ export default function TabelPernyataan({
         </table>
       </div>
       {tampilKunci && (
-        <p aria-hidden className="mt-2 flex flex-wrap gap-x-4 gap-y-1.5 text-xs text-gray-600">
-          {adaTepat && <Keterangan tanda={<Tanda dipilih benar tampilKunci milik="" />}>{milik}, tepat</Keterangan>}
-          {adaKeliru && <Keterangan tanda={<Tanda dipilih benar={false} tampilKunci milik="" />}>{milik}, belum tepat</Keterangan>}
-          {adaKunciLain && <Keterangan tanda={<Tanda dipilih={false} benar tampilKunci milik="" />}>Jawaban yang benar</Keterangan>}
+        <p aria-hidden className="mt-2 text-xs leading-relaxed text-gray-600">
+          {adaJawaban && `Tanda ✓ dan ✕ ada di ${milik.toLowerCase()}. `}
+          {adaKunciLain && 'Lingkaran hijau putus-putus: jawaban yang benar.'}
         </p>
       )}
     </div>
-  )
-}
-
-function Keterangan({ tanda, children }: { tanda: ReactNode; children: ReactNode }) {
-  return (
-    <span className="inline-flex items-center gap-1.5">
-      {tanda}
-      <span>{children}</span>
-    </span>
   )
 }
 
@@ -117,7 +106,7 @@ function Tanda({ dipilih, benar, tampilKunci, milik }: { dipilih: boolean; benar
   }
   if (benar) {
     return (
-      <span className={`${dasar} border-2 border-emerald-600 bg-white`}>
+      <span className={`${dasar} border-2 border-dashed border-emerald-600 bg-white`}>
         <span className="sr-only">Jawaban yang benar</span>
       </span>
     )
