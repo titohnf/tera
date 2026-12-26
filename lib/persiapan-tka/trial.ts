@@ -9,7 +9,7 @@ import { selisihHari, TANGGAL_TKA_SD_2027 } from './jadwal.ts'
 import { REKENING } from './pembayaran.ts'
 import { NAMA_PRODUK } from './merek.ts'
 import { namaTes } from './judul-tes.ts'
-import { MIN_PROGRAM_TES_1 } from './tes.ts'
+import { rencanaRingkas } from './peta.ts'
 
 export const LAMA_TRIAL_HARI = 14
 /** Trial tidak dibuka lagi bila TKA kurang dari sekian hari: masa gratisnya akan melewati ujiannya. */
@@ -38,8 +38,21 @@ export interface ContohTopik {
   belum: string | null
 }
 
-/** Boleh meracik rencana baru? Peserta umum: masa gratisnya masih muat sebelum TKA. Siswa bimbel: masih ada hari berlatih (H-4 ke atas). */
-export const bisaRacik = (hariLagi: number, siswaBimbel: boolean) => hariLagi >= (siswaBimbel ? 4 : HARI_MINIMAL_TRIAL)
+/** Boleh meracik rencana baru? Selama masih ada hari berlatih (H-4 ke atas). */
+export const bisaRacik = (hariLagi: number) => hariLagi >= 4
+
+/** Masa gratis penuh masih muat sebelum TKA. Kalau tidak, peserta umum mendapat Try Out 1 gratis lalu membayar untuk sisanya. */
+export const gratisMuat = (hariLagi: number) => hariLagi >= HARI_MINIMAL_TRIAL
+
+/**
+ * Rencana tanpa masa gratis (diracik kurang dari 14 hari sebelum TKA): `trial_sampai` disimpan sehari SEBELUM mulai, jadi
+ * latihannya terkunci sampai admin mencatat pembayaran, lewat jalan yang sama dengan masa gratis yang habis.
+ */
+export const tanpaMasaGratis = (mulai: string, trialSampai: string | null) => trialSampai !== null && trialSampai < mulai
+export const isiTanpaGratis = (hariIni: string) => ({ mulai: hariIni, trial_sampai: tambahHari(hariIni, -1), menunggu_mulai: false })
+
+/** Di bawah tombol "Racik Latihan", supaya anak tidak kaget saat latihannya belum terbuka. */
+export const CATATAN_BAYAR_DULU = 'TKA sudah dekat, jadi latihannya terbuka setelah orang tuamu melanjutkan paket.'
 
 /** Masa gratis yang berakhir tiga hari atau kurang sebelum TKA tidak perlu dilanjutkan: latihannya memang sudah selesai. */
 export const masihPerluTawaran = (hariLagi: number | null) => hariLagi === null || hariLagi > 3
@@ -147,12 +160,24 @@ export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PA
   const awal = tambahHari(m.sampai, 1 - LAMA_TRIAL_HARI)
   const akhir = tanggalPanjang(m.sampai)
   const adaTawaran = m.tanggalTka === null || masihPerluTawaran(selisihHari(m.sampai, m.tanggalTka))
-  // Mulai mendekati TKA: Try Out 2 tidak dibuka, jadi tidak dijanjikan. Batasnya sama dengan yang dipakai `tesPantas`.
-  const mepet = m.tanggalTka !== null && selisihHari(m.mulai, m.tanggalTka) < MIN_PROGRAM_TES_1
+  // Mulai mendekati TKA: sebagian try out bisa sudah dikerjakan di masa gratis, jadi tidak disebut "termasuk".
+  const mepet = m.tanggalTka !== null && rencanaRingkas(m.mulai, m.tanggalTka)
   const sejak = `Sejak ${tanggalPanjang(m.mulai)}, ${m.nama}`
   const fakta = m.sesi > 0 ? `${sejak} menyelesaikan ${m.sesi} sesi latihan dan mengerjakan ${m.soal} soal.` : `${sejak} belum sempat menyelesaikan latihan.`
   const contoh = kalimatContoh(m.contoh)
   const caraBayar = `Pembayaran lewat transfer ${REKENING.bank} ${REKENING.nomor} a.n. ${REKENING.atasNama}, atau QRIS di aplikasi: Profil > Kemajuan untuk orang tua. Setelah itu kirim buktinya ke nomor ini. Pembayaran tidak dapat dikembalikan, jadi pastikan ${m.nama} memang cocok dengan latihannya.`
+  if (tanpaMasaGratis(m.mulai, m.sampai)) {
+    return [
+      pesan('bayar', 'Daftar dekat TKA: bayar untuk membuka', m.dibuat, true, tulis(
+        `${salam} Rencana latihan ${m.nama} menuju ${tka} sudah siap.`,
+        hasil,
+        `Karena TKA sudah dekat, masa gratis ${LAMA_TRIAL_HARI} hari tidak tersedia. Untuk membuka ${namaTes(1)}, ${namaTes(2)}, dan latihan hariannya, biayanya ${biaya}.`,
+        caraBayar,
+        `Kalau tidak lanjut, tidak ada tagihan. Hasil dan pembahasan Try Out 1 tetap bisa dibuka. ${masuk}`,
+        `Dengan masuk memakai kode ini, Bapak/Ibu mengizinkan kami menyimpan data latihan ${m.nama}. Penjelasannya di ${privasi}.`,
+      )),
+    ]
+  }
   const tawaran: PesanTrial[] = adaTawaran
     ? [
         pesan('tawaran', 'Hari ke-11: Tawaran lanjut', tambahHari(awal, 10), true, tulis(
@@ -161,7 +186,7 @@ export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PA
           mepet
             ? `Masa gratisnya sampai ${akhir}. Apakah ${m.nama} ingin lanjut sampai ${tka}? Biayanya ${rp}, sekali bayar.`
             : `Masa gratisnya sampai ${akhir}. Apakah ${m.nama} ingin lanjut sampai ${tka}? Biayanya ${rp}, sekali bayar, termasuk ${namaTes(1)} dan ${namaTes(2)}, masing-masing 30 soal baru. Hasilnya bisa naik atau turun, dan dipakai untuk mengatur latihan berikutnya.`,
-          mepet ? `Yang didapat sampai TKA: latihan harian dan satu try out terakhir, 30 soal baru. Karena mulainya sudah dekat TKA, ${namaTes(1)} tidak sempat dikerjakan.` : null,
+          mepet ? `Yang didapat sampai TKA: latihan harian, serta ${namaTes(1)} dan ${namaTes(2)} kalau belum dikerjakan. Karena mulainya sudah dekat TKA, jarak antar try out-nya kami rapatkan.` : null,
           caraBayar,
         )),
         pesan('akhir', 'Hari ke-14: Hari terakhir', m.sampai, true, tulis(
@@ -213,8 +238,9 @@ export function pesanSekarang(daftar: readonly PesanTrial[], hariIni: string): P
   return [...daftar].reverse().find((p) => p.tanggal <= hariIni) ?? null
 }
 
-/** Apakah masa gratis penuh masih muat sebelum TKA, menurut kalender WIB. */
-export function masihBisaTrial(kini: Date): boolean {
-  const hariIni = new Date(kini.getTime() + 7 * 3600e3).toISOString().slice(0, 10)
-  return selisihHari(hariIni, TANGGAL_TKA_SD_2027) >= HARI_MINIMAL_TRIAL
+/** Yang ditawarkan kepada pendaftar baru: masa gratis penuh, bayar dulu (H-13 sampai H-4), atau Try Out 1 saja. */
+export type Tawaran = 'gratis' | 'bayar' | 'tryout'
+export function tawaranPendaftar(kini: Date): Tawaran {
+  const sisa = selisihHari(new Date(kini.getTime() + 7 * 3600e3).toISOString().slice(0, 10), TANGGAL_TKA_SD_2027)
+  return gratisMuat(sisa) ? 'gratis' : bisaRacik(sisa) && HARGA_PAKET !== null ? 'bayar' : 'tryout'
 }

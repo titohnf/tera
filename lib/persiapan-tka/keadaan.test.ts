@@ -370,3 +370,15 @@ test('topik kuat yang meleset di Try Out 2 mendapat 3 soal ulangan di sesi berik
   const sesudah = (await jalankan(atur(jawab(2, ulang, lalu(0, 30 / 60))))).catat
   assert.equal(sesudah.simpan[0].butirIds.filter((id) => id.startsWith('AC-13')).length < 3, true)
 })
+
+const dekat = (hariLagi: number, r: Partial<Rencana> = {}): Partial<Rencana> => ({ mulai: '2027-01-20', tanggal_tka: new Date(KINI + 7 * 3600e3 + hariLagi * 86400000).toISOString().slice(0, 10), ...r })
+const kuisDua: KuisTes = { tes: new Map([[1, { id: 'q1', kode: 'TES1' }], [2, { id: 'q2', kode: 'TES2' }]]), tryout1: 'to1' }
+
+test('mulai seminggu sebelum TKA: terkunci sampai dibayar, sesudah itu latihan jalan dan kedua try out ditawarkan', async () => {
+  const kunci = await jalankan({ kuis: kuisDua, rencana: dekat(7, { trial_sampai: '2027-01-19' }) })
+  pasti(kunci.k, 'trial_habis')
+  assert.equal(kunci.catat.simpan.length, 0)
+  const { ringkasan } = pasti((await jalankan({ kuis: kuisDua, rencana: dekat(7) })).k, 'sesi')
+  assert.equal(ringkasan.hariLagi, 7)
+  assert.deepEqual(ringkasan.cekAkhir.map((c) => [c.nomor, c.selesai]), [[1, false], [2, false]])
+})

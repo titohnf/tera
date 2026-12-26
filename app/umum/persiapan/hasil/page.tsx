@@ -9,7 +9,7 @@ import { muatPosisi, statusRencana } from '@/lib/persiapan-tka/data'
 import { arahNilai, daftarHasil, masihBerlaku } from '@/lib/persiapan-tka/hasil-tryout'
 import { selisihHari, TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
 import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
-import { bisaRacik } from '@/lib/persiapan-tka/trial'
+import { bisaRacik, CATATAN_BAYAR_DULU, gratisMuat } from '@/lib/persiapan-tka/trial'
 import { umumContext } from '@/lib/umum'
 
 export const metadata = { title: `Hasil Try Out · ${NAMA_PRODUK}` }
@@ -46,7 +46,7 @@ export default async function HasilTryOut({ searchParams }: { searchParams: Prom
     )
   }
 
-  const racik = !status && bisaRacik(selisihHari(hariIni, TANGGAL_TKA_SD_2027), !!studentId)
+  const racik = !status && bisaRacik(selisihHari(hariIni, TANGGAL_TKA_SD_2027))
   const turun = t.n > 1 && arahNilai(p.tryOut[0].nilai, t.nilai) === 'turun'
   return (
     <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-100">
@@ -63,7 +63,7 @@ export default async function HasilTryOut({ searchParams }: { searchParams: Prom
           {racik ? (
             <>
               <p className="mb-3.5 text-lg font-extrabold leading-snug text-slate-900">{ajakanRacik(h)}</p>
-              <RacikLatihan topik={topikRacik(h, nama)} />
+              <RacikLatihan topik={topikRacik(h, nama)} catatan={!studentId && !gratisMuat(selisihHari(hariIni, TANGGAL_TKA_SD_2027)) ? CATATAN_BAYAR_DULU : null} />
             </>
           ) : (
             <>

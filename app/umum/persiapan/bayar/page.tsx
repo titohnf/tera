@@ -4,11 +4,10 @@ import { Kartu } from '@/components/persiapan/BerandaPersiapan'
 import TombolSalin from '@/components/persiapan/TombolSalin'
 import KirimBukti from '@/components/persiapan/KirimBukti'
 import { TOMBOL_KEDUA } from '@/components/persiapan/gaya'
-import { rencanaRingkas } from '@/lib/persiapan-tka/peta'
 import { tautanWaAdmin } from '@/lib/kontak'
 import { ringkasanDariKode } from '@/lib/persiapan-tka/data'
 import { QRIS, REKENING } from '@/lib/persiapan-tka/pembayaran'
-import { HARGA_PAKET, LAMA_TRIAL_HARI, masihPerluTawaran, rupiah, tanggalPanjang } from '@/lib/persiapan-tka/trial'
+import { HARGA_PAKET, LAMA_TRIAL_HARI, masihPerluTawaran, rupiah, tanggalPanjang, tanpaMasaGratis } from '@/lib/persiapan-tka/trial'
 import { umumContext } from '@/lib/umum'
 import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 
@@ -20,6 +19,7 @@ export default async function CaraBayar({ searchParams }: { searchParams: Promis
   const tanpaJumlah = (await searchParams).qris === 'tanpa-jumlah'
   const { kode, nama, namaPendek } = await umumContext()
   const r = (await ringkasanDariKode(kode))?.r ?? null
+  const bayarDulu = !!r && tanpaMasaGratis(r.mulai, r.trialSampai)
   const tka = r?.tanggalTka ? tanggalPanjang(r.tanggalTka) : null
 
   // Tiga hari terakhir memang tanpa latihan: tidak ada yang perlu dibayar.
@@ -48,7 +48,7 @@ export default async function CaraBayar({ searchParams }: { searchParams: Promis
           <ul className="list-disc space-y-1 pl-5 text-base leading-relaxed text-slate-700">
             <li>Tidak perlu membayar lagi.</li>
             <li>Kami kabari lewat WhatsApp begitu paketnya aktif.</li>
-            <li>Latihan {namaPendek} lanjut dari tempat terakhir.</li>
+            <li>{bayarDulu ? `Try out dan latihan ${namaPendek} langsung terbuka.` : `Latihan ${namaPendek} lanjut dari tempat terakhir.`}</li>
           </ul>
         </Kartu>
         <Kartu className="space-y-3">
@@ -63,7 +63,7 @@ export default async function CaraBayar({ searchParams }: { searchParams: Promis
     <div className="space-y-4">
       <div>
         <h2 className="text-xl leading-tight text-slate-900">Lanjutkan {NAMA_PRODUK} {namaPendek}</h2>
-        <p className="mt-1 text-base leading-relaxed text-slate-700">{rencanaRingkas(r.mulai, r.tanggalTka ?? r.mulai) ? 'Latihan harian Matematika SD dan satu try out terakhir' : 'Latihan harian Matematika SD, Try Out 2, dan Try Out 3'}{tka ? `, sampai TKA ${tka}` : ''}. Belum termasuk Bahasa Indonesia.</p>
+        <p className="mt-1 text-base leading-relaxed text-slate-700">Latihan harian Matematika SD, Try Out 2, dan Try Out 3{tka ? `, sampai TKA ${tka}` : ''}. Belum termasuk Bahasa Indonesia.</p>
       </div>
 
       <Kartu className="flex items-center justify-between gap-3">
@@ -77,7 +77,7 @@ export default async function CaraBayar({ searchParams }: { searchParams: Promis
       <Kartu className="space-y-1.5">
         <p className="text-base font-extrabold text-slate-900">Baca dulu sebelum membayar</p>
         <p className="text-base leading-relaxed text-slate-700">
-          <b>Pembayaran tidak dapat dikembalikan.</b> Pastikan {namaPendek} cocok dengan latihannya selama masa gratis.{r.hariLagi !== null ? ` TKA tinggal ${r.hariLagi} hari lagi.` : ''}
+          <b>Pembayaran tidak dapat dikembalikan.</b> {bayarDulu ? `Karena TKA sudah dekat, masa gratis ${LAMA_TRIAL_HARI} hari tidak tersedia.` : `Pastikan ${namaPendek} cocok dengan latihannya selama masa gratis.`}{r.hariLagi !== null ? ` TKA tinggal ${r.hariLagi} hari lagi.` : ''}
         </p>
       </Kartu>
 
@@ -107,7 +107,7 @@ export default async function CaraBayar({ searchParams }: { searchParams: Promis
 
       <Kartu className="space-y-2">
         <p className="text-base font-extrabold text-slate-900">Setelah membayar</p>
-        <p className="text-base leading-relaxed text-slate-700">Kirim bukti pembayarannya ke admin. Paket dilanjutkan setelah admin memeriksa uangnya masuk, dan latihannya mulai dari tempat terakhir.</p>
+        <p className="text-base leading-relaxed text-slate-700">Kirim bukti pembayarannya ke admin. {bayarDulu ? 'Try out dan latihannya terbuka setelah admin memeriksa uangnya masuk. Admin melayani Senin–Sabtu, 09.00–21.00.' : 'Paket dilanjutkan setelah admin memeriksa uangnya masuk, dan latihannya mulai dari tempat terakhir.'}</p>
       </Kartu>
 
       <KirimBukti href={tautanWaAdmin(pesan)} className="tebing flex min-h-12 w-full items-center justify-center rounded-xl bg-tera px-5 py-3 text-center text-base font-extrabold text-white" />

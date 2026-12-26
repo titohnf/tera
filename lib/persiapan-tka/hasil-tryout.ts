@@ -115,12 +115,12 @@ export function menujuKategori(nilai: number): string {
   return b ? `${b[0] - nilai} poin lagi menuju ${b[1]}` : 'Kategori Istimewa'
 }
 
-/** Titik grafik nilai: yang sudah dikerjakan, dan yang masih akan datang. Rencana ringkas tidak punya Try Out 2. */
-export function titikTryOut(tryOut: readonly { n: number; nama: string; nilai: number }[], m: { ringkas: boolean; lewat: boolean }): { n: number; nama: string; nilai: number | null }[] {
+/** Titik grafik nilai: yang sudah dikerjakan, dan yang masih akan datang. */
+export function titikTryOut(tryOut: readonly { n: number; nama: string; nilai: number }[], m: { lewat: boolean }): { n: number; nama: string; nilai: number | null }[] {
   return [1, 2, 3].flatMap((n) => {
     const t = tryOut.find((x) => x.n === n)
-    if (!t && (m.lewat || (m.ringkas && n === 2))) return []
-    return [{ n, nama: t?.nama ?? (n === 3 && m.ringkas ? 'Try out terakhir' : `Try Out ${n}`), nilai: t?.nilai ?? null }]
+    if (!t && m.lewat) return []
+    return [{ n, nama: t?.nama ?? `Try Out ${n}`, nilai: t?.nilai ?? null }]
   })
 }
 

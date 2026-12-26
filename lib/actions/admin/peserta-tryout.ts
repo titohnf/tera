@@ -6,7 +6,8 @@ import { revalidatePath } from 'next/cache'
 import { buatKode } from '@/lib/kode-peserta'
 import { nomorWa } from '@/lib/nomor-wa'
 import { akhirHariWib } from '@/lib/tryout/paket'
-import { TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
+import { selisihHari, TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
+import { gratisMuat, isiTanpaGratis } from '@/lib/persiapan-tka/trial'
 import { bacaIsianBayar } from '@/lib/persiapan-tka/pembayaran'
 
 /**
@@ -179,7 +180,7 @@ export async function ubahRencanaTka(formData: FormData): Promise<void> {
     const { count } = await ctx.admin.from('tka_rencana').select('id', { count: 'exact', head: true }).eq('learner_id', learnerId).eq('mapel', 'Matematika')
     if (count === 0) {
       const mulai = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10)
-      const { error } = await ctx.admin.from('tka_rencana').insert({ learner_id: learnerId, mapel: 'Matematika', jenjang: 'SD', tanggal_tka: TANGGAL_TKA_SD_2027, mulai, menunggu_mulai: true })
+      const { error } = await ctx.admin.from('tka_rencana').insert({ learner_id: learnerId, mapel: 'Matematika', jenjang: 'SD', tanggal_tka: TANGGAL_TKA_SD_2027, ...(gratisMuat(selisihHari(mulai, TANGGAL_TKA_SD_2027)) ? { mulai, menunggu_mulai: true } : isiTanpaGratis(mulai)) })
       if (error) throw new Error(`Trial gagal dibuka: ${error.message}`)
     }
   } else if (aksi === 'buka') {

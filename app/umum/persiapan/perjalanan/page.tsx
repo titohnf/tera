@@ -9,7 +9,7 @@ import { umumContext } from '@/lib/umum'
 import { tanggalWibIso } from '@/lib/persiapan-tka/dasar'
 import { muatPosisi } from '@/lib/persiapan-tka/data'
 import { hasilPerBidang, hasilPerTopik, menujuKategori, titikTryOut } from '@/lib/persiapan-tka/hasil-tryout'
-import { faseSekarang, susunFase, tambahHari } from '@/lib/persiapan-tka/peta'
+import { faseSekarang, susunFase, tanggalTryOut3 } from '@/lib/persiapan-tka/peta'
 import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 import { tanggalPendek } from '@/lib/persiapan-tka/tanggal'
 
@@ -45,14 +45,15 @@ export default async function DetailProgres() {
   const lewat = p.tanggalTka !== null && hariIni >= p.tanggalTka
   const fase = p.mulai && p.tanggalTka ? susunFase(p.mulai, p.tanggalTka, p.tryOut2Pada) : null
   const kini = fase ? faseSekarang(fase, hariIni) : 0
-  const ringkas = !!fase && !fase.some((f) => f.tes === 1)
   const kerjakan = (n: number) => p.tryOut.find((t) => t.n === n)
-  const namaTo = (n: number) => (n === 3 && ringkas ? 'Try out terakhir' : `Try Out ${n}`)
-  const titik = titikTryOut(p.tryOut, { ringkas, lewat }).map((t) => ({ ...t, href: `/umum/persiapan/hasil?n=${t.n}&lihat=1&dari=progres` }))
+  const namaTo = (n: number) => `Try Out ${n}`
+  const titik = titikTryOut(p.tryOut, { lewat }).map((t) => ({ ...t, href: `/umum/persiapan/hasil?n=${t.n}&lihat=1&dari=progres` }))
   const awalBidang = new Map(hasilPerBidang(p.tryOut[0].soal).map((b) => [b.nama, b.persen]))
   const labelTes = (tes: 1 | 2) => {
     const t = kerjakan(tes + 1)
-    return t ? `${namaTo(tes + 1)}, ${tanggalPendek(t.tanggal)}` : `${namaTo(tes + 1)}, sekitar ${tanggalPendek(tes === 1 ? (p.tryOut2Pada ?? hariIni) : tambahHari(p.tanggalTka as string, -16))}`
+    if (t) return `${namaTo(tes + 1)}, ${tanggalPendek(t.tanggal)}`
+    const pada = tes === 1 ? (p.tryOut2Pada ?? hariIni) : tanggalTryOut3(p.mulai as string, p.tanggalTka as string)
+    return pada < hariIni ? `${namaTo(tes + 1)}, belum dikerjakan` : `${namaTo(tes + 1)}, sekitar ${tanggalPendek(pada)}`
   }
 
   return (

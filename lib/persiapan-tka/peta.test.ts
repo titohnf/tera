@@ -21,7 +21,7 @@ test('susunFase: tanggal mengikuti rencana 24 Des 2026 - TKA 5 April 2027', () =
 
 test('rencana ringkas: TKA 28 hari lagi menjadi tiga langkah', () => {
   const f = susunFase('2027-03-08', '2027-04-05')
-  assert.deepEqual(f.map((x) => [x.no, x.rentang]), [[1, '10 hari pertama'], [2, '1 minggu berikutnya'], [3, 'Sekitar 10 hari terakhir']])
+  assert.deepEqual(f.map((x) => [x.no, x.rentang]), [[1, '1 minggu pertama'], [2, '1 minggu berikutnya'], [3, 'Sekitar 10 hari terakhir']])
 })
 test('berapa pun sisa harinya, fase bersambung tanpa celah dan berakhir sehari sebelum TKA', () => {
   const tka = '2027-04-05'
@@ -38,14 +38,14 @@ test('berapa pun sisa harinya, fase bersambung tanpa celah dan berakhir sehari s
   }
 })
 
-test('rencana empat langkah menjanjikan Try Out 2 tepat bila memang dibuka, pada hari dibukanya', () => {
+test('kapan pun mulainya, langkah-langkahnya memuat Try Out 2 lalu Try Out 3', () => {
   const tka = '2027-04-05'
   for (let sisa = 14; sisa <= 120; sisa++) {
     const mulai = tambahHari(tka, -sisa)
-    const dua = susunFase(mulai, tka).find((f) => f.tes === 1)
-    const buka = Array.from({ length: sisa }, (_, d) => d).find((d) => tesPantas(d + 1, sisa - d, sisa).includes(1))
-    assert.equal(!!dua, buka !== undefined, `H-${sisa}`)
-    if (dua) assert.ok(Math.abs((Date.parse(dua.sampai) - Date.parse(mulai)) / 86400000 - buka) <= 1, `H-${sisa}`)
+    const f = susunFase(mulai, tka)
+    assert.deepEqual(f.map((x) => x.tes).filter(Boolean), [1, 2], `H-${sisa}`)
+    const buka = Array.from({ length: sisa }, (_, d) => d).find((d) => tesPantas(d + 1, sisa - d, sisa).includes(1))!
+    if (sisa >= 14) assert.ok(Math.abs((Date.parse(f.find((x) => x.tes === 1)!.sampai) - Date.parse(mulai)) / 86400000 - buka) <= 1, `H-${sisa}`)
   }
 })
 

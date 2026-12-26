@@ -34,12 +34,10 @@ export async function susunCekAkhir(sumber: Pick<Sumber, 'kuisTes' | 'persenKuis
     kuis.tryout1 ? sumber.persenKuis(kuis.tryout1, learnerId) : null,
     ...ada.map((k) => sumber.persenKuis(k.id, learnerId)),
   ])
-  const hasil = ada.map((k, i) => {
+  return ada.map((k, i) => {
     const selesai = persen[i] !== null
     return { nomor: k.nomor, kode: k.kode, quizId: k.id, selesai, persenCek: persen[i], persenTryout: selesai ? persenTryout : null }
   })
-  // Tes 1 yang terlewat tidak ditagih lagi begitu Tes 2 tiba: dua tes 75 menit berturut-turut menjelang TKA terlalu berat.
-  return hasil.some((c) => c.nomor === 2) ? hasil.filter((c) => c.nomor === 2 || c.selesai) : hasil
 }
 
 /**
@@ -134,7 +132,7 @@ export async function susunKeadaan(kode: string, sumber: Sumber, kini: number = 
     const tes1 = ((hasil?.paket ?? []) as { judul: string; dikirim: string | null }[]).find((p) => nomorTesDari(p.judul) === 1 && p.dikirim)
     const hariSejakTes1 = tes1?.dikirim ? selisihTanggal(tanggalWibIso(tes1.dikirim), hariIni) : null
     const hariTertunda = selesaiTerakhir ? selisihTanggal(selesaiTerakhir, hariIni) : 0
-    if (cek.some((c) => !c.selesai && tesMenahanLatihan(c.nomor, { hariKe, hariLagi: waktu.hariLagi, hariTertunda, hariSejakTes1 }))) return { jenis: 'tes_menunggu', ringkasan: ringkas(cek) }
+    if (cek.some((c) => !c.selesai && tesMenahanLatihan(c.nomor, { hariKe, hariLagi: waktu.hariLagi, lama: tanggalTka ? selisihHari(mulai, tanggalTka) : null, hariTertunda, hariSejakTes1 }))) return { jenis: 'tes_menunggu', ringkasan: ringkas(cek) }
 
     // Tes Perkembangan yang selesai HARI INI mengisi hari itu: tanpa latihan lain (dicatat sebagai hari istirahat supaya hari ke maju).
     if (tesHariIni) {

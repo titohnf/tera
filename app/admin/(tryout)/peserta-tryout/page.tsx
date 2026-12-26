@@ -6,7 +6,7 @@ import { TRYOUT_URL_PUBLIK } from '@/lib/tryout/alamat'
 import { muatPosisi, ringkasanUntukAdmin } from '@/lib/persiapan-tka/data'
 import PesanTrialAdmin, { type KeadaanPesan } from '@/components/persiapan/PesanTrialAdmin'
 import { METODE, type Metode } from '@/lib/persiapan-tka/pembayaran'
-import { HARGA_PAKET, rupiah, tanggalPanjang, kalimatContoh, pesanBelumMasuk, pesanSekarang, susunPesanTrial, trialHabis } from '@/lib/persiapan-tka/trial'
+import { HARGA_PAKET, rupiah, tanggalPanjang, kalimatContoh, pesanBelumMasuk, pesanSekarang, susunPesanTrial, tanpaMasaGratis, trialHabis } from '@/lib/persiapan-tka/trial'
 import { perluDibantu } from '@/lib/persiapan-tka/putaran'
 import { susunPesanKemajuan } from '@/lib/persiapan-tka/kemajuan'
 import { ALAMAT_PRODUK, NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
@@ -101,7 +101,7 @@ export default async function PesertaTryOutPage() {
           const pesan = susunPesanTrial({ nama: h.nama, namaWali: p.nama_wali, kode: h.kode, alamatMasuk: ALAMAT_PRODUK, dibuat: h.dibuat, mulai: h.r.mulai, sampai: h.r.trialSampai, tanggalTka: h.r.tanggalTka, nilaiTryout: posisi?.nilaiAwal ?? null, topik, sesi: h.r.hariLatihan, soal: h.r.soalDikerjakan, contoh, siswaBimbel: h.r.siswaBimbel, berhentiBimbel: h.berhentiBimbel })
           const habis = trialHabis(h.r.trialSampai, hariIni)
           trial.set(p.id, {
-            judul: h.r.siswaBimbel ? 'Siswa bimbel: gratis' : h.r.trialSampai === null ? 'Latihan pertamanya belum dikerjakan, masa gratis belum berjalan' : habis ? `Masa gratis selesai ${tanggalPanjang(h.r.trialSampai)}` : `Masa gratis sampai ${tanggalPanjang(h.r.trialSampai)}`,
+            judul: h.r.siswaBimbel ? 'Siswa bimbel: gratis' : h.r.trialSampai === null ? 'Latihan pertamanya belum dikerjakan, masa gratis belum berjalan' : tanpaMasaGratis(h.r.mulai, h.r.trialSampai) ? 'Daftar dekat TKA: tanpa masa gratis, terbuka setelah pembayaran dicatat' : habis ? `Masa gratis selesai ${tanggalPanjang(h.r.trialSampai)}` : `Masa gratis sampai ${tanggalPanjang(h.r.trialSampai)}`,
             pesan: h.r.buktiDikirim ? [{ kunci: 'belum-masuk', judul: 'Uangnya belum terlihat masuk', tanggal: hariIni, teks: pesanBelumMasuk({ nama: h.nama, namaWali: p.nama_wali }), butuhHarga: false }, ...pesan] : pesan,
             sekarang: h.r.buktiDikirim ? null : pesanSekarang(pesan, hariIni),
             bukti: h.r.buktiDikirim,
@@ -316,6 +316,7 @@ export default async function PesertaTryOutPage() {
                         Siapkan rencana latihannya
                       </button>
                     )}
+                    {!statusTka.has(p.id) && <p className="order-last w-full text-sm text-gray-500">Biasanya tidak perlu ditekan: anak membuat rencananya sendiri lewat tombol &quot;Racik Latihan&quot; sesudah Try Out 1. &quot;Buka paket penuh&quot; membuka semuanya tanpa bayar.</p>}
                     {statusTka.get(p.id)?.startsWith('aktif') ? (
                       <button name="aksi" value="jeda" type="submit" className="rounded-lg border border-slate-300 px-3 py-1.5 text-sm font-medium text-gray-700 hover:bg-slate-50">
                         Jeda

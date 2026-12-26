@@ -11,7 +11,7 @@ import { muatPosisi, simulasiAnak, statusRencana } from '@/lib/persiapan-tka/dat
 import { daftarHasil, hasilPerBidang, kalimatBenar, menujuKategori, namaDiKalimat, nasionalDari, topikNomor } from '@/lib/persiapan-tka/hasil-tryout'
 import { selisihHari, TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
 import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
-import { bisaRacik } from '@/lib/persiapan-tka/trial'
+import { bisaRacik, CATATAN_BAYAR_DULU, gratisMuat } from '@/lib/persiapan-tka/trial'
 import { umumContext } from '@/lib/umum'
 
 export const metadata = { title: `Laporan Try Out TKA · ${NAMA_PRODUK}` }
@@ -69,7 +69,7 @@ export default async function LaporanSiapTka({ searchParams }: { searchParams: P
   const h = daftarHasil(t.soal, p.aktif)
   // Patokan nasional diambil per indikator soal Try Out 1; soal Try Out 2 dan 3 buatan sendiri, jadi tidak punya.
   const nasional = t.n === 1 ? nasionalDari(t.soal) : null
-  const racik = !status && bisaRacik(selisihHari(hariIni, TANGGAL_TKA_SD_2027), !!studentId)
+  const racik = !status && bisaRacik(selisihHari(hariIni, TANGGAL_TKA_SD_2027))
   const berikutnya = status === 'aktif' && !lewat && h.latih.length > 0
   const bidang = hasilPerBidang(t.soal)
   return (
@@ -112,7 +112,7 @@ export default async function LaporanSiapTka({ searchParams }: { searchParams: P
           {racik ? (
             <div className="text-center">
               <p className="mb-3 text-lg font-extrabold leading-snug text-slate-900">{ajakanRacik(h)}</p>
-              <RacikLatihan topik={topikRacik(h, nama)} />
+              <RacikLatihan topik={topikRacik(h, nama)} catatan={!studentId && !gratisMuat(selisihHari(hariIni, TANGGAL_TKA_SD_2027)) ? CATATAN_BAYAR_DULU : null} />
             </div>
           ) : (
             <>

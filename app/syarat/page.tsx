@@ -19,6 +19,7 @@ const BAGIAN: [string, string[]][] = [
   ]],
   ['Masa coba gratis', [
     `Latihan bisa dicoba gratis selama ${LAMA_TRIAL_HARI} hari, dihitung sejak anak mengerjakan latihan harian pertamanya.`,
+    `Bila rencana latihannya dibuat kurang dari ${LAMA_TRIAL_HARI} hari sebelum TKA, masa gratis itu tidak tersedia. Try Out 1 tetap gratis, dan sisanya terbuka setelah pembayaran.`,
     'Setelah masa coba selesai, latihan berhenti sendiri. Tidak ada tagihan otomatis.',
   ]],
   ['Pembayaran', [

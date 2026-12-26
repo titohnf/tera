@@ -9,7 +9,7 @@ import { TOMBOL_UTAMA } from './gaya'
 const JEDA_MS = 1300
 
 /** Tombol "Racik Latihan" dan layar meraciknya: topik anak dimasukkan satu per satu, lalu pindah ke rencananya. */
-export default function RacikLatihan({ topik }: { topik: string[] }) {
+export default function RacikLatihan({ topik, catatan }: { topik: string[]; catatan?: string | null }) {
   const router = useRouter()
   const [tahap, setTahap] = useState<'siap' | 'racik' | 'galat'>('siap')
   const [ke, setKe] = useState(0)
@@ -37,6 +37,7 @@ export default function RacikLatihan({ topik }: { topik: string[] }) {
       <button type="button" onClick={racik} disabled={tahap === 'racik'} className={TOMBOL_UTAMA}>
         {tahap === 'galat' ? 'Coba Lagi' : 'Racik Latihan'}
       </button>
+      {catatan && <p className="mt-2.5 text-sm leading-5 text-slate-600">{catatan}</p>}
       {tahap === 'racik' && (
         <div className="fixed inset-0 z-[60] flex flex-col items-center justify-center bg-tera px-8 text-center text-white">
           <svg width="190" height="176" viewBox="0 0 190 176" aria-hidden className="overflow-visible">

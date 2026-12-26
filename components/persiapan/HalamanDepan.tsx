@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { NOMOR_WA_ADMIN, tautanWaAdmin } from '@/lib/kontak'
 import { HARI_UJIAN, selisihHari, TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
 import { NAMA_PRODUK, NAMA_PRODUK_LENGKAP, PEMILIK_PRODUK } from '@/lib/persiapan-tka/merek'
-import { HARGA_PAKET, LAMA_TRIAL_HARI, masihBisaTrial, rupiah, tambahHari, tanggalPanjang } from '@/lib/persiapan-tka/trial'
+import { HARGA_PAKET, LAMA_TRIAL_HARI, rupiah, tambahHari, tanggalPanjang, tawaranPendaftar } from '@/lib/persiapan-tka/trial'
 import { ceritaTampil } from '@/lib/persiapan-tka/cerita'
 import CeritaOrangTua from './depan/CeritaOrangTua'
 import FormKabari from './depan/FormKabari'
@@ -62,24 +62,30 @@ const KOTAK: [number, number, number, number, boolean?][] = [
 
 /**
  * Halaman depan tka.bimbeltera.com untuk orang tua yang belum masuk. Rancangannya di kanvas (halaman A00).
- * Bila TKA sudah terlalu dekat untuk masa gratis penuh, yang ditawarkan hanya satu try out dan bagian biaya disembunyikan.
+ * Kurang dari 14 hari sebelum TKA masa gratisnya tidak muat: Try Out 1 gratis, sisanya dibuka dengan membayar. Kurang dari
+ * 4 hari: hanya Try Out 1, dan bagian biaya disembunyikan.
  */
 export default function HalamanDepan() {
   const kini = new Date()
-  const trial = masihBisaTrial(kini)
-  const berbayar = trial && HARGA_PAKET !== null
+  const tawaran = tawaranPendaftar(kini)
+  const trial = tawaran === 'gratis'
+  const berbayar = tawaran !== 'tryout' && HARGA_PAKET !== null
   const harga = HARGA_PAKET === null ? '' : rupiah(HARGA_PAKET)
   const hariIni = new Date(kini.getTime() + 7 * 3600e3).toISOString().slice(0, 10)
   const sisa = selisihHari(hariIni, TANGGAL_TKA_SD_2027)
   const perHari = HARGA_PAKET === null ? 0 : Math.round(HARGA_PAKET / Math.max(1, sisa) / 100) * 100
-  const ajakan = trial ? `Coba Gratis ${LAMA_TRIAL_HARI} Hari` : 'Coba Satu Try Out'
+  const ajakan = trial ? `Coba Gratis ${LAMA_TRIAL_HARI} Hari` : tawaran === 'bayar' ? 'Coba Try Out 1 Gratis' : 'Coba Satu Try Out'
   const cerita = ceritaTampil()
 
   const tanya: [string, React.ReactNode][] = [
     ...(berbayar
       ? ([
-          [`Apakah benar gratis ${LAMA_TRIAL_HARI} hari?`, `Benar, dan tidak ditagih otomatis. Kalau cocok, lanjutkan dengan ${harga}, sekali bayar sampai TKA.`],
+          trial
+            ? [`Apakah benar gratis ${LAMA_TRIAL_HARI} hari?`, `Benar, dan tidak ditagih otomatis. Kalau cocok, lanjutkan dengan ${harga}, sekali bayar sampai TKA.`]
+            : ['Apa saja yang gratis?', `Try Out 1 beserta hasil dan pembahasannya. Kalau cocok, lanjutkan dengan ${harga} untuk membuka Try Out 2, Try Out 3, dan latihan harian sampai TKA.`],
           ['Bagaimana cara membayarnya?', 'Lewat QRIS atau transfer bank. Kirim buktinya ke WhatsApp admin, lalu paketnya kami aktifkan.'],
+          ['Kapan Try Out 2 dan Try Out 3 dikerjakan?', 'Try Out 2 setelah sekitar 4 minggu latihan, dan Try Out 3 sekitar 2 minggu sebelum TKA. Jadwalnya mengikuti tanggal anak mulai, jadi tiap anak bisa berbeda. Kalau terlewat, masih bisa dikerjakan sampai 3 hari sebelum TKA.'],
+          ['Kalau baru mendaftar menjelang TKA, apakah tetap dapat 3 try out?', `Tetap. Jarak antar try out-nya kami rapatkan supaya semuanya sempat dikerjakan.${trial ? ` Kalau mulai kurang dari ${LAMA_TRIAL_HARI} hari sebelum TKA, yang gratis Try Out 1, lalu ${harga} untuk membuka sisanya.` : ''} Paling lambat mulai 4 hari sebelum TKA.`],
         ] as [string, React.ReactNode][])
       : []),
     [
@@ -116,7 +122,7 @@ export default function HalamanDepan() {
                 <span className="ld-sorot">belajar tanpa drama</span>
               </h1>
               <p className="ld-des" style={{ margin: 0, fontWeight: 600, color: '#4a5a73', textWrap: 'pretty' }}>
-                {trial ? 'Latihan soal TKA 15 menit sehari, sesuai kemampuan anak' : 'Satu try out TKA, lengkap dengan hasil dan pembahasannya'}
+                {berbayar ? 'Latihan soal TKA 15 menit sehari, sesuai kemampuan anak' : 'Satu try out TKA, lengkap dengan hasil dan pembahasannya'}
               </p>
               <Ajakan teks={ajakan} besar />
               {/* Angka nyata dari data bimbel per 25 Des 2026: 12 tutor aktif (13 dengan yang nonaktif), 539 sesi selesai. Foto tutor asli: hanya tayang dengan izin orangnya. */}
@@ -149,7 +155,7 @@ export default function HalamanDepan() {
           <section id="biaya">
             <div className="ld-isi ld-bagian h-segmen">
               <div className="t-atas">
-                <Judul label="Biayanya">Coba gratis {LAMA_TRIAL_HARI} hari, lanjut kalau cocok</Judul>
+                <Judul label="Biayanya">{trial ? `Coba gratis ${LAMA_TRIAL_HARI} hari` : 'Try Out 1 gratis'}, lanjut kalau cocok</Judul>
               </div>
               <div className="h-kartu">
                 <Pita />

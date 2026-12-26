@@ -9,10 +9,12 @@ import { tautanWaAdmin } from '@/lib/kontak'
 import { muatPosisi, ringkasanDariKode, type PosisiAnak, type RingkasanRencana } from '@/lib/persiapan-tka/data'
 import { masihBerlaku, menujuKategori, titikTryOut } from '@/lib/persiapan-tka/hasil-tryout'
 import { kalimatPutaran, palingPerluDitemani, perluDidampingi, topikDilatih, topikLulus, topikTerakhir } from '@/lib/persiapan-tka/orang-tua'
-import { rencanaRingkas, tambahHari } from '@/lib/persiapan-tka/peta'
+import { selisihHari } from '@/lib/persiapan-tka/jadwal'
+import { tambahHari, tanggalTryOut3 } from '@/lib/persiapan-tka/peta'
 import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 import { tanggalLengkap } from '@/lib/persiapan-tka/tanggal'
-import { LAMA_TRIAL_HARI, masihPerluTawaran, trialHabis } from '@/lib/persiapan-tka/trial'
+import { H_TES_TERAKHIR, hariSaran } from '@/lib/persiapan-tka/tes'
+import { LAMA_TRIAL_HARI, masihPerluTawaran, tanpaMasaGratis, trialHabis } from '@/lib/persiapan-tka/trial'
 import { tanggalWib } from '@/lib/tryout/paket'
 import { umumContext } from '@/lib/umum'
 
@@ -22,11 +24,12 @@ export const dynamic = 'force-dynamic'
 const JUDUL = 'text-base font-extrabold text-slate-900'
 
 /** Kapan try out berikutnya, supaya orang tua tahu kapan ada pembandingnya; null bila tidak ada lagi. */
-function kalimatBerikut(p: PosisiAnak, m: { hariIni: string; habis: boolean; ringkas: boolean }): string | null {
+function kalimatBerikut(p: PosisiAnak, m: { hariIni: string; habis: boolean }): string | null {
   const sudah = (n: number) => p.tryOut.some((t) => t.n === n)
-  if (sudah(3) || !p.tanggalTka) return null
-  const kedua = !sudah(2) && !m.ringkas && p.tryOut2Pada !== null
-  const [nama, tanggal] = kedua ? ['Try Out 2', p.tryOut2Pada as string] : [m.ringkas ? 'Try out terakhir' : 'Try Out 3', tambahHari(p.tanggalTka, -16)]
+  if (!p.tanggalTka || !p.mulai || m.hariIni > tambahHari(p.tanggalTka, -H_TES_TERAKHIR)) return null
+  if (sudah(3) && sudah(2)) return null
+  const [nama, tanggal] = !sudah(2) && p.tryOut2Pada !== null ? ['Try Out 2', p.tryOut2Pada] : ['Try Out 3', tanggalTryOut3(p.mulai, p.tanggalTka)]
+  if (tanggal > m.hariIni && !m.habis && hariSaran(1, selisihHari(p.mulai, p.tanggalTka)) !== null) return `${nama} sudah terbuka, paling pas dikerjakan ${tanggalLengkap(tanggal)}.`
   if (tanggal <= m.hariIni) return m.habis ? null : `${nama} sudah bisa dikerjakan.`
   return p.tryOut.length > 1 ? `${nama} sekitar ${tanggalLengkap(tanggal)}.` : `${nama} terbuka sekitar ${tanggalLengkap(tanggal)}, sebagai pembanding.`
 }
@@ -110,6 +113,15 @@ function Tawaran({ r, habis }: { r: RingkasanRencana; habis: boolean }) {
       </Kartu>
     )
   }
+  if (tanpaMasaGratis(r.mulai, r.trialSampai)) {
+    return (
+      <Kartu className="space-y-3">
+        <h2 className={JUDUL}>Buka Try Out 2, Try Out 3, dan latihannya</h2>
+        <p className="text-base leading-[26px] text-slate-700">TKA tinggal {r.hariLagi} hari, jadi masa gratis {LAMA_TRIAL_HARI} hari tidak tersedia. Jadwal try out-nya kami rapatkan supaya semuanya sempat dikerjakan. Tidak ada tagihan bila tidak dilanjutkan.</p>
+        <Link href="/umum/persiapan/bayar" className={TOMBOL_KEDUA}>Lihat Biaya Dan Cara Bayar</Link>
+      </Kartu>
+    )
+  }
   return (
     <Kartu className="space-y-3">
       <h2 className={JUDUL}>{habis ? 'Masa coba gratis sudah selesai' : `Coba gratis sampai ${tanggalLengkap(r.trialSampai)}`}</h2>
@@ -120,7 +132,7 @@ function Tawaran({ r, habis }: { r: RingkasanRencana; habis: boolean }) {
 }
 
 /** Satu nilai: baris biasa. Dua atau lebih: grafik, dan hasilnya di topik yang sudah lulus latihan. */
-function HasilTryOut({ p, berikut, lewat, ringkas, diulang, anak }: { p: PosisiAnak; berikut: string | null; lewat: boolean; ringkas: boolean; diulang: boolean; anak: string }) {
+function HasilTryOut({ p, berikut, lewat, diulang, anak }: { p: PosisiAnak; berikut: string | null; lewat: boolean; diulang: boolean; anak: string }) {
   const akhir = p.tryOut.at(-1)
   if (!akhir) return null
   if (p.tryOut.length === 1) {
@@ -135,7 +147,7 @@ function HasilTryOut({ p, berikut, lewat, ringkas, diulang, anak }: { p: PosisiA
   const nama = new Map(p.topik.map((t) => [t.topikId, t.nama]))
   return (
     <>
-      <GrafikNilai judul="Hasil try out" titik={titikTryOut(p.tryOut, { ringkas, lewat })} catatan={lewat ? [] : [menujuKategori(akhir.nilai), ...(berikut ? [berikut] : [])]} />
+      <GrafikNilai judul="Hasil try out" titik={titikTryOut(p.tryOut, { lewat })} catatan={lewat ? [] : [menujuKategori(akhir.nilai), ...(berikut ? [berikut] : [])]} />
       <KartuLulusDiTryOut t={akhir} nama={(id) => nama.get(id) ?? id} masihDiulang={diulang} anak={anak} />
     </>
   )
@@ -163,14 +175,13 @@ export default async function UntukOrangTua() {
   const lewat = r.hariLagi !== null && r.hariLagi < 0
   const kabar =
     r.hariLatihan === 0
-      ? `${namaPendek} belum memulai latihan pertamanya.`
+      ? habis && tanpaMasaGratis(r.mulai, r.trialSampai) ? `Rencana latihan ${namaPendek} sudah siap, tinggal dibuka.` : `${namaPendek} belum memulai latihan pertamanya.`
       : !habis && !lewat && absen !== null && absen >= 3
         ? `${namaPendek} belum berlatih ${absen} hari terakhir. Ajakan ringan dari rumah biasanya cukup untuk memulai lagi.`
         : `${namaPendek} sudah berlatih ${r.hariLatihan} hari dan mengerjakan ${r.soalDikerjakan} soal.`
   const hariIni = tanggalWib(new Date())
-  const ringkas = !!r.tanggalTka && rencanaRingkas(r.mulai, r.tanggalTka)
   const tryOut = posisi?.tryOut ?? []
-  const berikut = posisi && !lewat ? kalimatBerikut(posisi, { hariIni, habis, ringkas }) : null
+  const berikut = posisi && !lewat && !(habis && tanpaMasaGratis(r.mulai, r.trialSampai)) ? kalimatBerikut(posisi, { hariIni, habis }) : null
   const dampingi = !lewat && perluDidampingi({ jalurDasar: r.jalurDasar, topik: r.topik, hariLatihan: r.hariLatihan, trialHabis: habis })
   const lulus = topikLulus(r.topik)
   const dilatih = lewat ? [] : topikTerakhir(r.topik.filter((t) => t.status === 'sedang')).map((t) => t.nama)
@@ -210,7 +221,7 @@ export default async function UntukOrangTua() {
 
       {/* Yang perlu didampingi: nilai Try Out 1 sudah disebut di atas. */}
       {posisi && !(dampingi && tryOut.length === 1) && (
-        <HasilTryOut p={posisi} berikut={berikut} lewat={lewat} ringkas={ringkas} diulang={!lewat && !habis && !!akhir && masihBerlaku(akhir.tanggal, hariIni)} anak={namaPendek} />
+        <HasilTryOut p={posisi} berikut={berikut} lewat={lewat} diulang={!lewat && !habis && !!akhir && masihBerlaku(akhir.tanggal, hariIni)} anak={namaPendek} />
       )}
 
       {(data.contoh.bisa || data.contoh.belum) && (

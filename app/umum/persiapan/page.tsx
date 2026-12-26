@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { redirect } from 'next/navigation'
 import { umumContext } from '@/lib/umum'
 import { muatKeadaan, muatPosisi, tryOut1Berjalan, tryOutLain, type RingkasanRencana } from '@/lib/persiapan-tka/data'
-import { bisaRacik, LAMA_TRIAL_HARI, tanggalPanjang } from '@/lib/persiapan-tka/trial'
+import { bisaRacik, CATATAN_BAYAR_DULU, gratisMuat, LAMA_TRIAL_HARI, tambahHari, tanggalPanjang, tanpaMasaGratis } from '@/lib/persiapan-tka/trial'
 import { pilihFakta } from '@/lib/persiapan-tka/fakta'
 import { selisihHari, TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
 import { tanggalWibIso } from '@/lib/persiapan-tka/dasar'
@@ -27,7 +27,7 @@ import { KARTU_TKA, KARTU_TKA_TEKAN, TOMBOL_KEDUA } from '@/components/persiapan
 import PanahKartu from '@/components/persiapan/PanahKartu'
 import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 import { namaTes } from '@/lib/persiapan-tka/judul-tes'
-import { rencanaRingkas } from '@/lib/persiapan-tka/peta'
+import { H_TES_TERAKHIR, hariSaran } from '@/lib/persiapan-tka/tes'
 
 export const metadata = { title: NAMA_PRODUK }
 export const dynamic = 'force-dynamic'
@@ -78,7 +78,7 @@ function sapaan(r: RingkasanRencana, keadaan: KeadaanSapa): Sapa {
     case 'tes1':
       return { judul: 'Saatnya melihat kemajuanmu', sub: `Hari ini cukup ${namaTes(1)}, tanpa latihan lain.` }
     case 'tes2':
-      return { judul: 'Try out terakhir sebelum TKA', sub: `Hari ini cukup ${r.tanggalTka && rencanaRingkas(r.mulai, r.tanggalTka) ? 'try out ini' : namaTes(2)}, tanpa latihan lain.` }
+      return { judul: 'Try out terakhir sebelum TKA', sub: `Hari ini cukup ${namaTes(2)}, tanpa latihan lain.` }
     case 'hasil':
       return { judul: `${tryOutDikerjakan(r)} selesai!`, sub: 'Hari ini cukup sampai di sini. Sampai ketemu besok.' }
     case 'tes':
@@ -108,17 +108,20 @@ async function NilaiHariIni({ r, kode }: { r: RingkasanRencana; kode: string }) 
 
 /** Try Out 2 atau 3 yang sudah dibuka dan belum dikerjakan. */
 const tryOutTerbuka = (r: RingkasanRencana) => r.cekAkhir.find((x) => !x.selesai)?.nomor ?? null
-const namaTryOut = (r: RingkasanRencana, nomor: number) => (nomor === 2 && r.tanggalTka && rencanaRingkas(r.mulai, r.tanggalTka) ? 'Try out terakhir' : namaTes(nomor))
 
-/** Latihan sudah terbuka lagi: try out-nya ditawarkan, tidak menahan. */
+/** Latihan sudah terbuka lagi: try out-nya ditawarkan, tidak menahan. Bukan di hari yang sama dengan try out lain, kecuali tinggal hari itu. */
 function TryOutTertunda({ r }: { r: RingkasanRencana }) {
   const nomor = tryOutTerbuka(r)
-  if (!nomor) return null
+  const terakhir = r.hariLagi === H_TES_TERAKHIR
+  if (!nomor || (!terakhir && r.pekan.some((h) => h.ini && h.tryOut))) return null
+  // Mulai dekat TKA: try out-nya terbuka lebih dulu daripada hari yang disarankan.
+  const saran = r.tanggalTka ? hariSaran(nomor, selisihHari(r.mulai, r.tanggalTka)) : null
+  const nanti = saran !== null && r.hariLagi !== null && r.hariLagi > saran ? tambahHari(r.tanggalTka as string, -saran) : null
   return (
     <Kartu className="space-y-3">
-      <p className="text-base font-extrabold leading-snug text-slate-900">{namaTryOut(r, nomor)} belum kamu kerjakan</p>
-      <p className="text-sm leading-[22px] text-slate-700">30 soal, paling lama 75 menit. Pilih hari yang lowong. Latihan harianmu tetap terbuka.</p>
-      <a href={`/umum/persiapan/mulai-tryout?n=${nomor + 1}`} className={TOMBOL_KEDUA}>Kerjakan {nomor === 2 && namaTryOut(r, nomor) !== namaTes(2) ? 'Try Out Terakhir' : namaTes(nomor)}</a>
+      <p className="text-base font-extrabold leading-snug text-slate-900">{namaTes(nomor)} {nanti ? 'sudah terbuka' : 'belum kamu kerjakan'}</p>
+      <p className="text-sm leading-[22px] text-slate-700">30 soal, paling lama 75 menit. {terakhir ? 'Hari ini kesempatan terakhir. Kalau lelah, tidak apa-apa dilewati.' : nanti ? `Paling pas dikerjakan ${tanggalPanjang(nanti)}. Sampai hari itu, kerjakan latihan harianmu dulu.` : 'Pilih hari yang lowong. Latihan harianmu tetap terbuka.'}</p>
+      <a href={`/umum/persiapan/mulai-tryout?n=${nomor + 1}`} className={TOMBOL_KEDUA}>Kerjakan {namaTes(nomor)}</a>
     </Kartu>
   )
 }
@@ -182,7 +185,8 @@ function TautanAdmin({ pesan, children }: { pesan: string; children: React.React
 async function BerandaTanpaRencana({ kode, nama, namaPendek, siswaBimbel }: { kode: string; nama: string; namaPendek: string; siswaBimbel: boolean }) {
   const hariIni = tanggalWibIso(new Date().getTime())
   const sisa = selisihHari(hariIni, TANGGAL_TKA_SD_2027)
-  const bisa = bisaRacik(sisa, siswaBimbel)
+  const bisa = bisaRacik(sisa)
+  const gratis = siswaBimbel || gratisMuat(sisa)
   const posisi = await muatPosisi(kode)
   const t = posisi?.tryOut.find((x) => x.n === 1)
   if (!posisi || !t) {
@@ -192,7 +196,7 @@ async function BerandaTanpaRencana({ kode, nama, namaPendek, siswaBimbel }: { ko
         <KepalaAwal hariLagi={sisa} judul={berjalan ? 'Try out-mu belum selesai' : lama ? `Halo lagi, ${namaPendek}` : `Halo, ${namaPendek}`} sub={berjalan ? 'Jawabanmu yang tadi sudah tersimpan.' : lama?.simulasi ? 'Kamu sudah ikut Simulasi. Sekarang kerjakan Try Out 1 untuk nilai awalmu.' : lama ? 'Try out-mu yang dulu belum Matematika, jadi kita mulai dari sini.' : bisa ? 'Latihan harianmu dimulai dari Try Out 1.' : 'Kerjakan Try Out 1, lalu lihat hasil dan pembahasannya.'} />
         <KartuTryOut berjalan={berjalan} />
         {lama?.simulasi && <BarisTautan href="/umum/persiapan/laporan?n=simulasi&lihat=1" judul="Hasil Simulasi" isi={lama.simulasi.nilai === null ? 'Lihat nilai dan pembahasannya' : `Nilaimu ${lama.simulasi.nilai} dari 100`} />}
-        <KartuSetelahItu latihan={!bisa ? null : siswaBimbel ? 'Sekitar 15 menit sehari' : `Sekitar 15 menit sehari, gratis ${LAMA_TRIAL_HARI} hari`} />
+        <KartuSetelahItu latihan={!bisa ? null : siswaBimbel ? 'Sekitar 15 menit sehari' : gratis ? `Sekitar 15 menit sehari, gratis ${LAMA_TRIAL_HARI} hari` : 'Terbuka setelah orang tuamu melanjutkan paket'} />
       </div>
     )
   }
@@ -208,12 +212,12 @@ async function BerandaTanpaRencana({ kode, nama, namaPendek, siswaBimbel }: { ko
         <div className="fixed inset-x-0 bottom-[calc(4rem+2px+env(safe-area-inset-bottom))] z-30 border-t-2 border-slate-200 bg-white has-[[role=status]]:z-50">
           <div className="mx-auto max-w-xl px-4 pb-4 pt-3.5 text-center">
             <p className="mb-3 text-lg font-extrabold leading-snug text-slate-900">{ajakanRacik(h)}</p>
-            <RacikLatihan topik={topikRacik(h, namaTopik)} />
+            <RacikLatihan topik={topikRacik(h, namaTopik)} catatan={gratis ? null : CATATAN_BAYAR_DULU} />
           </div>
         </div>
       ) : (
         <Kartu className="space-y-1">
-          <p className="text-base font-extrabold text-slate-900">{sisa > 0 ? `TKA tinggal ${sisa} hari, jadi ${siswaBimbel ? 'latihan harian' : 'masa coba gratis'} sudah ditutup` : 'TKA tahun ini sudah berlangsung'}</p>
+          <p className="text-base font-extrabold text-slate-900">{sisa > 0 ? `TKA tinggal ${sisa} hari, jadi latihan harian sudah ditutup` : 'TKA tahun ini sudah berlangsung'}</p>
           <TautanAdmin pesan={`Halo Bimbel Tera, saya ${nama} (kode peserta ${kode}). Saya ingin bertanya tentang ${NAMA_PRODUK} Matematika SD.`}>Tanya Admin Lewat WhatsApp</TautanAdmin>
         </Kartu>
       )}
@@ -270,6 +274,22 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
         </BerandaHari>
       )
     }
+    if (tanpaMasaGratis(r.mulai, r.trialSampai)) {
+      return (
+        <BerandaHari r={r}>
+          <Sapaan judul="Rencanamu sudah siap" sub={`TKA tinggal ${r.hariLagi} hari. Ajak orang tuamu membuka latihannya.`} />
+          <Kartu className="space-y-2">
+            <p className="text-base font-extrabold text-slate-900">Yang terbuka setelah paket dilanjutkan</p>
+            <ul className="list-disc space-y-1 pl-5 text-base leading-relaxed text-slate-700">
+              <li>Try Out 2 dan Try Out 3</li>
+              <li>Latihan harian dari topik yang perlu kamu latih</li>
+            </ul>
+          </Kartu>
+          <TombolUtama href="/umum/persiapan/orang-tua">Tunjukkan Ke Orang Tua</TombolUtama>
+          <BarisTautan href="/umum/persiapan/hasil?n=1&lihat=1" judul="Hasil Try Out 1" isi="Nilai dan pembahasannya tetap bisa dibuka" />
+        </BerandaHari>
+      )
+    }
     return (
       <BerandaHari r={r}>
         <Sapaan judul="Masa coba gratismu sudah selesai" sub={r.hariLatihan > 0 ? `Kamu sudah berlatih ${r.hariLatihan} hari dan mengerjakan ${r.soalDikerjakan} soal.` : 'Kamu belum sempat berlatih. Tidak apa-apa.'} />
@@ -299,7 +319,9 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
     const r = k.ringkasan
     const nomor = tryOutTerbuka(r) ?? 1
     const tunda = (r.hariTerlewat ?? 0) >= 2
-    const isi = tunda
+    const isi = r.hariLagi === H_TES_TERAKHIR
+      ? 'Hari ini kesempatan terakhir. Kalau lelah, tidak apa-apa dilewati.'
+      : tunda
       ? 'Pilih hari yang lowong. Waktunya tetap berjalan walaupun halamannya ditutup.'
       : nomor === 1
         ? 'Kerjakan dengan santai. Hasilnya dipakai untuk menyusun latihanmu berikutnya.'
@@ -307,7 +329,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
     return (
       <BerandaHari r={r}>
         <Sapaan {...sapaan(r, tunda ? 'tes' : nomor === 2 ? 'tes2' : 'tes1')} />
-        <KartuTryOut n={nomor + 1} nama={namaTryOut(r, nomor)} isi={isi} />
+        <KartuTryOut n={nomor + 1} nama={namaTes(nomor)} isi={isi} />
         <Progres r={r} />
       </BerandaHari>
     )
@@ -355,7 +377,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
             <p className="text-sm leading-relaxed text-slate-700">Besok kita lanjut dengan soal berikutnya.</p>
           </Kartu>
         )}
-        {!k.tenang && <TryOutTertunda r={k.ringkasan} />}
+        {(!k.tenang || hariLagi === H_TES_TERAKHIR) && <TryOutTertunda r={k.ringkasan} />}
         {k.tenang && k.ringkasan.hariLagi !== null && k.ringkasan.hariLagi >= 1 && <LembarSakti />}
         {ujian && (
           <Kartu className="space-y-2">

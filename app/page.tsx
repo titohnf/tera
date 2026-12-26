@@ -6,7 +6,7 @@ import { diTka, tampilanDariHost } from '@/lib/tampilan'
 import HalamanDepan from '@/components/persiapan/HalamanDepan'
 import { createClient } from '@/lib/supabase/server'
 import { ALAMAT_PRODUK, NAMA_PRODUK, NAMA_PRODUK_LENGKAP } from '@/lib/persiapan-tka/merek'
-import { HARGA_PAKET, LAMA_TRIAL_HARI, masihBisaTrial, rupiah } from '@/lib/persiapan-tka/trial'
+import { HARGA_PAKET, LAMA_TRIAL_HARI, rupiah, tawaranPendaftar } from '@/lib/persiapan-tka/trial'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import type { UserRole } from '@/lib/types/database'
 
@@ -14,8 +14,11 @@ export async function generateMetadata(): Promise<Metadata> {
   const h = await headers()
   if (!diTka(h.get('x-forwarded-host') ?? h.get('host'))) return {}
   const title = `Latihan Soal TKA Matematika SD Kelas 6 | ${NAMA_PRODUK_LENGKAP}`
-  const description = masihBisaTrial(new Date())
+  const tawaran = tawaranPendaftar(new Date())
+  const description = tawaran === 'gratis'
     ? `Latihan soal TKA Matematika SD 15 menit sehari, dengan 3 try out, pembahasan, dan laporan untuk orang tua. Coba gratis ${LAMA_TRIAL_HARI} hari${HARGA_PAKET === null ? '' : `, lanjut ${rupiah(HARGA_PAKET)}`}.`
+    : tawaran === 'bayar'
+    ? `Latihan soal TKA Matematika SD dengan 3 try out, pembahasan, dan laporan untuk orang tua. Try Out 1 gratis${HARGA_PAKET === null ? '' : `, lanjut ${rupiah(HARGA_PAKET)}`}.`
     : 'Try out TKA Matematika SD untuk siswa kelas 6, lengkap dengan hasil dan pembahasannya.'
   return {
     metadataBase: new URL(ALAMAT_PRODUK),

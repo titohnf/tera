@@ -6,7 +6,6 @@ import type { FasePeta } from '@/lib/persiapan-tka/peta'
  * mulai. `awalan` = keterangan di langkah pertama ("mulai besok"); `isi` = tambahan di bawahnya.
  */
 export default function LangkahTka({ fase, awalan, isi }: { fase: FasePeta[]; awalan: string; isi?: React.ReactNode }) {
-  const ringkas = !fase.some((f) => f.tes === 1)
   return (
     <ol>
       {fase.map((f, i) => (
@@ -19,7 +18,7 @@ export default function LangkahTka({ fase, awalan, isi }: { fase: FasePeta[]; aw
             <p className="text-base font-extrabold leading-6 text-slate-900">{f.judul}{i === 0 && <span className="text-tera-tua"> · {awalan}</span>}</p>
             <p className="text-sm text-slate-600">{f.rentang}</p>
             {i === 0 && isi}
-            {f.tes && <p className="mt-2 inline-block rounded-lg bg-slate-100 px-2.5 py-1 text-sm font-bold text-slate-700">{ringkas ? 'Try out terakhir' : namaTes(f.tes)}</p>}
+            {f.tes && <p className="mt-2 inline-block rounded-lg bg-slate-100 px-2.5 py-1 text-sm font-bold text-slate-700">{namaTes(f.tes)}</p>}
           </div>
         </li>
       ))}

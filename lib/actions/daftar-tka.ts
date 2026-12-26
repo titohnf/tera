@@ -10,7 +10,7 @@ import { COOKIE_KODE, opsiCookieKode, umumContext } from '@/lib/umum'
 import { learnerIdDariKode, muatPosisi, tryOut1Terbuka } from '@/lib/persiapan-tka/data'
 import { selisihHari, TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
 import { bacaPendaftaran, MAKS_ANAK_PER_WA, namaBanding } from '@/lib/persiapan-tka/pendaftaran'
-import { bisaRacik, tambahHari } from '@/lib/persiapan-tka/trial'
+import { bisaRacik, gratisMuat, isiTanpaGratis, tambahHari } from '@/lib/persiapan-tka/trial'
 
 export interface KeadaanDaftar {
   galat: string | null
@@ -73,7 +73,8 @@ export async function daftarMandiri(_: KeadaanDaftar, formData: FormData): Promi
  * sini; ia baru dihitung saat soal latihan pertamanya dijawab (migrasi 293).
  *
  * Yang baru menyelesaikan Try Out 1 hari ini mulai besok (30 soal sudah cukup untuk sehari); yang hasilnya sudah ada
- * dari dulu boleh mulai hari ini. Siswa bimbel melewati jalan yang sama, tanpa batas "terlalu dekat TKA".
+ * dari dulu boleh mulai hari ini. Kurang dari 14 hari sebelum TKA masa gratisnya tidak muat: rencananya dibuat terkunci sampai
+ * admin mencatat pembayaran. Siswa bimbel selalu gratis.
  */
 export async function racikLatihan(): Promise<{ ok: boolean }> {
   const { kode, studentId } = await umumContext()
@@ -81,7 +82,7 @@ export async function racikLatihan(): Promise<{ ok: boolean }> {
   if (!learnerId || !posisi) return { ok: false }
   const hariIni = hariWib()
   const sisa = selisihHari(hariIni, TANGGAL_TKA_SD_2027)
-  if (!bisaRacik(sisa, !!studentId)) return { ok: false }
+  if (!bisaRacik(sisa)) return { ok: false }
   const admin = createAdminClient()
   const { count, error } = await admin.from('tka_rencana').select('id', { count: 'exact', head: true }).eq('learner_id', learnerId).eq('mapel', 'Matematika')
   if (error) return { ok: false }
@@ -89,7 +90,7 @@ export async function racikLatihan(): Promise<{ ok: boolean }> {
   const mulai = posisi.tryOut1Pada === hariIni ? tambahHari(hariIni, 1) : hariIni
   const { error: galat } = await admin
     .from('tka_rencana')
-    .insert({ learner_id: learnerId, mapel: 'Matematika', jenjang: 'SD', tanggal_tka: TANGGAL_TKA_SD_2027, mulai, trial_sampai: null, menunggu_mulai: true })
+    .insert({ learner_id: learnerId, mapel: 'Matematika', jenjang: 'SD', tanggal_tka: TANGGAL_TKA_SD_2027, ...(studentId || gratisMuat(sisa) ? { mulai, trial_sampai: null, menunggu_mulai: true } : isiTanpaGratis(hariIni)) })
   // Tombol tertekan dua kali: indeks unik menolak yang kedua, dan rencananya memang sudah ada.
   if (galat && galat.code !== '23505') {
     console.error('Rencana gagal dibuat:', galat.message)
