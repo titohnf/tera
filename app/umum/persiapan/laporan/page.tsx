@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { redirect } from 'next/navigation'
 import { KARTU_TKA, TOMBOL_KEDUA, TOMBOL_UTAMA } from '@/components/persiapan/gaya'
-import { ajakanRacik, topikRacik } from '@/components/persiapan/HasilTryOut'
+import { ajakanRacik, KALIMAT_BERIKUTNYA, topikRacik } from '@/components/persiapan/HasilTryOut'
 import PanelBawah from '@/components/persiapan/PanelBawah'
 import { BarisHasil, BarPutaran, NamaTopik } from '@/components/persiapan/Putaran'
 import RacikLatihan from '@/components/persiapan/RacikLatihan'
@@ -70,9 +70,10 @@ export default async function LaporanSiapTka({ searchParams }: { searchParams: P
   // Patokan nasional diambil per indikator soal Try Out 1; soal Try Out 2 dan 3 buatan sendiri, jadi tidak punya.
   const nasional = t.n === 1 ? nasionalDari(t.soal) : null
   const racik = !status && bisaRacik(selisihHari(hariIni, TANGGAL_TKA_SD_2027), !!studentId)
+  const berikutnya = status === 'aktif' && !lewat && h.latih.length > 0
   const bidang = hasilPerBidang(t.soal)
   return (
-    <div className={`space-y-4 ${q.lihat === '1' ? '' : racik ? 'pb-20' : 'pb-4'}`}>
+    <div className={`space-y-4 ${q.lihat === '1' ? '' : racik || berikutnya ? 'pb-20' : 'pb-4'}`}>
       <section className={`${KARTU_TKA} p-5`}>
         <Kepala judul={`Hasil ${namaDiKalimat(t.nama)} TKA SD`} nilai={t.nilai} benar={kalimatBenar(t.soal)} menuju={lewat ? null : menujuKategori(t.nilai)} />
         <div className="mt-4.5"><Batang persen={t.nilai} nasional={nasional} warna="bg-tera" /></div>
@@ -114,7 +115,10 @@ export default async function LaporanSiapTka({ searchParams }: { searchParams: P
               <RacikLatihan topik={topikRacik(h, nama)} />
             </div>
           ) : (
-            <Link href="/umum/persiapan" className={TOMBOL_UTAMA}>Ke Beranda</Link>
+            <>
+              {berikutnya && <p className="text-center text-lg font-extrabold leading-6 text-slate-900">{KALIMAT_BERIKUTNYA}</p>}
+              <Link href="/umum/persiapan" className={TOMBOL_UTAMA}>Ke Beranda</Link>
+            </>
           )}
         </PanelBawah>
       )}

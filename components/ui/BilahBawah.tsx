@@ -42,7 +42,7 @@ function Ikon({ kunci, aktif }: { kunci: 'beranda' | 'profil'; aktif: boolean })
  * tab Profil. Tab aktif dihitung dari alamat: Profil bila alamat berada di
  * bawahnya, selain itu Beranda. Aktif = ikon dan teks berwarna biru; tidak aktif = abu-abu.
  */
-export default function BilahBawah({ dasar, profil, beranda = dasar }: { dasar: string; profil: string; /** Alamat tab Beranda bila bukan `dasar`. */ beranda?: string }) {
+export default function BilahBawah({ dasar, profil, beranda = dasar, siapTka = false }: { dasar: string; profil: string; /** Alamat tab Beranda bila bukan `dasar`. */ beranda?: string; /** Tulisan tab yang tidak aktif lebih gelap supaya terbaca. */ siapTka?: boolean }) {
   const pathname = usePathname()
   const params = useSearchParams()
   // Saat mengerjakan soal Persiapan TKA bilah ini diganti bilah jawaban: satu soal, satu tombol.
@@ -65,7 +65,7 @@ export default function BilahBawah({ dasar, profil, beranda = dasar }: { dasar: 
               href={t.href}
               aria-current={t.aktif ? 'page' : undefined}
               className={`flex h-full flex-col items-center justify-center gap-0.5 text-xs font-extrabold transition-colors ${
-                t.aktif ? 'text-tera' : 'text-slate-400'
+                t.aktif ? 'text-tera' : siapTka ? 'text-[#62748e]' : 'text-slate-400'
               }`}
             >
               <Ikon kunci={t.kunci} aktif={t.aktif} />

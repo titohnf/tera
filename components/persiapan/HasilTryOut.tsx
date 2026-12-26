@@ -123,6 +123,8 @@ const AJAKAN: Record<RagamHasil, string> = {
   rendah: 'Kita mulai pelan-pelan dari soal yang ringan, ya!',
   nol: 'Kita mulai pelan-pelan, ya. Selalu ada contohnya dulu.',
 }
+/** Di atas "Ke Beranda" selama latihannya masih berjalan. */
+export const KALIMAT_BERIKUTNYA = 'Latihanmu berikutnya kita arahkan ke topik yang perlu dilatih.'
 export const ajakanRacik = (h: DaftarHasil) => AJAKAN[h.ragam]
 /** Topik yang disebut saat meracik: yang dilatih lebih dulu, atau yang sudah benar bila tidak ada lagi. */
 export const topikRacik = (h: DaftarHasil, nama: Nama) => (h.latih.length > 0 ? h.latih : h.benar).slice(0, TAMPIL).map(nama)

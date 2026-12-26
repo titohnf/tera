@@ -2,6 +2,8 @@ import Link from 'next/link'
 import { JUDUL_KARTU, KARTU_TKA } from './gaya'
 
 const Y = (n: number) => 150 - n * 1.3
+/** Ruang di kiri untuk nama batas, supaya titik pertama tidak menimpanya. */
+const KIRI = 36
 const KATEGORI = [[55, 'Memadai'], [70, 'Baik'], [85, 'Istimewa']] as const
 
 export interface TitikNilai {
@@ -14,8 +16,8 @@ export interface TitikNilai {
 
 /** Nilai Try Out 1, 2, dan 3 sebagai garis. Angkanya selalu tertulis; nama di bawahnya membuka layar hasil. */
 export default function GrafikNilai({ judul = 'Nilai try out', titik, catatan = [] }: { judul?: string; titik: TitikNilai[]; /** Di bawah garis: "13 poin lagi menuju Baik", lalu keterangan biasa. */ catatan?: string[] }) {
-  const lebar = 310 / titik.length
-  const isi = titik.flatMap((t, i) => (t.nilai === null ? [] : [{ ...t, nilai: t.nilai, x: lebar * (i + 0.5), y: Y(t.nilai) }]))
+  const lebar = (310 - KIRI) / titik.length
+  const isi = titik.flatMap((t, i) => (t.nilai === null ? [] : [{ ...t, nilai: t.nilai, x: KIRI + lebar * (i + 0.5), y: Y(t.nilai) }]))
   return (
     <section className={`${KARTU_TKA} px-5 pt-5 ${catatan.length > 0 ? 'pb-2' : 'pb-3'}`}>
       <h2 className={`${JUDUL_KARTU} flex items-baseline justify-between gap-3`}>
@@ -43,7 +45,7 @@ export default function GrafikNilai({ judul = 'Nilai try out', titik, catatan = 
           )
         })}
       </svg>
-      <div className="grid" style={{ gridTemplateColumns: `repeat(${titik.length}, minmax(0, 1fr))` }}>
+      <div className="grid" style={{ gridTemplateColumns: `repeat(${titik.length}, minmax(0, 1fr))`, paddingLeft: `${(KIRI / 310) * 100}%` }}>
         {titik.map((t) =>
           t.nilai !== null && t.href ? (
             <Link key={t.nama} href={t.href} aria-label={`${t.nama}, nilai ${t.nilai} dari 100. Lihat hasilnya`} className="flex min-h-11 items-center justify-center gap-0.5 whitespace-nowrap rounded-lg text-sm font-bold text-slate-900 transition active:bg-slate-100">

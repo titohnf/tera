@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { redirect } from 'next/navigation'
 import { TOMBOL_UTAMA } from '@/components/persiapan/gaya'
-import { ajakanRacik, KartuHasil, KartuLulusDiTryOut, KepalaHasil, topikRacik } from '@/components/persiapan/HasilTryOut'
+import { ajakanRacik, KALIMAT_BERIKUTNYA, KartuHasil, KartuLulusDiTryOut, KepalaHasil, topikRacik } from '@/components/persiapan/HasilTryOut'
 import RacikLatihan from '@/components/persiapan/RacikLatihan'
 import { alamatHasil } from '@/lib/persiapan-tka/alur'
 import { tanggalWibIso } from '@/lib/persiapan-tka/dasar'
@@ -67,7 +67,7 @@ export default async function HasilTryOut({ searchParams }: { searchParams: Prom
             </>
           ) : (
             <>
-              {status === 'aktif' && !lewat && h.latih.length > 0 && <p className="mb-3.5 text-lg font-extrabold leading-snug text-slate-900">Latihanmu berikutnya kita arahkan ke topik yang perlu dilatih.</p>}
+              {status === 'aktif' && !lewat && h.latih.length > 0 && <p className="mb-3.5 text-lg font-extrabold leading-snug text-slate-900">{KALIMAT_BERIKUTNYA}</p>}
               <Link href="/umum/persiapan" className={TOMBOL_UTAMA}>Ke Beranda</Link>
             </>
           )}

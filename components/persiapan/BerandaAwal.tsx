@@ -24,7 +24,7 @@ export function KartuTryOut({ n = 1, nama = `Try Out ${n}`, isi = 'Dari hasilnya
     <div className="rounded-2xl bg-tera p-5 text-white">
       <p className="text-2xl font-extrabold leading-tight">{nama}</p>
       <p className="mt-1 text-base font-bold">{berjalan ? `Sudah ${berjalan.dijawab} dari ${berjalan.jumlahSoal} soal, sisa ${berjalan.sisaMenit} menit` : '30 soal, paling lama 75 menit'}</p>
-      <p className="mb-4 mt-3 text-base leading-relaxed">{berjalan ? 'Waktunya tetap berjalan walaupun halamannya ditutup.' : isi}</p>
+      <p className="mb-4 mt-3 text-base leading-relaxed text-[#e4eeff]">{berjalan ? 'Waktunya tetap berjalan walaupun halamannya ditutup.' : isi}</p>
       <a href={`/umum/persiapan/mulai-tryout?n=${n}`} className="tebing flex min-h-12 items-center justify-center rounded-xl bg-white px-5 py-3 text-base font-extrabold text-slate-900" style={{ ['--tebing' as string]: 'rgba(15,23,42,0.28)' }}>
         {berjalan ? 'Lanjutkan' : 'Kerjakan'} {tombol}
       </a>

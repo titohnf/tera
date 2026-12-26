@@ -36,7 +36,7 @@ export default async function DetailProgres() {
       <Kartu className="space-y-2">
         <p className="text-base font-extrabold text-slate-900">Progresmu dimulai dari Try Out 1</p>
         <p className="text-base leading-relaxed text-slate-700">Selesaikan Try Out 1 dulu, lalu kembali ke sini.</p>
-        <Link href="/umum/persiapan" className="flex min-h-11 items-center text-base font-bold text-tera-tua underline underline-offset-4">Kembali Ke Beranda</Link>
+        <Link href="/umum/persiapan" className="flex min-h-11 items-center text-base font-bold text-tera-tua underline underline-offset-4">Ke Beranda</Link>
       </Kartu>
     )
   }

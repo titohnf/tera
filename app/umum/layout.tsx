@@ -37,7 +37,7 @@ export default async function UmumLayout({ children }: { children: React.ReactNo
         }
       />
       <main className="max-w-xl mx-auto px-4 sm:px-6 py-5 sm:py-8 pb-24 sm:pb-28">{children}</main>
-      <BilahBawah dasar={'/umum'} profil={'/umum/profil'} beranda={beranda} />
+      <BilahBawah dasar={'/umum'} profil={'/umum/profil'} beranda={beranda} siapTka={siapTka} />
     </div>
   )
 }
