@@ -246,10 +246,10 @@ export default function Peragaan() {
                                 <text x="0" y={y - 5} fill="#45556c" fontSize="12">{nama}</text>
                               </g>
                             ))}
-                            <circle cx="52" cy="86.3" r="7" fill="#0060f0" stroke="#fff" strokeWidth="2" />
-                            <text x="52" y="116.3" textAnchor="middle" fill="#0048b8" fontSize="24" fontWeight="800">49</text>
+                            <circle cx="81.7" cy="86.3" r="7" fill="#0060f0" stroke="#fff" strokeWidth="2" />
+                            <text x="81.7" y="116.3" textAnchor="middle" fill="#0048b8" fontSize="24" fontWeight="800">49</text>
                           </svg>
-                          <div className="n-to"><b>Try Out 1</b><span>Try Out 2</span><span>Try Out 3</span></div>
+                          <div className="n-to" style={{ paddingLeft: '11.6%' }}><b>Try Out 1</b><span>Try Out 2</span><span>Try Out 3</span></div>
                           <p style={{ paddingTop: '12px', borderTop: '1px solid #e2e8f0', fontWeight: '700' }}>6 poin lagi menuju Memadai</p>
                         </div>
                         <div className="n-kartu" data-ke="latih">
