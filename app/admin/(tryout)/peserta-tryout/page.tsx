@@ -7,6 +7,7 @@ import { susunPesanHasil } from '@/lib/tryout/pesan-hasil'
 import { hasilTryout } from '@/lib/persiapan-tka/sumber'
 import { nilaiPaket } from '@/lib/persiapan-tka/nilai-paket'
 import { muatPosisi, ringkasanUntukAdmin } from '@/lib/persiapan-tka/data'
+import TombolPesanWa from '@/components/admin/TombolPesanWa'
 import PesanTrialAdmin, { type KeadaanPesan } from '@/components/persiapan/PesanTrialAdmin'
 import { METODE, type Metode } from '@/lib/persiapan-tka/pembayaran'
 import { HARGA_PAKET, rupiah, tanggalPanjang, kalimatContoh, pesanBelumMasuk, pesanSekarang, susunPesanTrial, tanpaMasaGratis, trialHabis } from '@/lib/persiapan-tka/trial'
@@ -82,6 +83,14 @@ export default async function PesertaTryOutPage() {
         if (paket.length > 0) pesanHasil.set(p.id, susunPesanHasil({ nama: p.name, namaWali: p.nama_wali, tautan: `${ALAMAT_PRODUK}/hasil/${p.access_code}`, tryOut: paket.map((x) => ({ judul: x.judul, dikirim: x.dikirim, nilai: nilaiPaket(x) })) }))
       }),
   )
+
+  // Kapan tiap pesan terakhir dibuka admin. Urut lama ke baru, jadi yang tersimpan di Map adalah yang terbaru.
+  const pesanDibuka = new Map<string, string>()
+  if (ids.length > 0) {
+    const { data: pd } = await admin.from('pesan_wa_dibuka').select('learner_id,kunci,dibuka_pada').in('learner_id', ids).order('dibuka_pada')
+    for (const d of (pd ?? []) as { learner_id: string; kunci: string; dibuka_pada: string }[]) pesanDibuka.set(`${d.learner_id}:${d.kunci}`, d.dibuka_pada)
+  }
+  const dibuka = (id: string, kunci: string) => pesanDibuka.get(`${id}:${kunci}`) ?? null
 
   const statusTka = new Map<string, string>()
   if (ids.length > 0) {
@@ -278,24 +287,14 @@ export default async function PesertaTryOutPage() {
                       <p className="text-sm text-gray-400">kode dipensiunkan</p>
                     )}
                     {p.access_code && p.wa && (
-                      <a
-                        href={`https://wa.me/${p.wa}?text=${encodeURIComponent(pesan(p))}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="mt-1 inline-block text-sm font-medium text-green-700 hover:underline"
-                      >
+                      <TombolPesanWa href={`https://wa.me/${p.wa}?text=${encodeURIComponent(pesan(p))}`} learnerId={p.id} kunci="kode" nama="Kode" dibuka={dibuka(p.id, 'kode')}>
                         Kirim kode lewat WhatsApp
-                      </a>
+                      </TombolPesanWa>
                     )}
                     {p.access_code && p.wa && pesanHasil.has(p.id) && (
-                      <a
-                        href={`https://wa.me/${p.wa}?text=${encodeURIComponent(pesanHasil.get(p.id) as string)}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="mt-1 block text-sm font-medium text-blue-700 hover:underline"
-                      >
+                      <TombolPesanWa href={`https://wa.me/${p.wa}?text=${encodeURIComponent(pesanHasil.get(p.id) as string)}`} learnerId={p.id} kunci="nilai" nama="Pesan 1" dibuka={dibuka(p.id, 'nilai')}>
                         Pesan 1: kirim nilai try out lewat WhatsApp
-                      </a>
+                      </TombolPesanWa>
                     )}
                   </div>
                 </div>
@@ -312,14 +311,9 @@ export default async function PesertaTryOutPage() {
                       })()}
                     </span>
                     {p.wa && pesanKemajuan.get(p.id) && (
-                      <a
-                        href={`https://wa.me/${p.wa}?text=${encodeURIComponent(pesanKemajuan.get(p.id) as string)}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-sm font-medium text-green-700 hover:underline"
-                      >
+                      <TombolPesanWa href={`https://wa.me/${p.wa}?text=${encodeURIComponent(pesanKemajuan.get(p.id) as string)}`} learnerId={p.id} kunci="kemajuan" nama="Ringkasan" dibuka={dibuka(p.id, 'kemajuan')}>
                         Kirim ringkasan kemajuan lewat WhatsApp
-                      </a>
+                      </TombolPesanWa>
                     )}
                     {!statusTka.has(p.id) && (
                       <button name="aksi" value="trial" type="submit" className="rounded-lg bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700">
@@ -383,7 +377,7 @@ export default async function PesertaTryOutPage() {
                     <button type="submit" className="rounded-lg bg-green-600 px-3 py-2 font-medium text-white hover:bg-green-700">Uang sudah masuk, lanjutkan paket</button>
                   </form>
                 )}
-                {trial.has(p.id) && <PesanTrialAdmin t={trial.get(p.id)!} wa={p.wa} />}
+                {trial.has(p.id) && <PesanTrialAdmin t={trial.get(p.id)!} wa={p.wa} learnerId={p.id} dibuka={Object.fromEntries(trial.get(p.id)!.pesan.map((x) => [x.kunci, dibuka(p.id, x.kunci)]))} />}
 
                 {!p.profile_id && (
                   <form action={tautkanPesertaKeSiswa} className="mt-4 flex flex-wrap items-center gap-2 border-t border-slate-100 pt-4">

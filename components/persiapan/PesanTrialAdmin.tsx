@@ -1,3 +1,4 @@
+import TombolPesanWa from '@/components/admin/TombolPesanWa'
 import { HARGA_PAKET, tanggalPanjang, type PesanTrial } from '@/lib/persiapan-tka/trial'
 
 export interface KeadaanPesan {
@@ -8,7 +9,7 @@ export interface KeadaanPesan {
 }
 
 /** Pesan SiapTKA untuk orang tua: yang jatuh tempo ditonjolkan. Pesan yang menyebut harga ditahan selama harga belum ditetapkan. */
-export default function PesanTrialAdmin({ t, wa }: { t: KeadaanPesan; wa: string | null }) {
+export default function PesanTrialAdmin({ t, wa, learnerId, dibuka }: { t: KeadaanPesan; wa: string | null; learnerId: string; dibuka: Record<string, string | null> }) {
   return (
     <div className="mt-3 rounded-xl bg-slate-50 p-4 text-sm text-gray-700">
       <p className="font-medium text-gray-900">{t.judul}</p>
@@ -16,7 +17,7 @@ export default function PesanTrialAdmin({ t, wa }: { t: KeadaanPesan; wa: string
       {!wa && <p className="mt-1 text-amber-800">Nomor WhatsApp orang tua belum diisi.</p>}
       <ul className="mt-2 divide-y divide-slate-200">
         {t.pesan.map((x) => {
-          const kini = x === t.sekarang
+          const kini = x === t.sekarang && !dibuka[x.kunci]
           const bisa = !!wa && !(x.butuhHarga && HARGA_PAKET === null)
           return (
             <li key={x.kunci} className="py-2">
@@ -28,9 +29,9 @@ export default function PesanTrialAdmin({ t, wa }: { t: KeadaanPesan; wa: string
                 <p className="mt-2 whitespace-pre-line rounded-lg bg-white p-3 leading-relaxed ring-1 ring-slate-200">{x.teks}</p>
               </details>
               {bisa && (
-                <a href={`https://wa.me/${wa}?text=${encodeURIComponent(x.teks)}`} target="_blank" rel="noopener noreferrer" className="mt-1 inline-block font-medium text-green-700 hover:underline">
+                <TombolPesanWa href={`https://wa.me/${wa}?text=${encodeURIComponent(x.teks)}`} learnerId={learnerId} kunci={x.kunci} nama="Pesan" dibuka={dibuka[x.kunci]}>
                   Kirim lewat WhatsApp
-                </a>
+                </TombolPesanWa>
               )}
             </li>
           )
