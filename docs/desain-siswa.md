@@ -68,7 +68,7 @@ Layar aplikasi SiapTKA lebih datar daripada layar siswa lain. Aturan di atas tet
   Try Out 1) polos `#0060F0`.
 - **Kartu yang seluruhnya bisa ditekan** sama dengan kartu biasa, selalu berpanah › di kanan.
 - **Tepi bawah 4px hanya milik tombol utama** (`.tebing`: biru, hijau WhatsApp, putih di dalam kartu biru).
-- **Tombol kedua** ("Kembali", "Keluar", "Lihat Perjalananmu") putih, garis `#CAD5E2` 2px, datar.
+- **Tombol kedua** ("Kembali", "Keluar", "Lihat Detail Progres") putih, garis `#CAD5E2` 2px, datar.
 - **Panel tombol** di bawah layar: garis atas `#E2E8F0` 2px, tanpa bayangan.
 - **Beranda**: kartu "Pekan ini" paling atas dan memuat hitung mundur (ikon jam kuning `#FDB913` dan teks, tanpa pil): di
   kanan judul, atau di baris bawahnya bila ada total hari latihan. Layar tanpa kartu itu memakai pil putih. Tanpa tanggal

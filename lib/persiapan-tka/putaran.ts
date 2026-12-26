@@ -208,7 +208,7 @@ function garis(t: KeadaanTopik, hariIni: string): TopikTampil['garis'] {
   return p ? { jenis: 'putaran', benar: p.benar, soal: p.soal, dari: SOAL_PUTARAN, tanda: [] } : null
 }
 
-/** Semua topik dengan status dan garis kemajuannya, untuk Beranda, Perjalananmu, akhir sesi, dan halaman orang tua. */
+/** Semua topik dengan status dan garis kemajuannya, untuk Beranda, Detail Progres, akhir sesi, dan halaman orang tua. */
 export function susunTopik(b: { jawab: readonly BarisJawab[]; statik: Pick<Statik, 'topikDari' | 'nama'>; hariIni: string }): TopikTampil[] {
   const { topikDari, nama } = b.statik
   const per = keadaanTopik(b.jawab, topikDari)

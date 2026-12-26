@@ -184,7 +184,10 @@ function nadaAkhir(benar: number, total: number): { ikon: NamaIkonTka; judul: st
 export default function AkhirSesi({ hasil, tanda, kemajuan }: { hasil: HasilSoal[]; /** Hasil semua soal sesi ini, juga yang dijawab sebelum layarnya dibuka lagi. */ tanda: boolean[]; kemajuan: KemajuanSesi | null }) {
   const layar = kemajuan?.layarHasil ?? null
   const [tahap, setTahap] = useState<'hasil' | 'contoh' | 'akhir' | 'tinjau'>(layar ? 'hasil' : 'akhir')
-  useEffect(() => window.scrollTo(0, 0), [tahap])
+  // Pakai kurung kurawal: di Chrome baru scrollTo mengembalikan Promise, dan React mengira itu fungsi pembersih.
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [tahap])
   const salah = kemajuan?.salah ?? hasil.filter((h) => !h.umpan.benar)
 
   if (layar && (tahap === 'hasil' || tahap === 'contoh')) {

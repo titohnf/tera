@@ -38,7 +38,7 @@ function Banding({ awal, kini }: { awal: number; kini: number }) {
         : ['Kali ini lebih rendah dari Try Out 1', 'Semua soalnya baru, jadi nilai bisa naik turun. Sekarang kita tahu apa yang perlu dilatih lagi.']
   return (
     <>
-      <p className={`mt-3 text-lg font-extrabold leading-[26px] ${arah === 'naik' ? 'text-teal-tka' : 'text-slate-900'}`}>{teks}</p>
+      <p className={`mt-3 text-balance text-lg font-extrabold leading-[26px] ${arah === 'naik' ? 'text-teal-tka' : 'text-slate-900'}`}>{teks}</p>
       {isi && <p className="mt-1 text-base leading-6 text-slate-700">{isi}</p>}
     </>
   )
