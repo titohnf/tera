@@ -73,7 +73,7 @@ export async function daftarMandiri(_: KeadaanDaftar, formData: FormData): Promi
  * sini; ia baru dihitung saat soal latihan pertamanya dijawab (migrasi 293).
  *
  * Yang baru menyelesaikan Try Out 1 hari ini mulai besok (30 soal sudah cukup untuk sehari); yang hasilnya sudah ada
- * dari dulu boleh mulai hari ini. Kurang dari 14 hari sebelum TKA masa gratisnya tidak muat: rencananya dibuat terkunci sampai
+ * dari dulu boleh mulai hari ini. Kurang dari 27 hari sebelum TKA tidak ada masa gratis: rencananya dibuat terkunci sampai
  * admin mencatat pembayaran. Siswa bimbel selalu gratis.
  */
 export async function racikLatihan(): Promise<{ ok: boolean }> {

@@ -14,7 +14,7 @@ import { tambahHari, tanggalTryOut3 } from '@/lib/persiapan-tka/peta'
 import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 import { tanggalLengkap } from '@/lib/persiapan-tka/tanggal'
 import { H_TES_TERAKHIR, hariSaran } from '@/lib/persiapan-tka/tes'
-import { LAMA_TRIAL_HARI, masihPerluTawaran, tanpaMasaGratis, trialHabis } from '@/lib/persiapan-tka/trial'
+import { HARI_MINIMAL_TRIAL, LAMA_TRIAL_HARI, masihPerluTawaran, tanpaMasaGratis, trialHabis } from '@/lib/persiapan-tka/trial'
 import { tanggalWib } from '@/lib/tryout/paket'
 import { umumContext } from '@/lib/umum'
 
@@ -117,7 +117,7 @@ function Tawaran({ r, habis }: { r: RingkasanRencana; habis: boolean }) {
     return (
       <Kartu className="space-y-3">
         <h2 className={JUDUL}>Buka Try Out 2, Try Out 3, dan latihannya</h2>
-        <p className="text-base leading-[26px] text-slate-700">TKA tinggal {r.hariLagi} hari, jadi masa gratis {LAMA_TRIAL_HARI} hari tidak tersedia. Jadwal try out-nya kami rapatkan supaya semuanya sempat dikerjakan. Tidak ada tagihan bila tidak dilanjutkan.</p>
+        <p className="text-base leading-[26px] text-slate-700">TKA tinggal {r.hariLagi} hari, dan masa gratis hanya untuk yang mulai {HARI_MINIMAL_TRIAL} hari atau lebih sebelumnya. Jadwal try out-nya kami rapatkan supaya semuanya sempat dikerjakan. Tidak ada tagihan bila tidak dilanjutkan.</p>
         <Link href="/umum/persiapan/bayar" className={TOMBOL_KEDUA}>Lihat Biaya Dan Cara Bayar</Link>
       </Kartu>
     )

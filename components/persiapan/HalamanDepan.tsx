@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { NOMOR_WA_ADMIN, tautanWaAdmin } from '@/lib/kontak'
 import { HARI_UJIAN, selisihHari, TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
 import { NAMA_PRODUK, NAMA_PRODUK_LENGKAP, PEMILIK_PRODUK } from '@/lib/persiapan-tka/merek'
-import { HARGA_PAKET, LAMA_TRIAL_HARI, rupiah, tambahHari, tanggalPanjang, tawaranPendaftar } from '@/lib/persiapan-tka/trial'
+import { HARGA_PAKET, HARI_MINIMAL_TRIAL, LAMA_TRIAL_HARI, rupiah, tambahHari, tanggalPanjang, tawaranPendaftar } from '@/lib/persiapan-tka/trial'
 import { ceritaTampil } from '@/lib/persiapan-tka/cerita'
 import CeritaOrangTua from './depan/CeritaOrangTua'
 import FormKabari from './depan/FormKabari'
@@ -62,7 +62,7 @@ const KOTAK: [number, number, number, number, boolean?][] = [
 
 /**
  * Halaman depan tka.bimbeltera.com untuk orang tua yang belum masuk. Rancangannya di kanvas (halaman A00).
- * Kurang dari 14 hari sebelum TKA masa gratisnya tidak muat: Try Out 1 gratis, sisanya dibuka dengan membayar. Kurang dari
+ * Kurang dari 27 hari sebelum TKA tidak ada masa gratis: Try Out 1 gratis, sisanya dibuka dengan membayar. Kurang dari
  * 4 hari: hanya Try Out 1, dan bagian biaya disembunyikan.
  */
 export default function HalamanDepan() {
@@ -85,7 +85,7 @@ export default function HalamanDepan() {
             : ['Apa saja yang gratis?', `Try Out 1 beserta hasil dan pembahasannya. Kalau cocok, lanjutkan dengan ${harga} untuk membuka Try Out 2, Try Out 3, dan latihan harian sampai TKA.`],
           ['Bagaimana cara membayarnya?', 'Lewat QRIS atau transfer bank. Kirim buktinya ke WhatsApp admin, lalu paketnya kami aktifkan.'],
           ['Kapan Try Out 2 dan Try Out 3 dikerjakan?', 'Try Out 2 setelah sekitar 4 minggu latihan, dan Try Out 3 sekitar 2 minggu sebelum TKA. Jadwalnya mengikuti tanggal anak mulai, jadi tiap anak bisa berbeda. Kalau terlewat, masih bisa dikerjakan sampai 3 hari sebelum TKA.'],
-          ['Kalau baru mendaftar menjelang TKA, apakah tetap dapat 3 try out?', `Tetap. Jarak antar try out-nya kami rapatkan supaya semuanya sempat dikerjakan.${trial ? ` Kalau mulai kurang dari ${LAMA_TRIAL_HARI} hari sebelum TKA, yang gratis Try Out 1, lalu ${harga} untuk membuka sisanya.` : ''} Paling lambat mulai 4 hari sebelum TKA.`],
+          ['Kalau baru mendaftar menjelang TKA, apakah tetap dapat 3 try out?', `Tetap. Jarak antar try out-nya kami rapatkan supaya semuanya sempat dikerjakan.${trial ? ` Kalau mulai kurang dari ${HARI_MINIMAL_TRIAL} hari sebelum TKA, yang gratis Try Out 1, lalu ${harga} untuk membuka sisanya.` : ''} Paling lambat mulai 4 hari sebelum TKA.`],
         ] as [string, React.ReactNode][])
       : []),
     [

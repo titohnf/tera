@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
-import { HARGA_PAKET, LAMA_TRIAL_HARI, rupiah } from '@/lib/persiapan-tka/trial'
+import { HARGA_PAKET, HARI_MINIMAL_TRIAL, LAMA_TRIAL_HARI, rupiah } from '@/lib/persiapan-tka/trial'
 import { NOMOR_WA_ADMIN, tautanWaAdmin } from '@/lib/kontak'
 
 export const metadata: Metadata = { title: `Syarat dan Ketentuan · ${NAMA_PRODUK}` }
@@ -19,7 +19,7 @@ const BAGIAN: [string, string[]][] = [
   ]],
   ['Masa coba gratis', [
     `Latihan bisa dicoba gratis selama ${LAMA_TRIAL_HARI} hari, dihitung sejak anak mengerjakan latihan harian pertamanya.`,
-    `Bila rencana latihannya dibuat kurang dari ${LAMA_TRIAL_HARI} hari sebelum TKA, masa gratis itu tidak tersedia. Try Out 1 tetap gratis, dan sisanya terbuka setelah pembayaran.`,
+    `Bila rencana latihannya dibuat kurang dari ${HARI_MINIMAL_TRIAL} hari sebelum TKA, masa gratis itu tidak tersedia. Try Out 1 tetap gratis, dan sisanya terbuka setelah pembayaran.`,
     'Setelah masa coba selesai, latihan berhenti sendiri. Tidak ada tagihan otomatis.',
   ]],
   ['Pembayaran', [

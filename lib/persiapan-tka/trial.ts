@@ -12,8 +12,11 @@ import { namaTes } from './judul-tes.ts'
 import { rencanaRingkas } from './peta.ts'
 
 export const LAMA_TRIAL_HARI = 14
-/** Trial tidak dibuka lagi bila TKA kurang dari sekian hari: masa gratisnya akan melewati ujiannya. */
-export const HARI_MINIMAL_TRIAL = LAMA_TRIAL_HARI
+/**
+ * Masa gratis hanya untuk yang mulai sekian hari atau lebih sebelum TKA (keputusan pemilik 26 Des 2026). Di bawah ini jarak try out
+ * dirapatkan sampai ketiganya jatuh di dalam 14 hari gratis: Try Out 1 gratis, sisanya dibuka dengan membayar.
+ */
+export const HARI_MINIMAL_TRIAL = 27
 /** Harga sekali bayar sampai TKA, dalam rupiah (keputusan pemilik 24 Des 2026: Rp49.000 per pelajaran, turun dari Rp99.000). null = pesan yang menyebut harga ditahan. */
 export const HARGA_PAKET: number | null = 49000
 
@@ -41,11 +44,11 @@ export interface ContohTopik {
 /** Boleh meracik rencana baru? Selama masih ada hari berlatih (H-4 ke atas). */
 export const bisaRacik = (hariLagi: number) => hariLagi >= 4
 
-/** Masa gratis penuh masih muat sebelum TKA. Kalau tidak, peserta umum mendapat Try Out 1 gratis lalu membayar untuk sisanya. */
+/** Masih mendapat masa gratis? Kalau tidak, peserta umum mendapat Try Out 1 gratis lalu membayar untuk sisanya. */
 export const gratisMuat = (hariLagi: number) => hariLagi >= HARI_MINIMAL_TRIAL
 
 /**
- * Rencana tanpa masa gratis (diracik kurang dari 14 hari sebelum TKA): `trial_sampai` disimpan sehari SEBELUM mulai, jadi
+ * Rencana tanpa masa gratis (diracik kurang dari `HARI_MINIMAL_TRIAL` hari sebelum TKA): `trial_sampai` disimpan sehari SEBELUM mulai, jadi
  * latihannya terkunci sampai admin mencatat pembayaran, lewat jalan yang sama dengan masa gratis yang habis.
  */
 export const tanpaMasaGratis = (mulai: string, trialSampai: string | null) => trialSampai !== null && trialSampai < mulai
@@ -238,7 +241,7 @@ export function pesanSekarang(daftar: readonly PesanTrial[], hariIni: string): P
   return [...daftar].reverse().find((p) => p.tanggal <= hariIni) ?? null
 }
 
-/** Yang ditawarkan kepada pendaftar baru: masa gratis penuh, bayar dulu (H-13 sampai H-4), atau Try Out 1 saja. */
+/** Yang ditawarkan kepada pendaftar baru: masa gratis penuh, bayar dulu (H-26 sampai H-4), atau Try Out 1 saja. */
 export type Tawaran = 'gratis' | 'bayar' | 'tryout'
 export function tawaranPendaftar(kini: Date): Tawaran {
   const sisa = selisihHari(new Date(kini.getTime() + 7 * 3600e3).toISOString().slice(0, 10), TANGGAL_TKA_SD_2027)

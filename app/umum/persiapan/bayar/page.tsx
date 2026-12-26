@@ -48,7 +48,7 @@ export default async function CaraBayar({ searchParams }: { searchParams: Promis
           <ul className="list-disc space-y-1 pl-5 text-base leading-relaxed text-slate-700">
             <li>Tidak perlu membayar lagi.</li>
             <li>Kami kabari lewat WhatsApp begitu paketnya aktif.</li>
-            <li>{bayarDulu ? `Try out dan latihan ${namaPendek} langsung terbuka.` : `Latihan ${namaPendek} lanjut dari tempat terakhir.`}</li>
+            <li>{bayarDulu ? `Latihan ${namaPendek} langsung terbuka, dan try out-nya mengikuti jadwal.` : `Latihan ${namaPendek} lanjut dari tempat terakhir.`}</li>
           </ul>
         </Kartu>
         <Kartu className="space-y-3">
@@ -107,7 +107,7 @@ export default async function CaraBayar({ searchParams }: { searchParams: Promis
 
       <Kartu className="space-y-2">
         <p className="text-base font-extrabold text-slate-900">Setelah membayar</p>
-        <p className="text-base leading-relaxed text-slate-700">Kirim bukti pembayarannya ke admin. {bayarDulu ? 'Try out dan latihannya terbuka setelah admin memeriksa uangnya masuk. Admin melayani Senin–Sabtu, 09.00–21.00.' : 'Paket dilanjutkan setelah admin memeriksa uangnya masuk, dan latihannya mulai dari tempat terakhir.'}</p>
+        <p className="text-base leading-relaxed text-slate-700">Kirim bukti pembayarannya ke admin. {bayarDulu ? 'Latihannya terbuka setelah admin memeriksa uangnya masuk. Admin melayani Senin–Sabtu, 09.00–21.00.' : 'Paket dilanjutkan setelah admin memeriksa uangnya masuk, dan latihannya mulai dari tempat terakhir.'}</p>
       </Kartu>
 
       <KirimBukti href={tautanWaAdmin(pesan)} className="tebing flex min-h-12 w-full items-center justify-center rounded-xl bg-tera px-5 py-3 text-center text-base font-extrabold text-white" />

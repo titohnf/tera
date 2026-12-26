@@ -3,10 +3,11 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { akhirTrial, bisaRacik, gratisMuat, isiTanpaGratis, pesanSekarang, susunPesanTrial, tanpaMasaGratis, tawaranPendaftar, trialHabis } from './trial.ts'
+import { jadwalTes } from './tes.ts'
 
 const m = { nama: 'Rani', namaWali: null, kode: 'ABC123', alamatMasuk: 'https://contoh.test', dibuat: '2026-12-31', mulai: '2027-01-01', sampai: '2027-01-14', tanggalTka: '2027-04-05', nilaiTryout: 67, topik: ['Pecahan'], sesi: 9, soal: 72, contoh: { bisa: 'Pecahan', belum: 'Satuan' } }
 const kunci = (p) => p.map((x) => x.kunci)
-const semuaRagam = [m, { ...m, mulai: '2027-03-29', sampai: '2027-03-28' }, { ...m, sampai: null }, { ...m, siswaBimbel: true }, { ...m, berhentiBimbel: '2027-01-01' }, { ...m, mulai: '2027-03-09', sampai: '2027-03-22' }]
+const semuaRagam = [m, { ...m, mulai: '2027-03-29', sampai: '2027-03-28' }, { ...m, sampai: null }, { ...m, siswaBimbel: true }, { ...m, berhentiBimbel: '2027-01-01' }, { ...m, mulai: '2027-03-09', sampai: '2027-03-22' }, { ...m, mulai: '2027-03-16', sampai: '2027-03-15' }]
 
 test('trial 14 hari kalender: hari mulai dihitung, hari terakhir masih boleh', () => {
   assert.equal(akhirTrial('2027-01-01'), '2027-01-14')
@@ -51,7 +52,7 @@ test('mulai dekat TKA: kedua try out tetap disebut, dengan jarak yang dirapatkan
     assert.match(tawaran(mulai), /kami rapatkan/)
   }
 })
-test('mulai kurang dari 14 hari: tanpa masa gratis, satu pesan bayar', () => {
+test('mulai kurang dari 27 hari: tanpa masa gratis, satu pesan bayar', () => {
   const isi = isiTanpaGratis('2027-03-29')
   assert.deepEqual(isi, { mulai: '2027-03-29', trial_sampai: '2027-03-28', menunggu_mulai: false })
   assert.equal(trialHabis(isi.trial_sampai, isi.mulai), true)
@@ -71,14 +72,18 @@ test('harga hanya di pesan yang ditandai, di semua ragam', () => {
 test('tidak ada klaim kenaikan, angka nol, atau isian kosong', () => {
   for (const x of semuaRagam) for (const p of susunPesanTrial({ ...x, sesi: 0, soal: 0, contoh: { bisa: null, belum: null } })) assert.doesNotMatch(p.teks, /\d+%|naik \d+|→|\b0 (sesi|soal)|null|undefined/)
 })
-test('meracik boleh sampai H-4, masa gratis sampai H-14', () => {
+test('meracik boleh sampai H-4, masa gratis sampai H-27', () => {
   assert.deepEqual([4, 3].map(bisaRacik), [true, false])
-  assert.deepEqual([14, 13].map(gratisMuat), [true, false])
+  assert.deepEqual([27, 26].map(gratisMuat), [true, false])
 })
 test('tawaran di halaman depan menurut tanggal WIB', () => {
   const t = (x) => tawaranPendaftar(new Date(x))
-  assert.equal(t('2027-03-22T10:00:00Z'), 'gratis') // 14 hari lagi
-  assert.equal(t('2027-03-22T17:30:00Z'), 'bayar') // sudah 23 Maret di WIB
+  assert.equal(t('2027-03-09T10:00:00Z'), 'gratis') // 27 hari lagi
+  assert.equal(t('2027-03-09T17:30:00Z'), 'bayar') // sudah 10 Maret di WIB
   assert.equal(t('2027-04-01T10:00:00Z'), 'bayar') // 4 hari lagi
   assert.equal(t('2027-04-01T17:30:00Z'), 'tryout')
+})
+
+test('siapa pun yang mendapat masa gratis: Try Out 3 baru terbuka sesudah masa gratisnya habis', () => {
+  for (let lama = 4; lama <= 120; lama++) if (gratisMuat(lama)) assert.ok(jadwalTes(lama).tiga < lama - 13, `mulai H-${lama}`)
 })
