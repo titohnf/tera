@@ -290,7 +290,8 @@ export default async function PesertaTryOutPage() {
                   </div>
                 </div>
 
-                {n > 0 && (
+                {/* SiapTKA baru berisi Matematika SD: tidak ditawarkan ke SMP dan SMA. Rencana yang sudah ada tetap bisa diatur. */}
+                {n > 0 && (statusTka.has(p.id) || !p.jenjang || p.jenjang === 'SD') && (
                   <form action={ubahRencanaTka} className="mt-4 flex flex-wrap items-center gap-3 border-t border-slate-100 pt-4">
                     <input type="hidden" name="learner_id" value={p.id} />
                     <span className="text-sm text-gray-600">
