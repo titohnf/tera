@@ -1,11 +1,11 @@
 'use client'
 
 import { useRouter } from 'next/navigation'
-import { startTransition } from 'react'
+import { startTransition, type CSSProperties } from 'react'
 import { tandaiBuktiDikirim } from '@/lib/actions/daftar-tka'
 
 /** Membuka WhatsApp dengan pesan bukti, sekaligus menandai pembayarannya "sedang diperiksa". WhatsApp tetap terbuka walau penandaannya gagal. */
-export default function KirimBukti({ href, className, tandai = true }: { href: string; className: string; tandai?: boolean }) {
+export default function KirimBukti({ href, className, style, tandai = true }: { href: string; className: string; style?: CSSProperties; tandai?: boolean }) {
   const router = useRouter()
   return (
     <a
@@ -13,6 +13,7 @@ export default function KirimBukti({ href, className, tandai = true }: { href: s
       target="_blank"
       rel="noopener noreferrer"
       className={className}
+      style={style}
       onClick={() => {
         if (!tandai) return
         startTransition(async () => {
