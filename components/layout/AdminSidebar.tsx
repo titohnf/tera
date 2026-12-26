@@ -129,6 +129,11 @@ const nav: NavEntry[] = [
         icon: <ArrowTrendingUpIcon className="w-5 h-5" />,
       },
       {
+        href: '/admin/laba-siaptka',
+        label: 'Laba Rugi SiapTKA',
+        icon: <ArrowTrendingUpIcon className="w-5 h-5" />,
+      },
+      {
         href: '/admin/payroll-review',
         label: 'Review Gaji Sesi',
         icon: <CheckBadgeIcon className="w-5 h-5" />,

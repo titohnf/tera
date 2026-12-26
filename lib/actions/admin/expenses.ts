@@ -18,6 +18,10 @@ export type ExpenseInput = {
   notes?: string | null
 }
 
+/** Biaya bimbel dan biaya SiapTKA disimpan di tabel berbeda dan tidak pernah dijumlahkan. */
+export type ProgramBiaya = 'bimbel' | 'siaptka'
+const tabelBiaya = (program: ProgramBiaya) => (program === 'siaptka' ? 'tka_biaya' : 'operational_expenses')
+
 async function verifyAdmin() {
   const user = await getUser()
   if (!user) return null
@@ -38,17 +42,18 @@ function validate(input: ExpenseInput): string | null {
 /** Dashboard ikut menampilkan biaya operasional di grafik kas, jadi ikut disegarkan. */
 function revalidateFinance() {
   revalidatePath('/admin/finance')
+  revalidatePath('/admin/laba-siaptka')
   revalidatePath('/admin')
 }
 
-export async function createExpense(input: ExpenseInput): Promise<{ error: string } | null> {
+export async function createExpense(input: ExpenseInput, program: ProgramBiaya = 'bimbel'): Promise<{ error: string } | null> {
   const ctx = await verifyAdmin()
   if (!ctx) return { error: 'Tidak diizinkan' }
 
   const invalid = validate(input)
   if (invalid) return { error: invalid }
 
-  const { error } = await ctx.admin.from('operational_expenses').insert({
+  const { error } = await ctx.admin.from(tabelBiaya(program)).insert({
     incurred_on: input.incurred_on,
     category: input.category,
     description: input.description.trim(),
@@ -65,6 +70,7 @@ export async function createExpense(input: ExpenseInput): Promise<{ error: strin
 export async function updateExpense(
   id: string,
   input: ExpenseInput,
+  program: ProgramBiaya = 'bimbel',
 ): Promise<{ error: string } | null> {
   const ctx = await verifyAdmin()
   if (!ctx) return { error: 'Tidak diizinkan' }
@@ -73,7 +79,7 @@ export async function updateExpense(
   if (invalid) return { error: invalid }
 
   const { error } = await ctx.admin
-    .from('operational_expenses')
+    .from(tabelBiaya(program))
     .update({
       incurred_on: input.incurred_on,
       category: input.category,
@@ -88,11 +94,11 @@ export async function updateExpense(
   return null
 }
 
-export async function deleteExpense(id: string): Promise<{ error: string } | null> {
+export async function deleteExpense(id: string, program: ProgramBiaya = 'bimbel'): Promise<{ error: string } | null> {
   const ctx = await verifyAdmin()
   if (!ctx) return { error: 'Tidak diizinkan' }
 
-  const { error } = await ctx.admin.from('operational_expenses').delete().eq('id', id)
+  const { error } = await ctx.admin.from(tabelBiaya(program)).delete().eq('id', id)
   if (error) return { error: error.message }
 
   revalidateFinance()
@@ -113,6 +119,7 @@ export async function deleteExpense(id: string): Promise<{ error: string } | nul
  */
 export async function copyExpensesFromPreviousMonth(
   month: string,
+  program: ProgramBiaya = 'bimbel',
 ): Promise<{ error: string } | { copied: number }> {
   const ctx = await verifyAdmin()
   if (!ctx) return { error: 'Tidak diizinkan' }
@@ -120,7 +127,7 @@ export async function copyExpensesFromPreviousMonth(
 
   const target = monthRangeDate(month)
   const { count: existing } = await ctx.admin
-    .from('operational_expenses')
+    .from(tabelBiaya(program))
     .select('*', { count: 'exact', head: true })
     .gte('incurred_on', target.start)
     .lt('incurred_on', target.end)
@@ -131,7 +138,7 @@ export async function copyExpensesFromPreviousMonth(
 
   const source = monthRangeDate(shiftMonth(month, -1))
   const { data: rows, error: readErr } = await ctx.admin
-    .from('operational_expenses')
+    .from(tabelBiaya(program))
     .select('incurred_on, category, description, amount, notes')
     .gte('incurred_on', source.start)
     .lt('incurred_on', source.end)
@@ -141,7 +148,7 @@ export async function copyExpensesFromPreviousMonth(
   const [year, mon] = month.split('-').map(Number)
   const lastDay = new Date(Date.UTC(year, mon, 0)).getUTCDate()
 
-  const { error: insErr } = await ctx.admin.from('operational_expenses').insert(
+  const { error: insErr } = await ctx.admin.from(tabelBiaya(program)).insert(
     rows.map(r => {
       const day = Math.min(Number(r.incurred_on.slice(8, 10)), lastDay)
       return {

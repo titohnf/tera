@@ -7,6 +7,7 @@ import {
   updateExpense,
   deleteExpense,
   copyExpensesFromPreviousMonth,
+  type ProgramBiaya,
 } from '@/lib/actions/admin/expenses'
 import {
   EXPENSE_CATEGORIES,
@@ -35,17 +36,18 @@ type Draft = {
   notes: string
 }
 
-function emptyDraft(month: string): Draft {
-  return { incurred_on: `${month}-01`, category: 'sewa', description: '', amount: '', notes: '' }
+function emptyDraft(month: string, program: ProgramBiaya): Draft {
+  return { incurred_on: `${month}-01`, category: program === 'siaptka' ? 'marketing' : 'sewa', description: '', amount: '', notes: '' }
 }
 
 const inputClass =
   'w-full px-2.5 py-1.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500'
 
 function DraftFields({
-  draft, month, onChange,
+  draft, month, contoh, onChange,
 }: {
   draft: Draft
+  contoh: string
   month: string
   onChange: (d: Draft) => void
 }) {
@@ -81,7 +83,7 @@ function DraftFields({
         <input
           type="text"
           value={draft.description}
-          placeholder="Sewa ruko, token listrik, ..."
+          placeholder={contoh}
           onChange={e => onChange({ ...draft, description: e.target.value })}
           className={inputClass}
         />
@@ -106,18 +108,23 @@ export default function ExpenseManager({
   month,
   expenses,
   total,
+  program = 'bimbel',
 }: {
   month: string
   expenses: OperationalExpense[]
   total: number
+  program?: ProgramBiaya
 }) {
+  const judul = program === 'siaptka' ? 'Biaya SiapTKA' : 'Biaya Operasional'
+  const sebutan = program === 'siaptka' ? 'biaya SiapTKA' : 'biaya operasional'
+  const contoh = program === 'siaptka' ? 'Iklan, hosting, honor guru, ...' : 'Sewa ruko, token listrik, ...'
   const router = useRouter()
   const [pending, startTransition] = useTransition()
   const [error, setError] = useState<string | null>(null)
   const [adding, setAdding] = useState(false)
-  const [draft, setDraft] = useState<Draft>(() => emptyDraft(month))
+  const [draft, setDraft] = useState<Draft>(() => emptyDraft(month, program))
   const [editingId, setEditingId] = useState<string | null>(null)
-  const [editDraft, setEditDraft] = useState<Draft>(() => emptyDraft(month))
+  const [editDraft, setEditDraft] = useState<Draft>(() => emptyDraft(month, program))
 
   function run(fn: () => Promise<{ error: string } | { copied: number } | null>, onDone?: () => void) {
     setError(null)
@@ -159,9 +166,9 @@ export default function ExpenseManager({
     <div className="bg-white rounded-xl shadow ring-1 ring-gray-900/5 overflow-hidden">
       <div className="flex items-center justify-between px-5 py-3.5 border-b border-gray-100">
         <div>
-          <h2 className="text-sm font-semibold text-gray-800">Biaya Operasional</h2>
+          <h2 className="text-sm font-semibold text-gray-800">{judul}</h2>
           <p className="text-xs text-gray-500 mt-0.5">
-            Pengeluaran {formatMonthLabel(month)} di luar gaji tutor.
+            {program === 'siaptka' ? `Pengeluaran ${formatMonthLabel(month)} khusus untuk SiapTKA.` : `Pengeluaran ${formatMonthLabel(month)} di luar gaji tutor.`}
           </p>
         </div>
         <div className="flex items-center gap-2">
@@ -169,7 +176,7 @@ export default function ExpenseManager({
             <button
               type="button"
               disabled={pending}
-              onClick={() => run(() => copyExpensesFromPreviousMonth(month))}
+              onClick={() => run(() => copyExpensesFromPreviousMonth(month, program))}
               className="px-3 py-1.5 text-xs font-medium text-gray-600 border border-gray-200 rounded-lg hover:bg-gray-50 disabled:opacity-50"
             >
               Salin dari {formatMonthLabel(shiftMonth(month, -1))}
@@ -181,7 +188,7 @@ export default function ExpenseManager({
             onClick={() => {
               setEditingId(null)
               setError(null)
-              setDraft(emptyDraft(month))
+              setDraft(emptyDraft(month, program))
               setAdding(v => !v)
             }}
             className="px-3 py-1.5 text-xs font-medium text-white bg-blue-600 rounded-lg hover:bg-blue-700 disabled:opacity-50"
@@ -195,7 +202,8 @@ export default function ExpenseManager({
         <p className="px-5 py-2.5 text-xs text-red-600 bg-red-50 border-b border-red-100">{error}</p>
       )}
 
-      <table className="w-full text-sm">
+      <div className="overflow-x-auto">
+      <table className="w-full min-w-[46rem] text-sm">
         <thead className="bg-gray-50 border-b border-gray-100">
           <tr>
             <th className="text-left px-3 py-2.5 text-xs font-semibold text-gray-500 w-36">Tanggal</th>
@@ -208,14 +216,14 @@ export default function ExpenseManager({
         <tbody className="divide-y divide-gray-100">
           {adding && (
             <tr className="bg-blue-50/40">
-              <DraftFields draft={draft} month={month} onChange={setDraft} />
+              <DraftFields draft={draft} month={month} contoh={contoh} onChange={setDraft} />
               <td className="px-3 py-2 text-right whitespace-nowrap">
                 <button
                   type="button"
                   disabled={pending}
-                  onClick={() => run(() => createExpense(toInput(draft)), () => {
+                  onClick={() => run(() => createExpense(toInput(draft), program), () => {
                     setAdding(false)
-                    setDraft(emptyDraft(month))
+                    setDraft(emptyDraft(month, program))
                   })}
                   className="text-xs font-medium text-blue-600 hover:underline disabled:opacity-50"
                 >
@@ -228,7 +236,7 @@ export default function ExpenseManager({
           {expenses.length === 0 && !adding && (
             <tr>
               <td colSpan={5} className="px-5 py-10 text-center text-sm text-gray-500">
-                Belum ada biaya operasional tercatat di {formatMonthLabel(month)}.
+                Belum ada {sebutan} tercatat di {formatMonthLabel(month)}.
                 <br />
                 <span className="text-xs text-gray-400">
                   Tanpa ini, laba yang tampil masih terhitung terlalu besar.
@@ -240,12 +248,12 @@ export default function ExpenseManager({
           {expenses.map(e =>
             editingId === e.id ? (
               <tr key={e.id} className="bg-blue-50/40">
-                <DraftFields draft={editDraft} month={month} onChange={setEditDraft} />
+                <DraftFields draft={editDraft} month={month} contoh={contoh} onChange={setEditDraft} />
                 <td className="px-3 py-2 text-right whitespace-nowrap">
                   <button
                     type="button"
                     disabled={pending}
-                    onClick={() => run(() => updateExpense(e.id, toInput(editDraft)), () => setEditingId(null))}
+                    onClick={() => run(() => updateExpense(e.id, toInput(editDraft), program), () => setEditingId(null))}
                     className="text-xs font-medium text-blue-600 hover:underline disabled:opacity-50"
                   >
                     Simpan
@@ -278,7 +286,7 @@ export default function ExpenseManager({
                     disabled={pending}
                     onClick={() => {
                       if (!confirm(`Hapus biaya "${e.description}"?`)) return
-                      run(() => deleteExpense(e.id))
+                      run(() => deleteExpense(e.id, program))
                     }}
                     className="ml-3 text-xs text-red-500 hover:underline disabled:opacity-50"
                   >
@@ -293,7 +301,7 @@ export default function ExpenseManager({
           <tfoot className="border-t border-gray-100 bg-gray-50">
             <tr>
               <td colSpan={3} className="px-3 py-2.5 text-xs font-semibold text-gray-600">
-                Total biaya operasional
+                Total {sebutan}
               </td>
               <td className="px-3 py-2.5 text-right text-sm font-semibold text-gray-800">
                 {formatRp(total)}
@@ -303,6 +311,7 @@ export default function ExpenseManager({
           </tfoot>
         )}
       </table>
+      </div>
     </div>
   )
 }
