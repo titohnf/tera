@@ -94,3 +94,14 @@ test('pesan pertama menyapa dengan nama panggilan', () => {
   assert.match(teks('Rani Putri Utami'), /Terima kasih, Rani sudah/)
   for (const n of ['Muhammad Rafi Akbar', 'M. Rafi Akbar', 'Mohamad Rafi Akbar', 'Siti Aminah Zahra']) assert.match(teks(n), new RegExp(`Terima kasih, ${n.split(' ').slice(0, 2).join(' ')} sudah`))
 })
+
+test('peserta try out bimbel diperkenalkan ke programnya, yang mendaftar sendiri tidak', () => {
+  const teks = susunPesanTrial({ ...m, sampai: null, daftarSendiri: false, hariLagi: 100 })[0].teks
+  assert.match(teks, /TKA tinggal 100 hari lagi\. Supaya Rani lebih siap/)
+  assert.match(teks, /khusus Matematika SD/)
+  assert.match(teks, /Coba gratis 14 hari\*\nBuka: https:\/\/contoh\.test\nKode Rani: \*ABC123\*/)
+  assert.match(teks, /Rp49\.000/)
+  assert.match(teks, /privasi/)
+  assert.doesNotMatch(teks, /Nilai Matematikanya/)
+  assert.doesNotMatch(susunPesanTrial({ ...m, sampai: null, daftarSendiri: true, hariLagi: 100 })[0].teks, /program baru/)
+})

@@ -10,6 +10,7 @@ import { REKENING } from './pembayaran.ts'
 import { NAMA_PRODUK } from './merek.ts'
 import { namaTes } from './judul-tes.ts'
 import { rencanaRingkas } from './peta.ts'
+import { panggilanAnak } from '../panggilan.ts'
 
 export const LAMA_TRIAL_HARI = 14
 /**
@@ -81,6 +82,10 @@ export interface MasukanTrial {
   /** Banyak soal sesi pertamanya. */
   soalPertama?: number
   siswaBimbel?: boolean
+  /** Orang tuanya mendaftar lewat /coba; false = peserta try out bimbel yang baru diperkenalkan ke programnya. */
+  daftarSendiri?: boolean
+  /** Hari menuju TKA saat pesannya dibuka. */
+  hariLagi?: number | null
   /** Hari status siswa bimbelnya dicabut. Masa gratisnya dihitung dari hari itu. */
   berhentiBimbel?: string | null
 }
@@ -138,18 +143,27 @@ export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PA
     // Masa gratis paling cepat berakhir 13 hari sesudah latihan pertamanya dibuka.
     const adaTawaran = m.tanggalTka === null || masihPerluTawaran(selisihHari(akhirTrial(m.mulai), m.tanggalTka))
     const soal = m.soalPertama ?? 8
-    // Nama depan yang umum atau disingkat ("Muhammad", "M.") disertai kata berikutnya.
-    const kata = m.nama.trim().split(/\s+/)
-    const panggilan = kata.slice(0, /^(mu?o?hamm?[ae]d|siti|.{1,2}|.*\.)$/i.test(kata[0]) ? 2 : 1).join(' ')
+    const panggilan = panggilanAnak(m.nama)
+    // Yang mendaftar sendiri sudah mengenal programnya; peserta try out bimbel baru diperkenalkan.
+    const kenalkan = m.daftarSendiri === false
     return [
       // Pesan pertama ke orang tua: sengaja pendek (permintaan pemilik 26 Des 2026).
-      pesan('siap', 'Rencananya siap', m.dibuat, adaTawaran, tulis(
+      pesan('siap', kenalkan ? 'Pesan 2: tawaran SiapTKA' : 'Rencananya siap', m.dibuat, adaTawaran, tulis(
         salam,
-        m.nilaiTryout !== null ? `Terima kasih, ${panggilan} sudah ikut try out di Bimbel Tera. Nilai Matematikanya ${m.nilaiTryout} dari 100.` : null,
-        `Supaya lebih siap TKA, ${panggilan} bisa latihan di ${NAMA_PRODUK}, 15 menit sehari${m.mulai > m.dibuat ? ', mulai besok' : ''}. *Gratis ${LAMA_TRIAL_HARI} hari.*`,
-        `Buka: ${m.alamatMasuk}\nKode: *${m.kode}*`,
+        ...(kenalkan
+          ? [
+              `${m.hariLagi ? `TKA tinggal ${m.hariLagi} hari lagi. ` : ''}Supaya ${panggilan} lebih siap, Bimbel Tera membuka program baru: *${NAMA_PRODUK}*, khusus Matematika SD.`,
+              `${panggilan} cukup latihan 15 menit sehari. Soalnya dipilih dari topik yang masih perlu ia kuatkan, lengkap dengan pembahasan dan laporan untuk orang tua.`,
+              `*Coba gratis ${LAMA_TRIAL_HARI} hari*\nBuka: ${m.alamatMasuk}\nKode ${panggilan}: *${m.kode}*`,
+            ]
+          : [
+              m.nilaiTryout !== null ? `Terima kasih, ${panggilan} sudah ikut try out di Bimbel Tera. Nilai Matematikanya ${m.nilaiTryout} dari 100.` : null,
+              `Supaya lebih siap TKA, ${panggilan} bisa latihan di ${NAMA_PRODUK}, 15 menit sehari${m.mulai > m.dibuat ? ', mulai besok' : ''}. *Gratis ${LAMA_TRIAL_HARI} hari.*`,
+              `Buka: ${m.alamatMasuk}\nKode: *${m.kode}*`,
+            ]),
         adaTawaran ? `Kalau cocok, lanjut ${rp} sekali bayar sampai TKA. Kalau tidak, tidak ada tagihan.` : null,
         `Dengan masuk, Bapak/Ibu setuju data latihannya kami simpan (${privasi.replace('https://', '')}).`,
+        kenalkan ? `Semoga ${panggilan} makin percaya diri menghadapi TKA.` : null,
       )),
       pesan('belum2', 'Belum mulai, hari ke-2', tambahHari(m.mulai, 1), false, tulis(
         `${salam} Rencana latihan ${m.nama} sudah siap, tetapi latihan pertamanya belum dikerjakan. Tidak apa-apa. Gratis ${LAMA_TRIAL_HARI} harinya baru dihitung saat ${m.nama} mulai.`,

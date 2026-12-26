@@ -3,6 +3,9 @@ import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { buatKodeSiswaBimbel, buktiBelumMasukTka, catatPembayaranTka, tambahPesertaTryOut, tautkanPesertaKeSiswa, ubahRencanaTka } from '@/lib/actions/admin/peserta-tryout'
 import { TRYOUT_URL_PUBLIK } from '@/lib/tryout/alamat'
+import { susunPesanHasil } from '@/lib/tryout/pesan-hasil'
+import { hasilTryout } from '@/lib/persiapan-tka/sumber'
+import { nilaiPaket } from '@/lib/persiapan-tka/nilai-paket'
 import { muatPosisi, ringkasanUntukAdmin } from '@/lib/persiapan-tka/data'
 import PesanTrialAdmin, { type KeadaanPesan } from '@/components/persiapan/PesanTrialAdmin'
 import { METODE, type Metode } from '@/lib/persiapan-tka/pembayaran'
@@ -69,6 +72,17 @@ export default async function PesertaTryOutPage() {
     for (const a of (percobaan ?? []) as { learner_id: string }[]) selesai.set(a.learner_id, (selesai.get(a.learner_id) ?? 0) + 1)
   }
 
+  // Pesan nilai try out. Yang gagal dibaca atau hasilnya belum dibuka tidak ditawari tombolnya.
+  const pesanHasil = new Map<string, string>()
+  await Promise.all(
+    peserta
+      .filter((p) => p.access_code && p.wa && selesai.has(p.id))
+      .map(async (p) => {
+        const paket = (await hasilTryout(p.access_code as string).catch(() => null))?.paket ?? []
+        if (paket.length > 0) pesanHasil.set(p.id, susunPesanHasil({ nama: p.name, namaWali: p.nama_wali, tautan: `${ALAMAT_PRODUK}/hasil/${p.access_code}`, tryOut: paket.map((x) => ({ judul: x.judul, dikirim: x.dikirim, nilai: nilaiPaket(x) })) }))
+      }),
+  )
+
   const statusTka = new Map<string, string>()
   if (ids.length > 0) {
     const { data: rc } = await admin.from('tka_rencana').select('learner_id,status,hari_ke').eq('mapel', 'Matematika').in('learner_id', ids)
@@ -98,7 +112,7 @@ export default async function PesertaTryOutPage() {
         const topik = h.r.topikAktif
         if (h.r.trialSampai || h.r.belumMulai || h.r.siswaBimbel) {
           const posisi = await muatPosisi(h.kode)
-          const pesan = susunPesanTrial({ nama: h.nama, namaWali: p.nama_wali, kode: h.kode, alamatMasuk: ALAMAT_PRODUK, dibuat: h.dibuat, mulai: h.r.mulai, sampai: h.r.trialSampai, tanggalTka: h.r.tanggalTka, nilaiTryout: posisi?.nilaiAwal ?? null, topik, sesi: h.r.hariLatihan, soal: h.r.soalDikerjakan, contoh, siswaBimbel: h.r.siswaBimbel, berhentiBimbel: h.berhentiBimbel })
+          const pesan = susunPesanTrial({ nama: h.nama, namaWali: p.nama_wali, kode: h.kode, alamatMasuk: ALAMAT_PRODUK, dibuat: h.dibuat, mulai: h.r.mulai, sampai: h.r.trialSampai, tanggalTka: h.r.tanggalTka, nilaiTryout: posisi?.nilaiAwal ?? null, topik, sesi: h.r.hariLatihan, soal: h.r.soalDikerjakan, contoh, siswaBimbel: h.r.siswaBimbel, berhentiBimbel: h.berhentiBimbel, daftarSendiri: !!p.setuju_privasi_pada, hariLagi: h.r.hariLagi })
           const habis = trialHabis(h.r.trialSampai, hariIni)
           trial.set(p.id, {
             judul: h.r.siswaBimbel ? 'Siswa bimbel: gratis' : h.r.trialSampai === null ? 'Latihan pertamanya belum dikerjakan, masa gratis belum berjalan' : tanpaMasaGratis(h.r.mulai, h.r.trialSampai) ? 'Daftar dekat TKA: tanpa masa gratis, terbuka setelah pembayaran dicatat' : habis ? `Masa gratis selesai ${tanggalPanjang(h.r.trialSampai)}` : `Masa gratis sampai ${tanggalPanjang(h.r.trialSampai)}`,
@@ -173,10 +187,6 @@ export default async function PesertaTryOutPage() {
   const pesan = (p: Peserta) =>
     `Assalamu'alaikum Bapak/Ibu${p.nama_wali ? ' ' + p.nama_wali : ''}. Berikut kode peserta Try Out TKA Bimbel Tera untuk ${p.name}: *${p.access_code}*. ` +
     `Buka ${tautanTryOut}?kode=${p.access_code} untuk langsung ke halaman persiapan (atau buka ${tautanTryOut}, pilih "Kode peserta", lalu masukkan kode tersebut). Kode ini juga dipakai untuk try out berikutnya. Terima kasih.`
-
-  const pesanHasil = (p: Peserta) =>
-    `Assalamu'alaikum Bapak/Ibu${p.nama_wali ? ' ' + p.nama_wali : ''}. Hasil Try Out TKA Bimbel Tera untuk ${p.name} sudah bisa dilihat di ${SORA_URL}/hasil/${p.access_code} ` +
-    `(atau buka ${SORA_URL}/hasil dan masukkan kode ${p.access_code}). Terima kasih.`
 
   const menungguBukti = peserta.filter((p) => trial.get(p.id)?.bukti)
   const perluBantuan = peserta.filter((p) => bantu.has(p.id))
@@ -277,14 +287,14 @@ export default async function PesertaTryOutPage() {
                         Kirim kode lewat WhatsApp
                       </a>
                     )}
-                    {p.access_code && p.wa && n > 0 && (
+                    {p.access_code && p.wa && pesanHasil.has(p.id) && (
                       <a
-                        href={`https://wa.me/${p.wa}?text=${encodeURIComponent(pesanHasil(p))}`}
+                        href={`https://wa.me/${p.wa}?text=${encodeURIComponent(pesanHasil.get(p.id) as string)}`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="mt-1 block text-sm font-medium text-blue-700 hover:underline"
                       >
-                        Kirim tautan hasil lewat WhatsApp
+                        Pesan 1: kirim nilai try out lewat WhatsApp
                       </a>
                     )}
                   </div>
@@ -316,7 +326,7 @@ export default async function PesertaTryOutPage() {
                         Siapkan rencana latihannya
                       </button>
                     )}
-                    {!statusTka.has(p.id) && <p className="order-last w-full text-sm text-gray-500">Biasanya tidak perlu ditekan: anak membuat rencananya sendiri lewat tombol &quot;Racik Latihan&quot; sesudah Try Out 1. &quot;Buka paket penuh&quot; membuka semuanya tanpa bayar.</p>}
+                    {!statusTka.has(p.id) && <p className="order-last w-full text-sm text-gray-500">Tekan &quot;Siapkan rencana latihannya&quot; untuk memunculkan Pesan 2 (tawaran {NAMA_PRODUK}). Kalau tidak ditawari, anak bisa membuat rencananya sendiri lewat tombol &quot;Racik Latihan&quot;. &quot;Buka paket penuh&quot; membuka semuanya tanpa bayar.</p>}
                     {statusTka.get(p.id)?.startsWith('aktif') ? (
                       <button name="aksi" value="jeda" type="submit" className="rounded-lg border border-slate-300 px-3 py-1.5 text-sm font-medium text-gray-700 hover:bg-slate-50">
                         Jeda
