@@ -53,7 +53,7 @@ export function KartuSetelahItu({ latihan }: { latihan: string | null }) {
 }
 
 export function KartuBesok({ butir }: { butir: ButirTampil[] }) {
-  const topik = topikTugas(butir)
+  const topik = topikTugas(butir, true)
   return (
     <Kartu className="text-slate-900">
       <div className="mb-3 flex items-start justify-between gap-3">

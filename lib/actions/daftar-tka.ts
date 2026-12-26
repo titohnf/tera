@@ -16,7 +16,7 @@ export interface KeadaanDaftar {
   galat: string | null
   /** Anak ini sudah punya kode: layar menawarkan masuk atau meminta kodenya lewat admin. Kodenya tidak pernah ditampilkan. */
   sudahAda?: boolean
-  isi?: { nama: string; sekolah: string; wali: string; wa: string }
+  isi?: { nama: string; sekolah: string; wali: string; wa: string; setuju: boolean }
 }
 
 const hariWib = () => new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10)
@@ -30,10 +30,10 @@ const daftarPerIp = new Map<string, number[]>()
 /** Pendaftaran mandiri oleh orang tua: membuat peserta SD, langsung masuk, lalu menampilkan kodenya. */
 export async function daftarMandiri(_: KeadaanDaftar, formData: FormData): Promise<KeadaanDaftar> {
   const teks = (k: string) => String(formData.get(k) ?? '').slice(0, 300)
-  const isi = { nama: teks('nama'), sekolah: teks('sekolah'), wali: teks('wali'), wa: teks('wa') }
+  const isi = { nama: teks('nama'), sekolah: teks('sekolah'), wali: teks('wali'), wa: teks('wa'), setuju: formData.get('setuju') === 'on' }
   // Kolom jebakan: tersembunyi dari manusia, sering diisi robot.
   if (teks('situs')) return { galat: 'Pendaftaran belum berhasil. Coba lagi sebentar lagi.', isi }
-  const d = bacaPendaftaran({ ...isi, setuju: formData.get('setuju') === 'on' })
+  const d = bacaPendaftaran(isi)
   if ('galat' in d) return { galat: d.galat, isi }
 
   const ip = await alamatPengunjung()

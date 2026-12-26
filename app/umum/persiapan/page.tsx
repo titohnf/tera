@@ -389,7 +389,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
   const keadaanSapa = lanjut ? 'lanjut' : telat >= HARI_MULAI_PENDEK ? 'menungguLama' : telat > 0 ? 'menunggu' : k.mode === 'habis' ? 'habisBaru' : mepet ? 'mepet' : k.mode === 'ulang' ? 'ulang' : k.mode === 'pendek' ? 'pendek' : dekat && (k.ringkasan.hariTerlewat ?? 0) < 2 ? 'dekat' : 'latihan'
   return (
     <BerandaHari r={k.ringkasan}>
-      <KartuTugas {...sapaan(k.ringkasan, keadaanSapa)} butir={k.butir} sudah={k.sudahDijawab} tombol={lanjut ? 'Lanjutkan Latihan' : k.ringkasan.hariKe <= 1 ? 'Mulai Latihan Pertama' : 'Mulai Latihan'} href="/umum/persiapan?mulai=1" />
+      <KartuTugas {...sapaan(k.ringkasan, keadaanSapa)} butir={k.butir} sudah={k.sudahDijawab} pertama={k.ringkasan.hariKe <= 1} tombol={lanjut ? 'Lanjutkan Latihan' : k.ringkasan.hariKe <= 1 ? 'Mulai Latihan Pertama' : 'Mulai Latihan'} href="/umum/persiapan?mulai=1" />
       <NilaiHariIni r={k.ringkasan} kode={kode} />
       <TryOutTertunda r={k.ringkasan} />
       {(k.mode === 'ulang' || keadaanSapa === 'menungguLama') && (

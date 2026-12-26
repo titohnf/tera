@@ -102,9 +102,12 @@ export function menitSesi(jumlah: number): number {
   return Math.max(5, Math.round((jumlah * 15) / 8 / 5) * 5)
 }
 
-/** Topik soal hari ini; pemanasan (mengulang topik lama) tidak disebut bila ada soal intinya. */
-export function topikTugas(butir: ButirTampil[]): { id: string | null; nama: string }[] {
-  const inti = butir.filter((b) => b.bagian !== 'pemanasan')
+/**
+ * Topik soal hari ini; pemanasan (mengulang topik lama) tidak disebut bila ada soal intinya. Di latihan pertama belum ada
+ * topik lama: pemanasannya justru topik yang dijanjikan di layar rencana, jadi ikut disebut.
+ */
+export function topikTugas(butir: ButirTampil[], pertama = false): { id: string | null; nama: string }[] {
+  const inti = pertama ? [] : butir.filter((b) => b.bagian !== 'pemanasan')
   const topik = new Map<string, string | null>()
   for (const b of inti.length > 0 ? inti : butir) if (b.topik && !topik.has(b.topik)) topik.set(b.topik, b.topikId)
   return [...topik].map(([nama, id]) => ({ id, nama }))
@@ -122,8 +125,8 @@ function BarisTopik({ id, nama }: { id: string | null; nama: string }) {
 const PIL_KARTU = 'rounded-full bg-[#fdb913] px-3 py-[3px] text-sm font-extrabold text-[#0f2344]'
 
 /** Satu-satunya elemen berani di layar: sapaan, tugas hari ini, dan tombolnya, terlihat tanpa menggulir. */
-export function KartuTugas({ judul, sub, butir, sudah = 0, tombol, href }: { judul: string; sub: string; butir: ButirTampil[]; sudah?: number; tombol: string; href: string }) {
-  const topik = topikTugas(butir)
+export function KartuTugas({ judul, sub, butir, sudah = 0, pertama, tombol, href }: { judul: string; sub: string; butir: ButirTampil[]; sudah?: number; pertama?: boolean; tombol: string; href: string }) {
+  const topik = topikTugas(butir, pertama)
   const sisa = topik.slice(3)
   const total = sudah + butir.length
   return (
