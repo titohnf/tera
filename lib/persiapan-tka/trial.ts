@@ -138,13 +138,18 @@ export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PA
     // Masa gratis paling cepat berakhir 13 hari sesudah latihan pertamanya dibuka.
     const adaTawaran = m.tanggalTka === null || masihPerluTawaran(selisihHari(akhirTrial(m.mulai), m.tanggalTka))
     const soal = m.soalPertama ?? 8
+    // Nama depan yang umum atau disingkat ("Muhammad", "M.") disertai kata berikutnya.
+    const kata = m.nama.trim().split(/\s+/)
+    const panggilan = kata.slice(0, /^(mu?o?hamm?[ae]d|siti|.{1,2}|.*\.)$/i.test(kata[0]) ? 2 : 1).join(' ')
     return [
+      // Pesan pertama ke orang tua: sengaja pendek (permintaan pemilik 26 Des 2026).
       pesan('siap', 'Rencananya siap', m.dibuat, adaTawaran, tulis(
-        `${salam} ${m.nama} bisa mencoba latihan ${NAMA_PRODUK} dari Bimbel Tera, gratis ${LAMA_TRIAL_HARI} hari sejak latihan pertamanya. Khusus Matematika SD, sekitar 15 menit sehari.`,
-        hasil,
-        `${masuk} Latihan pertamanya sudah bisa dikerjakan mulai ${m.mulai > m.dibuat ? 'besok' : 'hari ini'}.`,
-        adaTawaran ? `Kalau cocok dan ingin lanjut, biayanya ${biaya}. Kalau tidak, latihannya berhenti sendiri dan tidak ada tagihan.` : null,
-        `Dengan masuk memakai kode ini, Bapak/Ibu mengizinkan kami menyimpan data latihan ${m.nama}. Penjelasannya di ${privasi}.`,
+        salam,
+        m.nilaiTryout !== null ? `Terima kasih, ${panggilan} sudah ikut try out di Bimbel Tera. Nilai Matematikanya ${m.nilaiTryout} dari 100.` : null,
+        `Supaya lebih siap TKA, ${panggilan} bisa latihan di ${NAMA_PRODUK}, 15 menit sehari${m.mulai > m.dibuat ? ', mulai besok' : ''}. *Gratis ${LAMA_TRIAL_HARI} hari.*`,
+        `Buka: ${m.alamatMasuk}\nKode: *${m.kode}*`,
+        adaTawaran ? `Kalau cocok, lanjut ${rp} sekali bayar sampai TKA. Kalau tidak, tidak ada tagihan.` : null,
+        `Dengan masuk, Bapak/Ibu setuju data latihannya kami simpan (${privasi.replace('https://', '')}).`,
       )),
       pesan('belum2', 'Belum mulai, hari ke-2', tambahHari(m.mulai, 1), false, tulis(
         `${salam} Rencana latihan ${m.nama} sudah siap, tetapi latihan pertamanya belum dikerjakan. Tidak apa-apa. Gratis ${LAMA_TRIAL_HARI} harinya baru dihitung saat ${m.nama} mulai.`,

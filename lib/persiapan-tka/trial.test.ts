@@ -24,10 +24,11 @@ test('masa gratis berjalan: hari ke-4, 8, 11, 14 sejak latihan pertama', () => {
 test('belum mulai: rencana siap, lalu dua pengingat saja; masa gratis tidak diberi tanggal', () => {
   const p = susunPesanTrial({ ...m, sampai: null })
   assert.deepEqual(p.map((x) => [x.kunci, x.tanggal]), [['siap', '2026-12-31'], ['belum2', '2027-01-02'], ['belum7', '2027-01-07']])
-  assert.match(p[0].teks, /gratis 14 hari sejak latihan pertamanya/)
+  assert.match(p[0].teks, /Gratis 14 hari/)
+  assert.ok(p[0].teks.length < 520, 'pesan pertama harus pendek')
   assert.match(p[0].teks, /mulai besok/)
-  assert.match(p[0].teks, /https:\/\/contoh\.test\/privasi/)
-  assert.match(susunPesanTrial({ ...m, sampai: null, dibuat: m.mulai })[0].teks, /mulai hari ini/)
+  assert.match(p[0].teks, /contoh\.test\/privasi/)
+  assert.doesNotMatch(susunPesanTrial({ ...m, sampai: null, dibuat: m.mulai })[0].teks, /besok/)
   assert.deepEqual(['2026-12-30', '2026-12-31', '2027-01-02', '2027-02-01'].map((t) => pesanSekarang(p, t)?.kunci ?? null), [null, 'siap', 'belum2', 'belum7'])
 })
 test('siswa bimbel: satu pesan, tanpa harga dan tanpa masa coba', () => {
@@ -86,4 +87,10 @@ test('tawaran di halaman depan menurut tanggal WIB', () => {
 
 test('siapa pun yang mendapat masa gratis: Try Out 3 baru terbuka sesudah masa gratisnya habis', () => {
   for (let lama = 4; lama <= 120; lama++) if (gratisMuat(lama)) assert.ok(jadwalTes(lama).tiga < lama - 13, `mulai H-${lama}`)
+})
+
+test('pesan pertama menyapa dengan nama panggilan', () => {
+  const teks = (nama) => susunPesanTrial({ ...m, nama, sampai: null })[0].teks
+  assert.match(teks('Rani Putri Utami'), /Terima kasih, Rani sudah/)
+  for (const n of ['Muhammad Rafi Akbar', 'M. Rafi Akbar', 'Mohamad Rafi Akbar', 'Siti Aminah Zahra']) assert.match(teks(n), new RegExp(`Terima kasih, ${n.split(' ').slice(0, 2).join(' ')} sudah`))
 })
