@@ -56,7 +56,7 @@ export const tanpaMasaGratis = (mulai: string, trialSampai: string | null) => tr
 export const isiTanpaGratis = (hariIni: string) => ({ mulai: hariIni, trial_sampai: tambahHari(hariIni, -1), menunggu_mulai: false })
 
 /** Di bawah tombol "Racik Latihan", supaya anak tidak kaget saat latihannya belum terbuka. */
-export const CATATAN_BAYAR_DULU = 'TKA sudah dekat, jadi latihannya terbuka setelah orang tuamu melanjutkan paket.'
+export const CATATAN_BAYAR_DULU = 'TKA sudah dekat, jadi latihannya perlu dibuka orang tuamu dulu.'
 
 /** Masa gratis yang berakhir tiga hari atau kurang sebelum TKA tidak perlu dilanjutkan: latihannya memang sudah selesai. */
 export const masihPerluTawaran = (hariLagi: number | null) => hariLagi === null || hariLagi > 3
@@ -187,8 +187,9 @@ export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PA
   const sejak = `Sejak ${tanggalPanjang(m.mulai)}, ${m.nama}`
   const fakta = m.sesi > 0 ? `${sejak} menyelesaikan ${m.sesi} sesi latihan dan mengerjakan ${m.soal} soal.` : `${sejak} belum sempat menyelesaikan latihan.`
   const contoh = kalimatContoh(m.contoh)
-  const caraBayar = `Pembayaran lewat transfer ${REKENING.bank} ${REKENING.nomor} a.n. ${REKENING.atasNama}, atau QRIS di aplikasi: Profil > Kemajuan untuk orang tua. Setelah itu kirim buktinya ke nomor ini. Pembayaran tidak dapat dikembalikan, jadi pastikan ${m.nama} memang cocok dengan latihannya.`
-  if (tanpaMasaGratis(m.mulai, m.sampai)) {
+  const bayarDulu = tanpaMasaGratis(m.mulai, m.sampai)
+  const caraBayar = `Pembayaran lewat transfer ${REKENING.bank} ${REKENING.nomor} a.n. ${REKENING.atasNama}, atau QRIS di aplikasi: Profil > Kemajuan untuk orang tua. Setelah itu kirim buktinya ke nomor ini. Pembayaran tidak dapat dikembalikan${bayarDulu ? '' : `, jadi pastikan ${m.nama} memang cocok dengan latihannya`}.`
+  if (bayarDulu) {
     return [
       pesan('bayar', 'Daftar dekat TKA: bayar untuk membuka', m.dibuat, true, tulis(
         `${salam} Rencana latihan ${m.nama} menuju ${tka} sudah siap.`,

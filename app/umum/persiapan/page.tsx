@@ -196,7 +196,7 @@ async function BerandaTanpaRencana({ kode, nama, namaPendek, siswaBimbel }: { ko
         <KepalaAwal hariLagi={sisa} judul={berjalan ? 'Try out-mu belum selesai' : lama ? `Halo lagi, ${namaPendek}` : `Halo, ${namaPendek}`} sub={berjalan ? 'Jawabanmu yang tadi sudah tersimpan.' : lama?.simulasi ? 'Kamu sudah ikut Simulasi. Sekarang kerjakan Try Out 1 untuk nilai awalmu.' : lama ? 'Try out-mu yang dulu belum Matematika, jadi kita mulai dari sini.' : bisa ? 'Latihan harianmu dimulai dari Try Out 1.' : 'Kerjakan Try Out 1, lalu lihat hasil dan pembahasannya.'} />
         <KartuTryOut berjalan={berjalan} />
         {lama?.simulasi && <BarisTautan href="/umum/persiapan/laporan?n=simulasi&lihat=1" judul="Hasil Simulasi" isi={lama.simulasi.nilai === null ? 'Lihat nilai dan pembahasannya' : `Nilaimu ${lama.simulasi.nilai} dari 100`} />}
-        <KartuSetelahItu latihan={!bisa ? null : siswaBimbel ? 'Sekitar 15 menit sehari' : gratis ? `Sekitar 15 menit sehari, gratis ${LAMA_TRIAL_HARI} hari` : 'Terbuka setelah orang tuamu melanjutkan paket'} />
+        <KartuSetelahItu latihan={!bisa ? null : siswaBimbel ? 'Sekitar 15 menit sehari' : gratis ? `Sekitar 15 menit sehari, gratis ${LAMA_TRIAL_HARI} hari` : 'Dibuka oleh orang tuamu'} />
       </div>
     )
   }
@@ -275,18 +275,19 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
       )
     }
     if (tanpaMasaGratis(r.mulai, r.trialSampai)) {
+      const nilai = (await muatPosisi(kode))?.nilaiAwal ?? null
       return (
         <BerandaHari r={r}>
-          <Sapaan judul="Rencanamu sudah siap" sub={`TKA tinggal ${r.hariLagi} hari. Ajak orang tuamu membuka latihannya.`} />
+          <Sapaan judul="Rencanamu sudah siap" sub="Ajak orang tuamu untuk membukanya." />
           <Kartu className="space-y-2">
-            <p className="text-base font-extrabold text-slate-900">Yang terbuka setelah paket dilanjutkan</p>
+            <p className="text-base font-extrabold text-slate-900">Setelah dibuka, kamu bisa</p>
             <ul className="list-disc space-y-1 pl-5 text-base leading-relaxed text-slate-700">
-              <li>Try Out 2 dan Try Out 3</li>
-              <li>Latihan harian dari topik yang perlu kamu latih</li>
+              <li>Berlatih 15 menit sehari, dari topik yang perlu kamu latih</li>
+              <li>Mengerjakan Try Out 2 dan Try Out 3</li>
             </ul>
           </Kartu>
           <TombolUtama href="/umum/persiapan/orang-tua">Tunjukkan Ke Orang Tua</TombolUtama>
-          <BarisTautan href="/umum/persiapan/hasil?n=1&lihat=1" judul="Hasil Try Out 1" isi="Nilai dan pembahasannya tetap bisa dibuka" />
+          <BarisTautan href="/umum/persiapan/hasil?n=1&lihat=1" judul="Hasil Try Out 1" isi={nilai === null ? 'Lihat nilai dan pembahasannya' : `Nilaimu ${nilai} dari 100`} />
         </BerandaHari>
       )
     }

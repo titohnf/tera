@@ -62,7 +62,7 @@ export default async function CaraBayar({ searchParams }: { searchParams: Promis
   return (
     <div className="space-y-4">
       <div>
-        <h2 className="text-xl leading-tight text-slate-900">Lanjutkan {NAMA_PRODUK} {namaPendek}</h2>
+        <h2 className="text-xl leading-tight text-slate-900">{bayarDulu ? 'Buka' : 'Lanjutkan'} {NAMA_PRODUK} {namaPendek}</h2>
         <p className="mt-1 text-base leading-relaxed text-slate-700">Latihan harian Matematika SD, Try Out 2, dan Try Out 3{tka ? `, sampai TKA ${tka}` : ''}. Belum termasuk Bahasa Indonesia.</p>
       </div>
 

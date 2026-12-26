@@ -63,6 +63,7 @@ test('mulai kurang dari 27 hari: tanpa masa gratis, satu pesan bayar', () => {
   assert.deepEqual(kunci(p), ['bayar'])
   assert.match(p[0].teks, /Try Out 2, Try Out 3, dan latihan hariannya/)
   assert.match(p[0].teks, /privasi/)
+  assert.doesNotMatch(p[0].teks, /cocok/) // tidak punya masa mencoba
 })
 test('harga hanya di pesan yang ditandai, di semua ragam', () => {
   for (const x of semuaRagam) {
