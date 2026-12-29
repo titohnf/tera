@@ -29,9 +29,10 @@ export default async function KehadiranPersiapan() {
   const admin = createAdminClient()
   const { data: rc } = await admin
     .from('tka_rencana')
-    .select('id,learner_id,status,hari_ke,mulai,learner:learners(name)')
+    .select('id,learner_id,status,hari_ke,mulai,learner:learners!inner(name,penguji)')
     .eq('mapel', 'Matematika')
     .in('status', ['aktif', 'jeda'])
+    .not('learner.penguji', 'is', true)
   const rencana = (rc ?? []) as unknown as { id: string; learner_id: string; status: string; hari_ke: number; mulai: string; learner: { name: string } | { name: string }[] | null }[]
   const ids = rencana.map((r) => r.id)
   const { data: ss } = ids.length
@@ -64,10 +65,10 @@ export default async function KehadiranPersiapan() {
     <div className="space-y-4">
       <div>
         <h1 className="text-xl font-bold tracking-tight text-gray-900">Kehadiran {NAMA_PRODUK}</h1>
-        <p className="mt-0.5 text-sm text-gray-500">Matematika SD. Merah bila tiga hari atau lebih tidak ada sesi yang selesai.</p>
+        <p className="mt-0.5 text-sm text-gray-500">Matematika SD, tanpa akun penguji. Merah bila tiga hari atau lebih tidak ada sesi yang selesai.</p>
       </div>
       {baris.length === 0 ? (
-        <p className="rounded-xl bg-white p-5 text-sm text-gray-600 shadow-sm ring-1 ring-slate-200">Belum ada anak yang paketnya dibuka. Buka paket di halaman Peserta.</p>
+        <p className="rounded-xl bg-white p-5 text-sm text-gray-600 shadow-sm ring-1 ring-slate-200">Belum ada anak yang paketnya dibuka. Siapkan rencananya di tab Anak.</p>
       ) : (
         <div className="overflow-x-auto rounded-xl bg-white shadow-sm ring-1 ring-slate-200">
           <table className="min-w-full text-left text-sm">

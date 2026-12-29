@@ -11,6 +11,9 @@ import {
 } from '@/lib/actions/admin/jadwal-tryout'
 import { aturHasilDibuka } from '@/lib/actions/admin/peserta-tryout'
 import { TRYOUT_PATH } from '@/lib/tryout/alamat'
+import { JADWAL_PINTU_MASUK } from '@/lib/tryout/pintu-masuk'
+import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
+import LangkahJadwal from '@/components/admin/tryout/LangkahJadwal'
 import { belumDijadwalkan, hariWib, infoPaket, jamWib, keInputWib, urutJenjang, urutMapel } from '@/lib/tryout/paket'
 
 export const metadata = { title: 'Jadwal Try Out' }
@@ -48,6 +51,10 @@ export default async function DetailJadwalTryOutPage({ params }: { params: Promi
     }
   }
   const adaPercobaan = [...mulai.values()].some((n) => n > 0)
+  const pintuMasuk = jadwal.nama === JADWAL_PINTU_MASUK
+  const tanpaJam = paket.filter((p) => belumDijadwalkan(p)).length
+  const belumDibuka = paket.filter((p) => !p.hasil_dibuka).length
+  const kirim = [...selesai.values()].reduce((n, x) => n + x, 0)
 
   const baris = paket
     .map((p) => {
@@ -83,16 +90,28 @@ export default async function DetailJadwalTryOutPage({ params }: { params: Promi
       <div>
         <Link href="/admin/jadwal-tryout" className="text-sm text-blue-600 hover:underline">← Semua jadwal</Link>
         <h1 className="mt-1 text-xl font-semibold text-gray-900">{jadwal.nama}</h1>
-        <p className="mt-1 text-sm text-gray-500">
-          Jam diisi dalam WIB; kosongkan jam buka agar paket terbuka tanpa menunggu. Jam tutup kosong = 23.59 WIB di hari jam buka. Hasil murid baru terlihat setelah dibuka di sini; buka setelah semua sesi selesai supaya pembahasan tidak bocor.
-        </p>
       </div>
+
+      {pintuMasuk ? (
+        <p className="rounded-2xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-950">
+          Jadwal ini dipakai {NAMA_PRODUK} untuk membuka Try Out 1 bagi pendaftar baru, jadi namanya tidak bisa diganti. Kalau jamnya ditutup atau statusnya diarsipkan, pendaftaran {NAMA_PRODUK} ikut tertutup.
+        </p>
+      ) : (
+        <LangkahJadwal
+          langkah={[
+            { teks: 'Pilih paket', ket: paket.length > 0 ? `${paket.length} paket` : 'Di bagian "Tambah paket"', selesai: paket.length > 0 },
+            { teks: 'Isi jam buka', ket: tanpaJam > 0 ? `${tanpaJam} paket belum punya jam` : 'Dalam WIB', selesai: paket.length > 0 && tanpaJam === 0 },
+            { teks: 'Bagikan kode', ket: kirim > 0 ? `${kirim} jawaban sudah masuk` : 'Kirim lewat WhatsApp', selesai: kirim > 0, href: '/admin/peserta-tryout' },
+            { teks: 'Buka hasil', ket: belumDibuka === 0 && paket.length > 0 ? 'Nilai sudah bisa dilihat anak' : 'Setelah semua sesi selesai, supaya pembahasan tidak bocor', selesai: paket.length > 0 && belumDibuka === 0 },
+          ]}
+        />
+      )}
 
       <form action={ubahJadwal} className="flex flex-wrap items-end gap-3 rounded-2xl border border-slate-200 bg-white p-5">
         <input type="hidden" name="id" value={jadwal.id} />
         <label className="flex min-w-[14rem] flex-1 flex-col gap-1 text-xs text-gray-600">
           Nama jadwal
-          <input name="nama" required defaultValue={jadwal.nama} maxLength={120} className="rounded-lg border border-slate-300 px-3 py-2 text-sm text-gray-900" />
+          <input name="nama" required readOnly={pintuMasuk} defaultValue={jadwal.nama} maxLength={120} className="rounded-lg border border-slate-300 px-3 py-2 text-sm text-gray-900 read-only:bg-slate-100 read-only:text-gray-600" />
         </label>
         <label className="flex min-w-[12rem] flex-1 flex-col gap-1 text-xs text-gray-600">
           Catatan
@@ -120,6 +139,9 @@ export default async function DetailJadwalTryOutPage({ params }: { params: Promi
         {baris.length === 0 ? (
           <p className="rounded-2xl border border-slate-200 bg-white p-6 text-sm text-gray-500">Belum ada paket. Pilih paket di bagian bawah.</p>
         ) : (
+          <p className="text-sm text-gray-600">Jam dalam WIB. Jam buka kosong = langsung terbuka. Jam tutup kosong = 23.59 di hari yang sama.</p>
+        )}
+        {baris.length > 0 && (
           baris.map(({ p, judul, info }) => {
             const s = status(p)
             const mulaiN = mulai.get(p.id) ?? 0

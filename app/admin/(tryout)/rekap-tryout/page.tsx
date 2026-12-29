@@ -4,7 +4,7 @@ import { muatRekap, saring } from '@/lib/reports/rekap-tryout'
 import { urutMapel } from '@/lib/tryout/paket'
 import SegarkanOtomatis from '@/components/admin/SegarkanOtomatis'
 
-export const metadata = { title: 'Rekap Skor Try Out' }
+export const metadata = { title: 'Nilai Try Out' }
 export const dynamic = 'force-dynamic'
 
 const fmt = (n: number | null, d = 1) => (n === null ? '—' : n.toLocaleString('id-ID', { minimumFractionDigits: d, maximumFractionDigits: d }))
@@ -47,7 +47,7 @@ export default async function RekapTryOutPage({
     <div className="space-y-5">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <h1 className="text-xl font-semibold text-gray-900">Rekap Skor Try Out</h1>
+          <h1 className="text-xl font-semibold text-gray-900">Nilai Try Out</h1>
           <p className="mt-1 text-sm text-gray-500">
             Nilai (0–100) seluruh peserta, langsung terlihat sejak mereka mulai mengerjakan (nilai sementara) sampai dikirim (final). Admin selalu bisa melihatnya, terlepas dari apakah hasilnya sudah dibuka untuk peserta.
           </p>

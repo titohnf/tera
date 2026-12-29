@@ -3,6 +3,8 @@ import Link from 'next/link'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { buatJadwal } from '@/lib/actions/admin/jadwal-tryout'
 import { belumDijadwalkan, hariWib, jamWib } from '@/lib/tryout/paket'
+import { JADWAL_PINTU_MASUK } from '@/lib/tryout/pintu-masuk'
+import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 
 export const metadata = { title: 'Jadwal Try Out' }
 export const dynamic = 'force-dynamic'
@@ -42,10 +44,15 @@ export default async function JadwalTryOutPage({ searchParams }: { searchParams:
     )
   }
 
-  const jadwal = (data ?? []) as unknown as BarisJadwal[]
+  const tersimpan = (data ?? []) as unknown as BarisJadwal[]
+  // Jadwal pintu masuk SiapTKA bukan acara: ia hanya membuka Try Out 1 untuk pendaftar baru, jadi tampil terpisah.
+  const pintu = tersimpan.find((j) => j.nama === JADWAL_PINTU_MASUK) ?? null
+  const jadwal = tersimpan.filter((j) => j !== pintu)
   const sekarang = Date.now()
   const aktif = jadwal.filter((j) => j.status === 'aktif')
   const arsip = jadwal.filter((j) => j.status === 'arsip')
+  const selesai = aktif.filter((j) => keadaan(j).teks === 'Selesai')
+  const mendatang = aktif.filter((j) => keadaan(j).teks !== 'Selesai')
 
   function rentang(j: BarisJadwal): string {
     const terjadwal = j.jadwal_tryout_paket.filter((p) => !belumDijadwalkan(p))
@@ -87,9 +94,8 @@ export default async function JadwalTryOutPage({ searchParams }: { searchParams:
     <div className="space-y-6">
       <div>
         <h1 className="text-xl font-semibold text-gray-900">Jadwal Try Out</h1>
-        <p className="mt-1 text-sm text-gray-500">
-          Satu jadwal = satu try out bersama yang berisi beberapa paket mapel, masing-masing dengan jam buka sendiri. Paket yang sama bisa
-          dipakai lagi di jadwal berikutnya; hasil murid tersimpan per jadwal. Paket yang belum dimasukkan ke jadwal tetap memakai jam lama.
+        <p className="mt-1 text-sm text-gray-600">
+          Untuk try out bersama pada tanggal tertentu, semua jenjang dan pelajaran. Buat jadwal, isi paket dan jamnya, bagikan kode, lalu buka hasilnya setelah selesai.
         </p>
       </div>
 
@@ -99,8 +105,9 @@ export default async function JadwalTryOutPage({ searchParams }: { searchParams:
         </p>
       )}
 
-      <form action={buatJadwal} className="space-y-3 rounded-2xl border border-slate-200 bg-white p-5">
-        <p className="text-sm font-medium text-gray-900">Buat jadwal baru</p>
+      <details open={mendatang.length === 0 || !!galat} className="rounded-2xl border border-slate-200 bg-white p-5">
+        <summary className="cursor-pointer text-sm font-medium text-gray-900">Buat jadwal baru</summary>
+      <form action={buatJadwal} className="mt-4 space-y-3">
         <div className="flex flex-wrap items-end gap-3">
           <label className="flex min-w-[16rem] flex-1 flex-col gap-1 text-xs text-gray-600">
             Nama jadwal
@@ -129,11 +136,29 @@ export default async function JadwalTryOutPage({ searchParams }: { searchParams:
         )}
         <button type="submit" className="rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700">Buat jadwal</button>
       </form>
+      </details>
 
-      {aktif.length === 0 ? (
-        <p className="rounded-2xl border border-slate-200 bg-white p-6 text-sm text-gray-500">Belum ada jadwal. Buat yang pertama di atas.</p>
-      ) : (
-        <div className="grid gap-3 md:grid-cols-2">{aktif.map((j) => <Kartu key={j.id} j={j} />)}</div>
+      <section className="space-y-3">
+        <h2 className="text-lg font-semibold text-gray-900">Berjalan dan akan datang</h2>
+        {mendatang.length === 0 ? (
+          <p className="rounded-2xl border border-slate-200 bg-white p-5 text-sm text-gray-600">Belum ada try out yang dijadwalkan. Buat jadwal baru di atas.</p>
+        ) : (
+          <div className="grid gap-3 md:grid-cols-2">{mendatang.map((j) => <Kartu key={j.id} j={j} />)}</div>
+        )}
+      </section>
+
+      {selesai.length > 0 && (
+        <section className="space-y-3">
+          <h2 className="text-lg font-semibold text-gray-900">Sudah selesai</h2>
+          <div className="grid gap-3 md:grid-cols-2">{selesai.map((j) => <Kartu key={j.id} j={j} />)}</div>
+        </section>
+      )}
+
+      {pintu && (
+        <p className="rounded-2xl border border-slate-200 bg-slate-50 p-4 text-sm text-gray-700">
+          Try Out 1 untuk pendaftar {NAMA_PRODUK} {pintu.status === 'aktif' && keadaan(pintu).teks === 'Berjalan' ? 'terbuka terus sampai menjelang TKA' : 'sedang ditutup, jadi orang tua belum bisa mendaftar sendiri'}. Ini diatur otomatis dan tidak perlu diubah untuk membuat jadwal.{' '}
+          <Link href={`/admin/jadwal-tryout/${pintu.id}`} className="font-medium text-blue-700 hover:underline">Lihat pengaturannya</Link>
+        </p>
       )}
 
       {arsip.length > 0 && (

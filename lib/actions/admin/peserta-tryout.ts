@@ -50,6 +50,7 @@ export async function tambahPesertaTryOut(formData: FormData): Promise<void> {
     if (!error.message.includes('learners_access_code_key')) break
   }
   revalidatePath('/admin/peserta-tryout')
+  revalidatePath('/admin/siaptka')
 }
 
 export async function tautkanPesertaKeSiswa(formData: FormData): Promise<void> {
@@ -60,6 +61,7 @@ export async function tautkanPesertaKeSiswa(formData: FormData): Promise<void> {
   if (!learnerId || !studentId) return
   await ctx.admin.rpc('tautkan_peserta_ke_siswa', { p_learner: learnerId, p_profile: studentId })
   revalidatePath('/admin/peserta-tryout')
+  revalidatePath('/admin/siaptka')
   revalidatePath('/admin/hasil-tryout')
 }
 
@@ -152,6 +154,7 @@ export async function buatKodeSiswaBimbel(formData: FormData): Promise<void> {
     }
   }
   revalidatePath('/admin/peserta-tryout')
+  revalidatePath('/admin/siaptka')
 }
 
 /**
@@ -190,6 +193,7 @@ export async function ubahRencanaTka(formData: FormData): Promise<void> {
     await ctx.admin.from('tka_rencana').update({ status: 'jeda' }).eq('id', r.id)
   }
   revalidatePath('/admin/peserta-tryout')
+  revalidatePath('/admin/siaptka')
 }
 
 /**
@@ -227,6 +231,7 @@ export async function catatPembayaranTka(formData: FormData): Promise<void> {
     throw new Error(`Pembayaran belum tercatat: ${galat.message}`)
   }
   revalidatePath('/admin/peserta-tryout')
+  revalidatePath('/admin/siaptka')
 }
 
 /** Bukti sudah dikirim orang tua, tetapi uangnya tidak ada di rekening: layar "sedang kami periksa" dikembalikan ke cara bayar. */
@@ -238,4 +243,5 @@ export async function buktiBelumMasukTka(formData: FormData): Promise<void> {
   const { error } = await ctx.admin.from('tka_rencana').update({ bukti_dikirim_pada: null }).eq('learner_id', learnerId).eq('mapel', 'Matematika').in('status', ['aktif', 'jeda'])
   if (error) throw new Error(`Tanda bukti gagal dihapus: ${error.message}`)
   revalidatePath('/admin/peserta-tryout')
+  revalidatePath('/admin/siaptka')
 }

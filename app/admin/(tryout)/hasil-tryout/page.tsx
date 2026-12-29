@@ -15,7 +15,7 @@ import {
 import { lepasTautanPercobaan, tautkanPercobaan } from '@/lib/actions/admin/tryout'
 import { aturHasilDibuka } from '@/lib/actions/admin/peserta-tryout'
 
-export const metadata = { title: 'Hasil Try Out' }
+export const metadata = { title: 'Analisis per Paket' }
 
 const fmt = (n: number) => n.toLocaleString('id-ID', { minimumFractionDigits: 1, maximumFractionDigits: 1 })
 
@@ -42,37 +42,35 @@ export default async function HasilTryOutAdminPage({
 
   if (!quiz) {
     const daftar = await daftarTryOut()
+    const berisi = daftar.filter((t) => t.jumlahSelesai > 0)
+    const kosong = daftar.filter((t) => t.jumlahSelesai === 0)
+    const kartu = (t: (typeof daftar)[number]) => (
+      <Link key={t.id} href={`/admin/hasil-tryout?quiz=${t.id}`} className="rounded-2xl border border-slate-200 bg-white p-5 hover:border-blue-300">
+        <p className="font-medium text-gray-900">{t.judul}</p>
+        <p className="mt-1 text-sm text-gray-600">{t.jumlahSelesai} peserta sudah mengirim jawaban</p>
+        {(t.jadwal.length > 1 || (t.jadwal.length === 1 && t.jadwal[0].id !== 'tanpa')) && (
+          <p className="mt-1 text-sm text-gray-500">{t.jadwal.map((j) => `${j.nama}: ${j.jumlahSelesai}`).join(' · ')}</p>
+        )}
+      </Link>
+    )
     return (
       <div className="space-y-5">
         <div>
-          <h1 className="text-xl font-semibold text-gray-900">Hasil Try Out</h1>
+          <h1 className="text-xl font-semibold text-gray-900">Analisis per Paket</h1>
           <p className="mt-1 text-sm text-gray-500">
-            Pilih try out untuk melihat capaian kelas per kompetensi dan hasil tiap siswa.
+            Kemampuan mana yang paling lemah, soal mana yang paling banyak salah, dan hasil tiap anak di satu paket. Untuk nilai semua anak, buka tab Nilai.
           </p>
         </div>
-        <p className="text-sm">
-          <Link href="/admin/rekap-tryout" className="font-medium text-blue-700 hover:underline">
-            Lihat rekap skor seluruh peserta (bisa diunduh sebagai Excel) →
-          </Link>
-        </p>
-        {daftar.length === 0 ? (
-          <p className="rounded-2xl border border-slate-200 bg-white p-6 text-sm text-gray-500">Belum ada try out yang terbit.</p>
+        {berisi.length === 0 ? (
+          <p className="rounded-2xl border border-slate-200 bg-white p-6 text-sm text-gray-600">Belum ada try out yang dikerjakan.</p>
         ) : (
-          <div className="grid gap-3 sm:grid-cols-2">
-            {daftar.map((t) => (
-              <Link
-                key={t.id}
-                href={`/admin/hasil-tryout?quiz=${t.id}`}
-                className="rounded-2xl border border-slate-200 bg-white p-5 hover:border-blue-300"
-              >
-                <p className="font-medium text-gray-900">{t.judul}</p>
-                <p className="mt-1 text-sm text-gray-500">{t.jumlahSelesai} peserta sudah mengirim jawaban</p>
-                {t.jadwal.length > 1 || (t.jadwal.length === 1 && t.jadwal[0].id !== 'tanpa') ? (
-                  <p className="mt-1 text-xs text-gray-400">{t.jadwal.map((j) => `${j.nama}: ${j.jumlahSelesai}`).join(' · ')}</p>
-                ) : null}
-              </Link>
-            ))}
-          </div>
+          <div className="grid gap-3 sm:grid-cols-2">{berisi.map(kartu)}</div>
+        )}
+        {kosong.length > 0 && (
+          <details className="rounded-2xl border border-slate-200 bg-white p-5">
+            <summary className="cursor-pointer text-sm font-medium text-gray-700">Belum pernah dikerjakan ({kosong.length} paket)</summary>
+            <div className="mt-3 grid gap-3 sm:grid-cols-2">{kosong.map(kartu)}</div>
+          </details>
         )}
       </div>
     )

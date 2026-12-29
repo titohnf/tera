@@ -106,7 +106,7 @@ export default function LabaSiapTka({ d, periode, biayaSiap }: { d: Data; period
       )}
 
       <p className="mt-6 text-xs leading-relaxed text-gray-500">
-        Pemasukan diambil dari pembayaran yang dicatat di halaman Peserta Try Out. Akun penguji tidak dihitung. Biaya yang dicatat di
+        Pemasukan diambil dari pembayaran yang dicatat di menu SiapTKA. Akun penguji tidak dihitung. Biaya yang dicatat di
         sini tidak ikut ke laba rugi bimbel, jadi satu pengeluaran cukup dicatat di salah satu.
       </p>
     </div>

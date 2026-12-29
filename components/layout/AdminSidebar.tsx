@@ -95,6 +95,12 @@ const nav: NavEntry[] = [
         icon: <ClipboardDocumentListIcon className="w-5 h-5" />,
         alsoMatch: ['/admin/peserta-tryout', '/admin/hasil-tryout', '/admin/rekap-tryout'],
       },
+      {
+        href: '/admin/siaptka',
+        label: 'SiapTKA',
+        icon: <CheckBadgeIcon className="w-5 h-5" />,
+        alsoMatch: ['/admin/kehadiran-persiapan', '/admin/peminat-tka'],
+      },
     ],
   },
   {

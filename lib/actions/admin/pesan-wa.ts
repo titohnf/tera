@@ -32,6 +32,7 @@ export async function tandaiPesanDibuka(learnerId: string, kunci: string): Promi
     if (error) console.error('Tanda pesan gagal disimpan:', error.message)
   }
   revalidatePath('/admin/peserta-tryout')
+  revalidatePath('/admin/siaptka')
 }
 
 /** WhatsApp sudah terbuka tetapi pesannya tidak jadi dikirim: tanda terakhir dihapus, tanda sebelumnya (bila ada) muncul lagi. */
@@ -41,4 +42,5 @@ export async function batalkanTandaPesan(learnerId: string, kunci: string): Prom
   const terakhir = await tandaTerakhir(c.admin, learnerId, kunci)
   if (terakhir) await c.admin.from('pesan_wa_dibuka').delete().eq('id', terakhir.id)
   revalidatePath('/admin/peserta-tryout')
+  revalidatePath('/admin/siaptka')
 }

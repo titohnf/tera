@@ -60,7 +60,7 @@ export function hitungLabaSiapTka(semuaBayar: BayarSiapTka[], semuaBiaya: Operat
 }
 
 /** PostgREST memotong diam-diam di 1000 baris, jadi dibaca per halaman sampai habis. */
-async function semuaBaris<T>(ambil: (dari: number, sampai: number) => PromiseLike<{ data: unknown; error: { message: string; code?: string } | null }>): Promise<{ baris: T[]; galat: { message: string; code?: string } | null }> {
+export async function semuaBaris<T>(ambil: (dari: number, sampai: number) => PromiseLike<{ data: unknown; error: { message: string; code?: string } | null }>): Promise<{ baris: T[]; galat: { message: string; code?: string } | null }> {
   const baris: T[] = []
   for (let i = 0; ; i += 1000) {
     const { data, error } = await ambil(i, i + 999)

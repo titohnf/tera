@@ -5,6 +5,7 @@ import { getUser } from '@/lib/supabase/get-user'
 import { revalidatePath } from 'next/cache'
 import { redirect } from 'next/navigation'
 import { akhirHariWib } from '@/lib/tryout/paket'
+import { JADWAL_PINTU_MASUK } from '@/lib/tryout/pintu-masuk'
 
 /**
  * Jadwal Try Out (migrasi 238): sebuah try out bersama berisi paket-paket mapel, tiap paket punya
@@ -116,6 +117,9 @@ export async function ubahJadwal(formData: FormData): Promise<void> {
   const nama = String(formData.get('nama') ?? '').trim().replace(/\s+/g, ' ')
   const status = String(formData.get('status') ?? 'aktif')
   if (!id || !nama || !['aktif', 'arsip'].includes(status)) return
+  // SiapTKA mengenali pintu masuknya dari nama ini; mengganti namanya mematikan pendaftaran.
+  const { data: lama } = await ctx.admin.from('jadwal_tryout').select('nama').eq('id', id).maybeSingle()
+  if ((lama as { nama: string } | null)?.nama === JADWAL_PINTU_MASUK && nama !== JADWAL_PINTU_MASUK) return
   await ctx.admin.from('jadwal_tryout').update({ nama, status, catatan: String(formData.get('catatan') ?? '').trim() || null }).eq('id', id)
   segarkan(id)
 }

@@ -38,7 +38,7 @@ Tanggal TKA SD 5–8 April 2027 masih dari media (belum rilis resmi); satu konst
 
 | Layar | Isi |
 |---|---|
-| Peserta Try Out → paket Persiapan | Buka/Jeda paket per anak, tanggal TKA per anak |
+| SiapTKA → Anak (/admin/siaptka) | Buka/Jeda paket per anak, tanggal TKA per anak |
 | Kehadiran Persiapan (`/admin/kehadiran-persiapan`) | Per anak: hari terakhir mengerjakan, hari ke-N, persen hari terisi, hasil cek terakhir, topik buntu; tanda merah bila 3 hari tak mengerjakan |
 | Jadwal Try Out | Cek Akhir diterbitkan dengan mengganti judul menjadi persis "Cek Akhir N Matematika SD" dan status published (C1 sebelum ±28 Jan, C2 sebelum ±18 Mar) |
 | Ringkasan WhatsApp | Tombol salin pesan kemajuan (templat C2 di bawah) |
@@ -113,3 +113,8 @@ Belum: istirahat khusus "Dua minggu terlewati" (memakai kalimat istirahat umum);
 - Sesi yang semua soalnya terjawab ditutup otomatis di `muatKeadaan` memakai waktu jawaban terakhir.
 - Hari istirahat dilewati bila anak baru melewatkan ≥ 1 hari penuh (`hariUntukPemilih`).
 - Peserta tanpa paket yang punya hasil Try Out Matematika SD melihat halaman tawaran berisi topik terlemahnya.
+
+## Pembaruan 29 Des 2026 (try out bersama di Beranda)
+- Kartu "Try out bersama" (`components/persiapan/KartuBersama.tsx`, aturan di `lib/tryout/bersama.ts`): di bawah kartu tugas, hanya selama ada try out SD dari jadwal admin yang sedang atau akan dibuka dan belum dikirim anak. Label: Akan datang, Besok, Hari ini, Sedang dibuka. Ditekan: daftar try out (`/umum/tryout?dari=siaptka`), panah kembalinya ke Beranda.
+- Tidak tampil di hari tenang dan hari TKA. Paket Try Out 1 SiapTKA tidak ikut, walaupun dipakai lagi di jadwal bersama.
+- Menu admin Try Out (acara berjadwal) dan SiapTKA (program latihan) dipisah.

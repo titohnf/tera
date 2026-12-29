@@ -1,11 +1,18 @@
-import TabTryOut from '@/components/admin/tryout/TabTryOut'
+import TabHalaman from '@/components/admin/TabHalaman'
 
-// Kelompok rute (tanpa awalan di alamat): jadwal, peserta, hasil, dan rekap skor
-// berbagi satu deretan tab, jadi sidebar cukup satu menu "Try Out".
+// Kelompok rute (tanpa awalan di alamat): try out bersama yang dijadwalkan. Urutan tab = urutan kerjanya.
+// Program latihan SiapTKA punya menu sendiri di `(siaptka)`.
+const TAB = [
+  { href: '/admin/jadwal-tryout', label: 'Jadwal' },
+  { href: '/admin/peserta-tryout', label: 'Peserta dan Kode' },
+  { href: '/admin/rekap-tryout', label: 'Nilai' },
+  { href: '/admin/hasil-tryout', label: 'Analisis per Paket' },
+]
+
 export default function TryOutLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <TabTryOut />
+      <TabHalaman label="Try Out" tab={TAB} />
       {children}
     </>
   )
