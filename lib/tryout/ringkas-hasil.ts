@@ -23,6 +23,8 @@ export interface PaketHasil {
   judul: string;
   sumber?: string;
   dikirim: string;
+  /** Nama jadwal try out tempat paket ini dikerjakan; null bila tanpa jadwal. */
+  jadwal_nama?: string | null;
   skor: number | null;
   jumlah_peserta: number;
   soal: SoalHasil[];
@@ -136,6 +138,7 @@ export function ringkas(p: PaketHasil, nama: string, kode: string): RingkasanPak
     id: p.quiz_id,
     judul: p.judul,
     dikirim: p.dikirim,
+    jadwalNama: p.jadwal_nama ?? null,
     tanggal: p.dikirim
       ? new Date(p.dikirim).toLocaleDateString("id-ID", { day: "numeric", month: "short", timeZone: "Asia/Jakarta" })
       : "",

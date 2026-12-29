@@ -8,6 +8,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { KARTU, TombolTebing } from "@/components/ui/desain";
 import { namaTes, nomorTesDari } from "@/lib/persiapan-tka/judul-tes";
+import { labelSemapel, labelSingkat } from "@/lib/tryout/label";
 import type { Simpul } from "@/lib/reports/kompetensi-tryout";
 
 /** Data satu try out yang sudah dihitung di server; semuanya bisa diserialkan. */
@@ -30,6 +31,8 @@ export interface RingkasanPaket {
   id: string;
   judul: string;
   dikirim: string;
+  /** Nama jadwalnya; sebutan try out (`label.ts`) dibaca dari sini. */
+  jadwalNama: string | null;
   tanggal: string;
   nilai: number;
   skor: number;
@@ -147,6 +150,7 @@ interface TitikLemah {
 /** Titik lemah satu mapel: indikator yang salah di SEMUA try out yang mengujinya (minimal dua), plus yang baru salah di try out terakhir. */
 function hitungLemah(titik: RingkasanPaket[]) {
   const peta = new Map<string, TitikLemah>();
+  const label = labelSemapel(titik);
   titik.forEach((t, i) => {
     const perNama = new Map<string, { skor: number; soal: number; nomor: number[] }>();
     for (const d of t.indikator) {
@@ -158,7 +162,7 @@ function hitungLemah(titik: RingkasanPaket[]) {
     }
     for (const [nama, a] of perNama) {
       const e = peta.get(nama) ?? { nama, per: [] };
-      e.per.push({ id: t.id, label: `Try Out ${i + 1}`, persen: a.skor / a.soal, nomorSoal: [...new Set(a.nomor)].sort((x, y) => x - y) });
+      e.per.push({ id: t.id, label: label[i], persen: a.skor / a.soal, nomorSoal: [...new Set(a.nomor)].sort((x, y) => x - y) });
       peta.set(nama, e);
     }
   });
@@ -500,6 +504,7 @@ function TabelPerkembangan({ titik, mapel, bilahSendiri }: { titik: RingkasanPak
   const bidang = susunRincian(titik);
   const [pilih, setPilih] = useState<{ judul: string; butir: Butir[] } | null>(null);
   const kolom = titik.map((_, i) => i);
+  const label = labelSemapel(titik);
   const lebarMin = 190 + titik.length * 76;
   return (
     <>
@@ -513,7 +518,7 @@ function TabelPerkembangan({ titik, mapel, bilahSendiri }: { titik: RingkasanPak
                     </th>
                     {kolom.map((i) => (
                       <th key={i} scope="col" className={`sticky ${atas} z-10 border-b border-l border-gray-200 bg-white px-1 py-2.5 text-center`}>
-                        <span className="block text-sm font-medium leading-tight text-gray-600">Try Out {i + 1}</span>
+                        <span className="block text-sm font-medium leading-tight text-gray-600">{labelSingkat(label[i])}</span>
                         <span className="block text-sm font-semibold tabular-nums text-gray-900">{f(titik[i].nilai, 0)}</span>
                         <span className={`mt-1 inline-block rounded-full px-2.5 py-0.5 text-sm font-semibold ${kategoriTka(titik[i].nilai).latar} ${kategoriTka(titik[i].nilai).teks}`}>{kategoriTka(titik[i].nilai).label}</span>
                       </th>
@@ -558,8 +563,8 @@ function TabelPerkembangan({ titik, mapel, bilahSendiri }: { titik: RingkasanPak
                               <button
                                 type="button"
                                 aria-haspopup="dialog"
-                                aria-label={`Cek soal: ${bi + 1}.${ti + 1} ${tp.nama}, Try Out ${i + 1}, ${f(x.persen)} persen, kategori ${kategoriTka(x.persen).label}`}
-                                onClick={() => setPilih({ judul: `${bi + 1}.${ti + 1} ${tp.nama} · Try Out ${i + 1}`, butir: x.butir })}
+                                aria-label={`Cek soal: ${bi + 1}.${ti + 1} ${tp.nama}, ${label[i]}, ${f(x.persen)} persen, kategori ${kategoriTka(x.persen).label}`}
+                                onClick={() => setPilih({ judul: `${bi + 1}.${ti + 1} ${tp.nama} · ${label[i]}`, butir: x.butir })}
                                 className="block min-h-14 w-full px-1 py-2 text-center hover:brightness-95"
                               >
                                 <span className="block text-sm font-semibold tabular-nums text-gray-900">{f(x.persen)}%</span>
@@ -649,7 +654,7 @@ function PanelLemah({ titik }: { titik: RingkasanPaket[] }) {
               <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-rose-500" />
               <div className="min-w-0 flex-1">
                 <p className="text-sm leading-snug text-gray-900">{e.nama}</p>
-                <p className="mt-0.5 text-sm text-gray-500">{satu ? "Salah di Try Out 1" : `Salah di ${gabungLabel(e.per.map((x) => x.label))}`}</p>
+                <p className="mt-0.5 text-sm text-gray-500">{`Salah di ${gabungLabel(e.per.map((x) => x.label))}`}</p>
               </div>
             </li>
           ))}
@@ -665,7 +670,7 @@ function PanelLemah({ titik }: { titik: RingkasanPaket[] }) {
 
 /** Rata-rata capaian per bagian materi (tingkat paling atas) dari SEMUA try out mapel ini; soal tiap try out digabung. */
 function BidangRata({ titik }: { titik: RingkasanPaket[] }) {
-  if (titik.length < 2) return null; // satu try out saja: isinya sama dengan tab Try Out 1
+  if (titik.length < 2) return null; // satu try out saja: isinya sama dengan tab try out itu
   const nama: string[] = [];
   for (const t of titik) for (const e of t.pohon) if (!nama.includes(e.nama)) nama.push(e.nama);
   if (nama.length === 0) return null;
@@ -716,8 +721,9 @@ function BagianMapel({ id, nama, titik, ringkasan, hrefPerkembangan, kamu = fals
   const satu = langsung && titik.length === 1;
   const [tab, setTab] = useState<string>(satu ? titik[0].id : "ringkasan");
   const p = titik.find((x) => x.id === tab);
-  const label = (pid: string) => `Try Out ${titik.findIndex((x) => x.id === pid) + 1}`;
-  const semuaTab = [{ id: "ringkasan", nama: "Ringkasan" }, ...titik.map((x) => ({ id: x.id, nama: label(x.id) }))];
+  const semuaLabel = labelSemapel(titik);
+  const label = (pid: string) => semuaLabel[titik.findIndex((x) => x.id === pid)];
+  const semuaTab = [{ id: "ringkasan", nama: "Ringkasan" }, ...titik.map((x) => ({ id: x.id, nama: labelSingkat(label(x.id)) }))];
 
   return (
     <section id={`mapel-${id}`} aria-label={nama} className={`scroll-mt-16 ${KARTU}`}>
@@ -826,6 +832,8 @@ interface RingkasanMapel {
   jumlah: number;
   rataNilai: number;
   /** Nilai tiap try out, urut pengerjaan. */
+  /** Sebutan singkat tiap try out, untuk grafik. */
+  labelPer: string[];
   nilaiPer: number[];
   tanggalPer: string[];
   /** Perbandingan dengan perkiraan rata-rata nasional, hanya dari try out yang punya data nasional (soal portal TKA). */
@@ -842,6 +850,7 @@ interface RingkasanMapel {
 }
 
 function susunRingkasan(nama: string, namaDepan: string, titik: RingkasanPaket[], kamu = false): RingkasanMapel {
+  const label = labelSemapel(titik);
   const rataNilai = titik.reduce((a, t) => a + t.nilai, 0) / titik.length;
   const terakhir = titik[titik.length - 1].nilai;
   const selisih = titik.length > 1 ? terakhir - titik[0].nilai : null;
@@ -854,7 +863,7 @@ function susunRingkasan(nama: string, namaDepan: string, titik: RingkasanPaket[]
             Math.round(adaPeserta.reduce((a, x) => a + (x.t.rataNilai as number), 0) / adaPeserta.length),
           nilai: Math.round(adaPeserta.reduce((a, x) => a + (x.t.rataNilai as number), 0) / adaPeserta.length),
           siswa: Math.round(adaPeserta.reduce((a, x) => a + x.t.nilai, 0) / adaPeserta.length),
-          dari: adaPeserta.map((x) => `Try Out ${x.idx + 1}`).join(" dan "),
+          dari: adaPeserta.map((x) => label[x.idx]).join(" dan "),
           semua: adaPeserta.length === titik.length,
         }
       : null;
@@ -885,6 +894,7 @@ function susunRingkasan(nama: string, namaDepan: string, titik: RingkasanPaket[]
     nama,
     jumlah: titik.length,
     rataNilai,
+    labelPer: label.map(labelSingkat),
     nilaiPer: titik.map((t) => t.nilai),
     tanggalPer: titik.map((t) => t.tanggal),
     nasional: (() => {
@@ -892,7 +902,7 @@ function susunRingkasan(nama: string, namaDepan: string, titik: RingkasanPaket[]
       if (ada.length === 0) return null;
       const siswa = ada.reduce((a, x) => a + x.t.nilai, 0) / ada.length;
       const nas = ada.reduce((a, x) => a + (x.t.nasionalNilai as number), 0) / ada.length;
-      return { selisih: Math.round(siswa) - Math.round(nas), nilaiNasional: nas, siswa: Math.round(siswa), dari: ada.map((x) => `Try Out ${x.idx + 1}`).join(" dan "), semua: ada.length === titik.length };
+      return { selisih: Math.round(siswa) - Math.round(nas), nilaiNasional: nas, siswa: Math.round(siswa), dari: ada.map((x) => label[x.idx]).join(" dan "), semua: ada.length === titik.length };
     })(),
     terakhir,
     selisih,
@@ -905,7 +915,7 @@ function susunRingkasan(nama: string, namaDepan: string, titik: RingkasanPaket[]
 }
 
 /** Grafik kecil nilai tiap try out. */
-function GrafikMini({ nilai, tanggal }: { nilai: number[]; tanggal: string[] }) {
+function GrafikMini({ nilai, label, tanggal }: { nilai: number[]; label: string[]; tanggal: string[] }) {
   const W = 300;
   const H = 164;
   const kiri = 36;
@@ -932,8 +942,8 @@ function GrafikMini({ nilai, tanggal }: { nilai: number[]; tanggal: string[] }) 
             <text x={x(i)} y={y(n) - 11} textAnchor="middle" fontSize="14" fontWeight="700" fill="#111827">
               {f(n)}
             </text>
-            <text x={x(i)} y={H - 23} textAnchor="middle" fontSize="14" fontWeight="600" fill="#374151">
-              {`Try Out ${i + 1}`}
+            <text x={x(i)} y={H - 23} textAnchor="middle" fontSize={label.some((l) => l.length > 9) ? 12 : 14} fontWeight="600" fill="#374151">
+              {label[i]}
             </text>
             <text x={x(i)} y={H - 6} textAnchor="middle" fontSize="14" fill="#9ca3af">
               {tanggal[i]}
@@ -1020,7 +1030,7 @@ function IsiRingkasan({ r, titik, hrefPerkembangan, kamu = false }: { r: Ringkas
         {r.nilaiPer.length > 1 ? (
           <>
             <p className="text-sm font-bold text-gray-500">Perkembangan nilai</p>
-            <GrafikMini nilai={r.nilaiPer} tanggal={r.tanggalPer} />
+            <GrafikMini nilai={r.nilaiPer} label={r.labelPer} tanggal={r.tanggalPer} />
             <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-gray-300 pt-4">
               <div className="shrink-0">
                 <p className="text-sm text-gray-500">Rata-rata {r.jumlah} try out</p>

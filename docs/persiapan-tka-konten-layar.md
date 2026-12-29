@@ -138,3 +138,9 @@ Belum: istirahat khusus "Dua minggu terlewati" (memakai kalimat istirahat umum);
 - Layar terkunci (E7, E16) menyebut Matematika, dan baris "Untuk orang tua" tepat di bawah tiketnya. Di E7 baru muncul sesudah soal pertama dikerjakan.
 - Halaman bayar menampilkan nomor WhatsApp admin yang bisa disalin dan kode anak (`KotakWaAdmin.tsx`), karena bukti sering ada di HP lain.
 - "Kirim Bukti Lewat WhatsApp" membuka lembar "Sudah membayar?". Status "sedang diperiksa" baru tercatat sesudah dijawab "Sudah", dari HP ini atau dari HP lain. Di layar "sedang diperiksa", tombolnya langsung membuka WhatsApp.
+
+## Pembaruan 29 Des 2026 (sebutan try out)
+- Nomor 1, 2, 3 hanya milik SiapTKA. Try out bersama disebut menurut bulannya: "Try Out Bersama November". Aturannya di `lib/tryout/label.ts`.
+- Bulannya dibaca dari nama jadwal, jadi jadwal baru di /admin/jadwal-tryout WAJIB dinamai "Try Out Bersama <Bulan> <Tahun>". Jadwal "Persiapan TKA Matematika SD" jangan diganti namanya.
+- Paket Try Out 1 yang dikerjakan di try out bersama tetap menjadi Try Out 1 di SiapTKA. Di halaman hasil sebutannya menjadi "Try Out 1" begitu ada Try Out 2 atau 3; di pesan nilai diberi catatan "(Try Out 1 di SiapTKA)".
+- Judul di daftar dan rincian try out tidak lagi memakai angka Romawi.

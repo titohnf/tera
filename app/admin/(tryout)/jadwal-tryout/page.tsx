@@ -19,7 +19,7 @@ interface BarisJadwal {
 }
 
 /**
- * Jadwal Try Out: sebuah try out bersama (mis. "Try Out TKA Desember 2026") berisi paket-paket mapel,
+ * Jadwal Try Out: sebuah try out bersama (mis. "Try Out Bersama Januari 2027") berisi paket-paket mapel,
  * tiap paket dengan jam buka/tutup sendiri. Paket yang sama bisa dipakai lagi di jadwal berikutnya.
  * Isi dan jam diatur di halaman jadwalnya. Jam diisi dalam WIB.
  */
@@ -111,7 +111,7 @@ export default async function JadwalTryOutPage({ searchParams }: { searchParams:
         <div className="flex flex-wrap items-end gap-3">
           <label className="flex min-w-[16rem] flex-1 flex-col gap-1 text-xs text-gray-600">
             Nama jadwal
-            <input name="nama" required maxLength={120} placeholder="Try Out TKA Desember 2026" className="rounded-lg border border-slate-300 px-3 py-2 text-sm text-gray-900" />
+            <input name="nama" required maxLength={120} placeholder="Try Out Bersama Januari 2027" className="rounded-lg border border-slate-300 px-3 py-2 text-sm text-gray-900" />
           </label>
           <label className="flex min-w-[12rem] flex-1 flex-col gap-1 text-xs text-gray-600">
             Catatan (opsional)

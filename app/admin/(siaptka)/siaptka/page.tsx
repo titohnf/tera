@@ -130,7 +130,7 @@ export default async function SiapTkaAdminPage() {
           tahap: tahapAnak({ rencana: st?.status ?? null, belumMulai: false, trialSampai: null, buktiDikirim: false }, n, hariIni),
           keadaan: st ? 'Rinciannya belum bisa dibaca. Muat ulang halaman ini.' : n > 0 ? `${n} try out selesai` : `Mendaftar ${tanggalPanjang(p.created_at.slice(0, 10))}`,
           pesan: null,
-          pesanNilai: paket.length > 0 ? susunPesanHasil({ nama: p.name, namaWali: p.nama_wali, tautan: `${ALAMAT_PRODUK}/hasil/${p.access_code}`, tryOut: paket.map((x) => ({ judul: x.judul, dikirim: x.dikirim, nilai: nilaiPaket(x) })) }) : null,
+          pesanNilai: paket.length > 0 ? susunPesanHasil({ nama: p.name, namaWali: p.nama_wali, tautan: `${ALAMAT_PRODUK}/hasil/${p.access_code}`, tryOut: paket.map((x) => ({ judul: x.judul, dikirim: x.dikirim, jadwalNama: x.jadwal_nama, nilai: nilaiPaket(x) })) }) : null,
           pesanIngat: !st && n === 0 && p.access_code ? pesanBelumTryOut({ nama: p.name, namaWali: p.nama_wali, kode: p.access_code, alamat: tautanMasuk(p.access_code), produk: NAMA_PRODUK }) : null,
           pesanKemajuan: null,
           bantu: [],

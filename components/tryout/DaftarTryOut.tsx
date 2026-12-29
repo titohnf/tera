@@ -2,7 +2,7 @@ import { createAdminClient } from '@/lib/supabase/server-admin'
 import { TRYOUT_PATH } from '@/lib/tryout/alamat'
 import type { HasilTryOut } from '@/components/tryout/HasilPeserta'
 import DaftarBerjadwal, { type ItemBerjadwal } from '@/components/tryout/DaftarBerjadwal'
-import { judulDenganSeri, nomorSeri } from '@/lib/tryout/judul'
+import { judulTampil } from '@/lib/tryout/judul'
 import { akhirHariWib, infoPaket, type InfoPaket } from '@/lib/tryout/paket'
 import { saringPintuMasuk } from '@/lib/tryout/pintu-masuk'
 import { entriJadwalAktif, type JadwalDikirim } from '@/lib/tryout/jadwal'
@@ -91,16 +91,14 @@ export default function DaftarTryOut({
   const sekarang = Date.now()
   const awal = (p: PaketTersedia) => `${TRYOUT_PATH}/q/${p.kode}${kode ? `?kode=${encodeURIComponent(kode)}` : '?akun=1'}`
 
-  // `paket` terurut dari yang terbaru dibuat; seri (Try Out I, II, ...) dihitung dari jam buka, lalu waktu dibuat.
   const kunciDari = (p: PaketTersedia) => p.jadwalPaketId ?? p.id
-  const seri = nomorSeri(paket.map((p, i) => ({ id: kunciDari(p), jenjang: p.jenjang, mapel: p.mapel, bukaPada: p.bukaPada, dibuat: paket.length - 1 - i })))
 
   const dikirimDiJadwal = new Map(selesaiJadwal.map((d) => [d.id, d.hasilDibuka]))
   const item: ItemBerjadwal[] = paket.map((p) => ({
     id: p.id,
     kunci: kunciDari(p),
     jadwalNama: p.jadwalNama,
-    judul: judulDenganSeri(p.judul, seri.get(kunciDari(p)) ?? 1),
+    judul: judulTampil(p.judul),
     jenjang: p.jenjang,
     kelas: p.kelas,
     mapel: p.mapel,

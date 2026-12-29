@@ -257,7 +257,7 @@ function NilaiTryOut({ daftar, dasar }: { daftar: RiwayatMapel[]; dasar: string 
             >
               <span className="min-w-0 flex-1">
                 <span className="block text-sm font-semibold leading-snug text-gray-900">{m.judul}</span>
-                <span className="mt-0.5 block text-sm text-gray-500">Try Out ke-{urutan}</span>
+                <span className="mt-0.5 block text-sm text-gray-500">{m.tryOut[urutan - 1]?.label}</span>
               </span>
               <span className="shrink-0 text-xl font-semibold tabular-nums text-gray-900">
                 {nilai === null ? '–' : nilai.toLocaleString('id-ID', { maximumFractionDigits: 0 })}

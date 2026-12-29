@@ -68,7 +68,7 @@ export default async function PesertaTryOutPage() {
       .filter((p) => p.access_code && p.wa && selesai.has(p.id))
       .map(async (p) => {
         const paket = (await hasilTryout(p.access_code as string).catch(() => null))?.paket ?? []
-        if (paket.length > 0) pesanHasil.set(p.id, susunPesanHasil({ nama: p.name, namaWali: p.nama_wali, tautan: `${ALAMAT_PRODUK}/hasil/${p.access_code}`, tryOut: paket.map((x) => ({ judul: x.judul, dikirim: x.dikirim, nilai: nilaiPaket(x) })) }))
+        if (paket.length > 0) pesanHasil.set(p.id, susunPesanHasil({ nama: p.name, namaWali: p.nama_wali, tautan: `${ALAMAT_PRODUK}/hasil/${p.access_code}`, tryOut: paket.map((x) => ({ judul: x.judul, dikirim: x.dikirim, jadwalNama: x.jadwal_nama, nilai: nilaiPaket(x) })) }))
       }),
   )
 

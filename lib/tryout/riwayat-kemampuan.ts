@@ -50,6 +50,8 @@ export interface BidangRiwayat {
 export interface MasukanTryOut {
   quizId: string
   judul: string
+  /** Sebutannya bagi orang tua (`label.ts`). */
+  label: string
   jenjang: string | null
   mapel: string | null
   /** Pengurut try out dalam satu mata pelajaran (jam buka, atau waktu dibuat). */
@@ -139,7 +141,7 @@ export function susunRiwayat(masukan: MasukanTryOut[]): RiwayatMapel[] {
     hasil.push({
       kunci,
       judul: contoh.jenjang && contoh.mapel ? `${contoh.mapel} · ${contoh.jenjang}` : contoh.judul,
-      tryOut: urut.map((to, i) => ({ quizId: to.quizId, label: `Try Out ${i + 1}`, judul: to.judul, dikirim: to.dikirim, nilai: to.nilai })),
+      tryOut: urut.map((to) => ({ quizId: to.quizId, label: to.label, judul: to.judul, dikirim: to.dikirim, nilai: to.nilai })),
       bidang: daftarBidang,
     })
   }

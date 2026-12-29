@@ -1,7 +1,7 @@
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { learnerAnak } from '@/lib/belajar/sesi'
-import { infoPaket } from '@/lib/tryout/paket'
-import { judulDenganSeri, nomorSeri } from '@/lib/tryout/judul'
+import { judulDenganAcara } from '@/lib/tryout/judul'
+import { labelTryOut } from '@/lib/tryout/label'
 import { muatTryOut, tryOutSiswa, type DataTryOut } from '@/lib/reports/tryout-data'
 import type { MasukanTryOut } from '@/lib/tryout/riwayat-kemampuan'
 
@@ -43,15 +43,15 @@ export async function muatNilaiAnak(studentId: string): Promise<Record<string, n
 /** Bahan analisis per topik untuk halaman Laporan Try Out (akun keluarga saja). */
 export async function muatMasukanAnak(studentId: string): Promise<MasukanTryOut[]> {
   const masukan: MasukanTryOut[] = []
-  const judulSeri = await judulTampilan(createAdminClient())
   for (const r of await riwayatAnak(studentId)) {
     const data = await muatTryOut(r.quizId, { jadwal: jadwalDari(r) })
     if (!data || !data.percobaan.some((x) => x.id === r.attemptId)) continue
-    const dasar = judulSeri.get(r.quizId) ?? data.judul
+    const t = { judul: data.judul, dikirim: r.dikirim, jadwalNama: data.jadwalNama }
     masukan.push({
       quizId: r.quizId,
       // Paket yang sama di dua jadwal: nama jadwal membedakan keduanya di riwayat.
-      judul: data.jadwalNama ? `${dasar} · ${data.jadwalNama}` : dasar,
+      judul: judulDenganAcara(t),
+      label: labelTryOut(t),
       jenjang: data.jenjang,
       mapel: data.mapel,
       urut: data.urut,
@@ -65,19 +65,6 @@ export async function muatMasukanAnak(studentId: string): Promise<MasukanTryOut[
     })
   }
   return masukan
-}
-
-/** Judul tampilan "Try Out I TKA Matematika" tiap try out terbit (id → judul), menurut urutan seri sejenjang dan semapel. */
-async function judulTampilan(admin: ReturnType<typeof createAdminClient>): Promise<Map<string, string>> {
-  const { data: semua } = await admin.from('quizzes').select('id, title, settings').eq('kind', 'tryout').eq('status', 'published').order('created_at')
-  const daftar = (semua ?? []) as { id: string; title: string; settings: Record<string, unknown> | null }[]
-  const seri = nomorSeri(
-    daftar.map((q, i) => {
-      const info = infoPaket(q.title, q.settings)
-      return { id: q.id, jenjang: info.jenjang, mapel: info.mapel, bukaPada: info.bukaPada, dibuat: i }
-    }),
-  )
-  return new Map(daftar.map((q) => [q.id, judulDenganSeri(q.title, seri.get(q.id) ?? 1)]))
 }
 
 /**
@@ -95,8 +82,7 @@ export async function muatDetailLearner(learnerId: string | null, quizId: string
   const { data: percobaan } = await admin.from('attempts').select('started_at').eq('id', p.attemptId).maybeSingle()
   const mulai = (percobaan as { started_at: string | null } | null)?.started_at ?? null
 
-  const judul = (await judulTampilan(admin)).get(quizId) ?? data.judul
-  return { data: { ...data, judul: data.jadwalNama ? `${judul} · ${data.jadwalNama}` : judul }, attemptId: p.attemptId, nilai: nilaiDari(data, p.attemptId), dikirim: p.dikirim, mulai }
+  return { data: { ...data, judul: judulDenganAcara({ judul: data.judul, dikirim: p.dikirim, jadwalNama: data.jadwalNama }) }, attemptId: p.attemptId, nilai: nilaiDari(data, p.attemptId), dikirim: p.dikirim, mulai }
 }
 
 export interface DetailTryOut {
