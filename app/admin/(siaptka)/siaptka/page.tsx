@@ -151,7 +151,8 @@ export default async function SiapTkaAdminPage() {
           sekarang: r.buktiDikirim ? null : pesanSekarang(daftar, hariIni),
         }
       }
-      const gratis = r.trialSampai === null ? null : tanpaMasaGratis(r.mulai, r.trialSampai) ? 'Daftar dekat TKA: tanpa masa gratis' : trialHabis(r.trialSampai, hariIni) ? `Masa gratis selesai ${tanggalPanjang(r.trialSampai)}` : `Masa gratis sampai ${tanggalPanjang(r.trialSampai)}`
+      const masa = r.trialSampai === null ? null : tanpaMasaGratis(r.mulai, r.trialSampai) ? 'daftar dekat TKA tanpa masa gratis' : trialHabis(r.trialSampai, hariIni) ? `masa gratis selesai ${tanggalPanjang(r.trialSampai)}` : `masa gratis sampai ${tanggalPanjang(r.trialSampai)}`
+      const gratis = masa && `${r.buktiDikirim ? 'Bukti bayar perlu diperiksa' : 'Belum bayar'}, ${masa}`
       return {
         ...dasar,
         tahap: tahapAnak({ rencana: st.status, belumMulai: r.belumMulai, trialSampai: r.trialSampai, buktiDikirim: r.buktiDikirim }, n, hariIni),

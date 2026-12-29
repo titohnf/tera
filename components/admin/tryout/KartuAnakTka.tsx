@@ -14,7 +14,7 @@ export interface AnakTka {
   penguji: boolean
   rencana: 'aktif' | 'jeda' | null
   tahap: Tahap
-  /** Satu baris keadaan sekarang, mis. "3 hari latihan, 27 soal · Masa gratis sampai …". */
+  /** Satu baris keadaan sekarang, mis. "3 hari latihan, 27 soal · Belum bayar, masa gratis sampai …". */
   keadaan: string
   hariIni: string
   /** Kapan tiap pesan terakhir dibuka admin. */
@@ -58,9 +58,13 @@ export default function KartuAnakTka({ a }: { a: AnakTka }) {
           </form>
         )}
 
-        {/* Hanya masa gratis yang sudah berjalan (atau daftar tanpa masa gratis) yang bisa dilanjutkan dengan pembayaran. */}
+        {/* Hanya masa gratis yang sudah berjalan (atau daftar tanpa masa gratis) yang bisa dilanjutkan dengan pembayaran.
+            Tertutup selama belum ada bukti, supaya isian awalnya tidak terbaca sebagai catatan pembayaran. */}
         {a.bisaBayar && (
-          <form action={catatPembayaranTka} className="flex flex-wrap items-end gap-3 rounded-xl bg-green-50 p-4">
+          <details open={a.tahap === 'periksa'}>
+          <summary className={`w-fit cursor-pointer list-none [&::-webkit-details-marker]:hidden ${TOMBOL}`}>Catat pembayaran</summary>
+          <form action={catatPembayaranTka} className="mt-2 flex flex-wrap items-end gap-3 rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <p className="w-full text-gray-700">Isi hanya kalau uangnya sudah terlihat di rekening. Sesudah dicatat, latihannya terbuka sampai TKA.</p>
             <input type="hidden" name="learner_id" value={a.id} />
             <label className="text-gray-700">
               Jumlah (Rp)
@@ -78,6 +82,7 @@ export default function KartuAnakTka({ a }: { a: AnakTka }) {
             </label>
             <button type="submit" className="rounded-lg bg-green-600 px-3 py-2 font-medium text-white hover:bg-green-700">Uang sudah masuk, lanjutkan paket</button>
           </form>
+          </details>
         )}
         {a.lunas && <p className="font-medium text-green-700">{a.lunas}</p>}
 
