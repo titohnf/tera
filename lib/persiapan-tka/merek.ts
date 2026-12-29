@@ -11,8 +11,19 @@ export const ALAMAT_MASUK_PRODUK = `${ALAMAT_PRODUK}/login`
  */
 export const tautanMasuk = (kode: string) => `${ALAMAT_MASUK_PRODUK}#${encodeURIComponent(kode)}`
 
-/** Kebalikannya: kode dari `location.hash`, atau null bila isinya bukan kode. */
-export function kodeDariHash(hash: string): string | null {
-  const kode = hash.replace(/^#/, '').toUpperCase()
-  return /^[A-Z0-9]{4,12}$/.test(kode) ? kode : null
+const PENANDA_ORTU = '-orang-tua'
+export const JALUR_ORANG_TUA = '/umum/persiapan/orang-tua'
+
+/**
+ * Tautan untuk orang tua: langsung ke halamannya bila HP-nya sudah masuk. Bila belum, pengalihan ke layar masuk membawa
+ * bagian sesudah `#`, jadi kodenya terisi dan sesudah masuk ia tetap mendarat di halaman orang tua.
+ */
+export const tautanOrangTua = (kode: string) => `${ALAMAT_PRODUK}${JALUR_ORANG_TUA}#${encodeURIComponent(kode)}${PENANDA_ORTU}`
+
+/** Kebalikannya: isi `location.hash`, atau null bila bukan kode. */
+export function kodeDariHash(hash: string): { kode: string; orangTua: boolean } | null {
+  const isi = hash.replace(/^#/, '')
+  const orangTua = isi.endsWith(PENANDA_ORTU)
+  const kode = (orangTua ? isi.slice(0, -PENANDA_ORTU.length) : isi).toUpperCase()
+  return /^[A-Z0-9]{4,12}$/.test(kode) ? { kode, orangTua } : null
 }

@@ -13,7 +13,7 @@ import { METODE, type Metode } from '@/lib/persiapan-tka/pembayaran'
 import { rupiah, tanggalPanjang, kalimatContoh, pesanBelumMasuk, pesanSekarang, susunPesanTrial, tanpaMasaGratis, trialHabis } from '@/lib/persiapan-tka/trial'
 import { perluDibantu } from '@/lib/persiapan-tka/putaran'
 import { susunPesanKemajuan } from '@/lib/persiapan-tka/kemajuan'
-import { ALAMAT_PRODUK, NAMA_PRODUK, tautanMasuk } from '@/lib/persiapan-tka/merek'
+import { ALAMAT_PRODUK, NAMA_PRODUK, tautanMasuk, tautanOrangTua } from '@/lib/persiapan-tka/merek'
 import RingkasanPemakaian from '@/components/admin/tryout/RingkasanPemakaian'
 import KartuAnakTka, { type AnakTka } from '@/components/admin/tryout/KartuAnakTka'
 
@@ -144,7 +144,7 @@ export default async function SiapTkaAdminPage() {
       let pesan: AnakTka['pesan'] = null
       if (r.trialSampai || r.belumMulai || r.siswaBimbel) {
         const posisi = await muatPosisi(h.kode)
-        const daftar = susunPesanTrial({ nama: h.nama, namaWali: p.nama_wali, kode: h.kode, alamatMasuk: tautanMasuk(h.kode), dibuat: h.dibuat, mulai: r.mulai, sampai: r.trialSampai, tanggalTka: r.tanggalTka, nilaiTryout: posisi?.nilaiAwal ?? null, topik, sesi: r.hariLatihan, soal: r.soalDikerjakan, contoh, siswaBimbel: r.siswaBimbel, berhentiBimbel: h.berhentiBimbel, daftarSendiri: !!p.setuju_privasi_pada, hariLagi: r.hariLagi })
+        const daftar = susunPesanTrial({ nama: h.nama, namaWali: p.nama_wali, kode: h.kode, alamatMasuk: tautanMasuk(h.kode), alamatOrangTua: tautanOrangTua(h.kode), dibuat: h.dibuat, mulai: r.mulai, sampai: r.trialSampai, tanggalTka: r.tanggalTka, nilaiTryout: posisi?.nilaiAwal ?? null, topik, sesi: r.hariLatihan, soal: r.soalDikerjakan, contoh, siswaBimbel: r.siswaBimbel, berhentiBimbel: h.berhentiBimbel, daftarSendiri: !!p.setuju_privasi_pada, hariLagi: r.hariLagi })
         pesan = {
           judul: 'Pesan untuk orang tua',
           pesan: r.buktiDikirim ? [{ kunci: 'belum-masuk', judul: 'Uangnya belum terlihat masuk', tanggal: hariIni, teks: pesanBelumMasuk({ nama: h.nama, namaWali: p.nama_wali }), butuhHarga: false }, ...daftar] : daftar,
@@ -163,7 +163,7 @@ export default async function SiapTkaAdminPage() {
         pesanKemajuan:
           r.soalDikerjakan === 0
             ? null
-            : susunPesanKemajuan({ nama: h.nama, hariLatihan: r.hariLatihan, soal: r.soalDikerjakan, hariLagi: r.hariLagi, topik, contoh: kalimatContoh(contoh), tes: r.cekAkhir.filter((c) => c.selesai && c.persenCek !== null).map((c) => ({ nomor: c.nomor, persenTes: c.persenCek as number, persenTryout: c.persenTryout })) }),
+            : susunPesanKemajuan({ nama: h.nama, hariLatihan: r.hariLatihan, soal: r.soalDikerjakan, hariLagi: r.hariLagi, topik, contoh: [kalimatContoh(contoh), `Lengkapnya: ${tautanOrangTua(h.kode)}`].filter(Boolean).join(' '), tes: r.cekAkhir.filter((c) => c.selesai && c.persenCek !== null).map((c) => ({ nomor: c.nomor, persenTes: c.persenCek as number, persenTryout: c.persenTryout })) }),
         bantu: perluDibantu(r.topik, hariIni).map((t) => `${t.nama}, ${tanggalPanjang(t.pada)}`),
         bisaBayar: r.trialSampai !== null,
       }

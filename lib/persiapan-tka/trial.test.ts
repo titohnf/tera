@@ -5,7 +5,7 @@ import assert from 'node:assert/strict'
 import { akhirTrial, bisaRacik, gratisMuat, isiTanpaGratis, pesanSekarang, susunPesanTrial, tanpaMasaGratis, tawaranPendaftar, trialHabis } from './trial.ts'
 import { jadwalTes } from './tes.ts'
 
-const m = { nama: 'Rani', namaWali: null, kode: 'ABC123', alamatMasuk: 'https://contoh.test', dibuat: '2026-12-31', mulai: '2027-01-01', sampai: '2027-01-14', tanggalTka: '2027-04-05', nilaiTryout: 67, topik: ['Pecahan'], sesi: 9, soal: 72, contoh: { bisa: 'Pecahan', belum: 'Satuan' } }
+const m = { nama: 'Rani', namaWali: null, kode: 'ABC123', alamatMasuk: 'https://contoh.test', alamatOrangTua: 'https://contoh.test/ortu', dibuat: '2026-12-31', mulai: '2027-01-01', sampai: '2027-01-14', tanggalTka: '2027-04-05', nilaiTryout: 67, topik: ['Pecahan'], sesi: 9, soal: 72, contoh: { bisa: 'Pecahan', belum: 'Satuan' } }
 const kunci = (p) => p.map((x) => x.kunci)
 const semuaRagam = [m, { ...m, mulai: '2027-03-29', sampai: '2027-03-28' }, { ...m, sampai: null }, { ...m, siswaBimbel: true }, { ...m, berhentiBimbel: '2027-01-01' }, { ...m, mulai: '2027-03-09', sampai: '2027-03-22' }, { ...m, mulai: '2027-03-16', sampai: '2027-03-15' }]
 
@@ -84,6 +84,12 @@ test('tawaran di halaman depan menurut tanggal WIB', () => {
   assert.equal(t('2027-03-09T17:30:00Z'), 'bayar') // sudah 10 Maret di WIB
   assert.equal(t('2027-04-01T10:00:00Z'), 'bayar') // 4 hari lagi
   assert.equal(t('2027-04-01T17:30:00Z'), 'tryout')
+})
+
+test('pesan yang menyuruh melihat kemajuan atau membayar memuat tautan halaman orang tua sekali saja', () => {
+  const p = [...susunPesanTrial(m), ...susunPesanTrial({ ...m, mulai: '2027-03-29', sampai: '2027-03-28' })]
+  for (const x of p) assert.equal(x.teks.split('/ortu\nKalau diminta kode: *ABC123*').length - 1, x.kunci === 'hari4' ? 0 : 1, x.kunci)
+  for (const x of p) assert.doesNotMatch(x.teks, /Profil/)
 })
 
 test('siapa pun yang mendapat masa gratis: Try Out 3 baru terbuka sesudah masa gratisnya habis', () => {

@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { alamatHasil, kembaliHasil, layarPenuh, tanpaBilahBawah } from './alur.ts'
+import { alamatHasil, kembaliHasil, kosongKedaluwarsa, layarPenuh, tanpaBilahBawah } from './alur.ts'
 
 const q = (s: string) => new URLSearchParams(s)
 
@@ -31,4 +31,12 @@ test('penanda asal ikut diteruskan, yang lain tidak', () => {
 test('halaman bayar kembali ke halaman orang tua hanya bila dibuka dari sana', () => {
   assert.equal(kembaliHasil('/umum/persiapan/bayar', new URLSearchParams('dari=orang-tua&qris=tanpa-jumlah')), '/umum/persiapan/orang-tua')
   assert.equal(kembaliHasil('/umum/persiapan/bayar', new URLSearchParams('')), null)
+})
+
+test('try out kosong baru dilepas sesudah waktunya benar-benar habis', () => {
+  const mulai = '2026-12-29T10:00:00Z'
+  const di = (jam: string) => Date.parse(`2026-12-29T${jam}Z`)
+  assert.equal(kosongKedaluwarsa(mulai, 75, di('11:15:30')), false)
+  assert.equal(kosongKedaluwarsa(mulai, 75, di('11:17:01')), true)
+  assert.equal(kosongKedaluwarsa(mulai, null, di('23:00:00')), false)
 })

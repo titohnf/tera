@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { kodeDariHash, tautanMasuk } from '../persiapan-tka/merek.ts'
+import { kodeDariHash, tautanMasuk, tautanOrangTua } from '../persiapan-tka/merek.ts'
 import { pesanBelumTryOut, pesanKeHpAnak, pesanKode } from './pesan-kode.ts'
 
 test('pesan kode menuju halaman masuk, bukan satu paket try out', () => {
@@ -27,7 +27,8 @@ test('pesan ke HP anak memuat tautan berkode, kode yang bisa diketik, dan lamany
 })
 
 test('kode dibaca dari tautan masuk; isi lain diabaikan', () => {
-  assert.equal(kodeDariHash(new URL(tautanMasuk('ABC234')).hash), 'ABC234')
-  assert.equal(kodeDariHash('#abc234'), 'ABC234')
-  for (const x of ['', '#', '#a', '#<b>halo</b>', '#%41BC234', '#cara-kerja']) assert.equal(kodeDariHash(x), null)
+  assert.deepEqual(kodeDariHash(new URL(tautanMasuk('ABC234')).hash), { kode: 'ABC234', orangTua: false })
+  assert.deepEqual(kodeDariHash('#abc234'), { kode: 'ABC234', orangTua: false })
+  assert.deepEqual(kodeDariHash(new URL(tautanOrangTua('ABC234')).hash), { kode: 'ABC234', orangTua: true })
+  for (const x of ['', '#', '#a', '#<b>halo</b>', '#%41BC234', '#cara-kerja', '#-orang-tua']) assert.equal(kodeDariHash(x), null)
 })

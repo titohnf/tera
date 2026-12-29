@@ -1,6 +1,6 @@
 import { cookies } from 'next/headers'
 import { NextResponse, type NextRequest } from 'next/server'
-import { COOKIE_BERANGKAT, muatPosisi, ringkasanDariKode, tautanTryOut1 } from '@/lib/persiapan-tka/data'
+import { COOKIE_BERANGKAT, lepasTryOutKosong, muatPosisi, ringkasanDariKode, tautanTryOut1 } from '@/lib/persiapan-tka/data'
 import { kuisTes } from '@/lib/persiapan-tka/sumber'
 import { trialHabis } from '@/lib/persiapan-tka/trial'
 import { umumContext } from '@/lib/umum'
@@ -22,6 +22,8 @@ export async function GET(request: NextRequest) {
   const posisi = n === 3 && tes ? await muatPosisi(kode) : null
   const tanda = posisi ? (posisi.tryOut.some((t) => t.n === 2) ? '' : '&banding=1') : ''
   const tujuan = tes ? `/tryout/q/${tes.kode}?kode=${encodeURIComponent(kode)}${tanda}` : await tautanTryOut1(kode)
+  const kuis = /^\/tryout\/q\/([^/?]+)/.exec(tujuan)?.[1]
+  if (kuis) await lepasTryOutKosong(kode, kuis)
   ;(await cookies()).set(COOKIE_BERANGKAT, String(Date.now()), { httpOnly: true, secure: true, sameSite: 'lax', path: '/', maxAge: 60 * 60 * 6 })
   // Alamat relatif: di belakang proxy, `request.url` bisa berisi host internal.
   return new NextResponse(null, { status: 307, headers: { Location: tujuan } })

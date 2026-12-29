@@ -67,6 +67,8 @@ export interface MasukanTrial {
   kode: string
   /** Tautan masuk SiapTKA, dari `tautanMasuk`. */
   alamatMasuk: string
+  /** Tautan ke halaman orang tua, dari `tautanOrangTua`. */
+  alamatOrangTua: string
   /** Tanggal rencananya diracik. */
   dibuat: string
   /** Tanggal latihan pertamanya dibuka; setelah dikerjakan = tanggal ia mulai. */
@@ -101,10 +103,9 @@ export interface PesanTrial {
 
 export const rupiah = (n: number) => `Rp${n.toLocaleString('id-ID')}`
 
-/** `letak` false: pesannya sudah menyebut letak halaman orang tua di kalimat lain. */
-export function kalimatContoh(c: ContohTopik, letak = true): string | null {
+export function kalimatContoh(c: ContohTopik): string | null {
   const isi = [c.bisa ? `yang terakhir dijawab benar tentang ${c.bisa}` : null, c.belum ? `yang terakhir belum tepat tentang ${c.belum}` : null].filter(Boolean)
-  return isi.length > 0 ? `Contoh soal: ${isi.join(', ')}.${letak ? ' Soal lengkapnya ada di menu Profil, "Kemajuan untuk orang tua".' : ''}` : null
+  return isi.length > 0 ? `Contoh soal: ${isi.join(', ')}.` : null
 }
 
 /**
@@ -188,8 +189,10 @@ export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PA
   const sejak = `Sejak ${tanggalPanjang(m.mulai)}, ${m.nama}`
   const fakta = m.sesi > 0 ? `${sejak} menyelesaikan ${m.sesi} sesi latihan dan mengerjakan ${m.soal} soal.` : `${sejak} belum sempat menyelesaikan latihan.`
   const contoh = kalimatContoh(m.contoh)
+  // Dibuka orang tua di HP-nya sendiri atau di HP anak: kodenya sama.
+  const halaman = `${m.alamatOrangTua}\nKalau diminta kode: *${m.kode}*`
   const bayarDulu = tanpaMasaGratis(m.mulai, m.sampai)
-  const caraBayar = `Pembayaran lewat transfer ${REKENING.bank} ${REKENING.nomor} a.n. ${REKENING.atasNama}, atau QRIS di aplikasi: Profil > Kemajuan untuk orang tua. Setelah itu kirim buktinya ke nomor ini. Pembayaran tidak dapat dikembalikan${bayarDulu ? '' : `, jadi pastikan ${m.nama} memang cocok dengan latihannya`}.`
+  const caraBayar = `Pembayaran lewat transfer ${REKENING.bank} ${REKENING.nomor} a.n. ${REKENING.atasNama}, atau QRIS di halaman orang tua:\n${halaman}\n\nSetelah itu kirim buktinya ke nomor ini. Pembayaran tidak dapat dikembalikan${bayarDulu ? '' : `, jadi pastikan ${m.nama} memang cocok dengan latihannya`}.`
   if (bayarDulu) {
     return [
       pesan('bayar', 'Daftar dekat TKA: bayar untuk membuka', m.dibuat, true, tulis(
@@ -241,9 +244,9 @@ export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PA
     )),
     pesan('hari8', 'Hari ke-8: Kabar pekan pertama', tambahHari(awal, 7), false, tulis(
       `${salam} Kabar pekan pertama. ${fakta}`,
-      kalimatContoh(m.contoh, false),
+      contoh,
       `Boleh kami tahu pendapat ${m.nama}: latihannya terlalu mudah, pas, atau terlalu sulit?`,
-      `${contoh ? 'Soal contoh dan kemajuan lengkapnya' : 'Kemajuan lengkapnya'} bisa dilihat di aplikasi: Profil > Kemajuan untuk orang tua.`,
+      `${contoh ? 'Soal contoh dan kemajuan lengkapnya' : 'Kemajuan lengkapnya'} bisa dilihat di sini:\n${halaman}`,
     )),
     ...tawaran,
   ]

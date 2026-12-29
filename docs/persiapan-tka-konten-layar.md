@@ -129,3 +129,5 @@ Belum: istirahat khusus "Dua minggu terlewati" (memakai kalimat istirahat umum);
 - Pesan WhatsApp SiapTKA memakai `tautanMasuk(kode)`: layar masuk dengan kode sudah terisi (`/login#KODE`), tidak masuk otomatis. Kodenya tetap ditulis di pesan.
 - Pengingat Try Out 1 dan pesan belum mulai menyebut bahwa latihannya bisa di HP anak.
 - Halaman depan: "Sudah punya kode? Masuk" di bawah tombol daftar, karena di HP tombol Masuk ada di dalam menu.
+- Pesan hari ke-8, 11, 14, dan "bayar" memuat `tautanOrangTua(kode)`: langsung ke halaman orang tua, atau lewat layar masuk dengan kode terisi bila HP-nya belum masuk.
+- Try out SiapTKA yang waktunya habis tanpa satu pun jawaban dilepas saat anak menekan tombol try out lagi (`lepasTryOutKosong`), jadi bisa dimulai dari awal.

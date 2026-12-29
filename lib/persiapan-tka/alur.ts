@@ -33,3 +33,6 @@ export function kembaliHasil(jalur: string, asal: { get(nama: string): string | 
   if (/^\/umum\/tryout\/[^/]+$/.test(j) && j !== '/umum/tryout/laporan' && asal.get('n')) return alamatHasil(LAPORAN, asal)
   return null
 }
+
+/** Waktu try out sudah lewat, termasuk kelonggaran semenit di server (migrasi 231) dan semenit untuk kiriman terakhir. */
+export const kosongKedaluwarsa = (mulai: string, menit: number | null | undefined, kini: number): boolean => !!menit && kini > Date.parse(mulai) + (menit + 2) * 60_000

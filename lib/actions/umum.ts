@@ -5,6 +5,7 @@ import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { pesertaSiapTka } from '@/lib/persiapan-tka/data'
+import { JALUR_ORANG_TUA } from '@/lib/persiapan-tka/merek'
 import { diTka } from '@/lib/tampilan'
 import { COOKIE_KODE, opsiCookieKode } from '@/lib/umum'
 import { periksaKode, type HasilKode } from '@/lib/tryout/batas-kode'
@@ -82,6 +83,8 @@ async function masukSebagaiAkun(kode: string): Promise<string | null> {
 export async function masukDenganKode(formData: FormData): Promise<void> {
   const kode = String(formData.get('kode') ?? '').replace(/[^A-Za-z0-9]/g, '').toUpperCase()
   if (!kode) redirect('/login?tab=kode&galat=1')
+  // Hanya satu tujuan yang dikenal, jadi formulir tidak bisa dipakai untuk melempar ke alamat lain.
+  const tujuan = formData.get('ke') === 'orang-tua' ? JALUR_ORANG_TUA : '/umum'
   let hasil: HasilKode | null = null
   for (let percobaan = 0; percobaan < 3 && !hasil; percobaan++) {
     try {
@@ -102,11 +105,11 @@ export async function masukDenganKode(formData: FormData): Promise<void> {
   if (diTka(h.get('x-forwarded-host') ?? h.get('host'))) {
     const { data } = await createAdminClient().from('learners').select('profile_id,profiles!learners_profile_id_fkey(role)').eq('access_code', kode).maybeSingle()
     const pemilik = data as unknown as { profile_id: string | null; profiles: { role: string } | null } | null
-    if (pemilik?.profiles?.role === 'student' && (await pesertaSiapTka(kode, pemilik.profile_id))) redirect('/umum')
+    if (pemilik?.profiles?.role === 'student' && (await pesertaSiapTka(kode, pemilik.profile_id))) redirect(tujuan)
   }
   const tujuanAkun = await masukSebagaiAkun(kode)
   if (tujuanAkun) redirect(tujuanAkun)
-  redirect('/umum')
+  redirect(tujuan)
 }
 
 export async function keluarUmum(): Promise<void> {

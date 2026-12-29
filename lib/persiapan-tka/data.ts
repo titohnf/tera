@@ -19,6 +19,7 @@ import { skorPerTopik } from './skor-topik'
 import { anakDariId, anakDariKode, hasilTryout, isiSoal, statik, sumberSupabase, tutupSesi, wajib } from './sumber'
 import type { Bagian, ButirTampil, ContohSoal, HasilJawaban, Keadaan, RingkasanRencana, TopikTampil } from './tipe'
 import { nomorTesDari } from './judul-tes'
+import { kosongKedaluwarsa } from './alur'
 
 /**
  * Pintu Persiapan TKA (Matematika SD) untuk halaman dan aksi. Bacaan database ada di `sumber.ts`; aturannya murni dan
@@ -111,6 +112,28 @@ export interface TryOutBerjalan {
   dijawab: number
   jumlahSoal: number
   sisaMenit: number
+}
+
+/**
+ * Try out yang pernah dibuka tetapi waktunya habis tanpa SATU pun jawaban (mis. orang tua hanya melihat-lihat) dianggap belum
+ * pernah dimulai. Tanpa ini, percobaan lamanya dilanjutkan dengan sisa waktu nol dan langsung terkirim kosong. Barisnya
+ * dihapus, bukan digeser waktunya: salinan di HP lama memuat waktu mulai yang lama. Yang sudah berisi jawaban tidak disentuh.
+ */
+export async function lepasTryOutKosong(kode: string, kodeKuis: string): Promise<void> {
+  try {
+    const admin = createAdminClient()
+    const { data } = await admin
+      .from('attempts')
+      .select('id,started_at,answers(count),quizzes!inner(share_code,settings),learners!inner(access_code)')
+      .eq('learners.access_code', kode)
+      .eq('quizzes.share_code', kodeKuis)
+      .is('submitted_at', null)
+    const baris = (data ?? []) as unknown as { id: string; started_at: string; answers: { count: number }[]; quizzes: { settings: { time_limit_minutes?: number | null } | null } }[]
+    const kosong = baris.filter((a) => a.answers[0]?.count === 0 && kosongKedaluwarsa(a.started_at, a.quizzes.settings?.time_limit_minutes, Date.now())).map((a) => a.id)
+    if (kosong.length > 0) await admin.from('attempts').delete().in('id', kosong).is('submitted_at', null)
+  } catch {
+    // Gagal melepas tidak menahan anak: ia tetap diantar ke try out.
+  }
 }
 
 /** Try Out 1 yang sudah dimulai, belum dikirim, dan waktunya masih ada; null bila tidak ada (atau gagal dibaca: anak tetap bisa mulai). */

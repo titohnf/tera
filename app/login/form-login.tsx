@@ -65,12 +65,14 @@ function FormLogin({ tampilan, hrefLawan, daftar, tka }: { tampilan: Tampilan; h
   // ditekan ketika layar ini sudah terbuka tidak memuat ulang halaman.
   const kotakKode = useRef<HTMLInputElement>(null)
   const [terisi, setTerisi] = useState(false)
+  const [orangTua, setOrangTua] = useState(false)
   useEffect(() => {
     const isi = () => {
-      const kode = kodeDariHash(window.location.hash)
-      if (!kode || !kotakKode.current) return
-      kotakKode.current.value = kode
+      const h = kodeDariHash(window.location.hash)
+      if (!h || !kotakKode.current) return
+      kotakKode.current.value = h.kode
       setTerisi(true)
+      setOrangTua(h.orangTua)
     }
     isi()
     window.addEventListener('hashchange', isi)
@@ -108,6 +110,7 @@ function FormLogin({ tampilan, hrefLawan, daftar, tka }: { tampilan: Tampilan; h
 
         {tab === 'kode' ? (
           <form action={masukDenganKode} className="space-y-4">
+            {orangTua && <input type="hidden" name="ke" value="orang-tua" />}
             <div>
               <label htmlFor="kode" className="mb-1.5 block text-base font-bold text-slate-900">Kode siswa</label>
               <input
@@ -122,7 +125,7 @@ function FormLogin({ tampilan, hrefLawan, daftar, tka }: { tampilan: Tampilan; h
               />
             </div>
             <div aria-live="polite">
-              {terisi && !terlaluSering && !gangguan && !galatKode && <p className="text-base font-semibold text-slate-700">Kodemu sudah terisi. Tekan Masuk.</p>}
+              {terisi && !terlaluSering && !gangguan && !galatKode && <p className="text-base font-semibold text-slate-700">{orangTua ? 'Kodenya' : 'Kodemu'} sudah terisi. Tekan Masuk.</p>}
             </div>
             {terlaluSering && (
               <p className="rounded-xl bg-red-50 px-4 py-3 text-base font-semibold text-red-700">Terlalu banyak percobaan. Tunggu beberapa menit, lalu coba lagi.</p>
