@@ -3,14 +3,14 @@ import { TOMBOL_UTAMA } from './gaya'
 
 /**
  * Layar satu langkah: menutupi seluruh layar, satu tombol utama yang selalu di dasar. Latarnya terang supaya hanya tombolnya yang biru. Dipakai kode masuk, giliran anak,
- * dan rencana latihan. Bilah atas dan bawah tidak digambar di alamat-alamat ini (`layarPenuh` di `lib/persiapan-tka/alur.ts`).
+ * dan rencana latihan. `padat`: layar kode, yang harus utuh di HP 360 x 740. Bilah atas dan bawah tidak digambar di alamat-alamat ini (`layarPenuh` di `lib/persiapan-tka/alur.ts`).
  */
-export function LayarLangkah({ children, dasar }: { children: React.ReactNode; dasar: React.ReactNode }) {
+export function LayarLangkah({ children, dasar, padat = false }: { children: React.ReactNode; dasar: React.ReactNode; padat?: boolean }) {
   return (
     <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-100 text-slate-900">
       <div className="mx-auto flex min-h-full max-w-xl flex-col">
-        <div className="relative flex flex-1 flex-col items-center px-5 pb-6 pt-8 text-center">{children}</div>
-        <div className="sticky bottom-0 rounded-t-[28px] border-t-2 border-slate-200 bg-white px-5 pb-[calc(1rem+env(safe-area-inset-bottom))] pt-5 text-center text-slate-900">{dasar}</div>
+        <div className={`relative flex flex-1 flex-col items-center px-5 text-center ${padat ? 'pb-4 pt-5' : 'pb-6 pt-8'}`}>{children}</div>
+        <div className={`sticky bottom-0 rounded-t-[28px] border-t-2 border-slate-200 bg-white px-5 text-center text-slate-900 ${padat ? 'pb-[calc(0.5rem+env(safe-area-inset-bottom))] pt-[18px]' : 'pb-[calc(1rem+env(safe-area-inset-bottom))] pt-5'}`}>{dasar}</div>
       </div>
     </div>
   )
@@ -39,13 +39,13 @@ export function GambarKunci({ ukuran = 128 }: { ukuran?: number }) {
   )
 }
 
-/** Potongan warna di belakang kartu kode. Hiasan murni. */
+/** Potongan warna di belakang kartu kode. Hiasan murni; tidak ada yang lebih rendah dari 95px supaya tidak menyentuh judul. */
 export function Konfeti() {
   return (
     <svg className="tka-naik pointer-events-none absolute left-1/2 top-0 -translate-x-1/2" width="390" height="330" viewBox="0 0 390 330" aria-hidden>
-      <g fill="#fdb913"><rect x="42" y="58" width="16" height="9" rx="2" transform="rotate(-28 50 62)" /><rect x="318" y="150" width="18" height="9" rx="2" transform="rotate(35 327 154)" /><circle cx="98" cy="28" r="6" /><circle cx="362" cy="84" r="5" /></g>
-      <g fill="#ff8fb1"><rect x="292" y="42" width="17" height="9" rx="2" transform="rotate(24 300 46)" /><rect x="22" y="156" width="16" height="9" rx="2" transform="rotate(50 30 160)" /><circle cx="82" cy="118" r="5" /></g>
-      <g fill="#20c0b0"><rect x="338" y="30" width="16" height="9" rx="2" transform="rotate(-40 346 34)" /><circle cx="300" cy="108" r="6" /><circle cx="20" cy="100" r="5" /></g>
+      <g fill="#fdb913"><rect x="42" y="58" width="16" height="9" rx="2" transform="rotate(-28 50 62)" /><circle cx="98" cy="28" r="6" /><circle cx="362" cy="84" r="5" /></g>
+      <g fill="#ff8fb1"><rect x="292" y="42" width="17" height="9" rx="2" transform="rotate(24 300 46)" /></g>
+      <g fill="#20c0b0"><rect x="338" y="30" width="16" height="9" rx="2" transform="rotate(-40 346 34)" /></g>
       <g fill="none" stroke="#0060f0" strokeWidth="4" strokeLinecap="round"><path d="M96 74q8-10 14 0t14 0" /><path d="M250 24q7-9 12 0t12 0" /></g>
     </svg>
   )

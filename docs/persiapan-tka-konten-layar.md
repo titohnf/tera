@@ -131,3 +131,10 @@ Belum: istirahat khusus "Dua minggu terlewati" (memakai kalimat istirahat umum);
 - Halaman depan: "Sudah punya kode? Masuk" di bawah tombol daftar, karena di HP tombol Masuk ada di dalam menu.
 - Pesan hari ke-8, 11, 14, dan "bayar" memuat `tautanOrangTua(kode)`: langsung ke halaman orang tua, atau lewat layar masuk dengan kode terisi bila HP-nya belum masuk.
 - Try out SiapTKA yang waktunya habis tanpa satu pun jawaban dilepas saat anak menekan tombol try out lagi (`lepasTryOutKosong`), jadi bisa dimulai dari awal.
+
+## Pembaruan 29 Des 2026 (kejelasan orang tua dan anak, rancangan catatan 19.30 dan 19.55)
+- Layar kode muat utuh di HP 360 x 740 (`LayarLangkah padat`) dan menyebut Try Out 1 dikerjakan anak sendiri, hanya sekali. "Kirim Ke HP Anak" hijau karena membuka WhatsApp.
+- Kartu Try Out 1 di Beranda diawali "Hanya sekali.". Layar "Siap?" (repo `form`) menyebut sekali kerja, waktu yang tetap berjalan, dan berapa menit yang perlu disiapkan.
+- Layar terkunci (E7, E16) menyebut Matematika, dan baris "Untuk orang tua" tepat di bawah tiketnya. Di E7 baru muncul sesudah soal pertama dikerjakan.
+- Halaman bayar menampilkan nomor WhatsApp admin yang bisa disalin dan kode anak (`KotakWaAdmin.tsx`), karena bukti sering ada di HP lain.
+- "Kirim Bukti Lewat WhatsApp" membuka lembar "Sudah membayar?". Status "sedang diperiksa" baru tercatat sesudah dijawab "Sudah", dari HP ini atau dari HP lain. Di layar "sedang diperiksa", tombolnya langsung membuka WhatsApp.

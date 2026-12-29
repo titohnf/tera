@@ -140,12 +140,12 @@ const Banner = ({ r, selesai = false }: { r: RingkasanRencana; selesai?: boolean
 
 const UntukOrangTua = ({ isi = 'Lihat kemajuan latihanmu' }: { isi?: string }) => <BarisTautan href="/umum/persiapan/orang-tua" judul="Untuk orang tua" isi={isi} />
 
-/** Sebelum latihan pertama belum ada yang bisa ditunjukkan: tombolnya saja. */
-const Progres = ({ r }: { r: RingkasanRencana }) =>
+/** Sebelum latihan pertama belum ada yang bisa ditunjukkan: tombolnya saja. `orangTua` false: barisnya sudah ada di bawah tiket, di layar terkunci yang sering ditunjukkan anak ke orang tuanya. */
+const Progres = ({ r, orangTua = true }: { r: RingkasanRencana; orangTua?: boolean }) =>
   r.soalDikerjakan === 0 ? <TautanProgres /> : (
     <>
       <KartuProgres topik={r.topik} urutan={r.urutanTopik} />
-      <UntukOrangTua />
+      {orangTua && <UntukOrangTua />}
     </>
   )
 
@@ -303,19 +303,20 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
       return (
         <BerandaHari r={r}>
           <Sapaan judul="Rencanamu sudah siap" sub="Disusun dari hasil Try Out 1-mu." />
-          <KartuTiket judul="Buka latihanmu" isi={['TKA sudah dekat, yuk mulai berlatih!']} tryOut={tryOutSisa(r)} utama />
+          <KartuTiket judul="Buka latihanmu" isi={['TKA sudah dekat, yuk mulai latihan Matematika!']} tryOut={tryOutSisa(r)} utama />
+          <UntukOrangTua isi="Lihat rencana latihanmu" />
           <KartuBersama kode={kode} />
           <BarisTautan href="/umum/persiapan/hasil?n=1&lihat=1" judul="Hasil Try Out 1" isi={nilai === null ? 'Lihat nilai dan pembahasannya' : `Nilaimu ${nilai} dari 100`} />
-          <UntukOrangTua isi="Lihat rencana latihanmu" />
         </BerandaHari>
       )
     }
     return (
       <BerandaHari r={r}>
         <Sapaan judul="Masa coba gratismu sudah selesai" sub={r.hariLatihan > 0 ? `Kamu sudah berlatih ${r.hariLatihan} hari dan mengerjakan ${r.soalDikerjakan} soal.` : 'Kamu belum sempat berlatih. Tidak apa-apa.'} />
-        <KartuTiket judul="Mau lanjut sampai TKA?" isi={['Catatanmu tersimpan, jadi kamu lanjut dari tempat terakhir.']} tryOut={tryOutSisa(r)} utama />
+        <KartuTiket judul="Mau lanjut sampai TKA?" isi={['Catatan latihan Matematikamu tersimpan, jadi kamu lanjut dari tempat terakhir.']} tryOut={tryOutSisa(r)} utama />
+        {r.soalDikerjakan > 0 && <UntukOrangTua />}
         <KartuBersama kode={kode} />
-        <Progres r={r} />
+        <Progres r={r} orangTua={false} />
       </BerandaHari>
     )
   }

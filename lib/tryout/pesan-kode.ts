@@ -25,7 +25,7 @@ export function pesanKeHpAnak(m: { nama: string; kode: string; alamat: string; p
   return [
     `Halo ${panggilanAnak(m.nama)}, yuk mulai ${m.produk}!`,
     `1. Buka di HP yang mau kamu pakai:\n${m.alamat}`,
-    `2. Kodemu *${m.kode}*. Kalau belum terisi, ketik dulu. Lalu tekan Masuk.`,
+    `2. Tekan Masuk. Kalau kodenya belum terisi, ketik *${m.kode}*.`,
     '3. Kerjakan Try Out 1: 30 soal, paling lama 75 menit. Siapkan kertas dan pensil.',
     'Kode ini rahasia, jangan dibagikan ke grup.',
   ].join('\n\n')

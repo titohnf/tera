@@ -15,5 +15,8 @@ export const JUDUL_KARTU = '-mx-5 border-b-2 border-slate-200 px-5 pb-3.5 text-b
 const TOMBOL = 'flex min-h-12 w-full items-center justify-center rounded-xl px-5 text-center text-base font-extrabold'
 export const TOMBOL_UTAMA = `tebing ${TOMBOL} bg-tera py-3 text-white disabled:opacity-40`
 
+/** Tombol yang membuka WhatsApp sebagai aksi utama. */
+export const TOMBOL_WA = `tebing ${TOMBOL} bg-[#008236] [--tebing:#14532d] py-3 text-white disabled:opacity-40`
+
 /** Tombol kedua ("Ke Beranda", "Lihat Detail Progres"): datar. `!`: aturan `button { border-color }` tidak berlapis. */
 export const TOMBOL_KEDUA = `${TOMBOL} border-2 border-slate-300! bg-white py-2.5 text-tera-tua transition active:bg-slate-100`

@@ -18,7 +18,7 @@ export function KepalaAwal({ hariLagi, judul, sub }: { hariLagi: number; judul: 
 }
 
 /** Kartu biru untuk try out yang waktunya dikerjakan sekarang. */
-export function KartuTryOut({ n = 1, nama = `Try Out ${n}`, isi = 'Dari hasilnya, kami tahu topik mana yang perlu kamu latih.', berjalan = null }: { n?: number; nama?: string; isi?: string; berjalan?: TryOutBerjalan | null }) {
+export function KartuTryOut({ n = 1, nama = `Try Out ${n}`, isi = 'Hanya sekali. Dari hasilnya, kami tahu topik mana yang perlu kamu latih.', berjalan = null }: { n?: number; nama?: string; isi?: string; berjalan?: TryOutBerjalan | null }) {
   const tombol = nama.replace(/(^|\s)\p{Ll}/gu, (x) => x.toUpperCase())
   return (
     <div className="rounded-2xl bg-tera p-5 text-white">

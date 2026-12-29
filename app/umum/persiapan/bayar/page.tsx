@@ -3,7 +3,8 @@ import Link from 'next/link'
 import { Kartu } from '@/components/persiapan/BerandaPersiapan'
 import TombolSalin from '@/components/persiapan/TombolSalin'
 import KirimBukti from '@/components/persiapan/KirimBukti'
-import { TOMBOL_KEDUA } from '@/components/persiapan/gaya'
+import KotakWaAdmin from '@/components/persiapan/KotakWaAdmin'
+import { TOMBOL_WA } from '@/components/persiapan/gaya'
 import { tautanWaAdmin } from '@/lib/kontak'
 import { ringkasanDariKode } from '@/lib/persiapan-tka/data'
 import { QRIS, REKENING } from '@/lib/persiapan-tka/pembayaran'
@@ -58,8 +59,9 @@ export default async function CaraBayar({ searchParams }: { searchParams: Promis
         </Kartu>
         <Kartu className="space-y-3">
           <p className="text-base font-extrabold text-slate-900">Buktinya belum terkirim?</p>
-          <p className="text-base leading-relaxed text-slate-700">Kirim lagi lewat WhatsApp. Admin melayani Senin–Sabtu, 09.00–21.00.</p>
-          <KirimBukti href={tautanWaAdmin(pesan)} tandai={false} className={TOMBOL_KEDUA} />
+          <p className="text-base leading-relaxed text-slate-700">Kirim lagi dari HP yang menyimpan buktinya. Admin melayani Senin–Sabtu, 09.00–21.00.</p>
+          <KotakWaAdmin />
+          <a href={tautanWaAdmin(pesan)} target="_blank" rel="noopener noreferrer" className={TOMBOL_WA}>Kirim Bukti Lewat WhatsApp</a>
         </Kartu>
       </div>
     )
@@ -111,12 +113,14 @@ export default async function CaraBayar({ searchParams }: { searchParams: Promis
         <p className="text-sm text-slate-700">a.n. {REKENING.atasNama}</p>
       </Kartu>
 
-      <Kartu className="space-y-2">
+      <Kartu className="space-y-3">
         <p className="text-base font-extrabold text-slate-900">Setelah membayar</p>
-        <p className="text-base leading-relaxed text-slate-700">Kirim bukti pembayarannya ke admin. {bayarDulu ? 'Latihannya terbuka setelah admin memeriksa uangnya masuk.' : gratis ? `Selama diperiksa, latihan gratis ${namaPendek} tetap berjalan.` : 'Paket dilanjutkan setelah admin memeriksa uangnya masuk, dan latihannya mulai dari tempat terakhir.'} Admin melayani Senin–Sabtu, 09.00–21.00.</p>
+        <p className="text-base leading-relaxed text-slate-700">Kirim buktinya dari HP yang dipakai membayar, ke WhatsApp admin. Tulis juga kode <b className="font-extrabold text-slate-900">{kode}</b>.</p>
+        <KotakWaAdmin />
+        <p className="text-base leading-relaxed text-slate-700">{bayarDulu ? 'Latihannya terbuka setelah admin memeriksa uangnya masuk.' : gratis ? `Selama diperiksa, latihan gratis ${namaPendek} tetap berjalan.` : 'Paket dilanjutkan setelah admin memeriksa uangnya masuk.'} Admin melayani Senin–Sabtu, 09.00–21.00.</p>
       </Kartu>
 
-      <KirimBukti href={tautanWaAdmin(pesan)} className="tebing flex min-h-12 w-full items-center justify-center rounded-xl bg-[#008236] px-5 py-3 text-center text-base font-extrabold text-white" style={{ ['--tebing' as string]: '#14532d' }} />
+      <KirimBukti href={tautanWaAdmin(pesan)} />
     </div>
   )
 }

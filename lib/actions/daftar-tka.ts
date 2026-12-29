@@ -111,6 +111,10 @@ export async function tandaiBuktiDikirim(): Promise<void> {
     .eq('mapel', 'Matematika')
     .in('status', ['aktif', 'jeda'])
     .not('trial_sampai', 'is', null)
-  if (error) console.error('Tanda bukti gagal disimpan:', error.message)
+  if (error) {
+    console.error('Tanda bukti gagal disimpan:', error.message)
+    // Dilempar supaya lembar "Sudah membayar?" memberi tahu orang tua, bukan diam saja.
+    throw new Error('Status bukti belum tersimpan.')
+  }
   revalidatePath('/umum/persiapan', 'layout')
 }
