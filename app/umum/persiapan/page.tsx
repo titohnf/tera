@@ -22,6 +22,7 @@ import {
   TombolUtama,
 } from '@/components/persiapan/BerandaPersiapan'
 import BerandaHari from '@/components/persiapan/BerandaHari'
+import KartuBersama from '@/components/persiapan/KartuBersama'
 import KartuProgres from '@/components/persiapan/KartuProgres'
 import { KARTU_TKA, KARTU_TKA_TEKAN, TOMBOL_KEDUA } from '@/components/persiapan/gaya'
 import PanahKartu from '@/components/persiapan/PanahKartu'
@@ -195,6 +196,7 @@ async function BerandaTanpaRencana({ kode, nama, namaPendek, siswaBimbel }: { ko
       <div className="space-y-4">
         <KepalaAwal hariLagi={sisa} judul={berjalan ? 'Try out-mu belum selesai' : lama ? `Halo lagi, ${namaPendek}` : `Halo, ${namaPendek}`} sub={berjalan ? 'Jawabanmu yang tadi sudah tersimpan.' : lama?.simulasi ? 'Kamu sudah ikut Simulasi. Sekarang kerjakan Try Out 1 untuk nilai awalmu.' : lama ? 'Try out-mu yang dulu belum Matematika, jadi kita mulai dari sini.' : bisa ? 'Latihan harianmu dimulai dari Try Out 1.' : 'Kerjakan Try Out 1, lalu lihat hasil dan pembahasannya.'} />
         <KartuTryOut berjalan={berjalan} />
+        <KartuBersama kode={kode} />
         {lama?.simulasi && <BarisTautan href="/umum/persiapan/laporan?n=simulasi&lihat=1" judul="Hasil Simulasi" isi={lama.simulasi.nilai === null ? 'Lihat nilai dan pembahasannya' : `Nilaimu ${lama.simulasi.nilai} dari 100`} />}
         <KartuSetelahItu latihan={!bisa ? null : siswaBimbel ? 'Sekitar 15 menit sehari' : gratis ? `Sekitar 15 menit sehari, gratis ${LAMA_TRIAL_HARI} hari` : 'Dibuka oleh orang tuamu'} />
       </div>
@@ -208,6 +210,7 @@ async function BerandaTanpaRencana({ kode, nama, namaPendek, siswaBimbel }: { ko
     <div className={`space-y-4 ${bisa ? 'pb-36' : ''}`}>
       <KepalaAwal hariLagi={sisa} judul={`Halo lagi, ${namaPendek}`} sub={bisa ? 'Hasil Try Out 1-mu masih tersimpan, jadi tidak perlu mengulang.' : 'Ini hasil Try Out 1-mu. Pembahasannya bisa kamu baca kapan saja.'} />
       <KartuHasil t={t} semua={[t]} h={h} nama={namaTopik} href="/umum/persiapan/laporan?n=1&lihat=1" />
+      <KartuBersama kode={kode} />
       {bisa ? (
         <div className="fixed inset-x-0 bottom-[calc(4rem+2px+env(safe-area-inset-bottom))] z-30 border-t-2 border-slate-200 bg-white has-[[role=status]]:z-50">
           <div className="mx-auto max-w-xl px-4 pb-4 pt-3.5 text-center">
@@ -241,6 +244,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
           <p className="text-base font-extrabold text-slate-900">Hasilnya sedang disiapkan</p>
           <p className="text-base leading-relaxed text-slate-700">Begitu hasilnya dibuka, latihanmu bisa diracik dari halaman ini.</p>
         </Kartu>
+        <KartuBersama kode={kode} />
       </div>
     )
   }
@@ -251,6 +255,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
       <div className="space-y-4">
         <KepalaPersiapan r={r} judul={`Istirahat dulu, ${namaPendek}`} sub="Hebat, 30 soal Try Out 1 sudah kamu selesaikan hari ini." />
         <KartuBesok butir={k.butir} />
+        <KartuBersama kode={kode} />
         <div className="space-y-3">
           <BarisTautan href="/umum/persiapan/hasil?n=1&lihat=1" judul="Nilai Try Out 1" isi={nilai === null ? 'Lihat nilai dan pembahasannya' : `Nilaimu ${nilai} dari 100`} />
           <BarisTautan href="/umum/persiapan/perjalanan" judul="Detail Progres" isi="Langkah latihanmu sampai TKA" />
@@ -270,6 +275,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
             <p className="text-base font-extrabold text-slate-900">Latihanmu segera terbuka lagi</p>
             <p className="text-base leading-relaxed text-slate-700">Catatanmu tersimpan. Nanti kamu lanjut dari tempat terakhir.</p>
           </Kartu>
+          <KartuBersama kode={kode} />
           <Progres r={r} />
         </BerandaHari>
       )
@@ -287,6 +293,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
             </ul>
           </Kartu>
           <TombolUtama href="/umum/persiapan/orang-tua">Tunjukkan Ke Orang Tua</TombolUtama>
+          <KartuBersama kode={kode} />
           <BarisTautan href="/umum/persiapan/hasil?n=1&lihat=1" judul="Hasil Try Out 1" isi={nilai === null ? 'Lihat nilai dan pembahasannya' : `Nilaimu ${nilai} dari 100`} />
         </BerandaHari>
       )
@@ -299,6 +306,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
           <p className="text-base leading-relaxed text-slate-700">Ajak orang tuamu melihat catatan latihanmu dulu. Catatannya tetap tersimpan, dan latihannya bisa dilanjutkan dari tempat terakhir.</p>
         </Kartu>
         <TombolUtama href="/umum/persiapan/orang-tua">Tunjukkan Ke Orang Tua</TombolUtama>
+        <KartuBersama kode={kode} />
         <Progres r={r} />
       </BerandaHari>
     )
@@ -312,6 +320,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
           <p className="text-sm leading-relaxed text-slate-700">Kemajuanmu tetap tersimpan. Kalau sudah siap lanjut, kabari admin supaya dibukakan lagi.</p>
           <TautanAdmin pesan={`Halo Bimbel Tera, saya ${nama} (kode peserta ${kode}). Paket ${NAMA_PRODUK} saya sedang dijeda, saya ingin melanjutkan.`}>Kabari Admin Lewat WhatsApp</TautanAdmin>
         </Kartu>
+        <KartuBersama kode={kode} />
         <TautanProgres />
       </div>
     )
@@ -331,6 +340,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
       <BerandaHari r={r}>
         <Sapaan {...sapaan(r, tunda ? 'tes' : nomor === 2 ? 'tes2' : 'tes1')} />
         <KartuTryOut n={nomor + 1} nama={namaTes(nomor)} isi={isi} />
+        <KartuBersama kode={kode} />
         <Progres r={r} />
       </BerandaHari>
     )
@@ -345,6 +355,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
         </Kartu>
         <NilaiHariIni r={k.ringkasan} kode={kode} />
         <TryOutTertunda r={k.ringkasan} />
+        <KartuBersama kode={kode} />
         <Progres r={k.ringkasan} />
       </BerandaHari>
     )
@@ -358,6 +369,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
           <div className="flex justify-between text-sm"><span>Hari latihan</span><span className="font-extrabold">{k.ringkasan.hariLatihan} hari</span></div>
           <div className="flex justify-between text-sm"><span>Soal dikerjakan</span><span className="font-extrabold">{k.ringkasan.soalDikerjakan} soal</span></div>
         </Kartu>
+        <KartuBersama kode={kode} />
         <LembarSakti />
         <TautanProgres />
       </div>
@@ -379,6 +391,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
           </Kartu>
         )}
         {(!k.tenang || hariLagi === H_TES_TERAKHIR) && <TryOutTertunda r={k.ringkasan} />}
+        {!k.tenang && <KartuBersama kode={kode} />}
         {k.tenang && k.ringkasan.hariLagi !== null && k.ringkasan.hariLagi >= 1 && <LembarSakti />}
         {ujian && (
           <Kartu className="space-y-2">
@@ -415,6 +428,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
       <KartuTugas {...sapaan(k.ringkasan, keadaanSapa)} butir={k.butir} sudah={k.sudahDijawab} pertama={k.ringkasan.hariKe <= 1} tombol={lanjut ? 'Lanjutkan Latihan' : k.ringkasan.hariKe <= 1 ? 'Mulai Latihan Pertama' : 'Mulai Latihan'} href="/umum/persiapan?mulai=1" />
       <NilaiHariIni r={k.ringkasan} kode={kode} />
       <TryOutTertunda r={k.ringkasan} />
+      <KartuBersama kode={kode} />
       {(k.mode === 'ulang' || keadaanSapa === 'menungguLama') && (
         <Kartu className="space-y-1">
           <p className="text-base font-extrabold text-slate-900">Ada kendala?</p>

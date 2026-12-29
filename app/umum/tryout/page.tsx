@@ -13,9 +13,10 @@ import TautanLaporan from '@/components/tryout/TautanLaporan'
 export const metadata = { title: 'Try Out' }
 export const dynamic = 'force-dynamic'
 
-export default async function TryOutUmum() {
+export default async function TryOutUmum({ searchParams }: { searchParams: Promise<{ dari?: string }> }) {
   const { kode, studentId } = await umumContext()
-  const pulang = await pulangDariTryOut(kode)
+  // Dibuka sendiri dari kartu "Try out bersama" di beranda SiapTKA: bukan sedang pulang dari mengerjakan.
+  const pulang = (await searchParams).dari === 'siaptka' ? null : await pulangDariTryOut(kode)
   if (pulang) redirect(pulang)
   await alihkanKeTampilanSiswa(studentId, (id) => `/siswa/${id}/tryout`)
   const supabase = await createClient()
