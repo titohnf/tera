@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { redirect } from 'next/navigation'
 import { umumContext } from '@/lib/umum'
 import { muatKeadaan, muatPosisi, tryOut1Berjalan, tryOutLain, type RingkasanRencana } from '@/lib/persiapan-tka/data'
-import { bisaRacik, CATATAN_BAYAR_DULU, gratisMuat, LAMA_TRIAL_HARI, tambahHari, tanggalPanjang, tanpaMasaGratis } from '@/lib/persiapan-tka/trial'
+import { bisaRacik, CATATAN_BAYAR_DULU, gratisMuat, HARGA_PAKET, LAMA_TRIAL_HARI, masihPerluTawaran, tambahHari, tanggalPanjang, tanpaMasaGratis } from '@/lib/persiapan-tka/trial'
 import { pilihFakta } from '@/lib/persiapan-tka/fakta'
 import { selisihHari, TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
 import { tanggalWibIso } from '@/lib/persiapan-tka/dasar'
@@ -22,6 +22,7 @@ import {
   TombolUtama,
 } from '@/components/persiapan/BerandaPersiapan'
 import BerandaHari from '@/components/persiapan/BerandaHari'
+import BannerLanjut from '@/components/persiapan/BannerLanjut'
 import KartuBersama from '@/components/persiapan/KartuBersama'
 import KartuProgres from '@/components/persiapan/KartuProgres'
 import { KARTU_TKA, KARTU_TKA_TEKAN, TOMBOL_KEDUA } from '@/components/persiapan/gaya'
@@ -129,12 +130,16 @@ function TryOutTertunda({ r }: { r: RingkasanRencana }) {
 
 const TautanProgres = () => <Link href="/umum/persiapan/perjalanan" className={TOMBOL_KEDUA}>Lihat Detail Progres</Link>
 
+/** Sedang masa gratis, sudah pernah latihan, dan belum mengirim bukti bayar. Siswa bimbel dan paket penuh tidak punya `trialSampai`. */
+const ditawari = (r: RingkasanRencana) => r.trialSampai !== null && HARGA_PAKET !== null && r.soalDikerjakan > 0 && !r.buktiDikirim && masihPerluTawaran(r.hariLagi)
+
 /** Sebelum latihan pertama belum ada yang bisa ditunjukkan: tombolnya saja. `orangTua` false bila layarnya sudah punya tombol "Tunjukkan Ke Orang Tua". */
 const Progres = ({ r, orangTua = true }: { r: RingkasanRencana; orangTua?: boolean }) =>
   r.soalDikerjakan === 0 ? <TautanProgres /> : (
     <>
+      {orangTua && ditawari(r) && <BannerLanjut sampai={r.trialSampai as string} harga={HARGA_PAKET as number} />}
       <KartuProgres topik={r.topik} urutan={r.urutanTopik} />
-      {orangTua && <BarisTautan href="/umum/persiapan/orang-tua" judul="Untuk orang tua" isi="Tunjukkan kemajuan latihanmu" />}
+      {orangTua && !ditawari(r) && <BarisTautan href="/umum/persiapan/orang-tua" judul="Untuk orang tua" isi="Tunjukkan kemajuan latihanmu" />}
     </>
   )
 
@@ -173,7 +178,8 @@ function LembarSakti() {
 
 function BarisTrial({ r }: { r: RingkasanRencana }) {
   if (r.belumMulai && !r.siswaBimbel) return <BarisGratisMenunggu />
-  if (!r.trialSampai) return null
+  // Tanggalnya sudah ada di banner.
+  if (!r.trialSampai || ditawari(r)) return null
   return <p className="text-center text-sm font-semibold text-slate-600">Coba gratis sampai {tanggalPanjang(r.trialSampai)}</p>
 }
 

@@ -118,4 +118,5 @@ Belum: istirahat khusus "Dua minggu terlewati" (memakai kalimat istirahat umum);
 - Kartu "Try out bersama" (`components/persiapan/KartuBersama.tsx`, aturan di `lib/tryout/bersama.ts`): di bawah kartu tugas, hanya selama ada try out SD dari jadwal admin yang sedang atau akan dibuka dan belum dikirim anak. Label: Akan datang, Besok, Hari ini, Sedang dibuka. Ditekan: daftar try out (`/umum/tryout?dari=siaptka`), panah kembalinya ke Beranda.
 - Tidak tampil di hari tenang dan hari TKA. Paket Try Out 1 SiapTKA tidak ikut, walaupun dipakai lagi di jadwal bersama.
 - Baris "Untuk orang tua" di bawah Progres topik di Beranda, sesudah soal pertama dikerjakan; tidak tampil bila sudah ada tombol "Tunjukkan Ke Orang Tua". Pesan hari ke-8 menyebut letak halaman itu.
+- Banner "Suka latihan di SiapTKA?" (`BannerLanjut.tsx`) di atas Progres topik selama masa gratis, sesudah soal pertama dan sebelum bukti bayar dikirim. Memuat harga dan tanggal akhir masa gratis, menggantikan baris "Untuk orang tua" dan tulisan "Coba gratis sampai".
 - Menu admin Try Out (acara berjadwal) dan SiapTKA (program latihan) dipisah.
