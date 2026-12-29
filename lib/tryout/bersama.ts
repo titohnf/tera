@@ -22,7 +22,8 @@ export interface TryOutBersama {
   label: string
   /** "Matematika dan Bahasa Indonesia". */
   mapel: string
-  waktu: string
+  /** Satu atau dua baris: tanggal, lalu jamnya. */
+  waktu: string[]
 }
 
 const gabung = (x: string[]) => (x.length < 2 ? x.join('') : `${x.slice(0, -1).join(', ')} dan ${x[x.length - 1]}`)
@@ -46,9 +47,9 @@ export function pilihTryOutBersama(semua: readonly PaketBersama[], { jenjang, di
   if (terbuka) {
     const tutup = iso(Math.min(...isi.map((p) => p.tutup)))
     const hariIni = tanggalWib(tutup) === tanggalWib(sekarang)
-    return { terbuka, label: 'Sedang dibuka', mapel, waktu: `Sampai ${hariIni ? 'hari ini' : hariWib(tutup)} pukul ${jamWib(tutup)} WIB` }
+    return { terbuka, label: 'Sedang dibuka', mapel, waktu: hariIni ? [`Sampai hari ini pukul ${jamWib(tutup)} WIB`] : [`Sampai ${hariWib(tutup)}`, `Pukul ${jamWib(tutup)} WIB`] }
   }
   const serempak = isi.every((p) => p.buka === awal.buka && p.tutup === awal.tutup) && tanggalWib(awal.tutup) === hari
   const label = hari === tanggalWib(sekarang) ? 'Hari ini' : hari === tanggalWib(sekarang + 86_400_000) ? 'Besok' : 'Akan datang'
-  return { terbuka, label, mapel, waktu: `${hariWib(iso(awal.buka))}, ${serempak ? `pukul ${jamWib(iso(awal.buka))} sampai ${jamWib(iso(awal.tutup))}` : `mulai pukul ${jamWib(iso(awal.buka))}`} WIB` }
+  return { terbuka, label, mapel, waktu: [hariWib(iso(awal.buka)), `${serempak ? `Pukul ${jamWib(iso(awal.buka))} sampai ${jamWib(iso(awal.tutup))}` : `Mulai pukul ${jamWib(iso(awal.buka))}`} WIB`] }
 }

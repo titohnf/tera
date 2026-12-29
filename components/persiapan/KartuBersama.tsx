@@ -19,17 +19,20 @@ export function IsiKartuBersama({ t }: { t: TryOutBersama }) {
           <span className={`rounded-full px-2.5 py-0.5 text-xs font-extrabold ${t.terbuka ? 'bg-tera text-white' : 'bg-slate-200 text-slate-700'}`}>{t.label}</span>
         </span>
         <span className="mt-1.5 block text-base font-extrabold leading-snug text-slate-900">{t.mapel}</span>
-        <span className="mt-0.5 block text-sm leading-[22px] text-slate-700">{t.waktu}</span>
+        <span className="mt-0.5 block text-sm leading-[22px] text-slate-700">{t.waktu.map((x) => <span key={x} className="block">{x}</span>)}</span>
       </span>
       <PanahKartu />
     </Link>
   )
 }
 
-/** Try out yang dijadwalkan admin untuk semua peserta SD. Tidak ada jadwal, atau bacaannya gagal: tidak ada kartu. */
-export default async function KartuBersama({ kode }: { kode: string }) {
+/**
+ * Try out yang dijadwalkan admin untuk semua peserta SD. Tidak ada jadwal, atau bacaannya gagal: tidak ada kartu.
+ * `hanyaTerbuka`: tugas utama layarnya juga try out, jadi yang belum dibuka tidak ditampilkan supaya anak tidak melihat dua try out.
+ */
+export default async function KartuBersama({ kode, hanyaTerbuka = false }: { kode: string; hanyaTerbuka?: boolean }) {
   const t = await muat(kode)
-  return t && <IsiKartuBersama t={t} />
+  return t && (t.terbuka || !hanyaTerbuka) && <IsiKartuBersama t={t} />
 }
 
 async function muat(kode: string): Promise<TryOutBersama | null> {

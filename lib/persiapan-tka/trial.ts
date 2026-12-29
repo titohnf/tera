@@ -101,9 +101,10 @@ export interface PesanTrial {
 
 export const rupiah = (n: number) => `Rp${n.toLocaleString('id-ID')}`
 
-export function kalimatContoh(c: ContohTopik): string | null {
+/** `letak` false: pesannya sudah menyebut letak halaman orang tua di kalimat lain. */
+export function kalimatContoh(c: ContohTopik, letak = true): string | null {
   const isi = [c.bisa ? `yang terakhir dijawab benar tentang ${c.bisa}` : null, c.belum ? `yang terakhir belum tepat tentang ${c.belum}` : null].filter(Boolean)
-  return isi.length > 0 ? `Contoh soal: ${isi.join(', ')}. Soal lengkapnya ada di menu Profil, "Kemajuan untuk orang tua".` : null
+  return isi.length > 0 ? `Contoh soal: ${isi.join(', ')}.${letak ? ' Soal lengkapnya ada di menu Profil, "Kemajuan untuk orang tua".' : ''}` : null
 }
 
 /**
@@ -240,9 +241,9 @@ export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PA
     )),
     pesan('hari8', 'Hari ke-8: Kabar pekan pertama', tambahHari(awal, 7), false, tulis(
       `${salam} Kabar pekan pertama. ${fakta}`,
-      contoh,
+      kalimatContoh(m.contoh, false),
       `Boleh kami tahu pendapat ${m.nama}: latihannya terlalu mudah, pas, atau terlalu sulit?`,
-      'Kemajuan lengkapnya bisa dilihat di aplikasi: Profil > Kemajuan untuk orang tua.',
+      `${contoh ? 'Soal contoh dan kemajuan lengkapnya' : 'Kemajuan lengkapnya'} bisa dilihat di aplikasi: Profil > Kemajuan untuk orang tua.`,
     )),
     ...tawaran,
   ]

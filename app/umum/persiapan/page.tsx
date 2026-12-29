@@ -2,7 +2,8 @@ import Link from 'next/link'
 import { redirect } from 'next/navigation'
 import { umumContext } from '@/lib/umum'
 import { muatKeadaan, muatPosisi, tryOut1Berjalan, tryOutLain, type RingkasanRencana } from '@/lib/persiapan-tka/data'
-import { bisaRacik, CATATAN_BAYAR_DULU, gratisMuat, HARGA_PAKET, LAMA_TRIAL_HARI, masihPerluTawaran, tambahHari, tanggalPanjang, tanpaMasaGratis } from '@/lib/persiapan-tka/trial'
+import { bisaRacik, CATATAN_BAYAR_DULU, gratisMuat, HARGA_PAKET, LAMA_TRIAL_HARI, tambahHari, tanggalPanjang, tanpaMasaGratis } from '@/lib/persiapan-tka/trial'
+import { bannerTampil } from '@/lib/persiapan-tka/banner'
 import { pilihFakta } from '@/lib/persiapan-tka/fakta'
 import { selisihHari, TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
 import { tanggalWibIso } from '@/lib/persiapan-tka/dasar'
@@ -129,13 +130,13 @@ function TryOutTertunda({ r }: { r: RingkasanRencana }) {
 
 const TautanProgres = () => <Link href="/umum/persiapan/perjalanan" className={TOMBOL_KEDUA}>Lihat Detail Progres</Link>
 
-/** Sedang masa gratis, sudah pernah latihan, dan belum mengirim bukti bayar. Siswa bimbel dan paket penuh tidak punya `trialSampai`. */
-const ditawari = (r: RingkasanRencana) => r.trialSampai !== null && HARGA_PAKET !== null && r.soalDikerjakan > 0 && !r.buktiDikirim && masihPerluTawaran(r.hariLagi)
+/** Aturannya di `banner.ts`. `selesai`: latihan hari ini baru diselesaikan. */
+const ditawari = (r: RingkasanRencana, selesai: boolean) => HARGA_PAKET !== null && bannerTampil(r, tanggalWibIso(new Date().getTime()), selesai)
 
 /** Try Out 2 dan 3 yang belum dikerjakan, untuk tiket. */
 const tryOutSisa = (r: RingkasanRencana) => [1, 2].filter((n) => !r.cekAkhir.some((c) => c.nomor === n && c.selesai)).map(namaTes).join(' dan ') || null
 
-const Banner = ({ r }: { r: RingkasanRencana }) => ditawari(r) && <KartuTiket judul={`Suka latihan di ${NAMA_PRODUK}?`} isi={[`Masa gratismu sampai ${tanggalPanjang(r.trialSampai as string)}.`, 'Yuk, lanjut belajar tanpa hambatan!']} tryOut={tryOutSisa(r)} />
+const Banner = ({ r, selesai = false }: { r: RingkasanRencana; selesai?: boolean }) => ditawari(r, selesai) && <KartuTiket judul={`Suka latihan di ${NAMA_PRODUK}?`} isi={[`Masa gratismu sampai ${tanggalPanjang(r.trialSampai as string)}.`, 'Yuk, lanjut belajar tanpa hambatan!']} tryOut={tryOutSisa(r)} />
 
 const UntukOrangTua = ({ isi = 'Lihat kemajuan latihanmu' }: { isi?: string }) => <BarisTautan href="/umum/persiapan/orang-tua" judul="Untuk orang tua" isi={isi} />
 
@@ -181,10 +182,10 @@ function LembarSakti() {
   )
 }
 
-function BarisTrial({ r }: { r: RingkasanRencana }) {
+function BarisTrial({ r, selesai = false }: { r: RingkasanRencana; selesai?: boolean }) {
   if (r.belumMulai && !r.siswaBimbel) return <BarisGratisMenunggu />
   // Tanggalnya sudah ada di banner.
-  if (!r.trialSampai || ditawari(r)) return null
+  if (!r.trialSampai || ditawari(r, selesai)) return null
   return <p className="text-center text-sm font-semibold text-slate-600">Coba gratis sampai {tanggalPanjang(r.trialSampai)}</p>
 }
 
@@ -213,7 +214,7 @@ async function BerandaTanpaRencana({ kode, nama, namaPendek, siswaBimbel }: { ko
       <div className="space-y-4">
         <KepalaAwal hariLagi={sisa} judul={berjalan ? 'Try out-mu belum selesai' : lama ? `Halo lagi, ${namaPendek}` : `Halo, ${namaPendek}`} sub={berjalan ? 'Jawabanmu yang tadi sudah tersimpan.' : lama?.simulasi ? 'Kamu sudah ikut Simulasi. Sekarang kerjakan Try Out 1 untuk nilai awalmu.' : lama ? 'Try out-mu yang dulu belum Matematika, jadi kita mulai dari sini.' : bisa ? 'Latihan harianmu dimulai dari Try Out 1.' : 'Kerjakan Try Out 1, lalu lihat hasil dan pembahasannya.'} />
         <KartuTryOut berjalan={berjalan} />
-        <KartuBersama kode={kode} />
+        <KartuBersama kode={kode} hanyaTerbuka />
         {lama?.simulasi && <BarisTautan href="/umum/persiapan/laporan?n=simulasi&lihat=1" judul="Hasil Simulasi" isi={lama.simulasi.nilai === null ? 'Lihat nilai dan pembahasannya' : `Nilaimu ${lama.simulasi.nilai} dari 100`} />}
         <KartuSetelahItu latihan={!bisa ? null : siswaBimbel ? 'Sekitar 15 menit sehari' : gratis ? `Sekitar 15 menit sehari, gratis ${LAMA_TRIAL_HARI} hari` : 'Dibuka oleh orang tuamu'} />
       </div>
@@ -347,8 +348,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
       <BerandaHari r={r}>
         <Sapaan {...sapaan(r, tunda ? 'tes' : nomor === 2 ? 'tes2' : 'tes1')} />
         <KartuTryOut n={nomor + 1} nama={namaTes(nomor)} isi={isi} />
-        <KartuBersama kode={kode} />
-        <Banner r={r} />
+        <KartuBersama kode={kode} hanyaTerbuka />
         <Progres r={r} />
       </BerandaHari>
     )
@@ -412,10 +412,10 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
             </ul>
           </Kartu>
         )}
-        {!k.tenang && <Banner r={k.ringkasan} />}
+        {!k.tenang && <Banner r={k.ringkasan} selesai={!k.istirahat} />}
         <KartuFakta fakta={pilihFakta({ hariKe: k.ringkasan.hariKe, hariLagi: k.ringkasan.hariLagi, tenang: !!k.tenang, ujian, istirahat: k.istirahat, sesiPendek: false, salahBeruntun: k.ringkasan.salahBeruntun, intiTopik: null })} />
         {k.tenang ? <TautanProgres /> : <Progres r={k.ringkasan} />}
-        {!k.tenang && <BarisTrial r={k.ringkasan} />}
+        {!k.tenang && <BarisTrial r={k.ringkasan} selesai={!k.istirahat} />}
       </BerandaHari>
     )
   }

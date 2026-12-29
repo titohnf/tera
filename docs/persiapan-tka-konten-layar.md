@@ -116,9 +116,10 @@ Belum: istirahat khusus "Dua minggu terlewati" (memakai kalimat istirahat umum);
 
 ## Pembaruan 29 Des 2026 (try out bersama di Beranda)
 - Kartu "Try out bersama" (`components/persiapan/KartuBersama.tsx`, aturan di `lib/tryout/bersama.ts`): di bawah kartu tugas, hanya selama ada try out SD dari jadwal admin yang sedang atau akan dibuka dan belum dikirim anak. Label: Akan datang, Besok, Hari ini, Sedang dibuka. Ditekan: daftar try out (`/umum/tryout?dari=siaptka`), panah kembalinya ke Beranda.
+- Saat Try Out 1, 2, atau 3 sedang menunggu dikerjakan, kartunya tampil hanya kalau sudah dibuka.
 - Tidak tampil di hari tenang dan hari TKA. Paket Try Out 1 SiapTKA tidak ikut, walaupun dipakai lagi di jadwal bersama.
 - Baris "Untuk orang tua" di bawah Progres topik di Beranda, sesudah soal pertama dikerjakan. Pesan hari ke-8 menyebut letak halaman itu.
-- Banner "Suka latihan di SiapTKA?" (`KartuTiket.tsx`, rancangan D11) selama masa gratis, sesudah soal pertama dan sebelum bukti bayar dikirim: tiket berisi harga dan yang didapat, tombol "Lihat Cara Bayar" ke halaman bayar. Menggantikan tulisan "Coba gratis sampai". Tiket yang sama dipakai di layar masa gratis habis (E7) dan daftar dekat TKA (E16), dengan tombol biru.
+- Banner "Suka latihan di SiapTKA?" (`KartuTiket.tsx`, rancangan D11) hanya di dua keadaan (`lib/persiapan-tka/banner.ts`): sesudah latihan hari itu selesai mulai hari latihan ke-3, dan empat hari terakhir masa gratis. Tidak tampil sesudah bukti bayar dikirim atau saat Try Out 2/3 menunggu: tiket berisi harga dan yang didapat, tombol "Lihat Cara Bayar" ke halaman bayar. Menggantikan tulisan "Coba gratis sampai". Tiket yang sama dipakai di layar masa gratis habis (E7) dan daftar dekat TKA (E16), dengan tombol biru.
 - Tombol "Tunjukkan Ke Orang Tua" tidak ada lagi. Jalan ke halaman orang tua dari Beranda: baris "Untuk orang tua".
 - Halaman bayar: panah kembali ke halaman asal (`?dari=orang-tua`), kalimatnya berbeda selama masa gratis.
 - Menu admin Try Out (acara berjadwal) dan SiapTKA (program latihan) dipisah.
