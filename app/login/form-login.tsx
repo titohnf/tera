@@ -1,7 +1,7 @@
 'use client'
 
 import Image from 'next/image'
-import { Suspense, useState } from 'react'
+import { Suspense, useEffect, useRef, useState } from 'react'
 import { useFormStatus } from 'react-dom'
 import { useSearchParams } from 'next/navigation'
 import { createClient } from '@/lib/supabase/client'
@@ -10,7 +10,7 @@ import { masukDenganKode } from '@/lib/actions/umum'
 import { KARTU, KARTU_TEKAN } from '@/components/ui/desain'
 import { TOMBOL_KEDUA } from '@/components/persiapan/gaya'
 import type { Tampilan } from '@/lib/tampilan'
-import { NAMA_PRODUK, PEMILIK_PRODUK } from '@/lib/persiapan-tka/merek'
+import { kodeDariHash, NAMA_PRODUK, PEMILIK_PRODUK } from '@/lib/persiapan-tka/merek'
 
 /**
  * Tujuan yang aman untuk dituju setelah masuk.
@@ -61,6 +61,22 @@ function FormLogin({ tampilan, hrefLawan, daftar, tka }: { tampilan: Tampilan; h
   const akunBaru = params.get('info') === 'akun'
   const supabase = createClient()
 
+  // Tautan di pesan WhatsApp membawa kodenya sesudah `#` (`tautanMasuk`). Didengarkan juga saat berubah: tautan yang
+  // ditekan ketika layar ini sudah terbuka tidak memuat ulang halaman.
+  const kotakKode = useRef<HTMLInputElement>(null)
+  const [terisi, setTerisi] = useState(false)
+  useEffect(() => {
+    const isi = () => {
+      const kode = kodeDariHash(window.location.hash)
+      if (!kode || !kotakKode.current) return
+      kotakKode.current.value = kode
+      setTerisi(true)
+    }
+    isi()
+    window.addEventListener('hashchange', isi)
+    return () => window.removeEventListener('hashchange', isi)
+  }, [])
+
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault()
     setLoading(true)
@@ -95,6 +111,7 @@ function FormLogin({ tampilan, hrefLawan, daftar, tka }: { tampilan: Tampilan; h
             <div>
               <label htmlFor="kode" className="mb-1.5 block text-base font-bold text-slate-900">Kode siswa</label>
               <input
+                ref={kotakKode}
                 id="kode"
                 name="kode"
                 required
@@ -103,6 +120,9 @@ function FormLogin({ tampilan, hrefLawan, daftar, tka }: { tampilan: Tampilan; h
                 placeholder="6 huruf dan angka"
                 className="min-h-12 w-full rounded-xl border-2 border-slate-300 bg-white px-4 text-lg font-bold uppercase tracking-widest text-slate-900 placeholder:text-base placeholder:font-semibold placeholder:normal-case placeholder:tracking-normal placeholder:text-slate-500 focus:border-tera focus:outline-none"
               />
+            </div>
+            <div aria-live="polite">
+              {terisi && !terlaluSering && !gangguan && !galatKode && <p className="text-base font-semibold text-slate-700">Kodemu sudah terisi. Tekan Masuk.</p>}
             </div>
             {terlaluSering && (
               <p className="rounded-xl bg-red-50 px-4 py-3 text-base font-semibold text-red-700">Terlalu banyak percobaan. Tunggu beberapa menit, lalu coba lagi.</p>

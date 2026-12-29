@@ -123,3 +123,9 @@ Belum: istirahat khusus "Dua minggu terlewati" (memakai kalimat istirahat umum);
 - Tombol "Tunjukkan Ke Orang Tua" tidak ada lagi. Jalan ke halaman orang tua dari Beranda: baris "Untuk orang tua".
 - Halaman bayar: panah kembali ke halaman asal (`?dari=orang-tua`), kalimatnya berbeda selama masa gratis.
 - Menu admin Try Out (acara berjadwal) dan SiapTKA (program latihan) dipisah.
+
+## Pembaruan 29 Des 2026 (pindah dari HP orang tua ke HP anak)
+- Layar kode sesudah daftar (`/umum/mulai`) menanyakan "Try Out 1 dikerjakan di mana?": "Kirim Ke HP Anak" (WhatsApp, `pesanKeHpAnak`), "Kerjakan Di Sini", "Nanti Saja". "Unduh Kode" pindah ke kartu kodenya.
+- Pesan WhatsApp SiapTKA memakai `tautanMasuk(kode)`: layar masuk dengan kode sudah terisi (`/login#KODE`), tidak masuk otomatis. Kodenya tetap ditulis di pesan.
+- Pengingat Try Out 1 dan pesan belum mulai menyebut bahwa latihannya bisa di HP anak.
+- Halaman depan: "Sudah punya kode? Masuk" di bawah tombol daftar, karena di HP tombol Masuk ada di dalam menu.

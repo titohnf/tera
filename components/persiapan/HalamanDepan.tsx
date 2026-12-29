@@ -125,6 +125,8 @@ export default function HalamanDepan() {
                 {berbayar ? 'Latihan soal TKA 15 menit sehari, sesuai kemampuan anak' : 'Satu try out TKA, lengkap dengan hasil dan pembahasannya'}
               </p>
               <Ajakan teks={ajakan} besar />
+              {/* Anak yang membuka alamat depan dengan kode di tangan: di HP, tombol "Masuk" tersembunyi di dalam menu. */}
+              <p className="ld-punya">Sudah punya kode? <Link href="/login" style={TAUTAN}>Masuk</Link></p>
               {/* Angka nyata dari data bimbel per 25 Des 2026: 12 tutor aktif (13 dengan yang nonaktif), 539 sesi selesai. Foto tutor asli: hanya tayang dengan izin orangnya. */}
               <div className="h-bimbel">
                 <p>Dibuat bimbel dengan <span role="img" aria-label="sepenuh hati">❤️</span></p>

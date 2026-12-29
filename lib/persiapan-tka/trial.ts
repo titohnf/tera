@@ -65,7 +65,7 @@ export interface MasukanTrial {
   nama: string
   namaWali: string | null
   kode: string
-  /** Alamat masuk SiapTKA, mis. https://tka.bimbeltera.com */
+  /** Tautan masuk SiapTKA, dari `tautanMasuk`. */
   alamatMasuk: string
   /** Tanggal rencananya diracik. */
   dibuat: string
@@ -127,7 +127,7 @@ export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PA
       ? `Hasil Try Out 1: ${m.nilaiTryout} dari 100.${m.topik.length > 0 ? ` Yang dilatih lebih dulu: ${m.topik.join('; ')}. Ini petunjuk awal, karena tiap topik hanya diuji beberapa soal.` : ''}`
       : null
   const privasi = new URL('/privasi', m.alamatMasuk).href
-  const masuk = `Masuk di ${m.alamatMasuk} dengan kode ${m.kode}.`
+  const masuk = `Masuk di ${m.alamatMasuk} dengan kode ${m.kode}. Bisa di HP mana saja, termasuk HP anak.`
 
   if (m.siswaBimbel) {
     return [

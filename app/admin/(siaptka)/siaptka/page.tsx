@@ -13,7 +13,7 @@ import { METODE, type Metode } from '@/lib/persiapan-tka/pembayaran'
 import { rupiah, tanggalPanjang, kalimatContoh, pesanBelumMasuk, pesanSekarang, susunPesanTrial, tanpaMasaGratis, trialHabis } from '@/lib/persiapan-tka/trial'
 import { perluDibantu } from '@/lib/persiapan-tka/putaran'
 import { susunPesanKemajuan } from '@/lib/persiapan-tka/kemajuan'
-import { ALAMAT_PRODUK, NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
+import { ALAMAT_PRODUK, NAMA_PRODUK, tautanMasuk } from '@/lib/persiapan-tka/merek'
 import RingkasanPemakaian from '@/components/admin/tryout/RingkasanPemakaian'
 import KartuAnakTka, { type AnakTka } from '@/components/admin/tryout/KartuAnakTka'
 
@@ -131,7 +131,7 @@ export default async function SiapTkaAdminPage() {
           keadaan: st ? 'Rinciannya belum bisa dibaca. Muat ulang halaman ini.' : n > 0 ? `${n} try out selesai` : `Mendaftar ${tanggalPanjang(p.created_at.slice(0, 10))}`,
           pesan: null,
           pesanNilai: paket.length > 0 ? susunPesanHasil({ nama: p.name, namaWali: p.nama_wali, tautan: `${ALAMAT_PRODUK}/hasil/${p.access_code}`, tryOut: paket.map((x) => ({ judul: x.judul, dikirim: x.dikirim, nilai: nilaiPaket(x) })) }) : null,
-          pesanIngat: !st && n === 0 && p.access_code ? pesanBelumTryOut({ nama: p.name, namaWali: p.nama_wali, kode: p.access_code, alamat: ALAMAT_PRODUK, produk: NAMA_PRODUK }) : null,
+          pesanIngat: !st && n === 0 && p.access_code ? pesanBelumTryOut({ nama: p.name, namaWali: p.nama_wali, kode: p.access_code, alamat: tautanMasuk(p.access_code), produk: NAMA_PRODUK }) : null,
           pesanKemajuan: null,
           bantu: [],
           bisaBayar: false,
@@ -144,7 +144,7 @@ export default async function SiapTkaAdminPage() {
       let pesan: AnakTka['pesan'] = null
       if (r.trialSampai || r.belumMulai || r.siswaBimbel) {
         const posisi = await muatPosisi(h.kode)
-        const daftar = susunPesanTrial({ nama: h.nama, namaWali: p.nama_wali, kode: h.kode, alamatMasuk: ALAMAT_PRODUK, dibuat: h.dibuat, mulai: r.mulai, sampai: r.trialSampai, tanggalTka: r.tanggalTka, nilaiTryout: posisi?.nilaiAwal ?? null, topik, sesi: r.hariLatihan, soal: r.soalDikerjakan, contoh, siswaBimbel: r.siswaBimbel, berhentiBimbel: h.berhentiBimbel, daftarSendiri: !!p.setuju_privasi_pada, hariLagi: r.hariLagi })
+        const daftar = susunPesanTrial({ nama: h.nama, namaWali: p.nama_wali, kode: h.kode, alamatMasuk: tautanMasuk(h.kode), dibuat: h.dibuat, mulai: r.mulai, sampai: r.trialSampai, tanggalTka: r.tanggalTka, nilaiTryout: posisi?.nilaiAwal ?? null, topik, sesi: r.hariLatihan, soal: r.soalDikerjakan, contoh, siswaBimbel: r.siswaBimbel, berhentiBimbel: h.berhentiBimbel, daftarSendiri: !!p.setuju_privasi_pada, hariLagi: r.hariLagi })
         pesan = {
           judul: 'Pesan untuk orang tua',
           pesan: r.buktiDikirim ? [{ kunci: 'belum-masuk', judul: 'Uangnya belum terlihat masuk', tanggal: hariIni, teks: pesanBelumMasuk({ nama: h.nama, namaWali: p.nama_wali }), butuhHarga: false }, ...daftar] : daftar,

@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { pesanBelumTryOut, pesanKode } from './pesan-kode.ts'
+import { kodeDariHash, tautanMasuk } from '../persiapan-tka/merek.ts'
+import { pesanBelumTryOut, pesanKeHpAnak, pesanKode } from './pesan-kode.ts'
 
 test('pesan kode menuju halaman masuk, bukan satu paket try out', () => {
   const t = pesanKode({ nama: 'Rani Putri', namaWali: 'Nina', kode: 'ABC234', alamatMasuk: 'https://contoh.test/login?tab=kode' })
@@ -14,4 +15,19 @@ test('pengingat Try Out 1 memuat alamat dan kode, juga tanpa nama wali', () => {
   assert.match(t, /^Assalamu'alaikum Bapak\/Ibu\. /)
   assert.match(t, /mendaftarkan Muhammad Raka di SiapTKA/)
   assert.match(t, /https:\/\/contoh\.test\nKode: \*ABC234\*/)
+  assert.match(t, /di HP-nya sendiri/)
+})
+
+test('pesan ke HP anak memuat tautan berkode, kode yang bisa diketik, dan lamanya', () => {
+  const t = pesanKeHpAnak({ nama: 'Muhammad Raka Putra', kode: 'ABC234', alamat: tautanMasuk('ABC234'), produk: 'SiapTKA' })
+  assert.match(t, /^Halo Muhammad Raka,/)
+  assert.match(t, /\/login#ABC234\n/)
+  assert.match(t, /\*ABC234\*/)
+  assert.match(t, /75 menit/)
+})
+
+test('kode dibaca dari tautan masuk; isi lain diabaikan', () => {
+  assert.equal(kodeDariHash(new URL(tautanMasuk('ABC234')).hash), 'ABC234')
+  assert.equal(kodeDariHash('#abc234'), 'ABC234')
+  for (const x of ['', '#', '#a', '#<b>halo</b>', '#%41BC234', '#cara-kerja']) assert.equal(kodeDariHash(x), null)
 })

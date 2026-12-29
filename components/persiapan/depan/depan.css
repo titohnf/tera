@@ -19,6 +19,8 @@ summary::-webkit-details-marker{display:none}
 .ld-isi{box-sizing:border-box;max-width:1160px;margin:0 auto;padding-left:20px;padding-right:20px}
 .ld-h1{font-size:35px;line-height:1.18}
 .ld-des{font-size:22px;line-height:32px}
+.ld-punya{align-self:stretch;margin:0;font-size:17px;font-weight:600;line-height:24px;text-align:center;color:#4a5a73}
+.ld-punya a{display:inline-block;padding:10px 6px;margin:-10px 0}
 .h-bimbel{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:6px 9px;margin-top:4px}
 .h-bimbel div{display:flex;flex-shrink:0}
 .h-bimbel img{display:block;box-sizing:border-box;width:38px;height:38px;border:2px solid #ffffff;border-radius:50%;object-fit:cover;box-shadow:0 2px 6px rgba(15,50,120,.18)}
@@ -578,6 +580,7 @@ section[id]{scroll-margin-top:67px}
 .ld-tanya p{padding:0 60px 26px 26px;font-size:19px;line-height:30px}
 .ld-lekat{display:none}
 .ld-ajak{align-self:flex-start;flex:0 0 auto}
+.ld-punya{text-align:left}
 }
 @container (min-width:1200px){
 .d-terbang{left:50%}

@@ -25,10 +25,10 @@ export function TautanUtama({ href, luar = false, children }: { href: string; lu
 }
 
 /** Kunci emas: kode masuk siap dipakai. */
-export function GambarKunci() {
+export function GambarKunci({ ukuran = 128 }: { ukuran?: number }) {
   const badan = 'M34 40a28 28 0 1 0 26.5 37H84v11a5 5 0 0 0 5 5h6a5 5 0 0 0 5-5V77h8v7a5 5 0 0 0 5 5h6a5 5 0 0 0 5-5V67a8 8 0 0 0-8-8H60.5A28 28 0 0 0 34 40ZM32 57a11 11 0 1 1 0 22 11 11 0 0 1 0-22Z'
   return (
-    <svg className="tka-muncul" width="128" height="128" viewBox="0 0 136 136" aria-hidden>
+    <svg className="tka-muncul shrink-0" width={ukuran} height={ukuran} viewBox="0 0 136 136" aria-hidden>
       <defs><linearGradient id="tka-emas" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ffe45c" /><stop offset="1" stopColor="#fdb913" /></linearGradient></defs>
       <g transform="rotate(-45 68 68)" fillRule="evenodd">
         <path d={badan} fill="#d98a00" transform="translate(0 6)" />

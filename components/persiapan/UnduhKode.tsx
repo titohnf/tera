@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { ALAMAT_PRODUK, NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
+import { ALAMAT_MASUK_PRODUK, NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 
 /** Gambar kartu kode (1080 × 1080) yang disimpan di galeri: kode, nama anak, dan alamat masuknya. */
 async function gambarKode(kode: string, nama: string): Promise<Blob | null> {
@@ -32,7 +32,7 @@ async function gambarKode(kode: string, nama: string): Promise<Blob | null> {
   tulis(kode, 560, 160, 900, '#0048b8')
   c.letterSpacing = '0px'
   tulis('Rahasia, jangan dibagikan ke grup.', 700, 40, 600, '#45556c')
-  tulis(`Masuk di ${ALAMAT_PRODUK.replace(/^https?:\/\//, '')}`, 930, 48, 800, '#ffffff')
+  tulis(`Masuk di ${ALAMAT_MASUK_PRODUK.replace(/^https?:\/\//, '')}`, 930, 48, 800, '#ffffff')
   return new Promise((selesai) => k.toBlob(selesai, 'image/png'))
 }
 
@@ -49,16 +49,14 @@ export async function unduhKode(kode: string, nama: string): Promise<void> {
   setTimeout(() => URL.revokeObjectURL(alamat), 10_000)
 }
 
-/** Menyimpan gambar kode, lalu (bila `lanjut` diisi) pindah ke langkah berikutnya. Unduhan yang gagal tidak menahan anak. */
-export default function UnduhKode({ kode, nama, lanjut, className, children }: { kode: string; nama: string; lanjut?: string; className: string; children: React.ReactNode }) {
+/** Menyimpan gambar kode ke galeri atau unduhan. */
+export default function UnduhKode({ kode, nama, className, children }: { kode: string; nama: string; className: string; children: React.ReactNode }) {
   const [sibuk, setSibuk] = useState(false)
   async function tekan() {
     if (sibuk) return
     setSibuk(true)
     await unduhKode(kode, nama).catch(() => {})
-    // Muat penuh: tujuannya aplikasi try out, di luar router ini.
-    if (lanjut) window.location.assign(lanjut)
-    else setSibuk(false)
+    setSibuk(false)
   }
   return (
     <button type="button" onClick={tekan} disabled={sibuk} className={className}>
