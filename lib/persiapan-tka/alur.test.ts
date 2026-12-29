@@ -27,3 +27,8 @@ test('penanda asal ikut diteruskan, yang lain tidak', () => {
   assert.equal(alamatHasil('/x', q('n=1&topik=AC-22'), { topik: 'AC-19' }), '/x?n=1&topik=AC-19')
   assert.equal(alamatHasil('/x', q('')), '/x')
 })
+
+test('halaman bayar kembali ke halaman orang tua hanya bila dibuka dari sana', () => {
+  assert.equal(kembaliHasil('/umum/persiapan/bayar', new URLSearchParams('dari=orang-tua&qris=tanpa-jumlah')), '/umum/persiapan/orang-tua')
+  assert.equal(kembaliHasil('/umum/persiapan/bayar', new URLSearchParams('')), null)
+})

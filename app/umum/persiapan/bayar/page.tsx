@@ -7,7 +7,8 @@ import { TOMBOL_KEDUA } from '@/components/persiapan/gaya'
 import { tautanWaAdmin } from '@/lib/kontak'
 import { ringkasanDariKode } from '@/lib/persiapan-tka/data'
 import { QRIS, REKENING } from '@/lib/persiapan-tka/pembayaran'
-import { HARGA_PAKET, LAMA_TRIAL_HARI, masihPerluTawaran, rupiah, tanggalPanjang, tanpaMasaGratis } from '@/lib/persiapan-tka/trial'
+import { HARGA_PAKET, LAMA_TRIAL_HARI, masihPerluTawaran, rupiah, tanggalPanjang, tanpaMasaGratis, trialHabis } from '@/lib/persiapan-tka/trial'
+import { tanggalWib } from '@/lib/tryout/paket'
 import { umumContext } from '@/lib/umum'
 import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 
@@ -15,11 +16,15 @@ export const metadata = { title: `Cara bayar · ${NAMA_PRODUK}` }
 export const dynamic = 'force-dynamic'
 
 /** Cara melanjutkan paket sesudah trial, untuk orang tua. Pembayaran diperiksa admin; halaman ini hanya menandai bahwa buktinya sudah dikirim. */
-export default async function CaraBayar({ searchParams }: { searchParams: Promise<{ qris?: string }> }) {
-  const tanpaJumlah = (await searchParams).qris === 'tanpa-jumlah'
+export default async function CaraBayar({ searchParams }: { searchParams: Promise<{ qris?: string; dari?: string }> }) {
+  const { qris, dari } = await searchParams
+  const tanpaJumlah = qris === 'tanpa-jumlah'
+  // Panah kembali membaca `dari` (lihat `kembaliHasil`), jadi ikut dibawa saat gambar QRIS-nya diganti.
+  const asal = dari === 'orang-tua' ? { dari } : {}
   const { kode, nama, namaPendek } = await umumContext()
   const r = (await ringkasanDariKode(kode))?.r ?? null
   const bayarDulu = !!r && tanpaMasaGratis(r.mulai, r.trialSampai)
+  const gratis = !!r && !trialHabis(r.trialSampai, tanggalWib(new Date()))
   const tka = r?.tanggalTka ? tanggalPanjang(r.tanggalTka) : null
 
   // Tiga hari terakhir memang tanpa latihan: tidak ada yang perlu dibayar.
@@ -62,6 +67,7 @@ export default async function CaraBayar({ searchParams }: { searchParams: Promis
   return (
     <div className="space-y-4">
       <div>
+        <p className="mb-1 text-sm font-extrabold text-slate-600">Untuk orang tua</p>
         <h2 className="text-xl leading-tight text-slate-900">{bayarDulu ? 'Buka' : 'Lanjutkan'} {NAMA_PRODUK} {namaPendek}</h2>
         <p className="mt-1 text-base leading-relaxed text-slate-700">Latihan harian Matematika SD, Try Out 2, dan Try Out 3{tka ? `, sampai TKA ${tka}` : ''}. Belum termasuk Bahasa Indonesia.</p>
       </div>
@@ -77,7 +83,7 @@ export default async function CaraBayar({ searchParams }: { searchParams: Promis
       <Kartu className="space-y-1.5">
         <p className="text-base font-extrabold text-slate-900">Baca dulu sebelum membayar</p>
         <p className="text-base leading-relaxed text-slate-700">
-          <b>Pembayaran tidak dapat dikembalikan.</b> {bayarDulu ? `Karena TKA sudah dekat, masa gratis ${LAMA_TRIAL_HARI} hari tidak tersedia.` : `Pastikan ${namaPendek} cocok dengan latihannya selama masa gratis.`}{r.hariLagi !== null ? ` TKA tinggal ${r.hariLagi} hari lagi.` : ''}
+          <b>Pembayaran tidak dapat dikembalikan.</b> {bayarDulu ? `Karena TKA sudah dekat, masa gratis ${LAMA_TRIAL_HARI} hari tidak tersedia.` : gratis ? `Pastikan ${namaPendek} cocok dengan latihannya selama masa gratis.` : `Pastikan ${namaPendek} memang cocok dengan latihannya.`}{r.hariLagi !== null ? ` TKA tinggal ${r.hariLagi} hari lagi.` : ''}
         </p>
       </Kartu>
 
@@ -90,7 +96,7 @@ export default async function CaraBayar({ searchParams }: { searchParams: Promis
         <p className="text-sm leading-relaxed text-slate-700">
           {tanpaJumlah ? <>Ketik sendiri jumlahnya: <b>{rupiah(QRIS.nominal)}</b>.</> : <>Jumlah <b>{rupiah(QRIS.nominal)}</b> langsung muncul saat dipindai.</>} Periksa nama penerimanya sebelum membayar. Memakai HP yang sama? Ketuk gambarnya untuk menyimpan, lalu pilih dari galeri di aplikasi bank atau dompet digital.
         </p>
-        <Link href={tanpaJumlah ? '/umum/persiapan/bayar' : '/umum/persiapan/bayar?qris=tanpa-jumlah'} scroll={false} className="flex min-h-11 items-center text-sm font-bold text-tera-tua underline underline-offset-4">
+        <Link href={{ pathname: '/umum/persiapan/bayar', query: tanpaJumlah ? asal : { ...asal, qris: 'tanpa-jumlah' } }} scroll={false} className="flex min-h-11 items-center text-sm font-bold text-tera-tua underline underline-offset-4">
           {tanpaJumlah ? 'Kembali ke QRIS dengan jumlah' : 'Kodenya ditolak? Pakai QRIS tanpa jumlah'}
         </Link>
       </Kartu>
@@ -107,7 +113,7 @@ export default async function CaraBayar({ searchParams }: { searchParams: Promis
 
       <Kartu className="space-y-2">
         <p className="text-base font-extrabold text-slate-900">Setelah membayar</p>
-        <p className="text-base leading-relaxed text-slate-700">Kirim bukti pembayarannya ke admin. {bayarDulu ? 'Latihannya terbuka setelah admin memeriksa uangnya masuk. Admin melayani Senin–Sabtu, 09.00–21.00.' : 'Paket dilanjutkan setelah admin memeriksa uangnya masuk, dan latihannya mulai dari tempat terakhir.'}</p>
+        <p className="text-base leading-relaxed text-slate-700">Kirim bukti pembayarannya ke admin. {bayarDulu ? 'Latihannya terbuka setelah admin memeriksa uangnya masuk.' : gratis ? `Selama diperiksa, latihan gratis ${namaPendek} tetap berjalan.` : 'Paket dilanjutkan setelah admin memeriksa uangnya masuk, dan latihannya mulai dari tempat terakhir.'} Admin melayani Senin–Sabtu, 09.00–21.00.</p>
       </Kartu>
 
       <KirimBukti href={tautanWaAdmin(pesan)} className="tebing flex min-h-12 w-full items-center justify-center rounded-xl bg-[#008236] px-5 py-3 text-center text-base font-extrabold text-white" style={{ ['--tebing' as string]: '#14532d' }} />

@@ -109,7 +109,7 @@ function Tawaran({ r, habis }: { r: RingkasanRencana; habis: boolean }) {
       <Kartu className="space-y-2">
         <h2 className={JUDUL}>Pembayaran sedang kami periksa</h2>
         <p className="text-base leading-[26px] text-slate-700">Tidak perlu membayar lagi. Kami kabari lewat WhatsApp begitu paketnya aktif.</p>
-        <Link href="/umum/persiapan/bayar" className="flex min-h-11 items-center text-base font-bold text-tera-tua underline underline-offset-4">Buktinya belum terkirim?</Link>
+        <Link href="/umum/persiapan/bayar?dari=orang-tua" className="flex min-h-11 items-center text-base font-bold text-tera-tua underline underline-offset-4">Buktinya belum terkirim?</Link>
       </Kartu>
     )
   }
@@ -118,7 +118,7 @@ function Tawaran({ r, habis }: { r: RingkasanRencana; habis: boolean }) {
       <Kartu className="space-y-3">
         <h2 className={JUDUL}>Buka Try Out 2, Try Out 3, dan latihannya</h2>
         <p className="text-base leading-[26px] text-slate-700">Masa gratis {LAMA_TRIAL_HARI} hari hanya untuk yang mulai paling lambat {HARI_MINIMAL_TRIAL} hari sebelum TKA. Jadwal try out-nya kami rapatkan supaya semuanya sempat dikerjakan. Tidak ada tagihan kalau tidak dilanjutkan.</p>
-        <Link href="/umum/persiapan/bayar" className={TOMBOL_KEDUA}>Lihat Biaya Dan Cara Bayar</Link>
+        <Link href="/umum/persiapan/bayar?dari=orang-tua" className={TOMBOL_KEDUA}>Lihat Biaya Dan Cara Bayar</Link>
       </Kartu>
     )
   }
@@ -126,7 +126,7 @@ function Tawaran({ r, habis }: { r: RingkasanRencana; habis: boolean }) {
     <Kartu className="space-y-3">
       <h2 className={JUDUL}>{habis ? 'Masa coba gratis sudah selesai' : `Coba gratis sampai ${tanggalLengkap(r.trialSampai)}`}</h2>
       <p className="text-base leading-[26px] text-slate-700">{habis ? 'Latihan baru berhenti, catatannya tetap bisa dibuka.' : 'Sesudah itu latihannya berhenti sendiri.'} Tidak ada tagihan bila tidak dilanjutkan. Paket ini khusus Matematika.</p>
-      <Link href="/umum/persiapan/bayar" className={TOMBOL_KEDUA}>Lihat Biaya Dan Cara Bayar</Link>
+      <Link href="/umum/persiapan/bayar?dari=orang-tua" className={TOMBOL_KEDUA}>Lihat Biaya Dan Cara Bayar</Link>
     </Kartu>
   )
 }

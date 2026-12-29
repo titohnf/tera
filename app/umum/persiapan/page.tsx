@@ -19,10 +19,9 @@ import {
   KartuTugas,
   KepalaPersiapan,
   Sapaan,
-  TombolUtama,
 } from '@/components/persiapan/BerandaPersiapan'
 import BerandaHari from '@/components/persiapan/BerandaHari'
-import BannerLanjut from '@/components/persiapan/BannerLanjut'
+import KartuTiket from '@/components/persiapan/KartuTiket'
 import KartuBersama from '@/components/persiapan/KartuBersama'
 import KartuProgres from '@/components/persiapan/KartuProgres'
 import { KARTU_TKA, KARTU_TKA_TEKAN, TOMBOL_KEDUA } from '@/components/persiapan/gaya'
@@ -133,13 +132,19 @@ const TautanProgres = () => <Link href="/umum/persiapan/perjalanan" className={T
 /** Sedang masa gratis, sudah pernah latihan, dan belum mengirim bukti bayar. Siswa bimbel dan paket penuh tidak punya `trialSampai`. */
 const ditawari = (r: RingkasanRencana) => r.trialSampai !== null && HARGA_PAKET !== null && r.soalDikerjakan > 0 && !r.buktiDikirim && masihPerluTawaran(r.hariLagi)
 
-/** Sebelum latihan pertama belum ada yang bisa ditunjukkan: tombolnya saja. `orangTua` false bila layarnya sudah punya tombol "Tunjukkan Ke Orang Tua". */
-const Progres = ({ r, orangTua = true }: { r: RingkasanRencana; orangTua?: boolean }) =>
+/** Try Out 2 dan 3 yang belum dikerjakan, untuk tiket. */
+const tryOutSisa = (r: RingkasanRencana) => [1, 2].filter((n) => !r.cekAkhir.some((c) => c.nomor === n && c.selesai)).map(namaTes).join(' dan ') || null
+
+const Banner = ({ r }: { r: RingkasanRencana }) => ditawari(r) && <KartuTiket judul={`Suka latihan di ${NAMA_PRODUK}?`} isi={[`Masa gratismu sampai ${tanggalPanjang(r.trialSampai as string)}.`, 'Yuk, lanjut belajar tanpa hambatan!']} tryOut={tryOutSisa(r)} />
+
+const UntukOrangTua = ({ isi = 'Lihat kemajuan latihanmu' }: { isi?: string }) => <BarisTautan href="/umum/persiapan/orang-tua" judul="Untuk orang tua" isi={isi} />
+
+/** Sebelum latihan pertama belum ada yang bisa ditunjukkan: tombolnya saja. */
+const Progres = ({ r }: { r: RingkasanRencana }) =>
   r.soalDikerjakan === 0 ? <TautanProgres /> : (
     <>
-      {orangTua && ditawari(r) && <BannerLanjut sampai={r.trialSampai as string} harga={HARGA_PAKET as number} />}
       <KartuProgres topik={r.topik} urutan={r.urutanTopik} />
-      {orangTua && !ditawari(r) && <BarisTautan href="/umum/persiapan/orang-tua" judul="Untuk orang tua" isi="Tunjukkan kemajuan latihanmu" />}
+      <UntukOrangTua />
     </>
   )
 
@@ -296,30 +301,20 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
       const nilai = (await muatPosisi(kode))?.nilaiAwal ?? null
       return (
         <BerandaHari r={r}>
-          <Sapaan judul="Rencanamu sudah siap" sub="Ajak orang tuamu untuk membukanya." />
-          <Kartu className="space-y-2">
-            <p className="text-base font-extrabold text-slate-900">Setelah dibuka, kamu bisa</p>
-            <ul className="list-disc space-y-1 pl-5 text-base leading-relaxed text-slate-700">
-              <li>Berlatih 15 menit sehari, dari topik yang perlu kamu latih</li>
-              <li>Mengerjakan Try Out 2 dan Try Out 3</li>
-            </ul>
-          </Kartu>
-          <TombolUtama href="/umum/persiapan/orang-tua">Tunjukkan Ke Orang Tua</TombolUtama>
+          <Sapaan judul="Rencanamu sudah siap" sub="Disusun dari hasil Try Out 1-mu." />
+          <KartuTiket judul="Buka latihanmu" isi={['TKA sudah dekat, yuk mulai berlatih!']} tryOut={tryOutSisa(r)} utama />
           <KartuBersama kode={kode} />
           <BarisTautan href="/umum/persiapan/hasil?n=1&lihat=1" judul="Hasil Try Out 1" isi={nilai === null ? 'Lihat nilai dan pembahasannya' : `Nilaimu ${nilai} dari 100`} />
+          <UntukOrangTua isi="Lihat rencana latihanmu" />
         </BerandaHari>
       )
     }
     return (
       <BerandaHari r={r}>
         <Sapaan judul="Masa coba gratismu sudah selesai" sub={r.hariLatihan > 0 ? `Kamu sudah berlatih ${r.hariLatihan} hari dan mengerjakan ${r.soalDikerjakan} soal.` : 'Kamu belum sempat berlatih. Tidak apa-apa.'} />
-        <Kartu className="space-y-2">
-          <p className="text-base font-extrabold text-slate-900">Mau lanjut sampai TKA?</p>
-          <p className="text-base leading-relaxed text-slate-700">Ajak orang tuamu melihat catatan latihanmu dulu. Catatannya tetap tersimpan, dan latihannya bisa dilanjutkan dari tempat terakhir.</p>
-        </Kartu>
-        <TombolUtama href="/umum/persiapan/orang-tua">Tunjukkan Ke Orang Tua</TombolUtama>
+        <KartuTiket judul="Mau lanjut sampai TKA?" isi={['Catatanmu tersimpan, jadi kamu lanjut dari tempat terakhir.']} tryOut={tryOutSisa(r)} utama />
         <KartuBersama kode={kode} />
-        <Progres r={r} orangTua={false} />
+        <Progres r={r} />
       </BerandaHari>
     )
   }
@@ -353,6 +348,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
         <Sapaan {...sapaan(r, tunda ? 'tes' : nomor === 2 ? 'tes2' : 'tes1')} />
         <KartuTryOut n={nomor + 1} nama={namaTes(nomor)} isi={isi} />
         <KartuBersama kode={kode} />
+        <Banner r={r} />
         <Progres r={r} />
       </BerandaHari>
     )
@@ -368,6 +364,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
         <NilaiHariIni r={k.ringkasan} kode={kode} />
         <TryOutTertunda r={k.ringkasan} />
         <KartuBersama kode={kode} />
+        <Banner r={k.ringkasan} />
         <Progres r={k.ringkasan} />
       </BerandaHari>
     )
@@ -415,6 +412,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
             </ul>
           </Kartu>
         )}
+        {!k.tenang && <Banner r={k.ringkasan} />}
         <KartuFakta fakta={pilihFakta({ hariKe: k.ringkasan.hariKe, hariLagi: k.ringkasan.hariLagi, tenang: !!k.tenang, ujian, istirahat: k.istirahat, sesiPendek: false, salahBeruntun: k.ringkasan.salahBeruntun, intiTopik: null })} />
         {k.tenang ? <TautanProgres /> : <Progres r={k.ringkasan} />}
         {!k.tenang && <BarisTrial r={k.ringkasan} />}
@@ -441,6 +439,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
       <NilaiHariIni r={k.ringkasan} kode={kode} />
       <TryOutTertunda r={k.ringkasan} />
       <KartuBersama kode={kode} />
+      <Banner r={k.ringkasan} />
       {(k.mode === 'ulang' || keadaanSapa === 'menungguLama') && (
         <Kartu className="space-y-1">
           <p className="text-base font-extrabold text-slate-900">Ada kendala?</p>

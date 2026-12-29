@@ -22,12 +22,13 @@ export function alamatHasil(jalur: string, asal: { get(nama: string): string | n
   return teks ? `${jalur}?${teks}` : jalur
 }
 
-/** Tujuan panah kembali di layar hasil, laporan, dan pembahasan try out SiapTKA; null bila alamatnya bukan itu. */
+/** Tujuan panah kembali di layar hasil, laporan, dan pembahasan try out SiapTKA, serta halaman bayar yang dibuka dari halaman orang tua; null bila alamatnya bukan itu. */
 export function kembaliHasil(jalur: string, asal: { get(nama: string): string | null }): string | null {
   const j = rapi(jalur)
   const awal = asal.get('dari') === 'progres' ? '/umum/persiapan/perjalanan' : '/umum/persiapan'
   if (j === '/umum/persiapan/hasil') return awal
   if (j === LAPORAN) return asal.get('n') === 'simulasi' ? awal : alamatHasil('/umum/persiapan/hasil', asal)
+  if (j === '/umum/persiapan/bayar' && asal.get('dari') === 'orang-tua') return '/umum/persiapan/orang-tua'
   // Pembahasan ditandai `n`; tanpa itu alamatnya milik daftar try out biasa.
   if (/^\/umum\/tryout\/[^/]+$/.test(j) && j !== '/umum/tryout/laporan' && asal.get('n')) return alamatHasil(LAPORAN, asal)
   return null
