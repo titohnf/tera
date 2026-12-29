@@ -242,6 +242,7 @@ export function susunPesanTrial(m: MasukanTrial, harga: number | null = HARGA_PA
       `${salam} Kabar pekan pertama. ${fakta}`,
       contoh,
       `Boleh kami tahu pendapat ${m.nama}: latihannya terlalu mudah, pas, atau terlalu sulit?`,
+      'Kemajuan lengkapnya bisa dilihat di aplikasi: Profil > Kemajuan untuk orang tua.',
     )),
     ...tawaran,
   ]

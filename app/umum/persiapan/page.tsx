@@ -129,8 +129,14 @@ function TryOutTertunda({ r }: { r: RingkasanRencana }) {
 
 const TautanProgres = () => <Link href="/umum/persiapan/perjalanan" className={TOMBOL_KEDUA}>Lihat Detail Progres</Link>
 
-/** Sebelum latihan pertama belum ada yang bisa ditunjukkan: tombolnya saja. */
-const Progres = ({ r }: { r: RingkasanRencana }) => (r.soalDikerjakan === 0 ? <TautanProgres /> : <KartuProgres topik={r.topik} urutan={r.urutanTopik} />)
+/** Sebelum latihan pertama belum ada yang bisa ditunjukkan: tombolnya saja. `orangTua` false bila layarnya sudah punya tombol "Tunjukkan Ke Orang Tua". */
+const Progres = ({ r, orangTua = true }: { r: RingkasanRencana; orangTua?: boolean }) =>
+  r.soalDikerjakan === 0 ? <TautanProgres /> : (
+    <>
+      <KartuProgres topik={r.topik} urutan={r.urutanTopik} />
+      {orangTua && <BarisTautan href="/umum/persiapan/orang-tua" judul="Untuk orang tua" isi="Tunjukkan kemajuan latihanmu" />}
+    </>
+  )
 
 const LEMBAR_SAKTI: { judul: string; isi: string[] }[] = [
   { judul: 'Bangun datar', isi: ['Keliling persegi = 4 × sisi', 'Keliling persegi panjang = 2 × (panjang + lebar)', 'Luas persegi panjang = panjang × lebar', 'Luas segitiga = ½ × alas × tinggi', 'Jumlah sudut segitiga = 180°'] },
@@ -307,7 +313,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
         </Kartu>
         <TombolUtama href="/umum/persiapan/orang-tua">Tunjukkan Ke Orang Tua</TombolUtama>
         <KartuBersama kode={kode} />
-        <Progres r={r} />
+        <Progres r={r} orangTua={false} />
       </BerandaHari>
     )
   }
