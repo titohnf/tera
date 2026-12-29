@@ -98,7 +98,7 @@ export default function DaftarTryOut({
     id: p.id,
     kunci: kunciDari(p),
     jadwalNama: p.jadwalNama,
-    judul: judulTampil(p.judul),
+    judul: judulTampil(p.judul, !!p.jadwalNama),
     jenjang: p.jenjang,
     kelas: p.kelas,
     mapel: p.mapel,

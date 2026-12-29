@@ -54,8 +54,8 @@ export default async function LaporanSiapTka({ searchParams }: { searchParams: P
     if (!s || s.nilai === null) redirect('/umum/persiapan')
     return (
       <section className={`${KARTU_TKA} p-5`}>
-        <Kepala judul="Hasil Simulasi TKA SD" nilai={s.nilai} benar={kalimatBenar(s.soal)} menuju={null} />
-        <p className="mt-3 text-base leading-6 text-slate-700">Ini nilai Simulasi. Soalnya berbeda dari Try Out 1, jadi nilainya tidak dibandingkan.</p>
+        <Kepala judul={`Hasil ${s.label}`} nilai={s.nilai} benar={kalimatBenar(s.soal)} menuju={null} />
+        <p className="mt-3 text-base leading-6 text-slate-700">Ini nilai {s.label}. Soalnya berbeda dari Try Out 1, jadi nilainya tidak dibandingkan.</p>
         <Link href={alamatHasil(`/umum/tryout/${s.quizId}`, asal)} className={`${TOMBOL_KEDUA} mt-4`}>Lihat Pembahasan</Link>
       </section>
     )

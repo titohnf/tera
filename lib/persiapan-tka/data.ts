@@ -6,7 +6,7 @@ import { jenjangAnak, jenjangPeserta } from '@/lib/tryout/jenjang-anak'
 import { bagianDari, JENJANG, JUDUL_TRYOUT_1, KATA_SUMBER, MAPEL, riwayatPerTopik, tanggalWibIso, TOPIK_BANK, type Anak, type BarisJawab, type IsiSoal, type HasilTryout, type Rencana, type Statik } from './dasar'
 import { susunCekAkhir, susunKeadaan, tampilkanButir } from './keadaan'
 import { bagianTepat, nilaiButir, teksKunci } from './nilai'
-import type { SoalHasil } from '@/lib/tryout/ringkas-hasil'
+import type { PaketHasil, SoalHasil } from '@/lib/tryout/ringkas-hasil'
 import { perkiraanTryOut2 } from './peta'
 import { soalPerPutaran, type KelompokSoal } from './progres'
 import { pilihTantangan, topikAktif, urutanTopik } from './pemilih'
@@ -15,6 +15,7 @@ import { topikLulusDiTryout, type TopikLulusDiTryout } from './hasil-tryout'
 import { susunTopik } from './putaran'
 import { hariSelesai, jumlahHariLatihan, susunRingkasan } from './ringkasan'
 import { bankUntukAnak } from './soal-simulasi'
+import { labelTryOut } from '@/lib/tryout/label'
 import { skorPerTopik } from './skor-topik'
 import { anakDariId, anakDariKode, hasilTryout, isiSoal, statik, sumberSupabase, tutupSesi, wajib } from './sumber'
 import type { Bagian, ButirTampil, ContohSoal, HasilJawaban, Keadaan, RingkasanRencana, TopikTampil } from './tipe'
@@ -94,18 +95,21 @@ export async function pulangDariTryOut(kode: string): Promise<string | null> {
 /** Simulasi Matematika SD terbaru yang pernah dikerjakan anak. */
 const simulasiDari = (hasil: HasilTryout) => (hasil?.paket ?? []).find((p) => p.judul !== JUDUL_TRYOUT_1 && nomorTesDari(p.judul) === null && p.judul.includes(`${MAPEL} ${JENJANG}`)) ?? null
 
+/** Sebutannya bagi anak: nama acaranya, mis. "Try Out Bersama Desember". */
+const labelSimulasi = (p: PaketHasil) => labelTryOut({ judul: p.judul, dikirim: p.dikirim, jadwalNama: p.jadwal_nama })
+
 /** Untuk anak yang belum Try Out 1: pernahkah ia mengerjakan try out lain, dan nilai Simulasi Matematika SD-nya. */
-export async function tryOutLain(kode: string): Promise<{ simulasi: { nilai: number | null } | null } | null> {
+export async function tryOutLain(kode: string): Promise<{ simulasi: { label: string; nilai: number | null } | null } | null> {
   const hasil = await hasilTryout(kode)
   if ((hasil?.paket ?? []).length === 0) return null
   const s = simulasiDari(hasil)
-  return { simulasi: s && { nilai: nilaiPaket(s) } }
+  return { simulasi: s && { label: labelSimulasi(s), nilai: nilaiPaket(s) } }
 }
 
 /** Simulasi Matematika SD terbaru anak ini, dengan soalnya. */
-export async function simulasiAnak(kode: string): Promise<{ quizId: string; nilai: number | null; soal: SoalHasil[] } | null> {
+export async function simulasiAnak(kode: string): Promise<{ quizId: string; label: string; nilai: number | null; soal: SoalHasil[] } | null> {
   const s = simulasiDari(await hasilTryout(kode))
-  return s && { quizId: s.quiz_id, nilai: nilaiPaket(s), soal: s.soal }
+  return s && { quizId: s.quiz_id, label: labelSimulasi(s), nilai: nilaiPaket(s), soal: s.soal }
 }
 
 export interface TryOutBerjalan {
@@ -368,7 +372,7 @@ export interface PosisiAnak {
   /** Try Out 1, 2, dan 3 yang sudah dikerjakan dan hasilnya sudah dibuka, urut. */
   tryOut: TryOutSelesai[]
   /** Simulasi Matematika SD terbaru yang pernah dikerjakan. */
-  simulasi: { quizId: string; nilai: number | null } | null
+  simulasi: { quizId: string; label: string; nilai: number | null } | null
   /** Semua topik dengan status latihannya, dan gilirannya. */
   topik: TopikTampil[]
   urutanTopik: string[]
@@ -412,7 +416,7 @@ export async function muatPosisi(kode: string): Promise<PosisiAnak | null> {
   return {
     nilaiAwal: nilaiPaket(awal),
     tryOut,
-    simulasi: simulasi && { quizId: simulasi.quiz_id, nilai: nilaiPaket(simulasi) },
+    simulasi: simulasi && { quizId: simulasi.quiz_id, label: labelSimulasi(simulasi), nilai: nilaiPaket(simulasi) },
     topik: susunTopik({ jawab: rencana?.jawab ?? [], statik: st, hariIni }),
     urutanTopik: urutanTopik(skor, riwayat, st.prasyarat, TOPIK_BANK),
     aktif,

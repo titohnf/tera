@@ -22,5 +22,7 @@ test('nomor hanya milik SiapTKA', () => {
 test('judul tampilan tanpa nomor urut', () => {
   assert.equal(judulTampil(TO1), 'Try Out TKA Matematika')
   assert.equal(judulTampil('Try Out 2 Matematika SD'), 'Try Out 2 Matematika')
+  assert.equal(judulTampil(`${TO1} (Simulasi Paket 1)`), `${TO1} (Simulasi Paket 1)`)
+  assert.equal(judulDenganAcara(t(`${TO1} (Simulasi Paket 1)`, 'Try Out Bersama Desember 2026')), 'Try Out TKA Matematika · Try Out Bersama Desember')
   assert.equal(judulDenganAcara(t(TO1, nov)), 'Try Out TKA Matematika · Try Out Bersama November')
 })

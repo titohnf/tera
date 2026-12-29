@@ -143,4 +143,5 @@ Belum: istirahat khusus "Dua minggu terlewati" (memakai kalimat istirahat umum);
 - Nomor 1, 2, 3 hanya milik SiapTKA. Try out bersama disebut menurut bulannya: "Try Out Bersama November". Aturannya di `lib/tryout/label.ts`.
 - Bulannya dibaca dari nama jadwal, jadi jadwal baru di /admin/jadwal-tryout WAJIB dinamai "Try Out Bersama <Bulan> <Tahun>". Jadwal "Persiapan TKA Matematika SD" jangan diganti namanya.
 - Paket Try Out 1 yang dikerjakan di try out bersama tetap menjadi Try Out 1 di SiapTKA. Di halaman hasil sebutannya menjadi "Try Out 1" begitu ada Try Out 2 atau 3; di pesan nilai diberi catatan "(Try Out 1 di SiapTKA)".
+- SiapTKA juga menyebut try out bersama Desember dengan nama acaranya, bukan "Simulasi".
 - Judul di daftar dan rincian try out tidak lagi memakai angka Romawi.

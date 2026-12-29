@@ -117,7 +117,7 @@ export default async function DetailProgres() {
         </details>
       </Kartu>
 
-      {p.simulasi && <BarisTautan href="/umum/persiapan/laporan?n=simulasi&lihat=1&dari=progres" judul="Hasil Simulasi" isi={p.simulasi.nilai === null ? 'Lihat nilai dan pembahasannya' : `Nilaimu ${p.simulasi.nilai} dari 100`} />}
+      {p.simulasi && <BarisTautan href="/umum/persiapan/laporan?n=simulasi&lihat=1&dari=progres" judul={`Hasil ${p.simulasi.label}`} isi={p.simulasi.nilai === null ? 'Lihat nilai dan pembahasannya' : `Nilaimu ${p.simulasi.nilai} dari 100`} />}
     </div>
   )
 }
