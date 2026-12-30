@@ -56,7 +56,10 @@ export function mulaiPeragaan(alur: HTMLElement): () => void {
     o.sisa = null
     o.layar.setAttribute('data-s', String(s))
     o.layar.querySelectorAll<HTMLElement>('[data-d]').forEach((e) => tanda(e, 'data-on', s >= Number(e.dataset.d) && s < Number(e.dataset.k || 99)))
-    const z = rel.getBoundingClientRect().width / lebarAsli()
+    const z = o.layar.clientWidth / lebarAsli()
+    // Ukuran di dalam `zoom` dilaporkan Chrome sesudah diperkecil, tetapi oleh Safari sebelum diperkecil. Dibagi
+    // `satuan`, keduanya menjadi piksel asli halaman; tanpa ini Safari menggulir terlalu jauh dan bawahnya kosong.
+    const satuan = (hal: Element) => hal.getBoundingClientRect().width / lebarAsli()
     o.layar.querySelectorAll<HTMLElement>('.n-gulir').forEach((e) => {
       const hal = e.parentElement!
       if (!hal.hasAttribute('data-on')) return
@@ -66,11 +69,12 @@ export function mulaiPeragaan(alur: HTMLElement): () => void {
         const a = e.getBoundingClientRect()
         const t = e.querySelector(`[data-ke="${tuju}"]`)!.getBoundingClientRect()
         const kaki = [...hal.querySelectorAll<HTMLElement>('.n-kaki')].find((x) => !x.dataset.d || x.hasAttribute('data-on'))
-        const lapang = o.layar.getBoundingClientRect().height - (kaki ? kaki.getBoundingClientRect().height : 0)
-        y = Math.max(0, Math.min(t.top - a.top - (tuju === 'tanya' ? 4 : 16) * z, a.height - lapang)) / z
+        const u = satuan(hal)
+        const lapang = o.layar.clientHeight / z - (kaki ? kaki.getBoundingClientRect().height / u : 0)
+        y = Math.max(0, Math.min((t.top - a.top) / u - (tuju === 'tanya' ? 4 : 16), a.height / u - lapang))
         if (y < 24) y = 0
       }
-      geser.set(e, y * z)
+      geser.set(e, y * satuan(hal))
       const halamanBaru = !tampak.has(hal)
       if (halamanBaru) e.style.transition = 'none'
       e.style.transform = `translateY(-${y.toFixed(1)}px)`
@@ -87,8 +91,9 @@ export function mulaiPeragaan(alur: HTMLElement): () => void {
       const el = [...o.layar.querySelectorAll<HTMLElement>(`[data-sasar="${nama}"]`)].pop()!
       const b = el.getBoundingClientRect()
       const gulir = el.closest('.n-gulir')
-      const p = el.closest('.n-hal')!.getBoundingClientRect()
-      const r = o.layar.getBoundingClientRect().width / o.layar.clientWidth
+      const hal = el.closest('.n-hal')!
+      const p = hal.getBoundingClientRect()
+      const r = satuan(hal) / z
       const atas = gulir ? b.top - gulir.getBoundingClientRect().top - (geser.get(gulir) ?? 0) : b.top - p.top
       o.jari.style.translate = `${((b.left - p.left + b.width * (/^(opsi|jawab)$/.test(nama) ? 0.4 : 0.62)) / r).toFixed(1)}px ${((atas + b.height * 0.6) / r).toFixed(1)}px`
     }
