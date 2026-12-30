@@ -61,7 +61,11 @@ export const anakDariKode = cache((kode: string) => bacaAnak('access_code', kode
 export const anakDariId = cache((id: string) => bacaAnak('id', id))
 
 export const hasilTryout = cache(async (kode: string): Promise<HasilTryout> => {
-  const data = wajib(await createAdminClient().rpc('hasil_peserta_tryout', { p_kode: kode }), 'Hasil try out')
+  const baca = () => createAdminClient().rpc('hasil_peserta_tryout', { p_kode: kode })
+  let h = await baca()
+  // Sambungan putus sesaat: dicoba sekali lagi. Aman diulang karena fungsinya hanya membaca.
+  if (h.error?.message.includes('fetch failed')) h = await baca()
+  const data = wajib(h, 'Hasil try out')
   return (data as HasilTryout) ?? null
 })
 

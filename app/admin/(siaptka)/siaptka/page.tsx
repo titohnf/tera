@@ -128,12 +128,22 @@ export default async function SiapTkaAdminPage() {
         dibuka: dibuka.get(p.id) ?? {},
         lunas: bayar.has(p.id) ? `Lunas ${rupiah(bayar.get(p.id)!.nominal)}, ${tanggalPanjang(bayar.get(p.id)!.dibayar_pada)} (${METODE[bayar.get(p.id)!.metode]})` : null,
       }
-      const h = st ? await ringkasanUntukAdmin(p.id) : null
+      // Satu anak yang gagal dibaca tidak boleh merobohkan seluruh daftar.
+      const h = st
+        ? await ringkasanUntukAdmin(p.id).then(async (x) => {
+            const perluPesan = !!x && (!!x.r.trialSampai || x.r.belumMulai || x.r.siswaBimbel)
+            // Ikut di sini supaya pesan untuk orang tua tidak tersusun tanpa nilai bila nilainya gagal dibaca.
+            return x && { ...x, perluPesan, posisi: perluPesan ? await muatPosisi(x.kode) : null }
+          }).catch((e) => {
+            console.error(e instanceof Error ? e.message : e)
+            return null
+          })
+        : null
       if (!st || !h) {
         const paket = !st && p.access_code && n > 0 ? ((await hasilTryout(p.access_code).catch(() => null))?.paket ?? []) : []
         return {
           ...dasar,
-          tahap: tahapAnak({ rencana: st?.status ?? null, belumMulai: false, trialSampai: null, buktiDikirim: false }, n, hariIni),
+          tahap: st ? 'gagal_dibaca' : tahapAnak({ rencana: null, belumMulai: false, trialSampai: null, buktiDikirim: false }, n, hariIni),
           keadaan: st ? 'Rinciannya belum bisa dibaca. Muat ulang halaman ini.' : n > 0 ? `${n} try out selesai` : `Mendaftar ${tanggalPanjang(p.created_at.slice(0, 10))}`,
           pesan: null,
           pesanNilai: paket.length > 0 ? susunPesanHasil({ nama: p.name, namaWali: p.nama_wali, tautan: `${ALAMAT_PRODUK}/hasil/${p.access_code}`, tryOut: paket.map((x) => ({ judul: x.judul, dikirim: x.dikirim, jadwalNama: x.jadwal_nama, nilai: nilaiPaket(x) })) }) : null,
@@ -148,9 +158,8 @@ export default async function SiapTkaAdminPage() {
       const contoh = { bisa: h.contoh.bisa?.topik ?? null, belum: h.contoh.belum?.topik ?? null }
       const topik = r.topikAktif
       let pesan: AnakTka['pesan'] = null
-      if (r.trialSampai || r.belumMulai || r.siswaBimbel) {
-        const posisi = await muatPosisi(h.kode)
-        const daftar = susunPesanTrial({ nama: h.nama, namaWali: p.nama_wali, kode: h.kode, alamatMasuk: tautanMasuk(h.kode), alamatOrangTua: tautanOrangTua(h.kode), dibuat: h.dibuat, mulai: r.mulai, sampai: r.trialSampai, tanggalTka: r.tanggalTka, nilaiTryout: posisi?.nilaiAwal ?? null, topik, sesi: r.hariLatihan, soal: r.soalDikerjakan, contoh, siswaBimbel: r.siswaBimbel, berhentiBimbel: h.berhentiBimbel, daftarSendiri: !!p.setuju_privasi_pada, hariLagi: r.hariLagi })
+      if (h.perluPesan) {
+        const daftar = susunPesanTrial({ nama: h.nama, namaWali: p.nama_wali, kode: h.kode, alamatMasuk: tautanMasuk(h.kode), alamatOrangTua: tautanOrangTua(h.kode), dibuat: h.dibuat, mulai: r.mulai, sampai: r.trialSampai, tanggalTka: r.tanggalTka, nilaiTryout: h.posisi?.nilaiAwal ?? null, topik, sesi: r.hariLatihan, soal: r.soalDikerjakan, contoh, siswaBimbel: r.siswaBimbel, berhentiBimbel: h.berhentiBimbel, daftarSendiri: !!p.setuju_privasi_pada, hariLagi: r.hariLagi })
         pesan = {
           judul: 'Pesan untuk orang tua',
           pesan: r.buktiDikirim ? [{ kunci: 'belum-masuk', judul: 'Uangnya belum terlihat masuk', tanggal: hariIni, teks: pesanBelumMasuk({ nama: h.nama, namaWali: p.nama_wali }), butuhHarga: false }, ...daftar] : daftar,
