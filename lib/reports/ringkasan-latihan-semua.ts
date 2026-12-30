@@ -27,7 +27,7 @@ import {
  *
  * DUA JALUR mengambil barisnya:
  *
- * - **Massal** (migrasi 209): tiga panggilan RPC untuk seluruh siswa. Fungsi
+ * - **Massal** (migrasi 209): tiga panggilan RPC per kelompok kecil siswa. Fungsi
  *   database menjalankan fungsi per-pelajar yang sama di dalam satu pernyataan
  *   SQL, jadi yang dipangkas hanya perjalanan jaringannya.
  * - **Per siswa**: dua RPC per siswa, dibatasi paralelnya. Dipakai HANYA kalau
@@ -49,7 +49,13 @@ export type RingkasanLatihanSiswa = {
 }
 
 const PARALEL = 8
-const POTONGAN = 200
+/**
+ * Siswa per panggilan massal, dan panggilan yang berjalan berbarengan. Database
+ * menghitung siswa satu per satu (±0,45 detik per siswa, 30 Des 2026) dan memutus
+ * pernyataan pada 8 detik, jadi seluruh siswa dalam satu panggilan tidak muat.
+ */
+const POTONGAN = 3
+const PARALEL_MASSAL = 3
 
 async function denganBatas<T, R>(items: T[], batas: number, kerja: (x: T) => Promise<R>): Promise<R[]> {
   const hasil: R[] = new Array(items.length)
@@ -85,8 +91,13 @@ async function ambilMassal(learnerIds: string[]): Promise<Map<string, Mentah> | 
   type BarisJson = { learner_id: string; baris: unknown }
   type BarisTerakhir = { learner_id: string; terakhir_latihan: string | null; terakhir_misi: string | null }
 
-  for (let i = 0; i < learnerIds.length; i += POTONGAN) {
-    const ids = learnerIds.slice(i, i + POTONGAN)
+  const kelompok: string[][] = []
+  for (let i = 0; i < learnerIds.length; i += POTONGAN) kelompok.push(learnerIds.slice(i, i + POTONGAN))
+
+  let gagal = false
+  await denganBatas(kelompok, PARALEL_MASSAL, async ids => {
+    // Satu kelompok gagal = seluruhnya pindah ke jalur per siswa; sisanya tidak perlu dikerjakan.
+    if (gagal) return
     const [a, b, c] = await Promise.all([
       supabase.rpc('kemajuan_latihan_banyak', { p_learner_ids: ids }),
       supabase.rpc('kemajuan_peta_banyak', { p_learner_ids: ids }),
@@ -103,7 +114,8 @@ async function ambilMassal(learnerIds: string[]): Promise<Map<string, Mentah> | 
           .filter(Boolean)
           .join(' | '),
       )
-      return null
+      gagal = true
+      return
     }
     for (const r of (a.data as BarisJson[] | null) ?? []) ambil(r.learner_id).mentah = bacaKemajuanTopik(r.baris)
     for (const r of (b.data as BarisJson[] | null) ?? []) ambil(r.learner_id).peta = bacaKemajuanPeta(r.baris)
@@ -112,7 +124,8 @@ async function ambilMassal(learnerIds: string[]): Promise<Map<string, Mentah> | 
       d.terakhirLatihan = r.terakhir_latihan
       d.terakhirMisi = r.terakhir_misi
     }
-  }
+  })
+  if (gagal) return null
   return per
 }
 

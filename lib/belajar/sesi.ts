@@ -484,7 +484,12 @@ export async function mapelLatihan(
     supabase.rpc('practice_progress', { p_access_code: TANPA_KODE, p_learner_id: learnerId }),
     // Paket per topik (203) dan SEMUA topik kurikulum: dua hal yang berbeda.
     // Topik tanpa paket tetap dihitung — justru itu yang ingin dilihat tutor.
-    supabase.rpc('practice_paket_per_topik', { p_access_code: TANPA_KODE, p_learner_id: learnerId }),
+    semuaHalaman((dari, sampai) =>
+      supabase
+        .rpc('practice_paket_per_topik', { p_access_code: TANPA_KODE, p_learner_id: learnerId })
+        .order('group_id')
+        .range(dari, sampai),
+    ),
     // Per halaman: `.limit(5000)` tidak menembus batas 1000 baris PostgREST.
     semuaHalaman((dari, sampai) => supabase.from('curriculum_topic_groups').select('subject_id, grade_level').neq('grade_level', SEMUA_KELAS).order('id').range(dari, sampai)),
   ])
@@ -664,11 +669,18 @@ export async function kemajuanTopik(
   subjectId?: string
 ): Promise<KemajuanTopik[] | null> {
   const supabase = await createClient()
-  const { data, error } = await supabase.rpc('practice_topic_progress', {
-    p_access_code: TANPA_KODE,
-    p_learner_id: learnerId,
-    p_subject_id: subjectId ?? null,
-  })
+  // Per halaman: topik bersoal sudah melewati 1000, dan PostgREST memotong sisanya
+  // tanpa galat, sehingga penyebut rapor kekurangan topik.
+  const { data, error } = await semuaHalaman((dari, sampai) =>
+    supabase
+      .rpc('practice_topic_progress', {
+        p_access_code: TANPA_KODE,
+        p_learner_id: learnerId,
+        p_subject_id: subjectId ?? null,
+      })
+      .order('group_id')
+      .range(dari, sampai),
+  )
   if (error) {
     console.error('[belajar] gagal membaca kemajuan topik:', error)
     return null
