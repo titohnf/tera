@@ -1,6 +1,6 @@
 'use server'
 
-import { cookies } from 'next/headers'
+import { cookies, headers } from 'next/headers'
 import { redirect } from 'next/navigation'
 import { after } from 'next/server'
 import { revalidatePath } from 'next/cache'
@@ -10,13 +10,15 @@ import { alamatPengunjung } from '@/lib/tryout/batas-kode'
 import { COOKIE_KODE, opsiCookieKode, umumContext } from '@/lib/umum'
 import { learnerIdDariKode, muatPosisi, tryOut1Terbuka } from '@/lib/persiapan-tka/data'
 import { selisihHari, TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
-import { bacaPendaftaran, MAKS_ANAK_PER_WA, namaBanding } from '@/lib/persiapan-tka/pendaftaran'
+import { bacaPendaftaran, MAKS_ANAK_PER_WA, namaBanding, type IsianDaftar } from '@/lib/persiapan-tka/pendaftaran'
 import { SALURAN_TIM, saluranSah } from '@/lib/persiapan-tka/kunjungan'
 import { catatKunjunganTka, diAlamatProduk } from '@/lib/persiapan-tka/kunjungan-server'
 import { bisaRacik, gratisMuat, isiTanpaGratis, tambahHari } from '@/lib/persiapan-tka/trial'
 
 export interface KeadaanDaftar {
   galat: string | null
+  /** Isian yang ditolak; kosong bila sebabnya bukan isian (pendaftaran penuh, gangguan). */
+  isian?: IsianDaftar
   /** Anak ini sudah punya kode: layar menawarkan masuk atau meminta kodenya lewat admin. Kodenya tidak pernah ditampilkan. */
   sudahAda?: boolean
   isi?: { nama: string; sekolah: string; wali: string; wa: string; setuju: boolean }
@@ -37,7 +39,7 @@ export async function daftarMandiri(_: KeadaanDaftar, formData: FormData): Promi
   // Kolom jebakan: tersembunyi dari manusia, sering diisi robot.
   if (teks('situs')) return { galat: 'Pendaftaran belum berhasil. Coba lagi sebentar lagi.', isi }
   const d = bacaPendaftaran(isi)
-  if ('galat' in d) return { galat: d.galat, isi }
+  if ('galat' in d) return { galat: d.galat, isian: d.isian, isi }
 
   const ip = await alamatPengunjung()
   const kini = Date.now()
@@ -71,9 +73,10 @@ export async function daftarMandiri(_: KeadaanDaftar, formData: FormData): Promi
   const asal = teks('asal')
   if (saluranSah(asal) && asal.split('/')[0] !== SALURAN_TIM && (await diAlamatProduk())) {
     const kodeBaru = kode
+    const ua = (await headers()).get('user-agent')
     // Sesudah layarnya terkirim, dan terpisah dari pembuatan pesertanya: gagal di sini tidak membatalkan pendaftaran.
     after(async () => {
-      const [, { error }] = await Promise.all([catatKunjunganTka('daftar', asal), admin.from('learners').update({ asal_saluran: asal }).eq('access_code', kodeBaru)])
+      const [, { error }] = await Promise.all([catatKunjunganTka('daftar', asal, ua), admin.from('learners').update({ asal_saluran: asal }).eq('access_code', kodeBaru)])
       if (error) console.error('Asal pendaftar gagal disimpan:', error.message)
     })
   }

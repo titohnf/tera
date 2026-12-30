@@ -12,3 +12,6 @@ test('isian yang salah ditolak dengan alasan', () => {
   for (const x of [{ nama: '' }, { nama: '123' }, { nama: 'a'.repeat(81) }, { wali: '' }, { wa: '021 555 1234' }, { wa: '12' }, { wa: '0812345678901234' }, { setuju: false }]) assert.ok(bacaPendaftaran({ ...m, ...x }).galat, JSON.stringify(x))
 })
 test('nama dibandingkan tanpa peduli huruf besar dan spasi', () => assert.equal(namaBanding(' ANAK  uji'), namaBanding('Anak Uji')))
+test('penolakan menyebut isian yang salah', () => {
+  for (const [x, isian] of [[{ nama: '' }, 'nama'], [{ wali: '' }, 'wali'], [{ wa: '12' }, 'wa'], [{ setuju: false }, 'setuju'], [{ sekolah: 'a'.repeat(121) }, 'sekolah']]) assert.equal(bacaPendaftaran({ ...m, ...x }).isian, isian)
+})

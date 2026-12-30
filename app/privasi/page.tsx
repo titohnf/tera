@@ -11,7 +11,7 @@ const BAGIAN: [string, string[]][] = [
     'Nama dan nomor WhatsApp orang tua atau wali.',
     'Jawaban, nilai, dan waktu pengerjaan try out serta latihan.',
     'Nomor WhatsApp dan jenjang anak, bila Anda minta dikabari saat pelajaran lain siap.',
-    'Jumlah kunjungan ke halaman depan dan formulir pendaftaran per hari, beserta asalnya, misalnya WhatsApp atau Instagram. Yang disimpan hanya jumlahnya, bukan siapa yang berkunjung.',
+    'Jumlah kunjungan ke halaman depan dan formulir pendaftaran per hari, beserta asalnya (misalnya WhatsApp atau Instagram), jenis perangkatnya (HP atau laptop), bagian yang dilihat, dan isian formulir yang belum benar, tanpa isinya. Yang disimpan hanya jumlahnya, bukan siapa yang berkunjung.',
     'Asal Anda datang saat mendaftar, misalnya WhatsApp atau Instagram.',
     'Catatan pembayaran paket: jumlah, tanggal, dan caranya. Kami tidak menyimpan nomor kartu atau PIN.',
   ]],

@@ -1,9 +1,10 @@
 'use client'
 
-import { useActionState } from 'react'
+import { useActionState, useEffect } from 'react'
 import { daftarMandiri, type KeadaanDaftar } from '@/lib/actions/daftar-tka'
 import { tautanWaAdmin } from '@/lib/kontak'
-import { saluranSesi } from './saluran-sesi'
+import { kejadianSalah } from '@/lib/persiapan-tka/kunjungan'
+import { catatSekali, saluranSesi } from './saluran-sesi'
 
 const KOTAK = 'mt-1 block min-h-12 w-full rounded-xl border-2 border-slate-300 bg-white px-4 text-base text-slate-900 focus:border-tera focus:outline-none'
 
@@ -11,6 +12,10 @@ const KOTAK = 'mt-1 block min-h-12 w-full rounded-xl border-2 border-slate-300 b
 export default function FormDaftar() {
   const [k, kirim, sibuk] = useActionState<KeadaanDaftar, FormData>(daftarMandiri, { galat: null })
   const isi = k.isi
+  useEffect(() => {
+    if (k.sudahAda) catatSekali('sudah-ada')
+    else if (k.galat) catatSekali(kejadianSalah(k.isian ?? 'lain'))
+  }, [k])
   return (
     <form
       action={kirim}
@@ -18,6 +23,11 @@ export default function FormDaftar() {
         // Diisi saat dikirim, bukan saat digambar: salurannya hanya diketahui peramban.
         const asal = e.currentTarget.elements.namedItem('asal')
         if (asal instanceof HTMLInputElement) asal.value = saluranSesi()
+      }}
+      onInput={() => catatSekali('isi')}
+      onInvalidCapture={(e) => {
+        // Ditahan peramban sebelum terkirim (isian wajib kosong, izin belum dicentang).
+        catatSekali(kejadianSalah((e.target as HTMLInputElement).name))
       }}
       className="space-y-4"
     >

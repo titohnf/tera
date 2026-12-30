@@ -2,10 +2,22 @@
  * Aturan pencatatan kunjungan halaman depan SiapTKA (migrasi 296). Yang disimpan hanya jumlah per hari, per kejadian,
  * dan per saluran; tidak ada cookie dan tidak ada data tentang siapa pengunjungnya.
  */
-export const KEJADIAN = ['depan', 'tombol', 'wa', 'formulir', 'daftar'] as const
+export const KEJADIAN = [
+  'depan', 'lihat-cara', 'lihat-biaya', 'lihat-tanya', 'tombol', 'wa', 'formulir', 'isi',
+  'salah-nama', 'salah-sekolah', 'salah-wali', 'salah-wa', 'salah-setuju', 'sudah-ada', 'salah-lain', 'daftar',
+] as const
 export type Kejadian = (typeof KEJADIAN)[number]
 /** Yang boleh dikirim peramban. `daftar` hanya dicatat server, sesudah pesertanya benar-benar dibuat. */
-export const KEJADIAN_PERAMBAN: readonly Kejadian[] = ['depan', 'tombol', 'wa', 'formulir']
+export const KEJADIAN_PERAMBAN: readonly Kejadian[] = KEJADIAN.filter((k) => k !== 'daftar')
+
+/** Segmen halaman depan yang dicatat bila sempat terlihat: id di `HalamanDepan` ke kejadiannya. */
+export const SEGMEN: Record<string, Kejadian> = { cara: 'lihat-cara', biaya: 'lihat-biaya', tanya: 'lihat-tanya' }
+
+/** Kejadian untuk isian formulir yang belum benar. */
+export const kejadianSalah = (isian: string): Kejadian => KEJADIAN.find((k) => k === `salah-${isian}`) ?? 'salah-lain'
+
+export type Perangkat = 'hp' | 'laptop' | 'lain'
+export const perangkatDari = (ua: string | null): Perangkat => (!ua ? 'lain' : /mobi|android|iphone|ipad|tablet/i.test(ua) ? 'hp' : 'laptop')
 
 /** Saluran tim sendiri: peramban yang pernah membukanya tidak dihitung lagi. */
 export const SALURAN_TIM = 'tim'
@@ -53,13 +65,20 @@ export const namaSaluran = (s: string) => {
   return `${NAMA[sumber] ?? sumber}${kampanye ? ` (${kampanye})` : ''}`
 }
 
-export interface BarisKunjungan { kejadian: Kejadian; saluran: string; jumlah: number }
-export type AngkaKunjungan = Record<Kejadian, number> & { bayar: number }
-export interface RekapKunjungan { total: AngkaKunjungan; saluran: (AngkaKunjungan & { saluran: string })[] }
+export interface BarisKunjungan { hari: string; kejadian: Kejadian; saluran: string; perangkat: Perangkat; jumlah: number }
+/** Seorang anak yang didaftarkan sendiri di rentang yang sama, dan sejauh mana ia memakainya. */
+export interface PendaftarSaluran { saluran: string; tryOut: boolean; latihan: boolean; bayar: boolean }
+export type AngkaKunjungan = Record<Kejadian | 'tryOut' | 'latihan' | 'bayar', number>
+export interface RekapKunjungan {
+  total: AngkaKunjungan
+  saluran: (AngkaKunjungan & { saluran: string })[]
+  perangkat: Record<Perangkat, { depan: number; formulir: number; daftar: number }>
+  /** Satu baris per hari dalam rentang, termasuk hari tanpa kunjungan. */
+  harian: { hari: string; depan: number; daftar: number }[]
+}
 
-/** `bayar`: saluran tiap anak yang mendaftar sendiri di rentang yang sama dan sudah membayar. */
-export function rekapKunjungan(baris: BarisKunjungan[], bayar: string[]): RekapKunjungan {
-  const nol = (): AngkaKunjungan => ({ depan: 0, tombol: 0, wa: 0, formulir: 0, daftar: 0, bayar: 0 })
+export function rekapKunjungan(baris: BarisKunjungan[], pendaftar: PendaftarSaluran[], hari: string[]): RekapKunjungan {
+  const nol = () => Object.fromEntries([...KEJADIAN, 'tryOut', 'latihan', 'bayar'].map((k) => [k, 0])) as AngkaKunjungan
   const total = nol()
   const per = new Map<string, AngkaKunjungan>()
   const tambah = (saluran: string, k: keyof AngkaKunjungan, n: number) => {
@@ -68,10 +87,20 @@ export function rekapKunjungan(baris: BarisKunjungan[], bayar: string[]): RekapK
     total[k] += n
     per.set(saluran, a)
   }
-  for (const b of baris) tambah(b.saluran, b.kejadian, b.jumlah)
-  for (const s of bayar) tambah(s, 'bayar', 1)
+  const kosong = () => ({ depan: 0, formulir: 0, daftar: 0 })
+  const perangkat = { hp: kosong(), laptop: kosong(), lain: kosong() }
+  const harian = new Map(hari.map((h) => [h, { hari: h, depan: 0, daftar: 0 }]))
+  for (const b of baris) {
+    tambah(b.saluran, b.kejadian, b.jumlah)
+    if (b.kejadian === 'depan' || b.kejadian === 'formulir' || b.kejadian === 'daftar') perangkat[b.perangkat][b.kejadian] += b.jumlah
+    const h = harian.get(b.hari)
+    if (h && (b.kejadian === 'depan' || b.kejadian === 'daftar')) h[b.kejadian] += b.jumlah
+  }
+  for (const p of pendaftar) for (const k of ['tryOut', 'latihan', 'bayar'] as const) if (p[k]) tambah(p.saluran, k, 1)
   return {
     total,
     saluran: [...per].map(([saluran, a]) => ({ saluran, ...a })).sort((a, b) => b.daftar - a.daftar || b.depan - a.depan || a.saluran.localeCompare(b.saluran)),
+    perangkat,
+    harian: [...harian.values()],
   }
 }

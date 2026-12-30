@@ -6,14 +6,15 @@ import { catatKunjunganTka, diAlamatProduk } from '@/lib/persiapan-tka/kunjungan
 // Pembatas sebisanya di memori. Alamat jaringan hanya dipakai di sini dan tidak pernah disimpan. Longgar, karena
 // pengguna seluler berbagi alamat.
 const JENDELA_MS = 10 * 60 * 1000
-const MAKS = 200
+const MAKS = 400
 let mulai = 0
 const hitung = new Map<string, number>()
 
 /** Menerima satu kejadian dari `Pencatat`. Jawabannya selalu 204: peramban tidak perlu tahu dihitung atau tidak. */
 export async function POST(req: NextRequest) {
   const selesai = () => new Response(null, { status: 204 })
-  if (!(await diAlamatProduk()) || bukanOrang(req.headers.get('user-agent'))) return selesai()
+  const ua = req.headers.get('user-agent')
+  if (!(await diAlamatProduk()) || bukanOrang(ua)) return selesai()
   const teks = await req.text().catch(() => '')
   if (teks.length > 300) return selesai()
   let isi: { kejadian?: unknown; saluran?: unknown } | null
@@ -34,6 +35,6 @@ export async function POST(req: NextRequest) {
   const ip = await alamatPengunjung()
   const n = (hitung.get(ip) ?? 0) + 1
   hitung.set(ip, n)
-  if (n <= MAKS) await catatKunjunganTka(kejadian, saluran)
+  if (n <= MAKS) await catatKunjunganTka(kejadian, saluran, ua)
   return selesai()
 }
