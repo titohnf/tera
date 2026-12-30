@@ -324,7 +324,7 @@ export default async function PersiapanTka({ searchParams }: { searchParams: Pro
     return (
       <div className="space-y-4">
         <Kartu className="space-y-2">
-          <p className="text-sm font-bold text-slate-600">Paketmu sedang dijeda</p>
+          <p className="text-sm font-bold text-slate-600">Latihanmu sedang dijeda</p>
           <p className="text-xl font-extrabold leading-tight">Latihan harian berhenti sementara</p>
           <p className="text-sm leading-relaxed text-slate-700">Kemajuanmu tetap tersimpan. Kalau sudah siap lanjut, kabari admin supaya dibukakan lagi.</p>
           <TautanAdmin pesan={`Halo Bimbel Tera, saya ${nama} (kode peserta ${kode}). Paket ${NAMA_PRODUK} saya sedang dijeda, saya ingin melanjutkan.`}>Kabari Admin Lewat WhatsApp</TautanAdmin>
