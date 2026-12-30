@@ -45,3 +45,6 @@ next-env.d.ts
 
 # skrip periksa sekali pakai (scripts/.cek*.mjs dan sejenisnya)
 scripts/.*.mjs
+
+# versi kanvas SiapTKA yang terakhir dibaca (skill siaptka)
+.claude/siaptka-versi-kanvas.txt
