@@ -2,6 +2,7 @@
 
 import { cookies } from 'next/headers'
 import { redirect } from 'next/navigation'
+import { after } from 'next/server'
 import { revalidatePath } from 'next/cache'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { buatKode } from '@/lib/kode-peserta'
@@ -10,6 +11,8 @@ import { COOKIE_KODE, opsiCookieKode, umumContext } from '@/lib/umum'
 import { learnerIdDariKode, muatPosisi, tryOut1Terbuka } from '@/lib/persiapan-tka/data'
 import { selisihHari, TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
 import { bacaPendaftaran, MAKS_ANAK_PER_WA, namaBanding } from '@/lib/persiapan-tka/pendaftaran'
+import { SALURAN_TIM, saluranSah } from '@/lib/persiapan-tka/kunjungan'
+import { catatKunjunganTka, diAlamatProduk } from '@/lib/persiapan-tka/kunjungan-server'
 import { bisaRacik, gratisMuat, isiTanpaGratis, tambahHari } from '@/lib/persiapan-tka/trial'
 
 export interface KeadaanDaftar {
@@ -65,6 +68,15 @@ export async function daftarMandiri(_: KeadaanDaftar, formData: FormData): Promi
   if (!kode) return { galat: 'Pendaftaran belum berhasil. Coba lagi sebentar lagi, atau hubungi admin.', isi }
   daftarPerIp.set(ip, [...baruIni, kini])
   ;(await cookies()).set(COOKIE_KODE, kode, opsiCookieKode)
+  const asal = teks('asal')
+  if (saluranSah(asal) && asal.split('/')[0] !== SALURAN_TIM && (await diAlamatProduk())) {
+    const kodeBaru = kode
+    // Sesudah layarnya terkirim, dan terpisah dari pembuatan pesertanya: gagal di sini tidak membatalkan pendaftaran.
+    after(async () => {
+      const [, { error }] = await Promise.all([catatKunjunganTka('daftar', asal), admin.from('learners').update({ asal_saluran: asal }).eq('access_code', kodeBaru)])
+      if (error) console.error('Asal pendaftar gagal disimpan:', error.message)
+    })
+  }
   redirect('/umum/mulai')
 }
 

@@ -17,6 +17,7 @@ import KenapaSiapTka from './depan/KenapaSiapTka'
 import Kenyataannya from './depan/Kenyataannya'
 import Kepala from './depan/Kepala'
 import Peragaan from './depan/Peragaan'
+import Pencatat from './Pencatat'
 import './depan/depan.css'
 
 /** Tulisan tangan untuk catatan kecil di segmen "Faktanya". */
@@ -282,6 +283,7 @@ export default function HalamanDepan() {
           </div>
         </div>
       </footer>
+      <Pencatat halaman="depan" />
       <div className="ld-lekat" style={{ padding: '12px 20px 16px', backgroundColor: '#ffffff', borderTop: '1px solid #d8e2ef' }}>
         <Ajakan teks={ajakan} lekat />
       </div>

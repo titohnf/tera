@@ -24,7 +24,8 @@ test('setiap halaman admin memanggil wajibAdmin() sebelum hal lain', () => {
 test('setiap rute memeriksa siapa pemanggilnya', () => {
   // `anakOrRedirect` = anak dari keluarga yang masuk; `umumContext` = kode peserta yang terbukti benar.
   // Dijaga cara lain: materi oleh izin baris database, konfirmasi oleh kode sekali pakai dari email.
-  const LAIN = ['app/api/materi/[id]/route.ts', 'app/auth/konfirmasi/route.ts']
+  // Kunjungan memang publik: pengunjung halaman depan belum punya akun, dan yang bisa dilakukannya hanya menambah hitungan.
+  const LAIN = ['app/api/materi/[id]/route.ts', 'app/auth/konfirmasi/route.ts', 'app/api/kunjungan/route.ts']
   for (const f of berkas('app', /(^|\/)route\.tsx?$/)) {
     if (!LAIN.includes(f)) assert.match(isi(f), /adminAtauNull\(|getUser\(|denyUnless\w+\(|CRON_SECRET|await anakOrRedirect\(|await umumContext\(/, f)
   }

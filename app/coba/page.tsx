@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import FormDaftar from '@/components/persiapan/FormDaftar'
+import Pencatat from '@/components/persiapan/Pencatat'
 import { KARTU_TKA } from '@/components/persiapan/gaya'
 import { tautanWaAdmin } from '@/lib/kontak'
 import { tryOut1Terbuka } from '@/lib/persiapan-tka/data'
@@ -22,6 +23,7 @@ export default async function Coba() {
   const tawaran = tawaranPendaftar(new Date())
   return (
     <div className="tampilan-siswa min-h-screen bg-slate-100">
+      <Pencatat halaman="formulir" />
       <main className="mx-auto max-w-xl space-y-4 px-4 py-6 sm:px-6 sm:py-10">
         <Link href="/" className="inline-flex min-h-11 items-center gap-2">
           <Image src="/logo-icon.png" alt="" width={28} height={28} />

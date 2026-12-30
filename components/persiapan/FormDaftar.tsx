@@ -3,6 +3,7 @@
 import { useActionState } from 'react'
 import { daftarMandiri, type KeadaanDaftar } from '@/lib/actions/daftar-tka'
 import { tautanWaAdmin } from '@/lib/kontak'
+import { saluranSesi } from './saluran-sesi'
 
 const KOTAK = 'mt-1 block min-h-12 w-full rounded-xl border-2 border-slate-300 bg-white px-4 text-base text-slate-900 focus:border-tera focus:outline-none'
 
@@ -11,7 +12,16 @@ export default function FormDaftar() {
   const [k, kirim, sibuk] = useActionState<KeadaanDaftar, FormData>(daftarMandiri, { galat: null })
   const isi = k.isi
   return (
-    <form action={kirim} className="space-y-4">
+    <form
+      action={kirim}
+      onSubmit={(e) => {
+        // Diisi saat dikirim, bukan saat digambar: salurannya hanya diketahui peramban.
+        const asal = e.currentTarget.elements.namedItem('asal')
+        if (asal instanceof HTMLInputElement) asal.value = saluranSesi()
+      }}
+      className="space-y-4"
+    >
+      <input type="hidden" name="asal" />
       <label className="block text-base font-bold text-slate-900">
         Nama lengkap anak
         <input name="nama" required maxLength={80} autoComplete="off" defaultValue={isi?.nama} className={KOTAK} />

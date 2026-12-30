@@ -8,12 +8,14 @@ import { hasilTryout } from '@/lib/persiapan-tka/sumber'
 import { nilaiPaket } from '@/lib/persiapan-tka/nilai-paket'
 import { muatPosisi, ringkasanUntukAdmin } from '@/lib/persiapan-tka/data'
 import { muatPemakaian } from '@/lib/persiapan-tka/pemakaian'
+import { HARI_REKAP, muatKunjungan } from '@/lib/persiapan-tka/kunjungan-server'
 import { TAHAP, tahapAnak, type Tahap } from '@/lib/persiapan-tka/tahap'
 import { METODE, type Metode } from '@/lib/persiapan-tka/pembayaran'
 import { rupiah, tanggalPanjang, kalimatContoh, pesanBelumMasuk, pesanSekarang, susunPesanTrial, tanpaMasaGratis, trialHabis } from '@/lib/persiapan-tka/trial'
 import { perluDibantu } from '@/lib/persiapan-tka/putaran'
 import { susunPesanKemajuan } from '@/lib/persiapan-tka/kemajuan'
 import { ALAMAT_PRODUK, NAMA_PRODUK, tautanMasuk, tautanOrangTua } from '@/lib/persiapan-tka/merek'
+import RekapKunjungan from '@/components/admin/tryout/RekapKunjungan'
 import RingkasanPemakaian from '@/components/admin/tryout/RingkasanPemakaian'
 import KartuAnakTka, { type AnakTka } from '@/components/admin/tryout/KartuAnakTka'
 
@@ -49,6 +51,10 @@ export default async function SiapTkaAdminPage() {
   const admin = createAdminClient()
   // Dimulai lebih dulu supaya berjalan bersamaan dengan pembacaan lain di bawah.
   const pemakaianDibaca = muatPemakaian(admin).catch((e) => {
+    console.error(e instanceof Error ? e.message : e)
+    return null
+  })
+  const kunjunganDibaca = muatKunjungan(admin).catch((e) => {
     console.error(e instanceof Error ? e.message : e)
     return null
   })
@@ -217,6 +223,8 @@ export default async function SiapTkaAdminPage() {
       )}
 
       {bagian('Berjalan', 'Belum ada anak yang sedang latihan.', false)}
+
+      <RekapKunjungan r={await kunjunganDibaca} hari={HARI_REKAP} />
 
       <RingkasanPemakaian p={await pemakaianDibaca} />
 
