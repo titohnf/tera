@@ -27,6 +27,10 @@ orang tua, maupun kunci rahasia, di kanvas.
    habis. Catatan baru adalah yang belum dijawab di `dari-kode.md`. Lalu simpan versinya ke file tadi.
 3. Ada hal baru yang tidak termasuk permintaan pemilik: sebutkan dalam satu atau dua kalimat, jangan dikerjakan.
 
+4. **Angka pekan** (disetujui pemilik 30 Des 2026). Sekali sepekan, pada permintaan SiapTKA pertama sejak Senin: bila `.claude/siaptka-angka-pekan.txt` belum memuat
+   tanggal Senin pekan ini, jalankan `node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --env-file=.env.local scripts/angka-mingguan-siaptka.mjs`, tempel
+   hasilnya di paling atas `dari-kode.md`, lalu tulis tanggal Senin itu ke file tadi. Jumlahnya saja, tanpa data siapa pun.
+
 Pertanyaan yang hanya butuh jawaban (bukan perubahan) cukup dijawab. Baca catatan hanya bila jawabannya bergantung padanya.
 
 ## 2. Pilih jalur
