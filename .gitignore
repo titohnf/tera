@@ -48,3 +48,4 @@ scripts/.*.mjs
 
 # versi kanvas SiapTKA yang terakhir dibaca (skill siaptka)
 .claude/siaptka-versi-kanvas.txt
+.claude/siaptka-angka-pekan.txt
