@@ -7,6 +7,7 @@ import { redirect } from 'next/navigation'
 import { dayToIso } from '@/lib/enrollment'
 import { todayWib } from '@/lib/daily-message'
 import { buatAkunKeluarga, emailTeknisSiswa } from '@/lib/akun-keluarga'
+import { PENANGGUNG_JAWAB_BAWAAN } from '@/lib/penanggung-jawab-bawaan'
 
 export type ActionState = { error: string } | null
 
@@ -96,6 +97,13 @@ export async function createUser(prevState: ActionState, formData: FormData): Pr
       await ctx.admin.auth.admin.deleteUser(userId).catch(() => undefined)
       return { error: 'Siswa belum bisa ditautkan ke akun orang tua. Coba lagi.' }
     }
+    // Baris latihannya dibuat sekarang supaya penanggung jawabnya sudah terisi saat
+    // siswa pertama kali membuka Misi. Gagalnya tidak membatalkan pendaftaran:
+    // admin masih bisa mengisinya di halaman detail siswa.
+    const { error: galatLatihan } = await ctx.admin
+      .from('learners')
+      .insert({ profile_id: userId, name: fullName, tutor_penanggung_jawab_id: PENANGGUNG_JAWAB_BAWAAN })
+    if (galatLatihan) console.error('[siswa baru] penanggung jawab belum terisi:', galatLatihan.message)
   }
   const extra: Record<string, string | number | null> = { role, updated_at: new Date().toISOString() }
   if (phone) extra.phone = phone
