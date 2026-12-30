@@ -1,7 +1,8 @@
 /** Tahap seorang anak di SiapTKA menurut apa yang perlu dikerjakan admin. Fungsi MURNI; urutan daftar = urutan tampil. */
-export type Tahap = 'periksa' | 'perlu_bayar' | 'belum_rencana' | 'belum_tryout' | 'belum_mulai' | 'gratis' | 'penuh' | 'jeda'
+export type Tahap = 'gagal_dibaca' | 'periksa' | 'perlu_bayar' | 'belum_rencana' | 'belum_tryout' | 'belum_mulai' | 'gratis' | 'penuh' | 'jeda'
 
 export const TAHAP: { kunci: Tahap; judul: string; tindakan: string; /** Perlu dikerjakan admin; selain itu cukup dipantau. */ perluTindakan: boolean }[] = [
+  { kunci: 'gagal_dibaca', judul: 'Rinciannya belum terbaca', tindakan: 'Sambungan ke database terputus sesaat. Muat ulang halaman ini.', perluTindakan: true },
   { kunci: 'periksa', judul: 'Bukti bayar perlu diperiksa', tindakan: 'Cocokkan dengan rekening, lalu catat pembayarannya.', perluTindakan: true },
   { kunci: 'perlu_bayar', judul: 'Latihan terkunci, menunggu pembayaran', tindakan: 'Kirim pesan yang bertanda "giliran ini". Kalau uangnya sudah masuk, catat pembayarannya.', perluTindakan: true },
   { kunci: 'belum_rencana', judul: 'Sudah try out, belum ditawari latihan', tindakan: 'Kirim Pesan 1 (nilai), tekan "Siapkan rencana latihannya", lalu kirim Pesan 2 (tawaran) yang muncul.', perluTindakan: true },
