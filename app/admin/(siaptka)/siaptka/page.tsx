@@ -15,6 +15,8 @@ import { rupiah, tanggalPanjang, kalimatContoh, pesanBelumMasuk, pesanSekarang, 
 import { perluDibantu } from '@/lib/persiapan-tka/putaran'
 import { susunPesanKemajuan } from '@/lib/persiapan-tka/kemajuan'
 import { ALAMAT_PRODUK, NAMA_PRODUK, tautanMasuk, tautanOrangTua } from '@/lib/persiapan-tka/merek'
+import Corong from '@/components/admin/tryout/Corong'
+import { muatCorong } from '@/lib/persiapan-tka/corong-server'
 import RekapKunjungan from '@/components/admin/tryout/RekapKunjungan'
 import RingkasanPemakaian from '@/components/admin/tryout/RingkasanPemakaian'
 import KartuAnakTka, { type AnakTka } from '@/components/admin/tryout/KartuAnakTka'
@@ -55,6 +57,11 @@ export default async function SiapTkaAdminPage() {
     return null
   })
   const kunjunganDibaca = muatKunjungan(admin).catch((e) => {
+    console.error(e instanceof Error ? e.message : e)
+    return null
+  })
+
+  const corongDibaca = muatCorong(admin, HARI_REKAP).catch((e) => {
     console.error(e instanceof Error ? e.message : e)
     return null
   })
@@ -232,6 +239,8 @@ export default async function SiapTkaAdminPage() {
       )}
 
       {bagian('Berjalan', 'Belum ada anak yang sedang latihan.', false)}
+
+      <Corong r={await kunjunganDibaca} c={await corongDibaca} hari={HARI_REKAP} />
 
       <RekapKunjungan r={await kunjunganDibaca} hari={HARI_REKAP} />
 

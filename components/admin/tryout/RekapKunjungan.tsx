@@ -4,7 +4,6 @@ import { tanggalPanjang } from '@/lib/persiapan-tka/trial'
 import { namaSaluran, SALURAN_TIM, type Kejadian, type RekapKunjungan as Rekap } from '@/lib/persiapan-tka/kunjungan'
 
 const TAUTAN: [string, string][] = [['WhatsApp', 'wa'], ['Instagram', 'instagram'], ['TikTok', 'tiktok'], ['Facebook', 'facebook']]
-const persen = (n: number, dari: number, nama = 'pengunjung') => (dari > 0 ? `${Math.round((n / dari) * 100)}% dari ${nama}` : undefined)
 const SALAH: [Kejadian, string][] = [['salah-nama', 'nama anak'], ['salah-sekolah', 'sekolah'], ['salah-wali', 'nama orang tua'], ['salah-wa', 'nomor WhatsApp'], ['salah-setuju', 'izin belum dicentang'], ['sudah-ada', 'anak sudah terdaftar'], ['salah-lain', 'sebab lain']]
 
 /** Pengunjung per hari. Satu seri, jadi tanpa keterangan warna; angka tiap hari ada di sorotan dan di tabelnya. */
@@ -54,36 +53,16 @@ function GrafikHarian({ harian }: { harian: Rekap['harian'] }) {
   )
 }
 
-/** Dari pengunjung halaman depan sampai membayar, 30 hari terakhir. `r: null` = belum bisa dibaca; jangan tampilkan nol. */
+/** Rincian pengunjung halaman depan 30 hari terakhir; corongnya ada di `Corong`. `r: null` = belum bisa dibaca; jangan tampilkan nol. */
 export default function RekapKunjungan({ r, hari }: { r: Rekap | null; hari: number }) {
   if (!r) return <p className="rounded-2xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-950">Rekap kunjungan belum bisa dibaca. Coba muat ulang halaman ini.</p>
   const t = r.total
-  const angka: { label: string; n: number; ket?: string }[] = [
-    { label: 'Membuka halaman depan', n: t.depan },
-    { label: 'Melihat cara kerja', n: t['lihat-cara'], ket: persen(t['lihat-cara'], t.depan) },
-    { label: 'Melihat biaya', n: t['lihat-biaya'], ket: persen(t['lihat-biaya'], t.depan) },
-    { label: 'Melihat tanya jawab', n: t['lihat-tanya'], ket: persen(t['lihat-tanya'], t.depan) },
-    { label: 'Menekan tombol daftar', n: t.tombol, ket: persen(t.tombol, t.depan) },
-    { label: 'Mengetuk WhatsApp admin', n: t.wa },
-    { label: 'Membuka formulir', n: t.formulir },
-    { label: 'Mulai mengisi', n: t.isi, ket: persen(t.isi, t.formulir, 'pembuka formulir') },
-    { label: 'Mendaftar', n: t.daftar, ket: persen(t.daftar, t.formulir, 'pembuka formulir') },
-  ]
   const salah = SALAH.filter(([k]) => t[k] > 0).sort((a, b) => t[b[0]] - t[a[0]])
   const alat = ([['HP atau tablet', r.perangkat.hp], ['Laptop', r.perangkat.laptop]] as const).filter(([, a]) => a.depan + a.formulir + a.daftar > 0)
   return (
     <section aria-labelledby="rekap-kunjungan" className="rounded-2xl border border-slate-200 bg-white p-5">
       <h2 id="rekap-kunjungan" className="font-medium text-gray-900">Pengunjung halaman depan</h2>
       <p className="mt-0.5 text-sm text-gray-500">{hari} hari terakhir. Dihitung sekali per kunjungan, jadi orang yang datang dua kali terhitung dua.</p>
-      <dl className="mt-4 grid grid-cols-2 gap-x-4 gap-y-5 sm:grid-cols-3">
-        {angka.map((a) => (
-          <div key={a.label} className="flex flex-col">
-            <dt className="text-sm text-gray-700">{a.label}</dt>
-            <dd className="text-2xl font-semibold tabular-nums text-gray-900">{a.n}</dd>
-            {a.ket && <dd className="text-sm text-gray-500">{a.ket}</dd>}
-          </div>
-        ))}
-      </dl>
       {(salah.length > 0 || alat.length > 0) && (
         <div className="mt-5 space-y-1 border-t border-slate-200 pt-4 text-sm text-gray-700">
           {salah.length > 0 && <p><span className="font-medium text-gray-900">Pendaftaran tertahan karena:</span> {salah.map(([k, nama]) => `${nama} (${t[k]})`).join(', ')}</p>}
