@@ -2365,56 +2365,5 @@
   "kompetensi": null,
   "sumber_soal": "Disusun Tim Tera · format TKA",
   "kunci_ditinjau": true
- },
- {
-  "id": "65b36852-41df-4d3a-8a8f-2e5a22a917dc",
-  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
-  "type": "statement_grid",
-  "prompt": "Bu Guru menuliskan beberapa bentuk pangkat dan akar di papan tulis.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
-  "options": {
-   "statements": [
-    "∛64 = 8",
-    "√81 = 9",
-    "7² = 49",
-    "3³ = 9"
-   ],
-   "answer_labels": [
-    "Benar",
-    "Salah"
-   ]
-  },
-  "correct_answer": {
-   "answers": [
-    false,
-    true,
-    true,
-    false
-   ],
-   "grading_mode": "proportional"
-  },
-  "weight": 1,
-  "explanation": "7² = 49 benar. 3³ = 27, bukan 9. √81 = 9 benar. ∛64 = 4 karena 4³ = 64, bukan 8. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
-  "created_at": "2026-12-23T07:56:34.80532+00:00",
-  "stimulus_images": [],
-  "bloom_level": 5,
-  "template": null,
-  "is_public": false,
-  "updated_at": "2026-12-23T08:29:58.908005+00:00",
-  "status_verifikasi": "aktif",
-  "penjelasan_per_opsi": null,
-  "pola_solo": null,
-  "elemen_proses": [
-   "penalaran"
-  ],
-  "tag_konteks_pisa": null,
-  "label_kategori": null,
-  "sumber_pembuatan": "ai_generated_verified",
-  "item_paralel_dari_id": null,
-  "peruntukan": "latihan",
-  "topik_id": "AC-25",
-  "paket_kunci": null,
-  "kompetensi": null,
-  "sumber_soal": "Disusun Tim Tera · format TKA",
-  "kunci_ditinjau": true
  }
 ]

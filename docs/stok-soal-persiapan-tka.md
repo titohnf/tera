@@ -4,7 +4,7 @@ Butir yang boleh dipilih untuk anak: `status_verifikasi = aktif`, `kunci_ditinja
 tipe mcq_single / true_false / mcq_multi / statement_grid (aturan `muatBank` di `lib/persiapan-tka/data.ts`).
 
 ## Aturan bentuk soal "format TKA" (31 Des 2026)
-Ikuti Simulasi resmi jenjangnya. **SD:** pilihan ganda 4 pilihan; pilihan ganda kompleks **3 pilihan, 2 benar**; benar/salah **3 pernyataan**.
+Ikuti Simulasi resmi jenjangnya. **SD:** pilihan ganda 4 pilihan; pilihan ganda kompleks **3 pilihan, 2 benar**; benar/salah **3 atau 4 pernyataan** (Simulasi Paket 1 dan 2 memakai 3; soal resmi di Try Out 2 ada yang 4).
 SMP dan SMA berbeda (pilihan ganda kompleks 4 sampai 5 pilihan), jadi periksa paket Simulasi jenjang itu dulu.
 Soal lama yang menyimpang sudah disamakan: `docs/materi-tera/soal/pangkas_pg_kompleks.mjs` (salinan asli di berkas JSON di sebelahnya).
 
