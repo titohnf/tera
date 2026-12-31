@@ -23,8 +23,8 @@ const nextConfig: NextConfig = {
   async headers() {
     const noindex = [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }]
     return [
-      { source: '/:path((?!(?:coba|privasi|syarat)$).+)', headers: noindex },
-      ...['/', '/coba', '/privasi', '/syarat'].map((source) => ({ source, missing: [{ type: 'host' as const, value: 'tka\\.bimbeltera\\.com' }], headers: noindex })),
+      { source: '/:path((?!(?:coba|contoh-soal|privasi|syarat)$).+)', headers: noindex },
+      ...['/', '/coba', '/contoh-soal', '/privasi', '/syarat'].map((source) => ({ source, missing: [{ type: 'host' as const, value: 'tka\\.bimbeltera\\.com' }], headers: noindex })),
       {
         source: '/:path*',
         headers: [

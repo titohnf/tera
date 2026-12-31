@@ -2,8 +2,13 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import { NOMOR_WA_ADMIN, tautanWaAdmin } from '@/lib/kontak'
+import { ALAMAT_PRODUK, NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 
-export const metadata: Metadata = { title: 'Kebijakan Privasi · Bimbel Tera' }
+export const metadata: Metadata = {
+  title: `Kebijakan Privasi · ${NAMA_PRODUK} by Bimbel Tera`,
+  description: `Data anak dan orang tua yang disimpan ${NAMA_PRODUK} dan try out Bimbel Tera, untuk apa, dan hak orang tua.`,
+  alternates: { canonical: `${ALAMAT_PRODUK}/privasi` },
+}
 
 const BAGIAN: [string, string[]][] = [
   ['Data yang kami simpan', [

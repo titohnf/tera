@@ -2,15 +2,17 @@
 
 import { useEffect } from 'react'
 import { SEGMEN } from '@/lib/persiapan-tka/kunjungan'
-import { catatSekali } from './saluran-sesi'
+import { catatSekali, saluranSesi } from './saluran-sesi'
 
 /** Segmen dianggap dilihat bila tampak selama ini, supaya yang hanya terlewat saat halaman meluncur tidak terhitung. */
 const LAMA_LIHAT_MS = 1000
 
 /** Mencatat halaman ini dibuka, segmen yang dilihat, dan ketukan pada tombol daftar dan tautan WhatsApp. Tidak menggambar apa pun. */
-export default function Pencatat({ halaman }: { halaman: 'depan' | 'formulir' }) {
+export default function Pencatat({ halaman }: { halaman: 'depan' | 'formulir' | 'contoh' }) {
   useEffect(() => {
-    catatSekali(halaman)
+    // Halaman contoh soal belum punya hitungan sendiri; asal pengunjungnya saja yang diingat untuk halaman berikutnya.
+    if (halaman === 'contoh') saluranSesi()
+    else catatSekali(halaman)
     const ketuk = (e: MouseEvent) => {
       const href = (e.target as Element | null)?.closest?.('a')?.getAttribute('href') ?? ''
       if (href === '/coba') catatSekali('tombol')

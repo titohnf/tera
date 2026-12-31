@@ -1,11 +1,15 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
-import { NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
+import { ALAMAT_PRODUK, NAMA_PRODUK } from '@/lib/persiapan-tka/merek'
 import { HARGA_PAKET, HARI_MINIMAL_TRIAL, LAMA_TRIAL_HARI, rupiah } from '@/lib/persiapan-tka/trial'
 import { NOMOR_WA_ADMIN, tautanWaAdmin } from '@/lib/kontak'
 
-export const metadata: Metadata = { title: `Syarat dan Ketentuan · ${NAMA_PRODUK}` }
+export const metadata: Metadata = {
+  title: `Syarat dan Ketentuan · ${NAMA_PRODUK}`,
+  description: `Ketentuan pendaftaran, masa coba gratis, dan pembayaran ${NAMA_PRODUK} untuk latihan TKA Matematika SD.`,
+  alternates: { canonical: `${ALAMAT_PRODUK}/syarat` },
+}
 
 const BAGIAN: [string, string[]][] = [
   ['Tentang layanan', [

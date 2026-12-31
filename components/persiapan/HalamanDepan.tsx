@@ -3,7 +3,7 @@ import { Caveat } from 'next/font/google'
 import Link from 'next/link'
 import { NOMOR_WA_ADMIN, tautanWaAdmin } from '@/lib/kontak'
 import { HARI_UJIAN, selisihHari, TANGGAL_TKA_SD_2027 } from '@/lib/persiapan-tka/jadwal'
-import { NAMA_PRODUK, NAMA_PRODUK_LENGKAP, PEMILIK_PRODUK } from '@/lib/persiapan-tka/merek'
+import { ALAMAT_PRODUK, NAMA_PRODUK, NAMA_PRODUK_LENGKAP, PEMILIK_PRODUK } from '@/lib/persiapan-tka/merek'
 import { HARGA_PAKET, HARI_MINIMAL_TRIAL, LAMA_TRIAL_HARI, rupiah, tambahHari, tanggalPanjang, tawaranPendaftar } from '@/lib/persiapan-tka/trial'
 import { ceritaTampil } from '@/lib/persiapan-tka/cerita'
 import CeritaOrangTua from './depan/CeritaOrangTua'
@@ -26,6 +26,15 @@ const caveat = Caveat({ subsets: ['latin'], weight: '700', variable: '--font-tan
 const TAUTAN: React.CSSProperties = { fontWeight: 800, textUnderlineOffset: 4 }
 const TAHUN_TKA = TANGGAL_TKA_SD_2027.slice(0, 4)
 const AKHIR_TKA = tambahHari(TANGGAL_TKA_SD_2027, HARI_UJIAN - 1)
+
+/** Keterangan untuk mesin pencari: nama situs dan siapa pengelolanya. */
+const DATA_TERSTRUKTUR = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebSite', name: NAMA_PRODUK, alternateName: NAMA_PRODUK_LENGKAP, url: `${ALAMAT_PRODUK}/`, inLanguage: 'id-ID', publisher: { '@id': 'https://bimbeltera.com/#organisasi' } },
+    { '@type': 'EducationalOrganization', '@id': 'https://bimbeltera.com/#organisasi', name: 'Bimbel Tera', url: 'https://bimbeltera.com/', telephone: `+${NOMOR_WA_ADMIN}`, address: { '@type': 'PostalAddress', streetAddress: 'Jl. Rawageni No. 9K Ratujaya', addressLocality: 'Depok', addressCountry: 'ID' } },
+  ],
+}
 
 /** Tombol ajakan. Ukurannya dari rancangan; `besar` untuk layar pertama. */
 function Ajakan({ teks, besar = false, putih = false, lekat = false }: { teks: string; besar?: boolean; putih?: boolean; lekat?: boolean }) {
@@ -102,6 +111,7 @@ export default function HalamanDepan() {
 
   return (
     <div className={`ld-akar ${caveat.variable}`} style={{ width: '100%', backgroundColor: '#ffffff', color: '#0f2344', fontFamily: 'var(--font-nunito), system-ui, sans-serif', fontSize: 18, fontWeight: 500, lineHeight: '28px' }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(DATA_TERSTRUKTUR).replace(/</g, '\\u003c') }} />
       <Gerak />
       <Kepala biaya={berbayar} />
       <main className="d-lapis">
@@ -118,6 +128,7 @@ export default function HalamanDepan() {
                 </p>
               )}
               <h1 className="ld-h1" style={{ margin: 0, fontWeight: 800, letterSpacing: '-0.025em', textWrap: 'balance' }}>
+                <span style={{ display: 'block', marginBottom: 10, fontSize: 19, fontWeight: 800, lineHeight: '26px', letterSpacing: 0, color: '#0048b8' }}>TKA Matematika SD Kelas 6</span>
                 <span className="ld-sorot">Siap hadapi TKA,</span>
                 <br />
                 <span className="ld-sorot">belajar tanpa drama</span>
@@ -255,6 +266,7 @@ export default function HalamanDepan() {
               <li><a href="#cara">Cara kerja</a></li>
               {berbayar && <li><a href="#biaya">Biaya</a></li>}
               <li><a href="#tanya">Tanya jawab</a></li>
+              <li><Link href="/contoh-soal">Contoh soal</Link></li>
             </ul>
           </nav>
           <nav className="kaki-kol" aria-label="Bagian dari Tera">

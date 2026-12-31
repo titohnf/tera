@@ -100,3 +100,9 @@ export function contohCara(topikId: string | null, ke: number): ContohCara | nul
   const isi = topikId ? CONTOH[topikId] : undefined
   return isi ? isi[ke % isi.length] : null
 }
+
+/** Semua contoh yang bisa ditulis tanpa gambar, dikelompokkan per topik. Untuk halaman publik /contoh-soal. */
+export const contohTanpaGambar = (): [string, ContohCara[]][] =>
+  Object.entries(CONTOH)
+    .map(([topik, isi]): [string, ContohCara[]] => [topik, isi.filter((x) => !x.diagram)])
+    .filter(([, isi]) => isi.length > 0)

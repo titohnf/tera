@@ -7,5 +7,5 @@ import { diTka } from '@/lib/tampilan'
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const h = await headers()
   if (!diTka(h.get('x-forwarded-host') ?? h.get('host'))) return []
-  return ['/', '/coba', '/privasi', '/syarat'].map((x) => ({ url: `${ALAMAT_PRODUK}${x}` }))
+  return ['/', '/coba', '/contoh-soal', '/privasi', '/syarat'].map((x) => ({ url: `${ALAMAT_PRODUK}${x}` }))
 }
