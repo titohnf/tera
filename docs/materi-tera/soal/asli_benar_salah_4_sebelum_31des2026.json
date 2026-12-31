@@ -1,0 +1,110 @@
+{
+ "try_out_2": {
+  "id": "ac890167-dccc-41a1-9cee-ca5615c3cff9",
+  "quiz_id": "5d6b4540-d947-4b2d-86d4-43649206b1cf",
+  "type": "statement_grid",
+  "prompt": "Ibu memotong sebuah kue lapis menjadi beberapa potong yang sama besar. Satu potong kue tersebut berbentuk persegi panjang dengan panjang 5 cm dan lebar 3 cm. Potongan itu merupakan 1/4 bagian dari kue utuh.\n\nBayangkan empat bentuk kue utuh berikut.\n\n[gambar: https://fkieereilqfiqtjmpher.supabase.co/storage/v1/object/public/quiz-uploads/cek-akhir/c1-1.png]\n\n[pertanyaan]\n\nManakah yang merupakan kue utuh tersebut?\n\nTentukan Benar atau Salah pada setiap pernyataan berikut!",
+  "options": {
+   "statements": [
+    "Kue 1 adalah kue utuh tersebut.",
+    "Kue 2 adalah kue utuh tersebut.",
+    "Kue 3 adalah kue utuh tersebut.",
+    "Kue 4 adalah kue utuh tersebut."
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ],
+   "statement_label": "Kue"
+  },
+  "correct_answer": {
+   "answers": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "grading_mode": "proportional"
+  },
+  "weight": 1,
+  "order_index": 0,
+  "branching": null,
+  "explanation": "Potongan 5 cm x 3 cm adalah 1/4 bagian, jadi kue utuh harus tersusun dari tepat 4 potong yang sama, masing-masing 5 cm x 3 cm. Kue 2 dan Kue 4 memenuhi; Kue 1 hanya 3 potong (potongannya 1/3 bagian), sedangkan Kue 3 berisi 4 potong yang tidak sama besar. [Sumber soal: Tim penyusun soal Tera]",
+  "created_at": "2026-12-23T00:01:38.535185+00:00",
+  "stimulus_images": [],
+  "bank_item_id": null,
+  "bloom_level": null,
+  "template": null,
+  "kompetensi": {
+   "elemen": {
+    "nama": "Bilangan",
+    "nasional": 43.13
+   },
+   "sumber": "Pusat Asesmen Pendidikan, daya serap TKA SD Matematika 2025/2026 (nasional)",
+   "indikator": {
+    "nama": "Menentukan representasi pecahan dari bagian suatu objek utuh.",
+    "nomor": 1,
+    "nasional": 38.87
+   },
+   "subelemen": {
+    "nama": "Bilangan Rasional",
+    "nasional": 43.13
+   },
+   "kompetensi": {
+    "nama": "Kemampuan memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait pecahan senilai menggunakan gambar dan simbol matematika",
+    "nasional": 38.87
+   }
+  }
+ },
+ "bank": {
+  "id": "65b36852-41df-4d3a-8a8f-2e5a22a917dc",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "statement_grid",
+  "prompt": "Bu Guru menuliskan beberapa bentuk pangkat dan akar di papan tulis.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "∛64 = 8",
+    "√81 = 9",
+    "7² = 49",
+    "3³ = 9"
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "correct_answer": {
+   "answers": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "weight": 1,
+  "explanation": "7² = 49 benar. 3³ = 27, bukan 9. √81 = 9 benar. ∛64 = 4 karena 4³ = 64, bukan 8. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T07:56:34.80532+00:00",
+  "stimulus_images": [],
+  "bloom_level": 5,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-31T11:18:16.367925+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-25",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ }
+}

@@ -14,7 +14,6 @@ const out={}
   b+=txt(20,108,'Kue 1 (15 × 3 cm)',{a:'start',s:13,b:true})+rect(20,114,15,3); for(const k of[5,10]) b+=line([20+k*u,114],[20+k*u,114+3*u],{w:2})
   b+=txt(300,108,'Kue 2 (10 × 6 cm)',{a:'start',s:13,b:true})+rect(300,114,10,6); b+=line([300+5*u,114],[300+5*u,114+6*u])+line([300,114+3*u],[300+10*u,114+3*u])
   b+=txt(20,208,'Kue 3 (10 × 6 cm)',{a:'start',s:13,b:true})+rect(20,214,10,6)+line([20+5*u,214],[20+5*u,214+6*u])+line([20,214+3*u],[20+5*u,214+3*u])+line([20+5*u,214+2*u],[20+10*u,214+2*u])
-  b+=txt(300,208,'Kue 4 (20 × 3 cm)',{a:'start',s:13,b:true})+rect(300,214,20,3); for(const k of[5,10,15]) b+=line([300+k*u,214],[300+k*u,214+3*u])
   out['c1-1']=svg(540,300,b)
   // C2 no.1 lahan (1 petak = 2x2 m)
   const v=14, r2=(x,y,w,h,f='#c9e7b0')=>`<rect x="${x}" y="${y}" width="${w*v}" height="${h*v}" fill="${f}" stroke="#2f6b1f" stroke-width="2"/>`
