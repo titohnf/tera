@@ -19,13 +19,29 @@ export function saluranSesi(): string {
   return baru
 }
 
-/** Mengirim satu kejadian, sekali saja per tab. */
-export function catatSekali(kejadian: Kejadian) {
+const KUNCI_CONTOH = 'siaptka-contoh'
+
+/** Halaman contoh soal terakhir di tab ini, supaya pendaftarannya bisa dirunut ke topiknya. */
+export function contohTerakhir(): string {
+  try {
+    return sessionStorage.getItem(KUNCI_CONTOH) ?? ''
+  } catch {
+    return ''
+  }
+}
+export function ingatContoh(topik: string) {
+  try {
+    sessionStorage.setItem(KUNCI_CONTOH, topik)
+  } catch {}
+}
+
+/** Mengirim satu kejadian, sekali saja per tab (per topik untuk halaman contoh soal). */
+export function catatSekali(kejadian: Kejadian, topik = '') {
   const saluran = saluranSesi()
   if (saluran === SALURAN_TIM) return
   try {
-    if (sessionStorage.getItem(`siaptka-${kejadian}`)) return
-    sessionStorage.setItem(`siaptka-${kejadian}`, '1')
+    if (sessionStorage.getItem(`siaptka-${kejadian}${topik}`)) return
+    sessionStorage.setItem(`siaptka-${kejadian}${topik}`, '1')
   } catch {}
-  navigator.sendBeacon?.('/api/kunjungan', JSON.stringify({ kejadian, saluran }))
+  navigator.sendBeacon?.('/api/kunjungan', JSON.stringify({ kejadian, saluran, ...(topik && { topik }) }))
 }

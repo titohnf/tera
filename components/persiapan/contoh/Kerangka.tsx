@@ -19,7 +19,7 @@ export function metadataContoh(jalur: string, judul: string, deskripsi: string) 
 }
 
 /** Kepala halaman, data terstruktur, dan pencatatan untuk semua halaman contoh soal. */
-export default function Kerangka({ jejak, children }: { jejak: [nama: string, jalur: string][]; children: React.ReactNode }) {
+export default function Kerangka({ jejak, topik, children }: { jejak: [nama: string, jalur: string][]; topik: string; children: React.ReactNode }) {
   const data = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -33,7 +33,7 @@ export default function Kerangka({ jejak, children }: { jejak: [nama: string, ja
         <Kepala biaya={HARGA_PAKET !== null} luar />
       </div>
       {children}
-      <Pencatat halaman="contoh" />
+      <Pencatat halaman="contoh" topik={topik} />
     </div>
   )
 }

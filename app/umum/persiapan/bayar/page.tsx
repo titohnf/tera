@@ -1,5 +1,8 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import { after } from 'next/server'
+import { createAdminClient } from '@/lib/supabase/server-admin'
+import { diAlamatProduk } from '@/lib/persiapan-tka/kunjungan-server'
 import { Kartu } from '@/components/persiapan/BerandaPersiapan'
 import TombolSalin from '@/components/persiapan/TombolSalin'
 import KirimBukti from '@/components/persiapan/KirimBukti'
@@ -42,6 +45,14 @@ export default async function CaraBayar({ searchParams }: { searchParams: Promis
         </a>
       </Kartu>
     )
+  }
+
+  // Sekali per anak, untuk corong di admin: sampai melihat cara bayar tetapi belum membayar. Gagal tidak mengganggu.
+  if (await diAlamatProduk()) {
+    after(async () => {
+      const { error } = await createAdminClient().from('learners').update({ bayar_dilihat_pada: new Date().toISOString() }).eq('access_code', kode).is('bayar_dilihat_pada', null)
+      if (error) console.error('Kunjungan halaman bayar gagal dicatat:', error.message)
+    })
   }
 
   const pesan = `Halo Bimbel Tera, saya orang tua ${nama} (kode peserta ${kode}). Saya sudah membayar paket ${NAMA_PRODUK} Matematika ${rupiah(HARGA_PAKET)}. Berikut bukti pembayarannya.`

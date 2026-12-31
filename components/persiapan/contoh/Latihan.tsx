@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import SoalTka from '@/components/persiapan/SoalTka'
+import { catatSekali } from '@/components/persiapan/saluran-sesi'
 import { KARTU_TKA } from '@/components/persiapan/gaya'
 import RumusTeks from '@/components/belajar/RumusTeks'
 import type { SoalContoh } from '@/lib/persiapan-tka/contoh-soal'
@@ -15,7 +16,7 @@ function benar(x: SoalContoh, jawab: unknown): boolean {
 }
 
 /** Lima soal dengan satu tombol periksa. Pembahasannya sudah ada di halaman (tersembunyi) supaya terbaca mesin pencari. */
-export default function Latihan({ soal }: { soal: SoalContoh[] }) {
+export default function Latihan({ topik, soal }: { topik: string; soal: SoalContoh[] }) {
   const [jawab, setJawab] = useState<Record<string, unknown>>({})
   const [dicek, setDicek] = useState(false)
   return (
@@ -34,7 +35,10 @@ export default function Latihan({ soal }: { soal: SoalContoh[] }) {
       {dicek ? (
         <p role="status" className={`${KARTU_TKA} p-4 text-slate-800`}>Kamu benar <b>{soal.filter((x) => benar(x, jawab[x.id])).length} dari {soal.length}</b> soal.</p>
       ) : (
-        <button type="button" onClick={() => setDicek(true)} className="flex min-h-12 w-full items-center justify-center rounded-xl bg-tera font-bold text-white shadow-[0_4px_0_#0048b8]">Cek jawaban</button>
+        <button type="button" onClick={() => {
+          setDicek(true)
+          catatSekali('contoh-cek', topik)
+        }} className="flex min-h-12 w-full items-center justify-center rounded-xl bg-tera font-bold text-white shadow-[0_4px_0_#0048b8]">Cek jawaban</button>
       )}
     </div>
   )

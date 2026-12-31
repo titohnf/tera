@@ -17,7 +17,9 @@ const BAGIAN: [string, string[]][] = [
     'Jawaban, nilai, dan waktu pengerjaan try out serta latihan.',
     'Nomor WhatsApp dan jenjang anak, bila Anda minta dikabari saat pelajaran lain siap.',
     'Jumlah kunjungan ke halaman depan dan formulir pendaftaran per hari, beserta asalnya (misalnya WhatsApp atau Instagram), jenis perangkatnya (HP atau laptop), bagian yang dilihat, dan isian formulir yang belum benar, tanpa isinya. Yang disimpan hanya jumlahnya, bukan siapa yang berkunjung.',
-    'Asal Anda datang saat mendaftar, misalnya WhatsApp atau Instagram.',
+    'Untuk halaman contoh soal: jumlah kunjungan per topik, serta jumlah tombol "Cek jawaban" dan "Daftar" yang ditekan. Jawaban yang dipilih tidak disimpan.',
+    'Asal Anda datang saat mendaftar, misalnya WhatsApp atau Instagram, dan halaman contoh soal yang dibuka sebelumnya.',
+    'Kapan halaman cara bayar pertama kali dibuka.',
     'Catatan pembayaran paket: jumlah, tanggal, dan caranya. Kami tidak menyimpan nomor kartu atau PIN.',
   ]],
   ['Untuk apa', [
@@ -50,7 +52,7 @@ export default function Privasi() {
         </Link>
         <div>
           <h1 className="text-2xl font-extrabold text-slate-900">Kebijakan Privasi</h1>
-          <p className="mt-1 text-base leading-relaxed">Berlaku untuk try out dan SiapTKA. Diperbarui 30 Desember 2026.</p>
+          <p className="mt-1 text-base leading-relaxed">Berlaku untuk try out dan SiapTKA. Diperbarui 31 Desember 2026.</p>
         </div>
         {BAGIAN.map(([judul, isi]) => (
           <section key={judul}>

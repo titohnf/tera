@@ -30,7 +30,7 @@ async function semua(buat) {
 }
 
 const [kunjungan, anak] = await Promise.all([
-  semua(() => db.from('tka_kunjungan').select('hari, kejadian, saluran, perangkat, jumlah').gte('hari', hari[0]).lte('hari', hari[6]).order('hari').order('kejadian').order('saluran').order('perangkat')),
+  semua(() => db.from('tka_kunjungan').select('hari, kejadian, saluran, perangkat, jumlah').not('kejadian', 'like', 'contoh%').gte('hari', hari[0]).lte('hari', hari[6]).order('hari').order('kejadian').order('saluran').order('perangkat')),
   semua(() =>
     db.from('learners').select('asal_saluran, tka_pembayaran(learner_id), attempts(submitted_at, quizzes(kind))')
       .not('asal_saluran', 'is', null).not('penguji', 'is', true)

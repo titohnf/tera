@@ -5,8 +5,13 @@
 export const KEJADIAN = [
   'depan', 'lihat-cara', 'lihat-biaya', 'lihat-tanya', 'tombol', 'wa', 'formulir', 'isi',
   'salah-nama', 'salah-sekolah', 'salah-wali', 'salah-wa', 'salah-setuju', 'sudah-ada', 'salah-lain', 'daftar',
+  // Halaman contoh soal, dihitung per topik (migrasi 298).
+  'contoh', 'contoh-cek', 'contoh-daftar',
 ] as const
 export type Kejadian = (typeof KEJADIAN)[number]
+/** Isian topik untuk halaman daftar topik contoh soal. */
+export const DAFTAR_TOPIK = 'daftar-topik'
+
 /** Yang boleh dikirim peramban. `daftar` hanya dicatat server, sesudah pesertanya benar-benar dibuat. */
 export const KEJADIAN_PERAMBAN: readonly Kejadian[] = KEJADIAN.filter((k) => k !== 'daftar')
 

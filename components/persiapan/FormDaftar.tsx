@@ -4,7 +4,7 @@ import { useActionState, useEffect } from 'react'
 import { daftarMandiri, type KeadaanDaftar } from '@/lib/actions/daftar-tka'
 import { tautanWaAdmin } from '@/lib/kontak'
 import { kejadianSalah } from '@/lib/persiapan-tka/kunjungan'
-import { catatSekali, saluranSesi } from './saluran-sesi'
+import { catatSekali, contohTerakhir, saluranSesi } from './saluran-sesi'
 
 const KOTAK = 'mt-1 block min-h-12 w-full rounded-xl border-2 border-slate-300 bg-white px-4 text-base text-slate-900 focus:border-tera focus:outline-none'
 
@@ -23,6 +23,8 @@ export default function FormDaftar() {
         // Diisi saat dikirim, bukan saat digambar: salurannya hanya diketahui peramban.
         const asal = e.currentTarget.elements.namedItem('asal')
         if (asal instanceof HTMLInputElement) asal.value = saluranSesi()
+        const contoh = e.currentTarget.elements.namedItem('contoh')
+        if (contoh instanceof HTMLInputElement) contoh.value = contohTerakhir()
       }}
       onInput={() => catatSekali('isi')}
       onInvalidCapture={(e) => {
@@ -32,6 +34,7 @@ export default function FormDaftar() {
       className="space-y-4"
     >
       <input type="hidden" name="asal" />
+      <input type="hidden" name="contoh" />
       <label className="block text-base font-bold text-slate-900">
         Nama lengkap anak
         <input name="nama" required maxLength={80} autoComplete="off" defaultValue={isi?.nama} className={KOTAK} />

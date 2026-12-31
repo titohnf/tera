@@ -2,6 +2,7 @@ import Link from 'next/link'
 import Kerangka, { metadataContoh } from '@/components/persiapan/contoh/Kerangka'
 import { DaftarTopik, KartuDaftar } from '@/components/persiapan/contoh/bagian'
 import { TOPIK_CONTOH, soalTopik } from '@/lib/persiapan-tka/contoh-soal'
+import { DAFTAR_TOPIK } from '@/lib/persiapan-tka/kunjungan'
 
 const JUDUL = 'Contoh Soal TKA Matematika SD Kelas 6'
 const jumlah = TOPIK_CONTOH.reduce((n, x) => n + soalTopik(x.id).length, 0)
@@ -11,7 +12,7 @@ export const metadata = metadataContoh('/contoh-soal', `${JUDUL} dan Pembahasan`
 /** Daftar topik. Halaman statis; hanya di alamat SiapTKA (alamat lain dialihkan di next.config.ts). */
 export default function ContohSoal() {
   return (
-    <Kerangka jejak={[['Contoh Soal', '/contoh-soal']]}>
+    <Kerangka topik={DAFTAR_TOPIK} jejak={[['Contoh Soal', '/contoh-soal']]}>
       <main className="mx-auto max-w-xl space-y-5 px-4 py-5 sm:py-8">
         <h1 className="text-[26px] font-bold leading-8 text-slate-900">{JUDUL}</h1>
         <DaftarTopik />

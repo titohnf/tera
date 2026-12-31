@@ -12,9 +12,9 @@ export async function diAlamatProduk(): Promise<boolean> {
 }
 
 /** Tidak pernah melempar galat: pencatatan yang gagal tidak boleh mengganggu pengunjung. `ua` hanya dipilah jadi HP atau laptop. */
-export async function catatKunjunganTka(kejadian: Kejadian, saluran: string, ua: string | null): Promise<void> {
+export async function catatKunjunganTka(kejadian: Kejadian, saluran: string, ua: string | null, topik = ''): Promise<void> {
   try {
-    const { error } = await createAdminClient().rpc('catat_kunjungan_tka', { p_kejadian: kejadian, p_saluran: saluran, p_perangkat: perangkatDari(ua) })
+    const { error } = await createAdminClient().rpc('catat_kunjungan_tka', { p_kejadian: kejadian, p_saluran: saluran, p_perangkat: perangkatDari(ua), ...(topik && { p_topik: topik }) })
     if (error) console.error('Kunjungan gagal dicatat:', error.message)
   } catch (e) {
     console.error('Kunjungan gagal dicatat:', e instanceof Error ? e.message : e)
@@ -35,7 +35,7 @@ export async function muatKunjungan(admin: SupabaseClient): Promise<RekapKunjung
   }
   const [k, p] = await Promise.all([
     semuaBaris<BarisKunjungan>((x, y) =>
-      admin.from('tka_kunjungan').select('hari, kejadian, saluran, perangkat, jumlah').gte('hari', hari[0]).order('hari').order('kejadian').order('saluran').order('perangkat').range(x, y)),
+      admin.from('tka_kunjungan').select('hari, kejadian, saluran, perangkat, jumlah').not('kejadian', 'like', 'contoh%').gte('hari', hari[0]).order('hari').order('kejadian').order('saluran').order('perangkat').range(x, y)),
     semuaBaris<Pendaftar>((x, y) =>
       admin
         .from('learners')

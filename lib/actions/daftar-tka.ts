@@ -71,6 +71,7 @@ export async function daftarMandiri(_: KeadaanDaftar, formData: FormData): Promi
   daftarPerIp.set(ip, [...baruIni, kini])
   ;(await cookies()).set(COOKIE_KODE, kode, opsiCookieKode)
   const asal = teks('asal')
+  const contoh = teks('contoh')
   if (saluranSah(asal) && asal.split('/')[0] !== SALURAN_TIM && (await diAlamatProduk())) {
     const kodeBaru = kode
     const ua = (await headers()).get('user-agent')
@@ -78,6 +79,11 @@ export async function daftarMandiri(_: KeadaanDaftar, formData: FormData): Promi
     after(async () => {
       const [, { error }] = await Promise.all([catatKunjunganTka('daftar', asal, ua), admin.from('learners').update({ asal_saluran: asal }).eq('access_code', kodeBaru)])
       if (error) console.error('Asal pendaftar gagal disimpan:', error.message)
+      // Terpisah dari asal salurannya: kolomnya baru ada sesudah migrasi 298.
+      if (/^[a-z0-9-]{1,40}$/.test(contoh)) {
+        const r = await admin.from('learners').update({ asal_contoh: contoh }).eq('access_code', kodeBaru)
+        if (r.error) console.error('Asal contoh soal gagal disimpan:', r.error.message)
+      }
     })
   }
   redirect('/umum/mulai')
