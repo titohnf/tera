@@ -1,0 +1,2420 @@
+[
+ {
+  "id": "418ea580-02cd-411c-b387-e83030cc0f4f",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Maya mempelajari ciri-ciri jajargenjang dari model bangun datar yang terbuat dari batang plastik.\n\n[pertanyaan]\n\nPernyataan manakah yang benar tentang jajargenjang?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Sudut-sudut yang berhadapan sama besar.",
+    "Sisi-sisi yang berhadapan sejajar dan sama panjang.",
+    "Keempat sudutnya siku-siku.",
+    "Kedua diagonalnya selalu sama panjang.",
+    "Dua sudut yang berdekatan jumlahnya 180°."
+   ]
+  },
+  "correct_answer": [
+   "Sudut-sudut yang berhadapan sama besar.",
+   "Sisi-sisi yang berhadapan sejajar dan sama panjang.",
+   "Dua sudut yang berdekatan jumlahnya 180°."
+  ],
+  "weight": 1,
+  "explanation": "Pada jajargenjang, sisi berhadapan sejajar dan sama panjang, sudut berhadapan sama besar, dan dua sudut yang berdekatan jumlahnya 180°. Keempat sudutnya tidak harus siku-siku, dan diagonalnya umumnya tidak sama panjang (itu ciri persegi panjang). [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:23:08.39492+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:23:08.39492+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-13",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "5a6abf3c-112a-4e15-ad90-39d339aca15b",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Dina mengelompokkan model bangun ruang di kotak peraga sekolah. Kotak itu berisi kubus, balok, prisma segitiga, limas segi empat, prisma segi lima, dan limas segi enam.\n\n[pertanyaan]\n\nModel bangun ruang manakah yang memiliki 12 rusuk?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Prisma segi lima",
+    "Balok",
+    "Limas segi enam",
+    "Limas segi empat",
+    "Prisma segitiga",
+    "Kubus"
+   ]
+  },
+  "correct_answer": [
+   "Balok",
+   "Limas segi enam",
+   "Kubus"
+  ],
+  "weight": 1,
+  "explanation": "Kubus dan balok memiliki 12 rusuk. Limas segi enam juga 12 rusuk (6 di alas dan 6 rusuk tegak). Prisma segitiga memiliki 9 rusuk, limas segi empat 8 rusuk, dan prisma segi lima 15 rusuk. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:23:08.39492+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:23:08.39492+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-13",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "5ed8878d-9150-4d55-9c46-98355fee7541",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Bu Tika meminta murid-murid melipat kertas berbentuk berbagai bangun datar. Sebuah bangun dikatakan memiliki sumbu simetri lipat bila dapat dilipat menjadi dua bagian yang tepat saling menutupi.\n\n[pertanyaan]\n\nBangun datar manakah yang memiliki tepat dua sumbu simetri lipat?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Layang-layang",
+    "Jajargenjang",
+    "Segitiga sama sisi",
+    "Belah ketupat",
+    "Persegi",
+    "Persegi panjang"
+   ]
+  },
+  "correct_answer": [
+   "Belah ketupat",
+   "Persegi panjang"
+  ],
+  "weight": 1,
+  "explanation": "Persegi panjang dan belah ketupat masing-masing memiliki 2 sumbu simetri (dua garis yang membagi dua sisi dan diagonalnya). Persegi memiliki 4, layang-layang 1, jajargenjang tidak ada, dan segitiga sama sisi 3. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:23:08.39492+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:23:08.39492+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-13",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "83341e30-4892-4984-886e-efedd6d6be7f",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Siswa mengamati ciri-ciri beberapa bangun datar.\n\n[pertanyaan]\n\nBangun datar manakah yang keempat sisinya sama panjang?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Layang-layang",
+    "Persegi",
+    "Belah ketupat",
+    "Persegi panjang",
+    "Trapesium"
+   ]
+  },
+  "correct_answer": [
+   "Persegi",
+   "Belah ketupat"
+  ],
+  "weight": 1,
+  "explanation": "Persegi dan belah ketupat memiliki empat sisi sama panjang. Persegi panjang hanya sisi berhadapan yang sama, layang-layang dua pasang sisi berdekatan, trapesium tidak harus. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T07:56:34.80532+00:00",
+  "stimulus_images": [],
+  "bloom_level": 5,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T08:29:59.03597+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-13",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "c58f57ad-f0e4-48ff-8897-53f07c92f5e9",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Dimas memiliki 24 kubus satuan dan ingin menyusunnya menjadi sebuah balok tanpa ada kubus yang tersisa.\n\n[pertanyaan]\n\nUkuran (panjang x lebar x tinggi, dalam banyak kubus) manakah yang dapat dibentuk Dimas?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "2 x 2 x 6",
+    "3 x 3 x 3",
+    "4 x 4 x 2",
+    "1 x 4 x 6",
+    "2 x 3 x 5",
+    "2 x 3 x 4"
+   ]
+  },
+  "correct_answer": [
+   "2 x 2 x 6",
+   "1 x 4 x 6",
+   "2 x 3 x 4"
+  ],
+  "weight": 1,
+  "explanation": "Perkalian ketiga ukuran harus 24. 2 x 3 x 4 = 24, 1 x 4 x 6 = 24, dan 2 x 2 x 6 = 24. 3 x 3 x 3 = 27, 2 x 3 x 5 = 30, dan 4 x 4 x 2 = 32 tidak sama dengan 24. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:42:28.720946+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:42:28.720946+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-14",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "f355900c-e0b3-4846-8a5e-74b32f2bb4df",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Rani menggambar jaring-jaring beberapa bangun ruang. Jaring-jaring itu masing-masing terdiri dari tepat 6 bidang datar.\n\n[pertanyaan]\n\nBangun ruang manakah yang jaring-jaringnya terdiri dari 6 bidang datar?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Limas segi lima",
+    "Prisma segitiga",
+    "Limas segi empat",
+    "Prisma segi lima",
+    "Prisma segi empat",
+    "Kubus"
+   ]
+  },
+  "correct_answer": [
+   "Limas segi lima",
+   "Prisma segi empat",
+   "Kubus"
+  ],
+  "weight": 1,
+  "explanation": "Banyak bidang pada jaring-jaring sama dengan banyak sisi bangun ruangnya. Kubus 6 sisi, prisma segi empat 4 + 2 = 6 sisi, dan limas segi lima 5 + 1 = 6 sisi. Prisma segitiga 5 sisi, limas segi empat 5 sisi, dan prisma segi lima 7 sisi. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:42:28.720946+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:42:28.720946+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-14",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "9b48e7e1-66ab-4987-85da-6475b39414aa",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Sebuah kotak diisi barang yang beratnya harus lebih dari 2 kg agar mendapat tanda \"berat\".\n\n[pertanyaan]\n\nBerat manakah yang lebih dari 2 kg?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "2 kg",
+    "2,1 kg",
+    "2.001 g",
+    "1.900 g",
+    "2.500 g",
+    "1,5 kg"
+   ]
+  },
+  "correct_answer": [
+   "2,1 kg",
+   "2.001 g",
+   "2.500 g"
+  ],
+  "weight": 1,
+  "explanation": "2 kg = 2.000 g. 2.500 g, 2,1 kg (2.100 g), dan 2.001 g lebih dari 2.000 g. 1.900 g dan 1,5 kg lebih kecil, sedangkan 2 kg sama dengan 2 kg, bukan lebih. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:42:28.720946+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:42:28.720946+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-15",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "ed2b015f-15f3-460f-8fdb-d40da823eb74",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Bu Yati menimbang buah dengan neraca dua lengan. Hasil penimbangan:\n\n- 1 semangka seimbang dengan 2 melon.\n- 3 melon seimbang dengan 15 jeruk.\n\n[pertanyaan]\n\nPernyataan manakah yang benar?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "2 semangka seimbang dengan 20 jeruk.",
+    "1 melon lebih ringan daripada 1 semangka.",
+    "1 semangka lebih ringan daripada 1 melon.",
+    "1 melon seimbang dengan 7 jeruk."
+   ]
+  },
+  "correct_answer": [
+   "2 semangka seimbang dengan 20 jeruk.",
+   "1 melon lebih ringan daripada 1 semangka."
+  ],
+  "weight": 1,
+  "explanation": "3 melon = 15 jeruk, jadi 1 melon = 5 jeruk; 1 semangka = 2 melon = 10 jeruk; 2 semangka = 20 jeruk. semangka lebih berat dari melon. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T18:56:02.712383+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T18:56:02.712383+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-15",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "f61e14a2-449b-44cc-bb29-ca3fec38e45b",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Sebuah botol berisi air sebanyak 2 liter. (1 liter = 1.000 mL = 1 dm3, dan 1 mL = 1 cm3)\n\n[pertanyaan]\n\nBentuk manakah yang sama dengan 2 liter?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "200 mL",
+    "20 cm3",
+    "2 m3",
+    "2.000 cm3",
+    "2 dm3",
+    "2.000 mL"
+   ]
+  },
+  "correct_answer": [
+   "2.000 cm3",
+   "2 dm3",
+   "2.000 mL"
+  ],
+  "weight": 1,
+  "explanation": "2 liter = 2.000 mL = 2.000 cm3 = 2 dm3. 200 mL dan 20 cm3 jauh lebih kecil. 2 m3 = 2.000 liter, jauh lebih besar. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:42:28.720946+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:42:28.720946+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-15",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "36353be6-9e89-4ca4-bcca-8ccb74448067",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Sebuah diagram batang menunjukkan banyak botol air mineral yang terjual di kantin sekolah selama lima hari: Senin 24, Selasa 18, Rabu 30, Kamis 36, Jumat 12 botol.\n\n[pertanyaan]\n\nPada hari apa saja penjualan lebih banyak daripada rata-rata?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Jumat",
+    "Senin",
+    "Kamis",
+    "Selasa",
+    "Rabu"
+   ]
+  },
+  "correct_answer": [
+   "Kamis",
+   "Rabu"
+  ],
+  "weight": 1,
+  "explanation": "Rata-rata 24 botol per hari. Hari dengan penjualan lebih dari 24 adalah Rabu (30) dan Kamis (36). Senin tepat 24, sama dengan rata-rata sehingga tidak lebih banyak. Selasa (18) dan Jumat (12) di bawah rata-rata. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:39:15.532766+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:39:15.532766+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-16",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "96d33d4b-1cd0-4824-9e06-e09afe2289d2",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Sebuah diagram batang menunjukkan banyak botol air mineral yang terjual di kantin sekolah selama lima hari: Senin 24, Selasa 18, Rabu 30, Kamis 36, Jumat 12 botol.\n\n[pertanyaan]\n\nPernyataan manakah yang benar?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Jumlah penjualan lima hari adalah 100 botol.",
+    "Penjualan hari Rabu lebih banyak daripada hari Selasa.",
+    "Penjualan hari Senin sama dengan hari Rabu.",
+    "Penjualan hari Kamis dua kali penjualan hari Selasa.",
+    "Penjualan hari Jumat paling sedikit."
+   ]
+  },
+  "correct_answer": [
+   "Penjualan hari Rabu lebih banyak daripada hari Selasa.",
+   "Penjualan hari Kamis dua kali penjualan hari Selasa.",
+   "Penjualan hari Jumat paling sedikit."
+  ],
+  "weight": 1,
+  "explanation": "Rabu (30) lebih banyak dari Selasa (18): benar. Kamis (36) = 2 x Selasa (18): benar. Jumat (12) paling sedikit: benar. Senin (24) tidak sama dengan Rabu (30). Jumlah seluruhnya 24 + 18 + 30 + 36 + 12 = 120, bukan 100. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:39:15.532766+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:39:15.532766+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-16",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "09bdbcf6-65a2-4a1f-bd52-f2b19e68d318",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Dua lampu hias dinyalakan bersamaan. Lampu merah menyala di detik ke-6, 12, 18, dan seterusnya (kelipatan 6), sedangkan lampu biru menyala di detik ke-9, 18, 27, dan seterusnya (kelipatan 9).\n\n[pertanyaan]\n\nPada detik ke berapakah kedua lampu menyala bersamaan?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "30",
+    "45",
+    "24",
+    "18",
+    "36",
+    "54",
+    "72"
+   ]
+  },
+  "correct_answer": [
+   "18",
+   "36",
+   "54",
+   "72"
+  ],
+  "weight": 1,
+  "explanation": "Detik yang dicari harus kelipatan 6 sekaligus kelipatan 9, yaitu kelipatan 18: 18, 36, 54, 72, dan seterusnya. 24 dan 30 hanya kelipatan 6, 45 hanya kelipatan 9. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:23:08.39492+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:23:08.39492+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-17",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "12c55e44-3ffd-496c-b018-98c66b874020",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Panitia menyusun 36 kursi menjadi beberapa baris dengan banyak kursi tiap baris sama.\n\n[pertanyaan]\n\nBilangan manakah yang dapat menjadi banyak kursi pada setiap baris tanpa ada kursi tersisa?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "12",
+    "9",
+    "14",
+    "3",
+    "24",
+    "5",
+    "18"
+   ]
+  },
+  "correct_answer": [
+   "12",
+   "9",
+   "3",
+   "18"
+  ],
+  "weight": 1,
+  "explanation": "Banyak kursi tiap baris harus faktor dari 36. Faktor 36 adalah 1, 2, 3, 4, 6, 9, 12, 18, dan 36. Dari pilihan, yang termasuk faktor adalah 3, 9, 12, dan 18. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:23:08.39492+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:23:08.39492+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-17",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "cd5caf78-ae76-4d84-a21f-78e826141ad6",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Sebuah toko mengemas pensil dalam kotak berisi 4 pensil. Pemilik toko mencatat jumlah pensil di beberapa rak dan ingin tahu rak yang isinya dapat dikemas habis tanpa sisa.\n\n[pertanyaan]\n\nJumlah pensil manakah yang dapat dikemas habis dalam kotak berisi 4 pensil?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "124",
+    "722",
+    "316",
+    "230",
+    "518",
+    "452",
+    "640"
+   ]
+  },
+  "correct_answer": [
+   "124",
+   "316",
+   "452",
+   "640"
+  ],
+  "weight": 1,
+  "explanation": "Bilangan habis dibagi 4 bila dua angka terakhirnya habis dibagi 4. 124, 316, 452, dan 640 memenuhi. 230, 518, dan 722 menyisakan 2 pensil. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:23:08.39492+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:23:08.39492+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-17",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "f562d8c1-13a9-4e77-96b4-8ff4cf30030f",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Pak Hadi akan membagi 36 buku sama banyak kepada beberapa kelompok tanpa sisa.\n\n[pertanyaan]\n\nBanyak kelompok manakah yang memungkinkan?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "6",
+    "7",
+    "5",
+    "8",
+    "4",
+    "9"
+   ]
+  },
+  "correct_answer": [
+   "4",
+   "6",
+   "9"
+  ],
+  "weight": 1,
+  "explanation": "Faktor 36: 1, 2, 3, 4, 6, 9, 12, 18, 36. Yang ada di pilihan: 4, 6, 9. Angka 5, 7, 8 tidak habis membagi 36. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T07:56:34.80532+00:00",
+  "stimulus_images": [],
+  "bloom_level": 5,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T08:29:57.035856+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-17",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "1cea6410-a745-4fca-8326-a28286ddce40",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Bu Rini membagi satu lembar kain menjadi beberapa bagian sama besar. Ani mendapat 3/5 bagian kain.\n\n[pertanyaan]\n\nPecahan manakah yang nilainya sama dengan bagian kain yang diterima Ani?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "9/15",
+    "5/3",
+    "12/20",
+    "6/10",
+    "6/15",
+    "3/10"
+   ]
+  },
+  "correct_answer": [
+   "6/10",
+   "9/15",
+   "12/20"
+  ],
+  "weight": 1,
+  "explanation": "3/5 = 6/10 = 9/15 = 12/20 (pembilang dan penyebut dikali bilangan yang sama: 2, 3, 4). 3/10, 6/15 (=2/5), dan 5/3 tidak sama. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T07:56:34.80532+00:00",
+  "stimulus_images": [],
+  "bloom_level": 5,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T08:29:55.315679+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-18",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "3ac15490-45d4-463a-8eed-47fb9c7a9549",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Pak Budi membagi sebidang tanah menjadi beberapa petak sama luas. Bagian yang ditanami cabai adalah 3/4 dari seluruh tanah.\n\n[pertanyaan]\n\nPecahan manakah yang nilainya sama dengan bagian tanah yang ditanami cabai?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "8/12",
+    "6/8",
+    "10/15",
+    "15/24",
+    "9/12",
+    "12/16",
+    "18/24"
+   ]
+  },
+  "correct_answer": [
+   "6/8",
+   "9/12",
+   "12/16",
+   "18/24"
+  ],
+  "weight": 1,
+  "explanation": "3/4 = 6/8 = 9/12 = 12/16 = 18/24 (pembilang dan penyebut dikali 2, 3, 4, dan 6). 15/24 = 5/8, 8/12 = 2/3, dan 10/15 = 2/3, sehingga tidak sama dengan 3/4. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:23:08.39492+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:23:08.39492+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-18",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "64204e5f-974c-42ed-ae21-8487161c59e3",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Pada sebuah garis bilangan, Tari menandai titik 1/2 dan titik 3/4. Ia ingin menandai beberapa titik lain di antara keduanya.\n\n[pertanyaan]\n\nPecahan manakah yang terletak di antara 1/2 dan 3/4?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "2/5",
+    "5/8",
+    "4/5",
+    "7/12",
+    "1/3",
+    "3/5"
+   ]
+  },
+  "correct_answer": [
+   "5/8",
+   "7/12",
+   "3/5"
+  ],
+  "weight": 1,
+  "explanation": "Dengan penyebut 24: 1/2 = 12/24 dan 3/4 = 18/24. 5/8 = 15/24, 3/5 = 14,4/24, dan 7/12 = 14/24 berada di antaranya. 2/5 dan 1/3 lebih kecil dari 1/2, sedangkan 4/5 lebih besar dari 3/4. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:23:08.39492+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:23:08.39492+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-18",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "4a946f17-9483-4b4e-bb6d-a59b56c90df6",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Sebuah persegi dibagi menjadi 16 bagian sama besar, dan 6 bagian di antaranya diarsir.\n\n[pertanyaan]\n\nBentuk manakah yang menyatakan bagian yang diarsir?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "37,5%",
+    "3/8",
+    "1/3",
+    "0,375",
+    "6/16",
+    "6/10"
+   ]
+  },
+  "correct_answer": [
+   "37,5%",
+   "3/8",
+   "0,375",
+   "6/16"
+  ],
+  "weight": 1,
+  "explanation": "6/16 = 3/8 (dibagi 2). 3/8 = 0,375 = 37,5%. Jadi keempatnya menyatakan bagian yang diarsir. 6/10 = 0,6 dan 1/3 ≈ 0,33 tidak sama. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:42:28.720946+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:42:28.720946+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-19",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "4f9e1fc8-ee30-4f3a-ae6d-56a0c5962d8b",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Sebuah persegi dibagi menjadi 12 bagian sama besar. Dari 12 bagian itu, 8 bagian diarsir.\n\n[pertanyaan]\n\nPecahan manakah yang menyatakan bagian yang diarsir?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "8/12",
+    "4/9",
+    "4/6",
+    "6/9",
+    "3/5",
+    "5/8"
+   ]
+  },
+  "correct_answer": [
+   "8/12",
+   "4/6",
+   "6/9"
+  ],
+  "weight": 1,
+  "explanation": "8/12 disederhanakan (dibagi 4) menjadi 2/3. 4/6 = 2/3 dan 6/9 = 2/3, sehingga ketiganya menyatakan bagian yang diarsir. 3/5, 4/9, dan 5/8 nilainya berbeda dari 2/3. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:42:28.720946+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:42:28.720946+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-19",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "a5b6c16d-dbd7-41cf-a619-cf44901361c3",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Dalam sebuah kotak ada 12 kue. Sebanyak 9 kue sudah terjual.\n\n[pertanyaan]\n\nPecahan manakah yang menyatakan bagian kue yang sudah terjual?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "4/3",
+    "3/4",
+    "12/9",
+    "9/3",
+    "9/12",
+    "6/8"
+   ]
+  },
+  "correct_answer": [
+   "9/12",
+   "3/4",
+   "6/8"
+  ],
+  "weight": 1,
+  "explanation": "9/12 = 3/4 = 6/8. Pecahan lain tidak sama dengan 9 dari 12. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T07:56:34.80532+00:00",
+  "stimulus_images": [],
+  "bloom_level": 5,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T08:29:59.170228+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-19",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "a24c2e90-fc30-4fd6-b83a-2efdae9bd8a8",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Dalam permainan kartu bilangan, Rio harus memilih semua kartu yang nilainya lebih besar dari 0,6.\n\n[pertanyaan]\n\nKartu manakah yang harus dipilih Rio?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "5/8",
+    "0,6",
+    "3/5",
+    "0,65",
+    "3/4",
+    "55%"
+   ]
+  },
+  "correct_answer": [
+   "5/8",
+   "0,65",
+   "3/4"
+  ],
+  "weight": 1,
+  "explanation": "0,6 = 3/5. Nilai kartu: 3/4 = 0,75; 55% = 0,55; 0,65; 5/8 = 0,625; 0,6; 3/5 = 0,6. Yang lebih besar dari 0,6 adalah 3/4, 0,65, dan 5/8. Kartu 55% lebih kecil, sedangkan 0,6 dan 3/5 sama dengan 0,6. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:39:15.532766+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:39:15.532766+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-20",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "e35c3629-bf8d-48ec-93ef-5fe503bd845b",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Pak Dodi membagi sebuah kebun. Bagian yang ditanami jagung adalah 3/4 dari seluruh kebun.\n\n[pertanyaan]\n\nBentuk manakah yang menyatakan bagian yang sama dengan 3/4?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "75%",
+    "0,7",
+    "0,75",
+    "6/8",
+    "34%",
+    "4/3"
+   ]
+  },
+  "correct_answer": [
+   "75%",
+   "0,75",
+   "6/8"
+  ],
+  "weight": 1,
+  "explanation": "3/4 = 0,75 = 75%. 6/8 juga sama dengan 3/4 (dibagi 2). 0,7 lebih kecil, 4/3 lebih dari satu, dan 34% jauh lebih kecil. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:39:15.532766+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:39:15.532766+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-20",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "01a3e853-5972-48ed-9602-9358b24a6373",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Bu Mina mencari bilangan yang dapat membagi 24 dan 36 tanpa sisa.\n\n[pertanyaan]\n\nBilangan manakah yang merupakan faktor persekutuan dari 24 dan 36?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "18",
+    "9",
+    "8",
+    "12",
+    "4",
+    "6"
+   ]
+  },
+  "correct_answer": [
+   "12",
+   "4",
+   "6"
+  ],
+  "weight": 1,
+  "explanation": "Faktor persekutuan 24 dan 36 adalah 1, 2, 3, 4, 6, dan 12. Maka 4, 6, dan 12 benar. 8 faktor 24 tetapi bukan faktor 36. 9 dan 18 faktor 36 tetapi bukan faktor 24. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:39:15.532766+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:39:15.532766+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-21",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "870917d3-32cc-4ca0-b479-799e08734e1c",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Dalam permainan kartu, Nina hanya boleh mengambil kartu bertuliskan bilangan prima.\n\n[pertanyaan]\n\nKartu manakah yang boleh diambil Nina?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "15",
+    "23",
+    "27",
+    "11",
+    "21",
+    "17"
+   ]
+  },
+  "correct_answer": [
+   "23",
+   "11",
+   "17"
+  ],
+  "weight": 1,
+  "explanation": "Bilangan prima hanya punya dua faktor, yaitu 1 dan bilangan itu sendiri. 11, 17, dan 23 prima. 15 = 3 x 5, 21 = 3 x 7, dan 27 = 3 x 9 bukan prima. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:39:15.532766+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:39:15.532766+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-21",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "291b148c-df49-4c09-8e4e-617a693bad10",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Sebuah program pemberi nomor antrean bekerja dengan langkah-langkah berikut.\n\nLangkah 1: Masukkan sebuah bilangan bulat.\nLangkah 2: Kalikan bilangan itu dengan 3.\nLangkah 3: Jika hasilnya lebih dari 20, kurangi hasil itu dengan 5. Jika tidak, tambahkan 4 pada hasil itu.\nLangkah 4: Tampilkan hasilnya.\n\n[pertanyaan]\n\nBilangan masukan manakah yang menghasilkan bilangan genap?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "8",
+    "9",
+    "5",
+    "11",
+    "2",
+    "10"
+   ]
+  },
+  "correct_answer": [
+   "9",
+   "11",
+   "2"
+  ],
+  "weight": 1,
+  "explanation": "Hasil tiap bilangan: 2 → 10, 5 → 19, 8 → 19, 9 → 22, 10 → 25, 11 → 28. Yang berhasil genap: 2, 9, 11. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T18:56:00.218644+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T18:56:00.218644+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-22",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "5dbd0c58-ea7b-443b-bd20-1b76054e0566",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Dalam permainan kartu hitung, Doni harus mengambil kartu yang hasil operasinya lebih dari 5.000.\n\n[pertanyaan]\n\nKartu manakah yang hasil operasinya lebih dari 5.000?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "1.250 x 4",
+    "600 x 8",
+    "3.200 + 2.150",
+    "2.600 + 2.500",
+    "9.000 - 3.750",
+    "7.200 : 3"
+   ]
+  },
+  "correct_answer": [
+   "3.200 + 2.150",
+   "2.600 + 2.500",
+   "9.000 - 3.750"
+  ],
+  "weight": 1,
+  "explanation": "Hitung tiap kartu: 3.200 + 2.150 = 5.350, 9.000 - 3.750 = 5.250, dan 2.600 + 2.500 = 5.100 lebih dari 5.000. 1.250 x 4 = 5.000 sama dengan 5.000, jadi tidak lebih. 600 x 8 = 4.800 dan 7.200 : 3 = 2.400 kurang dari 5.000. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:23:08.39492+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:23:08.39492+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-22",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "7d7c334e-d4f9-4c1d-9512-5155e603b695",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Pada lomba cepat tepat, peserta diminta menentukan hasil operasi hitung campuran dengan memperhatikan urutan pengerjaan: tanda kurung lebih dulu, lalu kali atau bagi, baru tambah atau kurang.\n\n[pertanyaan]\n\nPersamaan manakah yang benar?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "(6 + 4) x 5 = 50",
+    "18 - 6 : 3 = 4",
+    "6 + 4 x 5 = 26",
+    "3 x 8 - 4 = 20",
+    "24 : 4 + 2 = 4",
+    "100 - 25 x 2 = 50"
+   ]
+  },
+  "correct_answer": [
+   "(6 + 4) x 5 = 50",
+   "6 + 4 x 5 = 26",
+   "3 x 8 - 4 = 20",
+   "100 - 25 x 2 = 50"
+  ],
+  "weight": 1,
+  "explanation": "6 + 4 x 5 = 6 + 20 = 26 (benar). (6 + 4) x 5 = 50 (benar). 24 : 4 + 2 = 6 + 2 = 8, bukan 4 (salah). 18 - 6 : 3 = 18 - 2 = 16, bukan 4 (salah). 100 - 25 x 2 = 100 - 50 = 50 (benar). 3 x 8 - 4 = 24 - 4 = 20 (benar). [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:23:08.39492+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:23:08.39492+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-22",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "0d06de96-e15c-4f7e-9b4e-8a2af7748114",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Kelas 6 mengerjakan latihan operasi hitung pecahan dan bilangan asli. Hasil yang ditulis adalah sebagai berikut.\n\n[pertanyaan]\n\nPernyataan manakah yang benar?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "20 - 3/4 x 8 = 12",
+    "15 - 2/5 x 10 = 11",
+    "3/4 x 16 = 12",
+    "1/2 x 14 + 3 = 9",
+    "2/3 x 18 + 4 = 16"
+   ]
+  },
+  "correct_answer": [
+   "15 - 2/5 x 10 = 11",
+   "3/4 x 16 = 12",
+   "2/3 x 18 + 4 = 16"
+  ],
+  "weight": 1,
+  "explanation": "3/4 x 16 = 12; 2/3 x 18 + 4 = 12 + 4 = 16; 15 - 2/5 x 10 = 15 - 4 = 11. Namun 1/2 x 14 + 3 = 7 + 3 = 10, bukan 9, dan 20 - 3/4 x 8 = 20 - 6 = 14, bukan 12. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:42:28.720946+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:42:28.720946+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-23",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "458b7614-9064-4c4d-b5a9-6322148f03f4",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Dalam permainan kartu hitung, Tono harus memilih kartu yang hasilnya tepat 10. Kerjakan perkalian lebih dulu sebelum penjumlahan atau pengurangan.\n\n[pertanyaan]\n\nKartu manakah yang hasilnya 10?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "30 - 4/5 x 25",
+    "4 + 3/2 x 4",
+    "1/2 x 30 - 3",
+    "2/5 x 25",
+    "12 - 1/2 x 6",
+    "3/4 x 8 + 2"
+   ]
+  },
+  "correct_answer": [
+   "30 - 4/5 x 25",
+   "4 + 3/2 x 4",
+   "2/5 x 25"
+  ],
+  "weight": 1,
+  "explanation": "4 + (3/2 x 4) = 4 + 6 = 10. 2/5 x 25 = 10. 30 - (4/5 x 25) = 30 - 20 = 10. Kartu lain: 3/4 x 8 + 2 = 8, 12 - 1/2 x 6 = 9, 1/2 x 30 - 3 = 12. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:42:28.720946+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:42:28.720946+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-23",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "385353ec-9324-4fa7-986c-6f20a3305f9a",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Bu Guru menuliskan beberapa persamaan di papan tulis dengan huruf x sebagai bilangan yang dicari.\n\n[pertanyaan]\n\nPersamaan manakah yang jawabannya x = 9?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "x + 6 = 15",
+    "x - 3 = 6",
+    "2 x x + 1 = 20",
+    "4 x x = 36",
+    "x : 3 = 2"
+   ]
+  },
+  "correct_answer": [
+   "x + 6 = 15",
+   "x - 3 = 6",
+   "4 x x = 36"
+  ],
+  "weight": 1,
+  "explanation": "x + 6 = 15 memberi x = 9. 4 x x = 36 memberi x = 9. x - 3 = 6 memberi x = 9. 2 x x + 1 = 20 memberi x = 9,5, dan x : 3 = 2 memberi x = 6. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:42:28.720946+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:42:28.720946+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-24",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "4714c9b9-cc0a-448c-b186-7e388a86ccda",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Dina mempunyai sejumlah kelereng. Setelah diberi temannya 275 kelereng, jumlah kelerengnya menjadi 1.040.\n\n[pertanyaan]\n\nPersamaan manakah yang benar untuk mencari banyak kelereng Dina mula-mula (n)?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "n + 275 = 1.040",
+    "1.040 − n = 275",
+    "n × 275 = 1.040",
+    "1.040 + 275 = n",
+    "n − 275 = 1.040"
+   ]
+  },
+  "correct_answer": [
+   "n + 275 = 1.040",
+   "1.040 − n = 275"
+  ],
+  "weight": 1,
+  "explanation": "Kelereng mula-mula ditambah 275 sama dengan 1.040: n + 275 = 1.040. Bentuk ini sama maknanya dengan 1.040 − n = 275 (selisih keduanya 275). n = 765. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T07:56:34.80532+00:00",
+  "stimulus_images": [],
+  "bloom_level": 5,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T08:29:56.216067+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-24",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "92b63cba-a0d7-4326-86aa-ed77d68cd829",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Dalam permainan teka-teki, bilangan rahasia n adalah 18.\n\n[pertanyaan]\n\nPersamaan manakah yang benar jika n = 18?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "n : 3 = 5",
+    "2 x n = 36",
+    "n - 8 = 10",
+    "n + 12 = 30",
+    "n + 5 = 20"
+   ]
+  },
+  "correct_answer": [
+   "2 x n = 36",
+   "n - 8 = 10",
+   "n + 12 = 30"
+  ],
+  "weight": 1,
+  "explanation": "18 + 12 = 30, 2 x 18 = 36, dan 18 - 8 = 10 benar. 18 : 3 = 6 (bukan 5), dan 18 + 5 = 23 (bukan 20). [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:42:28.720946+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:42:28.720946+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-24",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "681ed991-c8ac-4de4-8adb-1a5db4e3616a",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Bu Lina menulis lima hitungan di papan. Murid diminta mencari hitungan yang hasilnya 25.\n\n[pertanyaan]\n\nHitungan manakah yang hasilnya 25?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "10² : 5",
+    "3² + 4²",
+    "√625",
+    "√100 + 10",
+    "5³ : 5"
+   ]
+  },
+  "correct_answer": [
+   "3² + 4²",
+   "√625",
+   "5³ : 5"
+  ],
+  "weight": 1,
+  "explanation": "Hitung satu per satu.\n10² : 5 = 100 : 5 = 20.\n3² + 4² = 9 + 16 = 25.\n√625 = 25 karena 25 × 25 = 625.\n√100 + 10 = 10 + 10 = 20.\n5³ : 5 = 125 : 5 = 25. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-25T15:32:14.697766+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-25T15:32:14.697766+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-25",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "99d66852-eeac-4d32-8c46-8f78a44f5ba8",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Dalam permainan kartu, Eka harus memilih kartu yang bilangannya merupakan kuadrat dari suatu bilangan bulat.\n\n[pertanyaan]\n\nKartu manakah yang harus dipilih Eka?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "121",
+    "81",
+    "64",
+    "36",
+    "48",
+    "90"
+   ]
+  },
+  "correct_answer": [
+   "121",
+   "81",
+   "64",
+   "36"
+  ],
+  "weight": 1,
+  "explanation": "36 = 6 x 6, 64 = 8 x 8, 81 = 9 x 9, dan 121 = 11 x 11. 48 dan 90 tidak dapat ditulis sebagai bilangan bulat dikali dirinya sendiri. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:39:15.532766+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:39:15.532766+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-25",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "e29dbd1d-75df-4492-99b9-275956881ac8",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Dina mengerjakan latihan bilangan berpangkat dan menuliskan beberapa hasil.\n\n[pertanyaan]\n\nPernyataan manakah yang benar?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "10 pangkat dua sama dengan 100.",
+    "2 pangkat tiga sama dengan 8.",
+    "4 pangkat tiga sama dengan 64.",
+    "3 pangkat dua sama dengan 6.",
+    "5 pangkat dua sama dengan 10."
+   ]
+  },
+  "correct_answer": [
+   "10 pangkat dua sama dengan 100.",
+   "2 pangkat tiga sama dengan 8.",
+   "4 pangkat tiga sama dengan 64."
+  ],
+  "weight": 1,
+  "explanation": "2 x 2 x 2 = 8 (benar), 10 x 10 = 100 (benar), 4 x 4 x 4 = 64 (benar). 3 pangkat dua = 9, bukan 6, dan 5 pangkat dua = 25, bukan 10. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:39:15.532766+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:39:15.532766+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-25",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "973686b6-8a3b-4ea9-8efe-045460028783",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Dimas mempunyai kawat sepanjang 24 cm. Seluruh kawat dibentuk menjadi satu bangun datar tanpa sisa.\n\n[pertanyaan]\n\nBangun manakah yang dapat dibuat Dimas?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Persegi dengan sisi 6 cm",
+    "Persegi panjang 6 cm × 4 cm",
+    "Persegi panjang 8 cm × 4 cm",
+    "Segitiga sama sisi dengan sisi 8 cm",
+    "Persegi dengan sisi 4 cm"
+   ]
+  },
+  "correct_answer": [
+   "Persegi dengan sisi 6 cm",
+   "Persegi panjang 8 cm × 4 cm",
+   "Segitiga sama sisi dengan sisi 8 cm"
+  ],
+  "weight": 1,
+  "explanation": "Panjang kawat sama dengan keliling bangun, jadi kelilingnya harus 24 cm.\nPersegi sisi 6 cm: 4 × 6 = 24 cm.\nPersegi panjang 6 cm × 4 cm: 2 × (6 + 4) = 20 cm. Yang 24 adalah luasnya, bukan kelilingnya.\nPersegi panjang 8 cm × 4 cm: 2 × (8 + 4) = 24 cm.\nSegitiga sama sisi 8 cm: 3 × 8 = 24 cm.\nPersegi sisi 4 cm: 4 × 4 = 16 cm. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-25T15:32:14.697766+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-25T15:32:14.697766+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-26",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "d77d4ff9-e8c7-46ec-9aa0-ba1e8b77004a",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Seorang pengrajin membuat enam potongan kain dengan bentuk berbeda dan ingin memilih potongan yang luasnya tepat 48 cm².\n\n[pertanyaan]\n\nPotongan kain manakah yang luasnya 48 cm²?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Segitiga dengan alas 10 cm dan tinggi 12 cm",
+    "Segitiga dengan alas 16 cm dan tinggi 6 cm",
+    "Persegi dengan sisi 7 cm",
+    "Trapesium dengan sisi sejajar 6 cm dan 10 cm serta tinggi 5 cm",
+    "Persegi panjang dengan panjang 12 cm dan lebar 4 cm",
+    "Jajargenjang dengan alas 8 cm dan tinggi 6 cm"
+   ]
+  },
+  "correct_answer": [
+   "Segitiga dengan alas 16 cm dan tinggi 6 cm",
+   "Persegi panjang dengan panjang 12 cm dan lebar 4 cm",
+   "Jajargenjang dengan alas 8 cm dan tinggi 6 cm"
+  ],
+  "weight": 1,
+  "explanation": "Persegi panjang 12 x 4 = 48 cm². Segitiga (16 x 6) : 2 = 48 cm². Jajargenjang 8 x 6 = 48 cm². Persegi 7 x 7 = 49 cm², trapesium ((6 + 10) x 5) : 2 = 40 cm², dan segitiga (10 x 12) : 2 = 60 cm². [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:23:08.39492+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:23:08.39492+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-26",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "0523fd57-0207-4a41-abad-202490d36f1b",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Sebuah jajargenjang dari kertas karton akan dibuat dengan luas 84 cm2.\n\n[pertanyaan]\n\nUkuran alas dan tinggi manakah yang menghasilkan luas 84 cm2?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "alas 21 cm, tinggi 4 cm",
+    "alas 14 cm, tinggi 6 cm",
+    "alas 10 cm, tinggi 8 cm",
+    "alas 12 cm, tinggi 7 cm",
+    "alas 7 cm, tinggi 13 cm",
+    "alas 8 cm, tinggi 9 cm"
+   ]
+  },
+  "correct_answer": [
+   "alas 21 cm, tinggi 4 cm",
+   "alas 14 cm, tinggi 6 cm",
+   "alas 12 cm, tinggi 7 cm"
+  ],
+  "weight": 1,
+  "explanation": "Luas jajargenjang = alas x tinggi. 12 x 7 = 84, 14 x 6 = 84, dan 21 x 4 = 84. 10 x 8 = 80, 8 x 9 = 72, dan 7 x 13 = 91. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:39:15.532766+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:39:15.532766+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-27",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "a019d7a7-6be1-41d7-89b3-f690a5d259ce",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Sebuah petak sawah berbentuk persegi panjang memiliki luas 48 m2.\n\n[pertanyaan]\n\nPasangan panjang dan lebar manakah yang mungkin untuk petak itu?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "2 m x 25 m",
+    "3 m x 16 m",
+    "6 m x 8 m",
+    "5 m x 10 m",
+    "4 m x 12 m",
+    "7 m x 7 m"
+   ]
+  },
+  "correct_answer": [
+   "3 m x 16 m",
+   "6 m x 8 m",
+   "4 m x 12 m"
+  ],
+  "weight": 1,
+  "explanation": "Luas = panjang x lebar. 6 x 8 = 48, 4 x 12 = 48, dan 3 x 16 = 48. 5 x 10 = 50, 7 x 7 = 49, dan 2 x 25 = 50 tidak sama dengan 48. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:39:15.532766+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:39:15.532766+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-27",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "260bc08b-c3ba-4610-9ab7-db7a65539932",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Sebuah bak berbentuk balok harus memiliki volume 120 cm3.\n\n[pertanyaan]\n\nUkuran (panjang x lebar x tinggi) manakah yang menghasilkan volume 120 cm3?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "12 cm x 10 cm x 1 cm",
+    "8 cm x 5 cm x 4 cm",
+    "5 cm x 5 cm x 5 cm",
+    "6 cm x 5 cm x 4 cm",
+    "10 cm x 4 cm x 3 cm",
+    "6 cm x 6 cm x 4 cm"
+   ]
+  },
+  "correct_answer": [
+   "12 cm x 10 cm x 1 cm",
+   "6 cm x 5 cm x 4 cm",
+   "10 cm x 4 cm x 3 cm"
+  ],
+  "weight": 1,
+  "explanation": "Volume balok = panjang x lebar x tinggi. 6 x 5 x 4 = 120, 10 x 4 x 3 = 120, dan 12 x 10 x 1 = 120. Ukuran lain menghasilkan 160, 144, dan 125. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:42:28.720946+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:42:28.720946+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-28",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "47ecbdfe-34c0-46bc-a7c0-e1e0d22c1e7a",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Rina ingin membuat kotak tertutup dari karton. Luas seluruh permukaan kotak itu harus tepat 96 cm².\n\n[pertanyaan]\n\nKotak manakah yang luas permukaannya 96 cm²?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Balok 8 cm × 4 cm × 3 cm",
+    "Kubus dengan rusuk 4 cm",
+    "Balok 6 cm × 6 cm × 1 cm",
+    "Balok 6 cm × 4 cm × 4 cm",
+    "Balok 11 cm × 2 cm × 2 cm"
+   ]
+  },
+  "correct_answer": [
+   "Kubus dengan rusuk 4 cm",
+   "Balok 6 cm × 6 cm × 1 cm",
+   "Balok 11 cm × 2 cm × 2 cm"
+  ],
+  "weight": 1,
+  "explanation": "Luas permukaan balok = 2 × (p × l + p × t + l × t).\nBalok 8 × 4 × 3: 2 × (32 + 24 + 12) = 136 cm². Yang 96 adalah volumenya.\nKubus rusuk 4 cm: 6 × 4 × 4 = 96 cm².\nBalok 6 × 6 × 1: 2 × (36 + 6 + 6) = 96 cm².\nBalok 6 × 4 × 4: 2 × (24 + 24 + 16) = 128 cm². Yang 96 adalah volumenya.\nBalok 11 × 2 × 2: 2 × (22 + 22 + 4) = 96 cm². [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-25T15:32:14.697766+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-25T15:32:14.697766+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-28",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "caaedaea-c594-4003-8246-080a48550505",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Sebuah wadah berbentuk balok harus muat tepat 72 kubus satuan berusuk 1 cm (volume 72 cm3).\n\n[pertanyaan]\n\nUkuran wadah manakah yang tepat?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "6 cm x 4 cm x 3 cm",
+    "6 cm x 6 cm x 3 cm",
+    "8 cm x 4 cm x 3 cm",
+    "9 cm x 8 cm x 1 cm",
+    "5 cm x 5 cm x 3 cm",
+    "12 cm x 3 cm x 2 cm"
+   ]
+  },
+  "correct_answer": [
+   "6 cm x 4 cm x 3 cm",
+   "9 cm x 8 cm x 1 cm",
+   "12 cm x 3 cm x 2 cm"
+  ],
+  "weight": 1,
+  "explanation": "Volume = panjang x lebar x tinggi = 72. 6 x 4 x 3 = 72, 9 x 8 x 1 = 72, dan 12 x 3 x 2 = 72. Ukuran lain menghasilkan 108, 96, dan 75. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:42:28.720946+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:42:28.720946+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-28",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "043d97f9-1534-4d03-baec-a75d270b31ec",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Bu Wati menunjukkan berbagai sudut pada model bangun kepada murid kelas 6.\n\n[pertanyaan]\n\nPernyataan manakah yang benar?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Sudut 90° adalah sudut siku-siku.",
+    "Sudut 120° adalah sudut lancip.",
+    "Sudut 45° adalah sudut lancip.",
+    "Sudut 180° adalah sudut siku-siku.",
+    "Sudut 100° adalah sudut tumpul."
+   ]
+  },
+  "correct_answer": [
+   "Sudut 90° adalah sudut siku-siku.",
+   "Sudut 45° adalah sudut lancip.",
+   "Sudut 100° adalah sudut tumpul."
+  ],
+  "weight": 1,
+  "explanation": "Sudut kurang dari 90° adalah lancip, tepat 90° siku-siku, antara 90° dan 180° tumpul. Jadi 45° lancip, 90° siku-siku, dan 100° tumpul benar. 120° tumpul (bukan lancip) dan 180° adalah sudut lurus (bukan siku-siku). [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:39:15.532766+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:39:15.532766+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-29",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "78cfd985-a87d-4054-ba19-f286a296658f",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Ani mengamati jam dinding. Pada jam tepat tertentu kedua jarum membentuk sudut siku-siku (90 derajat). Jarak antarangka pada jam adalah 30 derajat.\n\n[pertanyaan]\n\nPukul berapakah kedua jarum membentuk sudut siku-siku?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "03.00",
+    "02.00",
+    "06.00",
+    "09.00",
+    "04.00"
+   ]
+  },
+  "correct_answer": [
+   "03.00",
+   "09.00"
+  ],
+  "weight": 1,
+  "explanation": "Sudut 90° berarti jarak 3 angka. Pukul 03.00 dan 09.00 memberi jarak 3 angka (pukul 09.00: dari angka 9 ke angka 12 juga 3 angka). Pukul 02.00 = 60°, 04.00 = 120°, dan 06.00 = 180°. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:39:15.532766+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:39:15.532766+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-29",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "8c855351-ce9a-42be-b6ff-a7adcc7a1b0a",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Jarum pendek dan jarum panjang sebuah jam dinding dapat membentuk sudut siku-siku (90°) pada pukul-pukul tertentu.\n\n[pertanyaan]\n\nPukul berapakah yang jarum jamnya membentuk sudut siku-siku?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "03.00",
+    "06.00",
+    "12.00",
+    "04.00",
+    "09.00"
+   ]
+  },
+  "correct_answer": [
+   "03.00",
+   "09.00"
+  ],
+  "weight": 1,
+  "explanation": "Pukul 03.00 dan 09.00 jarumnya membentuk 90°. Pukul 06.00 membentuk 180°, 12.00 membentuk 0°, dan 04.00 membentuk 120°. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T07:56:34.80532+00:00",
+  "stimulus_images": [],
+  "bloom_level": 5,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T08:29:58.543536+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-29",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "b68718bf-70d3-44b3-afe6-38e5925f5e2f",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Setiap pilihan berikut menyebutkan besar dua sudut sebuah segitiga.\n\n[pertanyaan]\n\nSegitiga manakah yang sudut ketiganya tumpul?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "50° dan 45°",
+    "30° dan 40°",
+    "25° dan 60°",
+    "45° dan 45°",
+    "20° dan 15°"
+   ]
+  },
+  "correct_answer": [
+   "30° dan 40°",
+   "25° dan 60°",
+   "20° dan 15°"
+  ],
+  "weight": 1,
+  "explanation": "Sudut tumpul lebih dari 90° dan kurang dari 180°. Sudut ketiga = 180° dikurangi dua sudut yang diketahui.\n50° dan 45°: 85°, lancip.\n30° dan 40°: 110°, tumpul.\n25° dan 60°: 95°, tumpul.\n45° dan 45°: 90°, siku-siku.\n20° dan 15°: 145°, tumpul. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-25T15:32:14.697766+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-25T15:32:14.697766+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-29",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "6e4ed911-c2c5-40aa-a479-ba34099b4860",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Beberapa kegiatan di sekolah memiliki waktu mulai dan lama berlangsung yang berbeda.\n\n[pertanyaan]\n\nKegiatan manakah yang selesai tepat pukul 10.20?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Mulai 08.00, berlangsung 2 jam 20 menit",
+    "Mulai 07.50, berlangsung 2 jam 30 menit",
+    "Mulai 09.40, berlangsung 50 menit",
+    "Mulai 09.10, berlangsung 1 jam 10 menit",
+    "Mulai 08.30, berlangsung 2 jam"
+   ]
+  },
+  "correct_answer": [
+   "Mulai 08.00, berlangsung 2 jam 20 menit",
+   "Mulai 07.50, berlangsung 2 jam 30 menit",
+   "Mulai 09.10, berlangsung 1 jam 10 menit"
+  ],
+  "weight": 1,
+  "explanation": "08.00 + 2 jam 20 menit = 10.20. 09.10 + 1 jam 10 menit = 10.20. 09.40 + 50 menit = 10.30, bukan 10.20. 07.50 + 2 jam 30 menit = 10.20. 08.30 + 2 jam = 10.30, bukan 10.20. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:42:28.720946+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:42:28.720946+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-30",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "edaca0ac-4c1a-431d-bba9-307f384a77bb",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Sebuah sekolah mengadakan beberapa kegiatan. Kegiatan yang berlangsung selama 1 jam 30 menit (90 menit) akan mendapat nilai tambahan.\n\n[pertanyaan]\n\nKegiatan dengan waktu berikut manakah yang berlangsung selama 90 menit?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "10.15 - 11.45",
+    "16.20 - 17.40",
+    "07.00 - 08.30",
+    "09.00 - 11.00",
+    "13.30 - 15.00",
+    "14.15 - 15.30"
+   ]
+  },
+  "correct_answer": [
+   "10.15 - 11.45",
+   "07.00 - 08.30",
+   "13.30 - 15.00"
+  ],
+  "weight": 1,
+  "explanation": "07.00 - 08.30 = 1 jam 30 menit; 10.15 - 11.45 = 1 jam 30 menit; 13.30 - 15.00 = 1 jam 30 menit. Lainnya: 09.00 - 11.00 = 120 menit, 14.15 - 15.30 = 75 menit, 16.20 - 17.40 = 80 menit. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:42:28.720946+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:42:28.720946+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-30",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "4915efee-307b-4db2-a61d-7a6dda21f9ce",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Sebanyak 40 siswa masing-masing memilih satu kegiatan: pramuka 14 siswa, futsal 10 siswa, tari 6 siswa, dan paduan suara 10 siswa.\n\n[pertanyaan]\n\nPernyataan manakah yang benar?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Seperempat dari seluruh siswa memilih futsal.",
+    "Lebih dari setengah siswa memilih pramuka.",
+    "Peminat futsal sama banyak dengan peminat paduan suara.",
+    "Selisih peminat pramuka dan tari adalah 6 siswa.",
+    "Pramuka paling banyak dipilih."
+   ]
+  },
+  "correct_answer": [
+   "Seperempat dari seluruh siswa memilih futsal.",
+   "Peminat futsal sama banyak dengan peminat paduan suara.",
+   "Pramuka paling banyak dipilih."
+  ],
+  "weight": 1,
+  "explanation": "Seperempat dari 40 adalah 40 : 4 = 10, sama dengan peminat futsal: benar.\nSetengah dari 40 adalah 20, sedangkan peminat pramuka hanya 14: salah.\nFutsal dan paduan suara sama-sama 10 siswa: benar.\nSelisih pramuka dan tari = 14 − 6 = 8 siswa, bukan 6: salah.\n14 adalah bilangan terbesar, jadi pramuka paling banyak dipilih: benar. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-25T15:32:14.697766+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-25T15:32:14.697766+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-31",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "83e4fb9b-b87c-4655-9e49-f837d341f80a",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Hasil survei buah kesukaan 60 siswa ditampilkan dalam tabel: Apel 12 siswa, Jeruk 9 siswa, Mangga 15 siswa, Pisang 6 siswa, dan Anggur 18 siswa.\n\n[pertanyaan]\n\nPernyataan manakah yang benar?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Banyak siswa yang menyukai mangga dan pisang bersama adalah 21 siswa.",
+    "Siswa yang menyukai jeruk lebih banyak daripada yang menyukai mangga.",
+    "Buah yang paling disukai adalah anggur.",
+    "Siswa yang menyukai apel dua kali lebih banyak daripada yang menyukai pisang.",
+    "Seperempat dari seluruh siswa menyukai mangga."
+   ]
+  },
+  "correct_answer": [
+   "Banyak siswa yang menyukai mangga dan pisang bersama adalah 21 siswa.",
+   "Buah yang paling disukai adalah anggur.",
+   "Siswa yang menyukai apel dua kali lebih banyak daripada yang menyukai pisang.",
+   "Seperempat dari seluruh siswa menyukai mangga."
+  ],
+  "weight": 1,
+  "explanation": "Anggur 18 adalah yang terbanyak (benar). Mangga + pisang = 15 + 6 = 21 (benar). Apel 12 = 2 x pisang 6 (benar). Mangga 15 = 1/4 dari 60 (benar). Jeruk 9 lebih sedikit dari mangga 15, sehingga pernyataan jeruk salah. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:44:33.840404+00:00",
+  "stimulus_images": [],
+  "bloom_level": 3,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:44:33.840404+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-31",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "9e78650e-2fc7-4a8a-959e-1a0809e4a9d7",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Sebuah diagram lingkaran menunjukkan olahraga kesukaan 200 siswa: sepak bola 40%, basket 25%, renang 20%, dan voli 15%.\n\n[pertanyaan]\n\nPernyataan manakah yang benar tentang banyak siswa?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Sepak bola: 80 siswa",
+    "Voli: 30 siswa",
+    "Voli: 40 siswa",
+    "Renang: 50 siswa",
+    "Basket: 50 siswa"
+   ]
+  },
+  "correct_answer": [
+   "Sepak bola: 80 siswa",
+   "Voli: 30 siswa",
+   "Basket: 50 siswa"
+  ],
+  "weight": 1,
+  "explanation": "40% x 200 = 80 siswa sepak bola, 25% x 200 = 50 siswa basket, dan 15% x 200 = 30 siswa voli. Renang 20% x 200 = 40 siswa (bukan 50), dan voli 30 siswa (bukan 40). [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T17:44:33.840404+00:00",
+  "stimulus_images": [],
+  "bloom_level": 4,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T17:44:33.840404+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-31",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "e3ecfff5-4b6d-4f52-863a-dcd4acbb4be8",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "mcq_multi",
+  "prompt": "Tabel berikut menunjukkan banyak buku yang dipinjam siswa kelas 6 dalam empat bulan.\n\nBulan | Fiksi | Nonfiksi\nAgustus | 40 | 25\nSeptember | 35 | 30\nOktober | 50 | 45\nNovember | 45 | 20\n\n[pertanyaan]\n\nPernyataan manakah yang benar berdasarkan tabel?\nPilih semua jawaban benar! Jawaban benar lebih dari satu.",
+  "options": {
+   "choices": [
+    "Buku fiksi paling banyak dipinjam pada bulan Oktober.",
+    "Jumlah peminjaman nonfiksi selalu lebih banyak daripada fiksi.",
+    "Jumlah buku fiksi dan nonfiksi yang dipinjam pada bulan September adalah 65.",
+    "Peminjaman buku nonfiksi paling sedikit terjadi pada bulan November.",
+    "Pada bulan Agustus, buku fiksi yang dipinjam kurang dari buku nonfiksi."
+   ]
+  },
+  "correct_answer": [
+   "Buku fiksi paling banyak dipinjam pada bulan Oktober.",
+   "Jumlah buku fiksi dan nonfiksi yang dipinjam pada bulan September adalah 65.",
+   "Peminjaman buku nonfiksi paling sedikit terjadi pada bulan November."
+  ],
+  "weight": 1,
+  "explanation": "Fiksi tertinggi 50 (Oktober). September: 35 + 30 = 65. Nonfiksi terendah 20 (November). Nonfiksi tidak selalu lebih banyak (mis. Agustus 25 < 40), dan di Agustus fiksi 40 lebih dari nonfiksi 25. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T07:56:34.80532+00:00",
+  "stimulus_images": [],
+  "bloom_level": 5,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T08:29:58.789971+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-31",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ },
+ {
+  "id": "65b36852-41df-4d3a-8a8f-2e5a22a917dc",
+  "created_by": "28341341-d9d2-403c-9c1a-808bdff889e8",
+  "type": "statement_grid",
+  "prompt": "Bu Guru menuliskan beberapa bentuk pangkat dan akar di papan tulis.\n\n[pertanyaan]\n\nTentukan benar atau salah setiap pernyataan berikut.",
+  "options": {
+   "statements": [
+    "∛64 = 8",
+    "√81 = 9",
+    "7² = 49",
+    "3³ = 9"
+   ],
+   "answer_labels": [
+    "Benar",
+    "Salah"
+   ]
+  },
+  "correct_answer": {
+   "answers": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "grading_mode": "proportional"
+  },
+  "weight": 1,
+  "explanation": "7² = 49 benar. 3³ = 27, bukan 9. √81 = 9 benar. ∛64 = 4 karena 4³ = 64, bukan 8. [Sumber soal: Tim penyusun soal Tera; format TKA; kunci dihitung dengan program.]",
+  "created_at": "2026-12-23T07:56:34.80532+00:00",
+  "stimulus_images": [],
+  "bloom_level": 5,
+  "template": null,
+  "is_public": false,
+  "updated_at": "2026-12-23T08:29:58.908005+00:00",
+  "status_verifikasi": "aktif",
+  "penjelasan_per_opsi": null,
+  "pola_solo": null,
+  "elemen_proses": [
+   "penalaran"
+  ],
+  "tag_konteks_pisa": null,
+  "label_kategori": null,
+  "sumber_pembuatan": "ai_generated_verified",
+  "item_paralel_dari_id": null,
+  "peruntukan": "latihan",
+  "topik_id": "AC-25",
+  "paket_kunci": null,
+  "kompetensi": null,
+  "sumber_soal": "Disusun Tim Tera · format TKA",
+  "kunci_ditinjau": true
+ }
+]

@@ -3,6 +3,11 @@
 Butir yang boleh dipilih untuk anak: `status_verifikasi = aktif`, `kunci_ditinjau = true`, peruntukan latihan/probe,
 tipe mcq_single / true_false / mcq_multi / statement_grid (aturan `muatBank` di `lib/persiapan-tka/data.ts`).
 
+## Aturan bentuk soal "format TKA" (31 Des 2026)
+Ikuti Simulasi resmi jenjangnya. **SD:** pilihan ganda 4 pilihan; pilihan ganda kompleks **3 pilihan, 2 benar**; benar/salah **3 pernyataan**.
+SMP dan SMA berbeda (pilihan ganda kompleks 4 sampai 5 pilihan), jadi periksa paket Simulasi jenjang itu dulu.
+Soal lama yang menyimpang sudah disamakan: `docs/materi-tera/soal/pangkas_pg_kompleks.mjs` (salinan asli di berkas JSON di sebelahnya).
+
 **Total 802 butir** untuk 19 topik (AC-13..AC-31), rata-rata 42 per topik (39 sampai 48).
 
 | Sumber | Butir |
