@@ -266,7 +266,7 @@ export default function HalamanDepan() {
               <li><a href="#cara">Cara kerja</a></li>
               {berbayar && <li><a href="#biaya">Biaya</a></li>}
               <li><a href="#tanya">Tanya jawab</a></li>
-              <li><Link href="/contoh-soal">Contoh soal</Link></li>
+              <li><Link href="/contoh-soal">Contoh soal TKA</Link></li>
             </ul>
           </nav>
           <nav className="kaki-kol" aria-label="Bagian dari Tera">

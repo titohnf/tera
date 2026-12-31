@@ -23,8 +23,8 @@ const nextConfig: NextConfig = {
   async headers() {
     const noindex = [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }]
     return [
-      { source: '/:path((?!(?:coba|contoh-soal|privasi|syarat)$).+)', headers: noindex },
-      ...['/', '/coba', '/contoh-soal', '/privasi', '/syarat'].map((source) => ({ source, missing: [{ type: 'host' as const, value: 'tka\\.bimbeltera\\.com' }], headers: noindex })),
+      { source: '/:path((?!(?:coba|contoh-soal|contoh-soal/[^/]+|privasi|syarat)$).+)', headers: noindex },
+      ...['/', '/coba', '/contoh-soal', '/contoh-soal/:topik', '/privasi', '/syarat'].map((source) => ({ source, missing: [{ type: 'host' as const, value: 'tka\\.bimbeltera\\.com' }], headers: noindex })),
       {
         source: '/:path*',
         headers: [
@@ -63,6 +63,8 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Halaman contoh soal hanya milik SiapTKA; halamannya statis, jadi alamatnya dijaga di sini.
+      ...['app', 'sora'].map((a) => ({ source: '/contoh-soal/:sisa*', has: [{ type: 'host' as const, value: `${a}\\.bimbeltera\\.com` }], destination: 'https://tka.bimbeltera.com/contoh-soal/:sisa*', permanent: true })),
       // Tautan try out lama yang beredar di alamat Sora ("sora.bimbeltera.com/q/<kode>"): alamat itu
       // kini dilayani Tera, dan Sora tinggal di bawah /tryout (lihat rewrites di atas).
       { source: '/q/:path*', destination: '/tryout/q/:path*', permanent: false },

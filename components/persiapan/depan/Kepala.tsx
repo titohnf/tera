@@ -6,13 +6,16 @@ import { useState } from 'react'
 import { NAMA_PRODUK, PEMILIK_PRODUK } from '@/lib/persiapan-tka/merek'
 
 /** Bilah atas halaman depan: tautan berjajar di laptop, menu lipat di HP. */
-export default function Kepala({ biaya }: { biaya: boolean }) {
+export default function Kepala({ biaya, luar }: { biaya: boolean; luar?: boolean }) {
   const [buka, setBuka] = useState(false)
+  // Di luar halaman depan, tautan bagian harus kembali dulu ke sana.
+  const dasar = luar ? '/' : ''
   const kait = (
     <>
-      <a className="j-kait" href="#cara">Cara kerja</a>
-      {biaya && <a className="j-kait" href="#biaya">Biaya</a>}
-      <a className="j-kait" href="#tanya">Tanya jawab</a>
+      <a className="j-kait" href={`${dasar}#cara`}>Cara kerja</a>
+      {biaya && <a className="j-kait" href={`${dasar}#biaya`}>Biaya</a>}
+      <a className="j-kait" href={`${dasar}#tanya`}>Tanya jawab</a>
+      <Link className="j-kait" href="/contoh-soal" aria-current={luar ? 'page' : undefined}>Contoh Soal</Link>
       <Link className="tebing j-ajak" href="/login">Masuk</Link>
     </>
   )
