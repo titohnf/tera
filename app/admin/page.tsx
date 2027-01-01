@@ -1,3 +1,4 @@
+import { hitungSiswa, type BarisAnggota } from '@/lib/hitung-siswa'
 import { wajibAdmin } from '@/lib/wajib-admin'
 import { createAdminClient } from '@/lib/supabase/server-admin'
 import { fetchCriticalEvaluationData } from '@/lib/supabase/studentCriticalQueries'
@@ -183,8 +184,7 @@ async function RingkasanDashboard({ searchParams }: DashboardProps) {
     { count: newStudentsLastMonth },
     { count: newStudentsPrevMonth },
     { data: periodSessions },
-    { count: activeEnrollments },
-    { count: totalEverEnrolled },
+    { data: anggota },
     { data: invoicesPaidPeriod },
     { data: invoicesPendingRaw },
     { data: invoicesBerjalan },
@@ -194,9 +194,7 @@ async function RingkasanDashboard({ searchParams }: DashboardProps) {
     { count: endedClassCount },
     { count: draftInvoiceCount },
     { data: billingRates },
-    { data: allActiveStudents },
     { data: invoicesInPeriod },
-    { data: inactiveEnrollments },
     { data: earliestStudent },
     { data: recentSessions },
     { data: allStudentsForChart },
@@ -217,8 +215,7 @@ async function RingkasanDashboard({ searchParams }: DashboardProps) {
     admin.from('profiles').select('*', { count: 'exact', head: true }).eq('role', 'student').gte('created_at', firstOfLastMonth).lt('created_at', firstOfThisMonth),
     admin.from('profiles').select('*', { count: 'exact', head: true }).eq('role', 'student').gte('created_at', firstOfPrevPrevMonth).lt('created_at', firstOfLastMonth),
     admin.from('sessions').select('id, duration_minutes').eq('status', 'completed').gte('scheduled_at', fromISO).lte('scheduled_at', toISO),
-    admin.from('class_students').select('*', { count: 'exact', head: true }).eq('is_active', true),
-    admin.from('class_students').select('*', { count: 'exact', head: true }),
+    admin.from('class_students').select('student_id, is_active, classes(is_active)') as unknown as Promise<{ data: BarisAnggota[] | null }>,
     admin.from('invoices').select('total_due').eq('status', 'paid').gte('issued_at', fromISO).lte('issued_at', toISO),
     admin.from('invoices').select(`${OUTSTANDING_SELECT}, student_id`).neq('status', 'paid') as unknown as Promise<{ data: (InvoiceWithPayments & { student_id: string })[] | null }>,
     // Yang sudah terbit dan belum lunas saja (draft dan dibatalkan bukan tagihan),
@@ -230,9 +227,7 @@ async function RingkasanDashboard({ searchParams }: DashboardProps) {
     admin.from('classes').select('*', { count: 'exact', head: true }).eq('is_active', false),
     admin.from('invoices').select('*', { count: 'exact', head: true }).eq('status', 'draft').lt('created_at', threeDaysAgo),
     admin.from('billing_rates').select('amount'),
-    admin.from('class_students').select('student_id').eq('is_active', true),
     admin.from('invoices').select('student_id').gte('issued_at', fromISO).lte('issued_at', toISO).neq('status', 'draft'),
-    admin.from('class_students').select('student_id').eq('is_active', false),
     admin.from('profiles').select('created_at').eq('role', 'student').order('created_at', { ascending: true }).limit(1),
     admin.from('sessions')
       .select('id, scheduled_at, topic, status, classes(name), profiles!tutor_id(full_name)')
@@ -286,6 +281,9 @@ async function RingkasanDashboard({ searchParams }: DashboardProps) {
   const netProfit = revenuePaid - payrollPeriod - operationalPeriod
   const invoicesPending = invoicesPendingRaw ?? []
   const revenuePending = outstandingAmount(invoicesPending)
+  const siswa = hitungSiswa(anggota ?? [])
+  const activeEnrollments = siswa.aktif.size
+  const totalEverEnrolled = siswa.pernah.size
   const revenuePerSiswa = (activeEnrollments ?? 0) > 0 ? Math.round(revenuePaid / (activeEnrollments ?? 1)) : 0
   const churned = (totalEverEnrolled ?? 0) - (activeEnrollments ?? 0)
   const churnRate = (totalEverEnrolled ?? 0) > 0 ? Math.round((churned / (totalEverEnrolled ?? 1)) * 100) : 0
@@ -321,12 +319,12 @@ async function RingkasanDashboard({ searchParams }: DashboardProps) {
     0,
   )
 
-  const activeStudentSet = new Set((allActiveStudents ?? []).map(s => s.student_id))
+  const activeStudentSet = siswa.aktif
   const studentsInSessionSet = new Set(attendances.map(a => a.student_id))
   const studentsWithoutSession = [...activeStudentSet].filter(id => !studentsInSessionSet.has(id)).length
   const invoicedStudentSet = new Set((invoicesInPeriod ?? []).map(i => i.student_id))
   const studentsWithoutInvoice = [...activeStudentSet].filter(id => !invoicedStudentSet.has(id)).length
-  const inactiveStudentSet = new Set((inactiveEnrollments ?? []).map(s => s.student_id))
+  const inactiveStudentSet = siswa.berhenti
   const inactiveUnpaid = (allUnpaidInvoices ?? []).filter(i => inactiveStudentSet.has(i.student_id))
   const inactiveStudentOutstanding = outstandingAmount(inactiveUnpaid)
   const inactiveStudentsWithBalance = new Set(inactiveUnpaid.map(i => i.student_id)).size

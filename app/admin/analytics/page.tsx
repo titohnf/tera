@@ -1,3 +1,4 @@
+import { hitungSiswa, type BarisAnggota } from '@/lib/hitung-siswa'
 import { wajibAdmin } from '@/lib/wajib-admin'
 import { semuaHalaman } from '@/lib/curriculum-topics-semua'
 import { createAdminClient } from '@/lib/supabase/server-admin'
@@ -71,8 +72,7 @@ export default async function AnalyticsPage() {
     { count: totalTutors },
     { count: completedSessionsThisMonth },
     { data: monthSessions },
-    { count: totalActiveEnrollments },
-    { count: totalEverEnrolled },
+    { data: anggota },
     { data: unpaidInvoices },
     { data: assessmentResults },
     { data: tutorSessions },
@@ -83,8 +83,7 @@ export default async function AnalyticsPage() {
     admin.from('profiles').select('*', { count: 'exact', head: true }).eq('role', 'tutor'),
     admin.from('sessions').select('*', { count: 'exact', head: true }).eq('status', 'completed').gte('scheduled_at', firstOfMonth),
     admin.from('sessions').select('id, duration_minutes').eq('status', 'completed').gte('scheduled_at', firstOfMonth),
-    admin.from('class_students').select('*', { count: 'exact', head: true }).eq('is_active', true),
-    admin.from('class_students').select('*', { count: 'exact', head: true }),
+    admin.from('class_students').select('student_id, is_active, classes(is_active)') as unknown as Promise<{ data: BarisAnggota[] | null }>,
     admin.from('invoices').select(OUTSTANDING_SELECT).neq('status', 'paid') as unknown as Promise<{
       data: InvoiceWithPayments[] | null
     }>,
@@ -98,6 +97,10 @@ export default async function AnalyticsPage() {
     // untuk bulan yang sama.
     getMonthlyTotals(admin, [month]),
   ])
+
+  const siswa = hitungSiswa(anggota ?? [])
+  const totalActiveEnrollments = siswa.aktif.size
+  const totalEverEnrolled = siswa.pernah.size
 
   // Attendance rate this month
   const sessionIds = (monthSessions ?? []).map(s => s.id)
